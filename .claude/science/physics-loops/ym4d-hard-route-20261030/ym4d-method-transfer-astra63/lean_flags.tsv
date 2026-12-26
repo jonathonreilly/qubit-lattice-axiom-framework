@@ -1,0 +1,5 @@
+OAI.AlgebraicGeometry.ZilberPink.Jacobi.CurveInduction.Interior	117	lemma admit (y : b.Y.Pt) (x : c.B.U.Pt) (e : b.coord h y = c.B.open.coord x) :
+OAI.AlgebraicGeometry.ZilberPink.Jacobi.CurveInduction.System	98	obtain ⟨u,eu,du⟩ := c.admit _ _ (s.at_y.trans (coord 0).symm)
+OAI.NumberTheory.Transcendence.PeriodBounds.HodgeBounds.FourierGates.Actual	94	admit := admissible
+OAI.NumberTheory.Transcendence.PeriodBounds.HodgeBounds.FourierGates.ActualArrays	90	admit {p} : Fund X p → Admissible X p
+OAI.NumberTheory.Transcendence.PeriodBounds.HodgeBounds.FourierGates.VariationBounds	38	admit {p} : Fund X p → Admissible X p

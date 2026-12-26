@@ -1,0 +1,7 @@
+Free 80%; load 1.54 1.67 1.70
+f477cb1be263039abff216de4a37a432f39ab0f1b2ffde7de1b58e0d9a5fd7be  LogWindows.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.LogWindows.coeff' does not depend on any axioms
+'R2456.LogWindows.powers' does not depend on any axioms
+'R2456.LogWindows.diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LogWindows.quarter' depends on axioms: [propext, Classical.choice, Quot.sound]

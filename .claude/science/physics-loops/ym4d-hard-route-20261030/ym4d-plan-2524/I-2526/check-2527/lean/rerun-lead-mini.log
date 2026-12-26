@@ -1,0 +1,27 @@
+'Check2527.nullCoeff' does not depend on any axioms
+'Check2527.boostEigen' does not depend on any axioms
+'Check2527.boostLabels' does not depend on any axioms
+'Check2527.recursionsAgree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2527.boundOneExponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2527.gainOverPlan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2527.boundTenExponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2527.levelTwo' does not depend on any axioms
+'Check2527.holderThreshold' does not depend on any axioms
+'Check2527.sobolevOrders' does not depend on any axioms
+'Check2527.collarTaylor' does not depend on any axioms
+'Check2527.windowEq' does not depend on any axioms
+'Check2527.windowLt' does not depend on any axioms
+'Check2527.rescaleBound' does not depend on any axioms
+'Check2527.quarterReserve' does not depend on any axioms
+'Check2527.singleReadingIndex' does not depend on any axioms
+'Check2527.plateauMargin' depends on axioms: [propext]
+'Check2527.timeBookkeeping' does not depend on any axioms
+'Check2527.consumerWeaker' does not depend on any axioms
+'Check2527.statedNumbers' does not depend on any axioms
+'Check2527.replicaBasis' does not depend on any axioms
+'Check2527.replicaGeneral' depends on axioms: [propext]
+'Check2527.covarianceExpansion' depends on axioms: [propext]
+'Check2527.stapleChange' does not depend on any axioms
+'Check2527.dimensions' does not depend on any axioms
+'Check2527.orderings' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

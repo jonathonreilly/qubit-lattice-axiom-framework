@@ -1,0 +1,30 @@
+Starting CurrentSource
+Free 80%; load 1.79 1.72 1.72
+89f9d08c5560abdb716f579686af0fc84fc974028b21df494d210bf658cccb9e  CurrentSource.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.CurrentSource.rhs0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSource.rhs1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSource.rhs2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSource.rhs3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSource.rhs4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSource.rhs5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSource.rhs6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSource.rhs7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSource.rhs8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSource.rhs9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSource.rhs10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSource.rhs11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSource.rhs12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSource.rhs13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSource.rhs14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSource.rhs15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSource.rhs16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSource.rhs17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSource.rhs18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSource.rhs19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSource.rhs20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSource.rhs21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSource.pair' does not depend on any axioms
+CurrentSource.lean:186:8: error: `R2456.CurrentSource.proj` has already been declared
+'R2456.CurrentSource.proj' does not depend on any axioms
+'R2456.CurrentSource.mom' does not depend on any axioms

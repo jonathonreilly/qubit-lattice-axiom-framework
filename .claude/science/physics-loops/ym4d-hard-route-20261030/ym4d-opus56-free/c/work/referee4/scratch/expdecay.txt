@@ -1,0 +1,1475 @@
+
+=== PAGE 1 ===
+EXPONENTIAL DECAY OF CHARGED CORRELATIONS AT ALL
+TEMPERATURES IN TWO-DIMENSIONAL LATTICE SIGMA MODELS
+WITH NON-ABELIAN SYMMETRY
+DYLAN Z. LIU
+Abstract. Let K be a compact connected semisimple Lie group acting on a compact manifold
+M with an invariant probability measure. For nearest-neighbour lattice models on Z2 whose pair
+interactions are smooth K-invariant functions on M×M, possibly different on different edges, with
+couplings of either sign bounded by β, we prove that correlations of K-charged observables decay
+exponentially for every β <∞. The correlation length is at most exp 4πκ2β/ΓK + C√βlog β,
+where κ2 bounds the second derivatives of the interactions along the action and ΓK > 0 is a
+constant determined by the Lie bracket, at least rank K/dim K times the smallest eigenvalue of
+the adjoint Casimir operator. The bound is uniform in the volume, the boundary condition and
+the couplings, and holds in every infinite-volume Gibbs state. It applies to the principal chiral
+models of all compact simple groups, to the U(N) chiral models, to the CPN−1, Grassmannian and
+RPn−1 models, and to Heisenberg models with couplings of arbitrary sign; for the O(4) model the
+leading constant 4πκ2/ΓK equals π, the one-loop value, and for the SU(3) principal chiral model
+it is less than twice the one-loop value. The proof extends to general K the stiffness iteration
+and the coarse-orientation argument of a recent manuscript on the O(4) model. The quaternion
+identities used there are replaced by the eigenspace decomposition of ada for a in a fixed adjoint
+orbit, rotations about one axis by simultaneous rotations about the axes of a maximal torus, and
+the global coordinates on S3 minus a point by fillings in the universal cover of K.
+1. Introduction
+Let K be a compact connected Lie group acting smoothly on a compact manifold M that
+carries a K-invariant probability measure µ, and attach to each nearest-neighbour edge e of Z2
+a smooth function Φe: M ×M →R invariant under the diagonal action of K. We consider the
+lattice models with a priori measure µ at each site and Boltzmann weight exp ebeΦe(σx,σy) ,
+with couplings |be|≤β. The O(n) models, the principal chiral models, the CPN−1, Grassmannian
+and RPn−1 models are of this form. When K is non-Abelian these models are asymptotically free
+[17, 2, 8, 6, 19], and correlations of K-charged observables are expected to decay exponentially at
+every positive temperature. For K= SO(2) this is false [9].
+The classical rigorous results at low temperature are the absence of spontaneous breaking
+of the continuous symmetry [14, 7] and the algebraic upper bounds of McBryan and Spencer
+[13, 10], whose exponent is proportional to 1/β. Exponential decay at all temperatures for the
+Heisenberg model was listed as open in [1]. Two recent unrefereed manuscripts [15, 16] treat O(n)
+models. The first proves exponential decay at every temperature for the nearest-neighbour O(n)
+models, n≥3, with nonnegative couplings; its decoupling step uses the sign-cluster representation
+[20, 4] and requires a spherical target and nonnegative couplings. The second proves sharp mass
+bounds for O(4). In the proof of its preliminary mixing estimate [16, Theorem 3.1] it shows,
+uniformly over couplings of either sign and fixed right twists, that charged correlations of the
+O(4) model decay exponentially with correlation length at most exp(πβ+ C√βlog β) [16, (3.1),
+(3.61)–(3.62)]. In [12] we proved, for every compact semisimple K and interactions as above, that
+charged correlations decay faster than any power, with the bound exp(−clog Rlog log R).
+1
+=== PAGE 2 ===
+2 DYLAN Z. LIU
+In this paper we prove exponential decay in that generality. Theorem 2.1 states that for every
+β <∞the correlation of a charged observable supported on Awith any observable supported at
+distance d from A, and with the boundary condition, is at most C|A|exp(−cd/s(β)), where
+log s(β) = 4πκ2
+ΓK
+β+ C (1 + β) log(2 + β).
+Here κ2 bounds the second derivatives of the interactions along the action, (2.1), and ΓK >0 is
+defined in (2.5) from the Lie bracket of k; it is at least (rank K/dim K) cK, where cK is the smallest
+eigenvalue of the Casimir operator of the adjoint representation. The estimate is uniform in the
+finite volume, in the boundary condition, in the couplings in [−β,β] and in the edge-dependent
+interactions, and it holds in every infinite-volume Gibbs state. The examples in Section 2.4 include
+the principal chiral models of all compact simple groups, the U(N) chiral models, the CPN−1
+,
+Grassmannian and RPn−1 models, Heisenberg models with couplings of arbitrary sign, and the
+Higgs sector of two-dimensional gauge–Higgs models. For the O(4) model, with K= SU(2) acting
+on S3 by left multiplication, 4πκ2/ΓK = π, the one-loop value and the leading term of [16, (3.1)].
+For the principal chiral model of SU(3) the exponent is smaller than twice the one-loop value
+(Section 2.5).
+The proof follows [16, §3.1–3.10]. Its first part renormalizes the stiffness, the second derivative
+of the free energy of a pinned square under a linear twist of its boundary data. A Gaussian
+augmentation turns an upper bound hon the stiffness of the cells of a square into a lower bound
+on the variance of an augmented current. An integration by parts against rotations of the cell
+boundaries, combined with the Ward identity, shows that this variance is at least a constant
+multiple of log Lwhen L2 cells are combined. In [16] the integration by parts is against rotations
+about one axis. We rotate simultaneously about the axes of an orthonormal basis of a maximal
+torus, chosen depending on the twist; these rotations commute, the terms coupling different axes
+vanish, and the variance gains of the axes add up (Proposition 6.6). Iterating, the stiffness becomes
+smaller than any fixed power of β−1 on squares of side R∗ with log R∗ ≤(4πκ2/ΓK)β + o(β)
+(Theorem 6.1). The second part introduces orientation variables on a coarse lattice of mesh R∗βC
+and proves exponential decay by disagreement percolation [18].
+The argument of [16] uses the structure of S3 at four places. The current of a bond is the
+imaginary part of a quaternion, and rotations act on it by explicit formulas. The derivative
+of a current under rotations about an axis a is twice a cross product, and−a×is a complex
+structure on the plane perpendicular to a; this is used to close a two-colour estimate. For a
+constant twist matrix A one chooses a unit vector perpendicular to both of its columns. Finally,
+the complement of a point of S3 has global coordinates, which are used to construct the rotation
+profiles needed for the orientation variables. In the general case the rotation formulas are replaced
+by first-order identities that follow from invariance (Lemmas 4.3 and 4.4); the complex structure
+by the eigenspace decomposition of ada for a in a fixed adjoint orbit, the closing argument being
+carried out on each eigenspace (Proposition 6.4); the choice of an axis perpendicular to the twist
+by the choice of a maximal torus in the definition of ΓK, which produces the rate 4πκ2/ΓK
+(Proposition 6.6); and the global coordinates by fillings in the universal cover K, which exist
+because K is simply connected (Lemma 7.3). The extraction of transverse currents in the moment
+bounds is redone with these identities (Lemma 5.2). The other steps of [16, §3] use only the Gibbs
+structure, Fourier analysis on the unit square, Gaussian calculus and the combinatorics of coarse
+graining. Since [16] has not been refereed, we state each of these steps in the present notation
+and indicate the equations of [16] on which it rests.
+The method gives no information on K-invariant observables. The rate is not optimal in general:
+the one-loop renormalization group predicts a correlation length exp(c∗β) with c∗determined by
+the Ricci curvature of the target [8], and for O(3), for example, the bound above gives 4π where
+=== PAGE 3 ===
+EXPONENTIAL DECAY IN NON-ABELIAN LATTICE SIGMA MODELS 3
+c∗= 2π. Rotations about all axes of k would give the one-loop value for principal chiral models
+if a curvature term produced by their noncommutativity could be controlled (Section 2.5).
+2. Setting and main result
+2.1. Models. Throughout, K is a compact connected semisimple Lie group with Lie algebra k
+and an Ad-invariant inner product ⟨·,·⟩with norm |·|. It acts smoothly on a compact manifold M
+preserving a Borel probability measure µ. For g∈k let ˆ gbe the vector field ˆ gψ(s) = d
+dtψ(etgs) t=0.
+To each nearest-neighbour edge e of Z2 is attached an interaction Φe ∈ C∞(M ×M) with
+Φe(us,us′) = Φe(s,s′) for u∈K; it need not be symmetric. Put
+sup |(ˆ gˆ
+gΦe(s,·))(s
+′)|: s,s
+′∈M, g∈k, |g|≤1 ,
+κ2 = sup
+(2.1)
+e
+κ= max
+1≤k≤4 sup
+sup |(ˆ g1···
+ˆ
+gkΦe(s,·))(s
+′)|: s,s
+′∈M, gr ∈k, |gr|≤1 ,
+e
+and assume κ<∞, as is the case when the Φe range over a set that is compact in C4(M ×M).
+Let G= (V,E) be a finite subgraph of the nearest-neighbour graph of Z2, each edge oriented
+as e= (x,y) with y−x a positive unit vector. Given couplings b= (be)e∈E with |be|≤β, a set
+P ⊆V and boundary data ξ∈MP, the Gibbs measure on MV\P is
+1
+(2.2) ⟨f⟩=
+Z f(σ) exp
+e=(x,y)∈E
+beΦe(σx,σy)
+x∈V\P
+dµ(σx), σ|P = ξ.
+A bounded measurable function F of the spins in a set A is charged if
+(2.3)
+F(uσ) du= 0 for every configuration σ,
+K
+where uacts on all spins simultaneously and duis Haar probability measure. For instance F(σ) =
+f(σx) is charged when f has zero average over every K-orbit in M; if K acts transitively, this
+means M fdµ= 0. Distances are measured in the norm ∥x∥∞.
+2.2. The constants γK and ΓK. For a∈k and A= (A1,A2) ∈k2 write [a,A] = ([a,A1],[a,A2]),
+|A|2 = |A1|2 + |A2|2 and ⟨A,B⟩= ⟨A1,B1⟩+ ⟨A2,B2⟩. For a unit vector a0 ∈k put
+(2.4) γ(a0) = min |A|=1
+max
+u∈K |[Adua0,A]|2, γK = max
+γ(a0).
+|a0|=1
+Fix a maximal abelian subalgebra t0 ⊆k with an orthonormal basis t1,...,tr, r = rank K. For
+an orthonormal basis (bα) of a subspace b ⊆k the operator Casb =−
+αad2
+bα does not depend
+on the basis; Cas = Cask is the Casimir operator of the adjoint representation. Put
+(2.5) ΓK = min
+|A|=1
+max
+u∈K ⟨A,CasAdut0A⟩= min
+|A|=1
+max
+u∈K
+r
+|[Adutα,A]|2
+,
+α=1
+and let cK = min|A|=1⟨A,Cas A⟩; if k is simple, Cas = cKI. By Lemmas 3.2 and 3.3, γ is
+continuous and
+rank ki
+0 <γK ≤ΓK ≤1
+2 cK, ΓK ≥min
+cKi,
+i
+dim ki
+the minimum being over the simple ideals ki of k, with cKi the Casimir eigenvalue on ki. Rescaling
+the inner product by λ2 multiplies γK, ΓK, cK and κ2 by λ−2, so κ2/ΓK does not depend on the
+normalization. For K= SU(2) acting on M= S3 ⊂H by left multiplication, with the Euclidean
+norm on k = Im H, one has γK = ΓK = 4 and cK = 8, and Φ(q,q′) = q·q′has κ2 = 1.
+=== PAGE 4 ===
+4 DYLAN Z. LIU
+2.3. Main result.
+Theorem 2.1. There are constants C,c>0, depending only on K, ⟨·,·⟩and κ, with the following
+property. Put
+(2.6) s(β) = exp 4πκ2
+ΓK
+β+ C (1 + β) log(2 + β).
+Let G= (V,E) be a finite subgraph of Z2, let |be|≤β, P ⊆V and ξ ∈MP. Let F be a charged
+function of the spins in A ⊆V \P, and let H be a bounded measurable function of the spins in
+A′⊆V. Then
+(2.7) |⟨FH⟩| ≤ C|A|∥F∥∞∥H∥∞exp−
+c dist(A,A′∪P)
+s(β).
+With H = 1 this says that a charged observable feels the boundary condition only through an
+exponentially small term. The bound (2.7) passes to limits:
+Corollary 2.2. Let ⟨·⟩be an infinite-volume Gibbs measure on Z2 for interactions with (2.1)
+and couplings in [−β,β]. Then (2.7) holds with dist(A,A′) in place of dist(A,A′∪P). The same
+holds for the Gibbs measure on a torus (Z/n1Z) ×(Z/n2Z), with the torus distance, whenever
+dist(A,A′) ≤min(n1,n2)/3.
+Proof. Let r= dist(A,A′)/2 and let D be the set of sites at distance less than r from A. Condi-
+tionally on the spins outside D, the law of the spins in Dis a measure (2.2) on the subgraph of Z2
+spanned by Dand its outer boundary, with the outer boundary pinned; on the torus the condition
+on dist(A,A′) makes D and its outer boundary embed in Z2. The conditional expectation of F is
+bounded by Theorem 2.1 with H = 1 and distance at least r, and H is measurable with respect
+to the spins outside D. □
+Remark 2.3. For the O(4) model, 4πκ2/ΓK = πand (2.6) has the form of [16, (3.1)]. Theorem 2.1
+supersedes the superpolynomial bound of [12] under the same hypotheses; the proof given there
+is short and self-contained, while the present one is long and depends on the structure of the
+argument in [16].
+2.4. Examples. In each example the action, the measure and the interaction are smooth, so
+κ < ∞. For the principal chiral models of compact simple groups other than SU(2), the U(N)
+chiral models, the CPN−1 models with N ≥3, the Grassmannian and RPn−1 models, and the
+Heisenberg models with couplings of both signs and n̸= 4, the strongest low-temperature bound
+previously available appears to be the superpolynomial bound of [12].
+Example 2.4 (Principal chiral models). Let G be a compact connected simple Lie group, M= G
+with Haar measure, K= G acting by left multiplication, and Φ(g,h) = Re χρ(g−1h) for a unitary
+representation ρ with character χρ; for G= SU(N) the standard choice is Φ(g,h) = Re Tr(g∗h).
+The matrix coefficients of every nontrivial irreducible representation are charged, so ⟨Re Tr(g∗
+0gx)⟩
+decays exponentially at every β.
+Example 2.5 (U(N) chiral models). Let M= U(N), N ≥2, with Φ(g,h) = Re Tr(g∗h), and let
+K= SU(N) act by left multiplication. The matrix entries of g are charged. The determinant
+det gx is invariant under K and is not covered; the central U(1) is not asymptotically free.
+Example 2.6 (CPN−1 and Grassmannian models). Let M = Grk(FN), F ∈{R,C}, realized as
+orthogonal projections Π of rank k, with Φ(Π,Π′) = Tr(ΠΠ′), invariant measure, and K= SO(N)
+for F= R, N ≥3, or K= SU(N) for F= C, N ≥2. For k = 1 and F= C this is the CPN−1
+model, Φ([z],[w]) = |⟨z,w⟩|2. The entries of Π−
+k
+NI are charged.
+=== PAGE 5 ===
+EXPONENTIAL DECAY IN NON-ABELIAN LATTICE SIGMA MODELS 5
+Example 2.7 (RPn−1 models). Let M= RPn−1
+, n≥3, K= SO(n) and Φ(s,s′) = (s·s′)2. The
+entries of ssT
+1
+−
+n
+I are charged.
+Example 2.8 (Heisenberg models with couplings of both signs). Let M= Sn−1
+, n ≥3, K=
+SO(n) and Φ(s,s′) = s·s′. Theorem 2.1 applies to every coupling array with |be|≤β, for instance
+antiferromagnetic or random-sign couplings, and every boundary condition. For each realization
+of the couplings, ⟨σα
+0 σα′
+x ⟩decays exponentially with a rate that does not depend on the realization,
+and so does the Edwards–Anderson correlation ⟨σα
+0 σα′
+x ⟩2
+.
+Additional variables on which K acts trivially are allowed. Suppose the full measure is a
+probability measure on pairs (σ,ω) such that, conditionally on ω, the law of σ is of the form (2.2)
+with K-invariant interactions Φe(·
+,·; ω) satisfying (2.1) uniformly in ω. Theorem 2.1 applies to
+the conditional law for every ω, with F and H allowed to depend on ω, and averaging over ω
+gives (2.7) for the full measure.
+Example 2.9 (Gauge–Higgs models in two dimensions). Let ω = (Ue) be link variables in a
+compact group G ⊆U(N) with any gauge-invariant weight, and let σx ∈SU(N) be a Higgs field
+with weight exp ebeRe Tr(σ∗
+xUeσy) . Right multiplication σx →σxk, k ∈SU(N), commutes
+with gauge transformations and preserves the weight. Conditionally on the links, the Higgs field is
+a principal chiral model whose edge-dependent interactions commute with K= SU(N) acting on
+the right. Gauge-invariant observables such as the traceless part of σ∗
+xUγσy, with Uγ the parallel
+transport along a path γ of bounded length, therefore have exponentially decaying correlations
+for all couplings.
+2.5. The exponent and the one-loop prediction. Suppose that Φe = Φ for all e, that be = β,
+and that−Φ(s,·) has a nondegenerate minimum at s whose Hessian is gs for a K-invariant
+Riemannian metric g. The formal continuum limit of the action is β
+2 |∂σ|2
+g, and for an Einstein
+metric, Ric = λg, the one-loop flow dβ/dlog L=−λ/2π [17, 8] predicts a correlation length
+exp((2π/λ)β(1 + o(1))).
+Principal chiral models. Let M= G= K act on itself by left multiplication, let ρ be a faithful
+unitary representation, and take Φ(g,h) = Re Tr ρ(g−1h) and ⟨X,Y⟩=−Tr ρ(X)ρ(Y). Since
+−ρ(a)2 ≥0, |Re Tr(ρ(a)2U)|≤−Tr ρ(a)2 = |a|2 for unitary U, with equality at U= I; so κ2 = 1
+and g is the bi-invariant metric defined by ⟨·,·⟩. Its curvature is R(X,Y)Z=−
+1
+4 [[X,Y],Z] [5,
+Ch. 3], so Ric = 1
+4 Cas and λ= cK/4 for simple G. The exponent in (2.6) is therefore cK/(2ΓK) ≥1
+times the one-loop value, with equality for SU(2). For SU(N), cK = 2N and ΓK ≥2N/(N+ 1),
+so the ratio is at most (N + 1)/2; for SU(3) it is strictly smaller than 2 by Lemma 3.3(c).
+Spheres. For M= Sn−1
+, K= SO(n), Φ(s,s′) = s·s′and ⟨X,Y⟩=−
+1
+2 Tr(XY) one has κ2 = 1,
+the round metric, λ= n−2 and cK = 2(n−2).
+Rotations about all axes. The variance bound of Proposition 6.6 uses rotations about the axes
+of a maximal torus, which commute. If one uses instead all elements aα of an orthonormal basis of
+k, with equal weights, two new terms appear in the second moment of the score. The first comes
+from the deterministic part v⟨⟨aβ,G⟩,∇u⟩of the derivative of a current J(G) along a rotation
+of colour aβ, when the colour of G is not perpendicular to aβ; it is of the same order as the
+diagonal terms and can be computed exactly. With the identity β⟨[aα,aβ],Aµ⟩2 = |[aα,Aµ]|2
+,
+the Cauchy–Schwarz inequality would then give Var J(A) ≥ 1
+8π⟨A,Cas A⟩log L, up to errors
+of the kind estimated in Proposition 6.6 and the second new term described below, hence the
+exponent 8πκ2/cK, which for principal chiral models is the one-loop value. For a Gaussian
+current with EJ(F)J(G) = v⟨F,G⟩, on which a rotation of colour ζ acts by Φ →[ζ,Φ] + v∇ζ,
+this computation is exact. For a symmetric space K/H with k= h ⊕p, the identity Ric(X,X) =
+Y|[X,Y]|2 over an orthonormal basis of p gives Ric = 1
+2 Cas on p, and 8πκ2/cK would be twice
+the one-loop value. The second new term is−E J([w,∇w]), where, in the notation of the proof
+=== PAGE 6 ===
+6 DYLAN Z. LIU
+of Proposition 6.6, w = α,iYαiuiaα is the random rotation field built from the score. It comes
+from the noncommutativity of the rotations, vanishes for a Gaussian current with mean zero, and
+involves the stiffness form on transverse fields at unrelated frequencies, for which the estimates of
+Section 6 are not sufficient. We have not been able to control it.
+3. Lie-theoretic preliminaries
+Lemma 3.1. Let a∈k. The operator ada is skew-adjoint. Let M(a) ⊂(0,∞) be the set of m>0
+such that ±im are eigenvalues of ada, let z(a) = ker ada and Vm(a) = ker(ad2
+a + m2). Then
+k= z(a) ⊕
+Vm(a)
+m∈M(a)
+orthogonally, im ada = z(a)⊥, and on Vm(a) the operator Ja,m = m−1ada is skew-adjoint with
+J2
+a,m
+=−1. Consequently etada = cos(mt)+sin(mt)Ja,m on Vm(a), and |[a,X]|2 =
+mm2|PmX|2
+,
+where Pm is the orthogonal projection onto Vm(a). For u∈K, M(Adua) = M(a), Vm(Adua) =
+AduVm(a) and JAdua,m = AduJa,mAd−1
+u.
+Proof. Skew-adjointness is the infinitesimal form of Ad-invariance of the inner product. The
+decomposition is the spectral theorem for the normal operator ada, and the last statements follow
+from adAdua = AduadaAd−1
+u. □
+Lemma 3.2. (a) The function γ in (2.4) is continuous on the unit sphere of k, and γ(a0) >0 if
+and only if a0 has a nonzero component in every simple ideal of k. In particular γK >0.
+(b) If ⟨X,Y⟩=−Tr(adXadY), then γK ≥1/dim k.
+(c) For k= su(2) = Im H with the Euclidean norm, γK = 4.
+Proof. (a) Since K is compact, (a0,A) → maxu|[Adua0,A]|2 is continuous, and its minimum
+over the compact set {|A|= 1}is continuous in a0. The span of {Adua0}is an ideal I. If a0
+has nonzero component in every simple ideal, then I= k; if moreover γ(a0) = 0, some unit A
+commutes with all Adua0, hence with k, so A1,A2 are central and vanish, a contradiction. If a0
+has zero component in a simple ideal ki, then A= (X,0) with a unit X ∈ki gives γ(a0) = 0.
+(b) Let k= k1 ⊕···⊕kr be the decomposition into simple ideals, and for a unit a0 let Q=
+K(−ad2
+Adua0) du= K Adu(−ad2
+a0)Ad−1
+u du. Then Q is symmetric, nonnegative, commutes with
+AdK and preserves each ki. The adjoint representation on ki is absolutely irreducible because
+ki ⊗C is simple, so Q|ki
+= qiI with qi = Tr(−ad2
+a0|ki)/dim ki = |a(i)
+0 |2/dim ki, where a(i)
+0 is the
+component of a0 in ki. Hence
+max
+u
+|[Adua0,A]|2 ≥
+K
+|[Adua0,A]|2du=
+2
+⟨Aµ,QAµ⟩ ≥ min
+i qi|A|2
+.
+µ=1
+Choosing |a(i)
+0 |2 = dim ki/dim k gives qi = 1/dim k for all i.
+(c) For a unit imaginary quaternion a and X ∈Im H, [a,X] = 2 a×X, so |[a,A]|2 ≤4|A|2
+,
+with equality when a is perpendicular to A1 and A2. Such a unit vector exists in R3, and AdK
+acts transitively on unit vectors. □
+Lemma 3.3. (a) γK ≤ΓK ≤1
+2 cK.
+(b) ΓK ≥minicKi rank ki/dim ki, the minimum being over the simple ideals of k.
+(c) For K= SU(N), N ≥2, and ⟨X,Y⟩=−Tr(XY) one has cK = 2N and ΓK >2N/(N+1);
+for N = 3, ΓK > 3
+2.
+Proof. (a) Let a0 be a unit vector. It is conjugate to a unit vector t′ ∈t0 [3], and computing
+CasAdut0 in an orthonormal basis of t0 containing t′ gives ⟨A,CasAdut0A⟩≥|[Adut′,A]|2. Maxi-
+mizing over u gives maxu⟨A,CasAdut0A⟩≥maxu|[Adua0,A]|2, hence ΓK ≥γ(a0). For the upper
+=== PAGE 7 ===
+EXPONENTIAL DECAY IN NON-ABELIAN LATTICE SIGMA MODELS 7
+bound let t = Adut0, with orthonormal basis (tα), and complete it to an orthonormal basis of
+k by vectors eβ ⊥t. For X ∈k, [tα,X] ⊥t by invariance, so |[tα,X]|2 = β⟨eβ,[tα,X]⟩2 =
+β⟨[eβ,X],tα⟩2, and summing over α,
+|[tα,X]|2 ≤
+|[eβ,X]|2
+= ⟨X,Cas X⟩−
+|[tα,X]|2
+.
+α
+β
+α
+Hence ⟨A,CastA⟩≤1
+2 ⟨A,Cas A⟩for every A, and ΓK ≤1
+2 cK.
+(b) As in the proof of Lemma 3.2(b), for a unit t∈k the operator K Adu(−ad2
+t)Ad−1
+u du acts
+on ki as the scalar
+Tr−ad2
+t|ki /dim ki = cKi|t(i)|2/dim ki.
+An orthonormal basis of t0 = i(t0 ∩ki) may be chosen adapted to this decomposition, so
+α|t(i)
+α |2 = rank ki, and the average of CasAdut0 over u acts on ki as cKi rank ki/dim ki. The
+maximum over u is at least the average.
+(c) Take t0 diagonal. For X in the root space of ej−ek one has α|[tα,X]|2 = |ej−ek|2|X|2 =
+2|X|2, so q(X) = ⟨X,Cast0X⟩≤2|X|2, and q vanishes on t0. The average in (b) is κ= cK(N−
+1)/(N2
+−1) = 2N/(N + 1). Let A ̸= 0 and F(u) = q(Ad−1
+u A1) + q(Ad−1
+u A2). If F were
+constant, it would equal κ|A|2; choosing u with Ad−1
+u A1 ∈t0 gives κ|A|2 ≤2|A2|2, and similarly
+κ|A|2 ≤2|A1|2, so κ≤1, which is false. Hence maxuF >κ|A|2 for every A̸= 0; both sides are
+continuous in A, and the unit sphere is compact. □
+From now on we fix a unit vector a0 ∈k with γ(a0) = γK and write
+O= {Adua0 : u∈K}, M= M(a0), m−= min M, m+ = max M.
+Elements of Oare unit vectors with the same eigenvalues as a0. Constants called C, cmay depend
+on K, ⟨·,·⟩, a0 and κ without further mention.
+Lemma 3.4. There are a1,...,aq ∈Owith q ≤dim k such that every g ∈k can be written as
+g= q
+j=1 m∈Mgj,m with gj,m ∈Vm(aj) and j,m|gj,m|≤C|g|.
+Proof. The span of Ois k by the proof of Lemma 3.2(a), so the subspaces im ada = [a,k], a∈O,
+together span [k,k] = k. Choose finitely many of them spanning k; the map (ηj) → j ηj from
+j im adaj onto k has a bounded right inverse, and im adaj
+=
+mVm(aj) by Lemma 3.1. □
+Lemma 3.5. The universal covering group K of K is compact and simply connected, and the
+covering homomorphism π: K →K has finite kernel and maps Haar measure to Haar measure.
+There is rK <∞such that every g ∈K equals exp X for some X ∈k with |X|≤rK, and there
+is a Borel map ℓ: K →k with exp ◦ℓ= id, ℓ(e) = 0 and |ℓ|≤rK.
+Proof. Compactness of K for semisimple K is Weyl’s theorem, and every element of a compact
+connected Lie group lies in a maximal torus [3]. Conjugating into a fixed maximal torus, whose
+exponential map is onto from a bounded set, gives rK. The multifunction g→exp−1(g) ∩{|X|≤
+rK}has nonempty compact values and closed graph, so it has a Borel selection [11]; redefine it
+to be 0 at e. □
+4. Currents, rotations and the Ward identity
+4.1. Currents and stiffness. In this section G = (V,E) is a finite oriented graph, P ⊆V,
+ξ ∈MP, the we are real weights and the Φe are K-invariant interactions obeying (2.1). For a
+configuration σ and e= (x,y) ∈E define se(σ) ∈k and a symmetric bilinear form Te(σ) on k by
+ˆ
+ˆ
+(4.1) ⟨se(σ),g⟩=
+ˆ
+gΦe(σx,·) (σy), Te(σ)(g,h) = 1
+2 (ˆ g
+h+
+hˆ
+g)Φe(σx,·) (σy).
+=== PAGE 8 ===
+8 DYLAN Z. LIU
+By (2.1), |se|≤κ, |Te(g,g)|≤κ2|g|2 and |Te(g,h)|≤κ|g||h|. For an edge field A∈kE let
+Z(A) = exp
+weΦe(σx,eAeσy)
+dµ(σx),
+e
+x/ ∈P
+and write E for the expectation of the measure with A = 0. The current, the contact form and
+the stiffness are
+X(A) =−
+we⟨se,Ae⟩, T(A,B) =
+weTe(Ae,Be),
+(4.2)
+e
+e
+H(A,B) =−∂A∂Blog Z(0) =−E T(A,B)−Cov X(A),X(B),
+since the first derivative of the exponent at A= 0 in direction Ais−X(A) and the mixed second
+derivative is T(A,B). The sign of X is that of [16, (3.4)]. For complex fields, X and T are
+extended complex-linearly and H is extended to be conjugate-linear in its first argument, with
+Cov(U,V) = E[(U−EU)(V−EV)].
+4.2. Pinned squares. For an integer S ≥1 and z ∈Z2 let Q= z+ {0,...,S}2, all of whose
+boundary vertices are pinned. An edge of Qis tangent if both of its endpoints lie on the boundary.
+Definition 4.1. QS is the class of all pinned squares of side S with arbitrary boundary data,
+K-invariant interactions Φe obeying (2.1), and weights with |we|≤β on non-tangent edges and
+|we|≤β/2 on tangent edges.
+For a field F = (F1,F2) on [0,1]2 with values in k2
+C let Fe = S−1Fµ(e)(ze), where µ(e) is the
+direction of e and ze ∈[0,1]2 is the midpoint of e−z divided by S, and put
+XQ(F) = X (Fe)e , HQ(F,G) = H (Fe)e,(Ge)e.
+These are the quantities of [16, (3.4)]. For constant real fields A ∈k2 the map A →HQ(A,A)
+is a quadratic form on k2 ∼
+= k ⊗R2, identified with a symmetric operator; HQ ≤ hI means
+HQ(A,A) ≤h|A|2
+.
+Lemma 4.2. For Q∈QS, HQ ≤βκ2I.
+Proof. HQ(A,A) ≤−E T ≤S−2κ2 µ|Aµ|2
+e∥µ|we|, and in each direction there are S(S−1)
+non-tangent and 2S tangent edges, so e∥µ|we|≤βS2
+. □
+4.3. Rotations. For f: V →R and a∈k let (efaσ)x = efxaσx. For e= (x,y) put δef= fy−fx
+¯
+and
+fe =
+1
+2 (fx + fy), and use the same notation for k-valued vertex functions. For an edge field
+A and a function ϕ on edges, ϕA denotes the edge field ϕeAe. We write ∥ada∥for the operator
+norm.
+Lemma 4.3. Let f: V →R, a,g∈k and e= (x,y) ∈E.
+(a) Φe(efxaσx,efyaσy) = Φe(σx,e(δef)aσy).
+¯
+(b) ⟨se(efaσ),g⟩=
+d
+dt t=0Φe σx,e(δef/2)aetAd(e−
+fea)ge(δef/2)aσy , and
+¯
+⟨se(efaσ),g⟩−⟨se(σ),Ad(e−
+fea)g⟩ ≤κ |a|+ ∥ada∥|δef||g|.
+(c) For u: V →R,
+d
+dt t=0⟨se(etuaσ),g⟩=−
+¯
+ue⟨se(σ),[a,g]⟩+ (δeu) Te(σ)(a,g).
+Proof. (a) is invariance. By invariance, ⟨se(efaσ),g⟩=
+d
+dtΦe(σx,e−fxaetgefyaσy) at t = 0, and
+¯
+e−fxaetgefya = e(δef/2)aetηe(δef/2)a with η = Ad(e−
+fea)g. For λ ∈[0,1] the derivative in t at 0
+of Φe(σx,eλ(δef/2)aetηeλ(δef/2)aσy) equals (ˆ ηλΦe(σx,·))(eλ(δef)aσy) with ηλ = Ad(eλ(δef/2)a)η. Its
+derivative in λis at most κ|δef|(|a|+ 1
+2 ∥ada∥)|g|, which gives (b). For (c), take f= tuin (b). Since
+=== PAGE 9 ===
+EXPONENTIAL DECAY IN NON-ABELIAN LATTICE SIGMA MODELS 9
+the second-order terms of the Baker–Campbell–Hausdorff series cancel in a symmetric product,
+eXeYeX = exp 2X+ Y + O(|X|2|Y|+ |X||Y|2) , so
+∂
+⟨se(etuaσ),g⟩=
+∂r r=0
+Φe σx,exp t(δeu)a+ rAd(e−t¯
+uea)g+ O(t2r+ tr2) σy.
+Differentiating in t at t= 0 and using ∂t∂rΦe(σx,exp(tY + rZ)σy)|0 = Te(σ)(Y,Z) gives (c). □
+For u: V →R and a∈k write adu for the edge field (δeu) a, and for an edge field F put
+(4.3) F′
+e
+=−[a,Fe].
+The operation F →F′depends on a, which will always be clear from the context. For K= SU(2)
+and |a|= 1 it is twice the operation F →−a×F of [16, (3.28)].
+Lemma 4.4. Let u: V →R, a ∈k, and let Eξ denote expectation with boundary data ξ. For
+every u′: V →R with u′
+= u on P and every bounded measurable G,
+Eeuaξ[G] = Eξ G(eu′aσ) eA(adu′)−A(0)
+Eξ eA(adu′)−A(0) , A(A) =
+weΦe(σx,eAeσy).
+e
+In particular Zeuaξ(0) = Zξ(adu′). For every edge field F,
+(4.4) d
+dt t=0
+Eetuaξ X(F) = Eξ X(¯ u
+′F′) + Hξ(adu′,F).
+Proof. Substitute σx = eu′
+xaσ′
+x at the free sites; µ is invariant, and Lemma 4.3(a) transforms
+the weight. For (4.4), Lemma 4.3(c) gives d
+dtX(F)(etu′aσ)|t=0 = X(¯ u′F′) −T(adu′,F), and the
+derivative of the density is−X(adu′), which contributes−Cov(X(F),X(adu′)). The sum is the
+right side of (4.4) by (4.2). □
+Lemma 4.5 (Ward identity). Let η: V →k vanish on P, and write dη for the edge field δeη.
+Then EX(dη) = 0 and, for every edge field F,
+(4.5) H(dη,F) = E X [¯ η,F], [¯ η,F]e = [¯ ηe,Fe].
+For complex η and F the same holds with¯
+η replaced by its complex conjugate, the bracket being
+extended complex-bilinearly.
+Proof. For real ϵ substitute σx = e−ϵηxσ′
+x at free sites. By invariance Z(A) = Z(Aϵ) with eAϵ
+e =
+eϵηxeAee−ϵηy, and the Baker–Campbell–Hausdorff formula gives Aϵ = A−ϵdη+ϵ[¯ η,A]+O(ϵ|A|2)+
+O(ϵ2) for small A and ϵ. Differentiating log Z(Aϵ) = log Z(A) in ϵ at 0 gives Dlog Z(A)[−dη+
+[¯ η,A] + O(|A|2)] = 0. Since Dlog Z(0)[B] =−EX(B), the case A = 0 is EX(dη) = 0, and
+differentiating once more in A in direction F at A = 0 gives H(F,dη)−EX([¯ η,F]) = 0. The
+complex case follows by linearity. □
+For K= SU(2) acting on S3, [¯ η,F] = 2¯ η×F and (4.5) is [16, (3.8)]. For a single axis, η= fa
+and F= ha, the bracket vanishes and (4.5) says that gradient fields along a fixed axis have zero
+stiffness.
+Lemma 4.6 (Compact scores). Let f: V →R vanish on P, let a ∈k be a unit vector,¯
+w =
+maxe|we|and E(f) = e(δef)2. Then d
+dtA(0)(etfaσ)|t=0 =−X(adf),
+E exp λX(adf) ≤exp 1
+2 λ2κ2¯
+wE(f) (λ∈R),
+and the density Λf of the law of efaσ with respect to the law of σ satisfies EΛr
+f ≤exp(r2κ2¯
+wE(f))
+for r ≥1. For η: V →k vanishing on P, X(dη) is subgaussian with variance at most dim k·
+κ2¯
+w e|δeη|2
+.
+=== PAGE 10 ===
+10 DYLAN Z. LIU
+Proof. By Lemma 4.3(a) the second derivative of t→A(0)(etfaσ) is bounded by κ2¯
+wE(f). Tay-
+lor’s formula gives A(0)(σ) + λX(adf)(σ) ≤A(0)(e−λfaσ) + 1
+2 λ2κ2¯
+wE(f), and integrating with
+the invariance of µ proves the first bound, as in [16, (3.11)]. Since Λf(σ) = exp(A(0)(e−faσ)−
+r
+A(0)(σ)), the same Taylor bound gives Λr
+f ≤e
+2 κ2¯
+wE(f)erX(adf), and the first bound with λ= r
+gives the second. For η= j ηjgj in an orthonormal basis, X(dη) = j X(gj dηj), and H¨older’s
+inequality with exponent dim k gives the last claim. □
+5. Current moments
+Proposition 5.1. For every p<∞there is Cp such that for all S ≥1, all Q∈QS and all real
+C1 fields F on [0,1]2
+,
+∥XQ(F)∥p ≤Cp(1 + βκ) log(2 + S) ∥F∥C1, ∥F∥C1 = sup|F|+ sup|∇F|.
+This is [16, Lemma 3.2]. The only step of its proof that uses the quaternion structure is
+the extraction of a transverse current on a buffered patch, [16, (3.12)], which we replace by the
+following lemma.
+Lemma 5.2. Let Q∈QS and let Π ⊂Qbe a square of lattice side d≥1 such that the concentric
+square of side 3d lies in Q and does not meet its boundary. Let µ∈{1,2}, g∈k with |g|≤1, and
+let h∈C1(R2) be supported in Π with sup|h|+ dsup|∇h|≤H, the gradient being taken in lattice
+units. For e∈E let˜
+ze be the midpoint of e. Then for every p<∞
+d−1
+we⟨se,g⟩h(˜ ze)
+≤Cp(1 + βκ)H.
+p
+e∥µ
+Proof. For d < 4 the bound holds deterministically, since there are O(1) edges, |we|≤β and
+|se|≤κ; so let d ≥4. By Lemma 3.4 we may assume g ∈Vm(a) for some a ∈Oand m ∈M,
+with |g|≤C. Write J= Ja,m and r = Jg ∈Vm(a), so Jr=−g. Choose ϑ: Z2 →R supported
+in the square of side 3d, equal to (xµ−c)/d on the concentric square of side 2d, with E(ϑ) ≤C.
+Every edge meeting Π has both endpoints in the square of side 2d, so δeϑ = 1/d for such edges
+parallel to µ and δeϑ= 0 for such edges perpendicular to µ.
+Let N= C1√1 + βκH with C1 ≥1 to be fixed, f= m−1 arcsin(h/N) on the vertices, and
+¯
+Y= X(rdϑ). By Lemma 3.1, Ad(e−
+fea)r= cos(m¯
+fe)r−sin(m¯
+fe)Jr, so Lemma 4.3(b) gives
+Y(e±faσ) =−
+weδeϑ cos(m¯
+fe)⟨se,r⟩∓sin(m¯
+fe)⟨se,Jr⟩ + R±
+,
+e
+with |R±|≤Cκ e|we||δeϑ||δef|. Edges with fx = fy = 0 are not rotated and contribute equally
+to Y(efaσ) and Y(e−faσ), so all sums may be restricted to edges meeting supp h ⊂Π. Since
+Jr=−g,
+2
+N Y(efaσ)−Y(e−faσ) =−
+d
+weNsin(m¯
+fe) ⟨se,g⟩+ N(R+
+−R−).
+e∥µ
+Writing αx = arcsin(h(x)/N), we have sin(m¯
+fe) = sinαx+αy
+1
+2 =
+2 (sin αx+ sin αy) + O(|αx−αy|2)
+and |αx−αy|≤CH/(Nd), so Nsin(m¯
+fe) = h(˜ ze) + O(H/d). There are O(d2) edges meeting Π,
+|we|≤β, |⟨se,g⟩|≤Cκ and |δef|≤CH/(mNd). Hence
+1
+N
+d
+we⟨se,g⟩h(˜ ze) =−
+2
+Y(efaσ)−Y(e−faσ) + R, |R|≤CβκH.
+e∥µ
+By Lemma 4.6, ∥Y∥2p ≤Cp√βκ, and βκ2 E(f) ≤Cβκd2(H/(mNd))2 ≤C/(m2
+C2
+−
+1 ) ≤1 once
+C1 is large, so ∥Λ±f∥2 ≤C. Then ∥Y(e±faσ)∥p
+p = E[|Y|pΛ±f] ≤∥Y∥p
+2p∥Λ±f∥2, and N√βκ ≤
+C(1 + βκ)H. □
+=== PAGE 11 ===
+EXPONENTIAL DECAY IN NON-ABELIAN LATTICE SIGMA MODELS 11
+Proof of Proposition 5.1. This is the Whitney summation of [16, 3.2.3]. Edges within a fixed
+distance of the boundary contribute at most Cβκ∥F∥∞ deterministically. Cover the rest of Q
+by squares Πi of side di comparable to their distance from the boundary, with a partition of
+unity iχi = 1 of bounded overlap, |∇χi|≤C/di in lattice units, and concentric squares of
+side 3di inside Q away from its boundary. For an orthonormal basis (gα) of k, the functions
+hi,µ,α(x) = χi(x)⟨gα,Fµ((x−z)/S)⟩satisfy the hypothesis of Lemma 5.2 with H= C∥F∥C1, and
+the contribution of Πi to XQ(F) is di/S times a sum of 2 dim k quantities bounded in that lemma.
+At dyadic scale dthere are O(S/d) squares, so each scale contributes Cp(1 +βκ)∥F∥C1 in Lp, and
+there are O(log(2 + S)) scales. □
+6. The stiffness iteration
+Theorem 6.1. For every D≥1 there are B0 and CD such that for every B ≥max(B0,1 + βκ)
+there is an integer R∗ with
+4π
+(6.1) log R∗≤
+βκ2 + CD Blog B and HQ ≤B−DI for every Q∈QR∗.
+ΓK
+This is the analogue of [16, (3.54)], where 4πκ2/ΓK is π. Write b= βκ2, so that HQ ≤bI
+on every QS by Lemma 4.2. Throughout this section B ≥max(B0,1 + βκ), and P(B) denotes
+a polynomial in B whose degree and coefficients may depend on fixed moment orders and fixed
+exponents, but not on the side lengths; it may change from line to line. In place of [16, (3.9)] we
+assume, for all squares that occur,
+(6.2) log(2 + S) ≤C♯B, C♯=
+8π
+γK
++ 2;
+this will be verified in the course of the iteration. Under (6.2), Proposition 5.1 gives ∥XQ(F)∥p ≤
+P(B)∥F∥C1.
+6.1. Conditioning into cells. Let Q∈QS with S= LR, and tile Qby L2 closed cells cof side
+R. Condition on the spins ω on the union of the cell boundaries (the rings). Given ω the cell
+interiors are independent. Give each edge on the boundary of a cell half of its weight in each of
+the two cells containing it, and its full weight if it lies on the boundary of Q. Every cell, with
+boundary data from ω, then belongs to QR: an edge shared by two cells is not tangent in Q, and
+an edge on the boundary of Q is tangent there. The cell actions add up to the action of Q, and
+the ring law has density proportional to e−Sg(ω) with Sg =−
+clog Zc(ω).
+Let Xc(F) be the current of the cell c for a field F on [0,1]2, with edges evaluated at their
+macroscopic midpoints ze in Q and the normalization R−1, so that XQ= L−1
+cXc; let Hc be
+the corresponding stiffness, and Hc also its constant-field matrix. Put
+j(F) = E[XQ(F) |ω] = L−1
+EcXc(F),
+c
+Nc(F) = sup
+c+
+|F|+ L−1|∇F|, Dc(F) = L−1Nc(∇F),
+where c+ is a fixed enlargement of c, let zc be the lower-left corner of c and Fc = F(zc). Total
+covariance gives
+(6.3) HQ(F,G) = L−2
+E Hc(F,G)−Cov j(F),j(G).
+c
+Lemma 6.2. Assume (6.2). Then:
+(a) |EcXc(F)|≤P(B)Nc(F) and |Hc(F,G)|≤P(B)Nc(F)Nc(G);
+(b) |Hc(F,G)−Fc·HcGc|≤P(B)[Dc(F)Nc(G) + Nc(F)Dc(G)];
+=== PAGE 12 ===
+12 DYLAN Z. LIU
+(c) for a unit vector a ∈k and a real function u, let Hu
+c be the constant-field matrix of c
+with ring data euaω and Oc(u) = Ad(eu(zc)a), acting on the colour factor of k ⊗R2; then
+∥Oc(u)THu
+cOc(u)−Hc∥≤P(B)Dc(u), and the derivative of t →Oc(tu)THtu
+c Oc(tu) at
+t= 0 obeys the same bound;
+(d) if all free ring sites are rotated by eua, with u vanishing on the boundary of Q, then
+D2
+uSg = L−2
+cHc(adSu,adSu), where (dSu)µ(z) = S[u(z+ eµ/2S)−u(z−eµ/2S)].
+Proof. (a) and (b) follow from Proposition 5.1, as [16, (3.13)–(3.14)]. For (c), if the whole ring
+of c is rotated by a constant k ∈K, the substitution σ →kσ in the interior and invariance give
+Hkω
+c (A,A) = Hω
+c(Ad−1
+k A,Ad−1
+k A) exactly. This removes the constant part u(zc). Along the path
+t →t(u−u(zc)), Lemma 4.4 with the interior rotated as well shows that the derivative of the
+logarithm of the density is a centered cell current with test field ad(u−u(zc)), whose moments
+are P(B)Dc(u) by Proposition 5.1; by Lemma 4.3(c) the derivatives of constant-field currents are
+bracket currents with test fields of size Dc(u) plus contact terms of that size. Differentiating (4.2)
+and using H¨older’s inequality gives (c), as in [16, (3.15)]. For (d), Lemma 4.4 gives Zc(euaω) =
+Zc(ω; adu) with u extended into the cell; the twist is linear in u, so the Hessian of−log Zc in u
+is Hc(adu,adu) in lattice normalization, which is L−2Hc(adSu,adSu). □
+6.2. Gaussian augmentation. Suppose that Hc ≤hI for all cells in QR, where B−D ≤h≤B.
+Let a ⊆k be either the line Ra through a unit vector a ∈O, or a maximal abelian subalgebra
+Adut0, and let (tα)α≤ra be an orthonormal basis of a, with t1 = a in the first case. Let Pa be the
+orthogonal projection of k ⊗R2 onto a ⊗R2. Choose
+(6.4) h<v≤2B, c0 ≥B−D′, Cc = vI−Hc−c0Pa ≥B−D′
+I.
+Let nc be independent standard Gaussian vectors in k ⊗R2 and n0,c independent Gaussian vectors
+in a ⊗R2 with covariance c0I, independent of the spins, and put
+(6.5) J(F) = j(F) + L−1
+c
+Ccnc + n0,c·Fc.
+Given the spins, the noise in (6.5) is Gaussian with covariance L−2
+cFc·(vI−Hc)Gc, so the
+joint law of the variables J(F) does not depend on the choice of a. By (6.3) and the conditional
+covariance of the noise, for every constant real A,
+(6.6) HQ(A,A) = v|A|2
+−Var J(A).
+We use the potential, the change of variables and the integration by parts of [16, §3.4], with one
+potential for each element of the basis of a: ψ is a real trigonometric cutoff vanishing on ∂[0,1]2
+,
+fi = ψφi with φi the real orthonormal Fourier modes of frequency |k| ≤ 4K, θ=
+αθαtα
+with θα = f·pα and pα = (c0G0)−1L−1
+c∇f(zc)⟨tα,n0,c⟩, and the base data are ω′
+= e−θω,
+n′
+0,c
+= n0,c−c0∇θ(zc)/Land n′
+c
+= Oc(θ)Tnc− C′
+c∇θ(zc)/L, where ∇θ=
+αtα⊗∇θα, Oc(θ) =
+Ad(eθ(zc)) and C′
+c is computed from ω′. Because a is abelian, eθ+θ′
+= eθeθ′ for a-valued θ,θ′, and
+Oc(θ) fixes a pointwise; these are the two properties of a single axis used in [16, §3.4]. At fixed
+base data the law of p = (pα) has density proportional to e−V(p) with V as in [16, (3.20)], the
+Gaussian term being summed over α. For directions ui in the span of the fi and an index α, ∂αi
+adds tui to θα with the base data fixed; it rotates the true ring by etuitα. The ∂αi commute and,
+for ∂∗
+αi =−∂αi + ∂αiV,
+(6.7) E
+∂∗
+αiYαi
+2
+α,i
+= E
+αi,βj
+(∂βjYαi)(∂αiYβj) + E
+Yαi(∂αi∂βjV)Yβj
+αi,βj
+for families Yαi of the kind used below [16, (3.21)]. When a = Ra we drop the index α.
+=== PAGE 13 ===
+EXPONENTIAL DECAY IN NON-ABELIAN LATTICE SIGMA MODELS 13
+6.3. Band estimates. Fix D,D′and a power N, and let K/L≤B−J with J large. The sampling
+bounds [16, (3.22)–(3.23)], the good event ρ= L−1∥∇θ∥∞+ L−2∥∇2θ∥∞ ≤B−n of probability
+at least 1−e−B3 [16, (3.24)], and the crude bound ∥J(F)∥p ≤CpP(B)L∥F∥2 [16, (3.26)] are
+statements about Fourier series and Gaussian vectors and hold verbatim. By Lemma 6.2(d),
+applied to each tα and polarized, the conditional Hessian of V in an a-valued direction u =
+αuαtα is the sum of L−2
+cHc(dSu,dSu) and two quadratic noise forms. Replacing dSu by
+∇u(zc) and conjugating with Lemma 6.2(b),(c), the remaining matrix is H′
+c+C′
+c+c0Pa = vI, and
+(6.8)
+∂2
+uV ≤(v+ B−N)
+∥∇uα∥2
+2 on the good event, ∂2
+uV ≤P(B)
+∥∇uα∥2
+2 everywhere,
+α
+α
+as in [16, (3.25)].
+6.4. The non-Abelian derivative. The following is [16, (3.28)] with 2(−a×F) replaced by
+F′
+α
+=−[tα,F], see (4.3), and with an additional statement for constant fields with values in a.
+Proposition 6.3. Let at most CK2 real directions ui satisfy ∥∇ idiui∥2 ≤C|d|and Nc(∇ui) ≤
+C. Let F be a real deterministic field of band O(K) with ⟨t,Fµ⟩= 0 pointwise for t ∈a and
+µ= 1,2. Then, for J large enough and every α,
+(6.9) E
+i
+∂αiJ(F)−J(uiF′
+α) 2 ≤B−N∥F∥2
+2.
+If instead F is constant with values in a ⊗R2 and every ui is a trigonometric polynomial of band
+O(K) vanishing on ∂[0,1]2, then E i|∂αiJ(F)|2 ≤B−N|F|2
+.
+Proof. For u = idiui, apply (4.4) with a = tα in each cell, with the ring rotated by etutα and
+u itself as interior extension. Since ¯ ue = u(ze) + 1
+2 ru(ze) with (ru)µ(z) = u(z+ eµ/2S) + u(z−
+eµ/2S)−2u(z), this gives the exact identity
+(6.10) ∂uj(F) = j(uF′
+α) + 1
+2 j(ruF′
+α) + L−2
+Hc(tαdSu,F),
+c
+which is [16, (3.29)]. The term 1
+2 j(ruF′
+α) is bounded as in [16, (3.30)]. In the noise term,
+√Cc = Oc(θ) C′
+cOc(θ)T + Γc, where Γc is the non-anchor part of the square root, and nc =
+Oc(θ)(n′
+c + C′
+c∇θ(zc)/L). Since ∂uOc = u(zc)adtαOc on the colour factor and Oc fixes a, the
+anchored part satisfies
+∂u Oc C′
+cOT
+c nc = u(zc) adtα Oc C′
+cOT
+c nc + OcC′
+ctα ⊗∇u(zc)/L.
+Pairing with Fc and using the skew-adjointness of adtα, the first term gives u(zc)(√Ccnc)·F′
+α,c,
+the noise part of J(uF′
+α), up to the Γc contribution. The noise n0,c ∈a ⊗R2 pairs to zero with
+F′
+α,c, because [tα,X] ⊥a by invariance, and with Fc if F ⊥a. The remaining deterministic terms
+are L−2
+cFc·OcC′
+ctα ⊗∇u(zc), the derivative c0L−2
+c⟨tα,Fc⟩·∇u(zc) of the n0 term, and
+the last term of (6.10). On the good event, Lemma 6.2(c) and the lower bound in (6.4) give
+OcC′
+ctα = Cctα+ O(P(B)ρ), and Lemma 6.2(b) with the sampling bounds replaces Hc(tαdSu,F)
+by Fc·Hc(tα ⊗∇u(zc)). Up to errors bounded by P(B)[K/L+ (K/S)2 + ρ]∥∇u∥2∥F∥2, the
+deterministic terms add up to
+L−2
+Fc·(Hc + Cc + c0Pa)(tα ⊗∇u(zc)) = vL−2
+⟨tα,Fc⟩·∇u(zc).
+c
+c
+This vanishes if F ⊥a. If F is constant with values in a ⊗R2, it equals v⟨tα,F⟩·L−2
+c∇u(zc) =
+v⟨tα,F⟩· [0,1]2 ∇u = 0, because the quadrature is exact at band O(K) ≪L and u vanishes on
+the boundary. The estimates of these errors as linear functionals of d, the bound [16, (3.33)] for
+=== PAGE 14 ===
+14 DYLAN Z. LIU
+the Γc contribution, which counts the O(K2) directions and is small because of K/L, and the
+exceptional event are treated exactly as in [16, (3.30)–(3.33)]. □
+6.5. The Ward bound. Let
+2π
+D(F,G) = vL−2
+Fc·Gc−E J(F)J(G).
+c
+By (6.3) and Lemma 6.2(b), Ddiffers from HQ by at most P(B)(K/L)∥F∥2∥G∥2 [16, (3.34)]. Let
+η= rξ(z)eik·z/(i|k|) with r ∈kC bounded, ξ of band O(m) with bounded supremum and fixed
+polynomial C3 bounds, η = 0 on the boundary, and m ≤|k|≤CK. Let G be either an exact
+gradient of a potential of the same type and frequency or a bounded constant matrix times ξ2eik·z
+.
+Applying the Ward identity of Lemma 4.5 in place of [16, (3.8)], the contact term cancels the raw
+defect, and in the bracket term the Fourier phases cancel, leaving a current whose test field has
+C1 norm P(B)/|k|. Proposition 5.1 then gives
+(6.11) |D(dSη,G)|≤P(B)/|k|+ B−N
+,
+as in [16, (3.35)].
+6.6. Weights. We use the parameters of [16, §3.6]: an integer N∗ > 100(1 + D+ D′), errors
+CB−N∗
+, M= BJ
+, K= L/BJ
+, L ≥B10J
+, ψ(z) = µ[1−cos2m(πzµ)] with m = ⌈B4⌉, χ= ψ2
+and Iχ = χ2 ≥1−CB−2; in a long step K1 = L/B4J
+, K2 = L/B3J, in a short step K1 = 8M,
+K2 = 256M; on the reciprocal lattice 2πZ2
+,
+1
+(6.12) T=
+|k|−2
+=
+log K1
+M + O(M−1),
+M≤|k|≤K1
+and the weight w = H pH, pH(k) = H−2e−√|k|/H over dyadic H from M to K2, with Tw =
+kw(k) ≍1 + log(K2/M) and w∗w≤CTww. These facts [16, (3.36)–(3.38)] do not involve the
+group.
+6.7. The two-colour bound on an eigenspace. In this subsection and the next, a = Rawith
+a ∈O. In [16, §3.6.2] two perpendicular colours r and r′
+=−a×r are paired; here the pairing
+takes place inside an eigenspace of ada.
+Proposition 6.4. Let m∈M, let r∈Vm(a) be a unit vector and˜
+r= Ja,mr. For both real modes
+in each frequency pair with 2M ≤|kp|≤4M put bp = |kp|−2 and Gr
+p
+= r⊗dS(ψ˜
+φp/|kp|), with˜
+φp
+the quadrature partner of φp as in [16]. Let ui = w(ki)ψφi, |ki|≤K, and
+Ypi= J(Gr
+pui), Ur
+=
+bp
+EY2
+pi.
+p
+i
+Then Ur + U˜
+r ≤Cv(v+ Tw).
+Proof. By Lemma 3.1,−[a,˜
+r] =−mJ2
+a,mr= mrand−[a,r] =−m˜
+r
+r. Hence the field Fp = m−1G˜
+p,
+which is perpendicular to a, has F′
+= Gr
+p
+p, and (Gr
+pui)′
+r
+=−mG˜
+pui. The Ward bound (6.11) gives
+pbpEJ(Gs
+p)2 ≤Cv for every unit colour s, as in [16, (3.39)]. The directions ui satisfy the
+hypotheses of Proposition 6.3 by [16, (3.38)]. Integration by parts (6.7) and (6.9) give, with
+Dp = i∂∗
+iYpi,
+p
+bpE[J(Fp)Dp] =
+p,i
+bpE[(∂iJ(Fp))Ypi] = Ur + O(B−N∗)√Ur
+,
+=== PAGE 15 ===
+EXPONENTIAL DECAY IN NON-ABELIAN LATTICE SIGMA MODELS 15
+and by Cauchy’s inequality the square of the left side is at most Cvm−2
+pbpED2
+p. Apply (6.7)
+to each vector (Ypi)i. By (6.8) the Hessian term is at most CvUr + O(B−N∗). The crossed term
+is at most pij bpE|∂jYpi|2, and by (6.9) with (Gr
+pui)′
+r
+=−mG˜
+pui this is at most
+Cm2
+r
+bpE|J(G˜
+puiuj)|2 + O(B−N∗) ≤Cm2TwU˜
+r + O(B−N∗),
+pij
+where the last step is the convolution argument of [16, (3.40)]. Thus (Ur)2 ≤Cv(vm−2Ur +
+TwU˜
+r) + CvB−N∗. The pair (˜ r,Ja,m
+˜
+r) = (˜ r,−r) has the same structure and U−r = Ur, so the
+same inequality holds with rand ˜ rexchanged; neither inequality is used in the proof of the other.
+For U = max(Ur,U˜
+r), either U ≤CB−2N∗ or U2 ≤Cv(v/m2
+−+ Tw)U + CvB−N∗, and v≥B−D
+gives U ≤Cv(v+ Tw). □
+Lemma 6.5. For every unit vector r∈z(a)⊥
+,
+(6.13) Wr :=
+(M + |n|)−2
+2
+E|J(r⊗eµψ2ein·z)|2 ≤Cv(v+ Tw).
+µ=1
+|n|≤4K1
+Proof. For rin a single eigenspace Vm(a) this follows from Proposition 6.4 by the Fourier argument
+of [16, §3.6.3], which acts only on the spatial factor. A general unit r ∈z(a)⊥=
+mVm(a) is a
+sum of at most |M|such components, and Wr is a sum of squares of quantities linear in r. □
+The quantity Wr depends only on the law of the variables J(F), which by the remark after
+(6.5) is the same for every choice of a and a ∈O. By Lemma 3.4, every unit r ∈k is a sum of
+boundedly many vectors in eigenspaces Vm(aj), aj ∈O, so (6.13) holds for every unit r∈k, with
+a larger constant, whatever a is used in (6.4).
+6.8. The variance gain.
+Proposition 6.6. Let A∈k2 be a constant real field with |A|= 1, choose u∈K with
+⟨A,CasAdut0A⟩= max
+u′∈K⟨A,CasAdu′t0A⟩,
+so that this quantity is at least ΓK, and use a = Adut0 in (6.4)–(6.5). In the long regime, v≥h≥1
+and log L≤h,
+ΓK
+(6.14) Var J(A) ≥
+4π
+log L−C Jlog B+ (log L)2
+v
+.
+In the short regime Var J(A) ≥csh min(v,1), where csh >0 depends only on K and ⟨·,·⟩.
+Proof. Write A= Aa + A⊥ with Aa ∈a2 and A⊥ ⊥a, and put A′
+α
+=−[tα,A] =−[tα,A⊥] and
+A′′
+αβ=−[tβ,A′
+α]. Then α|A′
+α|2 = ⟨A,CasaA⟩≥ΓK, |A′′
+αβ|≤C, and all these colours are
+perpendicular to a, because [t,X] ⊥a for t∈a and X ∈k. On the main annulus M ≤|ki|≤K1
+let
+ˆ
+ui = χφi/|ki|, Gαi = dS χ(A′
+α
+ki) ˜ φi/|ki|, Yαi = J(Gαi)/|ki|,
+ˆ
+ˆ
+where A′
+α
+k=
+µ
+kµA′
+α,µ ∈k. Each ui is a trigonometric polynomial vanishing on ∂[0,1]2, and
+the gradient Gram operator of the ui is bounded by (1 + Cm/M)2
+.
+The fields Gαi are exact gradients, so the Ward bound (6.11), exact quadrature and the identity
+k|k|−2ˆ
+kˆ
+kT =
+T
+2 I2 give, as in [16, (3.43)],
+EY2
+αi = vIχ
+T
+2
+|A′
+α|2 + O(B−N∗).α,i
+α
+=== PAGE 16 ===
+16 DYLAN Z. LIU
+By Proposition 6.3, applied to A⊥ and, in its second form, to Aa, ∂αiJ(A) = J(uiA′
+α) up to
+an error whose summed square is O(B−N). The contact pairing of uiA′
+α with Gαi, with the
+leading-symbol replacement made after (6.11) as in [16, §3.7], gives
+E[(∂αiJ(A))Yαi] = vIχ
+T
+2
+|A′
+α|2 + O(B−N∗).
+α,i
+α
+By (6.8) in the direction α,iYαiuitα and the Gram bound, E YTV′′Y ≤ v2Iχ
+T
+2 α|A′
+α|2 +
+O(B−N∗).
+For the crossed term, Proposition 6.3 applied to Gαi, whose colour is perpendicular to a,
+shows that ∂βjYαi = J(G′′
+αβiχφj)/(|ki||kj|) up to a negligible summed-square error, where G′′
+αβi=
+ˆ
+dS(χ(A′′
+αβ
+ki) ˜ φi/|ki|). Since adtα and adtβ commute, A′′
+αβ= A′′
+βα, so ∂αiYβj is obtained from
+∂βjYαi by exchanging the two mode indices, and ij E(∂βjYαi)(∂αiYβj) is the crossed pairing
+of one array of the form treated in [16, §3.7.1], with colour A′′
+αβ. The argument given there
+applies: the replacement [16, (3.47)–(3.48)], the bound (6.11) for pairings involving a longitudinal
+component, and, for two transverse components, the angular factor [16, (3.49)] together with [16,
+(3.46)] and the bound (6.13), which holds for every unit colour. Summing over the r2 pairs of
+indices,
+E(∂βjYαi)(∂αiYβj) ≤C vT2 + v(v+ Tw).
+αi,βj
+There is no other contribution from pairs of different colours: by Proposition 6.3 the derivative
+of J(Gαi) along tβ has no deterministic part, because the colour of Gαi is perpendicular to a, and
+the Hessian (6.8) is diagonal in the colours.
+Let S= α,i∂∗
+αiYαi. Conditional integration by parts gives
+Cov(J(A),S) =
+E[(∂αiJ(A))Yαi],
+α,i
+and (6.7) bounds ES2 by the sum of the last two estimates. With Γ = Iχ
+T
+2 α|A′
+α|2, the Cauchy–
+Schwarz inequality Cov(J(A),S)2 ≤Var J(A) ES2 yields
+Var J(A) ≥ (vΓ + O(B−N∗))2
+v2Γ + C[vT2 + v(v+ Tw)] + O(B−N∗) ≥Γ−C 1 +
+Tw
++
+v
+v−O(B−N∗),
+where Γ ≥cΓKT was used to divide. In the long regime T=
+1
+2π(log L−5Jlog B) + O(B−J),
+Iχ ≥1−CB−2, log L≤C♯B, Tw ≤Clog L≤Cvand α|A′
+α|2 ≥ΓK, so Γ ≥ΓK
+4π log L−CJlog B,
+which gives (6.14). In the short regime T and Tw lie between positive absolute constants and
+Γ ∈[cΓK,C], so the first inequality gives Var J(A) ≥cv2/(v2 +Cv) ≥csh min(v,1). The constants
+in (6.11), (6.13) and in the crossed term are fixed before J and B, which only suppress errors, so
+csh does not depend on J, B, D or κ. □
+For K= SU(2) acting on S3 the maximal abelian subalgebras are lines; with A perpendicular
+to a = Ra one has |A′|2 = 4 and Γ = 2IχT, which is [16, (3.51)].
+6.9. Proof of Theorem 6.1. Fix D, then D′>D, then J large enough for all preceding error
+bounds. Start from HQ ≤bI on every QS; if b≤B−D take R∗= 1. Suppose all squares of side
+R in the class satisfy H ≤hI, and form squares of side S= LR.
+Long steps. While h≥A0 log B, use v = h+ 1, c0 =
+1
+2 and L= ⌈e√hlog B⌉. Then (6.4) holds,
+log L≤h, and L≥B10J once A0 ≥100J2. By (6.6) and (6.14), with (log L)2/v≤2 log B, every
+Q∈QS satisfies HQ ≤(h−δh)I with
+ΓK
+δh ≥
+4π
+hlog B−C2Jlog B ≥
+ΓK
+8π
+hlog B
+T2
+=== PAGE 17 ===
+EXPONENTIAL DECAY IN NON-ABELIAN LATTICE SIGMA MODELS 17
+for A0 ≥(16πC2J/ΓK)2. Hence log L≤ 4π
+ΓK(δh + C2Jlog B) + 1, and the number of long steps is
+at most C B/log B. Summing, the long steps contribute at most 4π
+ΓK
+b+ C√Blog B to log R∗.
+If a step overshoots below A0 log B, we keep any positive upper bound that is at least B−D
+.
+Short steps. For B−D <h<A0 log Bfix δ<csh/4 and use v= h+δmin(h,1), c0 =
+1
+2 δmin(h,1)
+and L= ⌈B11J⌉. Then Cc ≥1
+2 δB−DI ≥B−D′I for B large, so (6.4) holds, and Proposition 6.6
+gives
+HQ ≤ h+ δmin(h,1)−csh min(h,1) I ≤ h−
+3
+4 csh min(h,1) I.
+After O(A0 log B) steps h≤1, and after O(Dlog B) further steps h≤B−D. The short steps add
+OD,J((log B)2) to log R∗.
+At every stage the accumulated logarithmic side is at most 4π
+ΓK
+b+ C√Blog B ≤( 4π
+γK + 1)B,
+by Lemma 3.3(a), and a proposed step adds at most B, so (6.2) holds for all squares used, once
+B ≥B0. This proves (6.1). □
+7. Coarse orientations and decay of charged observables
+Fix D, to be chosen large depending only on dim k, let R∗ be given by Theorem 6.1, and put
+M∗= ⌈BD+C0⌉and s= R∗M∗. Given G, P and ξ as in Theorem 2.1, embed G in a large square
+Λ ⊂Z2 and give weight zero to the edges of Λ that are not in E; the added sites carry independent
+spins with law µ and do not affect the law of the spins of G. Tile Λ by coarse cells, rectangles
+with sides in [s,2s]. The coarse ring is the union of the boundaries of the coarse cells, and its
+action is F(ω) =− log Zcell(ω), the sum running over coarse cells, each cell being integrated
+with boundary data from ω and from the pins inside it.
+7.1. Local rotations. For a coarse vertex X let KX be the block of coarse cells within coarse
+distance two of X; its star consists of the four cells containing X. A profile on KX is a map
+˜
+ϕ: KX →K, continuous, C2 on each closed coarse cell in coarse-cell coordinates, and equal to e
+˜
+on ∂KX; it acts on ring configurations by (ϕω)x = π(
+ϕ(x))ωx. A profile is fixed-axis if π◦˜
+ϕ= efa
+for a unit a∈k and a real f. Pins are assumed to lie outside KX.
+Lemma 7.1. Let f be real on KX, vanishing on ∂KX, with cellwise C2 norm at most C1, and let
+Df be the derivative along the rotation of all ring sites by etfa. Then, uniformly under conditioning
+on the ring outside KX,
+(7.1) D2
+fF≤CB−D at every ring configuration, E(DfF)2 ≤CB−D
+,
+and for every product ϕ of at most C1 fixed-axis profiles with these bounds,
+(7.2) E e−[F(ϕω)−F(ω)]/2
+−1 2 ≤CB−D
+.
+Proof. This is [16, (3.55)–(3.57)]. By Lemma 6.2(d), D2
+fF is a sum over coarse cells of their
+stiffness forms evaluated on the twist adf, with f extended into each cell by its C2 extension.
+Subdivide each coarse cell into squares of side R∗ and leftover strips of total area O(sR∗). Con-
+ditioning on the boundaries of the small squares and subtracting the conditional variance bounds
+the stiffness of a coarse cell by the sum of the stiffnesses of the small squares, each of which
+belongs to QR∗, plus the contact terms of the strips. On a small square the normalized twist
+has size O(M−1
+∗ ) and variation O(M−2
+∗ ), so Theorem 6.1 and Lemma 6.2(b) bound its cost by
+CM−2
+∗ [B−D+P(B)/M∗]. Summing over the O(M2
+∗) small squares of a cell and adding the strips,
+whose cost is at most CBR∗/s= CB/M∗ by Lemma 4.2, gives CB−D + P(B)/M∗≤CB−D for
+C0 large; the polynomial does not depend on D, so the choice is not circular. The rotation flow
+preserves the product measure on free ring sites, so integration by parts gives E(DfF)2 = ED2
+fF.
+=== PAGE 18 ===
+18 DYLAN Z. LIU
+For the normalized square root φof the ring density this is ∥Dfφ∥2
+2 ≤CB−D; pullbacks by deter-
+ministic rotations are unitary, and integrating along each fixed-axis factor and telescoping gives
+(7.2). □
+˜
+Lemma 7.2. Let Λ0 ⊂Rd be a compact rectangle, and let (
+ϕλ)λ∈Λ0 be a family of profiles on
+KX such that (λ,z) →˜
+ϕλ(z) has bounded derivatives in λ and, cellwise, in z, together with a
+˜
+homotopy
+H: [0,1] ×Λ0 ×KX →K from e to˜
+˜
+ϕ with the same properties and
+Ht = e on ∂KX. If
+D>10d+ 10, then for every ϵ>0
+(7.3) Pr sup
+|F(ϕλω) −F(ω)|>ϵ ≤ζ(B), ζ(B) →0 (B →∞),
+λ∈Λ0
+uniformly under conditioning on the ring outside KX, where ζ depends on ϵ and on the bounds
+for the family.
+Proof. Let g1,...,gn be an orthonormal basis of k. The map (x1,...,xn) →ex1g1 ···exngn is a
+diffeomorphism from a neighbourhood of 0 onto a neighbourhood of e in K. Subdividing [0,1]
+˜
+˜
+finely, each increment
+Htk
+H−1
+tk−1 lies in that neighbourhood and is therefore a product of n fixed-
+axis profiles with bounded cellwise C2 norms; the number of factors is bounded in terms of
+the bounds for the family. So (7.2) holds at each fixed λ, and the displacement exceeds ϵ with
+probability Oϵ(B−D). For the supremum we follow [16, §3.9.1]. A compact microscopic Lie-algebra
+score with bounded Dirichlet energy is subgaussian with variance at most CB by Lemma 4.6, and
+so is the coarse score, its conditional expectation. The likelihood ratio of each of the rotations
+above is bounded in Lp by eCpB, by Lemma 4.6 for one factor and H¨older’s inequality for finitely
+many. Hence Pr(|∂λF(ϕλω)|> t) ≤min(1,exp[CB−ct2/B]) and E|∂λF(ϕλω)|p ≤Cp(1 + B)p
+.
+With p > 2d, Morrey’s inequality bounds the H¨older-1
+2 seminorm in λ by B2 outside an event
+of probability O(B−p); a mesh of spacing B−6 has O(B6d) points, and the union bound over the
+mesh with D>10d+ 10 gives (7.3). □
+7.2. Profiles in the universal cover. In [16, §3.10.1] the profiles required for the orientation
+variables are built in stereographic coordinates on the complement of a point of S3. For general
+K we use the following construction, which needs only that K is simply connected. By a family
+of maps over a compact convex set Λ0 ⊂Rd we mean a map that is smooth, with bounded
+derivatives, jointly in the parameter and in the cellwise coordinates.
+Lemma 7.3. Let Λ0 ⊂Rd be compact and convex. Let ρ be a family over Λ0 of maps from the
+1-skeleton of KX (the coarse vertices and coarse edges of KX) to K, smooth on each closed edge,
+constant near each endpoint of each edge, and equal to e on ∂KX. Then there are a familyˆ
+ρ of
+˜
+profiles on KX withˆ
+ρ= ρ on the 1-skeleton and a homotopy
+H from e toˆ
+ρ as in Lemma 7.2.
+The construction can be made so that, for every closed coarse cell ∆ ⊆KX, the restrictions ofˆ
+ρ
+and˜
+H to ∆ depend only on the restrictions of ρ to the vertices and edges of ∆.
+Proof. All families below are over Λ0, and ”constant near the corners” refers to a closed rectangle
+□ and maps on ∂□ that are smooth on each side and constant near each corner. We use three
+facts.
+(i) If y(λ) ∈K depends smoothly on λ, there is a family of paths from eto y(λ), constant near
+both ends: fix λ0 and a smooth path from e to y(λ0), follow it by τ →y(λ0 + τ(λ−λ0)), and
+reparametrize.
+(ii) If Γτ, τ ∈[0,1], is a family of maps ∂□ →K constant near the corners, depending smoothly
+on τ, with Γτ = e for τ near 0, then y →˜
+Γtφ(y)(y) is a family of maps □ →K, smooth with
+bounded derivatives and depending smoothly on t∈[0,1], equal to Γt on ∂□ and to e for t= 0.
+˜
+Here
+Γτ is the extension of Γτ to a collar of ∂□ that is constant along inward normals near the
+=== PAGE 19 ===
+EXPONENTIAL DECAY IN NON-ABELIAN LATTICE SIGMA MODELS 19
+sides and constant near the corners, which is smooth because Γτ is constant near the corners, and
+φ: □ →[0,1] is smooth, equal to 1 on ∂□ and to 0 outside a thinner collar; outside the collar the
+map is e.
+(iii) If Γ is a family of maps ∂□ →K constant near the corners, there is a family Γτ as in (ii)
+with Γ1 = Γ: follow the homotopy τ →Γ(λ0 + τ(λ−λ0)) by a null-homotopy of Γ(λ0), which
+exists because π1(K) = 0 and stays constant near the corners after composition with a self-map
+of ∂□ that collapses small neighbourhoods of the corners and fixes Γ(λ0); then reparametrize in
+τ. By (ii) with t= 1, Γ extends to a family of smooth maps on □.
+For each coarse vertex v choose by (i) a family of paths pv from e to ρ(v), depending only on
+λ→ρ(λ,v), with pv ≡e when ρ(v) ≡e. For an edge ε from v to w, the boundary of the square
+[0,1]τ ×[0,1]t carries the map given by pv on t = 0, by ρ|ε on τ = 1, by pw on t = 1 and by e
+on τ = 0; it is constant near the corners. By (iii) it extends to a family of smooth maps Ψε on
+the square, taken to be e if all four sides are e. Replacing Ψε(τ,t) by Ψε(τ,b(t)), with b smooth,
+b = 0 near 0, b = 1 near 1 and b(t) = t where ρ|ε is not locally constant, we may assume that
+Ψε(τ,t) = pv(τ) for tnear 0 and Ψε(τ,t) = pw(τ) for tnear 1. For τ ∈[0,1] let ℓτ be the map on
+the 1-skeleton equal to pv(τ) at v and to Ψε(τ,·) on ε. Then ℓ0 = e, ℓ1 = ρ, ℓτ = e on ∂KX, and
+on the boundary of every coarse cell ℓτ is constant near the corners; reparametrizing in τ, ℓτ = e
+for τ near 0.
+˜
+˜
+On each closed coarse cell ∆ define
+Ht by (ii) applied to Γτ = ℓτ|∂∆, and put ˆ ρ=
+H1. On ∂∆,
+˜
+˜
+Ht = ℓt, so the definitions on adjacent cells agree. Thus
+H is continuous, smooth with bounded
+˜
+˜
+˜
+derivatives on each closed cell,
+H0 = e,
+H1 = ˆ ρ, ˆ ρ= ρon the 1-skeleton and
+Ht = eon ∂KX. The
+locality statement holds by construction. □
+7.3. Orientation variables. Call a coarse vertex X interior if KX ⊂Λ contains no pinned site.
+Independently of the spins, adjoin Haar variables gX ∈K at interior coarse vertices, and put
+gX = e at the other coarse vertices. Fix a smooth η: [0,1] →[0,1] with η = 0 near 0 and η = 1
+near 1, the Borel logarithm ℓ of Lemma 3.5, and on a coarse edge from X to Y the interpolation
+Φ(g; t) = gX exp η(t) ℓ(g−1
+X gY) , t∈[0,1].
+Writing the ring as ω= π(Φ(g))˜ ω is, at fixed g, a change of ring variables preserving the product
+measure. Conditionally on ˜ ω, the g’s have density proportional to e−F(π(Φ(g))˜ ω), a finite-range
+Gibbs density which we call ν. Since (kgX)−1(kgY) = g−1
+X gY, Φ(kg) = kΦ(g) for k ∈K, and
+the action of a coarse cell without pinned sites is invariant under a common rotation of its ring;
+hence the potential of every coarse cell whose corners are interior is invariant under common left
+multiplication of its corner variables.
+Fix ϵ > 0. An interior vertex X is bad if, for some values of the g’s at the other corners of
+the cells of its star and some admissible logarithms of norm at most rK on the edges of its star,
+varying gX changes the action of the four cells of the star by more than ϵ. Allowing all admissible
+logarithms makes the test a supremum over a compact parameter set and covers every branch of
+ℓ, as in [16, §3.10].
+Lemma 7.4. There are ζ= ζ(B) →0 and C such that for every finite set E of interior vertices,
+Pr(every vertex of E is bad) ≤ζ|E|/C
+.
+Proof. Fix X and condition on the true g’s; the true ring ω then still has the ring law. Two
+trial assignments that differ only at X produce rings π(ρ(j))ω, j = 1,2, with relative rotations
+ρ(j) = Φ(g(j))Φ(gtrue)−1 on the edges of the star, which agree on the edges of the star not
+containing X. Treat the true and trial vertex variables and all true and trial edge logarithms
+as independent ambient parameters, imposing the endpoint relations exp ℓXY = g−1
+X gY only on
+the compact set of valid parameters. Near a valid parameter, correct each arc near its endpoints
+by multiplying with exp of small logarithms of the endpoint mismatches, using fixed cutoffs; the
+=== PAGE 20 ===
+20 DYLAN Z. LIU
+corrections vanish on the valid set and keep the arcs constant near their endpoints. On the edges
+of KX outside the star take, for each vertex Y of the star other than X, the path from ρ(Y) to
+e obtained by reversing a family of paths as in the proof of Lemma 7.3 depending only on ρ(Y),
+and take e on the remaining edges. These 1-skeleton data are common to j = 1,2 outside the
+edges containing X. Lemma 7.3, applied on a convex coordinate neighbourhood of the parameter,
+gives profiles ˆ ρ(j) with homotopies, and by its locality statement ˆ ρ(1) = ˆ ρ(2) on every cell of KX
+outside the star. Therefore the actions of all cells outside the star agree for the two rotated rings,
+and the change of the star action equals F(ˆ ρ(1)ω) −F(ˆ ρ(2)ω). Lemma 7.2 bounds the probability
+that either displacement from F(ω) exceeds ϵ/2. Finitely many coordinate neighbourhoods cover
+the compact valid set, with constants independent of the lattice, the couplings, the spins and the
+branch of ℓ. Hence X is bad with probability at most Cζ(B), conditionally on all rings outside
+a fixed neighbourhood of KX. A finite colouring of the overlap graph of these neighbourhoods
+selects at least |E|/C vertices of E with disjoint neighbourhoods, and iterated conditioning gives
+the claim, as in [16, (3.59)]. □
+Proposition 7.5. Let F be a charged function of the spins in A ⊆ V \P. Then |⟨F⟩| ≤
+C|A|∥F∥∞e−cdist(A,P)/s
+.
+Proof. We may assume dist(A,P) ≥C3s for a large C3. Integrating the coarse cells at their
+rings, ⟨F⟩= E F♯(ω) with F♯(ω) the conditional expectation of F given the coarse ring. Put
+O∗(g) = F♯(π(Φ(g))˜ ω) at fixed ˜ ω. It depends on the g’s at most C|A|interior coarse vertices.
+The cells meeting Acontain no pins, so F♯(uω) is the conditional expectation of F(u·) for u∈K,
+and therefore K O∗(kg) dk = 0 by (2.3) and Lemma 3.5. Let νk be the image of ν under left
+multiplication by kat all interior vertices. It differs from νonly in the potentials of cells with a non-
+interior corner. Since νk(O∗) dk= ν( O∗(k·) dk) = 0, we have |ν(O∗)|≤supk|ν(O∗)−νk(O∗)|.
+We compare ν and νk by the disagreement exploration of [16, §3.10.2], which follows [18]. At a
+good interior vertex every one-site conditional density of either law, for every configuration of the
+neighbours and also under partial conditioning, is at least e−ϵ times Haar measure. Seed a possible
+disagreement in a boundary layer of fixed coarse width around the non-interior vertices, reveal
+vertices adjacent to possible disagreements one at a time, couple the two conditional marginals at a
+good vertex through their common e−ϵ-Haar component with a preassigned independent Bernoulli
+variable of parameter q = 1−e−ϵ for failure, and permit failure at bad vertices. The adaptive
+order produces the correct marginals by the tower property. A disagreement at a coarse vertex at
+coarse distance rfrom the seed requires an open self-avoiding path of length at least ralong which
+every good vertex has failed. For a fixed path of r vertices, expanding v[q+ (1−q)1v bad] and
+applying Lemma 7.4 gives E q#good ≤(q+ ζ1/C)r. Choosing ϵ small and then B large, q+ ζ1/C
+is smaller than the inverse of the connective constant, so the probability that a disagreement
+reaches one of the at most C|A|vertices on which O∗ depends is at most C|A|e−cdist(A,P)/s
+.
+Hence |ν(O∗)|≤2∥F∥∞C|A|e−cdist(A,P)/s, and averaging over ˜ ω proves the claim. □
+7.4. Proof of Theorem 2.1. Let d = dist(A,A′∪P) and D0 = {x ∈V : dist(x,A) < d/2}.
+Conditionally on the spins outside D0, the law of the spins in D0 is of the form (2.2) on the
+subgraph spanned by D0 and its outer boundary, with the outer boundary pinned; D0 contains
+no site of P, so the pinned set is at distance at least d/2 from A. Since H is a function of
+the spins outside D0, Proposition 7.5 gives |⟨FH⟩|≤C|A|∥F∥∞∥H∥∞e−cd/(2s). Choose D >
+10d0 + 10, where d0 = O(dim k) is the number of real parameters in the test of Lemma 7.4, and
+B = max(B0,1 + βκ). By (6.1),
+log s= log R∗+ log M∗≤
+4πκ2
+β+ C Blog B+ (D+ C0 + 1) log B,
+which is bounded by the exponent in (2.6) with a constant depending on K, ⟨·,·⟩and κ. □
+ΓK
+=== PAGE 21 ===
+EXPONENTIAL DECAY IN NON-ABELIAN LATTICE SIGMA MODELS 21
+8. Remarks
+Remark 8.1 (The rate). The constant 4πκ2/ΓK comes from Proposition 6.6, in which the variance
+gain is produced by rotations about the axes of a maximal torus. For O(4) with K= SU(2) acting
+on the left this gives π, the one-loop value for O(4). For O(3), with K= SO(3) and the norm
+on so(3)∼
+= R3 for which [a,b] = a×b, the maximal tori are lines, ΓK = γK = 1 and κ2 = 1, so
+Theorem 2.1 gives 4π, while the one-loop renormalization group predicts 2π [17, 8]. Section 2.5
+compares the exponent with the one-loop value in other cases and describes what rotations about
+all axes of k would give.
+Remark 8.2 (Central directions). If k had a nonzero centre z, then [a,A] = 0 for A ∈z2 and
+the variance gain would vanish in these directions; this is why K is assumed semisimple. For
+K= SO(2) the gain vanishes identically, in accordance with the positive stiffness of the plane
+rotator in its Kosterlitz–Thouless phase [9]. In the U(N) chiral models the central U(1) is not
+part of the symmetry group used, and SU(N)-invariant observables such as det gx are not covered.
+Remark 8.3 (Invariant observables). For the O(4) model with nonnegative couplings, [16, §3.11]
+deduces mixing for all local observables from the charged decay through two conditional decom-
+positions into ferromagnetic circle and Ising systems and an association argument. No analogue
+of these decompositions is available for the targets considered here, and Theorem 2.1 says nothing
+about correlations of K-invariant observables.
+References
+[1] J. Aru, C. Garban and A. Sep´ulveda, Percolation for 2D classical Heisenberg model and exit sets of vector
+valued GFF, Comm. Math. Phys. 406 (2025), Paper No. 37.
+[2] E. Br´ezin and J. Zinn-Justin, Spontaneous breakdown of continuous symmetries near two dimensions, Phys.
+Rev. B 14 (1976), 3110–3120.
+[3] T. Br¨ocker and T. tom Dieck, Representations of Compact Lie Groups, Graduate Texts in Mathematics 98,
+Springer, Berlin, 1985.
+[4] M. Campbell and L. Chayes, The isotropic O(3) model and the Wolff representation, J. Phys. A 31 (1998),
+L255–L259.
+[5] J. Cheeger and D. G. Ebin, Comparison Theorems in Riemannian Geometry, North-Holland Mathematical
+Library 9, North-Holland, Amsterdam, 1975.
+[6] A. D’Adda, M. L¨uscher and P. Di Vecchia, A 1/n expandable series of non-linear σ models with instantons,
+Nuclear Phys. B 146 (1978), 63–76.
+[7] R. L. Dobrushin and S. B. Shlosman, Absence of breakdown of continuous symmetry in two-dimensional models
+of statistical physics, Comm. Math. Phys. 42 (1975), 31–40.
+[8] D. Friedan, Nonlinear models in 2 + ε dimensions, Phys. Rev. Lett. 45 (1980), 1057–1060; Ann. Physics 163
+(1985), 318–419.
+[9] J. Fr¨ohlich and T. Spencer, The Kosterlitz–Thouless transition in two-dimensional Abelian spin systems and
+the Coulomb gas, Comm. Math. Phys. 81 (1981), 527–602.
+[10] M. Gagnebin and Y. Velenik, Upper bound on the decay of correlations in a general class of O(N)-symmetric
+models, Comm. Math. Phys. 332 (2014), 1235–1255.
+[11] K. Kuratowski and C. Ryll-Nardzewski, A general theorem on selectors, Bull. Acad. Polon. Sci. S´er. Sci. Math.
+Astronom. Phys. 13 (1965), 397–403.
+[12] D. Z. Liu, Superpolynomial decay of correlations at all temperatures in two-dimensional lattice sigma models
+with non-Abelian symmetry, preprint, 2026.
+[13] O. A. McBryan and T. Spencer, On the decay of correlations in SO(n)-symmetric ferromagnets, Comm. Math.
+Phys. 53 (1977), 299–302.
+[14] N. D. Mermin and H. Wagner, Absence of ferromagnetism or antiferromagnetism in one- or two-dimensional
+isotropic Heisenberg models, Phys. Rev. Lett. 17 (1966), 1133–1136.
+[15] OpenAI, Exponential decay in two-dimensional classical O(n) models, manuscript dated September 23, 2026,
+https://github.com/openai/math.
+[16] OpenAI, Sharp mass bounds for the two-dimensional O(4) model, manuscript dated September 23, 2026,
+https://github.com/openai/math.
+=== PAGE 22 ===
+22 DYLAN Z. LIU
+[17] A. M. Polyakov, Interaction of Goldstone particles in two dimensions. Applications to ferromagnets and massive
+Yang–Mills fields, Phys. Lett. B 59 (1975), 79–81.
+[18] J. van den Berg and C. Maes, Disagreement percolation in the study of Markov fields, Ann. Probab. 22 (1994),
+749–763.
+[19] E. Witten, Instantons, the quark model, and the 1/N expansion, Nuclear Phys. B 149 (1979), 285–320.
+[20] U. Wolff, Collective Monte Carlo updating for spin systems, Phys. Rev. Lett. 62 (1989), 361–364.
+Email address: zol608@g.harvard.edu

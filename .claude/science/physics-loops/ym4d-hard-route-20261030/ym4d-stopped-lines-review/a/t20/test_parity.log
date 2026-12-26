@@ -1,0 +1,27 @@
+terms 30 conditions of rank 13 free 17
+order            0 .. 7
+E              : 0  0  0  0  0  31912  -235619  -510525
+E o inversion  : 0  0  0  0  0  -31912  -235619  510525
+E + E o inv    : 0  0  0  0  0  0  -471238  0
+E + E o refl_0 : 0  0  0  0  0  76316  -327094  -999852
+exact: orders 0-4 vanish: True | order 5 nonzero: True | order 5 of the average exactly 0: True | order 6 of the average nonzero: True
+control, only E(1)=0: 0  0  0  0  -1412.5  48736.5  133559  -1.31519e+06
+PASS
+terms 30 conditions of rank 19 free 11
+order            0 .. 7
+E              : 0  0  0  0  0  16170  -198098  -1.04313e+06
+E o inversion  : 0  0  0  0  0  -16170  -198098  1.04313e+06
+E + E o inv    : 0  0  0  0  0  0  -396197  0
+E + E o refl_0 : 0  0  0  0  0  21334  -164999  -2.10348e+06
+exact: orders 0-4 vanish: True | order 5 nonzero: True | order 5 of the average exactly 0: True | order 6 of the average nonzero: True
+control, only E(1)=0: 0  0  0  0  -41662  70076.5  1.13983e+06  -4.9464e+06
+PASS
+terms 30 conditions of rank 17 free 13
+order            0 .. 7
+E              : 0  0  0  0  0  -45728  20374.5  710890
+E o inversion  : 0  0  0  0  0  45728  20374.5  -710890
+E + E o inv    : 0  0  0  0  0  0  40749  0
+E + E o refl_0 : 0  0  0  0  0  -80256  60036  1.31861e+06
+exact: orders 0-4 vanish: True | order 5 nonzero: True | order 5 of the average exactly 0: True | order 6 of the average nonzero: True
+control, only E(1)=0: 0  0  0  0  2521  47773  -2404.54  -1.21973e+06
+PASS

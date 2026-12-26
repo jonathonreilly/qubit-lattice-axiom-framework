@@ -1,0 +1,1 @@
+./run_tw2x.sh > tw2x_scan.txt  62.32s user 0.56s system 98% cpu 1:03.71 total

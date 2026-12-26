@@ -1,0 +1,3887 @@
+file	line	section	object	heading
+build.md	103	1	section	A local detector theorem
+build.md	107	1	Theorem 1	PROVED • Theorem 1 (threshold of a translation density).
+build.md	111	1	(1)	
+build.md	122	1	(2)	
+build.md	130	1	Lemma 1	PROVED • Lemma 1.
+build.md	137	1	(3)	
+build.md	157	1	Lemma 2	PROVED • Lemma 2.
+build.md	159	1	(4)	
+build.md	168	1	(5)	
+build.md	172	1	(6)	
+build.md	179	1	(7)	
+build.md	191	1	(8)	
+build.md	199	1	Lemma 3	PROVED • Lemma 3.
+build.md	212	1	(9)	
+build.md	248	1	(10)	
+build.md	259	1	(11)	
+build.md	273	1	(12)	
+build.md	299	2	section	Which Euclidean correlation would suffice
+build.md	311	2	(13)	
+build.md	315	2	Proposition 2	PROVED • Proposition 2.
+build.md	338	2	(14)	
+build.md	353	3	section	The finite-scale question for rotations
+build.md	357	3	Proposition 3	PROVED • Proposition 3 (exact angular identity).
+build.md	368	3	(15)	
+build.md	377	3	Theorem 4	PROVED • Theorem 4 (a sufficient nonlinear estimate).
+build.md	380	3	(16)	
+build.md	385	3	(17)	
+build.md	391	3	(18)	
+build.md	406	3	(19)	
+build.md	411	4	section	Trying to break the estimate
+build.md	415	4	Proposition 5	PROVED • Proposition 5.
+build.md	443	4	(20)	
+build.md	462	4	Proposition 6	PROVED • Proposition 6.
+build.md	466	4	(21)	
+build.md	486	5	section	Another route using separated wedges
+build.md	492	5	Lemma 7	PROVED • Lemma 7.
+build.md	495	5	(22)	
+build.md	501	5	(23)	
+build.md	518	5	(24)	
+build.md	527	5	(25)	
+build.md	546	5	(26)	
+build.md	557	5	Lemma 8	PROVED • Lemma 8.
+build.md	559	5	(27)	
+build.md	576	5	Proposition 9	PROVED • Proposition 9.
+build.md	580	5	(28)	
+build.md	585	5	(29)	
+build.md	600	5	(30)	
+build.md	624	5	(31)	
+build.md	635	5	(32)	
+build.md	646	5	Theorem 10	PROVED • Theorem 10.
+build.md	660	5	(33)	
+build.md	678	5	Proposition 11	PROVED • Proposition 11.
+build.md	696	5	(34)	
+build.md	713	5	(35)	
+build.md	723	5	(36)	
+build.md	739	5	(37)	
+build.md	757	6	section	Many compact translations and a convergent-series test
+build.md	763	6	Lemma 12	PROVED • Lemma 12.
+build.md	767	6	(38)	
+build.md	780	6	(39)	
+build.md	784	6	(40)	
+build.md	796	6	(41)	
+build.md	802	6	Theorem 13	PROVED • Theorem 13.
+build.md	808	6	(42)	
+build.md	816	6	(43)	
+build.md	833	6	Corollary 14	PROVED • Corollary 14.
+build.md	838	6	(44)	
+build.md	843	6	(45)	
+build.md	850	6	(46)	
+build.md	861	7	section	One shear component suffices
+build.md	867	7	Lemma 15	PROVED • Lemma 15.
+build.md	871	7	(47)	
+build.md	890	7	Theorem 16	PROVED • Theorem 16.
+build.md	897	7	(48)	
+build.md	902	7	(49)	
+build.md	914	7	(50)	
+build.md	922	7	(51)	
+build.md	928	7	(52)	
+build.md	935	8	section	On the actual Wilson integrals
+build.md	941	8	Proposition 17	PROVED • Proposition 17.
+build.md	949	8	(53)	
+build.md	954	8	(54)	
+build.md	959	8	(55)	
+build.md	975	8	Theorem 18	PROVED • Theorem 18.
+build.md	991	8	(56)	
+build.md	999	8	(57)	
+build.md	1007	8	(58)	
+build.md	1034	8	Theorem 19	PROVED • Theorem 19.
+build.md	1042	8	(59)	
+build.md	1055	8	(60)	
+build.md	1060	8	(61)	
+build.md	1080	8	(62)	
+build.md	1087	9	section	Arbitrarily small positive radius is enough
+build.md	1089	9	Theorem 20	PROVED • Theorem 20.
+build.md	1097	9	(63)	
+build.md	1102	9	(64)	
+build.md	1113	9	(65)	
+build.md	1118	9	(66)	
+build.md	1129	9	(67)	
+build.md	1135	9	(68)	
+build.md	1146	9	Theorem 21	PROVED • Theorem 21.
+build.md	1151	9	(69)	
+build.md	1159	9	(70)	
+build.md	1169	9	(71)	
+build.md	1180	9	(72)	
+build.md	1204	9	Corollary 22	PROVED • Corollary 22.
+build.md	1209	9	(73)	
+build.md	1222	9	(74)	
+build.md	1233	9	Proposition 23	PROVED • Proposition 23.
+build.md	1240	9	(75)	
+build.md	1253	10	section	Branching rotations give a full logarithm
+build.md	1255	10	Theorem 24	PROVED • Theorem 24.
+build.md	1265	10	(76)	
+build.md	1270	10	(77)	
+build.md	1294	10	(78)	
+build.md	1300	10	(79)	
+build.md	1309	10	Proposition 25	PROVED • Proposition 25.
+build.md	1312	10	(80)	
+build.md	1337	10	Theorem 26	PROVED • Theorem 26.
+build.md	1343	10	(81)	
+build.md	1348	10	(82)	
+build.md	1358	10	(83)	
+build.md	1365	10	(84)	
+build.md	1371	10	(85)	
+build.md	1386	11	section	From real pair responses to all orders
+build.md	1399	11	Lemma 27	PROVED • Lemma 27, given that formula.
+build.md	1415	11	Theorem 28	PROVED • Theorem 28.
+build.md	1419	11	(86)	
+build.md	1427	11	(87)	
+build.md	1437	11	(88)	
+build.md	1454	11	(89)	
+build.md	1462	11	(90)	
+build.md	1478	11	(91)	
+build.md	1485	11	Corollary 29	PROVED • Corollary 29.
+build.md	1490	11	(92)	
+build.md	1499	11	(93)	
+build.md	1507	11	(94)	
+build.md	1525	11	(95)	
+build.md	1535	11	Proposition 30	PROVED • Proposition 30.
+build.md	1544	11	(96)	
+build.md	1555	11	(97)	
+build.md	1565	12	section	A local change of the clock on a Wilson cylinder
+build.md	1569	12	Theorem 31	PROVED • Theorem 31.
+build.md	1574	12	(98)	
+build.md	1582	12	(99)	
+build.md	1596	12	(100)	
+build.md	1612	12	(101)	
+build.md	1621	12	Proposition 32	PROVED • Proposition 32.
+build.md	1630	12	(102)	
+build.md	1634	12	(103)	
+build.md	1643	12	(104)	
+build.md	1662	12	(105)	
+build.md	1674	12	(106)	
+build.md	1691	12	(107)	
+build.md	1713	12	Proposition 33	PROVED • Proposition 33.
+build.md	1722	12	(108)	
+build.md	1729	12	(109)	
+build.md	1738	12	(110)	
+build.md	1747	12	(111)	
+build.md	1757	12	Theorem 34	PROVED • Theorem 34.
+build.md	1760	12	(112)	
+build.md	1765	12	(113)	
+build.md	1780	12	(114)	
+build.md	1792	12	(115)	
+build.md	1800	12	(116)	
+build.md	1808	12	(117)	
+build.md	1814	12	(118)	
+build.md	1825	13	section	A weak-coupling calculation on growing four-tori
+build.md	1839	13	(119)	
+build.md	1847	13	Lemma 35	PROVED • Lemma 35.
+build.md	1854	13	(120)	
+build.md	1870	13	(121)	
+build.md	1876	13	(122)	
+build.md	1886	13	Lemma 36	PROVED • Lemma 36.
+build.md	1895	13	(123)	
+build.md	1906	13	(124)	
+build.md	1919	13	Lemma 37	PROVED • Lemma 37.
+build.md	1922	13	(125)	
+build.md	1931	13	(126)	
+build.md	1936	13	(127)	
+build.md	1943	13	(128)	
+build.md	1959	13	Lemma 38	PROVED • Lemma 38.
+build.md	1966	13	(129)	
+build.md	1992	13	(130)	
+build.md	2000	13	Lemma 39	PROVED • Lemma 39.
+build.md	2010	13	(131)	
+build.md	2022	13	(132)	
+build.md	2029	13	(133)	
+build.md	2036	13	(134)	
+build.md	2062	13	Lemma 40	PROVED • Lemma 40.
+build.md	2065	13	(135)	
+build.md	2077	13	(136)	
+build.md	2097	13	(137)	
+build.md	2105	13	(138)	
+build.md	2135	13	(139)	
+build.md	2156	13	Lemma 41	PROVED • Lemma 41.
+build.md	2159	13	(140)	
+build.md	2165	13	(141)	
+build.md	2171	13	(142)	
+build.md	2193	13	Lemma 42	PROVED • Lemma 42.
+build.md	2198	13	(143)	
+build.md	2210	13	(144)	
+build.md	2218	13	(145)	
+build.md	2226	13	(146)	
+build.md	2240	13	(147)	
+build.md	2265	13	Theorem 43	PROVED • Theorem 43.
+build.md	2272	13	(148)	
+build.md	2302	13	Corollary 44	PROVED • Corollary 44.
+build.md	2305	13	(149)	
+build.md	2311	13	(150)	
+build.md	2324	13	(151)	
+build.md	2331	13	(152)	
+build.md	2338	14	section	A test of order four on two distant pairs
+build.md	2344	14	Theorem 45	PROVED • Theorem 45.
+build.md	2347	14	(153)	
+build.md	2358	14	(154)	
+build.md	2369	14	(155)	
+build.md	2374	14	(156)	
+build.md	2380	14	(157)	
+build.md	2403	14	Proposition 46	PROVED • Proposition 46.
+build.md	2405	14	(158)	
+build.md	2421	14	Proposition 47	PROVED • Proposition 47.
+build.md	2430	14	(159)	
+build.md	2440	14	(160)	
+build.md	2446	14	(161)	
+build.md	2455	15	section	Leaving the small-total-action region
+build.md	2462	15	(162)	
+build.md	2474	15	Lemma 48	PROVED • Lemma 48.
+build.md	2477	15	(163)	
+build.md	2485	15	(164)	
+build.md	2494	15	(165)	
+build.md	2504	15	(166)	
+build.md	2511	15	(167)	
+build.md	2535	15	Lemma 49	PROVED • Lemma 49.
+build.md	2538	15	(168)	
+build.md	2543	15	(169)	
+build.md	2557	15	(170)	
+build.md	2571	15	Theorem 50	PROVED • Theorem 50.
+build.md	2574	15	(171)	
+build.md	2605	16	section	Cancellation of a linear term and the first bulk correction
+build.md	2621	16	Lemma 51	PROVED • Lemma 51.
+build.md	2623	16	(172)	
+build.md	2629	16	(173)	
+build.md	2637	16	Lemma 52	PROVED • Lemma 52.
+build.md	2642	16	(174)	
+build.md	2655	16	(175)	
+build.md	2663	16	(176)	
+build.md	2670	16	(177)	
+build.md	2683	16	(178)	
+build.md	2711	16	(179)	
+build.md	2715	16	Lemma 53	PROVED • Lemma 53.
+build.md	2723	16	(180)	
+build.md	2752	17	section	Integrating the signed expansion on the larger boxes
+build.md	2756	17	Lemma 54	PROVED • Lemma 54.
+build.md	2764	17	(181)	
+build.md	2773	17	(182)	
+build.md	2787	17	(183)	
+build.md	2803	17	(184)	
+build.md	2819	17	(185)	
+build.md	2827	17	(186)	
+build.md	2840	17	(187)	
+build.md	2865	17	Theorem 55	PROVED • Theorem 55.
+build.md	2869	17	(188)	
+build.md	2877	17	Corollary 56	PROVED • Corollary 56.
+build.md	2880	17	(189)	
+build.md	2889	18	section	Squared predictions, including odd periods
+build.md	2893	18	Theorem 57	PROVED • Theorem 57.
+build.md	2896	18	(190)	
+build.md	2906	18	(191)	
+build.md	2919	18	(192)	
+build.md	2924	19	section	How much of a rotation is visible on a set of sites?
+build.md	2950	19	Theorem 58	PROVED • Theorem 58 (conditional score inequality).
+build.md	2964	19	(193)	
+build.md	2972	19	(194)	
+build.md	2978	19	(195)	
+build.md	2991	19	(196)	
+build.md	2997	19	(197)	
+build.md	3002	19	(198)	
+build.md	3013	19	(199)	
+build.md	3019	19	(200)	
+build.md	3035	19	Lemma 59	PROVED • Lemma 59.
+build.md	3038	19	(201)	
+build.md	3070	19	(202)	
+build.md	3079	19	Theorem 60	PROVED • Theorem 60.
+build.md	3082	19	(203)	
+build.md	3103	19	(204)	
+build.md	3116	20	section	A uniform four-dimensional conditional estimate
+build.md	3120	20	Theorem 61	PROVED • Theorem 61.
+build.md	3129	20	(205)	
+build.md	3136	20	(206)	
+build.md	3142	20	(207)	
+build.md	3162	21	section	Reconstructing transverse links in the unconditioned Wilson law
+build.md	3180	21	Lemma 62	PROVED • Lemma 62 (two concentration facts).
+build.md	3185	21	(208)	
+build.md	3190	21	(209)	
+build.md	3196	21	(210)	
+build.md	3215	21	Theorem 63	PROVED • Theorem 63.
+build.md	3219	21	(211)	
+build.md	3231	21	(212)	
+build.md	3239	21	(213)	
+build.md	3254	21	(214)	
+build.md	3262	21	(215)	
+build.md	3268	21	(216)	
+build.md	3273	21	(217)	
+build.md	3287	21	Lemma 64	PROVED • Lemma 64.
+build.md	3291	21	(218)	
+build.md	3298	21	(219)	
+build.md	3318	22	section	What happens to a central cut on an actual observed plane?
+build.md	3320	22	Theorem 65	PROVED • Theorem 65.
+build.md	3329	22	(220)	
+build.md	3337	22	(221)	
+build.md	3351	22	(222)	
+build.md	3358	22	(223)	
+build.md	3365	22	(224)	
+build.md	3371	22	(225)	
+build.md	3386	22	(226)	
+build.md	3409	22	Corollary 66	PROVED • Corollary 66.
+build.md	3416	22	(227)	
+build.md	3428	23	section	Local transverse curvature that is present in the true law
+build.md	3446	23	(228)	
+build.md	3456	23	(229)	
+build.md	3468	23	(230)	
+build.md	3472	23	Theorem 67	PROVED • Theorem 67.
+build.md	3476	23	(231)	
+build.md	3481	23	(232)	
+build.md	3501	23	(233)	
+build.md	3507	23	(234)	
+build.md	3513	23	(235)	
+build.md	3536	23	(236)	
+build.md	3558	24	section	A conditional law with positive curvature on retained regions
+build.md	3576	24	(233a)	
+build.md	3582	24	Theorem 68	PROVED • Theorem 68.
+build.md	3588	24	(234a)	
+build.md	3604	24	(235a)	
+build.md	3611	24	(236a)	
+build.md	3627	24	(237)	
+build.md	3638	24	(238)	
+build.md	3688	24	(239)	
+build.md	3698	24	(240)	
+build.md	3714	24	Lemma 69	PROVED • Lemma 69.
+build.md	3717	24	(241)	
+build.md	3727	24	(242)	
+build.md	3746	25	section	Comparing boundary conditions inside a successful region
+build.md	3750	25	Lemma 70	PROVED • Lemma 70.
+build.md	3761	25	(243)	
+build.md	3783	25	(244)	
+build.md	3800	25	(245)	
+build.md	3804	25	Lemma 71	PROVED • Lemma 71.
+build.md	3807	25	(246)	
+build.md	3816	26	section	Decay after removing the common centre
+build.md	3818	26	Theorem 72	PROVED • Theorem 72.
+build.md	3824	26	(247)	
+build.md	3838	26	(248)	
+build.md	3857	27	section	One exact time layer and the shell of row 1388
+build.md	3865	27	Lemma 73	PROVED • Lemma 73.
+build.md	3873	27	(248a)	
+build.md	3886	27	Lemma 74	PROVED • Lemma 74.
+build.md	3890	27	(248b)	
+build.md	3910	27	Lemma 75	PROVED • Lemma 75.
+build.md	3923	27	(248c)	
+build.md	3928	27	(248d)	
+build.md	3966	27	Theorem 76	PROVED • Theorem 76.
+build.md	3971	27	(249)	
+build.md	3977	27	(250)	
+build.md	4022	27	Corollary 77	PROVED • Corollary 77 (SHELL).
+build.md	4028	27	(251)	
+build.md	4049	28	section	A slab with the interior slices integrated
+build.md	4066	28	(252)	
+build.md	4078	28	(253)	
+build.md	4082	28	Lemma 78	PROVED • Lemma 78.
+build.md	4086	28	(254)	
+build.md	4090	28	(255)	
+build.md	4101	28	Lemma 79	PROVED • Lemma 79 (a finite-range version).
+build.md	4106	28	(256)	
+build.md	4125	28	(257)	
+build.md	4138	28	Lemma 80	PROVED • Lemma 80 (endpoint cancellation).
+build.md	4143	28	(258)	
+build.md	4156	28	(259)	
+build.md	4163	28	(260)	
+build.md	4170	28	(261)	
+build.md	4194	28	(262)	
+build.md	4203	28	(263)	
+build.md	4221	29	section	How much of an endpoint orientation crosses a slab?
+build.md	4227	29	Lemma 81	PROVED • Lemma 81.
+build.md	4229	29	(264)	
+build.md	4238	29	(265)	
+build.md	4269	29	(266)	
+build.md	4273	29	Lemma 82	PROVED • Lemma 82.
+build.md	4279	29	(267)	
+build.md	4300	29	(268)	
+build.md	4304	29	Lemma 83	PROVED • Lemma 83.
+build.md	4306	29	(269)	
+build.md	4327	30	section	Positive curvature on the entire retained slab domain
+build.md	4329	30	Theorem 84	PROVED • Theorem 84.
+build.md	4339	30	(270)	
+build.md	4352	30	(271)	
+build.md	4357	30	(272)	
+build.md	4370	30	(273)	
+build.md	4384	30	(274)	
+build.md	4389	30	(275)	
+build.md	4414	30	(276)	
+build.md	4440	30	(277)	
+build.md	4469	31	section	A growing slab, and local changes of its two faces
+build.md	4471	31	Theorem 85	PROVED • Theorem 85.
+build.md	4482	31	(278)	
+build.md	4495	31	(279)	
+build.md	4507	31	Corollary 86	PROVED • Corollary 86 (a family of kinetic kernels).
+build.md	4511	31	(280)	
+build.md	4520	32	section	A mass selection rule for every local probe
+build.md	4530	32	Lemma 87	PROVED • Lemma 87.
+build.md	4539	32	(281)	
+build.md	4549	32	(282)	
+build.md	4555	32	(283)	
+build.md	4561	32	(284)	
+build.md	4582	32	(285)	
+build.md	4591	32	(286)	
+build.md	4607	32	Theorem 88	PROVED • Theorem 88.
+build.md	4617	32	(287)	
+build.md	4622	32	(288)	
+build.md	4635	32	Corollary 89	PROVED • Corollary 89.
+build.md	4642	33	section	Only the timelike spin-two part is needed
+build.md	4650	33	(289)	
+build.md	4654	33	Theorem 90	PROVED • Theorem 90.
+build.md	4656	33	(290)	
+build.md	4682	33	(291)	
+build.md	4688	33	Corollary 91	PROVED • Corollary 91.
+build.md	4694	33	(292)	
+build.md	4699	33	(293)	
+build.md	4709	33	(294)	
+build.md	4722	34	section	If the low-mass weight is small but not zero
+build.md	4735	34	(295)	
+build.md	4755	34	Theorem 92	PROVED • Theorem 92.
+build.md	4761	34	(296)	
+build.md	4765	34	(297)	
+build.md	4780	34	(298)	
+build.md	4787	34	(299)	
+build.md	4809	34	Corollary 93	PROVED • Corollary 93.
+build.md	4814	34	(300)	
+build.md	4837	35	section	Can the positive spin-two masses just form a sequence tending to zero?
+build.md	4845	35	(301)	
+build.md	4851	35	Lemma 94	PROVED • Lemma 94.
+build.md	4858	35	(302)	
+build.md	4864	35	(303)	
+build.md	4871	35	(304)	
+build.md	4889	35	(305)	
+build.md	4895	35	(306)	
+build.md	4921	35	(307)	
+build.md	4932	35	Theorem 95	PROVED • Theorem 95.
+build.md	4935	35	(308)	
+build.md	4955	35	(309)	
+build.md	4977	36	section	A quantitative lower bound on the size of the spectral support
+build.md	4983	36	Lemma 96	PROVED • Lemma 96.
+build.md	5008	36	Theorem 97	PROVED • Theorem 97.
+build.md	5016	36	(310)	
+build.md	5032	36	(311)	
+build.md	5049	36	(312)	
+build.md	5060	36	(313)	
+build.md	5084	37	section	What if there is just one open interval missing?
+build.md	5092	37	Lemma 98	PROVED • Lemma 98.
+build.md	5096	37	(314)	
+build.md	5103	37	(315)	
+build.md	5110	37	(316)	
+build.md	5125	37	(317)	
+build.md	5135	37	(318)	
+build.md	5148	37	Lemma 99	PROVED • Lemma 99.
+build.md	5150	37	(319)	
+build.md	5173	37	Lemma 100	PROVED • Lemma 100.
+build.md	5175	37	(320)	
+build.md	5180	37	(321)	
+build.md	5197	37	(322)	
+build.md	5208	37	(323)	
+build.md	5229	37	Theorem 101	PROVED • Theorem 101.
+build.md	5236	37	(324)	
+build.md	5241	37	(325)	
+build.md	5252	37	(326)	
+build.md	5282	38	section	A wave estimate with very small data in place of a hole
+build.md	5288	38	(327)	
+build.md	5296	38	(328)	
+build.md	5302	38	Lemma 102	PROVED • Lemma 102.
+build.md	5306	38	(329)	
+build.md	5311	38	(330)	
+build.md	5330	38	(331)	
+build.md	5336	38	(332)	
+build.md	5382	38	(333)	
+build.md	5403	38	(334)	
+build.md	5430	38	(335)	
+build.md	5434	38	Lemma 103	PROVED • Lemma 103.
+build.md	5436	38	(336)	
+build.md	5442	38	Lemma 104	PROVED • Lemma 104.
+build.md	5446	38	(337)	
+build.md	5466	39	section	Recovering the charge in the weighted test
+build.md	5474	39	(338)	
+build.md	5480	39	Lemma 105	PROVED • Lemma 105.
+build.md	5490	39	(339)	
+build.md	5501	39	(340)	
+build.md	5515	39	(341)	
+build.md	5532	39	(342)	
+build.md	5543	39	Theorem 106	PROVED • Theorem 106.
+build.md	5548	39	(343)	
+build.md	5561	39	(344)	
+build.md	5581	39	(345)	
+build.md	5587	39	(346)	
+build.md	5598	40	section	A criterion by approximation of finite Euclidean matrices
+build.md	5604	40	Corollary 107	PROVED • Corollary 107.
+build.md	5607	40	(347)	
+build.md	5634	40	(348)	
+build.md	5638	40	Lemma 108	PROVED • Lemma 108.
+build.md	5641	40	(349)	
+build.md	5650	40	(350)	
+build.md	5670	40	(351)	
+build.md	5679	40	(352)	
+build.md	5699	40	(353)	
+build.md	5707	40	Theorem 109	PROVED • Theorem 109.
+build.md	5710	40	(354)	
+build.md	5736	41	section	Flat spatial faces and concentration of the full joining holonomy
+build.md	5746	41	Theorem 110	PROVED • Theorem 110.
+build.md	5750	41	(355)	
+build.md	5757	41	(356)	
+build.md	5763	41	Lemma 111	PROVED • Lemma 111.
+build.md	5779	41	(357)	
+build.md	5787	41	(358)	
+build.md	5815	41	(359)	
+build.md	5827	42	section	A route to both signs of the slab stiffness
+build.md	5844	42	(360)	
+build.md	5855	42	(361)	
+build.md	5862	42	(362)	
+build.md	5870	42	(363)	
+build.md	5878	42	Lemma 112	PROVED • Lemma 112.
+build.md	5882	42	(364)	
+build.md	5890	42	(365)	
+build.md	5913	42	(366)	
+build.md	5918	43	section	A local upper bound on a signed sum over an entire plane
+build.md	5924	43	Lemma 113	PROVED • Lemma 113.
+build.md	5926	43	(367)	
+build.md	5932	43	(368)	
+build.md	5961	43	(369)	
+build.md	5966	43	(370)	
+build.md	5972	43	Lemma 114	PROVED • Lemma 114.
+build.md	5977	43	(371)	
+build.md	6009	43	(372)	
+build.md	6013	43	Lemma 115	PROVED • Lemma 115.
+build.md	6016	43	(373)	
+build.md	6026	43	(374)	
+build.md	6035	43	(375)	
+build.md	6047	44	section	Making the one-step upper bound sharp
+build.md	6061	44	Lemma 116	PROVED • Lemma 116.
+build.md	6064	44	(376)	
+build.md	6070	44	(377)	
+build.md	6083	44	(378)	
+build.md	6091	44	(379)	
+build.md	6100	44	(380)	
+build.md	6104	44	Lemma 117	PROVED • Lemma 117.
+build.md	6106	44	(381)	
+build.md	6114	44	(382)	
+build.md	6127	44	(383)	
+build.md	6133	44	(384)	
+build.md	6151	44	Lemma 118	PROVED • Lemma 118.
+build.md	6155	44	(385)	
+build.md	6163	44	(386)	
+build.md	6184	44	(387)	
+build.md	6197	44	(388)	
+build.md	6213	44	Corollary 119	PROVED • Corollary 119.
+build.md	6217	44	(389)	
+build.md	6222	45	section	Two-sided stiffness at superpolynomial spatial widths
+build.md	6224	45	Theorem 120	PROVED • Theorem 120.
+build.md	6228	45	(390)	
+build.md	6236	45	(391)	
+build.md	6242	45	(392)	
+build.md	6267	45	(393)	
+build.md	6289	45	(394)	
+build.md	6297	45	Corollary 121	PROVED • Corollary 121.
+build.md	6306	46	section	Removing the width restriction without modifying the Wilson weight
+build.md	6312	46	Lemma 122	PROVED • Lemma 122.
+build.md	6316	46	(395)	
+build.md	6333	46	(396)	
+build.md	6346	46	Lemma 123	PROVED • Lemma 123.
+build.md	6353	46	(397)	
+build.md	6361	46	(398)	
+build.md	6388	46	Lemma 124	PROVED • Lemma 124.
+build.md	6391	46	(399)	
+build.md	6417	46	Corollary 125	PROVED • Corollary 125.
+build.md	6423	47	section	Growing both dimensions in the signed comparison
+build.md	6431	47	Lemma 126	PROVED • Lemma 126.
+build.md	6450	47	(400)	
+build.md	6459	47	Lemma 127	PROVED • Lemma 127.
+build.md	6463	47	(401)	
+build.md	6483	47	(402)	
+build.md	6504	47	Theorem 128	PROVED • Theorem 128.
+build.md	6508	47	(403)	
+build.md	6530	48	section	Evaluating the Gaussian change of scale
+build.md	6538	48	(404)	
+build.md	6567	48	(405)	
+build.md	6571	48	Lemma 129	PROVED • Lemma 129.
+build.md	6580	48	(406)	
+build.md	6620	48	Lemma 130	PROVED • Lemma 130.
+build.md	6625	48	(407)	
+build.md	6638	48	(408)	
+build.md	6685	48	(409)	
+build.md	6689	48	Lemma 131	PROVED • Lemma 131.
+build.md	6694	48	(410)	
+build.md	6713	48	(411)	
+build.md	6743	48	(412)	
+build.md	6762	48	Corollary 132	PROVED • Corollary 132.
+build.md	6765	48	(413)	
+build.md	6800	48	Lemma 133	PROVED • Lemma 133.
+build.md	6802	48	(414)	
+build.md	6827	48	(415)	
+build.md	6844	48	(416)	
+build.md	6874	48	Theorem 134	PROVED • Theorem 134.
+build.md	6880	48	(417)	
+build.md	6886	48	(418)	
+build.md	6909	49	section	The compact simple group in the Wilson comparison
+build.md	6921	49	Lemma 135	PROVED • Lemma 135.
+build.md	6929	49	Theorem 136	PROVED • Theorem 136.
+build.md	6933	49	(419)	
+build.md	6961	49	Lemma 137	PROVED • Lemma 137.
+build.md	6963	49	(420)	
+build.md	6984	49	Lemma 138	PROVED • Lemma 138.
+build.md	6988	49	(421)	
+build.md	7004	49	Theorem 139	PROVED • Theorem 139.
+build.md	7008	49	(422)	
+build.md	7018	50	section	A seed that need not suppress a finite number of energy levels
+build.md	7032	50	(423)	
+build.md	7036	50	Lemma 140	PROVED • Lemma 140.
+build.md	7040	50	(424)	
+build.md	7045	50	(425)	
+build.md	7052	50	Lemma 141	PROVED • Lemma 141.
+build.md	7059	50	(426)	
+build.md	7084	50	(427)	
+build.md	7099	50	Theorem 142	PROVED • Theorem 142.
+build.md	7103	50	(428)	
+build.md	7108	50	(429)	
+build.md	7125	50	(430)	
+build.md	7138	51	section	Removing the exceptional levels in the continuum
+build.md	7140	51	Lemma 143	PROVED • Lemma 143.
+build.md	7144	51	Theorem 144	PROVED • Theorem 144.
+build.md	7151	51	(431)	
+build.md	7160	51	(432)	
+build.md	7176	51	(433)	
+build.md	7186	52	section	Just one short time on a spatial cube
+build.md	7193	52	(434)	
+build.md	7203	52	Lemma 145	PROVED • Lemma 145.
+build.md	7211	52	(435)	
+build.md	7221	52	Theorem 146	PROVED • Theorem 146.
+build.md	7224	52	(436)	
+build.md	7235	52	(437)	
+build.md	7255	52	(438)	
+build.md	7261	53	section	A single translation character on cubes
+build.md	7283	53	Lemma 147	PROVED • Lemma 147.
+build.md	7285	53	(439)	
+build.md	7302	53	Lemma 148	PROVED • Lemma 148.
+build.md	7305	53	(440)	
+build.md	7315	53	(441)	
+build.md	7321	53	(442)	
+build.md	7337	53	Theorem 149	PROVED • Theorem 149.
+build.md	7346	54	section	An ordinary thermal ratio under doubling of the spatial side
+build.md	7355	54	(443)	
+build.md	7360	54	(444)	
+build.md	7364	54	Lemma 150	PROVED • Lemma 150.
+build.md	7368	54	(445)	
+build.md	7379	54	(446)	
+build.md	7385	54	(447)	
+build.md	7392	54	Theorem 151	PROVED • Theorem 151.
+build.md	7396	54	(448)	
+build.md	7402	54	(449)	
+build.md	7415	54	Corollary 152	PROVED • Corollary 152.
+build.md	7420	54	(450)	
+build.md	7430	55	section	Three parity tests and an exact remainder
+build.md	7444	55	(451)	
+build.md	7448	55	Lemma 153	PROVED • Lemma 153.
+build.md	7451	55	(452)	
+build.md	7457	55	(453)	
+build.md	7479	55	(454)	
+build.md	7485	55	(455)	
+build.md	7489	55	Theorem 154	PROVED • Theorem 154.
+build.md	7493	55	(456)	
+build.md	7501	56	section	The rate of a single translation loss on the original torus
+build.md	7508	56	(457)	
+build.md	7514	56	Lemma 155	PROVED • Lemma 155.
+build.md	7524	56	(458)	
+build.md	7529	56	(459)	
+build.md	7554	56	Theorem 156	PROVED • Theorem 156.
+build.md	7557	56	(460)	
+build.md	7562	56	(461)	
+build.md	7583	56	(462)	
+build.md	7591	57	section	Conditioning the momentum of only one arc
+build.md	7603	57	Lemma 157	PROVED • Lemma 157.
+build.md	7617	57	(463)	
+build.md	7627	57	Lemma 158	PROVED • Lemma 158.
+build.md	7630	57	(464)	
+build.md	7641	57	(465)	
+build.md	7647	57	(466)	
+build.md	7661	57	Theorem 159	PROVED • Theorem 159.
+build.md	7670	57	(467)	
+build.md	7684	57	(468)	
+build.md	7691	57	(469)	
+build.md	7700	57	(470)	
+build.md	7707	57	(471)	
+build.md	7715	58	section	Many low-energy transitions from one gapless component
+build.md	7725	58	Lemma 160	PROVED • Lemma 160.
+build.md	7733	58	(472)	
+build.md	7738	58	(473)	
+build.md	7753	58	(474)	
+build.md	7770	58	(475)	
+build.md	7777	58	(476)	
+build.md	7781	58	Lemma 161	PROVED • Lemma 161.
+build.md	7787	58	(477)	
+build.md	7799	58	(478)	
+build.md	7821	58	Proposition 162	PROVED • Proposition 162.
+build.md	7824	58	(479)	
+build.md	7828	58	Theorem 163	PROVED • Theorem 163.
+build.md	7833	58	(480)	
+build.md	7841	58	(481)	
+build.md	7858	58	(482)	
+build.md	7866	59	section	Polynomially many exceptions in just one sector
+build.md	7872	59	Lemma 164	PROVED • Lemma 164.
+build.md	7882	59	Lemma 165	PROVED • Lemma 165.
+build.md	7884	59	(483)	
+build.md	7904	59	Lemma 166	PROVED • Lemma 166.
+build.md	7907	59	(484)	
+build.md	7919	59	Lemma 167	PROVED • Lemma 167.
+build.md	7923	59	(485)	
+build.md	7939	59	Theorem 168	PROVED • Theorem 168.
+build.md	7944	59	(486)	
+build.md	7962	59	(487)	
+build.md	7970	60	section	The first actual step, including a cube of side 64
+build.md	7974	60	Lemma 169	PROVED • Lemma 169.
+build.md	7976	60	(488)	
+build.md	7999	60	Lemma 170	PROVED • Lemma 170.
+build.md	8004	60	(489)	
+build.md	8021	60	Theorem 171	PROVED • Theorem 171.
+build.md	8025	60	(490)	
+build.md	8044	61	section	Use the information between opposite slices of the original torus
+build.md	8050	61	Lemma 172	PROVED • Lemma 172.
+build.md	8053	61	(491)	
+build.md	8064	61	Lemma 173	PROVED • Lemma 173.
+build.md	8072	61	(492)	
+build.md	8081	62	section	A finite range approximation in the presence of mandatory signed terms
+build.md	8092	62	(493)	
+build.md	8098	62	(494)	
+build.md	8105	62	(495)	
+build.md	8112	62	(496)	
+build.md	8123	62	(497)	
+build.md	8132	62	Lemma 174	PROVED • Lemma 174 (box extension).
+build.md	8154	62	Corollary 175	PROVED • Corollary 175.
+build.md	8169	62	(498)	
+build.md	8173	62	Lemma 176	PROVED • Lemma 176.
+build.md	8191	62	(499)	
+build.md	8204	62	Corollary 177	PROVED • Corollary 177.
+build.md	8210	63	section	Sparse bad sets at every weak level
+build.md	8212	63	Lemma 178	PROVED • Lemma 178.
+build.md	8221	63	(500)	
+build.md	8249	63	Corollary 179	PROVED • Corollary 179.
+build.md	8255	64	section	The positive quadratic cost of the discarded variables
+build.md	8263	64	(501)	
+build.md	8267	64	Lemma 180	PROVED • Lemma 180 (clean branch).
+build.md	8279	64	Lemma 181	PROVED • Lemma 181 (probability of unsuccessful blocks).
+build.md	8291	64	Lemma 182	PROVED • Lemma 182.
+build.md	8295	64	(502)	
+build.md	8303	64	(503)	
+build.md	8327	65	section	Decoupling through a collar of observations
+build.md	8329	65	Theorem 183	PROVED • Theorem 183.
+build.md	8333	65	(504)	
+build.md	8350	65	(505)	
+build.md	8370	66	section	A bound on the original thermal trace in physical units
+build.md	8372	66	Theorem 184	PROVED • Theorem 184.
+build.md	8376	66	(506)	
+build.md	8387	66	(507)	
+build.md	8392	66	(508)	
+build.md	8408	67	section	The original matched run actually has S
+build.md	8412	67	Corollary 185	CITED and PROVED • Corollary 185.
+build.md	8423	67	(509)	
+build.md	8430	68	section	Removing the volume cutoff. Erasures on arbitrary sets
+build.md	8440	68	Lemma 186	PROVED • Lemma 186.
+build.md	8455	68	(510)	
+build.md	8460	69	section	Connected components with a positive denominator
+build.md	8462	69	Lemma 187	PROVED • Lemma 187.
+build.md	8465	69	(511)	
+build.md	8470	69	(512)	
+build.md	8490	69	(513)	
+build.md	8509	69	Lemma 188	PROVED • Lemma 188.
+build.md	8515	69	(514)	
+build.md	8545	69	Lemma 189	PROVED • Lemma 189.
+build.md	8547	69	(515)	
+build.md	8556	70	section	A positive auxiliary law at arbitrary volume
+build.md	8560	70	Lemma 190	PROVED • Lemma 190.
+build.md	8565	70	(516)	
+build.md	8600	71	section	Exponential conditional mixing through a weak level
+build.md	8602	71	Theorem 191	PROVED • Theorem 191.
+build.md	8606	71	(517)	
+build.md	8626	71	Corollary 192	PROVED • Corollary 192.
+build.md	8628	71	(518)	
+build.md	8635	72	section	What remains at one fixed mesh
+build.md	8637	72	Theorem 193	PROVED • Theorem 193.
+build.md	8639	72	(519)	
+build.md	8651	72	Lemma 194	PROVED • Lemma 194.
+build.md	8653	72	(520)	
+build.md	8659	72	(521)	
+build.md	8664	72	Theorem 195	PROVED • Theorem 195.
+build.md	8666	72	(522)	
+build.md	8679	73	section	Compressing a sparse pattern without changing the circumference
+build.md	8683	73	Lemma 196	PROVED • Lemma 196.
+build.md	8686	73	(523)	
+build.md	8716	73	Corollary 197	PROVED • Corollary 197.
+build.md	8725	74	section	Retaining two estimates when selecting a matched example
+build.md	8729	74	Lemma 198	PROVED from cited results • Lemma 198.
+build.md	8736	74	(524)	
+build.md	8742	74	(525)	
+build.md	8760	75	section	A comparison of the thermal series on every pair of supplied tori
+build.md	8770	75	(526)	
+build.md	8781	75	Lemma 199	PROVED • Lemma 199.
+build.md	8788	75	(527)	
+build.md	8792	75	Lemma 200	PROVED • Lemma 200 (uniform finite-period comparison).
+build.md	8795	75	(528)	
+build.md	8801	75	(529)	
+build.md	8812	75	Theorem 201	PROVED • Theorem 201 (bounded spread of the bare Wilson parameters).
+build.md	8815	75	(530)	
+build.md	8831	76	section	Varying the actual bare parameter without matching again
+build.md	8835	76	Lemma 202	PROVED from cited one-step estimates • Lemma 202.
+build.md	8838	76	(531)	
+build.md	8846	76	(532)	
+build.md	8866	76	Theorem 203	PROVED • Theorem 203.
+build.md	8870	76	(533)	
+build.md	8884	76	Theorem 204	PROVED • Theorem 204 (a uniform auxiliary-box count).
+build.md	8888	76	(534)	
+build.md	8896	77	section	Revealing a complete microscopic boundary
+build.md	8903	77	(535)	
+build.md	8916	77	Lemma 205	PROVED • Lemma 205.
+build.md	8925	77	Lemma 206	PROVED • Lemma 206.
+build.md	8927	77	(536)	
+build.md	8935	78	section	Transporting conditional estimates without an effective action on the new torus
+build.md	8939	78	Lemma 207	PROVED • Lemma 207 (lengthening).
+build.md	8944	78	(537)	
+build.md	8955	78	(538)	
+build.md	8959	78	Lemma 208	PROVED • Lemma 208 (local transfer with conditioning).
+build.md	8962	78	(539)	
+build.md	8974	78	Theorem 209	PROVED • Theorem 209.
+build.md	8988	79	section	The preliminary finite count in the doubling test
+build.md	8990	79	Theorem 210	PROVED • Theorem 210.
+build.md	8994	79	(540)	
+build.md	9008	79	(541)	
+build.md	9017	79	Corollary 211	PROVED • Corollary 211.
+build.md	9023	80	section	Removing the upper size limit in the pressure estimate
+build.md	9025	80	Theorem 212	PROVED • Theorem 212.
+build.md	9032	80	(542)	
+build.md	9045	80	(543)	
+build.md	9049	81	section	A uniform local comparison on rectangles of unbounded size
+build.md	9053	81	Lemma 213	PROVED • Lemma 213.
+build.md	9059	81	(544)	
+build.md	9067	81	Theorem 214	PROVED • Theorem 214.
+build.md	9070	81	(545)	
+build.md	9083	81	Corollary 215	PROVED • Corollary 215.
+build.md	9085	81	(546)	
+build.md	9095	82	section	Comparing the number of destination states with the number of starting states
+build.md	9109	82	Lemma 216	PROVED • Lemma 216.
+build.md	9112	82	(547)	
+build.md	9129	82	Lemma 217	PROVED • Lemma 217.
+build.md	9137	82	(548)	
+build.md	9144	82	Lemma 218	PROVED • Lemma 218.
+build.md	9150	82	(549)	
+build.md	9157	82	Theorem 219	PROVED • Theorem 219.
+build.md	9165	82	(550)	
+build.md	9173	83	section	Two independent draws, and just three ordinary partition functions
+build.md	9181	83	(551)	
+build.md	9185	83	Theorem 220	PROVED • Theorem 220.
+build.md	9190	83	(552)	
+build.md	9202	83	(553)	
+build.md	9212	83	Corollary 221	PROVED • Corollary 221.
+build.md	9218	83	(554)	
+build.md	9225	83	(555)	
+build.md	9237	84	section	Reading the same four-point function across diagonal planes
+build.md	9247	84	(556)	
+build.md	9251	84	Lemma 222	PROVED • Lemma 222.
+build.md	9258	84	(557)	
+build.md	9262	84	(558)	
+build.md	9272	84	(559)	
+build.md	9305	84	(560)	
+build.md	9312	85	section	Independent changes of time for widely separated probes
+build.md	9318	85	Lemma 223	PROVED • Lemma 223.
+build.md	9320	85	(561)	
+build.md	9332	85	(562)	
+build.md	9340	85	Lemma 224	PROVED • Lemma 224.
+build.md	9351	86	section	A positive joint moment sequence and a window for the sum
+build.md	9356	86	(563)	
+build.md	9364	86	(564)	
+build.md	9368	86	Lemma 225	PROVED • Lemma 225.
+build.md	9370	86	(565)	
+build.md	9390	86	(566)	
+build.md	9399	86	(567)	
+build.md	9410	87	section	Amplification relative to a possibly large multiplicity
+build.md	9412	87	Theorem 226	PROVED • Theorem 226.
+build.md	9416	87	(568)	
+build.md	9420	87	(569)	
+build.md	9443	87	(570)	
+build.md	9454	88	section	Removing the assumption on the logarithmic price
+build.md	9460	88	Lemma 227	PROVED • Lemma 227.
+build.md	9465	88	(571)	
+build.md	9469	88	(572)	
+build.md	9494	88	Lemma 228	PROVED • Lemma 228.
+build.md	9505	88	(573)	
+build.md	9510	89	section	An unrestricted polynomial comparison
+build.md	9512	89	Theorem 229	PROVED • Theorem 229.
+build.md	9515	89	(574)	
+build.md	9522	89	(575)	
+build.md	9536	89	Corollary 230	PROVED • Corollary 230.
+build.md	9542	89	(576)	
+build.md	9549	89	(577)	
+build.md	9556	90	section	Moving just one measurement through the plane of all the others
+build.md	9562	90	Lemma 231	PROVED • Lemma 231.
+build.md	9584	90	Theorem 232	PROVED • Theorem 232.
+build.md	9586	90	(578)	
+build.md	9590	90	(579)	
+build.md	9597	90	(580)	
+build.md	9634	91	section	Packing information into one measurement plane
+build.md	9636	91	Lemma 233	PROVED • Lemma 233.
+build.md	9639	91	(581)	
+build.md	9654	91	Lemma 234	PROVED • Lemma 234.
+build.md	9657	91	(582)	
+build.md	9667	91	(583)	
+build.md	9671	91	Theorem 235	PROVED • Theorem 235.
+build.md	9676	91	(584)	
+build.md	9692	91	(585)	
+build.md	9697	92	section	A sharper time in the information bound
+build.md	9699	92	Lemma 236	PROVED • Lemma 236.
+build.md	9703	92	(586)	
+build.md	9730	92	(587)	
+build.md	9735	92	(588)	
+build.md	9739	92	Theorem 237	PROVED • Theorem 237.
+build.md	9741	92	(589)	
+build.md	9747	92	(590)	
+build.md	9761	93	section	Measurements on a box of fixed time thickness
+build.md	9763	93	Theorem 238	PROVED • Theorem 238.
+build.md	9765	93	(591)	
+build.md	9783	93	(592)	
+build.md	9786	93	Theorem 239	PROVED • Theorem 239.
+build.md	9789	93	(593)	
+build.md	9795	93	(594)	
+build.md	9801	93	(595)	
+build.md	9813	94	section	Absolute continuity on a small part of a cut
+build.md	9815	94	Theorem 240	PROVED • Theorem 240.
+build.md	9825	94	(596)	
+build.md	9832	94	(597)	
+build.md	9839	94	(598)	
+build.md	9848	95	section	A bounded local measurement sees the shear after all
+build.md	9861	95	(599)	
+build.md	9869	95	Lemma 241	PROVED from the cited result • Lemma 241.
+build.md	9873	95	(600)	
+build.md	9881	95	Theorem 242	PROVED • Theorem 242.
+build.md	9888	96	section	A deficit from the spatial volume power suffices
+build.md	9896	96	(601)	
+build.md	9900	96	Theorem 243	PROVED • Theorem 243.
+build.md	9907	96	(602)	
+build.md	9912	96	(603)	
+build.md	9921	97	section	Opening one coordinate to transport an analytic bound
+build.md	9923	97	Lemma 244	PROVED • Lemma 244.
+build.md	9943	97	Lemma 245	PROVED • Lemma 245.
+build.md	9958	98	section	A uniform analytic displacement inside any fixed experiment
+build.md	9960	98	Theorem 246	PROVED • Theorem 246.
+build.md	9962	98	(604)	
+build.md	9979	99	section	Information of a local experiment from thermodynamic pressure
+build.md	9983	99	Lemma 247	PROVED • Lemma 247.
+build.md	9987	99	(605)	
+build.md	9996	99	(606)	
+build.md	10017	100	section	Zero-temperature rate of the infinite-space pressure
+build.md	10023	100	(607)	
+build.md	10027	100	Theorem 248	PROVED • Theorem 248.
+build.md	10031	100	(608)	
+build.md	10037	100	(609)	
+build.md	10043	100	(610)	
+build.md	10068	101	section	What a power bound alone implies
+build.md	10070	101	Theorem 249	PROVED • Theorem 249.
+build.md	10078	101	(611)	
+build.md	10085	101	(612)	
+build.md	10102	102	section	A finite set of probes on the intermediate lattice
+build.md	10110	102	(613)	
+build.md	10116	102	Lemma 250	PROVED from the cited formulas • Lemma 250.
+build.md	10123	102	(614)	
+build.md	10129	102	Lemma 251	PROVED from the cited approximation • Lemma 251.
+build.md	10133	102	(615)	
+build.md	10149	103	section	Inverting the comparison after deleting the constant direction
+build.md	10151	103	Lemma 252	PROVED • Lemma 252.
+build.md	10156	103	(616)	
+build.md	10188	104	section	A single logarithmic-distance reading with both implications
+build.md	10194	104	(617)	
+build.md	10199	104	(618)	
+build.md	10203	104	Lemma 253	PROVED • Lemma 253.
+build.md	10210	104	(619)	
+build.md	10220	104	Lemma 254	PROVED • Lemma 254.
+build.md	10226	104	(620)	
+build.md	10241	104	Theorem 255	PROVED • Theorem 255.
+build.md	10247	104	(621)	
+build.md	10252	104	(622)	
+build.md	10266	105	section	What the lattice symmetries do in an individual phase
+build.md	10270	105	Lemma 256	PROVED • Lemma 256.
+build.md	10273	105	(623)	
+build.md	10285	105	Lemma 257	PROVED • Lemma 257 (momentum variant of Theorem 1).
+build.md	10291	106	section	The one-line projection
+build.md	10295	106	(624)	
+build.md	10299	106	Lemma 258	PROVED • Lemma 258.
+build.md	10309	106	Theorem 259	PROVED • Theorem 259.
+build.md	10312	106	(625)	
+build.md	10324	107	section	A test with no coefficient, sum or second difference
+build.md	10334	107	(626)	
+build.md	10338	107	Lemma 260	PROVED • Lemma 260.
+build.md	10346	107	(627)	
+build.md	10353	107	(628)	
+build.md	10373	107	(629)	
+build.md	10377	107	Theorem 261	PROVED • Theorem 261.
+build.md	10379	107	(630)	
+build.md	10384	107	(631)	
+build.md	10395	107	(632)	
+build.md	10403	108	section	A rate test for normalized translation losses
+build.md	10405	108	Proposition 262	PROVED • Proposition 262.
+build.md	10413	108	(633)	
+build.md	10430	109	section	One shift the size of the time interval
+build.md	10432	109	Lemma 263	PROVED • Lemma 263.
+build.md	10442	109	(634)	
+build.md	10452	109	(635)	
+build.md	10456	109	Theorem 264	PROVED • Theorem 264.
+build.md	10461	109	(636)	
+build.md	10472	109	(637)	
+build.md	10479	109	(638)	
+build.md	10487	109	Corollary 265	PROVED • Corollary 265.
+build.md	10494	109	(639)	
+build.md	10506	109	Lemma 266	PROVED • Lemma 266.
+build.md	10509	109	(640)	
+build.md	10517	109	Theorem 267	PROVED • Theorem 267.
+build.md	10523	109	(641)	
+build.md	10532	109	(642)	
+build.md	10553	110	section	A delayed return to the top level in two varying directions
+build.md	10563	110	(643)	
+build.md	10570	110	(644)	
+build.md	10575	110	Theorem 268	PROVED • Theorem 268.
+build.md	10577	110	(645)	
+build.md	10582	110	(646)	
+build.md	10588	110	Lemma 269	PROVED • Lemma 269.
+build.md	10597	110	(647)	
+build.md	10601	110	(648)	
+build.md	10609	110	(649)	
+build.md	10614	110	(650)	
+build.md	10622	110	(651)	
+build.md	10653	111	section	Excluding complex zeros by comparing two lengths
+build.md	10659	111	Lemma 270	PROVED • Lemma 270.
+build.md	10662	111	(652)	
+build.md	10682	111	Corollary 271	PROVED • Corollary 271.
+build.md	10691	111	(653)	
+build.md	10705	112	section	Growing the two spectators
+build.md	10710	112	(654)	
+build.md	10714	112	Lemma 272	PROVED • Lemma 272.
+build.md	10718	112	(655)	
+build.md	10728	112	Theorem 273	PROVED • Theorem 273.
+build.md	10730	112	(656)	
+build.md	10734	112	(657)	
+build.md	10741	112	(658)	
+build.md	10748	112	(659)	
+build.md	10768	112	Corollary 274	PROVED • Corollary 274 (four-dimensional consequence).
+build.md	10775	112	(660)	
+build.md	10787	112	(661)	
+build.md	10798	113	section	A cylinder gap controls complete transverse strips
+build.md	10811	113	(662)	
+build.md	10815	113	Lemma 275	PROVED • Lemma 275.
+build.md	10817	113	(663)	
+build.md	10823	113	(664)	
+build.md	10841	113	(665)	
+build.md	10876	113	Theorem 276	PROVED • Theorem 276.
+build.md	10882	113	(666)	
+build.md	10896	113	(667)	
+build.md	10904	113	(668)	
+build.md	10915	114	section	Changing the ultraviolet scale without a new matching theorem
+build.md	10919	114	Theorem 277	PROVED • Theorem 277.
+build.md	10925	114	(669)	
+build.md	10939	114	(670)	
+build.md	10946	114	(671)	
+build.md	10963	114	Corollary 278	PROVED • Corollary 278 (all real bare couplings tending to infinity).
+build.md	10972	114	(672)	
+build.md	10980	114	(673)	
+build.md	10987	115	section	A sampled continuation before either limit
+build.md	10991	115	Lemma 279	PROVED • Lemma 279.
+build.md	10999	115	(674)	
+build.md	11048	115	Theorem 280	PROVED • Theorem 280.
+build.md	11050	115	(675)	
+build.md	11056	115	(676)	
+build.md	11073	115	(677)	
+build.md	11078	115	(678)	
+build.md	11092	116	section	Propagating a thermal estimate through changes of the bare coupling
+build.md	11096	116	Lemma 281	PROVED • Lemma 281.
+build.md	11103	116	(679)	
+build.md	11119	116	(680)	
+build.md	11128	116	(681)	
+build.md	11132	116	Theorem 282	PROVED • Theorem 282.
+build.md	11134	116	(682)	
+build.md	11138	116	(683)	
+build.md	11165	116	(684)	
+build.md	11183	117	section	Keeping a whole plaquette in the square of the heat-bath generator
+build.md	11190	117	Lemma 283	PROVED • Lemma 283 (local criterion).
+build.md	11194	117	(685)	
+build.md	11200	117	(686)	
+build.md	11208	117	(687)	
+build.md	11212	117	Lemma 284	PROVED • Lemma 284 (a four-variable criterion).
+build.md	11226	117	(688)	
+build.md	11230	117	(689)	
+build.md	11236	117	(690)	
+build.md	11258	117	(691)	
+build.md	11263	117	Lemma 285	PROVED • Lemma 285 (conditioning once).
+build.md	11266	117	(692)	
+build.md	11272	118	section	Reducing the field dependence to convolutions on the three-sphere
+build.md	11274	118	Lemma 286	PROVED • Lemma 286 (two perturbation estimates).
+build.md	11277	118	(693)	
+build.md	11289	118	(694)	
+build.md	11299	118	(695)	
+build.md	11306	118	(696)	
+build.md	11316	118	Lemma 288	PROVED • Lemma 288 (improved high-subspace bound).
+build.md	11322	118	(697)	
+build.md	11334	118	Lemma 289	PROVED • Lemma 289 (an elementary secant bound).
+build.md	11343	118	(698)	
+build.md	11367	118	Lemma 290	PROVED • Lemma 290 (triple bound).
+build.md	11377	118	(699)	
+build.md	11386	118	Lemma 291	PROVED • Lemma 291 (conversion to log bounds).
+build.md	11399	118	(700)	
+build.md	11411	119	section	A uniform Wilson estimate through \(51/100\)
+build.md	11413	119	Proposition 292	PROVED • Proposition 292 (constants).
+build.md	11421	119	(701)	
+build.md	11443	119	Theorem 293	PROVED • Theorem 293 (one-link resampling in four dimensions, with the cited two-sphere correlation theorem).
+build.md	11448	119	(702)	
+build.md	11470	120	section	Directional weights and the transfer spectrum
+build.md	11472	120	Lemma 294	PROVED • Lemma 294 (weighted evolution).
+build.md	11479	120	(703)	
+build.md	11484	120	(704)	
+build.md	11494	120	(705)	
+build.md	11521	120	Theorem 295	PROVED • Theorem 295 (clustering and transfer gap).
+build.md	11525	120	(706)	
+build.md	11529	120	(707)	
+build.md	11553	120	Theorem 296	PROVED • Theorem 296 (logarithmic return with linear spatial cost).
+build.md	11556	120	(708)	
+build.md	11563	120	(709)	
+build.md	11577	121	section	Can the whole low-energy signal be carried by rare outcomes?
+build.md	11588	121	(710)	
+build.md	11592	121	Theorem 297	PROVED • Theorem 297 (a forbidden scaling profile).
+build.md	11598	121	(711)	
+build.md	11602	121	(712)	
+build.md	11618	121	(713)	
+build.md	11624	121	(714)	
+build.md	11631	121	Corollary 298	PROVED • Corollary 298.
+build.md	11641	122	section	A quantitative improvement using energy transfer
+build.md	11643	122	Lemma 299	PROVED • Lemma 299 (uniform band division).
+build.md	11655	122	(715)	
+build.md	11662	122	Theorem 300	PROVED • Theorem 300.
+build.md	11671	122	(716)	
+build.md	11704	122	Theorem 301	PROVED • Theorem 301 (from a power to stretched exponential).
+build.md	11706	122	(717)	
+build.md	11711	122	(718)	
+build.md	11730	123	section	Operator locality on a fixed physical Wilson torus
+build.md	11736	123	Lemma 302	PROVED • Lemma 302.
+build.md	11739	123	(719)	
+build.md	11745	123	Theorem 303	PROVED • Theorem 303 (real-time locality of the slice operators).
+build.md	11747	123	(720)	
+build.md	11763	124	section	From local real-time response to a bulk entropy cost
+build.md	11765	124	Lemma 304	PROVED • Lemma 304 (mixing two rotations).
+build.md	11771	124	(721)	
+build.md	11786	124	Lemma 305	PROVED • Lemma 305 (parallel local probes).
+build.md	11791	124	(722)	
+build.md	11807	124	Theorem 306	PROVED • Theorem 306 (energy window bound for a time-slice algebra).
+build.md	11810	124	(723)	
+build.md	11816	124	(724)	
+build.md	11832	124	(725)	
+build.md	11839	125	section	Keeping a phase with small statistical weight in the test
+build.md	11845	125	Lemma 307	PROVED • Lemma 307 (spatial reflection for the thermal real-time operators).
+build.md	11847	125	(726)	
+build.md	11864	125	Lemma 308	PROVED • Lemma 308 (uniformity under selection).
+build.md	11876	125	(727)	
+build.md	11881	125	(728)	
+build.md	11896	125	(729)	
+build.md	11911	126	section	Taking the second limit and keeping every ground vector
+build.md	11922	126	(730)	
+build.md	11926	126	Lemma 310	PROVED • Lemma 310.
+build.md	11928	126	(731)	
+build.md	11939	126	Theorem 311	PROVED • Theorem 311 (pressure controls transitions on the entire ground space).
+build.md	11943	126	(732)	
+build.md	11961	126	Corollary 312	PROVED • Corollary 312.
+build.md	11963	126	(733)	
+build.md	11969	126	(734)	
+build.md	11989	127	section	Changing the period of a sum with cancellations
+build.md	11999	127	Theorem 313	PROVED • Theorem 313 (additive cancellation under doubling).
+build.md	12009	127	(735)	
+build.md	12023	127	(736)	
+build.md	12027	127	Lemma 314	PROVED • Lemma 314.
+build.md	12035	127	(737)	
+build.md	12064	127	(738)	
+build.md	12073	127	(739)	
+build.md	12096	127	(740)	
+build.md	12116	127	Corollary 315	PROVED • Corollary 315.
+build.md	12121	127	(741)	
+build.md	12128	128	section	Transfer in probability at an arbitrary threshold
+build.md	12132	128	Theorem 316	PROVED • Theorem 316.
+build.md	12136	128	(742)	
+build.md	12154	128	(743)	
+build.md	12175	128	(744)	
+build.md	12179	128	Corollary 317	PROVED • Corollary 317.
+build.md	12183	128	(745)	
+build.md	12193	129	section	The normalized density on an unsupplied box
+build.md	12207	129	Lemma 318	PROVED • Lemma 318.
+build.md	12211	129	(746)	
+build.md	12219	129	Lemma 319	PROVED • Lemma 319.
+build.md	12224	129	(747)	
+build.md	12232	129	Lemma 320	PROVED • Lemma 320 (log of the reverse density).
+build.md	12238	129	(748)	
+build.md	12248	129	Theorem 321	PROVED • Theorem 321.
+build.md	12254	129	(749)	
+build.md	12261	129	(750)	
+build.md	12271	129	Corollary 322	PROVED • Corollary 322.
+build.md	12275	129	(751)	
+build.md	12281	130	section	Room for an average over curvature tolerances
+build.md	12287	130	Lemma 323	PROVED from cited declarations • Lemma 323.
+build.md	12303	130	Lemma 324	PROVED • Lemma 324.
+build.md	12306	130	(752)	
+build.md	12316	131	section	Truncating the curvature of a lattice connection
+build.md	12324	131	(753)	
+build.md	12328	131	Theorem 325	PROVED • Theorem 325.
+build.md	12330	131	(754)	
+build.md	12340	131	Lemma 326	PROVED • Lemma 326.
+build.md	12342	131	(755)	
+build.md	12367	131	Lemma 327	PROVED • Lemma 327.
+build.md	12374	131	(756)	
+build.md	12404	132	section	The price of removing one cluster
+build.md	12413	132	Lemma 328	PROVED • Lemma 328.
+build.md	12420	132	(757)	
+build.md	12439	132	(758)	
+build.md	12461	133	section	Integrating an inverse short gas
+build.md	12463	133	Lemma 329	PROVED • Lemma 329.
+build.md	12465	133	(759)	
+build.md	12470	133	(760)	
+build.md	12485	133	Theorem 330	PROVED • Theorem 330.
+build.md	12490	133	(761)	
+build.md	12507	133	(762)	
+build.md	12518	134	section	Controlling a full reference score
+build.md	12522	134	Lemma 331	PROVED from cited power estimates • Lemma 331.
+build.md	12538	134	(763)	
+build.md	12542	134	Lemma 332	PROVED • Lemma 332.
+build.md	12550	134	(764)	
+build.md	12558	134	Lemma 333	PROVED • Lemma 333.
+build.md	12562	134	(765)	
+build.md	12586	135	section	Removing the volume multiplier on local energy events
+build.md	12590	135	Lemma 334	PROVED • Lemma 334.
+build.md	12594	135	(766)	
+build.md	12608	135	Corollary 335	PROVED • Corollary 335.
+build.md	12612	136	section	A local renormalization of the pressure derivative
+build.md	12614	136	Lemma 336	PROVED • Lemma 336.
+build.md	12619	136	(767)	
+build.md	12623	136	Theorem 337	PROVED • Theorem 337.
+build.md	12628	136	(768)	
+build.md	12635	136	(769)	
+build.md	12642	136	(770)	
+build.md	12653	136	(771)	
+build.md	12660	136	(772)	
+build.md	12672	137	section	A pressure difference in the matched order of limits
+build.md	12674	137	Corollary 338	PROVED • Corollary 338.
+build.md	12678	137	Theorem 339	PROVED • Theorem 339.
+build.md	12686	137	(773)	
+build.md	12703	138	section	Following a real interval growing with the cutoff
+build.md	12713	138	Lemma 340	PROVED • Lemma 340.
+build.md	12717	138	(774)	
+build.md	12726	138	Lemma 341	PROVED • Lemma 341.
+build.md	12731	138	(775)	
+build.md	12753	138	Theorem 342	PROVED • Theorem 342.
+build.md	12757	138	(776)	
+build.md	12766	138	Theorem 343	PROVED • Theorem 343 (conditional).
+build.md	12794	138	(777)	
+build.md	12800	139	section	A positive local upper density, including the exceptional fields
+build.md	12806	139	(778)	
+build.md	12810	139	Proposition 344	PROVED • Proposition 344.
+build.md	12818	139	(779)	
+build.md	12834	139	(780)	
+build.md	12846	140	section	Relative comparison through a clean cell
+build.md	12856	140	(781)	
+build.md	12862	140	Lemma 345	PROVED • Lemma 345.
+build.md	12864	140	(782)	
+build.md	12876	140	(783)	
+build.md	12883	141	section	Paying only for defects crossing the cut
+build.md	12887	141	Lemma 346	PROVED • Lemma 346.
+build.md	12890	141	(784)	
+build.md	12895	141	(785)	
+build.md	12908	141	(786)	
+build.md	12922	141	(787)	
+build.md	12939	142	section	Passing a joint occurrence to the coarser law
+build.md	12943	142	Lemma 347	PROVED • Lemma 347.
+build.md	12948	142	(788)	
+build.md	12958	142	(789)	
+build.md	12981	143	section	Uniform positivity through infinitely many refinements
+build.md	12983	143	Theorem 348	PROVED • Theorem 348.
+build.md	12985	143	(790)	
+build.md	12999	143	(791)	
+build.md	13005	143	(792)	
+build.md	13013	143	(793)	
+build.md	13018	144	section	A first Wilson gap at fixed physical period
+build.md	13020	144	Theorem 349	PROVED • Theorem 349.
+build.md	13022	144	(794)	
+build.md	13038	144	(795)	
+build.md	13055	145	section	A swap of almost full power in the actual law
+build.md	13061	145	Lemma 350	PROVED • Lemma 350.
+build.md	13064	145	(796)	
+build.md	13072	145	Theorem 351	PROVED • Theorem 351.
+build.md	13081	145	(797)	
+build.md	13104	146	section	Arbitrary joint tests and the two probability comparisons
+build.md	13110	146	Theorem 352	PROVED • Theorem 352.
+build.md	13113	146	(798)	
+build.md	13123	146	(799)	
+build.md	13133	146	(800)	
+build.md	13143	146	(801)	
+build.md	13149	147	section	Local equivalence on arbitrary larger tori
+build.md	13153	147	Theorem 353	PROVED • Theorem 353.
+build.md	13176	148	section	A winding cut and its cost on a finite cover
+build.md	13186	148	Lemma 354	PROVED • Lemma 354 (two cuts).
+build.md	13189	148	(802)	
+build.md	13193	148	(803)	
+build.md	13214	148	(804)	
+build.md	13221	148	(805)	
+build.md	13225	148	Theorem 355	PROVED • Theorem 355 (statement, proved in §§149–150).
+build.md	13230	148	(806)	
+build.md	13235	149	section	A probability estimate on the skew torus
+build.md	13237	149	Lemma 356	PROVED • Lemma 356.
+build.md	13241	149	(807)	
+build.md	13252	149	(808)	
+build.md	13271	149	(809)	
+build.md	13286	150	section	Keeping one seam at all resolutions
+build.md	13290	150	(810)	
+build.md	13294	150	Lemma 357	PROVED • Lemma 357 (a list in a chart).
+build.md	13298	150	(811)	
+build.md	13310	150	Lemma 358	PROVED • Lemma 358 (patch reduction).
+build.md	13323	150	(812)	
+build.md	13343	151	section	Ordinary and diagonal analytic bounds at fixed short period
+build.md	13347	151	(812a)	
+build.md	13351	151	Lemma 359	PROVED • Lemma 359.
+build.md	13359	151	(813)	
+build.md	13368	151	(814)	
+build.md	13372	151	Lemma 360	PROVED • Lemma 360.
+build.md	13376	151	(815)	
+build.md	13381	152	section	A real upper bound with a corner
+build.md	13383	152	Lemma 361	PROVED • Lemma 361 (a slit in the ordinary time plane).
+build.md	13387	152	(816)	
+build.md	13404	152	Proposition 362	PROVED • Proposition 362.
+build.md	13409	152	(817)	
+build.md	13426	152	(818)	
+build.md	13431	153	section	A uniform power saving in the bulk pressure
+build.md	13433	153	Lemma 363	PROVED • Lemma 363.
+build.md	13451	153	Theorem 364	PROVED • Theorem 364.
+build.md	13453	153	(819)	
+build.md	13459	153	(820)	
+build.md	13478	154	section	Finite-size consequences of the bulk bound
+build.md	13480	154	Theorem 365	PROVED • Theorem 365.
+build.md	13486	154	(821)	
+build.md	13508	155	section	The contraction with both sides of the scale interval moving
+build.md	13514	155	Lemma 366	PROVED • Lemma 366.
+build.md	13516	155	(822)	
+build.md	13526	155	Lemma 367	PROVED • Lemma 367 (sampling on an interval).
+build.md	13528	155	(823)	
+build.md	13533	155	Theorem 368	PROVED • Theorem 368.
+build.md	13535	155	(824)	
+build.md	13546	155	(825)	
+build.md	13554	155	(826)	
+build.md	13577	155	Corollary 369	PROVED • Corollary 369.
+build.md	13585	155	(827)	
+build.md	13592	155	Corollary 370	PROVED • Corollary 370 (arbitrary real \(\beta\) at larger lengths).
+build.md	13600	155	(828)	
+build.md	13609	156	section	Filling the central obstruction for any global form
+build.md	13620	156	Lemma 371	PROVED • Lemma 371.
+build.md	13625	156	(829)	
+build.md	13649	157	section	Heavy paths and the ratio expansion
+build.md	13654	157	(830)	
+build.md	13658	157	Lemma 372	PROVED • Lemma 372.
+build.md	13666	157	(831)	
+build.md	13679	157	Lemma 373	PROVED • Lemma 373.
+build.md	13681	157	(832)	
+build.md	13694	158	section	Conditional screening without simple connectivity or a volume cutoff
+build.md	13696	158	Theorem 374	PROVED • Theorem 374.
+build.md	13701	158	(833)	
+build.md	13713	158	(834)	
+build.md	13727	158	Corollary 375	PROVED • Corollary 375.
+build.md	13739	159	section	A discrete flux readable on distant slabs
+build.md	13745	159	Lemma 376	PROVED • Lemma 376 (definition and locality).
+build.md	13749	159	(835)	
+build.md	13759	159	Theorem 377	PROVED • Theorem 377 (persistence at a fixed physical size).
+build.md	13764	159	(836)	
+build.md	13781	160	section	Central projections at finite spatial volume
+build.md	13785	160	Theorem 378	PROVED • Theorem 378.
+build.md	13790	160	(837)	
+build.md	13802	160	(838)	
+build.md	13818	161	section	Leaving up to two directions compact
+build.md	13830	161	Theorem 379	PROVED • Theorem 379.
+build.md	13833	161	(839)	
+build.md	13837	161	(840)	
+build.md	13860	161	(841)	
+build.md	13865	162	section	Eliminating the late return and a range of the count input
+build.md	13869	162	Lemma 380	PROVED • Lemma 380.
+build.md	13875	162	Theorem 381	PROVED • Theorem 381 (smaller spectator area).
+build.md	13877	162	(842)	
+build.md	13881	162	(843)	
+build.md	13892	162	Corollary 382	PROVED • Corollary 382 (three growing dimensions).
+build.md	13895	162	(844)	
+build.md	13911	163	section	A large first excitation at one endpoint can replace the count test
+build.md	13921	163	(845)	
+build.md	13925	163	Lemma 383	PROVED • Lemma 383.
+build.md	13931	163	(846)	
+build.md	13942	163	(847)	
+build.md	13967	163	(848)	
+build.md	13976	164	section	A conditional full-gap theorem with first excitations only
+build.md	13984	164	Lemma 384	PROVED • Lemma 384.
+build.md	13987	164	(849)	
+build.md	13993	164	(850)	
+build.md	14003	164	Theorem 385	PROVED • Theorem 385 (conditional).
+build.md	14017	164	(851)	
+build.md	14023	164	(852)	
+build.md	14032	165	section	Repeated logarithmic derivatives of different factors
+build.md	14036	165	Lemma 386	PROVED • Lemma 386.
+build.md	14040	165	(853)	
+build.md	14051	165	Lemma 387	PROVED • Lemma 387.
+build.md	14054	165	(854)	
+build.md	14063	165	(855)	
+build.md	14068	165	Lemma 388	PROVED • Lemma 388.
+build.md	14072	165	(856)	
+build.md	14087	166	section	Keeping the repeated tests after compression
+build.md	14100	166	Lemma 389	PROVED • Lemma 389.
+build.md	14102	166	(857)	
+build.md	14123	166	(858)	
+build.md	14134	167	section	The derivative comparison without simple connectivity
+build.md	14136	167	Theorem 390	PROVED • Theorem 390.
+build.md	14145	167	(859)	
+build.md	14158	168	section	A band of nearly equal top eigenvalues
+build.md	14166	168	(860)	
+build.md	14176	168	Lemma 391	PROVED • Lemma 391.
+build.md	14180	168	(861)	
+build.md	14187	168	(862)	
+build.md	14204	169	section	Eliminating spatial characters of the bottom band locally
+build.md	14206	169	Lemma 392	PROVED • Lemma 392.
+build.md	14209	169	(863)	
+build.md	14216	169	(864)	
+build.md	14229	169	(865)	
+build.md	14238	170	section	Comparing the means when the persistent readings can differ
+build.md	14240	170	Lemma 393	PROVED • Lemma 393.
+build.md	14244	170	Theorem 394	PROVED • Theorem 394 (local mean comparison).
+build.md	14247	170	(866)	
+build.md	14258	170	(867)	
+build.md	14268	170	(868)	
+build.md	14285	170	(869)	
+build.md	14294	171	section	Applying the zero count to a whole band
+build.md	14303	171	(870)	
+build.md	14309	171	Lemma 395	PROVED • Lemma 395.
+build.md	14311	171	(871)	
+build.md	14318	171	(872)	
+build.md	14328	171	(873)	
+build.md	14334	171	(874)	
+build.md	14342	171	(875)	
+build.md	14349	171	(876)	
+build.md	14354	171	(877)	
+build.md	14376	172	section	A conditional full-gap theorem allowing soft sectors
+build.md	14378	172	Theorem 396	PROVED • Theorem 396 (conditional).
+build.md	14392	172	(878)	
+build.md	14410	173	section	A bounded trace with one arbitrarily longer side
+build.md	14414	173	Theorem 397	PROVED • Theorem 397.
+build.md	14417	173	(879)	
+build.md	14423	173	(880)	
+build.md	14443	174	section	Retaining the exact low evolution
+build.md	14451	174	(881)	
+build.md	14460	174	Lemma 398	PROVED • Lemma 398.
+build.md	14464	174	(882)	
+build.md	14475	174	(883)	
+build.md	14491	175	section	The uniform mean inside the band
+build.md	14493	175	Theorem 399	PROVED • Theorem 399.
+build.md	14497	175	(884)	
+build.md	14509	175	(885)	
+build.md	14522	176	section	A scalar function of the ordinary masses
+build.md	14524	176	Lemma 400	PROVED • Lemma 400.
+build.md	14537	176	(886)	
+build.md	14550	176	Proposition 401	PROVED • Proposition 401.
+build.md	14554	176	(887)	
+build.md	14568	176	(888)	
+build.md	14582	176	(889)	
+build.md	14591	177	section	One pair of spectators and a polynomial tolerance
+build.md	14593	177	Lemma 402	PROVED • Lemma 402.
+build.md	14595	177	(890)	
+build.md	14606	177	Theorem 403	PROVED • Theorem 403 (conditional).
+build.md	14629	177	(891)	
+build.md	14636	178	section	Shape and coupling compactness for the individual eigenvalues
+build.md	14644	178	(892)	
+build.md	14653	178	Lemma 404	PROVED • Lemma 404.
+build.md	14656	178	(893)	
+build.md	14661	178	(894)	
+build.md	14673	178	Theorem 405	PROVED • Theorem 405.
+build.md	14676	178	(895)	
+build.md	14692	179	section	A finite sampling consequence at each physical scale
+build.md	14694	179	Lemma 406	PROVED • Lemma 406 (an inverse estimate).
+build.md	14699	179	(896)	
+build.md	14712	179	Corollary 407	PROVED • Corollary 407 (conditional finite parameter sampling).
+build.md	14719	180	section	Analytic spectral polynomials from crossed temperatures
+build.md	14723	180	Theorem 408	PROVED • Theorem 408.
+build.md	14725	180	(897)	
+build.md	14762	181	section	What fixed-cube positivity gives for other shapes
+build.md	14764	181	Corollary 409	PROVED • Corollary 409.
+build.md	14767	181	(898)	
+build.md	14789	182	section	Changing the physical denominator with a common fine part
+build.md	14795	182	Lemma 410	CITED and PROVED • Lemma 410 (freedom before assigning the levels).
+build.md	14805	182	Lemma 411	PROVED • Lemma 411 (the calendars).
+build.md	14812	182	(899)	
+build.md	14823	182	(900)	
+build.md	14842	183	section	The price of the extra steps in the original Wilson parameter
+build.md	14844	183	Lemma 412	PROVED from cited results • Lemma 412.
+build.md	14846	183	(901)	
+build.md	14859	183	Lemma 413	PROVED • Lemma 413 (an exact matching of the formal coefficients).
+build.md	14863	183	Theorem 414	PROVED • Theorem 414.
+build.md	14869	183	(902)	
+build.md	14889	184	section	A better pressure bound at a family of positive offsets
+build.md	14891	184	Theorem 415	PROVED • Theorem 415.
+build.md	14898	184	(903)	
+build.md	14915	185	section	Transport under a diminishing first gap
+build.md	14927	185	(904)	
+build.md	14935	185	Lemma 416	PROVED • Lemma 416.
+build.md	14943	185	(905)	
+build.md	14959	186	section	A sublinear lower bound in units of inverse box size suffices
+build.md	14970	186	Lemma 417	PROVED • Lemma 417 (two inequalities with no gap).
+build.md	14973	186	(906)	
+build.md	14978	186	Theorem 418	PROVED • Theorem 418 (conditional, just comparable sections).
+build.md	14990	186	(907)	
+build.md	15001	186	(908)	
+build.md	15007	186	(909)	
+build.md	15020	186	(910)	
+build.md	15028	186	(911)	
+build.md	15035	187	section	Uniformity under a larger choice of calendars
+build.md	15039	187	Lemma 419	PROVED from cited results • Lemma 419.
+build.md	15053	187	Lemma 420	PROVED • Lemma 420 (cost of one change among many).
+build.md	15057	187	(912)	
+build.md	15069	188	section	A uniform finite interval covers the whole transport
+build.md	15071	188	Theorem 421	PROVED • Theorem 421.
+build.md	15087	188	(913)	
+build.md	15107	188	Corollary 422	PROVED • Corollary 422 (all positive displacements).
+build.md	15111	188	(914)	
+build.md	15117	188	Corollary 423	PROVED • Corollary 423 (one class of tests at bounded offsets).
+build.md	15119	188	(915)	
+build.md	15128	189	section	A cutoff for differentiating a density comparison
+build.md	15134	189	Lemma 424	PROVED • Lemma 424.
+build.md	15142	189	(916)	
+build.md	15151	189	(917)	
+build.md	15165	190	section	A small real interval and its integrated cost
+build.md	15167	190	Lemma 425	PROVED • Lemma 425.
+build.md	15170	190	(918)	
+build.md	15187	190	(919)	
+build.md	15194	191	section	Real logarithms at two accuracies
+build.md	15198	191	Lemma 426	PROVED • Lemma 426.
+build.md	15201	191	(920)	
+build.md	15211	191	(921)	
+build.md	15227	191	Lemma 427	PROVED • Lemma 427 (comparison in smaller pieces).
+build.md	15234	191	(922)	
+build.md	15239	191	(923)	
+build.md	15244	191	(924)	
+build.md	15253	192	section	A log comparison with an exponentially growing box in level units
+build.md	15255	192	Lemma 428	PROVED • Lemma 428.
+build.md	15259	192	(925)	
+build.md	15274	192	Lemma 429	PROVED • Lemma 429.
+build.md	15276	192	(926)	
+build.md	15281	192	(927)	
+build.md	15292	193	section	A polynomial price after integration
+build.md	15294	193	Lemma 430	PROVED • Lemma 430.
+build.md	15297	193	(928)	
+build.md	15305	193	(929)	
+build.md	15318	194	section	A more expensive estimate used only on the exceptional set
+build.md	15320	194	Lemma 431	PROVED • Lemma 431.
+build.md	15326	194	(930)	
+build.md	15350	195	section	Transport with a logarithm in the gap hypothesis
+build.md	15352	195	Theorem 432	PROVED • Theorem 432.
+build.md	15359	195	(931)	
+build.md	15374	196	section	Varying one period with two prescribed spectators
+build.md	15376	196	Proposition 433	PROVED • Proposition 433.
+build.md	15378	196	(932)	
+build.md	15383	196	(933)	
+build.md	15388	196	(934)	
+build.md	15414	197	section	Successive changes of unit
+build.md	15422	197	Lemma 434	PROVED • Lemma 434.
+build.md	15428	197	(935)	
+build.md	15433	197	(936)	
+build.md	15441	197	Corollary 435	PROVED • Corollary 435.
+build.md	15446	198	section	A logarithmic sufficient lower bound in boxes of bounded aspect ratio
+build.md	15450	198	Theorem 436	PROVED • Theorem 436 (conditional).
+build.md	15453	198	(937)	
+build.md	15467	198	(938)	
+build.md	15474	198	(939)	
+build.md	15478	198	(940)	
+build.md	15490	198	(941)	
+build.md	15515	199	section	Two slices, one circle, two temperatures
+build.md	15532	199	Lemma 437	PROVED • Lemma 437.
+build.md	15541	199	(942)	
+build.md	15547	199	(943)	
+build.md	15558	199	Theorem 438	PROVED • Theorem 438 (the near-product test).
+build.md	15566	199	(944)	
+build.md	15581	199	(945)	
+build.md	15586	200	section	No smallness condition for the one-circle estimate
+build.md	15590	200	Lemma 439	PROVED • Lemma 439.
+build.md	15599	200	(946)	
+build.md	15611	200	(947)	
+build.md	15622	200	(948)	
+build.md	15633	200	Theorem 440	PROVED • Theorem 440.
+build.md	15639	200	(949)	
+build.md	15664	201	section	Removing the aspect loss
+build.md	15668	201	Theorem 441	PROVED • Theorem 441.
+build.md	15670	201	(950)	
+build.md	15698	201	Corollary 442	PROVED • Corollary 442.
+build.md	15700	201	(951)	
+build.md	15707	202	section	A bounded replacement for the second moment
+build.md	15712	202	(952)	
+build.md	15718	202	(953)	
+build.md	15723	202	Theorem 443	PROVED • Theorem 443.
+build.md	15725	202	(954)	
+build.md	15751	202	(955)	
+build.md	15773	202	Corollary 444	PROVED • Corollary 444 (a bounded near-product test).
+build.md	15777	202	(956)	
+build.md	15791	203	section	The test on a single intermediate law
+build.md	15793	203	Theorem 445	PROVED • Theorem 445.
+build.md	15795	203	(957)	
+build.md	15804	203	(958)	
+build.md	15813	204	section	Total variation and the entropy of the heat weights
+build.md	15817	204	Lemma 446	PROVED • Lemma 446.
+build.md	15824	204	(959)	
+build.md	15829	204	(960)	
+build.md	15841	204	Lemma 447	PROVED • Lemma 447.
+build.md	15844	204	(961)	
+build.md	15858	204	(962)	
+build.md	15869	204	Corollary 448	PROVED • Corollary 448.
+build.md	15872	204	(963)	
+build.md	15879	205	section	Following the entropy along the diagonal of four periods
+build.md	15881	205	Lemma 449	PROVED • Lemma 449.
+build.md	15884	205	(964)	
+build.md	15890	205	(965)	
+build.md	15900	205	Corollary 450	PROVED • Corollary 450.
+build.md	15903	205	(966)	
+build.md	15910	206	section	A better finite threshold by infinitesimal enlargement
+build.md	15912	206	Lemma 451	PROVED • Lemma 451.
+build.md	15915	206	(967)	
+build.md	15926	206	Proposition 452	PROVED • Proposition 452.
+build.md	15928	206	(968)	
+build.md	15954	207	section	An equation with only earlier sizes on the right
+build.md	15956	207	Lemma 453	PROVED • Lemma 453.
+build.md	15962	207	(969)	
+build.md	15968	207	(970)	
+build.md	15981	207	Theorem 454	PROVED • Theorem 454 (logarithmic mean).
+build.md	15984	207	(971)	
+build.md	16013	208	section	Sampling variation
+build.md	16017	208	(972)	
+build.md	16030	208	(973)	
+build.md	16037	209	section	Amplification in a conditional Gibbs law
+build.md	16053	209	(974)	
+build.md	16057	209	Lemma 455	PROVED • Lemma 455 (choice of a common law).
+build.md	16061	209	(975)	
+build.md	16069	210	section	Signed projection and separated charges
+build.md	16071	210	Theorem 456	PROVED • Theorem 456.
+build.md	16080	210	(976)	
+build.md	16089	210	(977)	
+build.md	16104	210	(978)	
+build.md	16119	210	Corollary 457	PROVED • Corollary 457.
+build.md	16126	211	section	A many-test comparison with no rounding loss
+build.md	16128	211	Lemma 458	PROVED • Lemma 458.
+build.md	16131	211	(979)	
+build.md	16148	211	Corollary 459	PROVED • Corollary 459.
+build.md	16150	211	(980)	
+build.md	16155	212	section	A cell including the whole history
+build.md	16157	212	Lemma 460	PROVED • Lemma 460.
+build.md	16160	212	(981)	
+build.md	16183	213	section	A fixed stopping level on arbitrary large rectangles
+build.md	16185	213	Theorem 461	PROVED • Theorem 461.
+build.md	16188	213	(982)	
+build.md	16201	213	Corollary 462	PROVED • Corollary 462.
+build.md	16208	214	section	Conditional densities and a local specification in the limit
+build.md	16210	214	Lemma 463	PROVED • Lemma 463 (additional pins).
+build.md	16214	214	Theorem 464	PROVED • Theorem 464.
+build.md	16222	214	(983)	
+build.md	16230	214	(984)	
+build.md	16245	215	section	Keeping absolute log normalization down to a fixed level
+build.md	16249	215	Theorem 465	PROVED • Theorem 465.
+build.md	16258	215	(985)	
+build.md	16271	215	(986)	
+build.md	16283	215	(987)	
+build.md	16293	215	(988)	
+build.md	16300	216	section	Allowing multiple soft levels with only one rectangular measurement
+build.md	16304	216	Lemma 466	PROVED • Lemma 466.
+build.md	16306	216	(989)	
+build.md	16317	216	Lemma 467	PROVED • Lemma 467 (one extension).
+build.md	16328	216	(990)	
+build.md	16352	217	section	A logarithmic threshold at a single aspect
+build.md	16354	217	Theorem 468	PROVED • Theorem 468.
+build.md	16356	217	(991)	
+build.md	16388	218	section	Passing a common observation through the scales
+build.md	16395	218	(992)	
+build.md	16401	218	Lemma 469	PROVED • Lemma 469.
+build.md	16408	218	(993)	
+build.md	16414	218	(994)	
+build.md	16435	219	section	Reducing two readings to their overlap
+build.md	16439	219	Theorem 470	PROVED • Theorem 470.
+build.md	16442	219	(995)	
+build.md	16454	219	Corollary 471	PROVED • Corollary 471.
+build.md	16456	219	(996)	
+build.md	16465	220	section	Changing the length behind a slab
+build.md	16469	220	Lemma 472	PROVED • Lemma 472.
+build.md	16474	220	(997)	
+build.md	16486	220	(998)	
+build.md	16502	221	section	Replacing a reading on rectangles
+build.md	16511	221	(999)	
+build.md	16516	221	Lemma 473	PROVED • Lemma 473.
+build.md	16520	221	Lemma 474	PROVED • Lemma 474.
+build.md	16539	222	section	A first gap on every bounded range of rectangular sections
+build.md	16541	222	Theorem 475	PROVED • Theorem 475.
+build.md	16543	222	(1000)	
+build.md	16555	222	(1001)	
+build.md	16564	223	section	Exact rigidity by reducing multiplicities modulo a prime
+build.md	16568	223	Lemma 476	PROVED • Lemma 476.
+build.md	16570	223	(1002)	
+build.md	16582	223	Theorem 477	PROVED • Theorem 477.
+build.md	16584	223	(1003)	
+build.md	16598	224	section	Vanishing at a single spatial length
+build.md	16602	224	Lemma 478	PROVED • Lemma 478.
+build.md	16604	224	(1004)	
+build.md	16608	224	(1005)	
+build.md	16621	224	(1006)	
+build.md	16627	224	(1007)	
+build.md	16633	224	Theorem 479	PROVED • Theorem 479 (a one-point tail criterion).
+build.md	16636	224	(1008)	
+build.md	16647	225	section	A sector for each individual energy
+build.md	16653	225	(1009)	
+build.md	16658	225	(1010)	
+build.md	16662	225	Lemma 480	PROVED • Lemma 480.
+build.md	16664	225	(1011)	
+build.md	16674	225	Lemma 481	PROVED • Lemma 481.
+build.md	16677	225	(1012)	
+build.md	16681	225	(1013)	
+build.md	16693	225	(1014)	
+build.md	16707	225	Theorem 482	PROVED • Theorem 482.
+build.md	16709	225	(1015)	
+build.md	16716	226	section	Motion of Wilson energy levels
+build.md	16718	226	Theorem 483	PROVED • Theorem 483.
+build.md	16720	226	(1016)	
+build.md	16730	226	(1017)	
+build.md	16736	226	(1018)	
+build.md	16755	226	(1019)	
+build.md	16762	227	section	A prime in the geometry
+build.md	16768	227	Lemma 484	PROVED • Lemma 484.
+build.md	16770	227	(1020)	
+build.md	16784	227	Theorem 485	PROVED • Theorem 485.
+build.md	16787	227	(1021)	
+build.md	16798	227	(1022)	
+build.md	16807	228	section	Extrapolate before forming the exterior trace
+build.md	16809	228	Lemma 486	PROVED • Lemma 486.
+build.md	16817	228	(1023)	
+build.md	16829	228	(1024)	
+build.md	16840	228	(1025)	
+build.md	16849	228	(1026)	
+build.md	16860	228	(1027)	
+build.md	16869	228	(1028)	
+build.md	16881	229	section	A polynomial cost for a Wilson one-box test
+build.md	16883	229	Proposition 487	PROVED • Proposition 487.
+build.md	16890	229	(1029)	
+build.md	16896	229	Lemma 488	PROVED • Lemma 488.
+build.md	16901	229	(1030)	
+build.md	16911	229	Theorem 489	PROVED • Theorem 489.
+build.md	16916	229	(1031)	
+build.md	16940	230	section	Linear size of the prime
+build.md	16944	230	Lemma 490	PROVED • Lemma 490.
+build.md	16946	230	(1032)	
+build.md	16959	231	section	Two polynomial comparisons for positive sums
+build.md	16963	231	Lemma 491	PROVED • Lemma 491.
+build.md	16965	231	(1033)	
+build.md	16976	231	Lemma 492	PROVED • Lemma 492.
+build.md	16984	231	(1034)	
+build.md	16996	232	section	Growing a bounded range of shapes
+build.md	17000	232	(1035)	
+build.md	17004	232	Lemma 493	PROVED • Lemma 493.
+build.md	17014	232	(1036)	
+build.md	17023	232	(1037)	
+build.md	17036	232	(1038)	
+build.md	17042	232	(1039)	
+build.md	17091	233	section	Cubic, up to a logarithm, in the count bound
+build.md	17093	233	Theorem 494	PROVED • Theorem 494.
+build.md	17098	233	(1040)	
+build.md	17112	233	(1041)	
+build.md	17126	233	(1042)	
+build.md	17130	233	(1043)	
+build.md	17137	234	section	Keeping only the cost of detecting unit counts
+build.md	17141	234	Lemma 495	PROVED • Lemma 495.
+build.md	17144	234	(1044)	
+build.md	17164	234	Lemma 496	PROVED • Lemma 496.
+build.md	17167	234	(1045)	
+build.md	17178	234	Lemma 497	PROVED • Lemma 497.
+build.md	17181	234	(1046)	
+build.md	17186	234	(1047)	
+build.md	17205	234	(1048)	
+build.md	17214	235	section	A quadratic sufficient aspect
+build.md	17216	235	Proposition 498	PROVED • Proposition 498.
+build.md	17218	235	(1049)	
+build.md	17243	235	Theorem 499	PROVED • Theorem 499.
+build.md	17246	235	(1050)	
+build.md	17254	235	(1051)	
+build.md	17259	236	section	A less costly overlap
+build.md	17261	236	Lemma 500	PROVED • Lemma 500.
+build.md	17263	236	(1052)	
+build.md	17269	236	Theorem 501	PROVED • Theorem 501.
+build.md	17271	236	(1053)	
+build.md	17281	237	section	Short physical periods
+build.md	17285	237	Lemma 502	PROVED • Lemma 502.
+build.md	17297	238	section	A common transfer limit for all rational shifts
+build.md	17310	238	Lemma 503	PROVED • Lemma 503.
+build.md	17313	238	(1054)	
+build.md	17317	238	(1055)	
+build.md	17331	238	Lemma 504	PROVED • Lemma 504.
+build.md	17334	238	(1056)	
+build.md	17339	238	(1057)	
+build.md	17353	239	section	Excluding nonintegral profinite momenta
+build.md	17355	239	Lemma 505	PROVED • Lemma 505.
+build.md	17357	239	(1058)	
+build.md	17363	239	(1059)	
+build.md	17368	239	Theorem 506	PROVED • Theorem 506.
+build.md	17372	239	(1060)	
+build.md	17379	239	(1061)	
+build.md	17399	240	section	An array at all integer displacements
+build.md	17408	240	(1062)	
+build.md	17412	240	Lemma 507	PROVED • Lemma 507.
+build.md	17418	240	(1063)	
+build.md	17426	240	(1064)	
+build.md	17440	241	section	Small changes of length and a group of frequencies
+build.md	17447	241	(1065)	
+build.md	17455	241	Lemma 508	PROVED • Lemma 508.
+build.md	17457	241	(1066)	
+build.md	17469	242	section	Fourier approximation of one energy group
+build.md	17480	242	Lemma 509	PROVED • Lemma 509.
+build.md	17483	242	(1067)	
+build.md	17491	242	(1068)	
+build.md	17511	243	section	Rigidity of a moving multiset
+build.md	17513	243	Lemma 510	PROVED • Lemma 510.
+build.md	17515	243	(1069)	
+build.md	17519	243	(1070)	
+build.md	17543	244	section	From one rational line to all microscopic changes
+build.md	17545	244	Lemma 511	PROVED • Lemma 511.
+build.md	17548	244	(1071)	
+build.md	17565	244	Lemma 512	PROVED • Lemma 512.
+build.md	17568	244	(1072)	
+build.md	17583	245	section	No skew motion on the integer grid
+build.md	17587	245	Lemma 513	PROVED • Lemma 513.
+build.md	17589	245	(1073)	
+build.md	17593	245	(1074)	
+build.md	17599	245	(1075)	
+build.md	17627	245	Theorem 514	PROVED • Theorem 514.
+build.md	17643	246	section	From highly divisible sizes to arbitrary sizes
+build.md	17645	246	Lemma 515	PROVED • Lemma 515.
+build.md	17655	246	(1076)	
+build.md	17661	246	Lemma 516	PROVED • Lemma 516.
+build.md	17671	246	(1077)	
+build.md	17692	246	(1078)	
+build.md	17700	247	section	Actual momentum tightness
+build.md	17702	247	Theorem 517	PROVED • Theorem 517.
+build.md	17704	247	(1079)	
+build.md	17713	247	(1080)	
+build.md	17726	247	(1081)	
+build.md	17736	247	Corollary 518	PROVED • Corollary 518.
+build.md	17753	248	section	Joint momenta and rational sublists
+build.md	17755	248	Proposition 519	PROVED • Proposition 519.
+build.md	17760	248	(1082)	
+build.md	17765	248	(1083)	
+build.md	17794	249	section	Taking out the denominator from complex length bounds
+build.md	17798	249	Theorem 520	PROVED • Theorem 520.
+build.md	17801	249	(1084)	
+build.md	17813	249	(1085)	
+build.md	17820	249	(1086)	
+build.md	17826	249	(1087)	
+build.md	17837	249	Corollary 521	PROVED • Corollary 521.
+build.md	17840	249	(1088)	
+build.md	17848	250	section	Momentum against energy by oscillation on a short interval
+build.md	17850	250	Theorem 522	PROVED • Theorem 522.
+build.md	17855	250	(1089)	
+build.md	17866	250	(1090)	
+build.md	17878	250	(1091)	
+build.md	17895	250	(1092)	
+build.md	17899	250	Corollary 523	PROVED • Corollary 523.
+build.md	17903	251	section	A rate and transport at fixed momentum
+build.md	17905	251	Theorem 524	PROVED • Theorem 524.
+build.md	17916	251	(1093)	
+build.md	17923	251	Lemma 525	PROVED • Lemma 525 (real variable estimate).
+build.md	17937	251	Lemma 526	PROVED • Lemma 526.
+build.md	17939	251	(1094)	
+build.md	17945	251	(1095)	
+build.md	17953	251	Theorem 527	PROVED • Theorem 527.
+build.md	17956	251	(1096)	
+build.md	17964	252	section	A positive finite-volume gap for motion, on every global form
+build.md	17970	252	Theorem 528	PROVED • Theorem 528.
+build.md	17974	252	(1097)	
+build.md	17999	252	(1098)	
+build.md	18005	252	(1099)	
+build.md	18014	252	(1100)	
+build.md	18022	253	section	One normalized translation allowed to have very small expectation
+build.md	18029	253	(1101)	
+build.md	18034	253	(1102)	
+build.md	18043	253	(1103)	
+build.md	18047	253	(1104)	
+build.md	18051	253	Lemma 529	PROVED • Lemma 529.
+build.md	18053	253	(1105)	
+build.md	18059	253	Theorem 530	PROVED • Theorem 530.
+build.md	18063	253	(1106)	
+build.md	18081	253	(1107)	
+build.md	18089	254	section	A scale integral which cancels the long-time ground energy
+build.md	18091	254	Lemma 531	PROVED • Lemma 531.
+build.md	18104	254	(1108)	
+build.md	18110	254	Theorem 532	PROVED • Theorem 532.
+build.md	18116	254	(1109)	
+build.md	18127	254	(1110)	
+build.md	18141	255	section	At fixed shape the same character suffices
+build.md	18143	255	Lemma 533	PROVED • Lemma 533.
+build.md	18158	255	(1111)	
+build.md	18177	255	Theorem 534	PROVED • Theorem 534.
+build.md	18181	255	(1112)	
+build.md	18206	255	(1113)	
+build.md	18212	256	section	Passing a bulk pressure estimate through exponent two
+build.md	18222	256	(1114)	
+build.md	18226	256	Theorem 535	PROVED • Theorem 535.
+build.md	18231	256	(1115)	
+build.md	18238	256	(1116)	
+build.md	18256	256	(1117)	
+build.md	18260	256	Corollary 536	PROVED • Corollary 536.
+build.md	18263	256	(1118)	
+build.md	18278	257	section	Exponential propagation of a local test by exposing high risks
+build.md	18284	257	Theorem 537	PROVED • Theorem 537.
+build.md	18290	257	(1119)	
+build.md	18295	257	(1120)	
+build.md	18318	257	(1121)	
+build.md	18328	257	(1122)	
+build.md	18335	257	(1123)	
+build.md	18354	258	section	Exponential accuracy at a fixed physical resolution
+build.md	18356	258	Lemma 538	PROVED • Lemma 538.
+build.md	18363	258	(1124)	
+build.md	18375	258	(1125)	
+build.md	18381	258	Theorem 539	PROVED • Theorem 539.
+build.md	18387	258	(1126)	
+build.md	18398	258	(1127)	
+build.md	18408	259	section	A fixed lattice carrying an entire low-energy subspace
+build.md	18416	259	(1128)	
+build.md	18422	259	Lemma 540	PROVED • Lemma 540.
+build.md	18428	259	Theorem 541	PROVED • Theorem 541 (exact retention).
+build.md	18434	259	(1129)	
+build.md	18445	259	(1130)	
+build.md	18468	260	section	From the measured space to all the reconstructed fields
+build.md	18472	260	Lemma 542	PROVED • Lemma 542.
+build.md	18476	260	(1131)	
+build.md	18492	260	(1132)	
+build.md	18498	260	Lemma 543	PROVED • Lemma 543.
+build.md	18503	260	(1133)	
+build.md	18515	261	section	A criterion entirely on one fixed probability law
+build.md	18517	261	Theorem 544	PROVED • Theorem 544.
+build.md	18521	261	(1134)	
+build.md	18536	261	(1135)	
+build.md	18544	261	(1136)	
+build.md	18558	262	section	Thermal and vacuum probabilities on a whole spatial slice
+build.md	18568	262	Lemma 545	PROVED • Lemma 545.
+build.md	18572	262	(1137)	
+build.md	18585	262	(1138)	
+build.md	18598	262	(1139)	
+build.md	18605	262	(1140)	
+build.md	18611	263	section	A lower tail for the finite-volume vacuum transition
+build.md	18613	263	Theorem 546	PROVED • Theorem 546.
+build.md	18623	263	(1141)	
+build.md	18654	263	Corollary 547	PROVED • Corollary 547.
+build.md	18660	263	(1142)	
+build.md	18676	264	section	A long cylinder and the zero-temperature space
+build.md	18678	264	Lemma 548	PROVED • Lemma 548.
+build.md	18682	264	Theorem 549	PROVED • Theorem 549.
+build.md	18698	265	section	What the whole family of periodic readings determines
+build.md	18706	265	(1143)	
+build.md	18715	265	(1144)	
+build.md	18719	265	Lemma 550	PROVED • Lemma 550.
+build.md	18725	265	(1145)	
+build.md	18740	265	Lemma 551	PROVED • Lemma 551.
+build.md	18743	265	(1146)	
+build.md	18753	265	(1147)	
+build.md	18766	266	section	The positive pieces detected by the observations
+build.md	18768	266	Lemma 552	PROVED • Lemma 552.
+build.md	18771	266	(1148)	
+build.md	18776	266	(1149)	
+build.md	18782	266	Lemma 553	PROVED • Lemma 553.
+build.md	18786	266	(1150)	
+build.md	18797	266	(1151)	
+build.md	18815	266	(1152)	
+build.md	18821	267	section	Recovering multiplicities despite the missing normalization
+build.md	18823	267	Theorem 554	PROVED • Theorem 554.
+build.md	18825	267	(1153)	
+build.md	18837	267	(1154)	
+build.md	18846	267	(1155)	
+build.md	18852	267	Corollary 555	PROVED • Corollary 555.
+build.md	18855	267	(1156)	
+build.md	18867	268	section	Absolute momenta and a finite-period consequence
+build.md	18869	268	Theorem 556	PROVED • Theorem 556.
+build.md	18871	268	(1157)	
+build.md	18881	268	Corollary 557	PROVED • Corollary 557 (finite separation).
+build.md	18883	268	(1158)	
+build.md	18893	269	section	The cost of observing two thick bands
+build.md	18905	269	(1159)	
+build.md	18909	269	Theorem 558	PROVED • Theorem 558.
+build.md	18913	269	(1160)	
+build.md	18918	269	(1161)	
+build.md	18930	269	(1162)	
+build.md	18959	269	(1163)	
+build.md	18969	270	section	A measurement-scale bound for the boundary price
+build.md	18971	270	Lemma 559	PROVED • Lemma 559.
+build.md	18980	270	(1164)	
+build.md	18992	270	Theorem 560	PROVED • Theorem 560.
+build.md	18995	270	(1165)	
+build.md	19002	270	(1166)	
+build.md	19008	270	Corollary 561	PROVED • Corollary 561.
+build.md	19014	270	(1167)	
+build.md	19023	270	(1168)	
+build.md	19028	271	section	What remains in the large-distance law
+build.md	19032	271	(1169)	
+build.md	19036	271	Lemma 562	PROVED • Lemma 562.
+build.md	19041	271	(1170)	
+build.md	19052	271	Lemma 563	PROVED • Lemma 563.
+build.md	19056	271	Theorem 564	PROVED • Theorem 564.
+build.md	19063	271	Corollary 565	PROVED • Corollary 565.
+build.md	19067	271	(1171)	
+build.md	19076	272	section	A price for each detectable label, regardless of its probability
+build.md	19078	272	Lemma 566	PROVED • Lemma 566.
+build.md	19086	272	(1172)	
+build.md	19090	272	(1173)	
+build.md	19103	272	(1174)	
+build.md	19109	272	(1175)	
+build.md	19114	272	Theorem 567	PROVED • Theorem 567.
+build.md	19117	272	(1176)	
+build.md	19129	272	Theorem 568	PROVED • Theorem 568.
+build.md	19133	272	(1177)	
+build.md	19140	272	(1178)	
+build.md	19149	272	(1179)	
+build.md	19162	273	section	A single spatial extension for the whole time history
+build.md	19178	273	Theorem 569	PROVED • Theorem 569.
+build.md	19188	273	(1180)	
+build.md	19193	273	(1181)	
+build.md	19201	273	(1182)	
+build.md	19225	273	(1183)	
+build.md	19245	273	(1184)	
+build.md	19250	273	Corollary 570	PROVED • Corollary 570.
+build.md	19258	273	(1185)	
+build.md	19268	273	(1186)	
+build.md	19277	273	Corollary 571	PROVED • Corollary 571.
+build.md	19295	274	section	Comparing the law of two actual observations with the whole heat list
+build.md	19297	274	Theorem 572	PROVED • Theorem 572.
+build.md	19303	274	(1187)	
+build.md	19309	274	(1188)	
+build.md	19313	274	(1189)	
+build.md	19325	274	(1190)	
+build.md	19335	274	(1191)	
+build.md	19341	274	Corollary 573	PROVED • Corollary 573.
+build.md	19344	274	(1192)	
+build.md	19353	274	(1193)	
+build.md	19357	275	section	A heat bound from a Gram matrix in just one observed law
+build.md	19359	275	Theorem 574	PROVED • Theorem 574.
+build.md	19368	275	(1194)	
+build.md	19374	275	(1195)	
+build.md	19389	275	(1196)	
+build.md	19394	275	Lemma 575	PROVED • Lemma 575.
+build.md	19405	275	(1197)	
+build.md	19425	275	Theorem 576	PROVED • Theorem 576.
+build.md	19428	275	(1198)	
+build.md	19444	276	section	Exact removal of the spatial predictor in a positive spectral form
+build.md	19448	276	Lemma 577	PROVED • Lemma 577.
+build.md	19456	276	(1199)	
+build.md	19467	276	(1200)	
+build.md	19492	276	Theorem 578	PROVED • Theorem 578.
+build.md	19494	276	(1201)	
+build.md	19499	276	(1202)	
+build.md	19506	277	section	Which thin measurements have bounded one-step energy?
+build.md	19508	277	Theorem 579	PROVED • Theorem 579.
+build.md	19518	277	(1203)	
+build.md	19537	277	(1204)	
+build.md	19549	278	section	A continuous spatial variational bound for the entire heat list
+build.md	19560	278	(1205)	
+build.md	19564	278	(1206)	
+build.md	19572	278	Lemma 580	PROVED • Lemma 580.
+build.md	19578	278	(1207)	
+build.md	19593	278	Theorem 581	PROVED • Theorem 581.
+build.md	19596	278	(1208)	
+build.md	19608	278	(1209)	
+build.md	19624	279	section	An odd gradient on a pair of actual thermal cuts
+build.md	19635	279	(1210)	
+build.md	19639	279	Lemma 582	PROVED • Lemma 582.
+build.md	19649	279	(1211)	
+build.md	19655	279	(1212)	
+build.md	19659	279	(1213)	
+build.md	19665	279	Theorem 583	PROVED • Theorem 583.
+build.md	19668	279	(1214)	
+build.md	19678	279	(1215)	
+build.md	19682	279	(1216)	
+build.md	19691	279	(1217)	
+build.md	19716	280	section	One movable field with the opposite one pinned
+build.md	19718	280	Lemma 584	PROVED • Lemma 584.
+build.md	19721	280	(1218)	
+build.md	19728	280	(1219)	
+build.md	19744	280	(1220)	
+build.md	19751	280	(1221)	
+build.md	19758	281	section	The first information at low signal has to close a loop
+build.md	19760	281	Theorem 585	PROVED • Theorem 585.
+build.md	19763	281	(1222)	
+build.md	19768	281	(1223)	
+build.md	19773	281	(1224)	
+build.md	19808	282	section	A finite signal window and a matrix of linear responses
+build.md	19813	282	(1225)	
+build.md	19821	282	(1226)	
+build.md	19825	282	Lemma 586	PROVED • Lemma 586.
+build.md	19831	282	(1227)	
+build.md	19836	282	(1228)	
+build.md	19857	282	(1229)	
+build.md	19867	282	(1230)	
+build.md	19872	282	Lemma 587	PROVED • Lemma 587, a better upper endpoint with no additive error.
+build.md	19874	282	(1231)	
+build.md	19894	282	Theorem 588	PROVED • Theorem 588.
+build.md	19898	282	(1232)	
+build.md	19903	282	(1233)	
+build.md	19909	282	(1234)	
+build.md	19922	282	(1235)	
+build.md	19929	283	section	No sum over returns is needed
+build.md	19933	283	Lemma 589	PROVED • Lemma 589.
+build.md	19936	283	(1236)	
+build.md	19949	283	(1237)	
+build.md	19954	283	Theorem 590	PROVED • Theorem 590.
+build.md	19958	283	(1238)	
+build.md	19963	283	(1239)	
+build.md	19981	284	section	An available bound on the matrix integral
+build.md	19983	284	Lemma 591	PROVED • Lemma 591.
+build.md	19987	284	(1240)	
+build.md	19998	285	section	Turning a rare odd amplitude into a balanced bit
+build.md	20002	285	Lemma 592	PROVED • Lemma 592.
+build.md	20016	285	(1241)	
+build.md	20026	285	(1242)	
+build.md	20035	285	Theorem 593	PROVED • Theorem 593.
+build.md	20040	285	(1243)	
+build.md	20046	285	(1244)	
+build.md	20054	285	(1245)	
+build.md	20063	286	section	A test on a single event in the original, untilted ensemble
+build.md	20065	286	Theorem 594	PROVED • Theorem 594.
+build.md	20071	286	(1246)	
+build.md	20077	286	(1247)	
+build.md	20102	287	section	A finite-window discriminant for the event test
+build.md	20104	287	Theorem 595	PROVED • Theorem 595.
+build.md	20114	287	(1248)	
+build.md	20121	287	(1249)	
+build.md	20144	288	section	The event test at finite resolution
+build.md	20146	288	Lemma 596	PROVED • Lemma 596.
+build.md	20160	288	(1250)	
+build.md	20166	288	Theorem 597	PROVED • Theorem 597.
+build.md	20168	288	(1251)	
+build.md	20176	288	(1252)	
+build.md	20181	288	(1253)	
+build.md	20190	289	section	Escape at every fixed period without a first gap
+build.md	20192	289	Lemma 598	PROVED • Lemma 598.
+build.md	20200	289	(1254)	
+build.md	20214	289	Theorem 599	PROVED • Theorem 599.
+build.md	20217	289	(1255)	
+build.md	20238	289	(1256)	
+build.md	20244	290	section	A count-free bound by moving a reflection
+build.md	20246	290	Theorem 600	PROVED • Theorem 600.
+build.md	20249	290	(1257)	
+build.md	20255	290	(1258)	
+build.md	20267	290	(1259)	
+build.md	20291	290	(1260)	
+build.md	20298	290	(1261)	
+build.md	20303	290	(1262)	
+build.md	20309	291	section	A joint disk before taking the mesh limit
+build.md	20311	291	Lemma 601	PROVED • Lemma 601.
+build.md	20317	291	Lemma 602	PROVED • Lemma 602.
+build.md	20323	291	(1263)	
+build.md	20335	292	section	A linear bound for the momentum transfer of a local observation
+build.md	20337	292	Theorem 603	PROVED • Theorem 603.
+build.md	20347	292	(1264)	
+build.md	20355	292	(1265)	
+build.md	20365	293	section	What a fast spatial character would have to hide
+build.md	20373	293	Corollary 604	PROVED • Corollary 604.
+build.md	20380	293	(1266)	
+build.md	20391	293	Theorem 605	PROVED • Theorem 605.
+build.md	20395	293	(1267)	
+build.md	20409	293	(1268)	
+build.md	20415	294	section	Continuing a whole joint law across two empty intervals
+build.md	20417	294	Lemma 606	PROVED • Lemma 606.
+build.md	20419	294	(1269)	
+build.md	20429	294	(1270)	
+build.md	20446	295	section	A predictor with all the microscopic readings
+build.md	20448	295	Theorem 607	PROVED • Theorem 607.
+build.md	20454	295	Corollary 608	PROVED • Corollary 608.
+build.md	20457	295	(1271)	
+build.md	20463	296	section	Moving a strip through a hole in the other copy
+build.md	20467	296	Lemma 609	PROVED • Lemma 609.
+build.md	20470	296	(1272)	
+build.md	20488	296	(1273)	
+build.md	20496	296	Theorem 610	PROVED • Theorem 610.
+build.md	20503	296	(1274)	
+build.md	20524	297	section	Almost complete spatial coverage and a quantitative alternative
+build.md	20526	297	Corollary 611	PROVED • Corollary 611.
+build.md	20534	297	(1275)	
+build.md	20548	298	section	A false converse and the order of the last-step bound
+build.md	20550	298	Proposition 612	PROVED • Proposition 612.
+build.md	20561	298	(1276)	
+build.md	20585	299	section	A local version which survives the volume limit first
+build.md	20589	299	Theorem 613	PROVED • Theorem 613.
+build.md	20594	299	(1277)	
+build.md	20601	299	(1278)	
+build.md	20614	299	(1279)	
+build.md	20631	300	section	A test on bounded regions of a compatible family of laws
+build.md	20633	300	Corollary 614	PROVED • Corollary 614.
+build.md	20635	300	(1280)	
+build.md	20643	300	(1281)	
+build.md	20650	300	(1282)	
+build.md	20663	301	section	From a finite experiment with pins to a first gap in infinite volume
+build.md	20672	301	(1283)	
+build.md	20676	301	Lemma 615	PROVED • Lemma 615.
+build.md	20682	301	(1284)	
+build.md	20689	301	(1285)	
+build.md	20702	301	(1286)	
+build.md	20706	301	Lemma 616	PROVED • Lemma 616.
+build.md	20708	301	(1287)	
+build.md	20731	302	section	How small would the number have to be?
+build.md	20733	302	Theorem 617	PROVED • Theorem 617.
+build.md	20736	302	(1288)	
+build.md	20742	302	(1289)	
+build.md	20757	302	(1290)	
+build.md	20768	302	(1291)	
+build.md	20775	302	(1292)	
+build.md	20787	302	(1293)	
+build.md	20791	303	section	Removing both partition functions
+build.md	20793	303	Lemma 618	PROVED • Lemma 618.
+build.md	20795	303	(1294)	
+build.md	20806	303	Lemma 619	PROVED • Lemma 619.
+build.md	20809	303	(1295)	
+build.md	20813	303	(1296)	
+build.md	20819	303	Theorem 620	PROVED • Theorem 620.
+build.md	20825	303	(1297)	
+build.md	20837	303	(1298)	
+build.md	20843	304	section	A shorter finite list of tests, on one cube only
+build.md	20847	304	Lemma 621	PROVED • Lemma 621.
+build.md	20850	304	(1299)	
+build.md	20855	304	(1300)	
+build.md	20860	304	(1301)	
+build.md	20868	304	Theorem 622	PROVED • Theorem 622.
+build.md	20879	304	(1302)	
+build.md	20889	305	section	A projection with two different norms
+build.md	20900	305	(1303)	
+build.md	20903	305	Theorem 623	PROVED • Theorem 623.
+build.md	20907	305	(1304)	
+build.md	20915	305	(1305)	
+build.md	20919	305	(1306)	
+build.md	20932	305	Corollary 624	PROVED • Corollary 624 (a tail statement).
+build.md	20940	305	(1307)	
+build.md	20953	306	section	A family of entropy comparisons
+build.md	20957	306	Theorem 625	PROVED • Theorem 625.
+build.md	20967	306	(1308)	
+build.md	20990	306	Corollary 626	PROVED • Corollary 626.
+build.md	20992	306	(1309)	
+build.md	21003	307	section	A bounded comparison that costs the log cutoff
+build.md	21005	307	Lemma 627	PROVED • Lemma 627.
+build.md	21009	307	(1310)	
+build.md	21014	307	(1311)	
+build.md	21019	307	(1312)	
+build.md	21035	307	(1313)	
+build.md	21039	308	section	A local quadrature for changing all four periods
+build.md	21041	308	Lemma 628	PROVED • Lemma 628.
+build.md	21045	308	(1314)	
+build.md	21051	308	(1315)	
+build.md	21071	309	section	One doubling of size, using bounded functions of ordinary fields
+build.md	21073	309	Theorem 629	PROVED • Theorem 629.
+build.md	21077	309	(1316)	
+build.md	21083	309	(1317)	
+build.md	21093	309	(1318)	
+build.md	21101	309	(1319)	
+build.md	21109	310	section	One unconditioned pair at a fixed resolution
+build.md	21111	310	Lemma 630	PROVED • Lemma 630.
+build.md	21116	310	(1320)	
+build.md	21129	310	Theorem 631	PROVED • Theorem 631.
+build.md	21132	310	(1321)	
+build.md	21140	310	Corollary 632	PROVED • Corollary 632.
+build.md	21143	310	(1322)	
+build.md	21156	311	section	Many separating cuts and a relative error
+build.md	21162	311	(1323)	
+build.md	21165	311	Lemma 633	PROVED • Lemma 633.
+build.md	21179	311	(1324)	
+build.md	21201	311	(1325)	
+build.md	21205	312	section	The local logarithm with prescribed pins
+build.md	21209	312	(1326)	
+build.md	21213	312	Lemma 634	PROVED • Lemma 634.
+build.md	21216	312	(1327)	
+build.md	21224	312	(1328)	
+build.md	21247	312	(1329)	
+build.md	21256	312	(1330)	
+build.md	21260	313	section	A relative estimate on disjoint balls
+build.md	21262	313	Lemma 635	PROVED • Lemma 635.
+build.md	21270	313	(1331)	
+build.md	21279	313	(1332)	
+build.md	21297	313	Corollary 636	PROVED • Corollary 636.
+build.md	21305	313	(1333)	
+build.md	21309	314	section	Charging a large conditional likelihood at every cut
+build.md	21313	314	Theorem 637	PROVED • Theorem 637.
+build.md	21319	314	(1334)	
+build.md	21331	314	(1335)	
+build.md	21348	314	(1336)	
+build.md	21352	315	section	Keeping a linear exponential in the first term
+build.md	21354	315	Theorem 638	PROVED • Theorem 638.
+build.md	21358	315	(1337)	
+build.md	21379	316	section	The gain in the accessible order
+build.md	21381	316	Theorem 639	PROVED • Theorem 639.
+build.md	21385	316	(1338)	
+build.md	21391	316	(1339)	
+build.md	21396	316	(1340)	
+build.md	21403	316	(1341)	
+build.md	21417	316	(1342)	
+build.md	21421	317	section	An absolute threshold on one doubling, in total variation
+build.md	21425	317	Theorem 640	PROVED • Theorem 640.
+build.md	21428	317	(1343)	
+build.md	21433	317	(1344)	
+build.md	21438	317	(1345)	
+build.md	21443	317	(1346)	
+build.md	21450	317	(1347)	
+build.md	21454	317	(1348)	
+build.md	21466	317	Corollary 641	PROVED • Corollary 641.
+build.md	21469	317	(1349)	
+build.md	21477	318	section	Logarithmically many observed pairs
+build.md	21479	318	Lemma 642	PROVED • Lemma 642.
+build.md	21490	318	(1350)	
+build.md	21505	318	Theorem 643	PROVED • Theorem 643.
+build.md	21509	318	(1351)	
+build.md	21513	318	(1352)	
+build.md	21534	319	section	Coarsening the observations while increasing the increments
+build.md	21536	319	Corollary 644	PROVED • Corollary 644.
+build.md	21542	320	section	Preserving the exceptional-site count during a swap
+build.md	21548	320	Theorem 645	PROVED • Theorem 645.
+build.md	21551	320	(1353)	
+build.md	21556	320	(1354)	
+build.md	21563	320	(1355)	
+build.md	21570	320	(1356)	
+build.md	21576	320	(1357)	
+build.md	21594	321	section	Adding the prices along one true history
+build.md	21596	321	Lemma 646	PROVED • Lemma 646.
+build.md	21599	321	(1358)	
+build.md	21607	321	Lemma 647	PROVED • Lemma 647 (seeds).
+build.md	21611	321	(1359)	
+build.md	21624	321	Theorem 648	PROVED • Theorem 648.
+build.md	21629	321	(1360)	
+build.md	21641	322	section	One pair, one fixed resolution and a constant threshold
+build.md	21643	322	Theorem 649	PROVED • Theorem 649.
+build.md	21646	322	(1361)	
+build.md	21652	322	(1362)	
+build.md	21668	322	(1363)	
+build.md	21677	323	section	Which group has to pass the test?
+build.md	21681	323	Theorem 650	PROVED • Theorem 650 (local descent for an explicit regulator).
+build.md	21688	323	(1364)	
+build.md	21702	324	section	Perturbing the last observations
+build.md	21706	324	Lemma 651	PROVED • Lemma 651.
+build.md	21711	324	(1365)	
+build.md	21735	325	section	An integrability gain on the forward step
+build.md	21739	325	Lemma 652	PROVED • Lemma 652.
+build.md	21742	325	(1366)	
+build.md	21749	325	(1367)	
+build.md	21754	325	(1368)	
+build.md	21761	325	(1369)	
+build.md	21786	325	(1370)	
+build.md	21793	325	(1371)	
+build.md	21806	326	section	From a global inequality and a local price to the full gap
+build.md	21808	326	Theorem 653	PROVED • Theorem 653.
+build.md	21822	326	(1372)	
+build.md	21833	326	(1373)	
+build.md	21838	326	(1374)	
+build.md	21845	326	(1375)	
+build.md	21852	326	(1376)	
+build.md	21864	326	Corollary 654	PROVED • Corollary 654 (averaged local price).
+build.md	21867	326	(1377)	
+build.md	21873	326	(1378)	
+build.md	21881	327	section	One ancestor for each change
+build.md	21887	327	Lemma 655	PROVED • Lemma 655 (separate charges).
+build.md	21900	327	(1379)	
+build.md	21906	327	Lemma 656	PROVED • Lemma 656 (several times).
+build.md	21910	327	(1380)	
+build.md	21921	328	section	A logarithmic Sobolev inequality at one grid would suffice by itself
+build.md	21923	328	Theorem 657	PROVED • Theorem 657.
+build.md	21929	328	(1381)	
+build.md	21939	328	(1382)	
+build.md	21946	328	(1383)	
+build.md	21953	328	(1384)	
+build.md	21960	328	(1385)	
+build.md	21968	329	section	An inequality just for rare invariant events
+build.md	21976	329	(1386)	
+build.md	21980	329	Lemma 658	PROVED • Lemma 658.
+build.md	21984	329	(1387)	
+build.md	21997	329	Lemma 659	PROVED • Lemma 659.
+build.md	22001	329	(1388)	
+build.md	22029	329	(1389)	
+build.md	22033	330	section	Keeping the probability test only on the infinite law
+build.md	22035	330	Lemma 660	PROVED • Lemma 660.
+build.md	22040	330	(1390)	
+build.md	22048	330	(1391)	
+build.md	22055	330	(1392)	
+build.md	22065	330	Theorem 661	PROVED • Theorem 661.
+build.md	22073	330	(1393)	
+build.md	22079	330	(1394)	
+build.md	22087	331	section	Where the information in a violating event has to go
+build.md	22089	331	Lemma 662	PROVED • Lemma 662 (product blocks).
+build.md	22094	331	(1395)	
+build.md	22114	331	Theorem 663	PROVED • Theorem 663.
+build.md	22123	331	(1396)	
+build.md	22129	331	(1397)	
+build.md	22150	331	(1398)	
+build.md	22156	332	section	From rare recurrence to a low-cost smooth change of probability
+build.md	22158	332	Theorem 664	PROVED • Theorem 664.
+build.md	22165	332	(1399)	
+build.md	22177	332	(1400)	
+build.md	22190	332	(1401)	
+build.md	22203	333	section	A perturbation of the actual Wilson law at the same entropy cost
+build.md	22205	333	Lemma 665	PROVED • Lemma 665.
+build.md	22213	333	(1402)	
+build.md	22219	333	(1403)	
+build.md	22231	333	(1404)	
+build.md	22249	333	(1405)	
+build.md	22257	334	section	The part of the entropy curvature forced by the gauge group
+build.md	22261	334	Lemma 666	PROVED • Lemma 666.
+build.md	22267	334	(1406)	
+build.md	22275	334	(1407)	
+build.md	22296	334	Theorem 667	PROVED • Theorem 667.
+build.md	22304	334	(1408)	
+build.md	22323	334	(1409)	
+build.md	22331	335	section	Sparse separators and a density question
+build.md	22337	335	Theorem 668	PROVED • Theorem 668 (information after deleting part of a shell).
+build.md	22350	335	(1410)	
+build.md	22358	335	(1411)	
+build.md	22368	336	section	The two local logs
+build.md	22380	336	Lemma 669	PROVED • Lemma 669.
+build.md	22382	336	(1412)	
+build.md	22388	336	(1413)	
+build.md	22407	336	(1414)	
+build.md	22411	336	Lemma 670	PROVED • Lemma 670.
+build.md	22416	336	(1415)	
+build.md	22421	336	(1416)	
+build.md	22427	337	section	Changing the exterior with only a bounded number of colors
+build.md	22433	337	Lemma 671	PROVED • Lemma 671.
+build.md	22437	337	(1417)	
+build.md	22451	337	(1418)	
+build.md	22458	337	(1419)	
+build.md	22467	337	(1420)	
+build.md	22475	337	(1421)	
+build.md	22485	337	(1422)	
+build.md	22489	338	section	A subvolume estimate and an unconditional alternative
+build.md	22491	338	Theorem 672	PROVED • Theorem 672.
+build.md	22496	338	(1423)	
+build.md	22500	338	(1424)	
+build.md	22519	338	(1425)	
+build.md	22525	339	section	Restoring the tested links after an erasure
+build.md	22531	339	Lemma 673	PROVED • Lemma 673.
+build.md	22535	339	(1426)	
+build.md	22539	339	(1427)	
+build.md	22562	339	(1428)	
+build.md	22575	340	section	Almost exponential reverse tail for distant readings
+build.md	22577	340	Theorem 674	PROVED • Theorem 674.
+build.md	22581	340	(1429)	
+build.md	22588	340	(1430)	
+build.md	22612	341	section	Moving many interiors in a single comparison
+build.md	22619	341	(1431)	
+build.md	22623	341	(1432)	
+build.md	22626	341	Lemma 675	PROVED • Lemma 675.
+build.md	22629	341	(1433)	
+build.md	22634	341	(1434)	
+build.md	22654	342	section	A recursion on marginal entropies
+build.md	22658	342	Theorem 676	PROVED • Theorem 676.
+build.md	22664	342	(1435)	
+build.md	22676	342	(1436)	
+build.md	22681	342	(1437)	
+build.md	22690	342	Theorem 677	PROVED • Theorem 677 (joint form).
+build.md	22693	342	(1438)	
+build.md	22705	343	section	Charging the extra samples to the coarser information
+build.md	22707	343	Lemma 678	PROVED • Lemma 678.
+build.md	22714	343	(1439)	
+build.md	22722	343	(1440)	
+build.md	22741	343	(1441)	
+build.md	22747	344	section	A probability estimate at the scale of a large boundary
+build.md	22753	344	Theorem 679	PROVED • Theorem 679.
+build.md	22761	344	(1442)	
+build.md	22793	344	(1443)	
+build.md	22799	344	(1444)	
+build.md	22803	345	section	Entropy of many alternative walls on the actual large torus
+build.md	22807	345	Theorem 680	PROVED • Theorem 680.
+build.md	22812	345	(1445)	
+build.md	22821	345	(1446)	
+build.md	22831	345	(1447)	
+build.md	22839	345	(1448)	
+build.md	22845	346	section	Vanishing density on the Wilson and fixed grids
+build.md	22847	346	Theorem 681	PROVED • Theorem 681.
+build.md	22853	346	(1449)	
+build.md	22873	346	(1450)	
+build.md	22880	346	(1451)	
+build.md	22886	347	section	Placing another box in the space left by a previous cut
+build.md	22892	347	Lemma 682	PROVED • Lemma 682.
+build.md	22896	347	(1452)	
+build.md	22916	348	section	Entropy up to a surface term
+build.md	22918	348	Theorem 683	PROVED • Theorem 683.
+build.md	22925	348	(1453)	
+build.md	22938	348	(1454)	
+build.md	22945	348	(1455)	
+build.md	22962	349	section	A weaker infrared question
+build.md	22972	349	(1456)	
+build.md	22982	349	(1457)	
+build.md	22986	349	Lemma 684	PROVED • Lemma 684.
+build.md	22996	349	(1458)	
+build.md	23014	350	section	A local entropy estimate with an upper cutoff on the test
+build.md	23020	350	(1459)	
+build.md	23031	350	Lemma 685	PROVED • Lemma 685.
+build.md	23034	350	(1460)	
+build.md	23048	350	(1461)	
+build.md	23059	351	section	Cells named by the sample itself
+build.md	23067	351	Lemma 686	PROVED • Lemma 686.
+build.md	23071	351	(1462)	
+build.md	23079	351	Theorem 687	PROVED • Theorem 687.
+build.md	23083	351	(1463)	
+build.md	23111	352	section	A norm bound only on the rare disagreement events
+build.md	23113	352	Theorem 688	PROVED • Theorem 688.
+build.md	23118	352	(1464)	
+build.md	23146	352	(1465)	
+build.md	23152	353	section	Ordinary Poincaré, or just escape below one probability threshold
+build.md	23154	353	Theorem 689	PROVED • Theorem 689.
+build.md	23160	353	(1466)	
+build.md	23164	353	(1467)	
+build.md	23187	353	(1468)	
+build.md	23194	354	section	Discarding information stationary along even one axis
+build.md	23202	354	(1469)	
+build.md	23206	354	Lemma 690	PROVED • Lemma 690.
+build.md	23214	354	Lemma 691	PROVED • Lemma 691.
+build.md	23226	354	Lemma 692	PROVED • Lemma 692.
+build.md	23229	354	(1470)	
+build.md	23243	355	section	A sampling inequality only on a reflection character
+build.md	23245	355	Theorem 693	PROVED • Theorem 693.
+build.md	23250	355	(1471)	
+build.md	23254	355	(1472)	
+build.md	23262	355	(1473)	
+build.md	23272	355	(1474)	
+build.md	23283	355	(1475)	
+build.md	23297	356	section	Classical frequency of a slow sampling mode
+build.md	23303	356	Lemma 694	PROVED • Lemma 694.
+build.md	23312	356	(1476)	
+build.md	23323	356	(1477)	
+build.md	23327	356	Lemma 695	PROVED • Lemma 695.
+build.md	23332	356	(1478)	
+build.md	23347	356	Lemma 696	PROVED • Lemma 696.
+build.md	23364	357	section	The two continuations and the thermal cut in frequency
+build.md	23366	357	Lemma 697	PROVED • Lemma 697.
+build.md	23369	357	(1479)	
+build.md	23378	357	(1480)	
+build.md	23390	357	Theorem 698	PROVED • Theorem 698 (quadratic sampling cost).
+build.md	23395	357	(1481)	
+build.md	23405	357	(1482)	
+build.md	23413	358	section	Adding frequencies inside one law
+build.md	23419	358	Lemma 699	PROVED • Lemma 699.
+build.md	23429	358	Lemma 700	PROVED • Lemma 700.
+build.md	23434	358	(1483)	
+build.md	23455	358	(1484)	
+build.md	23487	359	section	A test at any classical momentum, including the corner
+build.md	23489	359	Theorem 701	PROVED • Theorem 701.
+build.md	23494	359	(1485)	
+build.md	23501	359	(1486)	
+build.md	23512	359	Corollary 702	PROVED • Corollary 702 (alternation by a single step).
+build.md	23517	359	(1487)	
+build.md	23523	359	(1488)	
+build.md	23543	360	section	Removing the noise and the blocked fields from the statement
+build.md	23549	360	Lemma 703	PROVED • Lemma 703.
+build.md	23559	360	(1489)	
+build.md	23566	360	(1490)	
+build.md	23580	360	Theorem 704	PROVED • Theorem 704 (one signed correlation of two grids of bare walls).
+build.md	23588	360	(1491)	
+build.md	23601	361	section	Uniformity and the number of shifts of the walls
+build.md	23603	361	Lemma 705	PROVED • Lemma 705.
+build.md	23621	361	(1492)	
+build.md	23637	362	section	An obstruction on the actual refining sequence
+build.md	23639	362	Lemma 706	PROVED • Lemma 706.
+build.md	23643	362	(1493)	
+build.md	23654	362	Proposition 707	PROVED • Proposition 707.
+build.md	23670	363	section	A covering for conditional resampling
+build.md	23686	363	Lemma 708	PROVED • Lemma 708.
+build.md	23702	363	(1494)	
+build.md	23710	364	section	Making the two coefficients equal
+build.md	23712	364	Lemma 709	PROVED • Lemma 709.
+build.md	23721	364	(1495)	
+build.md	23725	364	(1496)	
+build.md	23731	364	(1497)	
+build.md	23745	364	(1498)	
+build.md	23763	365	section	A quadratic profile and its threshold
+build.md	23767	365	(1499a)	
+build.md	23771	365	(1499)	
+build.md	23775	365	Lemma 710	PROVED • Lemma 710.
+build.md	23779	365	(1500)	
+build.md	23787	365	(1501)	
+build.md	23800	365	(1502)	
+build.md	23809	365	(1503)	
+build.md	23819	366	section	A finite conditional test for the original Wilson law
+build.md	23821	366	Theorem 711	PROVED • Theorem 711.
+build.md	23855	366	(1504)	
+build.md	23863	367	section	Is there room to lower this threshold by projection algebra alone?
+build.md	23865	367	Theorem 712	PROVED • Theorem 712.
+build.md	23870	367	(1505)	
+build.md	23886	367	(1506)	
+build.md	23894	367	(1507)	
+build.md	23928	368	section	A bound for truncated Gaussian conditional updates
+build.md	23930	368	Lemma 713	PROVED • Lemma 713.
+build.md	23939	368	(1508)	
+build.md	23976	369	section	Gauge invariance and shared updating regions do not by themselves improve the constant
+build.md	23978	369	Proposition 714	PROVED • Proposition 714.
+build.md	23998	370	section	The common data may be enlarged a little
+build.md	24006	370	Lemma 715	PROVED • Lemma 715 (three draws, specialization of §§218–219).
+build.md	24010	370	(1509)	
+build.md	24015	370	(1510)	
+build.md	24020	370	(1511)	
+build.md	24027	370	(1511a)	
+build.md	24031	371	section	Combining two predictions with shared links
+build.md	24033	371	Theorem 716	PROVED • Theorem 716.
+build.md	24037	371	(1509a)	
+build.md	24051	371	Corollary 717	PROVED • Corollary 717.
+build.md	24060	371	(1512)	
+build.md	24072	372	section	Testing the local inequality only up to an error on bounded readings
+build.md	24074	372	Theorem 718	PROVED • Theorem 718.
+build.md	24082	372	(1513)	
+build.md	24087	372	(1514)	
+build.md	24104	372	(1515)	
+build.md	24111	372	(1516)	
+build.md	24140	373	section	Stability under local sources, even on several separated supports
+build.md	24146	373	Lemma 719	PROVED • Lemma 719.
+build.md	24148	373	(1517)	
+build.md	24154	373	Lemma 720	PROVED • Lemma 720 (small sources).
+build.md	24157	373	(1518)	
+build.md	24163	373	(1519)	
+build.md	24175	373	(1520)	
+build.md	24182	373	(1521)	
+build.md	24190	373	(1522)	
+build.md	24195	374	section	Concentration strong enough to transfer a microscopic law
+build.md	24197	374	Lemma 721	PROVED • Lemma 721.
+build.md	24200	374	(1523)	
+build.md	24206	374	Theorem 722	PROVED • Theorem 722.
+build.md	24210	374	(1524)	
+build.md	24220	374	(1525)	
+build.md	24227	374	(1526)	
+build.md	24237	375	section	A single local test in the physical limit
+build.md	24239	375	Theorem 723	PROVED • Theorem 723.
+build.md	24244	375	(1527)	
+build.md	24261	376	section	Paying a fixed positive error in the local test
+build.md	24265	376	Lemma 724	PROVED • Lemma 724 (an elementary quantitative step).
+build.md	24270	376	(1528)	
+build.md	24276	376	(1529)	
+build.md	24281	376	Lemma 725	PROVED • Lemma 725 (availability of the second line).
+build.md	24291	376	(1530)	
+build.md	24297	377	section	Which additional patch laws to test
+build.md	24306	377	(1531)	
+build.md	24314	377	(1532)	
+build.md	24320	377	(1533)	
+build.md	24326	377	(1534)	
+build.md	24334	378	section	From the local tests to a heat count
+build.md	24336	378	Theorem 726	PROVED • Theorem 726.
+build.md	24340	378	(1535)	
+build.md	24351	378	(1536)	
+build.md	24363	378	(1537)	
+build.md	24369	378	(1538)	
+build.md	24377	378	(1539)	
+build.md	24382	378	(1540)	
+build.md	24388	379	section	Removing the microscopic variables from these calculations
+build.md	24398	379	(1541)	
+build.md	24402	379	Lemma 727	PROVED • Lemma 727 (a uniform threshold).
+build.md	24406	379	Lemma 728	PROVED • Lemma 728 (one common local draw).
+build.md	24410	379	(1542)	
+build.md	24420	380	section	Errors for the projections of the fixed-grid law
+build.md	24422	380	Lemma 729	PROVED • Lemma 729.
+build.md	24430	380	(1543)	
+build.md	24435	380	(1544)	
+build.md	24461	380	(1545)	
+build.md	24466	380	(1546)	
+build.md	24473	380	(1547)	
+build.md	24477	380	Lemma 730	PROVED • Lemma 730.
+build.md	24479	380	(1548)	
+build.md	24485	381	section	A Poincaré test at fixed resolution with a nonzero tolerance
+build.md	24487	381	Theorem 731	PROVED • Theorem 731.
+build.md	24492	381	(1549)	
+build.md	24499	381	(1550)	
+build.md	24508	381	(1551)	
+build.md	24516	382	section	A finite alphabet and a finite list of scalar inequalities
+build.md	24518	382	Lemma 732	PROVED • Lemma 732 (lifting a table).
+build.md	24524	382	Lemma 733	PROVED • Lemma 733 (uniform approximation).
+build.md	24532	382	Theorem 734	PROVED • Theorem 734.
+build.md	24538	382	(1552)	
+build.md	24545	382	(1553)	
+build.md	24553	383	section	Changing the time without changing an observation
+build.md	24560	383	(1554)	
+build.md	24570	383	(1555)	
+build.md	24574	383	Lemma 735	PROVED • Lemma 735 (two complex time parameters).
+build.md	24578	383	(1556)	
+build.md	24594	383	(1557)	
+build.md	24609	383	Corollary 736	PROVED • Corollary 736.
+build.md	24617	383	(1558)	
+build.md	24622	384	section	Two time derivatives as a correlation
+build.md	24624	384	Lemma 737	PROVED • Lemma 737 (a bounded score on the grid).
+build.md	24636	384	(1559)	
+build.md	24659	384	Lemma 738	PROVED • Lemma 738 (truncating the product).
+build.md	24673	384	Theorem 739	PROVED • Theorem 739 (bounded correlations control the heat capacity).
+build.md	24678	384	(1560)	
+build.md	24686	385	section	A test using only bounded functions on four slices
+build.md	24690	385	Theorem 740	PROVED • Theorem 740.
+build.md	24693	385	(1561)	
+build.md	24701	385	(1562)	
+build.md	24705	385	(1563)	
+build.md	24718	385	(1564)	
+build.md	24724	385	(1565)	
+build.md	24730	385	(1566)	
+build.md	24738	386	section	One local comparison for different time circumferences
+build.md	24750	386	(1567)	
+build.md	24755	386	(1568)	
+build.md	24770	386	(1569)	
+build.md	24774	386	Lemma 741	PROVED • Lemma 741 (choice of centres).
+build.md	24777	386	(1570)	
+build.md	24787	386	Lemma 742	PROVED • Lemma 742 (a sum of local comparisons).
+build.md	24791	386	(1571)	
+build.md	24796	386	(1572)	
+build.md	24815	387	section	A positive tolerance with no observation masks
+build.md	24817	387	Theorem 743	PROVED • Theorem 743.
+build.md	24828	387	(1573)	
+build.md	24834	387	(1574)	
+build.md	24846	387	(1575)	
+build.md	24853	388	section	One marginal on one fixed grid
+build.md	24864	388	(1576)	
+build.md	24868	388	Theorem 744	PROVED • Theorem 744.
+build.md	24875	388	(1577)	
+build.md	24884	388	(1578)	
+build.md	24893	388	(1579)	
+build.md	24897	388	(1580)	
+build.md	24903	388	Corollary 745	PROVED • Corollary 745 (a single table).
+build.md	24910	388	(1581)	
+build.md	24919	389	section	A different endpoint from positivity of a square
+build.md	24932	389	(1582)	
+build.md	24936	389	Theorem 746	PROVED • Theorem 746.
+build.md	24941	389	(1583)	
+build.md	24963	389	(1584)	
+build.md	24969	389	(1585)	
+build.md	24991	389	(1586)	
+build.md	24995	390	section	A polynomial number of bounded correlation tests, for all global forms
+build.md	24997	390	Theorem 747	PROVED • Theorem 747.
+build.md	25002	390	(1587)	
+build.md	25012	390	(1588)	
+build.md	25030	390	(1589)	
+build.md	25051	391	section	A displacement at fixed circumference
+build.md	25070	391	(1590)	
+build.md	25074	391	Lemma 748	PROVED • Lemma 748.
+build.md	25077	391	(1591)	
+build.md	25101	392	section	The orientations of one cycle and the conditional bridges
+build.md	25103	392	Lemma 749	PROVED • Lemma 749.
+build.md	25110	392	(1592)	
+build.md	25131	392	Lemma 750	PROVED • Lemma 750 (two different implications of the Markov property).
+build.md	25134	392	(1593)	
+build.md	25145	392	(1594)	
+build.md	25161	393	section	Two bounded covariance tests on one rectangle
+build.md	25163	393	Theorem 751	PROVED • Theorem 751.
+build.md	25169	393	(1595)	
+build.md	25197	394	section	The original local comparison with a positive tolerance
+build.md	25199	394	Theorem 752	PROVED • Theorem 752.
+build.md	25205	394	(1596)	
+build.md	25219	394	Theorem 753	PROVED • Theorem 753 (one unconditioned table, original balls).
+build.md	25221	394	(1597)	
+build.md	25231	395	section	Two specified readings, with no supremum
+build.md	25248	395	(1598)	
+build.md	25257	395	(1599)	
+build.md	25261	395	Lemma 754	PROVED • Lemma 754 (response formula).
+build.md	25267	395	(1600)	
+build.md	25289	395	(1601)	
+build.md	25293	395	Theorem 755	PROVED • Theorem 755 (two scalar inequalities).
+build.md	25298	395	(1602)	
+build.md	25322	396	section	Why I kept a size dependence in the small covariance
+build.md	25324	396	Proposition 756	PROVED • Proposition 756.
+build.md	25357	397	section	Quantitative bounds on both sides of the new test
+build.md	25372	397	Theorem 757	PROVED • Theorem 757.
+build.md	25379	397	(1603)	
+build.md	25426	397	Corollary 758	PROVED • Corollary 758 (an explicit open inequality).
+build.md	25430	397	(1604)	
+build.md	25442	398	section	Opening a hole by moving a different part of the observation
+build.md	25452	398	(1605)	
+build.md	25456	398	Lemma 759	PROVED • Lemma 759 (two successive continuations).
+build.md	25460	398	Theorem 760	PROVED • Theorem 760 (exponential moments for complementary observations).
+build.md	25463	398	(1606)	
+build.md	25479	399	section	Disjoint omissions on two nearby slices
+build.md	25487	399	Lemma 761	PROVED • Lemma 761.
+build.md	25491	399	(1607)	
+build.md	25526	399	Theorem 762	PROVED • Theorem 762.
+build.md	25534	399	(1608)	
+build.md	25539	399	(1609)	
+build.md	25549	400	section	A required transmission of continuous information across the empty layer
+build.md	25557	400	(1610)	
+build.md	25567	400	(1611)	
+build.md	25571	400	Lemma 763	PROVED • Lemma 763 (a coherence bound for purity).
+build.md	25578	400	(1612)	
+build.md	25591	400	Theorem 764	PROVED • Theorem 764.
+build.md	25598	400	(1613)	
+build.md	25604	400	Corollary 765	PROVED • Corollary 765.
+build.md	25607	400	(1614)	
+build.md	25615	401	section	Removing the eigenfunction weights from a sufficient estimate
+build.md	25623	401	(1615)	
+build.md	25630	401	(1616)	
+build.md	25634	401	Theorem 766	PROVED • Theorem 766.
+build.md	25637	401	(1617)	
+build.md	25644	401	(1618)	
+build.md	25659	401	(1619)	
+build.md	25695	402	section	A measurement on the ordinary torus for the preceding bound
+build.md	25706	402	(1620)	
+build.md	25711	402	Theorem 767	PROVED • Theorem 767.
+build.md	25716	402	(1621)	
+build.md	25723	402	(1622)	
+build.md	25727	402	(1623)	
+build.md	25745	402	(1624)	
+build.md	25751	403	section	Many short steps and a common hidden angle
+build.md	25764	403	Lemma 768	PROVED • Lemma 768.
+build.md	25766	403	(1625)	
+build.md	25776	403	(1626)	
+build.md	25790	403	Corollary 769	PROVED • Corollary 769.
+build.md	25795	403	(1627)	
+build.md	25799	404	section	A likelihood tail on one ordinary cube
+build.md	25806	404	(1628)	
+build.md	25810	404	Lemma 770	PROVED • Lemma 770 (cost of independent lists).
+build.md	25814	404	(1629)	
+build.md	25829	404	Theorem 771	PROVED • Theorem 771 (a necessary probability in the actual periodic law).
+build.md	25835	404	(1630)	
+build.md	25854	404	(1631)	
+build.md	25866	404	Corollary 772	PROVED • Corollary 772.
+build.md	25870	404	(1632)	
+build.md	25885	405	section	A stationary winding obstruction to the likelihood test
+build.md	25887	405	Proposition 773	PROVED • Proposition 773.
+build.md	25895	405	(1633)	
+build.md	25915	405	(1634)	
+build.md	25923	406	section	Reveal what is invariant under moving both neighbors together
+build.md	25936	406	(1635)	
+build.md	25940	406	Lemma 774	PROVED • Lemma 774.
+build.md	25949	406	(1636)	
+build.md	25974	406	(1637)	
+build.md	25978	407	section	A one-sided test of angular information
+build.md	25986	407	(1638)	
+build.md	25990	407	Theorem 775	PROVED • Theorem 775.
+build.md	25993	407	(1639)	
+build.md	26000	407	(1640)	
+build.md	26006	407	(1641)	
+build.md	26010	407	(1642)	
+build.md	26050	408	section	From a four-cycle permutation to every spatial translation
+build.md	26054	408	Lemma 776	PROVED • Lemma 776 (motion of a concentrated prediction).
+build.md	26065	408	(1643)	
+build.md	26075	408	Theorem 777	PROVED • Theorem 777 (a single permutation detects moving states).
+build.md	26088	408	(1644)	
+build.md	26118	409	section	A single bounded statistic allowing persistent labels
+build.md	26122	409	(1645)	
+build.md	26126	409	Theorem 778	PROVED • Theorem 778 (a fast growing sequence).
+build.md	26129	409	(1646)	
+build.md	26135	409	(1647)	
+build.md	26150	409	(1648)	
+build.md	26154	409	Theorem 779	PROVED • Theorem 779 (fixed aspect).
+build.md	26157	409	(1649)	
+build.md	26166	409	(1650)	
+build.md	26174	410	section	Almost proportional periods, a logarithmic band and one comparison
+build.md	26176	410	Theorem 780	PROVED • Theorem 780.
+build.md	26179	410	(1651)	
+build.md	26184	410	(1652)	
+build.md	26190	410	Corollary 781	PROVED • Corollary 781 (the four bands).
+build.md	26192	410	(1653)	
+build.md	26205	410	Corollary 782	PROVED • Corollary 782 (one local response, without the overlap input).
+build.md	26207	410	(1654)	
+build.md	26211	410	(1655)	
+build.md	26219	411	section	Reversible kernels whose first and second steps almost agree
+build.md	26223	411	Lemma 783	PROVED • Lemma 783.
+build.md	26230	411	(1656)	
+build.md	26253	411	(1657)	
+build.md	26259	411	(1658)	
+build.md	26271	411	(1659)	
+build.md	26281	411	(1660)	
+build.md	26305	412	section	Three partition sums control the permutation
+build.md	26307	412	Theorem 784	PROVED • Theorem 784.
+build.md	26313	412	(1661)	
+build.md	26317	412	(1662)	
+build.md	26334	412	(1663)	
+build.md	26342	412	(1664)	
+build.md	26353	412	(1665)	
+build.md	26363	412	(1666)	
+build.md	26367	413	section	A gap test using three untwisted partition sums
+build.md	26369	413	Theorem 785	PROVED • Theorem 785.
+build.md	26377	413	(1667)	
+build.md	26386	413	(1668)	
+build.md	26394	414	section	Almost unchanged pairs can still carry almost entirely moving states
+build.md	26398	414	Proposition 786	PROVED • Proposition 786.
+build.md	26405	414	(1669)	
+build.md	26427	414	(1670)	
+build.md	26442	415	section	Separating the number of levels from the number of occupied residues
+build.md	26451	415	(1671)	
+build.md	26460	415	(1672)	
+build.md	26466	415	Lemma 787	PROVED • Lemma 787 (clearing a sparse set of residues).
+build.md	26469	415	(1673)	
+build.md	26474	415	(1674)	
+build.md	26487	415	Lemma 788	PROVED • Lemma 788 (initial rectangle).
+build.md	26491	415	(1675)	
+build.md	26497	415	(1676)	
+build.md	26508	416	section	Keeping the small translation losses as all the lengths increase
+build.md	26510	416	Lemma 789	PROVED • Lemma 789 (positive moments with a spectator shift).
+build.md	26513	416	(1677)	
+build.md	26521	416	Lemma 790	PROVED • Lemma 790 (one side).
+build.md	26525	416	(1678)	
+build.md	26531	416	(1679)	
+build.md	26548	416	(1680)	
+build.md	26563	416	(1681)	
+build.md	26574	416	(1682)	
+build.md	26587	417	section	A one-cube estimate with a linear price in each of two counts
+build.md	26589	417	Proposition 791	PROVED • Proposition 791.
+build.md	26594	417	(1683)	
+build.md	26600	417	Theorem 792	PROVED • Theorem 792.
+build.md	26607	417	(1684)	
+build.md	26619	417	(1685)	
+build.md	26626	417	(1686)	
+build.md	26642	417	(1687)	
+build.md	26648	417	Corollary 793	PROVED • Corollary 793 (one cube and three times).
+build.md	26650	417	(1688)	
+build.md	26658	418	section	The inverse-square law for an upper bound
+build.md	26662	418	Theorem 794	PROVED • Theorem 794.
+build.md	26667	418	(1689)	
+build.md	26685	418	(1690)	
+build.md	26698	418	(1691)	
+build.md	26702	418	Theorem 795	PROVED • Theorem 795 (log count bounded by area).
+build.md	26709	418	(1692)	
+build.md	26721	419	section	Propagating along a strip of fixed width
+build.md	26725	419	Lemma 796	PROVED • Lemma 796.
+build.md	26735	419	(1693)	
+build.md	26741	419	Lemma 797	PROVED • Lemma 797 (quantitative form of Lemma 270).
+build.md	26749	419	Lemma 798	PROVED • Lemma 798 (a diagonal bound with two spectators held fixed).
+build.md	26756	419	(1694)	
+build.md	26762	420	section	A first-gap test at the inverse-square endpoint
+build.md	26766	420	(1695)	
+build.md	26770	420	Theorem 799	PROVED • Theorem 799.
+build.md	26776	420	(1696)	
+build.md	26783	420	(1697)	
+build.md	26788	420	(1698)	
+build.md	26796	420	(1699)	
+build.md	26822	421	section	The residual coefficient and a single pair of spectators
+build.md	26827	421	(1700)	
+build.md	26831	421	Proposition 800	PROVED • Proposition 800.
+build.md	26834	421	(1701)	
+build.md	26840	421	Theorem 801	PROVED • Theorem 801 (conditional).
+build.md	26842	421	(1702)	
+build.md	26854	421	(1703)	
+build.md	26861	421	(1704)	
+build.md	26867	422	section	A constant in inverse length units on a tail of sizes
+build.md	26871	422	Theorem 802	PROVED • Theorem 802 (conditional).
+build.md	26874	422	(1705)	
+build.md	26878	422	(1706)	
+build.md	26882	422	(1707)	
+build.md	26895	422	(1708)	
+build.md	26923	422	(1709)	
+build.md	26929	423	section	Bounding the coefficient by an experiment on a fixed interval
+build.md	26933	423	Theorem 803	PROVED • Theorem 803 (conditional pressure bound).
+build.md	26936	423	(1710)	
+build.md	26940	423	(1711)	
+build.md	26963	424	section	Testing the inverse-square obstruction by an exact spectrum
+build.md	26967	424	Lemma 804	PROVED • Lemma 804 (a building block).
+build.md	26975	424	(1712)	
+build.md	26980	424	(1713)	
+build.md	27000	424	(1714)	
+build.md	27018	425	section	A model with the correct order and even reciprocal rational shifts
+build.md	27020	425	Proposition 805	PROVED • Proposition 805.
+build.md	27023	425	(1715)	
+build.md	27028	425	(1716)	
+build.md	27032	425	(1717)	
+build.md	27040	425	(1718)	
+build.md	27044	425	Proposition 806	PROVED • Proposition 806.
+build.md	27048	425	(1719)	
+build.md	27053	425	(1720)	
+build.md	27059	426	section	The diagonal detects a failure of (1719)
+build.md	27061	426	Proposition 807	PROVED • Proposition 807.
+build.md	27072	426	(1721)	
+build.md	27080	427	section	A positive decomposition forced by integer weights
+build.md	27082	427	Lemma 808	PROVED • Lemma 808.
+build.md	27084	427	(1722)	
+build.md	27089	427	(1723)	
+build.md	27117	428	section	A sign in the wrong direction for the inverse-square model
+build.md	27119	428	Lemma 809	PROVED • Lemma 809.
+build.md	27122	428	(1724)	
+build.md	27136	428	(1725)	
+build.md	27140	428	Theorem 810	PROVED • Theorem 810.
+build.md	27151	428	(1726)	
+build.md	27167	429	section	A consequence on the actual selected thermal lists
+build.md	27173	429	Theorem 811	PROVED • Theorem 811.
+build.md	27177	429	(1727)	
+build.md	27191	429	(1728)	
+build.md	27203	430	section	Sublinear cost of every pair of residues on long sections
+build.md	27205	430	Theorem 812	PROVED • Theorem 812.
+build.md	27208	430	(1729)	
+build.md	27232	430	(1730)	
+build.md	27238	431	section	Every exact transverse pair
+build.md	27240	431	Theorem 813	PROVED • Theorem 813.
+build.md	27243	431	(1731)	
+build.md	27251	431	(1732)	
+build.md	27265	432	section	Mass near the identity for all three angles
+build.md	27274	432	Lemma 814	PROVED • Lemma 814.
+build.md	27277	432	(1733)	
+build.md	27291	432	Corollary 815	PROVED • Corollary 815.
+build.md	27294	432	(1734)	
+build.md	27300	433	section	What can be detected by two local tests on a long cylinder?
+build.md	27307	433	(1735)	
+build.md	27313	433	Lemma 816	PROVED • Lemma 816.
+build.md	27317	433	Lemma 817	PROVED • Lemma 817 (from product tests to all tests).
+build.md	27329	433	(1736)	
+build.md	27337	434	section	Exponential moments of translated pairs
+build.md	27341	434	Lemma 818	PROVED • Lemma 818.
+build.md	27349	434	(1737)	
+build.md	27356	434	(1738)	
+build.md	27384	434	(1739)	
+build.md	27390	435	section	Moving an observable across the twisted seam
+build.md	27394	435	Lemma 819	PROVED • Lemma 819.
+build.md	27396	435	(1740)	
+build.md	27400	435	(1741)	
+build.md	27407	435	(1742)	
+build.md	27423	435	(1743)	
+build.md	27430	435	(1744)	
+build.md	27437	435	(1745)	
+build.md	27445	436	section	A uniform substitution on one interval of bounded length
+build.md	27447	436	Lemma 820	PROVED • Lemma 820.
+build.md	27459	436	Lemma 821	PROVED • Lemma 821.
+build.md	27468	437	section	Strict cost away from zero in physical displacement
+build.md	27470	437	Theorem 822	PROVED • Theorem 822.
+build.md	27475	437	(1746)	
+build.md	27482	437	(1747)	
+build.md	27494	437	(1748)	
+build.md	27502	438	section	Individual three-momenta at bounded physical momentum
+build.md	27504	438	Theorem 823	PROVED • Theorem 823.
+build.md	27508	438	(1749)	
+build.md	27516	438	(1750)	
+build.md	27535	438	(1751)	
+build.md	27541	439	section	When can the strip be narrow?
+build.md	27545	439	Lemma 824	PROVED • Lemma 824.
+build.md	27552	439	(1752)	
+build.md	27557	439	(1753)	
+build.md	27570	439	(1754)	
+build.md	27574	440	section	A conditional full-gap theorem counting only bounded energies
+build.md	27578	440	Lemma 825	PROVED • Lemma 825.
+build.md	27585	440	(1755)	
+build.md	27590	440	(1756)	
+build.md	27597	440	(1757)	
+build.md	27624	440	Theorem 826	PROVED • Theorem 826 (bounded energy alternative).
+build.md	27627	440	(1758)	
+build.md	27632	440	(1759)	
+build.md	27645	440	(1760)	
+build.md	27651	441	section	The large multiplicity has to move
+build.md	27653	441	Lemma 827	PROVED • Lemma 827.
+build.md	27655	441	(1761)	
+build.md	27659	441	(1762)	
+build.md	27668	441	(1763)	
+build.md	27677	441	Theorem 828	PROVED • Theorem 828.
+build.md	27684	441	(1764)	
+build.md	27701	441	(1765)	
+build.md	27707	442	section	The same states evade every bounded observation on a strip
+build.md	27713	442	(1766)	
+build.md	27717	442	Theorem 829	PROVED • Theorem 829.
+build.md	27722	442	(1767)	
+build.md	27732	442	(1768)	
+build.md	27742	443	section	Recovery in operator norm, without a heat-count loss
+build.md	27750	443	Theorem 830	PROVED • Theorem 830.
+build.md	27754	443	(1769)	
+build.md	27763	443	(1770)	
+build.md	27772	443	(1771)	
+build.md	27778	443	(1772)	
+build.md	27792	443	Corollary 831	PROVED • Corollary 831.
+build.md	27794	443	(1773)	
+build.md	27802	444	section	An entire high-dimensional subspace with local scalar action
+build.md	27806	444	Lemma 832	PROVED • Lemma 832.
+build.md	27809	444	(1774)	
+build.md	27822	444	Theorem 833	PROVED • Theorem 833.
+build.md	27825	444	(1775)	
+build.md	27834	444	(1776)	
+build.md	27855	444	(1777)	
+build.md	27876	445	section	Curvature in place of pressure
+build.md	27886	445	Lemma 834	PROVED • Lemma 834.
+build.md	27889	445	(1778)	
+build.md	27895	445	(1779)	
+build.md	27920	446	section	An edge in the rescaled pressure
+build.md	27924	446	Lemma 835	PROVED • Lemma 835.
+build.md	27927	446	(1780)	
+build.md	27933	446	Theorem 836	PROVED • Theorem 836.
+build.md	27939	446	(1781)	
+build.md	27944	446	(1782)	
+build.md	27952	446	(1783)	
+build.md	27963	446	(1784)	
+build.md	27987	447	section	A second transition with a completely specified form of the law
+build.md	27994	447	(1785)	
+build.md	27998	447	Lemma 837	PROVED • Lemma 837.
+build.md	28001	447	(1786)	
+build.md	28006	447	(1787)	
+build.md	28011	447	Lemma 838	PROVED • Lemma 838.
+build.md	28014	447	(1788)	
+build.md	28021	447	(1789)	
+build.md	28044	448	section	An ideal gas law at low total heat
+build.md	28046	448	Theorem 839	PROVED • Theorem 839.
+build.md	28053	448	(1790)	
+build.md	28059	448	(1791)	
+build.md	28064	448	(1792)	
+build.md	28089	449	section	Exchanging long and short sides at nearly fixed area
+build.md	28093	449	Lemma 840	PROVED • Lemma 840.
+build.md	28096	449	(1793)	
+build.md	28100	449	(1794)	
+build.md	28112	449	Theorem 841	PROVED • Theorem 841.
+build.md	28119	449	(1795)	
+build.md	28125	449	(1796)	
+build.md	28132	449	(1797)	
+build.md	28151	450	section	Extending the first gaps to arbitrarily long sections
+build.md	28155	450	Lemma 842	PROVED • Lemma 842.
+build.md	28160	450	(1798)	
+build.md	28166	450	(1799)	
+build.md	28195	450	(1800)	
+build.md	28199	451	section	A whole range of exponential aspect ratios
+build.md	28203	451	Theorem 843	PROVED • Theorem 843.
+build.md	28206	451	(1801)	
+build.md	28217	451	(1802)	
+build.md	28241	451	(1803)	
+build.md	28249	451	(1804)	
+build.md	28255	452	section	First excitation beyond quadratic length
+build.md	28257	452	Theorem 844	PROVED • Theorem 844.
+build.md	28264	452	(1805)	
+build.md	28280	453	section	A spectral comparison with precision set by the length
+build.md	28286	453	Lemma 845	PROVED • Lemma 845.
+build.md	28288	453	(1806)	
+build.md	28303	453	Corollary 846	PROVED • Corollary 846.
+build.md	28308	453	(1807)	
+build.md	28318	454	section	Exponentially narrow common bands
+build.md	28320	454	Theorem 847	PROVED • Theorem 847.
+build.md	28324	454	(1808)	
+build.md	28329	454	(1809)	
+build.md	28363	455	section	Near the start of the exponential range
+build.md	28365	455	Lemma 848	PROVED • Lemma 848.
+build.md	28370	455	(1810)	
+build.md	28380	455	Theorem 849	PROVED • Theorem 849.
+build.md	28406	456	section	No exceptional transverse shape
+build.md	28410	456	Lemma 850	PROVED • Lemma 850.
+build.md	28417	456	(1811)	
+build.md	28427	456	Theorem 851	PROVED • Theorem 851.
+build.md	28439	457	section	Smooth angular cost in the long cylinder
+build.md	28443	457	Lemma 852	PROVED • Lemma 852.
+build.md	28446	457	(1812)	
+build.md	28466	457	Lemma 853	PROVED • Lemma 853.
+build.md	28473	457	(1813)	
+build.md	28493	457	Lemma 854	PROVED • Lemma 854.
+build.md	28496	457	(1814)	
+build.md	28507	458	section	Energy and individual transverse momentum pairs
+build.md	28509	458	Lemma 855	PROVED • Lemma 855.
+build.md	28518	458	(1815)	
+build.md	28539	458	Theorem 856	PROVED • Theorem 856.
+build.md	28548	458	(1816)	
+build.md	28554	458	(1817)	
+build.md	28570	459	section	The obstruction to counting in a fixed energy window
+build.md	28576	459	(1818)	
+build.md	28580	459	Lemma 857	PROVED • Lemma 857 (a complex-time alternative).
+build.md	28592	459	(1819)	
+build.md	28601	459	(1820)	
+build.md	28611	460	section	An imaginary period and the crossed eigenfunctions
+build.md	28615	460	(1821)	
+build.md	28619	460	Lemma 858	PROVED • Lemma 858.
+build.md	28624	460	(1822)	
+build.md	28631	460	(1823)	
+build.md	28642	460	(1824)	
+build.md	28650	460	(1825)	
+build.md	28660	461	section	Moving one observation through the other in the long coordinate
+build.md	28664	461	Lemma 859	PROVED • Lemma 859.
+build.md	28688	461	(1826)	
+build.md	28692	462	section	Sliding a mark against an entire complementary arc
+build.md	28696	462	Lemma 860	PROVED • Lemma 860.
+build.md	28704	462	(1827)	
+build.md	28717	462	Corollary 861	PROVED • Corollary 861.
+build.md	28721	462	(1828)	
+build.md	28728	463	section	A local prediction from two full cuts
+build.md	28732	463	Lemma 862	PROVED • Lemma 862.
+build.md	28738	463	(1829)	
+build.md	28746	463	(1830)	
+build.md	28753	464	section	Erasing the part close to the mark
+build.md	28755	464	Lemma 863	PROVED • Lemma 863.
+build.md	28758	464	(1831)	
+build.md	28770	464	(1832)	
+build.md	28785	465	section	No exponentially accurate nonzero energy period
+build.md	28787	465	Theorem 864	PROVED • Theorem 864.
+build.md	28798	465	(1833)	
+build.md	28808	466	section	A local density at fixed energy resolution
+build.md	28810	466	Lemma 865	PROVED • Lemma 865.
+build.md	28813	466	(1834)	
+build.md	28834	466	Theorem 866	PROVED • Theorem 866.
+build.md	28841	466	(1835)	
+build.md	28853	466	Corollary 867	PROVED • Corollary 867 (counts in a fixed energy interval).
+build.md	28858	466	(1836)	
+build.md	28867	467	section	Towards an exact three-momentum count
+build.md	28871	467	Lemma 868	PROVED • Lemma 868 (conditional middle law and a determinant).
+build.md	28878	467	(1837)	
+build.md	28886	467	(1838)	
+build.md	28917	468	section	Conditional domination for a sloping cut
+build.md	28929	468	(1839)	
+build.md	28933	468	Lemma 869	PROVED • Lemma 869.
+build.md	28935	468	(1840)	
+build.md	28940	468	(1841)	
+build.md	28948	468	(1842)	
+build.md	28963	468	(1843)	
+build.md	28971	468	(1844)	
+build.md	28978	468	(1845)	
+build.md	28991	469	section	Entire determinants without reflection in the cut
+build.md	29000	469	(1846)	
+build.md	29004	469	Theorem 870	PROVED • Theorem 870.
+build.md	29006	469	(1847)	
+build.md	29013	469	(1848)	
+build.md	29025	469	Lemma 871	PROVED • Lemma 871 (recovering the leading terms).
+build.md	29031	469	(1849)	
+build.md	29038	469	(1850)	
+build.md	29042	469	Corollary 872	PROVED • Corollary 872.
+build.md	29044	469	(1851)	
+build.md	29050	470	section	Smoothness including the physical long displacement
+build.md	29052	470	Lemma 873	PROVED • Lemma 873.
+build.md	29061	470	(1852)	
+build.md	29067	470	Theorem 874	PROVED • Theorem 874.
+build.md	29073	470	(1853)	
+build.md	29082	471	section	Large spatial displacements at a complex time
+build.md	29086	471	Theorem 875	PROVED • Theorem 875.
+build.md	29091	471	(1854)	
+build.md	29097	471	(1855)	
+build.md	29116	471	(1856)	
+build.md	29124	471	(1857)	
+build.md	29136	471	(1858)	
+build.md	29144	472	section	Four observables in one local limit
+build.md	29146	472	Theorem 876	PROVED • Theorem 876.
+build.md	29165	472	(1859)	
+build.md	29169	472	(1860)	
+build.md	29178	472	(1861)	
+build.md	29197	472	(1862)	
+build.md	29203	473	section	Turning the long direction while keeping the compact period
+build.md	29217	473	Lemma 877	PROVED • Lemma 877.
+build.md	29231	473	(1863)	
+build.md	29236	473	(1864)	
+build.md	29240	474	section	Lifting the logarithms of a whole finite group
+build.md	29242	474	Lemma 878	PROVED • Lemma 878.
+build.md	29244	474	(1865)	
+build.md	29261	474	(1866)	
+build.md	29274	474	(1867)	
+build.md	29278	475	section	Joint analyticity of the finite part at a straight period
+build.md	29280	475	Theorem 879	PROVED • Theorem 879.
+build.md	29284	475	(1868)	
+build.md	29301	475	(1869)	
+build.md	29305	476	section	A bound for every long momentum at bounded energy density
+build.md	29307	476	Lemma 880	PROVED • Lemma 880.
+build.md	29310	476	(1870)	
+build.md	29325	476	Corollary 881	PROVED • Corollary 881.
+build.md	29327	476	(1871)	
+build.md	29333	476	Theorem 882	PROVED • Theorem 882 (a cone in the long direction).
+build.md	29337	476	(1872)	
+build.md	29346	476	(1873)	
+build.md	29363	477	section	Keeping a character through a change of time direction
+build.md	29371	477	(1874)	
+build.md	29377	478	section	A complex length bound at exponential scale
+build.md	29381	478	Lemma 883	PROVED • Lemma 883.
+build.md	29388	478	(1875)	
+build.md	29395	478	(1876)	
+build.md	29415	479	section	Diagonal determinants at a fixed residue of the compact translation
+build.md	29421	479	(1877)	
+build.md	29427	479	(1878)	
+build.md	29431	479	Lemma 884	PROVED • Lemma 884.
+build.md	29433	479	(1879)	
+build.md	29448	479	(1880)	
+build.md	29458	480	section	Matching at real parameters without a local spectral gap
+build.md	29460	480	Lemma 885	PROVED • Lemma 885.
+build.md	29464	480	(1881)	
+build.md	29480	480	(1882)	
+build.md	29484	480	Lemma 886	PROVED • Lemma 886.
+build.md	29490	480	(1883)	
+build.md	29495	480	(1884)	
+build.md	29501	480	(1885)	
+build.md	29523	480	(1886)	
+build.md	29529	480	(1887)	
+build.md	29533	481	section	A maximum over the common roots
+build.md	29537	481	Lemma 887	PROVED • Lemma 887.
+build.md	29541	481	(1888)	
+build.md	29551	482	section	A linear momentum bound through the entire spectrum
+build.md	29553	482	Theorem 888	PROVED • Theorem 888.
+build.md	29557	482	(1889)	
+build.md	29561	482	(1890)	
+build.md	29568	482	(1891)	
+build.md	29595	483	section	A common domain for imaginary translations
+build.md	29599	483	Corollary 889	PROVED • Corollary 889.
+build.md	29610	483	(1892)	
+build.md	29616	483	(1893)	
+build.md	29632	484	section	An unconditional polynomial lower bound for the moving part
+build.md	29634	484	Theorem 890	PROVED • Theorem 890.
+build.md	29637	484	(1894)	
+build.md	29642	484	(1895)	
+build.md	29650	484	(1896)	
+build.md	29658	485	section	From residues to physical momentum in the dilute regime
+build.md	29665	485	(1897)	
+build.md	29672	485	(1898)	
+build.md	29676	485	Lemma 891	PROVED • Lemma 891.
+build.md	29679	485	(1899)	
+build.md	29706	486	section	A positive analytic density at exponential resolution
+build.md	29711	486	(1900)	
+build.md	29715	486	Lemma 892	PROVED • Lemma 892.
+build.md	29718	486	(1901)	
+build.md	29722	486	(1902)	
+build.md	29733	486	Lemma 893	PROVED • Lemma 893 (many large values).
+build.md	29736	486	(1903)	
+build.md	29746	486	Theorem 894	PROVED • Theorem 894.
+build.md	29751	486	(1904)	
+build.md	29756	486	(1905)	
+build.md	29768	487	section	Prescribing absolute momentum on locally indistinguishable spaces
+build.md	29770	487	Theorem 895	PROVED • Theorem 895.
+build.md	29773	487	(1906)	
+build.md	29784	487	(1907)	
+build.md	29808	488	section	A polynomial section and a first-variation test
+build.md	29810	488	Theorem 896	PROVED • Theorem 896.
+build.md	29813	488	(1908)	
+build.md	29820	488	(1909)	
+build.md	29828	488	Corollary 897	PROVED • Corollary 897 (a sufficient momentum test).
+build.md	29836	489	section	Computing a translation charge by conditional scores
+build.md	29843	489	(1910)	
+build.md	29847	489	Lemma 898	PROVED • Lemma 898.
+build.md	29856	489	(1911)	
+build.md	29867	489	(1912)	
+build.md	29887	490	section	A finite upper bound on the endpoint weights
+build.md	29892	490	(1913)	
+build.md	29896	490	Lemma 899	PROVED • Lemma 899.
+build.md	29910	490	(1914)	
+build.md	29918	491	section	A criterion involving only observations of ordinary paths
+build.md	29920	491	Theorem 900	PROVED • Theorem 900 (conditional).
+build.md	29936	492	section	A closing path in place of the two eigenfunctions
+build.md	29940	492	Lemma 901	PROVED • Lemma 901.
+build.md	29944	492	(1915)	
+build.md	29950	492	(1916)	
+build.md	29959	492	(1917)	
+build.md	29963	492	Lemma 902	PROVED • Lemma 902.
+build.md	29966	492	(1918)	
+build.md	29972	493	section	A stop allowing a logarithmic measurement slab
+build.md	29976	493	(1919)	
+build.md	29980	493	Lemma 903	PROVED • Lemma 903.
+build.md	29987	493	(1920)	
+build.md	29992	493	(1921)	
+build.md	30004	494	section	Only an edge score, only polynomial accuracy
+build.md	30006	494	Theorem 904	PROVED • Theorem 904 (conditional).
+build.md	30014	494	(1922)	
+build.md	30023	494	(1923)	
+build.md	30032	494	(1924)	
+build.md	30040	495	section	The part that can be certified by a fixed reference test
+build.md	30046	495	(1925)	
+build.md	30050	495	Theorem 905	PROVED • Theorem 905.
+build.md	30058	495	(1926)	
+build.md	30063	495	(1927)	
+build.md	30075	495	Corollary 906	PROVED • Corollary 906 (actual observations).
+build.md	30082	495	(1928)	
+build.md	30090	496	section	Moving the displacement off the measurement grid
+build.md	30100	496	Lemma 907	PROVED • Lemma 907 (smoothness in total variation).
+build.md	30105	496	(1929)	
+build.md	30123	496	(1930)	
+build.md	30127	496	Lemma 908	PROVED • Lemma 908 (clipping without a lower likelihood).
+build.md	30130	496	(1931)	
+build.md	30134	497	section	A fixed-width bridge test
+build.md	30140	497	(1932)	
+build.md	30144	497	(1933)	
+build.md	30148	497	Theorem 909	PROVED • Theorem 909.
+build.md	30153	497	(1934)	
+build.md	30161	497	(1935)	
+build.md	30169	498	section	Rounding the first-gap sequence
+build.md	30171	498	Lemma 910	PROVED • Lemma 910.
+build.md	30183	499	section	The test on two actual measured bands
+build.md	30191	499	Lemma 911	PROVED • Lemma 911.
+build.md	30195	499	(1936)	
+build.md	30203	499	Theorem 912	PROVED • Theorem 912.
+build.md	30211	499	(1937)	
+build.md	30225	500	section	Changing the volume in a signed array estimate
+build.md	30234	500	(1938)	
+build.md	30238	500	Theorem 913	PROVED • Theorem 913 (signed volume comparison).
+build.md	30243	500	(1939)	
+build.md	30259	500	(1940)	
+build.md	30273	501	section	Operator norms from the signed array
+build.md	30275	501	Theorem 914	PROVED • Theorem 914.
+build.md	30279	501	(1941)	
+build.md	30302	501	(1942)	
+build.md	30310	502	section	Keep a single section and open the time direction
+build.md	30316	502	(1943)	
+build.md	30326	502	(1944)	
+build.md	30332	502	Lemma 915	PROVED • Lemma 915 (placement with a margin).
+build.md	30341	502	(1945)	
+build.md	30347	503	section	Smooth cylinder correlations
+build.md	30351	503	Theorem 916	PROVED • Theorem 916.
+build.md	30359	503	(1946)	
+build.md	30366	503	(1947)	
+build.md	30382	504	section	Exponential decay at the edge of the same section
+build.md	30386	504	Theorem 917	PROVED • Theorem 917.
+build.md	30390	504	(1948)	
+build.md	30401	504	(1949)	
+build.md	30417	504	(1950)	
+build.md	30429	505	section	The null fields are the same
+build.md	30445	505	Theorem 918	PROVED • Theorem 918.
+build.md	30449	505	(1951)	
+build.md	30460	505	(1952)	
+build.md	30470	506	section	The same derivatives, inclusions and conserved tensor
+build.md	30472	506	Theorem 919	PROVED from the cited results • Theorem 919.
+build.md	30475	506	(1953)	
+build.md	30481	506	(1954)	
+build.md	30487	506	(1955)	
+build.md	30499	507	section	Collapsing several insertions in a different state
+build.md	30513	507	(1956)	
+build.md	30524	507	Theorem 920	PROVED • Theorem 920 (one comparison field at every shape).
+build.md	30531	507	(1957)	
+build.md	30554	508	section	Same OPE, different vacuum expectations
+build.md	30561	508	(1958)	
+build.md	30565	508	Theorem 921	PROVED • Theorem 921.
+build.md	30580	508	(1959)	
+build.md	30587	509	section	Recovering the charges and rotations
+build.md	30589	509	Theorem 922	PROVED • Theorem 922.
+build.md	30594	509	(1960)	
+build.md	30601	509	(1961)	
+build.md	30614	509	(1962)	
+build.md	30624	510	section	Every fixed perturbative order in one common calibration
+build.md	30630	510	(1963)	
+build.md	30634	510	Theorem 923	PROVED • Theorem 923.
+build.md	30639	510	(1964)	
+build.md	30652	510	(1965)	
+build.md	30660	511	section	Keeping the error in a chamber until the last step
+build.md	30666	511	Lemma 924	PROVED • Lemma 924 (products in a larger chamber).
+build.md	30669	511	(1966)	
+build.md	30677	511	Lemma 925	PROVED • Lemma 925 (moving real points in the seminorm).
+build.md	30679	511	(1967)	
+build.md	30687	511	Lemma 926	PROVED • Lemma 926 (arbitrarily accurate approximation at polynomially separated shapes).
+build.md	30690	511	(1968)	
+build.md	30704	512	section	Arbitrary relative speeds in a fusion tree
+build.md	30713	512	Theorem 927	PROVED • Theorem 927.
+build.md	30718	512	(1969)	
+build.md	30725	512	(1970)	
+build.md	30758	512	Corollary 928	PROVED • Corollary 928.
+build.md	30764	513	section	Reconstructing the new state. A polynomial bound on operators
+build.md	30768	513	Theorem 929	PROVED • Theorem 929.
+build.md	30772	513	(1971)	
+build.md	30782	513	(1972)	
+build.md	30799	513	(1973)	
+build.md	30807	513	(1974)	
+build.md	30815	514	section	Fields on a common real-time domain
+build.md	30819	514	Theorem 930	PROVED • Theorem 930.
+build.md	30827	514	(1975)	
+build.md	30836	514	(1976)	
+build.md	30858	515	section	Poincaré covariance, spectral support and locality
+build.md	30860	515	Theorem 931	PROVED • Theorem 931.
+build.md	30866	515	(1977)	
+build.md	30886	516	section	Normalization of real-time translations and rotations
+build.md	30888	516	Theorem 932	PROVED • Theorem 932.
+build.md	30891	516	(1978)	
+build.md	30911	516	(1979)	
+build.md	30925	517	section	What a first gap on spatial cubes would buy
+build.md	30927	517	Theorem 933	PROVED from the stated inputs • Theorem 933 (changing the infrared limit).
+build.md	30949	518	section	A time tie without a gap or a rotation law
+build.md	30953	518	Lemma 934	PROVED • Lemma 934 (two removals).
+build.md	30959	518	(1980)	
+build.md	30963	518	(1981)	
+build.md	30979	519	section	Four insertions suffice for finite propagation speed
+build.md	30981	519	Lemma 935	PROVED • Lemma 935 (reflected pair).
+build.md	30997	519	Theorem 936	PROVED • Theorem 936 (a local continuation on arbitrary endpoints).
+build.md	30999	519	(1982)	
+build.md	31003	519	(1983)	
+build.md	31018	520	section	Local real-time charges in an as yet unoriented theory
+build.md	31020	520	Theorem 937	PROVED • Theorem 937.
+build.md	31022	520	(1984)	
+build.md	31038	520	(1985)	
+build.md	31047	521	section	What the classical measure does to energy zero
+build.md	31051	521	Lemma 938	PROVED • Lemma 938 (word operators).
+build.md	31057	521	(1986)	
+build.md	31067	521	Theorem 939	PROVED • Theorem 939 (commutation at energy zero).
+build.md	31071	521	(1987)	
+build.md	31088	521	(1988)	
+build.md	31095	522	section	Detecting boost breaking with just the energy density
+build.md	31100	522	(1989)	
+build.md	31104	522	Theorem 940	PROVED • Theorem 940 (a necessary infrared cost for broken boosts).
+build.md	31111	522	(1990)	
+build.md	31118	522	(1991)	
+build.md	31131	522	(1992)	
+build.md	31142	522	(1993)	
+build.md	31149	523	section	Symmetry on the whole subspace of energy zero
+build.md	31151	523	Lemma 941	PROVED • Lemma 941 (reversal).
+build.md	31155	523	Theorem 942	PROVED • Theorem 942.
+build.md	31161	523	(1994)	
+build.md	31176	523	(1995)	
+build.md	31183	524	section	Selecting a vacuum in the cylinder limit
+build.md	31185	524	Theorem 943	PROVED • Theorem 943.
+build.md	31188	524	(1996)	
+build.md	31214	524	(1997)	
+build.md	31223	525	section	One difference on one section at a time
+build.md	31225	525	Theorem 944	PROVED • Theorem 944 (no finite-section gaps needed).
+build.md	31230	525	(1998)	
+build.md	31234	525	(1999)	
+build.md	31240	525	(2000)	
+build.md	31255	525	(2001)	
+build.md	31264	526	section	A new attempt to remove (1990)
+build.md	31274	526	Lemma 945	PROVED • Lemma 945 (different time resolutions in one trace).
+build.md	31277	526	(2002)	
+build.md	31289	527	section	All four local real-time theories on the same data
+build.md	31291	527	Theorem 946	PROVED • Theorem 946.
+build.md	31302	527	(2003)	
+build.md	31325	528	section	A cone from crossing the time axes
+build.md	31327	528	Lemma 947	PROVED • Lemma 947 (two Euclidean groups passing one another).
+build.md	31329	528	(2004)	
+build.md	31336	528	(2005)	
+build.md	31348	528	Theorem 948	PROVED • Theorem 948 (a cone in every reading).
+build.md	31350	528	(2006)	
+build.md	31361	528	(2007)	
+build.md	31370	529	section	The stress sum rule and its reversed sign
+build.md	31372	529	Theorem 949	PROVED • Theorem 949.
+build.md	31375	529	(2008)	
+build.md	31381	529	(2009)	
+build.md	31393	529	(2010)	
+build.md	31401	529	(2011)	
+build.md	31414	530	section	Two odd and two even reflections
+build.md	31416	530	Theorem 950	PROVED • Theorem 950.
+build.md	31424	530	(2012)	
+build.md	31436	530	(2013)	
+build.md	31451	530	(2014)	
+build.md	31472	531	section	Passing the Euclidean charge between two time cuts
+build.md	31474	531	Lemma 951	PROVED • Lemma 951.
+build.md	31499	531	(2015)	
+build.md	31504	531	(2016)	
+build.md	31522	531	(2017)	
+build.md	31531	531	(2018)	
+build.md	31536	532	section	Continuous rotations on arbitrary rectangular limits
+build.md	31538	532	Theorem 952	PROVED • Theorem 952.
+build.md	31547	533	section	Why a character cannot undo the symmetry
+build.md	31549	533	Theorem 953	PROVED • Theorem 953.
+build.md	31554	533	(2019)	
+build.md	31571	534	section	One nonnegative test on ordinary tori
+build.md	31573	534	Theorem 954	PROVED • Theorem 954.
+build.md	31579	534	(2020)	
+build.md	31583	534	(2021)	
+build.md	31590	534	(2022)	
+build.md	31597	534	(2023)	
+build.md	31612	535	section	Keep just one integer triple, even zero
+build.md	31618	535	Lemma 955	PROVED • Lemma 955 (one Fourier coefficient before taking the volume limit).
+build.md	31628	535	(2024)	
+build.md	31637	535	(2025)	
+build.md	31643	535	Theorem 956	PROVED • Theorem 956 (pointwise momentum limit).
+build.md	31650	535	(2026)	
+build.md	31661	536	section	A fixed interval anywhere at a single momentum
+build.md	31663	536	Lemma 957	PROVED • Lemma 957.
+build.md	31669	536	(2027)	
+build.md	31674	536	(2028)	
+build.md	31683	536	(2029)	
+build.md	31687	536	Theorem 958	PROVED • Theorem 958 (one hole in one list).
+build.md	31690	536	(2030)	
+build.md	31695	536	(2031)	
+build.md	31701	536	Corollary 959	PROVED • Corollary 959 (finite count at one momentum).
+build.md	31703	536	(2032)	
+build.md	31714	537	section	Restricting to a sign sector
+build.md	31716	537	Corollary 960	PROVED • Corollary 960.
+build.md	31726	537	(2033)	
+build.md	31737	538	section	Can one allow a polynomial count instead?
+build.md	31741	538	Theorem 961	PROVED • Theorem 961 (local fields on the full list).
+build.md	31753	538	(2034)	
+build.md	31759	538	(2035)	
+build.md	31766	539	section	Square sums and almost commuting operators
+build.md	31768	539	Lemma 962	PROVED • Lemma 962 (local commutator estimates).
+build.md	31775	539	(2036)	
+build.md	31781	539	Lemma 963	PROVED • Lemma 963 (square sum for lowering the energy).
+build.md	31785	539	(2037)	
+build.md	31801	539	Lemma 964	PROVED • Lemma 964.
+build.md	31806	539	(2038)	
+build.md	31810	539	(2039)	
+build.md	31817	539	(2040)	
+build.md	31828	540	section	A polynomial lower bound with arbitrary exponent
+build.md	31830	540	Lemma 965	PROVED • Lemma 965 (products close in momentum).
+build.md	31839	540	(2041)	
+build.md	31850	540	Theorem 966	PROVED • Theorem 966 (single-mode multiplication).
+build.md	31860	540	(2042)	
+build.md	31891	541	section	A polynomial count in one band at one momentum would suffice
+build.md	31893	541	Theorem 967	PROVED • Theorem 967.
+build.md	31900	541	(2043)	
+build.md	31905	541	(2044)	
+build.md	31917	541	Corollary 968	PROVED • Corollary 968 (a single heat coefficient).
+build.md	31924	541	(2045)	
+build.md	31930	541	Corollary 969	PROVED • Corollary 969 (uniform form of the obstruction).
+build.md	31941	542	section	A sign issue above the leading space
+build.md	31956	543	section	An entire function for the exchange of two spatial averages
+build.md	31958	543	Theorem 970	PROVED • Theorem 970.
+build.md	31965	543	(2046)	
+build.md	31990	543	(2047)	
+build.md	31997	544	section	The normalized readings of bounded-energy states are locally positive
+build.md	31999	544	Theorem 971	PROVED • Theorem 971.
+build.md	32003	544	(2048)	
+build.md	32014	544	(2049)	
+build.md	32020	544	Theorem 972	PROVED • Theorem 972 (energy preservation on finite bands).
+build.md	32023	544	(2050)	
+build.md	32041	545	section	How much energy can be kept on the two outer boundaries?
+build.md	32045	545	Theorem 973	PROVED • Theorem 973.
+build.md	32049	545	(2051)	
+build.md	32058	545	(2052)	
+build.md	32068	545	(2053)	
+build.md	32082	546	section	The low frequencies must act on every low state
+build.md	32084	546	Lemma 974	PROVED • Lemma 974.
+build.md	32086	546	(2054)	
+build.md	32093	546	(2055)	
+build.md	32103	546	(2056)	
+build.md	32109	546	Corollary 975	PROVED • Corollary 975.
+build.md	32111	546	(2057)	
+build.md	32115	546	(2058)	
+build.md	32126	546	(2059)	
+build.md	32134	547	section	Counts relative to an arbitrary population below bounded energy
+build.md	32136	547	Theorem 976	PROVED • Theorem 976.
+build.md	32139	547	(2060)	
+build.md	32164	547	(2061)	
+build.md	32170	548	section	Opposite momentum increments have the same commutator
+build.md	32174	548	Lemma 977	PROVED • Lemma 977.
+build.md	32176	548	(2062)	
+build.md	32183	548	(2063)	
+build.md	32211	549	section	Relative counts at one exact momentum
+build.md	32213	549	Theorem 978	PROVED • Theorem 978.
+build.md	32216	549	(2064)	
+build.md	32234	549	Corollary 979	PROVED • Corollary 979.
+build.md	32239	549	(2065)	
+build.md	32247	550	section	A reference experiment with just sixteen copies
+build.md	32256	550	(2066)	
+build.md	32266	550	(2067)	
+build.md	32276	550	(2068)	
+build.md	32282	551	section	Continuing an inequality of repeated measurements
+build.md	32284	551	Lemma 980	PROVED • Lemma 980 (several time orders).
+build.md	32296	551	Lemma 981	PROVED • Lemma 981 (linear combinations suffice).
+build.md	32304	552	section	An array bound for unbounded real-time fields
+build.md	32310	552	(2069)	
+build.md	32314	552	Theorem 982	PROVED • Theorem 982.
+build.md	32320	552	(2070)	
+build.md	32332	552	Corollary 983	PROVED • Corollary 983.
+build.md	32338	552	(2071)	
+build.md	32344	553	section	Three local prices and a thermal inequality
+build.md	32354	553	Lemma 984	PROVED • Lemma 984 (a reflected lower bound).
+build.md	32358	553	(2072)	
+build.md	32370	553	Theorem 985	PROVED • Theorem 985 (thermal test using actual real-time fields).
+build.md	32376	553	(2073)	
+build.md	32410	553	(2074)	
+build.md	32418	554	section	A pressure descent with exponent four
+build.md	32429	554	Theorem 986	PROVED • Theorem 986.
+build.md	32431	554	(2075)	
+build.md	32436	554	(2076)	
+build.md	32442	554	(2077)	
+build.md	32455	554	(2078)	
+build.md	32469	555	section	Removing the fourth pressure from the price
+build.md	32471	555	Theorem 987	PROVED • Theorem 987.
+build.md	32475	555	(2079)	
+build.md	32483	555	(2080)	
+build.md	32503	556	section	Exponential suppression on the sites with just one mark
+build.md	32511	556	(2081)	
+build.md	32515	556	Lemma 988	PROVED • Lemma 988 (a one-letter disk).
+build.md	32529	556	Lemma 989	PROVED • Lemma 989 (a compact time test).
+build.md	32535	556	(2082)	
+build.md	32551	557	section	Every subset has enough norm after damping
+build.md	32553	557	Lemma 990	PROVED • Lemma 990.
+build.md	32558	557	(2083)	
+build.md	32584	558	section	Exponentially many states from a very weak transition
+build.md	32586	558	Theorem 991	PROVED • Theorem 991.
+build.md	32598	558	(2084)	
+build.md	32605	558	(2085)	
+build.md	32615	558	(2086)	
+build.md	32620	558	(2087)	
+build.md	32634	558	(2088)	
+build.md	32647	559	section	A relation between thermal pressure and the logarithm of a spectral weight
+build.md	32653	559	Theorem 992	PROVED • Theorem 992.
+build.md	32664	559	(2089)	
+build.md	32669	559	(2090)	
+build.md	32674	559	(2091)	
+build.md	32685	559	(2092)	
+build.md	32701	560	section	The cost of crossing all the integers
+build.md	32711	560	Lemma 993	PROVED • Lemma 993.
+build.md	32713	560	(2093)	
+build.md	32723	560	Theorem 994	PROVED • Theorem 994.
+build.md	32731	560	(2094)	
+build.md	32743	560	(2095)	
+build.md	32753	560	(2096)	
+build.md	32776	560	Corollary 995	PROVED • Corollary 995.
+build.md	32779	560	(2097)	
+build.md	32785	561	section	A test with two finite lengths and the endpoint constant
+build.md	32789	561	(2098)	
+build.md	32793	561	Theorem 996	PROVED • Theorem 996.
+build.md	32798	561	(2099)	
+build.md	32804	561	(2100)	
+build.md	32819	561	(2101)	
+build.md	32825	562	section	A limit that keeps the first change of shape
+build.md	32832	562	(2102)	
+build.md	32836	562	Lemma 997	PROVED • Lemma 997.
+build.md	32841	562	(2103)	
+build.md	32867	562	(2104)	
+build.md	32881	562	(2105)	
+build.md	32885	563	section	Linear comparison for several simultaneous translations
+build.md	32892	563	(2106)	
+build.md	32895	563	Theorem 998	PROVED • Theorem 998.
+build.md	32903	563	(2107)	
+build.md	32910	563	(2108)	
+build.md	32916	563	(2109)	
+build.md	32924	563	(2110)	
+build.md	32958	564	section	Saving a power with two long spatial directions
+build.md	32960	564	Lemma 999	PROVED • Lemma 999.
+build.md	32966	564	(2111)	
+build.md	32970	564	Theorem 1000	PROVED • Theorem 1000.
+build.md	32973	564	(2112)	
+build.md	32985	564	(2113)	
+build.md	32995	565	section	An angular average with uniform faces
+build.md	32999	565	Lemma 1001	PROVED • Lemma 1001.
+build.md	33003	565	(2114)	
+build.md	33027	566	section	A power saving for a short time on a cube
+build.md	33029	566	Theorem 1002	PROVED • Theorem 1002.
+build.md	33033	566	(2115)	
+build.md	33039	566	(2116)	
+build.md	33056	566	(2117)	
+build.md	33080	567	section	The slope of the first change vanishes in every direction
+build.md	33084	567	Theorem 1003	PROVED • Theorem 1003.
+build.md	33088	567	(2118)	
+build.md	33100	567	(2119)	
+build.md	33107	567	(2120)	
+build.md	33115	567	(2121)	
+build.md	33139	567	Corollary 1004	PROVED • Corollary 1004.
+build.md	33142	567	(2122)	
+build.md	33150	568	section	Growth slower than the integrated pressure
+build.md	33152	568	Theorem 1005	PROVED • Theorem 1005.
+build.md	33158	568	(2123)	
+build.md	33168	568	Theorem 1006	PROVED • Theorem 1006 (a majorant test).
+build.md	33171	568	(2124)	
+build.md	33178	568	(2125)	
+build.md	33190	568	Corollary 1007	PROVED • Corollary 1007.
+build.md	33198	568	(2126)	
+build.md	33206	569	section	A finite interval with a power gain
+build.md	33210	569	Theorem 1008	PROVED • Theorem 1008.
+build.md	33215	569	(2127)	
+build.md	33219	569	(2128)	
+build.md	33235	569	(2129)	
+build.md	33243	569	(2130)	
+build.md	33257	569	(2131)	
+build.md	33278	569	(2132)	
+build.md	33285	569	(2133)	
+build.md	33315	570	section	Trading powers between one and two finite periods
+build.md	33317	570	Theorem 1009	PROVED • Theorem 1009.
+build.md	33324	570	(2134)	
+build.md	33350	570	(2135)	
+build.md	33364	571	section	Lowering the energy of an arbitrary input
+build.md	33372	571	Lemma 1010	PROVED • Lemma 1010 (array rules).
+build.md	33374	571	(2136)	
+build.md	33382	571	Lemma 1011	PROVED • Lemma 1011 (one operator norm as input).
+build.md	33386	571	(2137)	
+build.md	33398	572	section	Paying for consecutive lowerings at the same cell
+build.md	33404	572	(2138)	
+build.md	33408	572	Lemma 1012	PROVED • Lemma 1012 (a bound on the number of lowerings).
+build.md	33414	572	(2139)	
+build.md	33420	572	(2140)	
+build.md	33434	573	section	Turning a large overlap into another lowering
+build.md	33436	573	Lemma 1013	PROVED • Lemma 1013 (continuation on two fixed segments).
+build.md	33440	573	(2141)	
+build.md	33454	573	(2142)	
+build.md	33460	573	(2143)	
+build.md	33463	573	Lemma 1014	PROVED • Lemma 1014.
+build.md	33466	573	(2144)	
+build.md	33475	573	(2145)	
+build.md	33496	573	(2146)	
+build.md	33500	573	(2147)	
+build.md	33512	574	section	A count from a transition between arbitrary low states
+build.md	33514	574	Theorem 1015	PROVED • Theorem 1015.
+build.md	33524	574	(2148)	
+build.md	33552	574	(2149)	
+build.md	33561	574	(2150)	
+build.md	33573	575	section	Matrix elements with a prescribed energy transfer
+build.md	33577	575	Theorem 1016	PROVED • Theorem 1016.
+build.md	33580	575	(2151)	
+build.md	33587	575	(2152)	
+build.md	33607	575	(2153)	
+build.md	33615	575	(2154)	
+build.md	33622	575	(2155)	
+build.md	33632	576	section	A nonlinear inequality for the spatial momentum density
+build.md	33640	576	(2156)	
+build.md	33644	576	Lemma 1017	PROVED • Lemma 1017 (a compact average for the charge).
+build.md	33650	576	(2157)	
+build.md	33655	576	Lemma 1018	PROVED • Lemma 1018 (rotation with a free time radius).
+build.md	33659	576	(2158)	
+build.md	33664	576	(2159)	
+build.md	33672	576	Theorem 1019	PROVED • Theorem 1019 (a single small norm opens an interval).
+build.md	33676	576	(2160)	
+build.md	33695	577	section	From energy transfers to the full compression
+build.md	33697	577	Lemma 1020	PROVED • Lemma 1020 (an elementary continuation cost).
+build.md	33705	577	(2161)	
+build.md	33710	577	Theorem 1021	PROVED • Theorem 1021.
+build.md	33719	577	(2162)	
+build.md	33741	578	section	A one-period pressure criterion with a logarithmic loss
+build.md	33743	578	Theorem 1022	PROVED • Theorem 1022.
+build.md	33746	578	(2163)	
+build.md	33754	578	(2164)	
+build.md	33761	578	(2165)	
+build.md	33773	578	(2166)	
+build.md	33783	579	section	Normalizing on a short section
+build.md	33790	579	(2167)	
+build.md	33797	579	Lemma 1023	PROVED • Lemma 1023 (cost of the section).
+build.md	33804	579	(2168)	
+build.md	33819	579	(2169)	
+build.md	33823	579	Lemma 1024	PROVED • Lemma 1024 (scales and sections).
+build.md	33831	579	(2170)	
+build.md	33837	579	(2171)	
+build.md	33844	579	(2172)	
+build.md	33851	579	(2173)	
+build.md	33866	580	section	Odd trace powers force spatial transfer
+build.md	33870	580	Lemma 1025	PROVED • Lemma 1025 (sign of a spectral edge).
+build.md	33879	580	(2174)	
+build.md	33892	580	Theorem 1026	PROVED • Theorem 1026.
+build.md	33915	580	(2175)	
+build.md	33923	581	section	A compact test over a range of transfer errors
+build.md	33931	581	(2176)	
+build.md	33935	581	Lemma 1027	PROVED • Lemma 1027 (filters).
+build.md	33939	581	(2177)	
+build.md	33943	581	(2178)	
+build.md	33948	581	(2179)	
+build.md	33977	582	section	Product bounds and a forbidden number of transfers
+build.md	33979	582	Lemma 1028	PROVED • Lemma 1028 (a direct array estimate).
+build.md	33981	582	(2180)	
+build.md	33995	582	(2181)	
+build.md	34003	582	Lemma 1029	PROVED • Lemma 1029 (many transfers in the same direction).
+build.md	34010	582	(2182)	
+build.md	34028	583	section	The count with spatial modulations
+build.md	34030	583	Theorem 1030	PROVED • Theorem 1030.
+build.md	34033	583	(2183)	
+build.md	34040	583	(2184)	
+build.md	34052	583	(2185)	
+build.md	34069	584	section	Only two logarithms in the cost scale
+build.md	34078	584	Theorem 1031	PROVED • Theorem 1031.
+build.md	34083	584	(2186)	
+build.md	34089	584	(2187)	
+build.md	34097	584	(2188)	
+build.md	34117	585	section	A smooth inverse from a local time average
+build.md	34121	585	Lemma 1032	PROVED • Lemma 1032 (weighted interpolation).
+build.md	34125	585	(2189)	
+build.md	34147	585	(2190)	
+build.md	34152	585	Theorem 1033	PROVED • Theorem 1033 (positive local inverse).
+build.md	34156	585	(2191)	
+build.md	34161	585	(2192)	
+build.md	34173	585	(2193)	
+build.md	34184	585	(2194)	
+build.md	34201	586	section	Bounded operators that commute at spacelike separation
+build.md	34203	586	Theorem 1034	PROVED • Theorem 1034.
+build.md	34222	586	(2195)	
+build.md	34234	586	Corollary 1035	PROVED • Corollary 1035.
+build.md	34240	586	(2196)	
+build.md	34251	587	section	Uniform comparison with the vacuum on all low states
+build.md	34255	587	Lemma 1036	PROVED • Lemma 1036 (taking a square root of a local estimate).
+build.md	34258	587	(2197)	
+build.md	34262	587	Theorem 1037	PROVED • Theorem 1037 (a local norm estimate).
+build.md	34268	587	(2198)	
+build.md	34284	587	(2199)	
+build.md	34295	587	(2200)	
+build.md	34306	588	section	A large local matrix requires a vacuum response
+build.md	34308	588	Theorem 1038	PROVED • Theorem 1038.
+build.md	34312	588	(2201)	
+build.md	34334	588	(2202)	
+build.md	34341	588	(2203)	
+build.md	34355	588	(2204)	
+build.md	34361	589	section	A single family of tests for all phase normalizations
+build.md	34366	589	(2205)	
+build.md	34370	589	Lemma 1039	PROVED • Lemma 1039.
+build.md	34375	589	(2206)	
+build.md	34386	589	(2207)	
+build.md	34392	589	(2208)	
+build.md	34396	589	Lemma 1040	PROVED • Lemma 1040 (uniform signed sums).
+build.md	34398	589	(2209)	
+build.md	34405	589	(2210)	
+build.md	34409	589	Lemma 1041	PROVED • Lemma 1041 (a detectable component).
+build.md	34412	589	(2211)	
+build.md	34428	590	section	Passing the bounded measurements to the ground mixture
+build.md	34432	590	Lemma 1042	PROVED • Lemma 1042 (passage with an inverse).
+build.md	34439	590	(2212)	
+build.md	34453	590	(2213)	
+build.md	34461	591	section	A bound that does not charge for the number of normalizations
+build.md	34463	591	Lemma 1043	PROVED • Lemma 1043.
+build.md	34470	591	(2214)	
+build.md	34490	591	Lemma 1044	PROVED • Lemma 1044 (phase records).
+build.md	34494	591	(2215)	
+build.md	34500	592	section	No prescribed rate of running of the thermal coefficient
+build.md	34502	592	Theorem 1045	PROVED • Theorem 1045.
+build.md	34507	592	(2216)	
+build.md	34513	592	(2217)	
+build.md	34518	592	(2218)	
+build.md	34537	593	section	A quantitative vacuum test for an unbounded field
+build.md	34541	593	Lemma 1046	PROVED • Lemma 1046 (a local form in energy units).
+build.md	34544	593	(2219)	
+build.md	34548	593	(2220)	
+build.md	34577	594	section	The timelike spin-two measure at its dimensionless scale
+build.md	34581	594	(2221)	
+build.md	34584	594	Lemma 1047	PROVED • Lemma 1047.
+build.md	34587	594	(2222)	
+build.md	34596	594	(2223)	
+build.md	34604	594	Theorem 1048	PROVED • Theorem 1048.
+build.md	34611	594	(2224)	
+build.md	34616	594	(2225)	
+build.md	34636	594	(2226)	
+build.md	34640	594	(2227)	
+build.md	34652	595	section	One logarithm of shear susceptibility
+build.md	34656	595	Theorem 1049	PROVED • Theorem 1049.
+build.md	34659	595	(2228)	
+build.md	34670	595	(2229)	

@@ -1,0 +1,13 @@
+Can a local Wilson correlation be bounded without counting all thermal states?
+
+Attempt a direct spectral estimate for local fields of pure four-dimensional SU(2). Use the infinite-volume reflection-positive Wilson state at each calibrated mesh a = L^(−K) and its positive time transfer, normalized so the vacuum eigenvalue is one. If you choose a different Wilson construction, specify its limit order, phase and physical unit. Take a compactly supported positive-time word F built from plaquette energies. Begin with a scalar word and make one mixed test using the oriented combination E₁₃+E₁₄−E₂₃−E₂₄, with axis 4 time. Subtract the vacuum expectation in the chosen state and use the reflected autocorrelation, so its spectral measure is positive.
+
+Seek a bound C_{a,F} exp(−ma t) at unbounded integer lattice separations t at each fine cutoff used, with one physical m > 0. Work at fixed a before sending a to zero. Explain from positivity why such an estimate along an unbounded sequence removes all spectral weight of this word for transfer eigenvalues above exp(−ma), and yields a bound at all times with prefactor given by the squared reflected norm. Track the odd lattice-time grid and the link mirror if you use the scalar release. Specify which cutoffs can depend on F, which joint moments must converge on the chosen states, and how a common m on dense words would rule out additional vacuum vectors. This spectral argument identifies the estimate to prove.
+
+Make a dynamical attempt for one explicit word. Insert its sources before blocking. For a specified coarse variable V and the two time-separated insertions F,G, use
+
+  Cov(F,G) = Cov(E[F|V],E[G|V]) + E[Cov(F,G|V)].
+
+Bound the localization tails of the conditional means, the coarse connected correlation, and the remaining conditional covariance at long separation. Try an exterior integration over one slab and then another with the actual boundary weight. Give an estimate in physical units on at least one term and retain the others in the final budget. Check where the fine correlation goes when V is independent Haar noise. The conditional-covariance term then carries all of it. A bounded time window or a small effective mass fitted at two separations does not test spectral support.
+
+Return the best Wilson inequality, its range of times and fields, the first unproved long-time estimate, and where mixed-field convergence and density would enter. Compare its cost with the multiplicity cost of a periodic trace by naming the term the local argument actually removes. Sources in the research lane are lean/gapchain/GapChain/Stage0.lean at ExpClusters and Inputs, Stage2.lean at massGap_of_expClusters, and Stage3b.lean at separated_periodic_covariance.

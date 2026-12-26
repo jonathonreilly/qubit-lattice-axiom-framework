@@ -1,0 +1,18 @@
+moments (2,4,10) = 1/4 1/8 21/512
+two-square bare monomial = 313/52428800 ; bare characters = 1/100
+sq1 norm at beta=1/2, numerator bounds over 10^15 = (937109945264, 937109945265)
+theta activity at beta=123/250, numerator bounds over 10^18 = (2588616636, 2588616637)
+theta, corrected absolute monomial price divided by r1^4 r2^3 = 36
+uniform bond caps for j=1,...,8 = (4, 15, 48, 145, 420, 1183, 3264, 8865)
+even s>=2 caps = (12, 140, 1176, 8856)
+odd s>=3 caps = (32, 384, 3200)
+simple cycles per vertex = (12, 132) ; incompatibility maxima = ((33, 340), (48, 478))
+root on odd square, geometric placements = 144
+square with this ear, rooted sum over 10^15 = (372760795, 372760796)
+N=8, spatial 10^3: required rooted slots = 144 ; counted X^4 Y^3 = False
+equation (5.2): fails activity coverage before the quotient
+length-19 arc on 10^3 = 91111518401 ; printed arc table = 91111148888
+two slabs, square-square cluster coefficients = 248 ; Dup coefficient = 34
+fixed spin-7 padding: ratio >= 2/5 at 10^-8 and < 10^-6 at 1/2
+at beta=10^-13 the fixed-pad lower bound on 5*u_tail exceeds 1
+seed condition on 1-q at 123/250, numerator bounds over 10^12 = (27518978, 27518979)

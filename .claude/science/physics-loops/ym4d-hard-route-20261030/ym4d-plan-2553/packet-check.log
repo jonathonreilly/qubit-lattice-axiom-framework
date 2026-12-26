@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "(SSD)/Mac Storage/Work/Codex/ym4d/astra-plan-2553/ym4d-plan-2553/finish_packet.py", line 9, in <module>
+    assert source.count("RESULT:") == 1 and source.splitlines()[-1].startswith("RESULT:")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Verified package, ordered bodies, verbatim round trips, equation tags and last line.
+P 0 A Ac B Bc R Rc
+565 lines in next-plan-2553.md
+Verified package, ordered bodies, verbatim round trips, equation tags and last line.
+P 0 A Ac B Bc R Rc
+565 lines in next-plan-2553.md

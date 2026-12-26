@@ -1,0 +1,10 @@
+'Logic2541.shift18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Logic2541.shift18_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Logic2541.ward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Logic2541.calibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Logic2541.rowShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Logic2541.sufficient2538' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Logic2541.jOrdinaryAttemptsEnd' does not depend on any axioms
+'Logic2541.jEarnsNoRepair' depends on axioms: [propext]
+'Logic2541.ruleIsNotVacuous' does not depend on any axioms
+'Logic2541.repairCanBeEarned' depends on axioms: [propext]

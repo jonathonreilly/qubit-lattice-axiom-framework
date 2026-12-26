@@ -1,0 +1,8 @@
+'Bounds.pairSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounds.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounds.sumTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounds.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounds.angleSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounds.flipLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounds.spinProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounds.zeroMean' depends on axioms: [propext, Classical.choice, Quot.sound]

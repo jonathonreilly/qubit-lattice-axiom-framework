@@ -1,0 +1,45 @@
+-- Output coordinates are twice the projection; rotate the three legs cyclically.
+def proj0 (z : C) (i j k : Nat) : Int :=
+  if i ≤ 3 && j ≤ 3 && k > 3 then eps z.1 i j*d z.2 (sp k)
+  else if i > 3 && j > 3 && k ≤ 3 then eps z.2 (sp i) (sp j)*d z.1 k
+  else 0
+def proj (z : C) (i j k : Nat) : Int :=
+  proj0 z i j k + proj0 z j k i + proj0 z k i j
+def cycleSum (f : Nat → Nat → Nat → Int) (i j k : Nat) : Int :=
+  f i j k + f j k i + f k i j
+-- Cubic (2275), both signs with the first two legs in cyclic order.
+def field (a b : Nat) (f : Nat → Nat → Nat → Int) : Int :=
+  s3 fun i => s3 fun j =>
+    if tm a b i j == 0 then 0 else tm a b i j *
+      (cycleSum f (nxt i) (prev i) (j+3) + cycleSum f (nxt j+3) (prev j+3) i)
+-- Single contraction of the cubic at angular factor t_(ab), times kernel matrix (kd).
+def single (a b k l : Nat) (x z : C) : Int :=
+  field a b fun i j h => choices x fun u v =>
+   if cv i u k l == 0 then 0 else cv i u k l * proj z v j h
+-- Signed part of (2281) with factor 96 and with the minus sign from transfer to RHS.
+def edge (l : Terms) (z : C) : Int :=
+  4 * sumT l (fun k i j =>
+    if k < 4 then single 0 2 k 1 (i,j) z - single 0 1 k 2 (i,j) z else 0)
+-- Integral (2285) where one contraction is between quadratics.
+-- The bracket leg at the shifted edge goes only to q, not v.
+def fixedSingle (b d0 q v : Nat) (z : C) : Int :=
+  field 0 b fun i j h =>
+   if cv i q 0 d0 == 0 then 0 else cv i q 0 d0 * proj z v j h
+def halfEdge (d0 b : Nat) (x y z : C) : Int :=
+  choices x fun p q => choices y fun u v =>
+    if cv p u 0 0 == 0 then 0 else cv p u 0 0 * fixedSingle b d0 q v z
+-- Sixteen times (2286), written with the remaining zero contribution separated.
+def kernel2 (d0 i p j u : Nat) : Int :=
+  (s3 fun k => cv i p d0 k * cv j u k 0 - cv j u d0 k * cv i p k 0)
+    + cv i p 0 0 * cv j u d0 0 - cv j u 0 0 * cv i p d0 0
+def leg (d0 i p j u : Nat) (r : Int) : Int :=
+  if sgn i == sgn p || sgn j == sgn u then 0 else
+    if r == 0 then 0 else kernel2 d0 i p j u * r
+def triangle (d0 b : Nat) (x y z : C) : Int :=
+  field 0 b fun i j h =>
+  choices x fun p q => choices y fun u v =>
+    leg d0 i p j u (proj z q v h) + leg d0 i p h u (proj z q j v)
+def sourceOp (x y z : C) (a5 : Terms) : Int :=
+  edge a5 z + 48*(halfEdge 1 2 x y z - halfEdge 2 1 x y z) -
+    36*(triangle 1 2 x y z - triangle 2 1 x y z)
+def sourceDiv (a b : Nat) (y z : C) : Int := -48 * single a b 0 0 y z

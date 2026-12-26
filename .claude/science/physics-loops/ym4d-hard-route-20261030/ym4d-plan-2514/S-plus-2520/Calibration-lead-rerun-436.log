@@ -1,0 +1,4 @@
+'S2520.sameChirality' depends on axioms: [propext]
+'S2520.decomposition' depends on axioms: [propext]
+'S2520.cubicStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S2520.powers' depends on axioms: [propext, Classical.choice, Quot.sound]

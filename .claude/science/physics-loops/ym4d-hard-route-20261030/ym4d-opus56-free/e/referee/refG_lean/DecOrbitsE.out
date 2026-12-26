@@ -1,0 +1,2 @@
+'R2456.DecOrbitsE.geom' depends on axioms: [propext]
+'R2456.DecOrbitsE.upper' depends on axioms: [propext, Classical.choice, Quot.sound]

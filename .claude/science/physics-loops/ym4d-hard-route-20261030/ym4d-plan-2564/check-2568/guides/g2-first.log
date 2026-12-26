@@ -1,0 +1,13 @@
+(a) one angle, mpmath
+beta   1  low modes 1  residual 5.0e-82 k=1:0.883 k=2:0.498 k=4:0.399 k=8:0.396 k=16:0.428 k=32:0.475 k=64:0.527 k=96:0.556  without log: 0.051 0.038 0.032  edge 0e+00
+beta   2  low modes 1  residual 1.5e-81 k=1:1.110 k=2:0.533 k=4:0.367 k=8:0.344 k=16:0.366 k=32:0.410 k=64:0.465 k=96:0.498  without log: 0.070 0.050 0.042  edge 0e+00
+beta   4  low modes 1  residual 3.3e-81 k=1:1.362 k=2:0.606 k=4:0.353 k=8:0.305 k=16:0.312 k=32:0.347 k=64:0.399 k=96:0.433  without log: 0.097 0.068 0.056  edge 0e+00
+beta   8  low modes 1  residual 3.0e-81 k=1:1.589 k=2:0.708 k=4:0.359 k=8:0.284 k=16:0.272 k=32:0.294 k=64:0.337 k=96:0.368  without log: 0.132 0.094 0.077  edge 4e-242
+beta  16  low modes 1  residual 1.2e-80 k=1:1.759 k=2:0.809 k=4:0.382 k=8:0.280 k=16:0.249 k=32:0.254 k=64:0.283 k=96:0.310  without log: 0.173 0.127 0.106  edge 5e-160
+beta  32  low modes 1  residual 1.8e-80 k=1:1.868 k=2:0.887 k=4:0.416 k=8:0.287 k=16:0.241 k=32:0.230 k=64:0.244 k=96:0.350  without log: 0.210 0.166 0.189  edge 2e-113
+(b) two angles, V=-beta[cos t1+cos(t2-t1)+cos t2], double precision
+beta  1 low modes 6  k=1:1.318/1.318 k=2:0.735/0.736 k=4:0.565/0.567 k=8:0.564/0.564 k=12:0.594/0.791  cutoffs 14 19
+beta  2 low modes 8  k=1:1.581/1.618 k=2:0.779/0.783 k=4:0.501/0.503 k=8:0.470/0.472 k=12:0.490/0.576  cutoffs 16 21
+beta  4 low modes 9  k=1:1.837/1.837 k=2:0.840/0.840 k=4:0.472/0.472 k=8:0.404/0.404 k=12:0.409/0.488  cutoffs 19 25
+beta  8 low modes 11  k=1:2.161/2.161 k=2:0.978/0.978 k=4:0.486/0.486 k=8:0.371/0.371 k=12:0.359/0.365  cutoffs 23 29
+seconds 4

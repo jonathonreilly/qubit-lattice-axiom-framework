@@ -1,0 +1,23 @@
+'Check2519.doubleCurlIsWedgeReflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2519.axisSigns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2519.twoContractionNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2519.reflectionAnticommutesHodge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2519.freeThreePVanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2519.twoReflectionsNonzero' depends on axioms: [propext]
+'Check2519.stressIsTauAndSingleEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2519.restContractions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2519.scalarAndGamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2519.conservationCoefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check2519.lean:181:46: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a - b + d - e ≥ 1
+where
+ a := u * (f + 2 * b0 - (3 * f - 6 * b0))
+ b := u * (f + 2 * b0)
+ d := u * (3 * f)
+ e := u * (6 * b0)
+'Check2519.sectionSevenIdentities' depends on axioms: [propext, sorryAx, Quot.sound]
+'Check2519.collarCoefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2519.powerCounting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2519.lagrangeAtZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+nice ~/.elan/bin/lean -j1 -M 4000 Check2519.lean  1.01s user 0.14s system 99% cpu 1.157 total

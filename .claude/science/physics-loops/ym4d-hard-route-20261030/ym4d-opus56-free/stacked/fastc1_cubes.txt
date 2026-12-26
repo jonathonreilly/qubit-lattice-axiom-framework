@@ -1,0 +1,12 @@
+3x3x3x3 tw3 c1=49.879494 T=184.72809 c1/T=0.27002  parts/T: exchange +0.1026 contact +0.1853 E4,B4 -0.0164 E3S3,S3B3 -0.0015 E3B3 +0.0000 (0 s)
+            31768576  maximum resident set size
+5x5x5x5 tw3 c1=155.31153 T=344.84309 c1/T=0.45038  parts/T: exchange +0.2034 contact +0.2491 E4,B4 -0.0151 E3S3,S3B3 +0.0130 E3B3 +0.0000 (0 s)
+            38354944  maximum resident set size
+7x7x7x7 tw3 c1=139.42286 T=270.69713 c1/T=0.51505  parts/T: exchange +0.2806 contact +0.2437 E4,B4 -0.0132 E3S3,S3B3 +0.0039 E3B3 +0.0000 (0 s)
+            58195968  maximum resident set size
+9x9x9x9 tw3 c1=102.77362 T=191.46808 c1/T=0.53677  parts/T: exchange +0.3531 contact +0.2029 E4,B4 -0.0115 E3S3,S3B3 -0.0077 E3B3 +0.0000 (1 s)
+           106479616  maximum resident set size
+11x11x11x11 tw3 c1=84.446345 T=149.62368 c1/T=0.56439  parts/T: exchange +0.4295 contact +0.1611 E4,B4 -0.0104 E3S3,S3B3 -0.0158 E3B3 +0.0000 (1 s)
+           196689920  maximum resident set size
+13x13x13x13 tw3 c1=77.168107 T=129.31633 c1/T=0.59674  parts/T: exchange +0.4991 contact +0.1279 E4,B4 -0.0097 E3S3,S3B3 -0.0205 E3B3 +0.0000 (3 s)
+           355123200  maximum resident set size

@@ -1,0 +1,6 @@
+pinv check |dLd-d| = 2.886579864025407e-15  rank 1376  expected edges-(vertices-1) = 1376
+cube R=4, edges 2000 faces 2400 active edges 216 constant 3 sum phi (Ld)_ee = 107.4279
+delta= 0.200  |dVH-<F,d(phi B1)>|/delta^3=   27.6127   |div V-const|/delta= 510.7116  /delta^2=2553.5580   (div 5.2856, <F,d phi B>/delta^2 43.704, 2 sum phi H/delta^2 1077.175) [2s]
+delta= 0.100  |dVH-<F,d(phi B1)>|/delta^3=   76.7662   |div V-const|/delta= 606.5802  /delta^2=6065.8023   (div 46.7699, <F,d phi B>/delta^2 380.571, 2 sum phi H/delta^2 1167.991) [2s]
+delta= 0.050  |dVH-<F,d(phi B1)>|/delta^3=   19.9321   |div V-const|/delta= 413.1984  /delta^2=8263.9678   (div 86.7680, <F,d phi B>/delta^2 714.721, 2 sum phi H/delta^2 1191.123) [2s]
+delta= 0.025  |dVH-<F,d(phi B1)>|/delta^3=   45.4413   |div V-const|/delta= 225.1565  /delta^2=9006.2620   (div 101.7990, <F,d phi B>/delta^2 842.802, 2 sum phi H/delta^2 1196.552) [2s]

@@ -1,0 +1,11 @@
+'Moving.margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moving.division' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moving.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moving.counts' does not depend on any axioms
+'Moving.truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moving.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moving.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moving.forcePrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moving.credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moving.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moving.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]

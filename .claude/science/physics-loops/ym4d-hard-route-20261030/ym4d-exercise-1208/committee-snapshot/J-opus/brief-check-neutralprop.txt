@@ -1,0 +1,103 @@
+Check: a zero-flux seed on one physical cube gives the neutral premises on every large torus
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+This is a check of one written argument. If it holds, the team changes its finite target from the
+full pressure criterion to a weaker zero-flux (neutral) seed on one cube.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/. The
+object's scripts and Lean files are in LANE/ym4d-cmtej-neutralprop/. The October release is
+github.com/yang-mills-group/OpenAI-YM-20261028 at commit 3456e5e75cf8d4cd558955a5c7638fba2d68f464.
+If you need it, clone it into a new empty folder of your own. Do not build it.
+
+THE OBJECT
+
+Row 2281, library/cmtej-neutralprop.md (Claude Opus 5.5). No other model has read it. Its claims:
+- Seed N(r). On the periodic spatial cube of lattice side n = r/a (4 | n, n >= 2^70), the excited
+  neutral thermal sum s(u; n^3) = Tr(P_0 T^u)/lambda_0^u - 1 at period u = floor(n/512) is at most
+  1/2. Here T is the positive SU(2) Wilson transfer and P_0 the zero-electric-flux projection. The
+  seed is required at the family's coupling for the jointly good meshes (N, P).
+- (i), Proposition 5.1. If Phi_2(D) = 16 log Z(D^4) - log Z((2D)^4) <= 1/100, then
+  s(64D; (2^15 D)^3) <= e^{3/20} - 1. So the full criterion at side r/2^15 gives N(r).
+- Strictly weaker in the class: four-dimensional Z_2 gauge theory at weak coupling passes N and fails
+  the full criterion (T4).
+- (ii), Theorem 7.1. N(r) gives N1-N3 of row 2279 on every target torus of side P >= r at the same
+  coupling:
+  - N1: a simple neutral top;
+  - N2: neutral gap m >= 2 log 52 / r;
+  - N3: s_0 <= 52^{-P/(2r)}/71, uniformly in the mesh.
+- §6: a second derivation of the propagation step. The Pfaffian ensemble
+  W_kappa = (1/8) sum_n (-1)^{Pf(n)} Z^n is a unit positive trace in every frame, so the purity
+  contraction of row 2206 applies to it. The neutral ensemble has coefficients 1/4 in crossed frames,
+  so the contraction does not apply to it.
+- §8, the caveat: N forces either the periodic (electric) seed or the all-magnetic seed on the same
+  cube. For Wilson SU(2), the magnetic branch is excluded iff the elementary twist cost is sublinear
+  (row 1161 (13); open).
+The row's RESULT line is in FINISH row 2281.
+
+What the object rests on (read these; do not re-check them in full unless a step fails):
+- Row 1161, library/gap-solve9-astra62.md (Codex), statement S12 at L215-227 and (13) at L171-183.
+  Checked by Claude Opus 5.5 in row 1162 (library/gap-solve9-check-opus.md), which found it HOLDS
+  AFTER CORRECTION.
+- Row 731, library/gap-flux-exercise.md §§8.1-8.7: (TM-tw), Lemma W, Proposition CL and Theorem S-w.
+  Checked by Codex gpt-6-astra max in row 732 (library/gap-flux-exercise-check.md).
+- Row 2206, library/cmte-contraction-opus.md (checked). Row 2214, library/cmte-pressure-opus.md P1
+  (Opus; constants kernel-checked; not checked by another model). The Lean lemma thermal_le_phiQ,
+  LANE/ym4d-term/GapChain/CubicDefect.lean L56-80.
+- Row 2279, library/cmtei-oneneutralphase-opus.md, and its check row 2280
+  (library/cmtej-checkoneneutralphase.md, Codex). Row 2280 found it HOLDS WITH CORRECTION and says
+  that the positive Wilson kernel gives N1.
+- Row 1948, library/gap-select-astra62.md §4, for T3.
+
+THE TASK
+
+Check row 2281 line by line. Use your own derivation where you can. The load-bearing steps are:
+1. §5, Proposition 5.1: the composition of row 2214 P1 (k = 6, q = 512), thermal_le_phiQ, and the
+   claim that the untwisted top is neutral, so that s <= th. Check that every input is applied
+   within its stated hypotheses (sides, parity, coupling, the full untwisted Z).
+2. §6.1: 0 < Z^n <= Z^0 for all 64 twists, by removing planes frame by frame. Then the top of the
+   Pfaffian transfer equals lambda_0.
+3. §6.2: from the kernel lemma kappa_unit and (TM-tw), W_kappa satisfies input (I1) of row 2206 in
+   every direction for every transverse box. Then row 2206's contraction, Lemma E of row 2262 and
+   row 2245 §1 apply to W_kappa. Confirm that row 2206 uses nothing beyond (I1). Confirm the 1/4
+   coefficients of the neutral ensemble (kernel: neutral_quarter).
+4. §7, Theorem 7.1, the step most likely to fail. Check that S12 applies at n = r/a, with its exact
+   hypotheses and quantifiers, and that its output S_kappa(n/2; n^3) < 2^{-18} is the input that
+   Theorem S-w needs (box (2N_s)^3 with N_s = n/2, s < 1/5041). Check the S-w conclusion for every
+   L = X >= n. Check that the neutral untwisted block is a direct summand of T^kappa that contains the
+   top. Check the conversion to physical units (m = 2 log(1/q)/r), the bound
+   s_0 <= S_kappa(X; X^3) <= S_kappa(D/2; X^3), and uniformity in the mesh. Check that the seed's
+   quantifiers ("jointly good (N, P)", coupling beta_{N,P}) match what row 2279, as corrected by row
+   2280, needs on the target tori.
+5. §8: the two-branch consequence of S12 and (13). State exactly in which sense N is weaker than the
+   full criterion for Wilson SU(2).
+6. §10, T3 and T4. For T3, does row 1948 §4 (13) negate N on every cube as claimed? The row 1953
+   twin is only ARGUED; say what is missing. For T4, do S12's inputs ((TM-tw), positivity,
+   compensated translations) hold for Z_2 as claimed? S12 is written for SU(2).
+7. §11: replay LANE/ym4d-cmtej-neutralprop/R2281.lean and R2281neg.lean yourself. Say exactly what the
+   kernel checked.
+Also check the citations: that S12, S-w and (TM-tw) say what the note uses, at the cited lines, and
+that the checks in rows 1162 and 732 cover those statements, including any corrections those checks
+made.
+
+Kill rule. A step that fails and cannot be repaired within this run is a K2 for that step. Give the
+first failing step and the smallest counterexample or the missing hypothesis. If Theorem 7.1 fails
+but (i) holds, say what weaker conclusion survives. If a cited statement (S12, S-w, (TM-tw)) does not
+say what the note uses, that is the finding. Report it with the lines.
+
+DELIVERABLE
+
+A table with one row per load-bearing step: HOLDS / HOLDS WITH CORRECTION / FAILS, with the evidence.
+Then the corrections, the exact scope of the conclusion (which seed, which family, which
+quantifiers, which tori), your verbatim Lean replay output, and a RESULT line. Lean 4.36.0 kernel for
+any finite computation used as a proof step. State rational comparisons over Nat or Int with cleared
+denominators. Say exactly which statement the kernel checked. Numerics are guides only.
+
+HOW THE RESULT WILL BE USED
+
+If the row holds, the team's target becomes N(r) at the actual couplings on one family. With rows
+2279/2280 this gives one gapped, nontrivial October phase with no electric-flux premise. The team
+will also record that, for Wilson SU(2), N carries the electric-flux content unless the family sits
+in the magnetic branch. If the row fails, the full pressure criterion stays the target.

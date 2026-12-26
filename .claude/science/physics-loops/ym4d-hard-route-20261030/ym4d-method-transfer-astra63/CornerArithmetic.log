@@ -1,0 +1,7 @@
+Free 64%; load 4.57 3.63 3.02
+d436983a9d4086179313e77ff54c3958b14f85c7f594c7cd60b638ea0a30836c  CornerArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Corner.trios' depends on axioms: [propext]
+'R2456.Corner.hexes' depends on axioms: [propext]
+'R2456.Corner.sevens' depends on axioms: [propext]
+'R2456.Corner.eights' depends on axioms: [propext]

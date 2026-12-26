@@ -1,0 +1,68 @@
+-- width, side and the rational pin (pinN / pinD) precede this code.
+def coord (s x mu : Nat) := x / s^(3-mu) % s
+def convert (a b x : Nat) :=
+  ((coord a x 0*b + coord a x 1)*b + coord a x 2)*b + coord a x 3
+def shift (x mu d : Nat) :=
+  let v := coord width x mu
+  x - v * width^(3-mu) + ((v+d)%width)*width^(3-mu)
+def inBlock (e : Nat) : Bool :=
+  let x := e/4
+  (List.range 4).all (fun k => coord width x k < side) &&
+    (side == 2 || coord width x (e%4) < 2)
+def physical (k : Nat) := 4*convert side width (k/4) + k%4
+def indices := (List.range (4*side^4)).filter (inBlock <| physical ·)
+def star (e : Nat) : Int :=
+  let z := ((width+1)*width+1)*width+1
+  if e/4 == z then 1 else if shift (e/4) (e%4) 1 == z then -1 else 0
+def kind (e : Nat) : Nat :=
+  let mu := e%4
+  let x := e/4
+  4*(coord width x mu%2) +
+    ((List.range 4).filter (fun nu => nu != mu && coord width x nu % 2 == 1)).length
+def applyCurl (f : Nat → Int) (e : Nat) : Int :=
+  let x := e/4
+  let mu := e%4
+  let part (nu : Nat) := if nu == mu then 0 else
+    let y := shift x nu (width-1)
+    f (4*shift x mu 1+nu) - f (4*shift x nu 1+mu) - f (4*x+nu) +
+    f (4*y+nu) - f (4*y+mu) - f (4*shift y mu 1+nu)
+  6*f e + part 0 + part 1 + part 2 + part 3
+
+-- A signed integer vector stores denominator times the interior mean response
+-- when the exterior is zero except at one positive direction-zero link.
+def field (j den : Nat) (trial : Nat → Int) (e : Nat) : Int :=
+  if e == j then den else if inBlock e then trial (4*convert width side (e/4)+e%4) else 0
+def gaugeDot (trial : Nat → Int) :=
+  indices.foldl (fun s k => s + star (physical k)*trial k) 0
+def pinSum (trial : Nat → Int) (mu : Nat) :=
+  indices.foldl (fun s k => s + (if k%4 == mu then trial k else 0)) 0
+
+def rowOK (j den : Nat) (trial : Nat → Int) (gd : Int) (ps : Nat → Int) (k : Nat) :=
+  let e := physical k
+  !inBlock e || 64*(pinD : Int)*(applyCurl (field j den trial) e + star e * gd) +
+    (pinN : Int)*ps (e%4) == 0
+
+def units := 1000000
+def absClass (trial : Nat → Int) (c : Nat) : Nat :=
+  indices.foldl (fun s k => s + (if kind (physical k) == c then (trial k).natAbs else 0)) 0
+def insertAsc (x : Int) : List Int → List Int
+  | [] => [x]
+  | y :: ys => if x ≤ y then x :: y :: ys else y :: insertAsc x ys
+def prices (den : Nat) (trial : Nat → Int) : List Nat := Id.run do
+  let gi := indices.foldl (fun s k => s + (if star (physical k) == 0 then (trial k).natAbs else 0)) 0
+  let vals := ((indices.filter (fun k => star (physical k) != 0)).map
+    (fun k => star (physical k)*trial k)).foldl (fun acc x => insertAsc x acc) []
+  let paired := ((vals.take 4).zip (vals.drop 4)).foldl (fun s (a,b) => s + (a-b).natAbs) 0
+  let sc (u : Nat) := units*u/den
+  return [sc gi, sc (gi+paired)] ++ (if side == 2 then (List.range 8).map (fun c => sc (absClass trial c)) else [])
+
+-- Canonical source has direction zero and sorted transverse coordinates.
+def canonical (e : Nat) := e < 4*width^4 && e%4 == 0 && !inBlock e &&
+  coord width (e/4) 1 ≤ coord width (e/4) 2 && coord width (e/4) 2 ≤ coord width (e/4) 3
+def multiplicity (e : Nat) :=
+  let x := e/4
+  let a := coord width x 1
+  let b := coord width x 2
+  let c := coord width x 3
+  if a == c then 4 else if a == b || b == c then 12 else 24
+def classSize (c : Nat) := if c%4 == 0 || c%4 == 3 then 4 else 12

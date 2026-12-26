@@ -1,0 +1,5 @@
+S^3 moments at orders 2 and 10: 1/4 21/512
+(2, 2, 2, 2): sheets=4, order=4, ratio coefficient=-1/32
+(2, 2, 2, 4): sheets=8, order=4, ratio coefficient=-1/16
+(2, 4, 2, 2): sheets=4, order=8, ratio coefficient=-1/8192
+Projected traces=5/4,17/16; exp(two-time defect)=25/17

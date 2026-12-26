@@ -1,0 +1,15 @@
+line 806 ('2d', '3d', '0.0081') caps<=printed: True  last cap 1.3966e-09  tail test (>2): 2.083455  rate 0.17708 (stages 0.22655, doublings 0.17708)
+     entries where printed != my value rounded up: []
+line 807 ('2d', '3d', '0.00813') caps<=printed: None  last cap 2.3941e-09  tail test (>2): 2.080897  rate 0.17110 (stages 0.22056, doublings 0.17110)
+line 808 ('2d', '3d', '0.0086') caps<=printed: True  last cap 1.9310e-04  tail test (>2): 2.000384  rate 0.04142 (stages 0.08639, doublings 0.04142)
+     entries where printed != my value rounded up: []
+line 809 ('d', '2d', '0.024') caps<=printed: True  last cap 5.2309e-05  tail test (>2): 2.000337  rate 0.06007 (stages 0.10954, doublings 0.06007)
+     entries where printed != my value rounded up: []
+line 810 ('2d', '4d', '0.0275') caps<=printed: True  last cap 9.9731e-05  tail test (>2): 2.003524  rate 0.04578 (stages 0.08859, doublings 0.04578)
+     entries where printed != my value rounded up: []
+line 811 ('d', '3d', '0.092') caps<=printed: True  last cap 1.5786e-05  tail test (>2): 2.000258  rate 0.07863 (stages 0.13162, doublings 0.07863)
+     entries where printed != my value rounded up: []
+line 812 ('d', '4d', '0.165') caps<=printed: True  last cap 7.2973e-06  tail test (>2): 2.000161  rate 0.07093 (stages 0.11373, doublings 0.07093)
+     entries where printed != my value rounded up: []
+line 813 ('3d', '4d', '0.0045') caps<=printed: True  last cap 1.6520e-05  tail test (>2): 2.043450  rate 0.03858 (stages 0.06477, doublings 0.03858)
+     entries where printed != my value rounded up: []

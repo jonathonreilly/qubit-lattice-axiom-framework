@@ -1,0 +1,34 @@
+nice: setpriority: Operation not permitted
+=== CF-1: 4D Cell {0,1,2}^4 and 2D Finite-b Integrated Cell {0,1,2}^2 ===
+4D counts: links=216 (int=8, bdry=208), plaqs=216 (int=24, int_12=4)
+(CF-1a) max_grad_int = 5.551e-10, weyl_parity_diff = 0.000e+00
+(CF-1b) max_cov_curl_all_216 = 3.724e-16, dist_to_bdry_gauge = 0.389233
+        jet vs finite-diff check at Btilde(0.2): jet=0.3513033381, fd=0.3513189739
+(CF-1c) phi=0.2 interior 24x24 Hessian: nullity=3, eigs[:5]=[-0.       -0.        0.        1.447585  1.447585], lam4=1.447585
+(CF-1d) phi=0.200: Q(Btilde)=0.35130334, Q_min=0.34485805, Q_min/phi=1.72429024, KKT_res=1.65e-16
+(CF-1d) phi=0.100: Q(Btilde)=0.19372917, Q_min=0.19209037, Q_min/phi=1.92090372, KKT_res=1.41e-16
+(CF-1d) phi=0.050: Q(Btilde)=0.09921029, Q_min=0.09879711, Q_min/phi=1.97594219, KKT_res=4.66e-17
+(CF-1d) phi=0.025: Q(Btilde)=0.04990110, Q_min=0.04979737, Q_min/phi=1.99189484, KKT_res=2.47e-16
+(CF-1e) 2D integrated pinned stiffness at b= 0.5: H_int=0.00121674, H_int/b=0.00243349 (classical Q_min_2D=0.33305612)
+(CF-1e) 2D integrated pinned stiffness at b= 1.0: H_int=0.01715404, H_int/b=0.01715404 (classical Q_min_2D=0.33305612)
+(CF-1e) 2D integrated pinned stiffness at b= 2.0: H_int=0.16976023, H_int/b=0.08488011 (classical Q_min_2D=0.33305612)
+(CF-1e) 2D integrated pinned stiffness at b= 5.0: H_int=1.11625358, H_int/b=0.22325072 (classical Q_min_2D=0.33305612)
+(CF-1e) 2D integrated pinned stiffness at b=20.0: H_int=6.11314173, H_int/b=0.30565709 (classical Q_min_2D=0.33305612)
+CF-1 VERDICT: FAIL
+
+=== CF-2: Single-Plaquette Rank-1 Frame Quadratic Upper Bound (C_fr = 9) ===
+(CF-2a) max(A''_p - bound) across 1,150 rough/adversarial tests = -8.505e+00, max observed C_fr needed at dtheta=0 = 0.0313 (bound=9.0)
+(CF-2b) delta=1e-01: A''_p=8.673617e-19, |A''_p|/delta^2=0.000000, bound=2.870413e+00
+(CF-2b) delta=1e-02: A''_p=1.016440e-20, |A''_p|/delta^2=0.000000, bound=2.879904e-02
+(CF-2b) delta=1e-03: A''_p=1.058791e-22, |A''_p|/delta^2=0.000000, bound=2.879999e-04
+(CF-2b) delta=1e-04: A''_p=-0.000000e+00, |A''_p|/delta^2=0.000000, bound=2.880000e-06
+CF-2 VERDICT: PASS
+
+=== CF-3: 64-Twist Pfaffian Algebra, Z_2 Separation, and Aspect-512 vs Aspect-1 Guide ===
+(CF-3a) 64-twist Pfaffian diagonal selection across all 4 frames: True
+(CF-3b) Flat 4D Z_2 (D=3): Phi_2 = 31.191623 (> 0.01), Phi_{kappa,2} = 0.000000 (<= 0.01)
+(CF-3c) Massive free scalar at mr=10: Phi_2 = Phi_{kappa,2} = 7.111445e-03 (<= 0.01), whereas log(1 + theta(r/512; r^3)) = 2253582.49 (>> log(1.5)=0.4055)
+        Aspect-512 log(1 + theta(r/512; r^3)) at mr=10000: 0.0017, at mr=12000: 0.0000
+CF-3 VERDICT: FAIL
+
+OVERALL FALSIFIER SUMMARY: CF-1=False, CF-2=True, CF-3=False

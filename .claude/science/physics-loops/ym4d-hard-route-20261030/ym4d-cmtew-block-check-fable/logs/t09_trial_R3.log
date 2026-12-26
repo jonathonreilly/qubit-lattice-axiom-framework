@@ -1,0 +1,12 @@
+patch cells 129 exterior 192 unknowns 41796 nnz 668940 build secs 0.0
+  rep 0 type 0 weight 16 secs 0.1
+  rep 8 type 17 weight 4 secs 0.7
+  rep 16 type 59 weight 4 secs 1.4
+  rep 24 type 119 weight 8 secs 2.0
+  rep 32 type 185 weight 4 secs 2.7
+R = 3
+own trial:  T = -0.601220432  N = 1.344505818  N_I = 13.257001957  E_F = 5.291575e-02  E_I = 2.621483e-01  E_A = 8.269386e-05
+submission: T = -0.602491756  N = 1.454250330  N_I = 13.795902973  E_F = 1.087516e-03  E_I = 5.147746e-03  E_A = 2.332920e-06
+trace price: Re<tr C'A> in [-0.666404, -0.536037]  (half-width 6.518e-02)
+quadratic price: |C'F|^2/4 <= 4.796117   (lower trial value N/4 = 0.336126)
+float upper endpoint for J_ell: 4.071463 ; for J_perp: 4.067750 ; for J: 3.821079

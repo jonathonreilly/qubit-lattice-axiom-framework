@@ -1,0 +1,8 @@
+Starting AuxBudget
+Free 65%; load 2.87 2.58 2.45
+7cbff360b8f09a5091f94ee72d7c46bc6b1d7d74d1b5649753345a2a9367a243  AuxBudget.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.AuxBudget.attachments' does not depend on any axioms
+'R2456.AuxBudget.changePrice' does not depend on any axioms
+'R2456.AuxBudget.slabCosts' does not depend on any axioms
+Finished AuxBudget

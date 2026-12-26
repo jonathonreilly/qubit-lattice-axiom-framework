@@ -1,0 +1,7 @@
+beta=  1.0 gap per fine step -log rho1=5.8266  m=4: C=2.332e-13 log(1+S)=5.705e-21  m=8: C=2.555e-15 log(1+S)=3.255e-41  m=12: C=4.250e-15 log(1+S)=1.857e-61
+beta=  2.0 gap per fine step -log rho1=3.8207  m=4: C=2.546e-08 log(1+S)=5.314e-14  m=8: C=1.665e-16 log(1+S)=2.824e-27  m=12: C=1.665e-15 log(1+S)=1.501e-40
+beta=  4.0 gap per fine step -log rho1=3.2412  m=4: C=3.160e-06 log(1+S)=5.482e-12  m=8: C=8.882e-16 log(1+S)=3.005e-23  m=12: C=7.105e-15 log(1+S)=1.647e-34
+beta=  8.0 gap per fine step -log rho1=3.3990  m=4: C=4.300e-06 log(1+S)=1.551e-12  m=8: C=1.776e-15 log(1+S)=2.406e-24  m=12: C=3.553e-15 log(1+S)=3.731e-36
+beta= 16.0 gap per fine step -log rho1=3.4677  m=4: C=4.436e-06 log(1+S)=8.953e-13  m=8: C=-3.553e-15 log(1+S)=8.015e-25  m=12: C=-7.105e-15 log(1+S)=7.175e-37
+beta= 32.0 gap per fine step -log rho1=3.4977  m=4: C=4.475e-06 log(1+S)=7.041e-13  m=8: C=2.842e-14 log(1+S)=4.957e-25  m=12: C=4.263e-14 log(1+S)=3.490e-37
+beta= 64.0 gap per fine step -log rho1=3.5119  m=4: C=4.490e-06 log(1+S)=6.288e-13  m=8: C=0.000e+00 log(1+S)=3.953e-25  m=12: C=0.000e+00 log(1+S)=2.486e-37

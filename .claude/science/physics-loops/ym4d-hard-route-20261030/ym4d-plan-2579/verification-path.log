@@ -1,0 +1,17 @@
+W 270 words, body matches
+0 390 words, body matches
+L 406 words, body matches
+U 336 words, body matches
+C 214 words, body matches
+N 96 words, body matches
+R 196 words, body matches
+W01 9 theorems, source, preflight, exit and receipt match
+Pow01 7 theorems, source, preflight, exit and receipt match
+Traceback (most recent call last):
+  File "(SSD)/Mac Storage/Work/Codex/ym4d/astra-plan-2579/ym4d-plan-2579/package.py", line 68, in <module>
+    length[f]=sum(1 for x in f.open())
+                             ^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '_releases/OpenAI-YM-20261104/lean/YangMills/W.lean'

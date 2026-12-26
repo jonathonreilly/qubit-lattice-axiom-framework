@@ -1,0 +1,14 @@
+(8) commutator                                   True
+AB-BA = 2 a x b                                  True
+(13a) D=(axb).ImW                                True
+(13b) D(A,B,AB)=|axb|^2                          True
+(13c) sum = 2 h phi(V)                           True
+Im(AB)                                           True
+Im(W^2)=2 phi(W) Im W                            True
+square probe                                     True
+(29) dot probe                                   True
+(32a) S = 8[(axb).(cxd)-(axd).(bxc)]             True
+(32b) S(a,c;b,d)-S(a,d;b,c) = 24 (axb).(cxd)     True
+(32b) ratio at an integer point                  24
+det D_v = det(a1,a2,a3)^2                        True
+even average                                     True

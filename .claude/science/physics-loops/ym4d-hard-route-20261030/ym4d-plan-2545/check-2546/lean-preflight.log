@@ -1,0 +1,15 @@
+CheckA: no other lean process; free memory 65%
+exit 0
+CheckA output identical to lean-A.log
+CheckB: no other lean process; free memory 65%
+exit 0
+CheckB output identical to lean-B.log
+CheckC: no other lean process; free memory 65%
+exit 0
+CheckC output identical to lean-C.log
+CheckD: no other lean process; free memory 65%
+exit 0
+CheckD output identical to lean-D.log
+CheckE: no other lean process; free memory 65%
+exit 0
+CheckE output identical to lean-E.log

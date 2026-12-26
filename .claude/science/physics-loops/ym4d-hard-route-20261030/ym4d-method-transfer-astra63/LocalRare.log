@@ -1,0 +1,8 @@
+Free 65%; load 1.81 2.09 2.00
+686f5b2a5ce6d9afaa2d9c3d84bf73a842c9cc29e70a82f20e8b42b4f70125ba  LocalRare.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.LocalRare.density' does not depend on any axioms
+'R2456.LocalRare.positive' does not depend on any axioms
+'R2456.LocalRare.shell' does not depend on any axioms
+'R2456.LocalRare.balance' does not depend on any axioms
+'R2456.LocalRare.directions' does not depend on any axioms

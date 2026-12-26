@@ -1,0 +1,132 @@
+'Margin.fromPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+Margin.lean:27:37: error: `grind` failed
+case grind
+r s c d p zeta : Rat
+hr : 0 ≤ r
+hz : 0 ≤ zeta
+hu : r ^ 2 + s ^ 2 = 1
+hv : c ^ 2 + d ^ 2 = 1
+overlap : p ≤ (r * c + s * d) ^ 2
+margin : 1 + zeta ≤ p + c ^ 2
+hs : 2 * (r + 1 - c ^ 2 - (r * c + s * d) ^ 2) = r * ((r - (c ^ 2 - d ^ 2)) ^ 2 + (s - 2 * c * d) ^ 2)
+h : ¬0 ≤ (r - (c ^ 2 - d ^ 2)) ^ 2
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] 0 ≤ r
+    [prop] 0 ≤ zeta
+    [prop] r ^ 2 + s ^ 2 = 1
+    [prop] c ^ 2 + d ^ 2 = 1
+    [prop] p ≤ (r * c + s * d) ^ 2
+    [prop] 1 + zeta ≤ p + c ^ 2
+    [prop] 2 * (r + 1 - c ^ 2 - (r * c + s * d) ^ 2) = r * ((r - (c ^ 2 - d ^ 2)) ^ 2 + (s - 2 * c * d) ^ 2)
+    [prop] ¬0 ≤ (r - (c ^ 2 - d ^ 2)) ^ 2
+  [eqc] True propositions
+    [prop] p ≤ (r * c + s * d) ^ 2
+    [prop] 0 ≤ r
+    [prop] 0 ≤ zeta
+    [prop] 1 + zeta ≤ p + c ^ 2
+  [eqc] False propositions
+    [prop] 0 ≤ (r - (c ^ 2 - d ^ 2)) ^ 2
+  [eqc] Equivalence classes
+    [eqc] {1, r ^ 2 + s ^ 2, c ^ 2 + d ^ 2}
+    [eqc] {r * ((r - (c ^ 2 - d ^ 2)) ^ 2 + (s - 2 * c * d) ^ 2), 2 * (r + 1 - c ^ 2 - (r * c + s * d) ^ 2)}
+  [ematch] E-matching patterns
+    [thm] Nat.pow_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+  [linarith] Linarith assignment for `Rat`
+    [assign] r := 1
+    [assign] s := 0
+    [assign] c := 4
+    [assign] d := 5
+    [assign] p := 2
+    [assign] zeta := 1
+    [assign] 「r ^ 2」 := 0
+    [assign] 「r ^ 3」 := 0
+    [assign] 「s ^ 2」 := 1
+    [assign] 「c ^ 2」 := 0
+    [assign] 「c ^ 4」 := 0
+    [assign] 「d ^ 2」 := 1
+    [assign] 「d ^ 4」 := 0
+    [assign] 「(r * c + s * d) ^ 2」 := 31
+    [assign] 「(r - (c ^ 2 - d ^ 2)) ^ 2」 := 54
+    [assign] 「(s - 2 * c * d) ^ 2」 := 56
+  [ring] Ring `Rat`
+    [basis] Basis
+      [_] r ^ 2 + s ^ 2 + -1 = 0
+      [_] c ^ 2 + d ^ 2 + -1 = 0
+Margin.lean:28:33: error: `grind` failed
+case grind
+r s c d p zeta : Rat
+hr : 0 ≤ r
+hz : 0 ≤ zeta
+hu : r ^ 2 + s ^ 2 = 1
+hv : c ^ 2 + d ^ 2 = 1
+overlap : p ≤ (r * c + s * d) ^ 2
+margin : 1 + zeta ≤ p + c ^ 2
+hs : 2 * (r + 1 - c ^ 2 - (r * c + s * d) ^ 2) = r * ((r - (c ^ 2 - d ^ 2)) ^ 2 + (s - 2 * c * d) ^ 2)
+a : 0 ≤ (r - (c ^ 2 - d ^ 2)) ^ 2
+h : ¬0 ≤ (s - 2 * c * d) ^ 2
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] 0 ≤ r
+    [prop] 0 ≤ zeta
+    [prop] r ^ 2 + s ^ 2 = 1
+    [prop] c ^ 2 + d ^ 2 = 1
+    [prop] p ≤ (r * c + s * d) ^ 2
+    [prop] 1 + zeta ≤ p + c ^ 2
+    [prop] 2 * (r + 1 - c ^ 2 - (r * c + s * d) ^ 2) = r * ((r - (c ^ 2 - d ^ 2)) ^ 2 + (s - 2 * c * d) ^ 2)
+    [prop] 0 ≤ (r - (c ^ 2 - d ^ 2)) ^ 2
+    [prop] ¬0 ≤ (s - 2 * c * d) ^ 2
+  [eqc] True propositions
+    [prop] p ≤ (r * c + s * d) ^ 2
+    [prop] 0 ≤ r
+    [prop] 0 ≤ zeta
+    [prop] 0 ≤ (r - (c ^ 2 - d ^ 2)) ^ 2
+    [prop] 1 + zeta ≤ p + c ^ 2
+  [eqc] False propositions
+    [prop] 0 ≤ (s - 2 * c * d) ^ 2
+  [eqc] Equivalence classes
+    [eqc] {1, r ^ 2 + s ^ 2, c ^ 2 + d ^ 2}
+    [eqc] {r * ((r - (c ^ 2 - d ^ 2)) ^ 2 + (s - 2 * c * d) ^ 2), 2 * (r + 1 - c ^ 2 - (r * c + s * d) ^ 2)}
+  [ematch] E-matching patterns
+    [thm] Nat.pow_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+  [linarith] Linarith assignment for `Rat`
+    [assign] r := 1
+    [assign] s := 0
+    [assign] c := 4
+    [assign] d := 5
+    [assign] p := 2
+    [assign] zeta := 1
+    [assign] 「r ^ 2」 := 0
+    [assign] 「r ^ 3」 := 0
+    [assign] 「s ^ 2」 := 1
+    [assign] 「c ^ 2」 := 0
+    [assign] 「c ^ 4」 := 0
+    [assign] 「d ^ 2」 := 1
+    [assign] 「d ^ 4」 := 0
+    [assign] 「(r * c + s * d) ^ 2」 := 31
+    [assign] 「(r - (c ^ 2 - d ^ 2)) ^ 2」 := 54
+    [assign] 「(s - 2 * c * d) ^ 2」 := 56
+  [ring] Ring `Rat`
+    [basis] Basis
+      [_] r ^ 2 + s ^ 2 + -1 = 0
+      [_] c ^ 2 + d ^ 2 + -1 = 0
+Margin.lean:32:28: error(lean.unknownIdentifier): Unknown constant `Rat.sub_nonneg.mpr`
+Margin.lean:24:20: error: unsolved goals
+r s c d p zeta : Rat
+hr : 0 ≤ r
+hz : 0 ≤ zeta
+hu : r ^ 2 + s ^ 2 = 1
+hv : c ^ 2 + d ^ 2 = 1
+overlap : p ≤ (r * c + s * d) ^ 2
+margin : 1 + zeta ≤ p + c ^ 2
+hs : 2 * (r + 1 - c ^ 2 - (r * c + s * d) ^ 2) = r * ((r - (c ^ 2 - d ^ 2)) ^ 2 + (s - 2 * c * d) ^ 2)
+a : 0 ≤ (r - (c ^ 2 - d ^ 2)) ^ 2
+b : 0 ≤ (s - 2 * c * d) ^ 2
+h : 0 ≤ 2 * (r + 1 - c ^ 2 - (r * c + s * d) ^ 2)
+hzr : zeta ≤ r
+⊢ zeta ^ 2 ≤ r ^ 2
+'Margin.toFraction' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

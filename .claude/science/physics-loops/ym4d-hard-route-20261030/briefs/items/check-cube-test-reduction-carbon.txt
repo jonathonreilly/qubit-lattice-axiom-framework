@@ -1,0 +1,25 @@
+CHECK A CLAIMED REDUCTION OF THE YANG-MILLS MASS GAP TO ONE CUBE TEST (FINISH row 2468)
+
+Decisive outcome first. Write check.md in this folder. Its last line is
+RESULT: Theorem 1204 <HOLDS | HOLDS AFTER CORRECTION | GAP | FALSE>; Theorem 1207 <...>; the first failing or unproved step; what (2567) would give if true.
+
+What to check. build.md in this folder (frozen, SHA-256 in SHA256SUMS, 45,140 lines) is a working draft by another AI run (FINISH row 2453; its brief is source-run-BRIEF.txt, its plan plan.md, its own summary CHECKPOINT.md). Nobody else has checked it. Near line 39800 it claims:
+- Theorem 1204 (ordinary four-dimensional criterion): under the matched construction hypotheses of Theorem 1153 there are absolute constants C_4 >= 1, eps_* > 0 such that the cube test (2567),
+      Z(s/8; s^3)^2 / Z(s/4; s^3) - Z(s/8; s^3) Z(s/4; s^3) / Z(3s/8; s^3) <= eps   for all s >= s_0,   0 < eps <= eps_*,
+  gives a theory with the conclusions of Theorem 1153 and the mass bound (2566).
+- Theorem 1207 (section 712): (2567) at the samples s = s_0 2^{j/N} suffices.
+Z(t; L^3) are the limiting partition sums on the torus of time length t and spatial cube L^3 (definitions near lines 7024 and 7269; sections 225-226 and 672).
+
+Check, line by line:
+1. Theorems 1204 and 1207, and everything they use: Theorem 1153 and its hypotheses, Theorem 1147, Corollary 1199, Lemmas 1201 and 1206, (2555)-(2566), the limits of section 672, the definitions of Z. Follow each cited input back as far as needed to judge it. For each result give HOLDS, HOLDS AFTER CORRECTION (give the correction), GAP (the exact unproved step) or FALSE (the failing step or a counterexample).
+2. Say exactly what the "matched construction hypotheses" are, and whether each is proved in the draft, cited from a named source, or assumed.
+3. Say whether (2567), if true, gives the Jaffe-Witten statement (existence of four-dimensional SU(2) Yang-Mills satisfying the Wightman or Osterwalder-Schrader axioms, with a positive mass gap) or something weaker, and what is missing between them.
+4. Test the reduction on simple theories where Z(t; L^3) is known (for example a free massive field, a free massless field, a finite-dimensional system): is (2567) true or false there, and does the theorem's conclusion match? A worked example that contradicts the theorem is a decisive result.
+
+Rules.
+- Try to break the reduction, not to confirm it. A clear negative is as useful as a confirmation. Do not reward length.
+- Do not take the draft's PROVED labels on trust.
+- No numerics as proof steps; a small exact computation is fine if you show it.
+- Read only files in this folder and public sources (the draft cites https://github.com/yang-mills-group/OpenAI-YM-20261104 at commit c1bb5a5566b2bad9d593980d470439f815895317; read it on the web if needed, do not build it).
+- Label every claim PROVED (complete argument written here), CHECKED (re-derived step), or CITED (taken from the draft or a source without re-proof).
+- Write check.md as you go: create it with a header on your first action and add to it after each step, so a stopped run leaves a usable partial file. Its first line is one provenance line (model, "not an audit"). Scratch work goes in scratch/.

@@ -1,0 +1,36 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'Check2527.nullCoeff' does not depend on any axioms
+'Check2527.boostEigen' does not depend on any axioms
+'Check2527.boostLabels' does not depend on any axioms
+'Check2527.recursionsAgree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2527.boundOneExponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2527.gainOverPlan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2527.boundTenExponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2527.levelTwo' does not depend on any axioms
+'Check2527.holderThreshold' does not depend on any axioms
+'Check2527.sobolevOrders' does not depend on any axioms
+'Check2527.collarTaylor' does not depend on any axioms
+'Check2527.windowEq' does not depend on any axioms
+'Check2527.windowLt' does not depend on any axioms
+'Check2527.rescaleBound' does not depend on any axioms
+'Check2527.quarterReserve' does not depend on any axioms
+'Check2527.singleReadingIndex' does not depend on any axioms
+'Check2527.plateauMargin' depends on axioms: [propext]
+'Check2527.timeBookkeeping' does not depend on any axioms
+'Check2527.consumerWeaker' does not depend on any axioms
+'Check2527.statedNumbers' does not depend on any axioms
+'Check2527.replicaBasis' does not depend on any axioms
+Check2527.lean:222:33: warning: This simp argument is unused:
+  Int.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.sub_eq_add_neg, Int.add_comm, Int.add_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Check2527.replicaGeneral' depends on axioms: [propext]
+Check2527.lean:228:41: error(lean.unknownIdentifier): Unknown constant `Int.sub_add_sub_cancel`
+'Check2527.covarianceExpansion' depends on axioms: [propext, sorryAx]
+'Check2527.stapleChange' does not depend on any axioms
+'Check2527.dimensions' does not depend on any axioms
+'Check2527.orderings' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=1

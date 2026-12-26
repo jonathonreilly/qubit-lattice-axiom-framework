@@ -1,0 +1,14 @@
+W 270 words, body matches
+0 390 words, body matches
+L 406 words, body matches
+U 336 words, body matches
+C 214 words, body matches
+N 96 words, body matches
+R 196 words, body matches
+W01 9 theorems, source, preflight, exit and receipt match
+Pow01 7 theorems, source, preflight, exit and receipt match
+37 named staged files with numeric references checked for existence and range
+contract pin matches GOAL
+sources.sha256 45 files
+handoff.sha256 26 files
+Package checks passed. No verdict on the mathematics.

@@ -1,0 +1,64 @@
+Probe: check of rows 2244 and 2256 (an order-g^0 obstruction for product references in the open-cell route)
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+This probe checks two notes that, if they hold, end one proof style of one route to the gap. Check
+them line by line. Where you can, re-derive a step by a different route.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/. Unless
+this brief says otherwise, no second model has checked a result cited here. Check what you use against
+the primary file.
+
+CONTEXT (enough to read the notes)
+
+- The open-cell Schatten route ("form L") is defined in rows 2045, 2069 and 2073
+  (library/gap-crux-sketch-astra62.md and the notes those rows name). It asks that the cells of a
+  frame-loop presentation of the Wilson measure, relative to a reference, lie in the ball
+  ||f - 1||_16 <= eps* = 1/(100(D+1)) at every shell.
+- Both notes below claim that no product reference (including running-coupling or dressed product
+  references) can do this, because of a correlation that is already present at order g^0 (tree
+  level). Both leave one Wilson input open: (CV), a lower bound on a lattice-scale covariance along the
+  cutoffs used.
+- Both notes are by the same model (Claude Opus). Neither has had a reader from another provider.
+
+THE OBJECTS OF THE CHECK
+
+A. Row 2244, library/cmteh-dressedshell-opus.md (149 lines). The two-register test (A), (B) in §4
+   (L51-72); its value for the stacked pair in §5 (L73-96): a Gaussian correlation kappa_T >= 2/81
+   gives max ||D_{x,R}|| >= 1.7e-3 > 2 eps*; consequences and scope in §6-§7 (L97-121); what remains in
+   §8 (L122-125); the Lean replay in §9.
+B. Row 2256, library/cmteh-windowtool-opus.md (381 lines). The class C and its quantities (§2,
+   L83-117); Lemma 1, the decorrelation inequality (§3, L118-165); Proposition 2, the tree-level
+   cross-shell correlation kappa >= 1/(4 sqrt 3) with test value >= sqrt 3 / 128 (§4, L166-225); the
+   verdict on (G) and the statement of (CV) (§5, L226-280); the tests T1-T4 (§7); the claim that U(1)
+   and 5D fail at the same leaf.
+
+THE TASK
+
+1. For each numbered lemma, proposition and displayed inequality in A and B, give a verdict: HOLDS,
+   HOLDS WITH CORRECTION (state it), FAILS (give the reason and, if possible, a counterexample), or NOT
+   CHECKED (say why). Recompute every constant.
+2. Say whether A and B prove the same statement. If they differ in scope (which references, which
+   presentation, which shells), state the union of what they prove.
+3. Say exactly which class of references the obstruction covers. Name any reference that is not a
+   product and is not covered (for example one with lattice-scale correlations between shells).
+4. (CV): state it, say whether it follows from known perturbation theory for the Wilson measure at the
+   calibrated couplings, and whether a proof is within reach. You need not prove it.
+
+Rules. One check of these proofs; do not review other reviews. A finite example or floating-point
+computation is a guide, never a verdict. If an item depends on an earlier item that FAILS, say so and
+check it conditionally.
+
+DELIVERABLE
+
+A note with one table row per claim (lines checked, verdict, label, correction), answers to 2-4, and a
+RESULT line that says whether the order-g^0 obstruction holds, for which class of references, and given
+which inputs.
+
+HOW THE RESULT WILL BE USED
+
+If the obstruction holds, the team records a K3 kill (one proof style fails, the target stays open) for
+product references in form L. A repair round with new lattice-scale variables may follow on a model of
+another provider. If the obstruction fails, form L is re-briefed with the corrected statement.

@@ -1,0 +1,41 @@
+'WilsonLower.jet_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonLower.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonLower.residual_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonLower.boost_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lower.lean:29:44: warning: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'WilsonLower.dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonLower.taper_slack' depends on axioms: [propext, Quot.sound]
+'WilsonLower.mass_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonLower.adaptive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lower.lean:48:8: error: Function expected at
+  le_total
+but this term has type
+  ?m.51 ≤ ?m.52 ∨ ?m.52 ≤ ?m.51
+
+Note: Expected a function because this term is being applied to the argument
+  0
+Lower.lean:48:2: error: Tactic `cases` failed: major premise type is not an inductive type
+  ?m.54
+
+Explanation: the `cases` tactic is for constructor-based reasoning as well as for applying custom cases principles with a 'using' clause or a registered '@[cases_eliminator]' theorem. The above type neither is an inductive type nor has a registered theorem.
+
+q p a e : Rat
+he : 0 ≤ e
+ha : p - e ≤ a
+x✝ : ?m.54
+⊢ q ≤ a + max 0 (q - p) + e ∧ (p ≥ q → 2 * a < q → q < 2 * e)
+'WilsonLower.deficit' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'WilsonLower.reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonLower.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonLower.plaquette' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonLower.cut_counts' does not depend on any axioms
+'WilsonLower.tree_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonLower.rotor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonLower.weak_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonLower.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonLower.incoming' depends on axioms: [propext, Classical.choice, Quot.sound]

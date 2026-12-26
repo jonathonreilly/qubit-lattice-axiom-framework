@@ -1,0 +1,30 @@
+massless scalar: W(E)=w E^4, w=0.000436989 ;  8! w^2 = 0.00769949, 12/(16 pi^4) = 0.00769949 (Wick)
+one-particle bound N(E) >= 0.00365611 E^4 , ratio to w: 8.367
+Maxwell: t^8 S = 0.020532, w = 0.0007136 ; three free gluons: t^8 S = 0.0615959
+
+upper bound on any admissible eps_L from the gapless free theories (V must fail):  w (4/(L-4))^4/(L/(L-4))^L
+  L= 5 scalar 3.58e-05  Maxwell 5.846e-05
+  L= 6 scalar 9.591e-06  Maxwell 1.566e-05
+  L= 8 scalar 1.707e-06  Maxwell 2.788e-06
+  L=12 scalar 2.105e-07  Maxwell 3.437e-07
+
+massive scalar m=1:  q(R)=R^4 sup W/(1+RE)^L ; the theorem says q(R) <= eps_L is possible only for R >= 1/(2m)
+  L=5 mR=0.001,.01,.1,.25,.5,1,2,5,10,30 : 3.58e-05 3.58e-05 3.56e-05 3.46e-05 3.2e-05 2.65e-05 1.89e-05 9.84e-06 5.43e-06 1.94e-06
+  L=6 mR=0.001,.01,.1,.25,.5,1,2,5,10,30 : 9.59e-06 9.59e-06 9.38e-06 8.5e-06 6.67e-06 4.04e-06 1.82e-06 4.47e-07 1.31e-07 1.62e-08
+  L=8 mR=0.001,.01,.1,.25,.5,1,2,5,10,30 : 1.71e-06 1.71e-06 1.57e-06 1.13e-06 5.76e-07 1.7e-07 2.89e-08 1.51e-09 1.22e-10 1.81e-12
+
+lower bound for C_L in Lemma 6 from the one-particle block, massive scalar m=1:  sup N1/(1+RE)^L : sup W/(1+RE)^L
+  L= 5 mR=.001,.1,1,10,100 : 8.367 8.404 10.22 15.69 17.22
+  L= 6 mR=.001,.1,1,10,100 : 8.367 8.513 14.19 30.13 34.82
+  L= 8 mR=.001,.1,1,10,100 : 8.367 8.93 29.81 110.7 140.1
+  L=10 mR=.001,.1,1,10,100 : 8.367 9.593 65 405.2 559.4
+  L=12 mR=.001,.1,1,10,100 : 8.367 10.5 143.6 1480 2226
+
+S(t) for the massive scalar: t^8 S(t) (Corollary 2)
+  mt=0.05  t^8 S = 0.0076931
+  mt=0.5   t^8 S = 0.0071088
+  mt=1     t^8 S = 0.0057094
+  mt=2     t^8 S = 0.0027119
+  mt=4     t^8 S = 0.00029194
+  mt=8     t^8 S = 8.761e-07
+  mt=16    t^8 S = 1.1555e-12

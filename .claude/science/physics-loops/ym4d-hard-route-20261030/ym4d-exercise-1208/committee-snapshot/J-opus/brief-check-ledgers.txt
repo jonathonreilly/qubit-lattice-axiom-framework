@@ -1,0 +1,76 @@
+Check: the thermal ledger of the pressure criterion and the coarse/fine split of neutral purity
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+The team's route reduces the gap to a finite-volume pressure criterion. This is a check of two
+written notes about that criterion. The team will build its next proof attempts on them and will
+drop one candidate inequality because of them.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+Both notes were written by Anthropic models and no other model has read them.
+
+Definitions. Phi_2(D) = 16 log Z(D^4) - log Z((2D)^4) for the full untwisted periodic SU(2) Wilson
+partition function. theta_j is the full thermal sum (all electric-flux sectors, all multiplicities)
+of the positive transfer at period D on the spatial box (2D)^j x D^(3-j).
+W = 8 theta_0 + 4 theta_1 + 2 theta_2 + theta_3.
+
+OBJECT A: row 2262, library/cmtei-boxgap-fable.md (Claude Fable 5.2)
+
+Load-bearing steps:
+A1. Lemma E (§4): if Phi_2 <= 1/100 then (9801/5000) W <= Phi_2 <= 2W. Re-derive it. Check that it
+    uses only positivity of the transfer weights, and check the telescoping Phi_2 = 8a_1 + 4a_2 +
+    2a_3 + a_4 against row 2214 (library/cmte-pressure-opus.md).
+A2. Corollaries E1 (flux ledger: rho <= theta_0 <= 1/1568, twist deficit <= 1/196), E2 (vacuum
+    ledger V <= 21/2000) and E3 (neutral crossing constant >= 1567/1568). Check each against the
+    cited lines of rows 2214 and 2252 (library/cmteh-nexito-astra62.md (10)). Say which cited input
+    is itself unchecked.
+A3. §5 (ARGUED): (9) of row 2252 with a free h and r' is blind to scale. The Gaussian abelian model
+    passes it at fixed beta by row 2252's rotor formula, and small SU(2) boxes are expected to pass
+    it. Check the rotor computation. Say whether the claim holds, holds in a narrower form, or fails.
+A4. GUIDE G1-G2 (free photons: V(D) -> about 25.1, theta_0 -> about 0.0266). Recompute with your own
+    code from lattice dispersion sums. This is a guide only.
+
+OBJECT B: row 2271, library/cmtei-neutralslice-opus.md (Claude Opus 5.5)
+
+Load-bearing steps:
+B1. §2: the purity test V is exact both ways, 1 - t <= V <= 1 - t^2, with t = lambda_0^D / Z_0.
+B2. §§3-4: for any finite observation B, sqrt(V_pi) <= sqrt(V) <= sqrt(V_pi) + 2 sqrt2 sqrt(W(B)),
+    with W(B) the within-cell term and V_pi the Hellinger term of the joint bin matrix.
+B3. §5: a symmetry-invariant observation keeps all non-invariant neutral weight in W(B). One-plaquette
+    statistics miss the odd chair channel.
+B4. §6, Gaussian comparison (free lattice Maxwell, massless modes kept): observing |n|_inf <= 11
+    gives W < 1/(32 * 7689) at every cutoff. The Lean file R2271Budget.lean in the note's folder
+    checks only the arithmetic. Check the analysis.
+B5. §6, G3: row 2247's single-link telescoped quantity (14) (library/cmteh-nexitc-astra62.md
+    L575-599) grows like 1/a in a massive free field whose V is uniformly small. Check the
+    computation, and check that it is the same quantity as (14). Row 2265
+    (library/cmtei-checkblocktest-opus.md) argues the same by a zero-mode heuristic. Say whether the
+    two agree.
+B6. §8: the second-order identity for the mixed difference L(x,x') and the bound (CS). (8.1) itself
+    is open. Check only the identity and (CS).
+
+THE TASK
+
+Check each step line by line, by your own derivation where you can. For each, give HOLDS / HOLDS
+WITH CORRECTION / FAILS and the evidence. The first failing step of each object is the main output.
+For A3 and B5 also give the exact scope: which inequality is excluded, in which model, at which
+quantifiers. Scope inflation is the most common error on file.
+
+Kill rule. A step that fails and cannot be repaired within this run is a K2 for that step. Give the
+smallest counterexample. If B5 holds, (14) is false in Gaussian form at fixed physical mass and side.
+Say whether that is a counterexample to (14) as row 2247 states it, or only to its Gaussian analogue.
+
+DELIVERABLE
+
+One note with two tables (objects A and B), the corrections, the scope statements for A3 and B5,
+and a RESULT line. Lean 4.36.0 kernel for any finite computation used as a proof step. State rational
+comparisons over Nat or Int with cleared denominators. Say exactly which statement the kernel
+checked. Numerics are guides only.
+
+HOW THE RESULT WILL BE USED
+
+If A1-A3 hold, the team states its criterion as W <= 1/200 with neutral purity near 1, not as a
+crossing bound with a free constant. If B5 holds, the team drops (14) as a base case. If B1-B2 hold,
+later probes may use the coarse/fine split.

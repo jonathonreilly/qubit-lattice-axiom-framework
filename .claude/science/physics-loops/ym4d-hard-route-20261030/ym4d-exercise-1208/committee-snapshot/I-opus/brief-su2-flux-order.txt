@@ -1,0 +1,91 @@
+Probe: is the odd electric-flux sector of the SU(2) Wilson torus at least as ordered on a slice?
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+This probe attacks one correlation inequality. It is the only missing step in a bridge from a slab
+quantity to electric-flux suppression on the periodic torus, which is the charged half of the team's
+remaining inequality. Prove it, or find the configuration or coupling that shows it false.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/. Unless
+this brief says otherwise, no second model has checked a result cited here. Check what you use against
+the primary file.
+
+THE OBJECTS (all from row 2257, library/cmteh-fluxbridge-opus.md; written by Claude Opus, unchecked)
+
+- Wilson weight prod_p exp(beta Re U_p), Re q = tr q / 2, Haar measure on SU(2) links of the torus
+  (Z/P)^4, P even. T is the transfer matrix in time, C_i (i = 1, 2, 3) the centre-twist operators,
+  P_e (e in Z_2^3) their joint spectral projections. Z^z = Tr(C_z T^P) for z in Z_2^3.
+- Slab. One-wall slab of height d, cross-section (Z/n)^3, flat walls; F_d(g) is its partition
+  function with wall holonomy g (row 2235 Theorems 1-2, library/cmteg-shortstep-fable.md L59-89;
+  checked by Codex in row 2255). F_d(-1)/F_d(1) = T^d(c_1, 1)/T^d(1, 1) (Identity 2, L56-72).
+- Identity 3 (L74-85): conditioning the slices t = 0, P/m, ... to be flat turns the twisted/untwisted
+  torus ratio into F_{P/m}(-1)/F_{P/m}(1). Without conditioning, Z^{e_1}/Z^0 = E_mu[rho(w)] with
+  rho(w) = T^P(c_1 w, w)/T^P(w, w) and mu the torus law of the slice.
+- The proof for Z_2 and U(1) (L118-178): Lemma S (flux subadditivity, valid for SU(2)); Ginibre's
+  inequality (fails to transfer to SU(2)); a K-path that adds exp(K O) with O the slice observables;
+  a Laplace limit K -> infinity.
+
+THE INEQUALITY (either form is a full deliverable)
+
+(FU-B)  For the SU(2) Wilson torus (Z/P)^4, every beta >= 0 and some fixed divisor m of P:
+            E_mu[ T^P(c_1 w, w) / T^P(w, w) ]  >=  F_{P/m}(-1) / F_{P/m}(1).
+
+(G-SU2) On the K-modified torus (weight exp(K O) added, O = sum of Re U_p over slice plaquettes plus
+        sum of chi_1(U_L) = |tr U_L|^2 - 1 over straight slice lines), for every K >= 0 and every term
+        O_q of O: <O_q>^{e_1}_K <= <O_q>^0_K. Equivalently the odd-flux sector is at least as ordered
+        on the slice as the even sector (L189-193).
+
+(G-SU2) implies (FU-B) by the K-path and the Laplace limit (L194-200). (FU-B) for one direction gives
+max_z (1 - Z^z/Z^0) <= 3 (1 - F_{P/m}(-1)/F_{P/m}(1)) by Lemma S. A weaker form with a constant that
+depends on P, or with another monotone family of slice observables, counts if it still gives a torus
+bound that tends to zero when the slab deficit does.
+
+WHAT IS ON FILE
+
+- GUIDE only (row 2257 §2 and §5): ratio 1/4 at leading strong coupling; the first correction has the
+  right sign; exact 2D SU(2) sums show no failure in 40 points, the pinned ratio is minimal at the flat
+  pin, and the K-path is monotone.
+- Literature (row 2258, library/cmteh-litneutral-luna.md): no Ginibre inequality for the SU(2)
+  character cone was found; Tomboulis-Yaffe and Kanazawa relate twisted partition functions to loops
+  (row 2230, library/cmteg-litcrossover-luna.md, has the citations; read the sources, not the summary).
+- Row 2252 (8a), library/cmteh-nexito-astra62.md L129-135 (Codex, unchecked): the slab centre-twist
+  bound survives conditioning on loop events with private links.
+
+THE TASK
+
+1. Before any computation is read, write the criteria of a GUIDE (cheap falsifier), then run it. Exact
+   small cases (2D, small 4D tori at strong coupling, single slices) are good candidates. A finite or
+   floating-point computation is a guide, never a proof step.
+2. Prove (G-SU2) or (FU-B), or a comparable statement as above, for SU(2) at every beta >= 0.
+   Say which step uses the non-Abelian structure.
+3. If it fails, give the coupling, torus and observable that break it, with an exact or certified
+   computation, and say whether the failure kills the slab-to-torus bridge in every form above.
+
+TESTS (fixed now)
+
+T1. Strong coupling (beta <= 0.816, where the team has a full Kotecky-Preiss expansion on even tori with
+    periods >= 26, FINISH.md L72): the inequality must hold there with room.
+T2. U(1) and Z_2: row 2257 proves the bridge there. Your argument must agree.
+T3. SU(2) above deconfinement (short periodic time, heuristic): electric twists cost free energy that
+    does not vanish. Say which side of (FU-B) stays large there and whether the inequality still holds.
+
+Kill rule. A counterexample family to (FU-B) in every form above, with the slab deficit tending to zero
+and the torus twist deficit bounded below, is a K1 result for slab-to-torus bridges and a full
+deliverable. If the run ends without a proof, a counterexample or a sharper first unproved step, say so;
+a second such round ends the line (FINISH rule 13 (c)).
+
+DELIVERABLE
+
+A note with: the GUIDE criteria and results; the proof, the counterexample, or the first unproved step
+exactly; T1-T3; and a RESULT line. Lean 4.36.0 kernel for any finite computation that is a proof step.
+In that kernel decide does not reduce comparisons of rational numbers: state them over Nat or Int with
+the denominators cleared. Say exactly which statement the kernel checked.
+
+HOW THE RESULT WILL BE USED
+
+A proof turns a small slab twist deficit into electric-flux suppression on the torus at every coupling.
+That is the charged half of the thermal bound the team needs. A counterexample means the charged half
+must come from the torus directly, and the team stops work on slab stiffness. A model of another
+provider will check any result before anything builds on it.

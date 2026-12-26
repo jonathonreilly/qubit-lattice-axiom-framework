@@ -1,0 +1,7 @@
+Free 65%; load 1.85 2.06 2.01
+c243128a85bf9c86f6ee6695477ad877df44f6946e8447d1ec5717472bbaa8d0  LocalEntropy.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.LocalEntropy.massDimensions' does not depend on any axioms
+'R2456.LocalEntropy.powers' does not depend on any axioms
+'R2456.LocalEntropy.tail' does not depend on any axioms
+'R2456.LocalEntropy.scale' does not depend on any axioms

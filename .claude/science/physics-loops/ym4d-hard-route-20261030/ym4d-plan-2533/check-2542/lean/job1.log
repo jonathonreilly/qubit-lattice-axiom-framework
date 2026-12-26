@@ -1,0 +1,56 @@
+Check2542.lean:81:24: warning: Variable name `hR2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hR2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Check2542.lean:131:40: warning: Variable name `he0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Check2542.lean:204:42: warning: Variable name `he` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Check2542.lean:204:55: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Check2542.fLawVariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.bEvolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.spatialVariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.scoreVariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.tentRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.meanAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.orbitVarianceBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.fourBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.elevenStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.tenStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.tenIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.twelveChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.twelveRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.thirteenStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.w1Numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.w1Rearrange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.w1Upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.w1U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.w2Constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.signedAt7l' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.rareKeep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.segmentInZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.inDoubleCone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.bandInStrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.parametersExist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.jldLowerSheet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.rateCosts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.rateMeans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2542.noRepairEarned' does not depend on any axioms
+'Check2542.hAllocationSpent' does not depend on any axioms
+'Check2542.noTwoRoundEnd' does not depend on any axioms
+exit 0

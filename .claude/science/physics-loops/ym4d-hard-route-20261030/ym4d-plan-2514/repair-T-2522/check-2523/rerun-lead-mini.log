@@ -1,0 +1,20 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'Audit2523.pairMoments' does not depend on any axioms
+'Audit2523.pairPolys' does not depend on any axioms
+'Audit2523.densityCheck' does not depend on any axioms
+'Audit2523.betaValues' does not depend on any axioms
+'Audit2523.angularCheck' does not depend on any axioms
+'Audit2523.moments' does not depend on any axioms
+'Audit2523.diagonal' does not depend on any axioms
+'Audit2523.calibrations' does not depend on any axioms
+'Audit2523.powers' does not depend on any axioms
+'Audit2523.uvTransfer' does not depend on any axioms
+'Audit2523.densityWindows' does not depend on any axioms
+'Audit2523.priorMargins' does not depend on any axioms
+'Audit2523.maxwellAxis' does not depend on any axioms
+'Audit2523.weylTerms' does not depend on any axioms
+'Audit2523.consumer' does not depend on any axioms
+'Audit2523.countCheck' does not depend on any axioms
+'Audit2523.constants' does not depend on any axioms
+'Audit2523.noPrice' does not depend on any axioms
+exit=0

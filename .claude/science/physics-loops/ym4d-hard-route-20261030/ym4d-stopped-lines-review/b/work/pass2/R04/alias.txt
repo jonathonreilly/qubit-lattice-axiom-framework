@@ -1,0 +1,13 @@
+S23=library/gap-solve23-astra62.md
+CH=library/cmteu-cut-hulls.md
+KCH=library/cmteu-check-cut-hulls.md
+TRB=ym4d-method-transfer-1214-astra63/transfer.md
+TSB=ym4d-two-slab-b-astra63/solution.md
+RE=library/cmte-pressure-opus.md
+KOF=library/cmtew-crux-fable-5-2-check.md
+SQF=ym4d-exercise-1208/committee-snapshot/U-opus/screen-qf.md
+UX=ym4d-exercise-1208/committee-snapshot/codex-U/index.md
+REG=library/open-registry.md
+RV=../review.md
+CW=library/cmtew-crux-carbon.md
+KCW=library/cmtew-crux-carbon-check.md

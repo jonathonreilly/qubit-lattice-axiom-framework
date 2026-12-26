@@ -1,0 +1,10 @@
+group order 60
+icosahedron points 12 dodecahedron axes 10
+O(3) beta=1.5                    psd=True  2x2 torus: max Z(u)/Z(1) over random non-abelian twists = 0.473900   (0s)
+RP2 beta=3 (10 axes)             psd=True  2x2 torus: max Z(u)/Z(1) over random non-abelian twists = 0.361887   (0s)
+RP2 beta=8 (10 axes)             psd=True  2x2 torus: max Z(u)/Z(1) over random non-abelian twists = 0.100736   (1s)
+O(3) anti beta=-1.5 (not psd)    psd=False  2x2 torus: max Z(u)/Z(1) over random non-abelian twists = 0.745742   (1s)
+RP2 anti beta=-3 (not psd)       psd=False  2x2 torus: max Z(u)/Z(1) over random non-abelian twists = 0.795737   (1s)
+--- chessboard, s=2, cells {0,1,2}^2, random F_k on all 9 spins ---
+N=(2,2): max lhs/rhs = 0.173351 (must be <=1)  1s
+N=(4,2): max lhs/rhs = 0.945272 (must be <=1)  2s

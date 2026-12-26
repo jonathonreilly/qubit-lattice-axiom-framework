@@ -1,0 +1,5 @@
+Free 68%; load 1.45 1.53 1.60
+8023f7cd00642939e6221821d616ed029452bf902fde69eed90e518664bb2a54  MatchedArithmetic2.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.matchedTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.matchedPower' depends on axioms: [propext, Classical.choice, Quot.sound]

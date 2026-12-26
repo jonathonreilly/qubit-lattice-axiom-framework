@@ -1,0 +1,16 @@
+Free 72%; load 1.45 1.68 1.86
+227d0d91ba36c206ae954d3062ce1cd8212f92b14d6f8008cb3d7af32dff8f36  MergeArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.quarter_weights' does not depend on any axioms
+'R2456.merge_areas' does not depend on any axioms
+'R2456.crossing_count' depends on axioms: [propext]
+'R2456.four_sides' depends on axioms: [propext, Quot.sound]
+MergeArithmetic.lean:25:33: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.62 = ?m.62
+but is expected to have type
+  True
+in the application
+  ⟨Nat.mul_assoc 2 2 (d * q), rfl⟩
+'R2456.base_tile_size' depends on axioms: [propext, sorryAx]

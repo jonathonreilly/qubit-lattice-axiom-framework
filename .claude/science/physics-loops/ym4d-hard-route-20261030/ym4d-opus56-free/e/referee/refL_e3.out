@@ -1,0 +1,14 @@
+fold 1/18 <-> s = 0.028587
+time 1, side 2: best cap reached 0.02418, fold 0.04720 = 1/21.19 ; reaches 1/18: False
+time 2, side 4: best cap reached 0.02781, fold 0.05409 = 1/18.49 ; reaches 1/18: False
+time 3, side 6: best cap reached 0.02928, fold 0.05687 = 1/17.58 ; reaches 1/18: True
+time 4, side 8: best cap reached 0.02917, fold 0.05666 = 1/17.65 ; reaches 1/18: True
+time 5, side 10: best cap reached 0.02892, fold 0.05619 = 1/17.80 ; reaches 1/18: True
+time 6, side 12: best cap reached 0.02862, fold 0.05563 = 1/17.98 ; reaches 1/18: True
+time 7, side 14: best cap reached 0.02842, fold 0.05524 = 1/18.10 ; reaches 1/18: False
+(2, 3) best threshold of the scalar method 0.00867
+(3, 4) best threshold of the scalar method 0.00454
+(1, 3) best threshold of the scalar method 0.09312
+(1, 4) best threshold of the scalar method 0.16677
+(4, 6) best threshold of the scalar method 0.00903
+(6, 8) best threshold of the scalar method 0.00447

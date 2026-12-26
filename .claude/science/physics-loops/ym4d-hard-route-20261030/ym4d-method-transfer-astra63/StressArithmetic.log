@@ -1,0 +1,5 @@
+Free 71%; load 1.72 1.56 1.62
+4a61f609ec168da30533f0c8ab0dc29d42b68eaef586ce5aa7a518213fa8e5b6  StressArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.stressShellMargins' does not depend on any axioms
+'R2456.stressTranslations' depends on axioms: [propext, Classical.choice, Quot.sound]

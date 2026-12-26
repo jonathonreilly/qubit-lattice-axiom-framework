@@ -1,0 +1,35 @@
+'Check2511.dilation_cancels' depends on axioms: [propext, Quot.sound]
+'Check2511.dilation_literal' does not depend on any axioms
+'Check2511.x_difference' depends on axioms: [propext, Quot.sound]
+'Check2511.x_next_factor' does not depend on any axioms
+'Check2511.y_cross' depends on axioms: [propext, Quot.sound]
+'Check2511.local_constants' does not depend on any axioms
+'Check2511.three_period_local' depends on axioms: [propext, Quot.sound]
+'Check2511.pc_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2511.constant_profile' depends on axioms: [propext, Quot.sound]
+'Check2511.ex_mean_zero' does not depend on any axioms
+'Check2511.ex_positive' does not depend on any axioms
+'Check2511.ex_marginal' does not depend on any axioms
+'Check2511.ex_return1' does not depend on any axioms
+'Check2511.ex_return2' does not depend on any axioms
+'Check2511.ex_returnA' does not depend on any axioms
+'Check2511.ex_value' does not depend on any axioms
+'Check2511.ex_contraction' does not depend on any axioms
+'Check2511.masks_enum' does not depend on any axioms
+'Check2511.masks_formula' does not depend on any axioms
+'Check2511.orders_total' does not depend on any axioms
+'Check2511.orders_pairs' does not depend on any axioms
+'Check2511.bubbles_intersect' does not depend on any axioms
+'Check2511.q8_identity' does not depend on any axioms
+'Check2511.q8_inverse' does not depend on any axioms
+'Check2511.q8_assoc' does not depend on any axioms
+'Check2511.q8_noncomm' does not depend on any axioms
+'Check2511.chi_orth' does not depend on any axioms
+'Check2511.chi_conv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2511.chi_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2511.q8_variance' does not depend on any axioms
+'Check2511.offEdges16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2511.R_example' does not depend on any axioms
+'Check2511.split_step' depends on axioms: [propext, Quot.sound]
+'Check2511.split_telescope' depends on axioms: [propext, Quot.sound]
+~/.elan/bin/lean -j1 -M 4000 Check2511.lean  0.57s user 0.07s system 96% cpu 0.664 total

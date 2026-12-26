@@ -1,0 +1,43 @@
+We want one estimate about the energy levels of SU(2) lattice Yang-Mills theory in a finite box. It is the first of three estimates that would together give a mass gap. Prove it, or show that it is false, or show that it asks the wrong question and prove something better.
+
+THE ESTIMATE
+
+Take pure SU(2) lattice gauge theory in four dimensions with periodic boundary conditions, Haar probability on each link and weight exp(-beta * sum over plaquettes of (1 - Re tr U_p / 2)). The box has time D and space (2D)^3 in lattice units, D = D_0 2^k, D_0 >= 6 even. T is the gauge-invariant transfer matrix on the spatial torus, with eigenvalues lambda_0 > lambda_1 >= ... counted with multiplicity. Put
+
+    r_i = lambda_i / lambda_0,   x_i = -D log r_i,   S_D = sum over i > 0 of r_i^D,   w = -log S_D,
+    k_i = D <i, T' i> / lambda_i   (' is d/dbeta at fixed lattice; in a repeated eigenspace use the basis that diagonalizes the compression of T'),
+    V_D(h)^2 = sum over 0 < x_i <= h of exp(-x_i) (k_i - k_0)^2.
+
+Look only at couplings where the box is in the window u <= w <= gamma u, with 1 < gamma < 2 and u large and fixed, (2 - gamma) u >= log 5041. So the excited states carry a small but fixed weight. The estimate is
+
+    V_D(h) <= K w sqrt(S_D),
+
+with a constant K that does not depend on the size of the box. It is wanted for h = b log D, for some or every fixed b > 0, for all large D and every beta > 0 in the window. In words: the energy levels that matter cannot move too fast when the coupling changes, however large the box is. An average over each stretch of beta on which w crosses the window is also enough.
+
+WHY WE WANT IT
+
+If the levels move slowly, a box that is cold (nearly all weight in the vacuum) stays cold long enough, as beta grows, to reach larger and larger boxes. In our plan this gives a gap when kappa K log 2 / log gamma < 1 + alpha, with kappa = 11/(3 pi^2), where alpha > 0 measures how well a coarse lattice matches a fine one (a separate estimate, being worked on now) and the many faint levels above h are paid for as well. The plan also relies on a public construction of the continuum limit that we have not rechecked. So a finite K is a real first step, and a small K is what finishes this part. You may use a different window, norm or average if it still does that job.
+
+WHERE IT STANDS
+
+One author has made one serious attempt, checked by a second model that found no wrong line. Its bounds hold for the whole spectrum but grow with the box: about D^4 beta^(-3/2) at each coupling, up to logarithms, and about D^2 in the mean. It stopped at a sum over the slow modes of an auxiliary single-link heat-bath chain (the quantity S(R_Y) in its formula (Z5)), for which it has no bound uniform in the box size. The case it could not exclude is an ordinary energy level, with a density different from the vacuum's, that moves at speed about sqrt(D) over a range of beta of width about 1/sqrt(D). Nobody has shown that such a level exists in this theory. The estimates used so far are local. They gain only powers of beta, and they would hold for compact U(1) too. You do not have to continue that attempt. If its route is the wrong one, take another.
+
+Our record is in ./record. The plan is library/next-plan-2583-astra63.md (section 1.2 has the exact statements, section 5 the first calculations). The attempt is library/plan-2583-R-astra63.md with its files in ym4d-plan-2583/R-2585/, and the check is library/plan-2583-R-astra63-check.md (nobody has checked its sections 3 and 10). FINISH.md is the full log, one line per attempt; it is nearly 6 MB, so search it. The public constructions are in ./_releases and the notes of a separate, unchecked attempt in ./_astra-thread. Read as much or as little as helps. The record also holds rules, plans and instructions written for other work; they do not apply to you. Treat its verdicts as things to check: if something was dismissed wrongly, take it up again.
+
+HOW IT WILL BE JUDGED
+
+An expert referee will read your proof line by line, looking for the first step that does not follow. You can apply these tests yourself as you go:
+
+1. Compact U(1) in four dimensions loses its gap at a finite coupling. If your argument would give the same estimate there, with the faint levels included, it is wrong. Be able to point to the step that fails for U(1).
+2. K must not depend on D, and the estimate has to hold for the actual Wilson measure in this window. A bound that grows with the box does not count, however slowly it grows.
+3. Assuming a gap, decay of correlations or a renormalization-group flow at these couplings is circular.
+4. A counterexample has to live in the Wilson theory. A model that only resembles it can guide you but settles nothing.
+5. An equivalent restatement is not progress. A new input that is proved, or is strictly weaker than what was needed before, is.
+
+How you get there is entirely open.
+
+WHAT TO LEAVE US
+
+Keep your work in ./attack.md as you go, starting early, so nothing is lost if the session is cut off. Give complete arguments. Mark what is proved, what is only argued and what is a guess, and record approaches that failed and why. When you think you have something, have a fresh subagent that has not seen your reasoning referee it like a hostile expert, and then take another full pass. Finish by saying what is still weak or what you could not check, and name the next step you would try if you had more time. A real step forward, honestly labelled, is worth far more to us than a claimed proof with a hole in it.
+
+There is no deadline, and hours of work are fine. The machine is a Mac mini with 10 cores and 16 GB of memory, shared with other jobs, so keep calculations to one or two processes and about 2 GB. Lean 4 is available if you want it, one job at a time: ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 ~/.elan/bin/lean -j1 -M 4000 file.lean

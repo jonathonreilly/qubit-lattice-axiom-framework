@@ -1,0 +1,7 @@
+'R2585Projected.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585Projected.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585Projected.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585Projected.coefficients' does not depend on any axioms
+'R2585Projected.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585Projected.evens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585Projected.denominators' does not depend on any axioms

@@ -1,0 +1,12 @@
+'Check2568.units' depends on axioms: [propext]
+'Check2568.eps_cyclic' depends on axioms: [propext]
+'Check2568.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2568.slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2568.heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2568.chord_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2568.exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2568.step_constant' does not depend on any axioms
+'Check2568.five_loose' does not depend on any axioms
+'Check2568.five_sharp' does not depend on any axioms
+'Check2568.short_lists' does not depend on any axioms
+'Check2568.cuts' depends on axioms: [propext, Quot.sound]

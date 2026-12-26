@@ -1,0 +1,5 @@
+L=8 beta=1.0: r=0.240194, walk-test threshold 1/r+5r=5.364275
+  therm sweep 60: plaquette 0.2405
+meas 0: plaquette 0.2358; lambda_max lower bound 4.6429 (threshold 5.3643); beta where walk test dies at this lambda 1.4763; local ratio k=11 median 4.3804 max 4.4487
+meas 1: plaquette 0.2449; lambda_max lower bound 4.6386 (threshold 5.3643); beta where walk test dies at this lambda 1.4823; local ratio k=11 median 4.4015 max 4.4574
+python3 -I gibbs_spectrum.py 8 1.0 60 2 15  41.65s user 0.13s system 99% cpu 41.809 total

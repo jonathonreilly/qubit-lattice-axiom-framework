@@ -1,0 +1,10 @@
+Binary planes at tanh(b)=1/2, q=289, sides 4 and 68
+Input lower bound exceeds 32/9.
+Output upper bound is below 8/9.
+The one-release-step upper bound is below 7/15 of the input lower bound.
+At q=256 the input exceeds CUB and meets the proposed sublevel.
+The exact enclosures pass the quadratic step on doubling.
+Binary pin laws at areas 8 and 12 match enumeration and the one-sided cost.
+S_3 annulus: all 36 seam pairs agree by transfer and convolution.
+Outer boundaries: 218 connected face sets, including 5 with holes.
+Lean 4.36.0 is unavailable. Kernel replay skipped.

@@ -1,0 +1,19 @@
+(1) x=0.0203854 q=0.00109979 M=0.0244571 k=0.0188796 G=1.295427 T=6.804395
+(2) K_5 >= 3.39e+12
+(3) E2, d          ceiling/threshold = 3.71
+(3) E2, even       ceiling/threshold = 3.24
+(3) E3 with .064   ceiling/threshold = 2.60
+(3) E3 with 1/18   ceiling/threshold = 2.99
+(3) E4             ceiling/threshold = 3.35
+(3) 2d,3d          ceiling/threshold = 3.49
+(3) d,3d           ceiling/threshold = 4.04
+(3) d,4d           ceiling/threshold = 6.06
+(3) 3d,4d          ceiling/threshold = 4.07
+(4) b/a=4/3: exp(fold a/b)-1 = 0.00459
+(4) b/a=3/2: exp(fold a/b)-1 = 0.00971
+(4) b/a=5/3: exp(fold a/b)-1 = 0.01609
+(4) b/a=2: exp(fold a/b)-1 = 0.03257
+(4) b/a=3: exp(fold a/b)-1 = 0.10260
+(4) b/a=4: exp(fold a/b)-1 = 0.18175
+(5) 1/91: x <= 0.0054946, a = x/(1-x) <= 0.0055250, (3/2) log(1+a) = 0.0082647
+(5) 1/59: x <= 0.0084750, a = x/(1-x) <= 0.0085474, (3/2) log(1+a) = 0.0127667

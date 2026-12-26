@@ -1,0 +1,7 @@
+Starting AxisWick
+Free 80%; load 1.75 2.23 3.81
+df8480eeae366f7cba7fe003597d8f7bd3dd6b1dfb2cc980404491843868a976  AxisWick.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.AxisWick.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AxisWick.vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished AxisWick

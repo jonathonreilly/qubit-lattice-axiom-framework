@@ -1,0 +1,32 @@
+F2a carry identity: 22140 cases, 0 failures
+F2b mask (0, 0, 0): normal ranks at 5 zero-set points [6, 6, 6, 6, 6]
+F2b mask (0, 0, 1): normal ranks at 5 zero-set points [9, 9, 9, 9, 9]
+F2b mask (0, 1, 0): normal ranks at 5 zero-set points [9, 9, 9, 9, 9]
+F2b mask (0, 1, 1): normal ranks at 5 zero-set points [9, 9, 9, 9, 9]
+F2b mask (1, 0, 0): normal ranks at 5 zero-set points [9, 9, 9, 9, 9]
+F2b mask (1, 0, 1): normal ranks at 5 zero-set points [9, 9, 9, 9, 9]
+F2b mask (1, 1, 0): normal ranks at 5 zero-set points [9, 9, 9, 9, 9]
+F2b mask (1, 1, 1): normal ranks at 5 zero-set points [9, 9, 9, 9, 9]
+F2b central untwisted tuple rank: 0
+
+F2c 2D torus, V plaquettes: logZ+ + (3V-1)/2 log b ; logZ- + 3V/2 log b ; per-V
+  V=  4 beta=     100  -1.45104 -1.59129   /V: -0.36276 -0.39782
+  V=  4 beta=    1000  -1.39580 -1.59581   /V: -0.34895 -0.39895
+  V=  4 beta=   10000  -1.37850 -1.59626   /V: -0.34463 -0.39907
+  V=  4 beta=  100000  -1.37304 -1.59631   /V: -0.34326 -0.39908
+  V= 16 beta=     100  -4.92982 -4.28571   /V: -0.30811 -0.26786
+  V= 16 beta=    1000  -4.82320 -4.30381   /V: -0.30145 -0.26899
+  V= 16 beta=   10000  -4.78908 -4.30561   /V: -0.29932 -0.26910
+  V= 16 beta=  100000  -4.77821 -4.30579   /V: -0.29864 -0.26911
+  V= 64 beta=     100  -16.61199 -15.06631   /V: -0.25956 -0.23541
+  V= 64 beta=    1000  -16.40296 -15.13579   /V: -0.25630 -0.23650
+  V= 64 beta=   10000  -16.33596 -15.14299   /V: -0.25525 -0.23661
+  V= 64 beta=  100000  -16.31436 -15.14371   /V: -0.25491 -0.23662
+
+F2d Monte Carlo, N=40000000
+  v=   2  J+ v^3=9.3271e-03 (+-1.6e-05)  J+ v^3/log(2+v)=6.7281e-03   Jz v^4.5=5.8229e-04 (+-3.3e-06)
+  v=   4  J+ v^3=1.0868e-02 (+-5.0e-05)  J+ v^3/log(2+v)=6.0653e-03   Jz v^4.5=4.3495e-04 (+-1.8e-05)
+  v=   8  J+ v^3=1.2266e-02 (+-1.5e-04)  J+ v^3/log(2+v)=5.3272e-03   Jz v^4.5=5.7514e-04 (+-1.4e-04)
+  v=  16  J+ v^3=1.3908e-02 (+-4.6e-04)  J+ v^3/log(2+v)=4.8120e-03   Jz v^4.5=1.5144e-03 (+-8.5e-04)
+  v=  32  J+ v^3=1.6787e-02 (+-1.4e-03)  J+ v^3/log(2+v)=4.7604e-03   Jz v^4.5=2.4868e-03 (+-2.0e-03)
+  v=  64  J+ v^3=1.9166e-02 (+-3.5e-03)  J+ v^3/log(2+v)=4.5746e-03   Jz v^4.5=6.3195e-04 (+-6.1e-04)

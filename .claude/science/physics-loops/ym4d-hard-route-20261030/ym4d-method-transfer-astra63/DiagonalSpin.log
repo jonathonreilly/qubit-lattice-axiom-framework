@@ -1,0 +1,24 @@
+Free 80%; load 2.15 2.19 3.31
+1a8cd0f28961dad161de3e14b8c55a9a30156bdbff974d8681b135cb61590be3  DiagonalSpin.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+DiagonalSpin.lean:51:56: error: Tactic `decide` failed. The elaborator is able to reduce the `Decidable` instance, but the kernel fails with:
+
+  (kernel) excessive memory consumption detected
+DiagonalSpin.lean:51:8: error: (kernel) excessive memory consumption detected
+'R2456.DiagonalSpin.dirac112' depends on axioms: [propext, Classical.choice, Quot.sound, dirac112]
+DiagonalSpin.lean:53:56: error: Tactic `decide` failed. The elaborator is able to reduce the `Decidable` instance, but the kernel fails with:
+
+  (kernel) excessive memory consumption detected
+DiagonalSpin.lean:53:8: error: (kernel) excessive memory consumption detected
+'R2456.DiagonalSpin.dirac121' depends on axioms: [propext, Classical.choice, Quot.sound, dirac121]
+DiagonalSpin.lean:55:59: error: Tactic `decide` failed. The elaborator is able to reduce the `Decidable` instance, but the kernel fails with:
+
+  (kernel) excessive memory consumption detected
+DiagonalSpin.lean:55:8: error: (kernel) excessive memory consumption detected
+'R2456.DiagonalSpin.dirac123' depends on axioms: [propext, Classical.choice, Quot.sound, dirac123]
+DiagonalSpin.lean:57:4: error: (kernel) excessive memory consumption detected
+DiagonalSpin.lean:62:41: error: Tactic `decide` failed. The elaborator is able to reduce the `Decidable` instance, but the kernel fails with:
+
+  (kernel) excessive memory consumption detected
+DiagonalSpin.lean:58:8: error: (kernel) excessive memory consumption detected
+'R2456.DiagonalSpin.price' depends on axioms: [sorryAx, price]

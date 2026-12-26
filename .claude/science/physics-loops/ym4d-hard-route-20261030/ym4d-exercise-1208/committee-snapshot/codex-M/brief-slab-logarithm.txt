@@ -1,0 +1,24 @@
+Check the Gaussian logarithm for the pinned four-dimensional Wilson SU(2) slab
+
+Determine whether the following estimate holds for the actual finite Wilson Hessian with spatial side n and height h. The cube n=h is the required conclusion. Also state whether the same proof is uniform for all integers n>=h>=2.
+
+    |F_h(n) + [11/(3 pi^2)] log h| <= C_W .
+
+Here C_W is independent of the sizes in the conclusion. Space is a periodic three-torus. The two temporal walls have prescribed spatial links, identity on one and exp(theta H) in direction 1 on the other, identity in the other directions. H=i sigma_3 is a unit imaginary quaternion. Use Haar probability and Wilson energy sum_p (1 - Re tr(U_p)/2). The classical lift at time t has direction-1 links exp(t theta H/h). In a temporal frame based at the moving wall, the opposite links have the form W_x W_(x+i)^(-1). Divide out their common right factor. Let A_theta be the positive normal Hessian of the dimensionless action at the lifted saddle with the physical boundary variables retained. The object to compute, with derivatives in the per-link angle theta at zero, is
+
+    F_h(n) = h/(2 n^3) Tr[A_0^(-1) A''_0
+                              - A_0^(-1) A'_0 A_0^(-1) A'_0].
+
+For n=h=s and total angle alpha=s theta, the wall curvature has classical term b at Wilson coupling b. A previous check of the interacting comparison H_b(s)=b+F_s(s)+o(1) when s^15 log^3(2+b)/b -> 0 is complete. The two analytic steps in the Gaussian coefficient are the assignment.
+
+Start from the Wilson plaquette and derive the physical momentum block or an equivalent determinant with boundary conditions. Use a derivation independent of substituting the printed block into the printed trace. A Schur complement on the rooted variables, or a direct second variation with an explicit gauge Jacobian, are possible. In a gauge-fixed computation account for the temporal midpoints, the two physical transverse polarizations, the ghost factor, the charges 0,+2,-2, and the full spatial zero mode. Show why only the three common wall coordinates disappear. Check the mixed spatial-temporal row and the short heights h=2 and h=3 where a boundary stencil can change. Match the sign of the real half log determinant to the definition above.
+
+Then establish a summable remainder. For K=|p|, 1/h<=K<=1 in the centered Brillouin zone, test whether the charged integrand after the total momentum derivative is removed equals
+
+    -q^2 (K^(-3) - p_1^2/(4 K^5)) + O(K^(-2) + 1/(h K^4))
+
+per charge q. Give the line Green function, the effect of both ends on the orbital and spin sums, and the contribution of the finite-grid derivative. The derivative of a periodic function on a finite momentum grid need not sum to zero. Bound the low-K region, the punctured constant line and the actual p=0 contribution separately. Show that the normalized sum of every discarded term is O(1) on the asserted aspect range, then extract the logarithm. An independent proof of the same uniform bound is equally responsive.
+
+Before the analytic attack, state rejection criteria and run a cheap small-slab control for the mixed row and a reflected kernel or zero mode. Derive or compute the abelian Wilson or Gaussian Maxwell control. Use your own plaquette Hessian if you need numerical values. State which results are identities and which are diagnostics. Finite-size agreement and the universal continuum beta coefficient settle neither analytic step. Report separate verdicts on the block, the annulus remainder, the finite grid and the cube coefficient. If an identity fails, give the first offending term, correct it if possible, and work out whether the cube logarithm survives. If the cube holds, state precisely the decrement it certifies between floor(beta^(1/30)) and floor((beta/log^4(2+beta))^(1/15)) at common beta. Keep longer-width and mass-gap questions outside this calculation.
+
+The source notes are in .claude/science/physics-loops/ym4d-hard-route-20261030/library/ under ~/ym4d-lead/clone. The claim is in cmte-slabkernel-astra62.md, equations (1)–(3), (7)–(11) and (17). cmtel-wallrunning.md, equations (1)–(3), supplies the application. cmtel-checkwallrunning-opus.md, C2 and C3, states exactly which parts already received an independent check. Separate analytic proof, exact arithmetic and numerical guides in the output.

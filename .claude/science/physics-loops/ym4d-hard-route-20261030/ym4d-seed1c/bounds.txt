@@ -1,0 +1,6 @@
+beta 7/10   2100/2449 < L < 33943/39576   pass
+beta 4/5   75/77 < L < 38/39   pass
+beta 1   6/5 < L < 245/204   kill
+beta 411/500   2055000/2056307 < L < 1667142177/1667568400   pass
+beta 4113/5000   205650000/205638923 < L < 1668392890299/1667667076000   kill
+Exact rational arithmetic. Both Haar moments and all five independent enclosures agree.

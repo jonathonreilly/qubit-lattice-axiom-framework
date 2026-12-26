@@ -1,0 +1,22 @@
+L=6: sites 1296, selected nodes 2592, complementary links 2592, plaquettes 7776
+beta=0.7: r=0.171533  lambda-threshold 1/r+5r=6.687446
+beta=0.8: r=0.194871  lambda-threshold 1/r+5r=6.105949
+beta=1.0: r=0.240194  lambda-threshold 1/r+5r=5.364275
+beta=1.5: r=0.344144  lambda-threshold 1/r+5r=4.626480
+beta=2.0: r=0.433127  lambda-threshold 1/r+5r=4.474427
+degrees {6} distinct neighbours {6}
+flat: Rayleigh top eigenvalue 5.959958 (expect 6)
+flux t=pi/3 conj=False: Rayleigh 4.000000 residual 1.10e-15 (expect 2+4cos t = 4.000000)
+flux t=pi/3 conj=True: Rayleigh 2.000000 residual 2.00e+00 (expect 2+4cos t = 4.000000)
+flux t=pi/3: top eigenvalue lower bound 4.448821
+Haar sample 0: orth err 5.6e-16; top eigenvalue lower bound 4.651635; beta where test dies 1.4642
+   median local ratio ||A^{k+1}d||/||A^k d||, k=0..11: 2.449 3.332 3.695 3.887 4.012 4.110 4.186 4.246 4.286 4.317 4.343 4.366
+   max    local ratio                         : 2.449 3.364 3.731 3.952 4.092 4.189 4.259 4.312 4.353 4.386 4.413 4.434
+Haar sample 1: orth err 6.7e-16; top eigenvalue lower bound 4.620521; beta where test dies 1.5091
+   median local ratio ||A^{k+1}d||/||A^k d||, k=0..11: 2.449 3.312 3.695 3.915 4.048 4.142 4.213 4.271 4.316 4.349 4.379 4.404
+   max    local ratio                         : 2.449 3.402 3.869 4.120 4.261 4.346 4.401 4.439 4.467 4.488 4.505 4.518
+Haar sample 2: orth err 6.7e-16; top eigenvalue lower bound 4.634745; beta where test dies 1.4878
+   median local ratio ||A^{k+1}d||/||A^k d||, k=0..11: 2.449 3.304 3.666 3.878 4.020 4.118 4.196 4.255 4.302 4.339 4.369 4.394
+   max    local ratio                         : 2.449 3.384 3.759 3.968 4.101 4.192 4.258 4.308 4.347 4.379 4.404 4.425
+flat local ratio k=0..11: 2.449 3.416 4.081 4.519 4.810 5.013 5.163 5.281 5.377 5.458 5.528 5.590
+python3 -I transported_spectrum.py 6 3  13.48s user 0.03s system 99% cpu 13.560 total

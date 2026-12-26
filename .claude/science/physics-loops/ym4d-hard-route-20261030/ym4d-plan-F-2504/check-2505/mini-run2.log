@@ -1,0 +1,26 @@
+'Check2505.holderExponents' does not depend on any axioms
+'Check2505.clipExponents' does not depend on any axioms
+'Check2505.uChoice' does not depend on any axioms
+'Check2505.shellRearrange' depends on axioms: [propext, Quot.sound]
+'Check2505.gaussianCompletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2505.chernoffOpt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2505.fourCoordinates' depends on axioms: [propext, Quot.sound]
+'Check2505.schurStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2505.threeSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2505.twoDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2505.retainedResponse' depends on axioms: [propext, Quot.sound]
+'Check2505.ledger' does not depend on any axioms
+'Check2505.shellExponent' does not depend on any axioms
+'Check2505.windowGain' does not depend on any axioms
+'Check2505.extensionScaling' does not depend on any axioms
+'Check2505.quarticAbsorb' does not depend on any axioms
+'Check2505.physicalBudget' depends on axioms: [propext, Quot.sound]
+'Check2505.physicalBudget2' does not depend on any axioms
+'Check2505.tailCore' depends on axioms: [propext, Quot.sound]
+'Check2505.listExponents' does not depend on any axioms
+'Check2505.signAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2505.cellCostPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2505.halfCorrelation' does not depend on any axioms
+real 0.37
+user 0.26
+sys 0.07

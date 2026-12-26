@@ -1,0 +1,20 @@
+(2, 2, 2, 2): P=96, four-face planes=24, E S^2=24, E S^4=6897/4
+  Re Z(i/5) >= 13/25
+  D(1,1/5), x+i/5: Taylor enclosure contains 0; majorant / |polynomial| >= 272
+  D(2,1/5), x+i/5: Taylor enclosure contains 0; majorant / |polynomial| >= 1190
+  exact global strip: |Im b| <= pi/192
+  six-face cubes=64, [b^6] log Z=11/192, strip test=106548/15625
+  |b|=1/5: winding 0 by the independent-plaquette bound
+(2, 2, 2, 4): P=192, four-face planes=24, E S^2=48, E S^4=27609/4
+  Re Z(i/5) >= 1/25
+  D(1,1/5), x+i/5: Taylor enclosure contains 0; majorant / |polynomial| >= 1179
+  D(2,1/5), x+i/5: Taylor enclosure contains 0; majorant / |polynomial| >= 4862
+  exact global strip: |Im b| <= pi/384
+  six-face cubes=128, [b^6] log Z=25/192, strip test=4668/625
+(2, 2, 4, 4): P=384, four-face planes=16, E S^2=96, E S^4=55251/2
+  Re Z(i/5) >= -23/25
+  D(1,1/5), x+i/5: Taylor enclosure contains 0; majorant / |polynomial| >= 4910
+  D(2,1/5), x+i/5: Taylor enclosure contains 0; majorant / |polynomial| >= 19653
+  exact global strip: |Im b| <= pi/768
+  six-face cubes=256, [b^6] log Z=9/32, strip test=123468/15625
+Both stadiums: tail after label 255 is below 2^-250; core winding unresolved

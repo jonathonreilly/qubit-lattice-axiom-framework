@@ -1,0 +1,9 @@
+t=5	N=1048	r1=0.999997	gap=3.24364e-06	eps_sup=1.54708e+206	x_at=7.47152	eps_stat=3.63828e+206	R0_a2=2.12623e+220	eps_supform=1.36079e+220	G3_worst_ratio=2.12623e+220	pred_gap=0.071348
+t=10	N=1233	r1=1	gap=5.24625e-12	eps_sup=1.15027e+219	x_at=9.32345	eps_stat=3.34286e+217	R0_a2=2.1742e+220	eps_supform=1.39149e+220	G3_worst_ratio=2.1742e+220	pred_gap=0.00254527
+t=20	N=1495	r1=1	gap=6.66134e-16	eps_sup=1.8407e+219	x_at=11.9434	eps_stat=1.47558e+219	R0_a2=4.11796e+220	eps_supform=2.6355e+220	G3_worst_ratio=4.11796e+220	pred_gap=3.23919e-06
+~/ym4d-worker/repo/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-bntyp/obs_guide.py:21: RuntimeWarning: divide by zero encountered in divide
+  P = K*Om[None, :]/(lam0*Om[:, None])
+~/ym4d-worker/repo/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-bntyp/obs_guide.py:21: RuntimeWarning: invalid value encountered in divide
+  P = K*Om[None, :]/(lam0*Om[:, None])
+t=30	N=1696	r1=1	gap=2.22045e-16	eps_sup=nan	x_at=-13.9537	eps_stat=nan	R0_a2=7.45661e+220	eps_supform=4.77223e+220	G3_worst_ratio=7.45661e+220	pred_gap=4.12231e-09
+nice python3 obs_guide.py 5 10 20 30  0.87s user 0.16s system 95% cpu 1.071 total

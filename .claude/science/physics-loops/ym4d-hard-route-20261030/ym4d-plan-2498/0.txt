@@ -1,0 +1,13 @@
+WHAT WE WANT
+
+Give the one independent mathematical check of PLAN, row 2498. The goal remains Clay Yang–Mills, SU(2) first. Decide exactly which statements and tests may be used, including partial and negative ones. The dispatch ranking is a decision, not a theorem.
+
+WHY
+
+A false normalization, an incorrect test of what counts or a false estimate at the cutoff would steer multiple runs. Establish your own verdict from primary sources. Pin the text and scope of each test that could reject work. Check the r8 comparison class, current rules 13 and 14, rows 2337, 2340, 2490 and 2491 and the exact scopes of 2480, 2487, 2495 and 2496. Report separately what merely defers an allocation. No verdict on credit or novelty.
+
+For the pressure argument check the actual common limits in BUILD (LANE/ym4d-fresh-attack-astra63/build.md), the factor multiplying the doubled time, counts with varying prefix lengths, the past convention, thresholds, endpoints, and the conclusion and unverified dependencies of Theorem 1731. Determine whether either proposed input is already known, blocked as an equivalent or stronger seed, or requires a change of object. Do not infer strictness from different theories.
+
+For §5 rederive every claimed bound from the original homogeneous Wilson measure, including uniformity in side, volume and period. Check the frame, boundary and conditional operations, the gauge integral with arbitrary previous observations, the information direction, the normalization and the limiting comparison. Check the transfer of the corrected PAIR estimate to specified faces, uniformity when the head grows, the conditional convolution bound with one summand, and the two-wiring covariance test. Distinguish balanced finite cubes, one infinite-volume Gibbs state of the limiting weight, and finite tori at that limiting weight. Check the implication for fixed noise by monotonicity and what it means for F. Verify all exact finite computations by an independent kernel derivation where used. Check what survives the physical limits and what part of A still costs the full problem. The staged outside followup/force62.md is evidence only at the formulas you verify or that row 2487 actually checked.
+
+Return a claim table with hypotheses, source lines, HOLDS, FAILS or OPEN, decisive calculation or first missing step and the exact permissible conclusion. Identify the least repair of a failed step if known. Distinguish a defect of a proof from a refutation of its statement. Give no new proof assignment.

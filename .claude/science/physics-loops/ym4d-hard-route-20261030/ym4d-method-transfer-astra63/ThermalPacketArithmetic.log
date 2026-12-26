@@ -1,0 +1,7 @@
+Free 72%; load 1.53 1.81 1.83
+61496f995bc27da373f54e4537fd35cdf565528c2d4895cdb96c5daf6fa10786  ThermalPacketArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.thermalPacketPowers' does not depend on any axioms
+'R2456.thermalPacketMargins' does not depend on any axioms
+'R2456.thermalPacketBlank' depends on axioms: [propext, Quot.sound]
+'R2456.thermalPacketCosts' does not depend on any axioms

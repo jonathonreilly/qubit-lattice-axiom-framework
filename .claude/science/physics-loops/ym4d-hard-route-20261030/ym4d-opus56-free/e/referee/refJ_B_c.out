@@ -1,0 +1,28 @@
+scalar T12   Z=1e3  <A'(g)>/norm = 1.439171e-04
+scalar T12   Z=1e4  <A'(g)>/norm = 5.635862e-07   local exponent c1 = 2.4072
+scalar T12   Z=1e5  <A'(g)>/norm = 1.179789e-09   local exponent c1 = 2.6792
+scalar T12   Z=1e6  <A'(g)>/norm = 1.853380e-12   local exponent c1 = 2.8038
+scalar T12   Z=1e7  <A'(g)>/norm = 2.537521e-15   local exponent c1 = 2.8636
+scalar T12   Z=1e8  <A'(g)>/norm = 3.223221e-18   local exponent c1 = 2.8961
+scalar T12   Z=1e9  <A'(g)>/norm = 3.909127e-21   local exponent c1 = 2.9162
+trace part   Z=1e3  <A'(g)>/norm = 3.455001e-03
+trace part   Z=1e4  <A'(g)>/norm = 3.792949e-04   local exponent c1 = 0.9595
+trace part   Z=1e5  <A'(g)>/norm = 3.855290e-05   local exponent c1 = 0.9929
+trace part   Z=1e6  <A'(g)>/norm = 3.862622e-06   local exponent c1 = 0.9992
+trace part   Z=1e7  <A'(g)>/norm = 3.863378e-07   local exponent c1 = 0.9999
+trace part   Z=1e8  <A'(g)>/norm = 3.863454e-08   local exponent c1 = 1.0000
+trace part   Z=1e9  <A'(g)>/norm = 3.863462e-09   local exponent c1 = 1.0000
+Dirac-type   Z=1e3  <A'(g)>/norm = 6.655137e-04
+Dirac-type   Z=1e4  <A'(g)>/norm = 1.056952e-05   local exponent c1 = 1.7991
+Dirac-type   Z=1e5  <A'(g)>/norm = 1.176349e-07   local exponent c1 = 1.9535
+Dirac-type   Z=1e6  <A'(g)>/norm = 1.198248e-09   local exponent c1 = 1.9920
+Dirac-type   Z=1e7  <A'(g)>/norm = 1.201479e-11   local exponent c1 = 1.9988
+Dirac-type   Z=1e8  <A'(g)>/norm = 1.201907e-13   local exponent c1 = 1.9998
+Dirac-type   Z=1e9  <A'(g)>/norm = 1.201960e-15   local exponent c1 = 2.0000
+Maxwell Tij  Z=1e3  <A'(g)>/norm = 2.392911e-02
+Maxwell Tij  Z=1e4  <A'(g)>/norm = 2.815144e-03   local exponent c1 = 0.9294
+Maxwell Tij  Z=1e5  <A'(g)>/norm = 2.888301e-04   local exponent c1 = 0.9889
+Maxwell Tij  Z=1e6  <A'(g)>/norm = 2.896647e-05   local exponent c1 = 0.9987
+Maxwell Tij  Z=1e7  <A'(g)>/norm = 2.897502e-06   local exponent c1 = 0.9999
+Maxwell Tij  Z=1e8  <A'(g)>/norm = 2.897587e-07   local exponent c1 = 1.0000
+Maxwell Tij  Z=1e9  <A'(g)>/norm = 2.897596e-08   local exponent c1 = 1.0000

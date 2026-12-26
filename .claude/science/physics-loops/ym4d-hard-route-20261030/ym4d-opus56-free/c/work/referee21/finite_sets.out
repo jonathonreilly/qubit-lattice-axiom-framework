@@ -1,0 +1,58 @@
+box d=3: plaquettes 6 links 12 closed sets 2^1
+  identity (3) relative error 2.2e-16; largest |N(C)|/|C| 1.000 (limit 5); smallest ratio of the two sides of (5) 1.000005; connected sets per p up to 1
+  u        :      0.10      0.20      0.30      0.40      0.50      0.60      0.80      0.95
+  M        : 1.000e-05 3.200e-04 2.430e-03 1.024e-02 3.125e-02 7.776e-02 3.277e-01 7.738e-01
+  G/bound  :   0.99997   0.99815   0.97909   0.88822   0.63787   0.26649   0.00117   0.00000
+  exponent needed instead of 5: 0.17 0.17 0.17 0.17 0.17 0.17 0.17 0.17
+box d=3: plaquettes 11 links 20 closed sets 2^2
+  identity (3) relative error 2.2e-16; largest |N(C)|/|C| 1.667 (limit 5); smallest ratio of the two sides of (5) 1.000018; connected sets per p up to 2
+  u        :      0.10      0.20      0.30      0.40      0.50      0.60      0.80      0.95
+  M        : 2.000e-05 6.400e-04 4.860e-03 2.048e-02 6.244e-02 1.546e-01 5.918e-01 9.680e-01
+  G/bound  :   0.99994   0.99630   0.95863   0.78941   0.41043   0.07682   0.00001   0.00000
+  exponent needed instead of 5: 0.17 0.17 0.17 0.17 0.17 0.18 0.21 0.29
+box d=3: plaquettes 36 links 54 closed sets 2^8
+  identity (3) relative error 4.9e-15; largest |N(C)|/|C| 3.000 (limit 5); smallest ratio of the two sides of (5) 1.000029; connected sets per p up to 127
+  u        :      0.10      0.20      0.30      0.40      0.50      0.60      0.80      0.95
+  M        : 2.000e-05 6.420e-04 4.933e-03 2.141e-02 6.895e-02 1.844e-01 7.221e-01 9.869e-01
+  G/bound  :   0.99995   0.99659   0.96102   0.78881   0.36887   0.04175   0.00000   0.00000
+  exponent needed instead of 5: 0.58 0.58 0.58 0.56 0.52 0.46 0.41 0.50
+box d=3: plaquettes 52 links 75 closed sets 2^12
+  identity (3) relative error 1.5e-14; largest |N(C)|/|C| 3.000 (limit 5); smallest ratio of the two sides of (5) 1.000029; connected sets per p up to 1881
+  u        :      0.10      0.20      0.30      0.40      0.50      0.60      0.80      0.95
+  M        : 2.001e-05 6.430e-04 4.970e-03 2.190e-02 7.265e-02 2.031e-01 7.937e-01 9.935e-01
+  G/bound  :   0.99985   0.99506   0.95360   0.76727   0.33196   0.02812   0.00000   0.00000
+  exponent needed instead of 5: 0.00 0.00 0.00 0.16 0.33 0.38 0.40 0.53
+box d=4: plaquettes 24 links 32 closed sets 2^7
+  identity (3) relative error 3.8e-15; largest |N(C)|/|C| 3.000 (limit 9); smallest ratio of the two sides of (5) 1.000029; connected sets per p up to 62
+  u        :      0.10      0.20      0.30      0.40      0.50      0.60      0.80      0.95
+  M        : 2.001e-05 6.453e-04 5.078e-03 2.359e-02 8.640e-02 2.616e-01 8.463e-01 9.941e-01
+  G/bound  :   0.99990   0.99346   0.92348   0.59143   0.08356   0.00026   0.00000   0.00000
+  exponent needed instead of 9: 0.58 0.58 0.56 0.51 0.43 0.37 0.43 0.57
+box d=4: plaquettes 42 links 52 closed sets 2^13
+  identity (3) relative error 1.1e-13; largest |N(C)|/|C| 5.000 (limit 9); smallest ratio of the two sides of (5) 1.000047; connected sets per p up to 4008
+  u        :      0.10      0.20      0.30      0.40      0.50      0.60      0.80      0.95
+  M        : 3.002e-05 9.707e-04 7.730e-03 3.715e-02 1.448e-01 4.480e-01 9.738e-01 9.998e-01
+  G/bound  :   0.99985   0.99028   0.88571   0.43063   0.01656   0.00000   0.00000   0.00000
+  exponent needed instead of 9: 0.68 0.68 0.65 0.56 0.44 0.37 0.54 0.71
+./finite_sets box 4 2 2 2 3  0.04s user 0.00s system 98% cpu 0.041 total
+star d=3: plaquettes 36 links 60 closed sets 2^7
+  identity (3) relative error 2.3e-15; largest |N(C)|/|C| 5.000 (limit 5); smallest ratio of the two sides of (5) 1.000022; connected sets per p up to 63
+  u        :      0.10      0.20      0.30      0.40      0.50      0.60      0.80      0.95
+  M        : 2.000e-05 6.425e-04 4.951e-03 2.162e-02 7.032e-02 1.899e-01 7.560e-01 9.958e-01
+  G/bound  :   0.99995   0.99656   0.96040   0.78407   0.35711   0.03732   0.00000   0.00000
+  exponent needed instead of 5: 0.54 0.54 0.53 0.50 0.45 0.40 0.36 0.47
+./finite_sets star 3  0.00s user 0.00s system 84% cpu 0.005 total
+star d=4: plaquettes 72 links 100 closed sets 2^19
+  identity (3) relative error 1.2e-12; largest |N(C)|/|C| 9.000 (limit 9); smallest ratio of the two sides of (5) 1.000072; connected sets per p up to 253953
+  u        :      0.10      0.20      0.30      0.40      0.50      0.60      0.80      0.95
+  M        : 4.003e-05 1.293e-03 1.026e-02 4.882e-02 1.873e-01 5.523e-01 9.932e-01 1.000e+00
+  G/bound  :   0.99980   0.98712   0.85199   0.33482   0.00590   0.00000   0.00000   0.00000
+  exponent needed instead of 9: 0.72 0.71 0.68 0.59 0.46 0.39 0.60 0.77
+./finite_sets star 4  0.55s user 0.01s system 99% cpu 0.559 total
+box d=3: plaquettes 75 links 104 closed sets 2^18
+  identity (3) relative error 1.3e-12; largest |N(C)|/|C| 3.000 (limit 5); smallest ratio of the two sides of (5) 1.000029; connected sets per p up to 118315
+  u        :      0.10      0.20      0.30      0.40      0.50      0.60      0.80      0.95
+  M        : 2.001e-05 6.440e-04 5.008e-03 2.242e-02 7.696e-02 2.275e-01 8.718e-01 9.979e-01
+  G/bound  :   0.99975   0.99352   0.94613   0.74523   0.29442   0.01712   0.00000   0.00000
+  exponent needed instead of 5: 0.00 0.00 0.00 0.00 0.15 0.31 0.41 0.57
+./finite_sets box 3 3 4 4  0.25s user 0.01s system 99% cpu 0.261 total

@@ -1,0 +1,56 @@
+Probe: reading — tools for a finite-box gap at physical size and for SU(2) correlation inequalities
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+This is a reading row. It finds and reads published work that bears on three open steps. It proves
+nothing new.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/. Earlier
+reading rows: 2223, 2224, 2230 (library/cmteg-litcrossover-luna.md) and 2258
+(library/cmteh-litneutral-luna.md). Read them first and do not repeat their findings; extend them.
+
+THE THREE OPEN STEPS (read each in its note before searching)
+
+Q1. A neutral gap at physical size on a finite box, at the calibrated coupling. Row 2252
+    (library/cmteh-nexito-astra62.md L139-171) states it as a crossing bound (9) for neutral Wilson-word
+    events on the boxes (2D)^i x D^(3-i). Row 2247 (library/cmteh-nexitc-astra62.md L575-599) states a
+    related single-link response bound (14). Find: finite-size criteria for a mass gap in lattice gauge
+    theories or spin systems (a condition on one finite box that implies a gap in infinite volume), and
+    any proof of such a criterion's input at weak coupling in a non-Abelian theory or a model with
+    asymptotic freedom (for example 2D O(N) or principal chiral models, 4D or 3D gauge theories).
+    Include work since 2020, and AI-assisted work, judged by method.
+Q2. Multiscale control of a volume-uniform signed covariance. Row 2246
+    (library/cmteh-signedsusc-opus.md §4.2-4.3, L95-114) needs a non-perturbative, volume-uniform bound on a
+    zero-momentum connected covariance in a weak-coupling SU(2) slab, at scales far beyond the first
+    renormalization-group step. Find what Balaban's papers on 4D lattice Yang-Mills (and later expositions
+    of them) prove about effective actions and their correlations, in finite and infinite volume, and
+    exactly where those results stop. Name the theorem and equation numbers.
+Q3. A Ginibre-type inequality for SU(2). Row 2257 (library/cmteh-fluxbridge-opus.md L179-205) needs:
+    on an SU(2) Wilson torus with extra slice weights, the odd electric-flux sector is at least as
+    ordered on a slice as the even sector, (G-SU2). Row 2258 found no SU(2) Ginibre inequality. Search
+    wider: correlation inequalities for non-Abelian spins or gauge fields (Griffiths, Ginibre, GKS-type,
+    FKG, character-positivity, reflection-positivity and chessboard consequences), for SU(2), SO(3),
+    O(3) or O(4) models, and any inequality between twisted and untwisted partition functions of
+    non-Abelian gauge theories beyond Tomboulis-Yaffe and Kanazawa.
+
+THE TASK
+
+For each source you rely on: give the full citation, the exact statement (theorem number, equation,
+page), its hypotheses, and whether it applies to SU(2) Wilson theory at the calibrated couplings as
+stated, applies with a named change, or does not apply (say why). Label each item CITED with location.
+Quote at most a short phrase; paraphrase the rest. Mark clearly what you read in the primary source and
+what you took from a secondary account. Report negative results (no source found) plainly, with the
+searches you ran.
+
+DELIVERABLE
+
+A note with one section per question (Q1-Q3), a table of sources (citation, statement, applies or not,
+why), the searches run, and a RESULT line that says, for each question, whether the literature settles
+it, gives a usable tool, or has nothing.
+
+HOW THE RESULT WILL BE USED
+
+A usable tool goes into the next attack on that step. A theorem that settles a step ends the matching
+probe early. A negative result tells the team that the step needs new mathematics.

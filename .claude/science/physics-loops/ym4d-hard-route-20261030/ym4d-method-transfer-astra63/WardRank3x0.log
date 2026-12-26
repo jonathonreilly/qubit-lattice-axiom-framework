@@ -1,0 +1,19 @@
+Free 80%; load 1.47 1.68 1.69
+ca743d748ba44f9e1e0936a2a92accf29875f8f223777aa0e9d8718a299489cc  WardRank3x0.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.WardRank3x0.component0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardRank3x0.component1' does not depend on any axioms
+'R2456.WardRank3x0.component2' does not depend on any axioms
+'R2456.WardRank3x0.component3' does not depend on any axioms
+'R2456.WardRank3x0.component4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardRank3x0.component5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardRank3x0.component6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardRank3x0.component7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardRank3x0.inverse0' does not depend on any axioms
+'R2456.WardRank3x0.inverse1' does not depend on any axioms
+'R2456.WardRank3x0.inverse2' does not depend on any axioms
+'R2456.WardRank3x0.inverse3' does not depend on any axioms
+'R2456.WardRank3x0.inverse4' does not depend on any axioms
+'R2456.WardRank3x0.inverse5' does not depend on any axioms
+'R2456.WardRank3x0.inverse6' does not depend on any axioms
+'R2456.WardRank3x0.inverse7' does not depend on any axioms

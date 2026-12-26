@@ -1,0 +1,12 @@
+'Rows.curl_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.boost_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.boost_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.band_gap' depends on axioms: [propext, Quot.sound]
+'Rows.radii' depends on axioms: [propext, Quot.sound]
+'Rows.growth' depends on axioms: [propext, Quot.sound]
+'Rows.tail' depends on axioms: [propext, Quot.sound]
+'Rows.renormalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.invariant_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.invariant_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.root_count' depends on axioms: [propext, Quot.sound]
+'Rows.pair_scale' does not depend on any axioms

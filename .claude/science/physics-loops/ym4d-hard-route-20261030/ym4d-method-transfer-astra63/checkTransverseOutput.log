@@ -1,0 +1,11 @@
+Starting TransverseOutput
+Free 66%; load 1.53 1.78 1.80
+278bce179f61235ad9ff9ab223908583492fa93f1abda56baa3979299b7d72a8  TransverseOutput.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.TransverseOutput.frame' depends on axioms: [propext, Quot.sound]
+'R2456.TransverseOutput.trans' does not depend on any axioms
+'R2456.TransverseOutput.angular' does not depend on any axioms
+'R2456.TransverseOutput.gaussian' does not depend on any axioms
+'R2456.TransverseOutput.tensor' does not depend on any axioms
+'R2456.TransverseOutput.bounds' does not depend on any axioms
+Finished TransverseOutput

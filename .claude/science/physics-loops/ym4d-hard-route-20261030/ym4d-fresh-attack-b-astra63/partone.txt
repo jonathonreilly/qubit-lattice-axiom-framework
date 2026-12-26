@@ -1,0 +1,107 @@
+2001 7.2. Coupling bands, thresholds, and order of choices. At a single vacuum step we fix the
+2056 7.3. Data and hypotheses for one vacuum step. A vacuum step needs two kinds of data from
+2198 7.3.1. Stationary action and loop data. Bałaban obtained the background for a small-field expansion
+2266 Theorem 8.1 supplies the linear data and the flat stationary claims; Theorem 9.1 establishes the
+2270 7.4. Flags, supports, and the admissible density class. Each term in the density depends on
+2457 Theorem 7.1 (One-step stability of the admissible Wilson density). Fix g, J, k, P , a suﬀiciently
+2520 8.1. Scale history and linear data. Use a blocking history as in Definition 3.1, descending from
+2536 Theorem 8.1 (Construction of the Wilson linear, frame, and exterior-lift data). Take the Wilson
+2569 8.2. Cochain conventions and analytic kernel bounds. A block map sums over fine sites
+2690 Lemma 8.2 (Periodization of absolutely summable kernels). Let F be a translation-covariant kernel
+2715 8.3. Cumulative filters and the unmodified metric. The cumulative covariance is singular at
+2821 8.3.1. Extraction of the diagonal pole. At each step the block map propagates the covariance already
+2943 8.4. The stationary column and its dual. The stationary column describes the fine response to
+2970 8.4.1. Analytic stationary column. The covariance solves the stationary equation for the transverse
+3099 8.4.2. Dual column and exact difference transfer. The first term of the dual column transfers
+3244 8.5. Exterior lifts in Laurent coeﬀicient norms. The combined row map requires more than
+3274 Lemma 8.3 (Single exterior lift). Let q = (zi −1)1≤i≤d in d independent variables and let 1 ≤ r ≤ d.
+3342 Corollary 8.4 (Degree-zero preimage). In a group of d independent coordinates, a scalar coeﬀicient
+3362 Lemma 8.5 (Factorization of a doubly closed matrix). Let F (p) be a periodic analytic matrix on
+3397 8.5.1. Several momentum arguments. We now prove the n-argument assertions in §7.3. Fix n ≥ 2,
+3411 Corollary 8.4 then requires vanishing at the Laurent identity, which accounts for the additional jet
+3558 8.6. A positive completion on all two-form coordinates. The combined row map accounts
+3780 8.7. Path labels, centered derivatives, and tree stationarity. The flat kernels satisfy Fourier
+3785 8.7.1. Covariant path presentations. Paths compare the gauge frames at the endpoints of a kernel
+3824 8.7.2. The predictor near the identity. We prove uniqueness and analyticity of the minimizing frame
+4010 8.7.3. Return to the tree slice. A gradient correction imposes the tree constraints while preserving
+4129 9.1. Scale data and path norms. The coeﬀicient norm must control both the separation of
+4180 Theorem 9.1 (Stationary action and loop coeﬀicients). Use the Wilson histories and linear data
+4215 9.2. The joint stationary formulation. The block integral fixes a tree gauge, but an individual
+4344 9.3. Derivatives of the centered frame and block map. The stationary inverse and the later
+4361 Lemma 9.2 (Derivatives of the centered frame and block map). Suppose the complex fine logarithms
+4567 9.4. The joint flat gap and routed inverse. Gauge invariance gives the flat Hessian a kernel.
+4664 9.4.1. Complex fibers in Bloch coordinates. To compare nearby complex momenta, distribute the
+4721 9.5. Classical jets, exchange terms, and width choices. The quadratic stationary field deter-
+4763 9.5.1. External-wave estimates. Plane waves turn the translation-summed kernels into momentum
+4812 Lemma 9.2 and Cauchy’s estimate bound the fixed cubic and quartic derivatives of the bond map.
+4876 9.5.2. Periodization and curvature matching. We now identify the bounded analytic symbols with
+4960 9.5.3. Simultaneous choice of strip widths. Each step uses the decay of its input coeﬀicients and
+4982 9.6. The determinant contribution to the kinetic term. The quadratic variation of the sta-
+4988 9.6.1. Coordinates and determinant normalization. First consider real fields near the identity on a
+5081 9.6.2. The auxiliary fine determinant. The auxiliary matrix replaces the finite coarse contribution
+5125 Lemma 9.3 (Determinant kernels on the cover and finite periods). Fix the universal input kernels
+5137 9.6.3. Matrix derivatives and momentum flow. An operator bound on one cell can still leave a
+5260 9.6.4. Trace bounds. The difference of the two Hessians has a stronger bound because each term
+5346 9.6.5. The bond-gradient correction. The comparison determinant omits the second derivative of
+5362 Lemma 9.4 (The retained bond response). At fixed L and fixed universal input data, the linear
+5412 9.6.6. The fine Ward identity and reference normalization. The auxiliary determinant uses only
+5490 9.6.7. The continuum approximation on the fine annulus. The logarithm in the coupling update
+5514 Lemma 9.5 (Fine annulus comparison). Pair Qaux with XYM     vec , and G with X sc . There are small
+5697 9.6.8. The continuum coeﬀicient. The remaining calculation gives the logarithmic coeﬀicient of the
+5757 9.6.9. The loop remainder as a curvature correction. Subtracting the kinetic term leaves a quadratic
+5841 9.7. Dependence on the block-noise coeﬀicient. Comparing local prescriptions requires a uni-
+5850 Theorem 9.6 (Uniform first derivative of the stationary prescription). The constructions of The-
+6011 Lemma 9.4 holds throughout Iκ , its response vanishes to first order in momentum, and the stationary
+6056 10.1. Patch geometry and symmetry. All local estimates and symmetry transformations must
+6128 10.1.1. Axial comparison on a patch. An axial gauge makes the relation between plaquette curvature
+6219 Lemma 10.1 (Coarse curvature from fine curvature and block noise). Use real U, V and the same
+6279 Lemma 10.2 (Local chart criterion). Fix L, J and the branch neighborhoods supplied in §8.7. There
+6298 10.2. Square completion and localization of the energy. The linear block map carries output
+6393 Lemma 10.3 (Energy localization on a seed component). Choose L suﬀiciently large for the data
+6547 10.3. Aﬀine square completion away from the seed regions. Near the seeds some links must
+6551 Lemma 10.3.
+6641 Corollary 10.4 (Aﬀine subtraction outside the energy regions). Consider row anchors outside
+6644 Lemma 10.3 through HDc +5 (Σ), including the fine and noise partition conditions, the actual output
+6679 10.4. The Gaussian reference on the active links. The aﬀine squares define a Gaussian preci-
+6724 10.4.1. The selected precision. The Gaussian construction requires a spectral gap, exponential decay
+6739 Lemma 10.5 (Selected precision bounds). For the fixed data above there are constants and decay
+6832 10.4.2. Principal windows and Gaussian density ratios. Even though the inverse precision decays
+6869 Lemma 10.6 (Window covariance and mean bounds). For the fixed selected data of §10.4, after
+6954 Proposition 10.7 (Window chains and Gaussian density ratios). For the same selected data, cou-
+7110 10.4.3. Remote prediction and guards. Far from the seeds and frozen links, the selected aﬀine rows
+7156 Lemma 10.8 (Remote prediction and guard estimates). Let e be a remote fine coordinate. Choose
+7493 11.1. Local factors and their supports. Independence between components requires us to record
+7591 Corollary 10.4 give an exponent bounded above by −cL $∗2 m before the ancillary losses, since the
+7956 11.2. Integrating connected components. The preceding support rules allow connected col-
+7962 Lemma 11.1 (Exact first integrated gas). For a finite truncation of every local factor list, grouping
+8290 12.1. Shared Gaussian tail events and component derivatives. Different selected comple-
+8437 Lemma 10.8 and compactness of its protected arguments. Hard E, K, and fine branch tests require
+8509 Lemma 10.8 to the remote evaluation and transferring the differentiated directions from the con-
+8533 12.2. Tree bounds and restoration of exclusions. A connected selection can be bounded by a
+8581 Lemma 12.1 (Positive tree estimate). Let nonnegative weights ωi with supports Xi satisfy
+8793 Lemma 13.1 (Contraction of the inherited regular interaction). Before localizing its constant and
+8888 13.1. The sharp estimate for small supports. On a small support the sum over fine anchors
+9270 14.1. An ideal Gaussian identity for the finite jets. An ideal Gaussian calculation identifies
+9297 Lemma 14.1 (Comparison of summed low-order coeﬀicients). Form the short difference between
+9461 14.2. Flat coeﬀicient estimates and a change of one tree tag. Compare the cut coeﬀicients
+9659 14.3. Actual jet comparison and finite-mesh recovery. We now apply the coeﬀicient estimates
+9838 Lemma 14.1, including any fixed moments of the relative positions. The conclusion remains a bound
+9855 Lemma 14.1 before translation summation, including the truncated output terms (14.4) with oppo-
+10102 15.1. Normalization and coupling reset. The lowest Taylor coeﬀicients have two different des-
+10301 15.2. Continuity at fixed depth. We finish Theorem 7.1 by proving parameter continuity, which
+10348 Theorem 7.1.
+10355 Lemma 16.1 (Wilson startup). Take the top metric, classical matching coeﬀicients, and loop
+10540 16.1. Choosing the trajectory. A single vacuum schedule must serve all the physical fields and
+10668 Lemma 16.2 (Shooting the bare coupling). For every admitted R and finite cutoff depth N , one
+10750 17.1. Analytic free kernels on the fixed scale. Use the levels and smoothing indices Jj ≥ 4 of
+10820 Theorem 17.1 (Cutoff limit of the free metric prescription). At each fixed m there is a width
+10930 17.2. A criterion with coupling calibration at the coarse end. The two boundary data enter
+10974 Theorem 17.4 (Full convergence of the represented vacuum data). Under Assumptions 17.3, all
+11073 Proposition 17.7. On these assumptions the transferred bare space at each level from N down
+11108 Proposition 17.8 (Mixed coeﬀicient version). Fix a stopping level ` at or above all field reference
+11201 Proposition 18.2. Under Assumptions 18.1, make a schedule choice to include strict contraction
+11300 18.1. Common label spaces and the nonlinear limit. Even for a contractive recursion we need
+11395 Lemma 18.4 (Fixed-input convergence using the absolute expansions). With Assumptions 18.3,
+11488 Corollary 18.5 (UV limit under the nonlinear inputs). Under Assumptions 18.1–18.3, choose the
+11526   15.1, including bounds at the fixed jet orders and with exponential width reserves; and the
+11589 Theorem 19.1. There is one admitted Wilson schedule satisfying the estimates and fixed prescrip-

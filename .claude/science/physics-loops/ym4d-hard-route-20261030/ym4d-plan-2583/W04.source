@@ -1,0 +1,33 @@
+import Std
+
+namespace Local
+
+-- The occupied contribution at z=a/b after clearing b^(D*L^3).
+-- Either count all coordinate lines globally, or raise the
+-- single-slice multiplier to the time length and count its copies.
+theorem line_count (D L a : Nat) :
+    2^(L^3) * (2^(3*L^2) * a^(L^3))^D =
+    2^(L^3 + (3*L^2)*D) * a^(L^3*D) := by
+  rw [Nat.mul_pow, Nat.pow_add, Nat.pow_mul, Nat.pow_mul, Nat.mul_assoc]
+#print axioms line_count
+
+-- Multiplicity survives taking the square root of the excited weight.
+theorem half_time (n a m : Nat) :
+    (n * a^m)^2 = n * (n * a^(m*2)) := by
+  rw [Nat.mul_pow, Nat.pow_mul, Nat.pow_two n, Nat.mul_assoc]
+#print axioms half_time
+
+-- Discrepancy of the two binary distributions in the sign test,
+-- expressed in units of the per-cell joint probability under independence.
+theorem common_sign (same diff : Nat) :
+    (same+diff)^2 + (same-diff)^2 = 2*(same^2 + diff^2) ∨ same < diff := by
+  by_cases h : same < diff
+  · exact Or.inr h
+  left
+  have hsub : same - diff + diff = same := by omega
+  generalize same - diff = gap at *
+  rw [← hsub]
+  grind
+#print axioms common_sign
+
+end Local

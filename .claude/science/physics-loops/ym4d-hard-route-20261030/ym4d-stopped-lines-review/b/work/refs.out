@@ -1,0 +1,962 @@
+review.md:9 record/FINISH.md (no line) | 
+review.md:12 record/ym4d-fresh-attack-astra63/build.md (no line) | 
+review.md:12 record/ym4d-method-transfer-astra63/transfer.md (no line) | 
+review.md:13 record/ym4d-method-transfer-1214-astra63/transfer.md (no line) | 
+review.md:31 gap-shrink-box-fable.md L152 | **4.4 Theorem T (the shape of a solution with its base at a window coupling; PROVED here GIVEN the statements named in it).** Fix the accoun
+review.md:31 gap-shrink-box-check-astra.md L137 | RESULT: Row 1332 HOLDS AFTER CORRECTION. Theorem T gives SEED-FP from the finite KER bound at the specified window pair, through Z3, ONE-K a
+review.md:32 gap-crux-skeleton-combined.md L760 | **M3-A IR-LOSSY.** (F 4.4) There are kappa < (3/2) kappa_1 and delta > 0 such that, for
+review.md:32 gap-uvfix-astra62.md L54 | **PROVED, route (b).** Fix the calibrated witnesses and the other hypotheses of `CubicSeed.massGap_of_cubic`. Assume (2). It suffices to hav
+review.md:32 gap-uvfix-astra62.md L90 | **CITED and PROVED, fit to row 2074.** Keep its start at the precision used for every slab step, its net decrement and its exit on the actua
+review.md:33 cmteh-opencrux-fable.md L190 |   g1 log 2 and one doubling return exactly the starting defect. There is no slack. A differential
+review.md:33 cmteu-campaign.md L65 | | R11 | No sharp constant: a step that trades scale for coupling must tolerate a loss in the asymptotic-freedom coefficient. | Row 2259 sect
+review.md:35 opus56-angle-bound-check.md L264 | **CITED / CHECKED — NOTE:69 is conditional and its description of row 1010 needs correction.** See F:1101, `library/prior/gap-o3-continuum-r
+review.md:43 cmteu-campaign.md L88 | | M11 | A sign alone: Phi_2 nondecreasing in beta (MONO-Delta; "interaction measure >= 0"). | R5 (not a class property), and it gives bounde
+review.md:44 gap-afield-a-max.md L754 | **Corollary ENT (PROVED).** Let M be a minimal set of the flow in Omega^c(D_0). Then either (i) tau_E(b) = 0 for all E
+review.md:44 cmteu-campaign.md L294 | - B2 (slope): there are mu > 0 and b_0 such that at late K and b >= b_0,
+review.md:49 prior/repair-scan-E-sol.md L113 | | 1926 | 2008; `gap-weak-kappa-astra62-check-opus.md` | **K1** — Confirms kappa>44 for the two uniform multiplication orders; no claim about
+review.md:64 work/pass3/P2/report.md (no line) | 
+review.md:65 gap-middle-arch-fable.md L216 | | F10 transport in the coupling (Theorem TR, (VIR-band)) | yes as a statement | yes (periodic) | n/a below 253 | **no by itself**: it gives 
+review.md:65 gap-middle-arch-fable.md L231 | **K2. Transport in the coupling on one periodic box (F10).**
+review.md:65 gap-zero-transport.md (no line) | 
+review.md:70 gap-channel-astra.md L984 | | A smaller unestimated set, such as only the lowest $0^{++}$ state | **OPEN; not justified by symmetry** | All omitted terms still need an 
+review.md:78 cmteh-fluxbridge-opus.md L195 | (FU-B)  [integrated form, the first unproved step exactly] For the SU(2) Wilson measure on (Z/P)^4,
+review.md:80 cmtei-su2fluxorder-astra62.md L166 | **T2. PROVED for the Abelian comparison.** There is no anticommuting pair in $\mathrm{U}(1)$ or $\mathbb Z_2$. One can pin each selected spa
+review.md:81 cmtei-periodicflux-astra62.md L36 | \[
+review.md:83 cmtei-su2fluxorder-astra62.md L19 | **PROVED.** On the isotropic $4^4$ Wilson torus take $K=0$, an electric twist $e_1$ in the $01$ plane, and the observable $O_q=\chi_1(h_2)$ 
+review.md:83 cmtei-periodicflux-astra62.md L94 | **PROVED.** For every $P\ge2$ there are an explicit spatial pin $w_\epsilon$ and a neighborhood of positive physical slice probability on wh
+review.md:84 cmteh-fluxbridge-opus.md L182 | and chi_1(U_L) = |tr U_L|^2 - 1 for the straight slice lines L (centre-blind; maximal exactly at U_L = +-1), and
+review.md:85 cmtej-flux-average.md L209 | | Ginibre / $K$-path (row 2257, (14)) | No SU(2) duplication lemma; it fails at $4^4$ (Section 4.2, (S2)). | PROVED |
+review.md:86 record/ym4d-exercise-1208/committee-snapshot/K-opus/report.md L196 | | Charged flux bridge | 2257, 2264, 2277, 2292 | Budget to beta <= 1/240; open at beta = 1 | K4. Closed as a separate line; for Wilson it is
+review.md:86 record/ym4d-exercise-1208/committee-snapshot/L-opus/report.md L249 | | Charged flux bridge as a separate line | 2257, 2264, 2277, 2292 | Implied by any N proof under (13) (2297) | Close as a separate line (Pha
+review.md:87 cmtej-flux-average.md L203 | **OPEN.** Neither $R_i\ge S_i$ nor any $\delta_i\le C_i(1-S_i)+\varepsilon_i$ with explicit uniform constants is proved at $\beta=1$ for any
+review.md:90 cmte-pressure-opus.md L172 | -log avg_k Z_k/Z on the torus, with every wall configuration integrated. I found no inequality
+review.md:92 cmtei-su2fluxorder-astra62.md L185 | **PROVED reduction.** The four-dimensional example rules out a termwise Ginibre comparison for the specified family. Its positive derivative
+review.md:94 cmtei-periodicflux-astra62.md L83 |                    R_i\ge S_i(d)\qquad(\mathbb Z_2,\ U(1),\ \beta\ge0). \tag{8}
+review.md:95 cmtei-periodicflux-astra62.md L248 | More generally, if $\delta_i\le C_i(1-S_i(d))+\varepsilon_i$ with nonnegative constants and errors on a common cutoff, (18) pays the charged
+review.md:96 cmtej-flux-average.md L203 | **OPEN.** Neither $R_i\ge S_i$ nor any $\delta_i\le C_i(1-S_i)+\varepsilon_i$ with explicit uniform constants is proved at $\beta=1$ for any
+review.md:98 cmtej-flux-average.md L252 | RESULT: PROVED/CHECKED that the 4^4 obstruction is valid: at P=4 and β≥(100·4^4)^(32·100·4^4) the transverse adjoint line reverses, R_1>S_1(
+review.md:101 cmtei-periodicflux-astra62.md L248 | More generally, if $\delta_i\le C_i(1-S_i(d))+\varepsilon_i$ with nonnegative constants and errors on a common cutoff, (18) pays the charged
+review.md:103 cmteh-nexitc-astra62.md L334 | **PROVED (charged budget and the four shapes).** At the same $\Sigma,N,\beta$
+review.md:103 cmtew-crux-fable-5-2.md L190 | **Corollary 4.1 (PROVED from Theorem OF and two cited identities).** If theta^neu(D) <= 1/500 and 1 - z_1 <= 1/1000, then theta_3(D) <= 1/20
+review.md:105 gap-solve16-astra62.md L58 | 
+review.md:105 cmtew-crux-carbon.md L386 | **Proposition 4 (`PROVED`).** *On the periodic 4-torus $\mathbb{T} = \prod_{\mu=1}^4 (\mathbb{Z}/L_\mu\mathbb{Z})$ ($L_\mu \ge 2$), consider
+review.md:111 cmtew-block-sign.md L7131 | RESULT: PROVED conditional on row 2389 that $-24961272/10^6\le J\le-344717/10^6$ and $Y-D_Y\ge344717/10^6-\rho>344716/10^6$. An unprojected 
+review.md:111 cmtew-block-sign-check-fable.md L76 | is measured in Wilson plaquette units: an exact coarse Wilson action of coefficient $y'$ has $D=y'$. The limit order is: volume first at fix
+review.md:111 cmtew-block-sign-check-fable.md L461 | RESULT: CHECKED by Claude Fable 5.2 (max, not an audit), row 2425 at its exact scope (first side-three seven-path polar block, untwisted 4D 
+review.md:113 ../ym4d-cmtex-slab-check/codex-X-report.md L193 | 3. **Retain the seven-path calculation as a calibration of a weak step.** Rows 2189, 2389, 2404, 2423, 2425 and 2428 are `library/gap-wpar-a
+review.md:113 ../ym4d-cmtex-slab-check/codex-X-report.md L215 | **What would change my allocation.** A new physical upper bound takes priority over the experiment. For the experiment the fastest mathemati
+review.md:115 cmtew-block-guide.md L760 |    missing at one loop. What is missing: (a) any bound on the depth-two remainder beyond one loop (the rho of
+review.md:115 cmtew-block-guide.md L818 | RESULT: NUMERIC GUIDE, nothing proved and no proof step. One-loop coefficients for the exact seven-path side-3 SU(2) block at Y = 2^(2^41): 
+review.md:116 cmtew-block-guide.md L740 | the next block: the one-loop coefficient of the two-layer law is J^(2) = -2.066 +- 0.012, so the order-one part
+review.md:117 cmtew-block-sign.md L17 | **PROVED, conditional on the compact-posterior expansion and bulk estimates in row 2389.** At $s=y=Y=2^{2^{41}}$ the whole signed one-loop c
+review.md:117 cmtew-block-guide.md L611 | - A way to shrink all three (ARGUED, not run): the determinant is invariant when the abelian background is
+review.md:117 cmtew-block-guide.md L784 | (i) the smooth-gauge background to remove the 907 - 906 cancellation and (ii) a strip bound. The second step is
+review.md:119 cmtew-block-guide.md L769 | 5. Commuting colour: section 8. Step one: 16 percent of J is the compact-U(1) plaquette tadpole. Step two: the
+review.md:120 gap-wpar-fable.md L61 | No row proves (W-par) or (W-par-LF) in any form, and no row refutes it. Every weak road on file stops
+review.md:121 gap-weakend-inventory-luna.md L58 | abs_flow_step_le : |x (t + 1) - x t| ≤ 2 * T.B
+review.md:122 cmtev-skeleton-r1.md L107 | | S13 | **F.** For each admissible L there exist common (M, δ) such that for every g₀ ∈ (0, δ): betaAt L M k g₀ / (k log L) → 11/(3π²) along
+review.md:123 gap-floor-fl3-astra62.md L21 | **PROVED below.** There is no finite repeat threshold for the straight map with the row 1770 coupling. The obstruction allows the full class
+review.md:123 gap-floor-fl3-astra62.md L128 | **PROVED.** Fix $y_a<\infty$ and any finite $D\ge0$ before the cutoffs. Suppose that the proposed class contains bare Wilson at arbitrarily 
+review.md:123 gap-wpar-astra62.md (no line) | 
+review.md:124 cmtew-block-sign.md L405 | **ARGUED (scope of either possible sign).** A mixture of two phases can retain short-distance stiffness inside each phase while an observabl
+review.md:126 cmtew-block-sign-check-fable.md L371 | - $D_Y$ is one coefficient of the blocked action: the long-wavelength transverse Hessian at the identity output. A decrement of that coeffic
+review.md:132 cmtel-wallrunning.md L258 | RESULT: PROVED by hand, using the cited one-wall Gaussian coefficient, the calibrated Wilson decrement $g_1\log(r/p)+O(1)$ from $p=\lfloor\b
+review.md:133 cmtel-checkwallrunning-opus.md L311 | RESULT: CHECKED by Claude Opus 5.5 (a model of a different provider from the author). No step fails;
+review.md:134 cmtem-slab-logarithm.md L382 | **Theorem (equation (7), uniform).** There is an absolute constant $C_W$ such that
+review.md:134 cmtem-slab-logarithm.md L409 | | Cube coefficient (7) | **HOLDS** on every cube $s\ge2$, and the same proof is **uniform for all integers $n\ge h\ge2$** (for $n\ge ch$ wit
+review.md:138 record/ym4d-exercise-1208/committee-snapshot/M-opus/report.md L119 |     - No exit is on file.
+review.md:139 record/ym4d-exercise-1208/committee-snapshot/N-opus/report.md L157 | | Weak-side wall carry | 2246, 2268, 2275, 2294, 2303, 2308, 2312, 2317, 2318, 2314 | Decrement to beta^{1/15} checked (2212 (7) by 2318; 23
+review.md:139 record/ym4d-exercise-1208/committee-snapshot/R-opus/report.md L232 | **R-D2. Carbon's Route II (stiffness).**
+review.md:140 record/ym4d-exercise-1208/committee-snapshot/codex-M/report.md L31 | **The wall exit has no demonstrated implication for homogeneous Wilson SU(2).** The checked Theorem K permits a coexistence model with a lar
+review.md:142 cmtel-wallrunning.md L178 | **GUESSED (first unproved estimate for the superpolynomial carry).** For some finite $C,\beta_0$ and every $\beta\ge\beta_0$, set $s=q=\lcei
+review.md:142 cmtel-checkwallrunning-opus.md L237 | On "strictly stronger": the note says (9) is "stronger than" (14) (line 186). What is PROVED is only
+review.md:149 cmtek-crossover-openai.md L250 | - **T5 · Massless Gaussian Maxwell — PROVED failure after momentum projection.** With a linear wall source, shifting by the harmonic interpo
+review.md:151 cmtek-crossover-openai.md L252 | - **T7 · Spectator — PROVED failure of replacing the normalizer by a wall response.** For the independent neutral label with $Z_G(V)=1+M e^{
+review.md:151 cmteg-exit-opus.md L87 | **Theorem K (PROVED given Lemmas MIX, TW and their cited inputs).** Fix R = 2^512 and a slab (d,n). Let beta >= R^2 = 2^1024.
+review.md:152 cmteh-nexito-astra62.md L206 | RESULT: PROVED by hand that bare log-affinity separates both coexistence twins, that at calibrated couplings long loops with enough private 
+review.md:153 cmtei-checkcrossing-opus.md L130 | - Not sufficient for the entrance: see item 8.
+review.md:153 cmtek-crossover-openai.md L242 | Even a proof of (14) would still need a comparison of the background response with the periodic scalar normalizations across the crossover. 
+review.md:154 cmtek-uvanchor.md L230 |    data M, delta. Take H := y. Fix g0 in (0, delta) and K0 from the "eventually". For K >= K0 write g_K,
+review.md:155 cmtek-checkuvanchor-astra62.md L68 | **PROVED.** Apply L5 with $H=y$. Its tuning premise says $y\le b_K$ and $y\le u_j(b_K)$ for every $j<K$. Those are the precise hypotheses on
+review.md:155 cmtel-october-anchor.md L268 | - **One-loop slopes agree in the common beta.** October `slopeConstant = 11 casimir/(24 pi^2)`
+review.md:156 record/ym4d-exercise-1208/committee-snapshot/codex-R/report.md L84 | | **Wall running and the pressure derivative.** The wall decrement has a checked polynomial-width regime. Carbon proposes integrating a mixe
+review.md:157 record/ym4d-exercise-1208/committee-snapshot/carbon2/B-carbon.md L186 | 1. **Repair 1 — Push Checked Running from Polynomial Width $r \sim \beta^{1/15}$ to Exponential Scale $q_{\mathrm{shelf}} = \exp(\kappa_1(\b
+review.md:158 record/ym4d-exercise-1208/committee-snapshot/R-opus/report.md L236 | - The downward multiscale integration to exponential widths would be a weak-shelf result at one bare coupling. It has no consumer on a traje
+review.md:161 gap-scalelock-astra62.md L246 | **PROVED from the cited release results.** At every late cutoff, the same bare action gives a compact weak interval and the two-box ratio fo
+review.md:168 gap-driftcal-astra62.md L102 | **Input (F).** There exist a fixed \(b_0\ge1\) and an infinite set of cutoffs at the calibrated \(L,M,g_0\) above such that the following ho
+review.md:170 gap-purity-crux-card.md L30 | Consumer (KERNEL, author report, row 1679; independent rebuild row 1681 pending): `GapChain.Offset.su2_fixed_observable_gap_of_infinite_pass
+review.md:172 gap-crux-skeleton-combined.md L113 | - C7. D1, (PUR-io): the blanket retirement in 0.4 and at lines 262-265, 869-872 and 930-935
+review.md:179 gap-drift-astra62.md L87 | Let $U(w)>0$ be a smooth equivariant self-adjoint tensor on $T_wM$.
+review.md:179 gap-drift-astra62.md L221 | For every middle link $j$, every $x,w$ and $m\ge1$, it suffices that
+review.md:180 gap-drift-check-opus.md L300 |    row 2033 Section 3.2. Its content is a neutral gap of order 1/n in lattice units, which is the
+review.md:181 gap-drift-check-opus.md L306 | 3. An early neutral trace bound s_n(u_0) at beta_k. Row 1912 (19) needs its strict Dobrushin
+review.md:182 cmtek-uvanchor.md L284 | D^3 at beta_K has at most e (exp(S_0 n^4 / 8) - 1) excited levels with (lambda_a/lambda_0)^D >= 1/e, all
+review.md:183 gap-crux-skeleton-combined.md L826 | **M3-F0 Channel anatomy (diagnostic).** (N CORE-L4; N's evaluation, rank 1 (b)) The exact
+review.md:184 gap-approach-eval-neon.md L251 | - **Target:** (a) Independent cross-provider check (rule 12(a)–(c)) of row 2055 (`library/gap-driftcal-astra62.md`: the proof that `(F)` imp
+review.md:191 gap-phi-engine-astra62.md L217 | **GUESSED, missing lemma.** Fix admitted $L,M,g_0$ and six witnesses $(K,V,\nu,S,X_2,X_4)$ satisfying the SU(2) fixed-observable release. Th
+review.md:192 gap-p4-1w-carbon.md L320 | $$
+review.md:192 gap-p4-1w-carbon-check-astra62.md L30 | There is also a direct test of the proposed right side. Jensen and the top eigenvalue of $A$ give
+review.md:193 cmteh-nexito-astra62.md L139 | **First unproved step on this route.** Fix any $\delta$ in $(0,1)$ in (3), independent of the cutoff. Starting from (H) and $P$, prove that 
+review.md:193 cmteh-nexito-astra62.md L206 | RESULT: PROVED by hand that bare log-affinity separates both coexistence twins, that at calibrated couplings long loops with enough private 
+review.md:193 cmtei-boxgap-fable.md L124 | The brief accepts "(9) on all four boxes with one h and one r' independent of k". With h and r' free, this
+review.md:193 cmtej-checkcolumntools.md L71 | - *What the obstruction does establish.* Any crossing estimate whose proof uses only conditional anti-concentration of a sum of independent 
+review.md:194 cmteg-shortstep-fable.md L213 | **5.5 First unproved step, exactly.** *The sharing estimate (S) on a window: there are $s'\ge2$, $A\ge1$, $c>0$ and $0<\varepsilon_0<h_1$ su
+review.md:195 redo-2022-8.md L177 | **ARGUED (first unproved step and scope of the negative result).** The actual $\Phi$ preserves the raw exterior reference, since it permutes
+review.md:196 cmtep-boundary-influence.md L20 |    `exp(2 A_j) = 1 + Cov_{mu_00}(rho^_0, rho^_1)`, where `rho^_i` is the density of the boundary law of collar i
+review.md:197 cmtei-neutralslice-opus.md L444 | together with the coarse-matrix bound $V_\pi(B_\star)\le1/(4\cdot7689)$.
+review.md:198 cmtep-check-pinned-clusters.md L114 | Consequently H4 **alone** on this specified set gives
+review.md:199 cmtel-integer-aspects.md L264 | **(FUS) Fusion lower bound on the neighbouring box. OPEN.** For a uniform
+review.md:202 panel-fable-2142.md L122 | ## Mechanism 2. A complex wall: zero-freeness with insertions gives clustering (for the shell term)
+review.md:203 cmte-pressure-opus.md L154 | Unknown: the signs of N and C separately. C>=0 would say Phi >= Phi_avg, the defect of the
+review.md:204 cmteu-campaign.md L294 | - B2 (slope): there are mu > 0 and b_0 such that at late K and b >= b_0,
+review.md:204 cmteu-campaign-check-1.md L148 | **PROVED, B does not require B2 in the abstract class.** Take $n=1$, $m=2$, and on positive sides set $G_D(b)=\exp((b-\log D)^3)$. This smoo
+review.md:204 cmtey-crux-fable.md L490 | Where and why it stops: every tool I have bounds one mean on one torus; none compares two tori to accuracy D^(-4)
+review.md:204 record/ym4d-exercise-1208/committee-snapshot/carbon2/B-carbon.md L251 | 1. **Part A — Pre-registered Refutation `GUIDE` for Two-Torus Plaquette Monotonicity (`Equation (\star)` / `M3-C1`):**
+review.md:205 record/ym4d-exercise-1208/committee-snapshot/codex-S/report.md L81 | | **Couple fluctuating coarse blocks.** | Specify how the exterior is integrated and what transmits a disagreement. For a specified nearest-
+review.md:207 gap-shrink-box-fable.md L155 | - (A1) the ultraviolet carry in rate form: there are C_U > 0 and 0 < q < 1 such that, for every admissible ell = 2 L^m and every K_0, (UNIV-
+review.md:207 gap-univk-skeleton.md L306 | - (D1) FAILS. ON FILE: Theorem T and Theorem T* read (A1) only with (A2) and (KER); (A2) is open with no method (rows 1332, 1584), and (KER)
+review.md:207 gap-univk-skeleton-check-astra62.md L13 | **Stop the dedicated (A1) proof slot for now.** A proof of (A1) alone supplies no starting seed. Theorems T and T* also require the full inf
+review.md:207 ladders/CARRY.md (no line) | 
+review.md:216 cmteu-check-cut-hulls.md L98 | - `ExpansionReturnsAtDrawnParametersProof.lean:30–31` takes C = 2^40L + 4n₀ + 2^17, c = 1 and obtains y_F from `EventuallyFloorConditions`; 
+review.md:216 cmteu-check-cut-hulls.md L155 | - The rerun of rows 2338 and 2346 on a table re-selected with Q_F.
+review.md:218 cmte-slab-fable.md L477 | RESULT: Row 2198, Gaussian method test only. PROVED by hand at Gaussian order: the joint SU(2) Wilson-slab quadratic form (1.1) with exact g
+review.md:219 plan-2583-R-astra63.md L1035 |          |P_D(\beta)-9/(2\beta)|\le C J^8/\beta^{49/32}.            \tag{Y2}
+review.md:220 gap-uvfix-astra62.md L54 | **PROVED, route (b).** Fix the calibrated witnesses and the other hypotheses of `CubicSeed.massGap_of_cubic`. Assume (2). It suffices to hav
+review.md:220 gap-uvfix-astra62.md L205 | **PROVED.** Fix the calibrated SU(2) witnesses, \(q=L^3\), \(0<\gamma<1/2\), and a common onset for (10). A single admitted periodic exit (3
+review.md:221 check-witness-reselection-carbon.md L145 | - **PROVED** (Theorem 210 `(540)` and Theorem 212 `(542)`, [build.md](file://~/ym4d-lead/check-2469/build.md#L8988-L9041)):
+review.md:223 gap-weakend-inventory-luna.md L95 | It takes `NoEscapingLevel` and positive reference response; its proof uses no-escape on the identity sequence and Bolzano–Weierstrass. Thus 
+review.md:223 gap-weakend-inventory-luna.md L97 | **What blocks numerical `W(g₀)` and `K₀`.** A numerical `W(g₀)` needs a quantitative escape bound from stopped covariance: an explicit modul
+review.md:223 cmtek-uvanchor.md L235 | 5. The unit-scale coupling is bounded above (the record's Lemma BND, re-derived here against the Lean text
+review.md:224 cmtei-neutralslice-opus.md L444 | together with the coarse-matrix bound $V_\pi(B_\star)\le1/(4\cdot7689)$.
+review.md:225 cmtej-neutralprop.md L232 | - (ii) OPEN. This is (EV-STEP) of row 731 §8.5 at one size. What is known, and what I add:
+review.md:225 cmtej-checkneutralprop-astra62.md L86 | This last estimate is uniform on each specified mesh set and independent of the period index except through $P_k$. It gives $\lim_{k\to\inft
+review.md:225 opus56-free-b.md L152 | ### 2.7 Theorem N
+review.md:225 _astra-thread/research/mass-gap/ym4d-20261215/followup/joint9.md (no line) | 
+review.md:226 cmten-infrared-stress.md L293 | **PROVED (the two powers still needed).** For $s>0$ small, the shell integral of $E^{-8}L_b$ with the multiplier of (2) and $E\le1$ is compa
+review.md:226 record/ym4d-fresh-attack-b-astra63/build.md L4002 | \end{array}                                                       \tag{AQ.1}
+review.md:226 record/ym4d-fresh-attack-b-astra63/build.md L4249 |  \end{split}                                                      \tag{AU.3}
+review.md:226 cmten-infrared-stress.md L305 | **PROVED (size of the missing gain).** Write $G(z)=\rho_0((0,z])+\rho_2((0,z])$. Tonelli applied to $s^{-1}=1+\int_s^1 dz/z^2$ gives $\int_{
+review.md:226 plan-2514-R-astra63.md L173 | For example take \(\lfloor(\log m)^{1/6}\rfloor\) on the fine tail. Keep all spatial bonds lying in spatial partition faces, and all time bo
+review.md:226 plan-2514-R-astra63.md L372 | **PROVED | Near equality of predictors at the reflection cuts.** Work first at fixed, sufficiently large physical period and use the even No
+review.md:227 cmteq-low-energy-complement.md L143 | **Not done.** No Monte Carlo of twist ratios. No rigorous lower bound on $\theta_0(D)$ at $s=2$: the small-volume obstruction stays ARGUED, 
+review.md:228 cmtep-boundary-influence.md L89 | **Units (ARGUED, conditional).** The brief fixes r in units where `a_N = 1/d_N`. The two-loop relation is
+review.md:229 gap-crux-sketch-neon.md L269 | 3. **Line 3 — Rigorous Multiscale Gauge-Covariant Log-Sobolev / Polchinski Flow on the Orbit Space $\mathcal{A}/\mathcal{G}$:**
+review.md:230 cmtew-crux-gpt-6.3-astra.md L302 |    \mathbf m_i\ne0\quad\Longrightarrow\quad E_i\ge\eta/2 .             \tag{16}
+review.md:230 cmtew-crux-gpt-6.3-astra-check.md L70 | | 15 | (16), (17): every non-zero momentum has E_i >= eta/2 (295-333) | S-SA; any fixed integer r >= 1; four aligned boxes; time D; all sect
+review.md:231 cmteu-campaign-check-1.md L92 | **PROVED.** Failure of $X(u,v)$ requires, for *every* proposed width $\Delta\ge0$, lower bound $b_0$ and starting cutoff $K_0$, some $K\ge K
+review.md:233 gap-consumer-fable-2138.md L132 | 4. (ARGUED.) The one-link method does not give this factor. It bounds the mean of g only through a lower bound on Q_v given the other links.
+review.md:233 cmtey-crux-astra63-check.md L81 | (A) Band theorem (13), with (14) and (32). For every bare beta with 0 < beta <= 19/20, for every torus whose three spatial periods are even 
+review.md:233 cmtey-crux-astra63-check.md L85 | (C) Area bound (27): for 0 < beta <= 19/20, on the tori of (A), for a planar rectangle with temporal height 1 <= H_0 < h and spatial separat
+review.md:234 cmtew-crux-gpt-6.3-astra.md L624 |         Z_{12}(D^4)/Z(D^4)\ \ge\ 2^{-45} .\quad}                  \tag{31}
+review.md:235 cmtev-owner-decisions-neon.md L15 | 3. **Primary-row state fixes:** Label `S5(i)` (all-$G$ positive transfer and propagation, same constants `1/100`, `70`) `PROVED-unchecked` (
+review.md:235 cmtev-owner-decisions-neon.md L35 |   - **Briefs 4 & 6:** All-$G$ positive transfer and propagation with the same constants (`1/100`, `70`) are already proved on paper in row 2
+review.md:248 gap-seed1d-astra62.md L131 | **K3.** A single scalar factor per arrived fundamental face cannot pay even the simple-cycle completions of one site and the termination of 
+review.md:248 cmtex-slice.md L1068 | RESULT: Unresolved for (T). With the full spatial action, proved uniform log excess below 0.0486 for the exponent summed through seven-link 
+review.md:248 cmtex-slice-check.md L366 | RESULT: Target (T) remains UNRESOLVED (neither proved nor refuted; no counterexample claimed). PROVED and independently rebuilt/kernel-repla
+review.md:248 gap-walk85b-fable.md L176 | - Not tried: a route from the four-link contraction test (passes below 0.8610, row 2110) to an activity
+review.md:249 gap-crux-fable-2127.md L112 | - What would reopen it: one inequality, named (DM). "For a positive majorant of the absolute Wilson activities, the density rho_D(q) is boun
+review.md:249 gap-ineq-search-astra62.md L72 | ## Domain monotonicity on two cubes (B)
+review.md:249 gap-ineq-search-astra62.md L283 | | 2 | **B, domain monotonicity of the even-site gas** | PROVED for every subdomain and root of two face-sharing cubes. A uniform finite-box 
+review.md:250 gap-gbntool-astra62.md L84 | ## Obstruction after grouping on each bond support
+review.md:250 gap-gbn-carbon.md L242 | ### Theorem SCORE-2 (PROVED)
+review.md:250 gap-gbntool-astra62.md L220 | For a specified search take $R=1,m=0$. Equation (7) has a $405$ by $405$ symmetric matrix (15 components on 27 sites). The second line of (8
+review.md:251 panel-opus-2143.md L81 | M2 selects all links of one axis (axis 0) instead. Each (0,j) plaquette then has its two axis-0 links selected and opposite, with transports
+review.md:251 gap-o4-repair-fable.md L98 | RESULT: killed. O4 of (SC_1) is not proved at 7/10 or at 1 and no beta or torus family is certified. Kind: K1 at GUIDE level only (not certi
+review.md:259 gap-obscheck-weak-astra62.md (no line) | 
+review.md:264 gap-skeleton-combined-check-astra62.md L105 | **D1, retiring (PUR-io) (combined 262–265,869–872,930–935). ARGUED — justified as a preference for cubic estimates, unjustified as a blanket
+review.md:267 record/ym4d-exercise-1208/committee-snapshot/J-opus/report.md L144 | - **Under rule 13 (g) the line closes:** a K3 was followed by a failed repair by another provider.
+review.md:267 cmtei-noisevertex-opus.md L99 | **Theorem 1 (PROVED; finest shell, exact constant).** In $\mathcal N_0$ with $k=1$, $R=-\hat V$, the finest shell $s=R$ (level $n=1$) and ev
+review.md:267 cmtei-noisevertex-opus.md L136 | **Theorem 3 (PROVED, order $g^2$ after the shift).** Take the presentation of Theorem 2 with the Gaussian reference. Choose the first-order 
+review.md:268 gap-consumer-fable-2138.md L132 | 4. (ARGUED.) The one-link method does not give this factor. It bounds the mean of g only through a lower bound on Q_v given the other links.
+review.md:270 cmtei-checkcrossing-opus.md L130 | - Not sufficient for the entrance: see item 8.
+review.md:270 cmteh-nexito-astra62.md L206 | RESULT: PROVED by hand that bare log-affinity separates both coexistence twins, that at calibrated couplings long loops with enough private 
+review.md:270 cmtej-odd-susceptibility.md L205 | **First unproved step (GUESSED to be the right one; not proved).** (S1) on $\Sigma_0=D^3$ at
+review.md:272 cmteq-owner-decisions-neon.md (no line) | 
+review.md:272 plan-2569-P-astra63.md L402 |        \le C (T/t)^5 y(t)\quad\text{if}\quad
+review.md:272 plan-2569-P-carbon-check.md L283 |    - By `(8.1)` + `PLAN (1)` (`(8.8)`), **any future pure-gauge dynamical proof of a late two-point dip satisfying `\log^+(1/y(t_k)) / \sqrt
+review.md:272 next-plan-2569-astra63.md L64 |                \quad\Longrightarrow\quad m_{\rm phys}\ge\eta/t .          \tag{1}
+review.md:272 plan-2569-P-astra63.md L300 |              \qquad(n\ge1,\ t>0).                                  \tag{6.2}
+review.md:273 cmtei-neutralslice-opus.md L28 | - **PROVED in the Gaussian comparison.** In the free lattice Maxwell field
+review.md:273 cmtej-neutralprop.md (no line) | 
+review.md:276 cmtep-pinned-clusters.md L48 | thresholds between 1/515 and 1/126. **Falsifier F5 triggers.** H1 + H3 + a period-k tail imply
+review.md:276 cmtep-check-pinned-clusters.md L121 | **F5 disposition.** For the half-time variant the unpaid input is $\alpha_k(R_k>1/515)\le1/32768$. Paying it would already give the stronger
+review.md:277 record/ym4d-exercise-1208/committee-snapshot/codex-U/index.md L63 | **No further brief under the same-table rule.** Row 2351 independently re-derived row 2349’s estimates on paper. Retain the restricted Haar 
+review.md:278 cmtev-owner-decisions-neon.md (no line) | 
+review.md:278 gap-phi-engine-astra62.md L48 | **PROVED, group scope of the spatial step.** The same counting trace holds for a compact simple group with Wilson weight $\exp[\beta\,\opera
+review.md:278 cmte-contraction-opus.md L27 | | 48 | Same constants for every compact simple group (positivity of the convolution from row 2072) | NOT CHECKED (outside this task; SU(2) o
+review.md:299 next-plan-2583-astra63.md L73 | **CITED, conditional on the following named inputs.** BUILD means LANE/ym4d-fresh-attack-astra63/build.md. Use the [OpenAI November construc
+review.md:300 plan-A-astra63-check.md L34 | - Theorem 539 (1126), Theorem 537 (1119)-(1120), Lemma 538 (1124), Lemma 458 (979), Lemma 460 (981), Theorem 461 (982), Theorem 464 (983), C
+review.md:300 plan-A-astra63-check.md L169 | - (1126), Thm 539 with shorter distances (BUILD:18381-18393): C16, C21, C23. r = s_i is far above the small-cell size s_j ~ d_j^{-delta} (th
+review.md:300 plan-A-astra63.md L584 |  I(\text{input 1}:\text{input 2})\le I(F_1:F_2)
+review.md:303 record/ym4d-two-slab-astra63/solution.md L2363 | **PROVED under S for the same matched auxiliary geometries as in (104).** The error in (95) can in fact be made exponentially small in the d
+review.md:305 check-2459-b1-fable.md L154 | Verdict: (117) HOLDS given I1, I4, (91), (92), (95).
+review.md:305 check-2459-b1-grok.md L124 | ## (117) — HOLDS, given (74), (91), (92)
+review.md:305 check-2459-b1-settle-carbon.md L112 | ### 3.1 Verification of (117)–(124) (`solution-snapshot.md` lines 2082–2202)
+review.md:306 work/pass3/check74.md (no line) | 
+review.md:307 check-2453-s68-72-fable.md L201 | | Theorem 191, (517) | 8507-8529 | HOLDS | (505) and section 65 exploration; Lemma 70-72 checked in row 2457 |
+review.md:317 check-2453-s68-72-fable.md L201 | | Theorem 191, (517) | 8507-8529 | HOLDS | (505) and section 65 exploration; Lemma 70-72 checked in row 2457 |
+review.md:317 check-witness-reselection-carbon.md L104 | ## 5. Audit of Mathematical Deductions from (524), (525), (532) to (530), (533), and (542) (Check 2)
+review.md:324 record/ym4d-lean-replay-astra63/checkpoint.md (no line) | 
+review.md:325 record/committee-Y/opus/report.md L232 | - The November premises (the H2 replay, the graph-evaluator identification) before a crux form is proved
+review.md:325 record/committee-Y/carbon/report.md L69 | | **Route 1 (Recommended Immediate Primary): Cross-Provider Verification & Consolidation of the Two Strictly-Weaker Consumers (`TR42`/`RF42`
+review.md:325 record/committee-Y/carbon/report.md L105 |    - *Follow-up logistics gate (no new brief needed):* If Order 2 returns `HOLDS` on `Theorem 1731`, resume stopped row 2471 (`lean-replay-w
+review.md:361 work/pass3/P5/report.md (no line) | 
+review.md:375 gap-o4-repair-fable.md L98 | RESULT: killed. O4 of (SC_1) is not proved at 7/10 or at 1 and no beta or torus family is certified. Kind: K1 at GUIDE level only (not certi
+review.md:376 gap-o4-repair-fable.md (no line) | 
+review.md:447 cmtei-su2fluxorder-astra62.md L174 | **T3. ARGUED in the thermal limit, with a proved geometric distinction.** On an anisotropic box with a short periodic thermal circle and gro
+review.md:451 cmtep-periodic-return-tail.md L77 | Direction and use. This is necessary, not sufficient. A rigorous upper bound z_v <= 1 - 1/1928 for one v, on one shape, at one (p,N), refute
+review.md:451 cmteq-low-energy-complement.md L143 | **Not done.** No Monte Carlo of twist ratios. No rigorous lower bound on $\theta_0(D)$ at $s=2$: the small-volume obstruction stays ARGUED, 
+review.md:457 gap-weak-construct-fable.md L36 | What (C_Y) asks of the bare law (ARGUED). The number of steps is about $(\beta - Y)/\delta_2$. So the stiffness at each scale must be known 
+review.md:459 gap-gdt-fable.md L531 | | Theorem TG (4.2) | E_gs[exp(y <h, K> - (y/2) abs(h)^2)] <= 1 for all sources h fixed in the temporal frame, on any window; ground state of
+review.md:476 gap-gdt-fable.md L154 | **Theorem TG (PROVED here; author only).** For every T >= 1 and every family h = (h_(t,l)) in R^4,
+review.md:479 plan-2583-R-astra63.md L1035 |          |P_D(\beta)-9/(2\beta)|\le C J^8/\beta^{49/32}.            \tag{Y2}
+review.md:479 plan-2583-R-astra63-check.md L115 | | (Y3) \(\Rightarrow\) (Y1), (Y2) | 1046, 1031, 1035 | HOLDS | \(\mathcal V\beta^{-1}J^8t^{-17}=\mathcal VJ^8\beta^{-49/32}\). \(4t^9+8\le D
+review.md:483 gap-weak-construct-fable.md L114 | **(S0), sharp stiffness at scale 0.** There are explicit $Y$ and $\kappa$ with $|\,y\,E|v_p|^2 - \tfrac32\,| \le \kappa/y$ for every $y \ge 
+review.md:488 gap-ineq-search-astra62.md L93 | This is nonnegative by the independent-copy formula for covariance of two increasing functions of a single real variable. It is strictly pos
+review.md:497 prior/gap-lit-assoc.md L201 | **Sylvester (1980), sharp counterexample to the broad Ginibre tool.** Garrett
+review.md:502 gap-driftcal-astra62.md L219 | Consider a single elementary spatial plaquette \(P\) and write \(f_P(w)=\operatorname{Re}W_P\). In the space of functions homogeneous of deg
+review.md:523 gap-crux-skeleton-combined.md L434 |    (PLATEAU), OPEN with no mechanism. Use (SIGN) as a cheap refutation guide only.
+review.md:523 gap-crux-skeleton-combined.md L784 | Tool: a refutation-only GUIDE first, then an exact comparison of one local mean on two tori.
+review.md:524 opus56-attempt.md L84 | Reading: within errors, Phi2 increases with beta at every tested coupling and side (5.3). So **(2) with b = 2 is expected to fail for large 
+review.md:530 cmtey-crux-neon.md L248 | #### Lemma 3.2 (Exact $\beta$-Monotonicity in 2D $SU(2)$ vs Exact Perturbative Sign Reversal in 4D Compact $U(1)$ — **PROVED**)
+review.md:530 cmtey-crux-neon-check.md L251 | ### 2.8 C8, Lemma 3.2(1) (2D monotonicity): HOLDS
+review.md:531 gap-band-tool-fable.md L135 | **Proposition Z2.** (a) D(beta) > 0 for every finite beta > 0. (b) D(beta) -> 0 as beta -> infinity. (c) So D is not non-decreasing on any h
+review.md:531 gap-phys-seed.md L375 | 3. **The Ising model: (MONO-Delta) is false in the ordered phase (GUIDE run, with the leading term by hand).** Exact transfer matrices of th
+review.md:532 gap-phys-seed.md L377 | So (MONO-Delta) is not a property of the class. It fails where a larger coupling means a larger box in units of the correlation length. Befo
+review.md:532 cube-attack-2567-carbon.md L27 |   - **PROVED (Falsification of naive $\beta$-monotonicity of bulk-subtracted torus free energy $\Phi_\Lambda(\beta) = \log Z_\beta(\Lambda) 
+review.md:532 cube-attack-2567-carbon.md L252 | 2. **Failed global $\beta$-monotonicity route (Step 3):** $\partial_\beta[\log Z_\beta(\Lambda) - |\Lambda| f_\infty(\beta)]$ does not maint
+review.md:533 gap-band-carbon.md L87 | **Theorem 1.3 (`STRONG-PCAE-EXACT-ORDER-AND-SIGN` — PROVED by hand; verified on finite tori in `carbon5/verify_polymer_and_pcae.py`).**
+review.md:535 gap-afield-a-max.md L754 | **Corollary ENT (PROVED).** Let M be a minimal set of the flow in Omega^c(D_0). Then either (i) tau_E(b) = 0 for all E
+review.md:536 gap-phys-seed.md L388 | (BASE-Phi) is one weak-coupling number. (MONO-Delta) is a sign with no small number in it; it is true at both ends of the Wilson axis (item 
+review.md:536 gap-crux-skeleton-combined.md L782 | band). Drafts: F. Risk R0 (strictly weaker than the seed). On file: (MONO-Delta) of row 720;
+review.md:536 gap-skeleton-combined-check-astra62.md L132 | | M3-C1, C2, lines 323,430–433,692–705 | Fable 254–273 gives the exact identity $\Phi_K(L\ell)-\Phi_{K+1}(\ell)=-\int_{\beta_K}^{\beta_{K+1}
+review.md:543 gap-driftcal-astra62.md L21 | Let \(H\) be a nonnegative \(d\)-by-\(d\) array. Its column \(i\) corresponds to the pin link and its row \(j\) to the middle link. Assume t
+review.md:543 gap-driftcal-astra62.md L102 | **Input (F).** There exist a fixed \(b_0\ge1\) and an infinite set of cutoffs at the calibrated \(L,M,g_0\) above such that the following ho
+review.md:543 gap-direction-1201-fable.md L52 | 2. Its defect is on file three times: the supremum over both ends. Row 2028 refutes the hypothesis at N = 1 for beta >= 2^23 with two explic
+review.md:584 gap-crux-after-bn-fable.md L113 | **Corollary G-BN-N.** Apply this to k = T^N (N time steps of the Wilson chain). Call a_N its constant and b_N its base constant. If (H_N): a
+review.md:584 gap-approach-eval-neon.md L171 |   1. **To push toward the full solution (recommended):** Abandon $N=1$ bare-Wilson floor-pushing and work directly with the **slab/drift con
+review.md:594 cmtel-wallrunning.md L140 | Compactness justifies differentiating the integrals. Since $\partial_b\langle f\rangle_b=-\operatorname{Cov}_b(f,S)$ for $b$-independent $f$
+review.md:598 cmtel-checkwallrunning-opus.md L298 | leading perturbative term of I_q(b) is of order (log q)/b^2 from two-loop running, and on
+review.md:639 cmteq-owner-decisions-neon.md L41 | **Main risk and reversal trigger.** Risk: compact SU(2) links and non-abelian instabilities (2328's argued Nielsen–Olesen effect) leave Wils
+review.md:688 gap-skeleton-max-b.md L448 | ### 2.5 A correction found after Parts 3 and 4 were first drafted: periodic tori give only the narrow strip, and the object must change
+review.md:688 gap-skeleton-final.md L133 | 1. *The zero-free strip.* Run 1 judged its approach B2 to have "the same content as the gap and no handle of its own" and cited zeros of the
+review.md:689 gap-skeleton-max-b.md L313 | - Asymptotic freedom. The lattice spacing is a(beta) = exp(-c_a beta (1 + o(1))) with c_a = 12 pi^2/(11 N^2) = 3 pi^2/11 for SU(2) (the acco
+review.md:690 panel-fable-2142.md L186 | implies strong spatial mixing"; both from memory). Lemma A, zero-freeness on two tori giving the cubic
+review.md:691 gap-adjoint-astra62.md L480 | **PROVED.** The half-height of the strip can be any fixed
+review.md:705 record/ym4d-exercise-1208/committee-snapshot/M-opus/report.md L119 |     - No exit is on file.
+review.md:706 gap-solve9-astra62.md L335 | **PROVED.** Finite-torus integrals are continuous in \(\beta\), as is the norm of the periodic transfer by uniform kernel convergence on the
+review.md:706 gap-mini-branch-fable.md L568 | constancy of the branch along a coupling path (row 1161 L335-339, Corollary R6 of row 737). OPEN: (N-phys), the
+review.md:707 cmtey-crux-fable.md L616 | Target of the line: the twist floor of row 2437's form, Z_12(D^4)/Z(D^4) >= 2^-45 at one fixed physical side (CITED
+review.md:709 gap-phi-engine-astra62.md L209 | The signed integrand of (7) is at most $T_i$, and $T_i\le R_i$. For the first inequality integrate the tail difference, using $-1\le f_i\le1
+review.md:709 gap-phi-engine-astra62.md L226 | **ARGUED, where the estimate stops.** The trace proof controls (1) on its stated sublevel. In the planar proof the sum of marked paths used 
+review.md:709 gap-shen-aniso-astra62.md L146 | The binding step is Shen's demand for a single $q$ small enough to pay for all prescribed chains. Equation (2.4) remains valid with its orig
+review.md:709 cmtey-crux-neon.md L246 | 3. **Obstruction of anisotropic interpolation (F1 KILLED, **K3**)**: Along the anisotropic path $h(D; \beta, \beta) = h(D; \beta, 0) + 3(2D)
+review.md:709 cmtey-crux-neon-check.md L454 | | C7 Proposition 3.1(2), pure-electric corner | modified action beta_s = 0 | claimed D = O(beta); in fact h >= log(1 + 24 C^3 beta^3 e^{-16C
+review.md:710 gap-next-neon.md L55 | 1. **Run 1 — $d = 2$ Non-Abelian Bound Inside $\beta \in [1, 8]$:**
+review.md:711 gap-direction-1201-fable.md L146 | - The Fisher form of the family x -> Q_1(x, .), I_x(v, v) := Var_(Q_1(x,.))( d_x log k(x, .)[v] ), is a tensor in x and does not depend on t
+review.md:711 gap-direction-1201-fable.md L202 | - The Fisher metric, the three-slice drift theorem and the link-local form of (3) are named, not built.
+review.md:711 gap-drift-check-opus.md L300 |    row 2033 Section 3.2. Its content is a neutral gap of order 1/n in lattice units, which is the
+review.md:712 cmtej-neutral-resolution.md (no line) | 
+review.md:712 cmtei-neutralslice-opus.md (no line) | 
+review.md:713 gap-crux-exercise-agy.md L637 | ### 8.4 Rung 4 (`Route R4`): Pre-Registered Star-Decimation Run `P1`, Follow-Up `P1b`, and Two New Exact Theorems (`Prop 8.4a` & `Theorem 8.
+review.md:713 gap-crux-exercise-agy.md L729 | 3. **Do NOT use unpinned single-link chord-Dobrushin updates on $[\frac{1}{4}, \infty)$ (`Theorem 8.3(2)` & `Theorem 8.4b`):** Unpinned sing
+review.md:715 record/ym4d-exercise-1208/committee-snapshot/carbon2/B-carbon.md L172 | 2. **Move I-B — Replace Thin Bare-Link Skeletons with a Smeared Coarse-Holonomy Filtration + Annealed Block Disagreement Percolation (`H4` /
+review.md:715 record/ym4d-exercise-1208/committee-snapshot/R-opus/report.md L217 | **R-D1. Carbon's Route I (coarse flow, then annealed block disagreement on (3.7)/H4).**
+review.md:715 record/ym4d-exercise-1208/committee-snapshot/codex-R/report.md L83 | | **Fluctuating coarse fields.** Carbon proposes coupling blocks and bounding the probability that a disagreement travels across a slab. Thi
+review.md:715 gap-random-env-lit-luna.md L61 | **ARGUED.** A genuine annealed theorem would have to bound `E_μ[1_{bad-region pattern}]` under the same finite-volume Wilson measure `μ`, or
+review.md:716 record/ym4d-exercise-1208/committee-snapshot/carbon2/B-carbon.md L209 |    `Row 2313` proved that SA's `freeEnergyVolumeScaling` transfers to October's family `OpenAI-YM-20261028` (`3456e5e75`)—giving $\Phi_2(D'_
+review.md:716 record/ym4d-exercise-1208/committee-snapshot/R-opus/report.md L243 | **R-D3. Carbon's Route III (October drift audit, all-group port).**
+review.md:716 cmteg-periodcal-astra62.md L53 | **PROVED, rate in the mesh index.** On the actual calendar `kinetic` gives \(\mathrm{drift}_{m+1}\ge1\). Combining `driftSmall` with \(J(m+1
+review.md:717 gap-mech-direction-fable.md L84 | | Jensen or relative-entropy bound of a spread twist | Lemma JEN row 1013; rows 1171, 1177 (33)-(35); row 1244 | the bound sees screening: t
+review.md:717 cmtey-crux-fable.md L224 | Theorem 3.3 (PROVED). Assume (A). Let v be a twist whose negative set contains the set V of the plane (m, n) and no
+review.md:717 record/ym4d-exercise-1208/committee-snapshot/carbon2/B-carbon.md L258 | ### Step 3 (Days 3–7, Route II): Design & Test the Wall-Subtracted / Bulk-Ramped Twist $\widetilde{H}(d, n; \beta)$ Across $\beta \in (0, 3]
+review.md:717 record/ym4d-exercise-1208/committee-snapshot/codex-R/report.md L84 | | **Wall running and the pressure derivative.** The wall decrement has a checked polynomial-width regime. Carbon proposes integrating a mixe
+review.md:717 record/ym4d-exercise-1208/committee-snapshot/R-opus/report.md L232 | **R-D2. Carbon's Route II (stiffness).**
+review.md:718 record/ym4d-exercise-1208/committee-snapshot/carbon/B-carbon.md L166 | 1. **Gate-First Attack on the Neutral Exit (`Wall S2`, `check 2076` Option (ii))**:
+review.md:718 record/ym4d-exercise-1208/committee-snapshot/carbon/B-carbon.md L199 | ### Step 2 (Track IIB Gate 1 — Machine 2 + Cross-Provider Pair, Runs 1–2): The Pure-Wilson Neutral-Exit Decision (`Wall S2` Gate)
+review.md:718 cmteh-checkmixture-astra62.md L5 | **CHECKED by Codex.** Theorem K is a valid conditional obstruction. At a block where every Wilson label profile is soft, the fixed twin is s
+review.md:719 record/ym4d-exercise-1208/committee-snapshot/D-opus.md L927 | **(j) The scope of Bakry-Émery.** Q: "CITED: closed. The curvature is $1 -
+review.md:720 record/ym4d-exercise-1208/committee-snapshot/carbon/C-carbon.md L187 | 1. **Bond-Weakening-Uniform Bare Mixing `(P4-W)` ($0 \le \beta_p \le b$) and the Collar-Cut Coupling-Integral Bridge to `CubicSeed` (`Sectio
+review.md:720 record/ym4d-exercise-1208/committee-snapshot/carbon/B-carbon.md L112 | - **Single-slice 3D $O(4)$ ordering**: On a unit-thickness slab $N_t = 1$ with flat walls, temporal links form the 3D $O(4)$ rotor model, wh
+review.md:721 gap-brainstorm-max.md L555 | | 33 Higgs continuation | P | P | P | F | P | 4 | NOCRIT in kappa |
+review.md:721 record/ym4d-exercise-1208/committee-snapshot/S-opus/report.md L113 | - I searched the record's two brainstorm inventories for ideas never run. The candidates were 3D SU(2) first and continuation in a fundament
+review.md:722 gap-pinned-cell-gauge-max.md L622 | RESULT: Row 1011, exercise on transferring OpenAI's 2D pinned-cell stiffness iteration to 4D SU(2); checked by no one. PROVED by hand (unche
+review.md:722 gap-mini-solve-t-opus.md L175 | 1. This row confirms row 1225's judgement on a different axis. Row 1225 tabulated structures valid at every coupling.
+review.md:722 gap-select-fable-check-astra62.md L42 | The claimed inclusion of all pinned stiffnesses in class T **FAILS**. Row 1007 treats a relative rotation of the pinned inner and outer laye
+review.md:723 prior/gap-lit-assoc.md L201 | **Sylvester (1980), sharp counterexample to the broad Ginibre tool.** Garrett
+review.md:723 cmtej-flux-average.md L209 | | Ginibre / $K$-path (row 2257, (14)) | No SU(2) duplication lemma; it fails at $4^4$ (Section 4.2, (S2)). | PROVED |
+review.md:727 gap-crux-skeleton-combined.md L551 | ## 4. The leaf ledger
+review.md:728 gap-skeleton-combined-check-astra62.md L133 | | M3-L and M3-F, lines 707–744 | L1–L3 imply M1f only with Astra's common open-index recoding, marked sewing, bounded physical block size, a
+review.md:733 gap-scalelock-astra62.md L246 | **PROVED from the cited release results.** At every late cutoff, the same bare action gives a compact weak interval and the two-box ratio fo
+review.md:734 gap-univk-skeleton.md L312 | **Restart triggers.** Any one reopens (A1) at one slot:
+review.md:736 cmte-screens-opus.md L93 | **Additional finding (ARGUED).** The 2064 screen cannot tell classes apart at Gaussian order. Take any self-similar filtration that releases
+review.md:738 gap-crux-exercise3-max.md L646 | | RB | the plaquette shift on fixed boxes; a sign in beta; (MON') / Theorem D (f) | c6 | abar_n <= abar_2n at every coupling of the trajecto
+review.md:738 gap-council-rg-fable.md L419 | Attack 3, THERMAL: ALREADY TRIED.
+review.md:738 cmtew-crux-fable-5-2.md (no line) | 
+review.md:738 cmtey-crux-fable.md L470 | ## 4. Line 2: the one-fold as a coupling integral, with Gaussian domination (stopped after one round)
+review.md:739 gap-uv-rigidity-max.md L354 | **(PLATEAU; c).** For every eps > 0 there are L_eps in P, an integer R_eps >= 0 and j_eps such that: for every
+review.md:742 cmteh-windowtool-opus.md L307 | the ball (1) is already unattainable, so M3-L3 (where the massless photon should show) is never reached. The
+review.md:743 gap-crux-skeleton-combined.md L91 | - C2. Item 2, SLAB-EC: the stationary-cylinder decay is PROVED. The step to periodic SU(2)
+review.md:748 gap-crux-sketch-opus.md L201 | | P1 | Class: a class of (cell, boundary data, strengths) closed under conditioning on the 3-skeleton of a tiling, exactly or up to events w
+review.md:748 cmteg-shortstep-fable.md L50 | - $\mathcal C_{\rm pin}$: all one-wall pinned slabs $(d,n,\beta,z)$: twisted flat wall at $t=0$, arbitrary pin $z$ at $t=d$, stiffness $H_z$
+review.md:749 gap-crux-sketch-carbon.md L311 |    Define on dyadic coarse 4-blocks $Q_m = \{0, \dots, 2^m - 1\}^4 \subset (\mathbb{Z}/v\mathbb{Z})^4$ a concrete gauge-invariant **scale-$2
+review.md:749 gap-crux-sketch-carbon.md L439 | - **Exact target:** Construct an explicit mesoscopic threshold $x_{\mathrm{cross}}(\mathfrak{g}) \in (0, x_{\mathrm{pert}}(\mathfrak{g}))$ a
+review.md:753 gap-p4-slab-carbon.md L52 | 3. **Preregistered seed tolerance and admissible side (C12).** To feed `Theorem CUB` (`CubicSeed.massGap_of_cubic`, row 1930, check 1932) vi
+review.md:753 gap-uvfix-astra62.md L90 | **CITED and PROVED, fit to row 2074.** Keep its start at the precision used for every slab step, its net decrement and its exit on the actua
+review.md:758 gap-wmix-solve-fable.md L28 | **Lemma HS (Hellinger sandwich). PROVED here; ON FILE in substance.** For every even v:
+review.md:767 gap-driftcal-astra62.md L55 | ### Counting exact gradients
+review.md:788 gap-middle-arch-fable.md L308 | RESULT: No new middle architecture and no band endpoint moved. Against all proved obstructions at once, one complete shape survives, the sca
+review.md:788 gap-middle-arch-fable-check-astra62.md L104 | **R2 and the claimed universal LF requirement. FAILS.** At arbitrarily large $y=qJ_t/2$, the TWIN is admitted by a class defined *only* by P
+review.md:789 gap-weak-kappa-astra62-check-opus.md L106 | For CURV-L as designed: the uniform linear-loss Lemma PC_V needs kappa > 44 in the on-file chart, so its best bare-entry price 675 kappa^2/4
+review.md:789 gap-obscheck-weak-astra62.md L48 | **A conditional floor remains live.** The fixed-frame PC actually fails at a pure gauge, with quotient $26/30$ instead of one (check 1913, l
+review.md:790 gap-middle-solve-fable.md L186 | RESULT: NOT SOLVED; no band endpoint moved (strong 0.52021 height / 0.4838 wide / 0.44 effective actions; weak above 2^2800). Four attacks w
+review.md:790 gap-middle-solve-fable-check-astra62.md L75 | ## TERM and K2, §3.4 lines 104–106, 171 and 176 — FAILS as stated
+review.md:791 gap-middle-tr-input-astra62.md L244 | RESULT: PROVED a Wilson TR step of width $2^{-73}$ at the $0.4838$ edge and a fixed-cube untwisted seed through $49/100+2^{-73}$. Literal VI
+review.md:792 gap-term-repair-fable.md L213 | RESULT: TERM-R second form PROVED IN PART and kernel-checked in Lean (ym4d-term/GapChain/CubicDefect.lean, CubicSeed.lean; axioms propext, C
+review.md:793 gap-wraph-fable.md L500 | RESULT: (WRAP-H) REDUCED, not closed. PROVED by hand as implications (author only, unchecked): Theorem SV (any m separated cells of one leve
+review.md:793 gap-wrap-fable.md L173 | (WRAP) holds with w = eps + h, and it holds with some w if and only if L^(4i) h(T_m) -> 0 along the reached
+review.md:793 gap-wrap-fable.md L249 |   **(EB-cub*)** q^4 log m_d(T_m) - log m_d(T_(m+i)) <= (q - 1)/81 - q^4 [e(l) + hbar(m)] - e(q l) for every d in D_H.
+review.md:793 cmtek-uvanchor.md L377 | RESULT: PROVED by hand (one model, unchecked) that the ultraviolet anchor holds on the Sussman-Alpoge family: for every odd L >= L0 there ar
+review.md:794 gap-agy1130-check-astra62.md L287 | RESULT: The calibrated band [0.4838, 2^2800] stays open. The corrected strip witnesses and the full finite square at 0.4838 pass. The 0.5065
+review.md:794 gap-crux-ladder-agy.md L123 | #### Theorem 2.1 (`FLAT-VACUUM-CELL-PARTITION-GAUGE-OBSTRUCTION`) — [`PROVED`; repo standing: `argued`; exact rational/integer certificates 
+review.md:794 gap-agy1130-check-astra62.md L47 | Even one-link rarity goes in the wrong direction at moderate coupling. For $0<\alpha_0\le1$ a free link has at most six Wilson terms and one
+review.md:795 gap-staple-interval-fable.md L565 | RESULT: OPEN for the remaining interval and the seed. PROVED: (9) and (8) hold; Theorem SPIN (the 3D O(4) model has the same identity, the s
+review.md:795 gap-staple-interval-astra62.md L373 | RESULT: Both radius strips in (10a) and the high-degree remainder are paid. The retained part carries the positive floor (15). The strict ra
+review.md:795 gap-staple-interval-fable.md L338 | ### 5.1 The interval bound is the seed, not a reduction of it (PROVED)
+review.md:796 gap-k3-tool-fable.md L454 | RESULT: K3 tool designed in part, NOT buildable now; no certificate, no endpoint moved. PROVED (author only): the chain from a seed certific
+review.md:797 gap-select-fable.md L628 | RESULT: NOT SOLVED: no property is proved to imply (PUR-io) or (CUB-SEED), and no band endpoint moved. PROVED (author only): Theorem LS (eve
+review.md:797 gap-select-astra62.md L970 | RESULT: Three-twin separation for the 4D SU(2) Wilson measure. A positive-type SU(2) family passes the qualitative separation, exactly match
+review.md:799 gap-wpar-fable.md L637 | RESULT: (W-par-LF) is NOT PROVED and NOT REFUTED; no explicit y_a; no band endpoint moved (weak edge stays the existential y_F > 2^2800). PR
+review.md:800 gap-core-step-astra62.md L523 | RESULT: PROVED by hand for the full unshifted Wilson action. Every exact four-dimensional block chain with volume ratio at least 16 from $y\
+review.md:800 gap-core-field-astra62.md L1023 | RESULT: Bare Wilson enters the scalar-exempt ball in one local exact step from $13201/30000$, and through $Y>5041/10000$ at the larger fixed
+review.md:800 gap-core-field-astra62-check-opus.md L357 | VERDICT: HOLDS WITH CORRECTION - the arithmetic and the exact-marginal constructions of row 1957 are right (Rule (3) field part below 2^-46 
+review.md:801 gap-wpar-astra62.md L391 | RESULT: (W-par-LF) remains open. One exact bare Wilson block satisfies (12). Every one-plaquette head leaves $r_y\ge2^{-207}y$ on the $4^4$ 
+review.md:801 gap-wpar-class-astra62.md L411 | RESULT: PROVED by hand for the Wilson entry and the block maps in (10). No fixed-range leading action with an $o(y)$ remainder can return in
+review.md:801 gap-wpar-class-astra62-check-opus.md L135 | - release-only entry: the last-scale actions of the release, without the Wilson entry;
+review.md:802 gap-gdt-fable.md L761 | RESULT: (GD-T) is NOT PROVED at all scales and NOT REFUTED; no explicit y_a; no band endpoint moved (weak edge stays the existential y_F > 2
+review.md:802 gap-return-fable.md L306 | RESULT: (GD-T-1) (b), the interacting return, is NOT PROVED for the Wilson law and NOT REFUTED; no explicit y_a, no floor below the account'
+review.md:802 gap-return-astra62.md L778 | RESULT: Restricted interacting return proved for the dyadic polar block, including an inhomogeneous class at explicit floor 1. Entry certifi
+review.md:802 gap-return-fable.md L292 | 3. If a row is queued on Theorem SD, its first target is one step from the bare Wilson law: a field X with (S1), (S2) and a proof of (S3') w
+review.md:802 gap-weak-construct-fable.md L49 | Prior art on file. Row 1962 Theorem SD states this route and names its first test (section 7.4 item 3): one step from the bare law with $\et
+review.md:802 gap-weak-construct-fable.md L108 | **Kill: K3.** The target ((C_Y) at $Y \le 100$) stays open. One proof style fails: exact first-moment identities closed by reflection signs,
+review.md:803 gap-conj-astra62.md L663 | RESULT: PROVED a counterexample with full P-GD, full finite-torus P-TG and exact Wilson marginals on every subextensive link set, weakening 
+review.md:803 gap-conj-astra62-check-opus.md L139 | - The dichotomy is correct and complete. If bare Wilson fails P-AR on these tori, the conjunction excludes Wilson, so it fails (a). If Wilso
+review.md:803 gap-conj-astra62-check-opus.md L171 | 3. Reading: the dichotomy excludes the conjunction as the (H_y) of (GD-T-1) whatever the bare P-AR answer is. Bare P-AR decides only which c
+review.md:804 gap-par-wilson-astra62.md (no line) | 
+review.md:806 gap-purity-mark-astra62.md L754 | RESULT: The proved positive outcomes alone fail the purity card's Q3 test. On the actual neutral Wilson cube, every pointwise lower bound fr
+review.md:806 gap-markedcut-astra62.md L100 | Consequently the optimal constant for the full chain is exactly
+review.md:806 gap-direction-astra62.md L108 | **PROVED — First buildable component.** Fix the three elementary petals of (6). At one time cut put copies of this patch at mutual distance 
+review.md:806 gap-purity-mark-astra62-check-opus.md L97 | - C3 (section 5, scope). Add: E_mu[R | split readings] is a function of the readings with mean exactly P. So (7) is a statement about pointw
+review.md:806 gap-purity-mark-astra62-check-opus.md L104 | (b) Mostly precise. It does NOT exclude: arguments that also use an estimate of the unmarked dynamics (the law mu, the spectrum of T, Z_{2u}
+review.md:808 gap-m1-astra62.md L291 | RESULT: (M-1) REFUTED as stated. The plaquette covariance returns to its positive variance at every full time period. At one step short of a
+review.md:808 gap-m1r2-astra62.md L667 | RESULT: (M-1r) remains open. Finite conditional time-transfer data alone cannot certify a positive common rate, even with the exact Wilson s
+review.md:808 gap-direction-fable-check-astra62.md L81 | There is a genuine distinction between bounds for a given observable algebra and a thermal trace. For example, give a visible fair bit the t
+review.md:809 gap-dia-fable.md L280 | RESULT: NOT SOLVED: the non-linear half of (DIA) is neither proved nor refuted, and no band endpoint moved. PROVED by hand (unchecked): Theo
+review.md:809 gap-dia-fable-check-astra62.md L151 | RESULT: The pressure reduction, vacuum Schur bound and good/bad equivalence hold for the stated SU(2) model with the scope corrections above
+review.md:809 gap-direction-fable-check-astra62.md L50 | **The actual edge also rules out this certificate at the proposed coupling — HOLDS by a further hand argument.** The trace argument in row 1
+review.md:809 gap-obscheck-openai-b-opus.md L39 | - The true quenched gap of mu_R at any exterior. L1 is about a lower bound, not about the gap. (A quenched gap uniform over ALL exteriors do
+review.md:809 gap-dia-fable.md L272 | 2. The statement that the area-law consumer reads is a pressure, (DIA-abs). Its quenched part (STRUCT) is open at every beta >= 1 for every 
+review.md:810 gap-bnfull-astra62.md L301 | RESULT: PROVED at beta = 51/50 for full-strength fields on induced matchings, L = 5/21. PROVED the full all-field implication from Box(m,kap
+review.md:810 gap-boxgap-guide-astra62.md L110 | RESULT: DEAD at GUIDE level through side 16. The fixed corner quotient at side 16 is 0.4722 ± 0.0055 against 0.8097 required. All eight side
+review.md:810 gap-tnfree-guide-astra62.md L111 | RESULT: GUIDE NO ROOM for the TN-free matrix hypothesis on each tested cube at 51/50, 1.10 and 1.20. Free depth 1 and fixed pattern a suffic
+review.md:810 gap-boxgap-guide-astra62.md L108 | **Verdict. DEAD at GUIDE level for every tested box side.** The same admissible zero field, flat exterior and local test give the obstructio
+review.md:810 gap-tnfree-guide-astra62.md L101 | | β | Verdict on the tested cubes | Fixed pattern-a witness at free depth 1: five-SE lower endpoint for 4α² on sides 4, 6, 8 | Side-8 TN-b t
+review.md:810 gap-bntyp-fable.md L175 | ## 4. Theorem OBS: the mean over the middle slice cannot replace the supremum (PROVED by hand; unchecked; step 5, written 09:03Z)
+review.md:810 gap-direction-1201-fable.md L125 | **(F) Floor in every metric.** Let r_1 be the largest eigenvalue of P on invariant mean-zero functions. If kappa_1 < kappa_+ (the base condi
+review.md:810 gap-drift-astra62.md L94 | ```math
+review.md:810 gap-bntyp-fable-check-astra62.md L105 | Consequently **full all-ends TN requires $\beta<2+2\sqrt3$**. For example it fails at $\beta=6$ on each of the even spatial tori in the stat
+review.md:811 gap-gbntool-astra62.md L220 | For a specified search take $R=1,m=0$. Equation (7) has a $405$ by $405$ symmetric matrix (15 components on 27 sites). The second line of (8
+review.md:811 gap-gbntool-astra62.md L236 | RESULT: PROVED a finite sufficient test for uniform (a), exponential suppression of a signed winding contribution at $51/50$, and obstructio
+review.md:811 gap-gbn-core-astra62.md L371 | RESULT: Hypothesis (a) of Theorem G-BN fails uniformly in large tori at the named rational $\beta_1=2^{23}$. In fact $\bar a_G>51/100$ on ev
+review.md:811 gap-gbn-carbon.md L327 | RESULT: Hypothesis (a) of Theorem G-BN at a rational beta_1 > 1011/1000 remains OPEN; the 4D SU(2) lower band endpoint is unchanged (0.4838 
+review.md:811 gap-direction-1201-fable.md L148 | What the example shows. The round metric on (S^3)^E has no special role in Theorem G-BN. A refutation of (a) in the round metric by ends far
+review.md:811 gap-direction-1201-fable.md L208 | 2. A refutation of a supremum form by named ends (row 2028) should be read with rule 12 (g) scope "round metric, both ends worst case, N = 1
+review.md:811 gap-crux-after-bn-fable.md L113 | **Corollary G-BN-N.** Apply this to k = T^N (N time steps of the Wilson chain). Call a_N its constant and b_N its base constant. If (H_N): a
+review.md:811 gap-crux-after-bn-check-astra62.md L99 | **Uniform implication HOLDS. Equivalence does not follow.** Fix $\beta$, one integer $N$ for the family, a common $a_0<1/2$ and an admissibl
+review.md:812 gap-exercise-fable-2128.md L58 | - **Row 2113** ("every rigorous criterion found is worst-case"). Incomplete against the lane's own record. `library/gap-direction-fable.md` 
+review.md:813 gap-crux-carbon3-check-a-astra62.md L559 | RESULT: The wide-family fixed-coupling strong endpoint reaches 123/250. The 12-square family reaches 1/2. The height exit at 52021/100000 re
+review.md:813 gap-crux-carbon3-check-b-astra62.md L25 | **Theorem 2.1, lines 138–172 — FAILS as printed.** There are separate verdicts for (a)'s series, its strict comparisons, and (b)'s all-$C$ c
+review.md:813 gap-crux-carbon3-check-b-astra62.md L33 | The proposed 2D example tests a graph- or dimension-uniform inequality. The slab to be used in row 834 is spatially **three** dimensional (`
+review.md:814 gap-approach-eval-neon.md L248 | Assuming the two currently running GUIDE rows (GUIDE 2056 on row 2055's `(F)` and GUIDE 2058 on row 2054's `(P)`) finish normally, here are 
+review.md:814 gap-approach-eval-neon.md L290 | RESULT: PARTIALLY REFUTED: raising the bare-Wilson floor (block covers past 123/250 and N=1 Theorem G-BN at 51/50) and lowering the perturba
+review.md:814 cmtew-crux-fable-5-2.md L236 | (e) Does the electric part improve by itself from an order-one threshold? In the idealized case in which every sector involved has one state
+review.md:815 gap-obstruction-inventory.md L170 | RESULT: 64 obstructions inventoried (12 HIGH, 18 MEDIUM, 34 LOW); the HIGH items are unchecked or numerically based closures that still stee
+review.md:815 gap-citation-pass-opus.md L144 | 6. W5 FINISH wording (check 2024: F:L1958, L1961, L2004) and inventory L72: not editable. SU2 L67 (the editable copy) was edited (U11).
+review.md:817 gap-driftcal-astra62.md L282 | RESULT: Both calibrated drift-chain inputs follow from the low-degree Wilson flux bound (F). It gives \(4AB\le1/4\) and \(s(64b)\le9/65527\)
+review.md:817 gap-driftcal-astra62.md L102 | **Input (F).** There exist a fixed \(b_0\ge1\) and an infinite set of cutoffs at the calibrated \(L,M,g_0\) above such that the following ho
+review.md:817 gap-driftv-astra62.md L511 | RESULT: PROVED the marked bridge velocity bound for the bare Wilson slab at $\beta=1/4,\ N=4$, including both guide weights and the neutral 
+review.md:817 gap-crux-skeleton-combined.md L439 |    (F) at one b_0 is nearly as strong as the gap (N's own note), and the hierarchical form
+review.md:817 gap-skeleton-combined-check-astra62.md L105 | **D1, retiring (PUR-io) (combined 262–265,869–872,930–935). ARGUED — justified as a preference for cubic estimates, unjustified as a blanket
+review.md:817 gap-flux-guide-astra62.md L74 | | beta | Full row witness | Full column witness | Entry witness |
+review.md:818 gap-weak-direct6-astra62.md L655 | RESULT: At bare $B=1024$, (8) proves by hand a contraction by at least
+review.md:818 gap-weak-reopen-fable.md L138 | RESULT: NOT SOLVED; the weak endpoint did not move (y_F > 2^2800 stays existential) and uniform signed STEP-1 stays OPEN. Route W11 was chos
+review.md:818 gap-weak-reopen-fable.md L25 | | W6, conditional CURV-L floor | A price (a number near 10^6) for one mark of a ternary step | The interacting return (rows 1962, 1963, 1969
+review.md:818 gap-step1-cub-astra62.md L75 |  Dk=-\frac{11(q^4-1)}{8\pi^2}\log L+Dr.                    \tag{2}
+review.md:818 gap-step1-cub-astra62.md L759 | | Large-$N$ limit of the interaction coefficient extracted at fixed box | $-11(q^4-1)\log L/(8\pi^2)$ | $0$, with the negative finite value 
+review.md:818 gap-weak-reopen-fable.md L82 | **Named input (ENT-UP-l,N).** There are kappa(l) > 0 and K_2 such that for all K >= K_2, on the cube of side n_(K+N) = l L^(K+N),
+review.md:818 gap-pressure-guide-astra62.md L13 | Use the Wilson weight exp(−βA) on a periodic four-cube. Each of its six plaquettes per site enters once with action one minus its normalized
+review.md:818 gap-weakchain-check-opus.md L324 | result at 2.2 neither supports nor refutes (A) on the tail.
+review.md:819 gap-crux-skeleton-combined.md L1166 | RESULT: Combined skeleton written (row 2048; Claude Opus 5.5, author only, unchecked; nothing proved, no endpoint moved). All five drafts ag
+review.md:819 gap-skeleton-combined-check-astra62.md L168 | RESULT: Row 2059 recommends revision before freeze. Section 5 item 1 HOLDS WITH CORRECTION, item 2 GAP, item 3 HOLDS WITH CORRECTION, item 6
+review.md:819 gap-skeleton-combined-check-astra62.md L22 | | 1. OS-UNIV and CUB-UNIV | 496–503,611–617,801 | HOLDS WITH CORRECTION | The ordinary periodic Wilson weight gives the abstract seed and ra
+review.md:819 gap-crux-sketch-neon.md L261 | 1. **Line 1 — Variational Paramagnetic Flux-Lowering Inequality for `CORE-L2` (Most Direct Engagement with Non-Abelian Physics):**
+review.md:819 gap-crux-sketch-astra62.md L151 | 3. **GUESSED, crossover size.** Show $\|C\|_{16}\le\epsilon_*/2$ on each enclosure. This is where order-one nonabelian dynamics must enter. 
+review.md:819 gap-crux-sketch-astra62.md L299 | The tests of the retained matrix, and the proof of its uniform approximation, ask for different estimates. The first could be attempted on a
+review.md:819 work/pass2/R17.md (no line) | 
+review.md:819 gap-crux-sketch-neon.md L269 | 3. **Line 3 — Rigorous Multiscale Gauge-Covariant Log-Sobolev / Polchinski Flow on the Orbit Space $\mathcal{A}/\mathcal{G}$:**
+review.md:820 gap-next-fable.md L92 | RESULT: Change course and scale the crux down to one falsifier-first slot: stop the trajectory-engine, form L and ultraviolet-leg chains (my
+review.md:820 gap-next-neon.md L48 |    On the one-wall slab $[0, d]_t \times \Sigma$ ($W_d(\theta) = -\log Z_d(\theta)$, $\mu(d\omega) \propto e^{A(0,\omega)} d\omega$, with $\
+review.md:820 gap-next-carbon.md L37 |   - *Task:* Compare (a) upgrading `row 2016`'s planar $B(Q_{N\times N})$ cover to a 3D/4D cell cover that integrates internal links via exac
+review.md:820 gap-next-fable.md L57 | Deliverable: (a) a table of the exit coupling of the block-cover criterion B(Q_N x N) for N = 8, 12, 16 and of the limit of the current pin 
+review.md:820 gap-next-carbon.md L44 | - **Run 3 — Cross-provider check + effective-action exit ball `(IR-X)` past $1/2$.**
+review.md:822 gap-p4-iter-astra62.md L504 | RESULT: Row 2071, partial. A running full-face ceiling gives the original disk a gain of at least three quarters of the one-loop rate per al
+review.md:822 gap-p4-band-astra62.md L243 | RESULT: Row 2077, partial. All-height SU(2) gains hold pinwise at bounded or slowly growing strength, and for the global rough full-face cei
+review.md:822 gap-p4-band-carbon-check-astra62.md L135 | RESULT: (1) HOLDS for the wall derivatives, fixed-box limits and bare start. (2) HOLDS for fixed-box sewing and conditioning. (3) HOLDS WITH
+review.md:822 gap-p4-band-astra62.md L172 |  B_d-B_{Ld}\ \ge\ bN\,(L-9)/12 .                              \tag{6b}
+review.md:822 gap-p4-iter-astra62.md L492 | **ARGUED.** The shortfall can be put in units of one measured section. On an ordinary cube at $L=2,\ M=2,\ N_t=4d$, (D) pays exactly $I/(32d
+review.md:822 gap-p4-slab-carbon-check-astra62.md L119 | RESULT: (1) HOLDS WITH CORRECTION — Weyl field and half Hessian at fixed volume. (2) FAILS — measure closure holds, both sharp-pin start bou
+review.md:823 gap-exit-check-astra62.md L405 | RESULT: 1 HOLDS on the ordinary SU(2) cube. 2 HOLDS WITH CORRECTION for exits using only normalized wall-response data. 3 HOLDS on the state
+review.md:823 gap-p4-1w-carbon-check-astra62.md L136 | RESULT: (1) HOLDS for the spectral and pinning bounds, with the Wilson pin estimate open. (2) HOLDS WITH CORRECTION to the four-aspect proof
+review.md:823 gap-exit-astra62.md (no line) | 
+review.md:823 gap-exit-check-astra62.md L169 | closed under such factors. A proof for pure isotropic Wilson can use
+review.md:823 gap-p4-1w-carbon.md L320 | $$
+review.md:823 gap-p4-1w-carbon.md L343 | 2. **Target II (`P4-1W-BAND` + `PIN-1W-WILSON`, Route S2-ii — decoupled stiffness + pure-Wilson neutral-charged relation):**
+review.md:823 gap-p4-1w-carbon-check-astra62.md L30 | There is also a direct test of the proposed right side. Jensen and the top eigenvalue of $A$ give
+review.md:824 gap-h1w-var-astra62.md L169 | RESULT: Killed by the rule as a proof attempt at beta = 2. The spatial-plaquette and divergence costs leave no certified positive decrement 
+review.md:826 gap-uvfix-astra62.md L207 | RESULT: Route (b) gives a proved conditional passage to Theorem CUB. The new input is the uniform choice of one polynomial inequality per ra
+review.md:826 gap-weak-j-astra62.md L431 | RESULT: At bare SU(2) coupling $b=2^{256}$ the full periodic mass on
+review.md:826 cmteg-calcarry-astra62.md L376 | RESULT: PROVED the exact two-observable blocking and retuning identities, elimination of an exactly shared marginal coordinate at the larges
+review.md:826 gap-exit-astra62.md L653 | $2\cdot81=162<255=q-1$. No carry estimate is proved here. A direct
+review.md:826 cmtek-uvanchor.md L377 | RESULT: PROVED by hand (one model, unchecked) that the ultraviolet anchor holds on the Sussman-Alpoge family: for every odd L >= L0 there ar
+review.md:826 cmtek-checkuvanchor-astra62.md L177 | RESULT: The ultraviolet pressure anchor and its exact Wilson transfer count are PROVED by hand and CHECKED against the pinned release, on on
+review.md:826 gap-uvfix-astra62.md L207 | RESULT: Route (b) gives a proved conditional passage to Theorem CUB. The new input is the uniform choice of one polynomial inequality per ra
+review.md:826 gap-uvrate-astra62.md L629 | ## A one-side pressure input and its exact reach
+review.md:826 cmtek-checkuvanchor-astra62.md L94 | 4. For the continuum conclusion, apply the table’s no-escape clause to the common run table and this $M$, rewrite $T.\mathrm{side}=L$, and u
+review.md:826 cmte-carry-opus.md L19 | - The identity-boundary normalization (boundary term) costs exactly zero; the pin/deletion part costs
+review.md:826 cmte-carry-opus.md L123 | So (12) contains no new information beyond U2. Its value is only that both cutoffs sit on one Haar
+review.md:826 cmteg-calcarry-astra62.md L299 | **CITED.** On the actual roots the present unconditional whole-defect estimate on the required tori is
+review.md:826 gap-pressure-level-astra62.md L344 | In fact at this exit the inner test **fails** at every eligible
+review.md:828 gap-wholecell-astra62.md L180 | RESULT: (7b) has no simultaneous solution for the stated dyadic copy wires. The SU(2) four-cell defect is exactly 1 at first order. Equation
+review.md:828 gap-forml3-astra62.md L180 | RESULT: The normalized raw-copy class cannot meet the free part of M3-L1. In the frame presentation the free, linear and nonlinear frame res
+review.md:828 gap-onevertex-astra62.md L210 | RESULT: Raw SU(2) crossing fails the linear cancellation test. The joint endpoint-frame recoding passes it on the specified two-plane crossi
+review.md:828 gap-forml3-astra62.md L170 | **GUESSED.** At the physical width, a product reference on suitably chosen loop packets could also control the conditional loop matrices in 
+review.md:828 gap-forml3-astra62.md L180 | RESULT: The normalized raw-copy class cannot meet the free part of M3-L1. In the frame presentation the free, linear and nonlinear frame res
+review.md:828 gap-crux-sketch-astra62.md L151 | 3. **GUESSED, crossover size.** Show $\|C\|_{16}\le\epsilon_*/2$ on each enclosure. This is where order-one nonabelian dynamics must enter. 
+review.md:828 cmteh-windowtool-opus.md L307 | the ball (1) is already unattainable, so M3-L3 (where the massless photon should show) is never reached. The
+review.md:828 gap-crux-sketch-astra62.md L188 | Multiply this model by an independent flat $\mathbb Z_2$ link field, with normalized Haar measure and one zero-curvature constraint per plaq
+review.md:828 gap-wholecell-astra62.md L166 | **ARGUED (scope of the decision).** A face unitary that first changes to open path variables as in row 2066, a change that also transports t
+review.md:828 cmtei-checkformL-astra62.md L221 | **Outside the theorem.** For example, take as reference the joint Gaussian marginal of **all** the original loop and terminal coordinates on
+review.md:828 cmtei-noisevertex-opus.md L49 | **PROVED (free cell factors).** Take the product reference $P=\gamma$, the standard Gaussian on all fine noises, with the residual at its ow
+review.md:829 cmtei-formLnoise-astra62.md L208 | RESULT: PROVED by hand that for the stated compact axial-gauge additive Gaussian lift, every product reference over the fixed shell packets 
+review.md:829 cmtei-loopwitness-astra62.md L252 | RESULT: PROVED by hand that both Gaussian loop witnesses, and both homogeneous SU(2) Wilson witnesses on the specified weak-coupling traject
+review.md:829 cmtej-loop-transfer.md L159 | RESULT: PROVED (author's re-derivation of row 2273's method; not an independent derivation): the nested finest-shell obstruction transfers t
+review.md:829 cmtej-compact-block.md L260 | RESULT: PROVED exact marked two-color integration with a shared compact bridge, physical ridge–face mixed response $1/34$ after scaling by $
+review.md:829 cmtei-checkformL-astra62.md L278 | RESULT: PROVED at order g^0 in the exact Gaussian comparison. Either the stacked finest-register test or the nested two-shell test excludes 
+review.md:829 test-registry-check.md L76 | | 2244 (b) | product-reference fix fails at g_s^0; complete-cut line stopped | Yes | 2256 extends it (G false at tree level); neither checke
+review.md:829 cmtei-noisevertex-opus.md L158 | 1. **Exact fine-shell transport (rough-field estimate, GUESSED).** The task is to construct, for each fine shell, a local transport $\xi_s\m
+review.md:829 record/ym4d-exercise-1208/committee-snapshot/J-opus/report.md L144 | - **Under rule 13 (g) the line closes:** a K3 was followed by a failed repair by another provider.
+review.md:829 cmtei-loopwitness-astra62.md L228 | **PROVED (escape from the test).** If a reference already carries dependence between the two readouts, integration of the centered finest re
+review.md:829 cmtej-loop-transfer.md L124 | - **Nested witness.** It excludes every positive reference $P_0=\bigotimes_{(p,s)}\rho_{p,s}$ in the row-2073 frame presentation such that t
+review.md:829 cmtei-checkformL-astra62.md L148 | | 120–125, 149 | Changing the lattice-scale variables is necessary | FAILS | PROVED | A joint reference can already carry the correlation in
+review.md:829 cmtej-compact-block.md L240 | **PROVED (scope of the failure).** Adding $\log K_z$ to a declared multiloop head gives zero vacuum residual on the eliminated slots exactly
+review.md:831 gap-cells-repair-astra62.md L108 | RESULT: Killed by the repair rule, K2 (a missing positive Class W polymer). The named inequality and Theorem S seed were not proved. The lar
+review.md:832 gap-typical-astra62.md L54 | RESULT: KILLED by the rule at $\beta=4/5$. The actual one-face probability exceeds $21/256>1/15$ on every even torus with periods at least f
+review.md:832 gap-newmech-astra62.md L153 | **GUESSED (first missing estimate at $4/5$).** The erasure proof would close (E) with a bound of $239/1000$ on the *marked sum* of insertion
+review.md:832 gap-neutral-seed-astra62.md L171 | RESULT: Killed by the rule at $\beta=4/5$. The two-direction test at $h=3$ straddles $1/5041$. The certified endpoint tail and the returns w
+review.md:832 gap-ecut-multicut-astra62.md L113 | RESULT: KILLED by the stated rule at $\beta=4/5$. The exact-label conditional (E) is refuted on a free unit spatial cube. Its fundamental st
+review.md:832 gap-newmech2-astra62.md L122 | RESULT: Killed by the rule. At $\beta=1$, (IC), (FS) and (PC) are each refuted on their stated finite families. The full $6^3\times3$ Wilson
+review.md:832 gap-ecut-rank-check-opus.md L69 | RESULT: 1 HOLDS; 2 HOLDS; 3 HOLDS; 4 HOLDS (thin exact margins, k=1 factor about 0.15966 vs 0.16); 5 HOLDS; 6 HOLDS (the walk sum covers eve
+review.md:832 gap-ecut-time-astra62.md L135 | RESULT: Refuted at $\beta=4/5$ for every fixed time thickness on the stated periodic volumes. Local plaquette insertions give enough neutral
+review.md:832 gap-neutral-seed-astra62.md L158 | | 3 | 96 | $4.302\,10^{-20}$ | $1.271\,10^{-4}$ | $0.051088$ | $4.778$ |
+review.md:832 gap-neutral-seed-astra62.md L171 | RESULT: Killed by the rule at $\beta=4/5$. The two-direction test at $h=3$ straddles $1/5041$. The certified endpoint tail and the returns w
+review.md:832 gap-newmech2-astra62.md L27 | **PROVED (IC refuted).** The omitted neutral trace exceeds $1.333\,10^{-15}$. Fix a tree on each loop, retaining the common vertex. Its two 
+review.md:832 gap-newmech2-astra62.md L46 | Here $\chi_1^2=1+\chi_2$ and $w<3$. The same upper bound holds with a flat square. The three-step trace excess is at most the cube of this b
+review.md:832 gap-shen-aniso-astra62.md L69 | **PROVED.** There is a lower bound on *any* constant $D$ in Shen's count, even allowing a fixed prefactor. In a 13 plane start at one square
+review.md:832 gap-shen-aniso-astra62.md L148 | RESULT: KILLED by the rule at $\beta=1/2$. The actual singleton mark already exceeds $3/5$ on the free unit four-cell. Shen's prescribed-mar
+review.md:832 gap-sfsheet-repair-astra62.md L88 | **CITED and applied.** Rows 2097/2101, [fixed-spin projector and walk count](gap-ecut-rank-astra62.md) and [check](gap-ecut-rank-check-opus.
+review.md:833 gap-sfsheet2-astra62.md L414 | RESULT: The second-round kill rule ends this attempt at the named full Wilson KP inequality, which remains open. SF-IMM (3.11) is refuted at
+review.md:833 gap-sfsheet2-astra62.md L368 | absolute Wilson polymer activity after Haar integration. Replacing that
+review.md:834 gap-seed1-astra62.md L366 | RESULT: The kill rule stops this method at beta = 1 on the smallest torus. The named cubic inequality at beta = 1 remains unproved and unref
+review.md:834 gap-seed1-carbon.md L192 | RESULT: KILLED by the pre-run falsifier rule at beta = 1 on T_4^4: the exact nonconstant Walsh norm of the simultaneous 4-link plaquette-cyc
+review.md:834 gap-seed1c-astra62.md L81 | RESULT: KILLED by the rule at beta = 1 on 4^4 (K3, separate signed first-harmonic walk series). The named cubic inequality at one is open. T
+review.md:834 gap-seed1d-astra62.md L133 | RESULT: KILLED by the rule at beta = 1 on the untwisted 4^4 torus (K3, scalar even-site completion bound). The named cubic inequality remain
+review.md:834 gap-seed1b-astra62.md L10 | | This checkout. | **CITED.** Rows 1930/1932 supply the cubic consumer. Row 2108 gives the central one-link coefficient norm and its thresho
+review.md:834 gap-seed1b-astra62.md L45 | **ARGUED, exact rational evaluation awaiting kernel replay.** The Python run enclosed $K$ in $(0.554036,0.554037)$, $(0.940052,0.940053)$ an
+review.md:834 gap-seed1-astra62.md L124 | all other links. On central link assignments $U_b=s_b I$, expand
+review.md:834 gap-seed1-carbon.md L64 |    Because every product of normalized fundamental Wilson loop traces $2^{-m}\prod_{a=1}^m \operatorname{Tr}(U_{\gamma_a})$ restricts on $U_
+review.md:834 gap-seed1b-astra62.md L29 | **Precommitted falsifier.** Use the side-four periodic torus. All spatial links are identity. In one time layer $U,V$ are neighboring time-l
+review.md:834 gap-seed1-astra62.md L287 | **PROVED by hand.** The first plaquette update also passes at $1/2$ on unrestricted
+review.md:834 gap-seed1-carbon.md L146 | 1. **Unrestricted $\mathrm{SU}(2)$ loop-word control at $\beta = 1/2$:** *On $T_N^4$ ($N \ge 3$) at $\beta = 1/2$, expanding (3.1) on arbitr
+review.md:834 gap-curv1-astra62.md L24 | RESULT: β_c = 1/8 (matching lower bound CITED from Theorem B, witness PROVED in row 812 and checked in row 815). The named inequality fails 
+review.md:834 gap-seed1c-astra62.md L39 | **PROVED by hand.** For every fixed finite torus in the preceding construction,
+review.md:835 gap-decim-carbon.md (no line) | 
+review.md:835 gap-exercise-fable-2128.md L57 | - **Filter (ii), lesson of rows 2120/2121** ("no scheme whose stage 1 needs the selected-pair expansion to converge uniformly in the complem
+review.md:836 gap-walk85c-repair-astra62.md L208 | RESULT: The written full rooted Kotecký–Preiss inequality for row 2165's bare Wilson SU(2) majorant holds for every real |beta| <= 816009490
+review.md:836 gap-walk85c-repair-check-opus.md L158 | 1. "First unproved step": "a price of $19/10^6$ on this smaller remainder would suffice". This is true but
+review.md:836 gap-cpsrate-check-opus.md L26 | Caveat for the ledger wording: the row 2160 named inequality says 'rooted absolute connected surface-weight sum' without fixing the grouping
+review.md:837 gap-walk85d-astra62.md L9 | If the target remains open, record the strongest proved endpoint and its first missing step. If no lemma clears the threshold in the brief, 
+review.md:837 gap-walk85c-repair-astra62.md L191 | The right side exceeds \(124/10^6\), so a price of \(19/10^6\) on this smaller remainder would suffice for the revised KP allocation. To est
+review.md:838 gap-branch-repair-opus.md L206 | RESULT: killed (K3) for the briefed repair: with exact Haar-contracted prices the row-1892 branching recursion fails its necessary test at 1
+review.md:838 cmtei-signedseams-astra62.md L148 | **PROVED (uniform side range).** Equation (7) tends to zero uniformly along the tail of the even integers. It gives the same conclusion for 
+review.md:839 gap-crux-fable-2127.md L112 | - What would reopen it: one inequality, named (DM). "For a positive majorant of the absolute Wilson activities, the density rho_D(q) is boun
+review.md:839 gap-ineq-search-astra62.md L72 | ## Domain monotonicity on two cubes (B)
+review.md:839 gap-ineq-search-astra62.md L283 | | 2 | **B, domain monotonicity of the even-site gas** | PROVED for every subdomain and root of two face-sharing cubes. A uniform finite-box 
+review.md:839 gap-crux-fable-2127.md L106 | Why the three fail for one reason (ARGUED). In a hard-core gas with no structure beyond positivity, Lemma N cannot beat the rooted sum: by R
+review.md:839 gap-crux-fable-2127.md L112 | - What would reopen it: one inequality, named (DM). "For a positive majorant of the absolute Wilson activities, the density rho_D(q) is boun
+review.md:840 gap-flatprice-astra62.md L144 | RESULT: (EE) with $c\le1/50$ is REFUTED at $\beta=1$ on the untwisted $24^4$ torus. The prescribed kill is K3 for the relaxed-node split, wi
+review.md:840 gap-nodeweights-fable-2133.md L146 | RESULT: killed (K3) at beta = 1 (and at every beta >= 0.931) for bare 4D SU(2) Wilson on even rectangular tori with periods >= 6: route R2 (
+review.md:840 gap-flatprice-check-opus.md L178 |   - (EE-b) in operator, Hilbert-Schmidt and normalized HS/2 block norms, with any theta < 1, at
+review.md:840 gap-flatprice-check-opus.md L208 | - The pi/6 constant-flux exterior, its eigenvector (lambda = 2 + 2 sqrt3, s = 4.3018) and the
+review.md:840 gap-nodeweights-fable-2133.md L127 | **What is not decided here.** The Haar-averaged form of R2 (centre parity first, then exact weights; row 2128's W_m) is not a per-exterior s
+review.md:840 gap-nodeweights-check-astra62.md L82 | Thus the obstruction tests majorants for **every colouring at every exterior**. One may first discard nonzero marks by the exact Haar symmet
+review.md:841 gap-annealed-check-astra62.md L94 | RESULT: Row 2135's proof of Gibbs-mean contraction at $0<\beta\le9/10$ on all even rectangular 4-tori with periods $\ge26$ fails the formal-
+review.md:841 gap-consumer-astra62.md L126 | RESULT: Killed by the rule at beta = 9/10 (K3, the local staple-pair expansion of the normalized response). Volume-uniform exponential clust
+review.md:841 gap-consumer-fable-2138.md L141 | RESULT: killed at beta = 9/10 on all-even 4D tori with periods >= 26 (kill kind K3: the annealed integration-by-parts majorant has A_12 = 1.
+review.md:841 gap-consumer2-astra62.md L207 | RESULT: Killed by the prescribed asymptotic test at beta = 4/5 (K3, covering-tree majorant). Volume-uniform exponential clustering remains u
+review.md:841 gap-consumer-fable-2138.md L114 | q_12^2: 0.612024 (7/10), 0.839159 (4/5), 1.104951 (9/10), 1.409434 (1). Grid: 0.967220 at 0.85; 0.993992 at 0.86; 1.021151 at 0.87. At every
+review.md:841 gap-consumer2-astra62.md L118 | 0.71402<\beta_*<0.715 .
+review.md:842 gap-ineq-search-astra62.md L278 | ## Survivors ranked against the missing step
+review.md:843 panel-fable-2142.md L216 | RESULT: two mechanisms, one analytic principle (no Fisher zeros in a lens around the real coupling segment, then Borel-Caratheodory and the 
+review.md:843 gap-fz-astra62.md L218 | RESULT: PROVED in the written argument, FZ-TORUS(141/200, 1/1000) for bare Wilson SU(2) on every even cubic side at least six, also on every
+review.md:843 gap-fz-astra62.md L155 | **PROVED in the written argument, using the checked real walk estimates of rows 2116–2119.** On every rectangular four-torus with all period
+review.md:844 gap-coherence-astra62.md L156 | RESULT: KILLED by the registered pressure-estimate rule at β = 1, kind K3. The tested estimates already fail at β = 7/10 on the $12^4$ doubl
+review.md:844 gap-o4-repair-fable.md L98 | RESULT: killed. O4 of (SC_1) is not proved at 7/10 or at 1 and no beta or torus family is certified. Kind: K1 at GUIDE level only (not certi
+review.md:845 gap-thick-fable-2150.md L198 | RESULT: killed (K3) for "exact small supports plus per-support bound times count" at coupling beta = 1; no rate established; binding family:
+review.md:845 gap-vdsign-astra62.md L516 | RESULT: K4 by FINISH rule 13(c,g), failed repair of row 2150's K3. Signed (VD) is neither proved nor refuted at beta = 1 on even rectangular
+review.md:845 test-registry-check.md L75 | | 2150/2151 (b) | exact-support K3; failed signed-seam repair (K4) closes (VD) | Yes | No correction; both "one author, unchecked" | the clo
+review.md:845 gap-dilution-check-astra62.md L21 | There are $6N^4$ geometric plaquettes. Both the subtraction $6N^4\log H$ and the Lean action's additional constant $-6\beta N^4$ cancel exac
+review.md:846 gap-bootstrap-astra62.md L189 | RESULT: BOOT proof attempt killed by the rule (K3 for fixed-window feasibility and the stated restricted hierarchies at arbitrary separation
+review.md:846 gap-boot-repair-fable.md L106 | RESULT: killed (K3), certified at beta = 1 (and every beta), for the residual family of row 2156 read without cross-separation consistency: 
+review.md:846 gap-boot-repair-fable.md L65 | **Lemma D. PROVED.** For a two-window R (stars included) choose (a1, a2) outside the 12-projection of R; this is possible because 2 (b + 2)^
+review.md:847 gap-twist-astra62.md L208 | RESULT: PROVED (written, research only) TWIST-RED and TWIST for the temporal centre-projected two-time trace, giving a periodic neutral tran
+review.md:849 gap-openai-rg-read-luna.md L25 | **No declaration read supplies row 2079's (10) or row 2075's (J).** Those concern normalized log partition functions and an adjacent cubic d
+review.md:849 gap-weakstep-repair-astra62.md L75 | RESULT: Killed by the numerical stopping rule (K3). A required geometry interface already forces $x>1{,}802{,}305{,}599^{100}>2^{3074}$ even
+review.md:850 gap-wpar-astra62.md L567 | ### The first missing signed estimate
+review.md:850 gap-wpar-astra62.md L605 | RESULT: At $y_{1770}=2^{2^{41}}$ (bare Wilson coefficient $4y_{1770}$), (2189.10) proves a finite-volume gradient bound for $2^{36}$ subsequ
+review.md:850 cmtew-block-sign.md L7131 | RESULT: PROVED conditional on row 2389 that $-24961272/10^6\le J\le-344717/10^6$ and $Y-D_Y\ge344717/10^6-\rho>344716/10^6$. An unprojected 
+review.md:850 cmtew-block-sign-check-fable.md L461 | RESULT: CHECKED by Claude Fable 5.2 (max, not an audit), row 2425 at its exact scope (first side-three seven-path polar block, untwisted 4D 
+review.md:851 gap-weak-explicit-astra62.md L137 | RESULT: At $L=2^{40}+1$, $K=1$ and every $\beta\ge2^{2^{41}}$, the bare reference covariance satisfies $|R_1(\beta)|<2^{338-2^{42}}$. At eve
+review.md:851 gap-weak-construct-fable.md L118 | Repair (one round, another model, rule 13 (g)). Keep Identity CL. Replace the absolute-value remainder by a second integration by parts on t
+review.md:851 gap-weak-construct-fable.md L128 | RESULT: KILL, kind K3, for the target at $Y \le 100$: no lemma proved at any coupling $\le 100$. Style that fails: first-moment (Schwinger-D
+review.md:851 redo-2022-3.md L253 | RESULT: At the admitted radius $s=2^{-100}$, the bare moving-frame action loss is at most $2^{-50}$. At $y=2^{240}$ on the prescribed $12^4$
+review.md:853 gap-effkp-check-opus.md (no line) | 
+review.md:853 gap-effkp-fable.md L149 | RESULT: class = sup-norm gauge-invariant local perturbations K_X on connected link sets (the brief's class), in atom form after a Mayer step
+review.md:855 cmtel-wallrunning.md L183 |  \tag{9}
+review.md:855 cmtel-checkwallrunning-opus.md L311 | RESULT: CHECKED by Claude Opus 5.5 (a model of a different provider from the author). No step fails;
+review.md:855 record/ym4d-exercise-1208/committee-snapshot/M-opus/report.md L119 |     - No exit is on file.
+review.md:855 cmte-slab-fable.md L12 | This note is a **Gaussian-measure method test**. It computes, on the discrete SU(2) Wilson slab with the stated walls, the order-$\beta^0$ t
+review.md:855 cmtem-slab-logarithm.md L398 | The proof gives an existence constant. I did not track its value. The guide values in section 1
+review.md:855 cmtem-slab-logarithm.md L424 | This is the decrement row 2312's (3) states; its only uncited input, (1), is now proved in this
+review.md:855 cmtei-scalereach-astra62.md L187 | **PROVED (budget for a shorter exponential range, conditional).** Write $e_t(n)=H_t(n)-\beta-F_t(n)$. One sufficient local estimate is
+review.md:855 record/ym4d-exercise-1208/committee-snapshot/J-opus/report.md L212 |   - My view: no weak-side proof row this wave. Any future weak row must state a running-coupling target, not an additive one.
+review.md:856 cmteg-shortstep-fable.md L394 | RESULT: PROVED: the class $\mathcal C_{\rm pin}$ (one-wall slabs with an arbitrary far pin) contains the homogeneous Wilson slabs and is clo
+review.md:856 cmteh-windowstep-astra62.md L268 | RESULT: PROVED for the physical SU(2) Wilson slab the exponential lower bound (8) on the wall-charge variance, uniform over $h\ge2$ and vali
+review.md:856 cmtei-windowcov-opus.md L341 | ## 7. First unproved step, exactly
+review.md:856 cmteg-shortstep-fable.md L13 | 3. Item 2 is false for small $\varepsilon_0$ (PROVED, §3). $H_z(d,n;\beta)=16\,d\,n\,(\beta/4)^{3n}(1+O_n(\beta))$ for all $d\ge4$ and all p
+review.md:856 cmtei-windowcov-opus.md L341 | ## 7. First unproved step, exactly
+review.md:856 cmtei-averagedstep-opus.md L101 | **Coupling gap.** Theorem V closes (T1)-type bounds on $(0,1/5]$ (cited GHS) or $(0,3/20]$ (elementary) for $A=40$, and for any finite $A$ o
+review.md:856 cmtei-averagedstep-opus.md L150 | - PROVED: not at $\beta\le3/20$ (elementary) or $\beta\le1/5$ (cited GHS) for $A=40$, $s=2$, $\varepsilon_0=0.05$; not at any $\beta<1/3$ on
+review.md:856 record/ym4d-exercise-1208/committee-snapshot/J-opus/report.md L131 | - **Under rule 13 (c) the line ends.** 2253 and 2269 are two rounds without a lemma at a named coupling in the band. 2278 is a third round, 
+review.md:856 cmteg-shortstep-fable.md L213 | **5.5 First unproved step, exactly.** *The sharing estimate (S) on a window: there are $s'\ge2$, $A\ge1$, $c>0$ and $0<\varepsilon_0<h_1$ su
+review.md:857 cmtek-crossover-openai.md L306 | RESULT: PROVED by hand that every Wilson/heat-kernel width projection specified in §1 remains weak through the SA physical scale and predict
+review.md:857 cmtel-check-crossover.md L187 | - Different retained character. Reset to the two-character family
+review.md:858 cmteg-exit-opus.md L238 | RESULT: PROVED (by hand, unchecked; one integer step Lean-checked) a K1 for stiffness-only exits inside ordinary one-plaquette SU(2). Whenev
+review.md:858 cmteh-checkmixture-astra62.md L172 | RESULT: 1 HOLDS | 2 HOLDS | 3 HOLDS | 4 HOLDS | 5 HOLDS WITH CORRECTION | 6 FAILS | 7 HOLDS | 8 HOLDS WITH CORRECTION | 9 HOLDS | first fail
+review.md:858 record/ym4d-exercise-1208/committee-snapshot/N-opus/report.md L180 | - **The 2D analogue** crossed its band with a worst-case pinned-cell stiffness class. In 4D SU(2) that class fails (row 1011, B and B'). Typ
+review.md:858 record/ym4d-exercise-1208/committee-snapshot/R-opus/report.md L233 | - Stand-alone stiffness exits fail (row 2241 Theorem K, CHECKED by 2254).
+review.md:858 record/ym4d-exercise-1208/committee-snapshot/L-opus/report.md L209 |   - It has no exit (Theorem K checked; 2252).
+review.md:858 record/ym4d-exercise-1208/committee-snapshot/carbon2/B-carbon.md L307 |    - `Theorem K` (`rows 2241/2254`) proves no stiffness bound $H \le \varepsilon_0$ works as a stand-alone exit (the row-1953 coexistence tw
+review.md:858 cmteh-nexito-astra62.md L206 | RESULT: PROVED by hand that bare log-affinity separates both coexistence twins, that at calibrated couplings long loops with enough private 
+review.md:859 cmteh-fluxbridge-opus.md L180 | 
+review.md:859 cmteh-fluxbridge-opus.md L269 | RESULT: The slab identity is right with deficit 1 - F_d(-1)/F_d(1) = 2 p_half <= 2(n/d)H (PROVED given row
+review.md:859 cmtei-su2fluxorder-astra62.md L196 | RESULT: PROVED that (G-SU2) fails on the 4^4 Wilson torus at K=0 and every beta >= (100·4^4)^(32·100·4^4), for the straight transverse adjoi
+review.md:859 cmtei-periodicflux-astra62.md L268 | RESULT: PROVED strict averaged SU(2) comparison in the explicit size-dependent large-β window (3)–(4) and at sufficiently small positive β f
+review.md:859 cmtej-flux-average.md L252 | RESULT: PROVED/CHECKED that the 4^4 obstruction is valid: at P=4 and β≥(100·4^4)^(32·100·4^4) the transverse adjoint line reverses, R_1>S_1(
+review.md:859 record/ym4d-exercise-1208/committee-snapshot/K-opus/report.md L196 | | Charged flux bridge | 2257, 2264, 2277, 2292 | Budget to beta <= 1/240; open at beta = 1 | K4. Closed as a separate line; for Wilson it is
+review.md:859 cmtei-su2fluxorder-astra62.md L176 | There is a different outcome if the short thermal direction is *opened* to form the slab. In fact if the wall's winding direction has length
+review.md:861 cmte-spintemplate-astra62.md L352 | RESULT: PROVED from the cited spin estimates, the pinned response gives a variance gain and a small reference-box defect, and matched effect
+review.md:861 cmteg-spinexit-astra62.md L359 | RESULT: PROVED the clipped small-risk gain, the two-cut tolerance charges, and the coarse charged-orientation exit from exterior-conditional
+review.md:861 cmteg-shortstep-fable.md L213 | **5.5 First unproved step, exactly.** *The sharing estimate (S) on a window: there are $s'\ge2$, $A\ge1$, $c>0$ and $0<\varepsilon_0<h_1$ su
+review.md:863 cmteh-wardnorm-opus.md L477 | RESULT: PROVED (exact at every cutoff) that every lattice Ward identity from a local change of link variables is the Schwinger–Dyson identit
+review.md:863 cmteh-wardnorm-opus.md L409 | * (U) $\sup_jz_{3,j}^2G_j<\infty$ on a refinement, with $z_{3,j}$ fixed by Section 5. (12) grows like $a_j^{-2}$.
+review.md:863 cmteh-wardnorm-opus.md L477 | RESULT: PROVED (exact at every cutoff) that every lattice Ward identity from a local change of link variables is the Schwinger–Dyson identit
+review.md:864 cmte-localspec-astra62.md L266 | RESULT: PROVED the fixed-cutoff spectral-support criterion and the all-separation Wilson bounds (9) and (10a) for the scalar and mixed test.
+review.md:864 cmteg-localweight-fable.md L429 | RESULT: PROVED that the one-separation test is equivalent to the tail-weight bound (2.5), implies the fixed-time continuum bound (2.6) with 
+review.md:864 cmten-infrared-stress.md L385 | RESULT: PROVED a nonzero periodic stress vector, the eighth-moment criterion and its free controls, the exact positive Wilson two-arc formul
+review.md:864 cmteq-owner-decisions-neon.md (no line) | 
+review.md:864 cmteg-localweight-fable.md L19 | **FAILED.** I found no bound on the retained covariance with a positive rate. Three different mechanisms were worked through (§5–§7) and one
+review.md:864 cmteg-localweight-fable.md L399 | **PROVED** (what (W) is worth). (W) at $E$ implies $\rho([0,E))=0$. Indeed, on a subsequence with $F_j(E)\to0$, at a grid time $s$ and $\kap
+review.md:864 plan-2569-P-astra63.md L402 |        \le C (T/t)^5 y(t)\quad\text{if}\quad
+review.md:864 plan-2569-P-carbon-check.md L283 |    - By `(8.1)` + `PLAN (1)` (`(8.8)`), **any future pure-gauge dynamical proof of a late two-point dip satisfying `\log^+(1/y(t_k)) / \sqrt
+review.md:866 cmte-junction-fable.md L229 | RESULT: PROVED: the exact one-cell amplitude $A_j=r_j^4$ (norm $r^4$ off the vacuum) and three junction amplitudes, each by character expans
+review.md:866 cmte-singlet-opus.md L133 | RESULT: PROVED: exact sewing formula for the isolated cell chain; junction kernel is a positive-definite Gram matrix, so at circle junctions
+review.md:866 cmteh-signedext-opus.md L340 | RESULT: PROVED: (A) the signed cap pair is the character expansion of a positive Rayleigh quotient,
+review.md:866 cmteh-wilsonentrance-astra62.md L178 |  |\Phi_2(r/a)-R_{\rm rem}|\le b_K
+review.md:866 cmteh-wilsonentrance-astra62.md L193 | Write $u_{\min}$ for the smaller of the fundamental coefficients of $w_\beta$ and $w^{[j]}$. Since $P_d^4\le P_d$, this term is at least $12
+review.md:866 cmtev-crux-gpt-6.2-astra.md L75 | **PROVED (signed sum of connected surfaces).** For every fixed admissible SA side there is an explicit class of connected closed surfaces wi
+review.md:866 cmte-exactblock-astra62.md L258 |  \boxed{\quad
+review.md:866 cmteh-signedext-opus.md L291 | β > 18.6, and section 5 refutes the first for the real slice. A remaining possibility is a signed effect between
+review.md:868 cmte-contraction-opus.md L178 | RESULT: Item (1) of row 2080 HOLDS (every line of N 35-94 checked by hand; constants 1/1600, 1120, 1200, 70, 11/20 recomputed), with scope c
+review.md:868 cmte-pressure-opus.md L311 | RESULT: Proved (hand, constants kernel-checked): (1) holds as stated, for any couplings constant per orientation and with independent input/
+review.md:868 cmteu-kernel-seed.md L209 | ## 6. Hand steps that are wrong or incomplete as written, and the repairs
+review.md:869 gap-phi-engine-astra62.md L102 | ## A fixed mixed-coupling interval from the Wilson action
+review.md:870 cmteg-windingcol-opus.md L395 | RESULT: PROVED the exact spectral form (T1) of the complete winding-column coefficient for any
+review.md:870 cmtei-signedseams-astra62.md L315 | RESULT: PROVED the signed covariance identity, a whole-cut upper bound at the fixed isotropic coupling $0.816009492$ on all four shapes for 
+review.md:870 cmtej-replica-response.md L211 | RESULT: PROVED for every $D\ge3$, $\beta\ge0$ with the homogeneous Wilson weight: the interpolated seam operator is positive for $s\le\frac1
+review.md:870 cmteg-windingcol-opus.md L403 | gap-based certificate at $h\approx N^{1/4}$. First unproved step: at fixed $h$, a fine gap
+review.md:870 cmteg-signedpressure-opus.md L38 | Target Phi_2 <= 1/100 (contraction-opus section 6). Trial split:
+review.md:870 cmtej-replica-response.md L209 | - Nobody else has checked this note. The positivity lemma is new here and should get an independent check before any use. The points to chec
+review.md:871 cmteo-check-complete-cuts.md L216 | RESULT: PROVED the bounded-pin scalar counterexample and the same-parameter separation at mr=30. At mr=12 the all-shape trace claim fails on
+review.md:871 cmteo-collar-wilson.md L311 | RESULT: PROVED the Wilson four-corner and local-update identities and a uniform signed price for the joint bare boundary graph and the fast 
+review.md:871 cmtep-check-pinned-clusters.md L284 | RESULT: PROVED pointwise Wilson H1 and the same-set implications H3 ⇒ H2 and H4 ⇒ θ(2k) ≤ 281609/4345181175. The general inference from H1–H
+review.md:871 cmtep-periodic-return-tail.md L122 | RESULT: PROVED the cylinder test (ratio monotonicity, Q_m increasing to 1 + R_k, convergence of the marked masses including threshold pins),
+review.md:871 cmteo-complete-cuts.md L120 | with every other mode equal to zero. Then **log CR = 2 beta N_s alpha^2 c_q** exactly, and every pin value
+review.md:871 cmteo-check-complete-cuts.md L97 | **CHECKED (Codex, kill decision).** **K1** applies to the universal comparator assertion or to a method's explicit input that (C) holds for 
+review.md:871 cmteo-collar-wilson.md L89 | **PROVED.** One can bound the projection of the *whole* $m_i$ onto a joint observation of all four boundary slices. The observed graph conta
+review.md:871 test-registry-check.md L77 | | 2328/2329/2331 (b) | complete-cut K3 scope; 2331 closes complete-cut and collar lines | 2328/2329 yes. 2331 is recorded as a route stop wi
+review.md:871 cmteq-owner-decisions-neon.md L41 | **Main risk and reversal trigger.** Risk: compact SU(2) links and non-abelian instabilities (2328's argued Nielsen–Olesen effect) leave Wils
+review.md:871 cmtep-check-pinned-clusters.md L46 | **PROVED (all pins, R2332 lines 65–105, 152–176).** Use the compact quotient $X$ of the complete spatial slice by its vertex gauges. The pus
+review.md:871 cmtep-periodic-return-tail.md L13 | **H4 is not proved and not refuted. No Wilson probability bound was obtained, in either direction, on any October lattice.** Nothing below u
+review.md:871 cmtep-boundary-influence.md L302 | Either of these is the first unproved step:
+review.md:872 cmtep-check-crux-carbon.md L228 | RESULT: PROVED the short-time, full high-energy, bare-graph and qualified momentum inequalities on the aligned Wilson family. Both explicit 
+review.md:872 cmteq-low-energy-complement.md L145 | RESULT: (3.7) is NOT proved, and no cutoff-uniform Wilson bound pays any named part of the low weight. PROVED: the time-$D$ twist identities
+review.md:872 cmtep-crux-carbon.md L92 |    *Then the contribution of all excited states above $E_{\mathrm{cut}, j}(r)$ (all eight electric sectors, all spatial momenta, all multipl
+review.md:872 cmtew-crux-gpt-6.3-astra.md L302 |    \mathbf m_i\ne0\quad\Longrightarrow\quad E_i\ge\eta/2 .             \tag{16}
+review.md:873 cmter-check-flat-flow.md L146 | RESULT: Claims 1-4 HOLD as hand proofs from the pinned release. (1) Phi(nL^t) = A + 16 log I(t,n) - log I(t,2n) holds for every admissible s
+review.md:873 cmter-crux-grok-4.7.md L187 | RESULT: PROVED that bare Wilson SU(2) has Φ₂(n; β) → ∞, hence Φ₂(n; β) > 1/100 for all large n, along every sequence n → ∞ with β ≥ n^{32}. 
+review.md:873 cmter-check-flat-flow.md L124 | 4. Physical expectation (ARGUED, not proved). At t = k (or k+h*) the coarse coupling is x_t >= y >= 2^1600, so g^2 = 4/x_t is about 2^-1598.
+review.md:875 cmteg-neutralcoh-opus.md L395 | RESULT: PROVED (generic, any positive neutral transfer) that the rank-one witness overlap equals $(\sum_ia_ix_i)/(1+s_+)$, is at most $\lamb
+review.md:875 cmteg-thermal-opus.md L472 | RESULT: PROVED (paper; integer facts of Fact PUR kernel-checked in Lean 4.36.0, axioms: none): on the target cubic torus at the target coupl
+review.md:875 cmtej-checkoneneutralphase.md L242 | RESULT: HOLDS WITH CORRECTION. PROVED conditional on the October witness and neutral target-torus N1–N3, a mesh-first neutral subsequence eq
+review.md:875 cmtei-checkthermalport-opus.md L45 | | 0. Hypotheses (L7) against the brief's entrance | L5, L7, L256, L341 | **FAILS as an identification.** L7 is a per-period seed on the Octo
+review.md:876 cmteh-nexitc-astra62.md L647 | RESULT: PROVED that finite conditional Wilson staple moments propagate across one common time cut and give a neutral excited trace at most 1
+review.md:876 cmtei-checkblocktest-opus.md L108 | ## Plausibility warning on (14) at fixed r (ARGUED, not a verdict on any item)
+review.md:876 cmtei-checkblocktest-opus.md L167 | RESULT: The propagation theorem of row 2247 (items 2-4) HOLDS, checked line by line by Claude Opus 5.5 with sewing, (7), the Cauchy-Schwarz 
+review.md:876 cmtej-checkledgers.md L101 | | B5 · Identification with row 2247 (14) | **FAILS** | The exact Gaussian response is an analogue of Wilson's untruncated four-kernel log ra
+review.md:876 cmtej-checkledgers.md L249 | **Comparison with row 2265.** Its coherent far pin displaces a whole link orientation. Restoring a kinetic prefactor $\beta$ in the unrescal
+review.md:876 cmteh-nexitc-astra62.md L334 | **PROVED (charged budget and the four shapes).** At the same $\Sigma,N,\beta$
+review.md:876 cmtei-checkblocktest-opus.md L132 | **Answer: OPEN.** First missing estimate: a comparison of the single-link far-pin response between a
+review.md:876 cmtei-neutralslice-opus.md (no line) | 
+review.md:877 cmteh-nexito-astra62.md L139 | **First unproved step on this route.** Fix any $\delta$ in $(0,1)$ in (3), independent of the cutoff. Starting from (H) and $P$, prove that 
+review.md:877 cmteh-nexito-astra62.md L206 | RESULT: PROVED by hand that bare log-affinity separates both coexistence twins, that at calibrated couplings long loops with enough private 
+review.md:877 cmtei-boxgap-astra62.md L200 | RESULT: PROVED by hand at the calibrated Wilson couplings, on all four spatial boxes at the same cutoffs, that the original inversion-odd si
+review.md:877 cmtej-odd-susceptibility.md L205 | **First unproved step (GUESSED to be the right one; not proved).** (S1) on $\Sigma_0=D^3$ at
+review.md:877 cmtej-odd-susceptibility.md L255 | RESULT: PROVED by hand (Claude Opus 5.5, unchecked) the following. Row 2261's identity $S=2\langle u,[T_2^*,T_3]u\rangle$ holds, with its or
+review.md:877 cmtei-checkcrossing-opus.md L130 | - Not sufficient for the entrance: see item 8.
+review.md:878 cmteh-opencrux-fable.md L229 | RESULT: The entrance is not proved, and no inequality at a named band coupling is proved. PROVED by hand (unchecked, no Lean needed): Lemma 
+review.md:878 cmtei-boxgap-fable.md L233 | RESULT: The entrance is not proved, its neutral half is not proved, and no inequality for SU(2) Wilson at a named coupling or scale is prove
+review.md:878 cmtej-checkledgers.md L339 | RESULT: PROVED the two-sided thermal ledger, its three necessary cube consequences, the two-sided neutral purity test, the coarse/fine estim
+review.md:878 cmtel-cylinder-splitting.md L15 | **CITED, checked by OpenAI Codex in row 2306.** Fix a sufficiently large admissible odd $L$, the single pair $M,\delta$ from the Sussman–Alp
+review.md:878 cmteh-opencrux-fable.md L61 | Rule: (G) counts as a route only if (g1), (g2), (g3) all hold. Outcome: (g1) holds, (g3) holds, (g2) FAILS.
+review.md:878 cmteh-opencrux-fable.md L163 | T2. Four-dimensional compact U(1), weak coupling. FAIL. (h1), (h2)-type sweeps and positivity all hold
+review.md:878 cmtej-cruxledger-openai.md L188 | Here $(L,M,g_0)$ are fixed admitted data. This asks for a bounded number of slow levels on just the cube, without prescribing a gap or a sma
+review.md:878 cmtej-cruxledger-anthropic.md L74 | ## 3. What T6 does and does not demand (ARGUED; the main finding of this run)
+review.md:879 cmtei-neutralslice-opus.md L530 | RESULT: PROVED that the brief's test is exact in both directions ($1-t\le V\le1-t^2$, so $V\le1/7689\Rightarrow\Theta_0\le1/7688$ and $V\le2
+review.md:879 cmtej-neutral-resolution.md L228 | RESULT: PROVED the marginal-bin sampling law, strict positivity of the actual first Wilson increment at every even \(D\ge46,\ \beta>0\), and
+review.md:879 cmtej-neutral-volume.md L220 | RESULT: PROVED by hand, one isotropic Wilson spatial increase costs at most $33/13$ for $0<\beta\le1/(96D^4)$ on the cube. The three factor-
+review.md:879 cmtei-neutralslice-opus.md L28 | - **PROVED in the Gaussian comparison.** In the free lattice Maxwell field
+review.md:879 cmtei-neutralslice-opus.md L327 | **(G2) Where the massless failure is charged (PROVED in the model).** The
+review.md:879 cmtej-neutral-resolution.md L150 | **PROVED from cited inputs (interacting control).** On the same cube let \(0<\beta<1/18\) and
+review.md:879 cmtej-neutral-resolution.md L228 | RESULT: PROVED the marginal-bin sampling law, strict positivity of the actual first Wilson increment at every even \(D\ge46,\ \beta>0\), and
+review.md:879 cmtej-neutral-volume.md L5 | **PROVED (one interacting Wilson step).** For integer $D\ge4$, $t=D$, and $0<\beta\le1/(96D^4)$, the neutral excited trace on $(2D,D,D)$ is 
+review.md:879 cmtej-neutral-volume.md L95 | For $0\le x\le1/64$ a sufficient face estimate for the factor four is
+review.md:879 cmtej-neutral-volume.md L190 | Thus a precise sufficient Wilson estimate between dyadic sides is
+review.md:880 cmtej-neutralprop.md L330 | RESULT: PROVED, by composing checked record results (row 1161 S12 checked by row 1162; Theorem S-w and (TM-tw) checked by row 732) with new 
+review.md:880 cmtej-checkneutralprop-astra62.md L233 | RESULT: HOLDS WITH CORRECTION. PROVED, conditional on the stated Wilson transfer and October-family inputs, that full pressure at physical s
+review.md:880 cmteq-owner-decisions-neon.md L16 | **Main risk and reversal trigger.** Risk: leaving the one direct binned-projection attack on $N(r)$ untested on OpenAI. Reverse and dispatch
+review.md:881 cmtek-uvanchor.md L377 | RESULT: PROVED by hand (one model, unchecked) that the ultraviolet anchor holds on the Sussman-Alpoge family: for every odd L >= L0 there ar
+review.md:881 cmtek-checkuvanchor-astra62.md L177 | RESULT: The ultraviolet pressure anchor and its exact Wilson transfer count are PROVED by hand and CHECKED against the pinned release, on on
+review.md:881 cmtem-spatial-trace.md L234 | ### 4.1 What the target is (PROVED, exact)
+review.md:881 cmtem-spatial-trace.md L340 | RESULT: PROVED by hand (one model, unchecked) that the proposed side choice works: by monotonicity of the per-site log partition function al
+review.md:881 cmtem-spatial-trace.md L338 | * Not done: no other model has checked any hand proof here. Row 2309 (3), used in §4.4, is itself unreviewed.
+review.md:882 cmtek-aligned-twists.md L584 | RESULT: PROVED that the four ordinary-aspect neutral bounds and the exact crossed equations leave the aligned sum underdetermined. A common-
+review.md:882 cmtel-integer-aspects.md L333 | RESULT: PROVED that integer side lengths force $D^2\mid\kappa$ copies in row 2301's sheet witness (one off-grid side gives only $D\mid2\kapp
+review.md:882 cmtem-twisted-pair.md L539 | RESULT: PROVED the one-bit crossing, domination and strict budget implication, a Wilson pair with surviving neutral norm and an absolute tra
+review.md:882 cmtem-twisted-pair.md L445 | **PROVED (larger fixed small couplings as $D$ grows).** Let $B_0>0$ satisfy $q=80(1-e^{-2B_0})<1$.
+review.md:882 cmteq-owner-decisions-neon.md L12 | - *Accept $N(r)$ as an alternative (not (b)).* **[Checked: rows 2280, 2281, 2297; `cmtej-neutralprop.md` §§5–7; `cmtej-checkneutralprop-astr
+review.md:882 cmtel-integer-aspects.md L300 | the neutral excess on the neighbouring box $\Sigma_2$ (one side halved). A
+review.md:882 cmtem-twisted-pair.md L221 | projections and $\|\omega\|_2=1$. Take the two inputs to be $\Delta_m^{-1}$ times the fundamental
+review.md:882 cmtel-integer-aspects.md L282 | fails. A countermodel must be non-local enough to remove the two-charge states,
+review.md:883 cmtel-cylinder-splitting.md L229 | RESULT: PROVED the fixed-box equivalence and a uniform Wilson bound (3) for the excited trace visible to the entire bare spatial grid. Equat
+review.md:885 cmte-commonlimit-opus.md L508 | RESULT: PROVED (given cited clauses): in OpenAI's construction the mixed moment $Q=\langle(T_{00}-T_{11})(\theta f)\,\Theta_c(h)\rangle$ is 
+review.md:885 cmteg-periodcal-astra62.md L189 | RESULT: PROVED for the constructed SU(2) family that the signed common increment cancels, that (3) with \(w_m^\sharp\) bounds the all-period
+review.md:885 cmtel-contact-radius.md L193 | RESULT: PROVED in a written proof that the fixed October forest at $s_*$ is admissible at all arities for these joint contact distributions,
+review.md:885 cmtel-contact-radius.md L166 | **PROVED (a sufficient quantitative form of I2, conditional implication).** In (9)–(10) an adequate target for an **assembled** $m$-slot blo
+review.md:885 cmtev-skeleton-r1.md L103 | | S9 | **SA consumer.** `FixedObservableLimit (fun L M g₀ => ∀ r ≥ 1, SeedSA L M g₀ r → ∃ K v ν S X₂ X₄, (∀ j, K j ∈ entranceSet L M g₀ r) ∧
+review.md:885 check-witness-reselection-carbon.md L117 | - **PROVED** (Theorem 201 and `(530)`, [build.md](file://~/ym4d-lead/check-2469/build.md#L8812-L8828)): At fixed `N`, define the period-inde
+review.md:886 cmten-pinned-cuts.md L252 | **PROVED (scope).** If (15) were paid, (16) would bound just the first flat increment. Dividing each subsequent auxiliary push by its own fl
+review.md:886 cmten-pinned-cuts.md L270 | RESULT: PROVED the normalized four-corner identity for the full tag law and the signed estimate (16) at the actual running coupling. The con
+review.md:886 cmteq-owner-decisions-neon.md (no line) | 
+review.md:886 cmtel-october-anchor.md L289 | **Hypothesis (TC).** For cofinally many refined P and, for each such P, arbitrarily fine N:
+review.md:886 cmtel-october-anchor.md L344 | scheme-independent Lambda. **This is a sourced impossibility for the transport as proposed: the
+review.md:888 cmteu-kernel-seed.md L247 | RESULT: PROVED (Lean 4.33.1 kernel, axioms [propext, Classical.choice, Quot.sound], no sorry): the seed is stated in Lean (`Phi2`, `entrance
+review.md:888 cmteu-kernel-seed-check.md L158 | RESULT: FAITHFUL for the three seed definitions and the requested conditional SU(2) gap and unique vacuum at ℓ = 2¹⁵r. CHECKED by Codex agai
+review.md:888 cmteu-kernel-seed.md L225 | - Task 4 (October family, row 2245): not attempted. Reasons: no built October Lean release
+review.md:889 cmteu-check-coarse-links.md L161 | RESULT: A HOLDS: for n >= max(p.n0, 5), cold V and late k above the floor, 16 log w_n(V) - log w_2n(V^up) <= 16 n^4 E/weight(floor(n/4)). It
+review.md:889 cmteu-sparse-haar.md L213 | Throughout both fixed-side ranges from (6) and (17), on the same $K$, the first two terms together are at most $2/1000$. The additional uppe
+review.md:889 cmteu-sparse-haar.md L230 | RESULT: PROVED $|\Delta_A(k,n)|\le1/1000$ and row 2338's scalar allowance on the same common tail for every aligned $b\le n\le\eta_1 b^{4/3}
+review.md:889 cmteu-check-sparse-haar.md L129 | Where an upper bound delta log B_A <= 8/1000 suffices for the entrance delta log Z <= 1/100: for fixed g0, at every k in K and every aligned
+review.md:890 cmteu-cut-hulls.md L341 | RESULT: The hand proofs establish the mixed cut-cost bound (B), uniform decay for the restricted Haar sum (H), and the same-exterior excursi
+review.md:890 cmteu-check-cut-hulls.md L160 | RESULT: All claimed estimates of row 2349 HOLD as hand proofs from the pinned release: (B), (H) for D^R (with an R-independent constant), (J
+review.md:891 cmteu-campaign.md L543 | RESULT: Stage 1 done; stopped at checkpoint 1; no stage 2 work. PROVED (Lean 4.33.1 kernel, axioms [propext, Classical.choice, Quot.sound], 
+review.md:891 cmteu-campaign-check-1.md L107 | | Comparator | Verdict and first missing premise |
+review.md:891 cmteu-campaign-check-1.md L167 | RESULT: The replay proves the conditional implication to the faithful positive-side seed and its scalar gap consumer, together with F. Item 
+review.md:891 cmteu-campaign-check-1.md L90 | Composition is the campaign theorem. In the reverse direction use the same width and lower cutoff twice, once relaxing the conclusion from $
+review.md:892 record/ym4d-exercise-1208/REPORT.md (no line) | 
+review.md:893 prior/alpoge-2026-12-07-luna.md (no line) | 
+review.md:893 prior/park-grh-read-2026-12-09.md (no line) | 
+review.md:893 prior/october-readable-read-2026-12-11.md (no line) | 
+review.md:894 cmte-target-opus.md (no line) | 
+review.md:895 cmteq-owner-decisions-neon.md (no line) | 
+review.md:895 cmtes-owner-decisions-neon.md (no line) | 
+review.md:896 cmtev-owner-decisions-neon.md (no line) | 
+review.md:896 gap-phi-engine-astra62.md L48 | **PROVED, group scope of the spatial step.** The same counting trace holds for a compact simple group with Wilson weight $\exp[\beta\,\opera
+review.md:896 cmte-contraction-opus.md L27 | | 48 | Same constants for every compact simple group (positivity of the convolution from row 2072) | NOT CHECKED (outside this task; SU(2) o
+review.md:897 prior/repair-scan-C-luna.md (no line) | 
+review.md:897 prior/repair-scan-E-sol.md L31 | ## Ranked shortlist
+review.md:897 gap-twoperiod-solve-fable-check-astra62.md L125 | **The EQUIVALENT verdict at 350–382 fails. Keep TWO-PER open and separate from R11.** The fixed-$u$, zero-speed specialization is exactly th
+review.md:897 gap-r11-thermal-solve-fable-check-astra62.md L131 | On the sequence $s_L=\beta_1-L^{-2}$ the family violates every $C_1\log L$ on the interval. Its finite-box traces are analytic at every test
+review.md:897 gap-strong-typical-fable.md L140 | - **OPEN, one lemma:** (DEC) of Section 5 for the strip family at one beta_1 > 88/201. First missing piece: a vector-valued form of Lemma GF
+review.md:899 cmtev-contract-r8.md (no line) | 
+review.md:900 test-registry-k-t09.md L209 | RESULT: CHECKED inventory only; no scientific proposition proved here, and no historical source result erased. Counts under the stated item 
+review.md:900 test-registry-k-t09-check.md L87 | RESULT: CHECKED (this reading, Grok 4.7, clone 7a6ec91): the inventory's 123/2/122 split fails; real owed runs 0; crux-bearing 0; merged run
+review.md:900 work/pass2/R40.md (no line) | 
+review.md:901 redo-b8-bgsd.md L348 | RESULT: PROVED tree calibration and failure of the physical SU(2) window at β=2 for 0<s≤6/5. At s=β the tested two-pin SD and time-site RP s
+review.md:901 redo-b2-r8.md L203 | RESULT: PROVED by hand — degree 1,640,000 suffices on the original box, and a second encoding has an explicit Ward dual identity with a sing
+review.md:901 redo-2022-2.md L279 | RESULT: PROVED for row 1918's calibrated polar block at $s=\beta=2$ that $\Delta\ge106558/412679>1/4$. This refutes the three-coupling enclo
+review.md:901 redo-2022-6.md L241 | RESULT: PROVED that the two-copy ISO-SD bounds overspend the plaquette-shift budget and that pointwise comparison after the parity integrati
+review.md:901 redo-2022-7.md L271 | RESULT: PROVED $\|(3I+2K)/5\|\le249/250$ at bare SU(2) Wilson $\beta=3/10>69/250$, uniformly on periodic four-cubes of side at least five. T
+review.md:902 redo-2022-4.md L324 | RESULT: PROVED that the scalar (BN′) fails for every bare β ≥ 7/5 on arbitrarily large even cubes, with an exact same-vector lower bound abo
+review.md:902 redo-2022-5.md L182 | RESULT: PROVED by hand, with the finite checks above. At every fixed $\beta>0$, including $51/50$, every input-independent one-step minoriza
+review.md:903 redo-2022-8.md L250 | RESULT: PROVED a uniform Wilson Fourier tail and an absolute exterior approximation for both periods. PROVED the per-exterior gluing compari
+review.md:903 redo-2022-9.md L132 | RESULT: OPEN for estimate (2) on calibrated SU(2) Wilson. PROVED square summability of the prescribed sampler’s responses to resampling the 
+review.md:903 redo-2022-9-check.md L142 | (★) asks for one `κ > 0` and an unbounded set of release indices such that `e^{2κ(2n+1)ε_j} S_{j,n}` stays bounded in `n`, for the single op
+review.md:905 cmtev-crux-gpt-6.2-astra.md L433 | RESULT: PROVED by hand on every fixed aligned SA side the cancellation (5), its interacting exterior extension (8), and the reduction of the
+review.md:906 cmtev-crux-grok-4.7-check.md L168 | RESULT: All four row-2418 conclusions HOLD at their stated mathematical scope, with the conditional proof repaired at lines 172–174 and its 
+review.md:906 cmtev-crux-grok-4.7-check-2424.md L188 | RESULT: HOLDS. The comparison \(|\log Z_\beta(n^4)-\log Z^G_\beta(n)|\le K_E n^2\) is proved for all integers \(n\ge 3\) and all \(\beta\ge\
+review.md:906 prior/outside-port-2026-12-12.md L262 | | Weak-box lower bounds (row 2339: a corollary on the ray beta >= n^32; row 2418: Phi >= 1 for beta >= exp(C_0 n^2), conditional on a compar
+review.md:906 prior/outside-port-2026-12-12-check.md L146 | **CHECKED and PROVED (independent reconstruction of S2 7.59–60).** S2 pp. 61–63 uses c=b/2≥1/32, ε=12(log c+5.42)/c. In the shifted action A
+review.md:907 cmtew-crux-fable-5-2.md L307 | RESULT: No proof of E(r) and no new mechanism for it. PROVED and kernel-checked (Lean 4.33.1 in the built Sussman-Alpoge release; axioms pro
+review.md:907 cmtew-crux-fable-5-2-check.md L163 | RESULT: The four-axis contraction, its Wilson one-cube and trace entrances, and the conditional SA and October consumers hold. The constants
+review.md:907 opus56-free-b.md L953 | 1. **Row 2463, Theorem 36 (transfer.md L4699-4801). Holds.** Checked: d_r increasing and D >= d_r(S), which uses that every weight has multi
+review.md:907 gap-laptop-solve2-fable.md L204 | ### 3.2 Lemma D (PROVED given (In-1), (In-2); elementary)
+review.md:908 cmtew-crux-carbon-check.md L182 | RESULT: The corrected classical pinned-cell claims, the side-two small-coupling cubic coefficient, Theorem 2's local quadratic bound, Theore
+review.md:908 cmtew-crux-carbon-check.md L25 | | 1(b.2), curl on the classical minimizer | Every plaquette, every finite S,d in the statement | HOLDS | Opposite transported generators can
+review.md:908 cmtew-crux-carbon-check.md L72 | The expectation of each rotated fixed vector is zero. Jensen bounds the orbit mean of the squared norm below by $|B_2-R_{U_2U_3^{-1}}B_3|^2$
+review.md:908 cmtew-crux-carbon-check.md L162 | | Fixed-cell background, classical obstruction and cubic pin coefficient | **(a), proved at corrected scope.** The nonlinear charge construc
+review.md:908 gap-pinned-cell-gauge-max.md L488 | - (N1) **A frame on typical ring configurations.** A gauge-covariant, ring-measurable frame whose defect is small
+review.md:909 cmtex-slab-check.md L226 | **First unproved step for the Wilson target.** Either (2) of the report at b = s on (Z/8)^3 (a three-dimensional estimate with the spatial w
+review.md:909 cmtex-slice.md L1068 | RESULT: Unresolved for (T). With the full spatial action, proved uniform log excess below 0.0486 for the exponent summed through seven-link 
+review.md:909 cmtex-slice-r2.md L315 | RESULT: (T) unresolved: no proof, no violating U. Proved here: the two-tilt identity I2, the variance forms (V), (V'), the differential iden
+review.md:909 cmtex-slice-check.md L366 | RESULT: Target (T) remains UNRESOLVED (neither proved nor refuted; no counterexample claimed). PROVED and independently rebuilt/kernel-repla
+review.md:909 cmtex-slab-check.md L206 | | Haar bound: sup_U [nu_0(Q_U^2) - 1] < 1/16 on (Z/8)^3 at s = 17/20 | **HOLDS (ADVANCE).** Checked line by line by Claude Fable 5.2, first 
+review.md:910 cmtew-crux-gpt-6.3-astra-check.md L306 | - **Band exclusion, (5), (16).** On file: row 2319 Theorem N on the nearby odd cube, with the aligned comparison open (`cmtem-spatial-trace.
+review.md:910 cmtew-crux-gpt-6.3-astra.md L684 | RESULT: PROVED by hand given the cited SA inputs, pending independent check, a positive box-energy threshold for every nonzero momentum on a
+review.md:910 cmtey-crux-fable.md L616 | Target of the line: the twist floor of row 2437's form, Z_12(D^4)/Z(D^4) >= 2^-45 at one fixed physical side (CITED
+review.md:915 work/pass2/COVERAGE.md (no line) | 
+review.md:915 work/pass3/COVERAGE.md (no line) | 
+review.md:917 cmtew-block-sign.md L1088 | %M/&Oa\X/?ILO.-O%*%jXW]k"^?0g*()BrM"?s_J2aO3c?nIPCdMTM*jEWe<TGWBqq(N-:^]_s_q"@3!gT&]k+g1(np&a5<UAOcmoeE'Sa-?*Erep=2BLP/cP>;"[S2t(m`^:!rK5@7E
+review.md:922 work/pass2/R01.md (no line) | 
+review.md:922 work/pass2/R40.md (no line) | 
+review.md:924 work/pass2/attack/none1/report.md (no line) | 
+review.md:924 work/pass2/attack/none2/report.md (no line) | 
+review.md:928 work/pass3/P3/report.md (no line) | 
+review.md:932 work/pass3/P1/report.md (no line) | 
+review.md:932 work/pass3/P1_later_inputs.md (no line) | 
+review.md:938 record/ym4d-two-slab-astra63/solution.md (no line) | 
+review.md:938 record/ym4d-two-slab-b-astra63/solution.md (no line) | 
+review.md:940 _astra-thread/research/mass-gap/ym4d-20261215/README.md (no line) | 
+review.md:957 cmte-carry-opus.md L171 | **ARGUED.** Any argument that uses about b_{K+1} only the bracket above plus single-cutoff estimates
+review.md:958 next-plan-2583-astra63-check.md L177 | | (A1) of Theorem T, `gap-shrink-box-fable.md:155`, check `gap-shrink-box-check-astra.md:11–20`; (UNIV-K), rows 916, 917, 924, 925 | full lo
+review.md:959 gap-univk-check-astra.md L109 | **Proposition 4.3 — HOLDS.** Target 200–214; source 94196–94236 and
+review.md:960 gap-univk-rate-fable.md L161 | **6.1 Lemma SLACK (ONE-K on a widened window, with a slack in the matching). PROVED (induction); unchecked.** Let K_0 be an integer. For K >
+review.md:960 gap-univk-rate-check-astra62.md L40 | **SLACK, lines 161–167. HOLDS.** On $S=[\beta_w,\infty)$, define $A_K$ exactly as in line 161. The triangle inequality and $\tau_{K-1}=\tau_
+review.md:69 T56 L37457 |                     \qquad}                                        \tag{2127}
+review.md:136 B53 L6504 | **PROVED • Theorem 128.** There are absolute \(\theta,c>0\) such that for all sufficiently large real \(\beta\),
+review.md:136 T56 L7326 | **PROVED.** There are absolute constants \(c,\gamma>0\) and finite \(K\) such that at all sufficiently large \(\beta\)
+review.md:136 T56 L7334 | 
+review.md:146 T56 L5864 | **ARGUED (comparison).** `library/cmtel-wallrunning.md` 178–216, 233–239 identifies a different goal, a one-sided inequality on a *cube* rea
+review.md:159 T56 L1994 |  \gamma=\frac{11}{3\pi^2},\qquad u=\log(L^k/D).
+review.md:159 T56 L2004 | ### VI.1 · Which SA inputs and which family
+review.md:197 T56 L52563 | ## Experiment CDLXXV · An exact positive accounting of the original fold
+review.md:197 T56 L52656 | At time \(2t\), \(q_X=H(X)^2\,\mu_t(x)\mu_t(y)k(x,y)^2\). Integrating with the two copies of the observation kernel shows that the right sid
+review.md:197 T56 L54014 |            \quad}                                                  \tag{3070}
+review.md:200 B53 L19665 | **PROVED • Theorem 583.** Work on the actual matched cubes with the inputs of Theorem 242. Fix any \(0<\alpha<1/2\), and any \(\delta>0\). I
+review.md:200 B53 L19684 | Thus a positive lower bound is needed only in an average over arcs and bridge fractions, and the inequality may completely fail for function
+review.md:201 T56 L53694 | **PROVED, use of a single period under extra inputs.** Under the unrefereed SU(2) inputs for (453), (483) and the October field construction
+review.md:201 T56 L53704 | **ARGUED, status.** I do not have (3052). There are logarithmically many observed layers. Both the integral and its price per layer can depe
+review.md:204 T56 L8512 | ## Experiment XLV · the finite-size derivative in the bare coupling
+review.md:204 T56 L8599 | Here all sides are at least \(\rho\ell(\beta)\). The exact sign in the second line before taking the absolute value is \(16D^4(f'_{D^4}-f'_{
+review.md:205 B53 L13176 | ## 148. A winding cut and its cost on a finite cover
+review.md:205 B53 L13194 | \]
+review.md:206 B53 L34502 | **PROVED • Theorem 1045.** Use the construction inputs of Theorem 1022, with the common limiting pressures and the field limits on the lists
+review.md:206 B53 L34520 | Under any of these sufficient tests almost every character of this selection has a spectral gap. The theorem need not give a common lower bo
+review.md:206 B53 L52735 | **PROVED • Theorem 1644 (isolated low values suffice under an upper bound).** On the common limits and for such a character, the two conditi
+review.md:206 B53 L52741 | give a full gap in the character.
+review.md:206 T56 L42919 |   d(bv)^2\le C (bv)^{10} (1+D(v/2))\qquad(b\ge1).
+review.md:206 T56 L42927 | All constants are existence constants here. No numerical value of a physically adequate sample length or threshold has been established.
+review.md:206 T56 L29 | This second test would give a **common** gap. Here \(T\) is inverse temperature. See [(2405)–(2412)](#experiment-ccclii--a-sharp-cutoff-a-si
+review.md:207 T56 L9037 | **PROVED under VI, X, XXXIII, XLV–XLIX with their cited SA inputs for the tables specified here.** For all sufficiently large odd \(L\) use 
+review.md:207 T56 L9051 | Convergence is locally uniform in \(r>0,\ b\in\mathbb R\), and \(\gamma=11/(3\pi^2)\). The first comparison refers to any one of the tables,
+review.md:216 T56 L4695 | ## Experiment XVIII · integrating full Haar with a thin set of pins
+review.md:216 T56 L4930 | 
+review.md:216 T56 L4703 | **PROVED below under explicit hypotheses.** Use VI.1–2, the cut-share argument of XVII.1 and the convex comparison `TwoLawsOnACommonPart` 7–
+review.md:216 T56 L4938 | ## Experiment XIX · where the missing pressure goes
+review.md:216 T56 L4960 |                          +\log C_*-3\kappa_\Delta\right)+o(1).
+review.md:217 B53 L5746 | **PROVED • Theorem 110.** For any fixed \(h\) and \(L>0\) there is a \(\kappa=\kappa(h,L,E)>0\) such that at all sufficiently large \(\beta\
+review.md:217 B53 L6417 | **PROVED • Corollary 125.** The upper restrictions on \(n\) in Theorem 120 and Corollary 121 can be deleted. Indeed, for fixed \(h\), (399) 
+review.md:217 T56 L5208 | ## Experiment XXI · a wall inequality in the actual Wilson measure
+review.md:217 T56 L5877 | ## Experiment XXIV · charge the entropy to one classical observation with coefficient two
+review.md:218 B53 L6874 | **PROVED • Theorem 134.** With the normalization of §42, \(g=11/(3\pi^2)\), at every \(d\ge2,\ n\ge H\ge64d\),
+review.md:218 B53 L8021 | **PROVED • Theorem 171.** Equations (417), (418) and (422) hold for **all integers \(d\ge1\)** under the other hypotheses there. In particul
+review.md:218 B53 L6504 | **PROVED • Theorem 128.** There are absolute \(\theta,c>0\) such that for all sufficiently large real \(\beta\),
+review.md:220 T56 L9031 | ## Experiment L · identify the entire pressure curve up to one change of units
+review.md:220 T56 L9141 | 
+review.md:220 T56 L8634 | **PROVED under these hypotheses.** Use (409), with no running divisor. There are constants \(A,C_*,K'\), independent of \(B,d,t\), such that
+review.md:220 T56 L8645 | \end{split}                                                        \tag{463}
+review.md:221 B53 L8990 | **PROVED • Theorem 210.** For each compact connected matrix group of §67 there is a matched family such that for some fixed physical \(Q\) a
+review.md:221 B53 L9025 | **PROVED • Theorem 212.** In the setting of Theorem 210, with \(A=Qd_N\), there is a single \(C\), independent of *all four lengths*, refine
+review.md:221 T56 L8433 | ## Experiment XLIV · what the two-sided comparison buys
+review.md:221 T56 L8520 |  \boxed{\quad
+review.md:221 T56 L8186 | **PROVED below conditional on specified inputs.** For SU(2) fix one October witness with the properties in XLII.1 and a common SA table meet
+review.md:221 T56 L8435 | **PROVED, conditional scope.** Keep the hypotheses and fixed data of XLII and XLIII. All the following statements concern the actual bare co
+review.md:221 T56 L8449 | \(x_{t_N}\le W=C_r(1+\log n_0)\), including the floor in this bound. Choose \(n_0\) so large that \(n_0\ge n_S W^{1/100}\) and the remaining
+review.md:221 T56 L9142 | ## Experiment LI · the bridge from an SA test to the October test
+review.md:221 T56 L9238 | 
+review.md:222 B53 L13020 | **PROVED • Theorem 349.** For the simply connected matched choice of Lemma 323, fix a sufficiently large **supplied** physical period \(P\).
+review.md:222 T56 L3733 | **PROVED below given the inputs in XII.1.** A further result on the same construction with one more input. For every fixed physical side
+review.md:222 T56 L9963 | **CITED and PROVED, a consequence for an earlier target.** At the common choice of hypotheses of (526), take the lengths of `library/cmtem-s
+review.md:222 T56 L10283 | **PROVED, conditional hand result.** With the assumptions of (540)–(545) and the compact bounds (454) at \(\ell=L^{K(\beta)}\), for every \(
+review.md:222 T56 L3738 | More precisely the result will follow from
+review.md:222 T56 L3742 | \]
+review.md:222 B53 L12983 | **PROVED • Theorem 348.** In the setting of §§139–142 fix \(P\), \(\alpha>0,\ r>0\), a bound on the additional bare shift, and use any of th
+review.md:222 B53 L12988 | 
+review.md:223 T63 L8708 | ### Theorem 67. Finite-volume no escape for the unscaled action
+review.md:224 T56 L3947 |  \left\| A_\nu-
+review.md:224 T56 L3951 |              \le C_r H^{-1/192}.                                  \tag{183}
+review.md:224 B53 L16185 | **PROVED • Theorem 461.** Fix \(0<\alpha<1\). In the setting of Lemma 460 there are \(j_*,\eta,c>0\) and \(r_*>0\) such that one can stop at
+review.md:224 B53 L16188 |                            \le C M\exp(-c\,d_j^\eta r^\alpha).      \tag{982}
+review.md:224 T56 L49563 | **PROVED conditionally, unreviewed.** Work under the assumptions just used. In particular this part uses the **unrefereed** single-cube inpu
+review.md:224 T56 L49571 | * Using the ordinary joint law of this record at opposite times, the crossed affinity gives the fine log fold to absolute error at most \(\v
+review.md:225 T63 L6265 | ### Theorem 47. The neutral phase measure dominates a fixed fraction of the entire measure
+review.md:225 T63 L6380 | ### Theorem 48. EV-STEP, including every sufficiently large integer target
+review.md:225 T63 L6446 | ### Theorem 49. A bounded number of neutral levels and no other hypothesis on flux
+review.md:225 T63 L7905 | ### Theorem 61. Half-period shift and an entropy estimate at aspect two
+review.md:225 B53 L7099 | **PROVED • Theorem 142.** For each finite \(r\ge1\) take \(A_r=16(r+1)\). There are \(\epsilon_r>0,\ c_r>0,\ n_r<\infty\) depending on \(r\)
+review.md:225 B53 L7144 | **PROVED • Theorem 144.** In the matched setting of Proposition 32, suppose that for some \(r\ge1,\ R<\infty\), for cofinally many physical 
+review.md:225 T56 L36575 | 1. **All states.** Fix any integer \(m\ge1\). At \(B=(2n)^3\) let \(w_i=\lambda_i(B)^n/Z(n;B)\). There exist \(N_m<\infty,\ \eta_m>0\) and a
+review.md:225 T56 L36580 | The test can use the first \(m+1\) power sums \(Z(jn;B)/Z(n;B)^j\) by (2056). There is no extra fold assumption in (2074). It uses only symm
+review.md:225 T63 L7903 | at one size suffices. Here \(\theta^0_j=s_0(T;(2T)^j,T^{3-j})\) in the notation of (431). See `library/cmtej-neutralprop.md` 225–247. I did 
+review.md:226 T56 L601 | **ARGUED.** This changes the role of `library/cmten-infrared-stress.md` 295–305. Its missing integrability of the spin-two term alone would 
+review.md:226 T56 L29499 | ## Experiment CCXLII · One positive Euclidean fourth moment at one momentum
+review.md:226 T56 L29571 | **ARGUED, change of status.** The hypothesis singled out in (847) and in `library/cmten-infrared-stress.md` 295–305 now has a route to the f
+review.md:226 B53 L34656 | **PROVED • Theorem 1049.** If the character is gapless, or if the mixture gives positive probability to gapless characters, each of the foll
+review.md:226 B53 L34670 |  \end{split}                                                       \tag{2229}
+review.md:226 T56 L29512 | In particular a gap is equivalent to \(\liminf_{u\downarrow0}{\cal P}(u)=0\). A gapless phase would give a **strictly positive lower bound a
+review.md:226 T56 L601 | **ARGUED.** This changes the role of `library/cmten-infrared-stress.md` 295–305. Its missing integrability of the spin-two term alone would 
+review.md:227 T56 L1985 | 
+review.md:227 T56 L2125 | when \(b\ne0\). Integrating the Hessian on this segment gives
+review.md:228 T56 L7416 | ## Experiment XXXIII · a length read directly from the ordinary pressure
+review.md:228 T56 L7462 | 
+review.md:229 B53 L22257 | ## 334. The part of the entropy curvature forced by the gauge group
+review.md:229 B53 L22327 | **ARGUED • status.** I have no proof of (1408). The strictly positive extra cost in (1406) is an identity-based lower bound. Dropping the va
+review.md:229 B53 L23150 | *Proof.* For a stationary single chain and any prescribed events \(E(z_l,m_l)\) on a sublist of times, repeat the backward calculation in Le
+review.md:229 B53 L23185 |      \nu(U_n)\longrightarrow0,\qquad
+review.md:229 B53 L45475 | ## 831. A diffusive test on the original Wilson links
+review.md:229 B53 L45535 | ## 832. Conditioning the action on paths between gauge orbits
+review.md:229 B53 L45765 | ## 836. Failure of the paired-action test on the physical refinement
+review.md:229 B53 L45792 | **CITED • precedent.** See LANE/library/gap-solve2-astra62.md L17–32,198–221 for the contraction on temporal lines by conditioning and color
+review.md:230 T56 L50490 | \[
+review.md:230 T56 L50539 | in the notation of CCCXVIII.2. This is the shifted closure averaged over all translations and all center cuts. The common vacuum normalizati
+review.md:232 T56 L35289 | ## Experiment CCXCV · A seed for the bare Wilson trace at \(17/20\)
+review.md:232 T56 L35535 | 'R2456.LatticeRate.step1' does not depend on any axioms
+review.md:234 T56 L3439 |           \operatorname{rank}_{\mathbb F_2}B=2\big).                \tag{152}
+review.md:234 T56 L3441 | Thus for these choices the second branch of row 2437 §10 holds, with the subsequence qualification removed. This gives no floor uniform as \
+review.md:235 T63 L4966 | ### Theorem 38. A quantitative all-group implication on the October witness
+review.md:235 T63 L5097 | **ARGUED.** This is a written conditional solution of the *implication* in S5(ii), including groups with trivial center. It supplies neither
+review.md:236 T56 L24540 | ## Experiment CCVI · Stop the path when it reaches the interaction
+review.md:236 T56 L25041 | ## Experiment CCVII · Spend the unused singlet factorials on a larger class of actions
+review.md:248 T56 L35289 | ## Experiment CCXCV · A seed for the bare Wilson trace at \(17/20\)
+review.md:248 T56 L35535 | 'R2456.LatticeRate.step1' does not depend on any axioms
+review.md:272 T56 L29499 | ## Experiment CCXLII · One positive Euclidean fourth moment at one momentum
+review.md:272 T56 L29571 | **ARGUED, change of status.** The hypothesis singled out in (847) and in `library/cmten-infrared-stress.md` 295–305 now has a route to the f
+review.md:272 T56 L42931 | **PROVED.** In (841) either \(X=Y_2\) or \(X=Z\) at just one Euclidean separation suffices. With common constants as above,
+review.md:272 T56 L42937 | 
+review.md:277 T56 L4726 | * To use \(t=k\), run VI.1 with one more lower bound \(y\ge X_0(T)\). For any preassigned finite \(B_0\) include \(y\ge B_0^{1000}\). Specif
+review.md:291 B53 L18381 | **PROVED • Theorem 539.** In Theorem 461 one may replace (982) by
+review.md:298 B53 L16185 | **PROVED • Theorem 461.** Fix \(0<\alpha<1\). In the setting of Lemma 460 there are \(j_*,\eta,c>0\) and \(r_*>0\) such that one can stop at
+review.md:298 B53 L18381 | **PROVED • Theorem 539.** In Theorem 461 one may replace (982) by
+review.md:298 B53 L18391 | *Proof.* Subdivide each original rectangular cell along each axis into intervals with length in \([s_j,2s_j]\), using a common convention fo
+review.md:302 T56 L3951 |              \le C_r H^{-1/192}.                                  \tag{183}
+review.md:302 T56 L4440 |                     \ \le\ \delta_{k,h}(r)+ C_h e^{-c_h r}.}        \tag{214}
+review.md:316 B53 L8040 | **ARGUED • scope.** This answers the first-height objection with the same bound on the longer height as before. At \(h=\beta^\theta\) the to
+review.md:316 B53 L8372 | **PROVED • Theorem 184.** Assume the history and S in §62. There is a constant \(C\) independent of period and refinement such that the orig
+review.md:320 B53 L16176 | First allow all \(U_{i-1}\), and \(D_i\) outside distance \(10r_i\) of \(A_i\), including the current level of \(\Gamma\). This has the clai
+review.md:322 B53 L8637 | **PROVED • Theorem 193.** For simply connected \(G\), in the original matched family of Corollary 185,
+review.md:326 B53 L8884 | **PROVED • Theorem 204 (a uniform auxiliary-box count).** In the matched choice of Lemma 198, let \(P\) and \(Q\) be *any two supplied physi
+review.md:329 B53 L18404 | **ARGUED • significance.** A true exponential can survive when one extracts a spectral threshold by taking the long-distance logarithm divid
+review.md:331 T56 L9031 | ## Experiment L · identify the entire pressure curve up to one change of units
+review.md:331 T56 L9238 | 
+review.md:337 T56 L53694 | **PROVED, use of a single period under extra inputs.** Under the unrefereed SU(2) inputs for (453), (483) and the October field construction
+review.md:337 T56 L53704 | **ARGUED, status.** I do not have (3052). There are logarithmically many observed layers. Both the integral and its price per layer can depe
+review.md:337 T63 L6775 | ### Corollary 7. Which offsets and scale matches suffice for S3(a)
+review.md:337 T63 L8099 | **ARGUED about S3(a).** In this test one could use the target \(\beta\) itself and an unknown *common* calibration of the plaquette pair, wi
+review.md:340 T56 L7416 | ## Experiment XXXIII · a length read directly from the ordinary pressure
+review.md:340 T56 L7458 | \]
+review.md:340 T56 L8619 | ## Experiment XLVI · a scalar with zero curvature form
+review.md:340 T56 L9296 | 
+review.md:346 T56 L9214 | In (iv) take integer \(D\ge3\). For (i) with a **particular prescribed** old source the proof below gives (i) \(\Rightarrow\) (iv). The conv
+review.md:346 T56 L8191 |      \qquad \ell(\beta_{N,p})\le C_0 d_N .}                        \tag{439}
+review.md:346 T56 L8307 |                       \qquad c_0>0 .\quad}                         \tag{445}
+review.md:346 T56 L9236 | **ARGUED, scope in the lane.** Subject to its recorded hypotheses this is the S3(a) implication in the skeleton, with a stronger eventual qu
+review.md:349 T56 L8651 | ### XLVI.2 · The gas estimate with a smaller input
+review.md:349 T56 L8676 | 
+review.md:360 T56 L3208 | ### X.3 · A one-step comparison for arbitrary measurable sets
+review.md:360 T56 L3280 | 
+review.md:360 T56 L7830 | The numerator is bounded pointwise by the density at identity times \(\exp(CM^4)\). Integrate against probability Haar. The cap lower bound 
+review.md:360 T56 L7850 | 
+review.md:360 T56 L8003 | ### XL.1 · How to move many insertions without multiplying by a fine volume
+review.md:360 T56 L8022 | 
+review.md:360 T56 L8568 |  \qquad}                                                           \tag{458}
+review.md:360 T56 L8586 | Now \(R_\beta(Q)\le C_{h,\rho}\) by (84) or the compact bound of X.7 with XXXIII. Therefore (457) gives \(|{\mathbb E}_{\mathbf D} f|\le C_{
+review.md:363 T56 L8619 | ## Experiment XLVI · a scalar with zero curvature form
+review.md:363 T56 L8745 | For a label at level \(j\ge1\) of score \(s\), unfold this finite recursion. Each node at positive level adds \(s_1\ge1\) to the score, and 
+review.md:364 T56 L9250 | **PROVED, conditional as indicated.** The following alternatives remove the need in the **pressure part** of (494) for the detailed asymptot
+review.md:701 T56 L4695 | ## Experiment XVIII · integrating full Haar with a thin set of pins
+review.md:701 T56 L4930 | 
+review.md:703 T56 L9956 | **ARGUED, important failure.** There is no proof here of any such lower comparison. \(e_{\mathbf D}\) is the sum of six expectations of plaq
+review.md:703 T56 L13849 | ## Experiment CVI · area cost of changing the temporal center signs
+review.md:703 T56 L13856 |             \quad}                                                 \tag{744}
+review.md:712 T56 L3945 | Write \(\sigma_i\) for its singular values in decreasing order, starting at zero, with multiplicities. Put \(p_i=(\lambda_i/\lambda)^D/N_D\)
+review.md:712 T56 L3951 |              \le C_r H^{-1/192}.                                  \tag{183}
+review.md:758 B53 L19665 | **PROVED • Theorem 583.** Work on the actual matched cubes with the inputs of Theorem 242. Fix any \(0<\alpha<1/2\), and any \(\delta>0\). I
+review.md:758 B53 L19684 | Thus a positive lower bound is needed only in an average over arcs and bridge fractions, and the inequality may completely fail for function
+review.md:829 T56 L6290 | ### XXVI.4 · A pair of local maps for Wilson blocking
+review.md:829 T56 L6296 | \]
+review.md:834 T56 L24118 | **CITED, prior art and scope.** Here and below paths beginning `library/` and `ym4d-` are in the team's lane. The research notes are unrefer
+review.md:834 T56 L24133 | One can restrict \(B\) here to the two explicit lists below for the respective \(A\)'s. There are **no such scalars for \(\beta\ge4/5\)**. E
+review.md:837 T56 L35289 | ## Experiment CCXCV · A seed for the bare Wilson trace at \(17/20\)
+review.md:837 T56 L35535 | 'R2456.LatticeRate.step1' does not depend on any axioms
+review.md:855 B53 L6526 | **ARGUED • scale limitation.** The exponent in (403) is deliberately unevaluated. The theorem permits ratios of heights tending to infinity 
+review.md:855 B53 L8040 | **ARGUED • scope.** This answers the first-height objection with the same bound on the longer height as before. At \(h=\beta^\theta\) the to
+review.md:873 T56 L1996 | The infimum is over integer periods at the given cutoff. For **any** joint sequence with \(D\to\infty,\ D/L^k\to0\),
+review.md:873 T56 L2002 | Here \(\kappa_\Delta=\lim_{m\to\infty}(\log\det{}'\Delta_m-m^4 I-2\log m)\) on ordinary four-cubes. In particular \(\Phi_2(D)\) is fifteen t
+review.md:875 T56 L42919 |   d(bv)^2\le C (bv)^{10} (1+D(v/2))\qquad(b\ge1).
+review.md:875 T56 L42927 | All constants are existence constants here. No numerical value of a physically adequate sample length or threshold has been established.
+review.md:875 B53 L11 | **PROVED • rate-free pressure route, §§585–592.** The new result is Theorem 1045. It suffices to have \(t^4p_1(t)\to0\), even along a set of
+review.md:877 B53 L16541 | **PROVED • Theorem 475.** For the simply connected choices of §218, let \(P\) be any fixed sufficiently large supplied period as in §220 and
+review.md:877 B53 L16545 | for all sufficiently large \(N\). Use the same uniformity in tuning periods and any bounded bare offset as in (794). The sides need only be 
+review.md:877 T56 L10283 | **PROVED, conditional hand result.** With the assumptions of (540)–(545) and the compact bounds (454) at \(\ell=L^{K(\beta)}\), for every \(
+review.md:877 T56 L10287 | A missing second eigenvalue counts as infinite gap. In particular under (518) and (520) the limiting vacuum is simple for **every** triple, 
+review.md:877 B53 L27578 | **PROVED • Lemma 825.** Fix \(m>0\). There exist finite constants \(D,K,D_1,\lambda>0\), with \(K>2\) and \(\lambda\ge m\), such that for al
+review.md:877 B53 L27632 |                                       \le\tfrac12 e^{-\gamma R}   \tag{1759}
+review.md:879 T63 L6380 | ### Theorem 48. EV-STEP, including every sufficiently large integer target
+review.md:879 T63 L6386 |        s_0(b;(512b)^3)\le1/2,\qquad b=2T .                                  \tag{417}
+review.md:881 B53 L26702 | **PROVED • Theorem 795 (log count bounded by area).** In the same setting, for every fixed \(R\ge2Q\), with physical grid lengths under the 
+review.md:881 B53 L26716 | \]
+review.md:883 T56 L9963 | **CITED and PROVED, a consequence for an earlier target.** At the common choice of hypotheses of (526), take the lengths of `library/cmtem-s
+review.md:886 T56 L8447 | In particular this supplies **(TC)** of `library/cmtel-october-anchor.md` 275–315, for every fixed \(r>0\) with an appropriate choice of the
+review.md:907 T63 L4705 | ### Theorem 36. A larger one-box entrance
+review.md:907 T63 L4719 |   for \(T\) sufficiently large, with a numerical lower bound on \(T\) independent of the transfer, suffices for (1) at a fixed dyadic multip
+review.md:952 T56 L8512 | ## Experiment XLV · the finite-size derivative in the bare coupling
+review.md:952 T56 L8595 |      |\partial_\beta\Phi_2(D;\beta)|

@@ -1,0 +1,9 @@
+# flux needed across the reversed patch in the middle slice: far-end score at distance T from it, smooth far end
+links reversed=4  n=8 T=3 beta=6.000 : R_far = -25.731 +- 0.739   S_v = 3R/(beta c) = -12.93 (c=0.995)   3<Sm^2>/beta^2 = 0.6425   <E0> = 0.36 +- 0.21
+links reversed=16  n=8 T=3 beta=6.000 : R_far = -40.892 +- 0.488   S_v = 3R/(beta c) = -20.55 (c=0.995)   3<Sm^2>/beta^2 = 0.2555   <E0> = 0.36 +- 0.33
+links reversed=4  n=8 T=3 beta=9.000 : R_far = -64.604 +- 0.957   S_v = 3R/(beta c) = -21.64 (c=0.995)   3<Sm^2>/beta^2 = 0.7201   <E0> = -0.34 +- 0.27
+links reversed=16  n=8 T=3 beta=9.000 : R_far = -91.375 +- 1.194   S_v = 3R/(beta c) = -30.61 (c=0.995)   3<Sm^2>/beta^2 = 0.2516   <E0> = 0.55 +- 0.43
+links reversed=4  n=8 T=3 beta=14.000 : R_far = -161.253 +- 2.460   S_v = 3R/(beta c) = -34.73 (c=0.995)   3<Sm^2>/beta^2 = 0.7544   <E0> = -0.56 +- 0.35
+links reversed=16  n=8 T=3 beta=14.000 : R_far = -162.077 +- 2.171   S_v = 3R/(beta c) = -34.91 (c=0.995)   3<Sm^2>/beta^2 = 0.1871   <E0> = -0.76 +- 0.49
+links reversed=4  n=12 T=4 beta=9.000 : R_far = -48.605 +- 3.643   S_v = 3R/(beta c) = -16.28 (c=0.995)   3<Sm^2>/beta^2 = 0.7606   <E0> = -0.62 +- 0.84
+links reversed=36  n=12 T=4 beta=9.000 : R_far = -128.486 +- 3.002   S_v = 3R/(beta c) = -43.04 (c=0.995)   3<Sm^2>/beta^2 = 0.2159   <E0> = 1.71 +- 1.74

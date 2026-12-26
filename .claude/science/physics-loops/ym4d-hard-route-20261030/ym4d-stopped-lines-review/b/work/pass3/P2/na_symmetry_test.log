@@ -1,0 +1,9 @@
+S_3 orbits 3 dense {('sign', 1): np.float64(0.3497), ('std', 2): np.float64(0.0865)}
+S_3 orbits 3 sparse {('sign', 1): np.float64(0.5065), ('std', 2): np.float64(0.1235)}
+S_3 orbits 3 wells {('sign', 1): np.float64(0.5581), ('std', 2): np.float64(0.1339)}
+S_3 orbits 6 dense {('sign', 1): np.float64(0.4227), ('std', 2): np.float64(0.1056)}
+S_3 orbits 6 sparse {('sign', 1): np.float64(0.4996), ('std', 2): np.float64(0.1245)}
+S_3 orbits 6 wells {('sign', 1): np.float64(0.5408), ('std', 2): np.float64(0.1254)}
+S_4 orbits 2 dense {('sign', 1): np.float64(0.2537), ('std', 3): np.float64(0.0283), ('two', 2): np.float64(0.0635), ('std*sign', 3): np.float64(0.0282)}
+S_4 orbits 2 sparse {('sign', 1): np.float64(0.3854), ('std', 3): np.float64(0.0426), ('two', 2): np.float64(0.0958), ('std*sign', 3): np.float64(0.0448)}
+S_4 orbits 2 wells {('sign', 1): np.float64(0.3707), ('std', 3): np.float64(0.038), ('two', 2): np.float64(0.0851), ('std*sign', 3): np.float64(0.0362)}

@@ -1,0 +1,12 @@
+Starting HeatPrice
+Free 66%; load 2.87 2.41 2.38
+1800b41702b15715c38f434da1f582a9313d4e90bd8900d557651d0cec633b77  HeatPrice.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+HeatPrice.lean:4:19: error(lean.unknownIdentifier): Unknown constant `Nat.mul_assoc.symm`
+HeatPrice.lean:3:48: error: unsolved goals
+t : Nat
+⊢ 3 * (2 ^ 3 * t ^ 3) = 24 * t ^ 3
+'R2456.HeatPrice.sizes' depends on axioms: [propext, sorryAx]
+'R2456.HeatPrice.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.HeatPrice.crease' does not depend on any axioms
+'R2456.HeatPrice.exponents' does not depend on any axioms

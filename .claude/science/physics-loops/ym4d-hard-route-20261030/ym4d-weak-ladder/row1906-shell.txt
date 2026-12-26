@@ -1,0 +1,267 @@
+Row 1906. Dyadic matrix intervals with a single guarded worker. Units are 1e-9.
+Each point log below ends with the measured effective priority and RSS.
+The one-point shell resumed all 81 saved inner momenta after a load stop.
+
+Single-stage check at the centre of the one-point rule
+grid size 1 point 1 1 1 1
+one-stage charged nanounit endpoints 1808942932 1808942933
+one-stage neutral nanounit endpoints 224812489 224812490
+one-stage full nanounit endpoints 2033755421 2033755422
+Guard: effective nice 15; peak RSS 73760768 bytes; child exit 0.
+
+Projected one-point rule
+grid size 1 point 1 1 1 1
+depth-one shell charged nanounit endpoints 1078580725 1078580726
+depth-one shell neutral nanounit endpoints -18447439 -18447438
+depth-one shell full nanounit endpoints 1060133286 1060133287
+Guard: effective nice 15; peak RSS 119652352 bytes; child exit 0.
+
+Single-stage check on the two-point rule
+grid size 2 point 1 1 1 1
+one-stage charged nanounit endpoints 425410956 425410957
+one-stage neutral nanounit endpoints 238771584 238771585
+one-stage full nanounit endpoints 664182540 664182541
+Guard: effective nice 15; peak RSS 116588544 bytes; child exit 0.
+
+Folded projected two-point rule
+grid size 2 point 1 1 1 1
+depth-one shell charged nanounit endpoints 243578727 243578728
+depth-one shell neutral nanounit endpoints 3522066 3522067
+depth-one shell full nanounit endpoints 247100794 247100795
+Guard: effective nice 15; peak RSS 200425472 bytes; child exit 0.
+
+Folded four-grid sums, with original outward node endpoints
+4-grid endpoint sums 6827581218 6827581236 10317577 10317593 6837898800 6837898817 divisor 16000000000
+4-grid nanounit intervals 426723826 426723828 644848 644850 427368675 427368677
+
+Independent scalar evaluation
+nice: setpriority: Operation not permitted
+grid size 1 points 1 sorted representatives 1
+plane-mean neutral shell nanounit endpoints -18447439 -18447438
+Guard: effective nice 15; peak RSS 35028992 bytes; child exit 0.
+
+Independent scalar evaluation
+nice: setpriority: Operation not permitted
+grid size 2 points 1 sorted representatives 1
+plane-mean neutral shell nanounit endpoints 3522066 3522067
+Guard: effective nice 15; peak RSS 34750464 bytes; child exit 0.
+
+Independent scalar evaluation
+nice: setpriority: Operation not permitted
+grid size 4 points 16 sorted representatives 5
+plane-mean neutral shell nanounit endpoints 644848 644849
+Guard: effective nice 15; peak RSS 34701312 bytes; child exit 0.
+
+Complete six-point-per-axis shell
+saved 81 of 81 5 5 5 5
+grid charged nanounit endpoints 450383632 450383633
+grid neutral nanounit endpoints 496789 496790
+grid full nanounit endpoints 450880421 450880422
+Guard: effective nice 15; peak RSS 205275136 bytes; child exit 0.
+
+Full neutral at sizes nine and three
+both scalar interval implementations agree at 1 1 1 1
+both scalar interval implementations agree at 1 3 5 7
+both scalar interval implementations agree at 31 31 31 31
+weighted endpoint sums 68434925310203361 68434962802405963 68294393144670124 68294393275844261 divisor 288230376151711744
+Q B9 nanounit endpoints 237431343 237431474
+Q B3 nanounit endpoints 236943774 236943775
+bulk B9 nanounit endpoints 237397136 237465680
+bulk B3 nanounit endpoints 236943765 236943783
+bulk neutral b1 nanounit endpoints 453353 521915
+sufficient charged window, inward millionths 345194 470124
+Guard: effective nice 15; peak RSS 35225600 bytes; child exit 0.
+
+Positive rooted ghost partial sum
+length 4 closed 168 sum area^2 8 weighted area^2 2560 term 5/26244 partial 5/26244
+length 6 closed 5120 sum area^2 720 weighted area^2 314880 term 205/839808 partial 365/839808
+length 8 closed 190120 sum area^2 52640 weighted area^2 29367040 term 114715/429981696 partial 301595/429981696
+bulk ghost lower bound, downward billionths 701413
+Guard: effective nice 15; peak RSS 18972672 bytes; child exit 0.
+
+Full neutral, 48-point rule
+both scalar interval implementations agree at 1 1 1 1
+both scalar interval implementations agree at 1 3 5 7
+both scalar interval implementations agree at 47 47 47 47
+weighted endpoint sums 346451804018007512 346452004712980925 345740365275756672 345740365978201756 divisor 1459166279268040704
+Q B9 nanounit endpoints 237431339 237431477
+Q B3 nanounit endpoints 236943774 236943775
+bulk B9 nanounit endpoints 237431339 237431477
+bulk B3 nanounit endpoints 236943774 236943775
+bulk neutral b1 nanounit endpoints 487564 487703
+sufficient charged window, inward millionths 345159 470158
+Guard: effective nice 15; peak RSS 35504128 bytes; child exit 0.
+
+Rooted ghost positive series and upper sum
+length 4 closed 168 sum area^2 8 weighted area^2 2560 term 5/26244 partial 5/26244
+length 6 closed 5120 sum area^2 720 weighted area^2 314880 term 205/839808 partial 365/839808
+length 8 closed 190120 sum area^2 52640 weighted area^2 29367040 term 114715/429981696 partial 301595/429981696
+length 10 closed 7939008 sum area^2 3612000 weighted area^2 2451557040 term 10214821/36691771392 partial 107852783/110075314176
+bulk ghost lower bound, downward billionths 979808
+inverse gap upper, millionths 8059469417
+short bridge upper, trillionths 45500886266
+bulk ghost upper bound, upward billionths 185785763
+Guard: effective nice 15; peak RSS 33947648 bytes; child exit 0.
+
+Complete 96-point rooted ghost rule, 249900 weighted representatives
+# row1906 positive ghost sizes nine and three at m=96 scale=1000000000000 producer=1124156e9d686e65b970d4f30903bdfe0f04af164bfe839be02cef113a2bd2c0
+SHA-256 of the TSV data after its header be8db0d8069716588fc332f1a552bf798507ad8db34cceb667aca3636b5972f6
+weighted endpoint sums 594320791563145510 594321799174531683 204425614258482304 204429956270272263 divisor 5308416000000000000
+Q rooted ghost nanounit endpoints 73447679 73448687
+absolute ghost tail nanounit endpoints 0 6963277
+full bulk rooted ghost nanounit endpoints 66484403 80411964
+Guard: effective nice 15; peak RSS 52969472 bytes; child exit 0.
+
+Six-grid reflection check
+grid size 6 point 11 3 5 1
+depth-one shell charged nanounit endpoints 961614729 961614730
+depth-one shell neutral nanounit endpoints 7645337 7645338
+depth-one shell full nanounit endpoints 969260067 969260068
+Guard: effective nice 15; peak RSS 195969024 bytes; child exit 0.
+
+Six-grid reflection check
+grid size 6 point 1 3 7 1
+depth-one shell charged nanounit endpoints 961614729 961614730
+depth-one shell neutral nanounit endpoints 7645337 7645338
+depth-one shell full nanounit endpoints 969260067 969260068
+Guard: effective nice 15; peak RSS 201523200 bytes; child exit 0.
+
+Complete 120-point rooted ghost rule, 595665 weighted representatives
+# row1906 positive ghost sizes nine and three at m=120 scale=1000000000000 producer=a1818345e68ac1062040c78033068cbdaaaabe5c2266a51be4f5aeac43697572
+SHA-256 of the TSV data after its header 70e63c432ac8f80f875eaa258cad37ad238b31e82fb453469472e807a4f49117
+weighted endpoint sums 1450978495011667298 1450980955000233509 499085972313304671 499096572922889620 divisor 12960000000000000000
+Q rooted ghost nanounit endpoints 73447679 73448687
+absolute ghost tail nanounit endpoints 0 17261
+full bulk rooted ghost nanounit endpoints 73430418 73465948
+full bulk ghost plus neutral nanounit endpoints 73917982 73953651
+sufficient charged vector window, inward millionths 271729 396692
+Guard: effective nice 15; peak RSS 87949312 bytes; child exit 0.
+
+Raw path rows and straight tree return on the two rational contours
+axis 0 Bloch factor 7/2 raw nested root potential 425/26244 exactly matching middle bonds 324
+axis 2 Bloch factor 2/7 raw nested root potential 23275/4374 exactly matching middle bonds 324
+Guard: effective nice 15; peak RSS 42287104 bytes; child exit 0.
+
+Rational check of the improved projected shell majorant
+size 84 one-axis tail nanounit endpoints 0 19762
+size 84 four-axis tail nanounit endpoints 0 79047
+size 88 one-axis tail nanounit endpoints 0 144
+size 88 four-axis tail nanounit endpoints 0 573
+size 92 one-axis tail nanounit endpoints 0 2
+size 92 four-axis tail nanounit endpoints 0 5
+Guard: effective nice 15; peak RSS 34209792 bytes; child exit 0.
+
+Ternary tree, both contour radii and real curl lifts
+internal curl operator <= 10772/3125 internal path curl functional <= 16973/100000
+axial middle tree operator at 7/2 upper bounds 2338202021/97200000 16866169/720000 2817117751/129600000 910984817/48600000
+axial middle tree operator at 17/4 upper bounds 10208730221/388800000 9955378531/388800000 687649889/28800000 3246115319/155520000
+curl-to-field, real lift upper bounds 1311787/100000 21720833/100000
+Guard: effective nice 15; peak RSS 22822912 bytes; child exit 0.
+
+Improved four-dimensional shell prices
+outer contour inverse upper bound 5265026
+real absolute shell bound rounded up to integer 1519396099096325204504770
+tensor 70 circle denominator 36 folded count 1500625
+absolute full tensor tail nanounit endpoints 0 31020886
+passing midpoint window, inward millionths 376668 439625
+tensor 72 circle denominator 37 folded count 1679616
+absolute full tensor tail nanounit endpoints 0 2676450
+passing midpoint window, inward millionths 348324 467970
+tensor 74 circle denominator 38 folded count 1874161
+absolute full tensor tail nanounit endpoints 0 230578
+passing midpoint window, inward millionths 345878 470415
+tensor 88 circle denominator 45 folded count 3748096
+absolute full tensor tail nanounit endpoints 0 1
+passing midpoint window, inward millionths 345647 470646
+tensor 92 circle denominator 47 folded count 4477456
+absolute full tensor tail nanounit endpoints 0 1
+passing midpoint window, inward millionths 345647 470646
+previous tensor 68 circle denominator 35
+previous absolute full tensor tail nanounit endpoints 0 358975549
+Guard: effective nice 15; peak RSS 35356672 bytes; child exit 0.
+
+Window archive grid-8
+# row1906 projected midpoint size=8 scale=1000000000000 producer=3ffc171c8cbfe493a0d0ea03cca46bd9dc2ffab69a04b6df430a795cecd66917
+SHA-256 of TSV data rows bc166ae78e4e75e9ab8c91242bb212097bcd560fd9c8a60fa78da8e36ca48bff
+grid charged nanounit endpoints 452717457 452717458
+grid neutral nanounit endpoints 488199 488200
+grid full nanounit endpoints 453205657 453205658
+Guard: effective nice 15; peak RSS 223494144 bytes; child exit 0.
+Wilson vector guaranteed failure at or below / at or above, millionths 271692 396729
+K7 identity-branch bare entry nanounit endpoints 1517921461 1550504313
+K7 identity-branch depth one minus Wilson vector nanounit endpoints 83297415 83333085
+sufficient Wilson vector for fixed K7 depth-one centre, inward millionths 262350 387313
+outer contour inverse upper bound 2950000
+real absolute shell bound rounded up to integer 625349851579658763219
+tensor 68 circle denominator 35 folded count 1336336
+absolute full tensor tail nanounit endpoints 0 8253760
+passing midpoint window, inward millionths 353901 462392
+tensor 70 circle denominator 36 folded count 1500625
+absolute full tensor tail nanounit endpoints 0 713249
+passing midpoint window, inward millionths 346360 469933
+tensor 72 circle denominator 37 folded count 1679616
+absolute full tensor tail nanounit endpoints 0 61539
+passing midpoint window, inward millionths 345709 470585
+tensor 88 circle denominator 45 folded count 3748096
+absolute full tensor tail nanounit endpoints 0 1
+passing midpoint window, inward millionths 345647 470646
+tensor 92 circle denominator 47 folded count 4477456
+absolute full tensor tail nanounit endpoints 0 1
+passing midpoint window, inward millionths 345647 470646
+previous tensor 66 circle denominator 34
+previous absolute full tensor tail nanounit endpoints 0 95353764
+eight-grid full sum nanounit endpoints 453205657 453205658
+eight-grid distance from nearer window edge, downward billionths 17440898
+full SU2 bulk outward integer endpoints -625349851579658763219 625349851579658763219
+Guard: effective nice 15; peak RSS 35651584 bytes; child exit 0.
+
+Complete one-point shell from transverse reflections
+charged Ward tests all 16 entries at pi and -pi/2; both match
+D at -pi/2 25928407/513350136 B0[0,0]/i 10095831273794994/672282289557649
+checked original and reflected inner blocks at axis 1 8
+checked original and reflected inner blocks at axis 2 8
+checked original and reflected inner blocks at axis 3 8
+inner solves represented 24 distinct of 81
+saved 1 of 1 1 1 1 1
+grid charged nanounit endpoints 1078580711 1078580740
+grid neutral nanounit endpoints -18447439 -18447438
+grid full nanounit endpoints 1060133272 1060133302
+Guard: effective nice 15; peak RSS 168673280 bytes; child exit 0.
+
+Window archive line-low72
+# row1906 projected midpoint size=72 shape=72,8,8,8 axis=0 fixed=1,1,1 scale=1000000000000 producer=3ffc171c8cbfe493a0d0ea03cca46bd9dc2ffab69a04b6df430a795cecd66917
+SHA-256 of TSV data rows e49f41ac9148c5bf91c108b0e2b87e60d79f49f968d28c065fa536e9cec7c892
+reused exact eight-grid momentum 9 9 9 9
+reused exact eight-grid momentum 27 9 9 9
+reused exact eight-grid momentum 45 9 9 9
+reused exact eight-grid momentum 63 9 9 9
+grid charged nanounit endpoints -76092668 -76092667
+grid neutral nanounit endpoints 6691633 6691634
+grid full nanounit endpoints -69401034 -69401033
+absolute one-axis tail nanounit endpoints 0 15385
+continuous axis 0, other axes at their tensor nodes nanounit endpoints -69416419 -69385649
+embedded eight-point line nanounit endpoints -70105371 -70105370
+continuous line minus embedded eight-point line nanounit endpoints 688952 719722
+Guard: effective nice 15; peak RSS 212697088 bytes; child exit 0.
+
+Window archive line-pi70
+# row1906 projected midpoint size=70 shape=70,1,1,1 scale=1000000000000 producer=a5274f136ce193979df9c5f1c95900008b30b13fa7db4f7c79171dea2fd2eda1
+SHA-256 of TSV data rows 438ee738257f939b92ea3688c673d7e5140aadf70d0fea19bbf45a2fd1913118
+grid charged nanounit endpoints 1123986599 1123986611
+grid neutral nanounit endpoints -6859782 -6859781
+grid full nanounit endpoints 1117126818 1117126829
+absolute one-axis tail nanounit endpoints 0 178313
+continuous axis 0, other axes at their tensor nodes nanounit endpoints 1116948505 1117305142
+Guard: effective nice 15; peak RSS 204587008 bytes; child exit 0.
+
+Direct 81-alias check at the common wave momentum pi/2 and three transverse pi values
+grid charged nanounit endpoints 980366204 980366207
+grid neutral nanounit endpoints -5115255 -5115254
+grid full nanounit endpoints 975250949 975250953
+common momentum both enclosures charged nanounit endpoints 980366204 980366207
+common momentum both enclosures neutral nanounit endpoints -5115255 -5115254
+Guard: effective nice 15; peak RSS 197558272 bytes; child exit 0.
+
+Final resource receipts
+The largest RSS in a guard receipt was 255,066,112 bytes. Every receipt with a measured priority gave nice 15. The numerical workers used one thread. The guard stopped on high load and the saved rows allowed a restart. On one stop, the worker reported its own load limit and a process-group signal failed. The log had no live writer before restart. The shared numeric lease was released after the runs.
+75 printed guard receipts, 19 stop messages issued by the guard itself. Largest recorded in grid-6.log.

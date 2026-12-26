@@ -1,0 +1,7 @@
+k [0. 0. 0. 0.] lambda_min 0.085218 largest certified delta 0.085218
+k [0.001 0.    0.    0.   ] lambda_min 0.085218 largest certified delta 0.085218
+k [0.3  0.2  0.1  0.05] lambda_min 0.100810 largest certified delta 0.085229
+k [3.142 3.142 3.142 3.142] lambda_min 2.262735 largest certified delta 0.086470
+k [3.142 0.    0.    0.   ] lambda_min 0.583978 largest certified delta 0.082058
+samples 2005  max over samples of (certified delta - lambda_min) = -2.276e-15 (must be <= 0)
+smallest certified delta over samples = 0.082058  (1/14 = 0.071429)

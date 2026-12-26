@@ -1,0 +1,28 @@
+Free 78%; load 1.83 1.94 1.95
+d08af1d8308ffd5d44f16bc06fbe4c5b76d2d62ed87c170b8e39b9f2ba9429c6  NestedWard.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.NestedWard.outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.NestedWard.inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.NestedWard.localShell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.NestedWard.envelopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.NestedWard.euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+NestedWard.lean:23:39: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+NestedWard.lean:23:49: warning: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+NestedWard.lean:23:60: warning: Variable name `h2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2456.NestedWard.interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.NestedWard.colorChange' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+j=  8 edges=   180  |T|^2=16715.0748(0.0000)  |T|^2/(1+log j)=5427.9565   pair sum/(1+log j)=187.6890   lambda_q/log j=1.5329 (>=0.5)   0s
+j= 16 edges=   760  |T|^2=17606.4098(0.0000)  |T|^2/(1+log j)=4666.9306   pair sum/(1+log j)=172.1912   lambda_q/log j=1.4317 (>=0.5)   increments per doubling: 891.3350 , 71.6293   0s
+j= 32 edges=  3120  |T|^2=17251.6599(0.0000)  |T|^2/(1+log j)=3863.1169   pair sum/(1+log j)=150.7994   lambda_q/log j=1.3758 (>=0.5)   increments per doubling: -354.7499 , 23.8234   7s
+j= 32 edges=  3120  |T|^2=17292.4888(283.2506)  |T|^2/(1+log j)=3872.2596   pair sum/(1+log j)=150.7994   lambda_q/log j=1.3758 (>=0.5)   increments per doubling: 40.8289 , 0.0000   8s
+j= 64 edges= 12640  |T|^2=40766.1262(961.7154)  |T|^2/(1+log j)=7902.1225   pair sum/(1+log j)=206.5355   lambda_q/log j=1.3407 (>=0.5)   increments per doubling: 23473.6374 , 392.0622   11s
+j=128 edges= 50880  |T|^2=46827.7206(2146.1729)  |T|^2/(1+log j)=8001.9615   pair sum/(1+log j)=191.0412   lambda_q/log j=1.3166 (>=0.5)   increments per doubling: 6061.5944 , 52.4867   16s
+j=256 edges=204160  |T|^2=42287.2990(5923.1226)  |T|^2/(1+log j)=6460.8331   pair sum/(1+log j)=175.2005   lambda_q/log j=1.2989 (>=0.5)   increments per doubling: -4540.4215 , 28.7390   27s

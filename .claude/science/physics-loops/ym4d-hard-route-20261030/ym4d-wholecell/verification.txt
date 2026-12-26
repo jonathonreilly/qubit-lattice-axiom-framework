@@ -1,0 +1,13 @@
+Integer corner diagnostic
+N=8: both signs; incidence 16,4,4,0; cubic +1/-1; 2 roots and 3 finest details
+N=16: both signs; incidence 16,4,4,0; cubic +1/-1; 2 roots and 3 finest details
+N=32: both signs; incidence 16,4,4,0; cubic +1/-1; 2 roots and 3 finest details
+Exit 0
+
+Shell syntax
+Exit 0
+
+Lean kernel replay
+Lean 4.36.0 was not found. Set LEAN_BIN to the pinned executable.
+Exit 127
+

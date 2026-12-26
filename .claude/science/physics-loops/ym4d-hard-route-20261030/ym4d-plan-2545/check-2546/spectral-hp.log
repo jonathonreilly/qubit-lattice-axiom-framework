@@ -1,0 +1,25 @@
+digits 16 grid 41 j 3
+  R  0 P(R) 2.0e-01 r/|f|^2 9.837e-01 largest eig of H 6.1e+12 | |y|^2=r 5.9e-04  v_y=v 7.7e-04  <y,Gy> 1.2e-03 | (17) grid residual 5.9e-03 | (20) largest ratio 0.029479 | row slack r^2/(loss vMv) 0.999806  0.1s
+  R  6 P(R) 2.3e-03 r/|f|^2 9.837e-01 largest eig of H 6.1e+12 | |y|^2=r 5.4e-05  v_y=v 1.6e-04  <y,Gy> 1.1e-04 | (17) grid residual 5.9e-03 | (20) largest ratio 0.029460 | row slack r^2/(loss vMv) 0.999806  0.1s
+  R 12 P(R) 4.3e-08 r/|f|^2 9.837e-01 largest eig of H 6.1e+12 | |y|^2=r 2.3e-04  v_y=v 4.3e-04  <y,Gy> 4.6e-04 | (17) grid residual 5.9e-03 | (20) largest ratio 0.029468 | row slack r^2/(loss vMv) 0.999806  0.1s
+digits 50 grid 41 j 3
+  R  0 P(R) 2.0e-01 r/|f|^2 9.837e-01 largest eig of H 6.1e+12 | |y|^2=r 2.8e-38  v_y=v 3.4e-38  <y,Gy> 5.5e-38 | (17) grid residual 5.9e-03 | (20) largest ratio 0.029461 | row slack r^2/(loss vMv) 0.999806  0.4s
+  R  6 P(R) 2.3e-03 r/|f|^2 9.837e-01 largest eig of H 6.1e+12 | |y|^2=r 3.0e-38  v_y=v 3.8e-38  <y,Gy> 5.9e-38 | (17) grid residual 5.9e-03 | (20) largest ratio 0.029461 | row slack r^2/(loss vMv) 0.999806  0.4s
+  R 12 P(R) 4.3e-08 r/|f|^2 9.837e-01 largest eig of H 6.1e+12 | |y|^2=r 8.9e-39  v_y=v 8.5e-39  <y,Gy> 1.8e-38 | (17) grid residual 5.9e-03 | (20) largest ratio 0.029461 | row slack r^2/(loss vMv) 0.999806  0.4s
+nice python3 -I spectral_hp.py 50 41 3 0 6 12  1.64s user 0.02s system 99% cpu 1.662 total
+digits 50 grid 61 j 1
+  R  0 P(R) 1.4e-01 r/|f|^2 9.837e-01 largest eig of H 1.4e+13 | |y|^2=r 9.9e-38  v_y=v 1.5e-37  <y,Gy> 2.0e-37 | (17) grid residual 2.6e-04 | (20) largest ratio 0.029460 | row slack r^2/(loss vMv) 0.999754  1.5s
+  R  9 P(R) 1.4e-03 r/|f|^2 9.837e-01 largest eig of H 1.4e+13 | |y|^2=r 4.4e-38  v_y=v 6.6e-38  <y,Gy> 8.7e-38 | (17) grid residual 2.6e-04 | (20) largest ratio 0.029460 | row slack r^2/(loss vMv) 0.999754  1.5s
+  R 18 P(R) 2.4e-08 r/|f|^2 9.837e-01 largest eig of H 1.4e+13 | |y|^2=r 4.1e-38  v_y=v 6.8e-38  <y,Gy> 8.1e-38 | (17) grid residual 2.6e-04 | (20) largest ratio 0.029460 | row slack r^2/(loss vMv) 0.999754  1.5s
+digits 50 grid 61 j 5
+  R  0 P(R) 1.4e-01 r/|f|^2 9.837e-01 largest eig of H 1.4e+13 | |y|^2=r 8.9e-39  v_y=v 2.4e-38  <y,Gy> 1.8e-38 | (17) grid residual 2.6e-04 | (20) largest ratio 0.029461 | row slack r^2/(loss vMv) 0.999806  1.5s
+  R  9 P(R) 1.4e-03 r/|f|^2 9.835e-01 largest eig of H 1.4e+13 | |y|^2=r 1.1e-37  v_y=v 1.5e-37  <y,Gy> 2.2e-37 | (17) grid residual 2.6e-04 | (20) largest ratio 0.029461 | row slack r^2/(loss vMv) 0.999806  1.5s
+  R 18 P(R) 2.4e-08 r/|f|^2 9.828e-01 largest eig of H 1.4e+13 | |y|^2=r 2.6e-39  v_y=v 5.2e-38  <y,Gy> 4.8e-39 | (17) grid residual 2.6e-04 | (20) largest ratio 0.029461 | row slack r^2/(loss vMv) 0.999806  1.5s
+digits 50 grid 81 j 3
+  R  0 P(R) 1.0e-01 r/|f|^2 9.837e-01 largest eig of H 2.4e+13 | |y|^2=r 2.2e-39  v_y=v 4.6e-38  <y,Gy> 4.9e-39 | (17) grid residual 1.1e-05 | (20) largest ratio 0.029461 | row slack r^2/(loss vMv) 0.999806  3.4s
+  R 12 P(R) 1.1e-03 r/|f|^2 9.837e-01 largest eig of H 2.4e+13 | |y|^2=r 6.1e-40  v_y=v 5.3e-38  <y,Gy> 7.9e-40 | (17) grid residual 1.1e-05 | (20) largest ratio 0.029461 | row slack r^2/(loss vMv) 0.999806  3.1s
+  R 24 P(R) 1.6e-08 r/|f|^2 9.837e-01 largest eig of H 2.4e+13 | |y|^2=r 9.9e-38  v_y=v 1.2e-37  <y,Gy> 2.0e-37 | (17) grid residual 1.1e-05 | (20) largest ratio 0.029461 | row slack r^2/(loss vMv) 0.999806  3.1s
+digits 16 grid 81 j 3
+  R  0 P(R) 1.0e-01 r/|f|^2 9.837e-01 largest eig of H 2.4e+13 | |y|^2=r 3.2e-05  v_y=v 2.4e-04  <y,Gy> 6.3e-05 | (17) grid residual 1.1e-05 | (20) largest ratio 0.029460 | row slack r^2/(loss vMv) 0.999806  1.1s
+  R 12 P(R) 1.1e-03 r/|f|^2 9.837e-01 largest eig of H 2.4e+13 | |y|^2=r 1.5e-03  v_y=v 1.6e-03  <y,Gy> 3.0e-03 | (17) grid residual 1.1e-05 | (20) largest ratio 0.029417 | row slack r^2/(loss vMv) 0.999806  1.1s
+  R 24 P(R) 1.6e-08 r/|f|^2 9.837e-01 largest eig of H 2.4e+13 | |y|^2=r 2.2e-05  v_y=v 5.5e-04  <y,Gy> 4.9e-05 | (17) grid residual 1.1e-05 | (20) largest ratio 0.029461 | row slack r^2/(loss vMv) 0.999806  1.1s

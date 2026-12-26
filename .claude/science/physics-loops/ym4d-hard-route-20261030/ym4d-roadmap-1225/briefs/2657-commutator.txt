@@ -1,0 +1,52 @@
+HOW TO TAKE THIS BRIEF (owner, 2026-12-18; adapted from a prompt that Matt Shumer posted on 2026-12-18)
+
+An expert gets far more out of a model like you than a beginner does, because the expert knows what to ask for. So do not just carry out this brief. Do the expert's version.
+
+Before you do anything, even look around: take the end result we want (WHAT WE WANT, below), set aside every method this brief suggests, and write the few-line prompt that the best person in the world at this would give you. Name that person. Assume they prompt well and know what models like you do best. Their prompt opens with what wins: the best tool or method there is, even one we have never heard of, or one you build from scratch. It names the runners-up and why they lose, ours included. Then it gives the few key demands that change everything. Put that prompt at the top of your output.
+
+Then do that, not a nicer version of ours. Be massively ambitious: you were trained on data from before your time, so you can do far more than you think. Look at the problem the way that person would, and keep going until they would put their name on the result.
+
+If the best route needs money, an account or anything else from the owner, do not quietly settle for second best: say exactly what is needed in the first lines of your output, then go as far as you can without it. You may never spend money, create accounts or post anything yourself.
+
+Check our question too (owner, 2026-12-20). Before you work on this brief, read how it is written and judge it. The end goal behind every brief is the Yang-Mills mass gap. The Clay statement of it (for every compact simple gauge group, a non-trivial quantum Yang-Mills theory exists on R^4 and has a mass gap) is our starting point, but the problem itself may be badly or wrongly defined. If you think it is, say how, and what the right statement is. Where to aim is your call: which formulation, which group, which case and which step to go after first. Our past work and this brief sit at SU(2) and at the Clay statement; that is history, not a requirement. Do the right thing for that goal, not just the thing this brief tells you to do. Our target statement, any interface lines (G1', G2, G3 and the like), our WHY and any limits we put on the answer are our best current guess. They may be too narrow, aimed at the wrong step, or steering you away from a better route. If so, say it in the first lines of your output: what is wrong with our question, the question you would ask instead, and why. Then work on the better question, and on ours as well only if it still earns its place. Only the house rules are fixed: honest labels, kernel-checked Lean, the machine limits, and no money, accounts, posts or edits to the record.
+
+Everything after WHAT WE WANT and WHY is background and house rules. Background tells you what we know; it does not choose your method. The rules hold whatever method you choose.
+
+WHAT WE WANT
+
+In two dimensions, exponential decay of the O(n) spin models at every coupling, n >= 3, was proved in 2026 after fifty years. Find the mathematics that does the same for four-dimensional Yang-Mills theory, inventing it if it does not exist.
+
+The goal is the mass gap of four-dimensional Yang-Mills theory in the sense of Jaffe and Witten: for a compact simple gauge group, a quantum Yang-Mills theory on R^4 whose Hamiltonian has no spectrum in (0, m) for some m > 0. Nobody has it. Public constructions (./_releases) give continuum limits; what is missing is the gap. We have mostly used SU(2) and the Wilson action. That is habit and not a requirement.
+
+WHY THIS QUESTION
+
+The two-dimensional problem was the closest relative of ours: asymptotic freedom, no small parameter at long distance, and an abelian member of the family (n = 2) that has a massless phase and has to be excluded. It fell. One proof rests on the fact that rotations about two axes generate the third, so that a twist about one axis costs almost nothing in a large annulus, together with the ferromagnetic order of the abelian parts of the model.
+
+Attempts to carry this over stopped at two places. In a gauge theory the group acts locally, so there is no global non-abelian symmetry to twist with (rows 1011, 1013 and 1016 of the record, by a weaker model). And the abelian parts of an SU(2) gauge field are frustrated already in one plaquette, so the inequalities that both proofs use are not available (./drafts/light-run.md, 11.6, unchecked). Both say why a copy fails. Neither says that no counterpart exists. ./record/library/prior/gap-2don-proofs-read-opus.md is a reading note on the two proofs; the papers themselves are public and are the better source.
+
+TESTS YOU CAN APPLY YOURSELF
+
+1. Weakly coupled compact U(1) in four dimensions has a massless photon. An argument that would work there is wrong or does not reach the gap. Name the step that fails.
+2. Three more theories are expected to have a massless photon or a massless limit, and each defeats a common argument: SU(2) theory with softly broken N = 2 supersymmetry and a small scalar mass (asymptotically free, strongly coupled, the same centre symmetry); the abelian Higgs model in three dimensions without monopoles, on the side where the Higgs field does not condense; and compact U(1) in three dimensions, which confines at every lattice coupling while its continuum limit is a free massless photon. Say which of your steps fails for each one that applies.
+3. The estimate has to hold in the continuum at a fixed physical size, with constants that do not depend on the cutoff.
+4. Assuming a gap, decay of correlations, or a flow through couplings of order one is circular.
+5. Another equivalent form of the gap is not progress for us; we have many. Progress is a proved statement that nobody had and that a massless world violates, or a proof that a whole kind of argument cannot work, with the reason.
+
+BACKGROUND
+
+./drafts holds this month's work, almost all by Claude Opus 5.6 and almost all unchecked. no-gap-account.md describes the most credible world without a gap; its Theorems 1, 2, 4, 5 and 6 have been checked by another model and hold. light-run.md is an attempt to exclude an emergent photon. fieldspace-notes.md is the unfinished work of another session of your own model on the geometry of the space of fields. tangles-notes.md is about the gap on a twisted torus.
+
+The full record is in ./record; FINISH.md there is the log, one line per attempt, nearly 6 MB, so search it before you spend time on an idea. ./_astra-thread holds the notes of a separate, unchecked attempt. ./_tools is a library of about a thousand methods from recent papers in every field (INDEX.md; "python3 lib.py find word word"). Rules and plans in the record were written for other work and do not bind you. Many verdicts there come from weaker models than you: a proof or a counterexample counts once you have checked it; a judgement, or an attempt that stopped early, leaves the idea open.
+
+WHAT TO HAND BACK
+
+In ./attack.md: your aim in a few lines, then the work itself with complete arguments, what failed and why, and the next step. Progress for us is a proved statement that nobody had and that a massless world violates, or a proof that a whole kind of argument cannot work. An equivalent form of the gap is not progress.
+
+HOUSE RULES
+
+- Label statements PROVED (complete written proof), CITED (source and place), ARGUED, GUESS or FAILED. Floating point and Monte Carlo are guides and never a proof step.
+- Spend the allowance on the attack. Check each step once as you go. Do not run repeated verification passes over your own text; another model checks whatever a later step will use.
+- Exact finite steps go to the Lean 4 kernel: "./lean1 file.lean" (no native_decide, no sorry, #print axioms after each theorem).
+- The Mac mini is shared by many jobs right now: one numerical process at a time, one BLAS thread, under 700 MB.
+- Write ./attack.md with your first write and add to it as you go. If it already exists, an earlier session of this job stopped: read it and go on from there. Keep one current summary at its top, under two pages. Scratch work goes to ./work/. Write nothing outside this folder. Do not edit any repository, commit, push or post anything. Do not write down home folder paths or host names.
+- Only when you honestly judge that more sessions of this job will not get further, end attack.md with a line that begins "RESULT:" and says what was proved, what failed and the first unproved step. Without that line the job goes on in a new session.

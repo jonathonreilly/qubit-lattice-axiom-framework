@@ -1,0 +1,44 @@
+'CheckJ.sqNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.channelOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.channelQuarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.sharpAux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.sharpCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.sharpAttained' does not depend on any axioms
+'CheckJ.tailStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.tailDegree' depends on axioms: [propext, Quot.sound]
+'CheckJ.leOfSqLe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.survive' depends on axioms: [propext, Quot.sound]
+'CheckJ.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckJ.lean:145:26: warning: Variable name `hB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'CheckJ.markov' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckJ.lean:165:2: error: failed to synthesize
+  Decidable
+    (∀ (i : Nat),
+      i < 5 →
+        ∀ (j : Nat),
+          j < 5 →
+            ∀ (k : Nat),
+              k < 5 →
+                ∀ (l : Nat),
+                  l < 5 →
+                    i < j →
+                      k < l →
+                        meet i j k l =
+                          (if i = k ∨ i = l ∨ j = k ∨ j = l then 1 else 0) + if i = k ∧ j = l then 1 else 0)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'CheckJ.starFin' depends on axioms: [sorryAx]
+'CheckJ.fourCopy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.countPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.exponents' does not depend on any axioms
+'CheckJ.heat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.directRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 1

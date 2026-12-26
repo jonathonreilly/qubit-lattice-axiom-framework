@@ -1,0 +1,8 @@
+Starting CubicWalk
+Free 80%; load 1.98 1.81 1.82
+c99a5d3b97345118a58336a6842976a7b0c5ad773ad00e3dfc14d2e949c5d3f2  CubicWalk.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.CubicWalk.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CubicWalk.allTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CubicWalk.traces' does not depend on any axioms
+Finished CubicWalk

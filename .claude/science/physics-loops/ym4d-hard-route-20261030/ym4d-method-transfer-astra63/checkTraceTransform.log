@@ -1,0 +1,9 @@
+Starting TraceTransform
+Free 67%; load 1.95 2.08 2.06
+e84d4ed82cbbd9a09420bd58fce170f1689b3456836f33ffb2435b4927ec42e7  TraceTransform.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.TraceTransform.gaussian' does not depend on any axioms
+'R2456.TraceTransform.subtract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TraceTransform.payoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TraceTransform.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished TraceTransform

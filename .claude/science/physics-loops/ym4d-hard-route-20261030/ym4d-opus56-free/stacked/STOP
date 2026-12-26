@@ -1,0 +1,45 @@
+STOP - 2026-12-26, Claude Opus 5.6, end of the second pass
+
+The mass gap is NOT proved, and the proof is not complete. I stop because I judge that another pass
+of mine on this question would not get further. The text is attack.md.
+
+WHY
+
+1. The question as it was posed has an answer. The three failures are one statement (the pressure floor);
+   the other two follow from it. So "all three together" gives no contradiction. What they leave open is every
+   world with the pressure floor; an example with all general properties is SU(2) theory times a free photon.
+
+2. The question that I put in its place is whether the electric-magnetic sign, Cov(E(t),B(0)) >= 0 on the time
+   axis, can be proved for SU(2). That would exclude every photon phase (ARGUED, not proved).
+   Arguments that would also cover the following theories are excluded:
+   - periodic boxes: false for Wilson's own action (Theorems B, E, G; Corollary D);
+   - twisted boxes: false for other plaquette weights with positive characters (Theorem H, Corollary D');
+   - infinite volume, strong coupling: false if other positive Wilson loops are added (Theorem J, Corollary D'');
+   - all reflections positive, also the diagonal ones that exchange E and B: false if the plaquette couplings
+     fluctuate a little (Theorem K, Corollary D'''). This also excludes such arguments for the ratio bound below.
+   Limit: in infinite volume these examples are at strong coupling only. An argument that uses large beta, or more
+   about Wilson's action than the listed properties, is not excluded. I have none.
+
+3. What is left is a statement about Wilson's action itself: the sign, or better the bound
+   <E+B;E+B> >= delta <E-B;E-B> on the time axis, in twisted boxes or in infinite volume, up to distances of the
+   physical scale. Every test that I could make is in its favour, and none of them is a step of a proof. A proof
+   needs a quantitative input that is special to Wilson's action at that scale. I know no mechanism for it.
+   More examples and more numbers of the kind in attack.md would not change this.
+
+WHAT TO CHECK FIRST
+
+- Section 6.6 (Theorem K, Proposition S, Corollary D'''). It was written after the second referee had started, and
+  nobody but me has read it. Steps to attack: formula (6.35); the count n >= 2t+2 and the matrix S in (6.39);
+  the point u = -1 in Proposition S (b).
+- Then Theorem J (6.5) and Theorem E (6.2). The second referee derived both again and found no step that fails.
+- Labelled ARGUED, and the weakest links if one wants to use the sign for the gap: the reduction 3.1 (from the sign
+  to "no photon phase"), which I took from the record and did not improve, and section 7.6. (Sections 7.2 and 7.3 are
+  also ARGUED; the first referee derived formula (7.1) again and checked the examples in 7.3.)
+- Both referees were subagents of this session. Nobody outside it has read anything of this file.
+
+WHAT WOULD BE A REASON TO START AGAIN
+
+- An inequality for one fixed coupling and plaquette weights whose logarithm has positive characters, for a
+  non-abelian group, that sees the time axis (off the axis the sign is false in twisted boxes, Theorem H (iii')).
+- Or a derivation of the hypotheses (H1) to (H3) of Proposition R, together with any lower bound for the ratio.
+- Or an error in one of the counterexamples: then the class of arguments that it excludes is open again.

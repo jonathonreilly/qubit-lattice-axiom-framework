@@ -1,0 +1,20 @@
+Free 67%; load 2.04 2.36 2.27
+93d54c38735cc168b114d379487dff2f50e1eb5cef315a004d4f64c9880e4fa0  OppositeFits.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.OppositeFits.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.OppositeFits.recurrence' depends on axioms: [propext]
+'R2456.OppositeFits.inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+OppositeFits.lean:18:21: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2456.OppositeFits.fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+OppositeFits.lean:22:28: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2456.OppositeFits.length' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+proper splits tested: 3280 violations: 0
+rule l(n), n = 65..4000: cases 3936 violations of 0<g<=l<=3g: 0
+rule l(n), n = 65..699: coupling violations: 0
+negative control, smallest l/g > 3 where the construction fails: (3.0344827586206895, 88, 29)
+whole-circle reservations tested: 19701 violations: 0

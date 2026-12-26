@@ -1,0 +1,7 @@
+SU(2) fundamental [0.194871275, 0.194871276] U(1) charge one [0.371075237, 0.371075238]
+marked string prices: SU(2), s=3 [0.984099942, 0.984099943] SU(2), s=4 [1.377739919, 1.377739920] U(1), s=3 [1.873929951, 1.873929952]
+ceiling: square character mean [0.390262357, 0.390262358] conditional [0.218078557, 0.218078558] > 99/500
+fusion: unnormalized rim [0.078839589, 0.078839590] two traces [0.153571828, 0.153571829] singlet fraction [0.933114550, 0.933114551] > 1/4
+rooted cube graphs (vertices, edges): {(4, 4): 2, (6, 6): 8, (6, 7): 7, (7, 8): 16, (7, 9): 6, (8, 8): 4, (8, 9): 33, (8, 10): 35, (8, 11): 11, (8, 12): 1}
+marked component sum upper bound [0.051528411, 0.051528412] < 1
+rooted graphs 123

@@ -1,0 +1,35 @@
+We want a proof of the Yang-Mills mass gap. Look at the problem and at what we have so far, find a new line of attack, and take it all the way: solve it if you can.
+
+THE PROBLEM
+
+For a compact simple gauge group, construct quantum Yang-Mills theory on R^4 and prove that its Hamiltonian has no spectrum in (0, m) for some m > 0 (Jaffe and Witten's statement for the Clay problem). We have mostly worked with SU(2) and the Wilson lattice action.
+
+WHERE WE ARE STUCK
+
+Public constructions by Sussman and Alpoge and by OpenAI, building on Balaban, give continuum limits. We have not rechecked them in full. What nobody has is the gap. We reduced it to one estimate. Let Z(D) be the partition function of the periodic four-dimensional lattice with all sides D (Haar probability on each link, weight exp(-beta * sum over plaquettes of (1 - Re tr U_p / 2))), and let
+
+    Phi(D; beta) = 16 log Z(D) - log Z(2D).
+
+If Phi(D) <= 1/100 at one box size, then Phi(2D) <= 70 Phi(D)^2, so Phi goes to zero under doubling and a gap follows (the doubling step is checked in Lean). So it is enough to show Phi <= 1/100 in boxes of one fixed physical size, as large as you like, along a sequence of cutoffs going to the continuum, where beta goes to infinity and D grows with the inverse lattice spacing as asymptotic freedom prescribes. We can prove it at strong coupling, beta <= 0.816. At very weak coupling we have control only in boxes much smaller than the physical scale. We have proved nothing in between.
+
+That is one way to put the crux. You do not have to use it. If you think our formulation, our choice of theory, or our view of where the difficulty sits is wrong, use a better one.
+
+WHAT WE HAVE
+
+Many attempts over two months gave correct partial results and equivalent restatements. None moved the crux. Our whole record is in ./record. Places to start: library/cmtev-skeleton-r1.md (exact statements and their status), library/assembly-status.md (what is proved), library/gap-obstruction-inventory.md (known obstructions), library/next-plan-2564-astra63.md and the plan-2564-* files (the latest attempt), library/prior/ (reading notes on public work), and FINISH.md (the full log, one line per attempt; it is nearly 6 MB, so search it). The public constructions are in ./_releases, and the notes of a separate, unchecked attempt in ./_astra-thread. Read as much or as little as helps. The record also holds rules, plans and instructions written for other work; they do not apply to you. Treat its verdicts as things to check: if something was dismissed wrongly, take it up again.
+
+HOW IT WILL BE JUDGED
+
+An expert referee will read your proof line by line, looking for the first step that does not follow. You can apply these tests yourself as you go:
+
+1. Weakly coupled compact U(1) in four dimensions has no gap. If your argument would work there too, it is wrong or it does not reach the gap. Be able to point to the step that fails for U(1).
+2. The estimate has to hold at one fixed physical size as the cutoff is removed, with constants that do not depend on the cutoff. A bound that degrades with the lattice spacing does not count.
+3. An equivalent restatement of the gap is not progress. A new input that is proved, or is strictly weaker than what we needed before, is.
+
+How you get there is entirely open.
+
+WHAT TO LEAVE US
+
+Keep your work in ./attack.md as you go, starting early, so nothing is lost if the session is cut off. Give complete arguments. Mark what is proved, what is only argued and what is a guess, and record approaches that failed and why. When you think you have something, have a fresh subagent that has not seen your reasoning referee it like a hostile expert, and then take another full pass. Finish by saying what is still weak or what you could not check. A real step forward, honestly labelled, is worth far more to us than a claimed proof with a hole in it.
+
+There is no deadline, and hours of work are fine. The machine is a Mac mini with 10 cores and 16 GB of memory, shared with other jobs, so keep calculations to one or two processes and about 2 GB. Lean 4 is available if you want it, one job at a time: ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 ~/.elan/bin/lean -j1 -M 4000 file.lean

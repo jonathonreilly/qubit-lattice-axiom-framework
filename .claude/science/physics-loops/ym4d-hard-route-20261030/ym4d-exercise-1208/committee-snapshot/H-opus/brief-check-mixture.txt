@@ -1,0 +1,88 @@
+Check: row 2241, "a stiffness-only exit is defeated inside pure one-plaquette SU(2)"
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap. This
+is a check, not a new attack. A result of the team says that one family of routes to the gap cannot
+end. The result steers capacity only after a model of another provider checks it. You are that check.
+
+Why it matters. One route to the gap lowers a one-wall stiffness H across scales until H is small at
+a fixed physical size, and then needs an "exit": an implication from small H to a finite-volume
+pressure inequality (the entrance) that the team's Lean chain turns into a mass gap. Row 2241 claims
+that no exit of the form "H small" (in several strengths) can hold on the class of one-plaquette SU(2)
+weights, and that any exit must carry a neutral quantity. If this is right, stiffness routes must
+carry a second, neutral input. If it is wrong, the stiffness route may still exit on its own.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+
+THE NOTE UNDER CHECK
+
+LANE/library/cmteg-exit-opus.md (author: Claude Opus; 238 lines). Lean file: LANE/ym4d-cmteg-exit/
+R2241Twin.lean (section 7 of the note lists the three Nat statements the kernel checked; everything else is a hand proof). Read the note in
+full. Read the brief it answered: ~/ym4d-lead/committee/G-opus/brief-exit.txt.
+
+Inputs the note cites as checked (re-derive only the steps the note uses; say which ones you redid):
+- Row 2080, library/gap-phi-engine-astra62.md item (1), checked by row 2206
+  (library/cmte-contraction-opus.md): the entrance Phi_2(D) = 16 log Z(D^4) - log Z((2D)^4) <= 1/100
+  gives the seed. Scope per 2206: beta >= 0, integer D >= 3, full untwisted Z only.
+- Row 2082 (library/gap-p4-band-carbon.md L91-152 and its check): the one-wall slab, the stiffness H,
+  the anchor-free bare start and the sewing identity (3.6).
+- Rows 1953 and 1958 (library/gap-wpar-astra62.md and its check): the coexistence weight
+  w_R(x) = e^{-b(1-x)} + e^t e^{-Rb(1-x)}, x = tr U_p / 2, and its coexistence on balanced tori.
+- Rows 1948 and 1952 (library/gap-select-astra62.md section 3 and its check).
+
+ITEMS (give one verdict per item: HOLDS, HOLDS WITH CORRECTION, FAILS, or NOT CHECKED, with the first
+failing line if any)
+
+1. Lemma MIX (note section 2). For a finite positive mixture Z = sum_sigma c_sigma Z_sigma of
+   label-resolved Wilson profiles, the stiffness at flat walls is a pi-average of component
+   stiffnesses because every first derivative in theta vanishes. Check the vanishing claim at flat
+   walls and say whether it survives at pinned or rough far walls (the note's hypothesis (b1)).
+2. Lemma FS. Check the claimed pressure lower bound for an isotropic one-plaquette weight in terms of
+   the checked rows 2080/2206 and 2082. Check every constant.
+3. Lemma TW. For every R >= 2^512 and y >= R, the row-1953 twin has Phi_2(D; w_R) > 1/100 at every side
+   D >= 3. Check the inequality chain, the use of the coexistence statement of 1953/1958 (its exact
+   quantifiers: which tori, which b, t), and whether "every side D >= 3" is what the cited inputs give.
+4. Theorem K (section 3). If H(N, N; beta') <= eps0 for every plaquette-coupling profile beta' with
+   values in [1, beta], beta >= 2^1024, then w_R meets the same bound, yet fails the entrance. Check
+   (a) that the label expansion of w_R is a positive mixture of Wilson profiles with values in
+   {b, R b} inside [1, beta]; (b) the use of MIX; (c) the order of quantifiers between eps0, N, R, b, t
+   and the calibrated couplings beta_K = betaAt L M K g0.
+5. The mixture principle (section 5): a property that passes from Wilson profiles to plaquette-level
+   mixtures cannot imply the entrance on the one-plaquette class. Check its proof from Theorem K. Say
+   exactly which properties it covers ("upper bounds on -(log Z)'' for any source, at any pin").
+6. Scope. The note tests (a) one homogeneous number, (b1) all pins, (b2) profile-uniform, (c) (b2) plus
+   a neutral susceptibility bound chi. Theorem K defeats (b2). Does it defeat (a) and (b1) as the note
+   claims? The note leaves the monotonicity question (M) (does a homogeneous bound imply the profile
+   bound?) open at L115-119. State precisely what is refuted for a homogeneous-only induction, and
+   whether a homogeneous-only exit is still alive.
+7. The necessity claim (section 5, CITED): the entrance forces a volume-uniform bound on chi(N) on the
+   doubling cubes. Check the cited chain (gap-wpar-astra62.md L163; row-1917 covariance estimate;
+   hypotheses checked by row 1958 L75). Say HOLDS, or the first missing hypothesis.
+8. Section 6, the first unproved step (FU) and its split into (i) charged and (ii) neutral halves. Is
+   (FU) stated with the right boxes and constants (row 2214's R-E, the telescope 2 * 15 * 1/3000 =
+   1/100)? Is the claim "p_d <= 2H at the flat pin" correctly cited (row 2076 item 1)?
+9. Lean. Replay or read R2241Twin.lean. Say which statement the kernel checked and whether it matches
+   the note. In Lean 4.36.0, decide does not reduce comparisons of rational numbers; any such
+   comparison must be stated over Nat or Int with the denominators cleared.
+
+Tests for the checker (fixed now)
+- Do one numeric sanity check of Lemma TW at small, exactly computable sizes, or say why none is
+  meaningful. A numeric value bounds nothing; it only directs attention.
+- If you find a counterexample to any item, give it explicitly.
+
+Process. Spend most of the run on items 3, 4 and 6; they decide whether the result steers.
+
+DELIVERABLE
+
+A note with a verdict table for items 1-9, each with the exact line numbers checked, the steps you
+re-derived and the steps you relied on. Then the first failing step (or "none") and the first unproved
+step inside the note's scope. End with one RESULT line in the form
+"1 VERDICT | 2 VERDICT | ... | 9 VERDICT | first failing step: ... | scope of Theorem K: ...".
+
+HOW THE RESULT WILL BE USED
+
+If items 3-6 hold, every stiffness route must carry a neutral, mixture-detecting quantity, and the team
+plans that way. If any of them fails, the stiffness-only exit reopens and gets one probe. Your scope
+answer for item 6 decides whether homogeneous-only inductions are still worth a probe.

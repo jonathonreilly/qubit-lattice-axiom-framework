@@ -1,0 +1,14 @@
+'W2531.word_counts' does not depend on any axioms
+'W2531.dim_ge_rank' does not depend on any axioms
+'W2531.low_ghost_zero' does not depend on any axioms
+'W2531.dimension_two' does not depend on any axioms
+'W2531.reading_words' does not depend on any axioms
+'W2531.pair_table' does not depend on any axioms
+'W2531.close_words' does not depend on any axioms
+'W2531.charge_table' does not depend on any axioms
+'W2531.exponent_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W2531.ward_at_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W2531.taylor_cut' depends on axioms: [propext, Quot.sound]
+'W2531.splits_at_three' does not depend on any axioms
+'W2531.slot_parity' depends on axioms: [propext, Quot.sound]
+exit=0

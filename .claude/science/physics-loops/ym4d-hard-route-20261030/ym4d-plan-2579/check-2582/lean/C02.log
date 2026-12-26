@@ -1,0 +1,19 @@
+'Check2582.symmetry_space_is_a_line' does not depend on any axioms
+'Check2582.trivial_character_control' does not depend on any axioms
+'Check2582.classes_never_share_a_plaquette' does not depend on any axioms
+'Check2582.parity_flips' depends on axioms: [propext, Quot.sound]
+'Check2582.box_counts' depends on axioms: [propext]
+'Check2582.ward_tensors' depends on axioms: [propext]
+'Check2582.on_shell_offdiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2582.on_shell_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2582.on_shell_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2582.virtuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2582.reversal_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2582.two_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2582.exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2582.exponents_used' does not depend on any axioms
+'Check2582.wrong_side' does not depend on any axioms
+'Check2582.bessel_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2582.gauge_divergence' does not depend on any axioms
+'Check2582.gauge_divergence_control' does not depend on any axioms
+'Check2582.two_round_stop' does not depend on any axioms

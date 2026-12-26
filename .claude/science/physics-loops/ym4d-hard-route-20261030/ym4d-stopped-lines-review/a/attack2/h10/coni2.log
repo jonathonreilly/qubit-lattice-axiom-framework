@@ -1,0 +1,21 @@
+(2)+(11), planted instanton from inst0-8-1-3.bin: m=8 b=1 q=1 h=0 beta=3.5 eps*beta=0.01; D 40000 C 16384; trial u_t from u = sum_p phi(x_p) Re U_p, phi = x, dir 0
+  classical t*beta=0.000: |a|^2 6.1049  value -0.37676 beta  (via identity -0.37676)
+  classical t*beta=1.000: |a|^2 6.1346  value -0.37813 beta  (via identity -0.37691)
+  classical t*beta=1.500: |a|^2 6.1028  value -0.37561 beta  (via identity -0.37382)
+  classical t*beta=2.000: |a|^2 6.0455  value -0.37366 beta  (via identity -0.37132)
+  classical t*beta=2.500: |a|^2 5.9697  value -0.37224 beta  (via identity -0.36938)
+ paths 40; |clover charge| after 15 cooling sweeps at the end: mean 0.699, smallest 0.011
+  t*beta   G/G(cl)    -G'/2G            pair term         F/G = bound on k      [/beta]
+  1.500  1.73349     +0.659(0.248)     -0.557(0.153)     +0.101(0.270)   +0.0290
+  2.000  2.04074     -0.142(0.307)     -0.890(0.123)     -1.032(0.334)   -0.2948
+(2)+(11), planted instanton from inst0-8-1-3.bin: m=8 b=1 q=1 h=0 beta=2.5 eps*beta=0.01; D 40000 C 16384; trial u_t from u = sum_p phi(x_p) Re U_p, phi = x, dir 0
+  classical t*beta=0.000: |a|^2 6.1049  value -0.37676 beta  (via identity -0.37676)
+  classical t*beta=1.000: |a|^2 6.1346  value -0.37813 beta  (via identity -0.37691)
+  classical t*beta=1.500: |a|^2 6.1028  value -0.37561 beta  (via identity -0.37382)
+  classical t*beta=2.000: |a|^2 6.0455  value -0.37366 beta  (via identity -0.37132)
+  classical t*beta=2.500: |a|^2 5.9697  value -0.37224 beta  (via identity -0.36938)
+ paths 40; |clover charge| after 15 cooling sweeps at the end: mean 0.444, smallest 0.051
+  t*beta   G/G(cl)    -G'/2G            pair term         F/G = bound on k      [/beta]
+  1.500  9.66460     +1.457(0.406)     -0.025(0.176)     +1.432(0.486)   +0.5727
+  2.000  6.69597     +1.853(1.536)     -0.114(0.191)     +1.739(1.609)   +0.6956
+bash coni2.sh  997.40s user 3.32s system 99% cpu 16:44.01 total

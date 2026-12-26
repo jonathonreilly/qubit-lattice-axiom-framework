@@ -1,0 +1,13 @@
+System-wide memory free percentage: 53%
+rc=0
+'CheckCutHulls.far_regime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckCutHulls.base_pairs_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckCutHulls.near_set_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckCutHulls.near_box_side' depends on axioms: [propext, Quot.sound]
+'CheckCutHulls.recurrence_fixed_points' depends on axioms: [propext, Quot.sound]
+'CheckCutHulls.depth_zero_switch' depends on axioms: [propext, Quot.sound]
+'CheckCutHulls.chain_tail_rate' depends on axioms: [propext, Quot.sound]
+real 0.47
+user 0.19
+sys 0.08
+7a23d5b340f251a63b8cab627c3f9afb09102d7e085951867c968497b61fc22a  CheckCutHullsArith.lean

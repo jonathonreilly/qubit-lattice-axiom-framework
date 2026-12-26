@@ -1,0 +1,101 @@
+Check: a proof run on the SU(2) mass-gap estimate at the physical scale
+
+The problem. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a positive
+Hamiltonian gap.
+
+Your task is a targeted check, not an attack. Another model ran a proof brief on the estimate below.
+Its return is at the path named as INPUT in the footer. LANE =
+~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030; "row N" is row N of
+LANE/FINISH.md. The brief that the run received is at the path named as BRIEF in the footer (default
+~/ym4d-lead/committee/Y-opus/brief-crux-y.txt); read its section "THE MEASURE, THE FAMILIES AND THE
+FORMS OF THE ESTIMATE" for the definitions. Do not read committee reports, other files in the
+committee folders, or any other check of this return before your verdict section is written.
+
+The estimate, in its forms on file. Phi_2(D; beta) = 16 log Z_beta(D^4) - log Z_beta((2D)^4) for the
+untwisted, unnormalized SU(2) Wilson partition function with Haar probability per link.
+- E(r): for one physical side r fixed before the cutoffs, Phi_2(D; beta) <= 1/100 at a side
+  3 <= D <= r/a, on the cutoffs that the chosen family requires. On the Sussman-Alpoge family it is
+  GapChain.KernelSeed.SeedSA (row 2344).
+- The one-torus form h(D) <= 1/100 (row 2431; checked by row 2434); on SA,
+  GapChain.KernelSeed.OneFoldSA.
+- The two order-one numbers on the cube (2D)^3 at one time u >= 3 with 16 u <= D: theta^neu(u) <= 1/2
+  and zbar(u) >= 3/4 (row 2431 Corollary 4.2; checked by row 2434).
+- N(r), the neutral estimate on October (rows 2281, 2297), which gives one gapped phase.
+- On the November family: the cube test (2567) of LANE/ym4d-fresh-attack-astra63/build.md (near line
+  39816; Theorems 1204 and 1207, checked with one correction by row 2468), and its equivalent form,
+  the link-covariance estimate (65) of LANE/ym4d-cube-test-astra63/solution.md (row 2466; checked
+  HOLDS by row 2475).
+- Heat criteria of an outside thread (branch codex/ym4d-gap-20261215 at 8e6059353; read with
+  git -C ~/ym4d-lead/clone show 8e6059353:<path>), for example GA30, TR42 and RF42 under
+  research/mass-gap/ym4d-20261215/followup/ (activation30.md, tensor42.md, rare42.md). They are
+  unreviewed; treat any use of them as a new consumer whose proof you check.
+The one-torus form and the two numbers are defined in LANE/library/cmtew-crux-fable-5-2.md, sections
+2.1 and 4 (row 2431), if the brief named as BRIEF does not define them.
+
+What to do, in this order.
+
+1. Faithfulness. State, in your own words and with quantifiers in order, what the return claims to have
+   PROVED. Check each statement's family, side, cutoffs, coupling, sector, multiplicities and field
+   domain against the definitions above. A claim stated on different (D, beta) pairs, one cutoff, an
+   auxiliary lattice, a modified action, a coupling sequence of the return's own choice or a sub-sector
+   is checked at that scope and reported at that scope.
+2. Load-bearing steps. For each PROVED claim that the return uses toward one of the forms above, or
+   toward a new sufficient estimate with its consumer, redo the proof line by line. Report HOLDS, HOLDS
+   WITH CORRECTION (give the corrected statement), or FAILS (give the first failing line and why).
+   Rebuild any constant or finite computation that a step uses. Replay any Lean file the return names,
+   on the Lean 4.36.0 kernel as the appendix says, or in the Sussman-Alpoge release environment if the
+   file needs it (rows 2344, 2431), and report the axiom output verbatim.
+3. Scale. For each proved estimate, state the largest side it reaches on the return's family, in
+   lattice spacings as a function of beta, and the couplings at which it holds. Say whether it reaches
+   the physical scale of the family (about exp(3 pi^2 beta / 11) spacings on October and
+   Sussman-Alpoge), or holds only at strong coupling (beta <= 0.816009490), at short times, on boxes of
+   a power of beta spacings, or on thin geometries.
+4. Novelty and strength. For each new input: grep the lane for it; then decide whether it is (a) proved
+   and new, (b) a reduction whose new input is open, or (c) equivalent to one of the forms above, to the
+   neutral excited trace, to the twist free energy at the box, or to another open statement on file
+   (name it), including equivalence up to a fixed enlargement of the side. For (b), say whether the new
+   input is strictly weaker than the old one, with the reason or a counterexample to the converse. Test
+   each new input on a free massive field and on a free massless field or Maxwell: an input that the
+   first passes and the second fails separates them as the gap does, so say whether it is any weaker
+   than the gap. Use rows 2420, 2433, 2434, 2252/2263, 2468 and 2475 as models of this test. If the
+   return repeats a result on file, say so and say whether its derivation differs. Compare also with
+   LANE/library/prior/external-watch-2026-12-12.md, LANE/library/prior/outside-port-2026-12-12.md and
+   its two checks (the same path with -check and -check2 before .md). A result that outside work had
+   first is not new; name its authors and date.
+5. Band statement. If the return claims a proved statement at a named coupling strictly above
+   0.816009490 and below the weak-coupling control (FINISH.md yardstick line), or at the physical scale
+   of a family, check the coupling, the scale, the scope, which theory it tells apart from SU(2), and
+   its consumer or the stated path to one.
+6. Selectivity. For each step that the return says separates SU(2) from weak compact U(1), weak 5D
+   SU(2), a finite subgroup of SU(2) with the same centre (rows 780, 783, 843), the coexistence twins of
+   rows 1948/1953, a thin slab, or a decoupled spectator, check that the separating property is
+   actually used at that step.
+7. Consumer. If the return proves a sufficient estimate other than the forms above, or uses an outside
+   criterion, check its consumer: the implication, its family, phase and field domain, and what it
+   still needs to reach row 2245, row 2281, row 2344 or row 2468's conclusion.
+
+Rules for verdicts. Your verdicts are a check of correctness and scope. They do not reject, close or
+kill any line. If a verdict would be used to reject, discard, kill, park or deny credit to work, the
+team first needs its exact text checked by two providers other than the return's author at their
+highest effort (the team's rule 14 (b)); say so next to any such verdict. A finite example or a
+floating-point computation is a guide, never a proof step.
+
+Deliverable. A table with one row per PROVED claim: claim, scope, scale reached, verdict, first failing
+line or correction. Then the novelty verdict for each new input, (a), (b) or (c), with reasons. Then
+the first unproved step of the return, stated exactly, and whether it is one of the forms above or an
+equivalent. End with a line beginning "RESULT:" that states which claims hold and at what scope and
+scale, whether any new input is progress in the team's sense (proved, or checked strictly weaker),
+whether any proved statement lies strictly inside the band or at the physical scale of a family, and
+the first unproved step.
+
+Process appendix (fixed text added by the team lead to every lane brief; it does not change the task above).
+1. Honesty. Label every claim PROVED (complete written proof), CHECKED (by whom), ARGUED, GUESSED or CITED (with file and line). Report failures, gaps and negative results as plainly as successes. A finite example or a floating-point computation is a guide, never a proof step.
+2. Lean. Exact finite computations that a proof uses go to the Lean 4.36.0 kernel on the Mac mini (ssh bridger; call ~/.elan/bin/lean -j1 -M 4000 <file>; work in your own folder under "/Volumes/SANDISK SSD/lean-replay/"). Use plain decide or a proof term; no native_decide, no sorry; run #print axioms after every theorem and report the output verbatim. Start a Lean job only when the Mini shows at least 40 percent free memory (memory_pressure).
+3. Machines. Python or other numerics: nice, one BLAS thread (OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1), under 2 GB of memory, in your own scratch folder. Never print host names.
+4. Record. The team's record is in ~/ym4d-lead/clone (the lane folder .claude/science/physics-loops/ym4d-hard-route-20261030: FINISH.md, library/) and ~/Projects/Physics. Read what you need; check claims against primary files.
+5. Output. Create your output file with your first write and add to it as you go. End with a line beginning "RESULT:" that states what was proved, what failed, and the first unproved step. Do not edit any repository other than through your output files, and do not commit, push or post anything unless your logistics footer says your runner does it.
+
+---
+Logistics footer from the team lead (FINISH row 2484). You run in a sandbox; your current folder holds staged copies of everything the brief names. INPUT is ./_input/cmtey-crux-fable.md (FINISH row 2482, Claude Fable 5.2 max); its scripts, outputs and Lean file are in ./_input/ym4d-cmtey-crux-fable/. BRIEF is ./_brief/brief-crux-y.txt. LANE (given in the briefs as ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030) is ./.claude/science/physics-loops/ym4d-hard-route-20261030 at lane tip 4b2cbdd1e. The outside thread at commit 8e6059353ffaaeb06949ca680be50b8c7961bcbe is staged under ./_astra-thread/; read the files there instead of using git show. The October release at 3456e5e75cf8d4cd558955a5c7638fba2d68f464 is at ./_releases/OpenAI-YM-20261028/, and the November release at c1bb5a5566b2bad9d593980d470439f815895317 at ./_releases/OpenAI-YM-20261104/. Write your full answer to ./check.md: create it with your first write and add to it as you go. Put scripts and Lean files in ./scratch/. Write nothing else outside this folder, except your own Lean folder on the Mac mini as the process appendix says, if your tools can reach it. Do not edit any repository, commit, push or post anything.

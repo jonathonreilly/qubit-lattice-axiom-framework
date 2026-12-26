@@ -1,0 +1,33 @@
+
+# Candidates
+
+**None.** No step named in these 15 notes, or in the follow-ups that I read, passes all conditions of the brief. Each open inequality of the batch is one of these:
+(a) the seed or its neutral or electric half (2238, 2239 EF, 2241 (FU), 2243 (12), 2245 L7, (S) of 2235 at physical height);
+(b) the gap restricted to one vector (2237 (W));
+(c) an ultraviolet statement that is also true in compact U(1) at weak coupling or has nothing to do with a gap (2232, 2233, the last unit of 2234, 2244, rows 2268 (9), 2298 (14) and 2312 (9) after 2235);
+(d) a statement at one fixed bare coupling (2235: (M), (W_2), (R));
+(e) a statement about another model (2240, two-dimensional spins).
+
+# Near misses
+
+1. **Independent check of the comparison between the two constructions in run 2456** (from rows 2242, 2245 and 2231). *Claim to be checked* (`ym4d-method-transfer-astra63/transfer.md`): (439) L8186-8191, (445) L8303-8307, (453) L8439-8443, (483) L9041-9052,
+   (494) L9201-9212. It says that the seed on one SA choice, the seed on the October witness and "there is r > 0 with Psi(r) <= 1/100" for one function Psi are equivalent. *Status:* by hand, conditional on both releases; "No one has independently
+   checked the chain of hand proofs in this file." (L871); the run ended at a usage limit (FINISH L2564), not at an obstacle. No check is on file and none is queued in the rows I read. *Exact first step:* follow the author's list of what could break it, L860-869, in the
+   order (494) L9201-9236, then the short proof of the pressure part L9248-9294, then (439) through L8186-8300 with the shorter second-order version L9297-9315. The author names as a useful target `O/OrionReach` 34-38 with the hypotheses kept in `O/Bardo` 62-76 (L8422).
+   *Passes:* precise, untried, beta_K -> infinity, physical length, not the seed, no loss with box size. *Fails:* it cannot separate SU(2) from U(1) and brings no estimate closer. It only carries the seed from one family to the other and removes the choice of cutoffs.
+   Worth doing as verification, because the skeleton still lists this node (S3, `cmtev-skeleton-r1.md` L97) as open and because it would turn every form of the seed into one question about one function.
+2. **(S) of row 2235 along beta -> infinity at physical height** (L196, L213). Fails: it is the electric half, and no method is known for it. It does separate SU(2) from compact U(1).
+3. **Stiffness decrement up to height e^{sqrt beta}**: row 2298 (14), reduced by rows 2310, 2311 and 2317, sufficient form row 2312 (9). Precise and open. Fails: the running coupling at the top is still beta - O(sqrt beta), so it is ultraviolet. In U(1) the decrement is zero, so it does
+   separate the groups, but only by asymptotic freedom, which is already known.
+4. **Increment bound C/beta per doubling up to height e^{a_0 beta}**: row 2268 (9). Fails: ultraviolet; a_0 is below the physical value.
+5. **Signed carry with a rate** (row 2233 L335, (A1) of Theorem T). Fails: ultraviolet, true in U(1), and useful only together with a finite numerical certificate at one cutoff. Without a rate the comparison is now claimed by run 2456 (483).
+6. **Bound on the last unit of coupling** (row 2234 L253, L329). Fails: implied by the seed; at small physical side ultraviolet and true in U(1); the remaining integral is the seed at coupling b - 1.
+7. **Correlated Gaussian reference for the finest shell** (left open by row 2266 L148 against row 2244 L149). Fails: ultraviolet only, same question in U(1) (row 2266 L198). The step at the physical scale (M3-L3) is a different one.
+8. **(W_2), (R), (M) near beta = 1** (rows 2269, 2278). Ended by a rule that has since been replaced (FINISH L2696), not by a proof. Fails: one fixed bare coupling.
+9. **(W) for one vector** (row 2237 L393), and its stronger use for the stress in run 2456 (769). Fails: it is the gap, or a weaker sufficient form of it; no method.
+10. **Exit from small stiffness for the homogeneous Wilson weight** (row 2254 L5, (FU) in row 2241 L199-203). Open and wrongly described as closed in some places. Fails: contains the neutral half.
+11. **Coupling monotonicity (M) of row 2241** (L115-119). Fails: a proof would only widen a no-go statement.
+12. **Violation of (3.2) in row 2238** (L185-193). Fails: it can only refute the purity bound at one cube, and it needs control of the same measure.
+13. **Four-dimensional path-weight estimate of row 2240** (L351). Fails: not precise (no deformation, current or observable is given) and electric at best.
+14. **Bounds (U), (L) for the stress norm of the SA witness** (row 2232 L479-494, L601-603). Fails: it neither implies nor follows from a gap; the October family has a normalized stress already.
+15. **Closed-torus purity (2238), signed remainder (12) (2243), October entrance L7 (2245), EF (2239), pairwise comparison of moments (2231 L77).** Fail: the first is the neutral half, the next two are the seed, EF is the electric half and is no longer needed for one gapped phase, the last only carries results from one family to the other.

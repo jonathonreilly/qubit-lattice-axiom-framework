@@ -1,0 +1,20 @@
+Starting ScaleWindow
+Free 80%; load 1.70 1.75 1.73
+07b71703c120dbe75bb32fcc0197a34e8cf98824429eb712e9ce269e23c88290  ScaleWindow.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.ScaleWindow.smooth' does not depend on any axioms
+'R2456.ScaleWindow.bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+ScaleWindow.lean:13:29: warning: Variable name `hj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2456.ScaleWindow.slope' depends on axioms: [propext, Quot.sound]
+'R2456.ScaleWindow.quarter' depends on axioms: [propext, Quot.sound]
+'R2456.ScaleWindow.half' depends on axioms: [propext, Quot.sound]
+ScaleWindow.lean:23:35: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'R2456.ScaleWindow.cost' depends on axioms: [sorryAx]
+'R2456.ScaleWindow.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ScaleWindow.last' does not depend on any axioms

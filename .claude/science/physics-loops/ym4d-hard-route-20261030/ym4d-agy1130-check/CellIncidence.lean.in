@@ -1,0 +1,72 @@
+-- Local rows on the universal cover. Use bases in [4,5] so that all
+-- predecessor operations in the finite stencil use natural subtraction.
+def cellEdges : List DirEdge4 :=
+  (List.range 64).map fun i =>
+    ⟨⟨4+i/32, 4+i/16%2, 4+i/8%2, 4+i/4%2⟩, i%4, true⟩
+
+def cellId (e : DirEdge4) : Nat :=
+  let x := e.base
+  32*(x.x0%2) + 16*(x.x1%2) + 8*(x.x2%2) + 4*(x.x3%2) + e.mu
+
+def starEdge (e : DirEdge4) : Bool :=
+  let x := e.base
+  let a := x.x0%2
+  let b := x.x1%2
+  let c := x.x2%2
+  let d := x.x3%2
+  !inForestF e && !inBridgeF e && (match e.mu with
+    | 0 => b == c && c == d
+    | 1 => c == a && d != a
+    | 2 => d == a && b != a
+    | _ => b == a && c != a)
+
+def survivors := cellEdges.filter fun e => !inForestF e && !inBridgeF e && !starEdge e
+def isSame (a b : DirEdge4) := vtxEq a.base b.base && a.mu == b.mu
+
+def incident (e : DirEdge4) : List (List DirEdge4) :=
+  ((List.range 4).filter (· != e.mu)).flatMap fun nu =>
+    [e.base, stepV4 e.base nu false].map fun z => plaqBdry z e.mu nu true
+
+-- kind 0: bare. Kind 1: same face of a star. Kind 2: another face.
+-- The second index is the displacement in coarse cells from cell [4,5]^4.
+def kicks (e : DirEdge4) : List (Nat × Nat × Nat) :=
+  let event (kind : Nat) (x : DirEdge4) :=
+    let b := x.base
+    let ds := [b.x0,b.x1,b.x2,b.x3].map (fun n => max (2-n/2) (n/2-2))
+    (kind, ds.foldl max 0, cellId x)
+  (incident e).flatMap fun p =>
+    match p.find? starEdge with
+    | none => (p.filter (fun x => !isSame x e)).map (event 0)
+    | some w => (incident w).flatMap fun q =>
+      if q.any (isSame e) then (q.filter (fun x => !isSame x e)).map (event 1)
+      else q.map (event 2)
+
+def rowOK (i : Nat) : Bool :=
+  match survivors[i]? with
+  | none => false
+  | some e =>
+    let ev := kicks e
+    let m := ((incident e).filter (fun p => p.any starEdge)).length
+    let price (b d s : Nat) (kind dist : Nat) :=
+      (if kind == 0 then 4*b*d else if kind == 1 then 5*b*b else b*b) * (if dist == 0 then 100 else s)
+    let entry (b d s : Nat) (ids : List Nat) :=
+      ev.foldl (fun acc (kind,dist,id) => acc + (if ids.contains id then price b d s kind dist else 0)) 0
+    let cols (b d s : Nat) := survivors.map fun dest => entry b d s [cellId dest]
+    ev.all (fun x => x.2.1 ≤ 1) &&
+      rowDenoms31[i]? == some (40000 - 361*m) &&
+      nMat31[i]? == some ((cols 19 50 100).map (·/100)) &&
+      rowDen31[i]? == some ((160000 - 441*m)*100) &&
+      mNum31[i]? == some (cols 21 100 101) && mShellNum31[i]? == some (cols 21 100 120) &&
+      kbrNum31[i]? == some (entry 21 100 101 ((cellEdges.filter inBridgeF).map cellId))
+
+def bridgeRowOK (mu : Nat) : Bool :=
+  match (cellEdges.filter (fun e => inBridgeF e && e.mu == mu)).head?, oscDirData[mu]? with
+  | some e, some rec =>
+    let ev := kicks e
+    let ids := (cellEdges.filter inBridgeF).map cellId
+    let total (k : Nat) (sel : List Nat) :=
+      ev.foldl (fun acc (kind, dist, id) =>
+        acc + (if k == kind && sel.contains id then (if dist == 0 then 100 else 101) else 0)) 0
+    let cols (k : Nat) := survivors.map fun u => total k [cellId u]
+    ev.all (fun x => x.2.1 ≤ 1) && rec == (total 0 ids, total 1 ids, total 2 ids, cols 0, cols 1, cols 2)
+  | _, _ => false

@@ -1,0 +1,26 @@
+X^(5,13): 6 generators, 2184 vertices reached from the identity
+  A: p+1 = 6 generators, the set is closed under inverse: True
+  A: order = q(q^2-1) = 2184 (so connected: all of PGL(2,13) is reached): True
+  A: 6 distinct neighbours at every vertex, no loops, adjacency symmetric: True
+  A: bipartite, as the paper says for Legendre symbol -1: True
+  A: girth through the identity = 8 >= 4 log_p q - log_p 4 = 5.513 (vertex transitive, so this is the girth): True
+  diameter from the identity: 7
+  A: largest nontrivial |eigenvalue| (power iteration on A^2, a lower estimate) = 4.24949 <= 2 sqrt 5 = 4.47214: True
+fixed sign function: mean^2 = 5.37e-05, 1/n = 4.58e-04; lambda = k - 2 sqrt(k-1) = 1.5279
+T=0.1: B s_T(graph)=0.57888 s_T(tree)=0.58084 written bound (4/9)/B=7.74e-03 | C E m^2(fixed f)=0.56978 (se 0.01092) diff=-0.00910 ok
+T=0.2: B s_T(graph)=0.36977 s_T(tree)=0.38664 written bound (4/9)/B=4.12e-03 | C E m^2(fixed f)=0.36067 (se 0.00895) diff=-0.00910 ok
+T=0.3: B s_T(graph)=0.24473 s_T(tree)=0.29026 written bound (4/9)/B=2.81e-03 | C E m^2(fixed f)=0.24100 (se 0.00750) diff=-0.00373 ok
+T=0.5: B s_T(graph)=0.09977 s_T(tree)=0.20170 written bound (4/9)/B=1.72e-03 | C E m^2(fixed f)=0.09249 (se 0.00259) diff=-0.00728 ok
+T=1.0: B s_T(graph)=0.00712 s_T(tree)=0.12783 written bound (4/9)/B=8.70e-04 | C E m^2(fixed f)=0.00660 (se 0.00030) diff=-0.00051 ok
+D: P= 6.0 T=0.5: density in [0.995759, 1.008812], U1 range [-0.041402, 2.050843], n e^(-lam(P-2T))=1.05e+00 ok
+D: P= 6.0 T=1.0: density in [0.984734, 1.065640], U1 range [-3.129094, 5.842626], n e^(-lam(P-2T))=4.84e+00 ok
+D: P= 8.0 T=0.5: density in [0.999870, 1.000243], U1 range [0.940420, 1.049483], n e^(-lam(P-2T))=4.95e-02 ok
+D: P= 8.0 T=1.0: density in [0.999499, 1.001687], U1 range [0.763767, 1.228032], n e^(-lam(P-2T))=2.28e-01 ok
+D: P=12.0 T=0.5: density in [1.000000, 1.000000], U1 range [0.999866, 1.000110], n e^(-lam(P-2T))=1.10e-04 ok
+D: P=12.0 T=1.0: density in [1.000000, 1.000001], U1 range [0.999471, 1.000506], n e^(-lam(P-2T))=5.06e-04 ok
+E: t=0.5: Cov(f(x_0), f(x_t)) = +9.257e-02, exp(-lambda t) = 4.658e-01 ok
+E: t=1.0: Cov(f(x_0), f(x_t)) = +1.925e-02, exp(-lambda t) = 2.170e-01 ok
+E: t=2.0: Cov(f(x_0), f(x_t)) = +1.674e-03, exp(-lambda t) = 4.709e-02 ok
+E: t=4.0: Cov(f(x_0), f(x_t)) = +2.885e-05, exp(-lambda t) = 2.217e-03 ok
+GUIDE PASS (proves nothing)
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 nice -n 15 python3 -I g2_lps_guide.p  54.11s user 0.12s system 99% cpu 54.259 total

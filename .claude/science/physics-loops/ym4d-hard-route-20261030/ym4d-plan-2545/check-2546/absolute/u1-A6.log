@@ -1,0 +1,13 @@
+U(1) gauge: plaquettes 1 links 4 grid 81 beta_t 10 beta_s 0.2 2L 32 n 8 mark row 2 c 0.05 allowance 21.2
+ j=0 S=0.2070083579 loss=9.155e-02 r=0.174108 r/S=0.8411 |W|^2=0.59151 diag M=0.48947 k=-0.04476 vDv=0.54598 circ=0.22181  one-row slack loss*|W|^2/r^2=1.7863  without k: loss*(h^2+vDv)/r^2=2.0922
+ j=1 S=0.1154627026 loss=5.030e-02 r=0.096733 r/S=0.8378 |W|^2=0.33219 diag M=0.27552 k=-0.02470 vDv=0.30732 circ=0.12511  one-row slack loss*|W|^2/r^2=1.7856  without k: loss*(h^2+vDv)/r^2=2.0893
+ j=2 S=0.0651646004 loss=2.810e-02 r=0.054368 r/S=0.8343 |W|^2=0.18768 diag M=0.15597 k=-0.01396 vDv=0.17396 circ=0.07084  one-row slack loss*|W|^2/r^2=1.7844  without k: loss*(h^2+vDv)/r^2=2.0882
+ j=3 S=0.0370607085 loss=1.582e-02 r=0.030737 r/S=0.8294 |W|^2=0.10642 diag M=0.08863 k=-0.00800 vDv=0.09883 circ=0.04022  one-row slack loss*|W|^2/r^2=1.7825  without k: loss*(h^2+vDv)/r^2=2.0875
+ j=4 S=0.0212362459 loss=8.954e-03 r=0.017447 r/S=0.8216 |W|^2=0.06052 diag M=0.05050 k=-0.00462 vDv=0.05631 circ=0.02290  one-row slack loss*|W|^2/r^2=1.7800  without k: loss*(h^2+vDv)/r^2=2.0869
+ j=5 S=0.0122824016 loss=5.086e-03 r=0.009934 r/S=0.8088 |W|^2=0.03449 diag M=0.02884 k=-0.00268 vDv=0.03216 circ=0.01306  one-row slack loss*|W|^2/r^2=1.7775  without k: loss*(h^2+vDv)/r^2=2.0865
+ j=6 S=0.0071965177 loss=2.899e-03 r=0.005670 r/S=0.7879 |W|^2=0.01969 diag M=0.01650 k=-0.00156 vDv=0.01839 circ=0.00746  one-row slack loss*|W|^2/r^2=1.7751  without k: loss*(h^2+vDv)/r^2=2.0866
+ j=7 S=0.0042979383 loss=1.657e-03 r=0.003241 r/S=0.7542 |W|^2=0.01124 diag M=0.00944 k=-0.00091 vDv=0.01052 circ=0.00426  one-row slack loss*|W|^2/r^2=1.7732  without k: loss*(h^2+vDv)/r^2=2.0877
+ (9) residual 6.77e-15 | (10) diag 9.49e-12 offdiag (12) 9.50e-12 (max |M_offdiag| 2.612) | min D 19.9460 min(D-1-M_ii) 9.693e-01
+ (13) pairing residual 2.28e-14 | (14) 3.87e-15 | (15) worst slack 2.701e-01 | one-row worst slack 1.896e-04 | (17) identity 3.65e-14, worst slack 8.069e-06
+ (16) lhs 1.538517e-01 rhs 1.662699e+00 | (5) lhs 2.243916e-02 rhs 2.455197e-01 ratio 0.0914 | (17 summed) 4.758112e-02 <= 5.754077e-02 | (21) 0.00857 <= 0.23685
+ (19) identities 1.07e-13 | (20) worst violation over tested R and Lambda -2.799e-03 (negative means it holds)

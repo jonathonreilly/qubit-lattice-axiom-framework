@@ -1,0 +1,8 @@
+Starting SparseScale
+Free 64%; load 1.39 1.71 1.73
+f464f9ad0497a861171cb8d30876cc55ff6ebd23baf3f99ae831b46e681087b0  SparseScale.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.SparseScale.windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SparseScale.constants' does not depend on any axioms
+'R2456.SparseScale.choice' depends on axioms: [propext, Quot.sound]
+Finished SparseScale

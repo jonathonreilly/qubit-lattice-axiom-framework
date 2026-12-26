@@ -1,0 +1,6 @@
+s=2 b=8  b*(H-b-F)=-0.9932 +- 0.0042   two-loop code F2=-1.1400   difference*b = 1.17
+s=2 b=16  b*(H-b-F)=-1.0646 +- 0.0074   two-loop code F2=-1.1400   difference*b = 1.21
+s=2 b=32  b*(H-b-F)=-1.1167 +- 0.0141   two-loop code F2=-1.1400   difference*b = 0.74
+s=3 b=8  b*(H-b-F)=-0.9221 +- 0.0299   two-loop code F2=-0.9042   difference*b = -0.14
+s=3 b=16  b*(H-b-F)=-0.7857 +- 0.0640   two-loop code F2=-0.9042   difference*b = 1.90
+s=3 b=32  b*(H-b-F)=-1.0688 +- 0.1613   two-loop code F2=-0.9042   difference*b = -5.26

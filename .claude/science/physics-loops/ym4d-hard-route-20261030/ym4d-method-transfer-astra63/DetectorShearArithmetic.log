@@ -1,0 +1,16 @@
+Free 64%; load 2.12 2.71 3.96
+821863270a65719f83b40fae5bd66d12808bbba06672f9c8734f112617328a78  DetectorShearArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.lowerPower' depends on axioms: [propext, Quot.sound]
+DetectorShearArithmetic.lean:9:13: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'R2456.determinantTerm' depends on axioms: [propext]
+'R2456.detectorOrientation' depends on axioms: [propext]
+'R2456.longitudinalCancel' does not depend on any axioms
+'R2456.wickRatio' does not depend on any axioms
+'R2456.fourierRatio' does not depend on any axioms

@@ -1,0 +1,12 @@
+Task (FINISH row 1933, gap-wrap-read-luna): laptop Codex runner, 2-hour ceiling, gpt-6-luna high. READING ONLY: no proofs, no compute. Output library/gap-wrap-read-luna.md (paths relative to the lane folder .claude/science/physics-loops/ym4d-hard-route-20261030). Create it first and write as you go.
+
+Context: row 1930 (library/gap-term-repair-fable.md, sections 4.1-4.3) reduces the lane's Lean consumer to a pressure defect on the account's cubic tori T_m and T_(m+i), and names the open lemma (WRAP). Its first question is about bookkeeping in the complete account of Sussman and Alpoge (with Claude and Codex): local copies are in ~/ym4d-lead/sa/ (theorem_0_complete_account_raw_I.tex, _II.tex, _III.tex) and ~/ym4d-lead/sa-new/; cite by file and line, and by GitHub permalink at commit 31a47c543775 where the lane does (see library/sa-index/).
+
+Questions, each answered with exact quotes (at most 15 words each), file and line numbers, and YES, NO or UNCLEAR:
+(w1) How does the account define the vacuum number E_k (the field-independent part of the action) on T_m at step k? Start at CA-I 61046-61051 (equation 4.20:eq-representation-4/6) and CA-II 141276-141392.
+(w2) Does the account bound E_k - E_k' between two tori, or E_k minus a sum of local unit-configuration values, by an absolute number (independent of the volume), or only per site? Row 1828 (library/gap-term-read-opus.md) reports a per-site bound at CA-II 141376-141386; confirm or correct it.
+(w3) Is there any statement that E_k is a sum of local, torus-independent contributions up to terms localized in wrapping domains (torus-independence, Theorem 4.38, CA-I 58187-58262)? Which terms does that theorem cover, and does it cover E_k?
+(w4) For wrapping domains: what decay in domain size does the account prove for the localized terms E^(j), R^(j), B^(j), and does it cover large-field labels whose regions wrap around the torus?
+(w5) Any other place where the account compares log Z on two tori of different side, or gives the pressure as a limit with an error term.
+
+Also check library/, FINISH.md and library/sa-index/ for prior answers before reading the account. End with a summary table and a line starting RESULT:. Write about 80% toward ASD-STE100. No paths under /Users/ or /private/tmp/ in the output; write ~/ for home.

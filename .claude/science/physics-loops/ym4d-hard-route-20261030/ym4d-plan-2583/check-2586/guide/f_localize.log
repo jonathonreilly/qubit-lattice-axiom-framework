@@ -1,0 +1,12 @@
+field: white noise
+R=  8 max|div|=3.6e-15  uncentred err/|B|^2*R^2=[0.087 0.057 0.095]  err/(|dB|^2/R)=[0.0013 0.0008 0.0014]  centred err*R^2/|B|^2=[0.023 0.003 0.034]  [0.0s]
+R= 12 max|div|=4.1e-15  uncentred err/|B|^2*R^2=[0.09  0.025 0.064]  err/(|dB|^2/R)=[0.0009 0.0002 0.0006]  centred err*R^2/|B|^2=[0.027 0.017 0.02 ]  [0.0s]
+R= 16 max|div|=4.4e-15  uncentred err/|B|^2*R^2=[0.022 0.017 0.055]  err/(|dB|^2/R)=[0.0002 0.0001 0.0004]  centred err*R^2/|B|^2=[0.006 0.008 0.01 ]  [0.0s]
+R= 24 max|div|=5.3e-15  uncentred err/|B|^2*R^2=[0.018 0.005 0.07 ]  err/(|dB|^2/R)=[0.0001 0.     0.0003]  centred err*R^2/|B|^2=[0.    0.001 0.009]  [0.2s]
+R= 32 max|div|=5.8e-15  uncentred err/|B|^2*R^2=[0.007 0.02  0.026]  err/(|dB|^2/R)=[0.     0.0001 0.0001]  centred err*R^2/|B|^2=[0.005 0.007 0.005]  [0.6s]
+field: low modes
+R=  8 max|div|=2.7e-15  uncentred err/|B|^2*R^2=[0.178 0.06  0.235]  err/(|dB|^2/R)=[0.009  0.0029 0.0117]  centred err*R^2/|B|^2=[0.164 0.051 0.175]  [0.0s]
+R= 12 max|div|=1.9e-15  uncentred err/|B|^2*R^2=[0.023 0.112 0.013]  err/(|dB|^2/R)=[0.0011 0.0056 0.0006]  centred err*R^2/|B|^2=[0.038 0.1   0.049]  [0.0s]
+R= 16 max|div|=2.2e-15  uncentred err/|B|^2*R^2=[0.008 0.124 0.06 ]  err/(|dB|^2/R)=[0.0003 0.0049 0.0023]  centred err*R^2/|B|^2=[0.013 0.125 0.061]  [0.1s]
+R= 24 max|div|=1.9e-15  uncentred err/|B|^2*R^2=[0.008 0.021 0.017]  err/(|dB|^2/R)=[0.0003 0.0007 0.0005]  centred err*R^2/|B|^2=[0.034 0.035 0.015]  [0.4s]
+R= 32 max|div|=1.8e-15  uncentred err/|B|^2*R^2=[0.011 0.055 0.017]  err/(|dB|^2/R)=[0.0002 0.0013 0.0004]  centred err*R^2/|B|^2=[0.009 0.049 0.017]  [1.4s]

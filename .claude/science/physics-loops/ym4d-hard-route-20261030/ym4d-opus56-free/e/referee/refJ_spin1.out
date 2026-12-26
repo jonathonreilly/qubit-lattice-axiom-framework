@@ -1,0 +1,29 @@
+custodial SU(2) Higgs model, reading F(x)=[s/(s+x)] * vertex/2 , m^2=s=7/3 :
+  x=0        F_LL=1                      1/2+s/(2(s+x))=1                        F_22=1                  s/(s+x)=1
+  x=1        F_LL=17/20                  1/2+s/(2(s+x))=17/20                    F_22=7/10               s/(s+x)=7/10
+  x=5        F_LL=29/44                  1/2+s/(2(s+x))=29/44                    F_22=7/22               s/(s+x)=7/22
+  x=100      F_LL=157/307                1/2+s/(2(s+x))=157/307                  F_22=7/307              s/(s+x)=7/307
+  x=1000000  F_LL=1500007/3000007        1/2+s/(2(s+x))=1500007/3000007          F_22=7/3000007          s/(s+x)=7/3000007
+  so F_LL(0)=1 (unit charge), P=F_LL(infinity)=1/2, pole coefficient s/2 = + P s, as (*) predicts with sigma=+1.
+  (T-type coefficient kappa_1 := pole/(P s) = 1; a wrong sign or factor would give F_LL(0) != 1.)
+o in the tower (s_o=s_1)           flavour anti N=1 dim= 2  P!=0: 2  charge F(0)!=0: 2  both: 2  (**) violated: 0
+o outside the tower                flavour anti N=1 dim= 1  P!=0: 0  charge F(0)!=0: 0  both: 0  (**) violated: 0
+o in the tower (s_o=s_1)           flavour anti N=2 dim= 7  P!=0: 7  charge F(0)!=0: 3  both: 3  (**) violated: 0
+o outside the tower                flavour anti N=2 dim= 6  P!=0: 5  charge F(0)!=0: 0  both: 0  (**) violated: 0
+o in the tower (s_o=s_1)           flavour anti N=3 dim=16  P!=0:16  charge F(0)!=0: 4  both: 4  (**) violated: 0
+o outside the tower                flavour anti N=3 dim=15  P!=0:14  charge F(0)!=0: 0  both: 0  (**) violated: 0
+o in the tower (s_o=s_1)           flavour anti N=4 dim=29  P!=0:29  charge F(0)!=0: 5  both: 5  (**) violated: 0
+o outside the tower                flavour anti N=4 dim=28  P!=0:27  charge F(0)!=0: 0  both: 0  (**) violated: 0
+o in the tower (s_o=s_1)           flavour sym  N=1 dim= 0  P!=0: 0  charge F(0)!=0: 0  both: 0  (**) violated: 0
+o outside the tower                flavour sym  N=1 dim= 0  P!=0: 0  charge F(0)!=0: 0  both: 0  (**) violated: 0
+o in the tower (s_o=s_1)           flavour sym  N=2 dim= 3  P!=0: 3  charge F(0)!=0: 0  both: 0  (**) violated: 0
+o outside the tower                flavour sym  N=2 dim= 3  P!=0: 3  charge F(0)!=0: 0  both: 0  (**) violated: 0
+o in the tower (s_o=s_1)           flavour sym  N=3 dim=10  P!=0:10  charge F(0)!=0: 0  both: 0  (**) violated: 0
+o outside the tower                flavour sym  N=3 dim=10  P!=0:10  charge F(0)!=0: 0  both: 0  (**) violated: 0
+o in the tower (s_o=s_1)           flavour sym  N=4 dim=21  P!=0:21  charge F(0)!=0: 0  both: 0  (**) violated: 0
+o outside the tower                flavour sym  N=4 dim=21  P!=0:21  charge F(0)!=0: 0  both: 0  (**) violated: 0
+negative controls (the identity must fail when a hypothesis is dropped):
+all hypotheses                     flavour anti N=3 dim=16  P!=0:16  charge F(0)!=0: 4  both: 4  (**) violated: 0
+no crossing on the diagonal        flavour anti N=3 dim=19  P!=0:19  charge F(0)!=0: 4  both: 4  (**) violated: 6
+only the zz,zz entry bounded       flavour anti N=3 dim=31  P!=0:24  charge F(0)!=0: 4  both: 4  (**) violated: 8
+no conservation                    flavour anti N=3 dim=21  P!=0:18  charge F(0)!=0:20  both:17  (**) violated:20

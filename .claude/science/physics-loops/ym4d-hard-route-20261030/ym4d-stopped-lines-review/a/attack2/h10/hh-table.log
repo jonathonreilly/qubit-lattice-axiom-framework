@@ -1,0 +1,18 @@
+## table rows f (m+2b)^2 = 5, h=0, q=1
+args
+args
+args
+args
+args
+args
+args
+args
+## small fields, slope at f->0 (m=4)
+Mtilde on C: m=4 b=1 f=0.02000 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.080488  (-4f = -0.080000) sum w^2 1.000000
+  with (11): 81 inner vertices, lowest -0.080390, |BY| = 2.80e-13
+Mtilde on C: m=4 b=1 f=0.01000 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.040132  (-4f = -0.040000) sum w^2 1.000000
+  with (11): 81 inner vertices, lowest -0.040107, |BY| = 3.53e-13
+Mtilde on C: m=4 b=1 f=0.00500 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.020034  (-4f = -0.020000) sum w^2 1.000000
+  with (11): 81 inner vertices, lowest -0.020028, |BY| = 1.40e-13
+Mtilde on C: m=4 b=1 f=0.00250 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.010009  (-4f = -0.010000) sum w^2 1.000000
+  with (11): 81 inner vertices, lowest -0.010007, |BY| = 1.46e-13

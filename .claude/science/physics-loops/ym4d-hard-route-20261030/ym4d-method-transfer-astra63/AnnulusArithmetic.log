@@ -1,0 +1,8 @@
+Free 70%; load 1.28 1.58 1.57
+88ca1119de1ec685bfccb1db4fc8b5b8040a3c6785c00f8ceb5b09556e59cfc1  AnnulusArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.annulusRatios' does not depend on any axioms
+'R2456.annulusTime' depends on axioms: [propext, Quot.sound]
+'R2456.annulusSides' does not depend on any axioms
+'R2456.annulusPowers' depends on axioms: [propext, Quot.sound]
+'R2456.annulusIteration' depends on axioms: [propext, Classical.choice, Quot.sound]

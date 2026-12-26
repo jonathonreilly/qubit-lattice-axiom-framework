@@ -1,0 +1,11 @@
+Kaufman against direct enumeration:
+  K=0.30 3x4  9.689757722466  9.689757722466
+  K=0.44 4x3  11.807725945373  11.807725945373
+  K=0.60 3x5  18.856245281419  18.856245281419
+(i)  Lemma B:      0 violations of 46800, largest ratio 1.000000
+(ii) (967) bound:  0 violations of 35030, largest ratio 0.999371 (P' > P)
+One box against the limit, K = 0.35, t = 6: f = lim P^-1 log M(t;P)
+  P= 8  f=0.011384   Lemma B (needs phi) 0.015951   (967) (one spatial box) 0.050570
+  P=12  f=0.011384   Lemma B (needs phi) 0.011969   (967) (one spatial box) 0.023202
+  P=24  f=0.011384   Lemma B (needs phi) 0.011386   (967) (one spatial box) 0.015180
+  P=40  f=0.011384   Lemma B (needs phi) 0.011384   (967) (one spatial box) 0.013393

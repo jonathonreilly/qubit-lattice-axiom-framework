@@ -1,0 +1,8 @@
+Free 72%; load 1.49 1.68 1.86
+cc6478be0c8c2530c339a1f11181f71e54df34670f5f5b3dda8e46ee44376f47  MergeArithmetic2.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.quarter_weights' does not depend on any axioms
+'R2456.merge_areas' does not depend on any axioms
+'R2456.crossing_count' depends on axioms: [propext]
+'R2456.four_sides' depends on axioms: [propext, Quot.sound]
+'R2456.base_tile_size' depends on axioms: [propext]

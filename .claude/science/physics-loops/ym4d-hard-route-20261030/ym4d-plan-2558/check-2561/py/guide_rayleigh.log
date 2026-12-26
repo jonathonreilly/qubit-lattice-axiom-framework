@@ -1,0 +1,11 @@
+guide_rayleigh.py: Rayleigh quotient of v.x, 1/sigma^2 - 1 = kappa I_1/I_2 - 1
+kappa=    0.001  bound=3.0000  bound-(kappa+1/2)=+2.49900
+kappa=    1.000  bound=3.1633  bound-(kappa+1/2)=+1.66331  guide2 lambda_1=3.1323  bound-lambda_1=+0.0310
+kappa=    4.000  bound=5.0786  bound-(kappa+1/2)=+0.57859  guide2 lambda_1=4.8782  bound-lambda_1=+0.2004
+kappa=   16.000  bound=16.6247  bound-(kappa+1/2)=+0.12474  guide2 lambda_1=16.5449  bound-lambda_1=+0.0798
+kappa=   64.000  bound=64.5298  bound-(kappa+1/2)=+0.02976  guide2 lambda_1=64.5101  bound-lambda_1=+0.0197
+kappa=  256.000  bound=256.5074  bound-(kappa+1/2)=+0.00735  guide2 lambda_1=256.5024  bound-lambda_1=+0.0050
+kappa= 1024.000  bound=1024.5018  bound-(kappa+1/2)=+0.00183  guide2 lambda_1=1024.5000  bound-lambda_1=+0.0018
+kappa= 4096.000  bound=4096.5005  bound-(kappa+1/2)=+0.00046  guide2 lambda_1=4096.4899  bound-lambda_1=+0.0106
+criterion (adverse to N7 or to guide 2 if True): False
+exit=0

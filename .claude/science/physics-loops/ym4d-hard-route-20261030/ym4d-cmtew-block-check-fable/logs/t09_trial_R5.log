@@ -1,0 +1,8 @@
+  rep 24 type 119 weight 8 secs 15.0
+  rep 32 type 185 weight 4 secs 20.3
+R = 5
+own trial:  T = -0.602583950  N = 1.521900460  N_I = 14.118689031  E_F = 2.941520e-03  E_I = 1.422208e-02  E_A = 4.646873e-06
+submission: T = -0.602491756  N = 1.454250330  N_I = 13.795902973  E_F = 1.087516e-03  E_I = 5.147746e-03  E_A = 2.332920e-06
+trace price: Re<tr C'A> in [-0.606183, -0.598985]  (half-width 3.599e-03)
+quadratic price: |C'F|^2/4 <= 0.992967   (lower trial value N/4 = 0.380475)
+float upper endpoint for J_ell: 0.205365 ; for J_perp: 0.201652 ; for J: -0.045019

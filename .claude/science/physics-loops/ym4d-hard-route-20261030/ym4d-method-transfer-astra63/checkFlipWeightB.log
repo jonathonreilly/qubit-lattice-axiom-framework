@@ -1,0 +1,9 @@
+Starting FlipWeightB
+Free 80%; load 1.61 1.65 1.69
+b75ba678e0fe9e5fba028ea859a49c037ef3a9f10eb1673e528a4b5a53050a5e  FlipWeightB.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.FlipWeightB.list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FlipWeightB.charges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FlipWeightB.volumes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FlipWeightB.ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished FlipWeightB

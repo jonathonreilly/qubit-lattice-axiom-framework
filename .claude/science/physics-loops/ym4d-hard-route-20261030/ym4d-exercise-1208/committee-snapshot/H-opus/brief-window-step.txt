@@ -1,0 +1,125 @@
+Probe: the short step of the one-wall stiffness on wide boxes at order-one stiffness
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap. The
+essential difficulty is the range of scales where the effective coupling is of order one. This probe
+attacks one inequality in that range. Prove it, or show it false.
+
+What exists. One route to a mass gap lowers a one-wall stiffness H across scales. At weak coupling
+the lowering rate is set by asymptotic freedom; this is proved at Gaussian order and, in an
+interacting form, only for heights up to beta^gamma with gamma tiny (rows 2225, 2226; unchecked).
+Where H is of order one the route needs a "short step" that lowers H by a definite amount when the
+height grows. A previous probe (row 2235) proved that the step is false in a fixed box at small
+stiffness and that the step of the 2D spin template does not transcribe in two natural 4D classes.
+It left the step open on a window of stiffness on wide boxes. This probe is a repair round of that
+line by a model of another provider.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/. Unless
+this brief says otherwise, no second model has checked a result cited here. Check what you use
+against the primary file.
+
+THE OBJECTS
+
+- Wilson weight: prod over plaquettes of exp(beta Re U_p), Re q = tr q / 2 for unit quaternions,
+  normalized Haar measure on links.
+- One-wall slab (library/gap-p4-band-carbon.md L91-104; checked in row 2082). Sites (t, x),
+  t in {0, ..., d}, x in (Z/nZ)^3. On the wall t = 0 the spatial links in direction 1 equal
+  exp(theta X), X a unit imaginary quaternion, the other wall links equal 1. On the wall t = d every
+  spatial link equals 1 (or a prescribed "pin" z). Integrate all other links. Z_d(theta) is the
+  integral at the flat far wall; k_d(theta X, z) at pin z.
+- H(d, n; beta) = (d/n^3) d^2/dtheta^2 [-log Z_d(theta)] at theta = 0.
+- Sewing (row 2078 (3.6), library/gap-p4-band-carbon.md L131-152; checked in row 2082). In the slab
+  of height s'd, condition on the slice at height d. The cut law is P(dz) proportional to
+  k_d(0, z) k_{(s'-1)d}(z, 1) dz, and H(s'd, n; beta) = (s'd / n^3) E_P u_d(z), u_d(z) =
+  -d^2/dtheta^2 log k_d(theta X, z) at 0.
+
+THE INEQUALITY
+
+(S) There are s' >= 2, A >= 1, c > 0 and 0 < eps0 < h1 such that for all d >= 1, n >= A s' d and
+beta >= 1 with eps0 <= H(d, n; beta) <= h1:
+
+    H(s'd, n; beta) <= H(d, n; beta) - c min(H(d, n; beta), 1).
+
+Equivalently, with q_d = (n/d) H(d, n; beta): q_{s'd} <= q_d (1 - c min(1, 1/H(d, n; beta))).
+The factor 1/s' that the normalization needs comes from the cut law (the twist is shared among s'
+layers); the decrement is a definite further fraction. The constants must not depend on beta, d or n.
+
+Minimum deliverable of a round (FINISH rule 13 (a)): (S) proved for all beta in a named interval
+[beta_1, beta_2] with beta_1 >= 1, on all (d, n) of the window there, with constants independent of
+n and d; or a proof that (S) is false for every choice of (s', A, c, eps0, h1).
+
+FACTS FROM ROW 2235 (library/cmteg-shortstep-fable.md; unchecked; a check by a model of another
+provider runs in parallel; you may challenge any of them)
+
+- Theorem 1: Z_d(theta) = F_d(exp(n theta X)) with F_d a class function of the wall holonomy.
+- Theorem 2: F_d = sum_j a_j chi_j with a_j >= 0, so H(d, n; beta) = (d/n) sum_k k^2 pi_k =
+  (4d / 3n) sum_j j(j+1) p_j. H is d/n times the thermal variance of the wall-rotation charge in the
+  transfer along the twisted cycle (period n).
+- Theorem 3: height one is the 3D O(4) model with a twisted bond; it orders at large beta.
+- Theorem 5 and Corollary 6: H_z(d, n; beta) = 16 d n (beta/4)^{3n} (1 + O_n(beta)) for d >= 4,
+  uniformly in pins; so H(s'd, n)/H(d, n) -> s' as beta -> 0, and (S) fails below a positive
+  eps_*(s') in every class containing the homogeneous slabs. The cause is an adjoint state bound to
+  the wall, whose mass does not grow with d (Lemma D: two fundamental fluxes fuse to spin 1).
+  Proposition 7: in U(1) the same ratio tends to 0.
+- Section 4: the template's algebra has a 4D form (Lemma 10: gauge covariance rotates the current
+  with the factor 2). Its induction "pin-uniform ceiling in, smaller ceiling out" fails for the
+  one-wall pinned class (zero conditional mean current; factor s') and for a shared twist (a constant
+  twist of a slice is not a symmetry; commutator term, Lemma 8). K3 for these two transcriptions
+  only.
+- Section 5.2 (ARGUED): for tall slabs q_d tends to a positive floor q_inf(n, beta); in the discrete
+  regime the floor is about the weight exp(-n m_w) of the adjoint wall state, so wide boxes
+  (n >= A s' d) keep the floor away from the window. The size of the floor near the continuum is
+  GUESSED there.
+- F0 Monte Carlo (guide only, section 7): at aspect n/(2d) >= 2 every resolved pair with
+  0.2 <= H <= 3.4 had a decrement 0.21-0.79 (c_0 = 0.05 asked); doublings that end at a cube lose
+  the decrement as H grows; at n = 4 and beta = 2.0, H(8) = 0.234(5), H(16) = 0.476(9).
+- The other reading of the step, (d, n) -> (s'd, s'n), matches the template; no sewing identity for
+  it is on file, because a spatial tiling needs cells pinned on spatial faces.
+
+THE TASK
+
+1. GUIDE first (criteria fixed in writing before any run). Extend row 2235's F0 to the window: larger
+   aspect (A = 2, 4), several n at fixed d, couplings where H(d, n) lies in [0.05, 3]. Measure the
+   decrement of (S) and the dependence of the floor q_inf on n. Fix the reading rule before the runs;
+   say which way each estimator bounds the hypothesis. A Monte Carlo value bounds nothing. You may
+   reuse row 2235's code (LANE/ym4d-cmteg-shortstep/slab.c) or write your own.
+2. Prove (S) on a window, or the minimum deliverable. Any method. Two openings the record has not
+   tried: (i) a class with a twist whose constant mode is a symmetry of each cell by construction
+   (for example the twist acting on wall-to-wall transporters as on spins, or on frames transported
+   from the wall), with the transverse commutator built into the class; (ii) the joint enlargement
+   (d, n) -> (s'd, s'n) with cells pinned on spatial faces and a sewing identity for it. You need not
+   use either.
+3. If the GUIDE or a proof shows that the floor enters every window (for every A), prove that, with
+   quantifiers.
+4. Spend at most about 20 percent of the run on obstructions, unless an obstruction is your result.
+
+TESTS (fixed now)
+
+C1. Four-dimensional U(1): any proof of (S) must fail at a named step for U(1) (its stiffness does
+    not fall in the Coulomb phase). Name the step.
+C2. Three-dimensional O(4) with long-range order is the height-one member. A proof that enlarges only
+    the spatial block at fixed height would make H(1, n; beta) -> 0, which is false at large beta.
+    Name the step of your proof that uses the height.
+C3. Five-dimensional SU(2) at weak coupling (heuristic): name the step that must fail (marginality:
+    in D dimensions the dimensionless stiffness of a block of size d is d^{D-4} H).
+C4. Two-dimensional O(4): where both speak, your step must agree with OpenAI's short step
+    h -> h - c min(h, 1) (CITED through row 2200, library/cmte-spintemplate-astra62.md L125).
+
+Kill rule. A proof that (S) fails for every (s', A, c, eps0, h1) is a K1 result for the short step
+and a full deliverable. If this round and one more end without the minimum deliverable, the line ends
+(FINISH rule 13 (c)).
+
+DELIVERABLE
+
+A note with: the GUIDE plan, its fixed criteria and results; the proof or refutation, or the first
+unproved step exactly; C1-C4; and a RESULT line. Lean 4.36.0 kernel for any finite computation that
+is a proof step. In that kernel decide does not reduce comparisons of rational numbers: state them
+over Nat or Int with the denominators cleared. Say exactly which statement the kernel checked.
+
+HOW THE RESULT WILL BE USED
+
+A proof gives the stiffness route its first order-one lemma and earns a long-step repair on a class
+of effective measures. A refutation stops the stiffness route at the crossover. A model of another
+provider will check any result before anything builds on it.

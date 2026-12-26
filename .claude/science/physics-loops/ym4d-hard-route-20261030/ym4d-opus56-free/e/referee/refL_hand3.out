@@ -1,0 +1,6 @@
+closed surfaces by area: 0:1 6:27 9:9 10:81 12:297 13:162 14:324 15:513 16:1701 17:2592 18:3411 19:6723 20:10692 ...
+T_z(0) at z=0.415: 1.169419 (cap used 1.188000)
+T_z(0) at z=0.260: 1.008540 (cap used 1.012000)
+T_z(0) at z=0.388: 1.106467 (cap used 1.125562)
+T_z(0) at z=0.234: 1.004501 (cap used 1.006042)
+pentagons 36; largest number of partners at area 1: 2 (claim: at most 2); ordered pairs by area 1..4: 72 180 252 108, no filling: 0

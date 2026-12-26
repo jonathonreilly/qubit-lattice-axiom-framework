@@ -1,0 +1,10 @@
+L=13 k=1 D=104 q0=22 beta<=1.76 p_q=5.26e-12 (Markov bound 1.85e-09) eps<=1.25e-02 eta<=5.24e+00
+L=13 k=2 D=1352 q0=52 beta<=2.74 p_q=1.54e-33 (Markov bound 6.06e-30) eps<=8.99e-20 eta<=4.86e-16
+L=13 k=3 D=17576 q0=96 beta<=3.71 p_q=2.00e-71 (Markov bound 7.71e-67) eps<=2.51e-53 eta<=1.77e-48
+L=13 k=4 D=228488 q0=153 beta<=4.69 p_q=1.47e-126 (Markov bound 5.09e-121) eps<=3.64e-104 eta<=3.33e-98
+L=13 k=5 D=2970344 q0=223 beta<=5.66 p_q=3.01e-200 (Markov bound 8.91e-194) eps<=1.40e-173 eta<=1.66e-166
+L=15 k=1 D=120 q0=23 beta<=1.82 p_q=1.44e-12 (Markov bound 5.76e-10) eps<=5.97e-03 eta<=2.89e+00
+L=15 k=2 D=1800 q0=57 beta<=2.85 p_q=1.06e-37 (Markov bound 5.45e-34) eps<=1.91e-23 eta<=1.37e-19
+L=15 k=3 D=27000 q0=105 beta<=3.88 p_q=7.94e-80 (Markov bound 4.43e-75) eps<=5.24e-61 eta<=5.66e-56
+L=15 k=4 D=405000 q0=167 beta<=4.91 p_q=9.63e-141 (Markov bound 5.38e-135) eps<=2.15e-117 eta<=3.48e-111
+L=15 k=5 D=6075000 q0=244 beta<=5.94 p_q=3.78e-223 (Markov bound 2.02e-216) eps<=2.72e-195 eta<=6.61e-188

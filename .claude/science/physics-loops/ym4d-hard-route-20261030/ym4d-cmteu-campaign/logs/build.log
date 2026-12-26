@@ -1,0 +1,56 @@
+06:44:36Z start SequenceLemma free=60
+06:44:53Z ok SequenceLemma
+06:44:53Z start LemmaM1 free=60
+06:44:57Z ok LemmaM1
+06:44:57Z start TheoremS free=60
+06:45:00Z ok TheoremS
+06:45:00Z start Wilson free=60
+06:45:05Z ok Wilson
+06:45:05Z start Transfer free=60
+06:45:09Z ok Transfer
+06:45:09Z start Periodic free=60
+06:45:12Z ok Periodic
+06:45:12Z start Trace free=60
+06:45:15Z ok Trace
+06:45:15Z start Assembly free=60
+06:45:17Z ok Assembly
+06:45:17Z start Stage0 free=60
+06:47:41Z ok Stage0
+06:47:41Z start Stage2 free=52
+06:50:08Z ok Stage2
+06:50:08Z start Stage3 free=52
+06:54:11Z ok Stage3
+06:54:11Z start Stage3b free=52
+06:56:46Z ok Stage3b
+06:56:46Z start Stage4 free=53
+06:59:23Z ok Stage4
+06:59:23Z start Final free=53
+07:01:47Z ok Final
+07:01:47Z start Purity free=53
+07:04:11Z ok Purity
+07:04:11Z start PurIo free=52
+07:06:35Z ok PurIo
+07:06:35Z start Offset free=52
+07:09:03Z ok Offset
+07:09:03Z start CubicDefect free=52
+07:09:13Z ok CubicDefect
+07:09:13Z start CubicSeed free=54
+07:11:33Z ok CubicSeed
+07:11:33Z start SeedStatement free=52
+07:13:42Z ok SeedStatement
+07:13:42Z start SeedContraction free=53
+07:13:56Z ok SeedContraction
+07:13:56Z start SeedConsumer free=54
+07:16:07Z ok SeedConsumer
+07:16:07Z DONE SequenceLemma LemmaM1 TheoremS Wilson Transfer Periodic Trace Assembly Stage0 Stage2 Stage3 Stage3b Stage4 Final Purity PurIo Offset CubicDefect CubicSeed SeedStatement SeedContraction SeedConsumer
+07:16:14Z start CampaignAbstract free=53
+07:18:33Z ok CampaignAbstract
+07:18:33Z DONE CampaignAbstract
+07:18:45Z start CampaignNodes free=53
+07:21:11Z ok CampaignNodes
+07:21:11Z start CampaignArch free=52
+07:23:35Z ok CampaignArch
+07:23:35Z DONE CampaignNodes CampaignArch
+07:23:57Z start CampaignCheck free=54
+07:26:11Z ok CampaignCheck
+07:26:11Z DONE CampaignCheck

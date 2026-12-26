@@ -1,0 +1,22 @@
+P 224 words, exact body
+0 324 words, exact body
+V 397 words, exact body
+K 339 words, exact body
+S 317 words, exact body
+C 317 words, exact body
+R 194 words, exact body
+Price 8 theorems, all final axiom lines matched
+Circle 5 theorems, all final axiom lines matched
+Plan 490 lines, 25 equation tags, one terminal result, SHA-256 c8f36d4ed45392df65619701db0046872a0a0777de7dd03cc784bc273b1f8c5d
+next-plan-2545.md: OK
+ym4d-plan-2545/Circle.lean: OK
+ym4d-plan-2545/Price.lean: OK
+ym4d-plan-2545/briefs/0.txt: OK
+ym4d-plan-2545/briefs/C.txt: OK
+ym4d-plan-2545/briefs/K.txt: OK
+ym4d-plan-2545/briefs/P.txt: OK
+ym4d-plan-2545/briefs/R.txt: OK
+ym4d-plan-2545/briefs/S.txt: OK
+ym4d-plan-2545/briefs/V.txt: OK
+ym4d-plan-2545/lean-01.log: OK
+ym4d-plan-2545/lean-04.log: OK

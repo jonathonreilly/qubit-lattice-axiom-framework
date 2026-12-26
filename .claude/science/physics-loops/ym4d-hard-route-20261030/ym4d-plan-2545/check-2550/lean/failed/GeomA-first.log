@@ -1,0 +1,8 @@
+'GeomA.partners' does not depend on any axioms
+'GeomA.baseSites' does not depend on any axioms
+GeomA.lean:35:65: error: (kernel) excessive memory consumption detected
+GeomA.lean:33:8: error: (kernel) excessive memory consumption detected
+'GeomA.quarter' depends on axioms: [sorryAx, quarter]
+GeomA.lean:42:103: error: (kernel) excessive memory consumption detected
+GeomA.lean:38:8: error: (kernel) excessive memory consumption detected
+'GeomA.consistent' depends on axioms: [sorryAx, consistent]

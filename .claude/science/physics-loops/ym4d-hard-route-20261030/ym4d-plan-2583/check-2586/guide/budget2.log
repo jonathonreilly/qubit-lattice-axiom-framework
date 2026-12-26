@@ -1,0 +1,12 @@
+largest admissible N2/(1+alpha) over all windows: 0.02116 at gamma 1.1090, u 9.568, gamma u 10.611; F at the top 18.99; allowance K/(1+alpha) 0.4018
+gamma 1.05 u 8.974: N2/(1+alpha) <= 1.605e-02
+gamma 1.10 u 9.473: N2/(1+alpha) <= 2.106e-02
+gamma 1.25 u 11.367: N2/(1+alpha) <= 1.011e-02
+gamma 1.50 u 17.051: N2/(1+alpha) <= 1.125e-04
+gamma 1.75 u 34.101: N2/(1+alpha) <= 1.426e-11
+gamma 1.90 u 85.254: N2/(1+alpha) <= 2.705e-33
+example window u=18, gamma=1.5: N2/(1+alpha) <= 5.828e-05
+order-m norm: gamma 1.10 u 9.47 m 16: N_m/(1+alpha) <= 1.249
+order-m norm: gamma 1.50 u 18.00 m 32: N_m/(1+alpha) <= 10.287
+order-m norm: gamma 1.75 u 34.10 m 64: N_m/(1+alpha) <= 27.409
+order-m norm: gamma 1.90 u 85.25 m 256: N_m/(1+alpha) <= 88.718

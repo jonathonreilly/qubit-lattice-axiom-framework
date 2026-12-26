@@ -1,0 +1,3 @@
+'Perm2536.size' does not depend on any axioms
+'Perm2536.multiplicities' depends on axioms: [propext]
+nice -n 10 ~/.elan/bin/lean -j1 -M 4000 $f.lean  1.14s user 0.16s system 98% cpu 1.314 total

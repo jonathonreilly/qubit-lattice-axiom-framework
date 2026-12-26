@@ -1,0 +1,5 @@
+'Check2586.symm_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2586.pinch_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2586.traces' does not depend on any axioms
+'Check2586.pinched_square' does not depend on any axioms
+'Check2586.coefficient' does not depend on any axioms

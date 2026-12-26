@@ -1,0 +1,66 @@
+ELSE check.md:18
+     occurs at [('PLAN', 212)] ; cited here: [] ; fragment: whose total was previously unbounded in the estimate
+NONE check.md:18
+     no source has: no uniform bound had been written for this rule-defined set
+NONE check.md:18
+     no source has: the set is an unbounded list
+ELSE check.md:106
+     occurs at [('C0', 31), ('C0', 33)] ; cited here: [] ; fragment: First unpaid step
+NONE check.md:337
+     no source has: Removing an unbounded contribution
+ELSE check.md:353
+     occurs at [('PLAN', 211)] ; cited here: [('A', 316, 316)] ; fragment: A new paid input has to be proved and checked with a consumer.
+ELSE check.md:354
+     occurs at [('PLAN', 211)] ; cited here: [] ; fragment: A replacement earns progress only if proved or checked strictly weaker
+ELSE check.md:355
+     occurs at [('PLAN', 211)] ; cited here: [] ; fragment: No physical credit for the existence of (2), a favorable example, a bound on fin
+ELSE check.md:356
+     occurs at [('PLAN', 211)] ; cited here: [] ; fragment: No endpoint is changed here.
+ELSE check.md:364
+     occurs at [('PLAN', 212)] ; cited here: [] ; fragment: If A already proves the joint claim, skip B
+ELSE check.md:365
+     occurs at [('PLAN', 212)] ; cited here: [] ; fragment: send B only for checked A
+ELSE check.md:366
+     occurs at [('PLAN', 212)] ; cited here: [('A', 16, 16), ('A', 316, 316), ('A', 285, 285)] ; fragment: a common family
+NONE check.md:367
+     no source has: a certified set of lower density θ>0
+ELSE check.md:368
+     occurs at [('PLAN', 212)] ; cited here: [('A', 285, 290)] ; fragment: a specified subset of levels on each of those radii
+ELSE check.md:369
+     occurs at [('PLAN', 212)] ; cited here: [] ; fragment: whose total was previously unbounded in the estimate
+ELSE check.md:370
+     occurs at [('PLAN', 212)] ; cited here: [] ; fragment: and is now uniformly bounded
+ELSE check.md:371
+     occurs at [('PLAN', 212)] ; cited here: [('A', 314, 314)] ; fragment: The sole residual for A must be the sum on the complementary levels on that same
+ELSE check.md:372
+     occurs at [('PLAN', 212)] ; cited here: [('A', 316, 316)] ; fragment: B must bound the maximum on the certified set, retaining positive lower density,
+ELSE check.md:373
+     occurs at [('PLAN', 212)] ; cited here: [('PLAN', 184, 184)] ; fragment: Require Ac to certify that the surviving statement can use B as written.
+NONE check.md:373
+     no source has: certified candidate set = all N ≤ j < 2N
+NONE check.md:373
+     no source has: the one named residual = (47)
+ELSE check.md:374
+     occurs at [('PLAN', 212)] ; cited here: [('A', 314, 314)] ; fragment: If an author uses the local alternative §5.8
+ELSE check.md:375
+     occurs at [('PLAN', 212)] ; cited here: [] ; fragment: On a plain open A or incompatible choices stop the allocation after Ac. Do not s
+ELSE check.md:385
+     occurs at [('PLAN', 212)] ; cited here: [] ; fragment: previously unbounded in the estimate
+NONE check.md:385
+     no source has: no uniform bound had been written for this set
+NONE check.md:394
+     no source has: , and I can affirm only 
+NONE check.md:397
+     no source has: , makes Ac certify it, and ends 
+NONE check.md:397
+     no source has: . Text Ac asks me to establish 
+ELSE check.md:408
+     occurs at [('PLAN', 213)] ; cited here: [('BRIEF', 15, 15), ('A', 140, 140), ('A', 412, 412)] ; fragment: One unproductive submission ends ordinary work on that line in this packet.
+ELSE check.md:409
+     occurs at [('PLAN', 213)] ; cited here: [('A', 412, 412)] ; fragment: the first checked K2 or K3
+     occurs at [('PLAN', 213)] ; cited here: [('A', 412, 412)] ; fragment: with exactly one identified repairable step, a proved surviving estimate and an 
+ELSE check.md:409
+     occurs at [('PLAN', 213)] ; cited here: [('A', 412, 412)] ; fragment: No repair for mere openness
+ELSE check.md:417
+     occurs at [('PLAN', 215)] ; cited here: [] ; fragment: At exhaustion report what came off the input list and what did not.
+passages OK: 28, ELSE: 22, NONE: 10

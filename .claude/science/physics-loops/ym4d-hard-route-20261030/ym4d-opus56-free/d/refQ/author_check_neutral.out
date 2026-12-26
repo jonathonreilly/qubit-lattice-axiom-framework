@@ -1,0 +1,20 @@
+1. log det L_0^g, matrix against (5.15): largest difference 3.1e-13
+2. Proposition 7.4 on Gaussian traces: 17 cases, violated inequalities: 0
+n 1 m 5  Phi_G 9.2e-03  N_G(M,2M) 1.3e-06  e^(-2 om M) 2.2e-08  lower bound/omega 0.483  upper bound/omega 2.097
+n 1 m 6  Phi_G 1.6e-03  N_G(M,2M) 4.3e-08  e^(-2 om M) 6.5e-10  lower bound/omega 0.728  upper bound/omega 2.079
+n 2 m 4  Phi_G 2.9e-03  N_G(M,2M) 1.3e-07  e^(-2 om M) 7.1e-10  lower bound/omega 0.622  upper bound/omega 2.075
+n 2 m 5  Phi_G 2.2e-04  N_G(M,2M) 7.8e-10  e^(-2 om M) 3.6e-12  lower bound/omega 0.888  upper bound/omega 2.057
+n 2 m 6  Phi_G 1.7e-05  N_G(M,2M) 4.7e-12  e^(-2 om M) 1.9e-14  lower bound/omega 1.065  upper bound/omega 2.047
+n 3 m 3  Phi_G 1.6e-02  N_G(M,2M) 3.9e-06  e^(-2 om M) 3.0e-08  lower bound/omega 0.360  upper bound/omega 2.087
+n 3 m 4  Phi_G 9.7e-04  N_G(M,2M) 1.5e-08  e^(-2 om M) 9.3e-11  lower bound/omega 0.756  upper bound/omega 2.063
+n 3 m 5  Phi_G 5.9e-05  N_G(M,2M) 5.7e-11  e^(-2 om M) 2.9e-13  lower bound/omega 0.993  upper bound/omega 2.050
+n 3 m 6  Phi_G 3.6e-06  N_G(M,2M) 2.1e-13  e^(-2 om M) 9.0e-16  lower bound/omega 1.152  upper bound/omega 2.041
+n 4 m 3  Phi_G 1.1e-02  N_G(M,2M) 1.9e-06  e^(-2 om M) 1.6e-08  lower bound/omega 0.427  upper bound/omega 2.081
+n 4 m 4  Phi_G 6.2e-04  N_G(M,2M) 6.2e-09  e^(-2 om M) 4.0e-11  lower bound/omega 0.805  upper bound/omega 2.060
+n 4 m 5  Phi_G 3.4e-05  N_G(M,2M) 1.9e-11  e^(-2 om M) 1.0e-13  lower bound/omega 1.031  upper bound/omega 2.047
+n 4 m 6  Phi_G 1.9e-06  N_G(M,2M) 5.7e-14  e^(-2 om M) 2.6e-16  lower bound/omega 1.184  upper bound/omega 2.040
+n 6 m 3  Phi_G 8.6e-03  N_G(M,2M) 1.1e-06  e^(-2 om M) 9.9e-09  lower bound/omega 0.476  upper bound/omega 2.077
+n 6 m 4  Phi_G 4.4e-04  N_G(M,2M) 3.1e-09  e^(-2 om M) 2.1e-11  lower bound/omega 0.840  upper bound/omega 2.057
+n 6 m 5  Phi_G 2.3e-05  N_G(M,2M) 8.3e-12  e^(-2 om M) 4.5e-14  lower bound/omega 1.059  upper bound/omega 2.046
+n 6 m 6  Phi_G 1.2e-06  N_G(M,2M) 2.1e-14  e^(-2 om M) 9.8e-17  lower bound/omega 1.205  upper bound/omega 2.040
+python3 -I ../scripts/check_neutral.py  3.72s user 0.01s system 99% cpu 3.732 total

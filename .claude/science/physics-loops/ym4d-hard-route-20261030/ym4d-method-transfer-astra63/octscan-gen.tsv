@@ -1,0 +1,318 @@
+YM/AnalyticBridge/COUPLING_SHAPE_ESTIMATE/CloverBill.lean	14	open Function Filter Lattice RG Wilson Work.G07 UVNext.PricedKernels StressFlux Next.Scheduling.Wages
+YM/AnalyticBridge/COUPLING_SHAPE_ESTIMATE/Horizontal.lean	44	    needle_rate ((hasDerivAt_pi ..).mp (clover_jet 0 hn hx hA (ringlet_sub ..)) x) (by simp only [w,zero_smul,G07.at_zero_increment,clover_zero,Pi.zero_apply])
+YM/AnalyticBridge/COUPLING_SHAPE_ESTIMATE/Horizontal.lean	54	    have hp := F03.price_limit (V:=fun t => faceValue (w t) (directWord x)) (by simp [w,G07.at_zero_increment,faceValue,square,travel]) h
+YM/AnalyticBridge/COUPLING_SHAPE_ESTIMATE/Local.lean	18	open Set Filter Function Lattice Wilson RG UVNext.PricedKernels Work Work.G07 WardBin
+YM/AnalyticBridge/COUPLING_SHAPE_ESTIMATE/Orders.lean	61	  · have hh' := F03.value_slope_of_sq_limit (shrink_smooth _ _ hc _).continuousAt (ray (0:Directions G n)); simpa only [zero_smul,G07.at_zero_increment] using hh'.1
+YM/AnalyticBridge/LOCAL_GAUSSIAN_MULTIPLIER/Domination.lean	170	    rw [identical hb,Work.G07.left_const]
+YM/AnalyticBridge/LOCAL_GAUSSIAN_MULTIPLIER/Exponent.lean	44	  rw [Work.G07.left_const]; split
+YM/AnalyticBridge/LOCAL_GAUSSIAN_MULTIPLIER/Exponent.lean	55	  rw [← Work.G07.left_append]
+YM/AnalyticBridge/LOCAL_GAUSSIAN_MULTIPLIER/Exponent.lean	113	  simpa only [zero_smul,Work.G07.at_zero_increment] using! ((left_has A (l:=[]) (Nat.zero_lt_succ _) h).exp).deriv
+YM/AnalyticBridge/LOCAL_GAUSSIAN_MULTIPLIER/Exponent.lean	136	      rw [Work.G07.left_append, along (H:=fun V => HasOrderAt x V (k+1)) h.smooth (fun V hv A => recur hv A)
+YM/AnalyticBridge/LOCAL_GAUSSIAN_MULTIPLIER/Exponent.lean	175	      rw [Work.G07.left_append, along hz hd HH]
+YM/AnalyticBridge/LOCAL_GAUSSIAN_MULTIPLIER/Jets.lean	48	  rwa [Work.G07.at_zero_increment] at h
+YM/AnalyticBridge/LOCAL_GAUSSIAN_MULTIPLIER/Jets.lean	130	  rw [← Work.G07.left_append]
+YM/AnalyticBridge/LOCAL_GAUSSIAN_MULTIPLIER/Jets.lean	140	  rw [Work.G07.left_const]; split
+YM/AnalyticBridge/LOCAL_GAUSSIAN_MULTIPLIER/Jets.lean	177	  simpa only [zero_smul,Work.G07.at_zero_increment] using!
+YM/AnalyticBridge/LOCAL_GAUSSIAN_MULTIPLIER/Jets.lean	201	      rw [Work.G07.left_append, along (f:=leftDerivs (fun q => y q (x q)) [i])
+YM/AnalyticBridge/LOCAL_GAUSSIAN_MULTIPLIER/Press.lean	22	open YM.Work.G07
+YM/AnalyticBridge/LOCAL_GAUSSIAN_MULTIPLIER/Visit.lean	31	  change x (increment V 0)=_; rw [Work.G07.at_zero_increment]
+YM/AnalyticBridge/LOCAL_GAUSSIAN_MULTIPLIER/Visit.lean	38	  have he : g 0=x V := by simp [g,Work.G07.at_zero_increment]
+YM/AnalyticBridge/LOCAL_GAUSSIAN_MULTIPLIER/Visit.lean	59	        simp_rw [zero_smul,Work.G07.at_zero_increment] at ht
+YM/AnalyticBridge/LOCAL_GAUSSIAN_MULTIPLIER/Visit.lean	63	      rw [Work.G07.left_append, along (g:=fun U => e U (g U)) hc he (fun _ hw => next_one hw.2 hw.1 J)]
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Borel.lean	34	    simp_rw [zero_add,zero_smul,Work.G07.at_zero_increment] at hm
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Fields.lean	16	  FiniteMatrix Push.Local Work.G07
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Fields.lean	64	  erw [left_linear L l hQ hl, hS, Push.Local.left_add l hg contDiffAt_const hl, Work.G07.left_const]
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Jets.lean	62	    simpa only [zero_smul, Work.G07.at_zero_increment, comp_apply, lo,hi] using
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Jets.lean	98	  rw [Work.G07.left_const]; split
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Jets.lean	125	  rw [← Work.G07.left_append]; simp only [one_pow,mul_one]
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Jets.lean	193	    chart_eventually (by rw [Work.G07.at_zero_increment]; exact hw.of_le (Nat.cast_le.mpr (Nat.le_add_left 1 k))) (fun i => by
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Letters.lean	38	  rw [← iteratedDeriv_on_line ht, ← Work.G07.at_zero_increment V, ← zero_smul ℝ (p.threshold • z),leftDerivs_diag,zero_smul,Work.G07.at_zero_increment]
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Matrices.lean	55	  rw [show (T:Gaussian.Table ι)= A (increment V ((0:ℝ) • v)) by simp only [zero_smul,Work.G07.at_zero_increment]; rfl] at he
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Matrices.lean	62	  have he : ContDiffAt ℝ (k : WithTop ℕ∞) Ring.inverse (A (increment V 0)) := by rw [Work.G07.at_zero_increment]; exact contDiffAt_ringInverse ℝ ht.unit
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Matrices.lean	68	    (by rw [Work.G07.at_zero_increment]; exact h.of_le (Nat.cast_le.mpr (Nat.le_add_left 1 k))) (fun i => by
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Matrices.lean	70	  exact he.and (h.continuousAt.eventually (Units.isOpen.mem_nhds (by simpa only [Set.mem_setOf,Function.comp_apply,Work.G07.at_zero_increment] using ht)))
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Matrices.lean	116	  have hf : f 0 = w := by unfold f; rw [zero_smul,Work.G07.at_zero_increment]
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Matrices.lean	228	  have h₁' : Chart k (fun W => Real.log (A W).det) V := (det_smooth A h₁).log (by simp only [Function.comp_apply,Work.G07.at_zero_increment]; exact hA.det_pos.ne')
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Matrices.lean	229	  have h₂' : Chart k (fun W => Real.log (B W).det) V := (det_smooth B h₂).log (by simp only [Function.comp_apply,Work.G07.at_zero_increment]; exact hB.det_pos.ne')
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Pricing.lean	157	  rw [← Work.G07.at_zero_increment V] at he
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Qualify.lean	22	  FiniteMatrix Gaussian Push.Local Work.G07
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Qualify.lean	106	  intro j _; change ‖leftDerivs (fun _ : Config G f => (0:ℝ)) _ U‖ ≤ _; simpa [Work.G07.left_const] using (a.E i).1
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Tower.lean	60	    rw [Work.G07.left_append]; exact (he v (hh _ (by simp))).simple l (by simpa using hl) (fun _ hv => hh _ (by simp [hv]))
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Tower.lean	67	    chart_eventually (by rw [Work.G07.at_zero_increment]; exact hw.of_le (Nat.cast_le.mpr (Nat.le_add_left 1 k))) (fun i => by
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Tower.lean	115	    chart_eventually (by rw [Work.G07.at_zero_increment]; exact h.of_le (Nat.cast_le.mpr (Nat.le_add_left 1 k))) (fun i => by
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Tower.lean	117	  have hh : Tendsto (f ∘ increment V) (𝓝 0) (𝓝 (f V)) := by simpa only [comp_apply,Work.G07.at_zero_increment] using h.continuousAt.tendsto
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Tower.lean	120	  exact ((show DifferentiableAt ℝ φ (f (increment (increment V y) ((0:ℝ) • v))) by rw [zero_smul,Work.G07.at_zero_increment]; exact ht).hasFDerivAt.comp_hasDerivAt 0 (left_has v (l:=[]) (by simp) hy)).deriv.trans (by rw [zero_smul,Work.G07.at_zero_increment]; rfl)
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Tower.lean	128	    have hw := hh.west; have he := hh.east; rw [← Work.G07.at_zero_increment V] at hw he
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Tower.lean	144	    rw [← Work.G07.at_zero_increment V] at hw he
+YM/AnalyticBridge/RELATIVE_LOGDET_TRACE/Ink.lean	8	import YM.Work.G07.Calculus
+YM/AnalyticBridge/SELECTED_ORDERED_KERNELS/Transfer.lean	28	COMMON chart including tag charge. Next proof builds with prior engine and
+YM/AnalyticBridge/VERIFIED_RESET_STEP/Calculus.lean	18	open Function Filter Set Lattice Wilson RG Next.Foundations UVNext.PricedKernels Work.G07 Topology
+YM/AnalyticBridge/VERIFIED_RESET_STEP/Clover.lean	54	    have ht : leftDerivs (fun U => Wages.projector G (wordStamp o l U)) a U = _ := congr_fun (Work.G07.left_linear he.smooth (Wages.projector G) ha) U
+YM/AnalyticBridge/VERIFIED_RESET_STEP/Jets.lean	27	lemma at_zero (U : Config G n) : increment U 0 = U := Work.G07.at_zero_increment _
+YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Hem.lean	36	  have hp : ContDiffAt ℝ (↑j) f 0 := (p (Directions G c) (fun a=> increment V (L a)) 0 (by rw [map_zero]; exact Work.G07.at_zero_increment V) hh).smooth
+YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Marchers.lean	98	    · simp [zero_smul,he,Work.G07.at_zero_increment]
+YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Mutada.lean	86	    unfold A dry; rw [Prod.fst_zero, Work.G07.at_zero_increment]; rfl
+YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Numerics.lean	3	import YM.Work.G07.Stencil
+YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Olive.lean	98	      (by unfold g W; dsimp only [Prod.fst_zero]; simp only [Work.G07.at_zero_increment,no_claim hh.funds]) (fun i hi=> hr _ (mem_closedBall_zero_iff.mpr hi))).trans
+YM/AnalyticNext/QUARTIC_MATCH/Pre/Center.lean	121	  have hu : ContDiffAt ℝ ω (bonds S e t.1 (G:=G)) 0 := ContDiffAt.sum fun i _ => (builds S h e t.1 i).const_smul _
+YM/Bid/Source.lean	8	factors. Need real projection & t^ell norm. G07 price kernel widths of that
+YM/Bid/Source.lean	68	def G07 : Prop := ∀ (G : Gauge) (H : Hol G) (d : ℕ) (F : Labels.Frame G d) (T : SectionData F), T.Sound H → pop T →
+YM/Bid/Source.lean	73	  builds : ∃ B : ∀ d : ℕ,SectionData (F.level d),(∀ d, (B d).Sound H) ∧ (∀ d,pop (B d)) ∧
+YM/Bid/Source.lean	77	lemma teaching (G : Gauge) (H : Hol G) (F : Frames G) (a : G01) (b : G02) (c : G03) (d : G04) (e : G05) (f : G06) (v : G07) : Learns G H F := by
+YM/Bid/Tar.lean	34	  builds (n : ℕ) (v : Fin n → S.Union) (y : Points n) (hy : y∈fields n) (f : Joint n) :
+YM/EveryPhase/Frost.lean	116	  unfold mandate; simp only; simp_rw [hZ.builds _ _ _ (etched hy)]; rfl
+YM/EveryPhase/Frost.lean	152	  unfold gavel; simp_rw [hZ.builds _ _ _ (etched h)]
+YM/Extra/FREE_DETECTOR_ALGEBRA/Symbol.lean	23	import YM.Work.G07.Stencil
+YM/Extra/MULTISOURCE_BOUNDS/Forest.lean	2	import YM.Work.G07.Calculus
+YM/Extra/MULTISOURCE_BOUNDS/Forest.lean	86	  rw [show leftDerivs (0 : Config G n → ℂ) l U = _ from Work.G07.left_const 0 l U]
+YM/Extra/MULTISOURCE_TRAJECTORIES/InitialService.lean	57	      rw [show (0 : Config G (C.side N p) → ℂ) = (fun _ => 0) from rfl,Work.G07.left_const]; simp) (by simp)
+YM/Extra/MULTISOURCE_TRAJECTORIES/Stubs.lean	33	  rw [show (0 : Config G n → ℂ) = (fun _ => 0) from rfl,Work.G07.left_const]; simp
+YM/Extra/WILSON_STARTUP/Face.lean	137	  rw [Work.G07.at_zero_increment,face_one]
+YM/Extra/WILSON_STARTUP/Face.lean	141	  simpa [Tensor.diagonal,comp_def,G07.at_zero_increment] using! h
+YM/Extra/WILSON_STARTUP/Ink.lean	29	  refine ⟨le_rfl,fun U _ l _ _ => ?_⟩; change ‖leftDerivs (fun _ => (0:ℝ)) l U‖ ≤ 0; simp [G07.left_const]
+YM/Extra/WILSON_STARTUP/MixPay.lean	107	    change ‖leftDerivs (fun _ => (0:ℂ)) l U‖ ≤ _; simp [Work.G07.left_const]
+YM/Extra/WILSON_STARTUP/SourceInk.lean	86	  · change ‖leftDerivs (fun _ => (0:ℂ)) l U‖ ≤ 0; simp [G07.left_const]
+YM/FullVolume/Panel/Beach.lean	36	  have hP:=(hp (fun a=> increment V (L a)) hh (by rw [map_zero]; exact Work.G07.at_zero_increment V)).comp_tendsto (show Tendsto M (𝓝 0) (𝓝 0) from by simpa only [map_zero] using M.continuous.tendsto 0); filter_upwards [hP] with x hx; change _ = _; simpa only [Function.comp_apply,L,M,ContinuousLinearMap.smul_apply,ContinuousLinearMap.id_apply,smul_smul,mul_inv_cancel₀ hd.ne',one_smul] using hx
+YM/FullVolume/Rank/Tracks.lean	61	theorem fair : Tool.Cap (U_.castT b choice hd) (localSection G d) (hol G) K U_.gate ((tickets hG b (Y:=Y) U_ choice hd hz).chamber.choose) w ψ (waybill A.B.a m) ((tickets hG b U_ choice hd hz).chamber.choose_spec.choose):= (tickets hG b U_ choice hd hz).chamber.choose_spec.choose_spec
+YM/FullVolume/Sym/Glimmer.lean	82	  have hG : ‖leftDerivs g l V‖ ≤ ‖f 1‖ := by cases l; exact le_rfl; simp [g,Work.G07.left_const]
+YM/FullVolume/Table/Atlas.lean	48	-- `.aim λ` builds token. warr ≥
+YM/FullVolume/Train/Pins.lean	2	/-! adapt pinning for glow builds preserving Q records -/
+YM/Further/CORRECTED_LIFT_COEFFICIENTS/ChartCost.lean	77	    rw [← leftDerivs_diag, zero_smul, Work.G07.at_zero_increment]
+YM/Further/CORRECTED_LIFT_COEFFICIENTS/Replay.lean	97	  rw [show (1:Config G n) = F 0 by unfold F r; rw [testLog_zero, Work.G07.at_zero_increment]]
+YM/Further/CURVED_GAUSSIAN_JETS/DirectV.lean	28	  subst Q; refine ⟨contDiffAt_const,fun l _ _=>?_⟩; rw [Work.G07.left_const]; simp only [ite_self, norm_zero,mul_zero]; unfold cap; positivity
+YM/Further/CURVED_GAUSSIAN_JETS/EchoGauge.lean	43	      show spin h ((0:Extended G c f j).1.2)=0 by ext; simp [spin]]; exact G07.at_zero_increment 1
+YM/Further/CURVED_GAUSSIAN_JETS/EchoV.lean	59	  have ha : a = S.prediction U l y := by unfold a raw twoStep U; dsimp only; rw [Work.G07.at_zero_increment]
+YM/Further/CURVED_GAUSSIAN_JETS/EllV.lean	46	  | empty => simp [G07.left_const]
+YM/Further/CURVED_GAUSSIAN_JETS/Engine.lean	22	  ext x y; simp only [Tracks.tag,jet,Matrix.of_apply,Matrix.single_apply]; split_ifs; rfl; simp [Work.G07.left_const]
+YM/Further/CURVED_GAUSSIAN_JETS/Jets.lean	62	  ext; rw [jet,Matrix.of_apply,Work.G07.left_const]; split <;> rfl
+YM/Further/CURVED_GAUSSIAN_JETS/Jets.lean	64	lemma iter {t : Word G c} : jet l (jet t A) U = jet (l++t) A U := by ext; simp only [jet,of_apply,Work.G07.left_append]
+YM/Further/CURVED_GAUSSIAN_JETS/Offices.lean	21	    ext (i|i) (j|j) <;> simp [jet,Joint.join,G07.left_const]
+YM/Further/CURVED_GAUSSIAN_JETS/Shape.lean	65	lemma restore_zero (U : Config G f) : restore H U 0=U := by unfold restore; rw [show test (G:=G) H 0=0 from (Shape.translate H G).map_zero]; exact Work.G07.at_zero_increment U
+YM/Further/CURVED_GAUSSIAN_JETS/Transit.lean	17	lemma filter_left {l : Word G c} (i j : I) (p : Run I d) (f : Config G c→ℝ) : leftDerivs (fun v=> ends i j p (f v)) l V = ends i j p (leftDerivs f l V) := by unfold ends; split_ifs; rfl; simp [Work.G07.left_const]
+YM/Further/LOCAL_LOG_JETS/Series.lean	114	  simp_rw [Work.G07.left_append] at he
+YM/Further/LOCAL_LOG_JETS/Series.lean	129	  refine contDiffAt_zero.mpr ⟨s, hs.mem_nhds (show increment U 0 ∈ W by rwa [Work.G07.at_zero_increment]), ?_⟩
+YM/Further/LOCAL_LOG_JETS/Series.lean	163	  have h₀ : increment U 0 ∈ W := by rwa [Work.G07.at_zero_increment]
+YM/Further/LOCAL_LOG_JETS/Series.lean	219	  have ho : increment U 0 ∈ W := by rwa [Work.G07.at_zero_increment]
+YM/Further/LOCAL_LOG_JETS/Series.lean	246	      have he : increment U 0 ∈ W := by rwa [Work.G07.at_zero_increment]
+YM/Further/LOCAL_LOG_JETS/Series.lean	254	      simp_rw [Work.G07.left_append]
+YM/Integrated.lean	58	import YM.Work.G07
+YM/Integrated.lean	219	    Work.G04.answer Work.G05.answer Work.G06.answer Work.G07.answer
+YM/MultiNext/SIGNED_SOURCE_CONTINUATION/Lyres.lean	97	      ← leftDerivs_diag, zero_smul, Work.G07.at_zero_increment]
+YM/MultiNext/VACUUM_STABILITY/Jets.lean	70	  rw [← Work.G07.left_append]
+YM/MultiNext/VACUUM_STABILITY/Jets.lean	109	      rw [Work.G07.left_append, agrees hF, Crest.sum_at l hl U hX.readable hY.readable]
+YM/MultiNext/VACUUM_STABILITY/Jets.lean	162	  intro l _ _; change ‖leftDerivs (fun _ => (1:ℂ)) l U‖ ≤ _; rw [Work.G07.left_const (1:ℂ)]; cases l <;> simp
+YM/MultiNext/VACUUM_STABILITY/Tune/Local.lean	149	    rw [he',Work.G07.left_const]; split
+YM/Next/FOUNDATIONS/JetReads.lean	20	import YM.Work.G07.Stencil
+YM/Next/FOUNDATIONS/Primary.lean	37	  these very choices by consumption of Integrated.source_sections.
+YM/Next/FOUNDATIONS/Primary.lean	99	  Integrated.source_sections G (hol G) (Labels.frames G)
+YM/Next/FOUNDATIONS/Primary.lean	101	def localSection : ∀ d : ℕ, SectionData ((Labels.frames G).level d) := (learns G).builds.choose
+YM/Next/FOUNDATIONS/Primary.lean	104	  (learns G).builds.choose_spec.1 d
+YM/Next/FOUNDATIONS/Primary.lean	107	  (learns G).builds.choose_spec.2.1 d
+YM/Next/FOUNDATIONS/Primary.lean	117	  ((learns G).builds.choose_spec.2.2 q.1 q.2.1 q.2.2).choose
+YM/Next/FOUNDATIONS/Primary.lean	136	    ((learns G).builds.choose_spec.2.2 d k P).choose_spec
+YM/Next/FOUNDATIONS/Regular.lean	22	import YM.Work.G07.Calculus
+YM/Next/FOUNDATIONS/Regular.lean	199	    rw [show leftDerivs (0 : Config G n → ℂ) l U = _ from Work.G07.left_const 0 l U]
+YM/Next/FOUNDATIONS/TestBounds.lean	167	        (iteratedDeriv_on_line hf' p).symm, ← leftDerivs_diag, zero_smul, Work.G07.at_zero_increment]
+YM/Next/MULTISOURCE/Ends.lean	9	open RG Wilson Lattice MeasureTheory Marker Filter Function Finset Work.G07
+YM/Next/MULTISOURCE/Germs.lean	2	import YM.Work.G07.Calculus
+YM/Next/MULTISOURCE/Germs.lean	26	lemma inc_zero (U : Config G n) : increment U 0 = U := Work.G07.at_zero_increment U
+YM/Next/MULTISOURCE/Germs.lean	120	    rw [Work.G07.left_append]
+YM/Next/MULTISOURCE/GradeHelp.lean	19	open RG Lattice Wilson MeasureTheory Function Filter Finset Puff Work.G07
+YM/Next/MULTISOURCE/Grass.lean	8	open RG Wilson Lattice Function Filter Finset MeasureTheory Work.G07 Puff
+YM/Next/MULTISOURCE/Kernel.lean	8	open RG Wilson Lattice MeasureTheory Marker Function Filter Finset Work.G07
+YM/Next/MULTISOURCE/Surjection.lean	8	open RG Wilson Lattice MeasureTheory Function Marker Finset Filter Work.G07
+YM/Next/MULTISOURCE/Tome.lean	12	open RG Wilson Lattice MeasureTheory Marker Filter Finset Work.G07
+YM/Next/SCHEDULE/Circuit.lean	20	open Work.G07 Lattice RG Wilson Finset Corona
+YM/Next/SCHEDULE/GridCost.lean	3	import YM.Work.G07.Stencil
+YM/Next/SCHEDULE/GridCost.lean	14	library (G07), but path-length budget here essential when summing infinitely
+YM/Next/SCHEDULE/GridCost.lean	20	open Work.G07 Lattice RG Wilson
+YM/Next/SCHEDULE/SlotPay.lean	16	open Work.G07 Lattice RG Wilson
+YM/Next/SCHEDULE/TensorCost.lean	17	open Work.G07 Lattice RG Wilson Finset
+YM/Next/WARD_BIN/Baton.lean	20	open Function Filter Set MeasureTheory Lattice Wilson RG Source Source.Drops Bid Work.G07 
+YM/Next/WARD_BIN/Clients.lean	15	open Function Set Filter Wilson Lattice Labels RG Source Source.Drops Bid Work.G07 Ac
+YM/Next/WARD_BIN/Coin.lean	3	import YM.Work.G07
+YM/Next/WARD_BIN/Coin.lean	19	open Function Set Filter MeasureTheory Wilson Lattice RG Source Source.Drops Labels Work.G07 Bid
+YM/Next/WARD_BIN/Flush.lean	23	open Function Filter Set MeasureTheory Wilson Lattice RG Source Labels Bid Work.G07 Work.G08 Gas
+YM/Next/WARD_BIN/Force.lean	21	open Function Set Filter MeasureTheory Wilson Lattice RG Source Source.Drops Labels Work.G07 Bid
+YM/Next/WARD_BIN/Lies.lean	16	open Lattice Wilson RG Function Filter Topology Set Work.G07
+YM/Next/WARD_BIN/Pennies.lean	16	open Function Set Filter MeasureTheory Lattice Wilson RG Source Gas Work.G07 Work.G08
+YM/Next/WARD_BIN/Printing.lean	18	open Function Filter Set MeasureTheory Wilson Lattice RG Source Labels Work.G07 Gas
+YM/Next/WARD_BIN/Project.lean	20	open Function Set Filter MeasureTheory Wilson Lattice RG Source Source.Drops Labels Work.G07 Bid Work.G05
+YM/Next/WARD_BIN/Rack.lean	19	open Function Set Filter Wilson Lattice RG Labels Source Source.Drops Bid Work.G07 Work.G08
+YM/Next/WARD_BIN/Stencils.lean	7	import YM.Work.G07.Stencil
+YM/Next/WARD_BIN/Stencils.lean	22	open Filter Function Set MeasureTheory Wilson Lattice Source  Labels RG Work.G07
+YM/Next/WARD_BIN/Supported.lean	14	open Function Set Filter MeasureTheory Wilson Lattice RG Source Source.Drops Labels Work.G07 Work.G06 Bid
+YM/Next/WARD_BIN/Taper.lean	15	open Function Set Filter MeasureTheory Wilson Lattice RG Source Source.Drops Labels Work.G07 Bid
+YM/Next/WARD_BIN/Wheels.lean	62	  refine hf.curves (x:=(0:Directions G n)) (Z:=fun t => pull s b (increment U t)) (by rw [Work.G07.at_zero_increment]) fun i => ?_
+YM/OPE/Levy/Invoice.lean	48	-- Names of namespaces shadow each other. Check builds.
+YM/PREC/Derivative.lean	89	lemma builds (t : S.SitesChoice) (v) : ContDiffAt ℝ ω (fun x : In G f => G.mat (deck S e t x v)) 0 := by
+YM/PREC/Derivative.lean	97	  have hy (i) := (builds S h e t.1 i).continuousAt.tendsto
+YM/PREC/Derivative.lean	99	    unfold bonds; apply ContDiffAt.continuousAt (𝕜:=ℝ) (n:=ω); apply ContDiffAt.sum; intro i _; exact (builds S h e t.1 i).const_smul (S.patch.weight i)
+YM/PREC/Derivative.lean	123	    unfold bonds; apply ContDiffAt.sum; intro i _; exact (builds S h e t.1 i).const_smul (S.patch.weight i)
+YM/PhysicalNext/AFTERNOON_INTERACTING_RANK_COMPARISON/Opacity/Freight.lean	55	  have hz : φ 0=0:= by unfold φ g EndpointLoadF16.DetLong.prelude contrast; rw [zero_smul,Work.G07.at_zero_increment,Pi.sub_apply,sub_self,mul_zero]
+YM/PhysicalNext/INTERPOLATED_SECANTS_FC/Frozen.lean	109	  change leftDerivs (fun _ => 0) u.dirs u.point = (0:ℝ); simpa using Work.G07.left_const (0:ℝ) u.dirs u.point
+YM/PhysicalNext/INTERPOLATED_SECANTS_FC/JetProducts.lean	74	  have h' i (hi : i∈s) : ∀ᶠ v in 𝓝 0, Chart k (f i) (increment U v) := chart_eventually (by rw [Work.G07.at_zero_increment]; exact hf i hi)
+YM/PhysicalNext/INTERPOLATED_SECANTS_FC/JetProducts.lean	83	    unfold F; rw [← Finset.prod_erase_mul _ _ hi,moved,update_self,zero_smul,Work.G07.at_zero_increment, smul_eq_mul]
+YM/PhysicalNext/INTERPOLATED_SECANTS_FC/JetProducts.lean	86	  rw [Work.G07.left_append,left_congr _ _ H,left_sum s F U l (fun i hi => contDiffAt_prod (fun j hj => testing hl (hf i hi) (hf j hj) A)) le_rfl]
+YM/PhysicalNext/INTERPOLATED_SECANTS_FC/JetProducts.lean	96	  · subst j; simp_rw [moved, update_self, ← Work.G07.left_append]; exact h _ (by simp; omega) fun v hv => by simpa using
+YM/PhysicalNext/INTERPOLATED_SECANTS_FC/JetProducts.lean	150	    · subst j; simp_rw [moved, update_self, ← Work.G07.left_append]; exact hb i hi _ (by simp; omega) (fun v hv => (List.mem_append.mp hv).elim
+YM/PhysicalNext/ORDERED_AFFINE_2B/Fsct.lean	90	  unfold I lot; simp only [Fintype.sum_sum_type,a,Sum.elim_inl,Sum.elim_inr,one_mul,Fintype.sum_unique, Work.G07.left_const]
+YM/PhysicalNext/ORDERED_AFFINE_2B/SymBooks.lean	53	  unfold close; refine Finset.sum_congr rfl fun i _=>?_ ; unfold u h; split_ifs; rfl; simp [Work.G07.left_const]
+YM/PhysicalNext/PHYSICAL_JOINT_ENDPOINT_LOAD_F16/DLog/Group.lean	115	  have ht := (h0.bound_diag hp o i).base; rw [Work.G07.at_zero_increment] at ht
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Boulevard/Term.lean	69	  rw [(UVNext.PricedKernels.left_congr ht l).self_of_nhds, VerifiedReset.left_sub (show Push.Local.Chart P.order (u-t) V from hr.sub (g:=t∘increment V) h') hf hl, VerifiedReset.left_sub hr (show Push.Local.Chart P.order t V from h') hl]; have h : ‖leftDerivs u l V‖≤‖t 1‖:= by cases l <;> simp only [u,Work.G07.left_const]; all_goals simp -- edit lhs
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Cub/Arcs.lean	31	  have hy:(((Heir.route T) ∘ (Heir.crop (S.ratio.parent o) (reach x) (1:Site c→G.El) ∘ increment 1)) (0:Directions G c))=0:=by simp only [Function.comp_apply,Work.G07.at_zero_increment, blankBirth,map_zero]
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Cub/Pose.lean	44	    unfold w; rw [Work.G07.at_zero_increment]; exact (Z.log _ (ball_subset_closedBall (seen i hi))).analytic
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Cub/Reroute.lean	22	  split; exact congr_arg f (Work.G07.at_zero_increment ..); rfl
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Cub/Reroute.lean	25	  have ht : f 1=f (increment 1 0):= congr_arg f (Work.G07.at_zero_increment ..).symm
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Cub/Reroute.lean	45	   have hκ:= Work.G07.at_zero_increment (1:Config G n)
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Cub/Speed.lean	23	       rw [← leftDerivs_diag, zero_smul, Work.G07.at_zero_increment]; exact h _ ((amp_fits ..).mpr hx)
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Cub/Speed.lean	34	   · rw [Function.comp_apply,Work.G07.at_zero_increment]; exact hw.trans (le_mul_of_one_le_left ht horizon)
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Malachite/Aperture.lean	66	    unfold H; rw [← ringD X h hX]; unfold L drills gem dry; rw [Work.G07.at_zero_increment]; let t:=tube X
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Malachite/Mineral.lean	77	  rw [Work.G07.at_zero_increment]
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Malachite/Mineral.lean	89	  unfold mine gem dry rake bareD profileD; dsimp only; rw [map_zero,field_zero,Work.G07.at_zero_increment]
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Malachite/Taps.lean	62	  have he : mine X 0=X.blank.form := by unfold mine gem dry; rw [Work.G07.at_zero_increment]; rfl
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Peak/Puff.lean	36	    have hy := Multi.Puff.inc_tr V |>.tendsto 0; rw [Work.G07.at_zero_increment] at hy
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Slide/Mover.lean	6	 builds replicas, thus no naive assigning forward derivatives to inverse links.
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Slide/Mover.lean	26	  apply chart_comp (k:=B.order) (x:=(0:Directions G c)) (W:=fun v=> shape A o (increment V v)) ?_ (modeling A o V); rw [Work.G07.at_zero_increment]; exact h
+YM/PhysicalNext/V9_JOINT_ENDPOINT_LOAD/Heir/Anthem.lean	36	  rw [Work.G07.at_zero_increment] at hh
+YM/PhysicalNext/V9_JOINT_ENDPOINT_LOAD/Heir/Anthem.lean	42	    refine ((contDiffAt_const.sub (((show ContDiffAt ℝ (↑n) ((fun W => Real.log (J W).det) ∘ increment V) 0 from hdet.germ.log (by simpa [Work.G07.at_zero_increment] using h.pos.det_pos.ne')).comp (0,z) contDiffAt_fst))).div_const 2).add
+YM/PhysicalNext/V9_JOINT_ENDPOINT_LOAD/Heir/Canvas.lean	74	    unfold w; rw [Work.G07.at_zero_increment]; exact (Z.log _ (ball_subset_closedBall (seen i hi))).analytic
+YM/PhysicalNext/V9_JOINT_ENDPOINT_LOAD/Heir/Hymn.lean	57	    have hy := Multi.Puff.inc_tr V |>.tendsto 0; rw [Work.G07.at_zero_increment] at hy
+YM/PhysicalNext/V9_JOINT_ENDPOINT_LOAD/Heir/Motif.lean	44	    simpa only [Work.G07.at_zero_increment] using!
+YM/PhysicalNext/V9_JOINT_ENDPOINT_LOAD/Heir/Panes.lean	69	  have he i : Z i (0,w)=a.pane V u w (g' i) i V w := by unfold Z; rw [Work.G07.at_zero_increment]
+YM/PhysicalNext/V9_JOINT_ENDPOINT_LOAD/Heir/Panes.lean	75	  rwa [Work.G07.at_zero_increment] at he
+YM/PhysicalNext/V9_JOINT_ENDPOINT_LOAD/Heir/Panes.lean	81	  have hJ : J (0,w) =0 := by unfold J; rw [Work.G07.at_zero_increment,a.overt_home]
+YM/Planned/ATOM_FORCED_ESTIMATE/Mayer.lean	36	  simp only [leftDerivs,zero_smul,Work.G07.at_zero_increment] at hh
+YM/Planned/ATOM_FORCED_ESTIMATE/Mayer.lean	64	          rw [← Work.G07.left_append]; exact hc _ (by simp [hl]) (by intro v hv; rcases List.mem_append.mp hv with ht|ht; exact hy _ ht; exact hD v (List.mem_append_right _ ht))) l hl
+YM/Planned/ATOM_FORCED_ESTIMATE/Mayer.lean	69	      simp only [Work.G07.left_append]
+YM/Planned/ATOM_FORCED_ESTIMATE/Mayer.lean	71	        chart_eventually (by rwa [Work.G07.at_zero_increment]) (fun i => by
+YM/Planned/ATOM_REGULAR_ESTIMATE/Norm.lean	78	  rw [← iteratedDeriv_on_line h x, hv, ← leftDerivs_diag, zero_smul, Work.G07.at_zero_increment]
+YM/Planned/CALIBRATED_MIXED_HISTORY/Bridge.lean	24	  Work.G07 Push.Local.Kernel  Filter Stock Mix Overlay Real
+YM/Planned/CALIBRATED_MIXED_HISTORY/Crude.lean	16	  Overlay Stock Work.G07 Push.Local.Kernel  Filter 
+YM/Planned/PRIMARY_INTEGRAL_295/Exports.lean	8	via `builds`. DO assume still other (scheduled independently)
+YM/Planned/PRIMARY_INTEGRAL_295/Folio.lean	8	J fork (including equality). This builds an order table for ALL before
+YM/Planned/PRIMARY_INTEGRAL_295/Gleams.lean	56	   have he:X 0=U:=Work.G07.at_zero_increment _
+YM/Planned/PRIMARY_INTEGRAL_295/Honey.lean	88	     rw [link_one,replica_one,Bosom.reaches_zero,show collect G 0=_ from ?_, Work.G07.at_zero_increment]; ext; simp [pull,Lattice.Step.read];
+YM/Planned/PRIMARY_INTEGRAL_295/Icebergs.lean	13	blocks requires comparing measures also. To match Robe, builds actual torn
+YM/Planned/PRIMARY_INTEGRAL_295/Sextants.lean	22	    rw [← represent_pulled s]; unfold seek menu; rw [Bosom.reaches_zero,show collect G (0:Dir G f) =0 from rfl,Work.G07.at_zero_increment]
+YM/Planned/STATIONARY_JET_PORT/InUse.lean	115	assumptions. (Always builds the stated interface ON every funded/larger use.) -/
+YM/Progress/CLASSICAL_KIN_RECURSION/Pier.lean	10	Reality builds in via `Reel`. Caller may take X *literally the space of
+YM/Progress/DIRECTED_RECIPE/Handoff.lean	4	import YM.Work.G07.Calculus
+YM/Progress/STATIONARY_SCENES/Frames.lean	144	      (Push.builds S h e t i).continuousAt.tendsto
+YM/ProjectorNext/EQUATION_CAMPAIGN/Class.lean	51	    (by rw [zero_smul, Work.G07.at_zero_increment])).deriv
+YM/ProjectorNext/EQUATION_CAMPAIGN/Class.lean	56	  | append_singleton l a H => rw [Work.G07.left_append]; exact H (hf.step _)
+YM/ProjectorNext/EQUATION_CAMPAIGN/Class.lean	58	theorem left (hf : OverEntries f) (k : ℕ) : Work.G07.LeftSmooth k f := fun l _ U => (hf.iter l).chart U
+YM/ProjectorNext/EQUATION_CAMPAIGN/Gradient.lean	63	  have hh := (Work.G07.smooth_link (G:=G) (k:=0) q).has (l:=[]) le_rfl U A
+YM/ProjectorNext/EQUATION_CAMPAIGN/Gradient.lean	64	  rw [Work.G07.left_link] at hh
+YM/ProjectorNext/EQUATION_CAMPAIGN/Gradient.lean	65	  simp [Work.G07.linkPrefix,leftDerivs] at hh; exact hh
+YM/ProjectorNext/PROJECTOR_CALIBRATION/Format.lean	40	  · exact (hZ.differentiable (by simp) _).hasFDerivAt.comp_hasDerivAt_of_eq 0 (hw e j U) (by rw [zero_smul,G07.at_zero_increment])
+YM/ProjectorNext/PROJECTOR_CALIBRATION/Gradient.lean	132	  · simpa only [zero_smul,Work.G07.at_zero_increment] using link_step U A (x,q.val.1)
+YM/ProjectorNext/PROJECTOR_CALIBRATION/Gradient.lean	133	  · simpa only [zero_smul,Work.G07.at_zero_increment] using link_step U A (x+step q.val.1,q.val.2)
+YM/ProjectorNext/PROJECTOR_CALIBRATION/Gradient.lean	134	  · simpa only [zero_smul,Work.G07.at_zero_increment] using link_step U A (x+step q.val.2,q.val.1)
+YM/ProjectorNext/PROJECTOR_CALIBRATION/Gradient.lean	135	  · simpa only [zero_smul,Work.G07.at_zero_increment] using link_step U A (x,q.val.2)
+YM/ProjectorNext/PROJECTOR_CALIBRATION/Gradient.lean	136	  simp only [zero_smul,Work.G07.at_zero_increment]
+YM/ProjectorNext/PROJECTOR_CALIBRATION/Outlay.lean	15	open Wilson Lattice RG Labels Work Work.G07 Tensor
+YM/ProjectorNext/PROJECTOR_CALIBRATION/Remit.lean	7	open Wilson Lattice RG Labels Work Work.G07 Tensor Next.Foundations Push.CutoffProjectors Function
+YM/ProjectorNext/PROJECTOR_EQUIVARIANCE/Line.lean	98	    have he : B 0 = 1 := by rw [show B 0=increment (1:Config G n) ((0:ℝ) • A) from rfl,zero_smul,Work.G07.at_zero_increment]
+YM/ProjectorNext/PROJECTOR_EQUIVARIANCE/Passage.lean	55	  builds : Base C f S M R T W
+YM/ProjectorNext/PROJECTOR_EQUIVARIANCE/Test.lean	42	    simpa only [Work.G07.at_zero_increment] using
+YM/ProofPorts/COMMON_COMPLEX_PRODUCTION/Slope.lean	18	  refine ⟨into k _ contDiffAt_const,hr,norm_nonneg _,fun l hl hL => ?_⟩; rw [Work.G07.left_const]; cases l <;> simp
+YM/ProofPorts/COMMON_COMPLEX_PRODUCTION/Slope.lean	56	  rw [← Work.G07.left_append]
+YM/ProofPorts/COMMON_COMPLEX_PRODUCTION/Slope.lean	66	  refine ⟨into k _ contDiffAt_const,hr,le_rfl,fun l hl _ _ => ?_⟩; simp only [Work.G07.left_const, if_neg hl,norm_zero,zero_mul,le_rfl]
+YM/ProofPorts/COMMON_COMPLEX_PRODUCTION/Slope.lean	90	    rw [Work.G07.left_append,List.length_append,List.length_singleton]
+YM/Push/CUTOFF_PROJECTORS/Stencil.lean	35	  have he : increment (1:Config G n) 0 = 1 := Work.G07.at_zero_increment _
+YM/Push/FINITE_DETECTION/Variables.lean	2	import YM.Work.G07.Stencil
+YM/Push/FREE_RESOLVENT/AlignProbe.lean	53	      (G.continuous_mat.isClosedEmbedding G.mat_injective).isEmbedding.tendsto_nhds_iff.mpr (Push.builds S hb _ k.1 i).continuousAt.tendsto
+YM/Push/LOCAL_SPLITTING/Calculus.lean	62	  have hQ := chart_comp (W:=Q) (x:=(x,0)) (f:=f) (k:=k) (by simpa only [Q,Work.G07.at_zero_increment] using hf) (fun l => by
+YM/Push/LOCAL_SPLITTING/Calculus.lean	77	  chart_eventually (by simpa only [zero_smul,Work.G07.at_zero_increment] using hf) (fun l => increment_curve U a l 0)
+YM/Push/LOCAL_SPLITTING/Calculus.lean	83	  | nil => simpa [Work.G07.at_zero_increment,leftDerivs] using h.self_of_nhds
+YM/Push/LOCAL_SPLITTING/Calculus.lean	87	    have h0 : Q 0 = U := by simp [Q,Work.G07.at_zero_increment]
+YM/Push/LOCAL_SPLITTING/Calculus.lean	163	  exact he.trans (by simp only [zero_smul, Work.G07.at_zero_increment,leftDerivs])
+YM/Push/LOCAL_SPLITTING/Calculus.lean	182	      rw [← Work.G07.left_append]; refine hw _ (by simp; omega) ?_
+YM/Push/LOCAL_SPLITTING/Calculus.lean	190	        chart_eventually (by rw [Work.G07.at_zero_increment]; exact hw.of_le (Nat.cast_le.mpr hk))
+YM/Push/LOCAL_SPLITTING/Calculus.lean	194	    rw [Work.G07.left_append,left_congr l U ht]
+YM/Push/LOCAL_SPLITTING/Calculus.lean	214	  refine ⟨norm_nonneg _,fun U _ l _ _ => ?_⟩; rw [Work.G07.left_const]; split <;> simp
+YM/Push/LOCAL_SPLITTING/CovariantKernel.lean	69	  rw [comp_apply,Work.G07.at_zero_increment] at h0
+YM/Push/LOCAL_SPLITTING/Mixed.lean	71	      exact chart_comp (k:=k+1) (x:=0) (W:=W) (by simpa only [W, Prod.fst_zero, Prod.snd_zero,zero_smul, mix_zero, Work.G07.at_zero_increment] using he) (fun i => by
+YM/Push/LOCAL_SPLITTING/Mixed.lean	109	    have ht := chart_comp (k:=2) (x:=0) (W:=Q) (by simpa [Q,Work.G07.at_zero_increment] using hf) fun i => by
+YM/Push/LOCAL_SPLITTING/Mixed.lean	201	    simp [comp_def,Work.G07.left_append,C]
+YM/Push/LOCAL_SPLITTING/NoiseJet.lean	2	import YM.Work.G07.Stencil
+YM/Push/LOCAL_SPLITTING/NoiseJet.lean	17	open Function Filter Lattice Wilson RG Source Next.Foundations MeasureTheory Work.G07
+YM/Push/LOCAL_SPLITTING/Orientation.lean	103	  apply chart_comp (x:=(0 : Directions G n)) (W:=fun v => pull s b (increment U v)) (by simpa [Work.G07.at_zero_increment] using hf)
+YM/Push/LOCAL_SPLITTING/Products.lean	45	        chart_eventually (by rw [Work.G07.at_zero_increment]; exact h i hi) fun j => by simp only [increment,G.mat_mul]; exact ((G.exp_jet.comp (contDiff_apply ..)).mul contDiff_const).contDiffAt
+YM/Push/LOCAL_SPLITTING/Products.lean	49	      simp only [zero_smul,Work.G07.at_zero_increment,leftDerivs] at hh
+YM/Push/LOCAL_SPLITTING/Products.lean	54	    rw [Work.G07.left_append,left_congr l U ht,left_sum _ _ U l (fun i hi => chart_prod s (f' i) (hx i hi)) le_rfl]
+YM/Push/LOCAL_SPLITTING/Products.lean	57	      · rename_i he; subst j; rw [← Work.G07.left_append]; exact hc _ hj _ (by simp; omega) (by
+YM/Push/LOCAL_SPLITTING/Response.lean	51	  have he : (vacuum (S:=S) β J D ∘ increment V) 0 ≠ 0 := by rw [comp_apply,Work.G07.at_zero_increment]; exact vacuum_ne β J h
+YM/Push/LOCAL_SPLITTING/Response.lean	62	private theorem chart_inv {Z : Config G c → ℂ} {V : Config G c} {k : ℕ} (h : Chart k Z V) (hp : Z V ≠ 0) : Chart k (fun W => (Z W)⁻¹) V := h.inv (by simpa [Work.G07.at_zero_increment] using hp)
+YM/Push/LOCAL_SPLITTING/Response.lean	66	  have hx := ((left_has A (l:=[]) (by simp) hf).inv (by simpa [leftDerivs,Work.G07.at_zero_increment] using hp)).deriv
+YM/Push/LOCAL_SPLITTING/Response.lean	69	  simp [leftDerivs,Work.G07.at_zero_increment,div_eq_mul_inv,pow_two]; ring
+YM/Push/LOCAL_SPLITTING/Response.lean	105	        rw [← Work.G07.left_append]; exact h _ (by simp; omega) (fun v hv => by rcases List.mem_append.mp hv with hi|hi; exact hd' v hi; simpa [List.mem_singleton.mp hi] using hs A (hD A (by simp)))
+YM/Push/LOCAL_SPLITTING/Response.lean	106	      rw [Work.G07.left_append, show leftDerivs (fun W => (Z W)⁻¹) [A] = ((fun W => (Z W)⁻¹) * (fun W => (Z W)⁻¹)) * leftDerivs Z [-A] from funext fun V => inv_first A ((he V).of_le (Nat.cast_le.mpr (by omega : 1≤k))) (hp V)]
+YM/Push/PRICE_COMPILER/Rates.lean	3	import YM.Work.G07.Stencil
+YM/Push/RELAY_MARK/Linear.lean	101	  obtain ⟨T,ht,hv,h⟩ := (Integrated.source_sections G H (frames G)).builds
+YM/Push/RELAY_MARK/Portfolio.lean	92	  refine ⟨T,⟨hl,he, Work.G07.answer G H d B T hl he, twist_orient h, twist_real h,?_⟩,?_⟩
+YM/Push/RELAY_MARK/Powered.lean	9	coordinates of based and transported plaquette curvature, so that G07
+YM/Push/RELAY_MARK/Wilson.lean	5	import YM.Work.G07.Calculus
+YM/Push/STRESS_FLUX/Annular.lean	6	import YM.Work.G07.Calculus
+YM/Push/STRESS_FLUX/LinkD.lean	5	import YM.Work.G07.Stencil
+YM/RG12/Spins/Clock5.lean	124	     let t:=H'∘ increment 1; have he0:t 0=0:=by unfold t H'; rw [Function.comp_apply,Work.G07.at_zero_increment, Repeat.Cub.blankBirth,map_zero]
+YM/RG12/Spins/Effort.lean	36	   rw [show [k,l]=[k]++[l] from rfl, YM.Work.G07.left_append,agrees H]
+YM/RG12/Spins/Effort.lean	37	   rw [Crest.sum_at [k] (show [k].length ≤ n+1 by simp) _ (crest_product (h.falls l) (shorten he)) (crest_product (shorten h) (he.falls l)), multiplication k (h.falls ..) (shorten he),multiplication k (shorten h) (he.falls ..),← YM.Work.G07.left_append]
+YM/RG12/Spins/Effort.lean	39	   rw [← YM.Work.G07.left_append]; rfl
+YM/RG12/Spins/Tubal.lean	28	       rw [zero_smul,Work.G07.at_zero_increment] at hF; change leftDerivs z _ (1:Config G n)= iteratedDeriv 2 _ 0 at hF; apply hF.trans
+YM/RemainderComparison/Arc/Pad.lean	68	    apply Push.Local.chart_comp (k:=F.order) (x:=(0:Directions G c)) (W:=fun v=> shape U o (increment y v)) ?_ (Slide.modeling U o y); rw [Work.G07.at_zero_increment]; exact hh
+YM/RemainderComparison/Gear/Tapis.lean	131	    rw [show g 0=0 from (by unfold g W; dsimp only [Prod.fst_zero]; simp only [Work.G07.at_zero_increment,no_write (k:=k) (s:=x) ‹Works _ _ _ _ _›.funds p]),sub_zero,sub_zero] at hh
+YM/RemainderComparison/Solos/Cheers.lean	101	    let f Z:= increment V (L Z); have hg:= h f (show increment V (L 0)=_ from by rw [map_zero]; exact Work.G07.at_zero_increment V) hh
+YM/RemainderComparison/Solos/Huts.lean	59	       apply ContDiffAt.congr_of_eventuallyEq (f:= Φ u ∘ increment U) (hv u|>.smooth U H); apply (sung P S U Φ p u h H).comp_tendsto (by simpa only [Work.G07.at_zero_increment] using! (show Continuous (increment U) from by unfold increment; fun_prop).tendsto 0)
+YM/Shift/Sol.lean	120	  builds (n : ℕ) (v : Fin n → S.Union) (y : Points n) (hy : y∈fields n) (f : Joint n) :
+YM/Shift/Sol.lean	128	    (((D n).tends hm _ f y p).mono (warmer n)).congr' (Eventually.mono self_mem_nhdsWithin fun _ hz => h.builds n _ _ hz _)
+YM/TraceExtension/Quince/Care.lean	31	  have hy:(((Heir.route T) ∘ (Heir.crop (S.ratio.parent o) m (1:Site c→G.El) ∘ increment 1)) (0:Directions G c))=0:=by simp only [Function.comp_apply,Work.G07.at_zero_increment, blankBirth,map_zero]
+YM/TraceExtension/Quince/Latch.lean	33	      let W(t:ℝ):=increment U (t • a); have h0:W 0=U:=by simp[W,Work.G07.at_zero_increment]
+YM/TraceExtension/Quince/Pose.lean	45	    unfold w; rw [Work.G07.at_zero_increment]; exact (Z.log _ (ball_subset_closedBall (seen i hi))).analytic
+YM/TraceExtension/Swift/Orca.lean	30	    let f(y:Rho G n):=F (transit o v y); let U:=transit o v; have hz: U 0=1:=by simp [U,transit,rung,Work.G07.at_zero_increment]
+YM/TraceExtension/Swift/Orca.lean	45	   let U:=transit o v; have h₁:U 0=1:=by simp [U,transit,rung,Work.G07.at_zero_increment]
+YM/TraceExtension/Weir/Amen.lean	49	    refine ⟨‹_›,⟨hB,hU⟩,fun x=>?_⟩; have hx := hq x 0 (by rw[← ht,norm_zero]; positivity); simpa [Work.G07.at_zero_increment] using! hx.value
+YM/TraceExtension/Wicket/Basks.lean	46	    have hY: Chart B.order Z U:= hf.earns _ 0 (fun _=>v) he contDiffAt_const (by simpa[Work.G07.at_zero_increment] using hy) hv
+YM/TraceExtension/Wicket/Encore.lean	25	lemma clear_const (h:|a|≤ b) : Clear k D U (fun _=>a) b:=⟨contDiffAt_const,fun l hl _=> by rw[Work.G07.left_const]; split; exact h; rw[norm_zero]; exact (abs_nonneg _).trans h⟩
+YM/TraceExtension/Wicket/Encore.lean	37	   have ht:= (left_has A (l:=[]) (by simp) h).exp; apply ht.deriv.trans;  simp only [zero_smul, Work.G07.at_zero_increment,leftDerivs]; exact mul_comm ..
+YM/TraceExtension/Wicket/Encore.lean	62	            have ht := chart_eventually (W:=increment U) (x:=0) (k:=k+1) (f:=f) (by rw[Work.G07.at_zero_increment];exact hf.wake) (incrementA U 0); filter_upwards [ht] with y hy
+YM/TraceExtension/Wicket/Encore.lean	67	            rw[left_add [b] (show Chart 1 g V from hz.exp) (show Chart 1 (- (1:Peat G n)) V from contDiffAt_const (c:= -(1:ℝ))) le_rfl,show leftDerivs (- (1:Peat G n)) [b] V=0 from (by rw[show -(1:Peat G n)=fun _=> -1 from rfl,Work.G07.left_const];simp),add_zero]; exact leaf_exp b hz
+YM/TraceExtension/Wicket/Encore.lean	68	        let p:= leftDerivs f [b]; have hg: Clear k D U p a:= ⟨leftDerivs_chart _ k (by rw [List.length_singleton,add_comm (1:ℕ)]; exact hf.wake),fun l hl hv=> by rw [← Work.G07.left_append]; refine hf.pay _ (by simp; omega) ?_; simp only[List.mem_append,List.mem_singleton, or_imp, forall_and]; exact ⟨hv,fun v e=> e.symm ▸ hL b (by simp)⟩ ⟩
+YM/TraceExtension/Wicket/Encore.lean	69	        change ‖leftDerivs v _ U‖ ≤ _; rw[Work.G07.left_append,left_congr m U he]; refine ((hg.mul hl).pay m hh (fun x hx=> hL _ (by simp [hx]))).trans ?_
+YM/TraceExtension/Wicket/Shade.lean	63	       rw[hh,norm_iteratedFDeriv_zero,show L 0=0 from by simp [L,e,Work.G07.at_zero_increment,WilsonStartup.face_one],norm_zero]; positivity
+YM/TraceExtension/Wicket/Tweed.lean	72	   filter_upwards [((incrementA U 0).cont).eventually (show {u:Config G n| Healthy (B.threshold/8) {i.1} u}ᶜ∈𝓝 (increment U 0) from (by rw[Work.G07.at_zero_increment]; exact (healthy_closed ..).isOpen_compl.mem_nhds hy))] with y hy
+YM/UVExtension/Concert/Antler.lean	29	  unfold Z reel; simp_rw [Work.G07.left_const]; split
+YM/UVExtension/Concert/Finale.lean	30	      rw [show leftDerivs _ _ k'.view=_ from Work.G07.left_const 0 k'.poll k'.view]; split <;> rfl
+YM/UVExtension/Eyelet/Arch.lean	51	  · rw [take,map_zero]; rw [show graft (primary (F:=F) 0 x) i = 0 from ?_]; rw [Tap.read,show (0:Config G n→ℂ)=(fun _=>0) from rfl,Work.G07.left_const]; split <;>simp
+YM/UVExtension/Gale/Tambour.lean	95	    let h:=hp' i; change (Eye (f i) (hol G) (K i) k).2.1=0; rw [h.vistas]; apply Roc.ext; intro b x; rw [show Eyelet.gaze d (hol G) (K i|>.p) b x h.tollE= _ from h.take b x,map_zero]; rw [show Eyelet.graft (f i) b=0 from ?_]; simp [Concert.Tap.read,show (0: Config G n0→ℂ) = fun _=>0 from rfl,Work.G07.left_const]; unfold Eyelet.graft; split <;> rfl
+YM/UVExtension/Linden/Basket.lean	94	     have h:= quiet (mantle M hl d) (J d) χ ((fleet d J H).furrow m) (fun h=>hk ((speakers M hl J m d).1 h)); rw [h]; unfold Concert.Tap.read; rw [show (0: Config G c → ℝ)=(fun _=>0) from rfl,show leftDerivs ..= _ from Work.G07.left_const (G:=G) (0:ℝ) z.poll z.view]; split<;>rfl
+YM/UVExtension/Rafter/Canvas.lean	35	    change gaze d A p i k x = _; rw [hv,map_zero]; simp [y,ht,Tap.read,show (0:Config G n→ℂ)=(fun _=>0) from rfl,Work.G07.left_const]
+YM/UVExtension/Rafter/Stile.lean	57	    · intro j hj d k; let z:Tap p G 0 (Z' j):= k; change z.read (C d j)= _; rw [hK j hj]; simp [Tap.read,show (0:Config G n→ℂ)=(fun _=>0) from rfl, Work.G07.left_const]
+YM/UVExtension/Rainfall/Grops.lean	81	   have hp:= hx.eventually (rind M H N hs p o' (by simpa only [map_zero,Work.G07.at_zero_increment] using hp) hh); filter_upwards [hp] with z hz; simpa [S,L,smul_smul,hd.ne'] using hz
+YM/UVExtension/Rainfall/Trail.lean	43	     refine tap_bound.mpr ⟨le_rfl,fun i=>?_⟩; rw [Tap.read, Local.left_congr (g:=fun _=>0) _ _ (hV i.view i.live),Work.G07.left_const]; split <;>simp
+YM/UVExtension/Rainfall/Trail.lean	97	     rw [map_sum]; simp_rw [map_smul,Eligible.take, hh]; split_ifs with hB; swap; · simp [Tap.read,show (0:Config G c→ℂ)=(fun _=>0) from rfl, Work.G07.left_const]
+YM/UVExtension/Wet/Comet.lean	79	   intro i n hv; funext v; rw [hJ _ _ hv]; simp only [Tap.read]; rw [show (0:Config G c→ℂ)=fun _=>0 from rfl,Work.G07.left_const,ite_self]; rfl
+YM/UVExtension/Wet/Laces.lean	62	        unfold g Z P; rw [(hT n).2.1 i v, he]; simp only [Tap.read]; rw [show (0:Config G (show Side from _ )→ℂ) = fun _=> 0 from rfl,Work.G07.left_const,ite_self,mul_zero]; rfl
+YM/UVExtension/Wren/Area.lean	72	   next hx=> change 0= leftDerivs (fun _ : Config G c=> (0:ℝ)) V.poll V.view; rw [Work.G07.left_const,ite_self]
+YM/UVExtension/Wren/Dew.lean	30	       unfold f Fly.reel; rw [Work.G07.left_const]; split <;> rfl
+YM/UVExtension/Wren/Oars.lean	42	      simp_rw [hm]; exact bis x _ (ih (j:=j+1) m (fun n=> by specialize he n; simpa [hm] using he) (fun n i hi=> hK n i (by simp [hm,hi])) U (fun n=> (x n,0)) (fun n=> by simp [U,hp,Work.G07.at_zero_increment]) hA hg (by omega))
+YM/UVExtension/Yard/Coat.lean	60	    let H := show Concert.Tap p G _ _ from k; change H.read (f j i)=0; rw [he j i hi]; unfold Concert.Tap.read; rw [show leftDerivs (0 : Config G n→ℝ) H.poll H.view=_ from Work.G07.left_const 0 _ _]; split<;>rfl
+YM/UVNext/PRICED_KERNELS/Costed.lean	25	open Filter Set Function Lattice RG RG.Supply Wilson Precision Exterior Gauge Work.G07
+YM/UVNext/PRICED_KERNELS/MaskE.lean	36	open Filter Set Function Lattice RG RG.Supply Wilson Precision Exterior Gauge Work.G07
+YM/UVNext/PRICED_KERNELS/Shield.lean	23	open Filter Set Function Lattice RG RG.Supply Wilson Precision Exterior Gauge Work.G07
+YM/Ward/Ket.lean	80	  apply builds f h (√C) (ρ/2) (by positivity) (by positivity) _ x
+YM/Ward/Rate.lean	93	theorem builds (h : ContDiff ℝ ∞ f) (C ρ : ℝ) (hC : 0<C) (hr : 0<ρ)
+YM/Work/C15.lean	122	  refine ⟨hY,i.builds,i.leaned,fun n v x y hy => ?_⟩
+YM/Work/C15.lean	130	  rw [← i.builds n v _ (etched hy) f]
+YM/Work/G07.lean	2	import YM.Work.G07.Stencil
+YM/Work/G07.lean	6	# t^slot for G07
+YM/Work/G07.lean	17	namespace YM.Work.G07
+YM/Work/G07.lean	79	theorem answer : YM.Bid.G07 := by
+YM/Work/G07.lean	104	end YM.Work.G07
+YM/Work/G07/Calculus.lean	6	# Ordered derivatives for the proof of G07
+YM/Work/G07/Calculus.lean	18	namespace YM.Work.G07
+YM/Work/G07/Calculus.lean	219	end YM.Work.G07
+YM/Work/G07/Stencil.lean	3	import YM.Work.G07.Calculus
+YM/Work/G07/Stencil.lean	16	namespace YM.Work.G07
+YM/Work/G07/Stencil.lean	201	end YM.Work.G07

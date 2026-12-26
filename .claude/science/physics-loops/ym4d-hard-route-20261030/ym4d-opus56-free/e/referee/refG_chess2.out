@@ -1,0 +1,121 @@
+  0 kind 0 t=0.40 logZ=0.00106797 printed=0.00003073 VIOLATED corrected=0.00118527
+  1 kind 1 t=0.95 logZ=0.42821836 printed=0.26764757 VIOLATED corrected=0.93550196
+  2 kind 2 t=0.95 logZ=0.57734552 printed=0.42271973 VIOLATED corrected=1.14904928
+  3 kind 3 t=0.60 logZ=0.17363761 printed=0.19447751 corrected=0.32720635
+  4 kind 4 t=0.20 logZ=0.00000000 printed=0.00006625 corrected=0.00009037
+  5 kind 5 t=0.95 logZ=0.48873302 printed=3.22519114 corrected=2.38393837
+  6 kind 0 t=0.40 logZ=0.00236338 printed=0.00007771 VIOLATED corrected=0.00262870
+  7 kind 1 t=0.95 logZ=0.76922107 printed=0.38575031 VIOLATED corrected=1.64340453
+  8 kind 2 t=0.20 logZ=0.00005610 printed=0.00000028 VIOLATED corrected=0.00005991
+  9 kind 3 t=0.95 logZ=2.51848171 printed=3.64551500 corrected=5.16483457
+ 10 kind 4 t=0.60 logZ=0.00000000 printed=0.05993704 corrected=0.24300222
+ 11 kind 5 t=0.60 logZ=0.01002725 printed=0.13685003 corrected=0.06011510
+ 12 kind 0 t=0.40 logZ=0.00144269 printed=0.00004922 VIOLATED corrected=0.00158577
+ 13 kind 1 t=0.20 logZ=0.00003757 printed=0.00000017 VIOLATED corrected=0.00003980
+ 14 kind 2 t=0.20 logZ=0.00004338 printed=0.00000016 VIOLATED corrected=0.00004458
+ 15 kind 3 t=0.60 logZ=0.18033167 printed=0.19698617 corrected=0.33429410
+ 16 kind 4 t=0.40 logZ=0.00000000 printed=0.01919528 corrected=0.01806663
+ 17 kind 5 t=0.80 logZ=0.12594319 printed=0.57097831 corrected=0.79518241
+ 18 kind 0 t=0.80 logZ=0.10276481 printed=0.02648361 VIOLATED corrected=0.25967770
+ 19 kind 1 t=0.60 logZ=0.02750002 printed=0.00313280 VIOLATED corrected=0.04147991
+ 20 kind 2 t=0.95 logZ=1.25835216 printed=1.30992283 corrected=2.60195048
+ 21 kind 3 t=0.80 logZ=0.21868274 printed=0.07796974 VIOLATED corrected=0.57992006
+ 22 kind 4 t=0.80 logZ=0.00000000 printed=1.89794333 corrected=2.62748527
+ 23 kind 5 t=0.80 logZ=0.12594319 printed=0.82188747 corrected=0.50094783
+ 24 kind 0 t=0.60 logZ=0.01738867 printed=0.00247634 VIOLATED corrected=0.03236830
+ 25 kind 1 t=0.40 logZ=0.00715102 printed=0.00150465 VIOLATED corrected=0.00838744
+ 26 kind 2 t=0.40 logZ=0.00188331 printed=0.00007916 VIOLATED corrected=0.00208510
+ 27 kind 3 t=0.80 logZ=0.98447330 printed=2.51838432 corrected=2.89943885
+ 28 kind 4 t=0.40 logZ=0.00408763 printed=0.01482553 corrected=0.02263267
+ 29 kind 5 t=0.20 logZ=0.00000051 printed=0.00006585 corrected=0.00004173
+ 30 kind 0 t=0.60 logZ=0.02182604 printed=0.00270710 VIOLATED corrected=0.03986124
+ 31 kind 1 t=0.60 logZ=0.05408296 printed=0.00709780 VIOLATED corrected=0.09244448
+ 32 kind 2 t=0.95 logZ=1.45371055 printed=1.07691097 VIOLATED corrected=2.72745381
+ 33 kind 3 t=0.20 logZ=0.00029488 printed=0.00023739 VIOLATED corrected=0.00034213
+ 34 kind 4 t=0.40 logZ=0.00000000 printed=0.00554825 corrected=0.00890904
+ 35 kind 5 t=0.40 logZ=0.00026211 printed=0.00977238 corrected=0.00194729
+ 36 kind 0 t=0.60 logZ=0.04096147 printed=0.00564354 VIOLATED corrected=0.07700053
+ 37 kind 1 t=0.40 logZ=0.00283510 printed=0.00010454 VIOLATED corrected=0.00314602
+ 38 kind 2 t=0.80 logZ=0.18056045 printed=0.05628137 VIOLATED corrected=0.47246558
+ 39 kind 3 t=0.20 logZ=0.00017248 printed=0.00004719 VIOLATED corrected=0.00018020
+ 40 kind 4 t=0.20 logZ=0.00012800 printed=0.00032404 corrected=0.00028385
+ 41 kind 5 t=0.40 logZ=0.00026211 printed=0.00045121 corrected=0.00044762
+ 42 kind 0 t=0.60 logZ=0.03901033 printed=0.00395287 VIOLATED corrected=0.06321836
+ 43 kind 1 t=0.60 logZ=0.01609166 printed=0.00191456 VIOLATED corrected=0.02489830
+ 44 kind 2 t=0.95 logZ=0.31271858 printed=0.16612936 VIOLATED corrected=0.59089772
+ 45 kind 3 t=0.40 logZ=0.01088165 printed=0.00349971 VIOLATED corrected=0.01212887
+ 46 kind 4 t=0.60 logZ=0.00000000 printed=0.24228376 corrected=0.25604760
+ 47 kind 5 t=0.95 logZ=0.48873302 printed=1.84361258 corrected=1.53559155
+ 48 kind 0 t=0.60 logZ=0.02351447 printed=0.00273474 VIOLATED corrected=0.04201889
+ 49 kind 1 t=0.40 logZ=0.00409405 printed=0.00120180 VIOLATED corrected=0.00467646
+ 50 kind 2 t=0.95 logZ=1.65849645 printed=1.68821390 corrected=3.43135157
+ 51 kind 3 t=0.20 logZ=0.00003474 printed=0.00000015 VIOLATED corrected=0.00003608
+ 52 kind 4 t=0.60 logZ=0.00000000 printed=0.34637992 corrected=0.25030465
+ 53 kind 5 t=0.40 logZ=0.00026211 printed=0.00068380 corrected=0.00234175
+ 54 kind 0 t=0.95 logZ=0.29969804 printed=0.14251154 VIOLATED corrected=0.56627198
+ 55 kind 1 t=0.60 logZ=0.05537496 printed=0.00690936 VIOLATED corrected=0.09006735
+ 56 kind 2 t=0.60 logZ=0.11444153 printed=0.04114181 VIOLATED corrected=0.18600443
+ 57 kind 3 t=0.80 logZ=0.10253883 printed=0.03246706 VIOLATED corrected=0.26536145
+ 58 kind 4 t=0.95 logZ=0.00000000 printed=4.56846056 corrected=3.93497393
+ 59 kind 5 t=0.60 logZ=0.01002725 printed=0.13261691 corrected=0.04523713
+ 60 kind 0 t=0.40 logZ=0.00282584 printed=0.00008448 VIOLATED corrected=0.00305703
+ 61 kind 1 t=0.40 logZ=0.00570772 printed=0.00340863 VIOLATED corrected=0.00662193
+ 62 kind 2 t=0.40 logZ=0.00539219 printed=0.00018128 VIOLATED corrected=0.00594626
+ 63 kind 3 t=0.60 logZ=0.17146757 printed=0.13061984 VIOLATED corrected=0.29939475
+ 64 kind 4 t=0.20 logZ=0.00000000 printed=0.00006585 corrected=0.00013819
+ 65 kind 5 t=0.60 logZ=0.01002725 printed=0.03141782 corrected=0.08530354
+ 66 kind 0 t=0.40 logZ=0.00310816 printed=0.00009471 VIOLATED corrected=0.00334685
+ 67 kind 1 t=0.95 logZ=0.48988023 printed=0.22443025 VIOLATED corrected=1.00069357
+ 68 kind 2 t=0.80 logZ=0.09202298 printed=0.02056924 VIOLATED corrected=0.23335557
+ 69 kind 3 t=0.20 logZ=0.00017423 printed=0.00002972 VIOLATED corrected=0.00018809
+ 70 kind 4 t=0.60 logZ=0.00000000 printed=0.54877963 corrected=0.36805369
+ 71 kind 5 t=0.60 logZ=0.01002725 printed=0.03074903 corrected=0.09294037
+ 72 kind 0 t=0.95 logZ=0.51068359 printed=0.36798267 VIOLATED corrected=1.05273760
+ 73 kind 1 t=0.40 logZ=0.00611825 printed=0.00021337 VIOLATED corrected=0.00678449
+ 74 kind 2 t=0.60 logZ=0.11577692 printed=0.10634462 VIOLATED corrected=0.19657800
+ 75 kind 3 t=0.20 logZ=0.00027577 printed=0.00012784 VIOLATED corrected=0.00030558
+ 76 kind 4 t=0.20 logZ=0.00000000 printed=0.00000166 corrected=0.00014634
+ 77 kind 5 t=0.95 logZ=0.48873302 printed=1.99671988 corrected=1.76570411
+ 78 kind 0 t=0.60 logZ=0.03472666 printed=0.00438922 VIOLATED corrected=0.05758512
+ 79 kind 1 t=0.80 logZ=0.38316304 printed=0.14472557 VIOLATED corrected=0.96394983
+ 80 kind 2 t=0.60 logZ=0.08369369 printed=0.01139071 VIOLATED corrected=0.15342304
+ 81 kind 3 t=0.60 logZ=0.15928034 printed=0.15921831 VIOLATED corrected=0.31276238
+ 82 kind 4 t=0.40 logZ=0.00000000 printed=0.01449121 corrected=0.00723493
+ 83 kind 5 t=0.20 logZ=0.00000051 printed=0.00000166 corrected=0.00010615
+ 84 kind 0 t=0.20 logZ=0.00005127 printed=0.00000026 VIOLATED corrected=0.00005403
+ 85 kind 1 t=0.95 logZ=0.75945276 printed=1.00018460 corrected=1.64806915
+ 86 kind 2 t=0.95 logZ=0.55530814 printed=0.36103379 VIOLATED corrected=1.10335350
+ 87 kind 3 t=0.40 logZ=0.00469690 printed=0.00017999 VIOLATED corrected=0.00522656
+ 88 kind 4 t=0.80 logZ=0.00000000 printed=1.61188367 corrected=1.75110873
+ 89 kind 5 t=0.40 logZ=0.00026211 printed=0.00071292 corrected=0.00126198
+ 90 kind 0 t=0.95 logZ=0.50721863 printed=0.30479326 VIOLATED corrected=1.06116951
+ 91 kind 1 t=0.80 logZ=0.08135256 printed=0.02338016 VIOLATED corrected=0.21513537
+ 92 kind 2 t=0.60 logZ=0.05349536 printed=0.00600486 VIOLATED corrected=0.08480017
+ 93 kind 3 t=0.20 logZ=0.00027498 printed=0.00016699 VIOLATED corrected=0.00029740
+ 94 kind 4 t=0.20 logZ=0.00000000 printed=0.00006614 corrected=0.00007417
+ 95 kind 5 t=0.60 logZ=0.01002725 printed=0.02406419 corrected=0.02055534
+ 96 kind 0 t=0.60 logZ=0.01292295 printed=0.00119350 VIOLATED corrected=0.01878412
+ 97 kind 1 t=0.20 logZ=0.00002839 printed=0.00000014 VIOLATED corrected=0.00002984
+ 98 kind 2 t=0.95 logZ=1.79935235 printed=2.83238931 corrected=3.89470416
+ 99 kind 3 t=0.60 logZ=0.19966362 printed=0.23427518 corrected=0.34961076
+100 kind 4 t=0.60 logZ=0.00000000 printed=0.15311524 corrected=0.22244259
+101 kind 5 t=0.40 logZ=0.00026211 printed=0.00545370 corrected=0.00434301
+102 kind 0 t=0.20 logZ=0.00003044 printed=0.00000014 VIOLATED corrected=0.00003157
+103 kind 1 t=0.60 logZ=0.05293025 printed=0.04388359 VIOLATED corrected=0.08342290
+104 kind 2 t=0.20 logZ=0.00011441 printed=0.00002388 VIOLATED corrected=0.00011878
+105 kind 3 t=0.40 logZ=0.00830548 printed=0.00103749 VIOLATED corrected=0.00949863
+106 kind 4 t=0.80 logZ=0.23281186 printed=2.29887916 corrected=2.42903134
+107 kind 5 t=0.60 logZ=0.01002725 printed=0.02005451 corrected=0.06251563
+108 kind 0 t=0.80 logZ=0.10423622 printed=0.03050502 VIOLATED corrected=0.26632447
+109 kind 1 t=0.95 logZ=0.73054809 printed=0.82315865 corrected=1.57681150
+110 kind 2 t=0.80 logZ=0.28163459 printed=0.10533416 VIOLATED corrected=0.72325034
+111 kind 3 t=0.80 logZ=0.99398496 printed=2.03022933 corrected=2.74299719
+112 kind 4 t=0.60 logZ=0.04560032 printed=0.26278210 corrected=0.45727187
+113 kind 5 t=0.60 logZ=0.01002725 printed=0.14019245 corrected=0.07761123
+114 kind 0 t=0.80 logZ=0.27717304 printed=0.14478294 VIOLATED corrected=0.67861845
+115 kind 1 t=0.80 logZ=0.46345303 printed=0.23324245 VIOLATED corrected=1.13676981
+116 kind 2 t=0.95 logZ=0.82147011 printed=0.47484064 VIOLATED corrected=1.80280273
+117 kind 3 t=0.60 logZ=0.14059948 printed=0.16669729 corrected=0.25695593
+118 kind 4 t=0.95 logZ=0.00000000 printed=4.78567523 corrected=4.88157633
+119 kind 5 t=0.95 logZ=0.48873302 printed=1.67889514 corrected=1.45658698
+trials 120: printed (1965) violated 68 times, corrected version 0 times; smallest margins -3.835e-01 1.135e-06; smallest ratio corrected/logZ 1.0278

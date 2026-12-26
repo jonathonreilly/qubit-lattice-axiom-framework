@@ -1,0 +1,19 @@
+Hats.lean:7:32: error: Application type mismatch: The argument
+  List.range (2 * r + 3)
+has type
+  List Nat
+but is expected to have type
+  List Int
+in the application
+  List.map (fun i => i - ↑(r + 1)) (List.range (2 * r + 3))
+Hats.lean:14:57: error: Tactic `decide` failed to reduce
+  @decide ((good 2 && good 4 && good 6) = true) (instDecidableEqBool (good 2 && good 4 && good 6) true)
+to `true` or `false`.
+
+Reduction got stuck at
+  match (4 * sum3 2 fun x y z => psi 2 x y z ^ 2) - ↑(2 ^ 5) with
+  | Int.ofNat m => isTrue ⋯
+  | Int.negSucc i => isFalse ⋯
+'Hats.hats' depends on axioms: [sorryAx]
+'Hats.filling' depends on axioms: [propext]
+'Hats.balance' depends on axioms: [propext]

@@ -1,0 +1,5 @@
+Free 71%; load 1.24 1.47 1.56
+38474952ebfb4853c734ee496a9a0c00decc4e42ad017114abfcdc3b7a3912ee  ConeArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.coneRadius' does not depend on any axioms
+'R2456.coneArea' does not depend on any axioms

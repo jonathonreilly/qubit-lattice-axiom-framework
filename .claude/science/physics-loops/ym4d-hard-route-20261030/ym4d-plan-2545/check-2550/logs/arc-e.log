@@ -1,0 +1,12 @@
+  torus 4^3x8 plaquette 0.59097
+  e beta=  2.3 Ls=4 m=4: mean q=0.5964  reserve min=0.7300 mean=0.7913 (bound 0.1667)  mean|ImP|=0.712
+    Var F_v/(beta|v|^2): uniform 0.414(0.012) wave 0.414(0.011) random 0.365(0.010) gauge 0.585(0.018) signs 0.416(0.013)
+  torus 4^3x8 plaquette 0.79978
+  e beta=  4.0 Ls=4 m=4: mean q=0.7993  reserve min=0.5384 mean=0.5791 (bound 0.1667)  mean|ImP|=0.545
+    Var F_v/(beta|v|^2): uniform 0.380(0.011) wave 0.404(0.012) random 0.414(0.014) gauge 0.779(0.028) signs 0.375(0.015)
+  torus 4^3x8 plaquette 0.90656
+  e beta=  8.0 Ls=4 m=4: mean q=0.9040  reserve min=0.4522 mean=0.4903 (bound 0.1667)  mean|ImP|=0.392
+    Var F_v/(beta|v|^2): uniform 0.426(0.016) wave 0.441(0.014) random 0.416(0.010) gauge 0.985(0.034) signs 0.409(0.014)
+  torus 4^3x8 plaquette 0.95314
+  e beta= 16.0 Ls=4 m=4: mean q=0.9528  reserve min=0.4239 mean=0.4504 (bound 0.1667)  mean|ImP|=0.279
+    Var F_v/(beta|v|^2): uniform 0.423(0.012) wave 0.411(0.013) random 0.419(0.015) gauge 0.960(0.040) signs 0.354(0.012)

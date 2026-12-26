@@ -1,0 +1,26 @@
+Source checksums (SHA-256)
+c8f36d4ed45392df65619701db0046872a0a0777de7dd03cc784bc273b1f8c5d  ../.claude/science/physics-loops/ym4d-hard-route-20261030/library/next-plan-2545-astra63.md
+1c843c25b4ca2f578c37f5d4fe6a8d750eee63820098d29214c9aaffa88e83f1  ../.claude/science/physics-loops/ym4d-hard-route-20261030/library/next-plan-2545-astra63-check.md
+dfddc6647870c23f8060145b61ee1c6b59bf949ad0632391c2ec8ae41e6711b0  ../.claude/science/physics-loops/ym4d-hard-route-20261030/library/plan-2524-D-astra63.md
+ff6033771621ae025c1e65ac1be49356982fbfadc587d89cc40d261664ce930c  ../BRIEF.txt
+Local sources and successful logs (SHA-256)
+86fe7fed9a7d471fe4cadb4a1c9404bab379e89807afdf178a34149b6506d719  Joint.lean
+143440aa8214db32a86e8f25f892ca30155f70f09dd4828f5db836e0b205f720  Bounds.lean
+c8c8ae83969872ef40db6444c7ad4465fe4d7fcdcc9292c3995baee51240af4c  Margin.lean
+4a5336c1a613d3f7f8e8adcda995b2e982ad6587a90122bd594ce2326c5e6bee  guard.sh
+ca39b1065afbfc85254804c97b8ec329aba040fd527e5b2733d378c489c5a775  lean-02.log
+3058fc26a45911e6fcce7ab8e59b0467dcb619b698afe936d57a5d7391b16c1b  lean-04.log
+235c1fa00a491337aac3a7b72c4125216dc3b67ef45791da340f848b8406a99e  lean-06.log
+Joint.lean 3 theorem/print pairs
+Positive process control ok
+lsof lean status 1
+Free percent 67
+Bounds.lean 8 theorem/print pairs
+Positive process control ok
+lsof lean status 1
+Free percent 68
+Margin.lean 2 theorem/print pairs
+Positive process control ok
+lsof lean status 1
+Free percent 68
+Successful logs and result line present

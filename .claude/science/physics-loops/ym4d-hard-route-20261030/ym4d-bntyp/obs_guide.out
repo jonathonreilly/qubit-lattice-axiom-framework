@@ -1,0 +1,6 @@
+t=2	N=884	r1=0.989457	gap=0.0105425	eps_sup=1.1894	x_at=0.00999822	eps_stat=0.677271	R0_a2=3.28247	eps_supform=2.10078	G3_worst_ratio=1	pred_gap=0.0096559
+t=3	N=947	r1=0.999314	gap=0.000686482	eps_sup=0.997447	x_at=0	eps_stat=0.643172	R0_a2=5.02042	eps_supform=3.21307	G3_worst_ratio=1	pred_gap=0.000670925
+t=5	N=1048	r1=0.999997	gap=3.24364e-06	eps_sup=0.730192	x_at=0.010002	eps_stat=0.640023	R0_a2=10.1177	eps_supform=6.47534	G3_worst_ratio=1	pred_gap=3.23919e-06
+t=8	N=1167	r1=1	gap=1.08665e-09	eps_sup=0.647332	x_at=0	eps_stat=0.64	R0_a2=23.887	eps_supform=15.2877	G3_worst_ratio=1	pred_gap=1.08663e-09
+t=10	N=1233	r1=1	gap=5.24625e-12	eps_sup=0.641231	x_at=0	eps_stat=0.64	R0_a2=39.6495	eps_supform=25.3757	G3_worst_ratio=1	pred_gap=5.24619e-12
+nice python3 obs_guide.py  0.66s user 0.12s system 99% cpu 0.781 total

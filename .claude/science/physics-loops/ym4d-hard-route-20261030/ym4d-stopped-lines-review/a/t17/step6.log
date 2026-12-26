@@ -1,0 +1,9 @@
+spectra tested 160  largest constant needed -4.46
+C=-4.46 span=6 t=1.63e+03 logK=0.68 J=2 log y=0.68
+C=-4.66 span=2 t=1.55e-01 logK=0.02 J=1 log y=0.02
+C=-4.80 span=6 t=5.25e+01 logK=2.15 J=4 log y=1.30
+C=-4.90 span=6 t=6.00e+00 logK=1.05 J=3 log y=-0.62
+C=-4.92 span=12 t=1.30e+05 logK=4.51 J=5 log y=4.51
+C=-4.95 span=6 t=7.36e+01 logK=2.23 J=4 log y=-1.97
+largest logK 27.1, smallest log y -4.9
+python3 -I work/t17/step6.py  54.79s user 0.09s system 99% cpu 54.899 total

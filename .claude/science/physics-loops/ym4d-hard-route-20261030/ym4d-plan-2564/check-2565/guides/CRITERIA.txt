@@ -1,0 +1,45 @@
+Pre-set criteria (written before any run). All runs are guides, never proof steps.
+
+G-A  Random block-tridiagonal positive forms Q on rows, random row-wise measurement B.
+     Test of PLAN (10)-(14): with K = best constant in the second line of S (computed as a generalized eigenvalue),
+     g = smallest eigenvalue of sum_{i in J} P_i on V_I(J), check  1/g <= K + (1+eps)(1+sqrt(2K))^2,
+     and with g_min = min over translates, circle bottom >= [g-(1-c)]/[c+g(1-c)/4] whenever g > 1-c.
+     FAIL if any instance violates either inequality by more than 1e-8 relative.
+     Massless scalar chain: g must equal 1-cos(pi/(m+1)) to 1e-9.
+
+G-B  Conditional mean of a row shift, exact enumeration for the group S3, 2 spatial sites, T = 3 rows.
+     FAIL if E[tau F | h] != E[F | h] exactly (rational arithmetic) for a gauge-invariant F and some h.
+     A non-invariant F must show a difference for some h (otherwise the test has no power).
+
+G-C  Reduced neck model (criterion rewritten before any run). Cell complex: z-circle (T rows) times a radial coordinate k = 0..R-1,
+     closed at BOTH ends by one pole vertex each (suspension of a circle, so H^1 = 0 and the form dz is not harmonic).
+     Radial weight D_k: 1 at both ends, eps in the middle (the neck). Poles have weight W*T.
+     Q(u) = ||du||^2 + ||delta u||^2 on one-forms; row j holds the radial edges at j and the z-edges (j,j+1).
+     PREDICTION of the adverse argument (section I): as eps -> 0 the bottom of A = sum_i P_i on the circle tends to 0 like eps,
+     and the patch value g_m tends to a limit that is at most 1-cos(pi/(m+1)).
+     The argument FAILS in the model if the circle bottom stays bounded below, or if g_m keeps a fixed margin above 1-cos(pi/(m+1)).
+     Control: eps = 1 (no neck): the circle bottom must be clearly positive.
+     Also checked: the exact identity R_circle(dv) = Var(v) and the necessary condition (N) of section I.
+
+G-D  (added after G-C, written before any run of gd.py) Reduced neck with the SU(2) small-instanton power. Coordinates z (circle of length P = n r)
+     and size s in [a, 1/2] in units r = 1, weight D(s) = C s^(7/3), int D ds = 1 per unit z, ratio |ds|^2/|dz|^2 = 3/8.
+     The small end is closed by ONE pole vertex (vacuum, weight P). The large end is free. Common factor a^2 dropped (A does not see it).
+     v_full = harmonic from 0 at the pole to 1 at s >= 1/4.  v_cut = 0 for s <= s_c = 0.05, harmonic between s_c and 1/4.
+     J = 1/int ds/D over the range where v moves (computed on the grid).
+     ANALYTIC CLAIM under test (section I, bound (I.4)):  sum_i R_i(dv) <= (2/3)(3/8) r^2 P J  (discrete window sum used for r^3).
+     PASS needs all of:  (1) bottom of A on the circle falls as a -> 0, with exponent within 0.15 of 4/3 for the last two a;
+       (2) sum_i R_i(dv) <= 1.10 times the analytic bound for v_full at every a and for v_cut at every a < s_c;
+       (3) patch value g_3/(1-cos(pi/4)) within 5 percent of 1 at the smallest a.
+     The argument FAILS in this model if the bottom of A stays bounded below or if (2) is broken.
+
+G-E  (written before any run of ge.py) The lattice-scale end of the neck. If instantons created at neighbouring times could only be joined through
+     configurations of very large action, the coefficient f(z) of f(z) d psi would not be stiff in z, the windows would capture the mode, and
+     the adverse argument of section I would FAIL. Power count with a = exp(-beta/kappa), kappa = 11/(3 pi^2): the joining family must have
+     Wilson action below s* beta, s* = (6 + 8/3)/kappa = 23.33 (section I). A smooth instanton has 2 pi^2 = 19.74.
+     Test family: BPST instanton in regular gauge, exact link integrals, centre at spatial offset (1/2,1/2,1/2) and ANY time offset z,
+     size s from 3.5 a down to 0.05 a, box 20^4, action sum_p (1 - ReTr U_p / 2) in units of beta.
+     PASS needs: (1) action -> 0 as s -> 0 for every z (the family ends in the vacuum), (2) maximum over the family <= 19.74 + 0.10,
+       (3) large sizes approach 2 pi^2 (1 - (a/s)^2/5) within 1 percent (control of the code; box tail at the largest s allowed for).
+     FAIL of the adverse argument at this point if the maximum is >= 23.33.
+     Note: first run (ge_bug.py, ge_bug.log) failed criterion (3), the control of the code: wrong sign of the link phase relative to the
+     plaquette ordering. Only that sign was changed. Criteria unchanged.

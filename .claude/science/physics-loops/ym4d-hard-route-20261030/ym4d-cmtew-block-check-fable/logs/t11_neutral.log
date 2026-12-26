@@ -1,0 +1,6 @@
+L 4 T0' = 2.40236083  T1' = 4.31064209  J_par(formula) = -0.24676370   J_perp,length = 4w/9 v_Q = 0.01420124
+L 8 T0' = 2.40560713  T1' = 4.31985985  J_par(formula) = -0.24676371   J_perp,length = 4w/9 v_Q = 0.01417238
+L 12 T0' = 2.40562574  T1' = 4.31987265  J_par(formula) = -0.24676371   J_perp,length = 4w/9 v_Q = 0.01417222
+L 16 T0' = 2.40562597  T1' = 4.31987273  J_par(formula) = -0.24676371   J_perp,length = 4w/9 v_Q = 0.01417221
+certified boxes: T0' in [2.267434, 2.561236], T1' in [3.256916, 5.553303]
+certified J_par in [-0.246864, -0.246671]; direct finite-p value -0.246744

@@ -1,0 +1,7 @@
+Free 60%; load 2.80 2.59 2.51
+b4dba20aaf94aa2b9ec2b3cdf628c6ef058b9b738a0e85d0113aac3f4896a0a5  PlanarPrice.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.PlanarPrice.aggregate' does not depend on any axioms
+'R2456.PlanarPrice.startPrice' does not depend on any axioms
+'R2456.PlanarPrice.ordinary' does not depend on any axioms
+'R2456.PlanarPrice.rowHeat' does not depend on any axioms

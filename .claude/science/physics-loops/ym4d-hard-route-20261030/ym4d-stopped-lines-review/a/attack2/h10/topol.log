@@ -1,0 +1,13 @@
+LANGEVIN step 0.004 (times below are in steps) L=6 beta=2.3 sweeps=160000 meas every 40, cool 20, <plaq>=0.58842
+  Q     mean -0.02650 var 4.08298e-01  tau_int 107.1 (12.9) sweeps, window 14, n/(2tau) 747
+  Q^2   mean +0.40900 var 5.77719e-01  tau_int 85.4 (9.2) sweeps, window 11, n/(2tau) 936
+  E_s   mean +0.00886 var 6.93723e-06  tau_int 424.0 (99.0) sweeps, window 54, n/(2tau) 189
+LANGEVIN step 0.002 (times below are in steps) L=6 beta=2.3 sweeps=200000 meas every 80, cool 20, <plaq>=0.59604
+  Q     mean +0.00360 var 3.34787e-01  tau_int 244.8 (39.8) sweeps, window 16, n/(2tau) 408
+  Q^2   mean +0.33480 var 4.38709e-01  tau_int 247.9 (40.3) sweeps, window 16, n/(2tau) 403
+  E_s   mean +0.00794 var 6.38829e-06  tau_int 1099.6 (366.7) sweeps, window 69, n/(2tau) 91
+LANGEVIN step 0.003 (times below are in steps) L=8 beta=2.4 sweeps=200000 meas every 100, cool 20, <plaq>=0.62000
+  Q     mean -0.11450 var 7.40390e-01  tau_int 663.1 (174.2) sweeps, window 34, n/(2tau) 151
+  Q^2   mean +0.75350 var 1.37374e+00  tau_int 377.9 (74.6) sweeps, window 19, n/(2tau) 265
+  E_s   mean +0.00456 var 1.13176e-06  tau_int 1628.8 (661.6) sweeps, window 82, n/(2tau) 61
+bash topol.sh  334.71s user 0.66s system 99% cpu 5:35.95 total

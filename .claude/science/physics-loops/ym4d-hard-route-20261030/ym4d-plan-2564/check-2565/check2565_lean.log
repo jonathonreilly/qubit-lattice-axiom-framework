@@ -1,0 +1,6 @@
+'Check2565.m4_empty' does not depend on any axioms
+'Check2565.m5_feasible' does not depend on any axioms
+'Check2565.pointwise_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2565.lift_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2565.loose_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2565.power_count' does not depend on any axioms

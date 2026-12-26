@@ -1,0 +1,19 @@
+== A_spatial | System-wide memory free percentage: 67%
+'Check2544.weightedAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.averageOperators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.uniformReading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.riccatiBarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.orbitGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.contactValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.interpolationSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.oneStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.threeDoublings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.uvTestFails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.criticalWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.thinRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 0.68
+user 0.57
+sys 0.10
+exit 0

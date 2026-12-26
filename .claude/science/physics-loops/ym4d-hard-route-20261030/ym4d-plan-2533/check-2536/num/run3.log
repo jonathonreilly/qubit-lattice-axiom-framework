@@ -1,0 +1,16 @@
+E1
+  atom 0 log m=-20.0 log c=40.0 peak log Y~80.1 log T=24.4
+  atom 1 log m=-30.0 log c=-37.6 peak log Y~22.3 log T=33.1
+  atom 2 log m=-45.0 log c=-42.3 peak log Y~47.7 log T=48.9
+  atom 3 log m=-67.5 log c=-60.5 peak log Y~74.5 log T=71.8
+  atom 4 log m=-101.2 log c=-84.7 peak log Y~117.7 log T=106.0
+  atom 5 log m=-151.9 log c=-120.3 peak log Y~183.5 log T=157.1
+  atom 6 log m=-227.8 log c=-172.7 peak log Y~282.9 log T=233.5
+  per gap: min log Y, max d: [('3.44', '55.5'), ('4.97', '22.9'), ('3.97', '37.8'), ('3.55', '52.2'), ('3.12', '75.2'), ('2.89', '109.7')]
+E2
+  worst waiting time (doublings) from [d*+1,d*+3] to >=d*+4: 20  number of doublings covered: 1359.0
+  level 16 largest gap between readings above it: 40.8 doublings
+  level 32 largest gap between readings above it: 168.1 doublings
+  level 48 largest gap between readings above it: 674.4 doublings
+  log Y start 2.0, end 975.1  min over second half 498.0
+  first dyadic entry d>d*: (2.0625, 7.02)

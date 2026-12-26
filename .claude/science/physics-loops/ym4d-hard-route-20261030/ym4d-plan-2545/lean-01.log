@@ -1,0 +1,8 @@
+'Price.incidence' does not depend on any axioms
+'Price.diagAtEquator' does not depend on any axioms
+'Price.signTest' does not depend on any axioms
+'Price.productBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price.twoDirections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price.scaleFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price.splitPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price.squareSlack' depends on axioms: [propext, Classical.choice, Quot.sound]

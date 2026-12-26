@@ -1,0 +1,3 @@
+'atRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'chordMoments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'price6' depends on axioms: [propext, Classical.choice, Quot.sound]

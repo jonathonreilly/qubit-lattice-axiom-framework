@@ -1,0 +1,60 @@
+===  1924 gap-middle-arch-fable.md
+  L229: pling and the norm (1) of one block step of an action at y = 11/25. If the norm exceeds 1/64 there, the exit ball is too small for any chain and must be widened first. I did not run this.
+===  1926 gap-weak-kappa-astra62-check-opus.md
+  L71: e Lean kernel with its integer arithmetic. The axiom lists in the receipt (propext, Classical.choice, Quot.sound for `certificate`) come from `simp`. This is standard. I did not run Lean. I did not see the Lean log. I rely on the receipt for the kernel run, and the hashes tie that run to the files I read.
+  L89: - K104 ("The integer replay and the Lean kernel check did not run") and K128 ("RESULT: OPEN at 43 ... The rounded witness has no kernel certificate") predate the receipt. The receipt and my regeneration supersede both. K126 ("ARGUED ... Both orders should cross 43"
+===  1932 gap-term-repair-fable-check-astra62.md
+  L37: rems. The calls above use the implemented Stage 2–4 theorems. The Stage 0 placeholders provide type specifications only on this path. I read the sources on the laptop. I did not run Lean or a numerical job.
+===  1941 gap-crux-solve-astra62.md
+  L204: e of variables and a differential equation. The earlier integer certificate used in (11) can be rerun from `lean/strongedge` with `lean -j1 -M 4000 BigBlockEdge.lean`. I did not run a new Lean check.
+===  1947 gap-select-fable.md
+  L594: Failed or not attempted:
+  L599: - (BRIDGE) for U(1) on the torus: not attempted beyond a first look. The electric-flux route needs an upper
+===  1960 gap-wpar-class-astra62-check-opus.md
+  L148: - `Arithmetic.lean` (I did not run it; Lean is not on this machine; the lead reports rc 0 on the Mac mini). It states: the alias-class counts $2,5,2$; $P(c)=9,99,351$, the three residues and the constant $25/32$ (given mean $D=6$); $C
+===  1964 gap-core-field-astra62-check-opus.md
+  L30: - I did not run Lean. The receipt records the lead's Mac mini run (exit 0;
+===  1977 gap-purity-mark-astra62-check-opus.md
+  L112: n structure absent from T (x) S, or ExpClusters; "fails Q3" is a pre-filter verdict on the 3D-U(1) faithfulness clause, not a soundness obstruction, and the 5D clause is untested. (c) No: no band endpoint moves; (PUR-io) stays open.
+===  1978 gap-crux-exercise-agy.md
+  L459: - **R4 (`EXACT-STAR-DECIMATION`):** **SURVIVES TO PRE-REGISTERED TEST.** Not tried in `M1`–`M38` as a Dobrushin / effective-action step; cheap, exact, falsifiable in minutes.
+===  1979 gap-crux-ladder-agy.md
+  L258: | **`Row 1924` Kill Test (4) of `K1` & Exact $L_c = 2$ Fiber / RG Entry** | Open (`Row 1924` L229, L289); Round 1 `Work Item 3` (`Route B`) untested | **Diagnosed & Resolved (`Thm 1.2` & `Thm 1.3`):** Leading $\beta_{\mathrm{head}}^{(0)}(0.44) \in (567, 568)\times 10^{-6} \ll 0.21$ routes into Ball (1) ($r_* = 7/30$) or `(2)` ($\beta_{\mathrm{IR}
+  L259: | **Round 1 `Work Item 2` (`Route A`: Cell-Partition, Tree & Cover $W_1$-Dobrushin)** | Untested candidate for `Lemma 8.2c` at $\beta \ge 2$ | **Decisively Refuted (`Thm 2.1` & `Thm 2.2`):** At flat vacuum $(I, I)$, `Lemma 8.2c(1)` fails **non-perturbatively for all real $\beta \in [38, \infty)$
+===  1995 gap-bntyp-fable.md
+  L371: 1994, 1999 bound the scalar response for zero field, matchings and small forests; their integration-by-parts identities are link-local and may give entries of rho_theta: not tried here).
+===  2000 gap-bnfull-astra62-check-opus.md
+  L7: /check_constants.py` printed "Matched the stated rational comparisons in (15)-(19)." and exited 0. This is not a premise. I did each rational comparison by hand below. I did not run the Lean file; the lead replayed it.
+===  2001 gap-boxgap-guide-astra62.md
+  L23: holds with resolved errors. Mixed or unresolved results give UNDECIDED. An upper bound above threshold can only leave the route open. A finite scan cannot exclude larger untested boxes. No numerical result here carries proof weight.
+  L108: zero field, flat exterior and local test give the obstruction throughout 9–16. Row 1999 already excludes sides at most 8. Sides above 16, including its proposed side 64, remain untested. The data bear on the sufficient box condition. The full input (BN′) remains open. No computation here was checked by Lean or used as a proof step.
+===  2018 gap-crux-carbon3-check-b-astra62.md
+  L100: t` gives the hashes and comparisons. No floating-point result enters a verdict. I used the lead's supplied Lean replay and inspected the definitions of the predicates. I did not run a second Lean build. The trusted computational base for a closed check is the Lean 4.36.0 kernel with its built-in natural numbers, inductive data and definitional reduction. The link from a closed B
+===  2020 gap-obstructions-check-opus.md
+  L230: Lean replay was not run here (no Lean on the laptop); the lead reports it.
+  L471: arithmetic and hand counts. Lean replays not run here. Same model family
+===  2025 gap-obscheck-openai-b-opus.md
+  L5: openai-b/l1_doubling_exact.py` (exact Fractions, run output in `l1_doubling_exact.out`); `ym4d-obscheck-openai-b/L1Dyadic.lean` (Init only, `decide`, no `native_decide`; not run here, Lean is not on the laptop; the lead replays it on the Mac mini with `#print axioms`). No git command changed the repository.
+  L99:  kappa) fails at sides 9-16 at the flat exterior (corner test); the global heat-bath gap in pattern a reads below beta/sqrt 3 on tori 6, 8, 12; larger sides and tori are untested." |
+  L107: exactly from the data. It is not exact and not a proof; no Lean is relevant. An exact refutation of Box(m, kappa) would need an exact bound on a law of a 3D gauge box; I did not attempt one.
+===  2026 gap-obscheck-medium-astra62.md
+  L33: on giving Hilbert–Schmidt error ≤ 2/5. The weaker entry needs frequent indices on the specified sequence. No finite set of verified cutoffs entails either statement: all untested indices can fail consistently with the list as data. The side lower bound at K ≥ 70 fixes neither the onset nor a largest cutoff. Neither argument prohibits a theorem with a finite proof. See `librar
+  L35: Replace card 36,44 and the exclusive reading of F1754 with “individual cutoff evaluations need a proof that covers the untested cutoffs.” Card 36 also switches from frequent to every late cutoff. State which release entry a brief uses. F1757 permits symbolic bounds, induction and finite certificates with coverage. Direct Stag
+  L246: | G8 | HOLDS for a finite list; exclusive claim FAILS | Finite point evaluations leave infinitely many untested original cutoffs. All-late and frequent are distinct targets. | Card 36,44; F1754. | Quantifier argument. | Permit finite certificates with uniform coverage and direct clustering. |
+===  2029 gap-weak-reopen-fable.md
+  L30: Scope of this choice. It ranks three routes. It is not an obstruction to W6 or W13, and I did not test them.
+  L134: Not done. I did not prove (PCAE), (ENT-UP), (6a) of row 1830 or any signed step on the trajectory. I did not test W6 or W13. I did not re-prove Carbon's Theorems 3.2 and 3.4. I did not prove the regularity in beta used in A3. No Monte Carlo was run.
+===  2033 gap-direction-1201-fable.md
+  L18: - 14:38 UTC. `check_met.py` written and run: tests 2559, failures 0. `Direction1201.lean` written (not run here; no Lean on the laptop).
+===  2036 gap-citation-pass-opus.md
+  L18: | C2 | 36 | "No finite computation reaches it without a carry in K." | "Individual cutoff evaluations need a proof that covers the untested cutoffs; symbolic bounds, induction, finite certificates with uniform coverage and direct Stage 2 clustering are not excluded" | 2026 (G8); 1675 |
+===  2043 gap-crux-sketch-fable.md
+  L404: the theorems under it was never run) the seed holds exactly when (BDD-Delta)
+===  2048 gap-crux-skeleton-combined.md
+  L942: F says the cross-provider check under Theorem CR was never run; row 1017 records a
+===  2056 gap-flux-guide-astra62.md
+  L112: es. The 64 full-sum ladders each supplied 16 batches. Intervals are pointwise Monte Carlo error estimates. The procedure gives no simultaneous coverage guarantee for the untested pins or indices.
+===  2059 gap-skeleton-combined-check-astra62.md
+  L160: skeleton-check/FiniteChecks.lean`. With Lean 4.36.0 selected, run `lean ym4d-skeleton-check/FiniteChecks.lean` from the lane. It prints the axiom dependencies. This file was not run here. The hand arguments above establish the inequalities independently. No long numerical run or sample data was needed. [Replay file](../ym4d-skeleton-check/FiniteChecks.lean)
+===  2060 gap-engine-screen-astra62.md
+  L151: In II the difference term vanishes exactly. The temporal covariance is diagonal in time, so the untested time links do not enter the overlap. For a nonabelian simple group $c_H>0$, and (5) permits division for large $n$. In I the bound on $C_n$ preserves the leading logarithm. The table gives the coeffi

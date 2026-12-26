@@ -1,0 +1,5 @@
+'spin6' does not depend on any axioms
+'spin4' does not depend on any axioms
+'spin1' does not depend on any axioms
+'expBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'haarPrices' depends on axioms: [propext, Classical.choice, Quot.sound]

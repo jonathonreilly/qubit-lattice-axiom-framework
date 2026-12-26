@@ -1,0 +1,51 @@
+# notes of agent E (checker). Format: rows | status | detail
+2417/2420 | OK | (12) equivalent to SeedSA: check L171-191, L219. note L433 result.
+2418/2421/2424 | OK | Phi>=1 for beta>=exp(C n^2); n>=3 only.
+2431/2434 | OK | L236 "would change a constant in (T_D), not its kind" quote right; equivalence up to one doubling (check L153-163).
+2432/2433 | ERROR (reason misleading) | Table: "Bounded curl energy fails on the four-cell; no weaker input | Rightly stopped".
+   Source: note 2432 CLAIMED an obstruction (all-pin covariant-curl stiffness fails, K3 closing row 2325 C3). Check L26, L30, L68-72, L162: the obstruction's quantum half is FALSE
+   (every deterministic extension costs >= b on its own four-cell) so ratio (1.5) does not diverge; "No typical-field or gauge-intrinsic Hessian obligation is closed by it" (L162). 
+   So what failed is the counterexample, not the method; only the classical minimizer allowance is excluded. Need: did anybody later take up quantum covariant-curl bound? (search)
+   (2432/2433 follow-up search: no log row 2434-2590 mentions pinned-cell or covariant curl; the check L72: "This calculation leaves estimates for other pins or other classes of extensions open". Judgement: with fixed-frame extension the averaged curl is of order b (mass-like), so open statement is of doubtful use.)
+2435/2438/2439 (2446-2450) | OK | slab-check L208 Haar bound holds; L226 first unproved; M_E<=0.01096. fixed coupling.
+2437/2441 | MINOR ERROR | table end: "What is missing is the neutral half". Source: note L680, check L364: BOTH halves unproved. T56 (344) L6508-6513 floor c(rho,R)>0 not explicit (can be exp small in number of stopped links L6533), so does not give 2^-45, twist half still missing. Also "Nonzero momenta excluded" is too strong: only below box energy eta/2 (check L306: each moving slot weight at most e^{-eta/2} close to one).
+2203,2238,2239,2245/2260,2274,2279/2280,2289 | OK mostly | small: "Rows 2245, 2274 and 2279 were checked": 2274 is itself the 2nd check of 2245 (same model as 2260); no log row checks 2274; only cmtev-skeleton-check.md L51 (row 2359, Codex) uses it. very minor. 2239 closing line says first unproved = port to finite cubic tori (done later 2245) + flux.
+2247/2265 | OK | L125-126 quoted right; (H_C) spatial doubling comparision L139-150 left out but needs base (14) anyway. 
+2252/2263,2261,2295 | OK | (9) = cutoff-independent neutral gap on 4 fixed boxes, L139-190.
+2259,2262/2284,2282,2283,2286,2302 | MINOR ERROR on 2282 | verdict "Rightly parked: restatement". 2282 first unproved step (11) = bounded count of slow levels on one cube (weaker than the seed; L148-160 "even a single level approaching zero energy is allowed"). It was PROVED later: 2299/2300, checked 2306/2307 (row 2307 log text: "form (11) of row 2282 now stands on row 2299's data, checked across providers"). So 2282 is not a restatement; its input was supplied. What remains on its route: u_1^{D/2} <= 1/(12000 C) on four shapes (2282 L167-172), row 2307: "first-level suppression on all four shapes for (9) remains open". Same as neutral+flux gap large.
+   2259 note: Theorem GEN (generic calibration level) = filter only. OK.
+2309 | OK. 2299/2306,2300/2307,2319 | OK.
+2271/2287/2291 (+2284) | ERROR (reason wrong) | Table: "The within-bin loss is again a decay statement; absolute bounds miss ... | Rightly stopped".
+   Source: cmtei-neutralslice-opus.md L23-27 summary, (G1) L295-315, (G2) L327-333, RESULT L530: in free Maxwell WITH massless modes the within-bin loss W <1/(32*7689) at every cutoff; the massless failure is charged entirely to the finite coarse matrix V_pi. Checked by 2284 (cmtej-checkledgers.md L186-206, "PROVED ... Gaussian tail budget"). So W is a short-distance statement; decay is in V_pi.
+   Open step named: (8.1) W(B*)<=1/(32*7689) under the corrected (cell-resampled) law J_B* on cube D^3, D=r/a, beta=beta_K, inf many K (2271 L438-447; 2284 L~232 "first open Wilson estimate in B" + RESULT). Then V_pi(B*)<=1/(4*7689) (finite matrix at physical scale).
+   Tried only by 2287 with absolute plaquette bounds (tends to 1); 2287 N6-N8 names 3 alternatives: signed evaluation of (2); trace compression (3); coupling of sibling conditional laws sharing unresolved fine links. Not done later: grep "flowed|gradient flow" in later rows/notes: only 2300 (E1) ("No cutoff-uniform estimate of the slice measure conditioned on flowed coarse holonomies exists in the record", L279-280), 2307; none in B53/T56.
+   Value: acts at beta->inf, physical scale. But UV half only; the rest V_pi is the neutral seed on the coarse readings; needs conditional small-field control (Balaban type). Would not move the gap alone.
+   Table also lumps 2291 (volume doubling) - ok beta<=1/(96D^4).
+2301/2315/2321 | MINOR ERROR | Table: step of 2315 "was tried in 2321 and loses its whole norm (L539)". Source cmtem-twisted-pair.md L539: "PROVED ... a Wilson pair with surviving neutral norm and an absolute transfer-energy bound ... The two-state square loses its entire norm." Only the diagonal square loses norm; the pair (2) keeps >= e^{-26beta}/2 (L272-289). It fails because the price L_beta(D)=(e^{-26 beta} r_f^4)^D -> 0 at running coupling (L300-306, ~L486 "L_beta(D)<=e^{-26 beta D}->0"), so heavy odd weights are uncontrolled. 
+2080/2206/2214 | OK.
+2080 second half | OK (lines 102-185, (9) L217-222, consequence L224, stop L226; converse unknown L238). Follow-up 2106 (Shen aniso) killed at beta=1/2 only -> not cited in table; harmless.
+2199..2288 | OK. 2236 note itself names a Harris route (ARGUED, L227-238) for the fixed-width gap; useless for torus (Thm 4 L345-361).
+2325-2335 | OK. H4 (period-2k tail) is restatement of theta(2k): 2335 sec 5 two-sided.
+2330/2334,2336 | OK: L145.
+2338/2339 | OK (cmter-check-flat-flow L146; grok RESULT L187/188).
+Stiffness first round 2060..2090 | OK all lines verified.
+UV leg 2061..2233 | OK. (10) needs onset uniform over radii u<=h^gamma, so row 2456 pointwise limit is not (10): right.
+STIFFNESS 2nd: 
+ - 2312/2317: recorded reason in log row 2317 = "no attack on (9) briefed until the committee answers whether there is an exit for the homogeneous Wilson wall"; pause (cmtes-owner-decisions-neon Q1) came later. No row 2319-2460 mentions 2312/(9). Table: "Parked by a pause" -> small correction.
+ - B53 Cor 121 (L6297-6301) settles 2294; T56 L5864 says (9) on a cube is a different goal => still open. OK.
+ - 2235.. : (M) not "needed": 2269 shows weaker (W_2) suffices (windowcov L341-355). verdict unaffected.
+ - 2257..2292: SU(2) windows depend on P (periodicflux (4): beta > 12/5 P^4 log(648 pi^3 P^6)); small beta window non explicit beta_0(P). Table hides P-dependence: physical scale never in either window. scope error.
+   (G-SU2) fails on 4^4 (2264): kills monotone route; (11) integrated sign with link pin m=2 named.
+ - 2241/2254 right. 2298/2310/2311 right (scope one-character only).
+ONE-CELL: row1 (2045..2073): reason "signed sum = 1 at one ridge detail" is 2069's only (wholecell L180, scope = that presentation/reference, unchecked, rule 12(g)). Row 2073 removed it: gap-forml3 L178-180 "In the frame presentation the free, linear and nonlinear frame residuals vanish exactly. The remaining loop estimate ... open". The loop estimate then refuted for product refs by 2244/2256/2266/2273/2290. => reason mis-stated, verdict ok.
+ row2 OK: noisevertex L158, L165 verified. Theorem 3's obstruction removable (L143, ARGUED).
+CELL JUNCTIONS: positivity proved only for reflection-symmetric diagonals (2229: first failing inference = carrying to arbitrary exterior; 2249 (A) cap-summed diagonals any exterior). 2209 L115-133: signs (6j) only with 4D exterior, "not treated". 2210 (screen of 15 tools) and 2213 (neutral positivity) do not fit the stated reason. Verdict ok.
+LOCAL STRESS: 2201/2221/2232/2251: table names only (MW); source wardnorm L477 adds: remote-shear clustering, Z_1, and after that (U),(L). "Overtaken" plausible (2322 uses October stress laws). 2216/2237/2322: right (row 2571 confirms parked by 2337 Q2). OK.
+2D SPIN: right (2200 L352: first unproved Wilson step = physical twist with uniform pinned response; that became stiffness engine).
+MIDDLE: 
+ - 1933-39 WRAP: table reason "anchor 2299/2306 supplies the pressure bound without it" WRONG function: anchor gives only finite 0<=Phi_2(nL^K)<=S_0 n^4 (unit coupling>=2^1600), WRAP = vanishing two-torus error linking K-free crux (EB-cub*) to calibrated seed. Recorded reason: log row 1940: "matter only once the crux closes" (account's own expected-true obligations). Verdict parked ok.
+ - 1942: 2^97 is a lower bound for one class (electric-basis slice transfer, class E) for T1 at beta=4/5; main reason = certificate at one coupling is off consumer path (row 1942, note L454/L446). (COV-K) named L447 as worth a further row, untried (no hit after 1942). DR void at large boxes (L248) => can't matter.
+ - 1928/1931: "passed later by the 0.816 endpoint" only for the proved 0.4838 step, not (VIR-band) to 11/5.
+WEAK RETURN: 1957/1964: table says entry works to 5041/10000; check 1964: ENTRY CARRIES NO INFORMATION (coarse field exactly Haar off winding circuits; all X(t) in time-circle constants) = the real reason.
+WEAK RETURN others right: 1949/1954, 1953/58/59/60, 1955/61/62/65/63/66, 1969/72, 1973.
+MARKED CUTS: right in the main; scope: only pointwise minorants (check 1977 C3 L97, L104: conditional mean E[R|readings] has mean exactly P; not excluded; needs unmarked dynamics = crux). Table: "mark readings capture a vanishing share of the purity" too broad.

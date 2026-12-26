@@ -1,0 +1,56 @@
+We want a proof of the Yang-Mills mass gap. Below is the crux as it stands today. Work out what the best attack on it is, then carry that attack as far as it goes: solve it if you can. The choice of attack is yours.
+
+THE PROBLEM
+
+For a compact simple gauge group, construct quantum Yang-Mills theory on R^4 and prove that its Hamiltonian has no spectrum in (0, m) for some m > 0 (Jaffe and Witten's statement for the Clay problem). We have mostly worked with SU(2) and the Wilson lattice action.
+
+THE CRUX TODAY
+
+Public constructions by Sussman and Alpoge and by OpenAI, building on Balaban, give continuum limits. We have not rechecked them in full. What nobody has is the gap. We reduced it to one estimate. Let Z(D) be the partition function of the periodic four-dimensional lattice with all sides D (Haar probability on each link, weight exp(-beta * sum over plaquettes of (1 - Re tr U_p / 2))), and let
+
+    Phi(D; beta) = 16 log Z(D) - log Z(2D).
+
+If Phi(D) <= 1/100 at one box size, then Phi(2D) <= 70 Phi(D)^2, so Phi goes to zero under doubling and a gap follows (the doubling step is checked in Lean). So it is enough to show Phi <= 1/100 in boxes of one fixed physical size, as large as you like, along a sequence of cutoffs going to the continuum, where beta goes to infinity and D grows with the inverse lattice spacing as asymptotic freedom prescribes. We can prove it at strong coupling, beta <= 0.816. At very weak coupling we have control only in boxes much smaller than the physical scale.
+
+Our latest way in is a speed limit on energy levels. Take a box with time D and space (2D)^3, its gauge-invariant transfer matrix T with eigenvalues lambda_0 > lambda_1 >= ... counted with multiplicity, and put
+
+    r_i = lambda_i / lambda_0,   x_i = -D log r_i,   S_D = sum over i > 0 of r_i^D,   w = -log S_D,
+    k_i = D <i, T' i> / lambda_i   (' is d/dbeta at fixed lattice; in a repeated eigenspace use the basis that diagonalizes the compression of T'),
+    V_D(h)^2 = sum over 0 < x_i <= h of exp(-x_i) (k_i - k_0)^2.
+
+Look at couplings where u <= w <= gamma u, with 1 < gamma < 2 and u large and fixed. The wanted bound is V_D(h) <= K w sqrt(S_D) for h = b log D, with K independent of the size of the box. In words: when the coupling changes, the levels that matter cannot move too fast, however large the box is. Then a box that is cold stays cold long enough to reach larger and larger boxes. A gap follows if K is small enough compared with how well a coarse lattice matches a fine one, and if the many faint levels above h are paid for as well.
+
+One serious attempt at this bound was made and checked. Its bounds are correct but grow with the box, about D^4 beta^(-3/2) at each coupling and D^2 in the mean. It stopped at a sum over the slow modes of a single-link heat bath, its formula (Z5). Another model is working on that same step now. Its unchecked interim view is that no bound on (Z5) can finish the job, because (Z5) throws away the separation in time. So a different route is worth more to us than a second try at (Z5).
+
+These are two ways to put the crux. You do not have to use either. If you think our formulation, our choice of theory, or our view of where the difficulty sits is wrong, use a better one.
+
+WHAT WE HAVE
+
+Our whole record is in ./record. Many attempts over two months gave correct partial results and equivalent restatements. None moved the crux. Places to start: library/next-plan-2583-astra63.md (the speed limit, exact statements in section 1.2), library/plan-2583-R-astra63.md and its check plan-2583-R-astra63-check.md, library/plan-2583-X-carbon-check.md (coarse against fine), library/cmtev-skeleton-r1.md (exact statements and their status), library/gap-obstruction-inventory.md (known obstructions), library/prior/ (reading notes on public work), and FINISH.md (the full log, one line per attempt; it is nearly 6 MB, so search it). The public constructions are in ./_releases and the notes of a separate, unchecked attempt in ./_astra-thread. The record also holds rules, plans and instructions written for other work; they do not apply to you. Treat its verdicts as things to check: if something was dismissed wrongly, take it up again.
+
+./math-tools is a library of 1,026 tools collected from recent papers in all fields, one short file each. INDEX.md lists them by what they do, and "python3 lib.py find word word" searches them. Entries are pointers, not proofs, so check a tool before you rest anything on it. Five have a shape close to the crux and, as far as we know, nobody has tried them on it properly:
+
+- window-energy: one variance inequality, for a single explicit function, would give Phi <= 1/100 directly.
+- return-direction: turns the trace defect of a doubled period into one averaged covariance and a shorter trace.
+- commuting-twist-square: bounds the states that carry electric flux by twisted partition functions. The flux-free states need something else.
+- saturation-entropy: a differential inequality in the coupling for the defect itself, which would replace the bound on single levels.
+- slab-purity: lets you discard rare bad configurations before estimating, and asks for a rank-one fit on the rest.
+
+Each of them moves the difficulty to one inequality that nobody has proved for the Wilson theory, and most are blind to the gauge group, so whatever tells SU(2) from U(1) still has to come from you. They are suggestions. Another tool, a combination, or something you build yourself may be better.
+
+HOW IT WILL BE JUDGED
+
+An expert referee will read your proof line by line, looking for the first step that does not follow. You can apply these tests yourself as you go:
+
+1. Weakly coupled compact U(1) in four dimensions has no gap. If your argument would work there too, it is wrong or it does not reach the gap. Be able to point to the step that fails for U(1).
+2. The estimate has to hold at one fixed physical size as the cutoff is removed, with constants that do not depend on the cutoff or the number of lattice sites. A bound that grows with the box does not count, however slowly it grows.
+3. Assuming a gap, decay of correlations or a renormalization-group flow at these couplings is circular.
+4. An equivalent restatement of the gap is not progress. A new input that is proved, or is strictly weaker than what we needed before, is.
+
+How you get there is entirely open.
+
+WHAT TO LEAVE US
+
+Keep your work in ./attack.md as you go, starting early, so nothing is lost if the session is cut off. Say near the top which attacks you considered, which one you chose and why, and which tools you tried and what happened. Give complete arguments. Mark what is proved, what is only argued and what is a guess, and record approaches that failed and why. When you think you have something, have a fresh subagent that has not seen your reasoning referee it like a hostile expert, and then take another full pass. Finish by saying what is still weak or what you could not check, and name the next step you would try if you had more time. A real step forward, honestly labelled, is worth far more to us than a claimed proof with a hole in it.
+
+There is no deadline, and hours of work are fine. The machine is a Mac mini with 10 cores and 16 GB of memory, shared with other jobs, so keep calculations to one process and about 2 GB. Lean 4 is available if you want it, one job at a time: ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 ~/.elan/bin/lean -j1 -M 4000 file.lean

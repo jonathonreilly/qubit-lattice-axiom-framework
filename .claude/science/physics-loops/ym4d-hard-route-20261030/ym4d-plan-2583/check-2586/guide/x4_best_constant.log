@@ -1,0 +1,7 @@
+generic momenta: min ratio 0.7891  max 1.0
+soft momenta |k|~1e-3: min ratio 0.77735 direction [ 0.001 -0.01   0.019 -1.   ]
+  soft limit, direction axis : 0.777332
+  soft limit, direction face : 0.786339
+  soft limit, direction cube : 0.790488
+  soft limit, direction diag : 0.792893
+smallest ratio found 0.777332  (sharp constant 1 fails, a constant below this is not excluded here)

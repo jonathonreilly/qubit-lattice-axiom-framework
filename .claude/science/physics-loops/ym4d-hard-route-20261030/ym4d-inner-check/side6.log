@@ -1,0 +1,7 @@
+nodes 2592 arcs 15552 selected reps 32 unselected reps 32
+distinct (C_2..C_22, D_12) lines over 32 selected + 32 unselected reps: 1
+C_2..C_22 = [0, 4, 170, 1428, 30480, 562126, 11223632, 233350004, 5034445730, 111834495844, 2545974087008]
+D_12 = 67346956378918
+        0.94 real         0.68 user         0.05 sys
+            66633728  maximum resident set size
+            51757512  peak memory footprint

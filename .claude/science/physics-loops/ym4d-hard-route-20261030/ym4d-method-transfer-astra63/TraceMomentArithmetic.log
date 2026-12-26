@@ -1,0 +1,8 @@
+Free 73%; load 1.48 1.60 1.62
+52c57656c9170a9efb693c8cec31fdbc3b9c4816cd82c7ffaf19781c02e22070  TraceMomentArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.curlContactNumerator' does not depend on any axioms
+'R2456.affineEdgeCoefficient' does not depend on any axioms
+'R2456.rankTwoInsertion' does not depend on any axioms
+'R2456.diagonalProjection' does not depend on any axioms
+'R2456.mixedDivergence' does not depend on any axioms

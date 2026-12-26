@@ -1,0 +1,15 @@
+Task (FINISH row 400): the pre-send value and novelty check, from Sussman and Alpoge's side, of a candidate bundle of proofs of statements their complete account labels as unsolved. Nothing is posted; the owner decides. Candidates (tree rows in library/t0-tree.md lines 129-136; find each note's own check in gates/ via that row):
+- MU: library/mu.md for CA-I 4.13:lem-minimizer-unique (label "Proof outstanding", CA-I 45163).
+- OC: library/oc.md for CA-I 4.13:lem-own-constant ("Proof outstanding", CA-I 45204).
+- LRB: library/lrb.md for CA-I 4.4:prop-local-real-base ("Proof outstanding", CA-I 8110).
+- UI: library/ui.md for CA-I 4.5:lem-uniform-increment ("proof incomplete at the step marked (*)", CA-I 16020).
+- UM: library/um.md for CA-I 4.2:lem-unmarked ("proof incomplete at the step marked (*)", CA-I 4032).
+- PDA: library/pda.md, geometric (A1) of CA-I 4.14:prop-prepared-data-admissible ("printed without proof" in Balaban, CA-I 45559).
+For each candidate answer in writing, with line citations:
+(1) Their label: quote the header and any remark that explains what is missing.
+(2) Exact match: does our note prove the statement exactly as their account states it, every clause and every consumer domain, or a narrower or conditional statement? Say which, and list every named input that their account does not itself prove.
+(3) Already theirs: does their outline (YM4_sketch_500.tex) or any other part of the account prove, sketch or state the missing step? Search by label, by name and by the key estimate. Say proved there / sketched there / not there.
+(4) Check record: which model wrote it and which checked it, with the gate file and its verdict.
+(5) Value to them: actual closure of a step they lack / conditional progress / redundant. Would they adopt it?
+Then: rank the candidates; recommend which (if any) to send now, together or separately; and write the shortest useful GitHub issue text for the recommended set, addressed to them, citing their results as theirs ("your ...") and never "credit to" them, about 80% toward ASD-STE100, with every limit stated plainly. Use placeholders LINK-<name> for links to our notes.
+Write only gates/bundle-value.md, section by section from the start, ending "Checked line by line by Codex (gpt-6-astra)."

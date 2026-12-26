@@ -1,0 +1,277 @@
+paused mc pid: 82910
+=== AmplifyPrice.lean exit=0 seconds=3
+'R2456.AmplifyPrice.ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AmplifyPrice.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AmplifyPrice.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AmplifyPrice.counting' does not depend on any axioms
+'R2456.AmplifyPrice.pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== BinaryBits.lean exit=0 seconds=1
+'R2456.BinaryBits.safety' does not depend on any axioms
+'R2456.BinaryBits.f0' depends on axioms: [propext]
+'R2456.BinaryBits.f1' depends on axioms: [propext]
+'R2456.BinaryBits.f2' depends on axioms: [propext]
+=== BinaryEnvelope.lean exit=0 seconds=0
+'R2456.BinaryEnvelope.hydro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.BinaryEnvelope.radicals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.BinaryEnvelope.prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Crowding.lean exit=0 seconds=1
+'R2456.Crowding.geometry' depends on axioms: [propext]
+'R2456.Crowding.prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Crowding.long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Crowding.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== CubicWalk.lean exit=0 seconds=0
+'R2456.CubicWalk.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CubicWalk.allTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CubicWalk.traces' does not depend on any axioms
+=== DecOrbitsA.lean exit=0 seconds=4
+'R2456.DecOrbitsA.geom' depends on axioms: [propext]
+'R2456.DecOrbitsA.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== DecOrbitsB.lean exit=0 seconds=5
+'R2456.DecOrbitsB.geom' depends on axioms: [propext]
+'R2456.DecOrbitsB.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== DecOrbitsC.lean exit=0 seconds=4
+'R2456.DecOrbitsC.geom' depends on axioms: [propext]
+'R2456.DecOrbitsC.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== DecOrbitsD.lean exit=0 seconds=4
+'R2456.DecOrbitsD.geom' depends on axioms: [propext]
+'R2456.DecOrbitsD.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== DecOrbitsE.lean exit=0 seconds=5
+'R2456.DecOrbitsE.geom' depends on axioms: [propext]
+'R2456.DecOrbitsE.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== DecOrbitsF.lean exit=0 seconds=4
+'R2456.DecOrbitsF.geom' depends on axioms: [propext]
+'R2456.DecOrbitsF.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== DecOrbitsG.lean exit=0 seconds=5
+'R2456.DecOrbitsG.geom' depends on axioms: [propext]
+'R2456.DecOrbitsG.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== DualWeight.lean exit=1 seconds=1
+'R2456.DualWeight.classes' does not depend on any axioms
+'R2456.DualWeight.packing' does not depend on any axioms
+'R2456.DualWeight.zero' depends on axioms: [propext]
+'R2456.DualWeight.one' depends on axioms: [propext]
+DualWeight.lean:62:16: error: Application type mismatch: The argument
+  List.range (n - 1)
+has type
+  List Nat
+but is expected to have type
+  List Int
+in the application
+  List.foldl
+    (fun v i =>
+      let k := i + 1;
+      (v.snd, (b * v.snd - (82 - k) * v.fst) / (k + 1)))
+    (1, b) (List.range (n - 1))
+DualWeight.lean:71:32: error: Tactic `decide` failed to reduce
+  @decide
+    (count 4 = 81 * 2 ^ 29 ∧
+      count 6 = 702 * 2 ^ 29 ∧ count 8 = 10449 * 2 ^ 29 ∧ count 10 = 138510 * 2 ^ 29 ∧ count 12 = 1804734 * 2 ^ 29)
+    instDecidableAnd
+to `true` or `false`.
+
+Reduction got stuck at
+  match count 4, 81 * 2 ^ 29 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+'R2456.DualWeight.short' depends on axioms: [sorryAx]
+=== DualWeightB.lean exit=0 seconds=2
+'R2456.DualWeightB.classes' does not depend on any axioms
+'R2456.DualWeightB.packing' does not depend on any axioms
+'R2456.DualWeightB.zero' depends on axioms: [propext]
+'R2456.DualWeightB.one' depends on axioms: [propext]
+'R2456.DualWeightB.short' does not depend on any axioms
+=== EndpointSquare.lean exit=0 seconds=0
+'R2456.EndpointSquare.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== EvenSweep.lean exit=0 seconds=7
+'R2456.EvenSweep.safe' does not depend on any axioms
+'R2456.EvenSweep.sums' does not depend on any axioms
+=== Extensions.lean exit=0 seconds=1
+'R2456.Extensions.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Extensions.bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Extensions.prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ForestPrice.lean exit=0 seconds=0
+'R2456.ForestPrice.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ForestPrice.nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ForestPrice.walks' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== HexOrbits.lean exit=0 seconds=1
+'R2456.HexOrbits.geom' depends on axioms: [propext]
+'R2456.HexOrbits.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== LatticeRate.lean exit=0 seconds=1
+'R2456.LatticeRate.step0' does not depend on any axioms
+'R2456.LatticeRate.step1' does not depend on any axioms
+'R2456.LatticeRate.step2' does not depend on any axioms
+'R2456.LatticeRate.step3' does not depend on any axioms
+'R2456.LatticeRate.step4' does not depend on any axioms
+'R2456.LatticeRate.step5' does not depend on any axioms
+'R2456.LatticeRate.step6' does not depend on any axioms
+'R2456.LatticeRate.step7' does not depend on any axioms
+'R2456.LatticeRate.step8' does not depend on any axioms
+'R2456.LatticeRate.step9' does not depend on any axioms
+'R2456.LatticeRate.step10' does not depend on any axioms
+'R2456.LatticeRate.step11' does not depend on any axioms
+'R2456.LatticeRate.step12' does not depend on any axioms
+'R2456.LatticeRate.step13' does not depend on any axioms
+'R2456.LatticeRate.step14' does not depend on any axioms
+'R2456.LatticeRate.step15' does not depend on any axioms
+'R2456.LatticeRate.step16' does not depend on any axioms
+'R2456.LatticeRate.step17' does not depend on any axioms
+'R2456.LatticeRate.step18' does not depend on any axioms
+'R2456.LatticeRate.terminal' does not depend on any axioms
+=== LatticeRateTail.lean exit=0 seconds=0
+'R2456.LatticeRateTail.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== LayerBoost.lean exit=0 seconds=0
+'R2456.LayerBoost.means' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LayerBoost.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== NineSweep.lean exit=0 seconds=8
+'R2456.NineSweep.sums' depends on axioms: [propext]
+'R2456.NineSweep.safe' does not depend on any axioms
+=== OctOrbits.lean exit=0 seconds=3
+'R2456.OctOrbits.geom' depends on axioms: [propext]
+'R2456.OctOrbits.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== OddBoard.lean exit=0 seconds=0
+'R2456.OddBoard.geometry' does not depend on any axioms
+'R2456.OddBoard.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.OddBoard.coshOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== OddSweep.lean exit=0 seconds=5
+'R2456.OddSweep.safe' does not depend on any axioms
+'R2456.OddSweep.sums' does not depend on any axioms
+=== OrbitSummary.lean exit=0 seconds=1
+'R2456.OrbitSummary.packing' does not depend on any axioms
+'R2456.OrbitSummary.separated' does not depend on any axioms
+'R2456.OrbitSummary.costs' does not depend on any axioms
+=== PlanePriceB.lean exit=0 seconds=0
+'R2456.PlanePriceB.measures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePriceB.strips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePriceB.sectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePriceB.insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePriceB.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePriceB.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePriceB.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== PriceDrop.lean exit=0 seconds=0
+'R2456.PriceDrop.roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PriceDrop.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PriceDrop.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== PriceDropB.lean exit=0 seconds=1
+'R2456.PriceDropB.roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PriceDropB.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PriceDropB.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== SeedChain.lean exit=0 seconds=0
+'R2456.SeedChain.step0' does not depend on any axioms
+'R2456.SeedChain.step1' does not depend on any axioms
+'R2456.SeedChain.step2' does not depend on any axioms
+'R2456.SeedChain.step3' does not depend on any axioms
+'R2456.SeedChain.step4' does not depend on any axioms
+'R2456.SeedChain.step5' does not depend on any axioms
+'R2456.SeedChain.step6' does not depend on any axioms
+'R2456.SeedChain.step7' does not depend on any axioms
+'R2456.SeedChain.step8' does not depend on any axioms
+'R2456.SeedChain.step9' does not depend on any axioms
+'R2456.SeedChain.step10' does not depend on any axioms
+'R2456.SeedChain.step11' does not depend on any axioms
+'R2456.SeedChain.step12' does not depend on any axioms
+'R2456.SeedChain.terminal' does not depend on any axioms
+=== SeedChainB.lean exit=0 seconds=0
+'R2456.SeedChainB.step0' does not depend on any axioms
+'R2456.SeedChainB.step1' does not depend on any axioms
+'R2456.SeedChainB.step2' does not depend on any axioms
+'R2456.SeedChainB.step3' does not depend on any axioms
+'R2456.SeedChainB.step4' does not depend on any axioms
+'R2456.SeedChainB.step5' does not depend on any axioms
+'R2456.SeedChainB.step6' does not depend on any axioms
+'R2456.SeedChainB.step7' does not depend on any axioms
+'R2456.SeedChainB.step8' does not depend on any axioms
+'R2456.SeedChainB.step9' does not depend on any axioms
+'R2456.SeedChainB.step10' does not depend on any axioms
+'R2456.SeedChainB.step11' does not depend on any axioms
+'R2456.SeedChainB.terminal' does not depend on any axioms
+=== SeedOne.lean exit=0 seconds=0
+'R2456.SeedOne.step0' does not depend on any axioms
+'R2456.SeedOne.step1' does not depend on any axioms
+'R2456.SeedOne.step2' does not depend on any axioms
+'R2456.SeedOne.step3' does not depend on any axioms
+'R2456.SeedOne.step4' does not depend on any axioms
+'R2456.SeedOne.step5' does not depend on any axioms
+'R2456.SeedOne.step6' does not depend on any axioms
+'R2456.SeedOne.step7' does not depend on any axioms
+'R2456.SeedOne.step8' does not depend on any axioms
+'R2456.SeedOne.step9' does not depend on any axioms
+'R2456.SeedOne.terminal' does not depend on any axioms
+=== SeedShort.lean exit=0 seconds=0
+'R2456.SeedShort.step0' does not depend on any axioms
+'R2456.SeedShort.step1' does not depend on any axioms
+'R2456.SeedShort.step2' does not depend on any axioms
+'R2456.SeedShort.terminal' does not depend on any axioms
+=== SeedShortB.lean exit=0 seconds=0
+'R2456.SeedShortB.step0' does not depend on any axioms
+'R2456.SeedShortB.step1' does not depend on any axioms
+'R2456.SeedShortB.step2' does not depend on any axioms
+'R2456.SeedShortB.terminal' does not depend on any axioms
+=== SeedTotal.lean exit=0 seconds=0
+'R2456.SeedTotal.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== SignedWalk.lean exit=0 seconds=0
+'R2456.SignedWalk.spectrum' does not depend on any axioms
+'R2456.SignedWalk.counts' depends on axioms: [propext]
+=== SmallCylinderB.lean exit=0 seconds=0
+'R2456.SmallCylinderB.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SmallCylinderB.germs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SmallCylinderB.capA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SmallCylinderB.ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SmallCylinderB.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== SquareOrbit.lean exit=1 seconds=1
+SquareOrbit.lean:57:3: error: unexpected token 'omit'; expected identifier
+SquareOrbit.lean:64:66: error: unexpected token 'omit'; expected term
+SquareOrbit.lean:64:66: error: `g` did not match any variables in the current scope
+SquareOrbit.lean:65:40: error: unexpected token 'omit'; expected term
+SquareOrbit.lean:65:40: error: `g` did not match any variables in the current scope
+SquareOrbit.lean:149:99: error: Tactic `decide` failed to reduce
+  @decide
+    (ordered (List.map CaseInfo.id cases) = true ∧
+      (cases.all fun o => valid len o && okFact len o.facts) = true ∧
+        (List.map CaseInfo.number cases).sum = 81 ∧
+          cases.length = 1 ∧
+            (List.map CaseInfo.id cases).head? = some 335873 ∧ (List.map CaseInfo.id cases).getLast? = some 335873)
+    instDecidableAnd
+to `true` or `false`.
+
+Reduction got stuck at
+  (List.foldl
+          (fun r y =>
+            have t :=
+              if
+                  (groups
+                        { id := 335873, graph := [0, 13, 16, 18], number := 81,
+                            facts := [4, 1, 0, 0, 4, 0, 20, 92, 464, 2272], cap := 24444944 }.graph).sum =
+                    y then
+                start
+                  { id := 335873, graph := [0, 13, 16, 18], number := 81,
+                      facts := [4, 1, 0, 0, 4, 0, 20, 92, 464, 2272], cap := 24444944 }.graph
+                  (groups
+                      { id := 335873, graph := [0, 13, 16, 18], number := 81,
+                          facts := [4, 1, 0, 0, 4, 0, 20, 92, 464, 2272], cap := 24444944 }.graph).sum
+              else
+                start
+                  { id := 335873, graph := [0, 13, 16, 18], number := 81,
+                      facts := [4, 1, 0, 0, 4, 0, 20, 92, 464, 2272], cap := 24444944 }.graph
+                  y;
+            (r.fst + both y t.fst, r.snd + both y t.snd))
+          (0, 0)
+          (groups
+            { id := 335873, graph := [0, 13, 16, 18], number := 81, facts := [4, 1, 0, 0, 4, 0, 20, 92, 464, 2272],
+                cap := 24444944 }.graph)).fst.beq
+    0
+'R2456.SquareOrbit.geom' depends on axioms: [propext, sorryAx]
+'R2456.SquareOrbit.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== SquareOrbitB.lean exit=0 seconds=1
+'R2456.SquareOrbitB.geom' depends on axioms: [propext]
+'R2456.SquareOrbitB.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== UniformBandC.lean exit=0 seconds=0
+'R2456.UniformBandC.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.UniformBandC.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+ALLDONE

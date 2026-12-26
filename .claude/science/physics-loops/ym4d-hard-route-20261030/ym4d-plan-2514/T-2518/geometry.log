@@ -1,0 +1,19 @@
+'Trace2518.massiveWeights' does not depend on any axioms
+'Trace2518.canonicalScalar' does not depend on any axioms
+'Trace2518.laplaceAndPowers' does not depend on any axioms
+'Trace2518.tailExponents' does not depend on any axioms
+'Trace2518.axisKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trace2518.axisNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trace2518.complementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trace2518.wardCoefficients' depends on axioms: [propext, Quot.sound]
+'Trace2518.innerOrders' does not depend on any axioms
+'Trace2518.errorMargins' does not depend on any axioms
+'Trace2518.collar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trace2518.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trace2518.primitive' depends on axioms: [propext, Quot.sound]
+'Trace2518.lorentzBrackets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trace2518.higherMargins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trace2518.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trace2518.singleEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trace2518.twoDirections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trace2518.positiveGuide' depends on axioms: [propext, Classical.choice, Quot.sound]

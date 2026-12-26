@@ -1,0 +1,108 @@
+'Check2582.symmetry_space_is_a_line' does not depend on any axioms
+'Check2582.trivial_character_control' does not depend on any axioms
+'Check2582.classes_never_share_a_plaquette' does not depend on any axioms
+'Check2582.parity_flips' depends on axioms: [propext, Quot.sound]
+'Check2582.box_counts' depends on axioms: [propext]
+Check2582.lean:83:24: error: Application type mismatch: The argument
+  [3, -1, 2, 5]
+has type
+  List ?m.16
+but is expected to have type
+  Bool
+in the application
+  ![3, -1, 2, 5]
+Check2582.lean:83:37: error: Application type mismatch: The argument
+  [1, 4, -2, 7]
+has type
+  List ?m.33
+but is expected to have type
+  Bool
+in the application
+  ![1, 4, -2, 7]
+Check2582.lean:83:50: error: Application type mismatch: The argument
+  [-6, 1, 1, 2]
+has type
+  List ?m.50
+but is expected to have type
+  Bool
+in the application
+  ![-6, 1, 1, 2]
+Check2582.lean:84:24: error: Application type mismatch: The argument
+  [2, 7, -3, 1]
+has type
+  List ?m.16
+but is expected to have type
+  Bool
+in the application
+  ![2, 7, -3, 1]
+Check2582.lean:84:37: error: Application type mismatch: The argument
+  [0, 1, 5, -4]
+has type
+  List ?m.33
+but is expected to have type
+  Bool
+in the application
+  ![0, 1, 5, -4]
+Check2582.lean:84:50: error: Application type mismatch: The argument
+  [9, -2, 3, 3]
+has type
+  List ?m.50
+but is expected to have type
+  Bool
+in the application
+  ![9, -2, 3, 3]
+Check2582.lean:90:2: error: Tactic `decide` failed to reduce
+  @decide
+    ((testP.all fun p =>
+        testK.all fun k =>
+          ((List.finRange 4).all fun i =>
+                decide (dot (Cm p k i) p = 0) && decide (dot (Dm k p i) k = 0) &&
+                  (List.finRange 4).all fun j => decide (Cm p k i j = Cm p (fun a => p a - k a) i j)) &&
+              decide (tr (Cm p k) = 0) &&
+            decide (tr (Dm k p) = 2 * dot k p ^ 2 + dot k k * dot p p)) =
+      true)
+    (instDecidableEqBool
+      (testP.all fun p =>
+        testK.all fun k =>
+          ((List.finRange 4).all fun i =>
+                decide (dot (Cm p k i) p = 0) && decide (dot (Dm k p i) k = 0) &&
+                  (List.finRange 4).all fun j => decide (Cm p k i j = Cm p (fun a => p a - k a) i j)) &&
+              decide (tr (Cm p k) = 0) &&
+            decide (tr (Dm k p) = 2 * dot k p ^ 2 + dot k k * dot p p))
+      true)
+to `true` or `false`.
+
+Reduction got stuck at
+  match dot (Cm sorry sorry ((fun i => i) ⟨0, ⋯⟩)) sorry, 0 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+'Check2582.ward_tensors' depends on axioms: [propext, sorryAx]
+Check2582.lean:98:32: warning: Variable name `K` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _K
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Check2582.on_shell_offdiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2582.on_shell_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2582.on_shell_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2582.virtuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2582.reversal_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2582.two_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2582.exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2582.exponents_used' does not depend on any axioms
+'Check2582.wrong_side' does not depend on any axioms
+'Check2582.bessel_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2582.gauge_divergence' does not depend on any axioms
+'Check2582.two_round_stop' does not depend on any axioms
+real 2.92
+user 2.65
+sys 0.21

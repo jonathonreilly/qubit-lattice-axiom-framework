@@ -1,0 +1,5 @@
+trial integers y = [-836, -1000, -971, -808, -589, -382]
+6-mode: pos > neg: True  ratio pos/neg ~ 1.267942
+1-mode (signed pair): pos < neg: True  ratio ~ 0.362106
+float Rayleigh/A for this integer trial: 1.7036711786301435
+rel width of Bessel enclosure nu=1: 2.909373532447997e-34

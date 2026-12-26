@@ -1,0 +1,10 @@
+Free 67%; load 2.79 2.59 2.61
+ffcad80c6c6f99aa11382b023d7cbe1fdf39ac77de5430260d6f752953b60ebf  CrossRadial.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.CrossRadial.scalar' does not depend on any axioms
+'R2456.CrossRadial.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CrossRadial.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CrossRadial.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CrossRadial.jac' does not depend on any axioms
+'R2456.CrossRadial.frames' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CrossRadial.light' depends on axioms: [propext, Classical.choice, Quot.sound]

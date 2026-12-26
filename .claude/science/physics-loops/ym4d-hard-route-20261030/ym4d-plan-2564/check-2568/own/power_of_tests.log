@@ -1,0 +1,6 @@
+Bochner form       ['nonzero', 'nonzero', 'nonzero', 'nonzero']
+(3)  <u,F>         ['nonzero', 'nonzero', 'nonzero', 'nonzero']
+(3)  curl term     [0, 0, 'nonzero', 'nonzero']
+(4)  <Au,G>        [0, 'nonzero', 'nonzero', 'nonzero']
+(4)  <w_s,L_sp G>  [0, 0, 'nonzero', 'nonzero']
+(20) left side     [0, 0, 'nonzero', 'nonzero']

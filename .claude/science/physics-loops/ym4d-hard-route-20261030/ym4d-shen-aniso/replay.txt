@@ -1,0 +1,19 @@
+Row 2106, checkout 8a2a9e4e2
+Python 3.13.5
+BLAS and OpenMP thread limits: 1
+
+$ python3 -I mark_bounds.py falsifier
+beta 1/4: square [402860/1000000, 402861/1000000], unit four-cell [402860/1000000, 438328/1000000]
+beta 2/5: square [568232/1000000, 568233/1000000], unit four-cell [568232/1000000, 629123/1000000]
+beta 1/2: square [654297/1000000, 654298/1000000], unit four-cell [654297/1000000, 725653/1000000]
+exit 0
+
+$ python3 -I mark_bounds.py endpoints
+printed rate, new count: uniform (124612/1000000000, 124613/1000000000), square (160897/1000000000, 160898/1000000000)
+positive rate, new count: uniform (249248/1000000000, 249249/1000000000), square (321840/1000000000, 321841/1000000000)
+square ceiling for q=1/6: (90145181/1000000000, 90145182/1000000000)
+square ceiling for q=1/3: (197843767/1000000000, 197843768/1000000000)
+exit 0
+
+$ lean +leanprover/lean4:v4.36.0 ShenMarks.lean
+lean executable unavailable on PATH. Kernel replay pending.

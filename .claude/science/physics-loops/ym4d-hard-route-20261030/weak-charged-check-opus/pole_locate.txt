@@ -1,0 +1,9 @@
+k_perp=[0 0 0]: min sigma_min 4.18e-14 at t=1.510548 (t_*=1.510548); ||X|| at t_o 190.6
+k_perp=[3.142 0.    0.   ]: min sigma_min 9.53e-15 at t=1.510548 (t_*=1.510548); ||X|| at t_o 841.8
+k_perp=[3.142 3.142 0.   ]: min sigma_min 1.01e-14 at t=1.518550 (t_*=1.510548); ||X|| at t_o 1089
+k_perp=[3.142 3.142 3.142]: min sigma_min 4.11e-16 at t=1.522064 (t_*=1.510548); ||X|| at t_o 1343
+k_perp=[1.571 0.    0.   ]: min sigma_min 2.05e-14 at t=1.510548 (t_*=1.510548); ||X|| at t_o 390.3
+k_perp=[2.356 0.    0.   ]: min sigma_min 1.23e-14 at t=1.510548 (t_*=1.510548); ||X|| at t_o 655.3
+k_perp=[0.3 0.  0. ]: min sigma_min 4.1e-14 at t=1.510548 (t_*=1.510548); ||X|| at t_o 197.6
+sup ||X|| on t_o line over 9^4 grid (axis 0): (np.float64(1342.9234190376862), (array([3.142, 3.142, 3.142]), np.float64(3.142)))
+Guard: effective nice 10; peak RSS 37306368 bytes; child exit 0.

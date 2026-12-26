@@ -1,0 +1,5 @@
+# M 2543
+
+Staged LANE fc70cb538 plus BRIEF.txt:34–39 additions. November declarations assumed. P SHA-256 21b00c1ec8864ad0db0b6907e0a93a5faa7eb7015d258fc2a9e42b8abbc51392, P0 e6033f412179dfa629b4a699210b610659dc69665ee845f2e5d16f6b98df61c7, HN 90d704c76fc5fce4fc1a3b5839ab0b9107d598ef3f60a059e9e9951fb786cc08.
+
+Final answer ../plan-2533-M.md created first. The two approaches stop at §§3 and 6. The gap, M, entry and a d-only Wilson subrange remain open. A single mass plus a soft continuum defeats the two-data inference in the adverse region. The next mathematical decision would require a new physical lower estimate on the normalized sum in §6. No record changes. Both Lean jobs passed under the memory and process gates, with Escape.lean identical to job2.source. pgrep and ps unavailable. lsof enumeration worked. The inherited nice value was 10. The additional increment was denied. Final guide2.log includes the priority-checked scalar rerun and the numerical cross-check after splitting the integration to resolve the initial roundoff warning.

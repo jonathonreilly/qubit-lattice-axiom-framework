@@ -1,0 +1,10 @@
+r1 (ridge) edge (3, 2, 0, 0) -> (3, 3, 0, 0)
+  tree edge: False  anchors: (2, 2, 0, 0) (2, 2, 0, 0)
+  reduced loop: [(2, 2, 0, 0), (3, 2, 0, 0), (3, 3, 0, 0), (2, 3, 0, 0), (2, 2, 0, 0)]
+  cells containing edge: 4 [(0, 0, -1, -1), (0, 0, -1, 0), (0, 0, 0, -1), (0, 0, 0, 0)]
+r2 (face)  edge (3, 2, 0, 1) -> (3, 3, 0, 1)
+  tree edge: False  anchors: (2, 2, 0, 0) (2, 2, 0, 0)
+  reduced loop: [(2, 2, 0, 0), (2, 2, 0, 1), (3, 2, 0, 1), (3, 3, 0, 1), (2, 3, 0, 1), (2, 2, 0, 1), (2, 2, 0, 0)]
+  cells containing edge: 2 [(0, 0, -1, 0), (0, 0, 0, 0)]
+stacked path visiting-set sizes: [4, 2, 2, 2, 2, 2, 2, 2, 4]
+stacked path loop lengths (after backtrack cancel, closed path vertices): [4, 6, 4, 6, 4, 6, 4, 6, 4]

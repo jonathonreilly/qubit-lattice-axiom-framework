@@ -1,0 +1,12 @@
+Free 77%; load 1.96 1.90 1.89
+52cb80ec126c833eea24b873f5a780e32e80eb402647ca7b6ea4c3866a0aea51  AllModesB.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.AllModesB.emptyCap' depends on axioms: [propext, Quot.sound]
+'R2456.AllModesB.poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AllModesB.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AllModesB.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AllModesB.specialTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AllModesB.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AllModesB.harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AllModesB.denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AllModesB.induction' depends on axioms: [propext, Classical.choice, Quot.sound]

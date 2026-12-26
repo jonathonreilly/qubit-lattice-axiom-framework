@@ -1,0 +1,18 @@
+'Circle.away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle.limitingAllowance' does not depend on any axioms
+Circle.lean:46:8: error: unsolved goals
+case nil
+t s : Rat
+h : valid t s []
+⊢ 0 ≤ s - s + 0
+'Circle.telescope' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Circle.lean:61:12: error(lean.unknownIdentifier): Unknown identifier `mul_le_mul_of_nonneg_right`
+Circle.lean:59:48: error: unsolved goals
+s : Rat
+l : List Row
+hp : 0 < totalW l
+h : ∀ (t : Rat), valid t s l
+q : 2 * (totalR l / totalW l) * totalR l ≤ s - finish s l + totalR l / totalW l * (totalR l / totalW l) * totalW l
+⊢ totalR l ^ 2 ≤ (s - finish s l) * totalW l
+'Circle.aggregate' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+preflight: pgrep -x lean exit=1 (1 = none running)
+System-wide memory free percentage: 68%

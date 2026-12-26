@@ -1,0 +1,9 @@
+noise=0.05   L=20 type=1 al=1.00 direct starts: S(x,1)=2262.291 2Efree=4520.203 Delta=4.379
+noise=0.05   round 1: S(x,1)=2262.291 2Efree=4517.088 Delta=7.494 (last Coulomb F=44.42)
+noise=0.05   round 2: S(x,1)=2262.291 2Efree=4517.088 Delta=7.494 (last Coulomb F=36.30)
+noise=0.05 L=20 type=1 al=1.00  Delta(cross)=7.494
+noise=0.3   L=20 type=1 al=1.00 direct starts: S(x,1)=2259.207 2Efree=4518.514 Delta=-0.100
+noise=0.3   round 1: S(x,1)=2259.207 2Efree=4512.848 Delta=5.567 (last Coulomb F=112.01)
+noise=0.3   round 2: S(x,1)=2259.207 2Efree=4512.848 Delta=5.567 (last Coulomb F=19.96)
+noise=0.3 L=20 type=1 al=1.00  Delta(cross)=5.567
+( for nz in 0.05 0.3; do; ./cross 20 1 1.0 $nz 2000 3 4 2 | sed ; done; )  145.19s user 0.15s system 99% cpu 2:25.44 total

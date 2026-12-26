@@ -1,0 +1,10 @@
+Starting RayMatrix
+Free 67%; load 2.23 1.98 1.81
+35b278674f063f4485b3589daeef4570b5021c2e494abdb41ae482abf3959afe  RayMatrix.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.RayMatrix.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RayMatrix.diagonal' does not depend on any axioms
+'R2456.RayMatrix.coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RayMatrix.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RayMatrix.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished RayMatrix

@@ -1,0 +1,5 @@
+The first in-shell preflight ended with exit 3 before compilation.
+sysmon request failed with error: sysmond service not found
+pgrep: Cannot get process list
+Diagnostic attempts with piped ps and top were denied by the sandbox. No counts from these commands were used.
+The standalone inventory and memory checks used for compilation are documented in preflight.tsv.

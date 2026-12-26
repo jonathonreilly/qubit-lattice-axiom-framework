@@ -1,0 +1,7 @@
+Starting TransverseMoment
+Free 64%; load 1.66 1.69 1.70
+802856504f558f0b983d4311e60b1c9a2b565834b128cad2d3e60f8112f017f1  TransverseMoment.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.TransverseMoment.exponents' does not depend on any axioms
+'R2456.TransverseMoment.coefficient' does not depend on any axioms
+Finished TransverseMoment

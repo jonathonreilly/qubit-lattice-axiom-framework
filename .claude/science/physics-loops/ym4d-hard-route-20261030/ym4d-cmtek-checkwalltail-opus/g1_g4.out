@@ -1,0 +1,19 @@
+G1 max discrepancy (electric, moving frame, w, crossing magnetic): 1.776e-15
+G2 max discrepancy (F=p.Mp/2, M sym, M^2=I, trM=0, M(Ap)=A(Mp), F(Ap)=F(p), det e^rM=1): 1.665e-15
+G3 max relative discrepancy, eigen-quadrature vs (3) (40 cases, beta 0.5..10, |s| up to ~4): 8.641e-16
+G3 max |MC - (3)| in standard errors (12 cases, 1e6 samples): 1.33
+G4 n=3: max_x R(x,o)=0.407407
+G4 n=4: max_x R(x,o)=0.433333
+G4 n=5: max_x R(x,o)=0.442667
+G4 n=6: max_x R(x,o)=0.453880
+G4 n=7: max_x R(x,o)=0.459882
+G4 n=8: max_x R(x,o)=0.465954
+G4 n=9: max_x R(x,o)=0.469794
+G4 n=10: max_x R(x,o)=0.473566
+G4 n=3: (1/V) sum_k!=0 1/lambda = 0.181070
+G4 n=4: (1/V) sum_k!=0 1/lambda = 0.197526
+G4 n=5: (1/V) sum_k!=0 1/lambda = 0.208097
+G4 n=24: (1/V) sum_k!=0 1/lambda = 0.243326
+G4 n=64: (1/V) sum_k!=0 1/lambda = 0.249203
+G4 n=128: (1/V) sum_k!=0 1/lambda = 0.250967
+G4 overall max R (n=3..10): 0.473566

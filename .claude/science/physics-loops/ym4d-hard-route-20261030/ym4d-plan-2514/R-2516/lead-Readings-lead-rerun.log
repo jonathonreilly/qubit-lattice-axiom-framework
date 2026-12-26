@@ -1,0 +1,9 @@
+'Readings.at_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readings.face_norms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readings.face_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readings.angular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readings.angular_average' does not depend on any axioms
+'Readings.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readings.norm_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readings.event_margin' depends on axioms: [propext, Quot.sound]
+'Readings.dimension_counts' does not depend on any axioms

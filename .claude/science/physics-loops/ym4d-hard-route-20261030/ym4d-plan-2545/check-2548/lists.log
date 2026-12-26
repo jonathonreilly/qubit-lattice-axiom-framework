@@ -1,0 +1,13 @@
+4000 random instances; smallest value of (left side - right side)/|f|^2 for each inequality
+(a value >= -1e-9 is consistent with the inequality; V1 first line is minus the equality defect)
+   V1           -8.614e-14   ok
+   V8           +7.519e-04   ok
+   V9           -2.334e-14   ok
+   V19          +3.235e-09   ok
+   V19imp       +8.972e-07   ok
+   V22          +7.560e-07   ok
+   res>=V19     +3.235e-09   ok
+   res>=V19imp  +1.472e-09   ok
+   res>=V22     +1.240e-10   ok
+   R>=res       -4.151e-14   ok
+nice /usr/local/bin/python3 lists.py  1.21s user 0.02s system 96% cpu 1.287 total

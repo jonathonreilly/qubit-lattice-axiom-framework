@@ -1,0 +1,47 @@
+'Check2575.bessel_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.bessel_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.covariant_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.covariant_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.covariant_curl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.scalar_drops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.power_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.total_congr' depends on axioms: [propext]
+'Check2575.orbit_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.orbit_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.total_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.centered_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.biased_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.sum_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.octave_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.sum_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check2575.lean:222:0: warning: automatically included section variable(s) unused in theorem `Check2575.sum_blocks`:
+  [LE R]
+  [LT R]
+  [IsLinearOrder R]
+  [LawfulOrderLT R]
+  [OrderedRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LE R] [LT R] [IsLinearOrder R] [LawfulOrderLT R] [OrderedRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Check2575.sum_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.least_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.copies_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.term_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.quiet_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.late_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.half_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.half_runs' depends on axioms: [propext, Quot.sound]
+'Check2575.model_radiation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.model_wrong_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.model_controls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2575.filter_full' does not depend on any axioms
+'Check2575.filter_control' does not depend on any axioms
+'Check2575.cheb_norm' does not depend on any axioms
+'Check2575.filter_norm' does not depend on any axioms
+'Check2575.mellin_integers' does not depend on any axioms
+'Check2575.constants' does not depend on any axioms
+'Check2575.one_step_only' depends on axioms: [propext, Quot.sound]
+'Check2575.laguerre_moment' does not depend on any axioms
+'Check2575.laguerre_norm' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,25 @@
+# independent repeat of the beta=4, b=2 point (theirs: 0.2742(27), -2.5122(333))
+n=6 b=2 R=0 beta=4.000 Phi=0.500pi del=0.000 even=0 : mean G per link = 0.2751 +- 0.0017  max_j E|d_jF|=0.8779  <F>=0.0004 +- 0.0120
+   link 0: G=-2.5158
+   link 1: G=-2.5356
+   link 2: G=-2.5383
+   link 3: G=-2.5455
+n=6 b=2 R=2 beta=4.000 Phi=0.500pi del=0.000 even=0 : mean G per link = -2.5338 +- 0.0259  max_j E|d_jF|=0.8781  <F>=0.0158 +- 0.0128
+# finite difference: all four patch links turned by +-0.04; slope per link = [F(+)-F(-)]/(2*0.04*4)
+   link 0: G=-2.4400
+   link 1: G=-2.4084
+   link 2: G=-2.4358
+   link 3: G=-2.4571
+n=6 b=2 R=2 beta=4.000 Phi=0.500pi del=0.040 even=0 : mean G per link = -2.4353 +- 0.0254  max_j E|d_jF|=0.8774  <F>=-0.4051 +- 0.0131
+   link 0: G=-2.4390
+   link 1: G=-2.4088
+   link 2: G=-2.4045
+   link 3: G=-2.4095
+n=6 b=2 R=2 beta=4.000 Phi=0.500pi del=-0.040 even=0 : mean G per link = -2.4154 +- 0.0206  max_j E|d_jF|=0.8776  <F>=0.3988 +- 0.0116
+# centre-even test function
+n=6 b=2 R=0 beta=4.000 Phi=0.250pi del=0.000 even=1 : mean G per link = 0.1400 +- 0.0010  max_j E|d_jF|=0.7818  <F>=-5.6006 +- 0.0087
+   link 0: G=-1.2718
+   link 1: G=-1.2629
+   link 2: G=-1.2536
+   link 3: G=-1.2438
+n=6 b=2 R=2 beta=4.000 Phi=0.250pi del=0.000 even=1 : mean G per link = -1.2581 +- 0.0175  max_j E|d_jF|=0.7875  <F>=-5.5300 +- 0.0092

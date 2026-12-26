@@ -1,0 +1,5 @@
+L=10 u=0.3000 hot sweeps 240000 E=0.310123(0.000010) M=0.011162(0.000011) counter check ok
+L=6 u=0.3000 hot sweeps 300000 E=0.310075(0.000021) M=0.011109(0.000023) counter check ok
+L=10 u=0.2000 hot sweeps 60000 E=0.201269(0.000016) M=0.001322(0.000017) counter check ok
+L=10 u=0.2800 hot sweeps 60000 E=0.287002(0.000019) M=0.007614(0.000021) counter check ok
+L=10 u=0.3400 cold sweeps 60000 E=0.360356(0.000023) M=0.023198(0.000027) counter check ok

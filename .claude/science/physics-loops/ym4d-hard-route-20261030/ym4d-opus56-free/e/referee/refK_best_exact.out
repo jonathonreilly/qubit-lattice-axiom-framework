@@ -1,0 +1,7 @@
+row1 better rate start (2,3) y0=0.0081 r=0.1817 : tail condition True ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.22675, limit rate 0.18178
+row2 better rate start (2,3) y0=0.0086 r=0.0604 : tail condition True ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.08843, limit rate 0.06043
+row3 better rate start (1,2) y0=0.024 r=0.0854 : tail condition True ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.11183, limit rate 0.08549
+row4 better rate start (2,4) y0=0.0275 r=0.0640 : tail condition True ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.09207, limit rate 0.06408
+row5 better rate start (1,3) y0=0.092 r=0.1026 : tail condition True ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.12838, limit rate 0.10265
+row6 better rate start (1,4) y0=0.165 r=0.0873 : tail condition True ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.11373, limit rate 0.08738
+ALL PROVED: True

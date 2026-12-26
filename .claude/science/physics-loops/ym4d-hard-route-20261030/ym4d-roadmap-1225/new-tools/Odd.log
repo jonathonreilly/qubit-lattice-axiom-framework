@@ -1,0 +1,2 @@
+'Odd.tail' depends on axioms: [propext]
+'Odd.periods' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,11 @@
+literal remaining price           1.829e-05
+two-cube lower bound (uncharged)  2.4372302812245866e-05
+PASS: open-sector lower bound exceeds the literal remaining price, ratio 1.3325479941085767
+s=0.007040: c_max=0.0141815 class1_ok=True remaining<=2.998e-04 two-cube charged lower bound=3.102e-05 window ratio=9.67
+s=0.007036: c_max=0.0141855 class1_ok=True remaining<=3.078e-04 two-cube charged lower bound=3.102e-05 window ratio=9.92
+cycle sum at 1/5: finite 0.0002779702099968 mid 4e-05 tail 0.00020415746347046137 total 0.0005221276734672614
+cube part 0.000256  share of non-cube part 0.5096984645537049
+branch factor 2 (row 1892 Catalan): a=0.006842 t=0.009122 L=0.027156 r*e^L<=0.200236 pass=False
+branch factor 5/3: a=0.006842 t=0.007602 L=0.024571 r*e^L<=0.199720 pass=True
+branch factor 1 (tree contacts exact): a=0.006842 t=0.004561 L=0.019402 r*e^L<=0.198690 pass=True
+largest cycle sum that passes with branch factor 2: 0.0005451878100558161  needed/available 0.9564698422031861

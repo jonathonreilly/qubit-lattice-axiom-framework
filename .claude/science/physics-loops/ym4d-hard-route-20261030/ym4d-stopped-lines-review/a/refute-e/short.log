@@ -1,0 +1,8 @@
+n= 2 half j=1: six-slot ordinary=0 zero-mark=0 zero-residue=0 | square-arc (o,m,r)=(0,0,0) parallel=(0,0,0) peak nonzero mark sq=0 par=0 six-slot peak=0 uniform=1
+n= 4 half j=2: six-slot ordinary=4 zero-mark=0 zero-residue=4 | square-arc (o,m,r)=(1,0,1) parallel=(0,0,0) peak nonzero mark sq=1 par=0 six-slot peak=4 uniform=1
+n= 6 half j=3: six-slot ordinary=168 zero-mark=24 zero-residue=24 | square-arc (o,m,r)=(28,4,4) parallel=(28,4,4) peak nonzero mark sq=3 par=2 six-slot peak=16 uniform=1
+n= 8 half j=4: six-slot ordinary=1428 zero-mark=4 zero-residue=228 | square-arc (o,m,r)=(257,1,41) parallel=(200,0,32) peak nonzero mark sq=12 par=6 six-slot peak=60 uniform=1
+n=10 half j=5: six-slot ordinary=29440 zero-mark=360 zero-residue=2000 | square-arc (o,m,r)=(5120,60,364) parallel=(4480,60,272) peak nonzero mark sq=60 par=28 six-slot peak=296 uniform=1
+n=12 half j=6: six-slot ordinary=536620 zero-mark=2808 zero-residue=24268 | square-arc (o,m,r)=(92653,476,4341) parallel=(83004,452,3452) peak nonzero mark sq=473 par=248 six-slot peak=2388 uniform=1
+n=14 half j=7: six-slot ordinary=10214792 zero-mark=22008 zero-residue=287784 | square-arc (o,m,r)=(1758684,3736,50816) parallel=(1590028,3532,42260) peak nonzero mark sq=4016 par=1902 six-slot peak=19868 uniform=1
+n=16 half j=8: six-slot ordinary=201791412 zero-mark=184724 zero-residue=3828212 | square-arc (o,m,r)=(34605273,31145,671449) parallel=(31685160,30072,571208) peak nonzero mark sq=0 par=0 six-slot peak=0 uniform=1

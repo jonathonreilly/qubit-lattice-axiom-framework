@@ -1,0 +1,7 @@
+spectator: E[score]=-4.0e-17, E[score^2]=0.2500 (hand value at q=0: 1/4)
+transported score: E[N^2] = 1.5625 for every n (spectators drop out)
+n=0     raw 1.562   compressed 1.562   transported 1.562
+n=1     raw 1.813   compressed 1.703   transported 1.562
+n=10    raw 4.063   compressed 2.974   transported 1.562
+n=100   raw 26.565   compressed 16.027   transported 1.562
+n=1000  raw 251.587   compressed 183.390   transported 1.562

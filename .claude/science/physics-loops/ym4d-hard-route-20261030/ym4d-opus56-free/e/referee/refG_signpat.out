@@ -1,0 +1,3 @@
+random dual cycles 200000 with N6>n3 (printed inequality fails for small t): 5032
+smallest example: active faces 11 N6 1 n3 0
+[(0, (0, 2, 0)), (0, (1, 2, 0)), (0, (2, 2, 0)), (1, (2, 0, 0)), (1, (2, 1, 2)), (1, (2, 2, 0)), (2, (2, 0, 0)), (2, (2, 1, 0)), (2, (2, 2, 0)), (2, (2, 2, 1)), (2, (2, 2, 2))]

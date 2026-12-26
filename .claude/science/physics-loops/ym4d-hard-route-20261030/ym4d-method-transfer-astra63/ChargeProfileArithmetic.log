@@ -1,0 +1,7 @@
+Free 71%; load 1.93 1.78 1.69
+145fd35c44d34251e2d760dc764c06653bd6f22060f677be3429fc530ea38110  ChargeProfileArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.chargeProfileWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.chargeProfileRadii' does not depend on any axioms
+'R2456.chargeProfilePower' depends on axioms: [propext, Quot.sound]
+'R2456.chargeProfileBounds' depends on axioms: [propext, Classical.choice, Quot.sound]

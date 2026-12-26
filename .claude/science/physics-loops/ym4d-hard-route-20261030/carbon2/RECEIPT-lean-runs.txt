@@ -1,0 +1,15 @@
+Lean kernel runs by the lead on the Mac mini, 2026-11-29 (Lean 4.36.0, lean -j1 -M 4000), files as written by Carbon round 2 (row 1849) plus an appended #print axioms line where none was present.
+== SquareBlock3x3StrongEdge4184
+'Carbon2.SquareBlock3x3StrongEdge4184.square_block_3x3_4184_passes' depends on axioms: [propext]
+rc=0
+          3488508200  peak memory footprint
+== SquareBlock4x4StrongEdge4238
+  (kernel) excessive memory consumption detected
+  (kernel) excessive memory consumption detected
+  (kernel) excessive memory consumption detected
+          3859131048  peak memory footprint
+== SquareBlock5x5StrongEdge4264
+  (kernel) excessive memory consumption detected
+  (kernel) excessive memory consumption detected
+  (kernel) excessive memory consumption detected
+          6908212208  peak memory footprint

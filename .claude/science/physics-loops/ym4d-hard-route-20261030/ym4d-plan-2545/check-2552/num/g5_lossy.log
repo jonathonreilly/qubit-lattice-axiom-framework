@@ -1,0 +1,22 @@
+cases 160 ; S/Y range 0.02399 .. 1.00000, median 0.7035 ; share with S/Y < 0.3: 0.05
+S11    tests  1920  largest (lhs - rhs) -1.507e-06  ok
+S11a   tests  1920  largest (lhs - rhs) -3.075e-11  ok
+S11b   tests  1920  largest (lhs - rhs) +2.220e-16  ok
+S12    tests  1920  largest (lhs - rhs) -1.868e-03  ok
+S13    tests   128  largest (lhs - rhs) -2.246e-06  ok
+S14    tests   128  largest (lhs - rhs) -8.125e-02  ok
+S17    tests  1920  largest (lhs - rhs) +0.000e+00  ok
+S2     tests   256  largest (lhs - rhs) +1.776e-15  ok
+S3     tests   160  largest (lhs - rhs) +0.000e+00  ok
+S7     tests   160  largest (lhs - rhs) +2.220e-16  ok
+floor  tests   160  largest (lhs - rhs) -6.752e-06  ok
+flags recomputed at 60 digits: 3 ; violations at 60 digits: 0
+  trial 81 m=16 c=0.00167 ell=45.6 : double b-B=+1.41e-09, 60-digit b-B=-2.92e-10 ; double F-s=-1.89e-02, 60-digit F-s=-1.89e-02 ; m_g2=2.80e-06
+  trial 81 m=16 c=0.00152 ell=544 : double b-B=+1.02e-08, 60-digit b-B=-9.69e-11 ; double F-s=-1.89e-02, 60-digit F-s=-1.89e-02 ; m_g2=2.32e-06
+  trial 81 m=16 c=0.000783 ell=213 : double b-B=+2.00e-08, 60-digit b-B=-3.07e-11 ; double F-s=-1.89e-02, 60-digit F-s=-1.89e-02 ; m_g2=6.15e-07
+S/Y in [0.00, 0.10):   3 cases ; best F over 12 random (c, ell): median 0.0779, max of F/(S/Y) 0.9993
+S/Y in [0.10, 0.30):   5 cases ; best F over 12 random (c, ell): median 0.2604, max of F/(S/Y) 0.9999
+S/Y in [0.30, 0.70):  70 cases ; best F over 12 random (c, ell): median 0.5368, max of F/(S/Y) 1.0000
+S/Y in [0.70, 0.95):  62 cases ; best F over 12 random (c, ell): median 0.7795, max of F/(S/Y) 1.0000
+S/Y in [0.95, 1.01):  20 cases ; best F over 12 random (c, ell): median 0.9923, max of F/(S/Y) 1.0000
+criterion NOT met

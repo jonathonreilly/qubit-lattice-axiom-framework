@@ -1,0 +1,7 @@
+G1′ — Close the interface between spatial variations of a prepared Wilson fluctuation and a finite physical-time loss on the original torus. An independent thermal product should allow a volume-free bound. A coherent latent force should expose any missing joint cost.
+G2 — The target is a one-sided inequality on a specified preparation. There is no uniform low-block, trace, covariance-decay, resampling-gap or seed target.
+G3 — The mesh is on the matched trajectory. The initial separation, duration and physical unit are free.
+
+For the pure four-dimensional theory, establish (5) of PLAN §1.2 or a stronger estimate with a usable spatial left side on the same finite periodic law. Include the entire collective cost and determine whether a prediction by the remote row alone can obstruct the physical limit. This would let the next authors test a spatial fluctuation at the physical rate without assuming a time-infinite ground-state chain. If possible pay one of the remaining physical estimates as well.
+
+State a cheap falsifier and its failure criterion first. Check a genuinely collective fluctuation before claiming volume independence. Keep the two distinct cuts and the order of limits. No base replay. Stop at a false inequality or an unpaid term that consumes the gain, with the surviving exact statement and first missing estimate. Do not exchange it for an equivalent description of the desired decay.

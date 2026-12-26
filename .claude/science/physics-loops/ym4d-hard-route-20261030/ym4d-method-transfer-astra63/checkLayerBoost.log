@@ -1,0 +1,7 @@
+Starting LayerBoost
+Free 81%; load 1.85 1.71 1.73
+3322d0123bdb94e2557b64695629627d95e4f26e55a85db64bc67f5e22a20c66  LayerBoost.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.LayerBoost.means' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LayerBoost.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished LayerBoost

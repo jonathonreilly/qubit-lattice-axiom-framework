@@ -1,0 +1,335 @@
+Starting Qheat00
+Free 63%; load 1.85 1.95 2.34
+6a157360efa70a348eb041ba49d9b18a45546fad047996eac704a9e08e99872d  Qheat00.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Res.sector0' depends on axioms: [propext]
+'R2456.Res.sector1' depends on axioms: [propext]
+'R2456.Res.sector2' depends on axioms: [propext]
+'R2456.Res.sector3' depends on axioms: [propext]
+'R2456.Res.sector4' depends on axioms: [propext]
+'R2456.Res.sector5' depends on axioms: [propext]
+'R2456.Res.sector6' depends on axioms: [propext]
+'R2456.Res.sector7' depends on axioms: [propext]
+'R2456.Res.sector8' depends on axioms: [propext]
+'R2456.Res.sector9' depends on axioms: [propext]
+'R2456.Res.sector10' depends on axioms: [propext]
+'R2456.Res.sector11' depends on axioms: [propext]
+'R2456.Res.sector12' depends on axioms: [propext]
+'R2456.Res.sector13' depends on axioms: [propext]
+'R2456.Res.sector14' depends on axioms: [propext]
+'R2456.Res.sector15' depends on axioms: [propext]
+Finished Qheat00
+Starting Qheat01
+Free 61%; load 3.07 2.32 2.44
+b9298adcdea65f7d73a4d7f022f672a93baf976631092f4ac8d8564c647e3a76  Qheat01.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Res.sector16' depends on axioms: [propext]
+'R2456.Res.sector17' depends on axioms: [propext]
+'R2456.Res.sector18' depends on axioms: [propext]
+'R2456.Res.sector19' depends on axioms: [propext]
+'R2456.Res.sector20' depends on axioms: [propext]
+'R2456.Res.sector21' depends on axioms: [propext]
+'R2456.Res.sector22' depends on axioms: [propext]
+'R2456.Res.sector23' depends on axioms: [propext]
+'R2456.Res.sector24' depends on axioms: [propext]
+'R2456.Res.sector25' depends on axioms: [propext]
+'R2456.Res.sector26' depends on axioms: [propext]
+'R2456.Res.sector27' depends on axioms: [propext]
+'R2456.Res.sector28' depends on axioms: [propext]
+'R2456.Res.sector29' depends on axioms: [propext]
+'R2456.Res.sector30' depends on axioms: [propext]
+'R2456.Res.sector31' depends on axioms: [propext]
+Finished Qheat01
+Starting Qheat02
+Free 61%; load 2.98 2.52 2.50
+62ee8eafea61ee1d265e4300c160bf2b81cca3c47a184158b2944cdd12755634  Qheat02.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Res.sector32' depends on axioms: [propext]
+'R2456.Res.sector33' depends on axioms: [propext]
+'R2456.Res.sector34' depends on axioms: [propext]
+'R2456.Res.sector35' depends on axioms: [propext]
+'R2456.Res.sector36' depends on axioms: [propext]
+'R2456.Res.sector38' depends on axioms: [propext]
+'R2456.Res.sector39' depends on axioms: [propext]
+'R2456.Res.sector40' depends on axioms: [propext]
+'R2456.Res.sector41' depends on axioms: [propext]
+'R2456.Res.sector42' depends on axioms: [propext]
+'R2456.Res.sector43' depends on axioms: [propext]
+'R2456.Res.sector44' depends on axioms: [propext]
+'R2456.Res.sector45' depends on axioms: [propext]
+'R2456.Res.sector46' depends on axioms: [propext]
+'R2456.Res.sector47' depends on axioms: [propext]
+Finished Qheat02
+Starting Qheat03
+Free 60%; load 3.22 2.73 2.59
+1ebbaf5ff18d122a550e4fed5c2744cda828125299f2e6ac4a91eebf493f1088  Qheat03.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Res.sector48' depends on axioms: [propext]
+'R2456.Res.sector49' depends on axioms: [propext]
+'R2456.Res.sector50' depends on axioms: [propext]
+'R2456.Res.sector51' depends on axioms: [propext]
+'R2456.Res.sector52' depends on axioms: [propext]
+'R2456.Res.sector53' depends on axioms: [propext]
+'R2456.Res.sector54' depends on axioms: [propext]
+'R2456.Res.sector55' depends on axioms: [propext]
+'R2456.Res.sector56' depends on axioms: [propext]
+'R2456.Res.sector57' depends on axioms: [propext]
+'R2456.Res.sector58' depends on axioms: [propext]
+'R2456.Res.sector59' depends on axioms: [propext]
+'R2456.Res.sector60' depends on axioms: [propext]
+'R2456.Res.sector61' depends on axioms: [propext]
+'R2456.Res.sector62' depends on axioms: [propext]
+'R2456.Res.sector63' depends on axioms: [propext]
+Finished Qheat03
+Starting Qheat04
+Free 59%; load 2.72 2.76 2.61
+b462a77495d14f75ad6ee0c0779e3c540ba47a0300109b76a345bc438e27f235  Qheat04.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Res.sector64' depends on axioms: [propext]
+'R2456.Res.sector65' depends on axioms: [propext]
+'R2456.Res.sector66' depends on axioms: [propext]
+'R2456.Res.sector67' depends on axioms: [propext]
+'R2456.Res.sector68' depends on axioms: [propext]
+'R2456.Res.sector69' depends on axioms: [propext]
+'R2456.Res.sector70' depends on axioms: [propext]
+'R2456.Res.sector71' depends on axioms: [propext]
+'R2456.Res.sector72' depends on axioms: [propext]
+'R2456.Res.sector73' depends on axioms: [propext]
+'R2456.Res.sector74' depends on axioms: [propext]
+'R2456.Res.sector75' depends on axioms: [propext]
+'R2456.Res.sector76' depends on axioms: [propext]
+'R2456.Res.sector77' depends on axioms: [propext]
+'R2456.Res.sector78' depends on axioms: [propext]
+'R2456.Res.sector79' depends on axioms: [propext]
+Finished Qheat04
+Starting Qheat05
+Free 59%; load 2.35 2.64 2.58
+38f92c75efde4374cf3b81bd650a3a28a54440b6417026ca1595683c57735658  Qheat05.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Res.sector80' depends on axioms: [propext]
+'R2456.Res.sector81' depends on axioms: [propext]
+'R2456.Res.sector82' depends on axioms: [propext]
+'R2456.Res.sector83' depends on axioms: [propext]
+'R2456.Res.sector84' depends on axioms: [propext]
+'R2456.Res.sector85' depends on axioms: [propext]
+'R2456.Res.sector86' depends on axioms: [propext]
+'R2456.Res.sector87' depends on axioms: [propext]
+'R2456.Res.sector88' depends on axioms: [propext]
+'R2456.Res.sector89' depends on axioms: [propext]
+'R2456.Res.sector90' depends on axioms: [propext]
+'R2456.Res.sector91' depends on axioms: [propext]
+'R2456.Res.sector92' depends on axioms: [propext]
+'R2456.Res.sector93' depends on axioms: [propext]
+'R2456.Res.sector94' depends on axioms: [propext]
+'R2456.Res.sector95' depends on axioms: [propext]
+Finished Qheat05
+Starting Qheat06
+Free 60%; load 2.37 2.61 2.57
+f1b79c2302fddd869e72e29592ebef90124c206a6d0704c5ec2214b3c91d23a6  Qheat06.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Res.sector96' depends on axioms: [propext]
+'R2456.Res.sector97' depends on axioms: [propext]
+'R2456.Res.sector98' depends on axioms: [propext]
+'R2456.Res.sector99' depends on axioms: [propext]
+'R2456.Res.sector100' depends on axioms: [propext]
+'R2456.Res.sector101' depends on axioms: [propext]
+'R2456.Res.sector102' depends on axioms: [propext]
+'R2456.Res.sector103' depends on axioms: [propext]
+'R2456.Res.sector104' depends on axioms: [propext]
+'R2456.Res.sector105' depends on axioms: [propext]
+'R2456.Res.sector106' depends on axioms: [propext]
+'R2456.Res.sector107' depends on axioms: [propext]
+'R2456.Res.sector108' depends on axioms: [propext]
+'R2456.Res.sector109' depends on axioms: [propext]
+'R2456.Res.sector110' depends on axioms: [propext]
+'R2456.Res.sector111' depends on axioms: [propext]
+Finished Qheat06
+Starting Qheat07
+Free 60%; load 3.80 3.01 2.73
+d751856b9ef3a40df1ed7b4634f75d92acb3155e0ea3f15952b89e1302a7a639  Qheat07.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Res.sector112' depends on axioms: [propext]
+'R2456.Res.sector113' depends on axioms: [propext]
+'R2456.Res.sector114' depends on axioms: [propext]
+'R2456.Res.sector115' depends on axioms: [propext]
+'R2456.Res.sector116' depends on axioms: [propext]
+'R2456.Res.sector117' depends on axioms: [propext]
+'R2456.Res.sector118' depends on axioms: [propext]
+'R2456.Res.sector119' depends on axioms: [propext]
+'R2456.Res.sector120' depends on axioms: [propext]
+'R2456.Res.sector121' depends on axioms: [propext]
+'R2456.Res.sector122' depends on axioms: [propext]
+'R2456.Res.sector123' depends on axioms: [propext]
+'R2456.Res.sector124' depends on axioms: [propext]
+'R2456.Res.sector125' depends on axioms: [propext]
+'R2456.Res.sector126' depends on axioms: [propext]
+'R2456.Res.sector127' depends on axioms: [propext]
+Finished Qheat07
+Starting Qheat08
+Free 60%; load 2.84 2.92 2.72
+1d74fdd2790bb655a7035a19bc8a50c13ffd8ba96a7ce8f67381530fbc3eeb22  Qheat08.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Res.sector128' depends on axioms: [propext]
+'R2456.Res.sector129' depends on axioms: [propext]
+'R2456.Res.sector130' depends on axioms: [propext]
+'R2456.Res.sector131' depends on axioms: [propext]
+'R2456.Res.sector132' depends on axioms: [propext]
+'R2456.Res.sector133' depends on axioms: [propext]
+'R2456.Res.sector134' depends on axioms: [propext]
+'R2456.Res.sector135' depends on axioms: [propext]
+'R2456.Res.sector136' depends on axioms: [propext]
+'R2456.Res.sector137' depends on axioms: [propext]
+'R2456.Res.sector138' depends on axioms: [propext]
+'R2456.Res.sector139' depends on axioms: [propext]
+'R2456.Res.sector140' depends on axioms: [propext]
+'R2456.Res.sector141' depends on axioms: [propext]
+'R2456.Res.sector142' depends on axioms: [propext]
+'R2456.Res.sector143' depends on axioms: [propext]
+Finished Qheat08
+Starting Qheat09
+Free 61%; load 3.06 2.99 2.77
+f3eee6de976090c9c02ef0e61402a137087b09bbacc451ccc31accbeae92995a  Qheat09.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Res.sector144' depends on axioms: [propext]
+'R2456.Res.sector145' depends on axioms: [propext]
+'R2456.Res.sector146' depends on axioms: [propext]
+'R2456.Res.sector147' depends on axioms: [propext]
+'R2456.Res.sector148' depends on axioms: [propext]
+'R2456.Res.sector149' depends on axioms: [propext]
+'R2456.Res.sector150' depends on axioms: [propext]
+'R2456.Res.sector151' depends on axioms: [propext]
+'R2456.Res.sector152' depends on axioms: [propext]
+'R2456.Res.sector153' depends on axioms: [propext]
+'R2456.Res.sector154' depends on axioms: [propext]
+'R2456.Res.sector155' depends on axioms: [propext]
+'R2456.Res.sector156' depends on axioms: [propext]
+'R2456.Res.sector157' depends on axioms: [propext]
+'R2456.Res.sector158' depends on axioms: [propext]
+'R2456.Res.sector159' depends on axioms: [propext]
+Finished Qheat09
+Starting Qheat10
+Free 61%; load 2.22 2.72 2.68
+5a217071964a3f345bee880d13c25fbb5e1c58120ae310fd2a69e39f51913a24  Qheat10.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Res.sector160' depends on axioms: [propext]
+'R2456.Res.sector161' depends on axioms: [propext]
+'R2456.Res.sector162' depends on axioms: [propext]
+'R2456.Res.sector163' depends on axioms: [propext]
+'R2456.Res.sector164' depends on axioms: [propext]
+'R2456.Res.sector165' depends on axioms: [propext]
+'R2456.Res.sector166' depends on axioms: [propext]
+'R2456.Res.sector167' depends on axioms: [propext]
+'R2456.Res.sector168' depends on axioms: [propext]
+'R2456.Res.sector169' depends on axioms: [propext]
+'R2456.Res.sector170' depends on axioms: [propext]
+'R2456.Res.sector171' depends on axioms: [propext]
+'R2456.Res.sector172' depends on axioms: [propext]
+'R2456.Res.sector173' depends on axioms: [propext]
+'R2456.Res.sector174' depends on axioms: [propext]
+'R2456.Res.sector175' depends on axioms: [propext]
+Finished Qheat10
+Starting Qheat11
+Free 61%; load 2.84 2.75 2.69
+51b380d48e376b874c89bfc9c27b8bc20ce9e80e3818ba38f0a753c041f06acd  Qheat11.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Res.sector176' depends on axioms: [propext]
+'R2456.Res.sector177' depends on axioms: [propext]
+'R2456.Res.sector178' depends on axioms: [propext]
+'R2456.Res.sector179' depends on axioms: [propext]
+'R2456.Res.sector180' depends on axioms: [propext]
+'R2456.Res.sector181' depends on axioms: [propext]
+'R2456.Res.sector182' depends on axioms: [propext]
+'R2456.Res.sector183' depends on axioms: [propext]
+'R2456.Res.sector184' depends on axioms: [propext]
+'R2456.Res.sector185' depends on axioms: [propext]
+'R2456.Res.sector186' depends on axioms: [propext]
+'R2456.Res.sector187' depends on axioms: [propext]
+'R2456.Res.sector188' depends on axioms: [propext]
+'R2456.Res.sector189' depends on axioms: [propext]
+'R2456.Res.sector190' depends on axioms: [propext]
+'R2456.Res.sector191' depends on axioms: [propext]
+Finished Qheat11
+Starting Qheat12
+Free 60%; load 2.48 2.65 2.66
+3ee426c62143431868ed5fd8381566b64bb365e0c41f3a3b28226e5c57940d5b  Qheat12.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Res.sector192' depends on axioms: [propext]
+'R2456.Res.sector193' depends on axioms: [propext]
+'R2456.Res.sector194' depends on axioms: [propext]
+'R2456.Res.sector195' depends on axioms: [propext]
+'R2456.Res.sector196' depends on axioms: [propext]
+'R2456.Res.sector197' depends on axioms: [propext]
+'R2456.Res.sector198' depends on axioms: [propext]
+'R2456.Res.sector199' depends on axioms: [propext]
+'R2456.Res.sector200' depends on axioms: [propext]
+'R2456.Res.sector201' depends on axioms: [propext]
+'R2456.Res.sector202' depends on axioms: [propext]
+'R2456.Res.sector203' depends on axioms: [propext]
+'R2456.Res.sector204' depends on axioms: [propext]
+'R2456.Res.sector205' depends on axioms: [propext]
+'R2456.Res.sector206' depends on axioms: [propext]
+'R2456.Res.sector207' depends on axioms: [propext]
+Finished Qheat12
+Starting Qheat13
+Free 60%; load 2.78 2.70 2.67
+8a1fffdeea55a920abfd3361d5ec4d06ebefa07679897d198c55037e515afdb3  Qheat13.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Res.sector208' depends on axioms: [propext]
+'R2456.Res.sector209' depends on axioms: [propext]
+'R2456.Res.sector210' depends on axioms: [propext]
+'R2456.Res.sector211' depends on axioms: [propext]
+'R2456.Res.sector212' depends on axioms: [propext]
+'R2456.Res.sector213' depends on axioms: [propext]
+'R2456.Res.sector214' depends on axioms: [propext]
+'R2456.Res.sector215' depends on axioms: [propext]
+'R2456.Res.sector216' depends on axioms: [propext]
+'R2456.Res.sector217' depends on axioms: [propext]
+'R2456.Res.sector218' depends on axioms: [propext]
+'R2456.Res.sector219' depends on axioms: [propext]
+'R2456.Res.sector220' depends on axioms: [propext]
+'R2456.Res.sector221' depends on axioms: [propext]
+'R2456.Res.sector222' depends on axioms: [propext]
+'R2456.Res.sector223' depends on axioms: [propext]
+Finished Qheat13
+Starting Qheat14
+Free 59%; load 3.52 3.11 2.84
+5fa6dbb80f26e2e4364c4623d32b098371ea2c6e75a934ed75f9309d08d39919  Qheat14.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Res.sector224' depends on axioms: [propext]
+'R2456.Res.sector225' depends on axioms: [propext]
+'R2456.Res.sector226' depends on axioms: [propext]
+'R2456.Res.sector227' depends on axioms: [propext]
+'R2456.Res.sector228' depends on axioms: [propext]
+'R2456.Res.sector229' depends on axioms: [propext]
+'R2456.Res.sector230' depends on axioms: [propext]
+'R2456.Res.sector231' depends on axioms: [propext]
+'R2456.Res.sector232' depends on axioms: [propext]
+'R2456.Res.sector233' depends on axioms: [propext]
+'R2456.Res.sector234' depends on axioms: [propext]
+'R2456.Res.sector235' depends on axioms: [propext]
+'R2456.Res.sector236' depends on axioms: [propext]
+'R2456.Res.sector237' depends on axioms: [propext]
+'R2456.Res.sector238' depends on axioms: [propext]
+'R2456.Res.sector239' depends on axioms: [propext]
+Finished Qheat14
+Starting Qheat15
+Free 59%; load 2.58 2.92 2.79
+e1579552acb6609d9557c5ae987e39cf37a098ae97c1568ed2db6fedc5591671  Qheat15.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Res.sector240' depends on axioms: [propext]
+'R2456.Res.sector241' depends on axioms: [propext]
+'R2456.Res.sector242' depends on axioms: [propext]
+'R2456.Res.sector243' depends on axioms: [propext]
+'R2456.Res.sector244' depends on axioms: [propext]
+'R2456.Res.sector245' depends on axioms: [propext]
+'R2456.Res.sector246' depends on axioms: [propext]
+'R2456.Res.sector247' depends on axioms: [propext]
+'R2456.Res.sector248' depends on axioms: [propext]
+'R2456.Res.sector249' depends on axioms: [propext]
+'R2456.Res.sector250' depends on axioms: [propext]
+'R2456.Res.sector251' depends on axioms: [propext]
+'R2456.Res.sector252' depends on axioms: [propext]
+'R2456.Res.sector253' depends on axioms: [propext]
+'R2456.Res.sector254' depends on axioms: [propext]
+'R2456.Res.sector255' depends on axioms: [propext]
+Finished Qheat15

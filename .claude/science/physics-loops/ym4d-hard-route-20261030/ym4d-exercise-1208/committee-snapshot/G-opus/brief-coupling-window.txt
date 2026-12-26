@@ -1,0 +1,63 @@
+Probe: where OpenAI's bare couplings lie relative to the calibrated band (port item P2)
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute; the team works first on SU(2). The problem asks for the full local field
+content. OpenAI's public construction carries it but proves no gap. The team's gap estimate is a
+statement about lattice Wilson measures at given couplings on given boxes, so it can serve OpenAI's
+construction if it holds at the couplings that construction uses. This probe finds those couplings.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+
+What exists.
+- OpenAI's October submission: github.com/yang-mills-group/OpenAI-YM-20261028, commit 3456e5e75cf8.
+  Its bare couplings are beta_{N,p} = C.path.beta N p N (YM/Source/Construction.lean L38), set by an
+  RG history with level-0 value "bar" for all N and p (YM/RG/History.lean L239). They may depend on the
+  period index p. The public constraints, as row 2202 reads them (library/cmte-commonlimit-opus.md
+  L101 and L229-230; Claude Opus, unchecked): the slope beta / log(1/a_N) tends to a limit uniformly in
+  p (ChallengeSpec.lean L13-14); "Running": |beta_{N,p,m} - hat beta_m| <= eps scale(m) eventually
+  (History.lean L229-230); one-step increments lie within 1 of a p-independent alpha_{N,m}. The torus
+  sides are L_p = 4(M + p + 1) (row 2208, library/cmte-target-opus.md L109).
+- The Sussman-Alpoge release: one bare coupling per cutoff, beta_K = betaAt L M K g0, the least root
+  of a reference response equation, used at every volume; beta_K / (K log L) -> g1 = 11/(3 pi^2)
+  (row 2202 L101; LANE/lean/gapchain/GapChain/PurIo.lean). Row 2061 locks the release's measured
+  coupling in a compact weak window, and gives a counterexample: two schemes with equal leading slopes
+  can drift apart by alpha log K.
+- A cross-provider check of rows 2202 and 2208 is scheduled. Treat their readings as unchecked.
+
+THE QUESTION
+
+Is sup over N of |beta_{N,q} - beta_{N,p}| finite (better: does it tend to zero) for OpenAI's bare
+couplings, for the periods p, q the construction uses? And is there a window W_N of couplings, of
+width independent of N, that contains all of OpenAI's couplings at spacing a_N and the release's
+calibrated coupling at the matching spacing?
+
+THE TASK
+
+1. Read OpenAI's Lean source at the commit above (not only the assessments). Write out the definition
+   of C.path.beta N p m and every constraint the construction imposes on it.
+2. Prove a bound on sup_N |beta_{N,q} - beta_{N,p}|, or prove that the construction allows it to grow,
+   with the growth rate.
+3. Compare with the release's beta_K at matched spacing. Prove the existence of a window W_N of
+   N-independent width that contains both, or show why none exists, with row 2061's drift in mind.
+   If a window cut by a scheme-independent measured quantity works better than a window in beta, say
+   so and define it.
+4. Say which of your steps rely on OpenAI's Lean theorems as proved. The team has not yet replayed
+   OpenAI's kernel build; flag each such step.
+5. If a finite computation is a proof step, prove it in the Lean 4.36.0 kernel; decide does not reduce
+   comparisons of rational numbers there, so clear the denominators to Nat or Int.
+
+Kill rule. If the construction's constraints allow an unbounded drift that no measured window can
+absorb, report that as the result: the port then needs a statement uniform in a growing window, and
+that is a full deliverable.
+
+DELIVERABLE
+
+A note that gives: the definitions quoted from source; the bound or the growth; the window, or the
+reason none exists; the list of steps that use OpenAI's theorems; and a RESULT line.
+
+HOW THE RESULT WILL BE USED
+
+It fixes the form in which the team states its lattice gap estimate (which couplings, which boxes), so
+that one proof serves both constructions. It is the first open step of the port to the construction
+that carries the full field content.

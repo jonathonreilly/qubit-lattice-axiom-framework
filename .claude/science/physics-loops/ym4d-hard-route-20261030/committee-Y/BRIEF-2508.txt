@@ -1,0 +1,80 @@
+G1' Interface — the exact handover is the single failed inference or proof style identified for correction in the attached checked finding FINDING, on the objects in ORIGINAL. Its surviving hypotheses and conclusion fix the scope.
+G2 — retain the original interface. No new seed, low-block, cylinder-tail or equivalent demand.
+G3 — preserve the free physical length wherever one occurs.
+
+WHAT WE WANT
+
+Resolve the precise open step singled out in FINDING for the original target in ORIGINAL. Both are part of this brief. For a failed inference the target is its valid replacement with the downstream conclusion restored. For a failed proof style the target is the original unpaid estimate outside the failed class. State the corrected claim and supply its full proof or an exact refutation at those hypotheses.
+
+WHY
+
+The first return has a checked usable part but its next inference fails. This is the one repair allocation. Identify what survives for the actual common construction, what remains open and which conclusion changes. An unproved replacement of the same strength, a smaller bare-coupling increment or a restatement of the original target buys nothing. Cite public work by name and make no novelty or credit judgment.
+
+ORIGINAL (the plan's text F, LANE/ym4d-plan-2498/F.txt, verbatim):
+
+G1' Interface — the checked Wilson result in PLAN §5 controls a positive part of the doubled-period pressure only after the observation strength has tended to zero with refinement. The missing handover is to a fixed nonzero observation strength. On fixed-aspect physical cubes the balanced two-stiffness comparator retains a signal. Its spatial density after opening space is a separate question.
+G2 — no upper bound on the unobserved part of the pressure, the full trace or a seed is asked for.
+G3 — the physical time and the finite observation time are free. The latter must be independent of the mesh, volume and physical time.
+
+WHAT WE WANT
+
+On the pure four-dimensional SU(2) matched Wilson family and extraction of question A, prove that there exists a single finite noise time τ₀>0 such that at every sufficiently large fixed physical time t,
+
+    limsup_{L→∞} limsup_{refinement} (B/n)^3 [-log A(τ₀)] = 0.
+
+Here B/d_N→t and n/d_N→L, with compatible even periods, identical couplings on B and 2B and all physical states included. For the joint density p of an exact spatial row X and the independently heat-noised opposite row Z on an n^3 by B periodic torus, A(τ) is the integral of the square root of p(x,z)p(x',z')p(x',z)p(x,z') with probability Haar measures. The noise acts on every spatial link of the second row by round unit-S³ heat of time τ with generator Δ. Use the actual unmodified measure. The matched selection and joint limiting conventions are those of LANE/ym4d-fresh-attack-astra63/build.md §§67,77–80,256,592,993, especially (3459). Use only statements confirmed in the attached check of PLAN.
+
+WHY
+
+At zero noise the negative logarithm is the entire doubled-period cost. The checked part reaches noise times that grow without bound. At fixed nonzero signal the number of observed links per physical volume diverges. A uniform answer here would locate the unresolved pressure in a bounded noise interval even after the spatial sides open. Keep separate any stronger result already at fixed aspect. It can hold even if the remaining cost describes radiation. It would not suffice for A or a mass gap.
+
+Give a complete proof or the strongest proved physical input with the residual cost made explicit. State the precise scope of any comparator and any unresolved limit. A change of logarithmic cutoff by itself does not establish the target. No bare-coupling increment or novelty assessment. Name public work used.
+
+FINDING (the row 2505 check, LANE/library/plan-F-astra63-check.md, section 8, verbatim):
+
+## 8. Classification, usable fragment, first obstruction, items for the lead
+
+Classification.
+- Counterexample to the target: none. Section 10 is outside the Wilson class. The twin does not violate F's density
+  target (N4).
+- Proof error: none found at the depth in section 2.
+- Failure of one method: (i) the direct fixed-noise sum, (A1) times the volume (T3); (ii) the inference from local
+  estimates, the moving cutoff, a simple top eigenvalue and a bounded heat count to F (T28).
+- Open step: (45), which is F. (46) is open and stronger.
+
+Usable fragment (at fixed L, t > 4Q and fixed a; conditional on the matched construction, (542), (2983) and U3/U4):
+(3); (12); (13) and (16); (17); (19)-(22); (23)-(30) (SU(2)-specific); (31); (34); (36)-(38); (40); (43)-(44) as an
+equality of iterated upper limits; (47) for prescribed masks; the section 9 list separation from the coexistence twin
+(sparse lists, fixed signal, fixed aspect); the section 10 scope test. (7) is usable at depth K.
+
+First remaining obstruction. A bound in spatial density, at one fixed a and uniformly in L after refinement, on
+R_{N,L,t}(a): the cost carried by directions with vanishing mass in every window of beta^{2+1/256} links and a positive
+far-block Hessian response (38). The local estimates (31), (34), (47) do not control it (INPUT:545), and section 10
+shows that local estimates alone cannot. ARGUED: by T24 and T18 the fixed-aspect version amounts to a bound on the
+accumulated far-block covariance of local score functions under the fixed-noise posterior. Nothing here rules out (45)
+or (46).
+
+Items the lead might act on, with exact tests and scope.
+1. Do not count INPUT:6 ("a positive part ... vanish[es]") as progress on F or A. Test: with Q_z = 1 the discarded
+   part is zero and the sentence is trivial; the content is (37), (38), (40). The retained term is not shown small
+   (INPUT:525, 533).
+2. Record F as OPEN, with no reduction. Test: N <=> O on B0 (section 4); INPUT:539 agrees.
+3. Section 9 and (47) separate Wilson only from the coexistence twin, on prescribed sparse lists, at fixed signal and
+   fixed aspect. Test: N3/N4 scope; global bit <= 2 log 2 in density. No statement about Maxwell, weak 4D U(1), weak
+   5D SU(2), a spectator, a thin slab or a weak IR fixed point follows (section 5).
+4. Section 10 is a failure of one method, not a disproof of F. Test: it violates the Wilson local specification at the
+   definition of the transfer (INPUT:608).
+5. All bounds are eventual in beta with an astronomically late onset (T10). Use them only as limit statements.
+6. Conditional status: every L,t-dependent constant passes through (542) (M(B/4), M(B/2), M(B), M(N'-l), C_Q) and
+   every union bound through (2983). If either input changes, T4, T9, T10, T17-T25 must be re-read.
+
+
+Process appendix (fixed text added by the team lead to every lane brief; it does not change the task above).
+1. Honesty. Label every claim PROVED (complete written proof), CHECKED (by whom), ARGUED, GUESSED or CITED (with file and line). Report failures, gaps and negative results as plainly as successes. A finite example or a floating-point computation is a guide, never a proof step.
+2. Lean. Exact finite computations that a proof uses go to the Lean 4.36.0 kernel on the Mac mini (ssh bridger; call ~/.elan/bin/lean -j1 -M 4000 <file>; work in your own folder under "/Volumes/SANDISK SSD/lean-replay/"). Use plain decide or a proof term; no native_decide, no sorry; run #print axioms after every theorem and report the output verbatim. Start a Lean job only when the Mini shows at least 40 percent free memory (memory_pressure).
+3. Machines. Python or other numerics: nice, one BLAS thread (OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1), under 2 GB of memory, in your own scratch folder. Never print host names.
+4. Record. The team's record is in ~/ym4d-lead/clone (the lane folder .claude/science/physics-loops/ym4d-hard-route-20261030: FINISH.md, library/) and ~/Projects/Physics. Read what you need; check claims against primary files.
+5. Output. Create your output file with your first write and add to it as you go. End with a line beginning "RESULT:" that states what was proved, what failed, and the first unproved step. Do not edit any repository other than through your output files, and do not commit, push or post anything unless your logistics footer says your runner does it.
+
+---
+Logistics footer from the team lead (FINISH row 2508; order 4 of the row 2498 plan, the one conditional repair). LANE is ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. The return that ORIGINAL received is LANE/library/plan-F-astra63.md (row 2504, gpt-6.3-astra at max effort), with files in LANE/ym4d-plan-F-2504/; its one check, from which FINDING is taken, is LANE/library/plan-F-astra63-check.md (row 2505, Claude Opus 5.5 at max effort). The plan that wrote these texts is LANE/library/next-plan-astra63.md, checked in LANE/library/next-plan-astra63-check.md. BUILD is LANE/ym4d-fresh-attack-astra63/build.md. The outside thread at commit 45d75281d24b796f54f64a754a2e62fda690f4b4 is readable with git -C ~/ym4d-lead/clone show 45d75281d24b796f54f64a754a2e62fda690f4b4:<path>. The OpenAI releases are on the Mac mini under ~/ym4d-runs/astra-F-2504/_releases/ (ssh bridger). Write your full answer to ~/ym4d-lead/repair-2508/repair.md: create it with your first write and add to it as you go. Put scratch work and Lean files in ~/ym4d-lead/repair-2508/work/ and your own Lean folder on the Mac mini. Do not edit any repository, commit, push or post anything.

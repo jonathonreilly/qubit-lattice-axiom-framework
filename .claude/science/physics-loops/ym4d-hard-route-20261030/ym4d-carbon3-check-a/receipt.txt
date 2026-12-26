@@ -1,0 +1,41 @@
+Context. The first four lines below are stdout from Carbon's unmodified Python verifier. The conditional height claim is interpreted in the report.
+
+SECTION 6 EXACT RATIONAL VERIFICATION PASSED:
+  Q_{8x8}  (periods >= 10, 6) at beta = 123/250 = 0.4920: q_max < 997/1000 (2592 exact systems)
+  Q_{12x12} (periods >= 14, 6) at beta = 1/2     = 0.5000: q_max < 994/1000 (8112 exact systems)
+  Height N = 2^31 at beta = 52021/100000 = 0.52021: effective-action (EB-cub) & 64-pair (PUR-io) exit PASSED
+Section 6 replay matched the filed JSON byte for byte.
+fd9f3cdfd406284f5f502bed6484d7592e79f7011eda451c97f4dd54d13bfa2a crux3_verify_sec6_strong_band.py
+480773911a6086c362dff4705f2d0a2ceb35d5063df5f03a57dcb8aba46b211f crux3_sec6_strong_band_certificate.json
+Lean 4.36.0 (611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9), arm64-apple-darwin24.6.0
+'CarbonCheckA.positiveCoefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarbonCheckA.endpointDomainChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareCheck.caps8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareCheck.caps12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'fibreCap' does not depend on any axioms
+N=8 PASS. Files 355, kernel decisions 4876, axioms ['propext'], ordered source digest e1b3997ecac441203527c9b97cf0218c9becfd77ff91a712c23a6b5b5943f510
+
+N=12 PASS. Files 771, kernel decisions 15152, axioms ['propext'], ordered source digest 0d75da01fd4940a612669d23592f005ca7049250a5eba479140f1478ce78d64d
+Geometry.lean: all 54 row and child-entry groups passed. The union of reported axioms was [propext].
+DirectionSums.lean: the preliminary single list equality for N=12 exceeded the 1450 MB Lean limit. The final file checks each direction separately. The eight final receipts follow.
+'total8_0' does not depend on any axioms
+'total8_1' does not depend on any axioms
+'total8_2' does not depend on any axioms
+'total8_3' does not depend on any axioms
+'total12_0' does not depend on any axioms
+'total12_1' does not depend on any axioms
+'total12_2' does not depend on any axioms
+'total12_3' does not depend on any axioms
+
+Input SHA-256 for the generated common modules and the auxiliary checks.
+c40dd66bafaa2c6e1145bb5d5399d0a10778bd1e3a0021f2ebdb7cab1978dee9 Data8.lean
+d3f3ad3c1ad7a8329e8088ff48d116258589a1b910ec0df8176cd5d62e891570 Data12.lean
+2384a2bcedaeaec3f918b89b465f2ac6071fb69ff3ba95e3bc3ce5b2544065f1 Geometry.lean
+93808e4c21b7bed9ea9eea0acb81398394efdcf71eaea168ca98807390de6af1 DirectionSums.lean
+2bc487d90437dd75274af189c6773017a8defd9edf4379bb5c769d8c9ba1cfae Fibre.lean
+
+Original revision 7b696fafb601e60d36e0c97bb916af8d9c9a2306.
+Full run logs and generated inputs: /tmp/sa-gap-crux-carbon3-check-a-astra62.epIIh8.
+sec6.log, square-kernel.log, auxiliary.log, direction-retry.log, finite/logs/.
+The final direction check is in finite/logs/DirectionSumsRetry.log. A fresh run uses DirectionSums.log.
+The run used python3 -I and one BLAS thread. Both long computations held the shared numeric lease.

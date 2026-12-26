@@ -1,0 +1,6 @@
+prof 0 s=1024 squares used 1744 | ||h||^2=3.195  s*max|k|*max(1,d^2)=1200.2  s*sum k^2=127.352  sum|k|d/log s=46.444  s|k| on edges touching dQ=0.0e+00 | sum_q||T_q||^2/lam=132160.7975  minima(same q)/lam=6513.6782
+     j=   8: n=976  lambda_j=3.188 (>= .5 log j=1.040)  ||T_q||^2/(a^2(1+log j)): max 277088.1 mean 26562.0 ; minima/(a^2(1+log j)): max 23326.5 mean 1999.6 ; weight n a^2(1+log j)/lam=0.1251
+     j=  16: n=464  lambda_j=3.969 (>= .5 log j=1.386)  ||T_q||^2/(a^2(1+log j)): max 773973.4 mean 76296.6 ; minima/(a^2(1+log j)): max 35749.1 mean 3306.0 ; weight n a^2(1+log j)/lam=0.1880
+     j=  32: n=208  lambda_j=4.768 (>= .5 log j=1.733)  ||T_q||^2/(a^2(1+log j)): max 920770.4 mean 84846.2 ; minima/(a^2(1+log j)): max 37464.1 mean 3821.0 ; weight n a^2(1+log j)/lam=0.2765
+     j=  64: n= 80  lambda_j=5.576 (>= .5 log j=2.079)  ||T_q||^2/(a^2(1+log j)): max 965392.6 mean 164189.7 ; minima/(a^2(1+log j)): max 37982.0 mean 6783.2 ; weight n a^2(1+log j)/lam=0.3594
+     j= 128: n= 16  lambda_j=6.388 (>= .5 log j=2.426)  ||T_q||^2/(a^2(1+log j)): max 710440.0 mean 128846.7 ; minima/(a^2(1+log j)): max 59643.1 mean 8641.0 ; weight n a^2(1+log j)/lam=0.2485

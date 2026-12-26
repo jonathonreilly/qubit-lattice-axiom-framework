@@ -1,0 +1,47 @@
+'Check2529.curlSpinTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2529.curlKillsLongitudinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2529.timeTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2529.curlInstances' does not depend on any axioms
+'Check2529.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2529.contourElimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2529.imaginaryBound' depends on axioms: [propext, Quot.sound]
+'Check2529.radialReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2529.radialMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2529.exponentInstance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check2529.lean:152:43: warning: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Check2529.exponentGeneral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2529.indexIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2529.gainRatios' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check2529.lean:175:24: error: Application type mismatch: The argument
+  List.range 19
+has type
+  List Nat
+but is expected to have type
+  List Rat
+in the application
+  List.map (fun i => 19 / (2 * (19 + i))) (List.range 19)
+Check2529.lean:187:2: error: Tactic `decide` failed to reduce
+  @decide (((List.range 19).all fun j => reproduces nodes j) = true)
+    (instDecidableEqBool ((List.range 19).all fun j => reproduces nodes j) true)
+to `true` or `false`.
+
+Reduction got stuck at
+  match (List.foldl (fun acc i => acc + lagrangeAtOne nodes i * nodes.getD i 0 ^ 0) 0 (List.range nodes.length)).num,
+    ↑1 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+'Check2529.interpolationExact' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+exit 1

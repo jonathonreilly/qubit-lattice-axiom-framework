@@ -1,0 +1,49 @@
+HOW TO TAKE THIS BRIEF (owner, 2026-12-18; adapted from a prompt that Matt Shumer posted on 2026-12-18)
+
+An expert gets far more out of a model like you than a beginner does, because the expert knows what to ask for. So do not just carry out this brief. Do the expert's version.
+
+Before you do anything, even look around: take the end result we want (WHAT WE WANT, below), set aside every method this brief suggests, and write the few-line prompt that the best person in the world at this would give you. Name that person. Assume they prompt well and know what models like you do best. Their prompt opens with what wins: the best tool or method there is, even one we have never heard of, or one you build from scratch. It names the runners-up and why they lose, ours included. Then it gives the few key demands that change everything. Put that prompt at the top of your output.
+
+Then do that, not a nicer version of ours. Be massively ambitious: you were trained on data from before your time, so you can do far more than you think. Look at the problem the way that person would, and keep going until they would put their name on the result.
+
+If the best route needs money, an account or anything else from the owner, do not quietly settle for second best: say exactly what is needed in the first lines of your output, then go as far as you can without it. You may never spend money, create accounts or post anything yourself.
+
+Check our question too (owner, 2026-12-20). Before you work on this brief, read how it is written and judge it. The end goal behind every brief is the Yang-Mills mass gap. The Clay statement of it (for every compact simple gauge group, a non-trivial quantum Yang-Mills theory exists on R^4 and has a mass gap) is our starting point, but the problem itself may be badly or wrongly defined. If you think it is, say how, and what the right statement is. Where to aim is your call: which formulation, which group, which case and which step to go after first. Our past work and this brief sit at SU(2) and at the Clay statement; that is history, not a requirement. Do the right thing for that goal, not just the thing this brief tells you to do. Our target statement, any interface lines (G1', G2, G3 and the like), our WHY and any limits we put on the answer are our best current guess. They may be too narrow, aimed at the wrong step, or steering you away from a better route. If so, say it in the first lines of your output: what is wrong with our question, the question you would ask instead, and why. Then work on the better question, and on ours as well only if it still earns its place. Only the house rules are fixed: honest labels, kernel-checked Lean, the machine limits, and no money, accounts, posts or edits to the record.
+
+Everything after WHAT WE WANT and WHY is background and house rules. Background tells you what we know; it does not choose your method. The rules hold whatever method you choose.
+
+WHAT WE WANT
+
+The one full check of INPUT.md by a reader who did not write it. INPUT.md was written by another model (Claude Opus 5.6). You are gpt-6.3-astra. Nobody outside the author's own model has read it. We want to know whether the claims named below are true as stated, and if not, exactly where they fail and what survives.
+
+WHY
+
+The goal behind this work is the Yang-Mills mass gap. These claims would change what we have to prove. If one of them is wrong, every later attack that uses it is wasted. If they hold, they set the target of our next plan. A clean FAIL is worth as much to us as a clean HOLD.
+
+THE CLAIMS
+
+From INPUT.md, Appendix I ("One excitation energy on one torus") and what it uses from Appendix C.0:
+1. Theorem SR0 (a soft theorem on boxes, from the trace formula and the symmetry of Z only) and its corollary.
+2. Lemma I.1 (the Casimir number of a torus as a correlation of the momentum density between opposite cross-sections).
+3. Lemmas I.2 and I.3 (cluster bound with the sharp rate; the Casimir number falls like exp(-Delta M/2)).
+4. Theorem W7: if on ONE torus with sides (M,2M,2M) the energies made by the stress tensor are >= (K log M + K')/M and the first excitation energy is >= M^{-kappa}, there is a mass gap. With its corollaries W7.1 to W7.3.
+5. Lemma I.4 and the second proof in I.5.
+6. I.7: whether the hypotheses (P), (St), (T1) to (T4) are really available for the constructed theory from the places cited there (run 2456 in record/), and Corollary W7.4.
+The rest of INPUT.md is context and is not to be checked.
+
+WHAT WE NEED TO KNOW FOR EACH CLAIM
+
+- HOLDS, HOLDS AFTER CORRECTION (give the correction), FAILS (give the first step that fails and, if you can, a counterexample), or OPEN (say what you could not settle).
+- Derive the load-bearing steps yourself, by your own route where you can, before you read the author's proof of them. Say which steps you derived and which you only read.
+- For every step that quotes an outside text: does the text say that, at that place, with those quantifiers and that order of limits? The outside texts are taken as given; do not replay them. A statement that is only read off from a proof there is not a statement of the text: say which ones these are and whether the reading is right.
+- Test the claims against theories that must not pass: weakly coupled U(1) (a massless photon), Yang-Mills times a free photon, conformal gauge theories, two coexisting phases, many species.
+- Does a hypothesis contain the conclusion, or something as hard? Say plainly what each claim changes for somebody who wants to prove the mass gap, and what it does not.
+- What would you do next with this, if you wanted the mass gap? New arguments of your own go in a separate last section, marked as unchecked.
+
+BACKGROUND AND HOUSE RULES
+
+INPUT.md is a frozen copy of 2026-12-24, 11:35 local time; Appendix I is near its end, C.0 is in Appendix C. Run 2456 is in record/ (search record/FINISH.md for row 2456, and record/ym4d-fresh-attack-astra63/build.md and its neighbours for the numbered equations and theorems that I.7 cites). It was written by an earlier session of your own model family and nobody outside it has refereed it as a whole: quote it, but do not count it as an independent confirmation. canli/nov15-text/cym.txt is the November 2026 construction. Statements in record/ are claims to weigh.
+Label statements PROVED (complete proof written by you or checked line by line), CHECKED (you read the source and it says this), ARGUED, GUESS or CITED (file and line). Report failures and gaps as plainly as successes. Floating point numbers are a guide, never a proof step. Lean 4.36.0 is available for finite steps: "./lean1 file.lean".
+Machine: a Mac mini shared with other jobs. At most one numerical process at a time, one BLAS thread, under 2 GB. Search large files with grep before you read ranges.
+Write your answer to ./check.md. Create it with your first write and add to it as you go; if it already exists when you start, an earlier session stopped early: read it and continue it. Scratch work goes to ./work/. Write nothing outside this folder. Work alone, without subagents. Do not commit, push or post anything. Do not copy home folder paths or host names. We do not need verdicts on credit or novelty.
+End check.md with a line that begins "RESULT:" and says for each claim whether it holds, and names the first step that is not proved.

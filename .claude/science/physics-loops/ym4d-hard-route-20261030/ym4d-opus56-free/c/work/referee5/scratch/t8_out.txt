@@ -1,0 +1,8 @@
+N=(2,2) J_1: F* well defined True ; d/dK log rho ratio = -1.18406706 ; -sum v - G = -1.18406707
+N=(2,2) J_3: F* well defined True ; d/dK log rho ratio = -1.38779982 ; -sum v - G = -1.38779983
+   (E1) transported by reflections: sum over cells 0.5260285171 = X(A) 0.5260285171
+N=(4,2) J_1: F* well defined True ; d/dK log rho ratio = -1.39853706 ; -sum v - G = -1.39853706
+N=(4,2) J_3: F* well defined True ; d/dK log rho ratio = -1.46191785 ; -sum v - G = -1.46191788
+   (E1) transported by reflections: sum over cells 0.4391102352 = X(A) 0.4391102352
+(c) E[rho(c sigma)/rho(sigma)] = 0.927 +- 0.075 (exact value 1)
+(d) Z''/Z by finite differences -0.7376870 ; -R(h,h) = <H2>+<X^2> = -0.7376872 ; Z'/Z 0.2399956 vs <X> 0.2399957

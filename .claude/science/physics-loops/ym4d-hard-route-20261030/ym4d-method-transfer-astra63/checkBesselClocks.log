@@ -1,0 +1,8 @@
+Starting BesselClocks
+Free 67%; load 1.31 1.61 1.63
+a17197f3b71420ddcb742cda78f9fe65d991f828822c631a370cf15232865849  BesselClocks.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.BesselClocks.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.BesselClocks.series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.BesselClocks.phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished BesselClocks

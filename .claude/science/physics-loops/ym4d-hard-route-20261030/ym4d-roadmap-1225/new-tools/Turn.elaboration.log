@@ -1,0 +1,26 @@
+'Turn.entry' does not depend on any axioms
+work/Turn.lean:25:54: error: failed to synthesize
+  Decidable (Step 2 3 8020 701 709 17507 656)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'Turn.first' depends on axioms: [sorryAx]
+work/Turn.lean:27:59: error: failed to synthesize
+  Decidable (Step 4 9 17507 1312 1339 39915 1352)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'Turn.second' depends on axioms: [sorryAx]
+work/Turn.lean:29:60: error: failed to synthesize
+  Decidable (Step 8 27 39915 2704 2818 101203 3616)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'Turn.third' depends on axioms: [sorryAx]
+'Turn.exitBudget' does not depend on any axioms
+work/Turn.lean:45:3: error: unknown tactic
+work/Turn.lean:44:49: error: unsolved goals
+y t b scale : Nat
+h : y + t + b ≤ scale
+cost : Nat
+hc : cost + 2 * t * (t + b) < 2 * t * scale
+hy : 2 * y * scale ≤ cost + 2 * y * (y + b)
+⊢ y < t
+'Turn.smallRoot' depends on axioms: [sorryAx]

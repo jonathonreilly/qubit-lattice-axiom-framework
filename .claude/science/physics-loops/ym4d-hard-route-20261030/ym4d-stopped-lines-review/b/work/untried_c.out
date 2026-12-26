@@ -1,0 +1,100 @@
+===  2207 cmte-screens-opus.md
+  L19: r's: I re-derived each step by hand, and I wrote my own numerical checks along other data paths: full SU(2) matrices, a direct discretised determinant, and image sums. I did not run or read the author's verify.py. Labels: PROVED means a complete hand derivation written or re-done here. CHECKED means checked by me against the note. GUIDE means numerical evidence only, not a proof
+===  2215 cmte-spinsew-opus.md
+  L79: collar" [O4 pp. 26, 28]. An ambient average of the excess does not give a bound conditional on outside rings. That conditional bound is again a second-law estimate (§7). Not attempted here.
+  L105: - [O4 (3.12)]: the transverse current is extracted by rotating a score of a perpendicular colour; S^1 has none. The crude moment bound (3.10) needs another proof (not attempted).
+===  2246 cmteh-signedsusc-opus.md
+  L140: for any $\kappa'<g_1$ holds for wide aspects at large $d$ (ratio 64), and for all aspects and $d\ge1$ at ratios $s\ge s_0$, with non-explicit $d_0,\rho_0,s_0$. FAILED or not attempted: (1) an explicit Gaussian slack at ratio 64 for cube-ending aspects (F1 guide margin 0.084 only); (2) any signed bound for $n>\beta^{c}$. Per-volume pressure bounds cannot fix the zero-momentum secon
+===  2256 cmteh-windowtool-opus.md
+  L348: - Item 3 of the brief (retained spectrum of B_0) was not run: item 2 did not leave (G) alive.
+===  2283 cmtej-cruxledger-anthropic.md
+  L27: next step would be a reflection-positivity (chessboard) argument that (P) excludes coexistence.
+===  2288 cmtej-replica-response.md
+  L98: or $0<s<1$ and a non-exponential $w$ this kernel is not a function of the symmetric form $\sum M_{bb'}B^b\cdot C^{b'}$, so the proof of Lemma 1 does not apply (ARGUED; I did not test whether the resulting operator is positive by another route). The proof uses $w(x)w(y)=w(x+y)$, which among continuous positive weights holds only for exponentials.
+===  2299 cmtek-uvanchor.md
+  L363: - A Lean statement of Theorem A would need the same import, so it was not attempted.
+===  2315 cmtel-integer-aspects.md
+  L305: $D$. It is GUESSED and not attempted. I did no further finite computation on
+===  2328 cmteo-complete-cuts.md
+  L242: ## 4. What a proof of (C) on SU(2) would have needed (for the record, not attempted further)
+===  2332 cmtep-pinned-clusters.md
+  L63: sqrt(sigma) = 4 would fail for every G, and r = 8 October units is untested without a calibration.
+===  2336 cmteq-low-energy-complement.md
+  L143: on integrals in the weak-coupling continuum limit is not available here. The consumer trace through row 2214 P7 and `Offset.su2_fixed_observable_gap_of_infinite_passing` was not run, since the pressure entrance did not pass.
+===  2337 cmteq-owner-decisions-neon.md
+  L16: **Main risk and reversal trigger.** Risk: leaving the one direct binned-projection attack on $N(r)$ untested on OpenAI. Reverse and dispatch a *refreshed* $N(r)$ brief (updating for rows 2297, 2302, 2334, with $r$ free) only if a new Wilson mechanism bounds multiscale within-bin variance $1-\operatorname{Tr
+  L29: **Main risk and reversal trigger.** Risk: Codex authored both final rounds, so Anthropic never attempted either; local stress (2322) is also the one direct correlator line that could bypass finite-volume dark states **[Synthesizer: `codex-P/report.md`, `codex-Q/report.md`]**. Reopen **local stress** onl
+  L38: * Row 2331 did **not** attempt a repair of unrestricted (C): its brief named the $L^2$ unpinned collar budget `(BI)`, warned that "unrestricted pins are too strong," and never attempted to bound $\sup_{x,x',y,y'} CR$ over all pins. Codex is factually right on the accounting **[Synthesizer: `codex-P/index.md`, `codex-Q/index.md`]**, so record an owner-declined repair rather than misl
+  L60: **Recommended answer.** **Something between — adopt generalized G3 and G2 (enforcing rule 13(d)), replace G1 with a checkable untried-mechanism gate G1', exempt cross-provider checks and new-model crux runs, and cap current-model exploratory probes at one per wave when synthesizers disagree.**
+  L66:   1. **G1' (untried mechanism + brief-level falsifier):** Name a concrete mechanism/source *not already K3 on file* (excluding bare-graph projections, resampling filters, bare-scale character KP, single-chart TV/Gaussia
+  L83: | **Q5. Gate tests for current-model briefs** | **Something between** — adopt generalized **G3** and **G2** (rule 13(d)), replace G1 with an untried-mechanism/brief-falsifier gate **G1'**, exempt checks and new-model crux runs, and cap current-model exploratory probes at one per wave when synthesizers disagree. |
+===  2340 cmtes-owner-decisions-neon.md
+  L12:  §§1, 3 (S-C5, S-C6), 8; `R-opus/report.md` §7]** further reports that every top model known to the lead has spent its crux run and the brainstorm inventories contain no untried G1' candidate.
+  L14: new top model comes online (run `S-opus/brief-crux.txt` first, then one phase on the return); (2) a daily scan hit or a new row (including Q2 if run) surfaces a concrete untried mechanism that clears a lightweight screen for G1'; or (3) the owner changes the target or gate.
+  L22: e *once* on Grok 4.7 at low priority, using `charter.txt` verbatim in fresh stateless sessions, and route its output into a committee phase *only* if it names a concrete untried mechanism passing G1'.**
+  L27: Deliver Grok's blind and record-informed plans to the owner unedited (as with `carbon2`), triggering zero synthesizer runs and zero tooling-only checks unless a concrete untried mechanism passing G1' appears.
+  L51:  at low priority** (verbatim `charter.txt` Phase A blind + Phase B record-informed in fresh stateless sessions), entering a committee phase *only* if it names a concrete untried mechanism passing G1'. |
+===  2343 cmteu-check-coarse-links.md
+  L72: t: nested infima over nonnegative terms equal the infimum over whole histories, and an ε-history lifts with 16 times its cost. Only the one-sided inequality is proved. I did not try to prove the reverse inequality; the claim does not need it.
+===  2344 cmteu-kernel-seed.md
+  L225: - Task 4 (October family, row 2245): not attempted. Reasons: no built October Lean release
+===  2345 cmteu-owner-decisions-neon.md
+  L9: ress on SU(2)-input nodes only) solely if OpenAI's `brief-campaign-check` certifies a faithful target and a non-restatement, comparator-breaking SU(2)-input node with an untried mechanism; keep `G1'/G2/G3` and the pause intact elsewhere, and extend this format to future newly eligible top models.**
+  L17: - *Why not pure (b) — one untested process variable and future new-model leverage.* **[Checked: `FINISH.md` rule 11 (L78), rows 1460, 1930, 2080, 2206, 2214, 2330–2340; `library/cmte-pressure-opus.md` §2 P7; `Wilson.lean` L97–162, 287
+  L18: oms, `FAITHFUL` target, and a comparator-breaking SU(2)-input node (not refuted on the massive free scalar, rows 2328–2329) judged `"progress"` (non-restatement) with an untried G1' mechanism — with Stage-2 progress restricted to SU(2)-input nodes (rule 13(d)) and redesigns re-gated — caps current-model downside at ≤12 h + 1 check while ensuring Stage 2 runs solely on verifi
+  L22: ogress on SU(2)-input nodes only) solely if OpenAI's brief-campaign-check certifies a faithful target and a non-restatement, comparator-breaking SU(2)-input node with an untried mechanism, keep G1'/G2/G3 and the committee pause intact elsewhere, and extend this two-stage format to future newly eligible top models.
+===  2350 cmteu-campaign.md
+  L25:    stopped at row 1641). I have no mechanism for B that the record has not tried.
+  L27:    restatement", and in my own judgement it is NOT met for "untried mechanism". Section 6 gives the
+  L527: comparator-breaking SU(2)-input node with an untried mechanism".
+  L533: - Untried mechanism: NO, in my judgement. The descent is route (T-down) of the record. What this
+  L541: ment, but it is the order-one step (K-II) in the coupling coordinate, the full-pressure form of route (T-down) (rows 720, 1610-1646, stopped at 1641); this run brings no untried mechanism for B.
+  L543: ode A in the kernel (hand proof rows 2299/2306, checked; one bookkeeping item on (M, delta) open), node W, node B. Failed: I found no mechanism for B that the record has not tried; coupling descent is route (T-down) of rows 720 and 1610-1646, and the requirements table has no third mechanism class. No counterexample, no K1, no node refuted, no redesign used. First unproved ste
+===  2352 cmteu-campaign-check-1.md
+  L162: d width is strictly stronger than the calibrated seed in the comparator class. No equivalence to the seed, C4 or a listed one-box test is claimed for Wilson. There is no untried mechanism and no proved Wilson bound on that width. |
+===  2359 cmtev-skeleton-check.md
+  L20: tensor and an OPE with the predicted singularities. The perturbative **order is not stated**. A leading check of one trace leaves other correlations and OPE coefficients untested. | p. 6, lines 243–256 |
+  L59: OR alone cannot supply both milestones or even a full-field gap. A direct continuum S1f needs no lattice side or cutoff quantifier. OPEN. The exercise found no certified untried mechanism in the search performed. It did not exhaust possible mechanisms. | `ym4d-exercise-1208/CRUX_STATEMENTS.txt:25–60`; `ym4d-exercise-1208/fable/CHECK.md:104–115,119–125,135`; `FINISH.md:72,228
+===  2361 cmtev-skeleton-r1.md
+  L89: 2194, checked 2197; no weak handover); weak control existential (y_F > 2^2800; 1464, 1467); SA unit-scale floor y ≥ 2^1600 (2299, 2306). Exercise 2353-2357: no certified untried mechanism in the search performed (the search did not exhaust possible mechanisms); no filter corrected. |
+  L101: of standard of MS2; the owner also accepts complete checked hand arguments (GOAL.md, "Computation only as a formal proof") | OPEN; formalization not started (2344 task 4 not attempted: no built October release on the Mini, 2344 §7). |
+  L207: FUL WITH CORRECTION | Added per-disjunct conclusions, "OR alone supplies neither both milestones nor a full-field gap", "direct continuum S1f needs no lattice side"; "no untried mechanism" → "no certified untried mechanism in the search performed (not exhaustive)". | — |
+  L207: junct conclusions, "OR alone supplies neither both milestones nor a full-field gap", "direct continuum S1f needs no lattice side"; "no untried mechanism" → "no certified untried mechanism in the search performed (not exhaustive)". | — |
+  L234: tions run ahead) is context, not a correction text, and was not added. (6) GOAL.md stays T0. Row 2358's condition needs a clean re-check of this revision, which this row did not run.
+===  2364 test-registry.md
+  L27: | T-07 | Committee G1′/G2/G3 and pause triggers from rows 2337/2340: G1′ is an untried mechanism or brief falsifier; G2 is the blocklist; G3 is "No uncalibrated hardcoded physical side" (cmteq-owner-decisions-neon.md:68; wording corrected 2026-12-21 after check 2525, next-plan-2524-ast
+  L28: Stage 2 (≤3 days, ≤3 redesigns) may run only after the checkpoint-1 check certifies a faithful target and a non-restatement, comparator-breaking SU(2)-input node with an untried mechanism; stage 1 ≤12 h and hard stop at checkpoint 1. Exact decision in FINISH row 2345; check test in row 2352. | Owner decision recommended by gemini-4-neon-xhigh, row 2345. | 2026-12-08 | Row 23
+  L47:  `cmtes-owner-decisions-neon.md` trigger decision). | T-07 row 2337 Q1–Q5, amended at rows 2340/2345. | Declined/parked by owner decision; the corresponding brief/repair was not run. Whether any prior scientific row was rejected by these exact decisions is UNSURE. | 2337, 2026-12-07 |
+  L71: L of the row 2579 plan; line R-2583 of the row 2583 plan. Also any earlier line ended the same way that this table does not list. | T-14 (row 2588). | Row 2590 looks for untried steps in all stopped lines from row 656 on. Line R-2583 has already gone to a fresh model (row 2589). The others stay parked until the review names a step. | Lead, 2026-12-23, under rule 14 (d). |
+===  2365 cmtev-test-check-astra.md
+  L29: he stress tensor and OPE singularities. It leaves the perturbative order unspecified, as JW does. One trace coefficient and an OPE by degree leave the other coefficients untested. Requiring convergence would reject a controlled asymptotic expansion. A rejection must name the missing prediction, fields and normalization. [JW §4](https://www.claymath.org/wp-content/uploads/2022
+===  2366 cmtev-test-check-grok.md
+  L162: e the problem names no order. Row 2359's own remark is the failure mode: a leading check of one trace leaves the other correlations and the operator-product coefficients untested. The clause can be read as accepting that check. That reading accepts a non-solution. Pinning all-orders asymptotic agreement, without convergence, does not reject a solution.
+  L174: bare endpoint, a volume-uniform finite-volume gap, and large finite N. The proof-standard sentence fails on the reading that demands a separate check of every step. Lean was not run. The first unproved step of the problem is untouched.
+===  2368b test-registry-b.md
+  L58: xplicitly says the geometry task was deferred by the owner to row 1418 to allocate spare Astra capacity. This is scheduling; no test rejects prior work. Its named output was not run at this revision. |
+===  2374 test-registry-2022.md
+  L33: 5/1977 found a genuine obstruction for outcome-only split marks, then the checker narrowed “fails Q3”: the 3D-U(1) faithfulness clause is supported, the 5D response sign was not tested, and methods using unmarked dynamics or full kernels remain open (`gap-obscheck-strong-astra62.md:103`; FINISH rows 1975, 1977). Correct test: retain the spectator/pointwise-minorant obstruction only
+  L37: ion4-fable.md:198–205`; check 1556, `gap-mech-direction4-check-astra62.md:36–55`). The checker itself narrows the claim: the asserted 5D strong-coupling Wilson bound was untested as written and the large-beta transfer range is empty at small beta. Corrected test: neither the abelian zero nor the free count supplies a matched numerical veto for the Wilson route. Later redo: ro
+===  2380 cmtev-contract-r4-check-astra.md
+  L15:  particle pole is an extension. **ARGUED** — the gap size can be existential, and the positive threshold can be continuous. A bound on one channel needs a proof that the untested states cannot fill the gap. J3.14–15, J5.23–31, J6.16–32,40–42, J9.26–32.
+===  2383 cmtev-contract-r5-check-astra.md
+  L108: mmand has energy cₙ, so every interval (0, Δ) contains spectrum. This proves the failure without a cutoff computation. Grok lines 103 and 162 allowed valid transfers but did not test this inference for an unbounded form. |
+===  2385 cmtev-contract-r6.md
+  L368: -R124, unchanged, which G84 passes (G84 L96, L100, L151), so nothing is newly accepted. Doubt: G84 L101 summarised R139 as "Partial identification is MS1 or 0.2 (b)" and did not test "if it is a sector gap" against R128; G84 has not read the new text (OPEN 2-4). |
+===  2400 cmtev-contract-r7.md
+  L368: -R124, unchanged, which G84 passes (G84 L96, L100, L151), so nothing is newly accepted. Doubt: G84 L101 summarised R139 as "Partial identification is MS1 or 0.2 (b)" and did not test "if it is a sector gap" against R128; G84 has not read the new text (OPEN 2-4). |
+  L395: ubt: G99 L68 summarises R96 as "same limit object carries every clause used", and G99 L39 (item 17) reads JW's method (ii) as a limit "shown to have the properties"; G99 did not test a mixed limit against R96's words, and it has not read r7's text (OPEN 2-4). |
+===  2403 cmtev-contract-r8.md
+  L368: -R124, unchanged, which G84 passes (G84 L96, L100, L151), so nothing is newly accepted. Doubt: G84 L101 summarised R139 as "Partial identification is MS1 or 0.2 (b)" and did not test "if it is a sector gap" against R128; G84 has not read the new text (OPEN 2-4). |
+  L395: ubt: G99 L68 summarises R96 as "same limit object carries every clause used", and G99 L39 (item 17) reads JW's method (ii) as a limit "shown to have the properties"; G99 did not test a mixed limit against R96's words, and it has not read r7's text (OPEN 2-4). |
+  L430:  are unchanged, and r8 adds rule 14 (b) for an adverse use. The addition rejects nothing and credits nothing new. Doubt: G102 L107 names only rule 12 (g) for closing and did not test rule 14 for that use. |
+===  2423 cmtew-block-guide.md
+  L605:   (rows of up to nine links). I did not attempt it. A computed alternative (a cover of the three real coordinates
+  L818:  Open: rounding is uncontrolled; the depth-two remainder beyond one loop has no bound; the unshifted third transverse size and the other aliases at the smallest momentum were not run; no certificate was produced (a real-space approximate inverse is unrealistic, residual 7.9 at the largest affordable radius; the node-sum method needs 28,392 to 7.9 million nodes), and its first unp
+===  2431 cmtew-crux-fable-5-2.md
+  L36: - Step 2 (04:04Z, date -u): choice of method, after the census. I found no mechanism for the core that the record has not tried (details in Section 5). I therefore attack what can be proved: the entrance threshold of the one-cube seed. Result of this step: Theorem OF below. (Corrected at Step 7: my first draft of this section
+===  2438 cmtex-slab-check.md
+  L173: is bounded only by e^{+-1536 b}, so no comparison survives. (2) is one inequality at one pair (b, s); no monotonicity in b is proved, so each beta needs its own proof. I did not test (2) at b > 0 (row 2439 runs that guide; I did not read it).
+===  2446 cmtex-slice.md
+  L540: ex constraints the temporal labeling count is a partial coefficient sum through degree 510 of \((1+z+\cdots+z^9)^{1536}\) per copy. Direct expansion of those polynomials was not run. No certificate of their uniform sign is claimed.

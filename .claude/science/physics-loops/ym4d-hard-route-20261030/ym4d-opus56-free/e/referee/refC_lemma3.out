@@ -1,0 +1,30 @@
+(1) half plane, slit [-b,b], point is, B<=s<=2B:  min of B*(2/pi)atan(b/s)
+   X=1         B*omega_min=0.019894
+   X=2         B*omega_min=0.019894
+   X=10        B*omega_min=0.019894
+   X=100       B*omega_min=0.019894
+   X=10000     B*omega_min=0.019894
+   X=1e+06     B*omega_min=0.019894
+(2) disc |z|<B/2, slit [-b,b], point X
+   X        min Green(X,y)   sup potential/(2b)  log B+1+log(1/b)   u(X)/sup u   true omega   true omega*log(2+B)
+   1        2.019793        5.852030            6.545177          0.355448     0.375176     1.0844
+   1.5      1.857235        6.075174            6.768321          0.312322     0.328961     1.0168
+   2        1.761855        6.257495            6.950643          0.286364     0.301145     0.9812
+   5        1.556736        6.950643            7.643790          0.225683     0.236108     0.9237
+   10       1.475697        7.556778            8.249926          0.196064     0.204363     0.9196
+   100      1.395658        9.774004            10.467151          0.142853     0.147483     0.9877
+   1000     1.387235        12.067638            12.760785          0.114960     0.117959     1.0603
+   10000    1.386388        14.369323            15.062471          0.096483     0.098588     1.1131
+   1e+06    1.386295        18.974395            19.667542          0.073061     0.074262     1.1804
+(3) half plane, slit i[B,2B]: scaled potential U(t)=int_1^2 log|(t+is)/(t-is)| ds
+   sup U = 2.800794 at t=(0.000,1.580)  (so potential <= 2.8008 B)
+   eta/B=1e-06   U(i eta)/(2 eta log2) = 1.000000000
+   eta/B=0.001   U(i eta)/(2 eta log2) = 1.000000180
+   eta/B=0.1     U(i eta)/(2 eta log2) = 1.001810165
+   eta/B=0.5     U(i eta)/(2 eta log2) = 1.049932735
+   eta/B=0.9     U(i eta)/(2 eta log2) = 1.228726572
+(4) explicit exponent: kappa = c eta/(B^2 log(2+B)), smallest c over X
+   c = 0.004348 > 0
+(5) last step: 1/128 + e^-5 = 0.0145504 <= 1/64 = 0.0156250 : True
+(6) sample functions F(t,z)=((1-exp(i lam (t-z)))/2)^n : |F(0,X)| <= eta K + delta^kappa ?
+   all satisfied: True  worst ratio 0.9922

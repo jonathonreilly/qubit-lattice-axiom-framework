@@ -1,0 +1,620 @@
+##### review line 724: |---|---|---|---|---|
+##### review line 725: | **Middle of the band** | | | | |
+##### review line 726: | 1924/1925 | Which band architectures survive the proved obstructions (K1 scale chain, K2 transport on a box,
+  gap-middle-arch-fable.md L308-308 | claim: ...ions (K1 scale chain, K2 transport on a box, K3 certificate) | `gap-middle-arch-fable.md` 
+      => RESULT: No new middle architecture and no band endpoint moved. Against all proved obstructions at once, one complete shape survives, the scale chain with sup-normed classes (K1, first lemmas (W-par-LF
+  gap-middle-arch-fable-check-astra62.md L104-112 | claim: ...ments derived for it fail as necessity theorems (`gap-middle-arch-fable-check-astra62.md` 
+      => **R2 and the claimed universal LF requirement. FAILS.** At arbitrarily large $y=qJ_t/2$, the TWIN is admitted by a class defined *only* by P, its quadratic coupling, and $\rho_d\le C y^{-\theta}$ with
+##### review line 727: | 1926 | CURV-L, curvature-labelled entry | `gap-weak-kappa-astra62-check-opus.md` L106 | kappa > 44 makes its
+  gap-weak-kappa-astra62-check-opus.md L106-106 | claim: ...| 1926 | CURV-L, curvature-labelled entry | `gap-weak-kappa-astra62-check-opus.md` 
+      => For CURV-L as designed: the uniform linear-loss Lemma PC_V needs kappa > 44 in the on-file chart, so its best bare-entry price 675 kappa^2/4 is at least 326700, above row 1860's 313600, and the design
+  gap-obscheck-weak-astra62.md L48-48 | claim: ...s linear loss is excluded; a conditional floor stays open (`gap-obscheck-weak-astra62.md` 
+      => **A conditional floor remains live.** The fixed-frame PC actually fails at a pure gauge, with quotient $26/30$ instead of one (check 1913, lines 26–32). Moving-frame PC has local existence with unspec
+##### review line 728: | 1927/1929 | Four direct attacks on the band middle | `gap-middle-solve-fable.md` L186 | Each reaches its fir
+  gap-middle-solve-fable.md L186-186 | claim: ...| 1927/1929 | Four direct attacks on the band middle | `gap-middle-solve-fable.md` 
+      => RESULT: NOT SOLVED; no band endpoint moved (strong 0.52021 height / 0.4838 wide / 0.44 effective actions; weak above 2^2800). Four attacks were carried to their first failing step: centre-first summat
+  gap-middle-solve-fable.md L176-176 | claim: ...g the twin weights lack. Its closing advice, a second look at the port to the last scale (
+      => 2. Section 3.4 is the one item here that changes a routing statement: K2 is off the consumer's path only at the bare scale. If TERM is ever repaired, K2 with any finite rate on the last-scale class is
+  gap-middle-solve-fable-check-astra62.md L75-99 | claim: ...he check found that the advice fails as stated (`gap-middle-solve-fable-check-astra62.md` 
+      => ## TERM and K2, §3.4 lines 104–106, 171 and 176 — FAILS as stated / **What TERM gives.** Use (T1)–(T3) of `library/gap-purity-direction-fable2.md` 133–159, the TERM row of `library/ladders/SU2.md`, an
+##### review line 729: | 1928/1931 | Transport step for the literal Wilson weight at 0.4838 | `gap-middle-tr-input-astra62.md` L244 |
+  gap-middle-tr-input-astra62.md L244-244 | claim: ...Transport step for the literal Wilson weight at 0.4838 | `gap-middle-tr-input-astra62.md` 
+      => RESULT: PROVED a Wilson TR step of width $2^{-73}$ at the $0.4838$ edge and a fixed-cube untwisted seed through $49/100+2^{-73}$. Literal VIR-band from $1/25600$ to $11/5$ remains open.
+##### review line 730: | 1930/1932 | Cubic pressure seed, Theorem CUB | `gap-term-repair-fable.md` L213 | Finished: consumer proved a
+  gap-term-repair-fable.md L213-213 | claim: ...| 1930/1932 | Cubic pressure seed, Theorem CUB | `gap-term-repair-fable.md` 
+      => RESULT: TERM-R second form PROVED IN PART and kernel-checked in Lean (ym4d-term/GapChain/CubicDefect.lean, CubicSeed.lean; axioms propext, Classical.choice, Quot.sound): the consumer's mass gap follow
+##### review line 731: | 1933–1936, 1938/1939 | (WRAP), (WRAP-H): wrapping large-field histories in the account | `gap-wraph-fable.md
+  gap-wraph-fable.md L500-500 | claim: ... | (WRAP), (WRAP-H): wrapping large-field histories in the account | `gap-wraph-fable.md` 
+      => RESULT: (WRAP-H) REDUCED, not closed. PROVED by hand as implications (author only, unchecked): Theorem SV (any m separated cells of one level are large-field with probability <= (2 etahat)^m, creation
+  gap-wrap-fable.md L173-173 | claim: ...e cutoff-free form of the crux, (EB-cub*), gives the calibrated seed (`gap-wrap-fable.md` 
+      => (WRAP) holds with w = eps + h, and it holds with some w if and only if L^(4i) h(T_m) -> 0 along the reached
+  gap-wrap-fable.md L249-273 | claim: ...ff-free form of the crux, (EB-cub*), gives the calibrated seed (`gap-wrap-fable.md` L173, 
+      => **(EB-cub*)** q^4 log m_d(T_m) - log m_d(T_(m+i)) <= (q - 1)/81 - q^4 [e(l) + hbar(m)] - e(q l) for every d in D_H. / Proof. (d) of Theorem W on T_m, times q^4; (c) on T_(m+i). QED / Two points. (1) *
+  cmtek-uvanchor.md L377-377 | claim: ...anchor (2299, 2306) does not replace it: that is only a finite bound (`cmtek-uvanchor.md` 
+      => RESULT: PROVED by hand (one model, unchecked) that the ultraviolet anchor holds on the Sussman-Alpoge family: for every odd L >= L0 there are M and delta such that for g0 in (0, delta), every integer 
+##### review line 732: | 1937, 1978–1981 | Carbon revisions and exercises, and their check | `gap-agy1130-check-astra62.md` L287 | Th
+  gap-agy1130-check-astra62.md L287-287 | claim: ...8–1981 | Carbon revisions and exercises, and their check | `gap-agy1130-check-astra62.md` 
+      => RESULT: The calibrated band [0.4838, 2^2800] stays open. The corrected strip witnesses and the full finite square at 0.4838 pass. The 0.5065 exit applies in the large-period terminal geometry. The pin
+  gap-crux-ladder-agy.md L123-141 | claim: ...n on cells of side 2 fails at the flat field for all beta >= 38 (`gap-crux-ladder-agy.md` 
+      => #### Theorem 2.1 (`FLAT-VACUUM-CELL-PARTITION-GAUGE-OBSTRUCTION`) — [`PROVED`; repo standing: `argued`; exact rational/integer certificates in `agy-ladder/verify_rung1_and_rung2.py` & `CruxLadderAgy.l
+  gap-crux-ladder-agy.md L98-105 | claim: ...er-agy.md` L123–141), and the smooth block kernel leaves 32 link modes per cell unpinned (
+      => #### Theorem 1.3 (`BESSEL-JACOBIAN-PINNING-CEILING`) — [`PROVED`; repo standing: `argued`; verified in `agy-ladder/verify_rung1_and_rung2.py` & `CruxLadderAgy.lean` (`gap`)] / On a $d$-dimensional tor
+  gap-crux-ladder-agy.md L268-268 | claim: ...05). The step row 1979 names next, gluing decay on small caps across large-field pockets (
+      => 2. **Isolated Next Mathematical Frontier (`Dirichlet-Collared Helffer–Sjöstrand Surgery`):** Because `Theorems 2.1–2.2` close all chord-$W_1$ cell/tree/cover Dobrushin routes while `Theorems 4.1–4.2` 
+  gap-agy1130-check-astra62.md L47-49 | claim: ...bad links, is false for 1 <= beta <= 2 at the radius used (`gap-agy1130-check-astra62.md` 
+      => Even one-link rarity goes in the wrong direction at moderate coupling. For $0<\alpha_0\le1$ a free link has at most six Wilson terms and one bridge term. Its conditional log density has oscillation at
+  gap-agy1130-check-astra62.md L268-268 | claim: ...d all of it is for a law with the block field pinned, with no way back to the Wilson law (
+      => | 1980, only the cap-exit marginal remains for PUR-io | FAILS | Continuous island correlations, localization and transport to the neutral Wilson law are missing. Bad paths persist for $1\le\beta\le2$.
+##### review line 733: | 1940, 1941/1943, 1944/1946, 1945 | Staple identity and slope bound for the cubic defect | `gap-staple-interv
+  gap-staple-interval-fable.md L565-565 | claim: ...5 | Staple identity and slope bound for the cubic defect | `gap-staple-interval-fable.md` 
+      => RESULT: OPEN for the remaining interval and the seed. PROVED: (9) and (8) hold; Theorem SPIN (the 3D O(4) model has the same identity, the same h_s and slope bound, and its cubic defect is at least (1
+  gap-staple-interval-astra62.md L373-373 | claim: ... the cubic defect | `gap-staple-interval-fable.md` L565; `gap-staple-interval-astra62.md` 
+      => RESULT: Both radius strips in (10a) and the high-degree remainder are paid. The retained part carries the positive floor (15). The strict rational comparison (7b) remains open, as does the required up
+  gap-staple-interval-fable.md L338-350 | claim: ... the seed itself up to a term that vanishes with the size (`gap-staple-interval-fable.md` 
+      => ### 5.1 The interval bound is the seed, not a reduction of it (PROVED) / For every N, q, beta >= B: I_[B,beta] = d_q(N; beta) - d_q(N; B) and 0 <= d_q(N; B) <= eps_N. / So for any constant c > 0 and a
+  gap-staple-interval-fable.md L156-184 | claim: ... spin model shares them, and its defect stays above 0.0068 at every size once beta >= 13 (
+      => **Theorem SPIN.** / (i) (PROVED) For all integers N >= 3, q >= 2 and beta >= 0, / d_q(N; beta) = (N^3/2) integral over s in (0, beta), r in (0, 6) of / h_s'(r) [H_{N,s}(r) - H_{qN,s}(r)].             
+##### review line 734: | 1942 | Certificate tool for one periodic seed box (K3) | `gap-k3-tool-fable.md` L454 | About 2^97 amplitudes
+  gap-k3-tool-fable.md L454-454 | claim: ...| 1942 | Certificate tool for one periodic seed box (K3) | `gap-k3-tool-fable.md` 
+      => RESULT: K3 tool designed in part, NOT buildable now; no certificate, no endpoint moved. PROVED (author only): the chain from a seed certificate to (CUB-SEED) at one coupling, with new Lemma SC (S(n/2;
+  gap-k3-tool-fable.md L256-256 | claim: ...tly stopped. The note names one part "worth a further row", the covariance bound (COV-K) (
+      => **(COV-K)** For the Wilson measure mu of the periodic box B in dimension d, with transfer data (lambda, theta) on its slices: Var_mu(F) <= rho <F, K^(-1) F>_Haar for all F, with rho given by an explic
+  gap-k3-tool-fable.md L447-447 | claim: ...opped. The note names one part "worth a further row", the covariance bound (COV-K) (L256, 
+      => 2. The part worth a further row is (COV-K), because it is the one statement here that is in-law, has no boundary supremum, and lowers the dimension. A check row should first re-derive Theorem SO and r
+##### review line 735: | 1947/1950, 1948/1952 | A property of 4D SU(2) Wilson that the gapless or deconfined twins lack | `gap-select
+  gap-select-fable.md L628-628 | claim: ...erty of 4D SU(2) Wilson that the gapless or deconfined twins lack | `gap-select-fable.md` 
+      => RESULT: NOT SOLVED: no property is proved to imply (PUR-io) or (CUB-SEED), and no band endpoint moved. PROVED (author only): Theorem LS (every link-wise symmetry of SU(2) Wilson is gauge times a close
+  gap-select-astra62.md L970-970 | claim: ...he gapless or deconfined twins lack | `gap-select-fable.md` L628; `gap-select-astra62.md` 
+      => RESULT: Three-twin separation for the 4D SU(2) Wilson measure. A positive-type SU(2) family passes the qualitative separation, exactly matches any finite set of Wilson log modes, and fails both seed t
+##### review line 736: | **Weak return classes (explicit weak coupling)** | | | | |
+##### review line 737: | 1949/1954 | (W-par-LF) with an explicit weak coupling y_a; Gaussian domination GD | `gap-wpar-fable.md` L637
+  gap-wpar-fable.md L637-637 | claim: ...-par-LF) with an explicit weak coupling y_a; Gaussian domination GD | `gap-wpar-fable.md` 
+      => RESULT: (W-par-LF) is NOT PROVED and NOT REFUTED; no explicit y_a; no band endpoint moved (weak edge stays the existential y_F > 2^2800). PROVED here (author only, unchecked, hand proofs, no Lean): Le
+##### review line 738: | 1951/1956, 1957/1964 | (CORE): entry from Wilson into the exit ball | `gap-core-step-astra62.md` L523; `gap-
+  gap-core-step-astra62.md L523-523 | claim: ...56, 1957/1964 | (CORE): entry from Wilson into the exit ball | `gap-core-step-astra62.md` 
+      => RESULT: PROVED by hand for the full unshifted Wilson action. Every exact four-dimensional block chain with volume ratio at least 16 from $y\ge11/25$ misses the literal radius $1/64$ ball. Zero-step en
+  gap-core-field-astra62.md L1023-1023 | claim: ... Wilson into the exit ball | `gap-core-step-astra62.md` L523; `gap-core-field-astra62.md` 
+      => RESULT: Bare Wilson enters the scalar-exempt ball in one local exact step from $13201/30000$, and through $Y>5041/10000$ at the larger fixed side. Rule (P) retains a fine plaquette signal and has a po
+  gap-core-field-astra62-check-opus.md L357-357 | claim: ...t "carries no information about the Wilson model" (`gap-core-field-astra62-check-opus.md` 
+      => VERDICT: HOLDS WITH CORRECTION - the arithmetic and the exact-marginal constructions of row 1957 are right (Rule (3) field part below 2^-46 at every y, Rule (P) head m_y/248832 with residual 17/157464
+##### review line 739: | 1953/1958, 1959/1960 | Classes that could carry a weak return | `gap-wpar-astra62.md` L391; `gap-wpar-class-
+  gap-wpar-astra62.md L391-391 | claim: ...| 1953/1958, 1959/1960 | Classes that could carry a weak return | `gap-wpar-astra62.md` 
+      => RESULT: (W-par-LF) remains open. One exact bare Wilson block satisfies (12). Every one-plaquette head leaves $r_y\ge2^{-207}y$ on the $4^4$ torus for $y\ge2^{250}$. The finite-stencil obstruction exte
+  gap-wpar-class-astra62.md L411-411 | claim: ... that could carry a weak return | `gap-wpar-astra62.md` L391; `gap-wpar-class-astra62.md` 
+      => RESULT: PROVED by hand for the Wilson entry and the block maps in (10). No fixed-range leading action with an $o(y)$ remainder can return in one step. For the side-three block, $y=2^{2456}$ and range 
+  gap-wpar-class-astra62-check-opus.md L135-139 | claim: ...and o(y) remainder returns in one step. The check (`gap-wpar-class-astra62-check-opus.md` 
+      => - release-only entry: the last-scale actions of the release, without the Wilson entry; / - block steps outside (10): fixed pin strength, maps without the two reflection symmetries, and, for the multi-
+##### review line 740: | 1955/1961, 1962/1965, 1963/1966 | Transported Gaussian domination (GD-T) and the interacting return | `gap-g
+  gap-gdt-fable.md L761-761 | claim: ... | Transported Gaussian domination (GD-T) and the interacting return | `gap-gdt-fable.md` 
+      => RESULT: (GD-T) is NOT PROVED at all scales and NOT REFUTED; no explicit y_a; no band endpoint moved (weak edge stays the existential y_F > 2^2800). Theorem GD of row 1949 re-read line by line: HOLDS (
+  gap-return-fable.md L306-306 | claim: ...nation (GD-T) and the interacting return | `gap-gdt-fable.md` L761; `gap-return-fable.md` 
+      => RESULT: (GD-T-1) (b), the interacting return, is NOT PROVED for the Wilson law and NOT REFUTED; no explicit y_a, no floor below the account's counts, no band endpoint moved (weak edge stays the existe
+  gap-return-astra62.md L778-778 | claim: ...ing return | `gap-gdt-fable.md` L761; `gap-return-fable.md` L306; `gap-return-astra62.md` 
+      => RESULT: Restricted interacting return proved for the dyadic polar block, including an inhomogeneous class at explicit floor 1. Entry certified by subextensive link marginals plus full fine diagonal do
+  gap-return-fable.md L292-292 | claim: ...y rare fields. The one-step test of the first-moment criterion that `gap-return-fable.md` 
+      => 3. If a row is queued on Theorem SD, its first target is one step from the bare Wilson law: a field X with (S1), (S2) and a proof of (S3') with eta_1 of order 1/y at an explicit y. That would give (c)
+  gap-weak-construct-fable.md L49-49 | claim: ...ro-step form, in row 2192: it fails at couplings up to 100 (`gap-weak-construct-fable.md` 
+      => Prior art on file. Row 1962 Theorem SD states this route and names its first test (section 7.4 item 3): one step from the bare law with $\eta_1$ of order $1/y$ at an explicit $y$. I found no row that 
+  gap-weak-construct-fable.md L108-108 | claim: ...ep form, in row 2192: it fails at couplings up to 100 (`gap-weak-construct-fable.md` L49, 
+      => **Kill: K3.** The target ((C_Y) at $Y \le 100$) stays open. One proof style fails: exact first-moment identities closed by reflection signs, with remainders priced by Gaussian-domination moments. Fail
+##### review line 741: | 1969/1972 | The conjunction of all local certificates on file | `gap-conj-astra62.md` L663 | Either the bare
+  gap-conj-astra62.md L663-663 | claim: ...| 1969/1972 | The conjunction of all local certificates on file | `gap-conj-astra62.md` 
+      => RESULT: PROVED a counterexample with full P-GD, full finite-torus P-TG and exact Wilson marginals on every subextensive link set, weakening only P-AR to (4). The four exact hypotheses admit a countere
+  gap-conj-astra62-check-opus.md L139-139 | claim: ... all of them has a block image that violates the return (`gap-conj-astra62-check-opus.md` 
+      => - The dichotomy is correct and complete. If bare Wilson fails P-AR on these tori, the conjunction excludes Wilson, so it fails (a). If Wilson passes, sigma breaks (b) with (c). **So the conjunction ca
+  gap-conj-astra62-check-opus.md L171-171 | claim: ...f them has a block image that violates the return (`gap-conj-astra62-check-opus.md` L139, 
+      => 3. Reading: the dichotomy excludes the conjunction as the (H_y) of (GD-T-1) whatever the bare P-AR answer is. Bare P-AR decides only which clause fails: (a) if Wilson fails P-AR, (b) with (c) if it pa
+##### review line 742: | 1973 | Rectangle estimate (P-AR) for the Wilson law | `gap-par-wilson-astra62.md` (19 lines), stopped by the
+##### review line 743: | **Marked cuts** | | | | |
+##### review line 744: | 1968/1971, 1974, 1975/1977 | Triple-trace mark on the neutral transfer; marked-cut lemma (14) | `gap-purity-
+  gap-purity-mark-astra62.md L754-754 | claim: ...-trace mark on the neutral transfer; marked-cut lemma (14) | `gap-purity-mark-astra62.md` 
+      => RESULT: The proved positive outcomes alone fail the purity card's Q3 test. On the actual neutral Wilson cube, every pointwise lower bound from the split mark readings captures at most the fraction in 
+  gap-markedcut-astra62.md L100-103 | claim: ....md` L754; row 1974 stopped by the lead after about 9 minutes, `gap-markedcut-astra62.md` 
+      => Consequently the optimal constant for the full chain is exactly / $\min(g_B,1/8)$. The ray cost $D_G$ is unchanged on deleting the digits. / This proves the first bound on an explicit subspace of the 
+  gap-direction-astra62.md L108-217 | claim: ...weight at the calibrated couplings, on cubes of physical size, `gap-direction-astra62.md` 
+      => **PROVED — First buildable component.** Fix the three elementary petals of (6). At one time cut put copies of this patch at mutual distance at least six, with disjoint incident edge sets $D_j$. They c
+  gap-purity-mark-astra62-check-opus.md L97-97 | claim: ...ice symmetry or of spatial reflection positivity (`gap-purity-mark-astra62-check-opus.md` 
+      => - C3 (section 5, scope). Add: E_mu[R | split readings] is a function of the readings with mean exactly P. So (7) is a statement about pointwise (almost sure) minorants invariant under the one involuti
+  gap-purity-mark-astra62-check-opus.md L104-104 | claim: ...ymmetry or of spatial reflection positivity (`gap-purity-mark-astra62-check-opus.md` L97, 
+      => (b) Mostly precise. It does NOT exclude: arguments that also use an estimate of the unmarked dynamics (the law mu, the spectrum of T, Z_{2u}/Z_u^2 itself); conditional means of R given the readings (m
+##### review line 745: | **Frame space, annealed comparison, G-BN (fixed bare coupling near 1)** | | | | |
+##### review line 746: | 1967/1983, 1982, 1985/1987, 1990 | Static annealed comparison of slices, (M-1) and its repair (M-1r) | `gap-
+  gap-m1-astra62.md L291-291 | claim: ...| Static annealed comparison of slices, (M-1) and its repair (M-1r) | `gap-m1-astra62.md` 
+      => RESULT: (M-1) REFUTED as stated. The plaquette covariance returns to its positive variance at every full time period. At one step short of a full period it also has a volume-independent positive lower
+  gap-m1r2-astra62.md L667-667 | claim: ... of slices, (M-1) and its repair (M-1r) | `gap-m1-astra62.md` L291; `gap-m1r2-astra62.md` 
+      => RESULT: (M-1r) remains open. Finite conditional time-transfer data alone cannot certify a positive common rate, even with the exact Wilson slice law, spatial symmetries and a fixed local analytic plaq
+  gap-direction-fable-check-astra62.md L81-81 | claim: ...ling and gives nothing on the calibrated sequence (`gap-direction-fable-check-astra62.md` 
+      => There is a genuine distinction between bounds for a given observable algebra and a thermal trace. For example, give a visible fair bit the transfer matrix with every entry $1/2$. Tensor it with an uno
+##### review line 747: | 1984/1991, 1986 | (DIA): annealed nonlinear diamagnetic step for a layer | `gap-dia-fable.md` L280; `gap-dia
+  gap-dia-fable.md L280-280 | claim: .../1991, 1986 | (DIA): annealed nonlinear diamagnetic step for a layer | `gap-dia-fable.md` 
+      => RESULT: NOT SOLVED: the non-linear half of (DIA) is neither proved nor refuted, and no band endpoint moved. PROVED by hand (unchecked): Theorem A (the area-law consumer reads the pressure P_xy = Wilso
+  gap-dia-fable-check-astra62.md L151-151 | claim: ... diamagnetic step for a layer | `gap-dia-fable.md` L280; `gap-dia-fable-check-astra62.md` 
+      => RESULT: The pressure reduction, vacuum Schur bound and good/bad equivalence hold for the stated SU(2) model with the scope corrections above. The nondegenerate cycle limit and FF hold. The every-holon
+  gap-dia-fable-check-astra62.md L50-64 | claim: ... 1, for every exterior on large cubes, is one lower bound, 3 - beta sigma(R) (check 1983, 
+      => For $\theta=dD_1/N$, the limit tensor is $E[v v^t]\,e^{-\theta J}=\tfrac12 e^{-\theta J}$ on $P_1$, extended by zero on $P_2$. Its trace is $\cos\theta$. Its singular values are $1/2,1/2,0,0$. The tra
+  gap-obscheck-openai-b-opus.md L39-39 | claim: ...other reason; for a single exterior the question is open (`gap-obscheck-openai-b-opus.md` 
+      => - The true quenched gap of mu_R at any exterior. L1 is about a lower bound, not about the gap. (A quenched gap uniform over ALL exteriors does fail at beta > 4 G_3, but by a different argument: the fl
+  gap-dia-fable.md L272-272 | claim: ...le exterior the question is open (`gap-obscheck-openai-b-opus.md` L39, `gap-dia-fable.md` 
+      => 2. The statement that the area-law consumer reads is a pressure, (DIA-abs). Its quenched part (STRUCT) is open at every beta >= 1 for every single background. That is the smallest open unit: **one pai
+##### review line 748: | 1992/1993, 1994/1998, 1995/2004, 1999/2000, 2001, 2002/2003, 2006, 2020, 2027 | Two-neighbour recursion in t
+  gap-bnfull-astra62.md L301-301 | claim: ...ecursion in time, (BN), (BN'), (TN), (TN-free), at beta = 51/50 | `gap-bnfull-astra62.md` 
+      => RESULT: PROVED at beta = 51/50 for full-strength fields on induced matchings, L = 5/21. PROVED the full all-field implication from Box(m,kappa), and the obstructions (9) and (14). The box gap, unrestr
+  gap-boxgap-guide-astra62.md L110-110 | claim: ... (TN-free), at beta = 51/50 | `gap-bnfull-astra62.md` L301; `gap-boxgap-guide-astra62.md` 
+      => RESULT: DEAD at GUIDE level through side 16. The fixed corner quotient at side 16 is 0.4722 ± 0.0055 against 0.8097 required. All eight sides clear five standard errors.
+  gap-tnfree-guide-astra62.md L111-111 | claim: ...nfull-astra62.md` L301; `gap-boxgap-guide-astra62.md` L110; `gap-tnfree-guide-astra62.md` 
+      => RESULT: GUIDE NO ROOM for the TN-free matrix hypothesis on each tested cube at 51/50, 1.10 and 1.20. Free depth 1 and fixed pattern a suffice in all nine cases. TN-b has lower tests only. The asymptot
+  gap-boxgap-guide-astra62.md L108-108 | claim: ...rs (0.472 against 0.8097 needed; sides above 16 not tested, `gap-boxgap-guide-astra62.md` 
+      => **Verdict. DEAD at GUIDE level for every tested box side.** The same admissible zero field, flat exterior and local test give the obstruction throughout 9–16. Row 1999 already excludes sides at most 8
+  gap-tnfree-guide-astra62.md L101-109 | claim: ... 1.035, where less than 1 is needed); larger tori are open (`gap-tnfree-guide-astra62.md` 
+      => | β | Verdict on the tested cubes | Fixed pattern-a witness at free depth 1: five-SE lower endpoint for 4α² on sides 4, 6, 8 | Side-8 TN-b test on frustrated axes | / |---:|---|---|---| / | 51/50 | **
+  gap-bntyp-fable.md L175-193 | claim: ...lice as well is not enough in the class of such chains (Theorem OBS, `gap-bntyp-fable.md` 
+      => ## 4. Theorem OBS: the mean over the middle slice cannot replace the supremum (PROVED by hand; unchecked; step 5, written 09:03Z) / **Class.** A chain of class C is given by a Riemannian manifold M em
+  gap-bntyp-fable.md L372-374 | claim: ...hains (Theorem OBS, `gap-bntyp-fable.md` L175–193). Two forms that it names as not built (
+      => 2. A form between Theorem TN and Theorem OBS: a weight on the middle slice (a Lyapunov function omega with E[ a(x, y_2)^2 omega(y_2) m_theta(omega) | y_1 ] <= c omega(y_1)) in place of the supremum ov
+  gap-direction-1201-fable.md L125-133 | claim: ...74) came later: the weight on the middle slice in row 2033 (`gap-direction-1201-fable.md` 
+      => **(F) Floor in every metric.** Let r_1 be the largest eigenvalue of P on invariant mean-zero functions. If kappa_1 < kappa_+ (the base condition, with abar_g in place of both alphas), then abar_g >= r
+  gap-drift-astra62.md L94-104 | claim: ...rem of row 2039, which also keeps the signed response matrix ((2), `gap-drift-astra62.md` 
+      => ```math / \begin{aligned} / E[J(x,Z;w)\,U(x)\,J(x,Z;w)^*]&\preceq A^2 U(w),\\ / E[J(Z,x;w)\,U(Z)\,J(Z,x;w)^*]&\preceq B^2 U(w). / \end{aligned}                                                        \
+  gap-bntyp-fable-check-astra62.md L105-105 | claim: ... sequence: with all end slices (TN) needs beta < 5.46 (`gap-bntyp-fable-check-astra62.md` 
+      => Consequently **full all-ends TN requires $\beta<2+2\sqrt3$**. For example it fails at $\beta=6$ on each of the even spatial tori in the stated domain. The strict base condition excludes equality as we
+  gap-bntyp-fable-check-astra62.md L127-127 | claim: ...ns of a slice, charged ones included, is held back by the single charged link (same note, 
+      => **Direction consequence.** Every all-functions gradient contraction that implies $r_1(P)\le k<1$ must pay $k\ge e_t$ in the temporal-gauge chain. Thus its direct slack $1-k$ and its rate $-\log k$ hav
+##### review line 749: | 2005/2007, 2008–2015, 2028, 2040 | G-BN: the same recursion on gauge-invariant functions, hypothesis (a) at 
+  gap-gbntool-astra62.md L220-223 | claim: ...ecursion on gauge-invariant functions, hypothesis (a) at 51/50 | `gap-gbntool-astra62.md` 
+      => For a specified search take $R=1,m=0$. Equation (7) has a $405$ by $405$ symmetric matrix (15 components on 27 sites). The second line of (8) is a $15$ by $1125$ derivative matrix before squaring (nin
+  gap-gbntool-astra62.md L236-236 | claim: ...auge-invariant functions, hypothesis (a) at 51/50 | `gap-gbntool-astra62.md` L220–223 and 
+      => RESULT: PROVED a finite sufficient test for uniform (a), exponential suppression of a signed winding contribution at $51/50$, and obstructions to bounded packets of simple supports and to the first po
+  gap-gbn-core-astra62.md L371-371 | claim: ...esis (a) at 51/50 | `gap-gbntool-astra62.md` L220–223 and L236; `gap-gbn-core-astra62.md` 
+      => RESULT: Hypothesis (a) of Theorem G-BN fails uniformly in large tori at the named rational $\beta_1=2^{23}$. In fact $\bar a_G>51/100$ on every even spatial torus of periods at least four for every $\
+  gap-gbn-carbon.md L327-327 | claim: ...bntool-astra62.md` L220–223 and L236; `gap-gbn-core-astra62.md` L371; `gap-gbn-carbon.md` 
+      => RESULT: Hypothesis (a) of Theorem G-BN at a rational beta_1 > 1011/1000 remains OPEN; the 4D SU(2) lower band endpoint is unchanged (0.4838 checked; 0.4920 in row 2016 under check). PROVED (author onl
+  gap-direction-1201-fable.md L148-148 | claim: ... round metric, with the worst end slices and one time step (`gap-direction-1201-fable.md` 
+      => What the example shows. The round metric on (S^3)^E has no special role in Theorem G-BN. A refutation of (a) in the round metric by ends far from typical (row 2028: constant non-commuting pins; the mi
+  gap-direction-1201-fable.md L208-208 | claim: ... metric, with the worst end slices and one time step (`gap-direction-1201-fable.md` L148, 
+      => 2. A refutation of a supremum form by named ends (row 2028) should be read with rule 12 (g) scope "round metric, both ends worst case, N = 1". It does not bear on Theorem MET with another metric or dr
+  gap-crux-after-bn-fable.md L113-113 | claim: ...ndition over a slab of physical thickness (Corollary G-BN-N, `gap-crux-after-bn-fable.md` 
+      => **Corollary G-BN-N.** Apply this to k = T^N (N time steps of the Wilson chain). Call a_N its constant and b_N its base constant. If (H_N): a_N < 1/2 and b_N < kappa_+(a_N), then abs(grad P^N f)^2 <= e
+  gap-crux-after-bn-check-astra62.md L99-108 | claim: ... one, and for general kernels the converse is false (`gap-crux-after-bn-check-astra62.md` 
+      => **Uniform implication HOLDS. Equivalence does not follow.** Fix $\beta$, one integer $N$ for the family, a common $a_0<1/2$ and an admissible base bound (for example $b_{00}<q_+(a_0)$). Then every cyl
+##### review line 750: | 1970, 1976, 1988, 1989, 1996, 1997, 2063, 2104, 2113, 2131, 2141, 2153, 2168, 2170, 2222–2224, 2258, 2267 | 
+  gap-exercise-fable-2128.md L58-58 | claim: ...y rigorous method is a worst-case one, was found incomplete (`gap-exercise-fable-2128.md` 
+      => - **Row 2113** ("every rigorous criterion found is worst-case"). Incomplete against the lane's own record. `library/gap-direction-fable.md` (Remark G, near line 571) already names rigorous methods for
+##### review line 751: | 2016–2018 | Carbon planar covers (fixed-coupling end at 0.492 for the wide family, 1/2 for the 12-square fam
+  gap-crux-carbon3-check-a-astra62.md L559-559 | claim: ...or the wide family, 1/2 for the 12-square family) | `gap-crux-carbon3-check-a-astra62.md` 
+      => RESULT: The wide-family fixed-coupling strong endpoint reaches 123/250. The 12-square family reaches 1/2. The height exit at 52021/100000 remains conditional on row 1889 (7a). The one-step scalar comp
+  gap-crux-carbon3-check-b-astra62.md L25-25 | claim: ...hree-dimensional slabs the inequality is undecided (`gap-crux-carbon3-check-b-astra62.md` 
+      => **Theorem 2.1, lines 138–172 — FAILS as printed.** There are separate verdicts for (a)'s series, its strict comparisons, and (b)'s all-$C$ claim.
+  gap-crux-carbon3-check-b-astra62.md L33-33 | claim: ...dimensional slabs the inequality is undecided (`gap-crux-carbon3-check-b-astra62.md` L25, 
+      => The proposed 2D example tests a graph- or dimension-uniform inequality. The slab to be used in row 834 is spatially **three** dimensional (`library/gap-arealaw2-opus.md:315–340`). Even a formally cert
+##### review line 752: | 2019 | Neon's evaluation of the whole approach, with three proposed next rows | `gap-approach-eval-neon.md` 
+  gap-approach-eval-neon.md L248-262 | claim: ...uation of the whole approach, with three proposed next rows | `gap-approach-eval-neon.md` 
+      => Assuming the two currently running GUIDE rows (GUIDE 2056 on row 2055's `(F)` and GUIDE 2058 on row 2054's `(P)`) finish normally, here are the **next three rows** ranked by expected progress toward a
+  gap-approach-eval-neon.md L290-290 | claim: ...the whole approach, with three proposed next rows | `gap-approach-eval-neon.md` L248–262, 
+      => RESULT: PARTIALLY REFUTED: raising the bare-Wilson floor (block covers past 123/250 and N=1 Theorem G-BN at 51/50) and lowering the perturbative weak ceiling (below y_F > 2^2800 via fixed-range fits o
+  gap-approach-eval-neon.md L255-255 | claim: ...he release's own coupling; the second half, a repair of (WRAP-H) by another region price (
+      => - **Target:** Prove directly from the Sussman–Alpoge release's first-passage calibration (`PurIo.lean` `firstPassage` at fixed offset $r$, and CA-I / `YM4_1400.tex` two-loop/regular trajectory bounds)
+  cmtew-crux-fable-5-2.md L236-236 | claim: ...acks lower bounds on the neutral purities of the twisted boxes (`cmtew-crux-fable-5-2.md` 
+      => (e) Does the electric part improve by itself from an order-one threshold? In the idealized case in which every sector involved has one state (all sector purities equal to 1), one doubling of a cube ac
+##### review line 753: | 2020–2026, 2030, 2031, 2036 | Re-checks of the obstructions on file | `gap-obstruction-inventory.md` L170 | 
+  gap-obstruction-inventory.md L170-170 | claim: ...2030, 2031, 2036 | Re-checks of the obstructions on file | `gap-obstruction-inventory.md` 
+      => RESULT: 64 obstructions inventoried (12 HIGH, 18 MEDIUM, 34 LOW); the HIGH items are unchecked or numerically based closures that still steer: twin gates in the crux card (G1), the 0.5-0.55 local cap 
+  gap-citation-pass-opus.md L144-144 | claim: ...xts (row 2036). The inventory file still has the old entries (`gap-citation-pass-opus.md` 
+      => 6. W5 FINISH wording (check 2024: F:L1958, L1961, L2004) and inventory L72: not editable. SU2 L67 (the editable copy) was edited (U11).
+##### review line 754: | **Drift and weak signed step** | | | | |
+##### review line 755: | 2033/2052, 2038, 2039/2053, 2042, 2050, 2055, 2056 | Drift condition (calibrated Lyapunov step) for the slic
+  gap-driftcal-astra62.md L282-282 | claim: ...ft condition (calibrated Lyapunov step) for the slice process | `gap-driftcal-astra62.md` 
+      => RESULT: Both calibrated drift-chain inputs follow from the low-degree Wilson flux bound (F). It gives \(4AB\le1/4\) and \(s(64b)\le9/65527\) on the same cubes. The higher angular contributions are bou
+  gap-driftcal-astra62.md L102-102 | claim: ...ted Lyapunov step) for the slice process | `gap-driftcal-astra62.md` L282, input (F) near 
+      => **Input (F).** There exist a fixed \(b_0\ge1\) and an infinite set of cutoffs at the calibrated \(L,M,g_0\) above such that the following holds on every cube of the prescribed side. Choose a nonnegati
+  gap-driftv-astra62.md L511-511 | claim: ...ce process | `gap-driftcal-astra62.md` L282, input (F) near L102; `gap-driftv-astra62.md` 
+      => RESULT: PROVED the marked bridge velocity bound for the bare Wilson slab at $\beta=1/4,\ N=4$, including both guide weights and the neutral centre projection on even cubes of side at least 2048. The u
+  gap-crux-skeleton-combined.md L439-440 | claim: ...get, and "(F) at one b_0 is nearly as strong as the gap" (`gap-crux-skeleton-combined.md` 
+      => (F) at one b_0 is nearly as strong as the gap (N's own note), and the hierarchical form / (CORE-L5) is not yet stated exactly. Wait for GUIDE 2056.
+  gap-skeleton-combined-check-astra62.md L105-105 | claim: ...called it "unjustified as a blanket retirement" (`gap-skeleton-combined-check-astra62.md` 
+      => **D1, retiring (PUR-io) (combined 262–265,869–872,930–935). ARGUED — justified as a preference for cubic estimates, unjustified as a blanket retirement.** `PurIo.lean` 25–27 and `Offset.lean` 701–707 
+  gap-flux-guide-astra62.md L74-79 | claim: ...es nothing: its complete sums break the budget at b = 1 only (`gap-flux-guide-astra62.md` 
+      => | beta | Full row witness | Full column witness | Entry witness | / |---:|---:|---:|---:| / | 2.30 | 0.07295 ± 0.00459 | 0.07420 ± 0.00505 | 0.00869 ± 0.00080 | / | 3.00 | 0.09820 ± 0.00684 | 0.09875 
+  gap-flux-guide-astra62.md L81-81 | claim: ...in fixed colour directions, which are compatible with zero and miss much of the response (
+      => The short-slab sum can fail through many small responses. At beta 6 the four-link row test gave 0.04732. Adding the other tested links and fitting their directions raised the witness to 0.12519. Using
+  gap-flux-guide-astra62.md L118-125 | claim: ...xed colour directions, which are compatible with zero and miss much of the response (L81, 
+      => **Complete spatial sums in fixed colour directions.** These are held-out witnesses at A. Each uses every link or every face on the stated cube. When half 1 selected the pin from R, A and D, the change
+##### review line 756: | 2029, 2032/2034, 2035, 2041, 2049, 2051, 2054, 2057, 2058, 2191 | Weak signed step: sign of the pressure def
+  gap-weak-direct6-astra62.md L655-660 | claim: ...ep: sign of the pressure defect under one weak block step | `gap-weak-direct6-astra62.md` 
+      => RESULT: At bare $B=1024$, (8) proves by hand a contraction by at least / $\sin^4(1/12290)/(18e)$ for every nontrivial SU(2) representation, / uniformly over all exterior links. It yields (10)–(11) at 
+  gap-weak-reopen-fable.md L138-138 | claim: ... one weak block step | `gap-weak-direct6-astra62.md` L655–660; `gap-weak-reopen-fable.md` 
+      => RESULT: NOT SOLVED; the weak endpoint did not move (y_F > 2^2800 stays existential) and uniform signed STEP-1 stays OPEN. Route W11 was chosen because it alone is stated in the consumer's readout. PRO
+  gap-weak-reopen-fable.md L25-30 | claim: ...d reopened, W6 and W13, were ranked lower and not tested here (`gap-weak-reopen-fable.md` 
+      => | W6, conditional CURV-L floor | A price (a number near 10^6) for one mark of a ternary step | The interacting return (rows 1962, 1963, 1969 and their checks), the signed regular error, the window pro
+  gap-step1-cub-astra62.md L75-75 | claim: ...ds to -11(q^4 - 1) log L/(8 pi^2) for SU(2) and to 0 for U(1) (`gap-step1-cub-astra62.md` 
+      => Dk=-\frac{11(q^4-1)}{8\pi^2}\log L+Dr.                    \tag{2}
+  gap-step1-cub-astra62.md L759-759 | claim: ...1(q^4 - 1) log L/(8 pi^2) for SU(2) and to 0 for U(1) (`gap-step1-cub-astra62.md` L75 and 
+      => | Large-$N$ limit of the interaction coefficient extracted at fixed box | $-11(q^4-1)\log L/(8\pi^2)$ | $0$, with the negative finite value (5) | $0$ at order $g^2$ |
+  gap-step1-cub-astra62.md L614-615 | claim: ...d` L75 and L759, checked in 2034). But it "gives no budget through the order-one region" (
+      => **GUESSED.** Such a uniform weak-box margin is attainable. The calculation / by itself gives no budget through the order-one region. The uniform signed
+  gap-step1-cub-astra62.md L25-26 | claim: ...only the decrement of one uncalibrated mode; neither has a link to a consumer (same note, 
+      => `lean/gapchain/GapChain/TheoremS.lean` 673 for the earlier factor-two defect. / Rows 1934–39 treat wrapping histories. Claude Fable, row 2029, proposes this calculation.
+  gap-step1-cub-astra62.md L116-117 | claim: ...crement of one uncalibrated mode; neither has a link to a consumer (same note, L25–26 and 
+      => $$ / k_n=b_*+\frac{-8u+6w-13v/4}{n^4}.                              \tag{2a}
+  gap-weak-reopen-fable.md L82-82 | claim: ...9 also names the step in terms of a thermal entropy, (ENT-UP) (`gap-weak-reopen-fable.md` 
+      => **Named input (ENT-UP-l,N).** There are kappa(l) > 0 and K_2 such that for all K >= K_2, on the cube of side n_(K+N) = l L^(K+N),
+  gap-weak-reopen-fable.md L102-108 | claim: ... entropy, (ENT-UP) (`gap-weak-reopen-fable.md` L82), with four attacks that stop at once (
+      => **A1. Reflection positivity and convexity.** PROVED facts: J >= 0 at every coupling (Lemma SAND, S >= 0). J = 0 at beta = 0, because every mass is 1. So the integral of E over [0, beta] equals J(beta)
+  gap-pressure-guide-astra62.md L13-13 | claim: ...onstant 3d/u^3 = 0.00019, put in by holding u = 16 fixed (`gap-pressure-guide-astra62.md` 
+      => Use the Wilson weight exp(−βA) on a periodic four-cube. Each of its six plaquettes per site enters once with action one minus its normalized trace. Let D denote the signed four-box sum with sides (Ln,
+  gap-pressure-guide-astra62.md L89-89 | claim: ...`gap-pressure-guide-astra62.md` L13), and the measured contrast is zero within its error (
+      => | 1024, longer run | −0.00001699 ± 0.00004803 | −0.00001043 ± 0.00024601 |
+  gap-pressure-guide-astra62.md L136-136 | claim: ...measured contrast is zero within its error (L89). The negative window [−770.07, −720.72] (
+      => RESULT: GUIDE only. At β=1024 on (4,2,6,3), the confirmed residual is +0.00017847 ± 0.00004785 (five SE), above the necessary ceiling 0.00000085954. The full magnetic window average on the same geomet
+  gap-weakchain-check-opus.md L324-324 | claim: ...of row 2051 "neither supports nor refutes (A) on the tail" (`gap-weakchain-check-opus.md` 
+      => result at 2.2 neither supports nor refutes (A) on the tail.
+##### review line 757: | 2043–2048, 2059 | Five independent skeletons and their merge | `gap-crux-skeleton-combined.md` L1166; `gap-s
+  gap-crux-skeleton-combined.md L1166-1166 | claim: ...2048, 2059 | Five independent skeletons and their merge | `gap-crux-skeleton-combined.md` 
+      => RESULT: Combined skeleton written (row 2048; Claude Opus 5.5, author only, unchecked; nothing proved, no endpoint moved). All five drafts agree: the gap is open for every G, and the one real difficult
+  gap-skeleton-combined-check-astra62.md L168-168 | claim: ...r merge | `gap-crux-skeleton-combined.md` L1166; `gap-skeleton-combined-check-astra62.md` 
+      => RESULT: Row 2059 recommends revision before freeze. Section 5 item 1 HOLDS WITH CORRECTION, item 2 GAP, item 3 HOLDS WITH CORRECTION, item 6 HOLDS, item 7 FAILS as stated. The scalar cubic and purity 
+  gap-skeleton-combined-check-astra62.md L22-26 | claim: ...a gap in a fourth and refutes a fifth as stated (`gap-skeleton-combined-check-astra62.md` 
+      => | 1. OS-UNIV and CUB-UNIV | 496–503,611–617,801 | HOLDS WITH CORRECTION | The ordinary periodic Wilson weight gives the abstract seed and rate. Supply the missing power estimate and match the volume w
+  gap-crux-sketch-neon.md L261-264 | claim: ...up by nobody, for example a trial state of filled Landau modes (`gap-crux-sketch-neon.md` 
+      => 1. **Line 1 — Variational Paramagnetic Flux-Lowering Inequality for `CORE-L2` (Most Direct Engagement with Non-Abelian Physics):** / - Because $\mathcal{K}_{\mathrm{SF}}(Lr)$ is proportional to the fr
+  gap-crux-sketch-astra62.md L151-151 | claim: ...L261–264) and the norm of one cell for a guessed coarse law (`gap-crux-sketch-astra62.md` 
+      => 3. **GUESSED, crossover size.** Show $\|C\|_{16}\le\epsilon_*/2$ on each enclosure. This is where order-one nonabelian dynamics must enter. It is a finite list of inequalities *after* step 2 has suppl
+  gap-crux-sketch-astra62.md L299-299 | claim: ...64) and the norm of one cell for a guessed coarse law (`gap-crux-sketch-astra62.md` L151, 
+      => The tests of the retained matrix, and the proof of its uniform approximation, ask for different estimates. The first could be attempted on a proposed coarse law as soon as a basis is specified. The se
+  gap-crux-sketch-neon.md L269-271 | claim: ...n without its name, the curvature of the space of gauge orbits (`gap-crux-sketch-neon.md` 
+      => 3. **Line 3 — Rigorous Multiscale Gauge-Covariant Log-Sobolev / Polchinski Flow on the Orbit Space $\mathcal{A}/\mathcal{G}$:** / - Replace flat Gaussian Polchinski flow (Bauerschmidt–Bodineau) with a
+##### review line 758: | 2084–2089 | Consultation of five models on what to do next | `gap-next-fable.md` L92 | All advised to scale 
+  gap-next-fable.md L92-92 | claim: ...| 2084–2089 | Consultation of five models on what to do next | `gap-next-fable.md` 
+      => RESULT: Change course and scale the crux down to one falsifier-first slot: stop the trajectory-engine, form L and ultraviolet-leg chains (my estimate of reaching the Clay target is below 1%), and put 
+  gap-next-neon.md L48-49 | claim: ...ound for the one-wall stiffness by local averages with any test field (`gap-next-neon.md` 
+      => On the one-wall slab $[0, d]_t \times \Sigma$ ($W_d(\theta) = -\log Z_d(\theta)$, $\mu(d\omega) \propto e^{A(0,\omega)} d\omega$, with $\mathbb{E}[\partial_\theta A] = 0$ by wall-0 $\operatorname{Ad}$
+  gap-next-carbon.md L37-37 | claim: ...fixed bare coupling: an invariant bridge criterion with a corrector (`gap-next-carbon.md` 
+      => - *Task:* Compare (a) upgrading `row 2016`'s planar $B(Q_{N\times N})$ cover to a 3D/4D cell cover that integrates internal links via exact $\mathrm{SU}(2)$ Bessel/polynomial character moments (`rows 
+  gap-next-fable.md L57-57 | claim: ...arbon.md` L37), and block updates tested on invariant functions only (`gap-next-fable.md` 
+      => Deliverable: (a) a table of the exit coupling of the block-cover criterion B(Q_N x N) for N = 8, 12, 16 and of the limit of the current pin rule, each with an exact certificate or marked GUIDE; (b) on
+  gap-next-carbon.md L44-46 | claim: ...ext-fable.md` L57). A third, the ball of effective actions past 1/2 (`gap-next-carbon.md` 
+      => - **Run 3 — Cross-provider check + effective-action exit ball `(IR-X)` past $1/2$.** / - *Task:* Cross-provider check of Run 2 (`rule 12`), plus extending `rows 1912/1916`'s effective-action polymer b
+##### review line 759: | **Stiffness engine (one-loop slope of a wall stiffness), first round** | | | | |
+##### review line 760: | 2060, 2064 (see 2207), 2067, 2068/2074, 2071, 2077, 2078/2082 | Discount of a slab stiffness by more than tw
+  gap-p4-iter-astra62.md L504-504 | claim: ...are Gaussian screens and prove no gain for the interacting law | `gap-p4-iter-astra62.md` 
+      => RESULT: Row 2071, partial. A running full-face ceiling gives the original disk a gain of at least three quarters of the one-loop rate per aligned step up to microscopic heights of order (log(side)/log
+  gap-p4-band-astra62.md L243-243 | claim: ...no gain for the interacting law | `gap-p4-iter-astra62.md` L504; `gap-p4-band-astra62.md` 
+      => RESULT: Row 2077, partial. All-height SU(2) gains hold pinwise at bounded or slowly growing strength, and for the global rough full-face ceiling at calibrated strength. The latter costs at least order
+  gap-p4-band-carbon-check-astra62.md L135-135 | claim: ...er-astra62.md` L504; `gap-p4-band-astra62.md` L243; `gap-p4-band-carbon-check-astra62.md` 
+      => RESULT: (1) HOLDS for the wall derivatives, fixed-box limits and bare start. (2) HOLDS for fixed-box sewing and conditioning. (3) HOLDS WITH CORRECTION for the Gaussian density coefficient and the sta
+  gap-p4-band-astra62.md L172-172 | claim: ...eights (2071), then up to the whole cube, and at b = beta_K too (`gap-p4-band-astra62.md` 
+      => B_d-B_{Ld}\ \ge\ bN\,(L-9)/12 .                              \tag{6b}
+  gap-p4-band-astra62.md L181-184 | claim: ... stops this class is its start. The ceiling over all pins is at least b(N - 1)(N - 2)/12 (
+      => =\frac{S b}{3}(N-1)(N-2).                              \tag{7} / $$ / Every tree just treated has $S\ge1/4$. Thus a start of $b_K+O(1)$ is impossible on this all-rough, volume-normalized class of long
+  gap-p4-iter-astra62.md L492-492 | claim: ...a_K | Rightly stopped in that form. The shortfall named in 2071 (`gap-p4-iter-astra62.md` 
+      => **ARGUED.** The shortfall can be put in units of one measured section. On an ordinary cube at $L=2,\ M=2,\ N_t=4d$, (D) pays exactly $I/(32d)$ when one uses the same lower bound $I$ in (A) for each re
+  gap-p4-slab-carbon-check-astra62.md L119-119 | claim: ...low). The start bound of 2068 is false (check 2074, `gap-p4-slab-carbon-check-astra62.md` 
+      => RESULT: (1) HOLDS WITH CORRECTION — Weyl field and half Hessian at fixed volume. (2) FAILS — measure closure holds, both sharp-pin start bounds fail. (3) HOLDS — one reflected midpoint. (4) HOLDS WITH
+##### review line 761: | 2072/2076, 2083/2091 | Exits from a wall stiffness to the all-sector seed | `gap-exit-check-astra62.md` L405
+  gap-exit-check-astra62.md L405-405 | claim: ...3/2091 | Exits from a wall stiffness to the all-sector seed | `gap-exit-check-astra62.md` 
+      => RESULT: 1 HOLDS on the ordinary SU(2) cube. 2 HOLDS WITH CORRECTION for exits using only normalized wall-response data. 3 HOLDS on the stated anisotropic intervals with C12-compatible sides and tolera
+  gap-p4-1w-carbon-check-astra62.md L136-136 | claim: ...e all-sector seed | `gap-exit-check-astra62.md` L405; `gap-p4-1w-carbon-check-astra62.md` 
+      => RESULT: (1) HOLDS for the spectral and pinning bounds, with the Wilson pin estimate open. (2) HOLDS WITH CORRECTION to the four-aspect proof, at the original thresholds and sides. (3) R2 for the neutr
+  gap-exit-astra62.md L136-136 | claim: ... seed. The gain at finite coupling claimed in 2083, Theorem 3.2(1), is false (check 2091, 
+      => 
+  gap-exit-check-astra62.md L169-175 | claim: ...on alone the step from a small stiffness to the seed is open (`gap-exit-check-astra62.md` 
+      => closed under such factors. A proof for pure isotropic Wilson can use / relations among the neutral and charged weights, or a comparison when / the walls are removed. Such a relation could follow from 
+  gap-p4-1w-carbon.md L320-321 | claim: ...alf of the seed (2252, 2263). Row 2083 states one such step, (4.3) (`gap-p4-1w-carbon.md` 
+      => $$ / H_{\mathrm{1w}}(n a_{K_j}, 2 n a_{K_j}; \beta_{K_j}) \le h_{\mathrm{exit}}' \quad\Longrightarrow\quad \mathbb{E}_{U \sim \mu_n^{\mathrm{diag}}(\mathbb{T}_{2n}^3)}\bigl[\mathcal{E}_n(U, \mathbf{1}
+  gap-p4-1w-carbon.md L343-344 | claim: ... seed (2252, 2263). Row 2083 states one such step, (4.3) (`gap-p4-1w-carbon.md` L320–321, 
+      => 2. **Target II (`P4-1W-BAND` + `PIN-1W-WILSON`, Route S2-ii — decoupled stiffness + pure-Wilson neutral-charged relation):** / *Prove the first term of (5.1) alone down to $h_{\mathrm{exit}}' > 0$ (`r
+  gap-p4-1w-carbon-check-astra62.md L30-36 | claim: ...route by itself: its conclusion is at least the seed (`gap-p4-1w-carbon-check-astra62.md` 
+      => There is also a direct test of the proposed right side. Jensen and the top eigenvalue of $A$ give / $$ / \mathbb E_\mu\mathcal E(U,\mathbf1) / \ge -\tfrac12\log\langle e,Ae\rangle / \ge \tfrac12\log(1
+##### review line 762: | 2090 | Neon's variational bound on the one-wall stiffness | `gap-h1w-var-astra62.md` L169 | A family of thre
+  gap-h1w-var-astra62.md L169-169 | claim: ...| 2090 | Neon's variational bound on the one-wall stiffness | `gap-h1w-var-astra62.md` 
+      => RESULT: Killed by the rule as a proof attempt at beta = 2. The spatial-plaquette and divergence costs leave no certified positive decrement relative to H(a). The named inequality on n >= 4 is neither 
+  gap-h1w-var-astra62.md L84-86 | claim: ... local test fields, with the best coefficients, gives no certified decrement at beta = 2 (
+      => **ARGUED, trial guide.** At $\beta=2$, $n=4$, the two score derivatives per site were $1.267742$ and $0.693768$. The divergence Gram matrix per site had entries $5.248443$, $0.584952$, $2.085658$ in u
+  gap-h1w-var-astra62.md L129-129 | claim: ...est fields, with the best coefficients, gives no certified decrement at beta = 2 (L84–86, 
+      => The second term is the Haar divergence. Each summand is bounded by $4+12\beta$. It has zero conditional mean on integrating its own temporal link with all others fixed. Only that site and its six neig
+  gap-h1w-var-astra62.md L165-165 | claim: ...ecrement at beta = 2 (L84–86, L129). "The data do not rule out every finite-range field" (
+      => Row 2082 gives its upper bound $H(a)\le\beta$. Substitution of that upper bound for $H(a)$ would reverse the needed inference. A surviving $1/272$ against the two-layer direct term therefore gives no 
+##### review line 763: | **Ultraviolet leg** | | | | |
+##### review line 764: | 2061, 2065, 2070, 2075, 2079, 2081, 2193, 2220, 2233 | Two-cutoff rate for the vacuum defect, scale lock, ca
+  gap-uvfix-astra62.md L207-207 | claim: ...ff rate for the vacuum defect, scale lock, carry of the pressure | `gap-uvfix-astra62.md` 
+      => RESULT: Route (b) gives a proved conditional passage to Theorem CUB. The new input is the uniform choice of one polynomial inequality per radius in (10). Establishing that choice for the calibrated Wi
+  gap-weak-j-astra62.md L431-435 | claim: ... scale lock, carry of the pressure | `gap-uvfix-astra62.md` L207; `gap-weak-j-astra62.md` 
+      => RESULT: At bare SU(2) coupling $b=2^{256}$ the full periodic mass on / sides $512$ and $1024$ obeys $b^{-7}\le Z_b/G_b\le b^{-9/16}$, while / the normalized U(1) twin has $Z^\circ_b/G^\circ_b\ge1/2$. 
+  cmteg-calcarry-astra62.md L376-376 | claim: ...gap-uvfix-astra62.md` L207; `gap-weak-j-astra62.md` L431–435; `cmteg-calcarry-astra62.md` 
+      => RESULT: PROVED the exact two-observable blocking and retuning identities, elimination of an exactly shared marginal coordinate at the largest roots, an extensive Wilson lower bound for the unsigned re
+  gap-exit-astra62.md L653-654 | claim: ...ne fixed physical side at infinitely many cutoffs does not need it (`gap-exit-astra62.md` 
+      => $2\cdot81=162<255=q-1$. No carry estimate is proved here. A direct / bound by one on the selected frequent indices would require no carry.
+  cmtek-uvanchor.md L377-377 | claim: ...54). That Phi_2 stays bounded there is known from the checked anchor (`cmtek-uvanchor.md` 
+      => RESULT: PROVED by hand (one model, unchecked) that the ultraviolet anchor holds on the Sussman-Alpoge family: for every odd L >= L0 there are M and delta such that for g0 in (0, delta), every integer 
+  cmtek-checkuvanchor-astra62.md L177-177 | claim: ...known from the checked anchor (`cmtek-uvanchor.md` L377, `cmtek-checkuvanchor-astra62.md` 
+      => RESULT: The ultraviolet pressure anchor and its exact Wilson transfer count are PROVED by hand and CHECKED against the pinned release, on one common existential choice of continuum data and at every l
+  gap-uvfix-astra62.md L207-207 | claim: ...aker infrared input, an exit at a side that grows with the cutoff (`gap-uvfix-astra62.md` 
+      => RESULT: Route (b) gives a proved conditional passage to Theorem CUB. The new input is the uniform choice of one polynomial inequality per radius in (10). Establishing that choice for the calibrated Wi
+  gap-uvrate-astra62.md L629-671 | claim: ...ng, a pressure bound at one fixed terminal side on the same data (`gap-uvrate-astra62.md` 
+      => ## A one-side pressure input and its exact reach / **PROVED, conditional application.** One pressure bound at a fixed / terminal side would lower the threshold in (8) to order $h^2$. / Here is the tra
+  cmtek-checkuvanchor-astra62.md L94-94 | claim: ...tra62.md` L629–671), was supplied by rows 2299 and 2306 (`cmtek-checkuvanchor-astra62.md` 
+      => 4. For the continuum conclusion, apply the table’s no-escape clause to the common run table and this $M$, rewrite $T.\mathrm{side}=L$, and use lines 102–152 as written. Lines 160–171 perform the same 
+  cmte-carry-opus.md L19-21 | claim: ...ns no new information beyond the difference of two adjacent cutoffs (`cmte-carry-opus.md` 
+      => - The identity-boundary normalization (boundary term) costs exactly zero; the pin/deletion part costs / O(h^-32) (CITED (7)); the complementary exterior term is exactly the original adjacent differenc
+  cmte-carry-opus.md L123-124 | claim: ...w information beyond the difference of two adjacent cutoffs (`cmte-carry-opus.md` L19–21, 
+      => So (12) contains no new information beyond U2. Its value is only that both cutoffs sit on one Haar / space (projection identity), which is what the logit form uses.
+  cmteg-calcarry-astra62.md L299-306 | claim: ... Row 2233 has only a growing bound for that difference, (21) (`cmteg-calcarry-astra62.md` 
+      => **CITED.** On the actual roots the present unconditional whole-defect estimate on the required tori is / $$ / |\Phi_{K+1}(b_{K+1};n)-\Phi_K(b_K;n)| / \le C_Q n^3 L^{3K}(1+K)^{-3/16}[\log(2+K)]^{9/8}. 
+  gap-pressure-level-astra62.md L344-363 | claim: ...at side m settles every radius from 6m on at that cutoff (`gap-pressure-level-astra62.md` 
+      => In fact at this exit the inner test **fails** at every eligible / \(u\ge6m\). For dilation six, cubic transfer gives / \[ / 5\log(1+S(N;(6N)^3))\le 6^4 H_{b_*}(N)<10400\eta<1/32 . / \] / Use \(e^{t/5}
+  gap-pressure-level-astra62.md L195-196 | claim: ...her reformulation rows" (log row 2081). That fits: its open inputs are a seed (same note, 
+      => indices. Existence of a frequent small doubling defect alone is another / seed test.
+  gap-pressure-level-astra62.md L386-388 | claim: ...ulation rows" (log row 2081). That fits: its open inputs are a seed (same note, L195–196, 
+      => The existence of a frequently bounded \(r_K\), when its bound and / the final physical side can both be freely enlarged, is another form / of a seed. Indeed (R)'s proof bounds \(H\) at every larger fi
+  gap-pressure-level-astra62.md L665-674 | claim: ... a seed (same note, L195–196, L386–388) and one more, (11), which a seed does not supply (
+      => **GUESSED, sufficient Wilson lemma.** Fix the release data, including the / six witnesses, before any exit. For every exit (3) of row 2079 after its / onset, take \(u=qm\) from that exit. For every in
+  gap-pressure-level-astra62.md L710-746 | claim: ...ame note, L195–196, L386–388) and one more, (11), which a seed does not supply (L665–674, 
+      => **PROVED, distinction from a seed.** The signed test (6) is a bound on / a symmetrized relative entropy. A passing cubic defect need not bound / it, even on an entire sequence of positive axis-symmetr
+##### review line 765: | **One-cell factorization (form L)** | | | | |
+##### review line 766: | 2045, 2066, 2069, 2073 | Product reference over raw or dyadic copies of the cell variables | `gap-wholecell-
+  gap-wholecell-astra62.md L180-180 | claim: ...ct reference over raw or dyadic copies of the cell variables | `gap-wholecell-astra62.md` 
+      => RESULT: (7b) has no simultaneous solution for the stated dyadic copy wires. The SU(2) four-cell defect is exactly 1 at first order. Equation (8) gives frequency decay of the weighted first coefficient
+  gap-forml3-astra62.md L180-180 | claim: ...c copies of the cell variables | `gap-wholecell-astra62.md` L180; `gap-forml3-astra62.md` 
+      => RESULT: The normalized raw-copy class cannot meet the free part of M3-L1. In the frame presentation the free, linear and nonlinear frame residuals vanish exactly. The remaining loop estimate, M3-L2, M
+  gap-onevertex-astra62.md L210-210 | claim: ...; a joint change of the end frames repairs it on one crossing (`gap-onevertex-astra62.md` 
+      => RESULT: Raw SU(2) crossing fails the linear cancellation test. The joint endpoint-frame recoding passes it on the specified two-plane crossing with one matched wire matrix. M3-L1, the other form L lea
+  gap-forml3-astra62.md L170-170 | claim: ...vertex and leaves a bound on a loop integral at every fine scale (`gap-forml3-astra62.md` 
+      => **GUESSED.** At the physical width, a product reference on suitably chosen loop packets could also control the conditional loop matrices in (7). This would require a common bound $A(2^{-\eta r}+(1+r)^
+  gap-forml3-astra62.md L180-180 | claim: ... and leaves a bound on a loop integral at every fine scale (`gap-forml3-astra62.md` L170, 
+      => RESULT: The normalized raw-copy class cannot meet the free part of M3-L1. In the frame presentation the free, linear and nonlinear frame residuals vanish exactly. The remaining loop estimate, M3-L2, M
+  gap-crux-sketch-astra62.md L151-151 | claim: ... scale, the size of the finite matrix in test 3 of row 2045 (`gap-crux-sketch-astra62.md` 
+      => 3. **GUESSED, crossover size.** Show $\|C\|_{16}\le\epsilon_*/2$ on each enclosure. This is where order-one nonabelian dynamics must enter. It is a finite list of inequalities *after* step 2 has suppl
+  cmteh-windowtool-opus.md L307-307 | claim: ...2045 (`gap-crux-sketch-astra62.md` L151), was "never reached" (`cmteh-windowtool-opus.md` 
+      => the ball (1) is already unattainable, so M3-L3 (where the massless photon should show) is never reached. The
+  gap-crux-sketch-astra62.md L188-194 | claim: ...ap: a flat Z_2 factor violates it and leaves the mass alone (`gap-crux-sketch-astra62.md` 
+      => Multiply this model by an independent flat $\mathbb Z_2$ link field, with normalized Haar measure and one zero-curvature constraint per plaquette. On a contractible patch, transport a vertex sign alon
+  gap-wholecell-astra62.md L166-166 | claim: ...ere named and never tried: free tensors that are not diagonal (`gap-wholecell-astra62.md` 
+      => **ARGUED (scope of the decision).** A face unitary that first changes to open path variables as in row 2066, a change that also transports the shell projection with a nontrivial varying reference, or 
+  cmtei-checkformL-astra62.md L221-221 | claim: ...a62.md` L166) and a joint Gaussian reference for all loops (`cmtei-checkformL-astra62.md` 
+      => **Outside the theorem.** For example, take as reference the joint Gaussian marginal of **all** the original loop and terminal coordinates on the gauge/harmonic quotient. It has the stacked and nested 
+  cmtei-noisevertex-opus.md L49-49 | claim: ...ould repair the free part, which row 2276 did in another way (`cmtei-noisevertex-opus.md` 
+      => **PROVED (free cell factors).** Take the product reference $P=\gamma$, the standard Gaussian on all fine noises, with the residual at its own Gaussian law. At $g=0$ the physical law of the noises *is*
+##### review line 767: | 2244, 2256, 2266, 2270, 2273, 2276, 2290, 2293 | The same with dressed shells, windows, noise variables, loo
+  cmtei-formLnoise-astra62.md L208-208 | claim: ..., windows, noise variables, loop transfer, compact blocks | `cmtei-formLnoise-astra62.md` 
+      => RESULT: PROVED by hand that for the stated compact axial-gauge additive Gaussian lift, every product reference over the fixed shell packets fails the four-dimensional Wilson cell ball on all sufficien
+  cmtei-loopwitness-astra62.md L252-252 | claim: ...sfer, compact blocks | `cmtei-formLnoise-astra62.md` L208; `cmtei-loopwitness-astra62.md` 
+      => RESULT: PROVED by hand that both Gaussian loop witnesses, and both homogeneous SU(2) Wilson witnesses on the specified weak-coupling trajectory, exclude the row-2073 register-and-shell product referen
+  cmtej-loop-transfer.md L159-159 | claim: ...ormLnoise-astra62.md` L208; `cmtei-loopwitness-astra62.md` L252; `cmtej-loop-transfer.md` 
+      => RESULT: PROVED (author's re-derivation of row 2273's method; not an independent derivation): the nested finest-shell obstruction transfers to the homogeneous SU(2) Wilson law. On every trajectory with
+  cmtej-compact-block.md L260-260 | claim: ...tei-loopwitness-astra62.md` L252; `cmtej-loop-transfer.md` L159; `cmtej-compact-block.md` 
+      => RESULT: PROVED exact marked two-color integration with a shared compact bridge, physical ridge–face mixed response $1/34$ after scaling by $\beta$, and a surviving four-step Wilson-loop interaction wi
+  cmtei-checkformL-astra62.md L278-278 | claim: ... was checked by a second model for the Gaussian comparison (`cmtei-checkformL-astra62.md` 
+      => RESULT: PROVED at order g^0 in the exact Gaussian comparison. Either the stacked finest-register test or the nested two-shell test excludes the target ball for the standard row-2073 diagonal loop pres
+  test-registry-check.md L76-76 | claim: ...s 2273, 2290); the registry check says that nobody checked them (`test-registry-check.md` 
+      => | 2244 (b) | product-reference fix fails at g_s^0; complete-cut line stopped | Yes | 2256 extends it (G false at tree level); neither checked by another model | below bar |
+  cmtei-noisevertex-opus.md L158-158 | claim: ... tried in full: an exact local transport of every fine shell (`cmtei-noisevertex-opus.md` 
+      => 1. **Exact fine-shell transport (rough-field estimate, GUESSED).** The task is to construct, for each fine shell, a local transport $\xi_s\mapsto\eta_s$ (range $<b/2$ after composition) of the physica
+  cmtei-noisevertex-opus.md L165-165 | claim: ...nd it leaves the retained variables as they are: "Nothing in this probe produces a mass" (
+      => 4. **Retained modes (GUESSED, unchanged from row 2045 steps 2–3).** Factor 0 holds the massless Fejér remainder (with its rough tail $\approx0.6/N^2$), its own cubic $\hat V(r)$ and the zero modes. It
+  record/ym4d-method-transfer-astra63/transfer.md L6290-6296 | claim: ...ter claims local maps in both directions for the blocking itself, with an error n^-p (T56 
+      => ### XXVI.4 · A pair of local maps for Wilson blocking / **PROVED below given the stated SA inputs.** Under XXVI.3, XVII and the preceding hypotheses used there, fix \(h\) sufficiently large and \(\mat
+  record/ym4d-exercise-1208/committee-snapshot/J-opus/report.md L144-144 | claim: ... rule, one failed repair (`record/ym4d-exercise-1208/committee-snapshot/J-opus/report.md` 
+      => - **Under rule 13 (g) the line closes:** a K3 was followed by a failed repair by another provider.
+  cmtei-loopwitness-astra62.md L228-228 | claim: ...over shells and registers, escapes the proved obstruction (`cmtei-loopwitness-astra62.md` 
+      => **PROVED (escape from the test).** If a reference already carries dependence between the two readouts, integration of the centered finest read conditional on the other data need no longer give zero. A
+  cmtej-loop-transfer.md L124-126 | claim: ...pes the proved obstruction (`cmtei-loopwitness-astra62.md` L228, `cmtej-loop-transfer.md` 
+      => - **Nested witness.** It excludes every positive reference $P_0=\bigotimes_{(p,s)}\rho_{p,s}$ in the row-2073 frame presentation such that the finest face packet of $P$ (shell $R$) and the shell-$(R-1
+  cmtei-checkformL-astra62.md L148-148 | claim: ...t it, that the variables themselves must be changed, fails (`cmtei-checkformL-astra62.md` 
+      => | 120–125, 149 | Changing the lattice-scale variables is necessary | FAILS | PROVED | A joint reference can already carry the correlation in the *same* variables. Whether it admits the required shell 
+  cmtej-compact-block.md L240-240 | claim: ... with a bound on the boundary law that is uniform in the cutoff (`cmtej-compact-block.md` 
+      => **PROVED (scope of the failure).** Adding $\log K_z$ to a declared multiloop head gives zero vacuum residual on the eliminated slots exactly, with the volume scalar in §4. Equation (14) gives the full
+  cmtej-compact-block.md L164-164 | claim: ... (`cmtej-compact-block.md` L240), and a correlated reference on the surviving rectangles (
+      => It applies also when all private inputs were integrated before making the comparison, since each was read by only one cell. If all full cells lay in the ball $\epsilon_*=1/[100(80+1)]$, then with $N_c
+##### review line 768: | **Strong endpoint at a fixed bare coupling (not the calibrated family)** | | | | |
+##### review line 769: | 2092/2107/2115 | Carbon's cell expansion | `gap-cells-repair-astra62.md` L108 | A wrong Wick coefficient and
+  gap-cells-repair-astra62.md L108-108 | claim: ...| 2092/2107/2115 | Carbon's cell expansion | `gap-cells-repair-astra62.md` 
+      => RESULT: Killed by the repair rule, K2 (a missing positive Class W polymer). The named inequality and Theorem S seed were not proved. The largest coupling certified by this repair is the product point 
+  gap-cells-repair-astra62.md L94-94 | claim: ...mer class. Also, the quantity that the note uses as its seed, (6.3), is identically zero (
+      => Carbon (6.3) sums seven positive parts of differences of twisted and untwisted log partition functions at **one** time period. For a centre seam, identifying the last layer with its flipped first laye
+  gap-cells-repair-astra62.md L96-98 | claim: ...pair note puts the right quantity in its place, and then only the contraction is missing (
+      => Row 836, `library/gap-blockcrit-opus.md` lines 224–241, and `library/gap-vmf-lip.md` lines 506–530 use $\Phi=2\log Z(a;B)-\log Z(2a;B)$ for the untwisted box, with $S\le e^\Phi-1$. Rows 1930/1932 use 
+##### review line 770: | 2095, 2096/2099, 2097/2101, 2098, 2100, 2102, 2103, 2106 | Typical-path, electric-cut, multi-cut and neutral
+  gap-typical-astra62.md L54-54 | claim: ...h, electric-cut, multi-cut and neutral-seed tests at 4/5 and 1 | `gap-typical-astra62.md` 
+      => RESULT: KILLED by the rule at $\beta=4/5$. The actual one-face probability exceeds $21/256>1/15$ on every even torus with periods at least four. The selected averaged path inequality fails. Volume-uni
+  gap-newmech-astra62.md L153-159 | claim: ... neutral-seed tests at 4/5 and 1 | `gap-typical-astra62.md` L54; `gap-newmech-astra62.md` 
+      => **GUESSED (first missing estimate at $4/5$).** The erasure proof would close (E) with a bound of $239/1000$ on the *marked sum* of insertion ratios for $10000(g-1)>m$, uniformly in $n,h,e$. Its unreso
+  gap-neutral-seed-astra62.md L171-171 | claim: ...typical-astra62.md` L54; `gap-newmech-astra62.md` L153–159; `gap-neutral-seed-astra62.md` 
+      => RESULT: Killed by the rule at $\beta=4/5$. The two-direction test at $h=3$ straddles $1/5041$. The certified endpoint tail and the returns within fixed nonempty tiles fit the budget. The physical vacu
+  gap-ecut-multicut-astra62.md L113-113 | claim: ...-astra62.md` L153–159; `gap-neutral-seed-astra62.md` L171; `gap-ecut-multicut-astra62.md` 
+      => RESULT: KILLED by the stated rule at $\beta=4/5$. The exact-label conditional (E) is refuted on a free unit spatial cube. Its fundamental strand requires $u>1$ where the tree sum requires $u<9/50$. Th
+  gap-newmech2-astra62.md L122-122 | claim: ...ral-seed-astra62.md` L171; `gap-ecut-multicut-astra62.md` L113; `gap-newmech2-astra62.md` 
+      => RESULT: Killed by the rule. At $\beta=1$, (IC), (FS) and (PC) are each refuted on their stated finite families. The full $6^3\times3$ Wilson seed was neither proved nor refuted. No candidate survived 
+  gap-ecut-rank-check-opus.md L69-69 | claim: ...ponents (E) is proved at 4/5 on every free box and checked (`gap-ecut-rank-check-opus.md` 
+      => RESULT: 1 HOLDS; 2 HOLDS; 3 HOLDS; 4 HOLDS (thin exact margins, k=1 factor about 0.15966 vs 0.16); 5 HOLDS; 6 HOLDS (the walk sum covers every connected H of every cycle rank, so all of (E) is below 3
+  gap-ecut-time-astra62.md L135-135 | claim: ... uniform in the side at a fixed time, is refuted by a theorem (`gap-ecut-time-astra62.md` 
+      => RESULT: Refuted at $\beta=4/5$ for every fixed time thickness on the stated periodic volumes. Local plaquette insertions give enough neutral excited weight to violate the proposed bound. The one-box T
+  gap-neutral-seed-astra62.md L158-158 | claim: ...the upper bound is too weak, 4.778 against 1/5041 at h = 3 (`gap-neutral-seed-astra62.md` 
+      => | 3 | 96 | $4.302\,10^{-20}$ | $1.271\,10^{-4}$ | $0.051088$ | $4.778$ |
+  gap-neutral-seed-astra62.md L171-171 | claim: ...per bound is too weak, 4.778 against 1/5041 at h = 3 (`gap-neutral-seed-astra62.md` L158, 
+      => RESULT: Killed by the rule at $\beta=4/5$. The two-direction test at $h=3$ straddles $1/5041$. The certified endpoint tail and the returns within fixed nonempty tiles fit the budget. The physical vacu
+  gap-newmech2-astra62.md L27-27 | claim: ...m, (IC), by 1.3·10^-15 where the budget has room for 7.3·10^-5 (`gap-newmech2-astra62.md` 
+      => **PROVED (IC refuted).** The omitted neutral trace exceeds $1.333\,10^{-15}$. Fix a tree on each loop, retaining the common vertex. Its two holonomies transform by simultaneous conjugation. For link d
+  gap-newmech2-astra62.md L46-46 | claim: ...C), by 1.3·10^-15 where the budget has room for 7.3·10^-5 (`gap-newmech2-astra62.md` L27, 
+      => Here $\chi_1^2=1+\chi_2$ and $w<3$. The same upper bound holds with a flat square. The three-step trace excess is at most the cube of this bound. Thus the 648 square terms cost less than $1/16000$ in 
+  gap-shen-aniso-astra62.md L69-69 | claim: ...ability above 3/5, and a sum over chains needs less than 1/3 (`gap-shen-aniso-astra62.md` 
+      => **PROVED.** There is a lower bound on *any* constant $D$ in Shen's count, even allowing a fixed prefactor. In a 13 plane start at one square. Let the lower vertex of the next square advance by one in 
+  gap-shen-aniso-astra62.md L148-148 | claim: ...ty above 3/5, and a sum over chains needs less than 1/3 (`gap-shen-aniso-astra62.md` L69, 
+      => RESULT: KILLED by the rule at $\beta=1/2$. The actual singleton mark already exceeds $3/5$ on the free unit four-cell. Shen's prescribed-mark chain threshold is refuted there. The sharpened uniform su
+  gap-sfsheet-repair-astra62.md L88-88 | claim: ... projector and the walk count of 2097 (rows 2116 to 2186; `gap-sfsheet-repair-astra62.md` 
+      => **CITED and applied.** Rows 2097/2101, [fixed-spin projector and walk count](gap-ecut-rank-astra62.md) and [check](gap-ecut-rank-check-opus.md), give the following bound at fixed $A_p,B_p$. At a node 
+##### review line 771: | 2105/2109/2111 | Sheet expansion SF-SHEET / SF-IMM | `gap-sfsheet2-astra62.md` L414 | Recorded as "ENDS (two
+  gap-sfsheet2-astra62.md L414-414 | claim: ...| 2105/2109/2111 | Sheet expansion SF-SHEET / SF-IMM | `gap-sfsheet2-astra62.md` 
+      => RESULT: The second-round kill rule ends this attempt at the named full Wilson KP inequality, which remains open. SF-IMM (3.11) is refuted at beta = 11/20 already on the even 6-by-6-by-6-by-6 torus. No
+  gap-sfsheet2-astra62.md L368-372 | claim: ...he two-round stop was wrong: the note itself named the way out (`gap-sfsheet2-astra62.md` 
+      => absolute Wilson polymer activity after Haar integration. Replacing that / expression by an upper bound which keeps the vertex contractions would / change step 3. The parenthetical “Equivalently” after
+##### review line 772: | 2108, 2110, 2112, 2114, 2120, 2122 | One-link and staple contraction tests at beta = 1 | `gap-seed1-astra62.
+  gap-seed1-astra62.md L366-366 | claim: ..., 2120, 2122 | One-link and staple contraction tests at beta = 1 | `gap-seed1-astra62.md` 
+      => RESULT: The kill rule stops this method at beta = 1 on the smallest torus. The named cubic inequality at beta = 1 remains unproved and unrefuted. The strict local test has supremum given by (4), betwe
+  gap-seed1-carbon.md L192-192 | claim: ...staple contraction tests at beta = 1 | `gap-seed1-astra62.md` L366; `gap-seed1-carbon.md` 
+      => RESULT: KILLED by the pre-run falsifier rule at beta = 1 on T_4^4: the exact nonconstant Walsh norm of the simultaneous 4-link plaquette-cycle character-convolution update H_{d p} x_p on every torus T
+  gap-seed1c-astra62.md L81-81 | claim: ...ta = 1 | `gap-seed1-astra62.md` L366; `gap-seed1-carbon.md` L192; `gap-seed1c-astra62.md` 
+      => RESULT: KILLED by the rule at beta = 1 on 4^4 (K3, separate signed first-harmonic walk series). The named cubic inequality at one is open. The walk test passes exactly for 0 <= beta < beta_* on each u
+  gap-seed1d-astra62.md L133-133 | claim: ...d` L366; `gap-seed1-carbon.md` L192; `gap-seed1c-astra62.md` L81; `gap-seed1d-astra62.md` 
+      => RESULT: KILLED by the rule at beta = 1 on the untwisted 4^4 torus (K3, scalar even-site completion bound). The named cubic inequality remains open. The registered finite test passes precisely for 0 <=
+  gap-seed1b-astra62.md L10-10 | claim: ...iformly in the exterior. Their thresholds 0.773, 0.861 and 0.845 (`gap-seed1b-astra62.md` 
+      => | This checkout. | **CITED.** Rows 1930/1932 supply the cubic consumer. Row 2108 gives the central one-link coefficient norm and its threshold near 0.7734. Carbon (agy), row 2110, gives the four-link 
+  gap-seed1b-astra62.md L45-45 | claim: ...ly in the exterior. Their thresholds 0.773, 0.861 and 0.845 (`gap-seed1b-astra62.md` L10, 
+      => **ARGUED, exact rational evaluation awaiting kernel replay.** The Python run enclosed $K$ in $(0.554036,0.554037)$, $(0.940052,0.940053)$ and $(1.212626,1.212627)$ respectively. The crossing lies in $
+  gap-seed1-astra62.md L124-131 | claim: ...ng to necessary tests at special exteriors: central links in 2108 (`gap-seed1-astra62.md` 
+      => all other links. On central link assignments $U_b=s_b I$, expand / $\sum_{e\in\partial p}w_e H_e(\operatorname{tr}U_p/2)$ in the characters / $\prod_{b\in B}s_b$. Let $K_N(\beta)$ be the minimum over 
+  gap-seed1-carbon.md L64-64 | claim: ...: central links in 2108 (`gap-seed1-astra62.md` L124–131) and 2110 (`gap-seed1-carbon.md` 
+      => Because every product of normalized fundamental Wilson loop traces $2^{-m}\prod_{a=1}^m \operatorname{Tr}(U_{\gamma_a})$ restricts on $U_b = s_b I$ to a single link character $\chi_B(s)$ (after applyi
+  gap-seed1b-astra62.md L29-31 | claim: ...110 (`gap-seed1-carbon.md` L64), one balanced base point in 2112 (`gap-seed1b-astra62.md` 
+      => **Precommitted falsifier.** Use the side-four periodic torus. All spatial links are identity. In one time layer $U,V$ are neighboring time-like links. The marked time-space plaquette joins $U$ to a di
+  gap-seed1-astra62.md L287-307 | claim: ... bounds below one are proved at beta = 1/2 only, in 2108 (227/238, `gap-seed1-astra62.md` 
+      => **PROVED by hand.** The first plaquette update also passes at $1/2$ on unrestricted / $SU(2)$ links. Orient the six unit-quaternion staples $S_i$ in the same direction, / with $S_0$ from $p$. Each $v_
+  gap-seed1-carbon.md L146-146 | claim: ...ly, in 2108 (227/238, `gap-seed1-astra62.md` L287–307) and in 2110 (`gap-seed1-carbon.md` 
+      => 1. **Unrestricted $\mathrm{SU}(2)$ loop-word control at $\beta = 1/2$:** *On $T_N^4$ ($N \ge 3$) at $\beta = 1/2$, expanding (3.1) on arbitrary continuous link configurations $U_{\mathrm{ext}} \in \ma
+  gap-curv1-astra62.md L24-24 | claim: ...6). 2114 is a pointwise curvature bound and passes only below 1/8 (`gap-curv1-astra62.md` 
+      => RESULT: β_c = 1/8 (matching lower bound CITED from Theorem B, witness PROVED in row 812 and checked in row 815). The named inequality fails at β_W = 1, with sharp curvature infimum −7 in the Shen–Zhu–
+  gap-seed1c-astra62.md L39-75 | claim: ...re and still finds walks that grow like 5^k, so it ends at 0.822 (`gap-seed1c-astra62.md` 
+      => **PROVED by hand.** For every fixed finite torus in the preceding construction, / \[ / \lim_{j\to\infty}\left|\int\operatorname{Tr}(B_U^{2j})\,dU\right|^{1/(2j)}=5 . / \] / Here the trace sums all clo
+  record/ym4d-method-transfer-astra63/transfer.md L24118-24133 | claim: ...below 0.998, but row 2456 later proved that no such numbers exist from beta = 4/5 on (T56 
+      => **CITED, prior art and scope.** Here and below paths beginning `library/` and `ym4d-` are in the team's lane. The research notes are unrefereed. `library/gap-strong-branch-astra62.md` 218–272 uses sim
+##### review line 773: | 2121 | Carbon's decimation on the complementary colour pair | `gap-decim-carbon.md` (77 lines, no RESULT lin
+  gap-exercise-fable-2128.md L57-57 | claim: ...no such scheme can pass 0.8222, was withdrawn as too strong (`gap-exercise-fable-2128.md` 
+      => - **Filter (ii), lesson of rows 2120/2121** ("no scheme whose stage 1 needs the selected-pair expansion to converge uniformly in the complementary links can pass 0.8222"). Too strong as worded, in two
+##### review line 774: | 2116–2119, 2157–2160, 2162, 2164–2187 | Character-polymer convergence, beta from 0.55 to 0.816009490 | `gap-
+  gap-walk85c-repair-astra62.md L208-208 | claim: ...cter-polymer convergence, beta from 0.55 to 0.816009490 | `gap-walk85c-repair-astra62.md` 
+      => RESULT: The written full rooted Kotecký–Preiss inequality for row 2165's bare Wilson SU(2) majorant holds for every real |beta| <= 816009490/10^9, every plaquette sign and every specified forest gauge
+  gap-walk85c-repair-check-opus.md L158-158 | claim: ...to 0.816009490 | `gap-walk85c-repair-astra62.md` L208; `gap-walk85c-repair-check-opus.md` 
+      => 1. "First unproved step": "a price of $19/10^6$ on this smaller remainder would suffice". This is true but
+  gap-cpsrate-check-opus.md L26-26 | claim: ...rouped by faces, which the source paper uses, is not touched (`gap-cpsrate-check-opus.md` 
+      => Caveat for the ledger wording: the row 2160 named inequality says 'rooted absolute connected surface-weight sum' without fixing the grouping. The K1 is correct for individual map moduli. The FINISH li
+##### review line 775: | 2188 | Next push of the same endpoint | `gap-walk85d-astra62.md` L9 (18 lines), stopped by the lead on the o
+  gap-walk85d-astra62.md L9-9 | claim: ...| 2188 | Next push of the same endpoint | `gap-walk85d-astra62.md` 
+      => If the target remains open, record the strongest proved endpoint and its first missing step. If no lemma clears the threshold in the brief, give the exact failure and its kill kind.
+  gap-walk85c-repair-astra62.md L191-191 | claim: ...mes three open pieces: the E-85 remainder (below 19/10^6, `gap-walk85c-repair-astra62.md` 
+      => The right side exceeds \(124/10^6\), so a price of \(19/10^6\) on this smaller remainder would suffice for the revised KP allocation. To establish the original numerical subclaim of \(19/10^6\) on the
+  gap-walk85c-repair-astra62.md L17-17 | claim: ...hain form. The note itself asks for prices that keep the position and the mark of a walk (
+      => ## Short physical marks
+  record/ym4d-method-transfer-astra63/transfer.md L35289-35535 | claim: ...row 2486, checked in row 2496), and the target 17/20 itself in row 2456, author only (T56 
+      => ## Experiment CCXCV · A seed for the bare Wilson trace at \(17/20\) / **PROVED by hand, unreviewed.** Let \(Z\) be the isotropic SU(2) Wilson partition function with normalized Haar links, plaquette e
+##### review line 776: | 2126 | Branched-surface repair at 13/20 | `gap-branch-repair-opus.md` L206 | The odd-cycle quantity is above
+  gap-branch-repair-opus.md L206-206 | claim: ...| 2126 | Branched-surface repair at 13/20 | `gap-branch-repair-opus.md` 
+      => RESULT: killed (K3) for the briefed repair: with exact Haar-contracted prices the row-1892 branching recursion fails its necessary test at 13/20 (binding patch: the one-face adjoint cap; the recursion
+  gap-branch-repair-opus.md L159-166 | claim: ...-repair-opus.md` L206 | The odd-cycle quantity is above 0.402, and its limit is 231/1000 (
+      => **Step 3, F2 FAILS (PROVED necessary test, `exact.py`, Lean `nec_fails_13_20`, `nec_fails_13_25`).** In the / row-1892 positive-density recursion (lines 855-876) an odd sheet parent pays $16FW_E$ for 
+  gap-branch-repair-opus.md L66-117 | claim: ... at least 10, odd ones included, for all supports that wind evenly in the odd directions (
+      => ## 4. The main proved lemma: every support with even odd-direction winding is paid by the walk bound / ### 4.1 The face test on all-even tori at 13/20 / **PROVED (row 2118 machinery, CITED; new final 
+  gap-branch-repair-opus.md L173-176 | claim: ...ts would pass the same test with 0.2107; it was left out as "outside the briefed repair" (
+      => **ARGUED, not a proof.** The failure sits in the contact count, not the price: with coefficient one and the / one-face term only, $q\,e^{16s}<0.2266<231/1000$; charging an even child once per its four
+  cmtei-signedseams-astra62.md L148-154 | claim: ...e log partition function per site falls when a side grows (`cmtei-signedseams-astra62.md` 
+      => **PROVED (uniform side range).** Equation (7) tends to zero uniformly along the tail of the even integers. It gives the same conclusion for odd $D$ by pressure monotonicity. Write $p_u=F(u^4)/u^4$. Wi
+##### review line 777: | 2127, 2140 (item B) | Even-site gas at beta = 1; domain monotonicity of its densities | `gap-crux-fable-2127
+  gap-crux-fable-2127.md L112-112 | claim: ...ven-site gas at beta = 1; domain monotonicity of its densities | `gap-crux-fable-2127.md` 
+      => - What would reopen it: one inequality, named (DM). "For a positive majorant of the absolute Wilson activities, the density rho_D(q) is bounded, for every subdomain D, by its value in one fixed finite
+  gap-crux-fable-2127.md L119-119 | claim: ...main monotonicity of its densities | `gap-crux-fable-2127.md` L112 (named input (DM)) and 
+      => RESULT: killed (K3) at beta = 1 for bare Wilson SU(2) on even 4D tori with periods >= 6: the normalisation (probability) bound with a positive majorant passes its necessary test (Q(1) = 1.44) but has 
+  gap-ineq-search-astra62.md L72-93 | claim: ...| `gap-crux-fable-2127.md` L112 (named input (DM)) and L119; `gap-ineq-search-astra62.md` 
+      => ## Domain monotonicity on two cubes (B) / **PROVED** for every pair of free plaquette subdomains of two face-sharing cubes at every $b>0$. Both checkerboard choices in the even-site majorant give the 
+  gap-ineq-search-astra62.md L283-283 | claim: ...-fable-2127.md` L112 (named input (DM)) and L119; `gap-ineq-search-astra62.md` L72–93 and 
+      => | 2 | **B, domain monotonicity of the even-site gas** | PROVED for every subdomain and root of two face-sharing cubes. A uniform finite-box dominating boundary law and the required density at $37/20$ 
+  gap-crux-fable-2127.md L106-106 | claim: ...hich (DM) is plausible and that survives his own counterexample (`gap-crux-fable-2127.md` 
+      => Why the three fail for one reason (ARGUED). In a hard-core gas with no structure beyond positivity, Lemma N cannot beat the rooted sum: by Remark N2 the density input is at least the discounted rooted
+  gap-crux-fable-2127.md L112-112 | claim: ...DM) is plausible and that survives his own counterexample (`gap-crux-fable-2127.md` L106, 
+      => - What would reopen it: one inequality, named (DM). "For a positive majorant of the absolute Wilson activities, the density rho_D(q) is bounded, for every subdomain D, by its value in one fixed finite
+##### review line 778: | 2128/2129, 2130/2132, 2133/2134 | Walk tests in random and flat exteriors | `gap-flatprice-astra62.md` L144;
+  gap-flatprice-astra62.md L144-144 | claim: ...30/2132, 2133/2134 | Walk tests in random and flat exteriors | `gap-flatprice-astra62.md` 
+      => RESULT: (EE) with $c\le1/50$ is REFUTED at $\beta=1$ on the untwisted $24^4$ torus. The prescribed kill is K3 for the relaxed-node split, with a K1 counterexample to its literal input. Both clauses ar
+  gap-nodeweights-fable-2133.md L146-146 | claim: ...dom and flat exteriors | `gap-flatprice-astra62.md` L144; `gap-nodeweights-fable-2133.md` 
+      => RESULT: killed (K3) at beta = 1 (and at every beta >= 0.931) for bare 4D SU(2) Wilson on even rectangular tori with periods >= 6: route R2 (exact node weights, uniform in the exterior) fails criterion
+  gap-flatprice-check-opus.md L178-179 | claim: ...). A constant-flux exterior does the same from beta = 1 on (`gap-flatprice-check-opus.md` 
+      => - (EE-b) in operator, Hilbert-Schmidt and normalized HS/2 block norms, with any theta < 1, at / every k <= 11, at every beta >= 1, boxed or periodic. For the periodic kernel the op row sum
+  gap-flatprice-check-opus.md L208-211 | claim: ...ant-flux exterior does the same from beta = 1 on (`gap-flatprice-check-opus.md` L178–179, 
+      => - The pi/6 constant-flux exterior, its eigenvector (lambda = 2 + 2 sqrt3, s = 4.3018) and the / B_U eigen-relation are exact. / - r(1)^k times the boxed row sum exceeds 1 for every k <= 11, every root
+  gap-nodeweights-fable-2133.md L127-127 | claim: ...ce-check-opus.md` L178–179, L208–211). The averaged form (`gap-nodeweights-fable-2133.md` 
+      => **What is not decided here.** The Haar-averaged form of R2 (centre parity first, then exact weights; row 2128's W_m) is not a per-exterior statement and F1 does not test it. There the polygons that su
+  gap-nodeweights-check-astra62.md L82-82 | claim: ...5 (1.2). The cluster inequality itself is not decided (`gap-nodeweights-check-astra62.md` 
+      => Thus the obstruction tests majorants for **every colouring at every exterior**. One may first discard nonzero marks by the exact Haar symmetry and then use a conditional bound on the surviving colouri
+##### review line 779: | 2135/2136, 2137, 2138, 2139 | Annealed pair count, Theorem G2 at 9/10, and three consumers for it | `gap-ann
+  gap-annealed-check-astra62.md L94-94 | claim: ...r count, Theorem G2 at 9/10, and three consumers for it | `gap-annealed-check-astra62.md` 
+      => RESULT: Row 2135's proof of Gibbs-mean contraction at $0<\beta\le9/10$ on all even rectangular 4-tori with periods $\ge26$ fails the formal-computation rule at the path-count step (K2). The named stri
+  gap-consumer-astra62.md L126-126 | claim: ...d three consumers for it | `gap-annealed-check-astra62.md` L94; `gap-consumer-astra62.md` 
+      => RESULT: Killed by the rule at beta = 9/10 (K3, the local staple-pair expansion of the normalized response). Volume-uniform exponential clustering remains open there. The local test passes only at 7/10
+  gap-consumer-fable-2138.md L141-141 | claim: ...ealed-check-astra62.md` L94; `gap-consumer-astra62.md` L126; `gap-consumer-fable-2138.md` 
+      => RESULT: killed at beta = 9/10 on all-even 4D tori with periods >= 26 (kill kind K3: the annealed integration-by-parts majorant has A_12 = 1.762 and two-step ratio q_12^2 = 1.105 >= 1, certified, risin
+  gap-consumer2-astra62.md L207-207 | claim: ...-consumer-astra62.md` L126; `gap-consumer-fable-2138.md` L141; `gap-consumer2-astra62.md` 
+      => RESULT: Killed by the prescribed asymptotic test at beta = 4/5 (K3, covering-tree majorant). Volume-uniform exponential clustering remains unproved and unrefuted, with no new certified clustering beta
+  gap-consumer-fable-2138.md L114-119 | claim: .../10: they stop at 0.782 (2137), between 0.86 and 0.87 (2138, `gap-consumer-fable-2138.md` 
+      => q_12^2: 0.612024 (7/10), 0.839159 (4/5), 1.104951 (9/10), 1.409434 (1). Grid: 0.967220 at 0.85; 0.993992 at 0.86; 1.021151 at 0.87. At every beta the ratio q_n^2 rises slowly with n (at 0.86: 0.989574
+  gap-consumer2-astra62.md L118-118 | claim: ...38, `gap-consumer-fable-2138.md` L114–119) and at 0.714 (2139, `gap-consumer2-astra62.md` 
+      => 0.71402<\beta_*<0.715 .
+  gap-consumer2-astra62.md L132-132 | claim: ...8 stopped "By the brief" for want of one factor, a lower-tail bound for the staple field (
+      => Write $J_k(P)=\int_0^1s^k(1-s)P(s)\,ds$, so $J_k(s^i)=1/[(k+i+1)(k+i+2)]$. On $[0,1]$ the binomial formula gives
+##### review line 780: | 2140 (items H, E, C, D) | Eight correlation inequalities tested on small cells | `gap-ineq-search-astra62.md
+  gap-ineq-search-astra62.md L278-290 | claim: ... D) | Eight correlation inequalities tested on small cells | `gap-ineq-search-astra62.md` 
+      => ## Survivors ranked against the missing step / | Rank | Candidate | Consequence and remaining input | / |---:|---|---| / | 1 | **H, neutral shell contraction** | PROVED on open one-square tubes of arb
+  gap-ineq-search-astra62.md L99-103 | claim: ... neutral gap itself. C is the neutral purity: it falls with beta on two-dimensional tori (
+      => **PROVED.** On a two-dimensional rectangular Wilson torus of spatial length $s$ and time $T$, the neutral projection averages the two temporal twists. It keeps precisely the even $n$ in $Z^0(T)=\sum_{
+  gap-ineq-search-astra62.md L119-119 | claim: ...dimensional tori (L99–103), the useless direction. D says nothing about the neutral part (
+      => at powers $0,2,4,6$. They follow directly from the last display. In derivative order $k=0,1,2$ the absolute omitted tail at $1/2$ is at most $2^k\sum_{j\ge8-k}1/j!$, since $|S_z|\le2$. The latter sum 
+  gap-ineq-search-astra62.md L284-284 | claim: ...s nothing about the neutral part (L119). Open at one fixed coupling: E on the full torus (
+      => | 3 | **E, homogeneous staple lower tail** | PROVED for all thresholds in the fans and cube-return cells. The six-staple cube-return mean satisfies $E g_v<4/5$ at one. ARGUED to improve one-link dampi
+  gap-ineq-search-astra62.md L288-288 | claim: ...ne fixed coupling: E on the full torus (L284) and the sign of a pair of plaquettes there (
+      => A, G and the Pearson sign have positive, restricted results. In particular bilinearity proves A on the cube for the entire cone $c+\sum_{p,1\le k\le4} a_{pk}X_p^k$, $a_{pk}\ge0$, and the three complem
+##### review line 781: | 2142/2152/2154, 2153 | No Fisher zeros near [0, beta_0], then the cubic seed at beta_0 | `panel-fable-2142.m
+  panel-fable-2142.md L216-216 | claim: ...| No Fisher zeros near [0, beta_0], then the cubic seed at beta_0 | `panel-fable-2142.md` 
+      => RESULT: two mechanisms, one analytic principle (no Fisher zeros in a lens around the real coupling segment, then Borel-Caratheodory and the Schwarz lemma on the order of vanishing at b = 0). M1: FZ-TO
+  gap-fz-astra62.md L218-218 | claim: ... beta_0], then the cubic seed at beta_0 | `panel-fable-2142.md` L216; `gap-fz-astra62.md` 
+      => RESULT: PROVED in the written argument, FZ-TORUS(141/200, 1/1000) for bare Wilson SU(2) on every even cubic side at least six, also on every rectangular four-torus with all periods even and at least s
+  gap-fz-astra62.md L155-160 | claim: ...ved zero-free: |z| <= 63/100, and |z| <= 353/500 with |Im z| <= 1/50 (`gap-fz-astra62.md` 
+      => **PROVED in the written argument, using the checked real walk estimates of rows 2116–2119.** On every rectangular four-torus with all periods even and at least six, the bare partition function has no 
+##### review line 782: | 2143, 2145, 2155 | Spectral coherence split at beta = 1 and 7/10 | `gap-coherence-astra62.md` L156; `gap-o4-
+  gap-coherence-astra62.md L156-156 | claim: ..., 2145, 2155 | Spectral coherence split at beta = 1 and 7/10 | `gap-coherence-astra62.md` 
+      => RESULT: KILLED by the registered pressure-estimate rule at β = 1, kind K3. The tested estimates already fail at β = 7/10 on the $12^4$ double and on every standard side-six chessboard with periods div
+  gap-o4-repair-fable.md L98-98 | claim: ...ce split at beta = 1 and 7/10 | `gap-coherence-astra62.md` L156; `gap-o4-repair-fable.md` 
+      => RESULT: killed. O4 of (SC_1) is not proved at 7/10 or at 1 and no beta or torus family is certified. Kind: K1 at GUIDE level only (not certified): the event is typical, not rare; folded top eigenvalue
+##### review line 783: | 2144, 2146–2151 | Signed vertex dilution (VD) at beta = 1 | `gap-thick-fable-2150.md` L198; `gap-vdsign-astr
+  gap-thick-fable-2150.md L198-198 | claim: ...| 2144, 2146–2151 | Signed vertex dilution (VD) at beta = 1 | `gap-thick-fable-2150.md` 
+      => RESULT: killed (K3) for "exact small supports plus per-support bound times count" at coupling beta = 1; no rate established; binding family: thin label-one sheets and touching unions of cubes with 20 
+  gap-vdsign-astra62.md L516-516 | claim: ...ertex dilution (VD) at beta = 1 | `gap-thick-fable-2150.md` L198; `gap-vdsign-astra62.md` 
+      => RESULT: K4 by FINISH rule 13(c,g), failed repair of row 2150's K3. Signed (VD) is neither proved nor refuted at beta = 1 on even rectangular four-tori with periods at least 26. Any uniform rate must e
+  test-registry-check.md L75-75 | claim: ...e 13 (g) after one failed repair, which no second model checked (`test-registry-check.md` 
+      => | 2150/2151 (b) | exact-support K3; failed signed-seam repair (K4) closes (VD) | Yes | No correction; both "one author, unchecked" | the closure rests on an unchecked failed repair: rule 12(g) says su
+  gap-dilution-check-astra62.md L21-21 | claim: ...s only a rule. (VD) is a statement at one fixed coupling (`gap-dilution-check-astra62.md` 
+      => There are $6N^4$ geometric plaquettes. Both the subtraction $6N^4\log H$ and the Lean action's additional constant $-6\beta N^4$ cancel exactly. See `lean/gapchain/GapChain/Wilson.lean:118–161` for th
+##### review line 784: | 2156/2161 | Loop equations plus positivity (bootstrap) as a proof of a gap | `gap-bootstrap-astra62.md` L189
+  gap-bootstrap-astra62.md L189-189 | claim: ...op equations plus positivity (bootstrap) as a proof of a gap | `gap-bootstrap-astra62.md` 
+      => RESULT: BOOT proof attempt killed by the rule (K3 for fixed-window feasibility and the stated restricted hierarchies at arbitrary separation). BOOT itself remains unproved and unrefuted. Gapless feasi
+  gap-boot-repair-fable.md L106-106 | claim: ...tstrap) as a proof of a gap | `gap-bootstrap-astra62.md` L189; `gap-boot-repair-fable.md` 
+      => RESULT: killed (K3), certified at beta = 1 (and every beta), for the residual family of row 2156 read without cross-separation consistency: an exact gapless feasible point passes every per-separation 
+  gap-boot-repair-fable.md L65-74 | claim: ...ted state still solves all of them exactly, at every coupling (`gap-boot-repair-fable.md` 
+      => **Lemma D. PROVED.** For a two-window R (stars included) choose (a1, a2) outside the 12-projection of R; this is possible because 2 (b + 2)^2 < L1 L2. Define omega_tau(G) = mu_sigma(G) for gauge-invar
+  gap-boot-repair-fable.md L104-104 | claim: ...). So a proof from windows of bounded size must contain a bound on the twist free energy (
+      => What would move it: (a) a proof that Delta_p is nonzero for the spatial twist on 26 x 26 x 26 x L4 at one beta in the band would turn (N1) into a certified K3 for every time-only local family; (b) an 
+##### review line 785: | 2163 | Twist free energy and neutral gap at 0.71 | `gap-twist-astra62.md` L208 | Proved, inside the strong r
+  gap-twist-astra62.md L208-208 | claim: ...| 2163 | Twist free energy and neutral gap at 0.71 | `gap-twist-astra62.md` 
+      => RESULT: PROVED (written, research only) TWIST-RED and TWIST for the temporal centre-projected two-time trace, giving a periodic neutral transfer gap of at least 1/2000 in lattice units at bare Wilson 
+  gap-twist-astra62.md L133-141 | claim: ...p at 0.71 | `gap-twist-astra62.md` L208 | Proved, inside the strong range. The reduction (
+      => $$ / Q(T)=\tfrac18\sum_e Z_e(T)=\operatorname{Tr}(P K_0^T),\qquad / D_+(T)=\log\frac{Q(T)^2}{Q(2T)} . / $$ / The spatial magnetic background in these traces is periodic. Let $\lambda_{1,+}$ be the nor
+  gap-twist-astra62.md L81-81 | claim: ...ral half of the seed. The twist ratio at one time length cannot see a neutral excitation (
+      => **ARGUED for Wilson, PROVED for the sector-data test.** There is no bound on the neutral second eigenvalue in (2) or (3). The spatial datum compares two *first* eigenvalues. In the temporal case a sma
+##### review line 786: | **Explicit weak endpoint** | | | | |
+##### review line 787: | 2093, 2094, 2124 | What the published constructions supply: a pressure bound at a fixed physical size (2093)
+  gap-openai-rg-read-luna.md L25-25 | claim: ...ixed physical size (2093), explicit constants (2094, 2124) | `gap-openai-rg-read-luna.md` 
+      => **No declaration read supplies row 2079's (10) or row 2075's (J).** Those concern normalized log partition functions and an adjacent cubic defect for the same calibrated Wilson SU(2) trajectory across
+  gap-weakstep-repair-astra62.md L75-75 | claim: ...nstants (2094, 2124) | `gap-openai-rg-read-luna.md` L25; `gap-weakstep-repair-astra62.md` 
+      => RESULT: Killed by the numerical stopping rule (K3). A required geometry interface already forces $x>1{,}802{,}305{,}599^{100}>2^{3074}$ even after both density costs are removed. No explicit step, cer
+##### review line 788: | 2189 (then 2389/2404, 2423, 2425/2427/2428) | Strict decrement of the long-wavelength stiffness at an explic
+  gap-wpar-astra62.md L567-573 | claim: ...ng-wavelength stiffness at an explicit weak coupling y = 2^(2^41) | `gap-wpar-astra62.md` 
+      => ### The first missing signed estimate / Use the long-wavelength subtracted Hessian as a candidate head for the changed map, now in Wilson plaquette units. For the one-parameter bare action this head e
+  gap-wpar-astra62.md L605-605 | claim: ... stiffness at an explicit weak coupling y = 2^(2^41) | `gap-wpar-astra62.md` L567–573 and 
+      => RESULT: At $y_{1770}=2^{2^{41}}$ (bare Wilson coefficient $4y_{1770}$), (2189.10) proves a finite-volume gradient bound for $2^{36}$ subsequent exact seven-path blockings. The corresponding quadratic 
+  cmtew-block-sign.md L7131-7131 | claim: ...ak coupling y = 2^(2^41) | `gap-wpar-astra62.md` L567–573 and L605; `cmtew-block-sign.md` 
+      => RESULT: PROVED conditional on row 2389 that $-24961272/10^6\le J\le-344717/10^6$ and $Y-D_Y\ge344717/10^6-\rho>344716/10^6$. An unprojected link product and an auxiliary tree-coordinate norm exceeded 
+  cmtew-block-sign-check-fable.md L461-461 | claim: ...a62.md` L567–573 and L605; `cmtew-block-sign.md` L7131; `cmtew-block-sign-check-fable.md` 
+      => RESULT: CHECKED by Claude Fable 5.2 (max, not an audit), row 2425 at its exact scope (first side-three seven-path polar block, untwisted 4D SU(2) Wilson torus, s = y = Y = 2^(2^41), volume limit at fi
+##### review line 789: | 2190, 2192, 2391/2406 | Other explicit weak constructions | `gap-weak-explicit-astra62.md` L137; `gap-weak-c
+  gap-weak-explicit-astra62.md L137-137 | claim: ...190, 2192, 2391/2406 | Other explicit weak constructions | `gap-weak-explicit-astra62.md` 
+      => RESULT: At $L=2^{40}+1$, $K=1$ and every $\beta\ge2^{2^{41}}$, the bare reference covariance satisfies $|R_1(\beta)|<2^{338-2^{42}}$. At every cutoff, each calibration root obeys $\beta<10\cdot2^{32}L
+  gap-weak-construct-fable.md L118-118 | claim: ...t weak constructions | `gap-weak-explicit-astra62.md` L137; `gap-weak-construct-fable.md` 
+      => Repair (one round, another model, rule 13 (g)). Keep Identity CL. Replace the absolute-value remainder by a second integration by parts on the cubic term (it is odd in a nearly Gaussian field, so its 
+  gap-weak-construct-fable.md L128-128 | claim: ... constructions | `gap-weak-explicit-astra62.md` L137; `gap-weak-construct-fable.md` L118, 
+      => RESULT: KILL, kind K3, for the target at $Y \le 100$: no lemma proved at any coupling $\le 100$. Style that fails: first-moment (Schwinger-Dyson) closure with reflection signs and Gaussian-domination 
+  redo-2022-3.md L253-253 | claim: ...eak-explicit-astra62.md` L137; `gap-weak-construct-fable.md` L118, L128; `redo-2022-3.md` 
+      => RESULT: At the admitted radius $s=2^{-100}$, the bare moving-frame action loss is at most $2^{-50}$. At $y=2^{240}$ on the prescribed $12^4$ Wilson fibre, a specified linear row exits with all physica

@@ -1,0 +1,9 @@
+beta 7/10 NMAX 2 (cap label and face labels)
+  labelled sets with support exactly the 20 sites: {'span': 98382, 'thin': 60, 'thick': 98322}
+  absolute sums: B 5.580745e-12  thin part 1.852279e-12  thick part 3.728466e-12
+  check 4 r1^18 = 6.611809e-14
+beta 1 NMAX 2 (cap label and face labels)
+  labelled sets with support exactly the 20 sites: {'span': 98382, 'thin': 60, 'thick': 98322}
+  absolute sums: B 2.658373e-09  thin part 7.939168e-10  thick part 1.864456e-09
+  check 4 r1^18 = 2.832499e-11
+python3 -I -B cubecap.py 2  8.11s user 0.01s system 99% cpu 8.146 total

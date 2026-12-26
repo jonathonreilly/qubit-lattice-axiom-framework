@@ -1,0 +1,6 @@
+beta=1.0 meas 0: plaquette 0.2418  W(2x2) 0.00575  r^4=0.00333
+beta=1.0 meas 1: plaquette 0.2323  W(2x2) 0.00847  r^4=0.00333
+beta=1.5 meas 0: plaquette 0.3537  W(2x2) -0.00283  r^4=0.01403
+beta=1.5 meas 1: plaquette 0.3675  W(2x2) 0.01180  r^4=0.01403
+beta=2.0 meas 0: plaquette 0.5067  W(2x2) -0.00071  r^4=0.03519
+beta=2.0 meas 1: plaquette 0.5087  W(2x2) 0.00697  r^4=0.03519

@@ -1,0 +1,9 @@
+'Row2500.crossedTriangle' depends on axioms: [propext, Quot.sound]
+'Row2500.opening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row2500.twoDrops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row2500.shapeFactors' does not depend on any axioms
+'Row2500.rankLoss' depends on axioms: [propext, Quot.sound]
+'Row2500.interpolationSlack' depends on axioms: [propext, Quot.sound]
+'Row2500.shiftedEvents' depends on axioms: [propext, Quot.sound]
+'Row2500.variation' depends on axioms: [propext, Quot.sound]
+'Row2500.compression' depends on axioms: [propext]

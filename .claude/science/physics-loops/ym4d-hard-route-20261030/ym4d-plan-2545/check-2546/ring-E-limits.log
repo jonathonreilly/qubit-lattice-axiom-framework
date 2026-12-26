@@ -1,0 +1,14 @@
+t=2 T=1 rho=1  right side of (23) with 4e3, 2e4, 2e5, 1e6 modes: 0.17003 0.16993 0.16991 0.16991
+    P=  60  a=0.1,0.05,0.025: 0.17615 0.17301 0.17142  ratio of differences 1.98 (2 = first order)  mesh limit 0.16984  minus right side -6.6e-05
+    P= 240  a=0.1,0.05,0.025: 0.17632 0.17320 0.17162  ratio of differences 1.98 (2 = first order)  mesh limit 0.17004  minus right side +1.3e-04
+    P= 960  a=0.1,0.05,0.025: 0.17623 0.17311 0.17153  ratio of differences 1.98 (2 = first order)  mesh limit 0.16995  minus right side +4.7e-05
+t=10 T=1 rho=1  right side of (23) with 4e3, 2e4, 2e5, 1e6 modes: 0.05474 0.05463 0.05460 0.05460
+    P=  60  a=0.1,0.05,0.025: 0.05253 0.05215 0.05196  ratio of differences 2.00 (2 = first order)  mesh limit 0.05177  minus right side -2.8e-03
+    P= 240  a=0.1,0.05,0.025: 0.05536 0.05500 0.05482  ratio of differences 2.00 (2 = first order)  mesh limit 0.05464  minus right side +4.4e-05
+    P= 960  a=0.1,0.05,0.025: 0.05536 0.05500 0.05482  ratio of differences 2.00 (2 = first order)  mesh limit 0.05464  minus right side +4.2e-05
+t=10 T=4 rho=1  right side of (23) with 4e3, 2e4, 2e5, 1e6 modes: 0.04603 0.04590 0.04588 0.04587
+    P=  60  a=0.1,0.05,0.025: 0.04268 0.04240 0.04226  ratio of differences 2.00 (2 = first order)  mesh limit 0.04212  minus right side -3.8e-03
+    P= 240  a=0.1,0.05,0.025: 0.04641 0.04614 0.04601  ratio of differences 2.00 (2 = first order)  mesh limit 0.04588  minus right side +2.1e-06
+    P= 960  a=0.1,0.05,0.025: 0.04645 0.04618 0.04605  ratio of differences 2.00 (2 = first order)  mesh limit 0.04592  minus right side +4.2e-05
+right side of (23), T=1, rho=1, 200000 modes: t=1: 0.21636, t=10: 0.05460, t=100: 0.00652, t=1000: 0.00067
+right side of (23), T=1, rho=1, 1000000 modes: t=1: 0.21636, t=10: 0.05460, t=100: 0.00652, t=1000: 0.00067

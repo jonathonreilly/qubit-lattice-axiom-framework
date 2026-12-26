@@ -1,0 +1,5 @@
+L=12 type=1 al=1.00 seed=1 eta=0.05 start=44.35  best validated Delta=44.352 at it=0 (6 validations)
+L=12 type=2 al=0.80 seed=1 eta=0.05 start=35.21  best validated Delta=45.012 at it=125 (9 validations)
+L=12 type=5 al=0.80 seed=1 eta=0.05 start=37.82  best validated Delta=57.334 at it=25 (5 validations)
+L=12 type=3 al=0.00 seed=1 eta=0.05 start=6.68  best validated Delta=42.439 at it=225 (12 validations)
+( ./asc2 12 1 1.0 0.05 300 0.05 1; ./asc2 12 2 0.8 0.05 300 0.05 1; ./asc2 12)  53.45s user 0.07s system 32% cpu 2:47.06 total

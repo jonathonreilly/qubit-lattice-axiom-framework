@@ -1,0 +1,14 @@
+'X2531.reflection_test' does not depend on any axioms
+'X2531.reflection_blind' does not depend on any axioms
+'X2531.occurrences' does not depend on any axioms
+'X2531.grades' does not depend on any axioms
+'X2531.control_value' does not depend on any axioms
+'X2531.empty_force' depends on axioms: [propext, Quot.sound]
+'X2531.shift_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X2531.horizon_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X2531.taylor_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X2531.q_cost' depends on axioms: [propext, Quot.sound]
+'X2531.rank_bridge' depends on axioms: [propext, Quot.sound]
+'X2531.long_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X2531.empty_long' depends on axioms: [propext, Quot.sound]
+exit=0 seconds=1 peak_rss_kb=112

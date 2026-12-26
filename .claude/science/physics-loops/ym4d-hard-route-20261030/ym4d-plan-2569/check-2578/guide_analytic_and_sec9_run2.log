@@ -1,0 +1,18 @@
+[GUIDE PASS] §8.2 Herglotz map mu=0.20: c_mu=0.3703, Im Phi(0)=1.000000000023, x'(theta)/s in [0.7152, 0.7631]
+[GUIDE PASS] §8.2 Herglotz map mu=0.05: c_mu=0.3190, Im Phi(0)=1.000000000003, x'(theta)/s in [0.7891, 0.8005]
+[GUIDE PASS] §8.2 Herglotz map mu=0.01: c_mu=0.3069, Im Phi(0)=0.999999999989, x'(theta)/s in [0.8263, 0.8285]
+[GUIDE PASS] §8.3 extremal slowest descent A=   10.0: steps=   5, steps/sqrt(A)=1.5811
+[GUIDE PASS] §8.3 extremal slowest descent A=  100.0: steps=  39, steps/sqrt(A)=3.9000
+[GUIDE PASS] §8.3 extremal slowest descent A= 1000.0: steps= 127, steps/sqrt(A)=4.0161
+[GUIDE PASS] §8.3 extremal slowest descent A=10000.0: steps= 387, steps/sqrt(A)=3.8700
+[GUIDE PASS] §9.1 j= 1: u_j=2.000e+01, y(u_j)/sqrt(u_j)=1.5945, y(t*_j)=2.1026e+01 (y*log u_j=62.990), l_test/RHS_7.1=1.001e+00, l_test(T)/RHS_8.1=1.143e-04
+[GUIDE PASS] §9.1 j= 2: u_j=4.872e+02, y(u_j)/sqrt(u_j)=1.5945, y(t*_j)=1.1484e+01 (y*log u_j=71.071), l_test/RHS_7.1=1.004e+00, l_test(T)/RHS_8.1=2.071e-03
+[GUIDE PASS] §9.1 j= 3: u_j=1.468e+05, y(u_j)/sqrt(u_j)=1.5945, y(t*_j)=5.9963e+00 (y*log u_j=71.338), l_test/RHS_7.1=1.014e+00, l_test(T)/RHS_8.1=2.476e-03
+[GUIDE PASS] §9.1 j= 4: u_j=1.096e+09, y(u_j)/sqrt(u_j)=1.5945, y(t*_j)=3.4273e+00 (y*log u_j=71.340), l_test/RHS_7.1=5.158e-02, l_test(T)/RHS_8.1=1.996e-06
+[GUIDE PASS] §9.1 j= 5: u_j=4.898e+14, y(u_j)/sqrt(u_j)=1.5945, y(t*_j)=2.1091e+00 (y*log u_j=71.340), l_test/RHS_7.1=1.794e-04, l_test(T)/RHS_8.1=2.739e-09
+[GUIDE PASS] §9.1 j= 6: u_j=4.418e+22, y(u_j)/sqrt(u_j)=1.5945, y(t*_j)=1.3682e+00 (y*log u_j=71.340), l_test/RHS_7.1=4.222e-08, l_test(T)/RHS_8.1=3.077e-12
+[GUIDE PASS] §9.1 j= 7: u_j=4.246e+33, y(u_j)/sqrt(u_j)=1.5945, y(t*_j)=9.2133e-01 (y*log u_j=71.340), l_test/RHS_7.1=3.010e-13, l_test(T)/RHS_8.1=2.035e-15
+[GUIDE PASS] §9.1 j= 8: u_j=4.122e+48, y(u_j)/sqrt(u_j)=1.5945, y(t*_j)=6.3730e-01 (y*log u_j=71.340), l_test/RHS_7.1=2.235e-20, l_test(T)/RHS_8.1=6.592e-19
+[GUIDE PASS] §9.1 j= 9: u_j=8.283e+68, y(u_j)/sqrt(u_j)=1.5945, y(t*_j)=4.4956e-01 (y*log u_j=71.340), l_test/RHS_7.1=3.884e-30, l_test(T)/RHS_8.1=8.681e-23
+[GUIDE PASS] §9.1 j=10: u_j=1.959e+96, y(u_j)/sqrt(u_j)=1.5945, y(t*_j)=3.2176e-01 (y*log u_j=71.340), l_test/RHS_7.1=1.898e-43, l_test(T)/RHS_8.1=3.704e-27
+ALL NUMERICAL GUIDE TESTS PASSED.

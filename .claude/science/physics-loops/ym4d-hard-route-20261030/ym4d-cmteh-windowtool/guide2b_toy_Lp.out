@@ -1,0 +1,20 @@
+<tmp> RuntimeWarning: overflow encountered in power
+  return (np.sum(rho*np.abs(f - fbar(Y))**p)/np.sum(rho*f**p))**(1/p)
+<tmp> RuntimeWarning: invalid value encountered in multiply
+  return (np.sum(rho*np.abs(f - fbar(Y))**p)/np.sum(rho*f**p))**(1/p)
+<tmp> RuntimeWarning: overflow encountered in square
+  return (np.sum(rho*np.abs(f - fbar(Y))**p)/np.sum(rho*f**p))**(1/p)
+<tmp> RuntimeWarning: overflow encountered in exp
+  f = np.exp(-0.5*(M[0,0]*X**2 + 2*M[0,1]*X*Y + M[1,1]*Y**2))
+l=1 kappa=0.4137 (i) wide x100    r_2=0.8891 r_4=0.8547 r_16=0.8679
+l=1 kappa=0.4137 (ii) run-coupl   r_2=0.2190 r_4=inf r_16=inf
+l=1 kappa=0.4137 (iii) marginals  r_2=0.2190 r_4=0.3726 r_16=inf
+   smallest widening of the marginal reference with f in L^16: lam ~ 1.245; r_16 there = 0.7526
+l=2 kappa=0.3858 (i) wide x100    r_2=0.8875 r_4=0.8528 r_16=0.8661
+l=2 kappa=0.3858 (ii) run-coupl   r_2=nan r_4=inf r_16=inf
+l=2 kappa=0.3858 (iii) marginals  r_2=0.2026 r_4=0.3460 r_16=inf
+   smallest widening of the marginal reference with f in L^16: lam ~ 1.220; r_16 there = 0.7409
+l=4 kappa=0.3706 (i) wide x100    r_2=0.8867 r_4=0.8518 r_16=0.8653
+l=4 kappa=0.3706 (ii) run-coupl   r_2=nan r_4=inf r_16=inf
+l=4 kappa=0.3706 (iii) marginals  r_2=0.1939 r_4=0.3316 r_16=inf
+   smallest widening of the marginal reference with f in L^16: lam ~ 1.208; r_16 there = 0.7277

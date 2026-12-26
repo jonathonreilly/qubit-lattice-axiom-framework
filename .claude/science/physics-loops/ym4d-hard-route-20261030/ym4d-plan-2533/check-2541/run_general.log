@@ -1,0 +1,52 @@
+== projection full
+  one-loop  X^0 : e^-2: 0  e^-1: 1  e^0: -1/2  e^1: 1/2
+  two-loop  X^0 : e^-4: 0  e^-3: 0  e^-2: 0  e^-1: -10/9  e^0: 73/27
+             zeta3 terms (from -6 z3 e^3 * nested): e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: -12 ; lowest orders p:-3 n:-3
+  two-loop  X^1 : e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0
+             zeta3 terms (from -6 z3 e^3 * nested): e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0 ; lowest orders p:99 n:99
+  two-loop  X^2 : e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0
+             zeta3 terms (from -6 z3 e^3 * nested): e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0 ; lowest orders p:99 n:99
+   stats {'matchings': 472, 'colour': 'DGCA', 'terms': 687616} monomials 200 time 9.0s
+== projection f2
+  one-loop  X^0 : e^-2: 0  e^-1: 4  e^0: 4  e^1: 8
+  two-loop  X^0 : e^-4: 0  e^-3: 0  e^-2: 44/3  e^-1: 190/3  e^0: 661/3
+             zeta3 terms (from -6 z3 e^3 * nested): e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: -48 ; lowest orders p:-3 n:-3
+  two-loop  X^1 : e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0
+             zeta3 terms (from -6 z3 e^3 * nested): e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0 ; lowest orders p:99 n:99
+  two-loop  X^2 : e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0
+             zeta3 terms (from -6 z3 e^3 * nested): e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0 ; lowest orders p:99 n:99
+   stats {'matchings': 472, 'colour': 'DGCA', 'terms': 171904} monomials 188 time 2.2s
+== projection q1
+  two-loop  X^0 : e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0
+             zeta3 terms (from -6 z3 e^3 * nested): e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0 ; lowest orders p:99 n:99
+  two-loop  X^1 : e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0
+             zeta3 terms (from -6 z3 e^3 * nested): e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0 ; lowest orders p:99 n:99
+  two-loop  X^2 : e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0
+             zeta3 terms (from -6 z3 e^3 * nested): e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0 ; lowest orders p:99 n:99
+   stats {'matchings': 472, 'colour': 'DGCA', 'terms': 687616} monomials 365 time 9.9s
+== projection q2
+  two-loop  X^0 : e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0
+             zeta3 terms (from -6 z3 e^3 * nested): e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0 ; lowest orders p:99 n:99
+  two-loop  X^1 : e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0
+             zeta3 terms (from -6 z3 e^3 * nested): e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0 ; lowest orders p:99 n:99
+  two-loop  X^2 : e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0
+             zeta3 terms (from -6 z3 e^3 * nested): e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0 ; lowest orders p:99 n:99
+   stats {'matchings': 472, 'colour': 'DGCA', 'terms': 687616} monomials 306 time 10.0s
+== projection q4
+  two-loop  X^0 : e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0
+             zeta3 terms (from -6 z3 e^3 * nested): e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0 ; lowest orders p:99 n:99
+  two-loop  X^1 : e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0
+             zeta3 terms (from -6 z3 e^3 * nested): e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0 ; lowest orders p:99 n:99
+  two-loop  X^2 : e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0
+             zeta3 terms (from -6 z3 e^3 * nested): e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0 ; lowest orders p:99 n:99
+   stats {'matchings': 472, 'colour': 'DGCA', 'terms': 687616} monomials 535 time 10.5s
+== projection trace
+  one-loop  X^0 : e^-2: 0  e^-1: 0  e^0: 0  e^1: 1
+  two-loop  X^0 : e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 11/3
+             zeta3 terms (from -6 z3 e^3 * nested): e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0 ; lowest orders p:-1 n:-1
+  two-loop  X^1 : e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0
+             zeta3 terms (from -6 z3 e^3 * nested): e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0 ; lowest orders p:99 n:99
+  two-loop  X^2 : e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0
+             zeta3 terms (from -6 z3 e^3 * nested): e^-4: 0  e^-3: 0  e^-2: 0  e^-1: 0  e^0: 0 ; lowest orders p:99 n:99
+   stats {'matchings': 472, 'colour': 'DGCA', 'terms': 687616} monomials 188 time 9.2s
+peak RSS bytes 28229632

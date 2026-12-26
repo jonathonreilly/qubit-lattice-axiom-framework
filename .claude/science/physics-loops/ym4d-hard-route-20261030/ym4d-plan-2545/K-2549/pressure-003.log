@@ -1,0 +1,28 @@
+The system has 17179869184 (1048576 pages with a page size of 16384).
+
+Stats: 
+Pages free: 3910 
+Pages purgeable: 1037 
+Pages purged: 30851476 
+
+Swap I/O:
+Swapins: 4999416 
+Swapouts: 9205441 
+
+Page Q counts:
+Pages active: 346630 
+Pages inactive: 340429 
+Pages speculative: 5127 
+Pages throttled: 0 
+Pages wired down: 169104 
+
+Compressor Stats:
+Pages used by compressor: 148569 
+Pages decompressed: 859669716 
+Pages compressed: 950158213 
+
+File I/O:
+Pageins: 567875966 
+Pageouts: 1397994 
+
+System-wide memory free percentage: 68%

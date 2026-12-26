@@ -1,0 +1,10 @@
+U(1) gauge: plaquettes 1 links 4 grid 45 beta_t 1.5 beta_s 1.5 2L 12 n 4 mark row 2 c 0.2 allowance 5.5
+ j=0 S=0.0000309068 loss=3.063e-05 r=0.000027 r/S=0.8790 |W|^2=0.00003 diag M=0.00001 k=-0.00000 vDv=0.00002 circ=0.00000  one-row slack loss*|W|^2/r^2=1.1642  without k: loss*(h^2+vDv)/r^2=1.6677
+ j=1 S=0.0000002730 loss=2.523e-07 r=0.000000 r/S=0.8203 |W|^2=0.00000 diag M=0.00000 k=-0.00000 vDv=0.00000 circ=0.00000  one-row slack loss*|W|^2/r^2=1.1616  without k: loss*(h^2+vDv)/r^2=1.6632
+ j=2 S=0.0000000207 loss=2.124e-09 r=0.000000 r/S=0.0910 |W|^2=0.00000 diag M=0.00000 k=-0.00000 vDv=0.00000 circ=0.00000  one-row slack loss*|W|^2/r^2=1.1607  without k: loss*(h^2+vDv)/r^2=1.6617
+ j=3 S=0.0000000186 loss=1.802e-11 r=0.000000 r/S=0.0009 |W|^2=0.00000 diag M=0.00000 k=-0.00000 vDv=0.00000 circ=0.00000  one-row slack loss*|W|^2/r^2=1.1604  without k: loss*(h^2+vDv)/r^2=1.6612
+ RELATIVE residuals, each to its own row and far value
+ (9) residual 5.24e-15 | (10) diag 2.39e-12 offdiag (12) 2.39e-12 (max |M_offdiag| 0.371) | min D 3.7188 min(D-1-M_ii) 1.038e+00
+ (13) pairing residual 2.36e-11 | (14) 2.36e-11 | (15) worst slack 4.727e+00 | one-row worst slack 1.604e-01 | (17) identity 5.80e-13, worst slack 4.121e-01
+ (16) lhs 7.503352e-10 rhs 5.003020e-09 | (5) lhs 3.927497e-02 rhs 2.657254e-01 ratio 0.1478 | (17 summed) 5.101686e-14 <= 7.402294e-14 | (21) 0.00000 <= 0.22157
+ (19) identities 7.94e-10 | (20) largest ratio lhs/rhs over tested R and Lambda 0.0301 (must be at most 1)

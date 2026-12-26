@@ -1,0 +1,20 @@
+G1 one-step contraction / tanh(beta):
+  beta=0.1: worst ratio 0.01034  tanh 0.09967  ok=True
+  beta=0.5: worst ratio 0.04646  tanh 0.46212  ok=True
+  beta=1.0: worst ratio 0.11307  tanh 0.76159  ok=True
+  beta=2.0: worst ratio 0.28093  tanh 0.96403  ok=True
+  beta=4.0: worst ratio 0.54417  tanh 0.99933  ok=True
+G2 t-step cross ratio / (4 beta tanh^(t-1)):
+  beta=0.5 t=1: worst 0.99137 (<=1 expected)
+  beta=0.5 t=3: worst 0.09567 (<=1 expected)
+  beta=1.0 t=2: worst 0.38629 (<=1 expected)
+  beta=1.0 t=4: worst 0.04885 (<=1 expected)
+  beta=2.0 t=3: worst 0.25625 (<=1 expected)
+G3 min over k of (1+k) I2/(k I1) = 0.25000 at k=1e-06; at k=1e5: 0.99999
+G4 worst TV / secant-AMGM bound = 1.000000 (<=1 expected)
+G5 |m - m_hat| / (osc j * tanh(Delta_l/2)):
+  beta=0.5 ell=1: worst 0.00066 (<=1 expected)
+  beta=0.5 ell=2: worst 0.00043 (<=1 expected)
+  beta=1.0 ell=2: worst 0.01615 (<=1 expected)
+  beta=1.0 ell=4: worst 0.00302 (<=1 expected)
+  beta=2.0 ell=3: worst 0.03990 (<=1 expected)

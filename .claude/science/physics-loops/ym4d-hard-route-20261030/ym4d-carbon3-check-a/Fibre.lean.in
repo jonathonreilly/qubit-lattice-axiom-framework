@@ -1,0 +1,14 @@
+-- Prepend the three unmodified data definitions from the row 1979 ladder.
+def fibreProduct (row : List Nat) := (row.zipWith (·*·) uVec31).sum
+def endpoints := (nMat31.zip rowDenoms31).zip uVec31
+def atMost (item : (List Nat × Nat) × Nat) : Bool :=
+  135691641 * fibreProduct item.1.1 ≤ 133097090 * item.1.2 * item.2
+def attains (item : (List Nat × Nat) × Nat) :=
+  135691641 * fibreProduct item.1.1 == 133097090 * item.1.2 * item.2
+theorem fibreCap : nMat31.length = 31 ∧ uVec31.length = 31 ∧ rowDenoms31.length = 31 ∧
+    nMat31.all (fun row => row.length == 31) = true ∧
+    rowDenoms31.all (fun d => 0 < d) = true ∧
+    endpoints.length = 31 ∧
+    endpoints.all atMost = true ∧ endpoints.any attains = true ∧
+    uVec31.all (fun w => 5931 ≤ w && w ≤ 10000) = true := by decide +kernel
+#print axioms fibreCap

@@ -1,0 +1,9 @@
+'Row2319.dvd_fact' depends on axioms: [propext]
+'Row2319.order_gt' depends on axioms: [propext, Quot.sound]
+'Row2319.shape_order' depends on axioms: [propext, Quot.sound]
+'Row2319.instance121' does not depend on any axioms
+'Row2319.label_fold' does not depend on any axioms
+'Row2319.fold_constants' does not depend on any axioms
+'Row2319.sum_squares_30' does not depend on any axioms
+~/.elan/bin/lean -j1 -M 4000 R2319.lean  0.22s user 0.09s system 64% cpu 0.478 total
+exit 0

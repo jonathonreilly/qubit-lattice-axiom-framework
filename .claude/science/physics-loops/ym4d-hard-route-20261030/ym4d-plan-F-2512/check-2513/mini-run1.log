@@ -1,0 +1,46 @@
+Check2513.lean:22:33: error: Type mismatch
+  Nat.pow_succ
+has type
+  ∀ (n m : Nat), n ^ m.succ = n ^ m * n
+but is expected to have type
+  m ^ 4 = m ^ 3 * m
+Check2513.lean:23:25: error(lean.unknownIdentifier): Unknown constant `Nat.pos_pow_of_pos`
+'Check2513.holderStepFails' depends on axioms: [propext, sorryAx, Quot.sound]
+Check2513.lean:30:57: error: unsolved goals
+m : Nat
+⊢ m ^ 3 ≤ m ^ Nat.succ 2
+'Check2513.holderCorrected' depends on axioms: [sorryAx]
+'Check2513.affinityExponents' does not depend on any axioms
+'Check2513.pairing1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check2513.lean:103:47: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+'Check2513.pairing2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Check2513.lean:106:47: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+'Check2513.pairing3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Check2513.lean:123:93: error: unsolved goals
+n : Nat
+ih : oddFac n ≤ 2 ^ n * fac (n + 1)
+e1 : oddFac (n + 1) = (2 * n + 1) * oddFac n
+e2 : fac (n + 1 + 1) = (n + 2) * fac (n + 1)
+step : (2 * n + 1) * oddFac n ≤ 2 * (n + 2) * (2 ^ n * fac (n + 1))
+⊢ 2 ^ n * 2 * (fac (n + 1) * (n + 2)) = 2 ^ n * 2 * ((n + 2) * fac (n + 1))
+'Check2513.oddFacBound' depends on axioms: [propext, sorryAx, Quot.sound]
+'Check2513.chebNorm' does not depend on any axioms
+'Check2513.chebSample' does not depend on any axioms
+'Check2513.limitsAlgebra' depends on axioms: [propext, Quot.sound]
+'Check2513.thermalCoefficients' does not depend on any axioms
+'Check2513.packingBookkeeping' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check2513.lean:225:46: error: failed to synthesize
+  Decidable
+    (qm { r := 0, i := 1, j := 0, k := 0 } { r := 0, i := 0, j := 1, k := 0 } = { r := 0, i := 0, j := 0, k := 1 } ∧
+      qm { r := 0, i := 0, j := 1, k := 0 } { r := 0, i := 1, j := 0, k := 0 } = { r := 0, i := 0, j := 0, k := -1 } ∧
+        qm { r := 0, i := 0, j := 0, k := 1 } { r := 0, i := 0, j := 0, k := 1 } = { r := -1, i := 0, j := 0, k := 0 })
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'Check2513.quaternionTable' depends on axioms: [sorryAx]
+'Check2513.curlVariation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2513.oscillatorAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+nice -n 10 ~/.elan/bin/lean -j1 -M 4000 Check2513.lean  0.72s user 0.10s system 92% cpu 0.896 total

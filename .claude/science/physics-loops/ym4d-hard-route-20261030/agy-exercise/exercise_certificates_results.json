@@ -1,0 +1,129 @@
+{
+  "field0_prop32_saddle_and_volume": {
+    "prop32_saddle_gap_at_a_eq_beta_is_3beta_div_2": true,
+    "old_2min_beta_a_overstated_gap_confirmed": true,
+    "twelve_gt_pi_sq_cap_volume_bound": true
+  },
+  "field1_and_2_dynamic_irx_and_eb_cub": {
+    "balls_verified": [
+      {
+        "ball": "single_link_0p21",
+        "beta_IR": "21/100",
+        "r_star": "7/30",
+        "N0_and_u0": 131072,
+        "k_trunc": 8192,
+        "log10_s_pow_lb": 70,
+        "cub_defect_upper_bound_lt_1e_minus_20": false,
+        "cub_defect_passes_85_div_27": true,
+        "pur_coarse_all_64_pairs_passes_13_div_1000": true
+      },
+      {
+        "ball": "strip_square_0p438",
+        "beta_IR": "219/500",
+        "r_star": "1/50",
+        "N0_and_u0": 33554432,
+        "k_trunc": 2097152,
+        "log10_s_pow_lb": 95,
+        "cub_defect_upper_bound_lt_1e_minus_20": false,
+        "cub_defect_passes_85_div_27": true,
+        "pur_coarse_all_64_pairs_passes_13_div_1000": true
+      },
+      {
+        "ball": "strip_square_0p440",
+        "beta_IR": "11/25",
+        "r_star": "1/64",
+        "N0_and_u0": 33554432,
+        "k_trunc": 2097152,
+        "log10_s_pow_lb": 95,
+        "cub_defect_upper_bound_lt_1e_minus_20": false,
+        "cub_defect_passes_85_div_27": true,
+        "pur_coarse_all_64_pairs_passes_13_div_1000": true
+      }
+    ],
+    "minimal_period_geometry_verified": true,
+    "prop81c_s_fib_quarter_threshold_verified": true,
+    "fixed_r0_extensivity_confirmed": true
+  },
+  "field3_check1919_repairs": {
+    "u1_repaired_12beta_bounds": {
+      "2": "1/98",
+      "4": "1/97",
+      "8": "2/193"
+    },
+    "star_pure_and_tilted_polymer_verified": true,
+    "exp_minus_313_div_1000_gt_457_div_625": true
+  },
+  "field4_collared_surgery_and_percolation": {
+    "collared_benchmarks": [
+      {
+        "case": "prop32_2link_beta2",
+        "q_0": "1/2",
+        "q_eff": "3/4",
+        "collar_width_ell": 40,
+        "leak_passes": true
+      },
+      {
+        "case": "plaq_4link_beta4",
+        "q_0": "3/4",
+        "q_eff": "7/8",
+        "collar_width_ell": 104,
+        "leak_passes": true
+      },
+      {
+        "case": "cube_8link_beta8",
+        "q_0": "4/5",
+        "q_eff": "9/10",
+        "collar_width_ell": 176,
+        "leak_passes": true
+      },
+      {
+        "case": "near_one_q0_0p99",
+        "q_0": "99/100",
+        "q_eff": "199/200",
+        "collar_width_ell": 6004,
+        "leak_passes": true
+      },
+      {
+        "case": "merged_disconnected_diam80",
+        "q_0": "1/2",
+        "q_eff": "3/4",
+        "collar_width_ell": 118,
+        "leak_passes": true
+      }
+    ],
+    "zero_collar_failure_confirmed": true,
+    "high_s0_prefactor_repair_confirmed": true,
+    "range1_support_factorization_and_separation_verified": true,
+    "prop82b_peierls_sum": "2048/6075",
+    "lemma82c_2pow4_cell_partition_size_64_verified": true
+  },
+  "field5_s3_riccati_kr_and_twin_spinodal": {
+    "riccati_pythagorean_identities_exact": true,
+    "kr_unpinned_4d_obstruction_for_all_beta_ge_1_div_4": true,
+    "e_lt_52_div_19": true,
+    "twin_spinodal_concavity_lt_minus_57_div_520_q": true,
+    "twin_samples_first_4": {
+      "2": "-9/25",
+      "3": "-375/686",
+      "4": "-4802/6561",
+      "10": "-30655331289005/16679880978201"
+    }
+  },
+  "field6_quarter_cover_and_o4_rotated_star": {
+    "even_tori_quarter_cover_verified": [
+      "2x2x2x2",
+      "4x4x4x4",
+      "2x4x6x4"
+    ],
+    "incidences_checked_on_4pow4": 4608,
+    "opposite_vs_same_sense_split": {
+      "opposite_sense": 3072,
+      "same_sense": 1536
+    },
+    "repaired_o4_star_identity_all_4608_pass": true,
+    "q_star_at_bare_edge_2_div_9": "25/53",
+    "q_star_pass_0p32025": "123072075/123077117",
+    "sharp_boundary_0p32026_fails": true
+  },
+  "all_checks_passed": true
+}

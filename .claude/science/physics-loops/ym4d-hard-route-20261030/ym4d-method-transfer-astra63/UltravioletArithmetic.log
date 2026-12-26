@@ -1,0 +1,7 @@
+Free 69%; load 1.36 1.37 1.45
+ae592fb1458b0b45e9a0a7918c76600bf2e52b8705d91e2e350470a49f8e6795  UltravioletArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.wickWeight' depends on axioms: [propext, Quot.sound]
+'R2456.degreeMargin' depends on axioms: [propext, Quot.sound]
+'R2456.stripCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.stripGain' depends on axioms: [propext, Classical.choice, Quot.sound]

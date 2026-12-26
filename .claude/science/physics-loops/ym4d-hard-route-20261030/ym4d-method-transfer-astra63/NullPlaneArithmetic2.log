@@ -1,0 +1,10 @@
+Free 73%; load 1.39 1.56 1.52
+c5e7e7883ee6cefb52f6495e7c10c3f39470f60ae0a96258c3bfc8b156b2c3c5  NullPlaneArithmetic2.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.circularProjection' depends on axioms: [propext, Quot.sound]
+'R2456.nullProjection' depends on axioms: [propext, Quot.sound]
+'R2456.improvementCancellation' depends on axioms: [propext]
+'R2456.comparisonExponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.rayExponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.angularRigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.tripleExponents' depends on axioms: [propext, Classical.choice, Quot.sound]

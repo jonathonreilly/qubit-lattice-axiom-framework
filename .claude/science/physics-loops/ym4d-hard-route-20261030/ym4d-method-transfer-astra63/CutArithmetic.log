@@ -1,0 +1,14 @@
+Free 71%; load 2.50 1.88 2.07
+45afdcad594bf0b50231e5333f245a9532c47a1b5b7bc156b5c7100cf18b4867  CutArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.staple_room' does not depend on any axioms
+'R2456.rank_balance' does not depend on any axioms
+'R2456.short_scale' does not depend on any axioms
+'R2456.short_errors' does not depend on any axioms
+'R2456.gauge_degrees' does not depend on any axioms
+'R2456.fourier_orders' does not depend on any axioms
+'R2456.half_turn' does not depend on any axioms
+'R2456.cap_cost' does not depend on any axioms
+'R2456.shell_tail' does not depend on any axioms
+'R2456.harmonic_fraction' depends on axioms: [propext, Quot.sound]
+'R2456.quotient_count' depends on axioms: [propext, Quot.sound]

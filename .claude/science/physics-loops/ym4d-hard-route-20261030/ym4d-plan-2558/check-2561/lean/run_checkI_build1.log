@@ -1,0 +1,33 @@
+'CheckI.sq_nonneg'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckI.margin_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckI.half_running_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckI.incidences' does not depend on any axioms
+'CheckI.bridge'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckI.below_each_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckI.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckI.directB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckI.viaUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckI.direct_is_stronger' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckI.lean:111:5: warning: Variable name `m5` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _m5
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CheckI.lean:112:55: warning: Variable name `hH` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hH
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'CheckI.loss_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckI.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckI.lean:142:42: warning: Variable name `hB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'CheckI.markov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckI.union_le_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

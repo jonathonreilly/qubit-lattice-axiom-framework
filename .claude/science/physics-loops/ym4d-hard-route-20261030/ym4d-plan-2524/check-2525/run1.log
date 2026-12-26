@@ -1,0 +1,30 @@
+'Check2525.signedPermsProper' does not depend on any axioms
+'Check2525.curlImages' does not depend on any axioms
+'Check2525.adjointSign' does not depend on any axioms
+'Check2525.allOrderings' does not depend on any axioms
+'Check2525.smoothingMargins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2525.tipsInZeroRegion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2525.segmentInside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2525.observationStrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2525.gevreyExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2525.halfIntervalFactor' does not depend on any axioms
+'Check2525.nestedStepPoints' does not depend on any axioms
+'Check2525.nestedStepSign' depends on axioms: [propext, Quot.sound]
+'Check2525.powerIteration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2525.logRadiusBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check2525.lean:174:33: warning: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Check2525.logExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2525.derivativeCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2525.finiteWordExponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2525.finiteWordSamples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2525.normalizations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2525.shellConstants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2525.fourierWeight' does not depend on any axioms
+'Check2525.squareStep' does not depend on any axioms
+'Check2525.omittedWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

@@ -1,0 +1,37 @@
+M_2 = 1/4  M_10 = 21/512
+fundamental coefficient series: beta/2 - beta**3/48 + O(beta**4)
+2 I_2/I_1 series: beta/2 - beta**3/48 + O(beta**4)
+max_{i,j<40} g(i+j)/(g(i)g(j)) = 25/36  == rho: True ; max g(j), j=1..60: 1
+alpha = 7489/7500  kappa = 1147/360  kappa == 1147/360: True
+<q^2> = 3090
+<v^5> bound = 581646.5722222222  C_10 bound = 61200.572222222225 <= 61201: True
+coefficient (3090 - m q(36)^2)/q(h)^2 = 0.008435196607593688  < 211/25000: True
+ k=6 spectral bound 1.33257e+06  Cbar 1340000  ok: True
+ k=7 spectral bound 2.9974e+07  Cbar 30000000  ok: True
+ k=8 spectral bound 6.85013e+08  Cbar 690000000  ok: True
+ k=9 spectral bound 1.57288e+10  Cbar 15800000000  ok: True
+ k=10 spectral bound 3.61987e+11  Cbar 365000000000  ok: True
+ k=11 spectral bound 8.34636e+12  Cbar 8400000000000  ok: True
+Cbar >= exact side-6 counts for 2i = 10..22: True ; 2i = 4..8 use the Z^4 values 4,168,1428 (side-6 values 4,170,1428 are folded)
+D_12 = 219315546593750  == 219315546593750: True ; >= side-6 direct D_12 67346956378918: True
+D = D_8^0 = 6585990 == 6585990: True ; D*_7 = 804974
+24481 >= 4*61201/10: True ; 447000 >= 4*1340000/12: True
+x=1561/8000: T = 20.576793513533
+x=1561/8000: S = 0.164982776638
+x=1561/8000: Z = 0.003977150401
+x=1561/8000: H = 0.013382039904
+x=1561/8000: U = 0.162333552315
+x=1561/8000: P = 0.007193866319
+alpha w^3 < 1: True ; 2U < 1: True ; P < P0 = 71939/10^7: True ; P0 - P = 3.368e-08
+T < 2057679352/10^8: True
+P - 14032 x^14 < a = P0 - x^14: True
+ table S: every entry an upper bound: True; every entry tight to 1e-9: True
+ table Z: every entry an upper bound: True; every entry tight to 1e-9: True
+ table H: every entry an upper bound: True; every entry tight to 1e-9: True
+r(0.782008) in [0.190703419761, 0.190703419761] ; x exp(-kappa P0) >= 0.190703490129
+CERTIFICATE r(0.782008) < x exp(-kappa P0): True  margin 7.037e-08
+note's cubic lower bound x(1-L+L^2/2-L^3/6) > 190703487/10^9: True ; r upper < 190703454/10^9: True
+note's A_2 upper < 1051945265/10^9: True ; A_1 lower > 1078414675/10^9: True ; A2 tail bound valid (ratio t/(4*6)... term ratio check): True
+y/r <= 25/24 at 0.782008: True
+kappa x P' at x_-: 0.999994834 (<1: True), at x_+: 1.000000517 (>1: True)
+max_x x exp(-kappa P(x)) <= 0.190703520448 ; r(0.782009) >= 0.190703651802 ; scalar test fails at 0.782009: True

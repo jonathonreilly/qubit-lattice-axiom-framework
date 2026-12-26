@@ -1,0 +1,30 @@
+Over two months we stopped many lines of work on the Yang-Mills mass gap. Some were stopped too early. Go through the ones in your part of the record, find those worth taking up again, and say exactly what the next step on each one is.
+
+THE PROBLEM
+
+For a compact simple gauge group, construct quantum Yang-Mills theory on R^4 and prove that its Hamiltonian has no spectrum in (0, m) for some m > 0. Public constructions by Sussman and Alpoge and by OpenAI, building on Balaban, give continuum limits; we have not rechecked them in full. What nobody has is the gap. We mostly use SU(2) and the Wilson action. One form of the missing estimate: let Z(D) be the partition function of the periodic four-dimensional lattice with all sides D, and Phi(D; beta) = 16 log Z(D) - log Z(2D). If Phi(D) <= 1/100 at one box size, then Phi goes to zero under doubling and a gap follows. So it is enough to show this in boxes of one fixed physical size along a sequence of cutoffs going to the continuum. We can prove it at strong coupling, beta <= 0.816, and nothing in between. Other forms of the crux count just as much.
+
+WHY WE ARE ASKING
+
+Until today a rule ended a line after two rounds without a proved lemma, whatever ideas were left. Several lines ended under it within hours. A round could be a small thing, for example one section of a planning document. The rule is gone. Now a line continues as long as somebody can name a specific new step to try, and a line that is stuck is parked, not closed.
+
+Lines also stopped for other reasons, and some of those can be wrong too: a budget or usage limit, a pause, a change of plan, an obstruction whose scope was stated too broadly, a verdict of "equivalent, so no progress", a wrong constant, a failure of one method recorded as a failure of the goal, an older or weaker model, or a missing input that a later line has since supplied. Those are examples and not a checklist.
+
+YOUR PART
+
+The record is in ./record. FINISH.md is the log, one table row per job; it is nearly 6 MB, so read it with scripts, a row at a time. Your part is rows 656 to 1923 (from 10 to 30 November, the first three weeks of work on the gap). The notes and checks named in the rows are mostly in library/. library/test-registry.md lists some rejections and is known to be incomplete, and library/gap-obstruction-inventory.md lists known obstructions. Two other sessions cover the other rows from 656 on. Rows before 656 are about building the continuum limit and are left out. If a line in your part was continued later, follow it to its end, and use anything in the whole record that bears on it. The record also holds rules, plans and instructions written for other work; they do not apply to you. Work from the notes and checks themselves. Summaries and log lines, including the reasons they give for a stop, are often imprecise.
+
+WHAT WE NEED
+
+Write ./review.md, starting early and adding as you go:
+
+1. The lines worth reopening, best first. For each one: the rows and files; what was actually proved; the real reason it stopped, with file and line; the next step, stated precisely enough that someone could start on it today; why the recorded reason for stopping does not already kill that step; and what success would give, all the way to the gap, with everything else that would still be missing.
+2. For the best few, do the first cheap test yourself: an exact small case, a scaling count, a known gapless comparison such as weakly coupled compact U(1), or a search of the record for an attempt already made. Say what came out. Drop the candidate if the test kills it.
+3. A table of every stopped line you looked at, one row each: what it was, where it stopped, why, and your verdict (rightly stopped, worth reopening, or unclear and what would decide it).
+4. What you did not get to.
+
+HOW IT WILL BE JUDGED
+
+We will spend long runs on what you put at the top, so a wrong recommendation is expensive. A step counts as new only if the record shows that nobody tried it, or that it was tried with an error you can point to. "Try harder", an equivalent restatement of the gap and a bound that degrades with the box size or the lattice spacing do not count. Most lines were probably stopped for good reasons. If few or none are worth reopening, say so; that is a useful answer. Before you finish, have a fresh subagent that has not seen your reasoning try to knock down each of your top candidates, and correct the list.
+
+There is no deadline, and hours of work are fine. The machine is a Mac mini with 10 cores and 16 GB of memory, shared with other jobs, so keep calculations to one process and about 1 GB, and run at most two subagents at a time. Lean 4 is available if you want it, one job at a time: ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 ~/.elan/bin/lean -j1 -M 4000 file.lean

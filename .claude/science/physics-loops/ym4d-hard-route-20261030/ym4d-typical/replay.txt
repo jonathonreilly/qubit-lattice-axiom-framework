@@ -1,0 +1,19 @@
+Row 2095 at 3786d2b62586ca17ec761388cc154b499a88645b
+Working directory .claude/science/physics-loops/ym4d-hard-route-20261030
+
+$ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python3 -I -B ym4d-typical/falsifier.py
+geometry 4^4, continuations per entering link 15
+81 mixed-sign patterns, favourable gauges 14..16 of 16
+4 < 1711/375 < exp(8/5) < 10549/2125 < 5
+Wilson bad-face probability > 21/256
+singleton coefficient > 315/256, required < 1
+exit 0
+
+$ lean -j1 -M 512 ym4d-typical/FaceFalsifier.lean
+zsh:1: command not found: lean
+exit 127
+
+$ shasum -a 256 ym4d-typical/falsifier.py ym4d-typical/FaceFalsifier.lean
+ff17c6014e2e9fa16da3dbc0895d26b9fce804bfcf88debbe0f9b1f8ab09405b  ym4d-typical/falsifier.py
+f06894843f5addc83788e7229dcce66641602cb46787820f9384322da73e9a15  ym4d-typical/FaceFalsifier.lean
+exit 0

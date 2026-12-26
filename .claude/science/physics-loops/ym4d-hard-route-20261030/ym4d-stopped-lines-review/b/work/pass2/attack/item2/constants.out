@@ -1,0 +1,47 @@
+A. distances along the flow (one loop, universal rate)
+   g = 11/(3 pi^2) = 0.371511, one side-3 block = g log 3 = 0.408147
+   blocks from Y to coupling of order one: Y/(g log 3) = 2.4501 * 2^(2^41)
+   log(correlation length) ~ Y/g = 2.6917 * 2^(2^41)
+   change of stiffness after two blocks (guide): 2.066 out of 2^(2^41) = 2^(2.1990e+12)
+B. weak-box theorem at Y (rows 2421/2424): Phi >= 1 for all sides n <= sqrt(log(Y)/C_*)
+   sqrt(log Y) = 1.2346e+06  (divide by sqrt(C_*), C_* existential)
+C. slab theorem (403)-(404) of build.md at beta = Y, heights h <= Y^theta (theta, threshold not explicit)
+   factor-3 scales covered: theta * log_3 Y = theta * 1.3874e+12
+   total decrement: g * theta * log Y = theta * 5.6627e+11, against Y itself 2^(2^41)
+D. direct expansion of the joint law of k layers, constants scheme of row 2389
+   (support 5^4 cells, three colours, log2(2M_*/m) = 57 at depth one; own estimate, not a no-go)
+   assumed loss per layer in log2(1/m): 0
+     k=1 free links/cell         244  log2 log2 Y needed: tight 27.22, with 2389's rounding 29.58, with its h 32.58   fits 41? True True True
+     k=2 free links/cell       20008  log2 log2 Y needed: tight 33.58, with 2389's rounding 35.94, with its h 38.94   fits 41? True True True
+     k=3 free links/cell     1620892  log2 log2 Y needed: tight 39.92, with 2389's rounding 42.28, with its h 45.28   fits 41? True False False
+     k=4 free links/cell   131292496  log2 log2 Y needed: tight 46.26, with 2389's rounding 48.62, with its h 51.62   fits 41? False False False
+     k=5 free links/cell 10634692420  log2 log2 Y needed: tight 52.60, with 2389's rounding 54.96, with its h 57.96   fits 41? False False False
+   assumed loss per layer in log2(1/m): 16
+     k=1 free links/cell         244  log2 log2 Y needed: tight 27.22, with 2389's rounding 29.58, with its h 32.58   fits 41? True True True
+     k=2 free links/cell       20008  log2 log2 Y needed: tight 33.94, with 2389's rounding 36.30, with its h 39.30   fits 41? True True True
+     k=3 free links/cell     1620892  log2 log2 Y needed: tight 40.56, with 2389's rounding 42.93, with its h 45.93   fits 41? True False False
+     k=4 free links/cell   131292496  log2 log2 Y needed: tight 47.14, with 2389's rounding 49.50, with its h 52.50   fits 41? False False False
+     k=5 free links/cell 10634692420  log2 log2 Y needed: tight 53.68, with 2389's rounding 56.05, with its h 59.05   fits 41? False False False
+   assumed loss per layer in log2(1/m): 32
+     k=1 free links/cell         244  log2 log2 Y needed: tight 27.22, with 2389's rounding 29.58, with its h 32.58   fits 41? True True True
+     k=2 free links/cell       20008  log2 log2 Y needed: tight 34.22, with 2389's rounding 36.59, with its h 39.59   fits 41? True True True
+     k=3 free links/cell     1620892  log2 log2 Y needed: tight 41.00, with 2389's rounding 43.37, with its h 46.37   fits 41? False False False
+     k=4 free links/cell   131292496  log2 log2 Y needed: tight 47.68, with 2389's rounding 50.05, with its h 53.05   fits 41? False False False
+     k=5 free links/cell 10634692420  log2 log2 Y needed: tight 54.30, with 2389's rounding 56.66, with its h 59.66   fits 41? False False False
+E. star block of rows 1799/1803: decrement (m+2)/(2q), q = 2(d-1)
+   SU(2), d=4  5/12 = 0.4167
+   U(1), d=4   3/12 = 0.2500
+   SU(2), d=5  5/16 = 0.3125
+   U(1), d=3   3/8 = 0.3750
+F. excess over the universal rate (guide values): step 1 -1.155, step 2 -0.095, ratio 12.2
+G. size check of the guide value against textbook lattice perturbation theory (scheme constant recalled:
+   1/g_MSbar^2(1/a) = 1/g_0^2 - t1, t1 = -1/(8N) + 0.169956 N; reproduces Lambda_MSbar/Lambda_L)
+   N=3: Lambda_MSbar/Lambda_L = 28.81
+   N=2: Lambda_MSbar/Lambda_L = 19.82
+   depth 1: J = -1.563 = -4 t1 (-1.110) - 1 g log 3 (-0.408) + rest -0.045
+   depth 2: J = -2.066 = -4 t1 (-1.110) - 2 g log 3 (-0.816) + rest -0.140
+   rest at depth two, as a change of scale: factor exp(rest/g) = 0.69 relative to MSbar at mu = 1/(9a)
+H. gapless twin at physics level: SU(2) with N_f Dirac doublets (two-loop coefficients, recalled)
+   Nf= 0: one-loop drop of y per side-3 block 0.4081
+   Nf= 8: one-loop drop of y per side-3 block 0.1113, two-loop fixed point y* = 0.25 (drop has one sign for every y > y*, no gap)
+   Nf=10: one-loop drop of y per side-3 block 0.0371, two-loop fixed point y* = 1.38 (drop has one sign for every y > y*, no gap)

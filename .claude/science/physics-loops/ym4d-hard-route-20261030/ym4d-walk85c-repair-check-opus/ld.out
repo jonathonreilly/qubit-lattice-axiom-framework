@@ -1,0 +1,8 @@
+1 L_d 6 sum F_d^2 6 max F_2d 2 True True F_2d(v,v) 0 O 0
+2 L_d 34 sum F_d^2 34 max F_2d 8 True True F_2d(v,v) 4 O 4
+3 L_d 350 sum F_d^2 350 max F_2d 184 True True F_2d(v,v) 184 O 184
+4 L_d 3746 sum F_d^2 3746 max F_2d 2180 True True F_2d(v,v) 2180 O 2180
+5 L_d 55462 sum F_d^2 55462 max F_2d 38912 True True F_2d(v,v) 38912 O 38912
+6 L_d 940138 sum F_d^2 940138 max F_2d 701740 True True F_2d(v,v) 701740 O 701740
+7 L_d 17185822 sum F_d^2 17185822 max F_2d 13186872 True True F_2d(v,v) 13186872 O 13186872
+8 L_d 330253218 sum F_d^2 330253218 max F_2d 257510980 True True F_2d(v,v) 257510980 O 257510980

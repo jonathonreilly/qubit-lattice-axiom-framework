@@ -1,0 +1,47 @@
+CheckD.lean:17:9: error: Function expected at
+  Rat.le_total
+but this term has type
+  ?m.18 ≤ ?m.19 ∨ ?m.19 ≤ ?m.18
+
+Note: Expected a function because this term is being applied to the argument
+  x
+CheckD.lean:17:31: error: Tactic `rcases` failed: `x✝ : ?m.21` is not an inductive datatype
+'CheckD.sq_le' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+CheckD.lean:31:13: error: Function expected at
+  Rat.le_total
+but this term has type
+  ?m.149 ≤ ?m.150 ∨ ?m.150 ≤ ?m.149
+
+Note: Expected a function because this term is being applied to the argument
+  0
+CheckD.lean:31:35: error: Tactic `rcases` failed: `x✝ : ?m.152` is not an inductive datatype
+CheckD.lean:37:11: error: Function expected at
+  Rat.le_total
+but this term has type
+  ?m.227 ≤ ?m.228 ∨ ?m.228 ≤ ?m.227
+
+Note: Expected a function because this term is being applied to the argument
+  0
+CheckD.lean:37:41: error: Tactic `rcases` failed: `x✝ : ?m.230` is not an inductive datatype
+'CheckD.pairStep' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'CheckD.sums_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckD.aggregate' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+CheckD.lean:69:9: error: Function expected at
+  Rat.le_total
+but this term has type
+  ?m.40 ≤ ?m.41 ∨ ?m.41 ≤ ?m.40
+
+Note: Expected a function because this term is being applied to the argument
+  y
+CheckD.lean:69:31: error: Tactic `rcases` failed: `x✝ : ?m.43` is not an inductive datatype
+'CheckD.interval' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+CheckD.lean:81:9: error: Function expected at
+  Rat.le_total
+but this term has type
+  ?m.125 ≤ ?m.126 ∨ ?m.126 ≤ ?m.125
+
+Note: Expected a function because this term is being applied to the argument
+  s
+CheckD.lean:81:31: error: Tactic `rcases` failed: `x✝ : ?m.128` is not an inductive datatype
+'CheckD.one_duration' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 ~/.elan/bin/lean -j1 -M 4000   0.23s user 0.11s system 99% cpu 0.343 total

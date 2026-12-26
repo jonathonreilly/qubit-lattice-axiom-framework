@@ -1,0 +1,21 @@
+mode 0 L 8 beta 0.050 plaq 0.012574 err 0.000183  f 0.001886
+mode 0 L 8 beta 0.100 plaq 0.024875 err 0.000185  f 0.007504
+mode 0 L 8 beta 0.150 plaq 0.037479 err 0.000181  f 0.016857
+mode 0 L 8 beta 0.200 plaq 0.049629 err 0.000177  f 0.029923
+mode 0 L 8 beta 0.250 plaq 0.062136 err 0.000182  f 0.046688
+mode 0 L 8 beta 0.300 plaq 0.074657 err 0.000174  f 0.067206
+mode 0 L 8 beta 0.350 plaq 0.087132 err 0.000199  f 0.091475
+mode 0 L 8 beta 0.400 plaq 0.099444 err 0.000174  f 0.119461
+mode 0 L 8 beta 0.450 plaq 0.111905 err 0.000173  f 0.151163
+mode 0 L 8 beta 0.500 plaq 0.123851 err 0.000191  f 0.186527
+mode 0 L 8 beta 0.550 plaq 0.135906 err 0.000183  f 0.225491
+mode 0 L 8 beta 0.600 plaq 0.148090 err 0.000184  f 0.268090
+mode 0 L 8 beta 0.650 plaq 0.159924 err 0.000187  f 0.314292
+mode 0 L 8 beta 0.700 plaq 0.172220 err 0.000172  f 0.364114
+mode 0 L 8 beta 0.750 plaq 0.184108 err 0.000174  f 0.417563
+mode 0 L 8 beta 0.800 plaq 0.196090 err 0.000190  f 0.474593
+mode 0 L 8 beta 0.850 plaq 0.207708 err 0.000178  f 0.535162
+mode 0 L 8 beta 0.900 plaq 0.219661 err 0.000171  f 0.599268
+mode 0 L 8 beta 0.950 plaq 0.231394 err 0.000173  f 0.666926
+mode 0 L 8 beta 1.000 plaq 0.243210 err 0.000189  f 0.738116
+./price 8 0 60 300 1.0 20  9.74s user 0.01s system 99% cpu 9.760 total

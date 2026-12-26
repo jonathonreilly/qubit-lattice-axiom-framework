@@ -1,0 +1,9 @@
+s=2  F(s)=-0.220520574  F2(s)=-1.135056558  -F2=1.135057  W2(0)/s^4=-0.30922537  [raw -1.098966 -0.990692] parts {'quart': np.float64(-0.057333), 'sun': -1.080873, 'dumb': np.float64(-0.0), 'haar': np.float64(0.79122), 'fp': np.float64(0.03776)}  0.3s
+s=3  F(s)=-0.510380726  F2(s)=-0.900672702  -F2=0.900673  W2(0)/s^4=-0.57982951  [raw -0.876473 -0.803872] parts {'quart': np.float64(0.925975), 'sun': -2.885825, 'dumb': np.float64(-0.0), 'haar': np.float64(1.366608), 'fp': np.float64(0.013413)}  0.2s
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/numpy/linalg/_linalg.py:2349: RuntimeWarning: divide by zero encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/numpy/linalg/_linalg.py:2349: RuntimeWarning: overflow encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/numpy/linalg/_linalg.py:2349: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+s=4  F(s)=-0.792030324  F2(s)=-0.749208379  -F2=0.749208  W2(0)/s^4=-0.67638354  [raw -0.733551 -0.686579] parts {'quart': np.float64(3.171891), 'sun': -5.766231, 'dumb': np.float64(-0.0), 'haar': np.float64(1.911784), 'fp': np.float64(0.006173)}  0.5s

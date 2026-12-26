@@ -1,0 +1,10 @@
+N= 3   -0.5445 <= K_{N,1} <= -0.4666    (region |a|<delta: +-0.0006, 211188 fine cells)
+N= 5   -0.4704 <= K_{N,1} <= -0.3982    (region |a|<delta: +-0.0017, 211188 fine cells)
+N= 7   -0.4627 <= K_{N,1} <= -0.3894    (region |a|<delta: +-0.0033, 211188 fine cells)
+N= 9   -0.4623 <= K_{N,1} <= -0.3856    (region |a|<delta: +-0.0054, 211188 fine cells)
+N=11   -0.4639 <= K_{N,1} <= -0.3824    (region |a|<delta: +-0.0081, 211188 fine cells)
+N=13   -0.4665 <= K_{N,1} <= -0.3790    (region |a|<delta: +-0.0113, 211188 fine cells)
+N=15   -0.4698 <= K_{N,1} <= -0.3752    (region |a|<delta: +-0.0151, 211188 fine cells)
+K_{N,1} <= -0.3960 for all N >= 17   (main -0.4082, inner 5.1e-05, outer 1.2e-02)
+check: min(omega/|k|) = 0.5013 (>= .48);  min over |k|<.75 of omega/|k| - (1-|k|^2/8) = 3.68e-06;  min of tanh(om/2)/(om/2) - (1-|k|^2/12) = 5.12e-11;  max omega/|k| = 0.999997
+check: max |F| e^{2X}/(1+X^2) for X in (11,40), rho in (0,1): 5.82 (<= 60)

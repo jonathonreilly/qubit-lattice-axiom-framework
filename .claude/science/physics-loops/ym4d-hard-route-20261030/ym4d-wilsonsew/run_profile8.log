@@ -1,0 +1,8 @@
+D=8 n=32   level-D pure-gauge link: 2.6666
+ t= 1  cjj=0.4311  css=0.4311  seagull density sg=4.9425  sg/t=4.9425
+ t= 2  cjj=0.7688  css=0.7688  seagull density sg=10.3028  sg/t=5.1514
+ t= 3  cjj=1.1027  css=1.1027  seagull density sg=15.6439  sg/t=5.2146
+ t= 4  cjj=1.4362  css=1.4362  seagull density sg=20.9788  sg/t=5.2447
+ t= 5  cjj=1.7694  css=1.7694  seagull density sg=26.3102  sg/t=5.2620
+ t= 6  cjj=2.1021  css=2.1021  seagull density sg=31.6355  sg/t=5.2726
+ t= 7  cjj=2.4311  css=2.4311  seagull density sg=36.9415  sg/t=5.2774

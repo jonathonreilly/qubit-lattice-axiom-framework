@@ -1,0 +1,4 @@
+b=s=0.85 pairs=3000000 anneal steps=60 r1=0.20637847
+M = E Q = 1.025528  (raw 1.025528)   Var K_L = 0.0025426  2Cov(K_L,D) = 0.0000845  Var D = 0.0000241   E D = 0.000389
+Stilde = Var(Q)/M^2 = 0.002521 +- 0.000175  (blocks mean 0.002519);  claimed (2012): < 0.00813
+raw estimate E Q^2/(E Q)^2-1 = 0.002521, rel. noise per product 0.834, stat. error about 0.000482

@@ -1,0 +1,6 @@
+('\\[', '\\]') 40 37
+Traceback (most recent call last):
+  File "(SSD)/Mac Storage/Work/Codex/ym4d/astra-J-2539/ym4d-J-2539/audit.py", line 11, in <module>
+    assert text.count(pair[0])==text.count(pair[1])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

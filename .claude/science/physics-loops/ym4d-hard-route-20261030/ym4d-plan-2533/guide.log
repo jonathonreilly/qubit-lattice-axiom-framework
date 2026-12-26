@@ -1,0 +1,5 @@
+nice: setpriority: Operation not permitted
+Traceback (most recent call last):
+  File "(SSD)/Mac Storage/Work/Codex/ym4d/astra-plan-2533/ym4d-plan-2533/guide.py", line 4, in <module>
+    resource.setrlimit(resource.RLIMIT_AS, (1_500_000_000, resource.getrlimit(resource.RLIMIT_AS)[1]))
+ValueError: current limit exceeds maximum limit

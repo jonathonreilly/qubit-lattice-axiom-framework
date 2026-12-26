@@ -1,0 +1,7 @@
+Free 72%; load 1.76 1.64 1.59
+2fd15ed97b6057e8642ccd283fc531da8e654705046b1b41d03bd4b3dd75b255  FluxArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.rectangularPrices' does not depend on any axioms
+'R2456.gaussianPowers' does not depend on any axioms
+'R2456.sectorSizes' does not depend on any axioms
+'R2456.gapTestScalars' does not depend on any axioms

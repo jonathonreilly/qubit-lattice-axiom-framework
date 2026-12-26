@@ -1,0 +1,66 @@
+ym4d-check-2523/pair.log
+'Audit2523.pairMoments' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Audit2523.pairPolys' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Audit2523.densityCheck' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Audit2523.betaValues' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Audit2523.angularCheck' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Audit2523.moments' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Audit2523.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit2523.calibrations' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Audit2523.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+ym4d-check-2523/arith.log
+'Audit2523.pairMoments' depends on axioms: [sorryAx]
+'Audit2523.pairPolys' does not depend on any axioms
+'Audit2523.densityCheck' depends on axioms: [sorryAx]
+'Audit2523.betaValues' depends on axioms: [sorryAx]
+'Audit2523.angularCheck' depends on axioms: [sorryAx]
+'Audit2523.moments' depends on axioms: [sorryAx]
+'Audit2523.diagonal' depends on axioms: [sorryAx]
+'Audit2523.calibrations' depends on axioms: [sorryAx]
+'Audit2523.powers' depends on axioms: [sorryAx]
+ym4d-check-2523/clear.log
+'Audit2523.pairMoments' does not depend on any axioms
+'Audit2523.pairPolys' does not depend on any axioms
+'Audit2523.densityCheck' does not depend on any axioms
+'Audit2523.betaValues' does not depend on any axioms
+'Audit2523.angularCheck' does not depend on any axioms
+'Audit2523.moments' does not depend on any axioms
+'Audit2523.diagonal' does not depend on any axioms
+'Audit2523.calibrations' does not depend on any axioms
+'Audit2523.powers' does not depend on any axioms
+ym4d-check-2523/extra.log
+'Audit2523.pairMoments' does not depend on any axioms
+'Audit2523.pairPolys' does not depend on any axioms
+'Audit2523.densityCheck' does not depend on any axioms
+'Audit2523.betaValues' does not depend on any axioms
+'Audit2523.angularCheck' does not depend on any axioms
+'Audit2523.moments' does not depend on any axioms
+'Audit2523.diagonal' does not depend on any axioms
+'Audit2523.calibrations' does not depend on any axioms
+'Audit2523.powers' does not depend on any axioms
+'Audit2523.uvTransfer' does not depend on any axioms
+'Audit2523.densityWindows' does not depend on any axioms
+'Audit2523.priorMargins' does not depend on any axioms
+'Audit2523.maxwellAxis' does not depend on any axioms
+'Audit2523.weylTerms' does not depend on any axioms
+'Audit2523.consumer' does not depend on any axioms
+'Audit2523.countCheck' does not depend on any axioms
+ym4d-check-2523/final.log
+'Audit2523.pairMoments' does not depend on any axioms
+'Audit2523.pairPolys' does not depend on any axioms
+'Audit2523.densityCheck' does not depend on any axioms
+'Audit2523.betaValues' does not depend on any axioms
+'Audit2523.angularCheck' does not depend on any axioms
+'Audit2523.moments' does not depend on any axioms
+'Audit2523.diagonal' does not depend on any axioms
+'Audit2523.calibrations' does not depend on any axioms
+'Audit2523.powers' does not depend on any axioms
+'Audit2523.uvTransfer' does not depend on any axioms
+'Audit2523.densityWindows' does not depend on any axioms
+'Audit2523.priorMargins' does not depend on any axioms
+'Audit2523.maxwellAxis' does not depend on any axioms
+'Audit2523.weylTerms' does not depend on any axioms
+'Audit2523.consumer' does not depend on any axioms
+'Audit2523.countCheck' does not depend on any axioms
+'Audit2523.constants' does not depend on any axioms
+'Audit2523.noPrice' does not depend on any axioms

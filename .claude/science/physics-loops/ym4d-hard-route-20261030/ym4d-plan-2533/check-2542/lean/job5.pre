@@ -1,0 +1,4 @@
+no other lean process (pgrep -x lean empty)
+System-wide memory free percentage: 66%
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+fa911a46624849499d9b06cc63a169c46e75757a7a6200afbb791d256797c024  job5.source

@@ -1,0 +1,41 @@
+A. eps_0 available in the scheme of 3.2
+  K=    1 m= 4 N=18: c <= 1.6e-11, L >= 2^20.6 = 1.6e+06, eps_0 <= 10^-38.7
+  K=    1 m= 5 N=18: c <= 1.6e-11, L >= 2^20.8 = 1.8e+06, eps_0 <= 10^-39.0
+  K=    1 m= 8 N=18: c <= 1.6e-11, L >= 2^21.5 = 3.0e+06, eps_0 <= 10^-40.0
+  K=   10 m= 4 N=18: c <= 2.0e-12, L >= 2^22.0 = 4.1e+06, eps_0 <= 10^-41.5
+  K=   10 m= 8 N=18: c <= 2.0e-12, L >= 2^22.9 = 7.9e+06, eps_0 <= 10^-42.7
+  K=  100 m= 4 N=18: c <= 3.7e-14, L >= 2^24.0 = 1.7e+07, eps_0 <= 10^-46.0
+  K=    1 m=12 N=25: c <= 1.6e-11, L >= 2^15.9 = 6.1e+04, eps_0 <= 10^-32.3
+  K=    1 m=20 N=41: c <= 1.6e-11, L >= 2^12.5 = 5.7e+03, eps_0 <= 10^-27.7
+B. free massless scalar, T_00(0) with E = 1
+  one-particle norm 1/(16 pi^2) = 0.00633 ; vacuum-to-pair norm = 6.18e-04
+  check of the simplex integral: exact 8.9286e-04, numerical 8.8395e-04
+  N =       1 free species: tau_1 >= max(0.00633, 0.00062)
+  N =      10 free species: tau_1 >= max(0.00633, 0.00195)
+  N =     100 free species: tau_1 >= max(0.00633, 0.00618)
+  N =    1000 free species: tau_1 >= max(0.00633, 0.01954)
+  N =   10000 free species: tau_1 >= max(0.00633, 0.06180)
+  N = 1000000 free species: tau_1 >= max(0.00633, 0.61800)
+  species number at which the vacuum-to-pair term passes the one-particle term: 105
+C. window in the energy transfer only: top eigenvalue on one-particle s-waves, E = 1
+  s = 3       norm = 6.332e-03  norm/s = 0.0021
+  s = 0.2     norm = 5.369e-03  norm/s = 0.0268
+  s = 0.1     norm = 3.877e-03  norm/s = 0.0388   local exponent a = 0.470
+  s = 0.05    norm = 2.464e-03  norm/s = 0.0493   local exponent a = 0.654
+  s = 0.025   norm = 1.439e-03  norm/s = 0.0576   local exponent a = 0.776
+  s = 0.0125  norm = 7.954e-04  norm/s = 0.0636   local exponent a = 0.856
+  (s = 3 reproduces the unfiltered value 1/(16 pi^2) = 0.00633)
+D. induction of Step 3, recursion saturated (log2 arithmetic)
+  K,A,C2,C3,N = (1, 113.1, 1e+26, 2, 18): max over 400 steps of log2(t_n / claimed bound) = 0.000, final log2 t_n = -3729
+  K,A,C2,C3,N = (50, 400, 1e+40, 300, 18): max over 400 steps of log2(t_n / claimed bound) = 0.000, final log2 t_n = -3785
+  K,A,C2,C3,N = (10000.0, 100000.0, 1e+60, 1000000.0, 25): max over 400 steps of log2(t_n / claimed bound) = 0.000, final log2 t_n = -5898
+  K,A,C2,C3,N = (3, 150, 1e+80, 9, 41): max over 400 steps of log2(t_n / claimed bound) = 0.000, final log2 t_n = -10583
+E. one-particle norm of T_00(0) on [0,e], e = 1, mass M < 1/2 (a lower bound for tau_e)
+  M = 0.000: s-wave 0.00633, p-wave 0.00211
+  M = 0.100: s-wave 0.00638, p-wave 0.00205
+  M = 0.200: s-wave 0.00649, p-wave 0.00187
+  M = 0.300: s-wave 0.00657, p-wave 0.00161
+  M = 0.400: s-wave 0.00652, p-wave 0.00129
+  M = 0.450: s-wave 0.00640, p-wave 0.00112
+  M = 0.499: s-wave 0.00621, p-wave 0.00095
+  smallest value on this list: 0.00621; any valid eps_0 (for a K that these theories satisfy) is below the true infimum of tau_e

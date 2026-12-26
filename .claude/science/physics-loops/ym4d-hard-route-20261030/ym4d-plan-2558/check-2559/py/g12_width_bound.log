@@ -1,0 +1,4 @@
+grid 1e-4..1e4, 321 points, violations 0
+min sigma^2 (4+k) = 1.000025, max sigma^2 max(4,k) = 1.0
+Riccati residual, worst relative 1.0e-24
+not refuted

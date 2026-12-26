@@ -1,0 +1,35 @@
+The report on batch R36 is finished: `(SSD)/Mac Storage/Work/Codex/ym4d/review-b/work/pass2/R36.md`.
+
+**Candidates: none.** Every step still open is the seed or one of its halves, holds for free photons or weak U(1), has been tried since, or is a side matter with no effect on the missing estimate.
+
+**Near misses, with the condition that fails**
+1. Low-energy weight of the stress difference (row 2322): already tried, in rows 2516 to 2582. Later author proofs make it equivalent to the gap.
+2. Wall stiffness beyond every power of beta (row 2312, (9) and L200): never tried, but it stops at lengths far shorter than the physical one.
+3. The held neutral-seed text (row 2281, `codex-K/brief-neutral-seed.txt`): never run, but it is the neutral half of the seed.
+4. Twist cost growing slower than the box side (row 2281, L215–218): proved for U(1) at every beta, so it cannot see a gap.
+
+Six steps recorded as open were closed later by author proofs that no other model has checked. The table is under "Candidates".
+
+**Corrections to `review.md`** (version of 20:16). The report lists 22. None changes a verdict. The main ones:
+
+*Wrong*
+- **Row 2309, "what they leave is again the seed".** The note asks for one fixed aspect, freely chosen (`cmtel-cylinder-splitting.md` L25–32, L229). That is weaker than the seed, free photons pass it, and it is claimed done (T56 L3733–3737, L10283–10286). It belongs in section 1.2 beside 2252 and 2319.
+- **Row 2271/2287/2291, "beta <= 1/(96 D^4)".** That range is for row 2291's volume doubling (`cmtej-neutral-volume.md` L5). For the loss inside the bins it is beta < 1/18 (`cmtej-neutral-resolution.md` L150–159).
+- **Section 1.1, new table, third row, "the neutral half in a weak form".** Row 2262 says that with h free this statement "does not carry the gap" (`cmtei-boxgap-fable.md` L124–125).
+- **Row 2259/2262, "No upper bound on W".** The anchor gives a finite one (`cmtel-cylinder-splitting.md` L15).
+- **Item 1, "the sign of one integral".** These words are not in the cited source.
+
+*Too strong*
+- **Item 3:** (9) is called stronger than (14). Only "sufficient for" is proved (`cmtel-checkwallrunning-opus.md` L237–239).
+- **Item 1:** U(1) for m >= 2 was proved in row 2264, not 2257 (`cmtei-su2fluxorder-astra62.md` L166–172). The termwise and pointwise versions are refuted only at fixed P and very large beta, not at beta_K.
+- **Row 2322 (sections 1.2, 1.4 and 3):** row 2516, checked in 2517, is missing. It shows that the retained links carry the whole response (`plan-2514-R-astra63.md` L372–388). So their "unpaid" covariance is the open decay itself, not a separate reason.
+
+*Missing*
+- **Section 1.1, new table:** the coarse-matrix bound of row 2271 (`cmtei-neutralslice-opus.md` L444) and the held neutral-seed text. Both are the neutral half again.
+- **Row 2281/2297:** the reopening clause has a second half, a neutral-only route from a new model (`cmteq-owner-decisions-neon.md` L16). T63 Theorems 47 to 49 arguably meet it, but they start from N(r).
+
+**Not read**
+- Skimmed: guide paragraphs of 2261, Lean logs of 2271 and 2297, tables of 2294.
+- T56, B53, T63, `ym4d-fresh-attack-b-astra63/build.md` and `opus56-free-b.md`: only searches and the passages I cite. I did not check the proofs of the later theorems.
+- `review.md`: I read sections 1 to 1.4, part of 1.5, tests T2 and T8, lines 600–665 and the table rows of my notes, nothing else.
+- I ran no calculation.

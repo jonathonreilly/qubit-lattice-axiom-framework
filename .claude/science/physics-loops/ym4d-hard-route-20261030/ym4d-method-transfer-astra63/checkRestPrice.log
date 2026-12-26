@@ -1,0 +1,11 @@
+Starting RestPrice
+Free 66%; load 2.84 2.46 2.39
+98c323d704baec78a087e4d82b520f8751fa566746f14fdddeb2358b831ccc3f  RestPrice.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.RestPrice.unit' does not depend on any axioms
+'R2456.RestPrice.half' does not depend on any axioms
+'R2456.RestPrice.labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RestPrice.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RestPrice.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RestPrice.cube' depends on axioms: [propext]
+Finished RestPrice

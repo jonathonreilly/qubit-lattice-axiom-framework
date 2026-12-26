@@ -1,0 +1,14 @@
+m=3 b=1 f=0.20000 f(m+2b)^2=5.00  S(constant field)=17.44174439
+ start  0: hot action  5244.39  final 17.44174439  final-S(f) +1.350e-13  sweeps 99
+ start  1: hot action  5234.34  final 17.44174439  final-S(f) +7.105e-15  sweeps 99
+ start  2: hot action  5303.80  final 17.44174439  final-S(f) +1.421e-14  sweeps 99
+ start  3: hot action  5212.07  final 17.44174439  final-S(f) +7.105e-14  sweeps 99
+ start  4: hot action  5312.52  final 17.44174439  final-S(f) +3.553e-14  sweeps 99
+ start  5: hot action  5232.69  final 17.44174439  final-S(f) +2.132e-14  sweeps 99
+ start  6: hot action  5273.92  final 17.44174439  final-S(f) +7.461e-14  sweeps 99
+ start  7: hot action  5269.19  final 17.44174439  final-S(f) +7.105e-14  sweeps 99
+ start  8: hot action  5213.43  final 17.44174439  final-S(f) +8.527e-14  sweeps 99
+ start  9: hot action  5305.51  final 17.44174439  final-S(f) +7.816e-14  sweeps 99
+ start 10: hot action  5210.06  final 17.44174439  final-S(f) +2.842e-14  sweeps 119
+ start 11: hot action  5249.13  final 17.44174439  final-S(f) +1.741e-13  sweeps 99
+./cool 3 1 0.2 12 1 300  0.72s user 0.00s system 78% cpu 0.926 total

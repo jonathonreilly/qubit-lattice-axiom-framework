@@ -1,0 +1,60 @@
+'Check2571.reflections' depends on axioms: [propext]
+Check2571.lean:26:24: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [W, rot, dl, h1, h3, Ne.symm h1, Ne.symm h2, Ne.symm h3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Check2571.lean:26:28: warning: This simp argument is unused:
+  h3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [W, rot, dl, h1, h2, Ne.symm h1, Ne.symm h2, Ne.symm h3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Check2571.lean:26:32: warning: This simp argument is unused:
+  Ne.symm h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [W, rot, dl, h1, h2, h3, Ne.symm h2, Ne.symm h3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Check2571.curl_rotation' depends on axioms: [propext]
+'Check2571.cancel_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2571.pow_nonneg'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2571.mul_le_mul'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2571.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2571.root_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2571.ends_cost_once' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2571.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2571.cell_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2571.normalise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2571.stays' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check2571.lean:141:0: warning: automatically included section variable(s) unused in theorem `Check2571.laplace`:
+  [LE R]
+  [LT R]
+  [IsLinearOrder R]
+  [LawfulOrderLT R]
+  [OrderedRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LE R] [LT R] [IsLinearOrder R] [LawfulOrderLT R] [OrderedRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Check2571.laplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2571.laplace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check2571.lean:163:0: warning: automatically included section variable(s) unused in theorem `Check2571.pair_normal`:
+  [LE R]
+  [LT R]
+  [IsLinearOrder R]
+  [LawfulOrderLT R]
+  [OrderedRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LE R] [LT R] [IsLinearOrder R] [LawfulOrderLT R] [OrderedRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Check2571.pair_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2571.tail_exact' depends on axioms: [propext, Quot.sound]
+'Check2571.tail_minimal' does not depend on any axioms
+'Check2571.charge_cost' depends on axioms: [propext, Quot.sound]
+ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 nice -n 10 ~/.elan/bin/lean -j1 -M    0.85s user 0.98s system 28% cpu 6.415 total

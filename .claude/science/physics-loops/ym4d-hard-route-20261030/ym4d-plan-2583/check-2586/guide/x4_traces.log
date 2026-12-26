@@ -1,0 +1,9 @@
+tr H^k, k=1..4: ['6', '54', '528', '5502']
+DH = 6 I ? True
+tr (DH^2)^2 = 2982   tr DH^2 DH^3 = 30036
+entries of DH^2: diagonal 54 row sum 96 max off-diagonal 2 number off-diagonal 30
+linear coefficient -31   quadratic coefficient 496
+deficit at eps=1/4096 : -7905/1048576 = -0.007538795471191406   in units of eps: -30.87890625
+bound claimed: <= -20 eps : True
+optimal eps 1/32 0.03125 min value -0.484375
+ratio lhs/rhs at eps=1/4096: 0.9998597238069561   at optimal eps: 0.9816337110271791

@@ -1,0 +1,19 @@
+(a) delta_n, S_n delta_n = 2^(n-2), 1+R(E_{n+1}+2^{l+1}delta_n) <= 3*2^l : True
+(b) L= 5 A=1          a=kappa_L: x_n <= 2^L a 4^(-5n) for all n<60: True ; a=10^4 kappa_L: diverges at n=3
+(b) L= 5 A=1000       a=kappa_L: x_n <= 2^L a 4^(-5n) for all n<60: True ; a=10^4 kappa_L: diverges at n=3
+(b) L= 5 A=1000000000 a=kappa_L: x_n <= 2^L a 4^(-5n) for all n<60: True ; a=10^4 kappa_L: diverges at n=3
+(b) L= 6 A=1          a=kappa_L: x_n <= 2^L a 4^(-5n) for all n<60: True ; a=10^4 kappa_L: diverges at n=3
+(b) L= 6 A=1000       a=kappa_L: x_n <= 2^L a 4^(-5n) for all n<60: True ; a=10^4 kappa_L: diverges at n=3
+(b) L= 6 A=1000000000 a=kappa_L: x_n <= 2^L a 4^(-5n) for all n<60: True ; a=10^4 kappa_L: diverges at n=3
+(b) L= 8 A=1          a=kappa_L: x_n <= 2^L a 4^(-5n) for all n<60: True ; a=10^4 kappa_L: diverges at n=3
+(b) L= 8 A=1000       a=kappa_L: x_n <= 2^L a 4^(-5n) for all n<60: True ; a=10^4 kappa_L: diverges at n=3
+(b) L= 8 A=1000000000 a=kappa_L: x_n <= 2^L a 4^(-5n) for all n<60: True ; a=10^4 kappa_L: diverges at n=3
+(b) L=12 A=1          a=kappa_L: x_n <= 2^L a 4^(-5n) for all n<60: True ; a=10^4 kappa_L: diverges at n=3
+(b) L=12 A=1000       a=kappa_L: x_n <= 2^L a 4^(-5n) for all n<60: True ; a=10^4 kappa_L: diverges at n=3
+(b) L=12 A=1000000000 a=kappa_L: x_n <= 2^L a 4^(-5n) for all n<60: True ; a=10^4 kappa_L: diverges at n=3
+(c) L= 5 sup_n 4^{10n} * shell sum = 6.808e+22 (n=0), decreasing in n: True
+(c) L= 6 sup_n 4^{10n} * shell sum = 9.803e+24 (n=0), decreasing in n: True
+(c) L= 8 sup_n 4^{10n} * shell sum = 2.033e+29 (n=0), decreasing in n: True
+(c) L=12 sup_n 4^{10n} * shell sum = 8.741e+37 (n=0), decreasing in n: True
+(d) (1+R/t)^(-L) <= 2 (1+R/t_i)^(-L) on [t_i,2^(1/L) t_i]: violations 0
+(e) Corollary 4 shell bounds: violations 0

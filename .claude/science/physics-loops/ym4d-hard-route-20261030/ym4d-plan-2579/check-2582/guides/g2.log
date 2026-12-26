@@ -1,0 +1,5 @@
+beta  <1-p>*beta  frac(b2K>=.02)  frac(b2K<=-.02)  mean b2K  median|b2K-(27)|  weak-cell fractions (all six defects <= 6/beta)
+   8  0.7702      0.5056          0.3215           +0.0111   0.0036            all 1.000  pos&weak 0.5055  neg&weak 0.3214
+  16  0.7595      0.5069          0.3161           +0.0114   0.0017            all 1.000  pos&weak 0.5069  neg&weak 0.3161
+  32  0.7494      0.5067          0.3124           +0.0120   0.0008            all 1.000  pos&weak 0.5067  neg&weak 0.3123
+  64  0.7536      0.5056          0.3144           +0.0118   0.0004            all 1.000  pos&weak 0.5055  neg&weak 0.3144

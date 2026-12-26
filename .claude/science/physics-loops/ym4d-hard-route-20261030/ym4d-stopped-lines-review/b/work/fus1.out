@@ -1,0 +1,340 @@
+1924 gap-middle-arch-fable.md L308: eld clause stronger than 297 y^(-3/4)). OPEN: (PUR-io); every first lemma named; the proved kill test of K2 (Theorem TR for the TWIN family); the TWIN threshold in q.
+
+1925 gap-middle-arch-fable-check-astra62.md: (none)
+
+1926 gap-weak-kappa-astra62-check-opus.md: (none)
+
+1927 gap-middle-solve-fable.md L186: 00). Four attacks were carried to their first failing step: centre-first summation (Identity CF, PROVED; proved range below 0.4407, frustration breaks the domination), a direct trial-vector bound for the purity (void or equivalent), symmetry plus convexity plus crossing (the class has gapless members), and a fixed-coupling tool at the release's last scale (needs TERM, which failed as a port). PROVED GIVEN (TM-gen), Theorem SH and Corollary V': Proposition 
+
+1928 gap-middle-tr-input-astra62.md: (none)
+
+1929 gap-middle-solve-fable-check-astra62.md L99: s, seeds and trace compatibility is the remaining step. TERM alone provides none of their estimates.
+
+1930 gap-term-repair-fable.md L213: he neutral projection are off the path. OPEN: one K-free datum for both tori, lemma (WRAP) (wrapping terms and the vacuum number E_K, large-field wrapping labels), and the K-free seed (EB-cub); first form neither proved nor refuted; no band endpoint moved; unchecked by another model.
+
+1931 gap-middle-tr-input-astra62-check-opus.md: (none)
+
+1932 gap-term-repair-fable-check-astra62.md: (none)
+
+1933 gap-wrap-read-luna.md: (none)
+
+1934 gap-wrap-fable.md L461: propext, Classical.choice, Quot.sound). OPEN: (WRAP-H), the relative mass of wrapping large-field histories on T_m, which the account's per-cell bounds do not give; also inherited (POS), (ADM), (G)/(G'), and the crux (EB-cub*). Unchecked by another model; no band endpoint moved.
+
+1935 gap-wrap-fable-check-astra62.md: (none)
+
+1936 gap-wrap-r1r2-read-luna.md: (none)
+
+1937 gap-middle-agy.md: (none)
+
+1938 gap-wraph-fable.md L500:  1) Z_NW(T_m) with L^(4i) hbar(m) -> 0. OPEN: the single analytic input, CA-II Proposition 8.6 (proof outstanding in the account; its core is the local exponential moment 8.6:eq-exponential-moment-a for an arbitrary past, plus the non-basic kinds); the reading of Balaban's region rules behind axioms (G0)-(G5) and the parameter conditions (PAR), (SM), (UNI); inherited (POS) = CA-I Proposition 4.32. (r1) and the field-conditioned (r2) are not proved and not 
+
+1939 gap-wraph-fable-check-astra62.md: (none)
+
+1940 gap-crux-solve-fable.md L100: band seed certificate and (LIOU) as the first unproved steps of the four known routes.
+
+1941 gap-crux-solve-astra62.md: (none)
+
+1942 gap-k3-tool-fable.md L454: d method of feasible cost in any class. OPEN: the certificate itself ((3D-IN), lemma (COV-K)), the carrier C5 = (W-par-LF) with the torus bookkeeping, and the crux (PUR-io)/(CUB-SEED).
+
+1943 gap-crux-solve-astra62-check-opus.md: (none)
+
+1944 gap-staple-interval-fable.md L565: ous seed, to one coupling window. STAYS OPEN: an upper bound on the signed window integral at fixed physical size on infinitely many calibrated cutoffs, and a staple-law property that excludes the spin twin.
+
+1945 gap-staple-interval-astra62.md: (none)
+
+1946 gap-staple-interval-fable-check-astra62.md: (none)
+
+1947 gap-select-fable.md L628: N is a twin at one coupling only. STAYS OPEN: the crux; (BRIDGE); a proved failing Wilson-type member with finite plaquette couplings, longer loops or d = 5; the first lemmas of uniform STEP-1, (VIR-band) with TERM, and (W-par-LF) with (CORE).
+
+1948 gap-select-astra62.md L603: All remaining steps in the finite spectral lemma concern these spectra
+
+1949 gap-wpar-fable.md L637: iagonal bound stops at l^4 of order y). OPEN: (W-par-LF) in every reading; (GD-T), the integrated large-field clause for the block-averaged field at all scales of the weak zone (necessary, not sufficient, no route beside Balaban's induction); the small-field representation with explicit constants; the interacting return of rows 1874 and 1878.
+
+1950 gap-select-fable-check-astra62.md: (none)
+
+1951 gap-core-step-astra62.md: (none)
+
+1952 gap-select-astra62-check-opus.md: (none)
+
+1953 gap-wpar-astra62.md L605: xplicit weak endpoint remains open. The first unproved step is a positive, volume-independent decrement of the interacting long-wavelength Hessian in (2189.12), already for a single changed block on a bare parent at $s=y=2^{2^{41}}$.
+
+1954 gap-wpar-fable-check-astra62.md: (none)
+
+1955 gap-gdt-fable.md L761: and it is empty where 2 s_0 y_k <= c_0. OPEN: (GD-T) above the scale y, restated as (GD-T-1): a property of the law of V^(k) that returns under one block step and implies the diagonal bound (the same task as (E1)-(E3) of row 1859 and the interacting return of rows 1874, 1878); Theorem TG on one torus with explicit size (Polyakov layer); candidates (AREA-TG) and (DAV) for the Wilson law, both inside regime II.
+
+1956 gap-core-step-astra62-check-opus.md: (none)
+
+1957 gap-core-field-astra62.md: (none)
+
+1958 gap-wpar-astra62-check-opus.md: (none)
+
+1959 gap-wpar-class-astra62.md: (none)
+
+1960 gap-wpar-class-astra62-check-opus.md: (none)
+
+1961 gap-gdt-fable-check-astra62.md: (none)
+
+1962 gap-return-fable.md L306: s not survive an induction over scales. OPEN: (GD-T-1) (b) in every form; in the form of this note, a field X with (S1), (S2) for the polar block and (S3') at every scale of the weak zone with constants that do not grow.
+
+1963 gap-return-astra62.md: (none)
+
+1964 gap-core-field-astra62-check-opus.md: (none)
+
+1965 gap-return-fable-check-astra62.md: (none)
+
+1966 gap-return-astra62-check-opus.md: (none)
+
+1967 gap-direction-fable.md L790:  same form, so none is a gate instance. OPEN: the non-linear half of (DIA) (not attacked), (T-b), (M-1), (W), (PUR-io), (CUB-SEED), (EC).
+
+1968 gap-direction-astra62.md: (none)
+
+1969 gap-conj-astra62.md: (none)
+
+1970 gap-return-lit-luna.md: (none)
+
+1971 gap-direction-astra62-check-opus.md L126: local mark that is dimension-blind. The open lemma (14) implies (PUR-io) by short steps and is strictly stronger than purity in general. It carries the whole gap content.
+
+1972 gap-conj-astra62-check-opus.md: (none)
+
+1973 gap-par-wilson-astra62.md: (none)
+
+1974 gap-markedcut-astra62.md: (none)
+
+1975 gap-purity-mark-astra62.md: (none)
+
+1976 gap-mark-lit-luna.md: (none)
+
+1977 gap-purity-mark-astra62-check-opus.md: (none)
+
+1978 gap-crux-exercise-agy.md L461: -PERC-BRIDGE`):** **SURVIVES WITH NAMED REMAINING INPUTS.** Passes `Prop 3.2`, `WellCert`, and `ChimneyCert` (internal barriers inside $\Gamma_\alpha$ are integrated out exactly in Stage A!). Not `blocked-equivalent` as infrastructure (strictly weakens `Theorem 2.3` and removes its `Check 1919` regularity & `sup_V` defects), while honestly naming its two remaining physical inputs `(GOOD-SEA)` + `(PERC-RARE)` along $\beta_{K(j)}$ as the reduced crux.
+
+1979 gap-crux-ladder-agy.md L268: once the good sea contracts), the exact remaining step to turn `Theorem 4.2` into a full nonlinear middle-band step at $\beta \in [2, 2^{2800}]$ is **gluing `Theorem 4.2`'s Cartesian cap Witten-Laplacian resolvent $(\mathcal{L}_1^{\mathrm{abs}})^{-1}$ across the rare large-field pockets $\{d_{S^3}(I, \widetilde{U}_e) > r_0\}$** via Dirichlet/cutoff partition-of-unity collars without losing positivity on non-convex saddle necks (`WellCert` / `ChimneyCert`).
+
+1980 gap-crux-brainstorm-attack-agy.md: (none)
+
+1981 gap-agy1130-check-astra62.md: (none)
+
+1982 gap-m1-astra62.md: (none)
+
+1983 gap-direction-fable-check-astra62.md L121:  Claim in row 1967 | Verdict | Scope or first failing step |
+
+1984 gap-dia-fable.md L280: d dimension-blind (not gate instances). OPEN: (DIA-abs) and (DIA-H) (named inputs; they give an area law, not (EC)); their quenched core (STRUCT), whose smallest unit is one pair of slices and one beta >= 1 with a proved exponential bound on the layer two-point norm; (OD-L); a counterexample background at fixed beta (GUESSED only); (M-1r), (W), (PUR-io), (CUB-SEED), (EC) unchanged.
+
+1985 gap-m1r-astra62.md: (none)
+
+1986 gap-dia-lit-luna.md: (none)
+
+1987 gap-m1r-astra62-check-opus.md: (none)
+
+1988 gap-wide-lit-luna.md: (none)
+
+1989 gap-oaimath-screen-luna.md: (none)
+
+1990 gap-m1r2-astra62.md: (none)
+
+1991 gap-dia-fable-check-astra62.md: (none)
+
+1992 gap-ec-fable.md L292: centre gauge transformation (-1)^(x_3). OPEN: (BN') at 51/50 (a proof must lose less than a factor 1.7; no tool on file does); a typical-neighbour, matrix-valued form of Theorem BN' (first term proved, second not); (M-1r) on tori with a finite time period, (EC), (PUR-io), (W), (CUB-SEED) unchanged. My first plan (one-step gradient contraction) re-derived rows 941 to 975 and is not claimed.
+
+1993 gap-ec-fable-check-astra62.md: (none)
+
+1994 gap-bn-astra62.md: (none)
+
+1995 gap-bntyp-fable.md L410: ows only from about 1.19 to about 1.35. OPEN: (TN) or (7.1) at any beta_1 > 1011/1000; a weighted form between TN and OBS; the recursion on gauge-invariant functions; (BN'), the finite time period, (EC), (PUR-io), (W), (CUB-SEED) unchanged.
+
+1996 gap-bn-lit-luna.md: (none)
+
+1998 gap-bn-astra62-check-opus.md L107: = 1/1000. The full (BN') at 51/50 stays open: non-free source endpoints at full field strength, non-forest and volume-extensive fields, and a volume-uniform neutral-sector bound of type (7) for the Wilson law are unproved.
+
+1999 gap-bnfull-astra62.md L49: rvive the positive integrations for the remaining steps. The other end has the same bound. Consequently
+
+2000 gap-bnfull-astra62-check-opus.md L154:  (9) and (14). Unrestricted (BN') stays open: the box heat-bath gap Box(m,kappa) above (beta/sqrt3)(1 + 6/m) is unproved.
+
+2001 gap-boxgap-guide-astra62.md: (none)
+
+2002 gap-bndense-astra62.md: (none)
+
+2003 gap-bndense-astra62-check-opus.md: (none)
+
+2004 gap-bntyp-fable-check-astra62.md: (none)
+
+2005 gap-crux-after-bn-fable.md L152: lind (a consumer, not a gate instance). OPEN: (H_N) uniform in the torus at any band coupling; a typical-end form; every Gibbs limit; (PUR-io), (W), (CUB-SEED), (EC), (M-1r) unchanged. Owner questions answered in Section 3.
+
+2006 gap-m1r51-astra62.md: (none)
+
+2007 gap-crux-after-bn-check-astra62.md: (none)
+
+2008 gap-gbn-guide-astra62.md: (none)
+
+2009 gap-gbn-astra62.md: (none)
+
+2010 gap-gbn-scan-astra62.md: (none)
+
+2011 gap-gbn-fable.md L130: al twin has a <= 1/2 at every coupling. OPEN: a lower bound for the invariant gap and an upper bound for the end Fisher information of the bridge law, uniform in the torus and the ends, with ratio below 1/4 (expected ratio about 7e-5 at 51/50); (M-1r); the band endpoint.
+
+2012 gap-gbn-adv-astra62.md: (none)
+
+2013 gap-gbn-astra62-check-opus.md: (none)
+
+2014 gap-gbn12-astra62.md: (none)
+
+2015 gap-gbntool-astra62.md: (none)
+
+2016 gap-gbn-carbon.md: (none)
+
+2017 gap-crux-carbon3-check-a-astra62.md: (none)
+
+2018 gap-crux-carbon3-check-b-astra62.md: (none)
+
+2019 gap-approach-eval-neon.md: (none)
+
+2020 gap-obstructions-check-opus.md: (none)
+
+2021 gap-obstruction-inventory.md L48:  tool families for band B, each with a "first failing step": e.g. F6/F7 certified computation out of reach (Lemma DIM), F9 fixed point "wrong kind", F11 "no FKG or Griffiths structure" | Claude Fable 5.2 | None ("ARGUED from the rows cited"); audit 1907 A21 and A22 say "demote" (DIM unchecked; F9 NUMERICAL/RECALLED) | No | Choice of F10 (rows 1888, 1927); framing of the tool rows (row 2015 builds a certified-computation tool, which F6/F7 called out of reac
+
+2022 gap-obscheck-strong-astra62.md L74: es. The following readings replace the “first failing step” and “verdict” columns.
+
+2023 gap-obscheck-weak-astra62.md: (none)
+
+2024 gap-obscheck-openai-a-opus.md L158: ED. Logic and final arithmetic correct. Open: per-node bounds outside Lean; row 1868 (8) and stencil $D,E,C$ not cross-provider checked. Only a factor about 0.19-0.45 (or 0.18-0.56 with the hand neutral bound) on the charged trace would flip it. | 4D SU(2) Wilson, row 1860's ternary block, $j=0$: $b^0-c>0.2816$, so the single window $c\pm1/16$ (and budgets 5/32, 7/32, 9/32) fails at every $y$. Not excluded: first-step offset (prefix), tadpole-shifted entry
+
+2025 gap-obscheck-openai-b-opus.md L159: tified (rule 12 (g), README L20-L25). Reopen: heat-bath or Langevin gap plus a separate variance bound for u_z; (BN') by other routes. |
+
+2026 gap-obscheck-medium-astra62.md: (none)
+
+2027 gap-tnfree-guide-astra62.md: (none)
+
+2028 gap-gbn-core-astra62.md: (none)
+
+2029 gap-weak-reopen-fable.md: (none)
+
+2030 gap-1868-check-opus.md: (none)
+
+2032 gap-step1-cub-astra62.md: (none)
+
+2033 gap-direction-1201-fable.md: (none)
+
+2034 gap-step1-cub-check-opus.md: (none)
+
+2035 gap-cub6-astra62.md: (none)
+
+2036 gap-citation-pass-opus.md L84: aws; Q2, Q3 preferences; twins no veto; open: direct gluing or rank-volume supplier, other controlled interval, finite certificate uniform on the boxes | 2022 (G1), 2026 (K8) |
+
+2038 gap-tn-guide-astra62.md: (none)
+
+2039 gap-drift-astra62.md: (none)
+
+2041 gap-suscept-guide-astra62.md: (none)
+
+2042 gap-drift-guide-astra62.md: (none)
+
+2043 gap-crux-sketch-fable.md L575:  for more (Section 1, T-b). Leaves, all OPEN:
+
+2044 gap-crux-sketch-opus.md L293: ) and E2.b (every G, claimed), with E3. Open: E2.c, then E4 and
+
+2045 gap-crux-sketch-astra62.md: (none)
+
+2046 gap-crux-sketch-carbon.md: (none)
+
+2047 gap-crux-sketch-neon.md: (none)
+
+2048 gap-crux-skeleton-combined.md L36: rical; it steers and carries no weight. OPEN: nobody has proved it.
+
+2049 gap-suscept-astra62.md L329: ### One remaining input
+
+2050 gap-driftv-astra62.md: (none)
+
+2051 gap-actionA-guide-astra62.md: (none)
+
+2052 gap-met-check-astra62.md: (none)
+
+2053 gap-drift-check-opus.md: (none)
+
+2054 gap-actionA-astra62.md: (none)
+
+2055 gap-driftcal-astra62.md: (none)
+
+2056 gap-flux-guide-astra62.md: (none)
+
+2057 gap-weakchain-check-opus.md: (none)
+
+2058 gap-pressure-guide-astra62.md: (none)
+
+2059 gap-skeleton-combined-check-astra62.md: (none)
+
+2060 gap-engine-screen-astra62.md: (none)
+
+2061 gap-scalelock-astra62.md: (none)
+
+2062 gap-e2-read-luna.md: (none)
+
+2064 gap-net-screen-astra62.md: (none)
+
+2065 gap-uvrate-astra62.md: (none)
+
+2066 gap-onevertex-astra62.md: (none)
+
+2067 gap-p4-slab-astra62.md: (none)
+
+2068 gap-p4-slab-carbon.md L420: 2. **Still open:**
+
+2069 gap-wholecell-astra62.md: (none)
+
+2070 gap-onecell-astra62.md: (none)
+
+2071 gap-p4-iter-astra62.md: (none)
+
+2072 gap-exit-astra62.md: (none)
+
+2073 gap-forml3-astra62.md: (none)
+
+2074 gap-p4-slab-carbon-check-astra62.md: (none)
+
+2075 gap-adjoint-astra62.md: (none)
+
+2076 gap-exit-check-astra62.md: (none)
+
+2077 gap-p4-band-astra62.md: (none)
+
+2078 gap-p4-band-carbon.md L344: 3. **Still open:** `Lemma P4-1W-BAND` (order-one $L$-slab sewing gain (6.1) on the calibrated trajectory), the isotropic exit `H-M4-1W`, `H-M2b` (`UV-RATE`), and the Clay Yang-Mills mass gap.
+
+2079 gap-uvfix-astra62.md: (none)
+
+2080 gap-phi-engine-astra62.md: (none)
+
+2081 gap-pressure-level-astra62.md: (none)
+
+2082 gap-p4-band-carbon-check-astra62.md L81: **GUESSED, exact open lemma P4-1W-BAND.** For these calibrated data there exist integers $r_0,J_0\ge1$, $j_0\ge0$, a threshold $h_e>0$ and $0<\eta_0\le1/3$. Put $s=L^{r_0}$, $\kappa=(2/3+\eta_0)g_1$ and $\Delta=\kappa\log s$. For **every** $j\ge j_0$, **every** $J\ge J_0$ and **every** $1\le m\le J$, put $B=s^J$, $d=s^{m-1}$ and $H_d=H_{\rm 1w}(d a_{K_j},B a_{K_j};\beta_j)$. The same spatial $B^3$ is used from height $1$ to $B$. The 
+
+2083 gap-p4-1w-carbon.md L389: 3. **Still open:** `Open Lemma P4-M1W-BAND` (or `P4-1W-BAND` + `PIN-1W-WILSON`), `row 2079` input `(10)` (`H-UV-POLY`), and the Clay Yang-Mills existence and mass gap problem.
+
+2084 gap-next-astra62.md: (none)
+
+2085 gap-next-neon.md L68:  arithmetic Lean lemmas, and a renamed "Open Lemma"—high activity, zero yardstick movement. *Fix:* Require one concrete inequality at a concrete coupling/scale and a binding kill criterion per brief.
+
+2086 gap-next-carbon.md: (none)
+
+2087 gap-next-fable.md: (none)
+
+2088 gap-next-opus.md: (none)
+
+2090 gap-h1w-var-astra62.md: (none)
+
+2091 gap-p4-1w-carbon-check-astra62.md: (none)
+
+2092 gap-cells-carbon.md: (none)
+
+2093 gap-openai-rg-read-luna.md: (none)
+
+2094 gap-weakend-inventory-luna.md: (none)
+
+2095 gap-typical-astra62.md: (none)
+
+2096 gap-newmech-astra62.md L153: **GUESSED (first missing estimate at $4/5$).** The erasure proof would close (E) with a bound of $239/1000$ on the *marked sum* of insertion ratios for $10000(g-1)>m$, uniformly in $n,h,e$. Its unresolved step is to control the joint spin contractions at the branch vertices while summing over their geometries. Inequality (2) kept the exact label constraint along degree-two chains. Equation (4) discarded the vertex couplings whe
+
+2097 gap-ecut-rank-astra62.md: (none)
+
+2098 gap-ecut-time-astra62.md: (none)
+
+2100 gap-neutral-seed-astra62.md: (none)
+

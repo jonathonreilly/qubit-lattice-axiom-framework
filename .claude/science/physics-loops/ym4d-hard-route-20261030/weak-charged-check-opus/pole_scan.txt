@@ -1,0 +1,13 @@
+axis 0: ||X||=3.574e+04 at t=1.5090 Re k_j=3.142 k_perp=[3.142 0.    0.   ]
+axis 0: ||X||=3.574e+04 at t=1.5090 Re k_j=3.142 k_perp=[0.    3.142 0.   ]
+axis 0: ||X||=3.574e+04 at t=1.5090 Re k_j=3.142 k_perp=[0.    0.    3.142]
+axis 0: ||X||=2.783e+04 at t=1.5090 Re k_j=3.142 k_perp=[2.356 0.    0.   ]
+axis 0: ||X||=2.783e+04 at t=1.5090 Re k_j=3.142 k_perp=[0.    2.356 0.   ]
+axis 0: ||X||=2.783e+04 at t=1.5090 Re k_j=3.142 k_perp=[0.    0.    2.356]
+axis 1: ||X||=3.663e+04 at t=1.5090 Re k_j=3.142 k_perp=[3.142 0.    0.   ]
+axis 1: ||X||=3.574e+04 at t=1.5090 Re k_j=3.142 k_perp=[0.    3.142 0.   ]
+axis 1: ||X||=3.574e+04 at t=1.5090 Re k_j=3.142 k_perp=[0.    0.    3.142]
+axis 1: ||X||=2.885e+04 at t=1.5090 Re k_j=3.142 k_perp=[2.356 0.    0.   ]
+axis 1: ||X||=2.783e+04 at t=1.5090 Re k_j=3.142 k_perp=[0.    2.356 0.   ]
+axis 1: ||X||=2.783e+04 at t=1.5090 Re k_j=3.142 k_perp=[0.    0.    2.356]
+Guard: effective nice 10; peak RSS 36995072 bytes; child exit 0.

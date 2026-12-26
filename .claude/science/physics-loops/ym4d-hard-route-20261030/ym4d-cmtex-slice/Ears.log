@@ -1,0 +1,3 @@
+'singleLabels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'earAndCyclePrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'logPerturbation' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+Part B: periods (3, 3), beta 2.0, ell 3, 20000 independent chains, 30 measurements per chain
+  observable                              E[u_p]    factor*E[u_p]  E[s_p u_p o tau]   difference   standard error
+  plane(0,1) level 0 site (0, 0)         +0.43311   +0.21656       +0.21702       +0.00046    0.00053
+  plane(0,1) level 1 site (0, 1)         +0.43385   +0.21693       +0.21825       +0.00133    0.00052
+  plane(0,1) level 2 site (0, 2)         +0.43349   +0.21675       +0.21710       +0.00035    0.00052
+  largest |difference| / standard error over 3 observables: 2.57

@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-198-lead
-lease_until: 2026-12-26T07:16:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-199-lead
+lease_until: 2026-12-26T08:16:00Z
 
 ## State of attack
+
+**26 December 2026 UTC.** [CA199 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/coherent199.md) compares every separated array on the stationary cylinder with at most eight classes of homogeneous sums. Triple spatial oddness needs only one local test. Under BI198 at logarithmic running these arrays lose every fixed band even though their zero momentum can be genuine. Next estimate the unfiltered even sums at zero momentum, beginning with the raw normalization in (4). Keep the separate physical conditional heat and total matching tests. [Prior work and recovery](../prior/round199.md).
 
 **26 December 2026 UTC.** [Round 198 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/sources198.md) extends [BI198](../../../../../research/mass-gap/ym4d-20261215/followup/band198.md) 5557d6554c to unbounded numbers of spatially separated second-differenced words, with bounded raw second norms and a common second-norm budget for coefficients. Redistribute the two spectral powers without changing the trace period. At logarithmic running the physical low-band projection vanishes for this class. Next test undifferenced coherent arrays near the three stencil zeros, retaining the normalization and the shared period. Seek the [MA198 (5), (8)](../../../../../research/mass-gap/ym4d-20261215/followup/mask198.md) conditional probability bound at a common interacting tuning, with prediction loss and fixed-product fluctuations. Full matching, interacting vacuum uniqueness and edge remain open.
 
@@ -1880,6 +1882,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check CA199 (1)–(6), especially axis induction on heterogeneous marks, translated cell errors, the same-period comparison and the normalization at the exact momentum zeros.
 
 - 26 December 2026 UTC. Check round 198 (1)–(2), including the two eigenvalue orderings, preservation of the trace period, wrapping, raw truncations and the cutoff before the long-wait limit.
 

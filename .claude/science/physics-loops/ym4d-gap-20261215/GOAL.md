@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [Round 195](../../../../research/mass-gap/ym4d-20261215/followup/sources195.md). Keep the ordinary Wilson sweep comparison, with the derivative of its conditional density included. A single adverse direction is controlled for actual smoothed survivors at the allowed budget. Conditional Wilson wells rule out an every-exterior lower. The separate compact pressure comparison can count rare vacuum directions without requiring vanishing compact heat. Seek the scalar loss and the heat inputs on the same interacting calibration.
+
 26 December 2026 UTC. [195 selection](prior/round195.md) and [the conditional square](../../../../research/mass-gap/ym4d-20261215/followup/columns195.md). Isolate the coupling of a single negative direction to a true slow prediction. Keep the compact heat and vacuum comparison, with checks for rare invariant labels.
 
 26 December 2026 UTC. [Round 194](../../../../research/mass-gap/ym4d-20261215/followup/sources194.md). Keep physical bridges after deleting connected unstable regions. On long ordinary periods study the remaining single unstable direction and nearly flat extended modes. Drop the restricted iterated-curvature shortcut, which a massless law passes. Keep the smaller-cube heat comparison for the signed prediction and the vacuum test.

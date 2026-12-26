@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [AL199](../../../../research/mass-gap/ym4d-20261215/followup/alternative199.md) uses all sign products on one field and excludes even exponentially rare cheap selections at a small enough exponent on the massless power calibration. Vary the moment order toward one and test the price on the same law. Keep the selection bias explicit.
+
 26 December 2026 UTC. [CA199](../../../../research/mass-gap/ym4d-20261215/followup/coherent199.md) reduces the coherent-array issue to homogeneous marks. Test the even sectors where the axial sign permits a growing susceptibility. The spectral comparison for arbitrary parities requires the raw normalization hypothesis.
 
 26 December 2026 UTC. [Round 198](../../../../research/mass-gap/ym4d-20261215/followup/sources198.md) rules out bounded-cost, fully differenced arrays for nontrivial low-band matching under the chart estimates. Keep the unfiltered spatial windows and the selected heat test. Reverse if the proposed matched probes require a different normalization or lose every low momentum through the chosen stencil.

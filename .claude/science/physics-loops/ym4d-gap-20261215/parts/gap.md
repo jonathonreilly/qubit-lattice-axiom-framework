@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
 lead: OpenAI/gpt-6.3-astra/max gap-20261215-197-lead
-lease_until: 2026-12-26T06:19:00Z
+lease_until: 2026-12-26T06:13:00Z
 
 ## State of attack
+
+**26 December 2026 UTC.** [Round 197 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/sources197.md) promotes [SH197](../../../../../research/mass-gap/ym4d-20261215/followup/sharp197.md) f610081e54 to a simultaneous test. A fixed magnetic insertion followed by removal of the vacuum produces a surviving signal from every normalized slow input on the specified power trajectory. Its norm ratio tends to one at any fixed increment after every diverging physical wait. Next estimate the integral in [RR197 (2)](../../../../../research/mass-gap/ym4d-20261215/followup/ratio197.md) 0b4e9605a5 **before** the Hölder split. Test for a subcubic log cost on a common interacting trajectory with vanishing prefix prediction, against the massless Wilson counterexample. Keep the separate FC196 clipped dynamics over the full physical interval. No interacting construction, total identification, full vacuum simplicity or positive physical edge follows.
 
 **26 December 2026 UTC.** [SH197 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/sharp197.md) uses the same compact interior directions on two shifted profiles under [SE197](../../../../../research/mass-gap/ym4d-20261215/followup/slow197.md). At $m^{2+\epsilon}\le\beta\le m^5$ a bounded magnetic reading and its time difference have conditional norms of sharp orders $a^{-4}$ and $a^{-5}$ at exterior radius $a$ after refinement. One exterior row already attains these orders on every normalized state of vanishing one-unit mean loss. The stationary centered difference retains asymptotically all of its remaining norm over any fixed increment after any diverging physical waits. This rules out gap proofs from qualitative or such polynomial prediction alone. Test the damping of [RR197 (2)](../../../../../research/mass-gap/ym4d-20261215/followup/ratio197.md) 0b4e9605a5 against an actual subcubic requirement on a distinct matched calibration.
 
@@ -823,6 +825,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: Round197 given SH197, HC197 and their chart inputs -> matched-edge, simultaneous response and arbitrarily late loss for the power-scaling control.
 
 - argued: SE197 and SH197 given EX197, HC197, SC160i and SQ160i -> matched-edge, sharp exterior power and loss after arbitrary diverging waits at power running.
 
@@ -1852,6 +1856,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check round 197 (1)–(2), especially simultaneous convergence, removal of the constant, normalization at moving waits and the separation of power running from an interacting tuning.
 
 - 26 December 2026 UTC. Check the common-subspace Taylor cancellation, the exterior penalty, the two methods of attaining the lower on all slow states and the moving-wait limit in SH197.
 

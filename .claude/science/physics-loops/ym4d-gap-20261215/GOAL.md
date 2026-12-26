@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [MT200](../../../../research/mass-gap/ym4d-20261215/followup/match200.md) reduces the separated arrays to the hypercubic scalar on the volume-first laws. Retain scalar probes at the critical normalization. A nonzero scalar band there would reverse an exclusion attempt. Keep the thermal order separate.
+
 26 December 2026 UTC. [CR200](../../../../research/mass-gap/ym4d-20261215/followup/critic200.md) controls the biases after selection by one ordinary pressure ratio. It retains the zero sector. Try the largest compact size compatible with the pins, reverting to unselected differences and separate vacuum control if the ratio stays positive.
 
 26 December 2026 UTC. [TA200](../../../../research/mass-gap/ym4d-20261215/followup/thermal200.md) cancels an affine log heat by activating filters on the full thermal mixture. Use this test for positive energies if the same thermal returns can be matched. A growing preparation disturbance or failure of that match calls for the ordinary conditional test instead.

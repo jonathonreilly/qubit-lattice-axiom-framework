@@ -5,6 +5,8 @@ lease_until: 2026-12-26T09:16:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [MT200 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/match200.md) controls nonscalars including swapped axis-even terms on the laws with the indicated reflections and cones. For shrinking boxes on a volume-first sequence seek or exclude one scalar with squared band projection of order $(b/M)^3$ in (6), also measuring the joint-invariant projection in (6a). The fixed microscopic estimate (7) is still one power short. The unselected thermal comparison [CR200](../../../../../research/mass-gap/ym4d-20261215/followup/critic200.md) 597d15cf33 requires its own common thermal order. Neither a total interacting match nor a physical gap follows.
+
 **26 December 2026 UTC.** [CR200 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/critic200.md) bounds all three selected biases by a two-size comparison on the actual periodic Wilson law. The single compact ratio $X_D$ at fixed height uses spatial sides $D$ and $2D$. Seek $X_D=o(1)$ and the conditional price of RD199 on one interacting tuning. A power rate for $X_D$ alone would suffice for both estimates. At the massless power tuning the compact normalization obstructs even vanishing. The weaker unselected test does not see static sectors. The one-sided thermal test [TA200](../../../../../research/mass-gap/ym4d-20261215/followup/thermal200.md) 749b187987 separately needs disturbance control.
 
 **26 December 2026 UTC.** [TA200 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/thermal200.md) prices the change from one Gibbs state to another by a one-sided energy variance integral. Its power-window value still has exponent three under SQ160i. At a common interacting calibration seek a strict saving in (4) and bound the accumulated changes of the three detector inputs in (3), first the false positive probability. Dense-domain commutators in a vacuum do not justify the thermal calculation. Retain [RD199 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/redraw199.md) for the ordinary conditional law. Total matching and simple vacuum remain open.
@@ -851,6 +853,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: MT200 given QR129i, MA53 and CA199, with LS191 and UT188i in (7) -> matched-vacuum and matched-edge, volume-first arrays and invariant weights.
 
 - argued: CR200 given RD199 or the selected bound of round 199, the compact ratio and a total match -> matched-vacuum and matched-edge.
 
@@ -1898,6 +1902,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check MT200 (1)–(7), in particular the double cover for a swap, uniformity over heterogeneous arrays, fixed-box total variation and order of the invariant projection. Check CR200 at 597d15cf33.
 
 - 26 December 2026 UTC. Check CR200 (1)–(4), especially nonidentical weights in the shortened integral, the split into joint and marginal costs under selection and the determinant at the doubled spatial side. Check TA200 at 749b187987.
 

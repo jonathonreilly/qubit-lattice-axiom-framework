@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-196-lead
-lease_until: 2026-12-26T05:14:10Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-197-lead
+lease_until: 2026-12-26T06:19:00Z
 
 ## State of attack
+
+**26 December 2026 UTC.** [CP197 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/pressure197.md) on SQ160i gives both the spatial dispersion term and the finite time term of TS196 (1). At $\beta=m^3$ and $H/m\sim 2C_*(\log\beta)^6$ the spatial pressure test can pass despite arbitrarily slow compact states. A divergent compact ratio leaves simplicity of any matched local sector undecided. Next quantify the one-copy agreement count on this same Wilson sequence. Keep the actual conditional prefixes and the physical-time order of limits.
 
 **26 December 2026 UTC.** [Round 196, evidence and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources196.md). Even two massless fields acquire a small agreement-count divergence after logarithmically many independent replicas. Recovering the original mean takes a root that loses the power saving. Work on **one** copy of [TS196 (9)](../../../../../research/mass-gap/ym4d-20261215/followup/stack196.md) 751dee4375. Sum the squared conditional means of the pair signs at the common reflection cuts with their actual prefix before bounding individual terms. Seek a subcubic moment on the same calibration as the spatial pressure, relative vacuum and median tests. Keep the clipped generator of FC196 1c4548f346 as a separate attack through the physical number of updates. Nontrivial matching, simplicity and a positive physical edge remain open.
 
@@ -811,6 +813,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CP197 given SQ160i, AX158i and WS158i -> matched-edge, leading spatial pressure difference and failure of the compact first loss test at power running.
 
 - argued: Round196 (1) given TS196 definitions -> matched-edge, exact cost and failure of the growing-replica agreement shortcut.
 
@@ -1828,6 +1832,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Independently check CP197 including alias summation, the constant spatial block and the order of the two limits in MV196.
 
 - 26 December 2026 UTC. Independently check the replication test in round 196, including conditional signs, full field independence and recovery of one-copy bounds.
 

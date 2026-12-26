@@ -5,6 +5,8 @@ lease_until: 2026-12-26T02:14:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [WF193 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/flow193.md) extends [CL193](../../../../../research/mass-gap/ym4d-20261215/followup/laplacian193.md) 159f0124e4 to fixed representations without invariants and a preceding gradient flow of logarithmic duration in the indicated range. The tree constraints on a common root vector pay for the change of Haar volume. At fixed positive physical flow time this estimate loses. Seek a surviving separated reading there or with random subtraction. Do not infer a transfer gap from a gap on color sections.
+
 **26 December 2026 UTC.** [DG193 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal193.md). On IP191's actual rectangles a signed prediction difference plus a diagonal reflection error can replace vanishing prediction norm for exclusion at positive energies. Two independent fields give the bound for arbitrary bounded marks. Time-independent constant correlations pass the difference test and evade vacuum exclusion. Prove or violate the signed upper (5) at fixed displacements and the subcubic conditional information bound on that same law. Check the diagonal error on unequal periods. No unconditional physical edge or match.
 
 **26 December 2026 UTC.** [CL193 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/laplacian193.md). At $\beta=O(\log m)$ the fundamental and adjoint covariant heat traces at time comparable to $m^2$ on the indicated physical boxes have exponentially small exterior projection even at unit raw variance. The norm is dominated by rare configurations. This tests a common family of paths of physical width. Try a field-dependent subtraction or longer flow for matching. Test whether the conditional lower tail of the color Laplacian also excludes concentration of arbitrary slow transfer states. No scalar spectral edge or vacuum proof.
@@ -763,6 +765,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: WF193 given CL193 and the specified flow and scales -> matched-edge, loss for flowed covariant heat traces.
 
 - argued: DG193 given IP191, its stated one-sided bound and matching where required -> matched-edge, exclusion for positive energies only.
 
@@ -1758,6 +1762,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check [WF193](../../../../../research/mass-gap/ym4d-20261215/followup/flow193.md), especially the joint stabilizer, tree entropy, direction of the flow Jacobian and tile boundary influence.
 
 - 26 December 2026 UTC. Independently check [DG193](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal193.md), especially parity, the reverse thermal orders, the diagonal reflection error for unequal periods and the use of a common pin on two copies.
 

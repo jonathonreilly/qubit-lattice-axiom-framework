@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [Round 200](../../../../research/mass-gap/ym4d-20261215/followup/sources200.md) averages over energy intervals with the actual hotter conditional weights. Seek a positive signed mean after the geometric number of transitions, retaining the one-sided heat bound. If repeated transitions erase that mean, keep the compact conditional route and the scalar match as distinct tests.
+
 26 December 2026 UTC. [GT200](../../../../research/mass-gap/ym4d-20261215/followup/outside200.md) replaces the whole ordered preparation by a single Gibbs perturbation and a signed difference across energy levels. Average near-degenerate levels before rejecting the test. A repeated common excitation can still cost quadratically.
 
 26 December 2026 UTC. [CB200](../../../../research/mass-gap/ym4d-20261215/followup/compact200.md) replaces the three biases by a strict compact pressure margin and ordinary concentration inside each block. Pursue the selected cost on this same sequence. Equality permits two static labels.

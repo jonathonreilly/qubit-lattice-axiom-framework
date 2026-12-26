@@ -5,6 +5,8 @@ lease_until: 2026-12-26T09:16:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [Round 200 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/sources200.md) permits small fixed energy bins within the strict exponent margin. On a common interacting tuning bound the signed loss on reached bins and the one-sided energy variance integral of TA200. Exact shells in [GT200](../../../../../research/mass-gap/ym4d-20261215/followup/outside200.md) 8063760e1c can cost quadratically after arbitrarily small level splitting. Independently bound the surviving bridge information with CB200's strict compact pressure and test MT200's scalar at squared scale $(b/M)^3$. No total interacting match, simple full vacuum or positive physical edge established.
+
 **26 December 2026 UTC.** [GT200 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/outside200.md) removes TA200's disturbance assumption in favor of a static signed sum. The two tests separate even for commuting input marks. Try averages over small energy intervals to tolerate splitting of exact degeneracies, then bound the resulting signed sum and the one-sided heat integral on a common interacting sequence. The compact selection route [CB200](../../../../../research/mass-gap/ym4d-20261215/followup/compact200.md) 5d084e3d53 permits static states to be tested directly. No interacting match or gap is claimed.
 
 **26 December 2026 UTC.** [CB200 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/compact200.md) uses the strict TV195 compact margin with both upper limits. Shorten time first, compare whole blocks at bounded cost and transfer the compact predictors along lines inside the blocks. This permits rare selections without a rate on the compact concentration. Next estimate the surviving information of RD199 on that same interacting law with growing pin distances, and compare compact pressures with a strict margin below $\log 2$. The volume-first scalar estimates of [MT200](../../../../../research/mass-gap/ym4d-20261215/followup/match200.md) d0389a2663 do not by themselves identify these thermal laws.
@@ -857,6 +859,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: Round200 given GT200 and TA200 with their spectral identification -> matched-edge, signed thermal transitions in energy bins.
 
 - argued: GT200 given the signed bound and TA200 thermal match and heat hypotheses -> matched-edge, static Gibbs perturbation.
 
@@ -1910,6 +1914,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check round 200 (1)–(3), especially hot conditional averaging, sign of the resolvent, cold bin losses and perturbation of the shared-site example. Check GT200 at 8063760e1c.
 
 - 26 December 2026 UTC. Check GT200, especially the sign of the tilted commutator, trace differentiation, shell weighting and the separation from the ordered preparation. Check CB200 at 5d084e3d53.
 

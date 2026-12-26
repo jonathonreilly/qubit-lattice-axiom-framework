@@ -5,6 +5,8 @@ lease_until: 2026-12-26T16:35:00Z
 
 ## State of attack
 
+26 December 2026 UTC. [WP208b (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/propagation208b.md) iterates spatial conditioning at volume-independent error on **all** row units, for order $(m/\ell)^2$ updates at one physical interval, $\ell=\lceil m^{1/3}\rceil$. It redraws the private tubes, keeping all-time walls and rare intervals. Bound the return in (2) below one by more than the displayed error or bound the signed slow pairing in (3) exponentially on the SC207 aspect. [CH208b (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/cheb208b.md) alternatively keeps time layers at regular intervals and works directly with the posterior forecasts. A common wall label defeats the needed upper, and the massless diagonal defeats the signed test. [Wider spacing](../../../../../research/mass-gap/ym4d-20261215/followup/wider208b.md) replaces the sixth power by the fifth in the stationary survivor cost by also charging two boundary faces. The crucial Wilson contraction, interacting calibration and nontrivial total match are still open.
+
 26 December 2026 UTC. [SV208b (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/survivor208b.md) treats arbitrary unit row states **after any wait**, even if concentrated on rare wall values. On stationary cylinders a unit losing only $\epsilon$ in return over $n=\lceil hm\rceil$ steps is predicted with mean squared error $C\epsilon$ from all-time spatial grid walls and central readings in exceptional cells. This uses a per-cell Wilson action test and tensorization on every disclosed record, without a bound on the finite spatial volume. Mesh $r+1$ may grow like a small multiple of $(\log m)^{1/6}$ for logarithmic running. The finite-wall version has an aspect condition. The remaining work is to bound how much one surviving signal can be recovered from every translated grid, keeping the exceptions. An extra static wall sign can pass every estimate so far. The power control and the full conditional heat comparison remain separate.
 
 26 December 2026 UTC. [AP208b (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/angular208b.md) removes the sign restriction on the Maxwell scalar filters of [the pole construction](../../../../../research/mass-gap/ym4d-20261215/followup/poles208b.md) at 3f4ed1d65d. Bounded separated norms of one mixed product in the axial orientations at one radius preclude every positive lower edge for this nonzero scalar class. At radii tending to zero a dyadic bound with exponent $A$ forces a polynomial limiting filter of degree at most $(A-8)/4$. This uses a fixed-stage diagonal on the separate power trajectory. On the interacting trajectory test products before declaring a matched set total. No such angular representation there has been obtained.
@@ -16,6 +18,8 @@ lease_until: 2026-12-26T16:35:00Z
 26 December 2026 UTC. [AG208b (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/gauge208b.md) improves the all-coupling exchange exponent of SC178i from a cost in the exponent of order $R^6$ to $R^3$ on dyadic cubes, assuming the rectangle tails of GT176i. The normalized common Gaussian labels permit $R$ both below and above $\sqrt\beta$. Retain the faster estimate on the smaller cubes of SC178i (2). For $R^3\le c\log m$, the direct conditional term is now cheap on physical intervals, uniformly on the actual wall average. Price the second term in the conditional covariance identity for the two PC207 displays, namely the covariance of the two predictions from the same wall. A hidden common label can defeat the conclusion even if the direct term vanishes. The physical exponential for [SC207](../../../../../research/mass-gap/ym4d-20261215/followup/offset207.md), interacting total matching, simple vacuum and positive physical edge remain open. [Incoming handoff](gap.md), [pressure work](gap--pressure-jets.md).
 
 ## Obligations
+
+- argued: WP208b given SV208b and CH208b -> signed late test and uniform artificial updates after waits
 
 - argued: SV208b given TM138 and paired exchanges -> arbitrary normalized stationary row survivors
 
@@ -31,6 +35,8 @@ lease_until: 2026-12-26T16:35:00Z
 - open: matched-total -> unique vacuum and physical lower edge
 
 ## Requests
+
+- Verify WP208b (4) on incomplete strips, conditional tensorization and the localized projection iteration. Check the common-pole gauge and cumulative face charges in the wider-spacing proof.
 
 - Check (4), the conditional product on all-time walls, and removal of the exceptional central readings in SV208b (8)–(9).
 

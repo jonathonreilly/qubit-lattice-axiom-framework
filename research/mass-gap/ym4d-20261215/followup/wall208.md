@@ -65,7 +65,7 @@ First replace $F$ by $f=E[F\mid W_{\le0},X_0]$ in **both** conditional means of 
 $$
              Q_I=\prod_{i\in I}(1-p_i)\prod_{j\notin I}p_j .
 $$
-The constant cancels. The conditional expectation to row $d$ preserves each tensor summand's index set, since each centered factor still has mean zero. It contracts by at least the bound (3) in the sense of an upper on its norm whenever $I$ contains a good cell. By orthogonality the remaining **squared** error costs at most
+The constant cancels. The conditional expectation to row $d$ preserves each tensor summand's index set, since each centered factor still has mean zero. Its norm on that summand is bounded above by (3) whenever $I$ contains a good cell. By orthogonality the remaining **squared** error costs at most
 $$
                     \sum_{\varnothing\ne I}
                 E[1_{\{I\subset B\}}\|Q_I f\|_{p}^2] .               \tag{4}
@@ -78,7 +78,7 @@ $$
              \|Q_I f\|_p^2
                 \le e^{C\beta r^3 |I|} E[F_I^2\mid W].              \tag{5}
 $$
-Indeed average $Q_I^\pi f$ over the neighbors given $W$, as a function of the retained coordinates in $I$. Apply $\prod_{i\in I}(1-p_i)$ on the left. All terms subtracting a constant in any retained coordinate vanish, and the averaged integration over the complementary coordinates is their product marginal given $W$. The result is exactly $Q_I f$. This uses that the parameters of $f$ outside the private row are fixed given $W$. Drop the contractive centering projections and use Jensen. Only on coordinates in $I$ change the norm from $p_i$ to $\pi_i$. Every two heat baths with the same spatial wall have density ratios bounded by $e^{C\beta r^3}$ by the number of incident faces. The same bound holds for their mixture $p_i$ against each one. This proves (5), first on bounded functions and then by contraction and truncation at fixed finite size.
+Indeed average $Q_I^\pi f$ over the neighbors given $W$, treating the retained coordinates as dummy arguments. For every subset of coordinates the average of the product of its heat baths equals the corresponding marginal given $W$, by disintegration. This marginal is a product by §3. Expanding the centering factors shows that the averaged function is exactly $Q_I f$. This uses that the parameters of $f$ outside the private row are fixed given $W$. Use Jensen. Only on coordinates in $I$ change the norm from $p_i$ to $\pi_i$. Every two heat baths with the same spatial wall have density ratios bounded by $e^{C\beta r^3}$ by the number of incident faces. The same bound holds for their mixture $p_i$ against each one. This proves (5), first on bounded functions and then by contraction and truncation at fixed finite size.
 
 Insert (5) into (4), using that the indicator is wall measurable. Now (2) applies against $F_I^2$ for each $I$. Since $C\beta r^3$ is absorbed in $c n a$, the result is at most
 $$
@@ -88,6 +88,16 @@ $$
 Combining with (3) proves (1). This differs from the two-ended argument in SE209b. No projection at the second end is charged and no sum over subsets survives.
 
 ## 5. What remains
+
+**Two exterior directions.** For any integer $b\ge0$ let $F$ use links of the closed interval $[0,b]$, and let $Y$ consist of the closed past through $-d$ and the closed future from $b+d$. Under the same hypotheses, with absolute constants enlarged,
+$$
+ \|E[F\mid W,Y]-DF\|_2\le \rho_d\|F\|_2 .                         \tag{6}
+$$
+Condition inside first, reducing $F$ to the function of the walls in $[0,b]$ and its two spatial end rows obtained by averaging the open interior given those data. This is exact for both means after adjoining the end rows, by the conditional Gibbs rule. For $b=0$ there is only one row. At fixed $W$ it suffices to predict from the two remote spatial rows. Again the cell paths are independent.
+
+Use one middle strip on each side of the interval. Declare a cell bad if either strip fails. For a list of bad cells choose a failing side per cell, then at least half the cells use one side. Apply the proof of (2) on that side conditioning through one step beyond the central interval in **both** directions, and absorb the $2^{|I|}$ choices. In the two-copy argument of §3, take all the central blocks together, and both outer blocks together with a common exchange sign. With the same remote pins for both copies their exterior factors are invariant under this exchange. The two strips now form a cycle. The relative correlation is $(p+q)/(1+pq)$ for the two products of hyperbolic tangents, by multiplying the two arc weights proportional to $1+p\sigma\tau$ and $1+q\sigma\tau$ for central and exterior assignments $\sigma,\tau$. Its magnitude is at most $|p|+|q|$, and the reciprocal distance of its magnitude to one is at most $e^{C\beta r^3}$ since the two hyperbolic angles add and each is bounded in modulus by the smallest coupling magnitude on its arc. The same moment bound applies on each strip. Thus (3) holds for the pair of central rows against the pair of exterior rows.
+
+Use (4)–(5) on the two central end rows together, integrating the private variables of just these rows in the heat baths and retaining everything else. Each heat bath uses at most twice the original number of incident faces even for adjacent end rows, and factors by cell. The function's extra wall parameters are fixed given $W$ and its local squared norms use only the central interval extended by one step in each direction. This proves (6) uniformly in $b$. In particular $DF$ is within the stated error of a reading of the enlarged interval alone, since the first mean there depends only on its walls and the two remote boundary rows.
 
 For an arbitrary unit $v=v(X_0)$ and any $d$ as above put $v_d=v(X_d)$. Since $D$ is an orthogonal projection, (1) gives
 $$

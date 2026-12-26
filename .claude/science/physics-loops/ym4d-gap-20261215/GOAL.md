@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [PA197](../../../../research/mass-gap/ym4d-20261215/followup/pairs197.md) bounds the whole upper triangle by a quadratic in a difference of log heats. [MW197](../../../../research/mass-gap/ym4d-20261215/followup/maxwell197.md) shows that the spatial pressure premise alone cannot yield the needed power saving even on the supplied Wilson dynamics. Seek a direct bound on what survives conditioning on the exterior of a physical cell.
+
 26 December 2026 UTC. [Round 197](prior/round197.md) and [CP197](../../../../research/mass-gap/ym4d-20261215/followup/pressure197.md). Under the power-scaling chart estimates, shortening space retains a term $3m\log\beta/(2H)$. The first compact loss is too small for the relative vacuum test at this scaling. Test what the actual conditioned local readings can see, retaining the separate open-band question.
 
 26 December 2026 UTC. [Round 196](../../../../research/mass-gap/ym4d-20261215/followup/sources196.md). Keep the single-copy Wilson agreement test and the clipped resampling dynamics. Permuting positions jointly across the two arms preserves the same-label comparison, but logarithmic replication gives an apparent saving even for massless fields. The cost of recovering one copy must be retained.

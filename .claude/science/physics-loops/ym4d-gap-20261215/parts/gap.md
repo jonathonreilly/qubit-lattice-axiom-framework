@@ -5,6 +5,8 @@ lease_until: 2026-12-26T06:19:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [PA197 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/pairs197.md) gives $P_2\le R^2+2R$ for the entire off-diagonal sum of TS196 (9), with $R=\log(Z_h/Z_H)$ and $h\sim H/8$. [MW197 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/maxwell197.md) and [CP197](../../../../../research/mass-gap/ym4d-20261215/followup/pressure197.md) 3cdb90732b show a massless Wilson family under the chart and transport estimates. Here $\log L\sim(\log\beta)^6$. The count divergence has exponent three despite logarithmic savings. Next test the reading conditional on all exterior links, down to shorter physical circumferences where the pressure criterion fails. The first loss and all positive energy estimates still require a separate interacting calibration.
+
 **26 December 2026 UTC.** [CP197 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/pressure197.md) on SQ160i gives both the spatial dispersion term and the finite time term of TS196 (1). At $\beta=m^3$ and $H/m\sim 2C_*(\log\beta)^6$ the spatial pressure test can pass despite arbitrarily slow compact states. A divergent compact ratio leaves simplicity of any matched local sector undecided. Next quantify the one-copy agreement count on this same Wilson sequence. Keep the actual conditional prefixes and the physical-time order of limits.
 
 **26 December 2026 UTC.** [Round 196, evidence and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources196.md). Even two massless fields acquire a small agreement-count divergence after logarithmically many independent replicas. Recovering the original mean takes a root that loses the power saving. Work on **one** copy of [TS196 (9)](../../../../../research/mass-gap/ym4d-20261215/followup/stack196.md) 751dee4375. Sum the squared conditional means of the pair signs at the common reflection cuts with their actual prefix before bounding individual terms. Seek a subcubic moment on the same calibration as the spatial pressure, relative vacuum and median tests. Keep the clipped generator of FC196 1c4548f346 as a separate attack through the physical number of updates. Nontrivial matching, simplicity and a positive physical edge remain open.
@@ -813,6 +815,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: PA197 given the positive Wilson transfer and TS196 definitions, MW197 given CP197, LS160i, SQ160i and TS196 -> matched-edge, quadratic sum and failure of a power saving at power running.
 
 - argued: CP197 given SQ160i, AX158i and WS158i -> matched-edge, leading spatial pressure difference and failure of the compact first loss test at power running.
 
@@ -1832,6 +1836,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check PA197 posterior normalization and the strict triangle, MW197 unequal-side tilt, Green expansion and order of the lower limits. Neither finite experiment supplies an independent review.
 
 - 26 December 2026 UTC. Independently check CP197 including alias summation, the constant spatial block and the order of the two limits in MV196.
 

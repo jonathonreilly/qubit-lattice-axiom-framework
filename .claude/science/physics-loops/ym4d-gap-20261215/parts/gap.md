@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261226-212c
-lease_until: 2026-12-26T20:16:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261226-213x
+lease_until: 2026-12-26T21:19:00Z
 
 ## State of attack
+
+**26 December 2026 UTC.** [CR213x (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/critic213x.md) at arbitrary stationary padding compares every two-row singular deficit after classical filtering with the actual physical deficit. At fixed cutoff the bounds persist on arbitrarily long ordinary periods, without uniform boundary transport. In a **two-dimensional U(1) control** the infinite-length gradient gap is $o(\beta/m^2)$ while the physical transfer has rapid loss and the pair heat passes. Thus a positive physical edge need not force the uncompressed gradient test. Bound the filter **between** rows at fixed physical separation or control the pair heat on a tuned SU(2) sequence. A simple vacuum and a nonzero total product match on that sequence remain open.
 
 **26 December 2026 UTC.** [ML212c §4, endpoint controls](../../../../../research/mass-gap/ym4d-20261215/followup/martingale212c.md). The harmonic chain realizes the $t^{-1/2}$ pressure factor, while the independent Haar endpoint has no such saving. Do not impose either prefactor on the interacting theory. Prioritize the boundary remainder and absolute lower specified in the [212c handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources212c.md) at 53da38ba7.
 
@@ -959,6 +961,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CR213x given GD119 §3 and HR195 for individual updates -> matched-edge, uniform two-row compression and an invisible U(1) mode.
 
 - argued: ML212c given PR212c transport and HT212c polar bound -> matched-edge, inverse-square stationary error and pressure prefactors at fixed spatial cutoff.
 
@@ -2070,6 +2074,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check CR213x at the joint endpoint Gram, both directions of singular-value comparison, the ordinary time limit and the U(1) holonomy sectors.
 
 - 26 December 2026 UTC. Review the clipped temporal estimate in sources212c and the independent obligations in ML212c, PR212c, TP212c, LK212c, HT212c and AZ212c. Check full mixed-product coverage and distinguish the two orders of time and spatial limits.
 

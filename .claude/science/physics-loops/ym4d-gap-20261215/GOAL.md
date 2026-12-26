@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261226-212c
-lease_until: 2026-12-26T20:16:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261226-213x
+lease_until: 2026-12-26T21:19:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+26 December 2026 UTC. [CR213x](../../../../research/mass-gap/ym4d-20261215/followup/critic213x.md) distinguishes auxiliary slow modes from physically visible ones. Keep the uncompressed gradient lower as a sufficient test only. Attack the response between separated rows, including tiny overlaps and all prior waits. Continue the absolute pair heat of HT212c and the separate product and vacuum tests at the same calibration.
 
 26 December 2026 UTC. [212c, selected results and priorities](../../../../research/mass-gap/ym4d-20261215/followup/sources212c.md). Keep the absolute stationary pair heat of HT212c (1) and the signed finite box of LK212c (1) at one physical tuning. PR212c and TP212c show that the artificial pressure exponent at fixed spatial cutoff already requires the worst stationary gradient lower. ML212c improves the stationary inverse-square error, with a remaining side-dependent boundary cost. Do not trade this for a uniform onset. AZ212c forces the matching test to include products. A single hidden massless frequency defeats the rate, and the full interacting construction and all physical-scale lower bounds remain open.
 

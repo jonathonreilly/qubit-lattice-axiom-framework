@@ -2027,6 +2027,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Requests
 
+- 26 December 2026 UTC. [Wall projection work](gap--wall-projections.md). Test [FA209b (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/faces209b.md) at the shared cube boundary and the two diagonal aliases, and [TR209b](../../../../../research/mass-gap/ym4d-20261215/followup/trees209b.md) at arbitrary prescribed ranges. Attack the scalar remainder at a specified tuning or use a nonlinear observable. Neither the linear face class nor finite-range redraws are guaranteed to detect all slow sectors.
+
 - 26 December 2026 UTC. [Wall projection work](gap--wall-projections.md). Check [AS209b (5)–(19)](../../../../../research/mass-gap/ym4d-20261215/followup/arrays209b.md), including the common frequency matrix, whole-array norm, positive-energy tails and pressure slope. Test the quotient (1) with marks beyond the action at the intended calibration. A window-average exclusion does not decide a named coupling.
 
 - 26 December 2026 UTC. [Wall projection work](gap--wall-projections.md). Check [WD209b (3)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/widths209b.md) with both actual Wilson halves, in particular the distinction between membership failure and auxiliary rejection. In [SD209b (1)](../../../../../research/mass-gap/ym4d-20261215/followup/schedules209b.md) at cd9d051c test whole-column and spatial updates for a fixed deficit. Independent-time updates alone can retain a gapped signal in [DC209b](../../../../../research/mass-gap/ym4d-20261215/followup/decoding209b.md).

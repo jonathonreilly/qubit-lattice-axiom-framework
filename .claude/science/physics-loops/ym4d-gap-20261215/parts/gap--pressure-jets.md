@@ -5,6 +5,8 @@ lease_until: 2026-12-26T14:16:00Z
 
 ## State of attack
 
+26 December 2026 UTC. [Fourth use on one Wilson row](../../../../../research/mass-gap/ym4d-20261215/followup/closing205b.md). The proposed continuation of (13) has an actual strictly negative two-to-four coefficient on a single square. The derivative correction in (7) can contribute, with no universal nonvanishing claim. Retire automatic triangularity at sixteen. Estimate the signed remainder or the interaction between distant readings at the original coupling.
+
 26 December 2026 UTC. [Shared observations and real shifts (1), (8), (14)](../../../../../research/mass-gap/ym4d-20261215/followup/closing205b.md). The actual three-period comparison now covers all selected degrees through ten. A separate upper on physical heat covers fourteen by normalizing the right piece and matching a signed second moment. Field costs grow and the fourth-use square term defeats the same cancellation. Bound the signed sum with sixteenth derivatives on all but fewer than $k$ cuts, or use a comparison entirely at the physical coupling. This removes no need for a massless test or total matching.
 
 26 December 2026 UTC. [Separated returns (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum205b.md) remove the uniform raw second-norm bound for simplicity on the indicated completion. With time and just two spatial axes the power is one. Two measured axes alone admit a static limit in the massless control even on shrinking supports. On the MP112 inputs there is a nonzero vector on the enlarged completion at its own calibration. Seek the same witness at logarithmic running and a uniform physical exponential upper there. No interacting identification yet.

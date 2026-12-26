@@ -90,24 +90,6 @@ def normalized_cubic(correct):
     return total
 
 
-if __name__ == "__main__":
-    # For h=atanh(m), uniform m induces density sech(h)^2/2 and score 2m.
-    for k in range(9):
-        assert sum(a*m**k for m, a in rule()) == F(1-k%2, k+1)
-    v = [sum(F((-1)**j, 2*j+1)*F(factorial(k), factorial(j)*factorial(k-j))
-             for j in range(k+1)) for k in range(4)]
-    expected = {(1, 1): v[1]**2, (2, 2): -F(3, 2)*v[2]**2}
-    actual = two_breaks(True)
-    assert actual == expected, actual
-    assert two_breaks(False) != expected
-    assert two_breaks(True, -1).get((2, 2)) != expected[2, 2]
-    print("Two cuts, shared fields, signed log", actual)
-    assert normalized_cubic(True) == v
-    assert normalized_cubic(False)[3] != v[3]
-    print("Normalized one-cut trace through cubic", v)
-    print("Detected missing score, changed replica weight and missing shift variance.")
-
-
 def projected_two_bits(keep_cross):
     # One piece, two independent outgoing coordinates and nonlinear incoming
     # reading. Test non-coordinate directions of the local tensor identity.
@@ -139,9 +121,44 @@ def projected_two_bits(keep_cross):
     return table, target
 
 
+def fourth_use():
+    # Test the next formal continuation by forcing the third moment of L
+    # to vanish. The fourth shift moment drops out of this matrix entry.
+    result = F(0)
+    for m, weight in rule():
+        raw = {x: (1+m*x)/2 for x in BITS}
+        d = F(4, 3)-m*m
+        third = -sum(prob*((x-2*m)**3-3*d*(x-2*m))
+                     for x, prob in raw.items())
+        for x, prob in raw.items():
+            i2 = (x-m)**2-(1-m*m)
+            a = x-2*m
+            result += weight*prob*i2*(a**4-6*d*a*a+4*third*a)/24
+    return result
+
+
 if __name__ == "__main__":
+    # For h=atanh(m), uniform m induces density sech(h)^2/2 and score 2m.
+    for k in range(9):
+        assert sum(a*m**k for m, a in rule()) == F(1-k%2, k+1)
+    v = [sum(F((-1)**j, 2*j+1)*F(factorial(k), factorial(j)*factorial(k-j))
+             for j in range(k+1)) for k in range(4)]
+    expected = {(1, 1): v[1]**2, (2, 2): -F(3, 2)*v[2]**2}
+    actual = two_breaks(True)
+    assert actual == expected, actual
+    assert two_breaks(False) != expected
+    assert two_breaks(True, -1).get((2, 2)) != expected[2, 2]
+    print("Two cuts, shared fields, signed log", actual)
+    assert normalized_cubic(True) == v
+    assert normalized_cubic(False)[3] != v[3]
+    print("Normalized one-cut trace through cubic", v)
+    print("Detected missing score, changed replica weight and missing shift variance.")
+
     table, target = projected_two_bits(True)
     assert table == target, table
     assert projected_two_bits(False)[0] != target
     print("Projected independent bits with nonlinear incoming list", table)
     print("Detected omission of the mixed score product.")
+
+    assert fourth_use() == -F(8, 315)
+    print("Fourth-use transition from two to four", fourth_use())

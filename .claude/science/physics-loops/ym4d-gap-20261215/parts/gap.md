@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261226-211b
-lease_until: 2026-12-26T19:24:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261226-212c
+lease_until: 2026-12-26T20:16:00Z
 
 ## State of attack
+
+**26 December 2026 UTC.** [AZ212c (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/shell212c.md) gives the power $r-2$ from $r=3,4$ separated axes on AX211b's laws. One spatial square sum on a single orientation also suffices after a buffer if actual atoms vanish. A linear match with a positive edge acquires a second vacuum on adding one product in an ergodic Gaussian control. Pursue nonzero generators **and products** on the same calibration. These tests permit a massless scalar. Keep the absolute transfer heat and full-complement loss separate.
 
 **26 December 2026 UTC.** [211b, results, sources and decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources211b.md). [AP211b (1)](../../../../../research/mass-gap/ym4d-20261215/followup/appell211b.md) controls the full centered Wilson operator at small $\beta$ by the four-cycle covariance operator with volume-independent norm error $O(\beta^5)$. Every excited ratio in the first cycle block is $(\beta/4)^4+O(\beta^5)$ and all subsequent ratios are $O(\beta^5)$. [WG211b](../../../../../research/mass-gap/ym4d-20261215/followup/ward211b.md) at ae20b781a also gives a finite-coupling Hermite improvement, vanishing in relative size on logarithmic running. Do not extrapolate the small-$\beta$ norm estimate. The next test is still physical loss through HC211b (5) and the signed invariant gradient sum of GD119 (7), on a common nontrivial calibration.
 
@@ -943,6 +945,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: AZ212c given AX211b §§1–2 and the stated cone and matching hypotheses -> matched-edge, infrared powers and the single-orientation vacuum test.
 
 - argued: WA208 given PX114i (1) and the stationary cylinder -> grid-loss, arbitrary second tests on the intervening walls and remote exterior, uniform in spatial side for the stated mesh range.
 
@@ -2042,6 +2046,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Rebuild AZ212c (1)–(5), especially Fourier inversion, the atom hypothesis, the Gaussian subsequence and centered product limit, for the vacuum test.
 
 - 26 December 2026 UTC. [211b decision and sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources211b.md). Check AP211b at the uniform tensor derivative remainder, conditional centering, covariance and winding cycles. On the logarithmic tuning seek a bound on the absolute excess of HC211b (5), including directions with tiny overlaps. Alternatively prove a lower of order $\beta/b^2$ for the stationary gradient sums in GD119 (7) at $b=\lceil hm\rceil$. The six separated bounds of AX211b still need nonzero interacting generators and totality. Independent checks remain open.
 

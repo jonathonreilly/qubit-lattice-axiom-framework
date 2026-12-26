@@ -1,0 +1,31 @@
+STOP - 26 December 2026
+
+There is no complete proof here. I stop because I judge that more work of this kind will not get further.
+
+The task was to carry the mass gap from N = 1 super Yang-Mills theory to pure Yang-Mills theory along the road in
+the gluino mass and to prove it, or to show what blocks it. The work is in attack.md. The gap is not carried over.
+The block is named as exactly as I can.
+
+Why I stop
+
+1. What is left is one estimate at couplings of order one: how fast one box number may climb along the road while it is
+   small. It is (DER') for a frozen Higgs field (Theorem D9(c), relative to the published construction of the continuum
+   limit), or (DER'') for a gluino on a coarse lattice (Theorem D9(a)), there together with the start (END''). It is the
+   question (Q3') of section 8.1. Given the start it is equivalent, up to constants, to a small box number on the whole
+   road. So it is a sharp form of what is missing. It is not a reason for the gap.
+2. I know no method that gives such an estimate at couplings of order one in four dimensions. Reflection positivity,
+   positive weights, boundedness and analyticity in each box are not enough: there are counterexamples (Theorems W,
+   W1, W2, W3, Corollary W4). The one reason that I can offer, a sign in the trace anomaly, is a guess. This pass
+   showed that it fails next to first-order transitions (by an argument and in a simulation) and does not cover the last
+   part of the Higgs road.
+3. The start of the gluino road is itself an unproved gap, of a theory with a light gluino. Xu's paper does not prove a
+   gap in the form that is needed (section 1 of attack.md).
+4. What can be done without a new idea (writing out the step (TW), simulations in larger boxes, reading the proof of
+   Theorem Q3 once more) does not touch the open estimate.
+
+What would change this: an inequality for the change of the lightest mass along the road that does not start from a gap;
+or a proof of a gap with a light gluino, uniform in the cutoff.
+
+Review: the last round (two fresh referees, 26 December) found no failing step in a theorem, and about fifteen sentences
+that were wrong or too strong. They are repaired. The repaired form (the window in K4 and D9 and the text after D9) has
+had no fresh reader. No human expert has read the file.

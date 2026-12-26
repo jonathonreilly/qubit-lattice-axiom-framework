@@ -5,6 +5,8 @@ lease_until: 2026-12-26T15:43:31Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [CY204 (1)–(6) and §6](../../../../../research/mass-gap/ym4d-20261215/followup/cyclic204.md) uses the doubled log to cancel the second winding, including when every selected degree is eight. It extends through ten with one more score. Seek an upper on the signed sum with twelfth remainders on all but fewer than $\lceil A n\log^3(2\beta)/\beta^2\rceil$ cuts. Keep the corrections to the invariant column at twelve. There is no such upper yet.
+
 **26 December 2026 UTC.** [DP204 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/pins204.md) gives strict log convexity with an extensive loss at every terminal gauge orbit, with no restriction on the longer length. Its time dependence is too weak for the gap. The main estimate and two remaining signed terms are [round 204 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/sources204.md) at a22c9dbfb.
 
 **26 December 2026 UTC.** [Round 204 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/sources204.md) uses separate endpoint covariances at each length and a stronger field scale to reduce the number of required cuts to $\lceil A n\log^3(2\beta)/\beta^2\rceil$. Bound both remaining terms of (1) together. Section 3 gives an adverse test of keeping just one. The retained Wilson heat, nontrivial total continuum construction, full vacuum simplicity and positive physical edge remain open.
@@ -907,6 +909,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CY204 given IE204 and Round204 (3) -> subcubic-heat, exponential bound on the decorated tail of the doubled pressure through degree ten, without anchors.
 
 - argued: DP204 given FC204 -> subcubic-heat, a lower at each fixed terminal row.
 
@@ -1996,6 +2000,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check DP204 at 06ce0f75d. Check the constant and mean-zero spaces, the shared fields on two windings, the derivative of a centered third moment and the mixed four-six coefficient of CY204.
 
 - 26 December 2026 UTC. Check the separate endpoint rotations and singular orbit comparison in DP204. Check the tail in round 204 at a22c9dbfb for subcubic-heat.
 

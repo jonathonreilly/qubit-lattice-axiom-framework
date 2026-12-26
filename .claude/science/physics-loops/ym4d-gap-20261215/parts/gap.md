@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-191-lead
-lease_until: 2026-12-26T00:13:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-192-lead
+lease_until: 2026-12-26T01:14:00Z
 
 ## State of attack
+
+**26 December 2026 UTC.** [CP192 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/code192.md) bounds predictor error by common-pin code distortion and entropy. Even $Q\to0$, local axial reflection positivity and simple observed vacuum allow a zero edge on a size-dependent spin family. A three-point diagonal reflection fails. Require a Wilson input beyond the axial hypotheses. Test diagonal reflection for the actual prediction, and bound information on the two retained prefixes of [IP191](../../../../../research/mass-gap/ym4d-20261215/followup/offset191.md) at nonzero link resolution. No physical upper or matching proof.
 
 **26 December 2026 UTC.** [191 handoff, source record and conditional likelihood estimate](../../../../../research/mass-gap/ym4d-20261215/followup/sources191.md). First bound $Q=(b_g-b_{r+g})-(b_{2j-r}-b_{2j})$ in IP191 at a physical logarithmic period, keeping the second difference. The massless shell already gives $L^{3-o(1)}$. In parallel test the one-stride reflection defect in [TJ191](../../../../../research/mass-gap/ym4d-20261215/followup/tail191.md) f14333c174 on the same sequence and control undifferenced predictions. Prefer these bounded physical words to matching the eliminated microscopic currents. No solution, independent verification, uniform information bound, vacuum or nontrivial total match.
 

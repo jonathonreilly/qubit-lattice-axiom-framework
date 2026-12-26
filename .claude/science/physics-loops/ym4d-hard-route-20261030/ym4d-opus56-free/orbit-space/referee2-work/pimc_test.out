@@ -1,0 +1,3 @@
+D=2 eps=0.20 T=1.0*L, 10 s per point; Q=<M^2>^2/<M^4> (1/3 disordered, 1 ordered); L^D T <M^2> = susceptibility
+ j=0.000  L=4: Q=0.3373/0.3418 chi=0.433/0.439 <phi^2>=0.3239 (n=52544)
+ j=0.300  L=4: Q=0.3450/0.3408 chi=0.850/0.851 <phi^2>=0.3286 (n=49612)

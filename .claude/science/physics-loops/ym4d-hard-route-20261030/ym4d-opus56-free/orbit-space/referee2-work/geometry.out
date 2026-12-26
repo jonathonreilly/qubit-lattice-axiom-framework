@@ -1,0 +1,11 @@
+one plaquette per block      D=3 b=2 M=4: links disjoint True, sites disjoint True; neighbours of one p_x: 12; left out 704 of 1536 = 0.4583 per-block 11.00; 13/(3b^3) = 0.5417, 26/b^3 = 3.2500; slices (c mod b) with links of p_x: [[0], [0], []]
+one plaquette per block      D=3 b=3 M=4: links disjoint True, sites disjoint True; neighbours of one p_x: 12; left out 832 of 5184 = 0.1605 per-block 13.00; 13/(3b^3) = 0.1605, 26/b^3 = 0.9630; slices (c mod b) with links of p_x: [[0], [0], []]
+one plaquette per block      D=3 b=4 M=3: links disjoint True, sites disjoint True; neighbours of one p_x: 12; left out 351 of 5184 = 0.0677 per-block 13.00; 13/(3b^3) = 0.0677, 26/b^3 = 0.4062; slices (c mod b) with links of p_x: [[0], [0], []]
+one plaquette per block      D=3 b=5 M=2: links disjoint True, sites disjoint True; neighbours of one p_x: 12; left out 104 of 3000 = 0.0347 per-block 13.00; 13/(3b^3) = 0.0347, 26/b^3 = 0.2080; slices (c mod b) with links of p_x: [[0], [0], []]
+Remark 8.1 (six per block)   D=3 b=4 M=2: links disjoint True, sites disjoint True; neighbours of one p_x: 12; left out 528 of 1536 = 0.3438 per-block 66.00; 13/(3b^3) = 0.0677, 26/b^3 = 0.4062; slices (c mod b) with links of p_x: [[1], [1], [1]]
+Remark 8.1 (six per block)   D=3 b=5 M=2: links disjoint True, sites disjoint True; neighbours of one p_x: 12; left out 624 of 3000 = 0.2080 per-block 78.00; 13/(3b^3) = 0.0347, 26/b^3 = 0.2080; slices (c mod b) with links of p_x: [[1], [1], [1]]
+Remark 8.1 (six per block)   D=3 b=6 M=2: links disjoint True, sites disjoint True; neighbours of one p_x: 12; left out 624 of 5184 = 0.1204 per-block 78.00; 13/(3b^3) = 0.0201, 26/b^3 = 0.1204; slices (c mod b) with links of p_x: [[1], [1], [1]]
+one plaquette per block      D=2 b=2 M=4: links disjoint True, sites disjoint True; neighbours of one p_x: 4; left out 48 of 64 = 0.7500 per-block 3.00; 13/(3b^3) = 0.5417, 26/b^3 = 3.2500; slices (c mod b) with links of p_x: [[0], [0]]
+one plaquette per block      D=2 b=3 M=4: links disjoint True, sites disjoint True; neighbours of one p_x: 4; left out 80 of 144 = 0.5556 per-block 5.00; 13/(3b^3) = 0.1605, 26/b^3 = 0.9630; slices (c mod b) with links of p_x: [[0], [0]]
+(d): violations of  min(good slices on the two ways) >= R(1-1/b)-1 : 0
+Remark 8.1 b=4 M=4: V_j invariant under all 48 rotations/reflections about a cube centre: True

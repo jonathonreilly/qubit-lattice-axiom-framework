@@ -1,0 +1,10 @@
+W_J, J=0.7: finite differences 0.042402, formula of the text 0.042402
+W_J, J=2.0: finite differences -0.130244, formula of the text -0.130244
+v''' = 2u(3+u^2)/(1-u^2)^3 >= 0 on [0,1): max relative deviation from finite differences 1.1e-05
+classical ferromagnet, D=3, semicircle law: Q = <M^2>^2/<M^4>, chi = L^3 <M^2>
+  J=0.70 L=4 Q=0.4386/0.4386 chi=2.96  L=8 Q=0.3581/0.3507 chi=3.67  L=12 Q=0.3356/0.3453 chi=3.71
+  J=0.76 L=4 Q=0.5536/0.5500 chi=5.54  L=8 Q=0.4632/0.4706 chi=13.47  L=12 Q=0.4037/0.3901 chi=16.84
+  J=0.80 L=4 Q=0.6751/0.6786 chi=8.84  L=8 Q=0.7988/0.7995 chi=51.69  L=12 Q=0.9088/0.9139 chi=169.46
+  J=0.84 L=4 Q=0.7990/0.7984 chi=12.86  L=8 Q=0.9587/0.9594 chi=100.95  L=12 Q=0.9877/0.9875 chi=340.69
+  J=0.90 L=4 Q=0.9177/0.9167 chi=18.89  L=8 Q=0.9878/0.9885 chi=149.85  L=12 Q=0.9966/0.9966 chi=506.68
+  J=1.01 L=4 Q=0.9736/0.9735 chi=26.22  L=8 Q=0.9966/0.9968 chi=210.19  L=12 Q=0.9989/0.9990 chi=703.62

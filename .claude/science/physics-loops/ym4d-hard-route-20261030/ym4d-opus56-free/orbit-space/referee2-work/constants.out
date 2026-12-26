@@ -1,0 +1,26 @@
+matrix elements <n|phi|1>: quadrature, closed formula -8n/(pi (n^2-1)^2) for even n
+  n=2  -0.565884242105  -0.565884242105
+  n=3  0.000000000000  0.000000000000
+  n=4  -0.045270739368  -0.045270739368
+  n=5  0.000000000000  0.000000000000
+  n=6  -0.012472550642  -0.012472550642
+  n=7  -0.000000000000  0.000000000000
+chi(0)*s: quadrature 0.42753296, closed form 0.42753297 (text 0.42753)
+1/(2 chi0) = 1.169500 (text 1.169)   /3 = 0.389833 (text 0.389)
+<phi^2> at j=0: quadrature 0.32246703, pi^2/12-1/2 = 0.32246703, twice = 0.64493407 (text 0.6449)
+D=2: I_D = 0.642882  upper bound kappa_D <= 0.993752 (with 2<phi^2>: 0.993647)  lower bound 0.584500   lower<upper: True
+D=3: I_D = 0.455344  upper bound kappa_D <= 0.498534 (with 2<phi^2>: 0.498481)  lower bound 0.389667   lower<upper: True
+D=4: I_D = 0.378283  upper bound kappa_D <= 0.344072 (with 2<phi^2>: 0.344035)  lower bound 0.292250   lower<upper: True
+D=5: I_D = 0.332104  upper bound kappa_D <= 0.265194 (with 2<phi^2>: 0.265166)  lower bound 0.233800   lower<upper: True
+G(0) for D=3: 0.252731, 4 G(0) = 1.010924 (text 1.02), 2/3 = 0.666667 (text 0.66)
+E u^2 at J=0 (semicircle law): 0.25000000
+  Riemann sum D=2 M=32: 0.623485
+  Riemann sum D=2 M=128: 0.638033
+  Riemann sum D=2 M=512: 0.641670
+  Riemann sum D=3 M=16: 0.453583
+  Riemann sum D=3 M=32: 0.454903
+  Riemann sum D=3 M=64: 0.455234
+64 log 16 = 177.4457 (text: 178 > 64 log 16)
+C_0 = 3 pi^2/11 = 2.691710
+guide: two-level truncation, D=2: kappa ~ 0.7693
+guide: two-level truncation, D=3: kappa ~ 0.4541

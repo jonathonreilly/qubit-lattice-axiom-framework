@@ -1,0 +1,20 @@
+STOP - field-2652, second pass, 2026-12-26 (Claude Opus 5.6)
+
+Why I stop
+The brief asks to prove that the geometry of the orbit space forces the gap, or to show precisely why it cannot do so alone. The second alternative is now proved in the lattice Hamiltonian framework
+(attack.md, section 7, Theorem 8) and has survived one fresh referee. The mass gap of Yang-Mills theory is NOT proved and not refuted. More work on the geometry cannot change that: any further step
+needs information on the potential, which is a different task (one cold box at a fixed physical length, drafts/one-coupling.md, Corollary 7.7).
+
+What is proved
+- Theorem 8: on the same SU(2) orbit space, with the same metric and electric term, a local bounded gauge-invariant potential (coupling 0.39 to 0.50 times g0^2 for three space dimensions) gives an
+  infinite-volume lattice theory with one vacuum, linear confinement and no gap, at every g0 and every cutoff, for D >= 2.
+- Theorems 1, 2, 2T, 3, 4 (first pass, refereed then): for the true magnetic energy the vacuum cancels the curvature term along every light state; no fixed margin and no pointwise bound can hold.
+
+What it rests on, and what the review did not cover
+- Theorem 8 cites the inequalities of Griffiths-Ginibre, Ellis-Monroe-Newman (GHS), FKG and the infrared bound of Froehlich-Simon-Spencer. The referee and I read the hypotheses of the GHS class and of the
+  infrared bound in secondary sources, not in the original papers.
+- Corollary 2T' holds only relative to Theorems 5 and 7 of drafts/one-coupling.md, which the referee took as given.
+- The repairs made after the review (T -> infinity in step 1, the fraction 26/b^3 in Remark 8.1, the constant 3s/16, wording) were checked by me only.
+- No single twin is shown to have all listed properties at once: the twins that keep the Kogut-Susskind potential on most plaquettes or near the flat fields (parts e, f) are statements about tori only.
+
+Worth checking first by the next reader: attack.md, section 7, steps 1, 4 and 5; or, as a shorter independent example without path measures, Remark 8.2.

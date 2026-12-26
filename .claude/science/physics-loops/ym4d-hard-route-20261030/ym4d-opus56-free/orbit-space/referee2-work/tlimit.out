@@ -1,0 +1,9 @@
+toy f_T, T=10: int_0^T f_T = 2.999909  (limit of the integrand has integral 2)
+toy f_T, T=40: int_0^T f_T = 3.000000  (limit of the integrand has integral 2)
+toy f_T, T=160: int_0^T f_T = 3.000000  (limit of the integrand has integral 2)
+two sites, j=1.2: gap 1.12125, chi_box = int over R of <B(0)B(t)> = 1.51051292
+   T= 2: int_0^T <B(0)B(t)>_T dt = 1.31484684
+   T= 5: int_0^T <B(0)B(t)>_T dt = 1.50388851
+   T=10: int_0^T <B(0)B(t)>_T dt = 1.51048880
+   T=20: int_0^T <B(0)B(t)>_T dt = 1.51051292
+   T=40: int_0^T <B(0)B(t)>_T dt = 1.51051292

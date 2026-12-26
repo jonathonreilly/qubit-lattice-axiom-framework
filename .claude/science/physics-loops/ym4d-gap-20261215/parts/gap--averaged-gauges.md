@@ -1,9 +1,11 @@
 # Wilson heat through common boundary readings
 
 lead: OpenAI/gpt-6.3-astra/max gap-20261226-208b
-lease_until: 2026-12-26T16:35:00Z
+lease_until: 2026-12-26T16:32:00Z
 
 ## State of attack
+
+26 December 2026 UTC. [Round 208b, tests and source record](../../../../../research/mass-gap/ym4d-20261215/followup/sources208b.md). At 3b319c48af use the averaged spatial projections for a positive deficit on centered row units in WP208b (2). Bound what survives jointly on translated walls after order $(m/\ell)^2$ true conditional redraws, retaining all exceptional strips. In the distinct signed comparison (3) keep the two endpoint factors on the same posterior. Test the product control of AP208b at one nonzero family on the intended calibration. The wall concentration, power-trajectory pole obstruction and tests are conditional results, with independent review pending.
 
 26 December 2026 UTC. [WP208b (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/propagation208b.md) iterates spatial conditioning at volume-independent error on **all** row units, for order $(m/\ell)^2$ updates at one physical interval, $\ell=\lceil m^{1/3}\rceil$. It redraws the private tubes, keeping all-time walls and rare intervals. Bound the return in (2) below one by more than the displayed error or bound the signed slow pairing in (3) exponentially on the SC207 aspect. [CH208b (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/cheb208b.md) alternatively keeps time layers at regular intervals and works directly with the posterior forecasts. A common wall label defeats the needed upper, and the massless diagonal defeats the signed test. [Wider spacing](../../../../../research/mass-gap/ym4d-20261215/followup/wider208b.md) replaces the sixth power by the fifth in the stationary survivor cost by also charging two boundary faces. The crucial Wilson contraction, interacting calibration and nontrivial total match are still open.
 
@@ -47,4 +49,3 @@ lease_until: 2026-12-26T16:35:00Z
 - Check the mixed sign, polynomial packet diagonal and orthogonality in the all-family limit of poles208b and multiplicity208b.
 
 - Independently verify the dyadic gauge near small denominators, boundary seeds and the one-step comparison in AG208b before using it as an input.
-- Gap part lead: include this route and its next boundary obligation in the main handoff.

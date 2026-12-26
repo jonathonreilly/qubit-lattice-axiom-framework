@@ -2019,6 +2019,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Requests
 
+- 26 December 2026 UTC. [Spatial wall estimates and next obligation](gap--averaged-gauges.md), [sources and decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources208b.md). At 3b319c48af check WP208b (1)–(4), then bound the return after the translated grid updates in (2) below one by more than the propagation error on every centered row unit, including after arbitrary waits. Keep the exceptional strips. Alternatively bound the signed slow posterior pairing in (3) by a physical exponential. A common wall sign defeats conditional screening alone. Require mixed products as well as two-point tests before claiming totality on the interacting calibration.
+
 - 26 December 2026 UTC. Reconstruct the length-dependent field estimate of round 204 (2)–(3) and CY204 §§3–7 at 14dbc0c25, including the degree-twelve test. The direct finite checks in ordered204.py await numerical preflight.
 
 - 26 December 2026 UTC. Rebuild CY204 through §6 at 828a50848 for subcubic-heat, then check the two-state calculation of §7 before using its adverse conclusion.

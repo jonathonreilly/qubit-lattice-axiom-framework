@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [CR203 (1)–(5)](../../../../research/mass-gap/ym4d-20261215/followup/critic203.md) sends overlapping one-sided tests to every phase admitted by FR62. Test the curvature across the common endpoints too. A positive transfer can hide a crossover if windows only touch.
+
 26 December 2026 UTC. [PH203 (1)–(4)](../../../../research/mass-gap/ym4d-20261215/followup/paths203.md) controls arbitrary bounded readings of disjoint paths on a common thermal circle. Do not use unrenormalized long strands alone to match a nonconstant field. Test shared networks and the one-sided heat itself.
 
 26 December 2026 UTC. [Round 202](../../../../research/mass-gap/ym4d-20261215/followup/sources202.md) permits testing the signed pressure with angular moments away from the two singularities. First bound those moments and the remaining charges, or the one-sided heat at fixed mesh. Compare a repeated bounded column on the same phase sequence.

@@ -2027,6 +2027,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Requests
 
+- 26 December 2026 UTC. [Wall projection work](gap--wall-projections.md). Check [AS209b (5)–(19)](../../../../../research/mass-gap/ym4d-20261215/followup/arrays209b.md), including the common frequency matrix, whole-array norm, positive-energy tails and pressure slope. Test the quotient (1) with marks beyond the action at the intended calibration. A window-average exclusion does not decide a named coupling.
+
 - 26 December 2026 UTC. [Wall projection work](gap--wall-projections.md). Check [WD209b (3)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/widths209b.md) with both actual Wilson halves, in particular the distinction between membership failure and auxiliary rejection. In [SD209b (1)](../../../../../research/mass-gap/ym4d-20261215/followup/schedules209b.md) at cd9d051c test whole-column and spatial updates for a fixed deficit. Independent-time updates alone can retain a gapped signal in [DC209b](../../../../../research/mass-gap/ym4d-20261215/followup/decoding209b.md).
 
 - 26 December 2026 UTC. [Wall projection work](gap--wall-projections.md). Check [SD209b (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/schedules209b.md) from SE209b at b46eac5f. Sum the signed second differences from infinite time with both endpoints. Seek a positive deficit on every centered unit for some prescribed updates of total cost at most a fixed multiple of the squared physical step count. No additive error or exceptional observations are required.

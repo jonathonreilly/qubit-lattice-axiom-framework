@@ -5,6 +5,8 @@ lease_until: 2026-12-26T00:13:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [TJ191 (2)](../../../../../research/mass-gap/ym4d-20261215/followup/tail191.md) gives a single displaced replica test for the positive-energy part of [IP191](../../../../../research/mass-gap/ym4d-20261215/followup/offset191.md) c18f1e2b7d on the very same circles. Prove the joint signed reflection defect tends to zero at one fixed physical stride, with the interior radius sent to infinity last. To include zero, control the raw averages in (3) as well or test undifferenced predictions. Marginal reflection alone fails. No uniform interior estimate or physical rate yet.
+
 **26 December 2026 UTC.** [IP191 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/offset191.md) replaces matched currents with bounded physical words directly. One interior prediction row and two offset reflection rows cost $Q=I(X_r;X_{r+g}\mid X_0)\le H_a$ at $r=\lfloor j/4\rfloor$, $g=\lfloor j/2\rfloor$. Test $Q\le L^{\delta+o(1)}$, $\delta<3$, and qualitative exterior prediction on the same circles. The massless shell fails even this smaller information test. Fixed coupling needs no prediction premise for the open positive band on ET54. The continuum uniformity, actual information upper, nontrivial total match and vacuum remain open.
 
 **26 December 2026 UTC, source correction.** Both rendered thresholds for the tile split in Hexagon 2612.05597v1, pp. 13–14, are $A n^4 \log(\beta)/2$. The statement of a difference in [LS191 §2](../../../../../research/mass-gap/ym4d-20261215/followup/scores191.md) at 9f8cea16ab was mistaken. The local proof uses its own tile comparison. No Wilson bound changes. Seek separated signals on growing physical supports.

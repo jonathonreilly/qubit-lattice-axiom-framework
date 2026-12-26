@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [214 outcomes and primary readings](../../../../research/mass-gap/ym4d-20261215/followup/sources214.md). Attack the signed standard block of RC214 at HA214 width or the independently mixed sparse walls of SW214. SH214 and FR214 rule out complete row disclosure and small-list contraction in their respective regimes. Test the scalar return shape and all separated products on that calibration before total identification.
+
 26 December 2026 UTC. [PL214](../../../../research/mass-gap/ym4d-20261215/followup/lists214.md) removes a selection penalty in the relative physical loss via a fourth-root width of independent lists. Look for a conditional contraction on the selected internal label histories. Reverse if any uniform upper relies on a cost paid once per full spatial row or also admits a hidden soft factor. Keep the ordinary heat and product vacuum tests in parallel.
 
 26 December 2026 UTC. [213x decisions](../../../../research/mass-gap/ym4d-20261215/followup/sources213x.md). Positive phase weights now control the redraw comparison for arbitrary fixed diffusive budgets and remove heat overhead. Stop optimizing the grid alone. Test the absolute positive iteration on the true Wilson cylinder alongside invariant pair heat. Require a nonzero signal on the same physical calibration, then simultaneous matching and a vacuum test at every product length. The U(1) gradient control and the cycle obstruction show why stronger auxiliary gaps or a fixed packet family can mislead.

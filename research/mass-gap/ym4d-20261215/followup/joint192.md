@@ -1,0 +1,47 @@
+# JM192. Two different smearing depths on the same line
+
+26 December 2026 UTC. Working follow-up to [AH192 §4](staples192.md). Consider its same isolated closed path at two depths $0\le k_1<k_2=K$, taking the same smearing history up to the earlier depth. In addition to the assumptions of AH192 §1 or §5 require **each staple coefficient bounded below** by a fixed $\gamma>0$. In particular arbitrary projections or zero additional rounds disguised as identity steps do not qualify. Use its separated blocks and terminal collars with $b=8(K+1)+1$. At the longitudinal step from level $L-1$ to $L$ select in each collar just two raw parallel links, offset from the center line by $k_1,k_2$ sites along one positive transverse axis. Condition on **all** raw links other than these pairs, a record $Y$. Denote by $W_1,W_2$ the two final holonomies. Then on the same [RC55 §3](rare55.md) input,
+$$
+ E\,\|\mathcal L((W_1,W_2)\mid Y)-dg_1\,dg_2\|_{\rm TV}
+                         \le \exp(-m^{1-o(1)}) .                      \tag{1}
+$$
+In particular their relative holonomy has the same bound from independent Haar. This addresses two different depths without treating a common Haar factor as two samples.
+
+## 1. A triangular derivative
+
+Given $Y$, the pairs are independent conditional blocks, including all plaquettes shared by the two links within each pair. Changing one pair affects a single segment of $O(K+1)$ consecutive output links at each depth. Use both segments in the same traversal order. In the two ordered products only the segment matrices $P_1,P_2$ from this collar depend on this pair. Call an input good when the internal collar faces satisfy $\beta\sum h_p\le M b^D$, for fixed sufficiently large $M$ and smearing dimension $D$.
+
+On a good input all the intermediate links needed for the two outputs are uniformly near one in a common gauge. For the general weights use the AH192 §3 tree bound $C b\sqrt{M b^D/\beta}$ followed by its $C_0^K$ growth, which tends to zero for $K=o(\log\beta)$. For §5 weights choose one spine with squared discrepancies at most $C b^2\sum h_p$ by averaging, and apply that section's logarithm estimate with **no seam rotation**. In either case the gauge is held fixed while taking derivatives. Its endpoint factors are isometries.
+
+A longitudinal input at transverse coordinate $k$ away from the center can influence the line after $k$ rounds only through $k$ successive parallel staples moving inward by one. Indeed in one reverse step from a longitudinal link at transverse coordinate $t$ the only longitudinal or transverse input whose **minimum endpoint coordinate** is $t+1$ is the parallel opposite link of the positive staple in that axis. All others have minimum coordinate at most $t$. Starting with the output and iterating also shows the asserted uniqueness, since the minimum coordinate can increase at most one on every reverse step from any link. The longitudinal index cannot change on this chain. Thus the $k$-offset input affects exactly one line link at its first possible depth and no earlier output. At zero offset and depth zero the dependence is direct. Work in the unwrapped collar, with all relevant stencils inside it.
+
+For a single such step the derivative is multiplication by unit matrices, times a weight at least $\gamma$, followed by projection onto the normalized sum's tangent space divided by the norm of the unnormalized average. The norm is at most one and the incoming staple and output are uniformly close to one. The projection between those tangent spaces has least singular value at least $1/2$. Thus each diagonal block of the derivative of $(P_1,P_2)$ with respect to the pair has least singular value at least $(\gamma/2)^K$. The upper right block vanishes. All remaining first and second derivatives have norm $\le e^{C(K+1)}$ on a pair neighborhood of radius $e^{-C'(K+1)}$ by the local product and normalization rules. Indeed input errors grow at most by a fixed factor per round while sums have norm above $1/2$, and second derivatives obey $B_{j+1}\le C B_j+C A_j^2$ with $A_j$ the first derivative bound. The final segment length gives only polynomial factors. By triangular inversion the inverse differential at the input has norm at most $e^{C(K+1)}$ as well.
+
+## 2. A small random step on the product group
+
+Let $n=K+1$ and $\rho=\beta^{-1}e^{-C_1 n}$, $C_1$ sufficiently large. For a conditional pair law $\mu$ independently right multiply each input by normalized Haar on its geodesic $\rho$-ball at identity, a symmetric kernel $Q$. The log density changes by at most $C\beta\rho$ by bounded plaquette incidence. Hence $\mu\ge c(1_{\rm good}\mu)Q$ by reversibility of the proposal with respect to Haar. In this split the input before the small random step is good.
+
+At each good input the pushforward of $Q$ by $(P_1,P_2)$ dominates $e^{-C_3 n}$ times a product of normalized Haar balls of radius $h=\rho e^{-C_2 n}$ about the output, taking $C_2$ sufficiently large and then $C_3$ sufficiently large depending on $C_2$. Indeed in translated normal coordinates the map has derivative $A$ and the preceding bounds ensure $\|A^{-1}(Df-A)\|\le1/2$ on the Euclidean $\rho$-ball. For a target of norm $\le\rho/(4\|A^{-1}\|)$ the map $x\mapsto x+A^{-1}(y-f(x))$ is a contraction of the closed ball into itself, with $f(0)=0$. The Jacobian is at most $e^{C n}$ and Haar chart factors are bounded above and below, giving the asserted mass by the six-dimensional volume ratio. Use a smaller product ball inside the covered ball.
+
+Conditional on the split choices, the centers and all failed output samples, these independent ball factors can be moved past all other matrices by conjugation invariance. A normalized SU(2) ball of small radius $h$ has every nontrivial Fourier operator of norm $\le1-c h^2$. In dimension $d\ge2$ the normalized character at angle $t$ is $\sin(dt)/(d\sin t)$. For $dt\le1$ averaging cosines of the weights $d-1,d-3,\ldots,1-d$ loses at least $c d^2t^2$, with positive average. For $dt>1$, $\sup_{x\ge1}|\sin x|/x<1$ and $t/\sin t\to1$. The outer half of the ball radius has fixed positive mass. The product group has the same bound by tensoring irreducibles. This is the normalized SU(2) harmonic convention of [UT188i §1](uniform188i.md) and [PF106 §1](period106.md). Thus after $s\ge1$ successes the distance to Haar is at most $C h^{-3}(1-c h^2)^{s-1}$ by Plancherel, since the first density has second norm at most $C h^{-3}$. Enlarging $C$, this upper holds also at zero successes.
+
+Write $q_i$ for the conditional probability of a good input in collar $i$. Success probabilities are at least $e^{-C n}q_i$. As in AH192 §4 the chance $\sum q_i<r/2$ is at most $3e^{-c r b^D}$ by RC55 on the disjoint collars. Otherwise averaging the preceding bound gives $C h^{-3}\exp(-c h^2 r e^{-C n})$. Since $K+\log\beta=o(\log m)$ and $r=m^{1-o(1)}$, this proves (1). Two equal depths would instead give identical outputs. The shared-factor control of AH192 therefore remains essential. [Finite checks](joint192.py) compare tangent maps at depths one and three, repeat equal depths to destroy rank and compare angular quadrature with the character integral. They use lattice operations in [the AH192 runner](staples192.py). No independent verification. Nested smearing at physical width, full matching, vacuum and gap are open.
+
+## 3. Read all depths at once
+
+In fact (1) holds for the joint law at **all** depths $0,1,\ldots,K$ against product Haar, conditioning on the complement of the $n=K+1$ corresponding offsets in every collar. The hypotheses on weights and geometry are unchanged. Here are the dimension costs.
+
+The output differential in one collar is block lower triangular. Each diagonal inverse and each off-diagonal block costs at most $e^{C n}$ by §1. Forward substitution bounds the full inverse by $e^{C n^2}$, since each step multiplies the previous maximum plus the input norm by at most $(n+1)e^{C n}$. The first two direct derivative bounds remain $e^{C n}$ by bounded local incidence and summing over at most $n$ outputs. Take
+$$
+ \rho=\beta^{-1}e^{-C_1 n^2},\qquad h=\rho e^{-C_2 n^2}.
+$$
+The conditional density changes in log by at most $C n\beta\rho$ even on faces touching adjacent selected links. For the inverse argument a product of output $h$-balls fits inside the Euclidean covered ball since its radius is at most $\sqrt n h$. The input product contains the Euclidean $\rho$-ball. The Jacobian upper in $3n$ dimensions is at most $e^{C n^2}$, and normal chart density ratios cost at most $C^n$. The product volume ratio is at least $(c h/\rho)^{3n}$, so the successful submeasure costs at most $e^{C_3 n^3}$ in reciprocal mass, before the factor $q_i$.
+
+The nontrivial Fourier norm bound still costs $1-c h^2$, since at least one factor is nontrivial. The first density costs at most $(C h^{-3/2})^n$ in second norm. Hence the expected total variation is at most
+$$
+   3e^{-c r b^D}+(C h^{-3/2})^n\exp(-c h^2 r e^{-C_3 n^3})
+                    \le\exp(-m^{1-o(1)}).
+$$
+Indeed $n^3+n\log\beta=o(\log m)$ in both regimes. Thus even an arbitrary bounded, jointly centered decoder of this whole list has vanishing separated return, centering in product Haar. No independent product assumption about the original conditional links is made within a collar. The statement does not include holonomies of all intermediate partial paths or all transverse translates of the loop.
+
+[All-depth diagnostic](joint192add.py) tests the complete four-depth differential and removes the outer offset.

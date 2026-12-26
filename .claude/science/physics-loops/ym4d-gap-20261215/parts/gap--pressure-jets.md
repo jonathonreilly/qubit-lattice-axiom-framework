@@ -5,6 +5,8 @@ lease_until: 2026-12-26T15:16:00Z
 
 ## State of attack
 
+26 December 2026 UTC. [Point scale, tensor tests and decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources206b.md). The first failed dyadic comparison or a cap selects a nonzero point match on the stated inputs. It does not fix the intended scale or a gap. The separate power control defeats the full heat test with volume first as well as the different chart-based diagonal test. At a more precisely fixed logarithmic calibration prove LP206b (6) by controlling the relative entropy of a single proposed short row together with its long cap costs. Bound the half-to-unit return ratio and subsequent dyadics there, and prove totality. Retire sign-blind estimates allowing the grouped stages of FG206b.
+
 26 December 2026 UTC. [GP206b (2)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/point206b.md) and [FG206b (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/finite206b.md) show that the negative contribution from grouped signs can be extensive even with a fixed finite alphabet at each cutoff. For every logarithmic trajectory there is a bounded group size defeating a uniform physical exponential for absolute log changes per volume on this schedule. Retain cancellation or use LP206b (6). This does not rule out a chosen individual-link order or give a lower on signed heat.
 
 26 December 2026 UTC. [AS206b (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/abs206b.md) rules out a uniform physical exponential for the absolute value of an actual parent-averaged sign increment when $\liminf\beta/\log m>13/12$ and the wall precision exponent is sufficiently large. It is negative and one site alone does not give a density obstruction. Test joint star readings and their compensating positive terms. Keep the one-row test LP206b (6) distinct.
@@ -58,4 +60,5 @@ lease_until: 2026-12-26T15:16:00Z
 
 ## Requests
 
+- gap: test LP206b (6) and the point test (2) on the same calibrated phases. Seek independent review of the repeated finite cells in FG206b and the point-source filtering in matching206b.
 - gap: carry RJ204b (6) into the comparison with the retained HT203 scalar. Seek a signed bound on the high exterior orders or an estimate of the physical heat without continuation. No interacting upper, nontrivial matched construction or gap has been established.

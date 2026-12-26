@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-202-lead
-lease_until: 2026-12-26T11:16:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-203-lead
+lease_until: 2026-12-26T12:19:00Z
 
 ## State of attack
+
+**26 December 2026 UTC.** [PH203 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/paths203.md) removes the derivative restriction in GC202 for every bounded invariant function of fewer than order $\log m/\log\log m$ disjoint paths, with no length or angular resolution restriction at logarithmic running. Conditional Haar replacement defeats even polynomially many unrenormalized disjoint macroscopic paths for nontrivial matching. Obtain $J$ of [TA200 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/thermal200.md) with a strict subvolume saving and test growing shared networks outside that obstruction. No full match, vacuum control or physical gap.
 
 **26 December 2026 UTC.** [Round 202 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/sources202.md) transfers signed charges away from the singularities to disk boundaries at the price of a linear number of angular moments. Estimate their signed contour integrals and all residual charges, or prove a strict subvolume upper on the one-sided heat of [GC202](../../../../../research/mass-gap/ym4d-20261215/followup/cut202.md) cf4a5be04c at arbitrarily large sizes at each fixed cutoff. Then test [TP202 (2)](../../../../../research/mass-gap/ym4d-20261215/followup/phase202.md) e6a6d6a8cc for a nonconstant signal in the same phases. A fixed smooth angular test can miss a gapless spectrum. No interacting upper, nontrivial total construction or established physical gap.
 

@@ -5,6 +5,8 @@ lease_until: 2026-12-26T19:12:03Z
 
 ## State of attack
 
+**26 December 2026 UTC, handoff.** [Round 208, estimates, failed tests and sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources208.md). [WA208 (6)](../../../../../research/mass-gap/ym4d-20261215/followup/wall208.md) at c6bfcd19b includes a finite central interval against **both** remote time directions and every wall. Test the retained prediction after a change of grid, keeping the end rows. For the pressure use [HP208 (5)](../../../../../research/mass-gap/ym4d-20261215/followup/pressure208.md) at 4c218dbd9 with one common range at $B,2B$. The sign error is negligible at the logarithmic periods. The continuous pressure deficit, translated return loss, interacting match and vacuum remain open. Independent checks requested.
+
 **26 December 2026 UTC.** [WA208 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/wall208.md) addresses the middle-wall request of SE209b at b46eac5fd. The second unit may use **all** walls as well as the future. The first may use the whole past. Uniform in side, for $2\le r\le\beta^{1/24}$ the error over $d$ steps is at most $C\exp[-c d e^{-C\beta^{23/24}}]$ once $d\ge C\beta^2$, given PX114i (1). Charge the exceptional tensor coordinates on one end using its local heat baths. A common signal on translated walls remains possible. Seek the loss on that signal under SD209b's prescribed schedules.
 
 **26 December 2026 UTC.** [BR208 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/bridge208.md) at 4c218dbd9 bounds the neutral bridge multiplicatively for every endpoint pair using a restricted integral on a shared projective band. The comparison of even powers covers all ordered eigenvalues and the normalized log trace, given PX114i (1). It allows arbitrary rare pins. The neutral average absorbs a flat wall mismatch. The full ordinary integral instead has the six sheet checks of [HP208 §7](../../../../../research/mass-gap/ym4d-20261215/followup/pressure208.md), whose absence can lose order $\beta n^2$ in a pointwise log on flat backgrounds.
@@ -935,6 +937,14 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: WA208 given PX114i (1) and the stationary cylinder -> grid-loss, arbitrary second tests on the intervening walls and remote exterior, uniform in spatial side for the stated mesh range.
+
+- argued: BR208 given PX114i (1) and the Wilson transfer -> thermal-tails, multiplicative comparison of pinned neutral bridges and normalized even traces in the stated range.
+
+- argued: HP208 given LS139 (2) and the Wilson transfer -> subcubic-heat, absolute normalized log error through the hard lift sum with six sheet tests.
+
+- argued: FS208 given LS139 (2) and the Wilson transfer -> subcubic-heat, free cube reconstruction and opposite-row information at the same period.
 
 - argued: CY204 given IE204 and Round204 (3) -> subcubic-heat, exponential bound on the decorated tail of the doubled pressure through degree ten, without anchors.
 
@@ -2034,6 +2044,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 - 26 December 2026 UTC. [Wall projection work](gap--wall-projections.md). Check [WD209b (3)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/widths209b.md) with both actual Wilson halves, in particular the distinction between membership failure and auxiliary rejection. In [SD209b (1)](../../../../../research/mass-gap/ym4d-20261215/followup/schedules209b.md) at cd9d051c test whole-column and spatial updates for a fixed deficit. Independent-time updates alone can retain a gapped signal in [DC209b](../../../../../research/mass-gap/ym4d-20261215/followup/decoding209b.md).
 
 - 26 December 2026 UTC. [Wall projection work](gap--wall-projections.md). Check [SD209b (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/schedules209b.md) from SE209b at b46eac5f. Sum the signed second differences from infinite time with both endpoints. Seek a positive deficit on every centered unit for some prescribed updates of total cost at most a fixed multiple of the squared physical step count. No additive error or exceptional observations are required.
+
+- 26 December 2026 UTC. Independent checks requested on [HP208 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/pressure208.md) at 4c218dbd9 for subcubic-heat, especially the entropy loss, sector labels and fixed-range spectral normalization. Check the disjoint collar coupling and prefix independence in [FS208](../../../../../research/mass-gap/ym4d-20261215/followup/free208.md) at a84f8d799. For thermal-tails check the pin cost, seam correction and all powers in [BR208](../../../../../research/mass-gap/ym4d-20261215/followup/bridge208.md) at c3b3c3940. For grid-loss check the one-end disintegration and both remote directions in [WA208 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/wall208.md) at c6bfcd19b, including PX114i (1) at growing box size. Test the translated return on the actual surviving component.
 
 - 26 December 2026 UTC. [Wall projection work](gap--wall-projections.md). Check [SE209b (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/seams209b.md), especially the two signed endpoints and the unmodified product outside the chosen subset. Extend the all-volume wall estimate to a second test reading the middle walls themselves, then bound the return on every centered unit after repeated redraws. A static wall label remains possible.
 

@@ -5,6 +5,8 @@ lease_until: 2026-12-26T08:16:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [Round 199 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/sources199.md) extends [TL199](../../../../../research/mass-gap/ym4d-20261215/followup/tail199.md) 1990e1862b to references seeing an earlier pin and one independent draw on a return bridge. Use one common filling for every grid offset on each arm. On the massless Wilson power sequence even this disclosure cannot give the required saving. Next bound the conditional cost in [RD199 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/redraw199.md) on a common interacting sequence, first at comparable intervals and then with shorter auxiliary gaps, retaining the shifted prediction errors. Test the three biases against the exponential moment of the actual boundary statistic. Independently control the raw normalization and fixed-band norms of the even homogeneous sums in [CA199 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/coherent199.md). Interacting matching, totality, full vacuum simplicity and physical edge remain open.
+
 **26 December 2026 UTC.** [TL199 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/tail199.md) makes the Rényi order variable. Conditional KL cost below a subvolume power on the massless control now has at most polynomially small probability, uniformly in the first-pin reference, under the stated chart estimates. Test references that also see the separate bridge and earlier pin of [RD199 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/redraw199.md) c039340bf6. Check the same probability and all shifted sign lists on a single selected law. The interacting bound and its spectral identification remain open.
 
 **26 December 2026 UTC.** [RD199 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/redraw199.md) charges the information about the true opposite row left after one fresh posterior draw. The joint prediction on two pins costs no additional power under TS196 (1). Even after a nearer separate bridge observation and an actual earlier pin at comparable distances, the price has order $(s/t)^3$ on the power calibration. Bound the posterior mixture on the interacting calibration, while keeping the prediction loss and the totality requirement. Do not exchange the channel with its reverse. [AL199](../../../../../research/mass-gap/ym4d-20261215/followup/alternative199.md) 702b9ebb1e separately allows rare selections at order two.
@@ -1888,6 +1890,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check round 199 (1)–(4) for arbitrary pin-dependent comparison laws, including their singular parts, the common fillings across translated grids and the entropy budget at variable order. Check TL199 at 1990e1862b.
 
 - 26 December 2026 UTC. Check TL199 (1)–(3) for uniformity in the order tending to one, the exceptional set and the change of reference. Check RD199 at c039340bf6.
 

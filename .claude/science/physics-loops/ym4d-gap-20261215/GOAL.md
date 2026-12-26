@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [Round 199](../../../../research/mass-gap/ym4d-20261215/followup/sources199.md) excludes a saving by additional comparable-distance bridge disclosures on the massless power trajectory under the stated chart assumptions. Test the redundant information at a distinct common interacting calibration. Reverse if the surviving cost has full volume exponent or every useful selection has persistent bias. Keep the even spatial sums for matching.
+
 26 December 2026 UTC. [TL199](../../../../research/mass-gap/ym4d-20261215/followup/tail199.md) retains the order dependence in both the sign multiplier and selection penalty. Test the lower tail with partial disclosure of the common posterior, then focus the corresponding upper on a different interacting trajectory.
 
 26 December 2026 UTC. [RD199](../../../../research/mass-gap/ym4d-20261215/followup/redraw199.md) retains the saving on the predicted side of a two-copy channel. The opposite orientation can miss unbounded information. Seek the same-arm conditional estimate and the selected lower tails separately, with a common interacting sequence.

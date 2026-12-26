@@ -5,11 +5,15 @@ lease_until: 2026-12-26T16:35:00Z
 
 ## State of attack
 
+26 December 2026 UTC. [TB208b (5)–(10), §9](../../../../../research/mass-gap/ym4d-20261215/followup/tube208b.md) gives exponentially small mean conditional chi-square for the **entire** central row versus an unrestricted remote exterior given the Poisson displays and the intervening spatial walls. Dyadic cubes of side $R$, $R^3\le c\log m$, are allowed at all couplings on GT176i. The estimate includes directions chosen after seeing the records with conditional unit second norms. It does not control globally normalized directions selected on exceptional wall values. For them (7) gives a local raw-norm comparison with explicit tilt cost. At the periods of SC207 the remaining test is just the weighted covariance of the forecasts from the two wall records in (2), on the actual shared posterior. Bound that covariance uniformly in physical units after arbitrarily long waits, or show which wall directions prevent it. A shared sign defeats any inference from the conditional estimate alone. The massless control requires the second term.
+
 26 December 2026 UTC. [Sharp poles (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/poles208b.md) on the separate power trajectory and LS160i inputs produce any prescribed sharp scalar mass, with even arbitrarily slowly diverging raw envelopes and freely shrinking supports. A mixed product with two fixed bounded exterior readings nevertheless diverges for the constructed squared filters. [Infinite multiplicity](../../../../../research/mass-gap/ym4d-20261215/followup/multiplicity208b.md) applies on any trajectory with a matched point seed of the stated type at an accumulation of its mass support. A continuum of orthogonal families then passes even the same two-point test at one mass. Require product control before treating the full separated space as the physical completion. Next remove the filter sign restriction or find a sign-changing counterexample. Neither this obstruction nor the conditional vacuum estimate proves a physical gap.
 
 26 December 2026 UTC. [AG208b (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/gauge208b.md) improves the all-coupling exchange exponent of SC178i from a cost in the exponent of order $R^6$ to $R^3$ on dyadic cubes, assuming the rectangle tails of GT176i. The normalized common Gaussian labels permit $R$ both below and above $\sqrt\beta$. Retain the faster estimate on the smaller cubes of SC178i (2). For $R^3\le c\log m$, the direct conditional term is now cheap on physical intervals, uniformly on the actual wall average. Price the second term in the conditional covariance identity for the two PC207 displays, namely the covariance of the two predictions from the same wall. A hidden common label can defeat the conclusion even if the direct term vanishes. The physical exponential for [SC207](../../../../../research/mass-gap/ym4d-20261215/followup/offset207.md), interacting total matching, simple vacuum and positive physical edge remain open. [Incoming handoff](gap.md), [pressure work](gap--pressure-jets.md).
 
 ## Obligations
+
+- argued: TB208b given GT176i and AG208b for the all-coupling extension -> conditional chi-square for the entire central row
 
 - argued: poles208b given LS160i and the volume-first reflection and cone estimates -> adverse point test
 - argued: multiplicity208b given the point shell representation and accumulation -> obstruction to countable totality
@@ -19,6 +23,8 @@ lease_until: 2026-12-26T16:35:00Z
 - open: matched-total -> unique vacuum and physical lower edge
 
 ## Requests
+
+- Check TB208b (3), (7) and (9)–(10), especially the conditional product realized with a common exterior sign, rare wall weighting, and signs in the joint gauge.
 
 - Check the mixed sign, polynomial packet diagonal and orthogonality in the all-family limit of poles208b and multiplicity208b.
 

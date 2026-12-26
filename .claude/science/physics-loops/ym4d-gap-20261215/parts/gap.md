@@ -5,6 +5,8 @@ lease_until: 2026-12-26T06:19:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [RR197 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/ratio197.md) bounds the exponential moment of the actual posterior cost. The single-copy pair sum is at most $(W_*^2+6W_*)/4$ with two complementary powers and a smoothed diagonal. At the original gap the sufficient trace length doubles relative to PA197. Test whether the smoothing in (2) saves an actual power at the interacting calibration. Keep [EX197](../../../../../research/mass-gap/ym4d-20261215/followup/exterior197.md) 385082cd98 as an adverse control and quantify its sharp dependence on the exterior radius.
+
 **26 December 2026 UTC.** [EX197 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/exterior197.md) under SQ160i, SC160i and LS160i controls the entire exterior predictor of the stated magnetic smears on every thermal rectangle $s\ge H$, $H/m\to\infty$, at $m^{2+\epsilon}\le\beta\le m^5$. The single count for MW197 has exponent three at every logarithmic physical circumference, even where TS196 (1) fails. Next retain the conditional covariance rather than the absolute size of the discarded coordinates and compare to [HC197](../../../../../research/mass-gap/ym4d-20261215/followup/hidden197.md) d16297933c for arbitrary normalized slow vectors. These short physical scales in coupling do not establish a statement at an interacting limit.
 
 **26 December 2026 UTC.** [HC197 (6)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/hidden197.md) on the power regime controls the whole stationary low subspace, uniformly in the normalized vector and its prior wait. The compressed insertions of fixed magnetic readings deviate from their Maxwell scalars by at most $C_f\sqrt\eta$ in the limit, with $\eta$ the allowed loss over a fixed physical slab. A compact stationary separated median can be positive even when the first compact loss test fails. This does not bound the slow subspace dimension. Seek a conditional bound retaining arbitrary exterior observations and check sensitivity to the $N/\sqrt\beta$ regime. [MW197](../../../../../research/mass-gap/ym4d-20261215/followup/maxwell197.md) f00af53bd9 shows why a genuine physical heat saving is still needed.
@@ -819,6 +821,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: RR197 given PA197, PI147i and the stated TS196 hypotheses for the open band -> matched-edge, posterior exponential moment at the doubled heat power.
 
 - argued: EX197 given SQ160i, SC160i, LS160i and TP158i -> matched-edge, exact boundary disclosure and the Wilson control at arbitrary aspect.
 
@@ -1844,6 +1848,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Independently check RR197, especially the stationary change of measure, conditioning of both factors in (2) and the final period limit.
 
 - 26 December 2026 UTC. Check EX197 at the interface with the nonlinear change of variables, including the two inverse determinants, mask support, angular tail and the direct unshortened case.
 

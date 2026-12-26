@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [RR197](../../../../research/mass-gap/ym4d-20261215/followup/ratio197.md) doubles the shorter trace power of PA197, keeps a complementary trace and controls an exponential moment of the posterior cost. Work on how much is lost in the diagonal smoothing before paying for the full trace.
+
 26 December 2026 UTC. [EX197 (1)–(7)](../../../../research/mass-gap/ym4d-20261215/followup/exterior197.md) handles the conditional expectation on every outside link for a fixed set of magnetic smears. The compact pressure premise is removable for the massless Wilson control even on short physical circumferences. Keep the exact boundary observables and test quantitative decay using the actual projected Gaussian remainder.
 
 26 December 2026 UTC. [HC197 (1)–(7)](../../../../research/mass-gap/ym4d-20261215/followup/hidden197.md) treats normalized slow states even on arbitrary growing spatial sides. In the power regime the low-energy compression of each specified local mark approaches a scalar despite the compact spectral obstruction. Test a local mask that may depend on the complete surrounding field.

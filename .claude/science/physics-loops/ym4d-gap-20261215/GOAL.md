@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [Round 203](../../../../research/mass-gap/ym4d-20261215/followup/sources203.md) estimates the error of common-axis averaging and separates the local thermal response from the exponentially bounded exits. Seek a signed upper at $a,2a,3a$ on overlapping windows. Retire sparse bounded spacetime networks for a separated match on the indicated phases.
+
 26 December 2026 UTC. [SP203 (1)–(4)](../../../../research/mass-gap/ym4d-20261215/followup/sparse203.md) excludes sparse bounded path readings at any fixed positive buffer on the indicated ergodic limits. Seek denser networks or controlled unbounded normalizations. [SF203](../../../../research/mass-gap/ym4d-20261215/followup/shell203.md) retains a larger family on the thermal diagonal.
 
 26 December 2026 UTC. [HT203 (1)–(3)](../../../../research/mass-gap/ym4d-20261215/followup/heat203.md) prices exiting paths exponentially by a stopped walk. Estimate the signed three-period response of the retained scalar. A positive rate for the exits alone is compatible with slow modes.

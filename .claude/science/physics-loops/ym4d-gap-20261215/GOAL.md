@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [Round 198](../../../../research/mass-gap/ym4d-20261215/followup/sources198.md) rules out bounded-cost, fully differenced arrays for nontrivial low-band matching under the chart estimates. Keep the unfiltered spatial windows and the selected heat test. Reverse if the proposed matched probes require a different normalization or lose every low momentum through the chosen stencil.
+
 26 December 2026 UTC. [BI198](../../../../research/mass-gap/ym4d-20261215/followup/band198.md) removes an endpoint movement loss on the entire low band. At logarithmic running, test the normalization cost of coherently adding shrinking probes. Individual projections alone do not suffice.
 
 26 December 2026 UTC. [SP198](../../../../research/mass-gap/ym4d-20261215/followup/pins198.md) moves the selection entropy outside the small power. For comparable pin and gap the quantiles already cost full order on the control. Prioritize the spectrum of the true limiting observables over further short-pin sharpening.

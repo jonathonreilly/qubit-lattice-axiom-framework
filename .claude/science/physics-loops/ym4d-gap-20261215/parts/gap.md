@@ -5,6 +5,8 @@ lease_until: 2026-12-26T11:16:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [FZ202 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/zeros202.md) bounds the doubled pressure by a signed root test per spatial volume. Bound that integral at logarithmic running, allowing the harmonic smoothing of §4. Wide disks cannot have exact density cancellation, and the power-window control forces a lower even on the smeared cost at its own scale. [GC202](../../../../../research/mass-gap/ym4d-20261215/followup/cut202.md) cf4a5be04c leaves the one-sided heat cost and moving derivative price.
+
 **26 December 2026 UTC.** [GC202 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/cut202.md) gives a finite step-one curvature bound without a distant-pair or small total entropy hypothesis. On one interacting tuning bound the one-sided heat integral by a strict subvolume power. For full coverage compare fixed-coupling thermal limits and their phases. Keep the derivative cost for moving words and test a nonzero signal in the same phase. No full match or gap is established.
 
 **26 December 2026 UTC.** [Round 201 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/sources201.md) permits a retained fraction on each copy before testing agreement. First bound the signed distant sum of [FB201 (5)](../../../../../research/mass-gap/ym4d-20261215/followup/blocks201.md) 9a33a12317 and the TA200 one-sided heat integral on the same interacting tuning. If the full sum is too large, estimate the retained collision on that period. Keep the scalar source and strict vacuum comparisons separate. No total interacting identification, simple full vacuum or physical edge is proved.
@@ -871,6 +873,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: FZ202 given PH35 contact, signed discrepancy and the FR62 phase premises -> force-rate, doubled pressure and two obstructions.
 
 - argued: GC202 given the one-sided heat and derivative bounds on the stated sequence -> matched-edge, selected row polynomials.
 
@@ -1938,6 +1942,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check FZ202 at the origin and endpoint, multiplicities, period-dependent harmonic probes and order of limits. Check GC202 at cf4a5be04c.
 
 - 26 December 2026 UTC. Check GC202 on both lifted measures, especially the second short neighbor, conditional marginal entropy and Wick cost. Check FB201 at 9a33a12317.
 

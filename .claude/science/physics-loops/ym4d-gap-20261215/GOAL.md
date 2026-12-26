@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [FZ202 (1)–(5)](../../../../research/mass-gap/ym4d-20261215/followup/zeros202.md) uses signed zero densities on a disk with a period-dependent test. Exact cancellation on wide disks fails by the first nonzero Wilson coefficient. Test the smeared signed cost and keep the real Gaussian comparison in parallel.
+
 26 December 2026 UTC. [GC202 (1)–(5)](../../../../research/mass-gap/ym4d-20261215/followup/cut202.md) uses degree-dependent Gaussian scores on one crossing. This bypasses the distant-pair cost for row polynomials with controlled derivative sums. Attack the curvature itself, and keep the direct two-copy test for expensive words.
 
 26 December 2026 UTC. [Round 201](../../../../research/mass-gap/ym4d-20261215/followup/sources201.md) tolerates approximate individual marks. Seek a signed four-point upper at distant spatial locations. The common renewal control can hide arbitrarily slow states despite independence of the row signs. Filtering pairs after checking agreement invalidates the retained test.

@@ -5,6 +5,8 @@ lease_until: 2026-12-26T15:43:31Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [FC204 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/caps204.md) bounds the weight of a free end on the full low-energy space exponentially in spatial volume at fixed positive coupling and fixed depth. The proof uses a uniform one-link test inside a star, iterated convolution and the affinity of two open path measures. Check whether the loss creates a surviving singularity of the periodic three-length comparison even after Perron normalization. The open cost alone gives no physical lower.
+
 **26 December 2026 UTC.** [Round 204, tests 5–7](../prior/round204.md). The diagonal length comparison loses even before the end terms. The ratio of the first two moments cannot force a rank outside RW180i's window. Test the actual signed heat by summing all interactions on each occupied time step before expanding in the number of such steps. Check finite free boundaries against the true vacuum even in Perron units. Reject this expansion if an uncancelled singularity intervenes.
 
 **26 December 2026 UTC.** [Round 203 §§1–2](../../../../../research/mass-gap/ym4d-20261215/followup/sources203.md) gives an absolute cost for independent conditional sampling of a common path matrix. First bound the signed integral of $4E_{2a}f-E_a f-3E_{3a}f$ there by a strictly negative power of physical side. Keep the coupling and box fixed across these three readings and cover the joints of the intervals. In parallel test denser networks or a controlled unbounded normalization on the very same phases. Sparse bounded readings and typical action blocks lose separated signals under their respective hypotheses. The interacting heat saving, nontrivial total construction, full vacuum simplicity and positive physical edge remain open.
@@ -891,6 +893,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: FC204 given the Wilson transfer -> subcubic-heat, a limitation of finite-depth free ends. No bound on the signed periodic heat yet.
 
 - argued: Round202 given FZ202 and the indicated charge clearances -> force-rate, angular moments on common disks.
 

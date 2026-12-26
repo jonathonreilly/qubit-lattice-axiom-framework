@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [HT203 (1)–(3)](../../../../research/mass-gap/ym4d-20261215/followup/heat203.md) prices exiting paths exponentially by a stopped walk. Estimate the signed three-period response of the retained scalar. A positive rate for the exits alone is compatible with slow modes.
+
 26 December 2026 UTC. [HS203 (1)–(7)](../../../../research/mass-gap/ym4d-20261215/followup/outside203.md) compares many nonlinear block readings to independent normals against the exterior. Look outside this class for a match at typical offsets, or establish excess variance on an exceptional tuning.
 
 26 December 2026 UTC. [CR203 (1)–(5)](../../../../research/mass-gap/ym4d-20261215/followup/critic203.md) sends overlapping one-sided tests to every phase admitted by FR62. Test the curvature across the common endpoints too. A positive transfer can hide a crossover if windows only touch.

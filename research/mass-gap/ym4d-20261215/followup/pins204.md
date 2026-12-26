@@ -1,0 +1,22 @@
+# DP204. Strict log convexity at every terminal row
+
+26 December 2026 UTC. Working proof using [FC204 §§2–4](caps204.md). Same Wilson model and conventions, $V=s^3$, $b_*=1+\beta+\log_+(1/\beta)$, $0<\beta<\infty$. Write $K_i$ for the continuous kernel of $R^i$ including the gauge projection on the full row space. The time dependence here is much weaker than the high-coupling averaged lower of [NP171i (1)](near171i.md). The point of this calculation is uniformity in an **arbitrary** terminal configuration and the length of the longer path.
+
+There is an absolute $A>1$ such that for integers $1\le a<b$, $s\ge A(a+2)$, every spatial row $y$ satisfies
+$$
+ \frac{K_{a+b}(y,y)}{\sqrt{K_{2a}(y,y)K_{2b}(y,y)}}
+               \le \exp[-V\exp(-A^{a+1} b_*)].                      \tag{1}
+$$
+Integrating and applying Cauchy gives the same upper on the trace ratio. Thus in the three-length problem with $n=2a$, $b=3a$ we have $K/V\ge 2\exp(-A^{a+1}b_*)$. This does not conflict with a positive physical rate.
+
+**Proof.** Write $f(x)=K_a(x,y)$ and $g(x)=K_b(x,y)$. The left side is $\int fg/(\|f\|_2\|g\|_2)$ by symmetry and composition. Compare the normalized laws of $f^2$ and $fg$. Keep the same incoming $a$-step path from $y$ up to and including $x$ under each law, with the appropriate marginal on $x$ and the identical bridge conditional. The likelihood ratio is proportional to $g(x)/f(x)$. By FC §4 the left side of (1) is at most the affinity of these retained paths.
+
+Here is the pin convention. Each path kernel is the ordinary unprojected temporal-gauge integral ending on a Haar gauge rotation of $y$, averaged over that rotation. This follows from commutation of the unprojected transfer with the row gauge action and idempotence of the gauge projection. Use a separate rotation on each arm. Keep the incoming rotation along with all earlier rows. The outgoing rotation is integrated. Spatial weights at $x$ multiply to a full row. The fixed far half weight at $y$ is independent of its rotation.
+
+Reveal $x$ on disjoint copies of $S_a$ of FC §3, after revealing their complement and the incoming data. Conditional on each prefix there is a common tilt by one pinned past row. In a copy of $S_a$ the outgoing arms have lengths $a,b$ ending in the specified gauge orbit. As in FC (3), condition on the outer ring, strip the common spatial weight and pass to mixtures of the two shorter arms on $S_{a-1}$. Allow arbitrary exterior data and arbitrary mixtures of the terminal rotations. At each stage all variables outside the new tube, including its side boundary, may be conditioned in forming the mixture. The rotation need not have its original Haar distribution in this mixture. It is important only that every terminal square has its prescribed trace.
+
+After $a-1$ such reductions there is one bond on the shorter arm. Stripping the outer ring of $S_1$ now leaves a comparison of $C_{S_0}\nu$ and $C_{S_0}\rho$ before the common spatial reweighting. Here $\nu$ is supported on restrictions of gauge rotations of $y$. The longer path has at least one more bond, so $\rho$ is a mixture of **full** spatial row laws on $S_0$ with at most one forward bond per link after conditioning. In particular its density against product Haar is at least $\exp(-10\beta|S_0|)$ by bounded incidence. The terminal mixture is singular in general, so FC (2) cannot be invoked on this last pair.
+
+Choose one square $p$ in $S_0$, $t=\operatorname{Tr}U_p(y)/2$. The test $F=(\operatorname{Tr}U_p/2-t)^2$ vanishes on $\nu$, and has Haar integral $1/4+t^2$. Thus $\rho F\ge\exp(-10\beta|S_0|)/4$. It is a polynomial of degree at most two on each of four links. On this fixed finite-dimensional space $C_{S_0}^{-1}F$ has supremum at most $\exp(C b_*)$, by the $l=0,1,2$ multipliers in FC §2 and equivalence of norms on the four-link polynomial space. Test the convolved laws with this inverse. Their first distance is at least $\exp(-C' b_*)$. From here all earlier reductions use the smooth mixtures of FC (2), since each remaining row has a spatial action and at most one future bond after stripping its incoming crossing. The common tilt, marginal and packing estimates of FC §§3–4 give (1), increasing $A$ if needed.
+
+The support argument fails for a terminal law that is allowed to randomize the trace itself. A free terminal vector equal to the vacuum gives equality in the ordinary Cauchy comparison. Also taking $a$ to infinity first in a fixed spatial box leaves the stated size domain. No continuum or vacuum identification follows.

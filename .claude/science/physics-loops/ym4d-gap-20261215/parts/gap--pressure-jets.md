@@ -5,6 +5,8 @@ lease_until: 2026-12-26T15:16:00Z
 
 ## State of attack
 
+26 December 2026 UTC. [AS206b (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/abs206b.md) rules out a uniform physical exponential for the absolute value of an actual parent-averaged sign increment when $\liminf\beta/\log m>13/12$ and the wall precision exponent is sufficiently large. It is negative and one site alone does not give a density obstruction. Test joint star readings and their compensating positive terms. Keep the one-row test LP206b (6) distinct.
+
 26 December 2026 UTC. [Curvature difference (6)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/matching206b-extra.md) realizes a nonzero point return proportional to $T^{-12}$ on the separate power trajectory under the stated Wilson estimates. At logarithmic running the dyadic upper, if proved, would also admit a gapless point match after a diverging change of units preserving even the leading logarithmic coefficient. Pin the physical calibration more closely before claiming a uniform rate. Prove the dyadic comparison at that calibration and test the same phases with LP206b (6).
 
 26 December 2026 UTC. [LP206b (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/paths206b.md) replaces the small ordinary mean by one sufficiently likely favorable row event. The lower and upper use the same ordinary row, with exact earlier values in every long completion. Spanning-tree averaging keeps a single fixed bit even on cyclic displays. On the power control the favorable rows are exponentially rare at the indicated scale under the chart and pressure assumptions. Upgrade the current power bound (5) to (6) at one fully specified calibration. Retain the common row inside (8).

@@ -5,6 +5,8 @@ lease_until: 2026-12-26T15:16:00Z
 
 ## State of attack
 
+26 December 2026 UTC. [GP206b (2)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/point206b.md) and [FG206b (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/finite206b.md) show that the negative contribution from grouped signs can be extensive even with a fixed finite alphabet at each cutoff. For every logarithmic trajectory there is a bounded group size defeating a uniform physical exponential for absolute log changes per volume on this schedule. Retain cancellation or use LP206b (6). This does not rule out a chosen individual-link order or give a lower on signed heat.
+
 26 December 2026 UTC. [AS206b (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/abs206b.md) rules out a uniform physical exponential for the absolute value of an actual parent-averaged sign increment when $\liminf\beta/\log m>13/12$ and the wall precision exponent is sufficiently large. It is negative and one site alone does not give a density obstruction. Test joint star readings and their compensating positive terms. Keep the one-row test LP206b (6) distinct.
 
 26 December 2026 UTC. [Curvature difference (6)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/matching206b-extra.md) realizes a nonzero point return proportional to $T^{-12}$ on the separate power trajectory under the stated Wilson estimates. At logarithmic running the dyadic upper, if proved, would also admit a gapless point match after a diverging change of units preserving even the leading logarithmic coefficient. Pin the physical calibration more closely before claiming a uniform rate. Prove the dyadic comparison at that calibration and test the same phases with LP206b (6).

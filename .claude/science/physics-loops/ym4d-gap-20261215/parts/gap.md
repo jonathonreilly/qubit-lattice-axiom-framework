@@ -5,6 +5,8 @@ lease_until: 2026-12-26T20:16:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [ML212c (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/martingale212c.md) sharpens the stationary approximation of [PR212c](../../../../../research/mass-gap/ym4d-20261215/followup/pressure212c.md), f660511a8. At each fixed side and coupling $\limsup_L L^2(\gamma_L-\gamma)\le760(1\vee\beta)$. A Gaussian observation at every cut removes a volume growth in the leading coefficient. The exponential boundary remainder has side-dependent constants. The artificial pressure is bounded above by $C_{s,\beta} e^{-\gamma t}$ and below asymptotically at scale $t^{-1/2}e^{-\gamma t}$. Control the one-sided boundary cost at physical lengths and prove an absolute lower there. A massless family passes the finite-size estimate.
+
 **26 December 2026 UTC.** [PR212c (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/pressure212c.md) gives an upper to [TP212c (1)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor212c.md), 434e921ec. At fixed spatial side and coupling the periodic and stationary invariant gradient pressures coincide, the log heat exponent at $\tau\log N$ is exactly $1-\tau\gamma$, and the periodic gap approaches the worst stationary gap $\gamma>0$ to $O_{s,\beta}(1/N)$. Thus fixed-side artificial pressure does not evade the worst gradient lower. Attack that lower at physical scale or the **pair** heat directly. Never use the transfer mixing constants in the transport as uniform inputs.
 
 **26 December 2026 UTC.** [TP212c (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor212c.md) removes an exponential price in the number of repeated temporal blocks. A fixed-side ordinary gradient log heat upper with exponent strictly below one at artificial time $C m^2\log N/(14\beta)$ detects a single collapsing ratio. Each selected paired mode pays the time-link derivatives. Determine the exact relation to the worst stationary interval before accepting a new pressure hypothesis. The common calibration and interacting construction remain open.
@@ -953,6 +955,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: ML212c given PR212c transport and HT212c polar bound -> matched-edge, inverse-square stationary error and pressure prefactors at fixed spatial cutoff.
 
 - argued: PR212c on actual Wilson paths, given TP212c (1) -> matched-edge, temporal pressure at fixed spatial cutoff and quantitative periodic convergence.
 
@@ -2062,6 +2066,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check ML212c at the prefix Gaussian posterior, derivative truncation, two overlaps, conditional tail gauge action, geometric averaging and the pressure iteration. The physical onset is open.
 
 - 26 December 2026 UTC. Check PR212c at (5) including the last row, the total derivative bound under inversion, simultaneous gauge averaging, all time and size quantifiers and both heat comparisons. No uniformity in spatial size claimed.
 

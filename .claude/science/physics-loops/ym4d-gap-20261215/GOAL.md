@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [Round 192](../../../../research/mass-gap/ym4d-20261215/followup/sources192.md). Keep the positive fixed grid for the worst state and the common information budget on thermal circles. The former now has an error uniform over all state indices. The latter can miss even positive slow states if prediction persists. Move beyond isolated paths for matching.
+
 26 December 2026 UTC. [192 selection](prior/round192.md) and [common-pin control](../../../../research/mass-gap/ym4d-20261215/followup/code192.md). Do not infer prediction decay from small conditional information and axial positivity. Try to retain the pin and both histories through smoothing. Test diagonal reflections and center-even readings separately.
 
 26 December 2026 UTC. [Round 191](../../../../research/mass-gap/ym4d-20261215/followup/sources191.md). Use bounded physical words and the smaller conditional information directly. Fixed microscopic fields can retain raw norm and still disappear. Challenge the new test with full exterior prediction and the massless shell. Keep the option of growing supports at the moving-link cost.

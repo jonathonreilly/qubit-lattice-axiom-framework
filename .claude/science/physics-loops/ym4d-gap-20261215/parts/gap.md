@@ -5,6 +5,8 @@ lease_until: 2026-12-26T15:43:31Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [OE204 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/ordered204.md) handles consecutive eighth-degree selections with at least one four or six anywhere. Use the ordered suffix mean and put the entire half-score on the outgoing side. Test the all-high contribution and the short anchored sum together in (2). The estimate on the complementary part alone cannot detect a physical gap.
+
 **26 December 2026 UTC.** [IE204 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/isolated204.md) cancels the nonlocal pair term for one internal eighth-degree cut per interval between specified lower degrees. There is a local matrix left. Adjacent eighth degrees inside one interval can differentiate one another's fields. Keep their additional terms when testing the full residual of [GM204 (2)](../../../../../research/mass-gap/ym4d-20261215/followup/gaussian204.md) at d3f10d9be.
 
 **26 December 2026 UTC.** [GM204 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/gaussian204.md) includes six-edge cycles. A common choice of Gaussian boundary fields gives a $C s^3 e^{-n/2}$ upper after the signed average in (2). Two disjoint squares and products from the log enter at degree eight. Keep the mean terms together before estimating their covariance. The error bound is on the discarded part only.
@@ -901,6 +903,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: OE204 given IE204 -> subcubic-heat, signed upper on the anchored tail with consecutive eighth degrees.
 
 - argued: IE204 given GM204 -> subcubic-heat, only mixed coefficients with isolated eighth degrees. The all-high remainder is open.
 
@@ -1984,6 +1988,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check IE204 at cce0721b5 for OE204. Rebuild the ordered chain with a single lower degree, verify (4) works for every subset and track which Gaussian derivative hits which field.
 
 - 26 December 2026 UTC. Check GM204 at d3f10d9be for IE204. In IE204 test the gauge projection at eight, the analytic dependence on all marks, the covariance subtraction in (5) and the two Gaussian score terms in (6).
 

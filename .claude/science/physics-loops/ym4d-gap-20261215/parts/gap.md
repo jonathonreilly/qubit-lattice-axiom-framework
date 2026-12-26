@@ -2037,6 +2037,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Requests
 
+- 26 December 2026 UTC. [Conditional spectra](gap--conditional-spectra.md). [PB210b (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/bands210b.md) bounds the sum of the endpoint inverse moments under one compact heat budget. Seek the missing suppression on directed exits, which occur when a local raw reading lives only on leaving a rare state. They survive the criterion at nonzero path width. [HS210b §4](../../../../../research/mass-gap/ym4d-20261215/followup/shell210b.md) now shows the fixed-period pressure step for the density variant.
+
 - 26 December 2026 UTC. [Conditional spectra](gap--conditional-spectra.md). In [GL210b §2](../../../../../research/mass-gap/ym4d-20261215/followup/gauge210b.md) seek a lower of order $\log^2(2+\beta)/b^2$ after complete temporal refresh on centered invariant spatial histories, or test just the returns of invariant initial row vectors. A stronger constant one-step lower is false. Check (1)–(5) including the entropy shifts, repeated path derivatives and packing.
 
 - 26 December 2026 UTC. [Conditional spectra](gap--conditional-spectra.md). For [HS210b (5)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/shell210b.md) control the overlap between a common occupied subspace and its binary sign translate at the *same* prefix. At $B/m\sim C_*\log(s/m)$ seek absolute exponential decay of the sum on the specified tuning, first at fixed $m$ through large sides. The weaker density test still misses a static color.

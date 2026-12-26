@@ -44,7 +44,7 @@ Let $u\ge2$, $b=4u$, and let the local observation be any gauge-invariant record
 $$
        \log r \le 2\rho_s A_s+3G_{2u}(D)+64\log(1/h).              \tag{4}
 $$
-First take bounded functions. Use $F^2=\sum_i f_i^2/r$, $\sigma_i=f_i/(\sqrt r F)$ off the null set for $S$, and $w=|\langle\sigma(x),\sigma(y)\rangle|$. Complete the direction arbitrarily to a unit vector at zeros. Then $Z\ge h$, and $E_S\sigma\sigma^t=I/r$. Thus the $S\otimes S$ mean of $w^2$ is $1/r$. On the observed pair the entropy variational formula with test $\log w^2$ (truncate from below) gives
+First take bounded functions. Use $F^2=\sum_i f_i^2/r$, $\sigma_i=f_i/(\sqrt r F)$ on $\{F>0\}$, whose complement is $S$-null, and $w=|\langle\sigma(x),\sigma(y)\rangle|$. Complete the direction arbitrarily to a unit vector at zeros. Then $Z\ge h$, and $E_S\sigma\sigma^t=I/r$. Thus the $S\otimes S$ mean of $w^2$ is $1/r$. On the observed pair the entropy variational formula with test $\log w^2$ (truncate from below) gives
 $$
         \log r-2l\le I_{\widehat Q}(X;Y)+2d,
 $$
@@ -56,7 +56,7 @@ Pass through any stationary spatial limit by testing finite lists of bounded con
 $$
                 \exp((2A+3G_{2u}(D))/64)\,r^{-1/64}.             \tag{5}
 $$
-Indeed (4) bounds the rank above every fixed threshold. The same upper holds for the average of the first $r$ eigenvalues. A uniform bound on $G_{2u}(D)$ at fixed physical scales would give uniform tails for these approximation numbers, and a uniform bound on the sum of any powers strictly above 64. This does not supply common approximating vectors, a thermal upper, or (5) for arbitrary path words.
+Indeed (4) bounds the rank above every fixed threshold. The same upper holds for the average of the first $r$ eigenvalues. A uniform bound on $G_{2u}(D)$ at fixed physical scales would give uniform tails for these approximation numbers, and a uniform bound on the sum of any powers strictly above 64. This does not supply common approximating vectors, a thermal upper, or (5) for arbitrary path words. See [PB210b](bands210b.md) for the two-end estimate on paths.
 
 ## 3. Counting almost invariant path directions without a probability floor
 

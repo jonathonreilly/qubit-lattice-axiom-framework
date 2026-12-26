@@ -1,6 +1,6 @@
 # GL210b. Gauge rotations, complete color updates and a slow physical test
 
-26 December 2026 UTC. Same Wilson cylinder and notation as [CO210b](colors210b.md). The scalar pairwise bound fails on rapidly oscillating tests. Here we prove a lower bound on an entire sector of the artificial dynamics, and an upper on a different, physically visible sector. We use [TM138 (1)](tails138.md) for fourth moments and the [PH138 (2)](path138.md) Gaussian shift for arbitrary equal end weights.
+26 December 2026 UTC. Take $s\ge8$. Same Wilson cylinder and notation as [CO210b](colors210b.md). The scalar pairwise bound fails on rapidly oscillating tests. Here we prove a lower bound on an entire sector of the artificial dynamics, and an upper on a different, physically visible sector. We use [TM138 (1)](tails138.md) for fourth moments and the [PH138 (2)](path138.md) Gaussian shift for arbitrary equal end weights.
 
 ## 1. A sharp cost for removing noninvariant modes
 

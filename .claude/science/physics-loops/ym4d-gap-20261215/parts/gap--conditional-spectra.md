@@ -5,6 +5,8 @@ lease_until: 2026-12-26T18:25:00Z
 
 ## State of attack
 
+26 December 2026 UTC. [PB210b (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/bands210b.md) obtains a two-end inverse moment for arbitrary raw path units at growing rank from one compact heat budget. It allows weak weight approaching zero at positive width. The directed exit example explains the remaining loss in outer-row clipping. Added the fixed-period spatial step in HS210b §4 and explicit side and null-set conventions in GL210b and RL210b.
+
 26 December 2026 UTC. [GL210b (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/gauge210b.md) proves a sharp $C\beta$ cost on the part orthogonal to gauge invariants. At $r=\lfloor\beta^{1/6}\rfloor$ a subspace of centered invariant row tests of dimension at least $c(s/r)^3$ has both one-step physical and summed color losses at most $C/r$. This rules out uniform one-step claims, including after discarding bounded rank. It gives no physical obstruction at logarithmic running.
 
 26 December 2026 UTC. [HS210b (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/shell210b.md) compares the thermal entropy of the true normalized transfer with squared compressions of balanced signs to common spectral subspaces. A tree gauge removes the redundant links. The unobserved harmonic labels cost at most $Cn e^{-r}$ in mean conditional entropy even for arbitrarily large spatial volume. Disparate spectral pairs are controlled separately. Need an upper on the comparable pairs.
@@ -14,6 +16,8 @@ lease_until: 2026-12-26T18:25:00Z
 26 December 2026 UTC. [CO210b (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/colors210b.md) rules out the scalar pairwise influence bound even for complete spatial color redraws in the actual stationary Wilson law. A transverse mode gives the obstruction. Retain gauge and orientation signs when testing slow physical modes. No positive physical rate yet.
 
 ## Obligations
+
+- argued: PB210b given RL210b, MX46 and the compact heat margin -> two-end bound for rare path families
 
 - argued: GL210b given TM138 and PH138 -> gauge sector comparison and slow tests at a separate power scale
 
@@ -27,6 +31,8 @@ lease_until: 2026-12-26T18:25:00Z
 - open: interacting-match -> nontrivial continuum, unique vacuum and identification
 
 ## Requests
+
+- Check the entropy rate for the tilted bridges, use of unmasked local records and the two disjoint restrictions in PB210b.
 
 - Check GL210b at the star order seams, harmonic polynomial extension, two third-order remainders and conditional variance of the packed boxes.
 

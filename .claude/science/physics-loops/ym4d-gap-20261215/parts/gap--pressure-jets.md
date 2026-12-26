@@ -1,9 +1,11 @@
 # Wilson heat from real pressure derivatives and signed continuation
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261226-204b
-lease_until: 2026-12-26T13:14:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261226-205b
+lease_until: 2026-12-26T14:16:00Z
 
 ## State of attack
+
+26 December 2026 UTC. [Exterior fluctuation and sampling cost (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/sample205b.md). The full signed coefficient needs at least order $(Q+1)VB$ independent draws per period for bounded variance in the stated perturbation-unbiased class, at every coupling in the displayed window. This removes pressure and score hypotheses from this sampling obstruction. It gives no lower on the signed mean. Test the intermediate real laws for phase competition, and the cyclic coefficients of [CY204](../../../../../research/mass-gap/ym4d-20261215/followup/cyclic204.md) with conditional end fields.
 
 26 December 2026 UTC. [Signed exterior test §§1–4](../../../../../research/mass-gap/ym4d-20261215/followup/sources204b.md). The final controllable interval now has length $c\sqrt{\delta/(2VB)}$ at a common nearby endpoint with explicit cost at the prescribed coupling. First prove or falsify (1) for $Q=\lfloor\alpha B/m\rfloor$ on the remaining real interval, with the signed mixed cumulant under the ordinary marginal. Keep the narrowing complex region and the distinct time-step comparison in parallel. On the same ergodic phases seek a total nonzero match outside the sparse path obstruction. No physical gap or general-group resolution.
 

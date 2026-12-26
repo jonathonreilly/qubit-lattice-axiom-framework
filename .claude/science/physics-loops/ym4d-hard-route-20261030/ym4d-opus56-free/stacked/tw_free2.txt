@@ -1,0 +1,12 @@
+beta 1.00  F/beta 1.8588   dF/dbeta 2.5207
+beta 1.75  F/beta 2.2454   dF/dbeta 2.9351
+beta 2.50  F/beta 2.4718   dF/dbeta 3.0326
+beta 3.25  F/beta 2.5953   dF/dbeta 2.9654
+beta 4.00  F/beta 2.6506   dF/dbeta 2.8087
+beta 6.08  F/beta 2.6305   dF/dbeta 2.4156
+beta 9.25  F/beta 2.5168   dF/dbeta 2.2195
+beta 14.07  F/beta 2.3977   dF/dbeta 2.1321
+beta 21.40  F/beta 2.2971   dF/dbeta 2.0825
+beta 32.55  F/beta 2.2178   dF/dbeta 2.0524
+beta 49.50  F/beta 2.1576   dF/dbeta 2.0338
+beta 75.29  F/beta 2.1129   dF/dbeta 2.0217

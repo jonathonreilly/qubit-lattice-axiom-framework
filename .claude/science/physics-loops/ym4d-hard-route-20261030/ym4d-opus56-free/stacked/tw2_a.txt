@@ -1,0 +1,28 @@
+N=3 S=2 distance 0.5: V^2 beta^2 Cov = +61.49569911 +17.92233267 / beta     (quartic +44.724703 cubic -11.159499 measure -15.642872, all x V
+N=3 S=2 distance 1.5: V^2 beta^2 Cov = +0.00000000 +3.81653631 / beta     (quartic +2.677007 cubic +1.139529 measure -0.000000, all x V^2)  
+N=5 S=2 distance 0.5: V^2 beta^2 Cov = +176.44288410 +50.66983374 / beta     (quartic +127.511772 cubic -30.161065 measure -46.680873, all x
+N=5 S=2 distance 1.5: V^2 beta^2 Cov = +3.10779698 +5.70414869 / beta     (quartic +6.085915 cubic +1.508575 measure -1.890341, all x V^2)  
+N=5 S=2 distance 2.5: V^2 beta^2 Cov = +0.00000000 +0.42058932 / beta     (quartic +0.273869 cubic +0.146720 measure -0.000000, all x V^2)  
+N=7 S=2 distance 0.5: V^2 beta^2 Cov = +346.09041805 +99.37956176 / beta     (quartic +250.146517 cubic -59.011513 measure -91.755442, all x
+N=7 S=2 distance 1.5: V^2 beta^2 Cov = +6.36569074 +11.21644205 / beta     (quartic +12.217440 cubic +2.985043 measure -3.986041, all x V^2)
+N=7 S=2 distance 2.5: V^2 beta^2 Cov = +0.13095464 +0.43684077 / beta     (quartic +0.411040 cubic +0.158577 measure -0.132776, all x V^2)  
+N=7 S=2 distance 3.5: V^2 beta^2 Cov = +0.00000000 +0.02780809 / beta     (quartic +0.017609 cubic +0.010199 measure -0.000000, all x V^2)  
+N=9 S=2 distance 0.5: V^2 beta^2 Cov = +572.12034617 +164.28456078 / beta     (quartic +413.520354 cubic -97.541760 measure -151.694033, all
+N=9 S=2 distance 1.5: V^2 beta^2 Cov = +10.53490513 +18.54480984 / beta     (quartic +20.213108 cubic +4.938465 measure -6.606763, all x V^2
+N=9 S=2 distance 2.5: V^2 beta^2 Cov = +0.22742709 +0.72452603 / beta     (quartic +0.694522 cubic +0.265373 measure -0.235368, all x V^2)  
+N=9 S=2 distance 3.5: V^2 beta^2 Cov = +0.00525706 +0.02451635 / beta     (quartic +0.022019 cubic +0.010077 measure -0.007580, all x V^2)  
+N=9 S=2 distance 4.5: V^2 beta^2 Cov = +0.00000000 +0.00149654 / beta     (quartic +0.000931 cubic +0.000565 measure -0.000000, all x V^2)  
+N=3 S=3 distance 0.5: V^2 beta^2 Cov = +667.11476703 +158.62012115 / beta     (quartic +492.105656 cubic -167.615722 measure -165.869813, al
+N=3 S=3 distance 1.5: V^2 beta^2 Cov = +0.00000000 +49.87949387 / beta     (quartic +31.198273 cubic +18.681221 measure -0.000000, all x V^2
+N=5 S=3 distance 0.5: V^2 beta^2 Cov = +1916.03332734 +428.03983816 / beta     (quartic +1388.681832 cubic -462.088807 measure -498.553187, 
+N=5 S=3 distance 1.5: V^2 beta^2 Cov = +33.05008224 +59.63816388 / beta     (quartic +65.712281 cubic +14.409069 measure -20.483186, all x V
+N=5 S=3 distance 2.5: V^2 beta^2 Cov = +0.00000000 +6.35947382 / beta     (quartic +3.576734 cubic +2.782740 measure -0.000000, all x V^2)  
+N=7 S=3 distance 0.5: V^2 beta^2 Cov = +3759.52524865 +837.99015836 / beta     (quartic +2723.398535 cubic -903.198670 measure -982.209707, 
+N=7 S=3 distance 1.5: V^2 beta^2 Cov = +68.28286193 +114.82832597 / beta     (quartic +132.381595 cubic +26.782343 measure -44.335612, all x
+N=7 S=3 distance 2.5: V^2 beta^2 Cov = +1.52494003 +5.43801288 / beta     (quartic +5.095528 cubic +2.076369 measure -1.733884, all x V^2)  
+N=7 S=3 distance 3.5: V^2 beta^2 Cov = +0.00000000 +0.58932776 / beta     (quartic +0.303551 cubic +0.285777 measure -0.000000, all x V^2)  
+N=9 S=3 distance 0.5: V^2 beta^2 Cov = +6215.07914667 +1385.18481221 / beta     (quartic +4502.086099 cubic -1492.545678 measure -1624.35560
+N=9 S=3 distance 1.5: V^2 beta^2 Cov = +113.14287292 +189.67614794 / beta     (quartic +219.242714 cubic +44.249037 measure -73.815603, all 
+N=9 S=3 distance 2.5: V^2 beta^2 Cov = +2.70875762 +8.84815985 / beta     (quartic +8.690559 cubic +3.375101 measure -3.217500, all x V^2)  
+N=9 S=3 distance 3.5: V^2 beta^2 Cov = +0.08172291 +0.43575674 / beta     (quartic +0.372513 cubic +0.211843 measure -0.148599, all x V^2)  
+N=9 S=3 distance 4.5: V^2 beta^2 Cov = +0.00000000 +0.05385729 / beta     (quartic +0.024911 cubic +0.028947 measure -0.000000, all x V^2)  

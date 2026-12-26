@@ -1,0 +1,1 @@
+./run_mix3.sh > mix3.txt  561.87s user 2.01s system 67% cpu 13:56.13 total

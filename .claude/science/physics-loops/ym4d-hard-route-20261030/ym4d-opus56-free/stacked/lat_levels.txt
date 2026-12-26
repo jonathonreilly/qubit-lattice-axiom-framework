@@ -1,0 +1,5 @@
+S=1  w=2.29243167  gluons 6  pairs 9   B' = 3.0000000000  (imag 3.7e-16)
+S=2  w=1.76274717  gluons 24  pairs 108   B' = 0.1333007812  (imag 2.1e-20)
+S=3  w=1.31695790  gluons 24  pairs 108   B' = 0.0035766905  (imag 9.7e-19)
+S=4  w=1.03550403  gluons 24  pairs 108   B' = 0.0003224289  (imag 1.1e-19)
+S=5  w=0.84836135  gluons 24  pairs 108   B' = 0.0000493407  (imag 1.5e-23)

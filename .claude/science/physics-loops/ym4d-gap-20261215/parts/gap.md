@@ -2037,6 +2037,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Requests
 
+- 26 December 2026 UTC. [Conditional spectra](gap--conditional-spectra.md). [RL210b (4)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/rare210b.md) removes bounded amplitudes in the vacuum count under uniform raw second norms. Prove $\liminf_T\liminf_m A(m,T)<\log2$ in that order on the same nontrivial match. For local row approximation bound $G_{2u}(D)$ at fixed physical aspect. For spacetime windows of nonvanishing width control the entropy at the two outer rows before repeating the pair.
+
 - 26 December 2026 UTC. [Conditional spectra](gap--conditional-spectra.md). [CO210b (1)](../../../../../research/mass-gap/ym4d-20261215/followup/colors210b.md) defeats the matrix of absolute conditional correlations of complete spatial colors at high inverse coupling, even at typical exteriors. Try a signed bound on the projection increments on the common time average in [SD209b (4)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/schedules209b.md). Need a positive deficit for every centered unit at bounded total squared cost in physical units.
 
 - 26 December 2026 UTC. [Wall projection work](gap--wall-projections.md). At bounded total squared width in [SD209b (1)](../../../../../research/mass-gap/ym4d-20261215/followup/schedules209b.md), can the common spatial wall predictions retain every slow direction? Prove or disprove a fixed loss for each centered unit using complete spatial updates. [Profile comparison](../../../../../research/mass-gap/ym4d-20261215/followup/sources209b.md) rules out amplification by the December smoothing alone.

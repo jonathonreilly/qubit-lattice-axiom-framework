@@ -5,6 +5,8 @@ lease_until: 2026-12-26T21:19:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [PQ213x (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/quadrature213x.md) removes the heat overhead of [PH213x](../../../../../research/mass-gap/ym4d-20261215/followup/phase213x.md). For degree $D$ and vanishing order $d$ the optimal excluded angle is $\pi(d-1)/D$. With $h$ rows updated once, two damped readings have relative error at most $4^{-h}$ on squared losses. A second weighting compares all singular deficits within $O(1+K/b^2)$ at any budget of $K$ layers. Bound the averaged trace in (2) directly on the Wilson law at physical scale. Splitting it back into the true heat and an error presupposes the sought bound.
+
 **26 December 2026 UTC.** [PH213x (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/phase213x.md) controls the error from intervening redraws relative to the physical losses themselves. No lower overlap enters. Every ordered transfer ratio has this comparison for $K\le b^2/20$. One phase across all $p$ passages gives an upper on the full centered heat, at cost $1+O(p)$ in heat for $K=O(b^2)$, with no discarded spectrum. Seek a positive phase average with no overhead away from the unupdated point, then an upper on its actual signed return. The massive oscillator test covers the full Hermite tower. No absolute Wilson upper at the physical scale or total interacting match.
 
 **26 December 2026 UTC.** [FL213x (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/floor213x.md) gives a conditional exclusion. A polynomial floor for a bounded scalar on a volume-first phase through scale $e^{T\beta}$ forces vanishing full cutoff edge at **every** strictly coarser exponential scale. At almost every such fixed scale a common subsequence of the normalized marks has spectral mass arbitrarily near zero but no invariant component. A prescribed countable dense set of exceptions to visibility is possible. Seek the last surviving scale on the same phase and test all products there. The needed floor at logarithmic tuning remains unproved.
@@ -967,6 +969,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: PQ213x given PH213x §3 -> subcubic-heat and matched-edge, positive recovery and a two-reading comparison.
 
 - argued: PH213x on the stationary Wilson cylinder -> grid-loss and subcubic-heat, relative propagation and full heat via a common phase.
 
@@ -2086,6 +2090,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check PQ213x at the parity of the grid, the Vandermonde argument, the order in the positive iteration, the outer-circle variance and the two Fejér weight comparisons.
 
 - 26 December 2026 UTC. Check PH213x at the extra zero in the crossing, the opposite-half telescopes, the grouped layers, the degree of the repeated power and normalization of the constant.
 

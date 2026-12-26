@@ -1,9 +1,11 @@
 # Wilson heat from real pressure derivatives and signed continuation
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261226-205b
-lease_until: 2026-12-26T14:16:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261226-206b
+lease_until: 2026-12-26T15:16:00Z
 
 ## State of attack
+
+26 December 2026 UTC. [FC206b (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/cap206b.md) uses only the fixed raw bit $\operatorname{Tr}U/2\ge1/2$ at the next spatial link after a common point prefix. Gauge averaging and a nonvanishing cap multiplier recover every harmonic at polynomial cost. The ordinary short-circle law suffices for an upper. The square-root law gives both directions at fixed cutoff. Bound the variance of its conditional probability given the quarter rows, averaged over the pinned triangle closings, at one common physical exponential rate. Both versions fail on the separate massless diagonal under its pressure and chart inputs.
 
 26 December 2026 UTC. [Shared readings (1) and handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources205b.md) retain the conditional Gram loss and the between-record variance. After complete temporal lines, group the spatial readings and prove the signed residual upper with one physical exponent in the prescribed order of limits. Match a total family with bounded separated returns and a nonzero delayed vector on that same calibration.
 
@@ -37,6 +39,7 @@ lease_until: 2026-12-26T14:16:00Z
 
 ## Obligations
 
+- open: common-prefix-cap-variance -> physical heat and every admitted local phase
 - open: high-exterior-cumulants -> strict subvolume heat saving on the entire ordinary transfer
 - open: nontrivial-total-match -> physical limit and full vacuum identification
 - argued: moving-real-derivative given PH35 contact and the displayed finite estimates -> thermal test

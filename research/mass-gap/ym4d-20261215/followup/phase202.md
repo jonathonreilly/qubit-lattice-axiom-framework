@@ -9,7 +9,7 @@ $$
  T\sim C\log L,\qquad \tau/T\to B>1,\qquad
  J=G(T)-G(\tau)+(\tau-T)G'(\tau)\le L^{\delta+o(1)},\quad 0\le\delta<3 .
 $$
-Here $C>0$, the times are physical and $G$ uses [GC202](cut202.md) conventions. Constants and the sufficiently large sizes can depend on the cutoff. Use one even mesh period $u$ minimizing the step-one curvature in $[T+2,T+3]$ and any ordinary local weak limit along these sizes. The following uses the row Markov and invariant-algebra inputs of [PH70 §1](phase70.md) and [CU52 §§1–3](continuum52.md) at each fixed coupling, including on the joint ergodic components.
+Here $C>0$, the times are physical and $G$ uses [GC202](cut202.md) conventions. Constants and the sufficiently large sizes can depend on the cutoff. Use one even mesh period $u$ minimizing the step-one curvature in $[T+2,T+3]$ (for $h>1/4$ instead use $[T+2+2h,T+3+6h]$, so the tents stay above $T+1$ and a center exists) and any ordinary local weak limit along these sizes. The following uses the row Markov and invariant-algebra inputs of [PH70 §1](phase70.md) and [CU52 §§1–3](continuum52.md) at each fixed coupling, including on the joint ergodic components.
 
 On almost every such component the vacuum is simple and in physical units
 $$

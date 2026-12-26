@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-194-lead
-lease_until: 2026-12-26T03:15:30Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-195-lead
+lease_until: 2026-12-26T04:14:30Z
 
 ## State of attack
+
+**26 December 2026 UTC.** [HC195 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/columns195.md) pays a logarithmic dimension cost by summing normalized matrix columns on degrees zero through two. At a marked patch with first action eigenvalue below $-t$ this forces a cost $\beta t/2$ on a one-form supported on the other links and on that event. Use this on a collar and pair the resulting weighted divergence with the true midpoint predictions. A low gradient inside the patch can still follow one unstable direction. No physical lower, match or vacuum proof.
 
 **26 December 2026 UTC.** [194 evidence, sources and decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources194.md). The integrated estimate (6) leaves a single possible unstable line on each tested patch. Test its overlap with an exact low invariant gradient on long ordinary periods at fixed spatial size. Bound the signed response across the retained regions of [IL194](../../../../../research/mass-gap/ym4d-20261215/followup/island194.md) 4ed9d2a53d without discarding weak extended modes. On the actual SG194 rectangles attack the compact log heat and conditional information together. A massless convex law passes the curvature exclusions and fails the information test. No uniform physical loss, interacting total match or vacuum proof.
 

@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [HC197 (1)–(7)](../../../../research/mass-gap/ym4d-20261215/followup/hidden197.md) treats normalized slow states even on arbitrary growing spatial sides. In the power regime the low-energy compression of each specified local mark approaches a scalar despite the compact spectral obstruction. Test a local mask that may depend on the complete surrounding field.
+
 26 December 2026 UTC. [PA197](../../../../research/mass-gap/ym4d-20261215/followup/pairs197.md) bounds the whole upper triangle by a quadratic in a difference of log heats. [MW197](../../../../research/mass-gap/ym4d-20261215/followup/maxwell197.md) shows that the spatial pressure premise alone cannot yield the needed power saving even on the supplied Wilson dynamics. Seek a direct bound on what survives conditioning on the exterior of a physical cell.
 
 26 December 2026 UTC. [Round 197](prior/round197.md) and [CP197](../../../../research/mass-gap/ym4d-20261215/followup/pressure197.md). Under the power-scaling chart estimates, shortening space retains a term $3m\log\beta/(2H)$. The first compact loss is too small for the relative vacuum test at this scaling. Test what the actual conditioned local readings can see, retaining the separate open-band question.

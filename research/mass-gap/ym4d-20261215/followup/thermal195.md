@@ -58,7 +58,7 @@ Use any refining sequence with $m\to\infty$ inverse spacing and $H/m,s/m\to\inft
 $$
  b=2Ba,\qquad D=D(m,B)\text{ even},\qquad D/m\to d_B<\infty,\qquad d_B\to\infty .
 $$
-The inner limit holds for fixed $B$. Let $A_m(B)$ be the actual pressure difference in (1). Assume a common match of the translated reflected Grams at fixed positive physical times of real, gauge invariant, uniformly bounded words of bounded physical widths in all four axes. Place their final faces at time zero. Include constants. The match means a nonnegative self-adjoint $\mathcal H$ with these Grams given by its semigroup in the limit. Require totality of the vectors or their positive translates for a conclusion on the whole space. Then
+The inner limit holds for fixed $B$. Let $A_m(B)$ be the actual pressure difference in (1). Assume a common match of the translated reflected Grams at fixed positive physical times of real, gauge invariant, uniformly bounded words of bounded physical widths in all four axes. Place their final faces at time zero. Include constants. For the general multiplicity bound require each fixed finite list to fit one common spatial box of bounded physical widths after a shared translation. For simplicity under a strict margin below $\log 2$ one can use each single word together with the constant, so separate word locations suffice. The match means a nonnegative self-adjoint $\mathcal H$ with these Grams given by its semigroup in the limit. Require totality of the vectors or their positive translates for a conclusion on the whole space. Then
 $$
  \dim\ker\mathcal H\le\left\lfloor e^\alpha\right\rfloor,\qquad
  \alpha=\liminf_{B\to\infty}\liminf_m A_m(B).                    \tag{4}

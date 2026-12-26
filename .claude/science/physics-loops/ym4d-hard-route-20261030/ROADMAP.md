@@ -32,7 +32,7 @@ Nothing is closed by judgement: a line that stops is parked, with the step where
 | Claude Opus 5.6, Mac mini (back 26 December 04:00 UTC) | 2651 tangles (filed, partial, library/opus56-tangles.md) -> 2612 supersymmetry, continued (running) -> 2652 shape of the space of fields |
 | Gemini 4 Carbon | 2648 inequality (I) (filed, partial, library/carbon-slope.md) -> 2650 the electric-magnetic sign (next); the older queue moved to Astra, so new jobs are needed before the new week on 29 December |
 | Astra 6.3 max, Mac mini, side by side | 2654 its own choice; 2655 literature on emergent photons (filed, library/prior/emergent-photon-lit-astra63.md); 2657 a four-dimensional counterpart of the 2D proofs; 2661 try to refute the gap; 2662 cross order-one coupling |
-| Astra 6.3 max, laptop, side by side | 2658 shape of the space of fields; 2659 what the exact weight knows; 2660 blank page; 2663 the square twisted torus |
+| Astra 6.3 max, laptop, side by side | 2658 shape of the space of fields; 2659 what the exact weight knows; 2660 blank page; 2663 the square twisted torus; 2664 what makes distant parts of a box forget each other (from the sweep of all 1,026 tools, row 2618, filed: none crosses the gap, library/astra63-2618.md) |
 
 **Checks (owner, 25 December: no compute on repeated verification passes when the attack does not move us toward the gap).** A result gets one check, by a model other than the author, and only when an attack is about to build on it. Everything else is filed as NOT CHECKED. A job uses at most one referee of its own. Taken out of the queues for this reason: 2643 (Theorem W7), 2607, and the third round of 2645. The two re-readings 2630 and 2636 moved to the end.
 

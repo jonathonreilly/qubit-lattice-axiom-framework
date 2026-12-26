@@ -5,6 +5,8 @@ lease_until: 2026-12-26T21:19:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [PH213x (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/phase213x.md) controls the error from intervening redraws relative to the physical losses themselves. No lower overlap enters. Every ordered transfer ratio has this comparison for $K\le b^2/20$. One phase across all $p$ passages gives an upper on the full centered heat, at cost $1+O(p)$ in heat for $K=O(b^2)$, with no discarded spectrum. Seek a positive phase average with no overhead away from the unupdated point, then an upper on its actual signed return. The massive oscillator test covers the full Hermite tower. No absolute Wilson upper at the physical scale or total interacting match.
+
 **26 December 2026 UTC.** [FL213x (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/floor213x.md) gives a conditional exclusion. A polynomial floor for a bounded scalar on a volume-first phase through scale $e^{T\beta}$ forces vanishing full cutoff edge at **every** strictly coarser exponential scale. At almost every such fixed scale a common subsequence of the normalized marks has spectral mass arbitrarily near zero but no invariant component. A prescribed countable dense set of exceptions to visibility is possible. Seek the last surviving scale on the same phase and test all products there. The needed floor at logarithmic tuning remains unproved.
 
 **26 December 2026 UTC.** [MX213x §§1–4](../../../../../research/mass-gap/ym4d-20261215/followup/matching213x.md) replaces a fixed product of based Wilson traces by a single decorated retraced walk in reflected norm. At fixed positive physical gaps and polynomial raw costs the error beats every inverse power on logarithmic tuning. Cone interpolation needs $O(\log m)$ strictly time-separated readings per orientation. In Gaussian controls a hidden vacuum first appears at **any** prescribed product length $q\ge3$. Use the walk identity on every needed product and seek the nonzero axial floor in (4) at the very tuning used for the edge. No interacting limit or unconditional vacuum result.
@@ -965,6 +967,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: PH213x on the stationary Wilson cylinder -> grid-loss and subcubic-heat, relative propagation and full heat via a common phase.
 
 - argued: FL213x given the common volume-first reflection, cone and floor hypotheses -> matched-edge, visible low energies at almost every coarser exponential scale.
 
@@ -2082,6 +2086,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check PH213x at the extra zero in the crossing, the opposite-half telescopes, the grouped layers, the degree of the repeated power and normalization of the constant.
 
 - 26 December 2026 UTC. Check FL213x at (4), the simultaneous selection and the moving sequence of massive exceptions. Distinguish the full cutoff edge from the one seen by normalized returns.
 

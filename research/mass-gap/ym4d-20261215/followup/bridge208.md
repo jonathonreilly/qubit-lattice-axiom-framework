@@ -15,7 +15,7 @@ $$
                       e^{-\epsilon} K(x,y)\le B(x,y)
                                       \le e^\epsilon K(x,y).         \tag{1}
 $$
-The construction uses finite pinned Wilson integrals. It does not use the Perron eigenvalue or any low-energy spectrum. There is no claim that $H$ or $B$ is positive semidefinite. Let $\mu=\|B\|$. Then for $j\ge1$,
+The construction uses finite pinned Wilson integrals. It does not use the Perron eigenvalue or any low-energy spectrum. There is no claim that $H$ or $B$ is positive semidefinite. Let $\mu=\|B\|$. Then for positive integers $j$,
 $$
  \begin{split}
  \left|\log\operatorname{Tr}(\Pi R^{2jd})
@@ -28,7 +28,7 @@ Eigenvalues here are in decreasing order with zero padding. The first comparison
 
 ## 2. Cost of the restriction at fixed endpoints
 
-Represent $K(x,y)$ by a bridge of length $d$, starting at $x$ multiplied by a uniform closed sign and ending at $y$. The average over the full group of closed signs is taken **before** weighting the bridge. Write $[u,v]$ for the closed time band with all spatial coordinates. Observe $A$, the projective links in $[16k,56k]$. The working band is $D=[24k,48k]$. For faces of $D$ compute the reference bits $a$ by the radius-$4k$ minimizers of HP208 §2 using $A$. All requisite data are present. Ignore Haar-null ties, or reject all ties, also null under fixed endpoint rows. Define success by the following tests.
+Represent $K(x,y)$ by a bridge of length $d$, starting at $x$ multiplied by a uniform closed sign and ending at $y$. The average over the full group of closed signs is taken **before** weighting the bridge. Write $[u,v]$ for the closed time band with all spatial coordinates. Observe $A$, the projective links in $[16k,56k]$. The working band is $D=[24k,48k]$. For faces of $D$ compute the reference bits $a$ by the radius-$4k$ minimizers of HP208 §2 using $A$. All requisite data are present. Reject nonunique minima and zero half traces in the observed band. These are null even at fixed endpoint rows. Define success by the following tests.
 
 * On $D$, $d_2 a=\sigma$, the true cube condition, and every connected set of $k$ faces in $D$ costs less than $k/16$ in $a$.
 * Every component of the difference between the actual physical plaquette bits and $a$ on $D$ has fewer than $k$ faces.

@@ -5,6 +5,8 @@ lease_until: 2026-12-26T10:18:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [EF201 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/outside201.md) replaces the tilted law by a single period chosen before specifying any mark. Bound the net flow of energy across bins there and the TA200 one-sided heat on a common interacting sequence. The row test can instead use a centered prediction variance. One cold endpoint can cost a square root even with translation symmetry. [CR201](../../../../../research/mass-gap/ym4d-20261215/followup/critic201.md) c38f4840ce has a separate order of limits.
+
 **26 December 2026 UTC.** [CR201 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/critic201.md) tests both signed square insertions at one radius even for unbounded second moments. Under MT200, linear elementary plaquette arrays miss fixed bands at almost every fixed offset of logarithmic running along all integer mesh inverses. A prescribed tuning can be exceptional. On that tuning measure the two pressures for scalars beyond the elementary action. Keep the ordinary thermal order separate.
 
 **26 December 2026 UTC.** [Round 200 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/sources200.md) permits small fixed energy bins within the strict exponent margin. On a common interacting tuning bound the signed loss on reached bins and the one-sided energy variance integral of TA200. Exact shells in [GT200](../../../../../research/mass-gap/ym4d-20261215/followup/outside200.md) 8063760e1c can cost quadratically after arbitrarily small level splitting. Independently bound the surviving bridge information with CB200's strict compact pressure and test MT200's scalar at squared scale $(b/M)^3$. No total interacting match, simple full vacuum or positive physical edge established.
@@ -861,6 +863,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: EF201 given the heat, equilibrium cost, mesh and thermal identification premises -> matched-edge, one Gibbs score at a selected period.
 
 - argued: CR201 given MT200 reflections and cone on volume-first laws -> matched-edge, scalar pressure and a restricted array exclusion.
 
@@ -1918,6 +1922,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check EF201 at the two different mesh periods, the noncommuting exchange and the signed difference with center subtraction. Check CR201 at c38f4840ce.
 
 - 26 December 2026 UTC. Check CR201 at the block boundaries, the two square sources with only a second moment, plaquette counting and the exceptional coupling measure.
 

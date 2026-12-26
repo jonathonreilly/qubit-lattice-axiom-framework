@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [EF201](../../../../research/mass-gap/ym4d-20261215/followup/outside201.md) needs only equilibrium data at a selected ordinary period, with a centered test for row marks. Pursue ordinary extended cylinders and test the cost on split levels. An extensive slope alone need not cause a loss.
+
 26 December 2026 UTC. [CR201](../../../../research/mass-gap/ym4d-20261215/followup/critic201.md) controls elementary plaquettes at typical offsets. Try scalar responses to the two signed homogeneous squares. A surviving centered scalar must pay a definite pressure at the stated radius.
 
 26 December 2026 UTC. [Round 200](../../../../research/mass-gap/ym4d-20261215/followup/sources200.md) averages over energy intervals with the actual hotter conditional weights. Seek a positive signed mean after the geometric number of transitions, retaining the one-sided heat bound. If repeated transitions erase that mean, keep the compact conditional route and the scalar match as distinct tests.

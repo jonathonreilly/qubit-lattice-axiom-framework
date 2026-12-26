@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [GT200](../../../../research/mass-gap/ym4d-20261215/followup/outside200.md) replaces the whole ordered preparation by a single Gibbs perturbation and a signed difference across energy levels. Average near-degenerate levels before rejecting the test. A repeated common excitation can still cost quadratically.
+
 26 December 2026 UTC. [CB200](../../../../research/mass-gap/ym4d-20261215/followup/compact200.md) replaces the three biases by a strict compact pressure margin and ordinary concentration inside each block. Pursue the selected cost on this same sequence. Equality permits two static labels.
 
 26 December 2026 UTC. [MT200](../../../../research/mass-gap/ym4d-20261215/followup/match200.md) reduces the separated arrays to the hypercubic scalar on the volume-first laws. Retain scalar probes at the critical normalization. A nonzero scalar band there would reverse an exclusion attempt. Keep the thermal order separate.

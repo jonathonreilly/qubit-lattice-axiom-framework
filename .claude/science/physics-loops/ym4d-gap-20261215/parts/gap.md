@@ -5,6 +5,8 @@ lease_until: 2026-12-26T09:16:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [GT200 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/outside200.md) removes TA200's disturbance assumption in favor of a static signed sum. The two tests separate even for commuting input marks. Try averages over small energy intervals to tolerate splitting of exact degeneracies, then bound the resulting signed sum and the one-sided heat integral on a common interacting sequence. The compact selection route [CB200](../../../../../research/mass-gap/ym4d-20261215/followup/compact200.md) 5d084e3d53 permits static states to be tested directly. No interacting match or gap is claimed.
+
 **26 December 2026 UTC.** [CB200 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/compact200.md) uses the strict TV195 compact margin with both upper limits. Shorten time first, compare whole blocks at bounded cost and transfer the compact predictors along lines inside the blocks. This permits rare selections without a rate on the compact concentration. Next estimate the surviving information of RD199 on that same interacting law with growing pin distances, and compare compact pressures with a strict margin below $\log 2$. The volume-first scalar estimates of [MT200](../../../../../research/mass-gap/ym4d-20261215/followup/match200.md) d0389a2663 do not by themselves identify these thermal laws.
 
 **26 December 2026 UTC.** [MT200 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/match200.md) controls nonscalars including swapped axis-even terms on the laws with the indicated reflections and cones. For shrinking boxes on a volume-first sequence seek or exclude one scalar with squared band projection of order $(b/M)^3$ in (6), also measuring the joint-invariant projection in (6a). The fixed microscopic estimate (7) is still one power short. The unselected thermal comparison [CR200](../../../../../research/mass-gap/ym4d-20261215/followup/critic200.md) 597d15cf33 requires its own common thermal order. Neither a total interacting match nor a physical gap follows.
@@ -855,6 +857,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: GT200 given the signed bound and TA200 thermal match and heat hypotheses -> matched-edge, static Gibbs perturbation.
 
 - argued: CB200 given TV195, CR200, compact pressure, information and total matching -> matched-vacuum and matched-edge, selected laws.
 
@@ -1906,6 +1910,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check GT200, especially the sign of the tilted commutator, trace differentiation, shell weighting and the separation from the ordered preparation. Check CB200 at 5d084e3d53.
 
 - 26 December 2026 UTC. Check CB200, especially the repeated time slab, rotation of earlier comparison boxes into the compact z direction and the transfer of exceptional block probabilities. Check MT200 at d0389a2663.
 

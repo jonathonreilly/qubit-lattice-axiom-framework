@@ -5,6 +5,8 @@ lease_until: 2026-12-26T09:16:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [CR200 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/critic200.md) bounds all three selected biases by a two-size comparison on the actual periodic Wilson law. The single compact ratio $X_D$ at fixed height uses spatial sides $D$ and $2D$. Seek $X_D=o(1)$ and the conditional price of RD199 on one interacting tuning. A power rate for $X_D$ alone would suffice for both estimates. At the massless power tuning the compact normalization obstructs even vanishing. The weaker unselected test does not see static sectors. The one-sided thermal test [TA200](../../../../../research/mass-gap/ym4d-20261215/followup/thermal200.md) 749b187987 separately needs disturbance control.
+
 **26 December 2026 UTC.** [TA200 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/thermal200.md) prices the change from one Gibbs state to another by a one-sided energy variance integral. Its power-window value still has exponent three under SQ160i. At a common interacting calibration seek a strict saving in (4) and bound the accumulated changes of the three detector inputs in (3), first the false positive probability. Dense-domain commutators in a vacuum do not justify the thermal calculation. Retain [RD199 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/redraw199.md) for the ordinary conditional law. Total matching and simple vacuum remain open.
 
 **26 December 2026 UTC.** [Round 199 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/sources199.md) extends [TL199](../../../../../research/mass-gap/ym4d-20261215/followup/tail199.md) 1990e1862b to references seeing an earlier pin and one independent draw on a return bridge. Use one common filling for every grid offset on each arm. On the massless Wilson power sequence even this disclosure cannot give the required saving. Next bound the conditional cost in [RD199 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/redraw199.md) on a common interacting sequence, first at comparable intervals and then with shorter auxiliary gaps, retaining the shifted prediction errors. Test the three biases against the exponential moment of the actual boundary statistic. Independently control the raw normalization and fixed-band norms of the even homogeneous sums in [CA199 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/coherent199.md). Interacting matching, totality, full vacuum simplicity and physical edge remain open.
@@ -849,6 +851,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CR200 given RD199 or the selected bound of round 199, the compact ratio and a total match -> matched-vacuum and matched-edge.
 
 - argued: TA200 given the thermal matching, disturbance and entropy hypotheses -> matched-edge, positive energies only.
 
@@ -1894,6 +1898,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check CR200 (1)–(4), especially nonidentical weights in the shortened integral, the split into joint and marginal costs under selection and the determinant at the doubled spatial side. Check TA200 at 749b187987.
 
 - 26 December 2026 UTC. Check TA200 (1)–(5), including entropy at finite rank, the thermal spectral measure at zero, and the secants for the massless control. Check the scope of the preparation locality input.
 

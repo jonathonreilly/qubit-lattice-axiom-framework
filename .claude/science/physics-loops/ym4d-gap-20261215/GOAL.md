@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [CR200](../../../../research/mass-gap/ym4d-20261215/followup/critic200.md) controls the biases after selection by one ordinary pressure ratio. It retains the zero sector. Try the largest compact size compatible with the pins, reverting to unselected differences and separate vacuum control if the ratio stays positive.
+
 26 December 2026 UTC. [TA200](../../../../research/mass-gap/ym4d-20261215/followup/thermal200.md) cancels an affine log heat by activating filters on the full thermal mixture. Use this test for positive energies if the same thermal returns can be matched. A growing preparation disturbance or failure of that match calls for the ordinary conditional test instead.
 
 26 December 2026 UTC. [Round 199](../../../../research/mass-gap/ym4d-20261215/followup/sources199.md) excludes a saving by additional comparable-distance bridge disclosures on the massless power trajectory under the stated chart assumptions. Test the redundant information at a distinct common interacting calibration. Reverse if the surviving cost has full volume exponent or every useful selection has persistent bias. Keep the even spatial sums for matching.

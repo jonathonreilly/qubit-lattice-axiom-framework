@@ -5,6 +5,8 @@ lease_until: 2026-12-26T02:14:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [HC193 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/curvature193.md) and [BG193 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/bochner193.md). On the stated growing tori, negative horizontal curvature survives the cost of realizing an invariant test function. The pointwise $\Gamma_2/\Gamma$ infimum is at most $-c\beta$ with high probability under the specified logarithmic bounds, even with the color Laplacian lower bound. The function is chosen at the point. Do not discard an integrated inequality. Next test the weight of these configurations in every slow state, distinguishing the spatial potential from the stationary row potential.
+
 **26 December 2026 UTC.** [AG193 (1), (6)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/green193.md). The unshifted fundamental and adjoint color inverse has exponential decay in spatial distance on scale $O(\sqrt{1+\beta})$ in each fixed moment on every slow state. This holds also on the common Gaussian cut of LG192. Conditioning away sufficiently small box eigenvalues there and on the physical rows costs $o(1)$ on the optimal physical-increment contraction after any wait and on the logarithmic-period log heat, with the stated choices. Test the remaining horizontal scalar response against negative curvature, keeping the gauge projection separate. No physical contraction, total match or vacuum result.
 
 **26 December 2026 UTC.** [WF193 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/flow193.md) extends [CL193](../../../../../research/mass-gap/ym4d-20261215/followup/laplacian193.md) 159f0124e4 to fixed representations without invariants and a preceding gradient flow of logarithmic duration in the indicated range. The tree constraints on a common root vector pay for the change of Haar volume. At fixed positive physical flow time this estimate loses. Seek a surviving separated reading there or with random subtraction. Do not infer a transfer gap from a gap on color sections.
@@ -767,6 +769,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: HC193 and BG193 given CL193 for the simultaneous event -> matched-edge, pointwise curvature obstruction on invariant tests.
 
 - argued: AG193 given CL193 and LG192 -> matched-edge, spatial Green decay and control of every slow band under conditional exclusion.
 
@@ -1766,6 +1770,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Independently check [HC193](../../../../../research/mass-gap/ym4d-20261215/followup/curvature193.md) and [BG193](../../../../../research/mass-gap/ym4d-20261215/followup/bochner193.md), including six-face probabilities, multiple incidences, the stabilizer, Hessian completion and the two distinct integration laws.
 
 - 26 December 2026 UTC. Independently check [AG193](../../../../../research/mass-gap/ym4d-20261215/followup/green193.md), including the two exits, path counting without a volume factor, the inverse moments on exceptionally sparse good roots, the Gaussian cuts and the top normalization.
 

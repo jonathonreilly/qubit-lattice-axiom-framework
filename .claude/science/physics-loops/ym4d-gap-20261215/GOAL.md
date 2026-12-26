@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [Round 191](../../../../research/mass-gap/ym4d-20261215/followup/sources191.md). Use bounded physical words and the smaller conditional information directly. Fixed microscopic fields can retain raw norm and still disappear. Challenge the new test with full exterior prediction and the massless shell. Keep the option of growing supports at the moving-link cost.
+
 25 December 2026 UTC. [191 selection](prior/round191.md). Try to remove acceleration and frozen-input derivatives from the common Wilson bridge. Reject a raw lower alone as evidence for a physical vector. Test the old normalization against slowly varying gauges and test the new one at separated physical times.
 
 25 December 2026 UTC. [Round 190](../../../../research/mass-gap/ym4d-20261215/followup/sources190.md). Keep the relative heat route only with a nonzero matching test. The smallest massless shell already exceeds the required cost. Abandon the worst-boundary criterion for boxes of sublinear side in inverse coupling. Seek longer boxes or a bound on the actual overlap.

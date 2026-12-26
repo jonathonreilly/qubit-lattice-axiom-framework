@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**26 December 2026 UTC, round 191.** [A conditional information test for physical words and a disappearing Wilson clover](followup/sources191.md). Offset reflection planes allow one ordered prediction list. The massless field fails the smaller test. A nonzero raw clover can have zero separated limit. Eight finite checks passed. The needed upper, uniform prediction control, total matching and vacuum remain open.
+
 **25 December 2026 UTC, round 190.** [A bridge bound, a relative heat test and two obstructions](followup/sources190.md). All the signed currents use one conditional budget. The proposed heat bound fails for massless oscillators, and fixed microscopic multipliers disappear in the chosen normalization. The stronger worst-boundary obstruction covers every sublinear box size in inverse coupling. Six finite checks passed. The physical exponential, vacuum and nontrivial matching remain open.
 
 **23 December 2026 UTC, round 188i.** [A one-link spectral test and a short-period mean square](followup/sources188i.md) d1de23f183. A predetermined link detects every positive local band without a restriction on spatial growth. The short-period calculation gives the leading spatial profile of its squared response. A positive nonlocal example separates the signed and squared rates. Five new finite checks passed. The historical replay failure is unchanged. The required physical exponential and continuum construction remain open.

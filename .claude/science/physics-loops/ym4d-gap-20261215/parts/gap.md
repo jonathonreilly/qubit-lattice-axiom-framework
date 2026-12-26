@@ -5,6 +5,8 @@ lease_until: 2026-12-26T20:16:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [212c, results, primary readings and decisions](../../../../../research/mass-gap/ym4d-20261215/followup/sources212c.md). [HT212c (1)](../../../../../research/mass-gap/ym4d-20261215/followup/heat212c.md) at cb112aab9 removes a volume overhead from the full heat. [TP212c (1)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor212c.md) and [PR212c (1)](../../../../../research/mass-gap/ym4d-20261215/followup/pressure212c.md) identify the artificial pressure exponent exactly. [ML212c](../../../../../research/mass-gap/ym4d-20261215/followup/martingale212c.md) at d618a8556 improves the finite stationary error, with nonuniform onset. Next bound the boundary loss in ML212c (5) on the same actual predictions together with an absolute finite-interval gradient lower, or price the full pair heat at logarithmic running. Keep the product match and unique vacuum on the same limits. The clipped test alone can miss unbounded heat. No physical gap proved.
+
 **26 December 2026 UTC.** [ML212c (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/martingale212c.md) sharpens the stationary approximation of [PR212c](../../../../../research/mass-gap/ym4d-20261215/followup/pressure212c.md), f660511a8. At each fixed side and coupling $\limsup_L L^2(\gamma_L-\gamma)\le760(1\vee\beta)$. A Gaussian observation at every cut removes a volume growth in the leading coefficient. The exponential boundary remainder has side-dependent constants. The artificial pressure is bounded above by $C_{s,\beta} e^{-\gamma t}$ and below asymptotically at scale $t^{-1/2}e^{-\gamma t}$. Control the one-sided boundary cost at physical lengths and prove an absolute lower there. A massless family passes the finite-size estimate.
 
 **26 December 2026 UTC.** [PR212c (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/pressure212c.md) gives an upper to [TP212c (1)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor212c.md), 434e921ec. At fixed spatial side and coupling the periodic and stationary invariant gradient pressures coincide, the log heat exponent at $\tau\log N$ is exactly $1-\tau\gamma$, and the periodic gap approaches the worst stationary gap $\gamma>0$ to $O_{s,\beta}(1/N)$. Thus fixed-side artificial pressure does not evade the worst gradient lower. Attack that lower at physical scale or the **pair** heat directly. Never use the transfer mixing constants in the transport as uniform inputs.
@@ -2066,6 +2068,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Review the clipped temporal estimate in sources212c and the independent obligations in ML212c, PR212c, TP212c, LK212c, HT212c and AZ212c. Check full mixed-product coverage and distinguish the two orders of time and spatial limits.
 
 - 26 December 2026 UTC. Check ML212c at the prefix Gaussian posterior, derivative truncation, two overlaps, conditional tail gauge action, geometric averaging and the pressure iteration. The physical onset is open.
 

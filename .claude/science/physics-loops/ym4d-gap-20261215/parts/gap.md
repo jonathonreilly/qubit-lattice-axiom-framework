@@ -5,6 +5,8 @@ lease_until: 2026-12-27T11:19:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [VT226 (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/tower226.md) bounds the motion of every fixed vacuum coordinate by $C B/(Vd^2)\exp(-c d\sqrt{VE}/r)$ at lag up to $B$, with $r$ the entire scalar count through lattice energy $E$. [BT226 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/bond226.md) controls how its bond operator acts on **every** normalized slow incoming state. **Decision** seek $r=o(\sqrt{VE})$ at $E=2M/m$ on the same sides as a subexponential inverse splitting on scale $\sqrt{VE}/r$, or the weaker weighted survival test (8). A massless Bose field violates the count. A two-well chain passes the count and still has a second limiting vacuum, so the late test is essential. Neither estimate on Wilson nor the total interacting match is established.
+
 **27 December 2026 UTC.** [GT226 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/gram226.md) removes the $\beta^2$ cost in RG219 at action scale for small tilts on the actual normalized Wilson transfer. The bound holds on every pair of unit ends and for every time array on ordinary periods divisible by eight. [The tensor comparison](../../../../../research/mass-gap/ym4d-20261215/followup/reading226.md) retains one shared choice of opposite signs for the full layer. A massless Gaussian passes this tilt. **Decision** average over a block before choosing predictor coefficients to meet the small-tilt restriction, then challenge the long-time loss. Neither the positive heat upper, unselected vacuum nor an interacting total match is obtained.
 
 **27 December 2026 UTC.** [CM226 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/cost226.md) removes the extra power of volume from EM225. The cost at a fixed cutoff is constant for the entire scalar count through $a$, given a polynomial upper on the indicated wider band. **Decision** seek the prescribed SR225 (12) upper. A gapless factor tensored with one oscillator passes this transport, so the uncontrolled width matters. Next bound opposite tilts on the true full row kernel with a quadratic cost under arbitrary replication. No physical rate, vacuum simplicity or interacting match follows.
@@ -1145,6 +1147,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: VT226 and BT226 given VL220x, SA219p and the symmetry inputs -> localization of any static weight and conditional scalar test of the full vacuum.
+- open: thin-scalar-spectrum -> VT226 (7) and (10), or (7) with vanishing weighted survival in (8) on common sides.
 
 - argued: GT226 given OL222 (5) and CL225 (1) -> action-scale exponential tilt of the full normalized operator and thermal trace.
 
@@ -2372,6 +2377,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Check VT226 and BT226, especially the Markov killing identity, the martingale maximal bound, the ordered blocks without entrywise positivity and the limiting invariant projection.
 
 - 27 December 2026 UTC. Check GT226, especially the ambient derivative extension at flat faces, the common positive remainder, gauge compression, and the repeated thermal diagonal.
 

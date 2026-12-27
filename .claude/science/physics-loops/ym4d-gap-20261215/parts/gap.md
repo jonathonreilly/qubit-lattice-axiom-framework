@@ -5,6 +5,8 @@ lease_until: 2026-12-27T10:20:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [The site-basis massless control](../../../../../research/mass-gap/ym4d-20261215/followup/reading225.md#a-massless-control-with-a-uniform-unweighted-coefficient-at-every-site) has uniform information loss at **each** active site for every order and still fails [EC225 (6)](../../../../../research/mass-gap/ym4d-20261215/followup/entropy225.md). Even the unweighted sum is too small at late waits. [Extra cubes](../../../../../research/mass-gap/ym4d-20261215/followup/reading225.md#optional-increase-in-the-inverse-moment) improve the reciprocal moment to $21/20$ on Wilson, but this alone cannot address that failure. **Decision** prioritize the total incoming information before improving the coefficient again. Test for redundancy among the mixed contexts. The slowest physical rate, match and vacuum remain open. [Primary comparisons](../../../../../research/mass-gap/ym4d-20261215/followup/reading225.md) keep the two arithmetic routes distinct.
+
 **27 December 2026 UTC.** [CL225 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/cluster225.md) removes paths with a high connected average of action above a specified logarithmic size in the stationary scalar window test. The operator error is smaller than the two spectral margins even on normalized directions with tiny overlap. Use sides divisible by eight. The one-endpoint control fails for unrestricted exponentials but (7) gives a bounded conditional tail on physical slow states in its stated range. **Decision** estimate [SR225 (12)](../../../../../research/mass-gap/ym4d-20261215/followup/scalar-rank225.md) via the positive scalar eigenvalues of the restricted whole slab in (6), keeping all isolated defects. Do not infer the full alternating trace from an operator error. The scalar count, the physical information fraction, matching and the unselected zero sector remain open.
 
 **27 December 2026 UTC.** [SR225 (1), (12)–(13)](../../../../../research/mass-gap/ym4d-20261215/followup/scalar-rank225.md) tests the entire positive local spectrum through the zero-momentum, cubic scalar sector. A gapless positive local spectrum forces counts faster than every power on **every** fixed positive window. Target $\operatorname{Tr} P_s [R_s^m(1-R_s^m)]^j$ for $j=\lceil A\log((s/m)^3)\rceil$ with one common $A>0$. A polynomial upper along sides at each of an unbounded sequence of logarithmic cutoffs suffices even with a different finite degree at each cutoff. Use stationary time first, then the chosen spatial limits, then those cutoffs. **Decision** try signed cancellation in (13), retaining the true Perron divisor throughout. The massless Bose control fails. A collapsing sign can still survive, so test (9) separately. The trace upper, uniqueness, total matched construction and gap are open. Keep EC225 for an independent method.
@@ -1135,6 +1137,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: EC225a given EC225 -> inverse moment above one with extra faces, and an unweighted site-basis control separating the redundancy question.
 
 - argued: CL225 given OL222 (5) and the ordinary normalized slab -> operator suppression of long high-action sets, sufficient for truncation in SR225 (12).
 
@@ -2352,6 +2356,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Check EC225a including the retained Gaussian zero mode at finite side and all 145 face incidences.
 
 - 27 December 2026 UTC. Test CL225 under repeated reflection including shared seam actions, the squared input projection onto a mixed record, and the moving spectral margins in (6).
 

@@ -1,0 +1,3 @@
+All four width pairs, correct shared power
+Positive triangular tails dominate through half length
+Shrinking atom passes fixed lags but retains inverse moment one

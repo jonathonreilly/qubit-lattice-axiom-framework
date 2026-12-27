@@ -132,4 +132,3 @@ if __name__ == "__main__":
     check_soft_pair()
     print("Exact controls completed for reflected halves, phases, contact ratios, "
           "counting, the rare bit and the Gaussian mode.")
-

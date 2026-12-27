@@ -5,6 +5,8 @@ lease_until: 2026-12-27T01:17:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [PM216 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/pair216.md) pairs opposite momenta on two ordinary thermal circles by a common translation of their amplitudes. A fixed total error below one with polynomial signed rank on $L^\gamma$ independent repetitions of the resulting probability would force the full physical edge $\gamma/(2C_*)$ at $B\sim C_*m\log L$. A massive example passes while the original period's affinity vanishes. Independent translations miss a slow charged bit. Bound relative error after projection, or attack the single moving patch of BE216 on matched vectors.
+
 **27 December 2026 UTC.** [BE216 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/hyperboloid216.md) on AX216 (2), DG216 and LC216 has smooth spatial densities after positive-energy smoothing. Using Bros–Epstein Property C, a strict excess over the kinetic threshold on one open moving patch excludes every sufficiently low positive energy on the generated space. MP29 permits $o(s^3)$ exceptional low characters on a subsequence at **each fixed sufficiently large** cutoff. An iterated vanishing fraction would admit a full massless shell. Prove the strict excess and control static sectors separately.
 
 **27 December 2026 UTC.** [LC216 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/locality216.md) extends AX216's conditional commutator to every strictly spacelike pair using the Euclidean cone of DG216, complex angles and a two-variable continuation. This removes the largest-coordinate restriction on the generated scalar space. Neither covariance nor a Wilson line upper follows. Seek the needed physical loss near zero momentum and the normalized signed-line power bound on the same calibration.
@@ -1027,6 +1029,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: PM216 normalized opposite-momentum paired approximation → doubled-period absolute heat upper with (3)'s exact error and repetition costs.
 
 - argued: BE216 given AX216 (2), DG216, LC216 and Bros–Epstein Property C → a moving patch exclusion suffices for a positive edge off the kernel.
 
@@ -2173,6 +2177,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Check [PM216](../../../../../research/mass-gap/ym4d-20261215/followup/pair216.md) under common translations, real character pairing, fine binning and tensor-power error.
 
 - 27 December 2026 UTC. Check [BE216](../../../../../research/mass-gap/ym4d-20261215/followup/hyperboloid216.md) at the nonzero null shell, on arbitrary compact words, and at fixed cutoff before refinement.
 

@@ -5,6 +5,8 @@ lease_until: 2026-12-27T01:17:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [CL216 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/close216.md) bounds $G_1$ by $C_0V+\tfrac92\log\beta$ at every spatial side $s\ge3$ by a spanning-tree trial and retained wrapping faces. The adjacent-product obstruction of AH216 now applies at periods $B\ge C(1+\log\beta/V)$ for sufficiently large $\beta,s$. Work on opposite windows with a genuine physical separation. Microscopic entropy alone gives no decay there.
+
 **27 December 2026 UTC.** [DG216 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal216.md) sharpens the individual coordinate cones to $E_i\ge(1-\epsilon)|\mathbf p|_2$ at sufficiently small lattice momenta uniformly on the common infinite laws with the stated swap and axial reflections. On matched buffered words this gives $H\ge|\mathbf P|_2$. The two-variable continuation in §1 is needed to remove a truncation in §2. Use the resulting ball of complex tangential translations to test commutation throughout the spacelike region in AX216. The estimate allows zero-energy sectors and arbitrarily slow low momenta.
 
 **27 December 2026 UTC.** [AX216 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/axis216.md) replaces the full four-dimensional signed array on a selected stationary cylindrical limit by one repeated time line. Seek $D_m(b)=O(b^{-\Delta})$ in the stated iterated limits on the same calibration as the heat. This gives a conditional real-time scalar field, graph domain, cyclicity on the generated space and commutation for $|\Delta t|<\max_i|\Delta x_i|$. The massless point-sine control passes. Retain the independent physical loss and check whether the smaller commutation region can be enlarged.
@@ -1021,6 +1023,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CL216 given the Wilson action and AH216 for the contact consequence -> subcubic-heat, microscopic upper and a shorter contact obstruction.
 
 - argued: DG216 given QR129i, MA53 and the indicated axial transfers -> matched-edge, Euclidean spectral cone on the generated completion.
 
@@ -2161,6 +2165,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Check [CL216](../../../../../research/mass-gap/ym4d-20261215/followup/close216.md) at the periodic transverse tree eliminations, exponent counts and trial-vector gauge fixing.
 
 - 27 December 2026 UTC. Check [DG216](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal216.md) at the spectator projection, periodic gluing of the two slit continuations, inversion inside the unit circle and both reflection multipliers.
 

@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+27 December 2026 UTC. [MR217](../../../../research/mass-gap/ym4d-20261215/followup/minors217.md) bounds the entire finite-place gain from primitive independent Wilson tables in a minor comparison. It misses the required size even allowing a new lift at every prime power. Retire that transfer. Try joint sampled estimates on the paired law, or a physical escape lower, before spending any more on unconditioned rank tests. [Primary readings and both alternatives](../../../../research/mass-gap/ym4d-20261215/followup/sources217.md).
+
 27 December 2026 UTC. [QS217](../../../../research/mass-gap/ym4d-20261215/followup/stencil217.md) removes the need to choose an ergodic component before the signed line test. The fourth differences kill invariant means and recover the fixed-cutoff separated scalar space under the axial inputs. Under AX216 (1), phase moment lists identify the whole vacuum of the generated mixture. Test the line on this scalar and a strict excess on one moving patch. A massless mode survives the stencil. Product convergence and total Wilson identification remain substantive obligations.
 
 27 December 2026 UTC. [PG217](../../../../research/mass-gap/ym4d-20261215/followup/gram217.md) replaces the whole interior of CT216 by finite positive Gram factors and keeps the full paired heat uniformly at all periods. Attack the independent signed approximation in (7). A common degree cap and row-wide label storage remain. The crude finite-volume minorization disappears in the physical limit. Retain the unconditional escape and the separate conditional matching tests.

@@ -5,6 +5,8 @@ lease_until: 2026-12-27T09:16:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [WL224 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/weighted224.md) gives a lower on the full time loss with a weight on the incoming mixed record. The weight has a uniformly bounded inverse moment. The proof uses the actual single temporal plaquette exponent and a strict margin $336/361$ for the conditional tilt, retaining variation between the five-staple values. No worst-case exponential penalty in $\beta$ is imposed on ordinary records. [The rare-sign control (6)](../../../../../research/mass-gap/ym4d-20261215/followup/weighted224.md#3-what-the-weight-buys-and-what-could-defeat-it) defeats an unweighted inference from the same moments in a continuous two-link mixture. **Decision** target the first sum of (5) over $h=\lceil Tm\rceil$ on one common limiting sequence, volume first at each cutoff, then arbitrary late waits. Test separately whether the unweighted sum is too small and whether the actual squared prediction changes concentrate on large $Z+Z'$. Use [MX224 (3)](../../../../../research/mass-gap/ym4d-20261215/followup/mixed224.md) there before discarding any part. The needed positive fraction of $P_u$, full interacting match, unselected uniqueness and physical edge remain open.
+
 **27 December 2026 UTC.** [RO224 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/rare224.md) rules out the $\log m+O(1)$ projected covariance operator budget when $\liminf\beta_m/\log m>9/25$, even given the asymmetric pilot. On the heat input the operator integral costs at least $(25/9-o(1))\beta$ in probability, volume first then late waits then cutoff. This obstruction allows either physical edge. The selected positions depend on observations. [§6](../../../../../research/mass-gap/ym4d-20261215/followup/rare224.md#6-one-distinction-for-a-prescribed-signal) bounds a restricted predetermined reading in the other direction. **Decision** stop maximizing over orbit observables. Keep the actual score on [MX224](../../../../../research/mass-gap/ym4d-20261215/followup/mixed224.md)'s moving cut and bound losses there, including rare contexts. The physical loss, total interacting match and vacuum remain open.
 
 **27 December 2026 UTC.** [PS224 (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/physical224.md) and [PS224b](../../../../../research/mass-gap/ym4d-20261215/followup/physical224b.md) extend the centered action comparison to $R=\lfloor\beta^{4/15}\rfloor$ on the stated inputs. Projecting the quadratic and quartic corrections against exterior words before estimating them removes the fourth-root restriction. One quadratic can stay intact through a second use of the Haar identity. At $m=o(R)$ these scalar words give a nonzero Wick limit with simple time vacuum and zero centered edge, on a different tuning from logarithmic running. **Decision** keep this control. Next sum the inner $H$ term before estimating it and keep the physical return ratio on the same law as a separate test. Prioritize the all-lag loss [MX224 (8)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/mixed224.md). No total interacting match, unselected uniqueness or physical gap is proved.
@@ -1125,6 +1127,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: WL224 given MX224 and PL220x -> coupling-uniform weighted loss with no truncation in the outgoing link, and a rare continuous mixture defeating removal of the weight from these local inputs.
 
 - argued: PS224 and PS224b given the stated local and reflection inputs -> separated scalar moments, same-law return and fast-running control through the stated radius.
 
@@ -2330,6 +2334,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Check WL224, including the non-crossing staples after transporting the late row, the strict comparison of exponents, reference averaging across all staple values and the separation between ordinary and score-weighted moments.
 
 - 27 December 2026 UTC. Check RO224 including the symmetric trial after observing the early pilot, all outer path choices, the five-spoke projection and the order of the three limits.
 

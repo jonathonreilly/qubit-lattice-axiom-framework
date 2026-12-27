@@ -5,6 +5,8 @@ lease_until: 2026-12-27T00:14:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [PH215 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/phase215.md) gives the full spectral subspace of the selected cutoff phase above $e^{-a/4}$ in the closed span of finite label cylinders, including all of its eigenvectors at one. Local support removes the volume factor before taking the span. Bound the reflected ratio there after arbitrary waits. The signed array root of LN215 can also be tested on the labels uniformly in its order on the stated microscopic inputs. The positive-edge estimate, total interacting identification and continuum vacuum test remain open. LN215 §3 now first uses real end readings as required by the real boundary tensor, then complexifies the bound.
+
 **26 December 2026 UTC.** [LN215 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/line215.md) controls every separated scalar product and the padded insertion operator by an ordinary signed array, with no premise that periodic boxes select the working phase. The boundary tensor proof spends a surface cost and keeps the cancellations. Test bounded $J_{\lfloor bm\rfloor}(h_\beta/\sqrt{C_\beta(2m)})$ along $b\downarrow0$ after the fixed-cutoff limit. This is sufficient, stronger than MC214 (1). A rare persistent component can make this bound diverge even with good fixed product limits. Keep the two-point and typical-placement tests if it fails.
 
 **26 December 2026 UTC.** [LT215 (2)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/letters215.md) uses $O((1+\beta+a)^3)$ symbols per link at fixed $a\ge1$, independent of the side and accuracy. A reflected slab of half-width $n=O_a(\log V)$ sees the full low band. At $t\ge2n+2$ its projected heat misses at most $(C V e^{-a\lfloor n/4\rfloor})^2\operatorname{Tr}P^t$ without shortening the physical period. Attack the positive quotient in (7) at $t=\lceil Tm\rceil$ uniformly over **all** centered label functions, or its absolute centered trace at $t\sim C_*m\log L$. The signed lift is a contraction to the boundary, but the reflected norm can be tiny. Retain (6) as an option avoiding division. The label process has an unbounded memory.
@@ -998,6 +1000,7 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: PH215 given Gibbs and positive reflected transfer inputs -> same-phase low-band capture and signed product transfer.
 - argued: LN215 given axial site reflection positivity and the specified Gibbs law -> scalar-product matching, signed torus dissemination and padded norm.
 - argued: LT215 given ordinary stationary Wilson transfer -> endpoint-rate and subcubic-heat, low-band projection and same-period trace comparison.
 - argued: FL215 given SW214 §2 and TM138 -> endpoint-rate, exact sparse separation and orbit cut comparison.
@@ -2121,6 +2124,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Test the exact mixed pairing in [PH215](../../../../../research/mass-gap/ym4d-20261215/followup/phase215.md), the disjoint gauge domains, all local supports and the uniform signed root estimate. Recheck the real-to-complex step in [LN215](../../../../../research/mass-gap/ym4d-20261215/followup/line215.md).
 
 - 26 December 2026 UTC. Check [LN215](../../../../../research/mass-gap/ym4d-20261215/followup/line215.md) for all boundary intersections, the common normalization and order of the two limits, and the time train with arbitrary complex end readings.
 

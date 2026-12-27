@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+27 December 2026 UTC. [PH215](../../../../research/mass-gap/ym4d-20261215/followup/phase215.md) removes periodic phase selection from low-band capture. Test finite supported label functions at every length with the exact reflected norm and then take the closure. Matching a few fixed labels alone can still miss a vacuum. For the scalar, control the signed ordinary torus array from [LN215](../../../../research/mass-gap/ym4d-20261215/followup/line215.md) or retain MC214’s weaker typical-placement test.
+
 26 December 2026 UTC. [LT215](../../../../research/mass-gap/ym4d-20261215/followup/letters215.md) retains a fixed local alphabet, all slow modes and the same-period heat by keeping the marks of a positive plaquette split. Attack the reflected quotient without discarding small denominators. Compare the positive range truncation on full heat. Do not assume a one-step Markov chain of labels.
 
 26 December 2026 UTC. [FL215](../../../../research/mass-gap/ym4d-20261215/followup/flags215.md) replaces the extensive error on stationary walls with sparse endpoint readings. Test escape of every event of the unoriented record on adjacent blocks. Keep the finite-label heat and product construction efforts separate. A shared arbitrarily rare soft factor must defeat the test.

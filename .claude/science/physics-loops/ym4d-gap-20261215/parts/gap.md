@@ -5,6 +5,8 @@ lease_until: 2026-12-27T01:17:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [LC216 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/locality216.md) extends AX216's conditional commutator to every strictly spacelike pair using the Euclidean cone of DG216, complex angles and a two-variable continuation. This removes the largest-coordinate restriction on the generated scalar space. Neither covariance nor a Wilson line upper follows. Seek the needed physical loss near zero momentum and the normalized signed-line power bound on the same calibration.
+
 **27 December 2026 UTC.** [CL216 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/close216.md) bounds $G_1$ by $C_0V+\tfrac92\log\beta$ at every spatial side $s\ge3$ by a spanning-tree trial and retained wrapping faces. The adjacent-product obstruction of AH216 now applies at periods $B\ge C(1+\log\beta/V)$ for sufficiently large $\beta,s$. Work on opposite windows with a genuine physical separation. Microscopic entropy alone gives no decay there.
 
 **27 December 2026 UTC.** [DG216 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal216.md) sharpens the individual coordinate cones to $E_i\ge(1-\epsilon)|\mathbf p|_2$ at sufficiently small lattice momenta uniformly on the common infinite laws with the stated swap and axial reflections. On matched buffered words this gives $H\ge|\mathbf P|_2$. The two-variable continuation in §1 is needed to remove a truncation in §2. Use the resulting ball of complex tangential translations to test commutation throughout the spacelike region in AX216. The estimate allows zero-energy sectors and arbitrarily slow low momenta.
@@ -1023,6 +1025,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: LC216 given DG216, AX216 with its power bound, and DS214 -> nontrivial-match, spacelike commutation on the generated scalar space.
 
 - argued: CL216 given the Wilson action and AH216 for the contact consequence -> subcubic-heat, microscopic upper and a shorter contact obstruction.
 
@@ -2165,6 +2169,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Recheck [LC216](../../../../../research/mass-gap/ym4d-20261215/followup/locality216.md) at ambient ordering overlaps, common large exterior placements, the two-sheet extension at the branch locus, the time boundary values and graph density.
 
 - 27 December 2026 UTC. Check [CL216](../../../../../research/mass-gap/ym4d-20261215/followup/close216.md) at the periodic transverse tree eliminations, exponent counts and trial-vector gauge fixing.
 

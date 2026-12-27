@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+27 December 2026 UTC. [DG216](../../../../research/mass-gap/ym4d-20261215/followup/diagonal216.md) and [LC216](../../../../research/mass-gap/ym4d-20261215/followup/locality216.md) give a conditional Euclidean spectral cone and spacelike locality on [AX216](../../../../research/mass-gap/ym4d-20261215/followup/axis216.md)'s scalar match. A massless field still passes. Seek the physical decay directly from [AH216](../../../../research/mass-gap/ym4d-20261215/followup/adhesion216.md)'s separated record or [RE216](../../../../research/mass-gap/ym4d-20261215/followup/rare216.md)'s remaining cuts.
+
 27 December 2026 UTC. [RE216](../../../../research/mass-gap/ym4d-20261215/followup/rare216.md) excludes a positive exponential rate of rarity per spatial site on logarithmic running. Push on survival at smaller rates. Independent repetitions, even when their number is bounded as in (4), cannot exclude a nearly static label by themselves.
 
 27 December 2026 UTC. [FC215](../../../../research/mass-gap/ym4d-20261215/followup/cuts215.md) keeps the whole slow spectrum in a loss test on two finite unordered readings conditioned through one common row. The surviving labels themselves violate all weighted single-site Dobrushin criteria at a four-edge intersection. Shift effort to gauge-invariant simultaneous changes on a shared plane. Keep the independently priced heat transfer of [PT215](../../../../research/mass-gap/ym4d-20261215/followup/positive215.md).

@@ -5,6 +5,8 @@ lease_until: 2026-12-27T01:17:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [DG216 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal216.md) sharpens the individual coordinate cones to $E_i\ge(1-\epsilon)|\mathbf p|_2$ at sufficiently small lattice momenta uniformly on the common infinite laws with the stated swap and axial reflections. On matched buffered words this gives $H\ge|\mathbf P|_2$. The two-variable continuation in §1 is needed to remove a truncation in §2. Use the resulting ball of complex tangential translations to test commutation throughout the spacelike region in AX216. The estimate allows zero-energy sectors and arbitrarily slow low momenta.
+
 **27 December 2026 UTC.** [AX216 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/axis216.md) replaces the full four-dimensional signed array on a selected stationary cylindrical limit by one repeated time line. Seek $D_m(b)=O(b^{-\Delta})$ in the stated iterated limits on the same calibration as the heat. This gives a conditional real-time scalar field, graph domain, cyclicity on the generated space and commutation for $|\Delta t|<\max_i|\Delta x_i|$. The massless point-sine control passes. Retain the independent physical loss and check whether the smaller commutation region can be enlarged.
 
 **27 December 2026 UTC.** [AH216 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/adhesion216.md) bounds the absolute heat by the best product affinity of the actual two opposite sparse windows on one ordinary Wilson circle. At $B\sim C_*m\log L$ show their joint probability matrix admits a rank-one approximation in entrywise $\ell^1$ error $L^{-\gamma+o(1)}$ for some $\gamma>0$. Keep the full intervening bridges integrated. Even signed rank $e^{o(s^3)}$ fails for adjacent complete binned rows at large $\beta$ and $B\ge C\beta$. That failure does not extend by this argument to separated windows.
@@ -1019,6 +1021,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: DG216 given QR129i, MA53 and the indicated axial transfers -> matched-edge, Euclidean spectral cone on the generated completion.
 
 - argued: AX216 given MT200, its own line hypothesis and the stated matching and cone inputs -> nontrivial-match, ordered scalar field with a common domain.
 
@@ -2157,6 +2161,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Check [DG216](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal216.md) at the spectator projection, periodic gluing of the two slit continuations, inversion inside the unit circle and both reflection multipliers.
 
 - 27 December 2026 UTC. Recheck [AX216](../../../../../research/mass-gap/ym4d-20261215/followup/axis216.md) at the selection of cylindrical limits, both signed orders, graph density and continuation with exterior letters.
 

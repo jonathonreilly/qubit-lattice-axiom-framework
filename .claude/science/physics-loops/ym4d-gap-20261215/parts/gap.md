@@ -5,6 +5,8 @@ lease_until: 2026-12-27T01:17:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [BE216 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/hyperboloid216.md) on AX216 (2), DG216 and LC216 has smooth spatial densities after positive-energy smoothing. Using Bros–Epstein Property C, a strict excess over the kinetic threshold on one open moving patch excludes every sufficiently low positive energy on the generated space. MP29 permits $o(s^3)$ exceptional low characters on a subsequence at **each fixed sufficiently large** cutoff. An iterated vanishing fraction would admit a full massless shell. Prove the strict excess and control static sectors separately.
+
 **27 December 2026 UTC.** [LC216 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/locality216.md) extends AX216's conditional commutator to every strictly spacelike pair using the Euclidean cone of DG216, complex angles and a two-variable continuation. This removes the largest-coordinate restriction on the generated scalar space. Neither covariance nor a Wilson line upper follows. Seek the needed physical loss near zero momentum and the normalized signed-line power bound on the same calibration.
 
 **27 December 2026 UTC.** [CL216 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/close216.md) bounds $G_1$ by $C_0V+\tfrac92\log\beta$ at every spatial side $s\ge3$ by a spanning-tree trial and retained wrapping faces. The adjacent-product obstruction of AH216 now applies at periods $B\ge C(1+\log\beta/V)$ for sufficiently large $\beta,s$. Work on opposite windows with a genuine physical separation. Microscopic entropy alone gives no decay there.
@@ -1025,6 +1027,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: BE216 given AX216 (2), DG216, LC216 and Bros–Epstein Property C → a moving patch exclusion suffices for a positive edge off the kernel.
 
 - argued: LC216 given DG216, AX216 with its power bound, and DS214 -> nontrivial-match, spacelike commutation on the generated scalar space.
 
@@ -2169,6 +2173,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Check [BE216](../../../../../research/mass-gap/ym4d-20261215/followup/hyperboloid216.md) at the nonzero null shell, on arbitrary compact words, and at fixed cutoff before refinement.
 
 - 27 December 2026 UTC. Recheck [LC216](../../../../../research/mass-gap/ym4d-20261215/followup/locality216.md) at ambient ordering overlaps, common large exterior placements, the two-sheet extension at the branch locus, the time boundary values and graph density.
 

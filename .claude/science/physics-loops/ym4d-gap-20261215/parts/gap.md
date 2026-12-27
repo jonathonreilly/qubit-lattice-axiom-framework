@@ -5,6 +5,8 @@ lease_until: 2026-12-27T13:16:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [SL228 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/slow228.md) and [SA228 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/spread228.md) give two local prices for one ordered residual solve in the true stationary row. One uses $\beta^3 e^{2.60\beta} M_i$ off the wraps with bounded mean of $M_i$. The other has no deterministic exponential prefactor and keeps the full shared weight with a bounded $3/10$ moment. A rare last-link Wilson innovation defeats extending the first sufficient budget to every centered input at the illustrative slope. An isotropic gapped Gaussian can already cost order $m$ in propagated squares, against order $m^2$ in a massless control. **Decision.** Test the minimum **after** conditioning in SA228 (2) on the entire centered band through $1/m$ in lattice energy, uniform in large spatial side. Bound signed propagation there. This would test all later waits via spectral splitting. It remains open, along with PC227 (2), total matching and vacuum simplicity.
+
 **27 December 2026 UTC.** [FB228 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/bins228.md) uses AC228 and WS228 to approximate the true low-band residuals in each charged coordinate by a gauge-covariant subspace of rank polynomial in reciprocal tolerance, uniform in coupling, pins, box and input. The total squared error is at most $\epsilon D(f)$. **Decision.** Test PC227 (2) with a strict margin on these projected residuals. Their coefficients still read all the other links, and the Gaussian massless sine already has conditional rank one. Seek a bound on correlations of the coefficients that acts on every low direction, retaining the sign. The positive edge, vacuum and nontrivial total match remain open.
 
 **27 December 2026 UTC.** [AC228 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/active228.md) and [WS228 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/weak228.md) bound positive moments of the action released at the **charged link** and the reciprocal norm of its staples, in the actual squared residual of every direction in the local band through $1/2$. This works on the PC227 boxes at every pin, with no auxiliary size requirement. [Source comparison and replication costs](../../../../../research/mass-gap/ym4d-20261215/followup/reading228.md). **Decision.** In PC227 (2) retain only $s_i\ge d_0$ and $\beta d_i\le L_0$ for sufficiently small and large fixed constants respectively, reserving a strict margin for the discarded part. Investigate the conditional link dependence on this retained cap. A movable defect cannot carry large loss through a charged link of vanishing staple or diverging removable action. A coherent near-stationary field can still do so. The Gaussian sine with vanishing physical mass passes the new moment tests and fails the interior test. No interacting match, unique vacuum or physical gap follows.
@@ -1173,6 +1175,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: SL228 and SA228 on the MC225 cluster estimate and actual stationary chain -> two weighted local inverse prices for all prefixes.
+- open: SA228 (2) on the full low space -> all-wait physical contraction on the stationary transfer.
 
 - argued: FB228 on AC228, WS228 and CS196 -> conditional finite-dimensional test at each updated link in PC227 (2).
 
@@ -2415,6 +2420,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Check SL228 and SA228 including the common prefix, angular cover, extended face list, wraps, signed propagation identity and the limits of the last-link example.
 
 - 27 December 2026 UTC. Check FB228, including which index is the active one in (2), the differentiated truncated inverse with the true conditional law and the frame average after centering.
 

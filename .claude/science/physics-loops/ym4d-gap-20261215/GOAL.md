@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+27 December 2026 UTC. [NZ218 (1)–(9)](../../../../research/mass-gap/ym4d-20261215/followup/neutral218.md) removes the separate charged-phase and vacuum hypotheses for the local reflected construction if the exact zero-momentum loss (9) can be proved. Attack this one sector first, checking all invariant states including rare events, and keep HP218 for the stronger raw-space target. Unlike RT218's relative upper, this requires absolute loss. A two-quantum massless state defeats (9). Matching on the intended tuning and independent checking remain open.
+
 27 December 2026 UTC. [RT218 (1), (8)–(11)](../../../../research/mass-gap/ym4d-20261215/followup/tensor218.md) rules out uniform loss from residual relative-shift ambiguity at a physical stride in the volume-first order. Keep the infimum over separately chosen phases on the actual closing law. Do not infer contraction or persistence from a joint estimator. Test HP218 on its restricted momentum list in parallel.
 
 27 December 2026 UTC. [MC218 §§1–6](../../../../research/mass-gap/ym4d-20261215/followup/match218.md) removes the microscopic comparison hypothesis for the fixed scalar in a fast regime, and controls arbitrary incoming states. The resulting scalar limit is gapless. At logarithmic running retain the unnormalized band estimate (10), seek a bound relative to the actual return and attack the nonlinear field-equation residual. No nontrivial total interacting identification follows.

@@ -1,0 +1,2 @@
+256 crossed tests, reversed sign rejected in 176
+Double use of the same links can fail positive order

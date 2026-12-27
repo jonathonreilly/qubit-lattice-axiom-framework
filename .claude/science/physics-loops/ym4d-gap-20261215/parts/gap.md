@@ -5,6 +5,8 @@ lease_until: 2026-12-27T06:37:30Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [MS219 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/strip219.md) bounds a planar magnetic sum through time $\beta/\log^{10}(2+\beta)$ using a crossed derivative on the spatial transfer, a harmonic cutoff and many copies with disjoint links. A spatial average of radius $\log^{24}(2+\beta)$ then vanishes in second norm even for a long unit time sum. Use this to remove the remainder of the three-dimensional spatial potential in GM219.
+
 **27 December 2026 UTC.** [RB219 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/ribbon219.md) controls thin Wilson rectangles between arbitrary ends and removes local color commutator errors in time sums. Test the magnetic upper by comparing the same time strip in its two spatial frames, then use a spatial curl potential. Keep scalar quadratic errors separate.
 
 **27 December 2026 UTC.** [CN219 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/noise219.md) integrates out the electric readings in total variation against the joint magnetic readings and the exterior of the omitted paths. This rules out order-one transmission by arbitrary bounded tests of fixed nondegenerate smooth electric lists, including fixed stencils on one tree. The magnetic covariance in the joint Gaussian approximation may be random and large. A point reading or a normalization by a small return needs new estimates.
@@ -1083,6 +1085,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: MS219 given RB219 and KE219 -> a magnetic strip upper and vanishing spatial average with arbitrary ends.
 
 - argued: RB219 given KE219 and MC218 -> a square-root area bound on thin rectangles and vanishing weighted commutator errors with a free color index.
 

@@ -56,4 +56,4 @@ Nothing is closed by judgement: a line that stops is parked, with the step where
 
 **2026-12-27T06:01Z.** 2674 and 2675 have ended. 2675 gives the first input that a photon at the physical scale violates, under Corollary S3 of row 2615; it leaves photons with charges of finite mass. Rows 2684 (that question) and 2685 (check of S3) take their places on the Mini.
 
-**2026-12-27T06:45Z.** Check 2685: Corollary S3 of row 2615 holds. This is the first estimate of ours at a physical size of order one that is uniform in the cutoff, checked by another model, and false for a bare photon. It is not a gap. Row 2684 works on what must be added.
+**2026-12-27T06:45Z.** Check 2685: Corollary S3 of row 2615 holds. It is an estimate at every physical size, uniform in the cutoff, checked by another model, and false for a bare photon. It is not a gap. Row 2684 works on what must be added.

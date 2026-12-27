@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-mini63
-lease_until: 2026-12-27T06:37:30Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead222
+lease_until: 2026-12-27T07:17:30Z
 
 ## State of attack
+
+**27 December 2026 UTC.** [DI222 (2a)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/decrease222.md) tests just the one-step decrease of information at sparse lags. The two restricted slabs use the same Gibbs law. At fixed coupling the ergodic laws are compact on the stated inputs. The Wilson lower rules out the needed rate on $m=o(\beta^{1/8})$, while the power upper still permits massless modes. **Next** bound $D(u)=\min_\nu(q_u-q_{u+1})(\nu)$ by $\exp[-2Mu/m+o(u)]$ on unbounded lags at each large logarithmic cutoff. Test a single integrated tensor and the conditional change at a random link. Preserve AT221 for hidden finite-side directions and the point return for a nonzero match. The exponential upper, total interacting match, unselected uniqueness and physical edge remain open. Same-family working proofs and finite checks only.
 
 **27 December 2026 UTC, lead handoff.** [219 record](../../../../../research/mass-gap/ym4d-20261215/followup/sources219.md) and [concurrent neutral work](../../../../../research/mass-gap/ym4d-20261215/followup/sources219p.md). The full fixed-tree average loses the signal at the proposed powers. Return to the original point lengths and their actual reflected return at $2m$ on the same logarithmically running law. Relative character heat leaves absolute escape open. All new arguments await independent checking.
 

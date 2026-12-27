@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-mini63
-lease_until: 2026-12-27T06:37:30Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead222
+lease_until: 2026-12-27T07:17:30Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**27 December 2026 UTC.** [DI222 (2a)–(6)](../../../../research/mass-gap/ym4d-20261215/followup/decrease222.md) tests just the one-step decrease of information at sparse lags. The two restricted slabs use the same Gibbs law. At fixed coupling the ergodic laws are compact on the stated inputs. The Wilson lower rules out the needed rate on $m=o(\beta^{1/8})$, while the power upper still permits massless modes. **Next** bound $D(u)=\min_\nu(q_u-q_{u+1})(\nu)$ by $\exp[-2Mu/m+o(u)]$ on unbounded lags at each large logarithmic cutoff. Test a single integrated tensor and the conditional change at a random link. Preserve AT221 for hidden finite-side directions and the point return for a nonzero match. The exponential upper, total interacting match, unselected uniqueness and physical edge remain open. Same-family working proofs and finite checks only.
 
 27 December 2026 UTC. [219 results and handoff](../../../../research/mass-gap/ym4d-20261215/followup/sources219.md). At logarithmic running the one time-last tree has a spatially diagonal signed covariance at every time frequency. The electric and magnetic smooth contacts are $1/3$ and $2/3$ per color in vacuum. [MC219 (2)](../../../../research/mass-gap/ym4d-20261215/followup/magnetic219.md) shows that the full proposed harmonic surrogate has vanishing padded signal at both physical powers. [DA219](../../../../research/mass-gap/ym4d-20261215/followup/spread219.md) separates spread readings from correlated neighboring lengths. Keep the original scalar and its own divisor. Test the surviving length correlations at physical separation, and the absolute neutral heat or fixed-mass escape independently. The matched construction, vacuum and edge remain open. Working arguments only.
 

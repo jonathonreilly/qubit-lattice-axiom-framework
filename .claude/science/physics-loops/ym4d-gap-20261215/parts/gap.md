@@ -5,6 +5,8 @@ lease_until: 2026-12-27T14:18:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [SH229 (3a), (5)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/shell229.md) on SH170i (2) bounds a power sum of actual shell prediction singular numbers by $\exp(C\beta r^{48/17})$ through a collar of width $r$, including mixtures. On the MT200 and buffered raw second-norm hypotheses, a single shared cycle root $z_K$ distinguishes a surviving invariant and measures the positive edge in that completion. **Decision.** Test a fixed strict deficit $z_K\le1-\delta$ along unbounded $K$ on the unselected volume-first logarithmic trajectory. A finite positive exponential rate would detect both nontriviality and the edge in this completion. The subarea estimate supplies neither deficit nor a total interacting construction. A Gaussian return can still have zero rate.
+
 **27 December 2026 UTC.** [UD229 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/unstable229.md) transfers the gradient-band exclusions to the **actual update loss** at every pin. For $n=\lceil\beta^{p/18}\rceil$ the whole radius-$n$ neighborhood has small forces and at most one appreciably unstable Hessian direction except for an $O(\sqrt{nt}+n^{-1/2})$ share. This removes even the stationary near-center cube with negative flux and positive six-face sums. **Decision.** Test the remaining noncentral stationary configurations for a second negative direction and the near-flat case for covariant divergence of the CF229 field. A light Gaussian still passes the exclusions. The physical rate and the matched construction remain open.
 
 **27 December 2026 UTC.** [CF229 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/common229.md) retains one score field across all six faces with a positive cost for its coefficient variation and for every higher mode. [Tensor comparison and replication](../../../../../research/mass-gap/ym4d-20261215/followup/compare229.md). **Decision.** With small weighted staple deficit $F/D(f)$ a violation of PC227 (2) requires a nonzero field with small plaquette derivative. Bound its covariant divergence from interior gauge invariance and test variation at growing distances. Retain a separate attack on $F$ and the signed form for frustrated fields. The massless linear Gaussian still passes the small local costs. No uniform physical loss, simple vacuum or nonzero total match proved.
@@ -1185,6 +1187,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+- argued: SH229 on SH170i, MT200 and the all-family buffered completion -> subarea collar estimate and unselected vacuum diagnostic.
+- open: strict deficit and physical rate in SH229 (6) -> unselected vacuum, nontriviality and gap in that completion.
+
 - argued: UD229 on NP194, HW194, WS228 and PC227 -> exclusion of two local instabilities and large forces in the actual low update cost.
 
 - argued: CF229 on TG228, SC228 and AC228 -> one signed Hessian field and the low-cost alternative in PC227 (2).

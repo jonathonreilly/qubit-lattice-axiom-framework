@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261227-lead216
-lease_until: 2026-12-27T01:17:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261227-lead217
+lease_until: 2026-12-27T02:18:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+27 December 2026 UTC. [PG217](../../../../research/mass-gap/ym4d-20261215/followup/gram217.md) replaces the whole interior of CT216 by finite positive Gram factors and keeps the full paired heat uniformly at all periods. Attack the independent signed approximation in (7). A common degree cap and row-wide label storage remain. The crude finite-volume minorization disappears in the physical limit. Retain the unconditional escape and the separate conditional matching tests.
 
 27 December 2026 UTC. [MS216 (4)–(5)](../../../../research/mass-gap/ym4d-20261215/followup/sector216.md) retains the entire low spectrum on finite open Wilson tables by relative compression. Pursue the signed approximation of independent projected powers there. [CR216](../../../../research/mass-gap/ym4d-20261215/followup/sources216.md) retires repeated reuse of a physical row even for two records. Keep the unshared balanced-union route of RE216 as an alternative. For the conditional scalar match [AF216](../../../../research/mass-gap/ym4d-20261215/followup/angular216.md) transports every product spectral test to a moving patch and gives a sharp two-point symmetry range. The endpoint massless control passes the repeated line. Seek an actual strict excess over the kinetic threshold in MS216 (3) and control the origin separately. No decay, nontrivial complete match or group generalization is assumed.
 

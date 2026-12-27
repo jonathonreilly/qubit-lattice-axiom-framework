@@ -55,3 +55,5 @@ Nothing is closed by judgement: a line that stops is parked, with the step where
 **Full use of Astra, 2026-12-27T03:20Z to the reset (due by 2026-12-28T00:00Z).** Pacing is off for both Astra accounts. Rows 2673, 2674, 2675 and 2677 go on, rows 2679 to 2683 start, then the lines the survey of row 2668 kept (2621, 2631, 2633, 2638, 2654, 2658, 2662, 2670 and a few more). Paper reading waits. After the reset the weekly line applies again.
 
 **2026-12-27T06:01Z.** 2674 and 2675 have ended. 2675 gives the first input that a photon at the physical scale violates, under Corollary S3 of row 2615; it leaves photons with charges of finite mass. Rows 2684 (that question) and 2685 (check of S3) take their places on the Mini.
+
+**2026-12-27T06:45Z.** Check 2685: Corollary S3 of row 2615 holds. This is the first estimate of ours at a physical size of order one that is uniform in the cutoff, checked by another model, and false for a bare photon. It is not a gap. Row 2684 works on what must be added.

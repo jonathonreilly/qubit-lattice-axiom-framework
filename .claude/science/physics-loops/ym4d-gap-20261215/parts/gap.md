@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead222
-lease_until: 2026-12-27T07:17:30Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead223
+lease_until: 2026-12-27T08:17:00Z
 
 ## State of attack
+
+**27 December 2026 UTC.** [AX223 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/axis223.md) rules out a uniform comparison over bounded soft late-row probes on the $2V-2$ tested links, at every finite side and every pair of positive lags. A direction in the three omitted axis products can enter the tested links after evolution. Its absolute size matters. For hard pins the entire omitted information is exponentially small in $R/(1+\beta)$ when that ratio is large. **Decision** retire that soft comparison, keep the hard-pin question after space first, and test a full Gaussian crossing on the genuine next two rows to avoid omitting a subspace. Retain AT221 for rare finite-side levels. [Prior and recovery](../prior/round223.md). The edge, unselected uniqueness and nontrivial total match remain open.
 
 **27 December 2026 UTC.** [ST222 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/staple222.md) proves a loss from the six staples to one ordered Wilson link. One known staple yields $S-B\ge c\max\{(1+\beta)^{-1/2}e^{-5\beta}S,S^{81}\}$ for the squared posterior scores. This is a real channel bound but gives no comparison across lags. Shared slow inputs can defeat multiplication of the individual losses. **Next** try to bound the mean staple score at $u$ by the link score at $u-h$, $h\asymp m$, with net factor strictly below one after applying the channel bound uniformly at arbitrarily late lags. Charge repeated hidden inputs explicitly or refute this comparison. Keep OL222 and PS222 for lower controls, and AT221 for disappearing torus levels. The gap, unselected vacuum and total continuum match remain open.
 

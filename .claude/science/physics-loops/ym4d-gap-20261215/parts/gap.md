@@ -5,6 +5,8 @@ lease_until: 2026-12-27T02:18:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [MD217 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/motion217.md) bounds the mean squared response of every normalized bounded-energy vector after every wait to a fixed small simultaneous displacement, chosen even from a polynomial-size list, by $O(m^{-1/2})$ at $\beta=O(\log m)$. Spatial support is unrestricted at unit total squared speed. Two independently sampled neighbors and a second tilt sharpen the directional derivative price to a square root of the logarithm. A collective sign saturates that order in the comparison class and can be arbitrarily slow. Test adaptive motions on the actual Wilson band.
+
 **27 December 2026 UTC.** [SC217 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/scattering217.md) on the named microscopic inputs gives two shrinking hypercubic Wilson marks on one fast-running sequence with identical limiting two-point kernels. The fixed stencil has convergent ordered products. For the varying mark both the signed line and a reflected two-letter norm diverge. Its polynomial is small on vacuum transfers and large at spacelike transfers inside products. This rules out promotion of one-letter estimates in that class. It leaves the fixed mark and logarithmic running open. Seek a bound between incoming states on the intended trajectory.
 
 **27 December 2026 UTC.** [MR217 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/minors217.md) realizes the paired test on a rational positive table with a surviving plaquette signal. At polynomial rank, every prime and every modulus together give a vanishing fraction of the required log size in the minor bound, even for different lifts and nonidentical independent rational factors of rank at least two. Rank-one accuracy on a positive fraction of the repetitions would itself give the edge. Retire separate rationalization followed by this determinant comparison. Try a joint estimate after sampling the real projected law. [Source steps and decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources217.md).
@@ -1047,6 +1049,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: MD217 → volume-free displacement upper on bounded physical energies, with a sharp one-direction comparison over the stated larger class.
 
 - argued: SC217 given MC214 microscopic inputs → one fast-running Wilson tuning with converging two-point kernels and failure of product tightness for a varying stencil. The MC214 (1) implication additionally uses its same-law cones.
 
@@ -2213,6 +2217,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Audit [MD217](../../../../../research/mass-gap/ym4d-20261215/followup/motion217.md) for arbitrary L² tests, both conditional tilts, the selected smaller neighbor, the likelihood remainder and the saturating comparison.
 
 - 27 December 2026 UTC. Recheck [SC217](../../../../../research/mass-gap/ym4d-20261215/followup/scattering217.md) at the weighted polynomial, fixed-list diagonal, electric signs, symmetrization, cone assumptions and negative angular part of (7).
 

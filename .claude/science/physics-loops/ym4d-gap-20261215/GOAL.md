@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+27 December 2026 UTC. [MD217](../../../../research/mass-gap/ym4d-20261215/followup/motion217.md) shows how insensitive a hidden low-energy Wilson vector must be to changing the whole row at unit total squared speed. Extend this to motions chosen from the field. A soft collective sign survives the curvature estimates, so a physical exclusion will require another Wilson input.
+
 27 December 2026 UTC. [SC217](../../../../research/mass-gap/ym4d-20261215/followup/scattering217.md) breaks a two-point shortcut to the signed line and product match on a diagonal tuning with very large inverse coupling. Vacuum data can miss large spacelike transfers of a middle insertion. Require a separate bound there for the actual fixed scalar at logarithmic running. No counterexample to that bound follows on the intended tuning.
 
 27 December 2026 UTC. [MR217](../../../../research/mass-gap/ym4d-20261215/followup/minors217.md) bounds the entire finite-place gain from primitive independent Wilson tables in a minor comparison. It misses the required size even allowing a new lift at every prime power. Retire that transfer. Try joint sampled estimates on the paired law, or a physical escape lower, before spending any more on unconditioned rank tests. [Primary readings and both alternatives](../../../../research/mass-gap/ym4d-20261215/followup/sources217.md).

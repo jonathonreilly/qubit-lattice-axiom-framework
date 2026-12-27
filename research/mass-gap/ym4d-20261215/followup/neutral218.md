@@ -47,7 +47,7 @@ $$
 $$
 Indeed $(u-1)(u^s-1)\ge(u-1)^2$ for $u\ge0$. All trace expansions of the commutator converge absolutely by boundedness of the two operators and trace class. For each $k=l+1,l+2$ and $s\ge2k$ use also
 $(u^k-1)^2\le k(u-1)(u^s-1)$, by Cauchy on the geometric sum and keeping just the even powers through $2k-2$ in the length-$s$ sum. Consequently
-$
+$$
  \left|\omega(\bar B^2)-
  \frac{\operatorname{Tr}\mathsf G\bar B T^k\bar B T^{s-k}}
       {\operatorname{Tr}\mathsf G T^s}\right|\le C'/\sqrt s
@@ -116,9 +116,11 @@ $$
 $$
 First take a bounded local approximation to $U$ with the same sup bound. Only tests **outside the time slab** are needed. By §2 an invariant of a spatial axis is also invariant under time translations. For this last assertion apply the very same finite-period commutator proof with $j$ the time axis, then take the same limits. Thus move the approximation entirely beyond the last bond in time. Its error in second norm stays unchanged. The kernel bound in (2) integrates against the exterior with the stated price. The local test limit is legitimate since $H,W$ are fixed and bounded. This proves (7). Taking arbitrarily small $\eta$ proves that every spatially invariant gauge-invariant raw variable is constant, by polynomial density and testing against bounded centered invariants. Together with §2 this gives ergodicity under **each** spatial axis. The fixed-size averaging before the limit and the control (6) are both used.
 
+There is a second way to see the last approximation. For averages on $N^3$ spatial translates, the uncentered second moments of $W$ and $H$ differ by at most $\eta+O_{W,H}(N^{-3})$, by the equal-start two-word replacement in (2) on the distant pairs. The first moments differ by at most $\eta$. Pass to the spatial limit at fixed $N$ and then send $N$ to infinity. The squared norm of the centered invariant projection of $W$ is at most $\eta(1+2\|W\|_\infty+\eta)$, since it vanishes for $H$. This argument for the common invariant does not use a time shift of the exterior test.
+
 ## 4. The neutral sum of two distant translates
 
-Let $F$ be a real bounded local future mark with support strictly on its side of the time reflection, scaled to sup norm at most one. Put $G=\prod_{i=1}^3[(1-U_i)^2/4]F$. Let $\theta_t$ reflect a future mark into the past, with $t\ge0$ additional empty time bonds. Write $G_i$ for spatial translates indexed by the full grid, $V=s^3$. Define
+Let $F$ be a real bounded continuous local gauge-invariant future mark with support strictly on its side of the time reflection, scaled to sup norm at most one. Put $G=\prod_{i=1}^3[(1-U_i)^2/4]F$. Let $\theta_t$ reflect a future mark into the past, with $t\ge0$ additional empty time bonds. Write $G_i$ for spatial translates indexed by the full grid, $V=s^3$. Define
 $$
  Z_x=V^{-1/2}\sum_i G_i G_{i+x},\qquad
  \mathcal X_s=\{x:\min_j |x_j|_{\rm cyc}>\lfloor\sqrt{s}\rfloor\}.
@@ -159,7 +161,7 @@ Use the local limit on this lower bound, then let $K$ increase. The same dominat
 
 ## 5. Spectral and physical conclusions
 
-For $a=1$ the assertion is automatic. Otherwise (8) at $y=0$ gives $\langle[G],P_\infty^t[G]\rangle^2\le C_F a^t$ for every integer $t\ge1$. Hence there is no spectral weight above $\sqrt a$ for this vector. By complexification and density this holds for the closed range of the product of spatial differences on strictly future vectors. In the raw space of the limiting law the rectangular averages along any one spatial axis converge to the constant projection by §§2–3. For a future word this convergence passes to the reflected norm because that norm is bounded by the raw second norm. Therefore on centered future vectors each unitary spatial shift has no invariant component. By the joint spectral theorem the product of the three squared differences has dense range there. Strictly future vectors also suffice if plane-supported readings are allowed, since a single positive time step sends those into the strictly future space and the spectral assertion is away from zero. This proves (1).
+For $a=1$ the assertion is automatic. Otherwise (8) at $y=0$ gives $\langle[G],P_\infty^t[G]\rangle^2\le C_F a^t$ for every integer $t\ge1$. Hence there is no spectral weight above $\sqrt a$ for this vector. Continuous local functions suffice for the weak limits and are dense after gauge averaging in raw second norm, hence also reflected norm. By complexification and density this holds for the closed range of the product of spatial differences on strictly future vectors. In the raw space of the limiting law the rectangular averages along any one spatial axis converge to the constant projection by §§2–3. For a future word this convergence passes to the reflected norm because that norm is bounded by the raw second norm. Therefore on centered future vectors each unitary spatial shift has no invariant component. By the joint spectral theorem the product of the three squared differences has dense range there. Strictly future vectors also suffice if plane-supported readings are allowed, since a single positive time step sends those into the strictly future space and the spectral assertion is away from zero. This proves (1).
 
 For inverse spacing $m$, spatial limit first at each $m$, it now suffices that
 $$

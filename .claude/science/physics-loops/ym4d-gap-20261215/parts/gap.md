@@ -5,6 +5,8 @@ lease_until: 2026-12-27T14:18:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [WD229 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/ward229.md) proves the gauge divergence bound and small covariant differences for the CF229 field if $F=o(D)$. In this alternative no uniformly sparse set, even selected from the field, can carry a nonvanishing share of the weighted update loss. **Decision.** Stop treating isolated defects as candidates in the small-$F$ case. Test extended transport in (1) at growing scales and attack nonzero $F/D$ using the nearly stationary backgrounds with at most one unstable direction allowed by UD229. A long transverse wave passes the local cochain tests. Neither PC227, a physical edge, the SH229 deficit nor a nonzero total match follows.
+
 **27 December 2026 UTC.** [SH229 (3a), (5)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/shell229.md) on SH170i (2) bounds a power sum of actual shell prediction singular numbers by $\exp(C\beta r^{48/17})$ through a collar of width $r$, including mixtures. On the MT200 and buffered raw second-norm hypotheses, a single shared cycle root $z_K$ distinguishes a surviving invariant and measures the positive edge in that completion. **Decision.** Test a fixed strict deficit $z_K\le1-\delta$ along unbounded $K$ on the unselected volume-first logarithmic trajectory. A finite positive exponential rate would detect both nontriviality and the edge in this completion. The subarea estimate supplies neither deficit nor a total interacting construction. A Gaussian return can still have zero rate.
 
 **27 December 2026 UTC.** [UD229 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/unstable229.md) transfers the gradient-band exclusions to the **actual update loss** at every pin. For $n=\lceil\beta^{p/18}\rceil$ the whole radius-$n$ neighborhood has small forces and at most one appreciably unstable Hessian direction except for an $O(\sqrt{nt}+n^{-1/2})$ share. This removes even the stationary near-center cube with negative flux and positive six-face sums. **Decision.** Test the remaining noncentral stationary configurations for a second negative direction and the near-flat case for covariant divergence of the CF229 field. A light Gaussian still passes the exclusions. The physical rate and the matched construction remain open.
@@ -1187,6 +1189,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+- argued: WD229 given CF229 and AC228 at vanishing F/D -> near-parallel transport and exclusion of uniformly sparse carriers.
+
 - argued: SH229 on SH170i, MT200 and the all-family buffered completion -> subarea collar estimate and unselected vacuum diagnostic.
 - open: strict deficit and physical rate in SH229 (6) -> unselected vacuum, nontriviality and gap in that completion.
 

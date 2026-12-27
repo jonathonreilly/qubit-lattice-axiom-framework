@@ -7,7 +7,7 @@ $$
     =E e^Y\le e^{C_a\sum z_{tp}^2},\qquad
  Y=\sum_{tp}z_{tp}(H_p(X_t)-H_p(X_{t+1})).                     \tag{1}
 $$
-The norm allows any integer $n\ge1$. The trace requires the ordinary period $n$. The small-array input is [GT226 (1)](gram226.md). **Both** conclusions fail for $a>1/\sqrt3$. At equality even the trace conclusion fails on a fixed finite torus as $\beta\to\infty$. We do not decide the norm at equality. This threshold concerns high spatial frequencies and cannot supply [GA30.5](activation30.md#limits-and-discrimination).
+The norm allows any integer $n\ge1$. The trace requires the ordinary period $n$. The small-array input is [GT226 (1)](gram226.md). **Both** conclusions fail for $a>1/\sqrt3$. At equality even the trace conclusion fails on a fixed finite torus as $\beta\to\infty$. The [endpoint argument](endpoint227.md) retains the norm bound at equality and sharpens (5). This threshold concerns high spatial frequencies and cannot supply [GA30.5](activation30.md#limits-and-discrimination).
 
 ## 1. Arbitrary sets of faces at every fixed fraction below one
 

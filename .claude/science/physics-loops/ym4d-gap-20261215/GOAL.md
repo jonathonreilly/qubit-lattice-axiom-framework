@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+27 December 2026 UTC. [HG217 (8)–(9)](../../../../research/mass-gap/ym4d-20261215/followup/hidden217.md) separates an arbitrarily high filtered threshold from an arbitrarily slow actual Wilson level on a fast-running sequence, conditional on the microscopic inputs. The full paired estimate correctly fails there. Keep PG217 at the intended logarithmic trajectory. For the scalar test external incoming vectors and the fixed mark on that same trajectory before any generalization from single insertions. Retain the independent adaptive-motion estimate of FM217. The full match, vacuum identification and positive physical edge remain open.
+
 27 December 2026 UTC. [FM217](../../../../research/mass-gap/ym4d-20261215/followup/feedback217.md) allows a whole row motion depending on that row, including its normalized plaquette force. Seek a lower restricted to the actual slow band. A short move can be invisible on a normalized sum even in independent Haar refresh. Keep PG217 heat on independent pairs and the same-law fixed-stencil match in parallel.
 
 27 December 2026 UTC. [MD217](../../../../research/mass-gap/ym4d-20261215/followup/motion217.md) shows how insensitive a hidden low-energy Wilson vector must be to changing the whole row at unit total squared speed. Extend this to motions chosen from the field. A soft collective sign survives the curvature estimates, so a physical exclusion will require another Wilson input.

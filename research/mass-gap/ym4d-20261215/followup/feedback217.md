@@ -14,7 +14,7 @@ Another admissible disclosure is a simulated neighbor with a specific bias. For 
 $$
                 (z,h')\ \sim\ |f(z)|^2 P_x(dz,dh')/P|f|^2(x)
 $$
-and mapping this pair to any unit-ball direction, with optional independent randomness. In the proof of MD217 (1) both conditional moment bounds can use this direction, since both conditionings fix $(z,h')$. A fresh second neighbor supplies the score $S_v$. For **any** direction law $\kappa_x$ set
+and mapping this pair to any unit-ball direction, with optional independent randomness. The map is fixed and has no additional access to $x$. In the proof of MD217 (1) both conditional moment bounds can use this direction, since both conditionings fix $(z,h')$. A fresh second neighbor supplies the score $S_v$. For **any** direction law $\kappa_x$ set
 $$
        I=\int D_{\rm KL}(\kappa_x\|\pi_x)\,w(x)d\mu(x)/W .
 $$

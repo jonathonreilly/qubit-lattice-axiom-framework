@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+27 December 2026 UTC. [FM217](../../../../research/mass-gap/ym4d-20261215/followup/feedback217.md) allows a whole row motion depending on that row, including its normalized plaquette force. Seek a lower restricted to the actual slow band. A short move can be invisible on a normalized sum even in independent Haar refresh. Keep PG217 heat on independent pairs and the same-law fixed-stencil match in parallel.
+
 27 December 2026 UTC. [MD217](../../../../research/mass-gap/ym4d-20261215/followup/motion217.md) shows how insensitive a hidden low-energy Wilson vector must be to changing the whole row at unit total squared speed. Extend this to motions chosen from the field. A soft collective sign survives the curvature estimates, so a physical exclusion will require another Wilson input.
 
 27 December 2026 UTC. [SC217](../../../../research/mass-gap/ym4d-20261215/followup/scattering217.md) breaks a two-point shortcut to the signed line and product match on a diagonal tuning with very large inverse coupling. Vacuum data can miss large spacelike transfers of a middle insertion. Require a separate bound there for the actual fixed scalar at logarithmic running. No counterexample to that bound follows on the intended tuning.

@@ -5,6 +5,8 @@ lease_until: 2026-12-27T02:18:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [FM217 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/feedback217.md) allows directions predicted from a biased fresh neighbor, from arbitrary frozen links, or smoothly from the whole initial row. The true normalized spatial plaquette force meets the Jacobian and acceleration bounds. Arbitrary stationary couplings have a separate distance bound after gauge alignment. The exceptional set for an indicator works for all remaining pairs simultaneously. Try a response lower restricted to the actual low band. A normalized global sum defeats such a lower for general raw functions, and a soft collective sign survives the score tests.
+
 **27 December 2026 UTC.** [MD217 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/motion217.md) bounds the mean squared response of every normalized bounded-energy vector after every wait to a fixed small simultaneous displacement, chosen even from a polynomial-size list, by $O(m^{-1/2})$ at $\beta=O(\log m)$. Spatial support is unrestricted at unit total squared speed. Two independently sampled neighbors and a second tilt sharpen the directional derivative price to a square root of the logarithm. A collective sign saturates that order in the comparison class and can be arbitrarily slow. Test adaptive motions on the actual Wilson band.
 
 **27 December 2026 UTC.** [SC217 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/scattering217.md) on the named microscopic inputs gives two shrinking hypercubic Wilson marks on one fast-running sequence with identical limiting two-point kernels. The fixed stencil has convergent ordered products. For the varying mark both the signed line and a reflected two-letter norm diverge. Its polynomial is small on vacuum transfers and large at spacelike transfers inside products. This rules out promotion of one-letter estimates in that class. It leaves the fixed mark and logarithmic running open. Seek a bound between incoming states on the intended trajectory.
@@ -1049,6 +1051,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: FM217 given MD217 → feedback displacement and derivative estimates, entropy cost for disclosing a direction and distance bounds on stationary couplings.
 
 - argued: MD217 → volume-free displacement upper on bounded physical energies, with a sharp one-direction comparison over the stated larger class.
 
@@ -2217,6 +2221,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Test [FM217](../../../../../research/mass-gap/ym4d-20261215/followup/feedback217.md) at the conditional bias, derivative of the displacement map, cancellation of the trace, restricted moment range and velocity derivative in (2a).
 
 - 27 December 2026 UTC. Audit [MD217](../../../../../research/mass-gap/ym4d-20261215/followup/motion217.md) for arbitrary L² tests, both conditional tilts, the selected smaller neighbor, the likelihood remainder and the saturating comparison.
 

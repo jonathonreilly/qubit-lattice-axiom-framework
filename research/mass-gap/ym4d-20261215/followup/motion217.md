@@ -82,33 +82,33 @@ With $d=3s^3$ and fixed $a$, its physical energy $-m\log\rho$ vanishes as $s\to\
 ## 4. One direction and a sharp test of the losses
 
 For a single deterministic unit-ball direction there is a stronger bound when $W>0$,
-$
+$$
              \int |D_v Pf|^2d\mu
               \le \beta W\big(2+72\sqrt{\log(12M/W)}\big).          \tag{4}
-$
+$$
 Tilt the two-neighbor law instead by $|f(Y)-f(Z)|^2/(2W)$. Its $X$ marginal is $w\,d\mu/W$. Given both neighbors and transports the $X$ score remains $a_{Y,g}+a_{Z,h'}$. The mean of its square is at most $18\beta$ by integrating the negative second log derivative against that conditional density.
 
 Let $A$ be the neighbor with **smaller** $|f|$, including its transport, with a fixed tie rule. Write $S_A=a_A-u$. Under this new tilt,
-$
+$$
                   E_{\rm new}\exp(S_A^2/(288\beta))\le12M/W.
-$
+$$
 Indeed on $|f(Y)|\le|f(Z)|$ bound the numerator of the tilt by $4|f(Z)|^2$ and drop the restriction. This costs at most $6M/W$ by §2 with the original one-neighbor tilt. Exchange the roles for the other half. The choice of $A$ is fixed when differentiating in $X$. The conditional variance $I_v(x)=E_{P_x}S_v^2$ satisfies
-$
+$$
  I_v=-D_v S_A+D_v^2\log T_A-E_{P_x}D_v^2\log T
                    \le-D_v S_A+2\beta
-$
+$$
 by the differentiated Perron formula and cancellation of the spatial half. Integrating by parts in $X$ replaces $-D_v S_A$ in expectation by $S_A(a_{Y,g}+a_{Z,h'})$. Apply Cauchy and Jensen and use $|D_v Pf|^2\le w I_v$. This proves (4). The direction is fixed through the integration by parts.
 
 To test the orders of (3) and (4), modify the auxiliary comparison in §3 by multiplying $T_\sigma$ by $h(x)h(y)$ with $h(x)=e^{b U(x)}$, $U(x)=\sum_\ell x_{\ell,1}$, and fixed $a,b>0$, taking $d$ even. The curvature bounds still hold with $\beta=a+b$. Under the product probability $d\nu=h^2 dx/Z(2b)^d$ put $u_1=E_\nu x_{\ell,1}>0$ and $D=[Z(2\sqrt{a^2+b^2})/Z(2b)]^d$. Spherical symmetry gives $E_\nu e^{2aS}=D$. The two eigenfunctions become $h\cosh(aS),h\sinh(aS)$, so
-$
+$$
  \rho=(D-1)/(D+1),\quad d\mu=2\cosh^2(aS)d\nu/(D+1),\quad
  f=\tanh(aS),\quad Pf=\rho f,\quad M=\rho,\quad W=\rho(1-\rho^2)\asymp D^{-1}.
-$
+$$
 The single fixed direction $v_\ell=-i/\sqrt d$ sends $S$ to
 $S\cos(t/\sqrt d)+U\sin(t/\sqrt d)$. For any fixed $R>0$ the event
-$
+$$
           -3u_1R/4\le S/\sqrt d\le-u_1R/2,\qquad U/d\ge 7u_1/8
-$
+$$
 has $\nu$ probability bounded below for large $d$ by the central limit theorem and the law of large numbers. At $t=R$ the sign reverses with both magnitudes growing like $\sqrt d$. On this event $d\mu/d\nu\ge cW e^{a u_1 R\sqrt d}$. Hence the left side of (3) is at least $c_R W\exp(cR\sqrt{\log(M/W)})$, the order in the exponent obtained by optimizing $p$ at fixed $R$ and $N=1$.
 
 On $|S|\le1$, $U/d\ge u_1/2$, one has $|D_v Pf|^2\ge c d$. The $\nu$ probability is at least $c/\sqrt d$. Indeed the excluded $U$ tail is $O(1/d)$ by Chebyshev. Split $S$ into equal independent halves under $\nu$. By variance control the first lies in some $[-C\sqrt d,C\sqrt d]$ with probability at least half. The negative of the second has the same law by symmetry. The probability that both land in the same unit bin there is at least $c/\sqrt d$ by Cauchy applied to the bin masses. This gives $|S|\le1$. Thus the left side of (4) is at least $cW\sqrt{\log(M/W)}$. These lower bounds concern the curvature comparison class alone. They use neither Wilson gauge invariance nor its plaquette geometry.

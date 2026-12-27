@@ -5,6 +5,8 @@ lease_until: 2026-12-27T00:14:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [AN215 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/analytic215.md) gives a monotone signed array limit and, on the stated pressure, reflection, cone and microscopic inputs, $C_\beta(2m)=o(m^{-2})$ jointly and $o(m^{-4})$ on the indicated typical windows. Even $1/m$ unsigned contamination defeats bounded array roots. A prescribed tuning may be exceptional in the stronger test. Test LN215 (5) with signs intact. It suffices for compactness without a raw norm cap. The true signed upper and total interacting construction remain open.
+
 **27 December 2026 UTC.** [PH215 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/phase215.md) gives the full spectral subspace of the selected cutoff phase above $e^{-a/4}$ in the closed span of finite label cylinders, including all of its eigenvectors at one. Local support removes the volume factor before taking the span. Bound the reflected ratio there after arbitrary waits. The signed array root of LN215 can also be tested on the labels uniformly in its order on the stated microscopic inputs. The positive-edge estimate, total interacting identification and continuum vacuum test remain open. LN215 §3 now first uses real end readings as required by the real boundary tensor, then complexifies the bound.
 
 **26 December 2026 UTC.** [LN215 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/line215.md) controls every separated scalar product and the padded insertion operator by an ordinary signed array, with no premise that periodic boxes select the working phase. The boundary tensor proof spends a surface cost and keeps the cancellations. Test bounded $J_{\lfloor bm\rfloor}(h_\beta/\sqrt{C_\beta(2m)})$ along $b\downarrow0$ after the fixed-cutoff limit. This is sufficient, stronger than MC214 (1). A rare persistent component can make this bound diverge even with good fixed product limits. Keep the two-point and typical-placement tests if it fails.
@@ -1000,6 +1002,7 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: AN215 given LN215, MC214, AZ212c and TP202 inputs -> scalar matching, pressure monotonicity and exclusion of unsigned errors.
 - argued: PH215 given Gibbs and positive reflected transfer inputs -> same-phase low-band capture and signed product transfer.
 - argued: LN215 given axial site reflection positivity and the specified Gibbs law -> scalar-product matching, signed torus dissemination and padded norm.
 - argued: LT215 given ordinary stationary Wilson transfer -> endpoint-rate and subcubic-heat, low-band projection and same-period trace comparison.
@@ -2124,6 +2127,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Audit the common excess over all sizes, the second-difference identity and the cone projection in [AN215](../../../../../research/mass-gap/ym4d-20261215/followup/analytic215.md). Test whether the actual chosen tuning can be removed by the window exceptions.
 
 - 27 December 2026 UTC. Test the exact mixed pairing in [PH215](../../../../../research/mass-gap/ym4d-20261215/followup/phase215.md), the disjoint gauge domains, all local supports and the uniform signed root estimate. Recheck the real-to-complex step in [LN215](../../../../../research/mass-gap/ym4d-20261215/followup/line215.md).
 

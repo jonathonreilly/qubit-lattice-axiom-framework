@@ -5,6 +5,8 @@ lease_until: 2026-12-27T14:18:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [UD229 (1) sharpened](../../../../../research/mass-gap/ym4d-20261215/followup/unstable229.md) now reaches $n=\lceil\beta^{1/8}\rceil$ with loss $O(\beta^{-1/16})D$ on the logarithmic trajectory, removing the WS228 and AC228 inputs even on pinned boundary links. [DF229 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/distant229.md) excludes even a **first** direction below $-a$ and force above $a$ in a whole annulus $[m^{\kappa/2},m^\kappa]$ up to $O_a(m^{-\kappa})D$ for fixed $0<a\le1$ and sufficiently small $\kappa(a)>0$. **Next.** Test whether noncentral nearly stationary configurations with nonzero charged deficit can have only one instability in the core and none outside, and estimate extended transport of WD229 at the actual running. A light scalar and unrestricted-coupling CL229 prevent inferring a rate from stiffness alone. Keep the separate SH229 test. No physical gap or matched construction.
+
 **27 December 2026 UTC.** [CL229 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/cold229.md) finds actual low Wilson directions at identity pins, $R=m^2$, $t=m^{-2}$ and couplings taken sufficiently large **after each box size**. Their weighted core share is at least $1/4-o(1)$ and their staple deficit tends to zero. **Decision.** Retire any all-pin PC227 or strict SC228 proof uniform in arbitrarily fast running. Test quantitative errors at $\beta\asymp\log m$ or use coverage to distinguish this control. Its forest coordinates do not remove any link from the conditional updates. No conclusion on the logarithmic trajectory, matched continuum, unique vacuum or physical rate.
 
 **27 December 2026 UTC.** [WD229 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/ward229.md) proves the gauge divergence bound and small covariant differences for the CF229 field if $F=o(D)$. In this alternative no uniformly sparse set, even selected from the field, can carry a nonvanishing share of the weighted update loss. **Decision.** Stop treating isolated defects as candidates in the small-$F$ case. Test extended transport in (1) at growing scales and attack nonzero $F/D$ using the nearly stationary backgrounds with at most one unstable direction allowed by UD229. A long transverse wave passes the local cochain tests. Neither PC227, a physical edge, the SH229 deficit nor a nonzero total match follows.
@@ -1191,14 +1193,14 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+- argued: strengthened UD229 on NP194, HW194, LK212c, PC227 and DF229 on PC227 -> two instabilities at the charge or one in a prescribed outer annulus have small weighted cost.
+
 - argued: CL229 -> obstruction to dropping the upper coupling restriction from all-pin PC227 (2).
 
 - argued: WD229 given CF229 and AC228 at vanishing F/D -> near-parallel transport and exclusion of uniformly sparse carriers.
 
 - argued: SH229 on SH170i, MT200 and the all-family buffered completion -> subarea collar estimate and unselected vacuum diagnostic.
 - open: strict deficit and physical rate in SH229 (6) -> unselected vacuum, nontriviality and gap in that completion.
-
-- argued: UD229 on NP194, HW194, WS228 and PC227 -> exclusion of two local instabilities and large forces in the actual low update cost.
 
 - argued: CF229 on TG228, SC228 and AC228 -> one signed Hessian field and the low-cost alternative in PC227 (2).
 - open: CF229 (4) surviving field and frustration -> PC227 (2) with sufficient coverage.

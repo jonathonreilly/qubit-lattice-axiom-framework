@@ -1,6 +1,6 @@
 # UD229. Two unstable directions cannot carry a slow Wilson update
 
-27 December 2026 UTC. Same-family working proof using [PC227](alternate227.md), [WS228](weak228.md) and the gradient estimates [NP194](patch194.md) and [HW194](force194.md). The observable here is the **actual conditional update cost**. The proof projects a scalar onto the low gradient band only after testing it against a small sum of localized residuals.
+27 December 2026 UTC. Same-family working proof using [PC227](alternate227.md) and the gradient estimates [NP194](patch194.md) and [HW194](force194.md). The observable here is the **actual conditional update cost**. The proof projects a scalar onto the low gradient band only after testing it against a small sum of localized residuals.
 
 ## 1. Estimate at every pin
 
@@ -9,7 +9,7 @@ $$
  A=\nabla^*\nabla,\qquad B=\operatorname{Hess}V,\qquad
  H=\sum_i h_i,\quad g_i=h_i f,\qquad D=\sum_i\|g_i\|^2,
 $$
-where $h_i=I-P_i$ with $P_i$ the conditional average on free link $i$. Derivatives run over free links. Let $0<p\le1/2$ be an exponent from WS228 (1). For large $\beta$ take an integer $2\le n\le 2\beta^{p/18}$, with torus periods $> 2n+2$ when periodic. Write $J_i(r)$ for all free links within maximum base distance $r$ of $i$, periodic on tori. For a nonempty free set $J$ let
+where $h_i=I-P_i$ with $P_i$ the conditional average on free link $i$. Derivatives run over free links. For large $\beta$ take an integer $2\le n\le 2\beta^{1/8}$, with torus periods $> 2n+2$ when periodic. Write $J_i(r)$ for all free links within maximum base distance $r$ of $i$, periodic on tori. For a nonempty free set $J$ let
 $$
  L(J)=\max\left\{[-\lambda_2(B_{J,J})]_+,\ \max_{j\in J}|\nabla_j V|\right\}.
 $$
@@ -18,7 +18,7 @@ $$
  \boxed{\qquad\sum_i E\,1_{\{L(J_i(n))\ge1/n\}}|g_i|^2
        \ \le\ C\left(\sqrt{nt}+n^{-1/2}\right)D .\qquad}             \tag{1}
 $$
-No invariance or smoothness of $f$ is required. At $t=A_0/m^2$ and $\beta\asymp\log m$ take $n=\lceil\beta^{p/18}\rceil$. This discards an $o(1)$ share of $D$, hence an $o(W/M)$ multiple of $D$ in the weighted PC227 core cost by the bound on its maximum weight. A first unstable direction remains possible.
+No invariance or smoothness of $f$ is required. At $t=A_0/m^2$ and $\beta\asymp\log m$ take $n=\lceil\beta^{1/8}\rceil$. This discards an $O(\beta^{-1/16})$ share of $D$, hence an $o(W/M)$ multiple of $D$ in the weighted PC227 core cost by the bound on its maximum weight. A first unstable direction remains possible.
 
 ## 2. A small test in the scalar space
 
@@ -30,37 +30,42 @@ $$
 $$
 On each nonempty placement let $\chi_z$ be the ramp from zero to one on $[1/(2n),1/n]$ of $\max_{i:q_{zi}>0}L(J_i(n))$, extended constantly outside that interval. Its Lipschitz constant is $Cn$. Indeed each force and the Hessian matrix in invariant frames have uniformly bounded variation in the maximum link displacement. Each matrix row and column reads boundedly many faces with uniformly bounded derivatives, and the eigenvalues are Lipschitz in operator norm. Maxima preserve this bound. The mask reads only the placement enlarged by $n+1$.
 
-Put $d_*=\beta^{-1/3}$, $\theta_i=1_{\{s_i\ge d_*\}}$ for the norm $s_i$ of the six staples, and
+Use the following fact even at the boundary. For every free $i$ choose one free neighbor $j$ sharing a face. Such a link exists in each cube under consideration. The mixed block $T=B_{j,i}$ has singular values $1,1,|\operatorname{Tr}U_{\rm face}/2|$ by [ST195 §1](star195.md). On a two-plane where $T$ is isometric, use velocities $v,-Tv/6$ on $i,j$. The diagonal at $i$ is bounded above by $s_i$, the norm of the six staples, and the diagonal at $j$ by six. Thus the quotient is at most $(s_i-1/6)/(1+1/36)$. In particular
 $$
- Y_z=\sum_i q_{zi}h_i(\theta_i\chi_z g_i),\qquad Y=\sum_z Y_z .
+ s_i\le1/12\quad\Longrightarrow\quad
+          \lambda_2(B_{\{i,j\},\{i,j\}})\le -3/37.
 $$
-The cutoff $\theta_i$ is independent of link $i$. On its support [LK212c (3)](link212c.md) gives conditional Poincaré constant at most $(\beta d_*)^{-1}$. Since $P_i g_i=0$,
+This conclusion holds for **all** values of link $i$ at such a fixed exterior since $s_i$ is independent of that link.
+
+Assume $n\ge13$, the remaining cases being trivial by increasing $C$. Set
 $$
- \theta_i |P_i(\chi_z g_i)|^2
-   \le \theta_i\operatorname{Var}_i(\chi_z)P_i|g_i|^2
-   \le C n^2(\beta d_*)^{-1}P_i|g_i|^2 .
+ Y_z=\sum_i q_{zi}h_i(\chi_z g_i),\qquad Y=\sum_z Y_z .
 $$
-Consequently
+For $q_{zi}>0$ and $s_i\le1/12$ we have $\chi_z=1$ throughout the conditional fiber by the pair test and interlacing. Hence $P_i(\chi_z g_i)=0$. Else [LK212c (3)](link212c.md) gives conditional Poincaré constant at most $12/\beta$. Since $P_i g_i=0$,
 $$
- \sum_z\|Y_z-\chi_z H_z^q f\|^2
-   \le C(d_*^p+n^2/(\beta d_*))D .
+ |P_i(\chi_z g_i)|^2
+   \le \operatorname{Var}_i(\chi_z)P_i|g_i|^2
+   \le C n^2\beta^{-1}P_i|g_i|^2 .
 $$
-Indeed the difference has terms $-(1-\theta_i)\chi_zg_i-\theta_i P_i(\chi_z g_i)$ with weights $q_{zi}$. Use weighted Cauchy, both weight sums above and WS228 (1) on the first terms.
+Using $Y_z-\chi_z H_z^q f=-\sum_i q_{zi}P_i(\chi_zg_i)$, weighted Cauchy and both weight sums gives
+$$
+ \sum_z\|Y_z-\chi_z H_z^q f\|^2\le C n^2\beta^{-1}D .
+$$
 
 Each placement has $O(n^4)$ others at distance at most $5n$. Using $2ab\le a^2+b^2$ and (2), the sum of the absolute pairings of $Y_z,Y_{z'}$ over these ordered pairs is at most
 $$
- C\big(t+\Delta_n+n^4 d_*^p+n^6/(\beta d_*)\big)D.
+ C\big(t+\Delta_n+n^6/\beta\big)D.
 $$
 For more distant placements, $h_i,h_j$ commute and each commutes with the opposite multiplier. The individual pairing before the $q$ weights equals
 $$
- \left\langle h_i(\theta_i\chi_z g_i),h_j(\theta_j\chi_{z'}g_j)\right\rangle
-   =E\,\theta_i\theta_j\chi_z\chi_{z'}|h_jh_i f|^2 .
+ \left\langle h_i(\chi_z g_i),h_j(\chi_{z'}g_j)\right\rangle
+   =E\,\chi_z\chi_{z'}|h_jh_i f|^2 .
 $$
 Move one commuting projection to each opposite factor to see this. Summing costs at most the distant squares in (2), since $\sum_z q_{zi}=1$. Thus
 $$
                        \|Y\|^2\le C(t+n^{-2})D .                   \tag{3}
 $$
-Here $n^6 d_*^p$ and $n^8/(\beta d_*)$ are bounded. The outer $h_i$ in $Y_z$ is essential for the distant pairings.
+Here $n^8/\beta$ is bounded. The outer $h_i$ in $Y_z$ is essential for the distant pairings.
 
 ## 3. Transfer of gradient suppression
 
@@ -80,19 +85,23 @@ Use NP194 (1) at threshold $1/(2n)$ on $J_i(2n)$ and keep the anchor component. 
 
 Both one-form arguments apply on pinned cubes. The weighted Hodge identity is on the compact product of free spheres with the pinned potential. In NP194 (3) restrict the normalized component partitions on the infinite grid to the free indices. All mixed blocks and spatial differences have the same bounds. The coordinate partition and frozen invariant vector fields in NP194 (4) use only free coordinates, with the same entrywise variation bounds including the incident pinned factors. HW194's squares and product rule similarly differentiate only free coordinates. The free common-face graph still has fourth-power ball growth, and adjacency ratios of its exponential weights are unchanged. Thus the band maximizations in those proofs use the actual pinned law, with constants independent of its exterior.
 
-To pass (5) through a conditional variance, on $\theta_i=1$ apply the same Poincaré inequality to $\chi_z h_iF$ and $F$. This gives
+For $q_{zi}>0$ and $s_i>1/12$ apply the same conditional Poincaré inequality to $\chi_z h_iF$ and $F$. This gives
 $$
  P_i|\chi_z h_i F|^2
- \le \frac{C}{\beta d_*}P_i(\chi_z^2|\nabla_i F|^2)
-     +\frac{Cn^2}{(\beta d_*)^2}P_i|\nabla_i F|^2.
+ \le \frac{C}{\beta}P_i(\chi_z^2|\nabla_i F|^2)
+     +\frac{Cn^2}{\beta^2}P_i|\nabla_i F|^2.
 $$
-The differentiated cutoff costs $Cn^2 P_i|h_iF|^2/(\beta d_*)$. The squared conditional mean costs the same by conditional Cauchy and $\operatorname{Var}_i(\chi_z)$. Now (4)–(5) and $\beta n^2/(\beta d_*)^2=O(1/n)$ give
+The differentiated cutoff costs $Cn^2 P_i|h_iF|^2/\beta$. The squared conditional mean costs the same by conditional Cauchy and $\operatorname{Var}_i(\chi_z)$. On $s_i\le1/12$ we have $\chi_z\equiv1$ in that coordinate, giving instead
+$$
+ P_i|\chi_z h_i F|^2\le\tfrac13 P_i(\chi_z^2|\nabla_i F|^2)
+$$
+by LK212c (3). Equations (4)–(5) absorb even this larger coefficient in the exponential term, while $n^2/\beta=O(1/n)$. Thus
 $$
  |\langle F,Y\rangle|\le
- \sqrt D\left(\sum_{z,i}q_{zi}E\,\theta_i|\chi_z h_i F|^2\right)^{1/2}
+ \sqrt D\left(\sum_{z,i}q_{zi}E\,|\chi_z h_i F|^2\right)^{1/2}
  \le C n^{-1/2}D .
 $$
-On the other hand $\langle f,Y\rangle=\sum_{z,i}q_{zi}E\,\theta_i\chi_z|g_i|^2$ dominates the left side of (1) up to the $C d_*^p D$ charge from WS228. Bound $\langle f-F,Y\rangle$ by (3)–(4) to finish.
+On the other hand $\langle f,Y\rangle=\sum_{z,i}q_{zi}E\,\chi_z|g_i|^2$ dominates the left side of (1). Bound $\langle f-F,Y\rangle$ by (3)–(4) to finish.
 
 ## 4. A single frustrated cube
 

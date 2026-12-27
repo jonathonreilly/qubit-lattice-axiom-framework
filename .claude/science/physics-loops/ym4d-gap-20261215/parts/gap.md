@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead223
-lease_until: 2026-12-27T08:17:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead224
+lease_until: 2026-12-27T09:16:00Z
 
 ## State of attack
+
+**27 December 2026 UTC.** [MX224 (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/mixed224.md) recovers the complete late prediction loss by moving the separating row one link at a time. An adaptive label with $O((\beta/\varepsilon)^{3/2})$ values keeps the loss to relative error $\varepsilon$ uniformly over all scores on the active channel. Its mean description length on Wilson is bounded at fixed error, even as $\beta$ grows. [LC224](../../../../../research/mass-gap/ym4d-20261215/followup/controls224.md) gives gapped ladders where the color, noise or worst one-link comparisons can miss the physical loss. **Decision** keep the complete mixed variances. Next lower bound (8) summed over the physical interval relative to the surviving signal, retaining the large-displacement remainder via (3) if needed. Bound the score-weighted tail, not just its ordinary probability. The relative physical loss (10), matched construction, unselected uniqueness and gap remain open. [Sources and conditional sampling](../../../../../research/mass-gap/ym4d-20261215/followup/reading224.md).
 
 **27 December 2026 UTC.** [SP223 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/scalar223.md) proves the same exponential test on the normalized Wilson crossing from one fixed scalar component, a scalar Gaussian reading and one conditional bit. Keep the original full prefix. The sharp directional tensor loss $2^\ell(\ell+1)$ is affordable at the chosen degrees. The clipped bit still fails the required upper in a massless Gaussian comparison. Sign products with simple limiting vacuum can lose a uniform fraction whether the centered edge is positive or zero. **Decision** stop compressing. Next control the relative loss of the scalar prediction in [GP223 (6)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/pilot223.md) over a fixed physical time after arbitrary late waits on one limiting law. The dynamical estimate, full match, unselected uniqueness and gap remain open.
 
@@ -1119,6 +1121,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: MX224 given GP223 and the PL220x face input for (6) -> relative control of all mixed prediction losses, with LC224 counterexamples to three simpler estimates.
+- open: mixed-physical-loss -> (10) on a common limiting sequence at each logarithmic cutoff, then DI222 on the selected completion.
 
 - argued: RG219 given the Wilson transfer and harmonic coefficients -> coupling-uniform subgaussian estimate on unscaled polynomial row differences.
 
@@ -2319,6 +2324,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Independently reconstruct MX224 (1)–(10) and LC224, especially the temporal gauge of partial rows, the common score quantifier in the chart comparison, the rare-label sampling cost and the late-before-cutoff limits.
 
 - 27 December 2026 UTC. Independently check the [219 proofs and exact revisions](../../../../../research/mass-gap/ym4d-20261215/followup/sources219.md). First challenge MS219 (4)–(7) at a738c486d, RB219 (4)–(5) at 92d3aae92 and the linear cancellation and growing template in MC219 (5)–(7) at 4d7cd3651. Test EC219 (7)–(8) at 38eb1bd13 and AF219 (3)–(4) at 0990947f1 for exceptional incoming states, then the common-prefix derivatives in DA219 (3)–(6) at ea98af577. Check TS219 (3)–(7) at 818a5b903 against singular closures, and RG219 (3)–(5) at e85e418a3 against coefficients tending to zero.
 

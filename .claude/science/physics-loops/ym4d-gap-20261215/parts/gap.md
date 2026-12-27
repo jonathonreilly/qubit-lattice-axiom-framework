@@ -5,6 +5,8 @@ lease_until: 2026-12-27T00:14:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [PT215 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/positive215.md) replaces the uncomputed stationary factors for the heat test by a positive finite transfer on physical boxes. At $R=m$, $p\sim C_*\log L$, $a=\log m$, retain connected corrections through size $k=\lceil(J+4)\log L/a\rceil$. The normalized log heat error is $O(L^{-J})$ in the specified order. Show $\operatorname{Tr}(G_k/\lambda_k)^p\le1+L^{-\gamma+o(1)}$ for $0<\gamma<J$ on the same calibration. The matrix need not be symmetric. Dropping all corrections costs extensively at each fixed cutoff. Keep the relative loss of SR215 separately.
+
 **27 December 2026 UTC.** [CG215](../../../../../research/mass-gap/ym4d-20261215/followup/control215.md) separates two gapless controls. A normalized point sine on the stated nearly massless Gaussian array has a diverging signed root, but an axially even derivative sine has bounded roots and limiting return $(2/T)^{10}$. Both have nonzero fixed-order limits. Retain [LN215](../../../../../research/mass-gap/ym4d-20261215/followup/line215.md) only for matching. Require [SR215](../../../../../research/mass-gap/ym4d-20261215/followup/sparse215.md)'s all-state loss or an equally discriminating estimate independently.
 
 **27 December 2026 UTC.** [SR215 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/sparse215.md) keeps $O(\log m/m)$ bits per space-time site at $\beta\asymp\log m$ with mesh $R=m$. The all-time display gives relative error at most $1/(m-1)$ on **every** one-interval loss. For finite displays $2jR\sim C_*m\log L$ the full log heat error beats every inverse power in the iterated limit. Attack the remaining sum of the one-shift and shared-row escape flows in §6 for every sparse cylinder event, including tiny sets. Or bound the absolute centered Hilbert–Schmidt square in (4). A common slow sign passes through the display and defeats both upper targets.
@@ -1008,6 +1010,7 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: PT215 given ordinary Wilson partition -> subcubic-heat, simultaneous positive truncation and Perron price.
 - argued: CG215 given Gaussian transfer -> matching controls, bounded signed array with zero edge.
 - argued: SR215 given stationary Wilson and BN215 two-block coupling -> endpoint-rate and subcubic-heat, vanishing bit density and relative loss.
 - argued: BN215 given the stationary Wilson chain -> endpoint-rate, simultaneous return estimates for binned histories.
@@ -2136,6 +2139,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Check [PT215](../../../../../research/mass-gap/ym4d-20261215/followup/positive215.md) at wall intersections, the primitive transition matrix of allowed words, the definition of one coefficient per component and the large-period normalization at fixed truncation.
 
 - 27 December 2026 UTC. Check [CG215](../../../../../research/mass-gap/ym4d-20261215/followup/control215.md) at growing block size, zero-mass limits and the derivative contact threshold.
 

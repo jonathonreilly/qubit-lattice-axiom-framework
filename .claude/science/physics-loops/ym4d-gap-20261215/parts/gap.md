@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead225
-lease_until: 2026-12-27T10:20:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead226
+lease_until: 2026-12-27T11:19:00Z
 
 ## State of attack
+
+**27 December 2026 UTC.** [CM226 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/cost226.md) removes the extra power of volume from EM225. The cost at a fixed cutoff is constant for the entire scalar count through $a$, given a polynomial upper on the indicated wider band. **Decision** seek the prescribed SR225 (12) upper. A gapless factor tensored with one oscillator passes this transport, so the uncontrolled width matters. Next bound opposite tilts on the true full row kernel with a quadratic cost under arbitrary replication. No physical rate, vacuum simplicity or interacting match follows.
 
 **27 December 2026 UTC.** The [direct Casimir construction](../../../../../research/mass-gap/ym4d-20261215/followup/electric225.md#direct-polynomial-construction-and-arbitrary-fixed-thresholds) removes the analytic translation step of EM225. At each fixed cutoff and any fixed physical threshold $a>0$, the entire scalar count through $a$ costs at most one extra power of volume times the count on $(a,b]$ for some finite, uncontrolled $b>a$. **Decision** keep a narrow prescribed window as the primary target. The comparison loses control of the required width as cutoff changes.
 
@@ -1141,6 +1143,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CM226 given the two traced EM225 bounds -> constant cost for separated scalar transport at fixed cutoff.
 
 - argued: EM225 finite Casimir interpolation controls the adjoint error by local factorial tails, with arbitrary fixed source threshold.
 
@@ -2364,6 +2368,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Check CM226 on both the positive kernel and two-step derivative proofs, especially the domains and the retained spectral separation.
 
 - 27 December 2026 UTC. Check the dependence of the EM225 target width on coupling and threshold before using it in a physical window. Retain the CL225 and EC225 obligations above.
 

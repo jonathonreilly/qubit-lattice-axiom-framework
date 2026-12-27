@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+27 December 2026 UTC. [RT218 (1), (8)–(11)](../../../../research/mass-gap/ym4d-20261215/followup/tensor218.md) rules out uniform loss from residual relative-shift ambiguity at a physical stride in the volume-first order. Keep the infimum over separately chosen phases on the actual closing law. Do not infer contraction or persistence from a joint estimator. Test HP218 on its restricted momentum list in parallel.
+
 27 December 2026 UTC. [MC218 §§1–6](../../../../research/mass-gap/ym4d-20261215/followup/match218.md) removes the microscopic comparison hypothesis for the fixed scalar in a fast regime, and controls arbitrary incoming states. The resulting scalar limit is gapless. At logarithmic running retain the unnormalized band estimate (10), seek a bound relative to the actual return and attack the nonlinear field-equation residual. No nontrivial total interacting identification follows.
 
 27 December 2026 UTC. [HP218 (1)](../../../../research/mass-gap/ym4d-20261215/followup/hopf218.md) replaces the full all-state loss problem by one line of momenta with up to two extra torsion characters, at cost four with no volume loss. Try the positive one-pair upper (3) on this set first. Keep PG217 if pairing allows better cancellation. A cubic rotor attains the factor in the comparison class. Matching, simple vacuum and the physical estimate on logarithmic running remain open.

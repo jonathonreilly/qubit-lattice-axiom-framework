@@ -4,7 +4,7 @@
 
 ## 1. Which version of the bound holds?
 
-Work on the slab $[-r,r]$ with $r$ large integral, $s\ge 8r$. Take faces in the concentric cube of radius $r/4$, root at the corner of the cube of radius $r-1$, and paths in coordinate order from the root to the face bases. With $G_p$ the path product, put
+Work on the slab $[-r,r]$ with $r$ large integral, $s\ge 8r$. Take one orientation per geometric face in the concentric cube of radius $r/4$, root at the corner of the cube of radius $r-1$, and paths in coordinate order from the root to the face bases. With $G_p$ the path product, put
 $$
  Y_p=\sqrt\beta\,G_p(U_p-1)G_p^{-1},\quad F_p=\operatorname{Im}Y_p,\qquad
  W=|g(X_{-r})|\,|h(X_r)|,
@@ -17,7 +17,7 @@ $$
 $$
 This needs no restrictions on the paths. Given all links except one of a face, that link has density proportional to $\exp(v\cdot x)$ on the unit three-sphere with $|v|\le6\beta$. Its density is bounded above by $C\beta^{3/2}$ by integrating on a cap of radius $\beta^{-1/2}$ about the maximizer. Conditional on the others the face is a Haar isometry of the link. Thus with probability at least half $|U_p-1|\ge c/\sqrt\beta$, by the volume of a smaller cap. Use $\operatorname{Re}Y_p=-\sqrt\beta\,|U_p-1|^2/2$, take constant positive coefficients on $\asymp r^4$ faces and use Jensen. This rules out extending [MC218 (3)](match218.md) literally when $r/\beta^{1/4}\to\infty$, even with vacuum ends.
 
-**Positive result for the signed fields.** Group the faces by a choice of last path axis $i$ **in** the face. For each group the path first goes in the other three coordinates on the initial $i$ plane and then straight along $i$. One common tree works for every face containing its last axis. For all six orientations together this prescription uses more than one tree, with the same root. Take deterministic real $c_p$ with $\sum c_p^2\le1$. With absolute $C_*,c,C>0$, if $r\ge C_*\beta\log(2+r)$, then
+**Positive result for the signed fields.** Group the faces by a choice of last path axis $i$ **in** the face. For each group the path first goes along one fixed path per column in the other three coordinates on the initial $i$ plane and then straight along $i$. One common tree works for every face containing its last axis. For all six orientations together this prescription uses more than one tree, with the same root. Take deterministic real $c_p$ with $\sum c_p^2\le1$. With absolute $C_*,c,C>0$, if $r\ge C_*\beta\log(2+r)$, then
 $$
  \limsup_{s\to\infty}\ \sup_{g,h,c_p}
        E\left[W\exp\left(c\left|\sum c_p F_p\right|^2\right)\right]\le C.
@@ -67,7 +67,7 @@ Apply §3 to these disjoint time slabs. The same initial $i$ plane works for eve
 $$
                     \operatorname{Tr} T^s/\operatorname{Tr}\mathsf G T^s .
 $$
-The closing projection costs norm one. The ratio here is the ordinary joint density at identity of all straight $i$-holonomies around the circle. Indeed gauge fixing leaves the last links $W$ with product Haar and conditional partition $\operatorname{Tr}U_W T^s$. Integrating $W$ gives the denominator. Use (5) with $N=2rp s^2$, $l=s$, on the disjoint cycles, to bound the ratio by $\exp(Crp s^2 e^{-cs/\beta})$. This estimate is multiplicative even for arbitrarily large $p$. After taking the root and then the spatial limit its cost tends to one.
+The closing projection costs norm one and never has to pass a tilted kernel. The ratio here is the ordinary joint density at identity of all straight $i$-holonomies around the circle. Indeed gauge fixing leaves the last links $W$ with product Haar and conditional partition $\operatorname{Tr}U_W T^s$. Integrating $W$ gives the denominator. Use (5) with $N=2rp s^2$, $l=s$, on the disjoint cycles, to bound the ratio by $\exp(Crp s^2 e^{-cs/\beta})$. This estimate is multiplicative even for arbitrarily large $p$. After taking the root and then the spatial limit its cost tends to one.
 
 The Gaussian integral per copy is at most $(1-2\theta)^{-3/2}$. Together with the initial path price this proves the one-group bound. At $i=0$ the same Gaussian average uses §2 directly. For at most four groups, apply $|\sum X_i|^2\le4\sum|X_i|^2$ and Hölder in the measure $W\,dP$ with $\theta=16c$. This proves (2).
 

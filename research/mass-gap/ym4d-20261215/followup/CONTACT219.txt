@@ -1,0 +1,3 @@
+Spatial solve: energy = dipole response = 26/81
+Contacts: permutation 1/2, axial 1/3, altered sign rejected
+Skew pair: different ends defeat the one-sided sign

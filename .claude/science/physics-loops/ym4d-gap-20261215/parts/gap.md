@@ -5,6 +5,8 @@ lease_until: 2026-12-27T06:37:30Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [EC219 (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/contact219.md) computes the signed electric square on smooth physical smearings with the time-last paths at logarithmic running, uniformly between arbitrary incoming states. Its vacuum coefficient per color is $1/3$ on a unit profile. The permutation-symmetric free subtraction gives $1/2$. The second harmonic replacement fails at order $r^{-4}$ on these annuli, even though KE219 bounds the moments. Centering the averaged electric square itself leaves no padded signal at this scale. Test the joint distribution and the magnetic term separately. The original scalar divisor remains open.
+
 **27 December 2026 UTC.** [KE219 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/kinetic219.md) rules out the full chord version of MC218 (3) at logarithmic running by its real part. For the imaginary fields it proves the exponential bound between arbitrary incoming states on a physical cube, when the final tree direction lies in the face. This includes all electric faces on one time-last tree. Covering all six orientations uses several trees. Test the signed contact subtraction before using this for matching.
 
 **27 December 2026 UTC.** [TS219 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/seam219.md) bounds every nonidentity translated thermal trace relative to the ordinary one by $\exp[-s^3\exp\{-C\beta\exp(C\sqrt B)\}]$. Even a one-step shift has a volume cost. This gives simultaneous relative equidistribution of all character heats through $c(\log\log V)^2$ at fixed cutoff. The absolute heat test of RT218 (11) remains open and (8) does not reach its period. Test the signed equation on the same logarithmic running.
@@ -1075,6 +1077,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: EC219 given KE219 -> the macroscopic electric contact, a signed second-slot counterexample and disappearance of the centered electric surrogate at bounded physical normalization.
 
 - argued: KE219 on the ordinary Wilson cylinder -> macroscopic exponential moments with a last path axis in the face and a counterexample for the full chords.
 

@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead224
-lease_until: 2026-12-27T09:16:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead225
+lease_until: 2026-12-27T10:20:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**27 December 2026 UTC.** [MC225 (1)–(7)](../../../../research/mass-gap/ym4d-20261215/followup/mixed225.md) removes the weight on the active incoming link for every score, using twenty faces and a two-copy interchange. The new price depends on the shared mixed context only. Next optimize the order subject to keeping the conditional law and target a fixed fraction of the surviving prediction over a physical interval. A score confined to rare contexts or redundant across links can still defeat this approach. The physical edge, nontrivial match and unselected vacuum remain open.
 
 **27 December 2026 UTC.** [WL224 (5)](../../../../research/mass-gap/ym4d-20261215/followup/weighted224.md) bounds the actual late loss using incoming variables alone with a weight of uniformly bounded inverse moment. Seek a fixed positive fraction of the surviving prediction on a physical interval. The weighted tail and possible redundancy of the mixed records both matter. [RO224](../../../../research/mass-gap/ym4d-20261215/followup/rare224.md) rules out a covariance maximum at the stated logarithmic coefficients and order of limits. [PS224b](../../../../research/mass-gap/ym4d-20261215/followup/physical224b.md) extends the separate scalar comparison to $\lfloor\beta^{4/15}\rfloor$ on its inputs. The matched physical construction on logarithmic running, full vacuum and positive edge remain open.
 

@@ -1,6 +1,6 @@
 """Finite rational diagnostics for RT218.  Run python3 -I tensor218.py."""
 from fractions import Fraction as Q
-from itertools import product
+from itertools import permutations, product
 
 
 def matmul(a, b):
@@ -100,7 +100,37 @@ def orbit_cut():
     assert eta > 0
 
 
+def slab_permutation():
+    # Two two-bit slabs and a two-bit remainder. The remainder is deliberately
+    # inhomogeneous, and closure can split both residual pairs.
+    m = [[3, 1, 2, 0], [1, 5, 1, 2], [0, 1, 3, 2], [2, 0, 1, 4]]
+    n = [[2, 1, 0, 3], [1, 8, 2, 2], [3, 1, 3, 1], [1, 1, 1, 6]]
+    A, E = matmul(m, transpose(m)), matmul(n, transpose(n))
+    A2 = matmul(A, A)
+    bound = sum(A2[i][i] for i in range(4))*sum(E[i][i] for i in range(4))
+
+    def permute(x, u, perm):
+        digits = (x//2, x % 2, u//2, u % 2)
+        i, j, k, l = [digits[r] for r in perm]
+        return 2*i+j, 2*k+l
+
+    strict = False
+    for perm in permutations(range(4)):
+        direct = 0
+        for x, y, u in product(range(4), repeat=3):
+            z, v = permute(x, u, perm)
+            direct += A[x][y]*A[y][z]*E[u][v]
+        reduced = 0
+        for x, u in product(range(4), repeat=2):
+            z, v = permute(x, u, perm)
+            reduced += A2[x][z]*E[u][v]
+        assert direct == reduced <= bound
+        strict |= reduced < bound
+    assert strict
+
+
 if __name__ == '__main__':
     intertwining()
     orbit_cut()
-    print('RT218 rational disjointness, closing normalization and cut tests passed')
+    slab_permutation()
+    print('RT218 rational disjointness, closing, cut and partial contraction tests passed')

@@ -7,7 +7,7 @@ $$
              \Pr\{\widehat G\ne G\}\longrightarrow0
         \quad(s\to\infty,\ \beta>0,\ b\text{ fixed}).                 \tag{1}
 $$
-In particular this holds in the iterated order with $b=\lceil um\rceil$, $u>0$, $\beta\asymp\log m$. There is no claimed uniform rate as $b$ or $\beta$ grows. The proof gives a time-invariance estimate for empirical spacetime products without spatial clustering. It rules out taking absolute values **inside** a proposed charged-sector comparison. A conditional upper on the full paired heat using a different, balanced test is given in §5. Neither of its physical inputs is proved.
+In particular this holds in the iterated order with $b=\lceil um\rceil$, $u>0$, $\beta\asymp\log m$. There is no claimed uniform rate as $b$ or $\beta$ grows. The proof gives a time-invariance estimate for empirical spacetime products without spatial clustering. It rules out taking absolute values **inside** a proposed charged-sector comparison. A conditional upper on the full paired heat using a different, balanced test is given in §5. Neither of its physical inputs is proved. Section 7 treats a single ordinary thermal pair at growing separation and bounds the **ratio** of projected to ordinary heat.
 
 ## 1. A local operator estimate on the genuine vacuum
 
@@ -165,8 +165,8 @@ As a separate finite option for the **first** estimate, take even $B=2t$, the po
 
 ## 6. Controls and decision
 
-* Take one independent fair stationary refresh bit per spatial site with nonconstant one-step ratio $e^{-E/m}$ at fixed $E>0$. Its full heat is $(1+e^{-EB/m})^V$, so the first test succeeds at $C_* E>3$ with a suitable exponent. Every balanced event has stationary crossing at least $(1-e^{-E})\theta_p(1-\theta_p)$ at $b=m$, hence the second test succeeds by the trace comparison. Yet the shift is recoverable. The mean aligned signed-bit score is $e^{-E}$, every wrong shift has mean zero, and changing one independent site pair changes each averaged score by at most $4/V$. The bounded-difference estimate and a union bound over $V$ shifts give vanishing error. Thus (8) is compatible with a full gap.
-* A stationary bit of arbitrary positive masses with energy $L^{-2}$ on which translations act trivially forces the first test to fail. On an even cube a fair bit exchanged by a nontrivial order-two translation character instead has $h_0(B)=1$. Its sign gives a balanced arc with crossing $(1-e^{-1/L^2})/4$ at $b=m$, so the second test fails. These finite tests need no section on zero sets. In the massless Bose cube omitting the zero oscillator, the two opposite lowest nonzero quanta together have zero momentum and energy $4\pi/L$. Already their contribution rules out (11).
+* Take one independent fair stationary refresh bit per spatial site with nonconstant one-step ratio $e^{-E/m}$ at fixed $E>0$. Include an independent uniform coordinate on $[0,1]$ per site, refreshed fully at each step, to make translations free almost surely without adding positive eigenvalues. The full heat is $(1+e^{-EB/m})^V$, so the first test succeeds at $C_* E>3$ with a suitable exponent. Every balanced event has stationary crossing at least $(1-e^{-E})\theta_p(1-\theta_p)$ at $b=m$, hence the second test succeeds by the trace comparison. Yet the shift is recoverable. The mean aligned signed-bit score is $e^{-E}$, every wrong shift has mean zero, and changing one independent site pair changes each averaged score by at most $4/V$. The bounded-difference estimate and a union bound over $V$ shifts give vanishing error. Thus (8) is compatible with a full gap.
+* A stationary bit of arbitrary positive masses with energy $L^{-2}$ on which translations act trivially forces the first test to fail. On an even cube a fair bit exchanged by a nontrivial order-two translation character instead has $h_0(B)=1$. Its sign gives a balanced arc with crossing $(1-e^{-1/L^2})/4$ at $b=m$, so the second test fails. Here the bit is itself a phase with the indicated character. Extra independent continuous coordinates refreshed fully at every step again give a free action if desired. In the massless Bose cube omitting the zero oscillator, the two opposite lowest nonzero quanta together have zero momentum and energy $4\pi/L$. Already their contribution rules out (11).
 * The unconditional result (1) holds for the interacting Wilson theory at every fixed $b,\beta$, including the volume-first logarithmic running. It rules out using the residual ambiguity of a joint translation estimator as a fixed-stride contraction. It does not imply that an equivariant orientation chosen from each row **separately** can be propagated with small error. The next test is a uniform lower in (10) for those separate orientations, or a direct heat bound on the extra characters of HP218. No assertion at $b\asymp m\log L$ follows from (1). The support and local inverse norms in (3) were fixed before increasing $s$.
 
 ### Sources and scope
@@ -175,4 +175,58 @@ The prior [source record](sources217.md) and the [pinned OpenAI texts](reading-o
 
 For context compare Haruki Watanabe and Masaki Oshikawa, [*Absence of Quantum Time Crystals*, equations (5)–(7)](https://arxiv.org/pdf/1410.2143#page=3), on spatial averages and locality of a Hamiltonian double commutator. Here locality of $-\log T$ is not assumed. The exact one-step intertwining and simultaneous two-word approximation replace that premise. Leonardo Giusti and Harvey B. Meyer, [*Thermal Momentum Distribution from Path Integrals with Shifted Boundary Conditions*](https://doi.org/10.1103/PhysRevLett.106.131601), use a shifted temporal closure to generate thermal momentum cumulants. Our claim concerns statistical recovery from a pair of open stationary rows. Compare the adjacent-row and assignment estimates [SH214](shapes214.md) and the local inverse on one crossing [HF147i](half147i.md). Searches of main and open PRs for Wilson with relative translation, alignment decoder, spatial averages and time invariance, paired heat or signed rank found no matching argument in the returned results. No priority, independent review or formal verification is claimed.
 
-[Exact finite diagnostics](tensor218.py) exercise disjoint commutation and its same-site failure, the weighted closing law in (9), the failure of a uniformly sampled normalized shift, and all balanced arcs in a two-orbit model. Run `python3 -I tensor218.py`. They do not bound the Wilson constants or prove the asymptotic claims.
+[Exact finite diagnostics](tensor218.py) exercise disjoint commutation and its same-site failure, the weighted closing law in (9), the failure of a uniformly sampled normalized shift, all balanced arcs in a two-orbit model and the partial contraction of §7 under every residual permutation of four binary coordinates. Run `python3 -I tensor218.py`. They do not bound the Wilson constants or prove the asymptotic claims.
+
+## 7. One thermal pair at logarithmically growing separation
+
+There is a quantitative estimate in a different law, the **ordinary thermal pair** used in [PM216](pair216.md). Assume the finite Wilson lower [HF147i (1)](half147i.md), $s\ge8$ even, $\beta\ge1$, even $B=2b\ge4$. For $g$ a spatial translation let $R=\|g\|_{\infty,\rm cyc}$. With absolute positive $c,C,D$,
+$$
+ r_g=\frac{\operatorname{Tr}U_g K^B}{H_B}
+ \le\min\{1,\ \exp(C\beta B s^2-c R s^2 e^{-D B})\}.             \tag{12}
+$$
+In particular all shifts with $R\ge R_*=\lceil C'\beta B e^{DB}\rceil$ have $r_g\le e^{-c'\beta Bs^2}$ for a sufficiently large absolute $C'$. This includes arbitrary simultaneous shifts in the other two coordinates, with no order or divisibility condition on $g$.
+
+**Cut two translated slabs.** Work temporarily with unnormalized physical transfers and face weights $e^{-\beta(1-\operatorname{Tr}U_p/2)}$. Denote the ordinary unnormalized partition by $Z_s(B)$. Choose an axis attaining $R$, reversing it if needed. For $R\ge8$ take an interval of $w=\lfloor R/2\rfloor$ consecutive vertex planes, with the full two transverse directions. The slab $Q$ and $Q+g$ are disjoint. Remove the spatial plaquettes crossing their boundaries in the one-step transfer. Also remove the temporal plaquette on each spatial edge joining distinct parts. The two slabs and the complement partition the vertices. Each crossing spatial edge is now a row variable with constant kernel one, a rank-one orthogonal projection for probability Haar. The vertex gauge integral factors among the three parts, since the deleted temporal factors were the only ones using two parts. Thus the new transfer is
+$$
+                 A\otimes A\otimes E
+$$
+with identical open slab transfers $A$ under identification by $g$, and $E$ the remaining transfer including the constant projections. All are positive semidefinite trace class by the same convolution and gauge projection construction as above. In each one-step kernel this deletion multiplies the original pointwise values by a factor between one and $e^{C\beta s^2}$, also with arbitrary endpoint rows. This counts both spatial half weights. In particular the comparison survives the twisted closing, even if the deleted spatial faces on the first row and on its shifted image do not match.
+
+The twist permutes the spatial link coordinates. One full set of internal slab link coordinates goes into the other in that permutation. Contracting just these common coordinates joins two copies of $A^B$ into $A^{2B}$. The unused closing is a bijection between the remaining coordinate lists, hence a unitary on their product Haar spaces. Explicitly one can choose the direction of $g$ so the twisted integral contains $A^B(x,y) A^B(y,z)$, where $z$ is a block of the remaining input variables, and the other output variables are the rest of that same permutation. The variable $y$ occurs nowhere else. The trace norm of $A^{2B}\otimes E^B$ bounds the resulting trace in absolute value. Without the twist the deleted partition is $(\operatorname{Tr} A^B)^2\operatorname{Tr} E^B$. Consequently
+$$
+          r_g\le e^{C\beta Bs^2}
+                \frac{\operatorname{Tr} A^{2B}}{(\operatorname{Tr} A^B)^2}.
+                                                                    \tag{13}
+$$
+This step does not drop the gauge projection on the interior of either slab.
+
+**Transfer the entropy lower to the open slab.** Put $z_w(l)=\operatorname{Tr} A^l$. On a periodic spatial box of lengths $sw,s,s$, cut along the first direction, first into $s$ open strips of width $w$, then separately into $w$ open strips of width $s$. Each cut costs at most $C\beta l s^2$ in log partition by the same face deletion. Closing each strip of width $s$ periodically costs the same order, with the added links integrated against probability Haar. Comparing both to the same original box and dividing by $s$ gives
+$$
+       |\log z_w(l)-(w/s)\log Z_s(l)|\le C\beta l s^2 .
+$$
+This avoids any remainder strip. By [HF147i (1)](half147i.md#1-bound) with its $a=B/2$, $n=2B$,
+$$
+ \frac{Z_s(B)^2}{Z_s(2B)}
+ \ge \frac{Z_s(B) Z_s(3B)}{Z_s(2B)^2}
+ \ge \exp(c s^3 e^{-D B}).
+$$
+The first comparison uses $Z_s(B) Z_s(2B)\ge Z_s(3B)$ by the positive spectrum. The face normalization differs from HF147i by a factor exponential in the period, which cancels in both ratios. Substitution at $l=B,2B$ in (13) proves (12), with small $R$ covered by $r_g\le1$.
+
+**Heat and statistics.** On the single ordinary circle the two displayed endpoint rows have density $K^b(x,y)^2/H_B$. The Hellinger affinity of this density and its translate on the second row is exactly $r_g$ by kernel composition. For a uniform hidden translation, choose the most likely shift from those two rows. A wrong candidate at displacement $g$ beats or ties the true likelihood with probability at most $r_g$, by integrating the square root of the likelihood ratio. Thus one pair determines the shift to cyclic distance $R_*$ with error at most $V e^{-c'\beta Bs^2}$. For an a priori list of shifts mutually separated by at least $R_*$ the recovery is exact with the same error bound.
+
+The character heats $h_p=\operatorname{Tr}_p K^B$ and the opposite-momentum heat $S_B$ obey
+$$
+ \frac{h_p}{H_B}\le\frac{h_0}{H_B}=V^{-1}\sum_g r_g,\qquad
+ \frac{S_B}{H_B^2}=V^{-1}\sum_g r_g^2
+ \le\frac{h_0}{H_B}\le C(R_*/s)^3+e^{-c'\beta Bs^2}.                \tag{14}
+$$
+For $Z_B=\operatorname{Tr}Q^2 K^B$ of [HP218](hopf218.md), the measure of translations for $Q^2$ is a mixture of uniforms on subgroups of size at least $s^2$ when $s\ge4$. These subgroups are the transverse planes, the annihilator of the order-two list, or their sum. The latter two have size at least $s^3/4$. Counting the ball of radius $R_*$ in each gives
+$Z_B/H_B\le C(R_*/s)^2+e^{-c'\beta Bs^2}$ when $R_*\le s$.
+For example at each fixed $m$, $\beta\asymp\log m$ and $B\sim c_0\log L$, $D c_0<1$, the upper in (14) is $L^{-3(1-Dc_0)+o(1)}$, and the upper on the axial ratio has exponent $-2(1-Dc_0)$. This is a **relative** heat upper. In that range the ordinary heat can be enormous, as the entropy lower itself shows. At the target $B\sim C_*m\log L$ with $C_*$ fixed through refinement, (12) becomes vacuous. It does not supply (11).
+
+**Cost of resolving the short shifts.** For all $g\ne0$ there is also a uniform bound $r_g\le1-c e^{-D_1 B}$, with possibly different absolute constants. Here use [BL132i (3)](band132i.md) and [HF147i (6)](half147i.md) on a single elementary square and its translate. Let $f=\cos(\lfloor\sqrt\beta\rfloor\theta)$ for the plaquette with half trace $\cos\theta$ and $F=f-f_g$. Condition on all but one unshared edge of the first square to get $E F(X_0)^2\ge v_0>0$ by BL132i. In the physical eigenbasis of $K$, put $w_{ij}=\lambda_i^B|F_{ij}|^2/H_B$. By the single-square inverse bound in HF147i and the squared triangle inequality, $\sum w_{ij}\lambda_i/\lambda_j\le4K_2$, where only strictly positive physical eigenvalues occur. Therefore for $a=\min(1/2,v_0/(8K_2))$,
+$$
+ E F(X_0)F(X_b)=\sum w_{ij}(\lambda_j/\lambda_i)^b
+                         \ge (v_0/2)a^b .
+$$
+By translation and time reversal this is twice the difference in expectations of $f(X_0)f(X_b)$ under the aligned and shifted density. That difference is at most $2\sqrt{1-r_g^2}$ by Cauchy on the sum and difference of square roots. This proves the bound. With $n$ independent ordinary thermal pairs and **one common** unknown shift the affinity becomes $r_g^n$. Thus $n\ge C e^{D_1 B}\log V$ suffices for exact recovery with error tending to zero by the same union bound. In particular $B\sim c_0\log L$ costs a polynomial number of pairs. This experiment does not implement independent projected repetitions in [PG217](gram217.md) or HP218. Reusing the mask is the point being tested.

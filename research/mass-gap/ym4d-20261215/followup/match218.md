@@ -145,17 +145,17 @@ Here and below choose $r_0$ large enough to cover the fixed margins. Thus any on
 For a face direction and color write $p$ for its indexed basis vector and $a_{r,p}$ for the translated $a_r$ in that component. In the following sum the normalization is over faces, and each square is summed over the three colors. Define
 $$
  c_*=\frac1{48}\sum_{p\ni0,\,\mathrm{color}}\langle p,\mathcal P p\rangle,\qquad
- H_r(x)=\frac1{48}\sum_{p\ni x,\,\mathrm{color}}
+ \mathfrak h_r(x)=\frac1{48}\sum_{p\ni x,\,\mathrm{color}}
         \left(F(a_{r,p})^2-\langle a_{r,p},\mathcal P a_{r,p}\rangle\right).
 $$
 Use the **same** root, frame and paths for the whole stencil of centers near zero. Since $\beta(1-\operatorname{Re}U_p)=|Y_p|^2/2$, replacing $Y_p$ in this square by its imaginary part costs $O(\beta^{-1})$ in each fixed moment by (3) and $|\operatorname{Re}Y_p|=|Y_p|^2/(2\lambda)$. Applying the two slot replacements for $k=2$ now gives
 $$
- \|B_{s,r}(h_0(x)-c_*-H_r(x))\|\le C r^6/\lambda,\qquad |x|_\infty\le 2.
+ \|B_{s,r}(h_0(x)-c_*-\mathfrak h_r(x))\|\le C r^6/\lambda,\qquad |x|_\infty\le 2.
                                                                     \tag{7}
 $$
 This is an operator bound by the arbitrary $W$ in (5). The same bound up to an absolute factor holds after taking $Q$ on the center variable. The auxiliary mark need not be reflection symmetric.
 
-By (4) and (6), $H_r(0)$ costs at most $Cr^{-4}$ between the two ends. Each term of $Q$ is a fourth forward difference followed by a shift. Its product rule on the two coefficient slots of $H_2$ splits the four differences into $j,4-j$, costing at most $C r^{-2-j}r^{-2-(4-j)}=C r^{-8}$. Since $r^6/\lambda$ is smaller in this window, (7) proves (1) for $h_0-c_*$ and $Qh_0$. Taking both end states constant bounds $|E_s h_0-c_*|\le Cr^{-4}$ as well. This proves (1) for the stated centerings. For $h_B$ use the restricted sum in both $c_*$ and $H_r$ throughout. All estimates are per indexed face before summation, so (7), (1) and the argument below apply with that choice and the magnetic subtraction. The restriction is made relative to the original time axis.
+By (4) and (6), $\mathfrak h_r(0)$ costs at most $Cr^{-4}$ between the two ends. Each term of $Q$ is a fourth forward difference followed by a shift. Its product rule on the two coefficient slots of $H_2$ splits the four differences into $j,4-j$, costing at most $C r^{-2-j}r^{-2-(4-j)}=C r^{-8}$. Since $r^6/\lambda$ is smaller in this window, (7) proves (1) for $h_0-c_*$ and $Qh_0$. Taking both end states constant bounds $|E_s h_0-c_*|\le Cr^{-4}$ as well. This proves (1) for the stated centerings. For $h_B$ use the restricted sum in both $c_*$ and $\mathfrak h_r$ throughout. All estimates are per indexed face before summation, so (7), (1) and the argument below apply with that choice and the magnetic subtraction. The restriction is made relative to the original time axis.
 
 ## 4. A whole ordered word against arbitrary remote states
 
@@ -170,9 +170,9 @@ $$
  \|B_{s,R}(V_m)-\mathcal W_m P_s^{2R}\|
        \le C\left[(m/R)^2+m^8 R^6/\sqrt\beta\right].              \tag{8}
 $$
-The constant can depend on the fixed word data. For a subtraction from a selected spatial limit take the corresponding sides throughout. Both errors tend to zero. In particular no small overlap with the vacuum is required of the incoming states. Projecting both ends onto lattice energies at most $a/R$ and stripping off empty exterior pads costs at most $e^{2a}$ for fixed $a$.
+The constant can depend on the fixed word data. For a subtraction from a selected spatial limit take the corresponding sides throughout. Both errors tend to zero. There is no lower bound required on the overlap of the incoming states with the vacuum. Projecting both ends onto lattice energies at most $a/R$ and stripping off empty exterior pads costs at most $e^{2a}$ for fixed $a$.
 
-**First replace the squares in small slabs.** Choose $r=\lfloor c m\rfloor$ with fixed $c>0$ sufficiently small for the slabs of radius $r$ around all marks to be disjoint, also allowing the fixed shifts. By (1), (7) and the corresponding estimate on $H_r$, replacing each $h_0-c_*$ by $H_r$ and each $Qh$ by $QH_r$ costs at most $C m^8 r^6/\lambda$ in the full padded operator norm. Indeed all scaled individual padded norms are bounded independently of the cutoff, the intervening transfers contract, and we telescope. The extra mean subtraction on plain letters costs $C(m/R)^4$ by taking the scalar estimate at radius $R$. These statements use the same paths within the stencil, translated to the individual letter.
+**First replace the squares in small slabs.** Choose $r=\lfloor c m\rfloor$ with fixed $c>0$ sufficiently small for the slabs of radius $r$ around all marks to be disjoint, also allowing the fixed shifts. By (1), (7) and the corresponding estimate on $\mathfrak h_r$, replacing each $h_0-c_*$ by $\mathfrak h_r$ and each $Qh$ by $Q\mathfrak h_r$ costs at most $C m^8 r^6/\lambda$ in the full padded operator norm. Indeed all scaled individual padded norms are bounded independently of the cutoff, the intervening transfers contract, and we telescope. The extra mean subtraction on plain letters costs $C(m/R)^4$ by taking the scalar estimate at radius $R$. These statements use the same paths within the stencil, translated to the individual letter.
 
 By the discrete product rule each resulting scaled letter is a bounded sum, with a bounded number of terms, of colon products of two linear forms with coefficient norms $O(1)$. The coefficients are translates of $m^{2+j}\nabla^j a_r$ with $0\le j\le4$, up to fixed constants. Their first norms are $O(m^2)$ by (6). All supports have radius $O(m)$, but the normalizations do not grow in second norm.
 
@@ -209,7 +209,7 @@ $$
 $$
 Indeed the fixed stencil has zero mean on every side. Insert $Tm$ extra steps between the reflected marks at $\pm m$ for each fixed integer $T>0$. Their return ratio is at most $\lambda_2^{Tm}$ and tends in the indicated order to $(1+T/2)^{-16}$ by (8), uniformly in the sense of limiting upper and lower envelopes. Let $T$ grow only after the two limits.
 
-The estimates distinguish the fixed stencil from the varying high-degree example in HG217. They do not estimate the physical lower edge at logarithmic running. A massive Gaussian scalar Wick square provides a gapped comparison to the polynomial-return conclusion. For dispersion $\sqrt{|p|^2+\mu^2}$ with $\mu>0$ and covariance $e^{-T\sqrt{|p|^2+\mu^2}}/(2\sqrt{|p|^2+\mu^2})$ in spatial Fourier space, two independent lines in its square have energies summing to at least $2\mu$, with positive mass arbitrarily close above. The stencil retains this boundary because its temporal fourth power is nonzero there. Every nonconstant Wick component of a product of squares has even order at least two, so the generated centered edge is $2\mu$. Conversely tensoring a visible field with any independent slow or static bit preserves every visible padded norm and the bound (8) whenever it held, by multiplication by a contraction. It changes the full edge or vacuum. These are controls outside the asserted Wilson model.
+The estimates distinguish the fixed stencil from the varying high-degree example in HG217. They do not estimate the physical lower edge at logarithmic running. A massive Gaussian scalar Wick square provides a gapped comparison to the polynomial-return conclusion. For dispersion $\sqrt{|p|^2+\mu^2}$ with $\mu>0$ and covariance $e^{-T\sqrt{|p|^2+\mu^2}}/(2\sqrt{|p|^2+\mu^2})$ in spatial Fourier space, two independent lines in its square have energies summing to at least $2\mu$, with positive mass arbitrarily close above. The stencil retains this boundary because its temporal fourth power is nonzero there. Every nonconstant Wick component of a product of squares has even order at least two, so the generated centered edge is $2\mu$. Conversely tensoring a visible field with any independent slow or static bit preserves every visible padded norm and the bound (8) whenever it held, by multiplication by a contraction. A strictly slower bit lowers a positive visible edge, and a static bit enlarges the vacuum. These are controls outside the asserted Wilson model.
 
 ## 6. A bound on transfers at logarithmic running
 
@@ -229,7 +229,7 @@ $$
 $$
 Indeed (1) passes to that law by the cylinder argument of AX216 §1. Now subtract one from the two spatial multipliers. With $P=e^{-E}$ in lattice units, $\|(U_j-I)^aP^n\|\le C_a d^{-a}$ follows by the sine cone for $E\le1$ and trivial bounds above. Null transfer vectors are killed by the positive padding. This proves (11) in the selected representation. Applying a cone at finite periodic side without proof would give an unjustified bound for the full line.
 
-These estimates still require division by the actual $\sqrt{E[(Qh)(0)(Qh)(2me_0)]}$ for the normalized mark. In the fast window this divisor is of order $m^{-8}$, illustrating how large the missing power can be at a physical pad. No such power is assumed at logarithmic running.
+These estimates still require division by the actual $\sqrt{E[(Qh)(0)(Qh)(2me_0)]}$ for the normalized mark. For comparison, (2) uses a divisor of order $m^{-8}$ in a different regime, where fixed physical pads are shorter than $\beta^{1/112}$. No such power is assumed at logarithmic running.
 
 ## 7. Sources, comparison and next test
 

@@ -51,3 +51,5 @@ Nothing is closed by judgement: a line that stops is parked, with the step where
 - Theorem S fails: line B stops, and the Mini goes on with E and C.
 - Every line parked: Astra's report (row 2654) and the lead's reading of all returns decide the next plan.
 - Review at the latest when the laptop's week ends, 1 January 02:00 UTC.
+
+**Full use of Astra, 2026-12-27T03:20Z to the reset (due by 2026-12-28T00:00Z).** Pacing is off for both Astra accounts. Rows 2673, 2674, 2675 and 2677 go on, rows 2679 to 2683 start, then the lines the survey of row 2668 kept (2621, 2631, 2633, 2638, 2654, 2658, 2662, 2670 and a few more). Paper reading waits. After the reset the weekly line applies again.

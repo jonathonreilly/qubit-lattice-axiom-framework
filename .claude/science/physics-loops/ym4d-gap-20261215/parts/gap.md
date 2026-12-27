@@ -5,6 +5,8 @@ lease_until: 2026-12-27T10:20:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [EC225 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/entropy225.md) obtains the loss for the full early row $X_1$ with just $X_0$ and the late mixed row in the context. A cyclic order, 109 actual plaquettes and two crossed errors give a simultaneous entropy contraction whose reciprocal has bounded mean, even a moment above one. The entropy step removes the early pilot and tensor degree cutoff for this route. **Decision** estimate [the sum in (6)](../../../../../research/mass-gap/ym4d-20261215/followup/entropy225.md#4-physical-interval-and-falsification) relative to the volume-first limit of $Q_u/V$ on one sequence, for every late $u$ at logarithmic running. Retain the stronger weighted version if the signal is concentrated. The true fractional decrease fails in the massless Gaussian control. A rare revealed context defeats any general unweighted inference. The relative lower, unselected vacuum and total interacting construction remain open.
+
 **27 December 2026 UTC.** [MC225 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/mixed225.md) uses twenty distinct Wilson faces to cross the sharp $1/2$ moment threshold at any mixed link. The loss dominates $1/(6M^{4/3})$ times its **entire** incoming conditional variance with $M$ known in the shared context, $EM\le C$. This removes the active-value weight of WL224. Two-atom laws saturate the power and rare contexts still defeat unweighting in the odds class. **Decision** try orders chosen from a block exterior and bound the sum on $M\le K$ relative to $P_u$, retaining [MX224 (3)](../../../../../research/mass-gap/ym4d-20261215/followup/mixed224.md) elsewhere. Keep one sequence, volume and period first at each logarithmic cutoff, then every sufficiently late wait. Redundancy, concentration across contexts, interacting matching, unselected uniqueness and the physical rate remain open.
 
 **27 December 2026 UTC.** [WL224 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/weighted224.md) gives a lower on the full time loss with a weight on the incoming mixed record. The weight has a uniformly bounded inverse moment. The proof uses the actual single temporal plaquette exponent and a strict margin $336/361$ for the conditional tilt, retaining variation between the five-staple values. No worst-case exponential penalty in $\beta$ is imposed on ordinary records. [The rare-sign control (6)](../../../../../research/mass-gap/ym4d-20261215/followup/weighted224.md#3-what-the-weight-buys-and-what-could-defeat-it) defeats an unweighted inference from the same moments in a continuous two-link mixture. **Decision** target the first sum of (5) over $h=\lceil Tm\rceil$ on one common limiting sequence, volume first at each cutoff, then arbitrary late waits. Test separately whether the unweighted sum is too small and whether the actual squared prediction changes concentrate on large $Z+Z'$. Use [MX224 (3)](../../../../../research/mass-gap/ym4d-20261215/followup/mixed224.md) there before discarding any part. The needed positive fraction of $P_u$, full interacting match, unselected uniqueness and physical edge remain open.
@@ -1129,6 +1131,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: EC225 given MC225 and the normalized Wilson trace -> strong data processing with an integrable inverse cost at every position of one complete scan.
+- open: mixed-information-spread -> EC225 (6) at all late waits and DI222 on the selected completion.
 
 - argued: MC225 given MX224 and PL220x -> conditional loss on all incoming scores with the context moment alone.
 
@@ -2338,6 +2343,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Rebuild EC225 from the exact normalized mixed law. Verify all cube overlaps, the slack in the entropy exponent, the two conditional marginals and the common limiting sequence.
 
 - 27 December 2026 UTC. Check MC225 including the twenty distinct faces, reciprocal stretches, the two crossed errors and the difference between rare active links and rare contexts.
 

@@ -5,6 +5,8 @@ lease_until: 2026-12-27T10:20:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [SR225 (1), (12)–(13)](../../../../../research/mass-gap/ym4d-20261215/followup/scalar-rank225.md) tests the entire positive local spectrum through the zero-momentum, cubic scalar sector. A gapless positive local spectrum forces counts faster than every power on **every** fixed positive window. Target $\operatorname{Tr} P_s [R_s^m(1-R_s^m)]^j$ for $j=\lceil A\log((s/m)^3)\rceil$ with one common $A>0$. A polynomial upper along sides at each of an unbounded sequence of logarithmic cutoffs suffices even with a different finite degree at each cutoff. Use stationary time first, then the chosen spatial limits, then those cutoffs. **Decision** try signed cancellation in (13), retaining the true Perron divisor throughout. The massless Bose control fails. A collapsing sign can still survive, so test (9) separately. The trace upper, uniqueness, total matched construction and gap are open. Keep EC225 for an independent method.
+
 **27 December 2026 UTC.** [EC225 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/entropy225.md) obtains the loss for the full early row $X_1$ with just $X_0$ and the late mixed row in the context. A cyclic order, 109 actual plaquettes and two crossed errors give a simultaneous entropy contraction whose reciprocal has bounded mean, even a moment above one. The entropy step removes the early pilot and tensor degree cutoff for this route. **Decision** estimate [the sum in (6)](../../../../../research/mass-gap/ym4d-20261215/followup/entropy225.md#4-physical-interval-and-falsification) relative to the volume-first limit of $Q_u/V$ on one sequence, for every late $u$ at logarithmic running. Retain the stronger weighted version if the signal is concentrated. The true fractional decrease fails in the massless Gaussian control. A rare revealed context defeats any general unweighted inference. The relative lower, unselected vacuum and total interacting construction remain open.
 
 **27 December 2026 UTC.** [MC225 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/mixed225.md) uses twenty distinct Wilson faces to cross the sharp $1/2$ moment threshold at any mixed link. The loss dominates $1/(6M^{4/3})$ times its **entire** incoming conditional variance with $M$ known in the shared context, $EM\le C$. This removes the active-value weight of WL224. Two-atom laws saturate the power and rare contexts still defeat unweighting in the odds class. **Decision** try orders chosen from a block exterior and bound the sum on $M\le K$ relative to $P_u$, retaining [MX224 (3)](../../../../../research/mass-gap/ym4d-20261215/followup/mixed224.md) elsewhere. Keep one sequence, volume and period first at each logarithmic cutoff, then every sufficiently late wait. Redundancy, concentration across contexts, interacting matching, unselected uniqueness and the physical rate remain open.
@@ -1131,6 +1133,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: SR225 given GA30, RT218 and NZ218 on stationary cylinders -> positive spectral localization and filtered scalar heat criterion on the stated sequences.
+- open: filtered-scalar-heat -> SR225 (13) at one common physical coefficient with a total match and separate vacuum test.
 
 - argued: EC225 given MC225 and the normalized Wilson trace -> strong data processing with an integrable inverse cost at every position of one complete scan.
 - open: mixed-information-spread -> EC225 (6) at all late waits and DI222 on the selected completion.
@@ -2343,6 +2348,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Check SR225, particularly the mixed-sign rectangles, weighted reflection, positivity on the polynomial cube, interval exhaustion and the order of the large-copy and spatial limits.
 
 - 27 December 2026 UTC. Rebuild EC225 from the exact normalized mixed law. Verify all cube overlaps, the slack in the entropy exponent, the two conditional marginals and the common limiting sequence.
 

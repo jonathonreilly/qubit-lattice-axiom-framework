@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261226-lead215
-lease_until: 2026-12-27T00:14:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261227-lead216
+lease_until: 2026-12-27T01:17:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+27 December 2026 UTC. [RE216](../../../../research/mass-gap/ym4d-20261215/followup/rare216.md) excludes a positive exponential rate of rarity per spatial site on logarithmic running. Push on survival at smaller rates. Independent repetitions, even when their number is bounded as in (4), cannot exclude a nearly static label by themselves.
 
 27 December 2026 UTC. [FC215](../../../../research/mass-gap/ym4d-20261215/followup/cuts215.md) keeps the whole slow spectrum in a loss test on two finite unordered readings conditioned through one common row. The surviving labels themselves violate all weighted single-site Dobrushin criteria at a four-edge intersection. Shift effort to gauge-invariant simultaneous changes on a shared plane. Keep the independently priced heat transfer of [PT215](../../../../research/mass-gap/ym4d-20261215/followup/positive215.md).
 

@@ -5,6 +5,8 @@ lease_until: 2026-12-27T01:17:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [AF216 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/angular216.md) under AX216 (2), DG216 and the same-law reflection hypotheses bounds all angular modes by $4\lfloor n\Delta/4\rfloor$. It transports arbitrary spectral tests of products by finite interpolation, giving the moving-patch implication without the external continuation theorem. A nonstatic one-letter measure requires $\Delta\ge1$ and is Lorentz invariant for $\Delta<3$, or $\Delta<5$ with the stated signed swap positivity. The quartic anisotropic control fails that swap test. The free massless scalar passes the angular bounds. Prove the Wilson line bound on the same law and a strict patch excess, keeping the origin and totality separate.
+
 **27 December 2026 UTC.** [PM216 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/pair216.md) pairs opposite momenta on two ordinary thermal circles by a common translation of their amplitudes. A fixed total error below one with polynomial signed rank on $L^\gamma$ independent repetitions of the resulting probability would force the full physical edge $\gamma/(2C_*)$ at $B\sim C_*m\log L$. A massive example passes while the original period's affinity vanishes. Independent translations miss a slow charged bit. Bound relative error after projection, or attack the single moving patch of BE216 on matched vectors.
 
 **27 December 2026 UTC.** [BE216 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/hyperboloid216.md) on AX216 (2), DG216 and LC216 has smooth spatial densities after positive-energy smoothing. Using Bros–Epstein Property C, a strict excess over the kinetic threshold on one open moving patch excludes every sufficiently low positive energy on the generated space. MP29 permits $o(s^3)$ exceptional low characters on a subsequence at **each fixed sufficiently large** cutoff. An iterated vanishing fraction would admit a full massless shell. Prove the strict excess and control static sectors separately.
@@ -1029,6 +1031,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: AF216 under AX216 (2), DG216 and the stated axial symmetries → finite angular degree and transport of arbitrary spectral projections on word tests, plus a two-point covariance range under swap positivity.
 
 - argued: PM216 normalized opposite-momentum paired approximation → doubled-period absolute heat upper with (3)'s exact error and repetition costs.
 
@@ -2177,6 +2181,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Audit [AF216](../../../../../research/mass-gap/ym4d-20261215/followup/angular216.md) at a complex boost, at the distribution boundary with products, in the cap estimate and at the signed swap plane.
 
 - 27 December 2026 UTC. Check [PM216](../../../../../research/mass-gap/ym4d-20261215/followup/pair216.md) under common translations, real character pairing, fine binning and tensor-power error.
 

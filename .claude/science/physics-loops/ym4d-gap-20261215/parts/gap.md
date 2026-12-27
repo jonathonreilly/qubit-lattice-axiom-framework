@@ -5,6 +5,8 @@ lease_until: 2026-12-27T02:18:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [QS217 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/stencil217.md) centers a local scalar in every invariant phase without choosing a pressure derivative. It retains the span of all sufficiently separated scalar products in each fixed-cutoff ergodic component under the stated axial inputs. On the signed line hypothesis AX216 (1) for the new mark, its mixture match is a direct integral over limiting moment lists, with vacuum $L^2$ of their law. A nontrivial simple-vacuum sector inherits every open spectral hole. Test the line on this mark, then a strict moving-patch excess on the same mixture. The plain-field continuum comparison in §3 requires its own match. Neither a simple mixture nor totality for all Wilson observables follows.
+
 **27 December 2026 UTC.** [PG217 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/gram217.md) replaces every interior integration by finite positive factors with the same order $O(\log(2+\beta))$ amortized label bits per link as CT216. The common degree and quaternion in (1) give a positive semidefinite transfer with relative control of every centered loss and absolute error at most $e^{-V}$ on both ordinary and paired heat at **all** periods. An exact conditional draw for the paired law needs two fresh endpoint pairs per repetition. Test (7) after common translation. The global degree cap couples the links and the elementary minorization by itself gives no physical rate.
 
 **27 December 2026 UTC.** [CT216 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/cubature216.md) replaces volume-dependent endpoint precision by one positive translation-equivariant row cubature costing $O(\log(2+\beta))$ label bits per link independent of $s$. Every ordered eigenvalue of the normalized open transfer power, also in each character, is recovered to $O(e^{-V})$ by simultaneous total-degree approximation. Interior integrations remain exact. Try the projected signed approximation in §2 on this smaller table, keeping product bins available where independent link structure is required.
@@ -1041,6 +1043,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: QS217 under the stated component, cone, microscopic and reflection inputs → fixed-cutoff scalar span and phase subtraction. The limiting decomposition additionally uses AX216 (1).
 
 - argued: PG217 given the supplied finite-volume transfer → positive finite Gram representation with relative centered losses and uniform control of normalized heat. The physical paired estimate is open.
 
@@ -2201,6 +2205,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Check [QS217](../../../../../research/mass-gap/ym4d-20261215/followup/stencil217.md) at invariant-event localization, density of separated phase multipliers, continued gaps, the null transfer and the last rotated cluster. Audit the separate plain-field continuum input.
 
 - 27 December 2026 UTC. Reconstruct [PG217](../../../../../research/mass-gap/ym4d-20261215/followup/gram217.md) coefficientwise, including the gamma average, the common gauge, total truncation and separate normalizations in (4)–(7).
 

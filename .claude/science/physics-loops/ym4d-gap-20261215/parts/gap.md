@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261227-lead217
-lease_until: 2026-12-27T02:18:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261227-lead218
+lease_until: 2026-12-27T03:24:00Z
 
 ## State of attack
+
+**27 December 2026 UTC.** [HP218 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/hopf218.md) proves that at **every** interval the full centered loss is at least one quarter of the loss on one axial momentum line and at most two additional order-two characters. The normalized Hopf map of a mode and its reflection keeps its whole second norm even when it is concentrated on rare rows. The factor is sharp in the cubic comparison class. Test (3) on one positive amplitude with one fresh conditional pair per repetition at $B\sim C_*m\log(s/m)$ on logarithmic running. The projected heat upper remains open. A massless mode cannot escape this test.
 
 **27 December 2026 UTC.** [HG217 (10)](../../../../../research/mass-gap/ym4d-20261215/followup/hidden217.md) also makes the filtered vector's normalized squared overlap with the whole band up to $\mu-\delta_n$ at most any prescribed $\alpha_n\downarrow0$ through any prescribed finite physical waits $U_n\uparrow\infty$. This includes the arbitrarily slow second level of (8). The fast tuning depends on the horizons. Require an all-state test such as PG217 (7) on the intended trajectory, even when a chosen probe has been normalized after long waits.
 

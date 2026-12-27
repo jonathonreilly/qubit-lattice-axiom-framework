@@ -1,0 +1,100 @@
+# AX216. One signed time line, a common field domain and a commutation region
+
+27 December 2026 UTC. Working argument on the stationary, isotropic four-dimensional Wilson SU(2) cylinders of [MT200 §1](match200.md). Use the spatial-volume limit first, at each fixed integer inverse spacing $m$ and finite coupling $\beta_m$. Keep one local weak limit along the chosen sides, with the axial reflections, positive transfers, permutations and joint cones of MT200 on that law. Specifically use [QR129i (1)](rigidity129i.md) for the simultaneous swap reflections by its fixed-box limit and [MA53 (2)](match53.md) for $|\sin(p_j/2)|\le\sinh(E_i/2)$ in every ordered pair of distinct axes, including at energy zero. For vacuum simplicity without a full centered loss assume joint ergodicity and the directional estimate [AZ212c (1)](shell212c.md) on the same laws. The estimates sought below on the Wilson trajectory are open.
+
+## 1. The spatial repetitions can be removed on this choice of law
+
+Let $g_m$ be a continuous real gauge-invariant hypercubic scalar of radius $w_m=o(m)$, centered in the chosen law. The example throughout is $h_\beta/\sqrt{C_\beta(2m)}$ of [MC214 §5](match214.md) on its microscopic inputs. Its return at $2m$ is one. Use the same mark, including this constant subtraction and divisor, on every torus at that cutoff. For $d>w_m$, side $s$ and even $p$, define
+$$
+ D_{s,d,p}=\left(E_{s^3\times 2dp}
+                  \prod_{j=0}^{p-1}g_m(2dj e_0)\right)^{1/p},
+ \qquad
+ D_m(b)=\liminf_{s\to\infty}\lim_{p\to\infty,\ p\ {\rm even}}
+                 D_{s,\lfloor bm\rfloor,p}.
+$$
+The first displayed expectation uses an ordinary periodic Wilson torus. The $s$ limit always uses the selected sides. The two tests are
+$$
+ \limsup_m D_m(b)<\infty\quad (b=2^{-j},\ j\ge1),                    \tag{1}
+$$
+and, for the real-time field result, the stronger
+$$
+ \limsup_m D_m(b)\le C b^{-\Delta}\quad (b=2^{-j},\ j\ge1)            \tag{2}
+$$
+with fixed $C,\Delta>0$. The limsup is taken separately for each $b$. Neither test postulates bounds at a separation shrinking with the cutoff.
+
+Write $P_s$ for the true Perron-normalized transfer and $B$ for the slab of length $2d$ with $g_m$ at the middle, as in [LN215 §1](line215.md). This includes the spatial half weights and integration of temporal links. It includes the whole mark even when it reads several times. Reflection makes $B$ selfadjoint. At fixed side its kernel in absolute value is bounded by $\|g_m\|_\infty P_s^{2d}$, hence Hilbert–Schmidt. Sewing gives
+$$
+          D_{s,d,p}^{\,p}=\frac{\operatorname{Tr}B^p}
+                                    {\operatorname{Tr}P_s^{2dp}},
+ \qquad  \lim_{p\to\infty,\ p\ {\rm even}}D_{s,d,p}=\|B\|.          \tag{3}
+$$
+The trace is nonnegative even for signed insertions. This follows from the singular-value norm limit and $\|P_s\|=1$. At finite even $p$ an upper for $D_{s,d,p}$ costs the additional factor $\exp(G_s(2dp)/p)$ to bound $\|B\|$, with $G_s(n)=\log\operatorname{Tr}P_s^n$. Thus one may use a period rounded **up** to the next multiple of $4d$ from a heat test at $C_*m\log(s/m)$ if $G_s=o(p)$ there. Without a heat bound (3) still applies in its stated order.
+
+On a stationary cylinder the reflected matrix element of this insertion is the pairing of two conditional end readings with $B$, after ground-state conjugation. Conditioning on the end rows gives this identity, and the reflected end norms are exactly the two row-vector norms by conditional independence. Thus the form is bounded by $\|B\|$ times those norms. Pass the inequality on finite continuous cylinders to the selected limit at fixed cutoff and use density. The resulting padded insertion $A_d$ of LN215 (4) has norm at most $D_m(b)$ when $d=\lfloor bm\rfloor$. This argument does not require that periodic boundaries at a comparable temporal and spatial side select this law. It does require the stationary cylindrical selection just specified.
+
+For comparison choose the sides at fixed $m$ divisible by $4d$ for the finitely many distinct relevant $d$. Then $D_m(b)\le J_d(g_m)$ of LN215. Indeed apply LN215 (2) successively in the three spatial directions to the single line, with temporal period $2dp$ unchanged. One gets the rectangular four-dimensional array root with spatial repeat counts $s/(2d)$. Send $p$ and then $s$ to infinity using [AN215 §2](analytic215.md), separately on the unnormalized numerator and denominator. Section 4 gives strictness.
+
+## 2. What the limit represents
+
+Under (1), take any finite number of ordered scalar insertions with all physical time gaps positive. Choose dyadic $2b$ below the gaps. Each translated $A_d$ costs at most $D_m(b)$ and between them remain the true translation contractions. The normal-family proof of AN215 §1 applies with that bound, on one common subsequence at every order. It gives analytic ordered moments, continuous dependence on moving mesh positions on compact ordered sets, a reflected Hilbert space $\mathcal H$ generated by the words and the constant $\Omega$, and time evolution $e^{-tH}$ with $H\ge0$. In particular compact smears in strictly ordered time intervals converge by Riemann sums. The unit return gives a centered unit vector at buffer one. In the jointly ergodic case [MC214 §4](match214.md) gives simple vacuum by first using words with all coordinates separated and then density. Alternatively the uniform centered loss of [FC215 (1b)](cuts215.md), if proved, passes directly to every centered word by taking the norm inequality first at finite side and then the two limits. This last argument includes every product length and needs no extra ergodicity hypothesis.
+
+The ordered insertion at $\mathbf x$ with equal pads $b$ on the two sides extends to a bounded selfadjoint operator $A_b(\mathbf x)$ on $\mathcal H$, by the matrix element bound on finite word Grams. For $t>b$ put
+$$
+      A_t(\mathbf x)=e^{-(t-b)H} A_b(\mathbf x)e^{-(t-b)H}.
+$$
+All choices agree by the translation identities on words. We use one further consequence of the cones. When coordinate $i$ orders the centers, the limiting moment extends holomorphically in their original Euclidean times $z_a$ (for $i\ne0$) throughout
+$$
+       |\Im(z_{a+1}-z_a)|< x_{a+1}^i-x_a^i                         \tag{4}
+$$
+for each consecutive pair in this order. Indeed on the lattice $|p_0|\le(1+o(1))E_i$ at low lattice energy by the sine cone. To justify the sharp constant in the limit, the **limiting** joint spectrum in this orientation has $|p_0^{\rm phys}|\le H_i$. For any word vector its lattice joint spectral measures on $(m E_i,m\mathbf p)$ are tight. Moving the word earlier by a fixed smaller positive pad bounds its high-energy tail by $C e^{-cK}$ above $mE_i=K$, and the cones bound momenta on bounded bands. Here $\mathbf p$ denotes all tangential principal momenta in that orientation. Every subsequential measure gives the limiting translation pairings by the Laplace and Fourier multipliers, so uniqueness identifies it. The sine bound passes on every bounded band. Use linear combinations and density for the whole space. Apply the limiting padded insertion formula with arbitrarily small pads, reserving the strict margins in (4) for the joint spectral multipliers. Permuting the **same** law identifies the real moments on every overlap of strict orders. No complex continuation of high lattice momenta at the sharp constant was used.
+
+## 3. A real-time field on the ordered completion
+
+Assume (2). Let $P_a=\mathbf1_{[a,a+1)}(H)$ for nonnegative integers $a$. The forms
+$$
+ Q_{ac}(\mathbf x)=P_a e^{bH}A_b(\mathbf x)e^{bH}P_c,\qquad
+       \|Q_{ac}(\mathbf x)\|\le C'(2+a+c)^\Delta                    \tag{5}
+$$
+are independent of the dyadic $b$ by consistency. Choose $b$ between $1/[2(2+a+c)]$ and $1/(2+a+c)$ for the bound. The blocks define a symmetric form $Q(\mathbf x)$ on finite-energy vectors, with $(1+H)^{-\ell}Q(\mathbf x)(1+H)^{-\ell}$ bounded for $\ell>\Delta+1$ by absolute summation. They are spatial translates. The ordered Euclidean product formulas are recovered exactly by inserting these blocks between the positive heat gaps.
+
+Define $\Phi(f)$ by integrating $e^{itH} Q(\mathbf x)e^{-itH}$ against $f(t,\mathbf x)$, initially blockwise. For every integer $N\ge0$,
+$$
+ \|P_a\Phi(f)P_c\|\le C_N(2+a+c)^\Delta(1+|a-c|)^{-N}
+                     \sum_{r=0}^N\|\partial_t^r f\|_1 .            \tag{6}
+$$
+Extract $e^{it(a-c)}$ and integrate by parts. The residual generators on the two bands have norms at most one. After weighting the output by $(1+a)^q$ and the input by $(1+c)^{-q-2\Delta}$, the majorant is summable in the difference for $N>q+\Delta+1$, since $2+a+c\le 2(1+c)(1+|a-c|)$. Thus the smears preserve the common domain $\mathcal D=\bigcap_{q\ge0}\mathrm{Dom}(1+H)^q$ continuously in its graph seminorms. They form a translation-covariant tempered operator distribution there, with $\Phi(\bar f)$ contained in the adjoint on that domain. This is a result for real-time smears, without an assertion about contact renormalization of the raw Euclidean lattice products.
+
+**Cyclicity.** Every positive-time word at $0<u_1<\cdots<u_k$ lies in the closed span of products of these smears on $\Omega$. At position $j$ use the time test with transform $\int f(t)e^{itv}dt=e^{-u_j v}\chi(v/M)$ for smooth compactly supported $\chi$ equal to one near zero. At fixed $M$ point positions can be approximated by spatial smooth unit masses. Indeed (6) is uniform for these masses, and on each pair of finite bands the spatial dependence is norm continuous by the cone. In a term with spectral energies $E_j$ on the left of the respective factors and $E_{k+1}=0$, the exponential factors telescope to
+$$
+       \exp\left(-\sum_{j=1}^k (u_j-u_{j-1})E_j\right),\quad u_0=0 .
+$$
+For rigor on each band pair, inserting $\chi((E_j-E_{j+1})/M)$ means averaging conjugations by time translations with the inverse Fourier kernel of $\chi(\cdot/M)$, of bounded $L^1$ norm independent of $M$. Multiplication by the exponential on bounded bands is left and right spectral multiplication. These identities follow by finite spectral partitions and norm convergence of the exponentials there. The averaging approaches the identity on each pair by norm continuity at zero. Hence (5) times the telescoped heat factors gives a summable bound on the band sums independent of $M$. Let $M\to\infty$. This proves cyclicity on $\mathcal H$, without an onto claim for any larger theory.
+
+**Commutation.** On $\mathcal D$, $\Phi(f)$ and $\Phi(g)$ commute for smooth compactly supported tests with
+$$
+       |t-t'|<\max_{i=1,2,3}|x_i-y_i| \quad
+       ((t,\mathbf x)\in\mathrm{supp}\, f,\ (t',\mathbf y)\in\mathrm{supp}\,g).       \tag{7}
+$$
+By compactness and partitions of unity take two small boxes with one fixed separating coordinate $i$ and strict margin. Pair between Euclidean words $L,R$ on opposite sides of time zero, using the reflected copy of $L$. Choose distinct $i$-coordinates for all exterior letters, far to the left for $L$, far to the right for $R$, each farther from the two boxes than the largest absolute real time in them plus one. These choices can be made independently from two families dense even in the graph topology. Indeed for every word length choose open patterns as in [DS214 §2](dense214.md), then translate every word forward by one common positive time $h$. The original span is Hilbert dense, $e^{-hH}$ maps it densely into the heat range in every graph norm, and that range contains the finite-energy vectors.
+
+Continue the two central Euclidean times to $z=-\epsilon-it$, $z'=\epsilon-it'$ for small $\epsilon>0$. The time-ordered formula with the end words and the formula using coordinate $i$ agree first for real ordered times, then by holomorphic uniqueness along the simultaneous imaginary displacement. Throughout this displacement (4) holds, by (7) and the exterior placements. The reverse time order with real parts exchanged continues to the **same** coordinate-$i$ formula. This formula has a common continuous limit on the two compact boxes as $\epsilon\downarrow0$ by its strict margins. On the time-ordered side, integrating the first order gives
+$$
+ \langle e^{+\epsilon H} L,\Phi(f)e^{-2\epsilon H}
+                   \Phi(g)e^{+\epsilon H} R\rangle
+$$
+because the gap from the last negative-time exterior letter to the first central letter has shortened by $\epsilon$, as has the final exterior gap. In the ordered formula the interposed factors are $e^{-zH}Q(\mathbf x)e^{-(z'-z)H}Q(\mathbf y)e^{z'H}$, understood on the exterior heat vectors. Absolute band convergence at fixed $\epsilon<h$ justifies the integrated identity. Both exterior vectors converge in $\mathcal D$ as $\epsilon\downarrow0$. Apply (6) and strong heat continuity there, also in the reverse order, then use graph density. This proves (7). It gives no conclusion for the additional spacelike pairs with $\max_i|x_i-y_i|\le |t-t'|<|\mathbf x-\mathbf y|_2$.
+
+## 4. Controls and next estimate
+
+* Use the Gaussian point sine of [CG215](control215.md) with $\mu_m=1$ or $m^{-1/2}$. On the single time line the off-diagonal covariance sum in each row is bounded by
+  $$
+   \sum_{n\ne0}G(2dn e_0)+
+        \sum_{z\in\mathbb Z^3\setminus\{0\},\ n\in\mathbb Z}G(2dn,sz).
+  $$
+  This uses the full massive image sum and is uniform in the even time count. The second term vanishes as $s\to\infty$ at fixed $m$ by absolute summability. The first is $O(d^{-2})$ by CG215. Diagonal entries stay bounded in the iterated limit. In the sine expansion with $h_m=m\sin(X/m)$ set $R=\max_i\sum_{j\ne i}(e^{|G_{ij}|/m^2}-1)$, using torus covariances. Every surviving graph covers every site. For $R\le1$, extracting $R^{p/2}$ leaves total weight at most $\exp(p/2)$ by the row sum, so the root for $h_m$ is at most $m\sqrt{eR}=O(d^{-1})$ after the size limits. Normalization costs $O(m)$ by CG215. Thus (2) holds with $\Delta=1$ in both cases, whereas the four-dimensional root grows like $\sqrt m$ in the second case. The same line test admits a physical gap and a massless field.
+* The line is sensitive to rare large eigenvectors. The two-state example of [LN215 §4](line215.md) already has diverging line norm and good fixed products. In a separate test tensor a visible massive sign with an independent stationary bit of probability $p_m>0$, persistence $\rho_m=e^{-1/m^2}$ per step. The visible line is unchanged. For the unordered endpoint event that both bit readings are one, put $r=p_m+(1-p_m)\rho_m^m$. Its probability is $p_m r$ and its prediction is $r$ times the initial bit. The common-row escape is exactly $1-r$, tending to zero even for $p_m=e^{-m^2}$. A static independent bit makes the full vacuum multiple while leaving the same visible field. These tests distinguish the generated completion from a larger space. They are outside the asserted Wilson identification.
+* The time cone alone would be insufficient in (7). A free Bose field $a+a^*$ of constant momentum form factor with one-particle energy $1+|\mathbf p|^2$ has each $|p_j|\le E$ and polynomial heat bounds. Indeed $\|e^{-bE}\|_{L^2(d^3p)}=O(b^{-3/4})$ and at particle number $n$ the creation factor costs $\sqrt{n+1}e^{-2bn}$. Yet its vacuum commutator at $t>0$ is proportional to the imaginary part of $e^{-it}(4\pi it)^{-3/2}e^{i|\mathbf x|^2/(4t)}$ by Gaussian integration. This is generally nonzero even on (7). The real Euclidean kernel $e^{-u}(4\pi u)^{-3/2}e^{-|\mathbf x|^2/(4u)}$ fails the coordinate exchange used in (4).
+
+**Decision.** On stationary cylindrical limits, test the normalized line (3) first at $d=\lfloor m/2\rfloor$, then at dyadic pads. Applying $A_d$ to the vacuum gives $D_m(b)^2\ge C_\beta(2d)/C_\beta(2m)$ for this mark, so MC214 (7) is necessary by monotonicity. A failure of (1) need not rule out MC214's weaker typical-placement approach. A power in (2) gives a real-time field and cyclicity on this scalar completion. The Wilson line upper and uniform centered loss on the same calibration remain open, as do identification of a total interacting theory, Euclidean rotations and full relativistic locality.
+
+**Source interface.** [Arshid Shabir, Bobby Eka Gunara and Mir Faizal](https://arxiv.org/pdf/2612.30552), pp. 524–527, (U.245)–(U.255), condition on a shared site, posit rational-time pairings (L1), pass to positive times by reserved damping, then estimate the below-threshold mass using (L2). Here (3) and (1) would supply separated compact-smear pairings along a subsequence for this scalar, including mixed ordered words. They do not give convergence of raw contacts, the all-Schwartz Euclidean distributions in that formulation or its low-window estimate. [Henning Bostelmann](https://arxiv.org/pdf/math-ph/0409070), (1.1), Lemma 3.5 (3.17)–(3.21) and §IV (4.6)–(4.7), uses a polynomial energy bound, the resolvent commutator with time smearing, and a separate point-field subspace. We use unit spectral bands instead, and obtain (7) from the second ordering. No local observable net or relativistic covariance from that work is imported. Main code searches for signed array, padded insertion and tempered Wilson mass gap found no matches. The open-PR search included broader existence and strong-coupling work. [Finite diagnostics](axis216.py) exercise the trace, analytic signs, cyclic smears and controls. Same-family working argument, independent and formal verification open.

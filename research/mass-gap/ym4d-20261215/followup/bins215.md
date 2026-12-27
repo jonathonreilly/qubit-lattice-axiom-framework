@@ -15,7 +15,7 @@ $$
  0\le I-AA^*\le\frac{I-P}{1-\alpha},
  \qquad I-AA^*\le\frac{I-P^2}{1-\alpha^2}.                         \tag{2}
 $$
-Neither bound depends on the number of links. In particular the one-step loss of a unit state controls the squared error in predicting it from the bins. The record need not be gauge invariant. Noninvariant row directions are killed by $P$ in one step.
+Neither bound depends on the number of links. In particular the one-step loss of a unit state controls the squared error in predicting it from the bins. The record need not be gauge invariant. Row directions orthogonal to the gauge-invariant subspace are killed by $P$ in one step.
 
 For integers $t\ge1$ consider the genuine pair operator
 $$

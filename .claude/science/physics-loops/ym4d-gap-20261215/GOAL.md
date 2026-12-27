@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**27 December 2026 UTC, 230.** [MD230](../../../../research/mass-gap/ym4d-20261215/followup/middle230.md) reduces both SH229 rates to one-sided event scores on a fixed-width adjoint collar, without heat or a lower cutoff on event probability. Seek a strict deficit at unbounded physical sizes and a nonstatic signal separately. A false-positive example prevents replacing the rare source by the same decoder.
+
 **27 December 2026 UTC, 230.** [FL230](../../../../research/mass-gap/ym4d-20261215/followup/flux230.md) tests the competing large-deficit case. A two-plane of negative Wilson curvature excludes slowly varying nonzero plaquette flux at each charged base on the UD229 good set. Test noncommuting backgrounds and Abelian winding. Keep the neutral propagation problem separate.
 
 **27 December 2026 UTC, 230.** [CT230](../../../../research/mass-gap/ym4d-20261215/followup/charge230.md) suppresses transport with many nontrivial spins across distinct Wilson planes even with coherent mixing and slow endpoints. One shared adjoint pair can be a singlet. Test the uncharged remainder and the signed comparison at order $1/\beta$. No plain centered loss or interacting match follows.

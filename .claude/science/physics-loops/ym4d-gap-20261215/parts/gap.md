@@ -5,6 +5,8 @@ lease_until: 2026-12-27T15:20:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [MD230 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/middle230.md) uses a single finite free decoder for the target. It retains arbitrarily rare source events and gives both exponential rates and the unselected vacuum criterion of SH229 on its stated completion. **Next.** At each large fixed $K$ control $\sup_B(a_n(B)-p)/(1-p)$ uniformly over $0<p\le1/2$ at logarithmic running. A fixed strict deficit along unbounded $K$ would suffice for vacuum simplicity. Separately seek a nonzero difference score at one fixed $K$. Keep full source conditioning. A static label evades the signed test. Neither estimate, a total match nor the physical gap is proved.
+
 **27 December 2026 UTC.** [FL230 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/flux230.md) forces covariant variation at least $c\eta^2$ in radius $\lceil C/\sqrt\eta\rceil$ when $6-s_i\ge\eta\ge C/n$, on the same good pairs of UD229. Even a constant self-dual Abelian flux has a negative Wilson two-plane. **Decision.** At each fixed deficit estimate the weighted share with a large angle or a noncommuting pair of transported plaquettes in §4. Small-angle commuting fields are excluded by stationarity and the two-plane test. Keep CT230 for the other alternative. No physical contraction, vacuum uniqueness or nontrivial match.
 
 **27 December 2026 UTC.** [CT230 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/charge230.md) gives $O(e^{-c m/\beta}+\sqrt\beta\,m^{-3/2})D(f)$ for the indicated high-charge part of a physical-distance score pairing at logarithmic running, and $G\ge(c/\beta)\sum E|a_i|^2$ in WD229. **Decision.** Exclude this class of coherent charged transport. Attack the neutral remainder. In CF229 estimate the signed Hessian and the pair comparison error through order $1/\beta$, keeping the commutator in WD229. Coarse $o(1)$ errors can swallow the entire lower. A common singlet evades the charge test and a tensor massless oscillator violates the needed plain loss. No physical gap, vacuum uniqueness or nonzero total match. [Comparison and recovery](../../../../../research/mass-gap/ym4d-20261215/followup/source230.md).
@@ -1199,6 +1201,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: MD230 given FD126 pin comparison and SH229 matching inputs -> one-sided adjoint target decoder and event rates.
+- open: MD230 strict return deficit and nonzero signed signal -> vacuum and nontriviality on the buffered completion.
 
 - argued: FL230 given UD229 -> required variation near a charged deficit and the small-angle Abelian exclusion.
 - open: FL230 large angles and commutators under the weighted update distribution -> NC229 and PC227 (2).
@@ -2472,6 +2477,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check MD230 conditional exchange at both walls, rare-event uniformity, signed kernel comparison and order of limits.
 
 - Check FL230 (1)–(2), the midpoint phases on the six planes, finite localization and the compactness argument at fixed deficit.
 

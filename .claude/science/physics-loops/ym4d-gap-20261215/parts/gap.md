@@ -5,6 +5,8 @@ lease_until: 2026-12-27T14:18:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [NC229 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/propagate229.md) forces a nonzero charged staple deficit to propagate noncentral faces in every signed direction, even on arbitrary interior pins. [SH229 positive cycle](../../../../../research/mass-gap/ym4d-20261215/followup/shell229.md#removing-every-invariant-from-the-nontriviality-test) separates a nonstatic signal from all invariant labels. **Next.** At $n=\lceil\beta^{1/8}\rceil$ test the NC229 layer of radius $\lfloor\log n/(2\log21)\rfloor-3$ under the weighted loss for each fixed deficit. Ordinary face tails do not supply this input. If it vanishes, attack extended waves in WD229 using quantitative running, since CL229 realizes such a wave at unrestricted coupling. Seek $z_K^+>0$ at fixed $K$ and $z_K<1-\delta$ on unbounded $K$ separately. The full physical loss, unique vacuum and nontrivial match are open.
+
 **27 December 2026 UTC.** [UD229 (1) sharpened](../../../../../research/mass-gap/ym4d-20261215/followup/unstable229.md) now reaches $n=\lceil\beta^{1/8}\rceil$ with loss $O(\beta^{-1/16})D$ on the logarithmic trajectory, removing the WS228 and AC228 inputs even on pinned boundary links. [DF229 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/distant229.md) excludes even a **first** direction below $-a$ and force above $a$ in a whole annulus $[m^{\kappa/2},m^\kappa]$ up to $O_a(m^{-\kappa})D$ for fixed $0<a\le1$ and sufficiently small $\kappa(a)>0$. **Next.** Test whether noncentral nearly stationary configurations with nonzero charged deficit can have only one instability in the core and none outside, and estimate extended transport of WD229 at the actual running. A light scalar and unrestricted-coupling CL229 prevent inferring a rate from stiffness alone. Keep the separate SH229 test. No physical gap or matched construction.
 
 **27 December 2026 UTC.** [CL229 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/cold229.md) finds actual low Wilson directions at identity pins, $R=m^2$, $t=m^{-2}$ and couplings taken sufficiently large **after each box size**. Their weighted core share is at least $1/4-o(1)$ and their staple deficit tends to zero. **Decision.** Retire any all-pin PC227 or strict SC228 proof uniform in arbitrarily fast running. Test quantitative errors at $\beta\asymp\log m$ or use coverage to distinguish this control. Its forest coordinates do not remove any link from the conditional updates. No conclusion on the logarithmic trajectory, matched continuum, unique vacuum or physical rate.
@@ -1193,6 +1195,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+- argued: NC229 on strengthened UD229 -> necessary noncentral layer for weighted staple deficit. SH229 positive cycle on MT200 -> test excluding all invariant contributions.
+- open: NC229 under the actual update loss and extended signals in WD229 -> PC227 (2).
+
 - argued: strengthened UD229 on NP194, HW194, LK212c, PC227 and DF229 on PC227 -> two instabilities at the charge or one in a prescribed outer annulus have small weighted cost.
 
 - argued: CL229 -> obstruction to dropping the upper coupling restriction from all-pin PC227 (2).

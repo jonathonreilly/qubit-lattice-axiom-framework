@@ -5,6 +5,8 @@ lease_until: 2026-12-27T06:37:30Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [RG219 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/gradient219.md) bounds the exponential moment of all simultaneous normal differences of a fixed tangential Wilson polynomial at cost independent of coupling, period and volume. This works for the actual spatial plaquette without smearing. The cost for the action with its $\beta$ factor grows as $\beta^2$. A time-invariant scalar still disappears under this test.
+
 **27 December 2026 UTC.** [DA219 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/spread219.md) gives joint total variation on fixed nondegenerate lists with no time regularity and vanishing largest spatial-column second norm. Two neighboring unit point arrays disprove the unrestricted Gaussian prediction by the joint square moment. To look for physical scalar weight keep the local squared lengths, their own centering and the actual divisor. A bounded test of finitely many spread readings on this tree cannot provide an order-one centered insertion.
 
 **27 December 2026 UTC.** [AF219 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/frequency219.md) proves a vanishing absolute error row sum against the spatially diagonal, temporally colored curl kernel. This gives all signed second moments on the common tree without profile regularity. It excludes residual inverse-moment weight near one for the straight adjoint pair. It does not exclude slow physical scalar states. Test a joint law beyond smooth profiles and the effect of spatially concentrated readings.
@@ -1092,6 +1094,12 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: RG219 given the Wilson transfer and harmonic coefficients -> coupling-uniform subgaussian estimate on unscaled polynomial row differences.
+
+- open: original-scalar-return -> physical matching of the centered point scalar at logarithmic running
+
+- open: neutral-escape -> local physical edge in NZ218 or WH219p with an identified total match
+
 - argued: DA219 given AF219 and CN219 -> joint Gaussian comparison for spatially spread lists and a two-column counterexample without spread.
 
 - argued: AF219 given MC219 and EC219 -> all-frequency second moments with arbitrary ends on the one time-last tree.
@@ -1104,11 +1112,11 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 - argued: CN219 given GM219 -> total variation factorization between arbitrary incoming states on the stated lists. No control of all observables or the physical energy infimum follows.
 
-- argued: GM219 given EC219 -> common-tree covariance estimates, failure of both small signed errors and a lower on the magnetic discrepancy. The magnetic upper and centered original signal remain open.
+- argued: GM219 given EC219 -> common-tree covariance estimates, failure of both small signed errors and a lower on the magnetic discrepancy. MC219 gives the matching upper for these smears. The centered original signal remains open.
 
 - argued: EC219 given KE219 -> the macroscopic electric contact, a signed second-slot counterexample and disappearance of the centered electric surrogate at bounded physical normalization.
 
-- argued: KE219 on the ordinary Wilson cylinder -> macroscopic exponential moments with a last path axis in the face and a counterexample for the full chords.
+- argued: KE219 given the ordinary Wilson cylinder -> macroscopic exponential moments with a last path axis in the face and a counterexample for the full chords.
 
 - argued: TS219 given the supplied finite Wilson law -> volume cost for each translated closure, relative momentum heat and single-pair recovery. The absolute centered heat and NZ218 (9) are open.
 

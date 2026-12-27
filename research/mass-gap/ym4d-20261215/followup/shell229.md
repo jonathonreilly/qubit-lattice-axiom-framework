@@ -127,16 +127,18 @@ Otherwise choose a centered raw unit family in boxes of physical width $D$ with 
 ### Removing every invariant from the nontriviality test
 
 Keep the same boundary and lag, and write $k_a$ for its pair density at separation $a$. Use the cyclic integral with $k_n-k_{2n}$ at **every** edge, with no final subtraction. Denote its $2p$-th root after the same ultralimit by $z_K^+$. Each factor uses the same marginal. The integrand need not be positive pointwise, but the operator is positive because its form is
-$
+$$
                    \langle[F],(R^n-R^{2n})[F]\rangle .
-$
+$$
 It is below the centered first operator in form order. Its norm is the supremum of this difference on the same raw ball by the same boundary projection at both lags. Thus (5) holds with this operator's norm and its cycle. No vacuum simplicity is needed.
 
 With $g_+=\inf\operatorname{spec}(H|_{(\ker H)^\perp})$ and the same empty convention,
-$
+$$
                  g_+=\lim_{K\to\infty}-K^{-2}\log z_K^+ .
-$
+$$
 The upper on the norm follows as in (6) since after adding a small buffer $a$, the tested multiplier $e^{-(K^2-2a)H}(1-e^{-K^2H})$ vanishes on the whole kernel. If $g_+<E<\infty$, totality gives a raw-normalized generator with positive weight $w$ in $[\epsilon,E]$ for some $\epsilon>0$. The norm is at least $w e^{-K^2E}(1-e^{-K^2\epsilon})$ for all sufficiently large $K$. In particular a positive $z_K^+$ at one fixed $K$ is equivalent to a nonstatic vector. Positivity of $z_K$ alone would permit a purely invariant complement. A strict upper on $z_K$ along unbounded $K$ and a nonzero $z_K^+$ at one $K$ are separate open obligations. A nonstatic vector chosen from this entire raw-normalized class may have no uniformly bounded representative with controlled products.
+
+For an exact check on two independent fair signs, one static and one at persistence $e^{-\mu/m}$ with $\mu>0$, the four multiplier differences are $0,0,x(1-x),x(1-x)$ with $x=e^{-\mu n/m}$. Thus the positive cycle root is $2^{1/(2p)}x(1-x)$ even though the original centered root is at least one. This also explains why differencing the traces after taking the powers would implement a different finite test.
 
 ## 4. Controls and decision
 

@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-neutral219p
-lease_until: 2026-12-27T04:15:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-neutral220x
+lease_until: 2026-12-27T05:17:00Z
 
 ## State of attack
+
+**27 December 2026 UTC.** [VC220x (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/critic220x.md) shows that only the exact zero momentum can contribute to a vacuum label. The late test may be made on thresholds of conditional spatial averages of each fixed time-bond mark, at any $1\le b_s=o(V)$ independently of early heat. Prove exit probability $\gg\sqrt{b_s/V}$ with a diverging ratio for each fixed positive mass range, or estimate the surviving variances (1) directly. The open positive band still needs the physical early bound. A sign with rate $1/V$ defeats testing only at lag $V$. Same-family argument and finite controls only.
 
 **27 December 2026 UTC.** [219p source comparisons and decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources219p.md). For SA219p try signed approximations on $n=\lceil V/G_s\rceil$ independent sign displays at one physical logarithmic gap, first-norm error at most $1/4$, with $\log(16R)\lesssim_H nG_s$. The determinant basis and weighted skew estimate give the return with one stride factor and no hidden conditional independence. Reusing one pair fails the variance step. The actual rank upper, late invariant escape and total interacting identification remain open.
 

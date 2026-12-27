@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead227
-lease_until: 2026-12-27T12:15:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead228
+lease_until: 2026-12-27T13:16:00Z
 
 ## State of attack
+
+**27 December 2026 UTC.** [TS228 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/thin228.md) bounds the positive weight through any fixed physical energy by $O(1/\log(m/w))$ at unit raw norm for arbitrary readings of bounded physical extent and width $w=o(m)$ in any two coordinates. It imports the same-law axial and swap tests of MT200. The massive and massless scalar sheets both attain this order. An expanding sheet can retain a static limit. **Decision.** Test a three-dimensional smearing, or justify at least the compensating square-root logarithm and its products. Preserve the unselected invariant term and the PC227 test of slow directions after arbitrary waits.
 
 **27 December 2026 UTC.** [EQ227 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/equilibrium227.md) forces the mean action per unit four-cube on prescribed exterior strips to approach $9/2$ in the actual law weighted by any surviving Wilson update loss. This is two-sided at the natural scale. It uses a quantitative SU(2) pressure difference and requires $R\ge\exp(C\beta^{10})$, volume first. **Decision for the next attempt.** At this larger size discard pins failing those strip tests within the ED227 budget. Attack PC227 (2) or EW227 §5 including collective orbit directions in PC227 (8), smooth holonomy and isolated movable defects in otherwise ordinary fluctuations. Neither action concentration nor the endpoint tensor estimate distinguishes a massless bulk. The local Ising control IL227 defeats inference of vacuum uniqueness from sparse levels. Retain the separate tests of late label weight in OC227 and nonzero total matching.
 
@@ -1167,6 +1169,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: TS228 on MT200 §1 same-law hypotheses -> exclusion of bounded raw norm sheets from nonstatic matching.
 
 - argued: LD226 on OL222, GT226, QL221, PS224b and SH170i inputs -> improved one-step information cost.
 - open: PW226 simultaneous moving-label positivity and source visibility -> relative rank test only.
@@ -2403,6 +2407,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Check TS228 (2)–(5), especially the three reverse conditional bounds at one retained angle, the zero-frequency aliases and the unrestricted distant test.
 
 - 27 December 2026 UTC. Check LD226, in particular applying the empty interval budget to the entire sign list, not each prefix. For PW226 first test §§3–4 under a signed source with vanishing local overlap.
 

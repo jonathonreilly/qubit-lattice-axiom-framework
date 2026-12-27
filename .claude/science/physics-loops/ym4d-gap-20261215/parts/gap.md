@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead229
-lease_until: 2026-12-27T14:18:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead230
+lease_until: 2026-12-27T15:20:00Z
 
 ## State of attack
+
+**27 December 2026 UTC.** [CT230 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/charge230.md) gives $O(e^{-c m/\beta}+\sqrt\beta\,m^{-3/2})D(f)$ for the indicated high-charge part of a physical-distance score pairing at logarithmic running, and $G\ge(c/\beta)\sum E|a_i|^2$ in WD229. **Decision.** Exclude this class of coherent charged transport. Attack the neutral remainder. In CF229 estimate the signed Hessian and the pair comparison error through order $1/\beta$, keeping the commutator in WD229. Coarse $o(1)$ errors can swallow the entire lower. A common singlet evades the charge test and a tensor massless oscillator violates the needed plain loss. No physical gap, vacuum uniqueness or nonzero total match. [Comparison and recovery](../../../../../research/mass-gap/ym4d-20261215/followup/source230.md).
 
 **27 December 2026 UTC.** [NC229 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/propagate229.md) forces a nonzero charged staple deficit to propagate noncentral faces in every signed direction, even on arbitrary interior pins. [SH229 positive cycle](../../../../../research/mass-gap/ym4d-20261215/followup/shell229.md#removing-every-invariant-from-the-nontriviality-test) separates a nonstatic signal from all invariant labels. **Next.** At $n=\lceil\beta^{1/8}\rceil$ test the NC229 layer of radius $\lfloor\log n/(2\log21)\rfloor-3$ under the weighted loss for each fixed deficit. Ordinary face tails do not supply this input. If it vanishes, attack extended waves in WD229 using quantitative running, since CL229 realizes such a wave at unrestricted coupling. Seek $z_K^+>0$ at fixed $K$ and $z_K<1-\delta$ on unbounded $K$ separately. The full physical loss, unique vacuum and nontrivial match are open.
 
@@ -1195,6 +1197,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CT230 conditional on PC227 (1) for the slow endpoints -> suppression of many charged crossings and a local scale for WD229.
+- open: CT230 neutral remainder and signed terms at inverse coupling order -> PC227 (2).
 - argued: NC229 on strengthened UD229 -> necessary noncentral layer for weighted staple deficit. SH229 positive cycle on MT200 -> test excluding all invariant contributions.
 - open: NC229 under the actual update loss and extended signals in WD229 -> PC227 (2).
 
@@ -2462,6 +2467,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check CT230 (1)–(5), especially the within-plane projections, shared-link singlet and change to the stationary norm.
 
 - 27 December 2026 UTC. Check SC228 (2), the relative frame sign and subtraction of the projected norms from both diagonal charges before summing ordered pairs.
 

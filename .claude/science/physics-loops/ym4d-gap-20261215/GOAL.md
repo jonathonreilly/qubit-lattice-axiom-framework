@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead229
-lease_until: 2026-12-27T14:18:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead230
+lease_until: 2026-12-27T15:20:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**27 December 2026 UTC, 230.** [CT230](../../../../research/mass-gap/ym4d-20261215/followup/charge230.md) suppresses transport with many nontrivial spins across distinct Wilson planes even with coherent mixing and slow endpoints. One shared adjoint pair can be a singlet. Test the uncharged remainder and the signed comparison at order $1/\beta$. No plain centered loss or interacting match follows.
 
 **27 December 2026 UTC, 229.** [WD229](../../../../research/mass-gap/ym4d-20261215/followup/ward229.md) uses gauge rotations to exclude sparse carriers at small charged deficit. [UD229](../../../../research/mass-gap/ym4d-20261215/followup/unstable229.md) narrows the other alternative even on arbitrary pins. Test the remaining stationary configurations and waves beyond fixed lattice distances. [SH229](../../../../research/mass-gap/ym4d-20261215/followup/shell229.md) bounds the shell cost below area order on the logarithmic trajectory. Seek an actual strict deficit for unselected vacua. All three results are working arguments and the physical gap and construction remain open.
 

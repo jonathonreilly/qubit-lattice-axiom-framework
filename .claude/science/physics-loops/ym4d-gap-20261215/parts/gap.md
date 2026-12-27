@@ -5,6 +5,8 @@ lease_until: 2026-12-27T06:37:30Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [GM219 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/gram219.md) gives a magnetic contact of at least $2/3$ per color for a single orientation on the same physical smears and tree. Smooth exact and coexact tests force errors of order at least $r^{-3}$ in the two differential identities. The magnetic and electric errors can cancel on the full square. Disjoint averaging annuli suppress the full crossed mark. Test whether nonlinear functions of a fixed list can still see an incoming state.
+
 **27 December 2026 UTC.** [EC219 (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/contact219.md) computes the signed electric square on smooth physical smearings with the time-last paths at logarithmic running, uniformly between arbitrary incoming states. Its vacuum coefficient per color is $1/3$ on a unit profile. The permutation-symmetric free subtraction gives $1/2$. The second harmonic replacement fails at order $r^{-4}$ on these annuli, even though KE219 bounds the moments. Centering the averaged electric square itself leaves no padded signal at this scale. Test the joint distribution and the magnetic term separately. The original scalar divisor remains open.
 
 **27 December 2026 UTC.** [KE219 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/kinetic219.md) rules out the full chord version of MC218 (3) at logarithmic running by its real part. For the imaginary fields it proves the exponential bound between arbitrary incoming states on a physical cube, when the final tree direction lies in the face. This includes all electric faces on one time-last tree. Covering all six orientations uses several trees. Test the signed contact subtraction before using this for matching.
@@ -1077,6 +1079,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: GM219 given EC219 -> common-tree covariance estimates, failure of both small signed errors and a lower on the magnetic discrepancy. The magnetic upper and centered original signal remain open.
 
 - argued: EC219 given KE219 -> the macroscopic electric contact, a signed second-slot counterexample and disappearance of the centered electric surrogate at bounded physical normalization.
 

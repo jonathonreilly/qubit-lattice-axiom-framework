@@ -5,6 +5,8 @@ lease_until: 2026-12-27T01:17:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [CT216 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/cubature216.md) replaces volume-dependent endpoint precision by one positive translation-equivariant row cubature costing $O(\log(2+\beta))$ label bits per link independent of $s$. Every ordered eigenvalue of the normalized open transfer power, also in each character, is recovered to $O(e^{-V})$ by simultaneous total-degree approximation. Interior integrations remain exact. Try the projected signed approximation in §2 on this smaller table, keeping product bins available where independent link structure is required.
+
 **27 December 2026 UTC.** [CR216 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/sources216.md) rejects replacing independent common rows by one shared row throughout a tensor power. Two unordered records per side already reconstruct a balanced Wilson tag with exponentially small error, even for long waits. Keep the common translation in PM216, draw each complete pair independently. Target [MS216 (5)](../../../../../research/mass-gap/ym4d-20261215/followup/sector216.md) on the open table, or RE216 (4) on the remaining scales. AX216 (2) and a strict moving-patch excess are separate from the full transfer upper. The two source lines, mirror limits, costs and contrary controls are recorded in CR216 §2.
 
 **27 December 2026 UTC.** [AF216 §3, endpoint](../../../../../research/mass-gap/ym4d-20261215/followup/angular216.md) distinguishes the unsquared quartic numerator, which fails the signed swap, from CG215's **squared** numerator. The latter passes swap positivity and the actual repeated line bound with $\Delta=5$, yet gives anisotropic massless two-point data. The strict threshold five is sharp on these structural inputs. Seek an exponent strictly below it on a calibrated Wilson scalar or prove isotropy by an additional estimate.
@@ -1037,6 +1039,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CT216 positive whole-row cubature with additive exponential error on every eigenvalue and every spatial character, with global normalization.
 
 - argued: CR216 two-record common-row reconstruction on the actual Wilson law and a failure of the enlarged balanced expansion. Separate independent pair powers remain open.
 
@@ -2193,6 +2197,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Audit [CT216](../../../../../research/mass-gap/ym4d-20261215/followup/cubature216.md) at cubature isometry, positivity, min–max, normalization and increasing volume.
 
 - 27 December 2026 UTC. Check [CR216](../../../../../research/mass-gap/ym4d-20261215/followup/sources216.md) on genuine conditional rows, including the exact gauge-invariant variant. Audit the amplification after the common translation in MS216 (5).
 

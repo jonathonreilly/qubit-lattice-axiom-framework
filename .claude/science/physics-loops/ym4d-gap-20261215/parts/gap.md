@@ -5,6 +5,8 @@ lease_until: 2026-12-27T00:14:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [BN215 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/bins215.md) gives a second finite alphabet. Bin every link to chord diameter $c/\sqrt{1+\beta}$. Alternating two conditional blocks after binning controls each ordered return with additive error $O(1/(t+1))$ at lattice time $t$, uniformly in volume. Test every event of the two independently filled histories whose origins have the true joint row law. Next reduce the displayed set to the binned faces of physical space-time boxes and seek a relative bound on loss at fixed physical time. The single-history estimate must use the correct shared display.
+
 **27 December 2026 UTC.** [AN215 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/analytic215.md) gives a monotone signed array limit and, on the stated pressure, reflection, cone and microscopic inputs, $C_\beta(2m)=o(m^{-2})$ jointly and $o(m^{-4})$ on the indicated typical windows. Even $1/m$ unsigned contamination defeats bounded array roots. A prescribed tuning may be exceptional in the stronger test. Test LN215 (5) with signs intact. It suffices for compactness without a raw norm cap. The true signed upper and total interacting construction remain open.
 
 **27 December 2026 UTC.** [PH215 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/phase215.md) gives the full spectral subspace of the selected cutoff phase above $e^{-a/4}$ in the closed span of finite label cylinders, including all of its eigenvectors at one. Local support removes the volume factor before taking the span. Bound the reflected ratio there after arbitrary waits. The signed array root of LN215 can also be tested on the labels uniformly in its order on the stated microscopic inputs. The positive-edge estimate, total interacting identification and continuum vacuum test remain open. LN215 §3 now first uses real end readings as required by the real boundary tensor, then complexifies the bound.
@@ -1002,6 +1004,7 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: BN215 given the stationary Wilson chain -> endpoint-rate, simultaneous return estimates for binned histories.
 - argued: AN215 given LN215, MC214, AZ212c and TP202 inputs -> scalar matching, pressure monotonicity and exclusion of unsigned errors.
 - argued: PH215 given Gibbs and positive reflected transfer inputs -> same-phase low-band capture and signed product transfer.
 - argued: LN215 given axial site reflection positivity and the specified Gibbs law -> scalar-product matching, signed torus dissemination and padded norm.
@@ -2127,6 +2130,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Audit the two-block coupling in [BN215](../../../../../research/mass-gap/ym4d-20261215/followup/bins215.md), from site disagreements to every mode before taking the infinite time limit and then volume.
 
 - 27 December 2026 UTC. Audit the common excess over all sizes, the second-difference identity and the cone projection in [AN215](../../../../../research/mass-gap/ym4d-20261215/followup/analytic215.md). Test whether the actual chosen tuning can be removed by the window exceptions.
 

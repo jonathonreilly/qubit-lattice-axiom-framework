@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead228
-lease_until: 2026-12-27T13:16:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead229
+lease_until: 2026-12-27T14:18:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**27 December 2026 UTC, 229.** [CF229](../../../../research/mass-gap/ym4d-20261215/followup/common229.md) controls variation of the three conditional scores as one field on the actual links. Use gauge invariance and extended tests of that field, since a linear Gaussian can survive all the one-link tests and fail PC227. Keep a separate frustration test and the unselected matching problem. The physical gap remains open.
 
 **27 December 2026 UTC, 228.** [TG228](../../../../research/mass-gap/ym4d-20261215/followup/tangent228.md) isolates three conditional scores on strong staples by a uniform two-link operator limit and a signed comparison. The other branch of the estimate permits stationary frustration. Test the projected score correlations with PC227 and the conditional price minimum of SA228 on actual slow directions. Reverse reliance on local strength alone because even a scalar Gaussian with conditional rank one can violate the physical loss. The volume-first match, unique vacuum and physical edge are unresolved.
 

@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead228
-lease_until: 2026-12-27T13:16:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead229
+lease_until: 2026-12-27T14:18:00Z
 
 ## State of attack
+
+**27 December 2026 UTC.** [CF229 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/common229.md) retains one score field across all six faces with a positive cost for its coefficient variation and for every higher mode. [Tensor comparison and replication](../../../../../research/mass-gap/ym4d-20261215/followup/compare229.md). **Decision.** With small weighted staple deficit $F/D(f)$ a violation of PC227 (2) requires a nonzero field with small plaquette derivative. Bound its covariant divergence from interior gauge invariance and test variation at growing distances. Retain a separate attack on $F$ and the signed form for frustrated fields. The massless linear Gaussian still passes the small local costs. No uniform physical loss, simple vacuum or nonzero total match proved.
 
 **27 December 2026 UTC.** [SC228 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/signed228.md) keeps the signed pair means and removes their projected norms from the higher-degree cost. **Next.** With $q_i^2=w_{zi}/w_{\max}$, $6>b>b_0>\sqrt{18}$ and PC227 size, seek $\mathcal S\le\theta X+\epsilon D$ with $\theta<1-18/b_0^2$ and sufficiently small $\epsilon$, together with a sufficiently small residual fraction at $s_i<b$. A normal pair gives either sign with equal residual norms, and a massless Gaussian still violates the decisive smallness. Use actual shared-face frames and retain all low directions. Keep TG228's cubic alternative at $2.1$, SA228's improved full-field price and the thick-field and vacuum tests. The rate and matched construction remain open.
 
@@ -1181,6 +1183,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+- argued: CF229 on TG228, SC228 and AC228 -> one signed Hessian field and the low-cost alternative in PC227 (2).
+- open: CF229 (4) surviving field and frustration -> PC227 (2) with sufficient coverage.
+
 
 - argued: SC228 given TG228 and AC228 -> signed three-score test for PC227 (2).
 

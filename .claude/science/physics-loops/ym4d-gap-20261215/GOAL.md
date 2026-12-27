@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**27 December 2026 UTC, 230.** [FL230](../../../../research/mass-gap/ym4d-20261215/followup/flux230.md) tests the competing large-deficit case. A two-plane of negative Wilson curvature excludes slowly varying nonzero plaquette flux at each charged base on the UD229 good set. Test noncommuting backgrounds and Abelian winding. Keep the neutral propagation problem separate.
+
 **27 December 2026 UTC, 230.** [CT230](../../../../research/mass-gap/ym4d-20261215/followup/charge230.md) suppresses transport with many nontrivial spins across distinct Wilson planes even with coherent mixing and slow endpoints. One shared adjoint pair can be a singlet. Test the uncharged remainder and the signed comparison at order $1/\beta$. No plain centered loss or interacting match follows.
 
 **27 December 2026 UTC, 229.** [WD229](../../../../research/mass-gap/ym4d-20261215/followup/ward229.md) uses gauge rotations to exclude sparse carriers at small charged deficit. [UD229](../../../../research/mass-gap/ym4d-20261215/followup/unstable229.md) narrows the other alternative even on arbitrary pins. Test the remaining stationary configurations and waves beyond fixed lattice distances. [SH229](../../../../research/mass-gap/ym4d-20261215/followup/shell229.md) bounds the shell cost below area order on the logarithmic trajectory. Seek an actual strict deficit for unselected vacua. All three results are working arguments and the physical gap and construction remain open.

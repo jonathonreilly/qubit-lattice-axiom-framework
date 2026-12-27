@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**27 December 2026 UTC, 227.** [Sharp radius of Wilson action tilts](followup/tilt227.md), [finite controls](followup/tilt227.py) and [source comparison](followup/reading227.md). The radius does not establish a physical rate. Matching and vacuum simplicity remain open.
+
 **27 December 2026 UTC, 226.** [Action differences and tensor comparison](followup/reading226.md), [prediction cost](followup/block226.md), [delayed measurement](followup/late226.md), [scalar transport](followup/cost226.md), [vacuum weights](followup/tower226.md), [bond operators](followup/bond226.md) and [all incoming states](followup/tower226b.md). Finite checks are linked in the notes. The [prescribed relative window](followup/prescribed226.md) remains an open proposal, including uniform temporal invariance and positivity for moving labels. The scalar upper, late loss, interacting construction and vacuum remain open.
 
 **26 December 2026 UTC, 214.** [Actual Wilson replicas, survival of hidden labels, mixed wall heat and product matching](followup/sources214.md). New comparisons isolate the standard permutation component and the thin-wall return. Neither physical upper nor the typical-placement hypothesis for the conditional scalar match has been proved.

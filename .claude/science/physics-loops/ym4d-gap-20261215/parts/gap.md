@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead226
-lease_until: 2026-12-27T11:19:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead227
+lease_until: 2026-12-27T12:15:00Z
 
 ## State of attack
+
+**27 December 2026 UTC.** [ST227 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/tilt227.md) gives the sharp common radius $1/\sqrt3$ for the Wilson action-difference tilt, including failure of the ordinary-period upper at the endpoint. The second moment can diverge even when the mean stays bounded. [The two source comparisons](../../../../../research/mass-gap/ym4d-20261215/followup/reading227.md) track shared data and the cost of each repetition. **Decision** retire larger uniform trace tilts. A massless Gaussian passes every strict subcritical tilt. Use the arbitrary-set action estimate (2) to bound bad regions under the actual squared density of a slowly varying signal, test the dimension visible in the vacuum coordinates without a full rank assumption, and seek a uniform physical loss from conditional box dynamics. The scalar upper, unselected vacuum and nontrivial total interacting match are open.
 
 **27 December 2026 UTC.** [LD226 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/late226.md) uses the new action tilt and delays the sign list until the true full heat makes the first pin cheaper. The resulting one-step lower has no $\beta^{-4}$ factor and gains a power of the comparison scale, but still admits both physical behaviors. [PW226](../../../../../research/mass-gap/ym4d-20261215/followup/prescribed226.md) records a proposed relative multiplicity argument with simultaneous positivity and source visibility unresolved. **Decision** prioritize the actual scalar upper at $E=2M/m$ and the weighted remnant in [VT226 (8)](../../../../../research/mass-gap/ym4d-20261215/followup/tower226.md) on common sides. Try to bound the dimension remaining after projecting onto functions of the common row coordinates of [VT226b §6](../../../../../research/mass-gap/ym4d-20261215/followup/tower226b.md), without assuming the rank premise of that section. A lack of observable overlap can hide entire directions. Independently seek the fixed fractional decrease in [EC225 (6)](../../../../../research/mass-gap/ym4d-20261215/followup/entropy225.md) on logarithmic running and a nonzero same-law return in [BI226 (3)](../../../../../research/mass-gap/ym4d-20261215/followup/block226.md). The rate, unselected vacuum and total interacting match are open.
 

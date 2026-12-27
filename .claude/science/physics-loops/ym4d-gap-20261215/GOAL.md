@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**27 December 2026 UTC, 231.** [RA231 (1),(4)–(6)](../../../../research/mass-gap/ym4d-20261215/followup/rare231.md) uses one success bit to control both ends of the thin adjoint collar even under joint rare selection, and tests the actual invariant disintegration. Seek a positive overlap lower along unbounded physical sizes. A static bit still evades the loss without this lower.
+
 **27 December 2026 UTC, 231.** [WC231 (1)–(4)](../../../../research/mass-gap/ym4d-20261215/followup/winding231.md) excludes nonflat spatial backgrounds from the small-deficit limit by a common transverse test on a winding cube. This removes the flatness premise for the coefficient 3 in WF230. Keep the signed estimate and the one-sided and two-sided return tests. No physical rate follows.
 
 **27 December 2026 UTC, 230.** [WF230 (1)](../../../../research/mass-gap/ym4d-20261215/followup/fluctuation230.md) rules out a sub-$1/\beta$ weighted staple deficit on any surviving core share, even in the nearly parallel branch. Keep the signed terms through this order and test the stationary spatial Abelian backgrounds found under weighted sampling. Continue the [one-sided return test](../../../../research/mass-gap/ym4d-20261215/followup/middle230.md) independently. No physical loss or matched construction yet.

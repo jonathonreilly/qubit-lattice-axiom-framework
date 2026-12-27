@@ -5,6 +5,8 @@ lease_until: 2026-12-27T06:37:30Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [CN219 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/noise219.md) integrates out the electric readings in total variation against the joint magnetic readings and the exterior of the omitted paths. This rules out order-one transmission by arbitrary bounded tests of fixed nondegenerate smooth electric lists, including fixed stencils on one tree. The magnetic covariance in the joint Gaussian approximation may be random and large. A point reading or a normalization by a small return needs new estimates.
+
 **27 December 2026 UTC.** [GM219 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/gram219.md) gives a magnetic contact of at least $2/3$ per color for a single orientation on the same physical smears and tree. Smooth exact and coexact tests force errors of order at least $r^{-3}$ in the two differential identities. The magnetic and electric errors can cancel on the full square. Disjoint averaging annuli suppress the full crossed mark. Test whether nonlinear functions of a fixed list can still see an incoming state.
 
 **27 December 2026 UTC.** [EC219 (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/contact219.md) computes the signed electric square on smooth physical smearings with the time-last paths at logarithmic running, uniformly between arbitrary incoming states. Its vacuum coefficient per color is $1/3$ on a unit profile. The permutation-symmetric free subtraction gives $1/2$. The second harmonic replacement fails at order $r^{-4}$ on these annuli, even though KE219 bounds the moments. Centering the averaged electric square itself leaves no padded signal at this scale. Test the joint distribution and the magnetic term separately. The original scalar divisor remains open.
@@ -1079,6 +1081,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CN219 given GM219 -> total variation factorization between arbitrary incoming states on the stated lists. No control of all observables or the physical energy infimum follows.
 
 - argued: GM219 given EC219 -> common-tree covariance estimates, failure of both small signed errors and a lower on the magnetic discrepancy. The magnetic upper and centered original signal remain open.
 

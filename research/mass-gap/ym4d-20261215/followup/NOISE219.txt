@@ -1,0 +1,3 @@
+Shared-rotation covariance exact, independent replacements fail
+Quaternion phase spread and variance checked on 125 diagonal tests
+Fourth moment after variance scaling is 3 - 6/(5 n)

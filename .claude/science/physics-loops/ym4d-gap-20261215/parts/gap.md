@@ -5,6 +5,8 @@ lease_until: 2026-12-27T06:37:30Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [RB219 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/ribbon219.md) controls thin Wilson rectangles between arbitrary ends and removes local color commutator errors in time sums. Test the magnetic upper by comparing the same time strip in its two spatial frames, then use a spatial curl potential. Keep scalar quadratic errors separate.
+
 **27 December 2026 UTC.** [CN219 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/noise219.md) integrates out the electric readings in total variation against the joint magnetic readings and the exterior of the omitted paths. This rules out order-one transmission by arbitrary bounded tests of fixed nondegenerate smooth electric lists, including fixed stencils on one tree. The magnetic covariance in the joint Gaussian approximation may be random and large. A point reading or a normalization by a small return needs new estimates.
 
 **27 December 2026 UTC.** [GM219 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/gram219.md) gives a magnetic contact of at least $2/3$ per color for a single orientation on the same physical smears and tree. Smooth exact and coexact tests force errors of order at least $r^{-3}$ in the two differential identities. The magnetic and electric errors can cancel on the full square. Disjoint averaging annuli suppress the full crossed mark. Test whether nonlinear functions of a fixed list can still see an incoming state.
@@ -1081,6 +1083,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: RB219 given KE219 and MC218 -> a square-root area bound on thin rectangles and vanishing weighted commutator errors with a free color index.
 
 - argued: CN219 given GM219 -> total variation factorization between arbitrary incoming states on the stated lists. No control of all observables or the physical energy infimum follows.
 

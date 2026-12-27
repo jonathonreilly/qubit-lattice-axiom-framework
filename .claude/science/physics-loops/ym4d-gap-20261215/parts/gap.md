@@ -5,6 +5,8 @@ lease_until: 2026-12-27T06:37:30Z
 
 ## State of attack
 
+**27 December 2026 UTC, lead handoff.** [219 record](../../../../../research/mass-gap/ym4d-20261215/followup/sources219.md) and [concurrent neutral work](../../../../../research/mass-gap/ym4d-20261215/followup/sources219p.md). The full fixed-tree average loses the signal at the proposed powers. Return to the original point lengths and their actual reflected return at $2m$ on the same logarithmically running law. Relative character heat leaves absolute escape open. All new arguments await independent checking.
+
 **27 December 2026 UTC.** [RG219 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/gradient219.md) bounds the exponential moment of all simultaneous normal differences of a fixed tangential Wilson polynomial at cost independent of coupling, period and volume. This works for the actual spatial plaquette without smearing. The cost for the action with its $\beta$ factor grows as $\beta^2$. A time-invariant scalar still disappears under this test.
 
 **27 December 2026 UTC.** [DA219 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/spread219.md) gives joint total variation on fixed nondegenerate lists with no time regularity and vanishing largest spatial-column second norm. Two neighboring unit point arrays disprove the unrestricted Gaussian prediction by the joint square moment. To look for physical scalar weight keep the local squared lengths, their own centering and the actual divisor. A bounded test of finitely many spread readings on this tree cannot provide an order-one centered insertion.
@@ -2293,6 +2295,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Independently check the [219 proofs and exact revisions](../../../../../research/mass-gap/ym4d-20261215/followup/sources219.md). First challenge MS219 (4)–(7) at a738c486d, RB219 (4)–(5) at 92d3aae92 and the linear cancellation and growing template in MC219 (5)–(7) at 4d7cd3651. Test EC219 (7)–(8) at 38eb1bd13 and AF219 (3)–(4) at 0990947f1 for exceptional incoming states, then the common-prefix derivatives in DA219 (3)–(6) at ea98af577. Check TS219 (3)–(7) at 818a5b903 against singular closures, and RG219 (3)–(5) at e85e418a3 against coefficients tending to zero.
 
 - 27 December 2026 UTC. Check [HG217 (10)](../../../../../research/mass-gap/ym4d-20261215/followup/hidden217.md) at the choice of polynomial subsequence before spacings and the denominator after waiting.
 

@@ -5,6 +5,8 @@ lease_until: 2026-12-27T06:37:30Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [TS219 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/seam219.md) bounds every nonidentity translated thermal trace relative to the ordinary one by $\exp[-s^3\exp\{-C\beta\exp(C\sqrt B)\}]$. Even a one-step shift has a volume cost. This gives simultaneous relative equidistribution of all character heats through $c(\log\log V)^2$ at fixed cutoff. The absolute heat test of RT218 (11) remains open and (8) does not reach its period. Test the signed equation on the same logarithmic running.
+
 **27 December 2026 UTC.** [219 selection and prior](../prior/round219.md). Attack the short translations missed by the slab cut in RT218 on the actual thermal pair. Compare the mixed law and a continuation with ordinary closure. A new layer at the final seam is constrained by the initial row. Then price the remaining absolute heat. For matching test both the chord and the signed equations of MC218 at physical radii.
 
 **27 December 2026 UTC.** [BS218 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/shares218.md) charges every level after the first in a character to zero-momentum heat, by a normalizing denominator common to all products on a single row. Each neutral unit direction receives squared share at most one. The first level can still hide a slow sign. [218 handoff, source tests and decisions](../../../../../research/mass-gap/ym4d-20261215/followup/sources218.md). Attack [NZ218 (9)](../../../../../research/mass-gap/ym4d-20261215/followup/neutral218.md) on all invariant readings at logarithmic running. This suffices for the whole local completion. Independently test the normalized incoming-state bound of MC218. Keep HP218 for raw states that may not survive a local match.
@@ -1071,6 +1073,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: TS219 given the supplied finite Wilson law -> volume cost for each translated closure, relative momentum heat and single-pair recovery. The absolute centered heat and NZ218 (9) are open.
 
 - argued: HG217 (10) on the same microscopic inputs → arbitrary finite-horizon suppression of overlap in a populated low band.
 

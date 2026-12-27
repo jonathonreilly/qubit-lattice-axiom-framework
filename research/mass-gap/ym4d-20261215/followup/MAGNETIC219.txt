@@ -1,0 +1,2 @@
+All three face impulses reconstruct the spatial Laplacian
+Fourth stencil with translated second slots: [299, -1196, 1794, -1196, 299]

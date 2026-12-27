@@ -5,6 +5,8 @@ lease_until: 2026-12-27T06:37:30Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [MC219 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/magnetic219.md) closes the magnetic upper on smooth profiles. The joint covariance on one tree is the deterministic spatial projection contact. The electric $1/3$ and magnetic $2/3$ residues cancel in the full incident average with the free subtraction. The averaged scalar and its fixed fourth difference vanish between arbitrary ends at their proposed physical powers. This rules out that replacement as a source of nonzero signal at those powers. Test arbitrary time frequencies and keep the original scalar return separate.
+
 **27 December 2026 UTC.** [MS219 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/strip219.md) bounds a planar magnetic sum through time $\beta/\log^{10}(2+\beta)$ using a crossed derivative on the spatial transfer, a harmonic cutoff and many copies with disjoint links. A spatial average of radius $\log^{24}(2+\beta)$ then vanishes in second norm even for a long unit time sum. Use this to remove the remainder of the three-dimensional spatial potential in GM219.
 
 **27 December 2026 UTC.** [RB219 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/ribbon219.md) controls thin Wilson rectangles between arbitrary ends and removes local color commutator errors in time sums. Test the magnetic upper by comparing the same time strip in its two spatial frames, then use a spatial curl potential. Keep scalar quadratic errors separate.
@@ -1085,6 +1087,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: MC219 given GM219, RB219 and MS219 -> full deterministic covariance on smooth profiles, joint total variation with CN219 on nondegenerate lists, and vanishing full averaged marks. The point scalar and normalized return are open.
 
 - argued: MS219 given RB219 and KE219 -> a magnetic strip upper and vanishing spatial average with arbitrary ends.
 

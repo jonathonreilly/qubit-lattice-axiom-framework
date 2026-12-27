@@ -5,6 +5,8 @@ lease_until: 2026-12-27T15:20:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [CU230 (1)–(2a)](../../../../../research/mass-gap/ym4d-20261215/followup/curl230.md) cuts the weighted deficit below angles $\pi/3-\delta$ to $C_\delta(\beta^{-1/48}+(\int_A J\,d\rho)^{1/7})$ for the marked Wilson commutator action $J$. **Next.** For each fixed deficit start at fixed sufficiently large radius $N$ and estimate under the actual update loss the commutator in (1a), angles above $11/10$ and near-winding cube sums. Equality at $\pi/3$ allows winding even for a commuting cube. No physical rate follows.
+
 **27 December 2026 UTC.** [MD230 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/middle230.md) uses a single finite free decoder for the target. It retains arbitrarily rare source events and gives both exponential rates and the unselected vacuum criterion of SH229 on its stated completion. **Next.** At each large fixed $K$ control $\sup_B(a_n(B)-p)/(1-p)$ uniformly over $0<p\le1/2$ at logarithmic running. A fixed strict deficit along unbounded $K$ would suffice for vacuum simplicity. Separately seek a nonzero difference score at one fixed $K$. Keep full source conditioning. A static label evades the signed test. Neither estimate, a total match nor the physical gap is proved.
 
 **27 December 2026 UTC.** [FL230 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/flux230.md) forces covariant variation at least $c\eta^2$ in radius $\lceil C/\sqrt\eta\rceil$ when $6-s_i\ge\eta\ge C/n$, on the same good pairs of UD229. Even a constant self-dual Abelian flux has a negative Wilson two-plane. **Decision.** At each fixed deficit estimate the weighted share with a large angle or a noncommuting pair of transported plaquettes in §4. Small-angle commuting fields are excluded by stationarity and the two-plane test. Keep CT230 for the other alternative. No physical contraction, vacuum uniqueness or nontrivial match.
@@ -1201,6 +1203,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CU230 given FL230 and UD229 -> quantitative reduction to angle, winding and commutator tests.
+- open: CU230 remaining weighted alternatives -> small-deficit branch of WD229.
 
 - argued: MD230 given FD126 pin comparison and SH229 matching inputs -> one-sided adjoint target decoder and event rates.
 - open: MD230 strict return deficit and nonzero signed signal -> vacuum and nontriviality on the buffered completion.
@@ -2477,6 +2482,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check CU230, especially the compactness and product argument in (4), the boundary inequality on spheres and the loop exponent in (2a).
 
 - Check MD230 conditional exchange at both walls, rare-event uniformity, signed kernel comparison and order of limits.
 

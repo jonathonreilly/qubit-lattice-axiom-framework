@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**27 December 2026 UTC, 227.** [Interior test for slow modes on Wilson boxes](followup/alternate227.md) and [checks](followup/alternate227.py). The estimate needed on the retained conditional space remains open.
+
 **27 December 2026 UTC, 227.** [Vacuum motion and observed dimension](followup/observed227.md) with [hidden-spectrum controls](followup/observed227.py). The late residual and the separate positive-band upper remain open.
 
 **27 December 2026 UTC, 227.** [Sharp radius of Wilson action tilts](followup/tilt227.md), [finite controls](followup/tilt227.py) and [source comparison](followup/reading227.md). The radius does not establish a physical rate. Matching and vacuum simplicity remain open.

@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**27 December 2026 UTC, 231.** [RS231 (1)–(3)](../../../../research/mass-gap/ym4d-20261215/followup/series231.md) bounds remote prediction by a sum of individual accepted projections with a geometrically decreasing remainder. Conditioning is through the actual separating surfaces. A measured static label or slow oscillator still survives.
+
 **27 December 2026 UTC, 231.** [RA231 (1),(4)–(6)](../../../../research/mass-gap/ym4d-20261215/followup/rare231.md) uses one success bit to control both ends of the thin adjoint collar even under joint rare selection, and tests the actual invariant disintegration. Seek a positive overlap lower along unbounded physical sizes. A static bit still evades the loss without this lower.
 
 **27 December 2026 UTC, 231.** [WC231 (1)–(4)](../../../../research/mass-gap/ym4d-20261215/followup/winding231.md) excludes nonflat spatial backgrounds from the small-deficit limit by a common transverse test on a winding cube. This removes the flatness premise for the coefficient 3 in WF230. Keep the signed estimate and the one-sided and two-sided return tests. No physical rate follows.

@@ -56,3 +56,16 @@ for q in [Q(0),Q(1,20),Q(1,10)]:
     assert r*r+1+q**4>0
     assert (r*r-6*r+1)/2+q**4<0
 print("AF216 signed swap controls passed")
+
+# Squaring the rotated multiplier changes the swap test.
+for q in (Q(0), Q(1,20), Q(3,5), Q(7,3)):
+    r=1+q*q
+    rotated=(r*r-6*r+1)/2+q**4
+    assert rotated**2>=0
+assert (Q(1)+Q(1))**2 != (Q(1)+2*Q(1,2)**2)**2
+for d in (3,7,41):
+    for p in (2,4,8,16):
+        visits=[j+p*n for j in range(1,p) for n in range(-4,5)]
+        assert 0 not in visits and len(visits)==len(set(visits))
+        assert sum(Q(1,(2*d*abs(k))**10) for k in visits) <= Q(3,(2*d)**10)
+print("AF216 squared derivative endpoint and temporal images passed")

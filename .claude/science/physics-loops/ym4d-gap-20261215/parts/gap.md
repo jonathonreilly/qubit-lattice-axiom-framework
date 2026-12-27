@@ -5,6 +5,8 @@ lease_until: 2026-12-27T01:17:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [AF216 §3, endpoint](../../../../../research/mass-gap/ym4d-20261215/followup/angular216.md) distinguishes the unsquared quartic numerator, which fails the signed swap, from CG215's **squared** numerator. The latter passes swap positivity and the actual repeated line bound with $\Delta=5$, yet gives anisotropic massless two-point data. The strict threshold five is sharp on these structural inputs. Seek an exponent strictly below it on a calibrated Wilson scalar or prove isotropy by an additional estimate.
+
 **27 December 2026 UTC.** [MS216 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/sector216.md) proves a relative Wilson comparison for every bounded physical energy, including multiplicities, at open-table link diameter $c/((1+\beta)\sqrt V)$. No decay-dependent refinement for those inputs. It also gives the ordinary-circle error and allows $o(s^3)$ exceptional moving characters in the separate patch test. Attack (5) by signed approximation after projection, or (3) on one ball. A slow translation-invariant spectator defeats reliance on a lone patch for the raw space.
 
 **27 December 2026 UTC.** [AF216 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/angular216.md) under AX216 (2), DG216 and the same-law reflection hypotheses bounds all angular modes by $4\lfloor n\Delta/4\rfloor$. It transports arbitrary spectral tests of products by finite interpolation, giving the moving-patch implication without the external continuation theorem. A nonstatic one-letter measure requires $\Delta\ge1$ and is Lorentz invariant for $\Delta<3$, or $\Delta<5$ with the stated signed swap positivity. The quartic anisotropic control fails that swap test. The free massless scalar passes the angular bounds. Prove the Wilson line bound on the same law and a strict patch excess, keeping the origin and totality separate.
@@ -1033,6 +1035,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: AF216 endpoint control at Δ=5 on the CG215 Gaussian derivative with AX216's ordered spatial and temporal limits.
 
 - argued: MS216 low-energy min–max on open bin integrals, with a full-edge implication (5) under the stated repetition bound and a separate matched-patch implication (3).
 
@@ -2185,6 +2189,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Check [AF216 §3](../../../../../research/mass-gap/ym4d-20261215/followup/angular216.md) at the endpoint, especially the sign versus square and the repeated temporal image sum.
 
 - 27 December 2026 UTC. Check [MS216](../../../../../research/mass-gap/ym4d-20261215/followup/sector216.md) on a growing low-energy span, on two distinct normalizations of the endpoint bins, and at a rare stationary bit.
 

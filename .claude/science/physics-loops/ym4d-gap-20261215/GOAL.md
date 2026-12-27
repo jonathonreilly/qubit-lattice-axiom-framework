@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**27 December 2026 UTC, 227.** The critical action tilt retains a norm bound despite divergent trace. Stop enlarging that radius. The main open estimate is interior heat-bath cost on the full conditional low space in [PC227 (2)](../../../../research/mass-gap/ym4d-20261215/followup/alternate227.md). The exclusions ED227 and EQ227 apply under the surviving loss, with a large-size cost. The conditional lift EW227 requires no additional larger-box pin input. A massless Gaussian fails the interior test. The local Ising comparison IL227 preserves a second scalar even at very sparse heat, so maintain independent late-label and total matching obligations. No solution or independent verification.
+
 **27 December 2026 UTC.** [ST227](../../../../research/mass-gap/ym4d-20261215/followup/tilt227.md) fixes the Wilson action-tilt radius via two corner decompositions and a staggered obstruction. Its radius is insensitive to a massless comparison. Turn to the low sector and to concentration of the loss on irregular boundaries.
 
 **27 December 2026 UTC.** [CM226](../../../../research/mass-gap/ym4d-20261215/followup/cost226.md) preserves the power of volume in the scalar multiplicity comparison. Keep the prescribed positive band as the test, since the wider target can contain ordinary excitations on top of an arbitrary hidden sector.

@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**27 December 2026 UTC, 227.** [Natural action on thin strips](followup/equilibrium227.md) uses a quantitative SU(2) pressure comparison on an auxiliary torus. The two-sided test after loss weighting requires very large boxes. The conditional low-space estimate remains open.
+
 **27 December 2026 UTC, 227.** [Ising control of late labels](followup/ising227.md) shows how a positive isotropic local model can retain a second scalar through exponentially long waits even with sparse heat.
 
 **27 December 2026 UTC, 227.** [Pinned localization](followup/localization227.md) gives a uniform window estimate and lifts a conditional single-size test to arbitrary larger pins. The small-box input is open.

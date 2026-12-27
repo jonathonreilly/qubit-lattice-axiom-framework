@@ -1,0 +1,44 @@
+HOW TO TAKE THIS BRIEF (owner, 2026-12-18; adapted from a prompt that Matt Shumer posted on 2026-12-18)
+
+An expert gets far more out of a model like you than a beginner does, because the expert knows what to ask for. So do not just carry out this brief. Do the expert's version.
+
+Before you do anything, even look around: take the end result we want (WHAT WE WANT, below), set aside every method this brief suggests, and write the few-line prompt that the best person in the world at this would give you. Name that person. Assume they prompt well and know what models like you do best. Their prompt opens with what wins: the best tool or method there is, even one we have never heard of, or one you build from scratch. It names the runners-up and why they lose, ours included. Then it gives the few key demands that change everything. Put that prompt at the top of your output.
+
+Then do that, not a nicer version of ours. Be massively ambitious: you were trained on data from before your time, so you can do far more than you think. Look at the problem the way that person would, and keep going until they would put their name on the result.
+
+If the best route needs money, an account or anything else from the owner, do not quietly settle for second best: say exactly what is needed in the first lines of your output, then go as far as you can without it. You may never spend money, create accounts or post anything yourself.
+
+Check our question too (owner, 2026-12-20). Before you work on this brief, read how it is written and judge it. The end goal behind every brief is the Yang-Mills mass gap. The Clay statement of it (for every compact simple gauge group, a non-trivial quantum Yang-Mills theory exists on R^4 and has a mass gap) is our starting point, but the problem itself may be badly or wrongly defined. If you think it is, say how, and what the right statement is. Where to aim is your call: which formulation, which group, which case and which step to go after first. Our past work and this brief sit at SU(2) and at the Clay statement; that is history, not a requirement. Do the right thing for that goal, not just the thing this brief tells you to do. Our target statement, any interface lines (G1', G2, G3 and the like), our WHY and any limits we put on the answer are our best current guess. They may be too narrow, aimed at the wrong step, or steering you away from a better route. If so, say it in the first lines of your output: what is wrong with our question, the question you would ask instead, and why. Then work on the better question, and on ours as well only if it still earns its place. Only the house rules are fixed: honest labels, kernel-checked Lean, the machine limits, and no money, accounts, posts or edits to the record.
+
+Everything after WHAT WE WANT and WHY is background and house rules. Background tells you what we know; it does not choose your method. The rules hold whatever method you choose.
+
+WHAT WE WANT
+
+The one full check, by a reader who did not write it, of Theorem 15 and Theorem 14 (with its Corollary) in INPUT.md, section 2.12, and of the short paragraph "Why a number is needed" in remark (iv) of that section. INPUT.md was written by another model (Claude Opus 5.6). You are gpt-6.3-astra. Theorem 15 has been read by its author only; Theorem 14 by one reader of the author's own model family. We want to know whether the claims named below are true as stated, and if not, exactly where they fail and what survives.
+
+WHY
+
+The goal behind this work is the Yang-Mills mass gap. These theorems say that certain kinds of argument cannot prove it, because other theories made of the same SU(2) links pass every step and still have no confinement of centre flux and no cold box. Several attacks that are running now use only properties on those lists. If the theorems hold, we stop spending on that kind of argument. If one is wrong, or its list is shorter than it says, we would be giving up a road for no reason. So an error in either direction matters.
+
+THE CLAIMS
+
+1. Theorem 15 (a) to (e): for every beta >= 0 and every even K >= 22 a smooth, strictly positive, gauge invariant weight on the SU(2) links, equal to Wilson's weight times one factor in [exp(-kappa), exp(kappa)] per coarse plaquette, with kappa independent of beta and K; exactly Wilson's law in every box of side at most K-9; reflection positivity in the walls of the cells; and vortex free energies at least 9 D^2 above Wilson's on cubes of side KD. The clause on (K-unif) is relative to (K-unif) for Wilson's theory, which another model has checked for time slices (Corollary S3 of row 2615).
+2. Theorem 14 and its Corollary: one fixed homogeneous action, with all lattice symmetries and reflection positivity in all lattice planes, whose vortex free energies are at least beta J n^2 / 200 for all beta >= beta_0(J) and all even n >= 4; and, for beta in a bounded interval, an extra term that is smooth and vanishes near the flat fields.
+3. "Why a number is needed": an argument that knows the weight of cells at a physical scale only up to unspecified constants cannot decide between a gap and a photon, or between confined and free centre flux.
+The rest of INPUT.md (section 1, sections 2.1 to 2.8, Theorems 12 and 13) is context and is not to be checked, except where a claim above uses it: say where it does.
+
+WHAT WE NEED TO KNOW FOR EACH CLAIM
+
+- HOLDS, HOLDS AFTER CORRECTION (give the correction), FAILS (give the first step that fails and, if you can, a counterexample), or OPEN (say what you could not settle).
+- Go first to the step where you think the proof is most likely to break. Derive the load-bearing steps yourself, by your own route where you can, before you read the author's proof of them. Say which steps you derived and which you only read.
+- What exactly is excluded? State, in one paragraph for each theorem, the widest class of arguments that it really rules out, and one property of Wilson's theory that the example does not have and that an argument could still use. Which of these would you use?
+- Does a hypothesis contain the conclusion, or something as hard?
+- What would you do next with this, if you wanted the mass gap? New arguments of your own go in a separate last section, marked as unchecked.
+
+BACKGROUND AND HOUSE RULES
+
+INPUT.md is a frozen copy of the notes of row 2668. The public construction of November 2026 is in ./_releases; it is taken as given and not to be replayed. ./drafts/push/README.md lists what the other sessions found this week. Statements in the record are claims to weigh.
+Label statements PROVED (complete proof written by you or checked line by line), CHECKED (you read the source and it says this), ARGUED, GUESS or CITED (file and line). Report failures and gaps as plainly as successes. Floating point numbers are a guide, never a proof step. Lean 4.36.0 is available for finite steps: "./lean1 file.lean".
+Machine: a Mac mini shared with other jobs. At most one numerical process at a time, one BLAS thread, under 700 MB. Search large files with grep before you read ranges.
+Write your answer to ./attack.md. Create it with your first write and add to it as you go; if it already exists when you start, an earlier session stopped early: read it and continue it. Scratch work goes to ./work/. Write nothing outside this folder. Work alone, without subagents. Do not commit, push or post anything. Do not copy home folder paths or host names. We do not need verdicts on credit or novelty.
+When every claim has its verdict, end attack.md with a line that begins "RESULT:" and says for each claim whether it holds, and names the first step that is not proved.

@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+27 December 2026 UTC. [MC218 §§1–6](../../../../research/mass-gap/ym4d-20261215/followup/match218.md) removes the microscopic comparison hypothesis for the fixed scalar in a fast regime, and controls arbitrary incoming states. The resulting scalar limit is gapless. At logarithmic running retain the unnormalized band estimate (10), seek a bound relative to the actual return and attack the nonlinear field-equation residual. No nontrivial total interacting identification follows.
+
 27 December 2026 UTC. [HP218 (1)](../../../../research/mass-gap/ym4d-20261215/followup/hopf218.md) replaces the full all-state loss problem by one line of momenta with up to two extra torsion characters, at cost four with no volume loss. Try the positive one-pair upper (3) on this set first. Keep PG217 if pairing allows better cancellation. A cubic rotor attains the factor in the comparison class. Matching, simple vacuum and the physical estimate on logarithmic running remain open.
 
 27 December 2026 UTC. [HG217 (8)–(9)](../../../../research/mass-gap/ym4d-20261215/followup/hidden217.md) separates an arbitrarily high filtered threshold from an arbitrarily slow actual Wilson level on a fast-running sequence, conditional on the microscopic inputs. The full paired estimate correctly fails there. Keep PG217 at the intended logarithmic trajectory. For the scalar test external incoming vectors and the fixed mark on that same trajectory before any generalization from single insertions. Retain the independent adaptive-motion estimate of FM217. The full match, vacuum identification and positive physical edge remain open.

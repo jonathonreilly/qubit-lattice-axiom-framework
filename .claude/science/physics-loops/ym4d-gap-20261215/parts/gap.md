@@ -5,6 +5,8 @@ lease_until: 2026-12-27T01:17:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [CR216 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/sources216.md) rejects replacing independent common rows by one shared row throughout a tensor power. Two unordered records per side already reconstruct a balanced Wilson tag with exponentially small error, even for long waits. Keep the common translation in PM216, draw each complete pair independently. Target [MS216 (5)](../../../../../research/mass-gap/ym4d-20261215/followup/sector216.md) on the open table, or RE216 (4) on the remaining scales. AX216 (2) and a strict moving-patch excess are separate from the full transfer upper. The two source lines, mirror limits, costs and contrary controls are recorded in CR216 §2.
+
 **27 December 2026 UTC.** [AF216 §3, endpoint](../../../../../research/mass-gap/ym4d-20261215/followup/angular216.md) distinguishes the unsquared quartic numerator, which fails the signed swap, from CG215's **squared** numerator. The latter passes swap positivity and the actual repeated line bound with $\Delta=5$, yet gives anisotropic massless two-point data. The strict threshold five is sharp on these structural inputs. Seek an exponent strictly below it on a calibrated Wilson scalar or prove isotropy by an additional estimate.
 
 **27 December 2026 UTC.** [MS216 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/sector216.md) proves a relative Wilson comparison for every bounded physical energy, including multiplicities, at open-table link diameter $c/((1+\beta)\sqrt V)$. No decay-dependent refinement for those inputs. It also gives the ordinary-circle error and allows $o(s^3)$ exceptional moving characters in the separate patch test. Attack (5) by signed approximation after projection, or (3) on one ball. A slow translation-invariant spectator defeats reliance on a lone patch for the raw space.
@@ -1035,6 +1037,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CR216 two-record common-row reconstruction on the actual Wilson law and a failure of the enlarged balanced expansion. Separate independent pair powers remain open.
 
 - argued: AF216 endpoint control at Δ=5 on the CG215 Gaussian derivative with AX216's ordered spatial and temporal limits.
 
@@ -2189,6 +2193,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Check [CR216](../../../../../research/mass-gap/ym4d-20261215/followup/sources216.md) on genuine conditional rows, including the exact gauge-invariant variant. Audit the amplification after the common translation in MS216 (5).
 
 - 27 December 2026 UTC. Check [AF216 §3](../../../../../research/mass-gap/ym4d-20261215/followup/angular216.md) at the endpoint, especially the sign versus square and the repeated temporal image sum.
 

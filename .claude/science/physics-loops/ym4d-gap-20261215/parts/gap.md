@@ -5,6 +5,8 @@ lease_until: 2026-12-27T11:19:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [GT226 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/gram226.md) removes the $\beta^2$ cost in RG219 at action scale for small tilts on the actual normalized Wilson transfer. The bound holds on every pair of unit ends and for every time array on ordinary periods divisible by eight. [The tensor comparison](../../../../../research/mass-gap/ym4d-20261215/followup/reading226.md) retains one shared choice of opposite signs for the full layer. A massless Gaussian passes this tilt. **Decision** average over a block before choosing predictor coefficients to meet the small-tilt restriction, then challenge the long-time loss. Neither the positive heat upper, unselected vacuum nor an interacting total match is obtained.
+
 **27 December 2026 UTC.** [CM226 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/cost226.md) removes the extra power of volume from EM225. The cost at a fixed cutoff is constant for the entire scalar count through $a$, given a polynomial upper on the indicated wider band. **Decision** seek the prescribed SR225 (12) upper. A gapless factor tensored with one oscillator passes this transport, so the uncontrolled width matters. Next bound opposite tilts on the true full row kernel with a quadratic cost under arbitrary replication. No physical rate, vacuum simplicity or interacting match follows.
 
 **27 December 2026 UTC.** The [direct Casimir construction](../../../../../research/mass-gap/ym4d-20261215/followup/electric225.md#direct-polynomial-construction-and-arbitrary-fixed-thresholds) removes the analytic translation step of EM225. At each fixed cutoff and any fixed physical threshold $a>0$, the entire scalar count through $a$ costs at most one extra power of volume times the count on $(a,b]$ for some finite, uncontrolled $b>a$. **Decision** keep a narrow prescribed window as the primary target. The comparison loses control of the required width as cutoff changes.
@@ -1143,6 +1145,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: GT226 given OL222 (5) and CL225 (1) -> action-scale exponential tilt of the full normalized operator and thermal trace.
 
 - argued: CM226 given the two traced EM225 bounds -> constant cost for separated scalar transport at fixed cutoff.
 
@@ -2368,6 +2372,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Check GT226, especially the ambient derivative extension at flat faces, the common positive remainder, gauge compression, and the repeated thermal diagonal.
 
 - 27 December 2026 UTC. Check CM226 on both the positive kernel and two-step derivative proofs, especially the domains and the retained spectral separation.
 

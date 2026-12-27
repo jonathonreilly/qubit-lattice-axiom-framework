@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**27 December 2026 UTC.** [EM225](../../../../research/mass-gap/ym4d-20261215/followup/electric225.md) argues that at fixed cutoff the filtered polynomial heat target and ordinary full heat target are equivalent at the same logarithmic period. Concentrate on the prescribed degree positive window and the direct loss route. The arbitrary-degree filter does not evade the cost of a large nearly stationary sector in Wilson.
+
 **27 December 2026 UTC.** [SR225 (1), (12)–(13)](../../../../research/mass-gap/ym4d-20261215/followup/scalar-rank225.md) makes a polynomial bound on one positive physical scalar band sufficient at fixed cutoff. At logarithmic running a polynomial filtered scalar heat bound with degree allowed to vary with the cutoff would suffice for a common positive edge on the stated volume-first sequence. This is a new target for the full local spectrum. It permits zero sectors. Keep the weighted vacuum test (9), the total matching problem and [EC225](../../../../research/mass-gap/ym4d-20261215/followup/entropy225.md) separate.
 
 **27 December 2026 UTC.** [EC225 (1)–(6)](../../../../research/mass-gap/ym4d-20261215/followup/entropy225.md) gives a direct strong data processing bound on the original conditional information. The order and 109-face estimate make the inverse local coefficient integrable at every mixed link. Test the spatial and conditional spread of $I(X_1;Y_i\mid T_i=t)$ relative to the surviving information over one physical interval. An unobserved static sector remains a separate problem.

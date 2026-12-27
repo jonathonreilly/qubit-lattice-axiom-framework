@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+27 December 2026 UTC. [FC215](../../../../research/mass-gap/ym4d-20261215/followup/cuts215.md) keeps the whole slow spectrum in a loss test on two finite unordered readings conditioned through one common row. The surviving labels themselves violate all weighted single-site Dobrushin criteria at a four-edge intersection. Shift effort to gauge-invariant simultaneous changes on a shared plane. Keep the independently priced heat transfer of [PT215](../../../../research/mass-gap/ym4d-20261215/followup/positive215.md).
+
 27 December 2026 UTC. [SR215](../../../../research/mass-gap/ym4d-20261215/followup/sparse215.md) reads only binned hyperplanes around physical boxes, with an explicit cost on the full loss and the log heat. Pursue the shift and conditional redraw on the **same** sparse event. Neither operation alone suffices. Keep the same-phase and signed array tests live.
 
 27 December 2026 UTC. [PH215](../../../../research/mass-gap/ym4d-20261215/followup/phase215.md) removes periodic phase selection from low-band capture. Test finite supported label functions at every length with the exact reflected norm and then take the closure. Matching a few fixed labels alone can still miss a vacuum. For the scalar, control the signed ordinary torus array from [LN215](../../../../research/mass-gap/ym4d-20261215/followup/line215.md) or retain MC214’s weaker typical-placement test.

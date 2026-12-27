@@ -5,6 +5,8 @@ lease_until: 2026-12-27T00:14:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [FC215 (1a)–(1b)](../../../../../research/mass-gap/ym4d-20261215/followup/cuts215.md) reduces the full loss to one cut on **finite unoriented binned walls** with one shared true row. At $R=m$, $\alpha=1/m$, $k=\lceil\log(3Vm^2)/(4\log m)\rceil$, remove orientation about $m/2$ on the padded display. Prove $E[u_C(1-u_C)]\ge c_*E u_C$ for **all** events of positive mass at most half, with a common positive lower limit, $u_C(x)=\Pr(C\mid X_0=x)$. No event mass threshold is allowed. (2) rules out a second single-label Dobrushin argument even with arbitrary diagonal weights. The full edge and construction remain open.
+
 **27 December 2026 UTC.** [PD215 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/pad215.md) makes the SR215 relative loss comparison finite. At $R=m$, $\alpha=1/m$, one extra period on each side suffices with $O(m^{-1})$ relative error for every test of up to $C_1m^3$ prescribed links. On the **whole** row take $k=\lceil\log(3Vm^2)/(4\log m)\rceil$ extra periods on each side for $O(m^{-2})$. Seek a fixed lower on the change of every event under two independent conditional fills with this common display. Keep the exact outer-row law. In BN215 only the orthogonal complement of gauge invariants is annihilated, as clarified there.
 
 **27 December 2026 UTC.** [PT215 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/positive215.md) replaces the uncomputed stationary factors for the heat test by a positive finite transfer on physical boxes. At $R=m$, $p\sim C_*\log L$, $a=\log m$, retain connected corrections through size $k=\lceil(J+4)\log L/a\rceil$. The normalized log heat error is $O(L^{-J})$ in the specified order. Show $\operatorname{Tr}(G_k/\lambda_k)^p\le1+L^{-\gamma+o(1)}$ for $0<\gamma<J$ on the same calibration. The matrix need not be symmetric. Dropping all corrections costs extensively at each fixed cutoff. Keep the relative loss of SR215 separately.
@@ -1012,6 +1014,7 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: FC215 given PD215 and FL215 cut estimate -> endpoint-rate, finite unordered common-row criterion and a single-label obstruction.
 - argued: PD215 given SR215 and BN215 -> endpoint-rate, finite padded loss even on the whole row.
 - argued: PT215 given ordinary Wilson partition -> subcubic-heat, simultaneous positive truncation and Perron price.
 - argued: CG215 given Gaussian transfer -> matching controls, bounded signed array with zero edge.
@@ -2142,6 +2145,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Recheck [FC215 (1a)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/cuts215.md) including disintegration under reversal, the inherited small-denominator problem for cut events and the clique of four fully observed staples.
 
 - 27 December 2026 UTC. Check [PD215](../../../../../research/mass-gap/ym4d-20261215/followup/pad215.md) at the two-edge-per-grid-step separation, chain of conditional second moments and removal of the two stationary outer pins.
 

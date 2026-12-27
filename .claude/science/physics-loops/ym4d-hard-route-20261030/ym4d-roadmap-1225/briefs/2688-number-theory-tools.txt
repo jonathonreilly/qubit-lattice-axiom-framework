@@ -26,6 +26,7 @@ The number theory release had walls that look alike and got past them. We name a
 - A lower bound on a quadratic form that loses an amount growing with the distance between the pieces becomes exact positivity: the test is repeated at many returns with amplitudes 1/t, so that the signal adds up without bound and the error does not. (Artin holomorphy and positive interpolation, section "Recurrence of translates"; also ./_tools-new/recurrence-positivity.md.)
 - An identity known where a product converges is carried to a point where it does not, by comparing two objects with the same singularity, so that unknown constants cancel and only a harmonic function is left. (The strong Birch and Swinnerton-Dyer conjecture, section "Harmonicity of section potentials"; Synthetic arithmetic cohomology IV.)
 - A sum over an unknown spectrum is written as the length of a cohomology group that can be computed without knowing the spectrum. (Synthetic arithmetic cohomology I.)
+- They do intersection theory on a surface that nobody has built, using only the data that a projection from it would give. (Synthetic arithmetic cohomology I, section 1.1.) A world without a gap is such an object for us: nobody can build it, but its shadows in finite boxes would have to obey exact rules.
 
 The sources are in ./papers (TeX). Two other sessions (row 2687) are reading all eight new papers for tools; what they have written so far is in ./reading-a and ./reading-b. Use it, and check what you build on.
 

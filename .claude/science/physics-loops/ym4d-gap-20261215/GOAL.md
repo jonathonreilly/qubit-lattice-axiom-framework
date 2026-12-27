@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**27 December 2026 UTC, 231.** [RP231 (1)–(11)](../../../../research/mass-gap/ym4d-20261215/followup/critical231c.md) obtains a signed comparison on all readings with an explicit $X/(3\beta)$ term. [SC231](../../../../research/mass-gap/ym4d-20261215/followup/critical231.md) shows the cost of fixing separate left generators. Keep the common rotation plane. Estimate the combined signed lower and the weak-pair residual, both still open.
+
 **27 December 2026 UTC, 231.** [RS231 (1)–(3)](../../../../research/mass-gap/ym4d-20261215/followup/series231.md) bounds remote prediction by a sum of individual accepted projections with a geometrically decreasing remainder. Conditioning is through the actual separating surfaces. A measured static label or slow oscillator still survives.
 
 **27 December 2026 UTC, 231.** [RA231 (1),(4)–(6)](../../../../research/mass-gap/ym4d-20261215/followup/rare231.md) uses one success bit to control both ends of the thin adjoint collar even under joint rare selection, and tests the actual invariant disintegration. Seek a positive overlap lower along unbounded physical sizes. A static bit still evades the loss without this lower.

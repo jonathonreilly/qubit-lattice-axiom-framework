@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**27 December 2026 UTC, 230.** [WF230 (1)](../../../../research/mass-gap/ym4d-20261215/followup/fluctuation230.md) rules out a sub-$1/\beta$ weighted staple deficit on any surviving core share, even in the nearly parallel branch. Keep the signed terms through this order and test the stationary spatial Abelian backgrounds found under weighted sampling. Continue the [one-sided return test](../../../../research/mass-gap/ym4d-20261215/followup/middle230.md) independently. No physical loss or matched construction yet.
+
 **27 December 2026 UTC, 230.** [CU230 (2a)](../../../../research/mass-gap/ym4d-20261215/followup/curl230.md) replaces the qualitative small-angle Abelian restriction by a quantitative bound on the weighted deficit in terms of commutator loops. Test the complementary large angles, potential winding and the noncommuting terms.
 
 **27 December 2026 UTC, 230.** [MD230](../../../../research/mass-gap/ym4d-20261215/followup/middle230.md) reduces both SH229 rates to one-sided event scores on a fixed-width adjoint collar, without heat or a lower cutoff on event probability. Seek a strict deficit at unbounded physical sizes and a nonstatic signal separately. A false-positive example prevents replacing the rare source by the same decoder.

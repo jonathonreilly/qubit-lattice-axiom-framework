@@ -5,6 +5,8 @@ lease_until: 2026-12-27T15:20:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [WF230 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/fluctuation230.md) gives $\liminf\beta F/X\ge 2+4(1-\sqrt{3/5})$ for $X\ge cD(f)>0$ in WD229, with lower 3 on flat unscaled backgrounds. In the bounded-ratio case every limiting background under the score weight is a stationary spatial Abelian field with nonnegative Hessian repeated in the root direction. **Decision.** Retire $F=o(X/\beta)$. Use WF230 (4) to estimate the signed, common-field pair comparison in CF229 through order $1/\beta$, retaining the commutator and coefficient variation. Check whether those terms cancel as in a flat fluctuation limit. Keep the larger-deficit alternatives of CU230 and the rare-source MD230 vacuum and nonstatic tests. A local lower also holds in a massless Gaussian comparison. The physical edge, unique vacuum and total interacting construction are open.
+
 **27 December 2026 UTC.** [CU230 (1)–(2a)](../../../../../research/mass-gap/ym4d-20261215/followup/curl230.md) cuts the weighted deficit below angles $\pi/3-\delta$ to $C_\delta(\beta^{-1/48}+(\int_A J\,d\rho)^{1/7})$ for the marked Wilson commutator action $J$. **Next.** For each fixed deficit start at fixed sufficiently large radius $N$ and estimate under the actual update loss the commutator in (1a), angles above $11/10$ and near-winding cube sums. Equality at $\pi/3$ allows winding even for a commuting cube. No physical rate follows.
 
 **27 December 2026 UTC.** [MD230 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/middle230.md) uses a single finite free decoder for the target. It retains arbitrarily rare source events and gives both exponential rates and the unselected vacuum criterion of SH229 on its stated completion. **Next.** At each large fixed $K$ control $\sup_B(a_n(B)-p)/(1-p)$ uniformly over $0<p\le1/2$ at logarithmic running. A fixed strict deficit along unbounded $K$ would suffice for vacuum simplicity. Separately seek a nonzero difference score at one fixed $K$. Keep full source conditioning. A static label evades the signed test. Neither estimate, a total match nor the physical gap is proved.
@@ -1203,6 +1205,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: WF230 given WD229, CF229 and PC227 -> rooted fluctuation lower and restrictions on surviving backgrounds.
+- open: WF230 cancellation in the full signed form, CU230 large-deficit alternatives and neutral returns in MD230 -> physical loss and match.
 
 - argued: CU230 given FL230 and UD229 -> quantitative reduction to angle, winding and commutator tests.
 - open: CU230 remaining weighted alternatives -> small-deficit branch of WD229.
@@ -2482,6 +2487,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check WF230 anchored changes of measure, conditional score integration, gauge zero counts and the two successive trace limits.
 
 - Check CU230, especially the compactness and product argument in (4), the boundary inequality on spheres and the loop exponent in (2a).
 

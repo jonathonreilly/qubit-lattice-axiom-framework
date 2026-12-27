@@ -5,6 +5,8 @@ lease_until: 2026-12-27T13:16:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [SC228 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/signed228.md) keeps the signed pair means and removes their projected norms from the higher-degree cost. **Next.** With $q_i^2=w_{zi}/w_{\max}$, $6>b>b_0>\sqrt{18}$ and PC227 size, seek $\mathcal S\le\theta X+\epsilon D$ with $\theta<1-18/b_0^2$ and sufficiently small $\epsilon$, together with a sufficiently small residual fraction at $s_i<b$. A normal pair gives either sign with equal residual norms, and a massless Gaussian still violates the decisive smallness. Use actual shared-face frames and retain all low directions. Keep TG228's cubic alternative at $2.1$, SA228's improved full-field price and the thick-field and vacuum tests. The rate and matched construction remain open.
+
 **27 December 2026 UTC.** [SA228, sharper full-field price](../../../../../research/mass-gap/ym4d-20261215/followup/spread228.md#sharpening-the-full-field-price-and-its-moment) lowers $3.20$ to any fixed $\gamma>41/19$ in the second weight of (2), including $2.18$ with a bounded $0.45$ moment under the actual stationary law. The Gaussian comparison now displays the exact exponent in place of its rounded value. **Decision for the next attempt.** Estimate SA228 (2) with the smaller price, using the full-field innovation before the prefix average. Its fractional moment alone allows rare aligned signals. In parallel prioritize TG228 (1) with the three transverse conditional scores, or its cubic version and $s_i<2.1$, at PC227 size. Test the moderate deficits under the actual update cost. The massless Gaussian carries its entire loss on one score, while a gapped Gaussian can require order $m$ propagation. Keep the separate late vacuum and thick-field matching tests. No solution or independent verification.
 
 **27 December 2026 UTC.** [TG228 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/tangent228.md) controls interior residuals on the whole conditional low space by three transverse scores and the part charged at $s_i<b$ for any fixed $b>\sqrt{18}$ below six. With polynomials through degree three the threshold can be $2.1$. Uniform operator convergence for the two-link conditional comparison keeps even tiny directions. **Decision.** Seek an actual signed bound on the first three scores, together with control of moderate staple deficits or a combined degree-three estimate, at $t=A_0/m^2$ and PC227 size. FB228 alone did not bound the contributing degree with a fixed small number. The lowest Gaussian sine puts everything in one score. Its massless version fails the needed interior smallness. Keep SA228 (2) and a thick interacting match alive. The decisive rate and simple vacuum remain open.
@@ -1179,6 +1181,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: SC228 given TG228 and AC228 -> signed three-score test for PC227 (2).
 
 - argued: SA228 sharpened coefficient on SL228 geometry and MC225 moments -> smaller full-field price in SA228 (2).
 
@@ -2429,6 +2433,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Check SC228 (2), the relative frame sign and subtraction of the projected norms from both diagonal charges before summing ordered pairs.
 
 - 27 December 2026 UTC. Check the stronger SA228 coefficient on the 109 distinct faces, including the slack at 41/19 and the placement of the fractional moment before conditioning.
 

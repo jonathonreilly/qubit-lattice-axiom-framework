@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead230
-lease_until: 2026-12-27T15:20:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead231
+lease_until: 2026-12-27T16:18:00Z
 
 ## State of attack
+
+**27 December 2026 UTC.** [WC231 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/winding231.md) proves local flatness under the update loss for $F=o(X)$, $X\ge cD(f)>0$, including the spatial angles missed by the marked faces. The lower $\liminf\beta F/X\ge3$ now needs only the latter share in the WD229 setting. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/winding231.py). **Decision.** Use a flat unscaled background to attack the signed pair terms through order $1/\beta$. Keep possible defects of uniform integrability and a separate four-dimensional attack when $F/X$ stays positive. A light mode still survives the local checks. The full physical loss, unique vacuum and nontrivial matching remain open.
 
 **27 December 2026 UTC.** [WF230 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/fluctuation230.md) gives $\liminf\beta F/X\ge 2+4(1-\sqrt{3/5})$ for $X\ge cD(f)>0$ in WD229, with lower 3 on flat unscaled backgrounds. In the bounded-ratio case every limiting background under the score weight is a stationary spatial Abelian field with nonnegative Hessian repeated in the root direction. **Decision.** Retire $F=o(X/\beta)$. Use WF230 (4) to estimate the signed, common-field pair comparison in CF229 through order $1/\beta$, retaining the commutator and coefficient variation. Check whether those terms cancel as in a flat fluctuation limit. Keep the larger-deficit alternatives of CU230 and the rare-source MD230 vacuum and nonstatic tests. A local lower also holds in a massless Gaussian comparison. The physical edge, unique vacuum and total interacting construction are open.
 

@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead230
-lease_until: 2026-12-27T15:20:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead231
+lease_until: 2026-12-27T16:18:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**27 December 2026 UTC, 231.** [WC231 (1)–(4)](../../../../research/mass-gap/ym4d-20261215/followup/winding231.md) excludes nonflat spatial backgrounds from the small-deficit limit by a common transverse test on a winding cube. This removes the flatness premise for the coefficient 3 in WF230. Keep the signed estimate and the one-sided and two-sided return tests. No physical rate follows.
 
 **27 December 2026 UTC, 230.** [WF230 (1)](../../../../research/mass-gap/ym4d-20261215/followup/fluctuation230.md) rules out a sub-$1/\beta$ weighted staple deficit on any surviving core share, even in the nearly parallel branch. Keep the signed terms through this order and test the stationary spatial Abelian backgrounds found under weighted sampling. Continue the [one-sided return test](../../../../research/mass-gap/ym4d-20261215/followup/middle230.md) independently. No physical loss or matched construction yet.
 

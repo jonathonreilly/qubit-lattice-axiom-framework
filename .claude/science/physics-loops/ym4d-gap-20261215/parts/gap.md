@@ -5,6 +5,8 @@ lease_until: 2026-12-27T10:20:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** The [direct Casimir construction](../../../../../research/mass-gap/ym4d-20261215/followup/electric225.md#direct-polynomial-construction-and-arbitrary-fixed-thresholds) removes the analytic translation step of EM225. At each fixed cutoff and any fixed physical threshold $a>0$, the entire scalar count through $a$ costs at most one extra power of volume times the count on $(a,b]$ for some finite, uncontrolled $b>a$. **Decision** keep a narrow prescribed window as the primary target. The comparison loses control of the required width as cutoff changes.
+
 **27 December 2026 UTC.** [EM225](../../../../../research/mass-gap/ym4d-20261215/followup/electric225.md) uses local electric commutators and cancellation inside the entire upper spectral subspace to transport multiplicity to a fixed lower band at polynomial cost. Direct sums can beat this transport, Wilson smoothness and locality are essential. Next attack SR225 (12) on the CL225 restricted slab with a prescribed degree, or prove EC225 (6) using a specifically non-Gaussian estimate. Neither construction nor exclusion of extra zero sectors follows.
 
 **27 December 2026 UTC.** [The site-basis massless control](../../../../../research/mass-gap/ym4d-20261215/followup/reading225.md#a-massless-control-with-a-uniform-unweighted-coefficient-at-every-site) has uniform information loss at **each** active site for every order and still fails [EC225 (6)](../../../../../research/mass-gap/ym4d-20261215/followup/entropy225.md). Even the unweighted sum is too small at late waits. [Extra cubes](../../../../../research/mass-gap/ym4d-20261215/followup/reading225.md#optional-increase-in-the-inverse-moment) improve the reciprocal moment to $21/20$ on Wilson, but this alone cannot address that failure. **Decision** prioritize the total incoming information before improving the coefficient again. Test for redundancy among the mixed contexts. The slowest physical rate, match and vacuum remain open. [Primary comparisons](../../../../../research/mass-gap/ym4d-20261215/followup/reading225.md) keep the two arithmetic routes distinct.
@@ -1139,6 +1141,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: EM225 finite Casimir interpolation controls the adjoint error by local factorial tails, with arbitrary fixed source threshold.
 
 - argued: EM225 local harmonic and commutator estimates imply polynomial equivalence of scalar filtered heat and full heat at fixed cutoff.
 
@@ -2360,6 +2364,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Check the dependence of the EM225 target width on coupling and threshold before using it in a physical window. Retain the CL225 and EC225 obligations above.
 
 - 27 December 2026 UTC. Rebuild EM225, especially the uniform analytic truncation with adjoints, nearby off-diagonal bound and cancellation of both internal indices. Seek a prescribed-degree upper bound on one positive physical band.
 

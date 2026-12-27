@@ -102,3 +102,24 @@ For a massive Bose comparison with single-particle energies >=mu>0 and V momenta
 ## Analytic domain details
 
 All inverses in formulas such as C^-1 f C and C M C^-1 are spectral matrix formulas on finite harmonic inputs followed by continuous extension in the smooth topology. The degree-band and polynomial ratio bounds justify this convention in both adjoint directions. In particular C M C^-1 need not be evaluated by applying a naked C^-1 to a general smooth function. The identities with T follow first by coefficient cancellation on smooth vectors after the bounded D factors are stripped, then by local smooth estimates. Commutators used under a spectral trace can equally be read as differences of paired local forms, with no assertion of a bounded commutator on all L². Only the finite-dimensional source E and norms on T's unit ball image are needed.
+
+## Direct polynomial construction and arbitrary fixed thresholds
+
+Here is a second construction of $J$ that dispenses with translation logarithms, complex Taylor approximation and symmetry averaging. Use the same local tails and take the fixed two-sided harmonic truncation at $M$ as above. Each summand of the core $C_p^{-1} f_p C_p$ now has the form of a constant times $P_{\mathbf n} f_p P_{\mathbf l}$ where the projections fix the individual link degrees on the four edges. For $0\le j\le M$, $k\ge M$ replace each one-link projector by $L_{j,k}(-\Delta)$ using the round three-sphere Laplacian, where
+$$
+  \lambda_n=n(n+2),\qquad
+  L_{j,k}(z)=\prod_{0\le i\le k,\ i\ne j}
+                 \frac{z-\lambda_i}{\lambda_j-\lambda_i}.
+$$
+On degrees through $k$ the values are exact. For $n>k$ the denominator product has absolute value at least $j!(k-j)!k!\ge (k!)^2/2^k$ by factoring each difference. The numerator is at most $(n+1)^{2k}$. Thus
+$$
+ |L_{j,k}(\lambda_n)|\le 2^k((n+1)^k/k!)^2\le 2^n e^{2(n+1)}.
+$$
+On an input block of maximum degree $d$ the product of the two tensor multipliers around $f_p$ costs at most $\exp(C(d+N+1))$, since every shift is at most $N$. The approximation is exact if $d\le k-N$. Sum on the remaining blocks against the factorial tails of $D_p^{\pm1}T u$. The error tends uniformly to zero, including for the adjoint by reversing the order, with $M,N$ fixed before $k$ tends to infinity. The local $D_p$ conjugation preserves polynomial differential form by its logarithmic derivative. One-link Casimirs commute with left and right rotations, inversion and center sign. The identical truncations and interpolation orders on all links respect permutations. Subtract the formal adjoint and sum over plaquettes. This proves the replacement needed above with no approximation inside a volume-sized norm.
+
+More generally take **any fixed** $0<\tau<1$ in place of $1/2$ in the source projection. In the local lower proof $\|T v\|\ge\tau^2$ suffices, and passing to a source eigenvector costs at most $\tau^{-1}$ per factor. The same traced ratio estimate supplies $e=e(\beta,\tau)>0$. Hence for $H=-m\log T$, $a=-m\log\tau$ and $b=a+m\log(1/e)$,
+$$
+  \operatorname{rank} P1_{[0,a]}(H)
+  \le C_{\beta,\tau} V\operatorname{rank} P1_{(a,b]}(H).
+$$
+Even including every collapsing scalar level and the vacuum, a polynomial bound on this **specific** larger band yields a low-energy polynomial bound with a single extra power of volume. This does not identify $b$ with the upper endpoint of a narrow prescribed SR225 (12) window. No uniformity in cutoff of the required width or constants was obtained.

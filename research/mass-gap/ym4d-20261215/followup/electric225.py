@@ -21,3 +21,24 @@ for j, lam in enumerate(t):
                 cross[h] += check[h]
 assert total == cross and min(cross) > 0
 print("EM225 finite identities passed")
+
+# Interpolation values and the tail envelope used in EM225.
+from math import factorial, prod
+
+def casimir(n):
+    return n*(n+2)
+
+for order in range(1, 10):
+    for j in range(order+1):
+        others = [i for i in range(order+1) if i != j]
+        def polynomial(n):
+            return prod(casimir(n)-casimir(i) for i in others)
+        denom = polynomial(j)
+        assert abs(denom)*2**order >= factorial(order)**2
+        for n in range(3*order+3):
+            val = Q(polynomial(n), denom)
+            if n <= order:
+                assert val == int(n == j)
+            else:
+                assert abs(val) <= 2**order*Q((n+1)**order, factorial(order))**2
+print("EM225 Casimir checks passed")

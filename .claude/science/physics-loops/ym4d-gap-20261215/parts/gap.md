@@ -5,6 +5,8 @@ lease_until: 2026-12-27T10:20:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [CL225 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/cluster225.md) removes paths with a high connected average of action above a specified logarithmic size in the stationary scalar window test. The operator error is smaller than the two spectral margins even on normalized directions with tiny overlap. Use sides divisible by eight. The one-endpoint control fails for unrestricted exponentials but (7) gives a bounded conditional tail on physical slow states in its stated range. **Decision** estimate [SR225 (12)](../../../../../research/mass-gap/ym4d-20261215/followup/scalar-rank225.md) via the positive scalar eigenvalues of the restricted whole slab in (6), keeping all isolated defects. Do not infer the full alternating trace from an operator error. The scalar count, the physical information fraction, matching and the unselected zero sector remain open.
+
 **27 December 2026 UTC.** [SR225 (1), (12)–(13)](../../../../../research/mass-gap/ym4d-20261215/followup/scalar-rank225.md) tests the entire positive local spectrum through the zero-momentum, cubic scalar sector. A gapless positive local spectrum forces counts faster than every power on **every** fixed positive window. Target $\operatorname{Tr} P_s [R_s^m(1-R_s^m)]^j$ for $j=\lceil A\log((s/m)^3)\rceil$ with one common $A>0$. A polynomial upper along sides at each of an unbounded sequence of logarithmic cutoffs suffices even with a different finite degree at each cutoff. Use stationary time first, then the chosen spatial limits, then those cutoffs. **Decision** try signed cancellation in (13), retaining the true Perron divisor throughout. The massless Bose control fails. A collapsing sign can still survive, so test (9) separately. The trace upper, uniqueness, total matched construction and gap are open. Keep EC225 for an independent method.
 
 **27 December 2026 UTC.** [EC225 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/entropy225.md) obtains the loss for the full early row $X_1$ with just $X_0$ and the late mixed row in the context. A cyclic order, 109 actual plaquettes and two crossed errors give a simultaneous entropy contraction whose reciprocal has bounded mean, even a moment above one. The entropy step removes the early pilot and tensor degree cutoff for this route. **Decision** estimate [the sum in (6)](../../../../../research/mass-gap/ym4d-20261215/followup/entropy225.md#4-physical-interval-and-falsification) relative to the volume-first limit of $Q_u/V$ on one sequence, for every late $u$ at logarithmic running. Retain the stronger weighted version if the signal is concentrated. The true fractional decrease fails in the massless Gaussian control. A rare revealed context defeats any general unweighted inference. The relative lower, unselected vacuum and total interacting construction remain open.
@@ -1133,6 +1135,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CL225 given OL222 (5) and the ordinary normalized slab -> operator suppression of long high-action sets, sufficient for truncation in SR225 (12).
 
 - argued: SR225 given GA30, RT218 and NZ218 on stationary cylinders -> positive spectral localization and filtered scalar heat criterion on the stated sequences.
 - open: filtered-scalar-heat -> SR225 (13) at one common physical coefficient with a total match and separate vacuum test.
@@ -2348,6 +2352,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Test CL225 under repeated reflection including shared seam actions, the squared input projection onto a mixed record, and the moving spectral margins in (6).
 
 - 27 December 2026 UTC. Check SR225, particularly the mixed-sign rectangles, weighted reflection, positivity on the polynomial cube, interval exhaustion and the order of the large-copy and spatial limits.
 

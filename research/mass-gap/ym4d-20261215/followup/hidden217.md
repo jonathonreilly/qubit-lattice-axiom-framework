@@ -49,6 +49,22 @@ $$
 $$
 for each fixed $n$ with $2C_*\eta_n<\gamma$. Take the log of (7), using $\log(1+x)\ge x/2$ on $[0,1]$ on the small lower bound. The rank failure is on the actual normalized Wilson comparison, including the common translation. The corresponding one-letter threshold can be made arbitrarily high by §5. No modification of a measured energy, or independent hidden factor, is used.
 
+### The filtered signal can miss the whole low band through any prescribed waits
+
+In the existence statement choose in addition arbitrary integers $U_n\uparrow\infty$, $0<\delta_n<\mu$ tending to zero and $\alpha_n\downarrow0$ strictly positive. On the same sides let $v$ be the reflected vector for the **filtered** insertion at buffer $m_n$, normalized to unit norm there. Write $P$ for the actual normalized transfer and $\Pi$ for its physical energy projection onto $[0,\mu-\delta_n]$ in the centered space. One can require simultaneously
+$$
+       \sup_{0\le j\le U_n m_n}
+       \frac{\|\Pi P^j v\|^2}{\|P^j v\|^2}\le\alpha_n .             \tag{10}
+$$
+In particular the projection contains a second eigenvector for all large $n$ by (8). The vector has no constant part by $Q$. Spatial translates obey the same bound.
+
+To check the quantifiers, let $R(T)$ be the limiting filtered axial return from (4), divided by its time-two value. Then $d_n=R(2+2U_n)>0$, and $R(2+D)\le e^{-\mu D}$ for integers $D\ge0$. First choose an integer $D_n$ with $4e^{-\delta_n D_n}\le\alpha_n d_n$. Take a sufficiently far **subsequence of polynomial indices** in §5 before choosing the meshes, so the normalized Wick returns at these two additional fixed times are within relative error $1/10$ of their limits. This is possible for every finite pair by the proved convergence. Retain the diagonal accuracy requirements of SC217 for these indices, the extra unfiltered tests for (8), and sufficiently small relative errors at the two additional filtered lags, first on the selected spatial limit and then at all sufficiently large selected sides. Thus
+$$
+ \langle v,P^{D_nm_n}v\rangle\le2e^{-\mu D_n},
+ \qquad \langle v,P^{2U_nm_n}v\rangle\ge d_n/2 .
+$$
+On the tested band the first operator is at least $e^{-(\mu-\delta_n)D_n}$, so $\|\Pi v\|^2\le 2e^{-\delta_n D_n}$. Contraction bounds the numerator of (10) by this quantity. Monotonicity bounds its denominator below by $d_n/2$. This proves (10) without a minimum overlap assumption. The diagonal depends on the prescribed horizons. No assertion is made about all future waits on one fixed finite lattice. By contrast a normalized second eigenvector itself survives every wait with its original decay rate.
+
 ## 6. An obstruction for all polynomial filters of one sign on spacelike transfers
 
 In the same Wick comparison let $F_n$ be arbitrary real polynomials in place of $1+P_n^2$, with $F_n\ge0$ on the negative half-line. For each $n$ take the nonzero polynomial normalized so the full Wick return (4), including its fixed prefactor, is one at $T=2$. If (4) stays bounded at time one and (5) stays bounded, no one-letter limit can have a positive energy gap. This applies to Wilson diagonals chosen as in §3 with additive $o(1)$ errors on (5), the magnetic norm in (6) and the axial Wick returns at each fixed positive integer time, before any final rescaling by the actual time-two return. It does not assert Gaussian accuracy for a filter of growing degree on an independently specified trajectory.

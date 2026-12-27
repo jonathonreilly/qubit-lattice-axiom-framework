@@ -43,7 +43,19 @@ def rate():
         assert (b+1)*2**16 <= 2*3**16*b
 
 
+def visibility():
+    # Fast eigenvalue 1/2, slow eigenvalue 1. Initial weights w,1-w.
+    # At the chosen horizon the slow fraction is tiny, and much later it dominates.
+    for u in (3, 11, 27):
+        w = F(1, 2**(4*u))
+        def slow(j):
+            return w/(w+(1-w)*F(1, 2)**(2*j))
+        assert max(slow(j) for j in range(u+1)) <= F(1, 2**u)
+        assert slow(3*u) > F(1, 2)
+
+
 if __name__ == "__main__":
+    visibility()
     projection()
     primitive()
     rate()

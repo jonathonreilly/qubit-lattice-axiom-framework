@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+27 December 2026 UTC. [218 results and next obligation](../../../../research/mass-gap/ym4d-20261215/followup/sources218.md). [BS218](../../../../research/mass-gap/ym4d-20261215/followup/shares218.md) upper bounds the entire tail beyond the first level per charge. For the full local limit NZ218 requires just the exact zero-character loss, including rare invariant events. For the raw torus retain the separate axial leading directions. A collapsing parity mode and the fast-running Wick control separate these criteria. No uniform lower, total physical match or independent review is claimed.
+
 27 December 2026 UTC. [NZ218 (1)–(9)](../../../../research/mass-gap/ym4d-20261215/followup/neutral218.md) removes the separate charged-phase and vacuum hypotheses for the local reflected construction if the exact zero-momentum loss (9) can be proved. Attack this one sector first, checking all invariant states including rare events, and keep HP218 for the stronger raw-space target. Unlike RT218's relative upper, this requires absolute loss. A two-quantum massless state defeats (9). Matching on the intended tuning and independent checking remain open.
 
 27 December 2026 UTC. [RT218 (1), (8)–(11)](../../../../research/mass-gap/ym4d-20261215/followup/tensor218.md) rules out uniform loss from residual relative-shift ambiguity at a physical stride in the volume-first order. Keep the infimum over separately chosen phases on the actual closing law. Do not infer contraction or persistence from a joint estimator. Test HP218 on its restricted momentum list in parallel.

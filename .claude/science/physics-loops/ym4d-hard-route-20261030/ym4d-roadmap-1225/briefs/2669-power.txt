@@ -17,6 +17,8 @@ If it holds, the hypothesis is the target. It is interesting because it is not a
 
 Two limits to keep in mind. A compact range of couplings is not the continuum limit: the mass gap also needs cold boxes of a fixed physical size as beta goes to infinity, and section 6.2 of the same file says what is missing there. And for compact U(1) the chain must break near its phase transition, so whatever proves the hypothesis for SU(2) has to fail for U(1); say where. If you find the version of the statement that works at fixed physical size as beta goes to infinity, that is worth more than the compact range.
 
+Added 27 December: ./drafts/astra-2670.md is another model's session on this same question. Its section 1 says that the transport step of Theorem 3.6 holds, and that on a compact interval with a cold start the photon-decay hypothesis is equivalent to coldness on the whole interval. Check that equivalence first. If it is right, the hypothesis as stated is no easier than its conclusion, and you should look for a better target instead of proving it.
+
 TESTS YOU CAN APPLY YOURSELF
 
 1. Weakly coupled compact U(1) in four dimensions has a massless photon. An argument that would work there is wrong or does not reach the gap. Name the step that fails.

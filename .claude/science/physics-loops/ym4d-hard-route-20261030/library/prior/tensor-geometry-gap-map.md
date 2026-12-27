@@ -24,7 +24,7 @@ So every two-site price is a partition function at another temperature, and
 
 the Renyi entropy of order 1/2 of the state that half a torus of side 2r puts on its two end slices. It is the logarithm of the largest squared overlap with an unnormalized maximally entangled pair. (alpha = 1 gives the purity of row 839, identity I2, seen from the thermal side; a random 6 by 6 matrix agrees to 9 decimals.) In words: a box is cold exactly when the two ends share less than 1/46 of a nat = 0.03 bits in this measure. The published theory therefore contains our criterion as its two-site case. All of that is a dictionary and restates the gap.
 
-DERIVED, numbers. For free photons in the box r x (2r)^3, without zero modes and flux sectors (both only add), p = 1.943 at every scale; for one free massless scalar field, without its zero mode, 0.972; for three free photons 5.83. Our proved entrance is p <= 1/46 = 0.022, and the unchecked one of row 2665 is p <= log(7/6) = 0.154. So a doubling law could in principle start 13 times higher than the best we have, and never above 1.943.
+DERIVED, numbers. For free photons in the box r x (2r)^3, without zero modes and flux sectors (both only add), p = 1.943 at every scale; for one free massless scalar field, without its zero mode, 0.972; for three free photons 5.83. Our proved entrance is p <= 1/46 = 0.022, and the unchecked one of row 2665 is p <= log(7/6) = 0.154. Correction, 27 December, from the first hour of row 2672: the entrance cannot be raised to the photon's value. A theory with two equal vacua has p = log 2 = 0.693 at every size, so no entrance above log 2 exists for any shape of box, and symmetry with positivity alone gives at most 0.166 for the shape r x (2r)^3 (one-coupling.md, section 8.3). Raising the entrance is therefore a small gain. Our own simulation (GUIDE; no-gap-account.md, section 8.3) has p = 5.7, 3.7, 1.4, 0.5, 0.2 for SU(2) at r sqrt(sigma) = 1.0, 1.2, 1.43, 1.6, 1.8: the whole difficulty is to prove that fall.
 
 ## 3. What no result of this theory can do by itself
 
@@ -51,4 +51,4 @@ The finite Euclidean core has a Lean formalization, and other groups already use
 
 ## 6. Order of attack
 
-First 1 and 2 (well posed, new, and a refutation is also a result), then 3 with 4 (the only ones that can see the group). 5 and 6 are quick tests. 7 is a long shot.
+3 with 4 (the only ones that can see the group) and 2 (a tool nobody has built; a refutation is also a result). Use 1 is limited by log 2. For two sites use 5 is Hoelder's inequality (row 2672). 6 is a quick test, 7 a long shot. Since 27 December separate attacks run: 2673 (use 2), 2674 (use 3), 2675 (own choice from the sources), 2676 (tensor renormalization with prices), 2677 (uses taken from networks, curved space and circuits), 2678 (try to prove that prices cannot do it).

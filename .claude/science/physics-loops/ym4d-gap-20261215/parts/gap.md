@@ -5,6 +5,8 @@ lease_until: 2026-12-27T06:37:30Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [DA219 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/spread219.md) gives joint total variation on fixed nondegenerate lists with no time regularity and vanishing largest spatial-column second norm. Two neighboring unit point arrays disprove the unrestricted Gaussian prediction by the joint square moment. To look for physical scalar weight keep the local squared lengths, their own centering and the actual divisor. A bounded test of finitely many spread readings on this tree cannot provide an order-one centered insertion.
+
 **27 December 2026 UTC.** [AF219 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/frequency219.md) proves a vanishing absolute error row sum against the spatially diagonal, temporally colored curl kernel. This gives all signed second moments on the common tree without profile regularity. It excludes residual inverse-moment weight near one for the straight adjoint pair. It does not exclude slow physical scalar states. Test a joint law beyond smooth profiles and the effect of spatially concentrated readings.
 
 **27 December 2026 UTC.** [MC219 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/magnetic219.md) closes the magnetic upper on smooth profiles. The joint covariance on one tree is the deterministic spatial projection contact. The electric $1/3$ and magnetic $2/3$ residues cancel in the full incident average with the free subtraction. The averaged scalar and its fixed fourth difference vanish between arbitrary ends at their proposed physical powers. This rules out that replacement as a source of nonzero signal at those powers. Test arbitrary time frequencies and keep the original scalar return separate.
@@ -1089,6 +1091,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: DA219 given AF219 and CN219 -> joint Gaussian comparison for spatially spread lists and a two-column counterexample without spread.
 
 - argued: AF219 given MC219 and EC219 -> all-frequency second moments with arbitrary ends on the one time-last tree.
 

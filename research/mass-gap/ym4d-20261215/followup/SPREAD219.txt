@@ -1,0 +1,3 @@
+120 energy checks, adjacent-column entry -17/96
+Excess joint square moment from three colors 289/1536
+Fourth weight bound sharp on equal columns

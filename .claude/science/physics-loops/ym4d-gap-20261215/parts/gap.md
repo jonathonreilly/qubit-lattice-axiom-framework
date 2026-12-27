@@ -5,6 +5,8 @@ lease_until: 2026-12-27T13:16:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [SA228, sharper full-field price](../../../../../research/mass-gap/ym4d-20261215/followup/spread228.md#sharpening-the-full-field-price-and-its-moment) lowers $3.20$ to any fixed $\gamma>41/19$ in the second weight of (2), including $2.18$ with a bounded $0.45$ moment under the actual stationary law. The Gaussian comparison now displays the exact exponent in place of its rounded value. **Decision for the next attempt.** Estimate SA228 (2) with the smaller price, using the full-field innovation before the prefix average. Its fractional moment alone allows rare aligned signals. In parallel prioritize TG228 (1) with the three transverse conditional scores, or its cubic version and $s_i<2.1$, at PC227 size. Test the moderate deficits under the actual update cost. The massless Gaussian carries its entire loss on one score, while a gapped Gaussian can require order $m$ propagation. Keep the separate late vacuum and thick-field matching tests. No solution or independent verification.
+
 **27 December 2026 UTC.** [TG228 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/tangent228.md) controls interior residuals on the whole conditional low space by three transverse scores and the part charged at $s_i<b$ for any fixed $b>\sqrt{18}$ below six. With polynomials through degree three the threshold can be $2.1$. Uniform operator convergence for the two-link conditional comparison keeps even tiny directions. **Decision.** Seek an actual signed bound on the first three scores, together with control of moderate staple deficits or a combined degree-three estimate, at $t=A_0/m^2$ and PC227 size. FB228 alone did not bound the contributing degree with a fixed small number. The lowest Gaussian sine puts everything in one score. Its massless version fails the needed interior smallness. Keep SA228 (2) and a thick interacting match alive. The decisive rate and simple vacuum remain open.
 
 **27 December 2026 UTC.** [SL228 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/slow228.md) and [SA228 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/spread228.md) give two local prices for one ordered residual solve in the true stationary row. One uses $\beta^3 e^{2.60\beta} M_i$ off the wraps with bounded mean of $M_i$. The other has no deterministic exponential prefactor and keeps the full shared weight with a bounded $3/10$ moment. A rare last-link Wilson innovation defeats extending the first sufficient budget to every centered input at the illustrative slope. An isotropic gapped Gaussian can already cost order $m$ in propagated squares, against order $m^2$ in a massless control. **Decision.** Test the minimum **after** conditioning in SA228 (2) on the entire centered band through $1/m$ in lattice energy, uniform in large spatial side. Bound signed propagation there. This would test all later waits via spectral splitting. It remains open, along with PC227 (2), total matching and vacuum simplicity.
@@ -1177,6 +1179,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: SA228 sharpened coefficient on SL228 geometry and MC225 moments -> smaller full-field price in SA228 (2).
 
 - argued: TG228 on AC228 and EW227 (4) -> conditional polynomial and moderate-staple test for core cost.
 - open: TG228 §4 retained terms -> PC227 (2) with coverage on the loss-weighted exteriors.
@@ -2425,6 +2429,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Check the stronger SA228 coefficient on the 109 distinct faces, including the slack at 41/19 and the placement of the fractional moment before conditioning.
 
 - 27 December 2026 UTC. Check TG228 (1)–(4), especially the squared density ratio, arbitrary varying exteriors, the isometry onto the projected residuals, and the distinction between a low-degree marginal polynomial and its conditional projection.
 

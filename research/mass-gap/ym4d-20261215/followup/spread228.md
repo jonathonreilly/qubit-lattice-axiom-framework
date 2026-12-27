@@ -8,7 +8,7 @@ $$
  \langle u,A_i^{-1}u\rangle
  \le C E[e^{3.20\beta F_i}|u|^2].                                 \tag{1}
 $$
-One may choose the smaller conditional right side separately at each preceding prefix. Here $F_i$ is the actual unscaled union action of SL228 §3. The first weight has bounded mean before multiplying by its deterministic prefactor. The second has bounded moment of order $3/10$, since $0.3\cdot3.20=0.96<1$ by [MC225 (3)](mixed225.md). It remains on the **full field** sharing the innovation. Taking its conditional expectation need not preserve the fractional moment.
+One may choose the smaller conditional right side separately at each preceding prefix. Here $F_i$ is the actual unscaled union action of SL228 §3. [The sharper coefficients below](#sharpening-the-full-field-price-and-its-moment) allow 2.18 in place of 3.20 throughout. The first weight has bounded mean before multiplying by its deterministic prefactor. The second has bounded moment of order $3/10$, since $0.3\cdot3.20=0.96<1$ by [MC225 (3)](mixed225.md). It remains on the **full field** sharing the innovation. Taking its conditional expectation need not preserve the fractional moment.
 
 For the first bound note $F_i(x)=F_i(y)+l(1-y\cdot x)$ exactly, since only the six incident faces depend on $x$. In SL228 §2 this saves the $\beta^3$ cap price in the estimate on $E_v e^{.99\beta K(c)}$.
 
@@ -72,4 +72,41 @@ $$
  \sum_i E|u_i|^2\asymp q,\qquad
  \sum_i E|S_i|^2=q(8+\mu^2).
 $$
-At $\mu=1/m$ these costs have order $m$ even in the gapped control, whose lowest physical energy is $2m\operatorname{arsinh}(\mu/2)\to1$. At $\mu=m^{-2}$ both have order $m^2$ and the physical edge tends to zero. In either case the squared return ratio of $f$ over $b$ steps is $r(0)^{2b}$ at every wait, with the spatial volume first. The unweighted $m^{0.034+o(1)}$ budget from charging every position the same Wilson activation would miss this gapped example. Equation (2) instead permits the natural order $m$ if the local weights stay controlled. No Wilson face or weight estimate is being applied to Gaussian variables.
+At $\mu=1/m$ these costs have order $m$ even in the gapped control, whose lowest physical energy is $2m\operatorname{arsinh}(\mu/2)\to1$. At $\mu=m^{-2}$ both have order $m^2$ and the physical edge tends to zero. In either case the squared return ratio of $f$ over $b$ steps is $r(0)^{2b}$ at every wait, with the spatial volume first. The unweighted $m^{1-2.60\cdot11/(3\pi^2)+o(1)}$ budget from charging every position the same Wilson activation would miss this gapped example. Equation (2) instead permits the natural order $m$ if the local weights stay controlled. No Wilson face or weight estimate is being applied to Gaussian variables.
+
+## Sharpening the full-field price and its moment
+
+The **second** weight in (1) and (2) can be replaced by $e^{\gamma\beta F_i}$ for any fixed $\gamma>41/19$, for instance $\gamma=2.18$. Consequently every fixed power $q<19/41$ with $q>0$ is available by choosing $\gamma$ sufficiently close to $41/19$, subject to $q\gamma<1$. At $2.18$ take $q=0.45$. This strengthens the fractional moment on the full stationary field. It gives no such bound after taking the prefix conditional expectation.
+
+Use the exact extended face list of [SL228 §3](slow228.md) on the stationary path through times $-2,\ldots,2$. At the component maximum $x=y$, write
+$$
+ R=1-y\cdot U,\quad S=1-y\cdot W,\quad A=R+S,\quad p=\sqrt{RS},
+ \quad D=1-U\cdot W,\quad d=6-l .
+$$
+Then $2p\le A\le d$. Projecting perpendicular to $y$ gives
+$$
+ D\le A-p^2+p\sqrt{(2-R)(2-S)}\le(A+2p)(1-p/2).
+$$
+Also $|ly-U-W|^2\le16$ gives $4d\ge lA-D+d^2/2$. Use just the chord lower on the four additional faces at each cube. It is multiplied by $9/8$ only on the $U$ side. Thus
+$$
+ \begin{split}
+ F_i(y)&\ge d+\tfrac9{32}\sum_k(1-U\cdot U_k)
+                    +\tfrac14\sum_k(1-W\cdot U_k),\\
+ 256 F_i(y)&\ge392d+l(72R+64S)-136D\\
+            &\ge l(170R+162S)-234D+49d^2\\
+            &\ge l(131R+123S-78p).
+ \end{split}
+$$
+The second line substitutes $\sum U_k=ly-U-W$. In the last line the available remainder is at least
+$$
+ 49d^2-39d(A+2p)+117p(A+2p)
+ \ \ge\ 10d^2-78dp+468p^2\ge0 .
+$$
+Minimizing the quadratic in $\sqrt S$ gives
+$$
+             F_i(y)\ge\tfrac1{256}(131-39^2/123)lR
+                         =\tfrac{19}{41}l(1-c).
+$$
+Replace $1.01$ in the cap proof by any $1+\epsilon$ with $(1+\epsilon)41/19<\gamma$, allowing the cap constant to depend on $\epsilon$. For $l<1$ absorb the polynomial factor using $F_i(y)\ge5$ and the remaining strict slack. This proves the replacement including $l=0$. The moment is the fixed-cluster estimate at $q\gamma<1$. The [exact coefficient checks](price228.py) cover the two quadratic payments and a failed endpoint choice of slack.
+
+**Decision.** Use this smaller price in (2), keeping the innovation and its actual weight on one field. Bound the accumulation on the centered low subspace or exhibit a slow input where even these prices exceed the budget. The Gaussian control continues to require order $m$ total cost at positive physical mass. Same-family criticism supplied the stronger quadratic comparison. No independent verification.

@@ -28,7 +28,7 @@ Nothing is closed by judgement: a line that stops is parked, with the step where
 
 | Model and machine | Order |
 |---|---|
-| Claude Opus 5.6, laptop | 2645 pressure (filed, parked) -> 2649 no new light (filed, parked, library/opus56-no-new-light.md) -> 2653 stacked failures (filed, library/opus56-stacked.md: the three are one, no contradiction) -> 2668 read the 22 open Astra attacks together and push the best thing in them (running) |
+| Claude Opus 5.6, laptop | 2645 pressure (filed, parked) -> 2649 no new light (filed, parked, library/opus56-no-new-light.md) -> 2653 stacked failures (filed, library/opus56-stacked.md: the three are one, no contradiction) -> 2668 read the 22 open Astra attacks together and push the best thing in them (running) -> 2669 photon-like decay inside cold boxes, enough to cross order-one coupling if Theorem 3.6 of row 2648 holds |
 | Claude Opus 5.6, Mac mini (back 26 December 04:00 UTC) | 2651 tangles (filed, partial, library/opus56-tangles.md) -> 2612 supersymmetry (filed, open, library/opus56-free-k.md; goes on as row 2666) -> 2652 shape of the space of fields (filed, library/opus56-field-space.md: geometry alone cannot force the gap) -> 2667 one box at one physical size (running) |
 | Gemini 4 Carbon | 2648 inequality (I) (filed, partial, library/carbon-slope.md) -> 2650 the electric-magnetic ratio bound (next) -> 2666 how fast the gap can fall on the Higgs road; more jobs are needed for the new week on 29 December |
 | Astra 6.3 max, Mac mini, side by side | 2654 its own choice; 2655 literature on emergent photons (filed, library/prior/emergent-photon-lit-astra63.md); 2657 a four-dimensional counterpart of the 2D proofs; 2661 try to refute the gap; 2662 cross order-one coupling |

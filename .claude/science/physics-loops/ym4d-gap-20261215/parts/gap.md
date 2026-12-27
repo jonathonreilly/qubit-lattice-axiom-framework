@@ -5,6 +5,8 @@ lease_until: 2026-12-27T11:19:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [VT226b (1)–(12)](../../../../../research/mass-gap/ym4d-20261215/followup/tower226b.md) obtains **one actual row multiplier** for every incoming vector in the sector, with a bound on motion weighted by any incoming squared density. If $r=o((VE)^{1/4})$, one low projection asymptotically commutes with all fixed coordinate lists. [BI226 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/block226.md) removes the $\beta^{-2}$ penalty on slow magnetic predictions by sharing each coefficient across a block. The alternative proof uses a finite reflected exterior and fixed-cutoff vanishing heat density in place of whole-row Markov. **Decision** attack the scalar count and the survival on the remaining projection. Test the same-divisor bound (3) at $u=m$ for matching. The Gaussian and two-well controls still permit a vanishing edge or extra vacua. The physical rate and total interacting match remain open.
+
 **27 December 2026 UTC.** [VT226 (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/tower226.md) bounds the motion of every fixed vacuum coordinate by $C B/(Vd^2)\exp(-c d\sqrt{VE}/r)$ at lag up to $B$, with $r$ the entire scalar count through lattice energy $E$. [BT226 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/bond226.md) controls how its bond operator acts on **every** normalized slow incoming state. **Decision** seek $r=o(\sqrt{VE})$ at $E=2M/m$ on the same sides as a subexponential inverse splitting on scale $\sqrt{VE}/r$, or the weaker weighted survival test (8). A massless Bose field violates the count. A two-well chain passes the count and still has a second limiting vacuum, so the late test is essential. Neither estimate on Wilson nor the total interacting match is established.
 
 **27 December 2026 UTC.** [GT226 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/gram226.md) removes the $\beta^2$ cost in RG219 at action scale for small tilts on the actual normalized Wilson transfer. The bound holds on every pair of unit ends and for every time array on ordinary periods divisible by eight. [The tensor comparison](../../../../../research/mass-gap/ym4d-20261215/followup/reading226.md) retains one shared choice of opposite signs for the full layer. A massless Gaussian passes this tilt. **Decision** average over a block before choosing predictor coefficients to meet the small-tilt restriction, then challenge the long-time loss. Neither the positive heat upper, unselected vacuum nor an interacting total match is obtained.
@@ -1147,6 +1149,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: VT226b given VT226 and SA219p -> simultaneous energy and path bounds under every initial state in the sector.
+- argued: BI226 given GT226 and QL221 path bounds plus ordinary cut or reflected exterior and (5) -> block prediction lower and, on PS224b inputs, (4).
 
 - argued: VT226 and BT226 given VL220x, SA219p and the symmetry inputs -> localization of any static weight and conditional scalar test of the full vacuum.
 - open: thin-scalar-spectrum -> VT226 (7) and (10), or (7) with vanishing weighted survival in (8) on common sides.
@@ -2377,6 +2382,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Check VT226b, especially truncation before weight changes and the cancellation in (10). Check BI226 on whole-row Markov and separately with the two-exterior comparison and fixed-cutoff heat-density premise.
 
 - 27 December 2026 UTC. Check VT226 and BT226, especially the Markov killing identity, the martingale maximal bound, the ordered blocks without entrywise positivity and the limiting invariant projection.
 

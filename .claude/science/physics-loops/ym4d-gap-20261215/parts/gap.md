@@ -5,6 +5,8 @@ lease_until: 2026-12-27T00:14:00Z
 
 ## State of attack
 
+**27 December 2026 UTC.** [SR215 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/sparse215.md) keeps $O(\log m/m)$ bits per space-time site at $\beta\asymp\log m$ with mesh $R=m$. The all-time display gives relative error at most $1/(m-1)$ on **every** one-interval loss. For finite displays $2jR\sim C_*m\log L$ the full log heat error beats every inverse power in the iterated limit. Attack the remaining sum of the one-shift and shared-row escape flows in §6 for every sparse cylinder event, including tiny sets. Or bound the absolute centered Hilbert–Schmidt square in (4). A common slow sign passes through the display and defeats both upper targets.
+
 **27 December 2026 UTC.** [BN215 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/bins215.md) gives a second finite alphabet. Bin every link to chord diameter $c/\sqrt{1+\beta}$. Alternating two conditional blocks after binning controls each ordered return with additive error $O(1/(t+1))$ at lattice time $t$, uniformly in volume. Test every event of the two independently filled histories whose origins have the true joint row law. Next reduce the displayed set to the binned faces of physical space-time boxes and seek a relative bound on loss at fixed physical time. The single-history estimate must use the correct shared display.
 
 **27 December 2026 UTC.** [AN215 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/analytic215.md) gives a monotone signed array limit and, on the stated pressure, reflection, cone and microscopic inputs, $C_\beta(2m)=o(m^{-2})$ jointly and $o(m^{-4})$ on the indicated typical windows. Even $1/m$ unsigned contamination defeats bounded array roots. A prescribed tuning may be exceptional in the stronger test. Test LN215 (5) with signs intact. It suffices for compactness without a raw norm cap. The true signed upper and total interacting construction remain open.
@@ -1004,6 +1006,7 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: SR215 given stationary Wilson and BN215 two-block coupling -> endpoint-rate and subcubic-heat, vanishing bit density and relative loss.
 - argued: BN215 given the stationary Wilson chain -> endpoint-rate, simultaneous return estimates for binned histories.
 - argued: AN215 given LN215, MC214, AZ212c and TP202 inputs -> scalar matching, pressure monotonicity and exclusion of unsigned errors.
 - argued: PH215 given Gibbs and positive reflected transfer inputs -> same-phase low-band capture and signed product transfer.
@@ -2130,6 +2133,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 27 December 2026 UTC. Check [SR215](../../../../../research/mass-gap/ym4d-20261215/followup/sparse215.md) at irregular spatial divisions, whole-cell updates, the two stationary exterior factors, periodic shift and conditional redraw, and the different time extents in (2) and (3).
 
 - 27 December 2026 UTC. Audit the two-block coupling in [BN215](../../../../../research/mass-gap/ym4d-20261215/followup/bins215.md), from site disagreements to every mode before taking the infinite time limit and then volume.
 

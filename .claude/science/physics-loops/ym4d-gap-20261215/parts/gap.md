@@ -5,6 +5,8 @@ lease_until: 2026-12-28T15:14:00Z
 
 ## State of attack
 
+**28 December 2026 UTC, 246.** [HF246](../../../../../research/mass-gap/ym4d-20261215/followup/flight246.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/flight246.py). On MS246, exact Hamiltonian motion on a stationary Wilson bond with exponential duration of mean $\sqrt{m/\beta}$ tests the full edge. A slowly varying real unit multiplied by **any** phase of a signed unit-coefficient-norm spatial action sum at frequency at least one pays a uniform positive loss, both in the motion and in the original one-step transfer. The phase changes even on the squared weight of a hypothetical collapsing unit. **Decision.** Test exit from rare invariant row events and the slowest unmodulated unit under the same motion. A gapless comparison with fast coordinates passes the phase test. Full loss after arbitrary waits, the simple unselected vacuum and a nontrivial interacting match remain open.
+
 **28 December 2026 UTC, 246.** [CB246](../../../../../research/mass-gap/ym4d-20261215/followup/critic246_bond.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic246_bond.py). On the CC242 orbit comparison with the SU(2) crossing and changed spatial multiplier, the true slowest eigenunit can have mean squared gradient $O(\beta^2/m^2)$ and arbitrarily small MS246 response even as $mE_{\min}\to1/4$. A weight change permits collapse too. **Decision.** Use the Wilson spatial weight before inferring collapse or a gap from a bond response. Test the normalized directional score (3). A uniform rate and nontrivial match remain open.
 
 **28 December 2026 UTC, 246.** [MS246](../../../../../research/mass-gap/ym4d-20261215/followup/split246.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/split246.py). Mixed gradient identities give an upper on the exact six-color split via a joint triple inverse. A bounded response $k$ on one stationary bond at $t=\beta/m$ satisfies $k/(1-k)\le ((\beta-1/100)/2+t)(e^{2E}-1)/t$ on every centered invariant eigenunit. The limiting constant is sharp on a Gaussian control. A pentagon pinning rules out a uniform pairwise comparison on the Wilson triple. **Decision.** Bound $k$ below on one true slowest unit or bound its low-gradient spectral mass in §4. Redundant readings can make the test fail even with a positive edge in an enlarged model. Keep the all-waits heat test, the unselected vacuum and the interacting match open.
@@ -1378,6 +1380,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: HF246 on MS246 and the stationary Wilson bond -> uniform loss of all spatial action phase modulations of real slow units.
+- open: lower on the unmodulated unit at the same clock or uniform exit on all invariant row sets of mass at most one half -> physical loss after every wait.
 - argued: CB246 on CC242 -> failure of the converse bounded response test for smooth alternative SU(2) multipliers.
 - open: Wilson directional score upper in CB246 (3) -> full physical loss.
 - argued: MS246 (1)–(5) on the stationary Wilson bond and triple -> bounded one-bond criterion and simultaneous exterior split.

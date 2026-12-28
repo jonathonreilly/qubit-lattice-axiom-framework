@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead247
-lease_until: 2026-12-28T15:45:10Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead248
+lease_until: 2026-12-28T16:15:35Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**28 December 2026 UTC, 248.** [RP248](../../../../research/mass-gap/ym4d-20261215/followup/row248.md). On the LL247 inputs at logarithmic running, after any exterior row record the squared gain in predicting any invariant unit of cost at most $b/m$ from a uniform disclosed location in a fresh cube of side $\asymp\beta^6$ is $O_b(d_r)$ in (1). On polynomial sides $k$ adaptively chosen distinct cubes cost $O_b(k d_r)$. This pays both charges in OR247 §3 without any tail assumption. **Decision.** Test the interaction missed by two complementary conditional projections. Distributed parities pass this gain bound even with massless dispersion or extra invariants. The full contraction, GA30.5, interacting match and simple unselected vacuum remain open.
 
 **28 December 2026 UTC, 247.** [OR247](../../../../research/mass-gap/ym4d-20261215/followup/orbit247.md). On the LL247 inputs, joint readings of $o(B^7/\sqrt{\log B})$ separated unit boxes have vanishing projection onto the centered physical band even for rare raw units. Rotation averaging cancels the linear cost before multiplying conditional comparisons. Revealing an arbitrary exterior subrecord adds the second charge of §3. **Decision.** Test the cross term of §3 on rare slow Wilson units. A two-bit selection defeats its omission. In parallel pursue the uniform adjoint disorder of CP247 (7) and neutral loss. Full contraction, a simple unselected vacuum and the interacting match remain open.
 

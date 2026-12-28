@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 234.** [CF234 (1)–(6)](../../../../research/mass-gap/ym4d-20261215/followup/field234.md) localizes the signed comparison to fields with many transverse pairs at physical sizes. The block color lower alone leaves the Hessian sign open.
+
 **28 December 2026 UTC, 234.** [LS234 (1)–(7)](../../../../research/mass-gap/ym4d-20261215/followup/strings234.md) excludes narrow toron tubes at physical sizes under actual low-mode loss. Test cancellation on fields with ordinary local noise and use overlapping observables for matching.
 
 **28 December 2026 UTC, 234.** [AT234 (1)–(10)](../../../../research/mass-gap/ym4d-20261215/followup/tensor234.md) amplifies a rare invariant on the same field with a relative bound on deleted lists. Bound the measured score (10) without an assumed prior floor.

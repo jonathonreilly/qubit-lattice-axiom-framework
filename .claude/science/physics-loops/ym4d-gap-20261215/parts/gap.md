@@ -5,6 +5,8 @@ lease_until: 2026-12-28T03:20:00Z
 
 ## State of attack
 
+**28 December 2026 UTC.** [CF234 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/field234.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/field234.py). At logarithmic running the resolvent's signed term on failures of the adjoint color lower $c/\beta$ in nearby boxes of side $\lceil\sqrt\beta\rceil$ is $o(D/\beta)$, with the squared derivative there $o(D)$. This tolerates polynomially many prescribed nearby boxes per anchor. The covariant variation lower extends to the whole physical gradient test at arbitrary deficits. **Decision.** Seek the HH234 signed lower on the remaining fluctuating fields, using their block color estimate (5) jointly with (3) of HH234. HC193 still bars a pointwise sign inference, and TC234b uses the opposite scale order. Preserve AT234 (10) and the separate AP233 nonstatic rate and nonzero match tests. No fixed-interval physical loss, simple vacuum or nontrivial matched construction is established.
+
 **28 December 2026 UTC.** [LS234 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/strings234.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/strings234.py). A boundary-free local energy estimate gives joint Haar comparison for long disjoint path products even under the squared update loss of every spectral-band input. At physical sizes it suppresses narrow tubes about flat fields. On the actual RG233 resolvent, the squared covariant differences cost at least $c'X/\beta$ without requiring approximation to that precision. **Decision.** Stop pursuing concentration in the narrow TC234b tubes at logarithmic running. Test whether short-distance noise still permits HH234's cancellation away from these tubes, retaining the signed error through $X/\beta$. Seek nonzero matched returns using genuinely overlapping or smoothed observables. Tiny overlaps still allow arbitrarily late survival. Keep AT234 and AP233's distinct static and nonstatic tests.
 
 **28 December 2026 UTC.** [AT234 (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor234.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/tensor234.py). Allow undecided lists of mass at most a fixed fraction of the smaller class. On the AP233 inputs the minimum relative classification loss is one for a simple vacuum. An extra invariant forces $O(K^{-2})$, or $O(e^{-cK})$ with a positive edge off the full kernel. Five separated tests retain the same component, paying the absolute covariance error even at vanishing prior mass. **Decision.** Test (10) below $1/2$ for $c=5/8$ and $\theta=K^{-3/2}$, or $\theta=e^{-\sqrt K}$ given a separate edge. Keep AP233's nonstatic test $b_J$ and its nonzero lower separate. The Wilson score upper, positive edge, simple vacuum and total nontrivial match remain open.
@@ -1245,6 +1247,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CF234 given HW194 and RG233 -> signed-scale elimination of boxes lacking the color estimate.
+- open: signed lower or alternative fixed-interval loss on the remaining fields -> physical edge.
 
 - argued: LS234 for Wilson update bands, with RG233 for (6) -> long products, tube exclusion and covariant variation.
 - open: signed surplus on fluctuating fields and fixed-interval loss after arbitrary waits -> physical edge.
@@ -2554,6 +2559,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check CF234 conditional strips, uniform localization on the entire low Hodge band and the powers of beta in (6).
 
 - Check LS234 commutator counting, simultaneous refresh and transfer of the local color variation lower to the resolvent.
 

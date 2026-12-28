@@ -5,6 +5,8 @@ lease_until: 2026-12-28T05:20:00Z
 
 ## State of attack
 
+**28 December 2026 UTC.** [TG236 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/gram236.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/gram236.py). A single thermal row per ordinary circle and the integrated $2b$ arcs give a positive matrix. At $L=s/m$, $2b/m\sim C_*\log L$, $\log B=L^{\delta+o(1)}$, $0\le\delta<1$, $x=L^{-p}$, $p>0$, $O(BL^p\log(2BL^p))$ independent circles suffice per batch to test both heat and the entire second level, without assuming a heat bound. The hidden-label control needs order $B/x$ draws in this experiment. **Decision.** Seek probability strictly above $1/8$ for (4) on this actual Wilson law. Unlike GA30 alone, this would kill an extra scalar with arbitrarily small vacuum weight and give (6) on the whole complement. No such lower is proved. Keep TC236 as an alternative without a heat ceiling, LF236 (7) for the signed comparison, and the UV235 totality and AP233 unselected tests on the same trajectory. An accepted joint limit does not identify the spatial-first construction. The positive physical edge, simple unselected vacuum, total interacting construction and group generality are open.
+
 **28 December 2026 UTC.** [FS236 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/forest236.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/forest236.py). On LS236 inputs, fixed $\delta>0$ below $9/8$, $N\le\beta^{9/8-\delta}$ and sufficiently large fixed box size depending on $\delta$, the mean conditional norm loss is at most $C_\delta b w^3 e^{-c_\delta w^3\log\beta}$. **Decision.** Stop this particular count at $9/8$. Distinct labels at every edge saturate its limiting rank coefficient. The independent-row control has the same obstruction. Larger lists at the AV214 insertion cost remain open. Use TC236 to avoid label conditioning and retain the LF236 derivative test. No physical slow mode, gap, unique vacuum or total match is inferred.
 
 **28 December 2026 UTC.** [LF236 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/local236.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/local236.py). On HH234 sequences with $N/\log\beta\to\infty$ the full signed response to normalized error $O_K(\beta^{-K})$ uses a divergence with coefficients and velocity slots within $O_K(\sqrt\beta(\log\beta)^{5/4})$ at physical sizes. The velocity itself can be nonlocal. **Decision.** Test (7) under the true resolvent weighting. The remaining pointwise term after dropping the square can be at most $(-4+o(1))|v|^2$ even for a realizable horizontal velocity. This example can be force-exceptional. Continue TC236 independently. Physical loss, unselected simplicity and a total interacting match remain open.
@@ -1271,6 +1273,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: TG236 given the true Wilson circle law and AP233 (10) -> simultaneous relative spectral test at the GA30 period.
+- open: strict probability lower on TG236 (4) or the TC236 fraction, total match including zero sector -> physical edge and vacuum.
 
 - argued: FS236 given LS236 -> larger range of replica widths with persistent conditional label transmission.
 - open: endpoint contraction beyond this range or unconditioned TC236 loss -> physical edge.
@@ -2619,6 +2624,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check TG236, especially use of the thermal diagonal in the sampling law, the relative perturbation estimate, the no-promise rejection argument and the hidden-site lower.
 
 - Check FS236, especially independence of the union of monochromatic forests, the density bound (2), and choosing boxes near the two ends.
 

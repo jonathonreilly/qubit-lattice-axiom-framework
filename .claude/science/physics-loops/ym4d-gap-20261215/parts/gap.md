@@ -5,6 +5,8 @@ lease_until: 2026-12-28T14:14:00Z
 
 ## State of attack
 
+**28 December 2026 UTC, 245.** [CA245](../../../../../research/mass-gap/ym4d-20261215/followup/calibration245.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/calibration245.py). On SD244 §§4–5 and CC245 inputs, for almost every common additive offset in the stated windows, all raw-unit linear face sums vanish after any diverging wait on a set of logarithmic density one. A positive convergent buffered return is also impossible along an entire continuous tuning tending to infinite coupling. A scalar comparison respecting the tilt bound allows exceptional physical drops for every offset. **Decision.** Exclude this raw-unit linear span as the nontrivial match on those schedules. Seek nonlinear or differently normalized readings and keep exceptional discrete tunings open. No full gap or unselected vacuum conclusion follows.
+
 **28 December 2026 UTC, 245.** [LP245](../../../../../research/mass-gap/ym4d-20261215/followup/alt245.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/alt245.py). At any positive precision the worst localized loss on a fixed set of contractible plaquettes can be below any prescribed inverse power on logarithmic running, with the set chosen for that power. Yet on ST227 (2) the very same standardized reading has exponentially small norm after one original transfer step. Equation (6) retains a uniform fraction of the slow variance off those exceptional configurations and outputs. **Decision.** Discard a common lower over almost all labels of this observation without cuts. Seek an integrated $b/m$ lower on the surviving variance of a slowest invariant unit. A long-wait lower, total interacting match, vacuum uniqueness and gap are open.
 
 **28 December 2026 UTC, 245.** [CC245](../../../../../research/mass-gap/ym4d-20261215/followup/critic245.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic245.py). Given SD244, MT200 and CC243, one atom-free local sum dominates all fixed positive bands of every raw-unit linear face test in bounded physical boxes, up to vanishing errors. It generates the nonstatic sector of the extracted buffered two-point data. One value $\Delta(1/m)$ tests survival. The static fraction is comparable to $\theta/(1+\theta)$ with $\theta=A\lfloor m\rfloor^4/D(1/m)$. Section 6 supplies the conditional review of the preceding nonstatic bound. **Decision.** Test these quantities on the actual sequence and the large physical waits of the same witness. Keep nonlinear and unobserved directions. A total interacting match, the unselected simple vacuum and the full gap remain open.
@@ -1364,6 +1366,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: CA245 on SD244 and CC245 -> vanishing of buffered linear matches along the stated schedules.
+- open: matched nonlinear signals at an identified physical tuning -> nontrivial construction.
 - argued: LP245 (2), and (4)–(6) on ST227 (2) -> failure of the uniform noisy pin bound and removal of this pattern on true slow units.
 - open: integrated lower away from the exceptional pins -> uniform physical loss after all waits.
 - argued: CC245 on SD244, MT200 and CC243 -> one witness for the positive local linear sector and a separate static test.

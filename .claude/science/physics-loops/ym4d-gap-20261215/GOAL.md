@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead252
-lease_until: 2026-12-28T20:17:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead253
+lease_until: 2026-12-28T21:17:25Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**28 December 2026 UTC, 253.** [JH253 §§1–6](../../../../research/mass-gap/ym4d-20261215/followup/joint253.md) and [checks](../../../../research/mass-gap/ym4d-20261215/followup/joint253.py) obtain a joint heat law with the full spatial resistance Gram matrix at diverging gaps. The singlet and triplet rates differ for two adjacent links. At logarithmic running on the stated inputs, any fixed number of spatial link observations anywhere within $A\beta$ time steps has the same law to $o(1)$ in variation under every invariant squared tilt of cost $O(1/m)$. This includes cycles and arbitrary spacings, and gives the smaller pressure root at most $1/2+o(1)$ for these residuals after FP251 deletions. **Decision.** Retire fixed lists. A sign tower with energies $1/j$ passes even the joint comparison. Attack growing records on a common spatial and temporal region. The all-split loss, GA30.5, unselected vacuum and nontrivial interacting total match remain open.
 
 **28 December 2026 UTC, 252.** [HT252 §§1–6](../../../../research/mass-gap/ym4d-20261215/followup/heat252.md) and [checks](../../../../research/mass-gap/ym4d-20261215/followup/heat252.py) give a uniform $1/2+o(1)$ smaller pressure root after FP251 deletions for any fixed number of readings of one edge at arbitrary spacings, on the stated inputs. At diverging gaps the increments approach independent SU(2) heat laws in variation, even when $l/\beta\to0$. Bounded gaps retain their joint local law. **Decision.** Retire these fixed lists. Test joint charges on neighboring spatial links and the TU252 spatial seams. A static sector can remain invisible and RA252b allows small surviving denominators. A fixed loss for every common split over one physical stride after any wait, GA30.5, unselected vacuum uniqueness, and a nontrivial interacting total match remain open.
 

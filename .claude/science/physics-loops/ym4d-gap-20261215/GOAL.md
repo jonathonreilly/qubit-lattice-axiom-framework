@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 238.** [CF238b](../../../../research/mass-gap/ym4d-20261215/followup/uc238lower.md) Abstract positive reversible transfers with different physical edges can agree exactly through the order of the CF238 periods and to exponential accuracy on longer lists in the indicated regimes. Further improvement needs more than this information. The Wilson signed upper is open.
+
 **28 December 2026 UTC, 238.** [CF238](../../../../research/mass-gap/ym4d-20261215/followup/uc238.md) A nonnegative polynomial on the exterior square detects the entire second level from shorter signed sums. On the stated inputs these reject UC237's collapsing Wilson control even at vanishing physical data periods. The exponential precision cost, signed upper at logarithmic tuning, vacuum and nontrivial match remain to be resolved.
 
 **28 December 2026 UTC, 237.** [SN237](../../../../research/mass-gap/ym4d-20261215/followup/spin237.md) A single connected spin assignment, even after raw normalization, loses its buffered positive-energy signal at logarithmic running. Keep the full combinations in PS237. The physical loss, vacuum and continuum identification remain open.

@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**28 December 2026 UTC, 238.** [CF238b – Indistinguishable exact moments in the comparison class](followup/uc238lower.md) and [checks](followup/uc238lower.py). Abstract positive reversible transfers with different physical edges can agree exactly through the order of the CF238 periods and to exponential accuracy on longer lists in the indicated regimes. Further improvement needs more than this information. The Wilson signed upper is open.
+
 **28 December 2026 UTC, 238.** [CF238 – Shorter signed sums of ordinary circle partitions](followup/uc238.md) and [checks](followup/uc238.py). A nonnegative polynomial on the exterior square detects the entire second level from shorter signed sums. On the stated inputs these reject UC237's collapsing Wilson control even at vanishing physical data periods. The exponential precision cost, signed upper at logarithmic tuning, vacuum and nontrivial match remain to be resolved.
 
 **28 December 2026 UTC, 237.** [Suppression of connected fixed spin assignments](followup/spin237.md) and [checks](followup/spin237.py). A single connected spin assignment, even after raw normalization, loses its buffered positive-energy signal at logarithmic running. Keep the full combinations in PS237. The physical loss, vacuum and continuum identification remain open.

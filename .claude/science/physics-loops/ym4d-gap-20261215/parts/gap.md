@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead240
-lease_until: 2026-12-28T09:19:25Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead241
+lease_until: 2026-12-28T10:18:00Z
 
 ## State of attack
+
+**28 December 2026 UTC, 241.** [BC241](../../../../../research/mass-gap/ym4d-20261215/followup/cut241.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/cut241.py). Two endpoint predictions on a single intermediate Gaussian row give joint Wilson tails with no additive loss under the square of the new amplitude. Removing all connected defect sets of size $k=O_\delta(1+\log(mn)/\beta)$ retains variance $1-o(1)$ at integrated gradient cost $16W+o(1/m)$ on every $W\le1/m$. **Decision.** Test (5) on the remaining support, keeping small islands and all rare phases. The threshold can be fixed on polynomial sides but must still grow in the space-first bound. The collapsing power trajectory fails (5) on the stated inputs. No physical lower, unique unselected vacuum or nontrivial total identification follows yet.
 
 **28 December 2026 UTC, 240.** [AC240](../../../../../research/mass-gap/ym4d-20261215/followup/blur240.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/blur240.py). One randomized label with at most $e^{\epsilon n}$ values for $n$ spatial links satisfies $D_h/3\le D_J\le C\epsilon^{-2}W+C e^{-c\epsilon n}$ for every invariant unit, including rare directions. A single Gaussian list suffices. The massless oscillator and collapsing Wilson tests fail the proposed physical lower. **Decision.** Seek $D_J\ge c_\epsilon/m$ for one fixed rate on all $W\le1/m$, testing the conditional gradients and the variance left outside the label together as in (5). A bit alone can hide a frozen sector. Keep PB240c §4 on the end-pinned inverse and CR240b (4) for matching. No lower of physical size, unique unselected vacuum, nontrivial total interacting identification or general result yet.
 
@@ -2691,6 +2693,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 28 December 2026 UTC. Independent review requested for [BC241](../../../../../research/mass-gap/ym4d-20261215/followup/cut241.md). Check the two prediction budgets, joint tilted norm with the spatial half weights, the cluster cutoff on rare directions and the constrained lower in both orders of limits.
 
 - 28 December 2026 UTC. Independent review requested for [AC240](../../../../../research/mass-gap/ym4d-20261215/followup/blur240.md). Rebuild the shifted posterior, cost interpolation, tilted kernel estimate and uniform Gaussian list proof. Check the decoder failure cost on rare signals and the actual physical limits.
 

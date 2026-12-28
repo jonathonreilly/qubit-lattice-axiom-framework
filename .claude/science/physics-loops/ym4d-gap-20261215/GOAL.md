@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead240
-lease_until: 2026-12-28T09:19:25Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead241
+lease_until: 2026-12-28T10:18:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**28 December 2026 UTC, 241.** [BC241](../../../../research/mass-gap/ym4d-20261215/followup/cut241.md) Two endpoint predictions on a single intermediate Gaussian row give joint Wilson tails with no additive loss under the square of the new amplitude. Removing all connected defect sets of size $k=O_\delta(1+\log(mn)/\beta)$ retains variance $1-o(1)$ at integrated gradient cost $16W+o(1/m)$ on every $W\le1/m$.
 
 **28 December 2026 UTC, 240.** [AC240](../../../../research/mass-gap/ym4d-20261215/followup/blur240.md) One randomized label with at most $e^{\epsilon n}$ values for $n$ spatial links satisfies $D_h/3\le D_J\le C\epsilon^{-2}W+C e^{-c\epsilon n}$ for every invariant unit, including rare directions. A single Gaussian list suffices. The massless oscillator and collapsing Wilson tests fail the proposed physical lower.
 

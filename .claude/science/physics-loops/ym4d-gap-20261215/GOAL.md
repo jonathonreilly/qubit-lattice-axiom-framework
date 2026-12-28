@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 234.** [LS234 (1)–(7)](../../../../research/mass-gap/ym4d-20261215/followup/strings234.md) excludes narrow toron tubes at physical sizes under actual low-mode loss. Test cancellation on fields with ordinary local noise and use overlapping observables for matching.
+
 **28 December 2026 UTC, 234.** [AT234 (1)–(10)](../../../../research/mass-gap/ym4d-20261215/followup/tensor234.md) amplifies a rare invariant on the same field with a relative bound on deleted lists. Bound the measured score (10) without an assumed prior floor.
 
 **28 December 2026 UTC, 234.** [TC234b (1)–(6)](../../../../research/mass-gap/ym4d-20261215/followup/toron234b.md) preserves toron cancellation after actual update selection at a different scaling. Test long periods at logarithmic running with the low-mode weighting.

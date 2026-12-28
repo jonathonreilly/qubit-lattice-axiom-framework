@@ -5,6 +5,8 @@ lease_until: 2026-12-28T11:16:00Z
 
 ## State of attack
 
+**28 December 2026 UTC, 242.** [EP242](../../../../../research/mass-gap/ym4d-20261215/followup/endpoint242.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/endpoint242.py). A product of $\lfloor\beta\rfloor$ transported increments leaves just two endpoint derivatives. The velocity cost for $(I-P_*)R$ divided by $V$ is at least $c q/C_r$ for every field confined to that parity, even with access to the full path. This removes the adaptedness and moment assumptions in CF242. **Decision.** Retire one-parity fields near row saturation. For physical or opposite-parity variations price the derivatives of the twists in (3) and retain the full residual. The floor is on a restricted method. The physical lower, simple unselected vacuum, total interacting match and general problem remain open.
+
 **28 December 2026 UTC, 242.** [CF242](../../../../../research/mass-gap/ym4d-20261215/followup/causal242.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/causal242.py). Adding causal forward and backward gauge velocities before squaring still costs at least $c q/C_r$ per $V$ for arbitrary pair allocations satisfying (2)–(3). CC242 §8 gives one smooth positive comparison with edge tending to $1/4$ that defeats every fixed interior gradient window on its slowest invariant unit. **Decision.** Test fields using the whole representative path and both time directions, including tests supported at two separated endpoints. Keep the Wilson spatial factors and the full weighted inverse. No upper of the required size, unique unselected vacuum, interacting identification or general solution follows.
 
 **28 December 2026 UTC, 242.** [GI242](../../../../../research/mass-gap/ym4d-20261215/followup/inverse242.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/inverse242.py). For the specified forward fields the signed transport price itself is at least $c q/C_r$ even before dropping the favorable cross term, too large near row saturation. This is a floor on a construction. [CC242 §7](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/codex/ym4d-gap-20261215/research/mass-gap/ym4d-20261215/followup/critic242.md#7-smooth-strictly-positive-spatial-multipliers-also-allow-this-loss) removes singularity from the interior counterexample. **Decision.** Change the fields or exploit cancellation before squaring them. Keep the full weighted source, the Wilson spatial weights and full-time linked predictions. The smooth comparison still changes the spatial action. The interacting match, vacuum and physical edge remain open.
@@ -1340,6 +1342,7 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: EP242 on GI242 and CF242 (6) -> lower for every pure one-parity velocity construction.
 - argued: CF242 on GI242 and CC242 §8 on alternative smooth multipliers -> cost of adding two adapted fields and limits of interior windows.
 - argued: GI242 §6 on the free path and CC242 §7 on smooth alternative spatial weights -> limits of signed forward transport and of the interior gradient criterion.
 - argued: CC242 on the stated alternative endpoint laws -> obstruction to the converse of BC241 and to a lower from the marked tail alone.
@@ -2716,6 +2719,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 28 December 2026 UTC. Independent review requested for [EP242](../../../../../research/mass-gap/ym4d-20261215/followup/endpoint242.md). Check disintegration in (3), order of the quaternion twists, the Doob increments and weak-event removal without volume loss.
 
 - 28 December 2026 UTC. Independent review requested for [CF242](../../../../../research/mass-gap/ym4d-20261215/followup/causal242.md). Test the first moments in CF242 (3), all applications of conditional Jensen, and the single diagonal regularization in CC242 (7).
 

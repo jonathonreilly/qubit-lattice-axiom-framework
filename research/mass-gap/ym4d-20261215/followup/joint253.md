@@ -4,7 +4,7 @@
 
 ## 1. Statement
 
-Fix a connected finite spatial graph of lattice bonds in $\mathbb Z^3$ and a rooted spanning tree. Read the entire graph at a fixed number of times of span at most $A\beta$, $A$ fixed. Uniformly over placements, times and eligible units, **the tilted law differs from the untilted law by $o(1)$ in total variation**. Arbitrary sublists in a fixed spatial box follow by restriction. This includes arbitrary normalized local posterior readings of [FP251 §2](forest251.md) by first enlarging the graph one spatial layer to include incident faces and applying their common kernel. No estimate uniform in growing graph size or growing multiplicity is claimed.
+Fix a connected finite spatial graph of lattice bonds in $\mathbb Z^3$ and a rooted spanning tree. Read the entire graph at a fixed number of times of span at most $A\beta$, $A$ fixed. Uniformly over placements, times and eligible units, **the tilted law differs from the untilted law by $o(1)$ in total variation**. Arbitrary sublists in a fixed spatial box follow by restriction. This includes arbitrary normalized local posterior readings of [FP251 §2](forest251.md) by first enlarging the graph one spatial layer to include incident faces and applying their common kernel. Section 7 gives a quantitative extension for a growing number of times on one fixed graph. No estimate uniform in growing graph size is claimed.
 
 At each time let $L_v$ be the tree product from the root $o$ to $v$, $L_o=1$. Write $V$ for the nonroot vertices. Use the coordinates
 $$
@@ -198,3 +198,73 @@ Use the block diagonal matrix $R$ of the separate graphs on the union of their n
 * In §4 condition on **all** root frame paths. The largest-dimensional nonroot vertex still has the same conditional bound. The short translations leave all other patches' data fixed. All products, displacement costs and cell counts involve a bounded number of factors on the subsequence.
 
 Thus the tilted and untilted probabilities both approach the same comparison in variation on this subsequence. Any sequence violating the uniform assertion would contain such a subsequence. Restrict to the prescribed readings. This proof gives no uniform rate in the separations and no control of an increasing number of patches.
+
+
+## 7. A growing number of arbitrary times on one fixed patch
+
+Still under §1's assumptions, on **one fixed graph** the comparison with equilibrium and the pressure consequence hold even for
+$$
+                         h\le \beta^{1/10000}
+$$
+distinct times at arbitrary spacings in the $A\beta$ window. This count concerns repeated observations of the whole graph. Enlarge a fixed patch once for local posteriors. The small exponent is for bookkeeping. This extension does not increase the number of independent spatial patches in §6.
+
+Put $n=\lfloor\beta^{1/2400}\rfloor$, $L=n^{40}$ and $u=n^{16}$. Define long gaps by $l\ge L$. Use the same comparison as §1, now with the whole equilibrium short lists for the resulting clusters. Here $L$ without an argument denotes the scalar gap threshold, distinct from the tree transports $L_v$. Their spans are at most $hL=o(B)$. The variation error is $O(h n^{-1/4})=o(1)$. Two changes make this summable. Compare one long gap against **all previous data** at a time, and release a whole short list directly from a slightly earlier cut.
+
+### A rate in (3)
+
+Fix $N=|V|>0$ and let $H=(\log\beta)^2$. For $l\ge L$, $k=\max(1,\sqrt{\beta/l})$, use dimensions $d_v\le H k$. Then $D/\sqrt\beta\le C H n^{-20}$ and $D^2 l/\beta\le C H^2$. For $D>0$ we prove
+$$
+          \|P^l(f\pi(L(X)))-f e^{-lK/\beta}\pi(L(X))\|_2
+                         \le C H^2 n^{-3/8}.                        \tag{7}
+$$
+In this formula $L(X)$ denotes tree transports as in §1. All constants can depend on the fixed patch and the fixed window and tilt budgets.
+
+Here are finite approximants for both sides of §2. Let $b_v$ be the unit tree walk as a signed flow, $\nabla^*$ the divergence, $Q=1-\nabla^*\nabla/12$ the lazy simple walk on $\mathbb Z^3$, acting componentwise on edges by translation. Set
+$$
+ \phi^v=\tfrac1{12}\sum_{j=0}^{n-1} Q^j\nabla^* b_v,\qquad
+ I^v=\nabla\phi^v+Q^n b_v .
+$$
+The gradient is $(1-Q^n)J_v$ by Fourier projection. The flow has the correct divergence. Both approximate $J_v$ in second norm to $O(n^{-3/4})$ by integrating the square of the lazy multiplier against the bounded Fourier transform of $b_v$ and a projection of norm one. Indeed on the principal torus the multiplier is nonnegative and bounded above by $e^{-c|q|^2}$. Both objects have support within $O(n)$ of the root, the flow has first norm $O(n)$ and $\|\phi^v\|_\infty=O(n)$ by the displayed formulas and first-norm contraction. Thus the Gram and endpoint errors in §2 are $O(n^{-3/4})$. The cycle decomposition there gives walks of length $O(n^3)$ in this box with sum of absolute weights $O(n)$, since each subtraction removes at least the cycle weight in first norm, cycles can be simple, and access paths have length $O(n)$.
+
+In the recovery vector use the original matrix plus the **sum** over vertices of the change from replacing just that path by its signed average. Each individual replacement leaves all other factors on their original paths. Thus the sum of absolute coefficients is $O(n)$ and the first-order term for each factor is unchanged from the product prescription. Each loop uses at most $C n^6$ squares by sorting, so its fourth-moment chord norm is $O(n^6/\sqrt\beta)$ by Minkowski and the single-face bound of §2. This gives
+$$
+  \|\widetilde F-F\|_2\le C D n^7/\sqrt\beta,\qquad
+  \langle\widetilde F,A_D\widetilde F\rangle\le\alpha+C n^{-3/4}.
+$$
+For the latter inequality the scaled representation expansion costs at most $C D n^{13}/\sqrt\beta$ in second norm, including the absolute weights. The tilt displacement in that expansion costs $O(n\sqrt{\beta/m}/D)$. The temporal ribbons are all in the central portion of one LL247 box. With $M_0=C_0 B^2\sqrt{\log\beta}$ the quaternion expansion of their products costs $C n^7 M_0^2/\sqrt\beta$ there, since a product of length $O(n^3)$ costs $O(n^6 M_0^2/\beta)$ before scaling. This follows by telescoping unitary factors and bounding each preceding product's difference from identity by the sum of the individual differences. The scaled squared norm discarded on bad data costs $O(\beta n^2\beta^{-24})$, with an additional $O(\beta n^2\sqrt{B/m})$ to move the tilt. The Gaussian mean term costs $O(n^2 B^{-4})$ by the first norm of the flow, and its second-moment comparison uses the same density ratio $e^{\pm o(B^{-4})}$ as in §2. Each error is $O(n^{-3/4})$ or smaller. The leading term stays bounded by the flow Gram.
+
+For the score use a coordinate tree on a box of diameter $O(n)$ extended to contain the fixed patch tree, for instance by contracting it before breadth first search. Every required root path then has length $O(n)$, with loop fillings $O(n^2)$. The covariance error in the score calculation divided by $\beta$ is $O(n^7/\sqrt\beta)$ by $O(n^3)$ edges, squared potential bound $O(n^2)$ and mean chord error $O(n^2/\sqrt\beta)$ per edge. Write $e=n^{-3/4}$. In (4) take $G=(A_D+1)^{-1}PF$. For $Z=\langle F,PG\rangle$ one has $\|G\|_2\ge Z$ and $\langle G,A_DG\rangle\le Z-Z^2$. Thus
+$$
+         2\alpha Z\le Ce+\sqrt{(4\alpha+Ce)(Z-Z^2)},\qquad
+                      Z\le (1+\alpha)^{-1}+Ce .
+$$
+For the second inequality it suffices to square when $Z>(1+\alpha)^{-1}$, bounded away from zero by (1). Removing both $P$ factors costs $2D^2/\beta$. Change the vector in the bounded resolvent to $\widetilde F$ and use the recovery bounds to get
+$$
+ \left\langle\widetilde F,\frac{(A_D-\alpha)^2}{1+A_D}\widetilde F\right\rangle
+        \le Ce ,
+$$
+by writing the scalar fraction as $x-(1+2\alpha)+(1+\alpha)^2/(1+x)$. On $0\le x\le\beta/D^2$ the difference of $(1-D^2 x/\beta)^l$ from its value at $\alpha$ is bounded by $C H^2 |x-\alpha|/\sqrt{1+x}$. Use the derivative on a fixed compact interval and the bound one beyond it. At $\alpha$ replacing this power by $e^{-\alpha lD^2/\beta}$ costs $O(H^2D^2/\beta)$. Returning to $F$ and summing by the orthogonal ranges as in §2 proves (7). For $D=0$ use ordinary displacement.
+
+### One long gap against the past
+
+Let $\mathcal P$ be the full temporal-gauge history through the left row $t$ of a long gap, on a finite segment starting $O(B)$ steps before the readings with the tilt at its first row. Keep its actual marginal. The joint law of $(\mathcal P,W)$ for this gap differs in variation by $O(n^{-1/4})$ from the product of that marginal and (2).
+
+Indeed for a test of $\mathcal P$ bounded by one and any translated character as in (6), move one copy each of the initial $f$ to the two ends of the gap at first-norm cost $O(\sqrt{\beta/m})$ in their product. Condition at $t$, use (7) and cancel the earlier unitary. The low-frequency error is at most $C H^2 n^{-3/8}$ per normalized translated character, including returning the tilt to the first row. This is a bound on the variation of the coefficient as a signed measure in the past. The high-frequency bound of §4 applies with arbitrary such past tests too. In the frame construction fix the original rows, root frames and the frame history through $t$. Future nonroot increments obey exactly the same bond estimates. For a single gap the absolute sum outside $d_v\le H k$ for all $v$ is at most $C k^{3N}e^{-cH}$ by the shell estimate there, reducing $c$ if necessary.
+
+By inversion the difference of joint densities in $W$ with values in signed measures on the past has variation norm pointwise at most
+$$
+              C k^{3N}(H^{3N+2} n^{-3/8}+e^{-cH}).
+$$
+Equivalently invert against each bounded past test and take the supremum. The common past marginal gives conditional densities by the absolutely summable conditional tail. Integrate on the product of chord balls about identity of radii $n^{1/(48N)}/k$, at cost $O(n^{-5/16} H^{3N+2})$. For the complement only the **comparison** tail is needed, since variation equals the mass of the positive part of comparison minus actual. Each comparison marginal has chord moment of order $2q$ at most $C_q k^{-2q}$ for any fixed integer $q$. In fact the one-vertex character law (2) evolves under $R_{vv}\Delta_{S^3}/2$ for time $l/\beta$. The polynomial $|x-1|^{2q}$ has a finite character expansion and all Laplacian powers of orders below $q$ vanish there at identity by the order of the zero. Taylor in time at zero gives the bound, with diameter sufficient for $k=1$. Take $q=8N$ to get complement cost $O(n^{-1/3})$. This proves the assertion.
+
+### Release a whole cluster
+
+For a cluster starting at $t'$ cut at $t'-u$. Its short data consist of all its spatial chords and internal increments. They are within $O(u^{-3/2}+B^{-2})$ in joint variation of equilibrium short data independent of the entire history through the cut. Use a box of side $B$ with lower time boundary at that cut. Keep the tilt earlier than all such boxes, by stationary padding for the first cluster. After restoring time links the history through the cut is exterior. The chart and tree argument of §3 applies even if **all** intermediate rows of the cluster are retained. There are boundedly many spatial chords and vertical ribbons per step in the fixed graph with fixed-size fillings. The root time column and the spatial trees on each interior row are in the box tree. Each other required entry is a nontree link. At temporal depth $d$ the squared conditional shift costs $O(d^{-4})$ per entry by LL247 (5), since the top and spatial boundaries are distant. The inverse covariance is bounded independently of the number of entries by zero extension as in LL247 §5. Sum from depth $u$ through the end of the cluster, at most $O(u^{-3})$ in mean square. The chart density error is $o(B^{-4})$ and the missing masses are negligible. Pass to variation by Gaussian affinity. The incoming root frame cancels in law by conjugation invariance of the centered list as in §3. Compare equilibrium by the same argument. This proves the joint assertion without binning a growing list.
+
+For the cluster following a long gap starting at $t$, the actual incoming $W$ reaches $t'$ and can share the short data. Shorten it to $W'=L(t'-u)L(t)^{-1}$ componentwise. With the full history through $t$ and the short data retained, this replacement costs $O(n^{-4})$ in variation. Here is the smoothing detail. In either increment independently right translate each vertex by a uniform ball of radius $\rho=n^{-4}/k$. For one fixed translation use §4's gauge at that vertex, now interpolating along the shortest arc from the identity over the relevant $l$ or $l-u$ bonds and holding the result constant afterwards. No short data, nor any history through $t$, changes. Conditional on that history the transformation is fixed and preserves product Haar. Each changed temporal dot product only involves the relative rotation on its bond. The second derivative of the action in the interpolation parameter is bounded in total by $C\beta\rho^2/(l-u)$, and the first derivative has zero conditional expectation by normalization. As in §4 the variation price is $O(\rho\sqrt{\beta/(l-u)})=O(n^{-4})$. Average independently across the fixed number of vertices. Between the two smoothed lists use the original coupling and the ball shell estimate of §4. The cost is at most
+$$
+                  C\sqrt{u/\beta}/\rho\le C n^4\sqrt{u/l}=O(n^{-8})
+$$
+by CY252 (3) along the tree paths. The constant here may use $l\le A\beta$.
+
+Now $(\mathcal P,W')$ is available at the cut through $t'-u$. Release the cluster independently by the preceding box comparison, return to the original marginal $(\mathcal P,W)$ by the same variation estimate, and apply the one-gap comparison. This replaces the last long increment and the whole subsequent cluster by independent comparison data at cost $O(n^{-1/4})$ with every earlier reading retained. Iterate backwards on the original shorter marginals. For the first cluster use the box argument alone, and adjoin the independent initial Haar factors. This proves the stated $O(h n^{-1/4})$ estimate. No product of errors depending on the length of a short list is used. The hidden signs of §5 still apply. The result does not reach the $O(\beta)$ consecutive rows of the full pressure window.

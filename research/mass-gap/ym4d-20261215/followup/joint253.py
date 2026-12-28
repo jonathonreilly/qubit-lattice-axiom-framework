@@ -155,3 +155,64 @@ if __name__ == "__main__":
     gauges()
     signs()
     print("JH253 finite flow, charge, frame, mixed-gap and sign controls passed")
+
+
+# JH253 §7 additional controls. Work on the infinite lattice with compact data.
+def finite_walk_check():
+    from collections import defaultdict
+
+    def add(x, y):
+        return tuple(a+b for a, b in zip(x, y))
+
+    ds = [tuple(int(i == j) for i in range(3)) for j in range(3)]
+    back = [tuple(-z for z in d) for d in ds]
+
+    def lazy(x):
+        out = defaultdict(Q)
+        for v, q in x.items():
+            out[v] += q/2
+            for d in ds+back:
+                out[add(v, d)] += q/12
+        return out
+
+    def div(x):
+        out = defaultdict(Q)
+        for j, part in enumerate(x):
+            for v, q in part.items():
+                out[v] += q
+                out[add(v, ds[j])] -= q
+        return {v: q for v, q in out.items() if q}
+
+    for walk in ((0,), (0, 1, 2, 1), (2, 0, 0)):
+        current = [defaultdict(Q) for _ in ds]
+        v = (0, 0, 0)
+        for axis in walk:
+            current[axis][v] += 1
+            v = add(v, ds[axis])
+        b = div(current)
+        a = b
+        phi = defaultdict(Q)
+        for j in range(1, 6):
+            for v, q in a.items():
+                phi[v] += q/12
+            a = lazy(a)
+            current = [lazy(x) for x in current]
+            lifted = [x.copy() for x in current]
+            for v, q in phi.items():
+                for i in range(3):
+                    lifted[i][v] += q
+                    lifted[i][add(v, back[i])] -= q
+            assert div(lifted) == b
+            assert sum(abs(q) for x in lifted for q in x.values()) <= len(walk)+j
+
+    # At the scale n=beta^(1/2400) only exponents are compared.
+    assert -20 + 13 < -Q(3, 4)
+    assert -Q(3, 8) + Q(3, 48) < -Q(1, 4)
+    assert Q(2*8, 48) > Q(1, 4)
+    assert Q(2400, 10000) < Q(1, 4)
+    assert 40 + Q(2400, 10000) < Q(2400, 29)
+
+
+if __name__ == "__main__":
+    finite_walk_check()
+    print("JH253 finite walk recovery and exponent controls passed")

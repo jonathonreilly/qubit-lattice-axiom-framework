@@ -110,8 +110,27 @@ def regularized():
     assert errors[0] > errors[1] > errors[2] == 0
 
 
+def nested_windows():
+    l_exp, d_exp = Q(21, 100), Q(1, 100)
+    assert 1+2*d_exp == Q(51, 50)
+    assert d_exp-Q(5, 2)*l_exp == -Q(103, 200)
+    assert d_exp-l_exp/2 < 0 and 3*l_exp < 1
+    assert 2*(l_exp+d_exp) == Q(11, 25) < Q(9, 20)
+    assert 2*(l_exp+2*d_exp) > Q(9, 20)  # Larger orbit loses this saving.
+    for ell in (3, 4, 13, 1000):
+        alpha = Q(1, ell)
+        theta = 1-alpha**2/4
+        rare = 2+4*theta*alpha**2/9
+        common = 4*theta*(1-alpha/2)**2
+        mixed = 1+theta*(1+alpha**2)
+        assert min(rare, common, mixed) > 2
+        assert mixed-2 == alpha**2*(3-alpha**2)/4
+        assert 1+Q(1, 2)*(1+alpha**2) < 2  # Fixed half-tilt fails.
+
+
 if __name__ == "__main__":
     scalar()
     gauge()
     regularized()
+    nested_windows()
     print("CC242 exact finite controls passed")

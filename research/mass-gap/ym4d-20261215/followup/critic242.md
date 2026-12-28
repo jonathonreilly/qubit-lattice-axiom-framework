@@ -1,6 +1,6 @@
 # CC242. A positive transfer edge can miss the whole interior gradient test
 
-28 December 2026 UTC. Same-family exploratory argument. We test [BC241 (5)](cut241.md) and the weaker lower restricted to its own predictions $g_t$. Both can fail in the presence of a positive physical edge on the entire centered invariant space, even with the marked estimate (3) and the same cut. The second example below keeps the Gaussian crossing, SU(2) links, common gauge invariance and arbitrarily large spatial tori. It replaces the Wilson endpoint weight by two orbit measures with a designated region. Section 7 also gives smooth positive spatial multipliers. No Wilson lower or disproof follows.
+28 December 2026 UTC. Same-family exploratory argument. We test [BC241 (5)](cut241.md) and the weaker lower restricted to its own predictions $g_t$. Both can fail in the presence of a positive physical edge on the entire centered invariant space, even with the marked estimate (3) and the same cut. The second example below keeps the Gaussian crossing, SU(2) links, common gauge invariance and arbitrarily large spatial tori. It replaces the Wilson endpoint weight by two orbit measures with a designated region. Sections 7–8 give one family of smooth positive spatial multipliers that misses the bound on every fixed interior time window. No Wilson lower or disproof follows.
 
 ## 1. A compact calculation
 
@@ -168,6 +168,50 @@ For (6) at fixed $\theta$ use the same invariant kernel, inserting $E_G e^{\thet
 
 Choose $j=j(m,s)$ large enough for eigenvalue and integrated energy errors $\le m^{-3}$, and the marked bounds simultaneously for all nonempty marks and $\theta=1-1/l$, $2\le l\le m$ integer. There are finitely many marks at this stage. Monotonicity gives every fixed $\theta<1$ eventually. The empty mark uses Cauchy. The BC241 cut proof again gives retained variance $1+o(1)$ and interior integrated cost $o(1/m)$ for the actual centered top eigenunit, while $-m\log\lambda_j\to1/4$. This argument supplies no quantitative smoothness bound, translation symmetry or Wilson spatial action. It uses no comparison of singular measures in total variation.
 
-**Decision.** The interior estimate remains sufficient on Wilson by BC241. It is stronger than the physical edge on the tested class, even on the same moving harmonic predictions. A full-time estimate keeping the predictions linked survives this particular scalar test. The infimum over general supported functions fails even for full time. The base SU(2) example uses two invariant orbits, a spatially inhomogeneous prior and a rare mode. Section 7 removes singularity for the interior test. It neither implements the Wilson spatial half weights and Perron law nor provides a nontrivial interacting continuum identification. At fixed cutoff the invariant sign can be read from the box, while bounded readings lose this normalized mode if the probability vanishes. The estimates are uniform in $s$ but do not assume interchange of cutoff and volume limits. In independent products, eigenvalues multiply and a single-copy trial remains available. If the same cut is used with the total number of links, (6) tensorizes for product amplitudes by independent labels. No claim of independent data from repeated noise on one pair is needed.
+## 8. One smooth family defeats every fixed interior window
 
-**Sources and verification.** Bo'az Klartag and Or Ordentlich, [Proposition 1.5, Lemma 4.1 and (69), pp. 18–19](https://arxiv.org/pdf/2406.03427), differentiate a relative entropy with both measures smoothed forward, under finite relative entropy and a fourth moment of the reference. The rare component against the compact mixture satisfies these requirements after normalization. The extra backward density in (3) changes the integration by parts, so we gave the weighted proof directly. No second derivative conjecture enters. Compared [CC241](critic241.md), [BC241](cut241.md), [ST227](tilt227.md), [SM241](match241.md) and [GA30](activation30.md). Main and open PR searches for Wilson latent Gaussian crossing, integrated gradient spectral mass gap and Wilson bottleneck phase capacity gave no matches in the returned material. [Exact finite controls](critic242.py) test the exponents, posterior differentiation, moving interface, gauge distance expansion, the effect of dropping the divergence constraint and a finite rank perturbation. Same-family work only.
+The window need not be chosen in advance. For the same logarithmic tuning there is one family of smooth positive gauge-invariant spatial multipliers such that, on the actual centered top invariant unit after any normalized wait, for **each fixed** $0<\alpha<1/2$,
+$$
+ -m\log\lambda_j\longrightarrow1/4,\qquad
+ \int_{\alpha}^{1-\alpha} E_{\nu_t}|\nabla(\chi g_t)|^2\,dt/\beta=o(1/m),
+ \qquad \inf_{\alpha\le t\le1-\alpha}\operatorname{Var}_{\nu_t}(\chi g_t)
+       \longrightarrow1.                                          \tag{7}
+$$
+Use any fixed BC241 cut parameter $\delta$ and uniformly bounded graph degree. The estimates are uniform in $s\in8\mathbb N$ with $s\ge4L$ as specified below. They give no uniform rate as $\alpha\downarrow0$.
+
+Modify the two orbits in §3 by taking
+$$
+ L=\lceil\beta^{21/100}\rceil,\qquad D=2\beta^{1/100},\qquad
+ A_*=\beta D^2/2=2\beta^{51/50}.
+$$
+Here $D$ denotes a distance. In the stream-function construction rescale the sampled differences to enforce $\sum|A_e-1|^2=D^2$. The rescaling is of order $D$ by the same Taylor bound, since $D L^{-3/2}=o(1)$. The plaquette chords are $O(D L^{-5/2})=O(\beta^{-103/200})$. The distance expansion has constant $D^2/2$ and relative gradient error $O(D L^{-1/2})=o(1)$ by zero divergence. Thus the orbit distance on the box is exactly $D$ eventually. The first line of (5) is unchanged, while
+$$
+ Z_{--}\ge Z_0 \exp[-C(D^2L^2+\log\beta)],\qquad
+ Z_{+-}=Z_0 \exp[-A_*+O(L^3)].
+$$
+Indeed the cap replacement error is still $O(L^3/\beta)=o(1)$, the imaginary cross moment costs $O(L^2\sum u_e^2)=O(D^2 L^2)$, and the mixed gradient error is absorbed in a fixed-fraction moment on the box. In (6) the large-action gain at $\beta^{9/20}$ still absorbs $D^2L^2=O(\beta^{11/25})$. The small-action proof is unchanged because the endpoint face costs are bounded uniformly.
+
+Take $b=M Z_{+-}/Z_{--}$ again. Since $L^3=o(\beta)$, the ratio of each mixed-pair mass to the rare-pair mass is exactly $1/M$, while
+$$
+ b=M e^{-A_*+o(\beta)},\qquad p=M^2 e^{-2A_*+o(\beta)} .
+$$
+Hence the exit probability from minus remains $1/(M+1)$, the other is $o(1/M)$, and $W\sim1/(2m)$. The probability of minus is now smaller than every inverse power of $M$.
+
+On $[\alpha,1-\alpha]$ set $x=\operatorname{dist}(z|_{D_0},\mathcal O_-|_{D_0})/D$. Repeat §4 with $A_*$ replacing $2\beta$. On $x\ge\alpha/3$ for the rare pair, $x\le\alpha/2$ for the plus pair, and $x\le\alpha/2$ for either mixed pair, the lower probability exponents in units of $A_*$ up to $o(1)$ are respectively
+$$
+ 2+4\theta\alpha^2/9,\qquad
+ 4\theta(1-\alpha/2)^2,\qquad 1+\theta(1+\alpha^2).
+$$
+For the mixed term use $v\ge\alpha$, $\tau\le1/4$. All three exceed two for a fixed $\theta<1$ close enough to one depending on $\alpha$, for example $\theta=1-\alpha^2/4$. The $O_\theta(L^3)$ log cost is $o(A_*)$. Thus each overlap of $w_{--}$ with a mixed density is at most $p e^{-c_\alpha A_*}$ for some $c_\alpha>0$. This uses a common trial strip only to bound the overlaps.
+
+The proof of (4) uses the size of $p$ only through normalization and the two error terms there. More explicitly, $E X=1/M$ under normalized $w_{--}$, and $E\min(1,X)\le C e^{-c_\alpha A_*}$. Applying (2)–(3) on the new interval gives the uncut bound
+$$
+ C_\alpha\big[p\log(1/p)+(1+A_*)e^{-c_\alpha A_*}\big]=o(1/m).
+$$
+The same holds for the reverse derivative. Use (6) and the BC241 cut as before.
+
+Finally in §7 at each $(m,s)$ require the integrated **uncut** gradient energy to be within $m^{-3}$ of its two-orbit value on every $[1/l,1-1/l]$ for integers $3\le l\le m$, in addition to the eigenvalue and marked requirements there. This is a finite list at each regularization. For any fixed $\alpha$, choose one fixed $l$ with $1/l\le\alpha$, then take $m\to\infty$. Nonnegativity bounds the shorter interval's cost by the cost on that fixed larger interval. The marked estimate controls the cut and the variance at all times, proving (7). Neither the orbits nor the smooth multipliers are chosen anew for $\alpha$. The diagonal choice gives no conclusion for a prescribed cutoff-dependent window tending to all of $(0,1)$.
+
+**Decision.** The interior estimate remains sufficient on Wilson by BC241. It is stronger than the physical edge on the tested class, even on the same moving harmonic predictions. A full-time estimate keeping the predictions linked survives this particular scalar test. The infimum over general supported functions fails even for full time. The base SU(2) example uses two invariant orbits, a spatially inhomogeneous prior and a rare mode. Sections 7–8 remove singularity for the interior test, including any fixed enlargement that stays away from the two endpoints. It neither implements the Wilson spatial half weights and Perron law nor provides a nontrivial interacting continuum identification. At fixed cutoff the two-orbit sign can be read from the box, while bounded readings lose this normalized mode if the probability vanishes. The estimates are uniform in $s$ but do not assume interchange of cutoff and volume limits. In independent products, eigenvalues multiply and a single-copy trial remains available. If the same cut is used with the total number of links, (6) tensorizes for product amplitudes by independent labels. No claim of independent data from repeated noise on one pair is needed.
+
+**Sources and verification.** Bo'az Klartag and Or Ordentlich, [Proposition 1.5, Lemma 4.1 and (69), pp. 18–19](https://arxiv.org/pdf/2406.03427), differentiate a relative entropy with both measures smoothed forward, under finite relative entropy and a fourth moment of the reference. The rare component against the compact mixture satisfies these requirements after normalization. The extra backward density in (3) changes the integration by parts, so we gave the weighted proof directly. No second derivative conjecture enters. Compared [CC241](critic241.md), [BC241](cut241.md), [ST227](tilt227.md), [SM241](match241.md) and [GA30](activation30.md). Main and open PR searches for Wilson latent Gaussian crossing, integrated gradient spectral mass gap and Wilson bottleneck phase capacity gave no matches in the returned material. [Exact finite controls](critic242.py) test the exponents, posterior differentiation, moving interface, gauge distance expansion, the effect of dropping the divergence constraint, a finite rank perturbation and the nested-window exponents. Same-family work only.

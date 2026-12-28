@@ -5,6 +5,8 @@ lease_until: 2026-12-28T11:16:00Z
 
 ## State of attack
 
+**28 December 2026 UTC, 242.** [CF242](../../../../../research/mass-gap/ym4d-20261215/followup/causal242.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/causal242.py). Adding causal forward and backward gauge velocities before squaring still costs at least $c q/C_r$ per $V$ for arbitrary pair allocations satisfying (2)–(3). CC242 §8 gives one smooth positive comparison with edge tending to $1/4$ that defeats every fixed interior gradient window on its slowest invariant unit. **Decision.** Test fields using the whole representative path and both time directions, including tests supported at two separated endpoints. Keep the Wilson spatial factors and the full weighted inverse. No upper of the required size, unique unselected vacuum, interacting identification or general solution follows.
+
 **28 December 2026 UTC, 242.** [GI242](../../../../../research/mass-gap/ym4d-20261215/followup/inverse242.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/inverse242.py). For the specified forward fields the signed transport price itself is at least $c q/C_r$ even before dropping the favorable cross term, too large near row saturation. This is a floor on a construction. [CC242 §7](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/codex/ym4d-gap-20261215/research/mass-gap/ym4d-20261215/followup/critic242.md#7-smooth-strictly-positive-spatial-multipliers-also-allow-this-loss) removes singularity from the interior counterexample. **Decision.** Change the fields or exploit cancellation before squaring them. Keep the full weighted source, the Wilson spatial weights and full-time linked predictions. The smooth comparison still changes the spatial action. The interacting match, vacuum and physical edge remain open.
 
 **28 December 2026 UTC, 242.** [CC242](../../../../../research/mass-gap/ym4d-20261215/followup/critic242.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic242.py). A two-orbit SU(2) comparison with physical invariant edge tending to $1/4$ satisfies the BC241 marked tail and cut, yet its actual harmonic predictions cost $o(1/m)$ throughout the middle window in the integrated sense. Even the full-time integral of unrestricted supported infima misses this rate. The endpoint law is singular and inhomogeneous. **Decision.** Do not infer the retained-region lower from marked tails or even the spectral edge. Keep full-time linked predictions, and test GI242's signed recurrence on the Wilson spatial weights. This comparison is outside the Wilson model. Its physical edge does not settle the target vacuum, gap or interacting construction.
@@ -1338,6 +1340,7 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: CF242 on GI242 and CC242 §8 on alternative smooth multipliers -> cost of adding two adapted fields and limits of interior windows.
 - argued: GI242 §6 on the free path and CC242 §7 on smooth alternative spatial weights -> limits of signed forward transport and of the interior gradient criterion.
 - argued: CC242 on the stated alternative endpoint laws -> obstruction to the converse of BC241 and to a lower from the marked tail alone.
 - argued: GI242 on PB241 and GB241 -> improved slow-band inverse threshold and upper for signed parity fluctuations.
@@ -2713,6 +2716,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 28 December 2026 UTC. Independent review requested for [CF242](../../../../../research/mass-gap/ym4d-20261215/followup/causal242.md). Test the first moments in CF242 (3), all applications of conditional Jensen, and the single diagonal regularization in CC242 (7).
 
 - 28 December 2026 UTC. Independent review requested for [GI242](../../../../../research/mass-gap/ym4d-20261215/followup/inverse242.md). Test center covariance under both frame choices, the innovation in GI242 (8) and uniform convergence for the smoothed marks in CC242 §7.
 

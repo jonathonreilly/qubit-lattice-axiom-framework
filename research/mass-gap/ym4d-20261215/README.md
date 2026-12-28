@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**28 December 2026 UTC, 244.** [BL244 – Compare the full Wilson inverse with the flat benchmark at every energy](followup/blocks244.md) and [checks](followup/blocks244.py). For every real centered invariant row, the inverse exceeds the spectral sum of the flat linear Gaussian costs by a factor at least $1+c/\sqrt\beta$. The excess persists on all bounded physical bands. A common RJ243 upper across logarithmic rescalings is incompatible with a nonzero strongly continuous centered match.
+
 **28 December 2026 UTC, 243.** [RJ243 – Remove the logarithmic loss from the full Wilson inverse lower bound](followup/joins243.md) and [checks](followup/joins243.py). Reversal of the lifted Wilson path gives $2\beta J\ge1+c/\sqrt\beta$ on the whole putative slow band. At each scale the retained block errors have nonpositive cross correlations. Exterior amplitudes and sixth moments pay for the discarded errors.
 
 **28 December 2026 UTC, 243.** [DW243 – Use the same exterior Wilson amplitudes on every dyadic subinterval](followup/dyadic243.md) and [checks](followup/dyadic243.py). The full inverse lower improves to $2\beta J\ge 1+c/(\sqrt\beta\log(2\beta))$ on every real unit of the band in WI243. The minimum of the exterior weights pays both the window cutoff and the fourth moments at each join.

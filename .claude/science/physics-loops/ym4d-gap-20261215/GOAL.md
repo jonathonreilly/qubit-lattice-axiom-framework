@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead243
-lease_until: 2026-12-28T12:18:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead244
+lease_until: 2026-12-28T13:15:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**28 December 2026 UTC, 244.** [BL244](../../../../research/mass-gap/ym4d-20261215/followup/blocks244.md). For every real centered invariant row, the inverse exceeds the spectral sum of the flat linear Gaussian costs by a factor at least $1+c/\sqrt\beta$. The excess persists on all bounded physical bands. A common RJ243 upper across logarithmic rescalings is incompatible with a nonzero strongly continuous centered match. **Decision.** Seek an order-$m$ alternating divergence cost on a single row, or retain a specific physical calibration in PB241 (7). The common excess alone cannot separate bounded physical bands. The gap, unselected simple vacuum and interacting match remain open.
 
 **28 December 2026 UTC, 243.** [RJ243](../../../../research/mass-gap/ym4d-20261215/followup/joins243.md). Reversal of the lifted Wilson path gives $2\beta J\ge1+c/\sqrt\beta$ on the whole putative slow band. At each scale the retained block errors have nonpositive cross correlations. Exterior amplitudes and sixth moments pay for the discarded errors. **Decision.** Seek $2\beta J\le1+o(\beta^{-1/2})$ on the slowest invariant unit if $0<E\le1/m$. Keep the true joint pin term of PB241 (7) or the full residual in (9). The previous logarithmic loss is gone. An upper, unselected simple vacuum, total interacting match and general solution remain open.
 

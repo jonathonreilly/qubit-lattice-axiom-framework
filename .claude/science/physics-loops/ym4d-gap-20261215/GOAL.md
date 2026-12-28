@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead251
-lease_until: 2026-12-28T19:19:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead252
+lease_until: 2026-12-28T20:17:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**28 December 2026 UTC, 252.** [CY252 (1)–(7)](../../../../research/mass-gap/ym4d-20261215/followup/cycle252.md) and [controls](../../../../research/mass-gap/ym4d-20261215/followup/cycle252.py) give one reference law against every slow squared tilt on an arbitrary set of spatial links and times. A local chord replacement and an adaptive frame comparison pay the selection cost. This covers all bounded residuals including repeated plaquettes without the sharp cell asymptotic. Predicting both normalized nodal parts with error $O((R+1)/m)$ requires cost $D\ge c\log m$, hence at least $c(\log m)^{1/5}$ raw entries and order $\log m$ for bounded spatial components. **Decision.** Test sublinear cost on $O(\beta)$ repetitions by keeping local fluctuations. Exponential discrimination is still compatible with linear cost. The all-split physical loss, GA30.5, nonzero interacting total match and unselected vacuum are open.
 
 **28 December 2026 UTC, 251.** [RE251 §4](../../../../research/mass-gap/ym4d-20261215/followup/repeat251.md) and [checks](../../../../research/mass-gap/ym4d-20261215/followup/repeat251.py) extend the fixed pressure loss to a bounded number of entries on any underlying spatial forest even with repeats at arbitrary times. Shared vertex rotations add their entropy costs, and all small target changes lift simultaneously on the forest. **Decision.** Test short spatial cycles next. The missing consistency equation around a plaquette prevents the same Haar lift. Dense repeated records, the full pressure loss, interacting match and unselected vacuum remain open.
 

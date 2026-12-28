@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead242
-lease_until: 2026-12-28T11:16:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead243
+lease_until: 2026-12-28T12:18:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**28 December 2026 UTC, 243.** [CC243](../../../../research/mass-gap/ym4d-20261215/followup/critic243.md). On the MT200 and ST227 inputs, every future sum of cube-centered plaquette actions with traceless orientation coefficients per cube and raw norm at most one has squared reflected norm at most $C t^{-1/2}$ after $t$ steps. Arbitrary supports and cancellations are allowed. **Decision.** Test the remaining scalar density and atom at the actual tuning. This rules out a class of candidate fields in the specified normalization. The gap on the whole complement, unselected vacuum and nontrivial interacting match remain open.
 
 **28 December 2026 UTC, 242.** [EP242](../../../../research/mass-gap/ym4d-20261215/followup/endpoint242.md). A product of $\lfloor\beta\rfloor$ transported increments leaves just two endpoint derivatives. The velocity cost for $(I-P_*)R$ divided by $V$ is at least $c q/C_r$ for every field confined to that parity, even with access to the full path. This removes the adaptedness and moment assumptions in CF242. **Decision.** Retire one-parity fields near row saturation. For physical or opposite-parity variations price the derivatives of the twists in (3) and retain the full residual. The floor is on a restricted method. The physical lower, simple unselected vacuum, total interacting match and general problem remain open.
 

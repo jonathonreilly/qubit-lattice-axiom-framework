@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**28 December 2026 UTC, 243.** [CC243 – Bound the entire traceless Wilson cube-action span after a wait](followup/critic243.md) and [checks](followup/critic243.py). On the MT200 and ST227 inputs, every future sum of cube-centered plaquette actions with traceless orientation coefficients per cube and raw norm at most one has squared reflected norm at most $C t^{-1/2}$ after $t$ steps. Arbitrary supports and cancellations are allowed.
+
 **28 December 2026 UTC, 242.** [EP242 – Force a cost for all Wilson velocities restricted to one gauge parity](followup/endpoint242.md) and [checks](followup/endpoint242.py). A product of $\lfloor\beta\rfloor$ transported increments leaves just two endpoint derivatives. The velocity cost for $(I-P_*)R$ divided by $V$ is at least $c q/C_r$ for every field confined to that parity, even with access to the full path. This removes the adaptedness and moment assumptions in CF242.
 
 **28 December 2026 UTC, 242.** [CF242 – Bound combined Wilson gauge transports and test every fixed interior window](followup/causal242.md) and [checks](followup/causal242.py). Adding causal forward and backward gauge velocities before squaring still costs at least $c q/C_r$ per $V$ for arbitrary pair allocations satisfying (2)–(3). CC242 §8 gives one smooth positive comparison with edge tending to $1/4$ that defeats every fixed interior gradient window on its slowest invariant unit.

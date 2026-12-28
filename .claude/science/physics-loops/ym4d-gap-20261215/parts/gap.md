@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead242
-lease_until: 2026-12-28T11:16:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead243
+lease_until: 2026-12-28T12:18:00Z
 
 ## State of attack
+
+**28 December 2026 UTC, 243.** [CC243](../../../../../research/mass-gap/ym4d-20261215/followup/critic243.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic243.py). On the MT200 and ST227 inputs, every future sum of cube-centered plaquette actions with traceless orientation coefficients per cube and raw norm at most one has squared reflected norm at most $C t^{-1/2}$ after $t$ steps. Arbitrary supports and cancellations are allowed. **Decision.** Test the remaining scalar density and atom at the actual tuning. This rules out a class of candidate fields in the specified normalization. The gap on the whole complement, unselected vacuum and nontrivial interacting match remain open.
 
 **28 December 2026 UTC, 242.** [EP242](../../../../../research/mass-gap/ym4d-20261215/followup/endpoint242.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/endpoint242.py). A product of $\lfloor\beta\rfloor$ transported increments leaves just two endpoint derivatives. The velocity cost for $(I-P_*)R$ divided by $V$ is at least $c q/C_r$ for every field confined to that parity, even with access to the full path. This removes the adaptedness and moment assumptions in CF242. **Decision.** Retire one-parity fields near row saturation. For physical or opposite-parity variations price the derivatives of the twists in (3) and retain the full residual. The floor is on a restricted method. The physical lower, simple unselected vacuum, total interacting match and general problem remain open.
 

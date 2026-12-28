@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 235.** [SB235 (1)–(3)](../../../../research/mass-gap/ym4d-20261215/followup/bianchi235.md) uses the nonlinear Bianchi identity to isolate the unresolved response at zero face frequency. Test the lower bound jointly with the excess in (1).
+
 **28 December 2026 UTC, 235.** [UV235 (1)–(8)](../../../../research/mass-gap/ym4d-20261215/followup/outside235.md) obtains a conditional nonstatic matched subspace on one chosen trajectory. Test the cross Gram at fixed physical radii. Its small-scale limit allows both positive and zero edges.
 
 **28 December 2026 UTC, 235.** [SC235 (1)–(6)](../../../../research/mass-gap/ym4d-20261215/followup/signed235.md) computes the signed cancellation through a polynomial in the plaquette derivative on logarithmic sequences. Test the remainder, which must also fund any excess derivative cost.

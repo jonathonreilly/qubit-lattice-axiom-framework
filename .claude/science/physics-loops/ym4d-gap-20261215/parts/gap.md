@@ -5,6 +5,8 @@ lease_until: 2026-12-28T04:18:00Z
 
 ## State of attack
 
+**28 December 2026 UTC.** [SB235 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/bianchi235.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/bianchi235.py). The nonlinear Bianchi identity resolves the remaining fixed face frequencies of SC235 by a positive face operator. On bounded-cost HH234 sequences the undetermined part of every smooth signed response acts through evaluation at zero. At each fixed small $\epsilon$ the response supported at face eigenvalues at most $\epsilon$ must be negative with magnitude at least $\Xi(\chi_\epsilon)$, of order $\epsilon$. **Decision.** A fixed-frequency calculation alone permits full cancellation. Seek an estimate on the joint limit of the low face contribution and the positive excess $e_m$, with errors smaller than the retained term. The face operator is auxiliary. The physical loss, vacuum simplicity and identification and totality of the UV235 match remain open.
+
 **28 December 2026 UTC.** [UV235 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/outside235.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/outside235.py). Given the specified November push, delay, GL143i and same-law inputs, one selected exact-slope trajectory with period-cluster couplings admits ordinary subsequence matching on a separable subspace of finite-radius readings, with $b_K\ge c B_j^{-2}\exp(-2K^2/\ell_j)>0$ at every $K\ge4$ for one fixed sufficiently large $j$. A further small-distance limit yields separated Wick products. **Decision.** Test the orthogonalized cross Gram of §4 against candidate physical fields at fixed $j$. Both gapped and gapless spectra pass the ultraviolet comparisons. The all-state upper, unselected simple vacuum, native field identification and total matched construction remain open.
 
 **28 December 2026 UTC.** [SC235 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/signed235.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/signed235.py). On the HH234 logarithmic resolvent with bounded derivative cost the squared plaquette response costs at least $(3+8I-o(1))W/\beta$. The polynomially resolved signed term contributes $-(3+32I)W/\beta$ at leading order, enough to cover this and the HH234 threshold. **Decision.** Stop seeking a fixed surplus by keeping only the resolved part. For all HH234 sequences attack the unresolved signed term in (2), including small singular values and the kernel of the adjoint. Test the nonlinear Bianchi constraint there. The large-deficit alternative, physical loss after all waits, unselected simple vacuum and total nonzero match remain open.
@@ -1251,6 +1253,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: SB235 given SC235 -> smooth face localization of the signed response.
+- open: the unresolved near-zero contribution jointly with the positive excess -> physical small-deficit test.
 
 - argued: UV235 given PN144, GL143i, RB143i, MS143i, MT200 and AP233 -> ordinary nonstatic matched subspace and ultraviolet comparisons on a selected run.
 - open: identification, totality and the all-state upper on these same laws -> physical construction and gap.
@@ -2569,6 +2574,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check SB235, including the order of factors in (3), flat symbol in both real and imaginary parts, uniform summability in the divergence and the coefficient in (2).
 
 - Check UV235, especially payment before the first occurrence of each stage, uniformity in (2), normalization of the Wick products, positive buffers and ordinary subsequence identification.
 

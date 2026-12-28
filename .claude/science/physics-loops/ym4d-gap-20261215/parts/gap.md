@@ -5,6 +5,8 @@ lease_until: 2026-12-28T14:14:00Z
 
 ## State of attack
 
+**28 December 2026 UTC, 245.** [AC245](../../../../../research/mass-gap/ym4d-20261215/followup/aggregate245.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/aggregate245.py). On ST227 (2) and CP24's marked crossing argument, a common conditional projection drops any prescribed set of $k\le c\log m$ links sharing no spatial face, retaining its cap indicator and exterior, with squared error $O_b(m^{-1/144})$ on the entire invariant physical band through $b$. It saves a logarithm in set size at logarithmic running. **Decision.** Estimate the exterior means and signed propagation in OC245 (2). Local insensitivity still admits a massless coherent mode. A full physical rate, simple unselected vacuum and interacting match are open.
+
 **28 December 2026 UTC, 245.** [OC245](../../../../../research/mass-gap/ym4d-20261215/followup/color245.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/color245.py). A scalar conditional lift prices every link of one color in a simultaneous sum of squares without a link-count factor. Its diagonal operators obey $D_i\ge c\beta^{-4}e^{-(12-2\sqrt{26}-\eta)\beta}I$ with absolute $\eta>0$. The strict improvement of the PF54 exponent applies at every number of unknown staples. Gaussian comparisons separate losses within a color and across colors even for $D_i\ge 3I/4$. **Decision.** Target $\mathcal A\le M m$ in (4) on one slowest invariant unit. Price the split among the six exterior-complement spaces and the signed propagation in (2) separately. Further minor savings in the local exponent cannot decide this test. The full loss after all waits, simple unselected vacuum, interacting match and general problem remain open.
 
 **28 December 2026 UTC, 245.** [CA245](../../../../../research/mass-gap/ym4d-20261215/followup/calibration245.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/calibration245.py). On SD244 §§4–5 and CC245 inputs, for almost every common additive offset in the stated windows, all raw-unit linear face sums vanish after any diverging wait on a set of logarithmic density one. A positive convergent buffered return is also impossible along an entire continuous tuning tending to infinite coupling. A scalar comparison respecting the tilt bound allows exceptional physical drops for every offset. **Decision.** Exclude this raw-unit linear span as the nontrivial match on those schedules. Seek nonlinear or differently normalized readings and keep exceptional discrete tunings open. No full gap or unselected vacuum conclusion follows.
@@ -1368,6 +1370,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: AC245 on ST227 and CP24 -> aggregate cap for the full slow band.
+- open: simultaneous control of the retained exterior means -> OC245 (4) upper.
 - argued: OC245 (1)–(7) given the stationary Wilson law and PF54 -> simultaneous scalar lift and strict prefix improvement.
 - open: OC245 (4) upper on a slowest invariant unit, with propagation and color split -> uniform physical loss on the full complement.
 - argued: CA245 on SD244 and CC245 -> vanishing of buffered linear matches along the stated schedules.

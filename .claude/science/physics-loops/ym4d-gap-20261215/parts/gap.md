@@ -5,6 +5,8 @@ lease_until: 2026-12-28T16:15:35Z
 
 ## State of attack
 
+**28 December 2026 UTC, 248.** [CC248 §§7–8](../../../../../research/mass-gap/ym4d-20261215/followup/crit248.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/crit248.py). The CC248 static bound also covers arbitrary face arrays on at most $\beta^{5/4-\delta}$ faces at every tuning, or $\beta^{21/10-\delta}$ with UT34H (10), for fixed positive $\delta$ in range. Section 8 exhibits an invariant in a generated row algebra that escapes all rank $o(\sqrt d)$ linear projections of its $d$ normal coordinates in total variation. **Decision.** Retain the full pin test for vacuum uniqueness. At exceptional tunings bound the invariant scalar excess beyond this support threshold. The nontrivial interacting match and physical loss are open.
+
 **28 December 2026 UTC, 248.** [AD248](../../../../../research/mass-gap/ym4d-20261215/followup/adj248.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/adj248.py). On CP247, ST227, VT44 and OT44, the lower on the conditional variance of the decoded sign indicator improves to area cost $O(s^2\log(2\beta))$ in the exponent, with fixed sufficiently large $k$ at logarithmic running on polynomial sides. The finer orbit record has a matching upper at exponential order. This upper does not apply to the two short adjoint records alone. **Decision.** Drop the orbit label before testing overlap. Even the improved moves give vanishing disorder on their own orbits. Pursue a direct lower on CP247 (7) given only the short ends, neutral loss and GA30.5. A matched interacting theory, simple unselected vacuum and physical gap remain open.
 
 **28 December 2026 UTC, 248.** [CC248](../../../../../research/mass-gap/ym4d-20261215/followup/crit248.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/crit248.py). On the unselected reflection and mean inputs, at fixed-coupling spatial limits followed by $\beta\to\infty$, arbitrary centered raw units of $k=o((\log\beta/\log\log\beta)^2)$ traceless cube action sums have vanishing joint translation-invariant projection, including arbitrarily rare events. No diffuseness condition is required. The same holds for all face arrays at the stated pressure curvature bound. **Decision.** Attack mean differences and scalar low-frequency excess on invariant conditionings at exceptional couplings. Keep AP233 for the total static space. Independent hidden sectors still pass. Full contraction, vacuum uniqueness and the interacting match remain open.
@@ -1396,6 +1398,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: CC248 §7 with AN34 (4) and either periodic mean estimate -> sparse scalar static control on every tuning.
+- open: unrestricted invariant scalar excess on exceptional couplings -> total static test.
 - argued: AD248 on CP247, ST227, VT44 and OT44 -> area cost for charged sign disagreement and two-sided bounds on the finer record.
 - open: lower after marginalizing the intervening adjoints -> charged physical loss together with neutral contraction.
 - argued: CC248 on CC247, CC243, AP233, DA33.1 and ST227 -> static projection upper with concentrated directions, plus SD244 curvature bound in the scalar case.
@@ -2799,6 +2803,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 28 December 2026 UTC. Independent review requested for [CC248 §§7–8](../../../../../research/mass-gap/ym4d-20261215/followup/crit248.md). Check signed pattern replication before the infinite-volume limit, the low-frequency cutoff at atoms, and the projection-preserving parity comparison.
 
 - 28 December 2026 UTC. Independent review requested for [AD248](../../../../../research/mass-gap/ym4d-20261215/followup/adj248.md). Test protected mesh dependencies, absolute continuity of the toggles, decoding through all orbit members and the mixed derivative upper on the finer record.
 

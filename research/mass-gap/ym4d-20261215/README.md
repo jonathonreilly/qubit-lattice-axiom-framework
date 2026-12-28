@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**28 December 2026 UTC, 240.** [PB240b – Obstruct a uniform gap after fixing all spatial gauge orbits](followup/bridge240b.md) and [checks](followup/bridge240b.py). A central seam in a periodic two-well background gives vanishing weighted gap on fully fixed orbits at the long logarithmic scale. The separate parity bounds survive this conditioning. The trial uses two antipodal signs and respects the row stabilizers.
+
 **28 December 2026 UTC, 240.** [PB240 – Bound gauge fluctuations on either vertex parity of long Wilson bridges](followup/bridge240.md) and [checks](followup/bridge240.py). For arbitrary pins on PB239's long logarithmic schedule, each witness of weighted cost $O(\beta)$ and unit norm has squared distance $m^{-1+o(1)}$ or smaller from invariance under either parity separately. An arbitrary sum reading one link in the middle half cannot realize PB239b's short-bridge obstruction.
 
 **28 December 2026 UTC, 240.** [CR240 – Test rare Wilson sectors at two fixed times, including a hidden vacuum](followup/crit240.md) and [checks](followup/crit240.py). On UV235's inputs a rare invariant would force a uniformly positive normalized return difference at any two fixed positive times. The proof conditions the calibrated bounded mark on an exact invariant event and obtains a local replacement with relative error independent of its probability.

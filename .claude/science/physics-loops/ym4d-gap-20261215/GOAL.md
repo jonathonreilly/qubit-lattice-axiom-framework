@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 235.** [AF235](../../../../research/mass-gap/ym4d-20261215/followup/force235.md) suppresses the coherent alternating force under the Wilson resolvent. Attack the low-frequency response without that coherence.
+
 **28 December 2026 UTC, 235.** [FK235 (1)–(2)](../../../../research/mass-gap/ym4d-20261215/followup/kernel235.md) realizes a face zero mode despite transverse pairs. Seek a bound on coherent curvature under the actual low-mode law.
 
 **28 December 2026 UTC, 235.** [SB235 (1)–(3)](../../../../research/mass-gap/ym4d-20261215/followup/bianchi235.md) uses the nonlinear Bianchi identity to isolate the unresolved response at zero face frequency. Test the lower bound jointly with the excess in (1).

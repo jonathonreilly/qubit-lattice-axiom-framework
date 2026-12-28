@@ -5,6 +5,8 @@ lease_until: 2026-12-28T04:18:00Z
 
 ## State of attack
 
+**28 December 2026 UTC.** [AF235](../../../../../research/mass-gap/ym4d-20261215/followup/force235.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/force235.py). For any fixed smooth face filter the actual weighted contribution from locations with the FK235 coherent force over an assigned cube is $O_\chi(\beta W/r^4)$ at side $r$. **Decision.** Test incoherent curvature in SB235. Keep the exact kernel and moving filters separate. No physical edge, simple vacuum or total matched construction yet.
+
 **28 December 2026 UTC.** [FK235 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/kernel235.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/kernel235.py). An explicit alternating SU(2) field has good transverse pairs, small face chords and an exact kernel of the SB235 face operator. The low signed response in the two horizontal directions has limits $-4$ and $+4$. **Decision.** Retire deterministic positivity based on CF234 alone. Test the coherence of these alternating products under actual Wilson weighting by the resolvent. The example has no low-update or probability claim. Physical loss, unselected simplicity and total matching remain open.
 
 **28 December 2026 UTC.** [SB235 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/bianchi235.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/bianchi235.py). The nonlinear Bianchi identity resolves the remaining fixed face frequencies of SC235 by a positive face operator. On bounded-cost HH234 sequences the undetermined part of every smooth signed response acts through evaluation at zero. At each fixed small $\epsilon$ the response supported at face eigenvalues at most $\epsilon$ must be negative with magnitude at least $\Xi(\chi_\epsilon)$, of order $\epsilon$. **Decision.** A fixed-frequency calculation alone permits full cancellation. Seek an estimate on the joint limit of the low face contribution and the positive excess $e_m$, with errors smaller than the retained term. The face operator is auxiliary. The physical loss, vacuum simplicity and identification and totality of the UV235 match remain open.
@@ -1255,6 +1257,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: AF235 given RG233, SB235 -> weighted coherent force exclusion.
+- open: incoherent low face response -> signed comparison.
 
 - argued: FK235 using SB235 -> failure of a deterministic face lower even on transverse fields.
 - open: coherence after weighting by the actual resolvent -> signed test.
@@ -2579,6 +2584,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check AF235 for field-dependent transported colors, repeated anchor costs and the placement of the indicator.
 
 - Check FK235, especially the compressed derivative of the moving embedding, mixed signs and uniformity in the face cutoff.
 

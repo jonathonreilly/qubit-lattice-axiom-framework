@@ -94,6 +94,22 @@ def gauge():
                     scale(1/cap, add(scale(z[0], direction), cross(z, direction))))
     assert actual == predicted
     assert actual != scale(-1, cross(add(d, b), direction))
+    # The extra adjoint row field in (8) shifts all skew vectors equally.
+    G = (0, F(-3), F(7), F(3))
+    diff = scale(1/cap, sub(mul(direction, G), mul(G, direction)))
+    assert diff == scale(-2/cap, cross(G, direction))
+    assert diff != scale(2/cap, cross(G, direction))
+    vectors = (d, b, G, add(d, b), add(d, G))
+    vectors += (scale(-1, add(*vectors)),)
+    shift = scale(1/cap, sub(scale(2, G), (0, *z[1:])))
+    def sq(v):
+        return dot(v, v)
+    def combined(vecs):
+        return sum(sq(add(z0, shift)) for z0 in vecs)
+    def separated(vecs):
+        return sum(map(sq, vecs)) + len(vecs)*sq(shift)
+    assert combined(vectors) == separated(vectors)
+    assert combined(vectors[:5]) != separated(vectors[:5])
     print("Gauge derivatives, weak-star margin and twisted reversal verified.")
 
 

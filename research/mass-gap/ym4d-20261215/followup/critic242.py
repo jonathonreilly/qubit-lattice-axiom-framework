@@ -87,7 +87,31 @@ def gauge():
     assert 1+2*(c*c-u*u) == 3-4*u*u
 
 
+def regularized():
+    # Add a third state at zero. All three kernel values are exact.
+    M = 8
+    a, b, c = (Q(1, M**power) for power in (8, 7, 2))
+    k = ((1, a, c), (a, 1, c), (c, c, 1))
+    lam = 1 - a/(a+b) - a*b/(1+a*b)
+    errors = []
+    for eps in (Q(1, M**24), Q(1, M**48), 0):
+        rho = (1, b, eps)
+        F = [dot(row, rho) for row in k]
+        Z = dot(F, rho)
+        hs = sum(rho[i]*rho[j]*k[i][j]**2/(F[i]*F[j])
+                 for i, j in product(range(3), repeat=2))
+        # Test the centered minus indicator in stationary measure.
+        p = b*F[1]/Z
+        ray = (b*b/Z - p*p)/(p*(1-p))
+        assert ray*ray <= hs-1
+        errors.append(abs(hs-1-lam*lam)+abs(ray-lam))
+        if eps:
+            assert ray*ray < hs-1
+    assert errors[0] > errors[1] > errors[2] == 0
+
+
 if __name__ == "__main__":
     scalar()
     gauge()
+    regularized()
     print("CC242 exact finite controls passed")

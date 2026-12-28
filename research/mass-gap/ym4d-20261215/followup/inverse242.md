@@ -218,3 +218,37 @@ The two innovations pair with $x_N-x_0$ as $p^{N-i-1}\sigma^2$ and $-p^i\sigma^2
 **Decision.** In the Wilson problem retain $P_*R$ in the full inverse and add the square roots from (3) before squaring. Ordinary orthogonality does not split that inverse. For the plus term retain the negative cross term in the recurrence or vary physical links as well, since (6) limits the unsigned estimate. The row price, the plus price at the needed scale and the invariant source remain open. An upper as in §1 would give a squared norm ratio at most $e^{-2}$ over $m$ steps after every prior wait for each centered signal on that sequence. A unique limiting vacuum and positive physical edge still require a nontrivial total unselected strongly continuous match. No such identification or general-group conclusion follows.
 
 Compared [PB240](bridge240.md), [PB241](pin241.md), [GB241](bond241.md) and [GA30](activation30.md). Main and open PR searches for gauge increment Wilson Poincare, Wilson bridge gradient, Wilson bond inverse and bridge residual score returned no matching proof. Pietro Caputo, Sébastien Ott and Assaf Shapira, [*Relaxation Time and Topology in 1D O(N) Models*, §2.1, Lemmas 2.1–2.2 and (19)–(20)](https://doi.org/10.1007/s10955-025-03475-0), factor free chains using successive rotations and control the derivative from each earlier increment. Here the quaternion increments have inhomogeneous twists and the transported velocity contracts in mean square. The reversal sign uses the joint representative chain. The bounds above are derived directly. The sums over all stars use their actual gradient norms. Independent replicas only add the corresponding squared norms for additive inputs, with one Perron normalization per path. [Finite diagnostics](inverse242.py) test the coefficients, angular identities, reversal sign and the Gaussian control. Same-lineage working argument.
+
+## 6. The signed forward cost itself has a floor
+
+In fact the first option in the decision above has a limitation even before dropping the negative term. For the plus list on the initial half of §4 the **actual sum of squared constructed velocities** satisfies
+$$
+          \frac{6}{V}\sum_j E\sum_{\rm stars}|D_j|^2/W_j
+                          \ge c q/C_r .                            \tag{7}
+$$
+It follows that pricing the two halves separately by these forward fields cannot reach $O(\beta^{-2})$ at row saturation. This does not lower-bound the inverse by that cost. It leaves other fields, cancellation between the halves and variations of physical links available.
+
+Here is the extra estimate. Use any real scalar $a$ and two square-integrable row fields $U(x),G(y)$ per star transforming in the adjoint at its center. In raw frames this means conjugation by the center rotation under any spatial gauge. On representatives use their values in the chosen frames. Then
+$$
+ E\sum_{\rm stars}|\ell U(x)+a m(x,y)-O^t G(y)|^2
+                          \ge c a^2 q/\beta ,                    \tag{8}
+$$
+where $m$ uses the plus sign. On $\kappa\ge1/200$ and for large $\beta$ we have $m=\alpha b^+$ with $\alpha=\ell/\kappa$. The functions $\ell,\alpha$ and their first two $\kappa$ derivatives are uniformly bounded there, and both functions are bounded below by positive constants. Indeed differentiation of the tilted expectation producing $\ell$ brings factors of $\beta$ paired with centered $1-s$ or its second moments, and $E_{\nu_t}(1-s)^j\le K_j(1+t)^{-j}$ by §3. Under central rotations of the raw rows the expression inside the norm in (8) is conjugated by the first rotation. Use raw pairs in the proof.
+
+Denote the expression by $L$, and apply the neighbor rotations from (6) to $\chi L$. In the frame with current $Q=1$ write $G_0$ for the second field in that frame. Neither row field varies with the neighbor rotations. For each imaginary tangent variation $d$ used there, $\kappa$ has zero derivative. The derivative, after projecting off $d$, is
+$$
+ -\left[a\alpha(A_l+B_l)+(2G_0-a\alpha b^+)/\kappa\right]\times d .
+$$
+The extra term follows by differentiating $-\bar Q G_0 Q$ at one. Again the two directions cost at least the squared length of the bracket. Now $\sum_l(A_l+B_l)=0$ by horizontality at the center in both rows. Thus summing over the six links separates the two squared terms with no cross term. After integration on $\kappa\ge1/100$ and summation the first term gives at least $c a^2 q$ by (6). The second gives at least $c'\|G\|^2-K a^2 q$ by the weak-star bound, since $|G|$ is gauge invariant and $E\sum |b^+|^2\le Kq$. Here field norms include all stars. Taking a small fixed fraction of this second lower gives an integrated derivative cost at least $c(a^2 q+\|G\|^2)$.
+
+Conversely the integration by parts of (6) gives the upper
+$K\sqrt{\beta\|L\|^2(a^2 q+\|G\|^2+\|U\|^2)}$.
+Indeed the extra derivatives involve only the smooth coefficients and the twist on the support of the cutoff, with row lengths constant in the integrations. Equivariant versions may be taken by averaging over the compact gauge group, so these derivatives need no regularity transverse to the orbits. As $\ell\ge1/3$ and $\|m\|^2\le K Q_+^*\le Kq$, the squared norm of $U$ is bounded by $K(\|L\|^2+a^2 q+\|G\|^2)$. This proves (8).
+
+Finally $H_i$ from §4 lifts to such a row field by conjugation with the spin of its star. Indeed under a common spatial gauge the new representative on a star is obtained by left rotation by the gauge at its first neighbor and right rotations by the respective inverse neighbor gauges. Thus $Q,h,b^+$ in representative coordinates transform by conjugation by that first neighbor gauge, as do $D_i$ by the recurrence and $H_i$ by invariance of the chain. Conjugating back with the star spin gives precisely center equivariance.
+
+Set $s_i=E\sum|D_i-H_i(x_i)|^2$. In the recurrence separate the centered incoming part $D_i-H_i$ from the rest. Its cross term vanishes conditional on the current and next representatives and the new increments, by the Markov property. Its squared cost is at least $(1-K/\beta)s_i$ since $E[\ell\mid x_i]\ge1-K/\beta$ on every star. The weak-star argument of (5) holds also conditional on the first row, using only rotations on the second, and $1-\ell\le K/(1+t)$. For the remaining part apply Jensen over the increments first and then (8) with $U=H_i,G=H_{i+1}$. Consequently
+$$
+        s_{i+1}\ge (1-K/\beta)s_i+c a_i^2 q/\beta .
+$$
+For $N/3\le j\le 5N/12$ the preceding $\lfloor\beta\rfloor$ inputs all have $a_i\asymp EN^2$ eventually. Hence $s_j\ge c E^2 N^4q$. Summing with $W_j\asymp N^2$ and dividing by $V\asymp EN^3$ proves (7). Thus the next upper needs a change to the fields or the way their costs are combined.

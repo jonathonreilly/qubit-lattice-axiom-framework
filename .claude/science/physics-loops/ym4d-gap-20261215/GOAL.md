@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead231
-lease_until: 2026-12-27T16:18:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead232
+lease_until: 2026-12-28T01:17:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**28 December 2026 UTC, 232.** [EA232 (1)–(7)](../../../../research/mass-gap/ym4d-20261215/followup/agmon232.md) carries fixed force and second-instability exclusions to the actual update loss on stretched exponential neighborhoods. This reaches below the signed $1/\beta$ scale. Use the $6/5$ floor on every fully free star to attack the weak pairs in RP231. One unstable direction and the near-flat alternative remain.
 
 **27 December 2026 UTC, 231.** [RP231 (1)–(11)](../../../../research/mass-gap/ym4d-20261215/followup/critical231c.md) obtains a signed comparison on all readings with an explicit $X/(3\beta)$ term. [SC231](../../../../research/mass-gap/ym4d-20261215/followup/critical231.md) shows the cost of fixing separate left generators. Keep the common rotation plane. Estimate the combined signed lower and the weak-pair residual, both still open.
 

@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 234.** [TC234 (1)–(6)](../../../../research/mass-gap/ym4d-20261215/followup/toron234.md) realizes cancellation on the Wilson measure with coupling taken first. Require scale or spectral information absent in this control.
+
 **28 December 2026 UTC, 234.** [HH234 (1)–(7)](../../../../research/mass-gap/ym4d-20261215/followup/horizontal234.md) forces a nonzero horizontal derivative by the differentiated Wilson equation. Test its joint cancellation with the signed term.
 
 **28 December 2026 UTC, 233.** [GF233 (1)–(5)](../../../../research/mass-gap/ym4d-20261215/followup/green233.md) evaluates and saturates the two flat gauge constraints. Test the doubly horizontal remainder with the action Hessian.

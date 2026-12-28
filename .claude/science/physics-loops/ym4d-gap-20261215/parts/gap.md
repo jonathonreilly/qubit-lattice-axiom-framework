@@ -5,6 +5,8 @@ lease_until: 2026-12-28T04:18:00Z
 
 ## State of attack
 
+**28 December 2026 UTC.** [SP235 (1)–(6), (L1)–(L7), (O1)–(O5)](../../../../../research/mass-gap/ym4d-20261215/followup/shuffle235.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/shuffle235.py). On the true normalized Wilson law, under QR129i, one spatial line recovers the assignment between two unordered lists of full rows at fixed stride and coupling for $N=o(\log\log s)$. This defeats a whole-row contraction even at physical stride in the spatial-first limit. At $N\ge C M^2\log(2M)$ using the RE216 density bound, the expected excess assignment overlap estimates centered heat to relative error $O(M^2/N)$ uniformly for all waits $b\ge m$. **Decision.** Stop using fixed whole-row lists before the spatial limit. On one common larger list seek $E\|A-A'\|_F^2\ge\delta h_b$ in (5) with $\delta>0$ independent of $m,s,b$, particularly after very long waits. Tiny hidden components survive both tests of (6). The linkwise RC214 experiment remains separate. Keep SB235 on incoherent fields after AF235, AP233 for static sectors and UV235 for the overlap with candidate physical fields. No positive physical edge, unique unselected vacuum or total interacting match follows.
+
 **28 December 2026 UTC.** [AF235](../../../../../research/mass-gap/ym4d-20261215/followup/force235.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/force235.py). For any fixed smooth face filter the actual weighted contribution from locations with the FK235 coherent force over an assigned cube is $O_\chi(\beta W/r^4)$ at side $r$. **Decision.** Test incoherent curvature in SB235. Keep the exact kernel and moving filters separate. No physical edge, simple vacuum or total matched construction yet.
 
 **28 December 2026 UTC.** [FK235 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/kernel235.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/kernel235.py). An explicit alternating SU(2) field has good transverse pairs, small face chords and an exact kernel of the SB235 face operator. The low signed response in the two horizontal directions has limits $-4$ and $+4$. **Decision.** Retire deterministic positivity based on CF234 alone. Test the coherence of these alternating products under actual Wilson weighting by the resolvent. The example has no low-update or probability claim. Physical loss, unselected simplicity and total matching remain open.
@@ -1257,6 +1259,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: SP235 given the finite Wilson law, QR129i for (2), RE216 for replication pricing -> whole-row recovery obstruction and relative comparison to all-wait centered heat.
+- open: uniform loss (5), unselected AP233 static cut and UV235 field identification and totality -> physical edge and construction.
 
 - argued: AF235 given RG233, SB235 -> weighted coherent force exclusion.
 - open: incoherent low face response -> signed comparison.
@@ -2584,6 +2589,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check SP235, especially the common multiplier in (3), diagonal reflection and fourth moments in (L4)–(L7), the two conditional swaps in (O3)–(O5) and the order of late and spatial limits.
 
 - Check AF235 for field-dependent transported colors, repeated anchor costs and the placement of the indicator.
 

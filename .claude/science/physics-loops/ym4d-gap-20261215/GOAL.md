@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 235.** [SP235 (1)–(6)](../../../../research/mass-gap/ym4d-20261215/followup/shuffle235.md) shows that Wilson rows themselves disclose a fixed permutation at large spatial sides. At greater replication a second swap recovers relative centered heat through all waits. Attack the surviving fraction (5).
+
 **28 December 2026 UTC, 235.** [AF235](../../../../research/mass-gap/ym4d-20261215/followup/force235.md) suppresses the coherent alternating force under the Wilson resolvent. Attack the low-frequency response without that coherence.
 
 **28 December 2026 UTC, 235.** [FK235 (1)–(2)](../../../../research/mass-gap/ym4d-20261215/followup/kernel235.md) realizes a face zero mode despite transverse pairs. Seek a bound on coherent curvature under the actual low-mode law.

@@ -5,6 +5,8 @@ lease_until: 2026-12-28T03:20:00Z
 
 ## State of attack
 
+**28 December 2026 UTC.** [TC234b (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/toron234b.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/toron234b.py). The TC234 cancellation survives an actual Wilson heat-bath projection through $m^{-2}$ and the RG233 scalar resolvent at $\beta=m^{10}$, fixed side first. A link-diagonal correction using a contraction of norm at most $1/2$ cancels the quadratic update fluctuation. **Decision.** A spectral restriction alone cannot distinguish the required limit. Test long period holonomies under the loss weighting when $n/\beta$ is large. The reversed limits have $n/m\to0$ first and give no counterexample at logarithmic running.
+
 **28 December 2026 UTC.** [TC234 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/toron234.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/toron234.py). For smooth gauge-invariant tests on the true Wilson torus, taking $\beta\to\infty$ at fixed side $n$ first, then $n\to\infty$, the regular toron tube attains both costs in HH234. In units of squared gradient norm the action term times $\beta$ tends to $-24I$, and the Hodge quotient tends to zero. **Decision.** Retire a fixed surplus from the local tests and vanishing Hodge quotient alone. Test the same cancellation after actual spectral selection and quantify the order-of-limits obstruction. The tube has size-dependent constants, and this order does not test the physical edge. Keep the alternative large-deficit and AP233 pin tests.
 
 **28 December 2026 UTC.** [HH234 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/horizontal234.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/horizontal234.py). The differentiated diffusion equation forces an additional $(12I-3/2)W$ in the doubly horizontal block of the small-deficit Wilson derivative test. In particular $E B[v,v]\le-(4I-o(1))X/\beta$ on the RG233 resolvent. **Decision.** The two-slot comparison with the local derivative equation saturates at (7). Test the signed cancellation on a regular flat family under actual transverse fluctuations. Keep GV233 (6) for other deficits and AP233 for the separate static and nonstatic tests. No physical loss or total nonzero match yet.
@@ -1239,6 +1241,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: TC234b given TC234 -> cancellation after projection on a shrinking physical side.
+- open: physical scaling of the surviving signed term -> RG233.
 
 - argued: TC234 on the regular flat patch in the stated iterated limit -> counterexample to a fixed local surplus.
 - open: survival or exclusion of the cancellation at physical scaling -> RG233 signed test.
@@ -2539,6 +2544,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check TC234b tail control outside the tube, the link-diagonal contraction and the powers of the spectral multipliers.
 
 - Check TC234 angle volume, moving-frame block (5), uniform derivative of the orbit determinant and the order of limits in (1).
 

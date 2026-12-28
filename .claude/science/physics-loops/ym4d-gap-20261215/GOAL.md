@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead241
-lease_until: 2026-12-28T10:18:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead242
+lease_until: 2026-12-28T11:16:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**28 December 2026 UTC, 242.** [RA242](../../../../research/mass-gap/ym4d-20261215/followup/rare242.md). In the stated spatial-first limit every raw unit on $n\le\beta^{1/20}$ arbitrarily placed future links has nonstatic norm at most $C e^{-c\sqrt\beta}$ after any fixed positive physical buffer at logarithmic tuning. With SM241 the centered total norm vanishes for $n\le\beta^{1/1200}$. Equation (4) also bounds distant face tails under any full slow momentum eigenunit. **Decision.** Test the joint raw Gram cost of extensive sums. A small absolute norm does not control renormalization after the wait. Keep the stationary inverse for the physical edge. The unselected vacuum, interacting match and general case remain open.
 
 **28 December 2026 UTC, 241.** [SM241](../../../../research/mass-gap/ym4d-20261215/followup/match241.md) For arbitrary placements of $n$ links, the orbit marginals of two translation-invariant Wilson Gibbs laws differ in total variation by at most $C(n^{11}\log\beta/\lfloor\beta^{1/100}\rfloor)^{1/2}$. This also bounds squared static weight for centered raw units in the stated spatial-first setting, including rare readings.
 

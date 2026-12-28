@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead241
-lease_until: 2026-12-28T10:18:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead242
+lease_until: 2026-12-28T11:16:00Z
 
 ## State of attack
+
+**28 December 2026 UTC, 242.** [RA242](../../../../../research/mass-gap/ym4d-20261215/followup/rare242.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/rare242.py). In the stated spatial-first limit every raw unit on $n\le\beta^{1/20}$ arbitrarily placed future links has nonstatic norm at most $C e^{-c\sqrt\beta}$ after any fixed positive physical buffer at logarithmic tuning. With SM241 the centered total norm vanishes for $n\le\beta^{1/1200}$. Equation (4) also bounds distant face tails under any full slow momentum eigenunit. **Decision.** Test the joint raw Gram cost of extensive sums. A small absolute norm does not control renormalization after the wait. Keep the stationary inverse for the physical edge. The unselected vacuum, interacting match and general case remain open.
 
 **28 December 2026 UTC, 241.** [SM241](../../../../../research/mass-gap/ym4d-20261215/followup/match241.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/match241.py). For arbitrary placements of $n$ links, the orbit marginals of two translation-invariant Wilson Gibbs laws differ in total variation by at most $C(n^{11}\log\beta/\lfloor\beta^{1/100}\rfloor)^{1/2}$. This also bounds squared static weight for centered raw units in the stated spatial-first setting, including rare readings. **Decision.** The bound vanishes for $n\le\beta^{1/1200}$ and does not reach a physical collar. Keep CR240b for extensive support. For the full spectral edge prioritize BC241 (5) on the retained region and GB241's actual weighted bond inverse beyond the failed common norm. The physical lower, unselected vacuum uniqueness, nontrivial total match and general problem remain open.
 
@@ -1330,6 +1332,7 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: RA242 on ST227, MT200, AP233, SP203 and SM241 -> sparse raw matching and distant action tails under slow eigenunits.
 - argued: SN237 on Wilson conditional laws, MT200 and SH229 for (3) -> suppression after raw normalization for connected fixed spin supports.
 - open: coherent combinations and the full unselected static and positive spectrum -> matched physical construction and gap.
 
@@ -2701,6 +2704,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 28 December 2026 UTC. Independent review requested for [RA242](../../../../../research/mass-gap/ym4d-20261215/followup/rare242.md). Check the displacement in (3), the exterior used before (5), the conjugation average and component subtraction.
 
 - 28 December 2026 UTC. Independent review requested for [SM241](../../../../../research/mass-gap/ym4d-20261215/followup/match241.md). Check simultaneous forest extension, each entropy loss, the unconditional orbit reads and the order of limits for rare normalized marks.
 

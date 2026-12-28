@@ -5,6 +5,8 @@ lease_until: 2026-12-28T09:19:25Z
 
 ## State of attack
 
+**28 December 2026 UTC, 240.** [AC240](../../../../../research/mass-gap/ym4d-20261215/followup/blur240.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/blur240.py). One randomized label with at most $e^{\epsilon n}$ values for $n$ spatial links satisfies $D_h/3\le D_J\le C\epsilon^{-2}W+C e^{-c\epsilon n}$ for every invariant unit, including rare directions. A single Gaussian list suffices. The massless oscillator and collapsing Wilson tests fail the proposed physical lower. **Decision.** Seek $D_J\ge c_\epsilon/m$ for one fixed rate on all $W\le1/m$, testing the conditional gradients and the variance left outside the label together as in (5). A bit alone can hide a frozen sector. Keep PB240c §4 on the end-pinned inverse and CR240b (4) for matching. No lower of physical size, unique unselected vacuum, nontrivial total interacting identification or general result yet.
+
 **28 December 2026 UTC, 240.** [PB240c](../../../../../research/mass-gap/ym4d-20261215/followup/bridge240c.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/bridge240c.py). The joint-orbit obstruction survives spatial defects $O(\beta^{-2})$ with intrinsic gap $O(m/s)+o(1)$. In the original end-pinned law, however, every unit of cost $O(\beta)$ has only $O(\beta^{-3/2})$ squared mass on such caps, including the stated positive-fraction test. **Decision.** Seek $J_{\rm out}\le(2\beta-1/100)^{-1}$ uniformly at long length with centering inside the inverse. A cutoff on spatial action alone cannot restore uniform joint-orbit control. The physical estimate remains open.
 
 **28 December 2026 UTC, 240.** [CR240b](../../../../../research/mass-gap/ym4d-20261215/followup/project240.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/project240.py). On the calibrated UV235 inputs a product-closed candidate missing any invariant has projected two-lag score at least half the uniform conditional lower. A mere linear subspace can evade this test. **Decision.** For the smeared product algebra estimate the projected difference in (4), keeping the changed Gram and taking the prefix limit after the cutoff. The upper and the internal vacuum, spectrum and identification remain open.
@@ -2689,6 +2691,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 28 December 2026 UTC. Independent review requested for [AC240](../../../../../research/mass-gap/ym4d-20261215/followup/blur240.md). Rebuild the shifted posterior, cost interpolation, tilted kernel estimate and uniform Gaussian list proof. Check the decoder failure cost on rare signals and the actual physical limits.
 
 - 28 December 2026 UTC. Independent review requested for [PB240c](../../../../../research/mass-gap/ym4d-20261215/followup/bridge240c.md). Test the loop congestion, inverse metric, interface clipping, normalization and cap suppression on the actual bridge, including the order of the two projections.
 

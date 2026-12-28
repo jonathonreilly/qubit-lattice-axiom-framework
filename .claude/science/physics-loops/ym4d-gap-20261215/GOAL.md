@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 240.** [AC240](../../../../research/mass-gap/ym4d-20261215/followup/blur240.md) One randomized label with at most $e^{\epsilon n}$ values for $n$ spatial links satisfies $D_h/3\le D_J\le C\epsilon^{-2}W+C e^{-c\epsilon n}$ for every invariant unit, including rare directions. A single Gaussian list suffices. The massless oscillator and collapsing Wilson tests fail the proposed physical lower.
+
 **28 December 2026 UTC, 240.** [PB240c](../../../../research/mass-gap/ym4d-20261215/followup/bridge240c.md) The joint-orbit obstruction survives spatial defects $O(\beta^{-2})$ with intrinsic gap $O(m/s)+o(1)$. In the original end-pinned law, however, every unit of cost $O(\beta)$ has only $O(\beta^{-3/2})$ squared mass on such caps, including the stated positive-fraction test.
 
 **28 December 2026 UTC, 240.** [CR240b](../../../../research/mass-gap/ym4d-20261215/followup/project240.md) On the calibrated UV235 inputs a product-closed candidate missing any invariant has projected two-lag score at least half the uniform conditional lower. A mere linear subspace can evade this test.

@@ -58,3 +58,10 @@ HOUSE RULES
 - The Mac mini is shared by many jobs right now: one numerical process at a time, one BLAS thread, under 700 MB.
 - Write ./attack.md with your first write and add to it as you go. If it already exists, an earlier session of this job stopped: read it and go on from there. Keep one current summary at its top, under two pages. Scratch work goes to ./work/. Write nothing outside this folder. Do not edit any repository, commit, push or post anything. Do not write down home folder paths or host names.
 - Only when you honestly judge that more sessions of this job will not get further, end attack.md with a line that begins "RESULT:" and says what was proved, what failed and the first unproved step. Without that line the job goes on in a new session.
+
+
+[Added to the brief on 2026-12-28 after three sessions, before FOUND SINCE LAST WEEK:]
+
+A NOTE AFTER YOUR FIRST SESSIONS (28 December)
+
+Your range beta >= N^(4/3+eps) is a real theorem if it holds, and it needs no outside input. But for the goal, the whole region up to one small fixed physical size is already covered by Proposition 6c.1(c) of 2672, relative to a cited construction. We are content to take that as given for now. What nobody can do is the growth of the cube from that size on, at couplings of order one. Lowering the power of N further does not reach it. If you see a way to use what you have learned there, or a better target than (H), we would rather see the sessions go into that. If you think the lower powers are the road to it after all, say why and go on.

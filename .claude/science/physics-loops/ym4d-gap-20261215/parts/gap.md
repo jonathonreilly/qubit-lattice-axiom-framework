@@ -5,6 +5,8 @@ lease_until: 2026-12-28T02:16:00Z
 
 ## State of attack
 
+**28 December 2026 UTC.** [GV233 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/gauge233.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/gauge233.py). A gradient in the physical band of RG233 (1) retaining fixed interior share requires $E B[v,v]\le-(222/71-o(1))\|v\|^2/\beta$ regardless of $F$. For the small-deficit resolvent it requires at most $-(65/124-o(1))X/\beta$. **Decision.** Include all gauge directions on successively larger neighborhoods before estimating the signed action Hessian. An instability in the unscaled Hessian can still cover the cost. Keep AP233's separate tests for extra vacua and nonstatic signals. No uniform physical loss or total match is established.
+
 **28 December 2026 UTC.** [AP233 (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/pins233.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/pins233.py). On the MT200 and SH229 inputs a common list of $l^3$ translated pins and two independent center indices give static compression up to $C/l^2$ uniformly over raw units. At $l=\lceil m\rceil$ subtract it before testing the one-lag norm. Exact draws and pinned integrals suffice with the sample cost of (7), including the empirical denominator. **Decision.** Seek $K\lim_\omega\Phi$ unbounded in (5), with the actual prior. A rare static bit survives the average. Bound $b_K\le e^{-cK^2}$ along unbounded $K$ and test $b_K>0$ separately. Retain the RG233 signed test on each surviving update. No cut lower, physical edge or nonzero total match is established.
 
 **28 December 2026 UTC.** [RG233 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/resolvent233.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/resolvent233.py). At $X\ge cD>0$ a fixed $L\beta t$ gradient band carries the interior at all $F$. At $F=o(X)$ it recovers the scores to arbitrary fixed tolerance. A periodic update eigenvector with eigenvalue $\lambda$ in that alternative concentrates in every fixed relative gradient window about $6\beta\lambda$. **Decision.** Bypass IP232's unproved charge bound using the specific resolvent velocity in RG233 (3). Estimate its signed Hessian plus the full derivative cost above $-X/(3\beta)$ with fixed slack on the $X/\beta$ scale. Do not substitute the leading score there. The light scalar passes the spectral comparison. Retain the separate large-$F$ and actual pin tests. No physical loss over all waits, unique vacuum or nonzero total match follows.
@@ -1231,6 +1233,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: GV233 given RG233 and free endpoint neighborhoods -> necessary negative curvature on the physical gradient band.
+- open: integrated lower against GV233 (1) or (6) -> interior exclusion.
 
 - argued: AP233 on MT200 and SH229, with VP232 for the trace estimate and AD164i for sampling -> static compression and one-lag separation.
 - open: AP233 actual cut lower, positive return upper and nonzero return -> vacuum, rate and nonstatic test.
@@ -2519,6 +2524,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check the outgoing velocity frames, second-layer gauge directions, cyclic sign and derivative normalization in GV233.
 
 - Check AP233 common-law assumptions, (1)–(4a) on the buffered completion and the empirical denominator in (8)–(10).
 

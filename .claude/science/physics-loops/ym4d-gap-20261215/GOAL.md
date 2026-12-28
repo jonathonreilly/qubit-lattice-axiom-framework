@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 233.** [GV233 (1)–(6)](../../../../research/mass-gap/ym4d-20261215/followup/gauge233.md) raises the necessary negative curvature on the whole physical gradient test with arbitrary staple deficits. Test all nearby gauge directions jointly on small-deficit fields before estimating the signed term.
+
 **28 December 2026 UTC, 233.** [AP233 (1)–(10)](../../../../research/mass-gap/ym4d-20261215/followup/pins233.md) isolates the static part at one lag by averaging the center while sharing an actual Wilson field. Use actual posterior cuts since a deterministic pair can overstate static information. The light Gaussian still gives zero physical rate.
 
 **28 December 2026 UTC, 233.** [RG233 (1)–(9)](../../../../research/mass-gap/ym4d-20261215/followup/resolvent233.md) recovers the update direction in a physical gradient band and removes the need to price the IP232 exceptional integral for a different field. Use gauge covariance in the signed gradient identity (3). A massless sine survives band comparison alone.

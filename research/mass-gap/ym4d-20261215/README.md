@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**28 December 2026 UTC, 237.** [Wilson traces on a thin collar generate the buffered space](followup/polynomial237.md) and [checks](followup/polynomial237.py). One conditional sweep gives polynomial representatives of all buffered generators. On SH229 a list with subarea log size suffices at logarithmic running. Test the AP233 static norm and signed remainder on these spans. Identification with separately prescribed fields is open.
+
 **28 December 2026 UTC, 237.** [Signed thermal pairs and the cost of taking absolute values](followup/upper237.md) and [checks](followup/upper237.py). A binary test on independent thermal rows allows comparison at one physical period without a heat promise. Pointwise positive domination loses the entire separation on Wilson in the spatial-first order. Keep the determinant sign through integration.
 
 **28 December 2026 UTC, 237.** [Unequal Wilson circles and the failure of early loss](followup/unequal237.md) and [checks](followup/unequal237.py). Two simultaneous exchanges remove the rare-row wait. On SH170i the sufficient wait is subvolume. At the logarithmic length the same read tends to one on SQ160i power trajectories with collapsing gap. Test the late fraction (3) and the earlier signed TG236 upper separately.

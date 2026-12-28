@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 237.** [PS237](../../../../research/mass-gap/ym4d-20261215/followup/polynomial237.md) One conditional sweep gives polynomial representatives of all buffered generators. On SH229 a list with subarea log size suffices at logarithmic running. Test the AP233 static norm and signed remainder on these spans. Identification with separately prescribed fields is open.
+
 **28 December 2026 UTC, 237.** [TP237](../../../../research/mass-gap/ym4d-20261215/followup/upper237.md) A binary test on independent thermal rows allows comparison at one physical period without a heat promise. Pointwise positive domination loses the entire separation on Wilson in the spatial-first order. Keep the determinant sign through integration.
 
 **28 December 2026 UTC, 237.** [UC237](../../../../research/mass-gap/ym4d-20261215/followup/unequal237.md) Two simultaneous exchanges remove the rare-row wait. On SH170i the sufficient wait is subvolume. At the logarithmic length the same read tends to one on SQ160i power trajectories with collapsing gap. Test the late fraction (3) and the earlier signed TG236 upper separately.

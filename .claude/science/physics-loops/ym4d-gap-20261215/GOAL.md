@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 239.** [PB239b](../../../../research/mass-gap/ym4d-20261215/followup/twist239.md) For $512\le N\le\beta$, one pair of endpoint rows defeats every positive temporal weight test (1) as $N/\beta\to0$. The scale required in PB239 (2) at logarithmic running is much longer.
+
 **28 December 2026 UTC, 239.** [PB239](../../../../research/mass-gap/ym4d-20261215/followup/bridge239.md) The complete transfer ratio obeys a weighted bridge estimate with an absolute gain $1/25$ over the flat threshold. At logarithmic running the needed long-bridge lower remains open, as do the unselected vacuum and identified nontrivial match.
 
 **28 December 2026 UTC, 238.** [NT238b](../../../../research/mass-gap/ym4d-20261215/followup/posterior238.md) In the three-row comparison it suffices up to fixed constants to keep both labels identical and to move only a bounded quadratic distance. Estimate the remaining variance under the actual posterior mixture. The signed upper, unselected vacuum and nontrivial total match stay open.

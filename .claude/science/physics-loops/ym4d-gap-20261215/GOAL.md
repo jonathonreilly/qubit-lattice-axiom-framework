@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead249
-lease_until: 2026-12-28T17:12:40Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead250
+lease_until: 2026-12-28T18:18:24Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**28 December 2026 UTC, 250.** [AR250 (1)–(5)](../../../../research/mass-gap/ym4d-20261215/followup/all250.md) and [checks](../../../../research/mass-gap/ym4d-20261215/followup/all250.py). On SN249's spherical exit estimate, **the entire row** admits independent equal-radius link noise given a common record up to pointwise log cost $CN e^{-c\beta K^{4/3}}$ per join, even for two prescribed rows. The true crossing remains in the thermal product. At logarithmic running on polynomial spatial sides a fixed $K$ makes the total cost at GA30.5 periods smaller than any prescribed inverse power. **Decision.** Keep the record dynamics. Integrate its two predictions against the shared law at $T=K\beta$ and test the absolute cyclic upper. Local noise alone misses a repeated sign. Test whether bounded fields can suffice at arbitrary volumes. No nontrivial interacting match, unselected vacuum uniqueness or physical gap follows.
 
 **28 December 2026 UTC, 249.** [SN249](../../../../research/mass-gap/ym4d-20261215/followup/noise249.md) and [checks](../../../../research/mass-gap/ym4d-20261215/followup/noise249.py). With the normalized Wilson crossing, every link of one color has the same independent spherical noise channel given a unique mixing law. No ST227 input is needed here. The subset loss (3) is of constant order on components meeting a strong resultant or on at least $\beta$ links. For the transfer on the records, $2r_j^3/(1+r_j^2)\le r_j(Q)\le r_j$ for every Wilson level $r_j$, and $\operatorname{Tr}P^{3n}\le\operatorname{Tr}Q^n\le\operatorname{Tr}P^n$. **Decision.** A replicated hidden sign defeats a lower from static noise strength alone. Test the cyclic integral in §6 at GA30.5 periods retaining the true crossing, and the sign variation on the fully integrated ends of EW249. CC249a leaves exceptional extensive arrays and thicker slabs. The interacting match, unselected vacuum uniqueness and physical gap remain open.
 

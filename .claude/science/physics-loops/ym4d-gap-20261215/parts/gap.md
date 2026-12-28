@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead244
-lease_until: 2026-12-28T13:15:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead245
+lease_until: 2026-12-28T14:14:00Z
 
 ## State of attack
+
+**28 December 2026 UTC, 245.** [CC245](../../../../../research/mass-gap/ym4d-20261215/followup/critic245.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic245.py). Given SD244, MT200 and CC243, one atom-free local sum dominates all fixed positive bands of every raw-unit linear face test in bounded physical boxes, up to vanishing errors. It generates the nonstatic sector of the extracted buffered two-point data. One value $\Delta(1/m)$ tests survival. The static fraction is comparable to $\theta/(1+\theta)$ with $\theta=A\lfloor m\rfloor^4/D(1/m)$. Section 6 supplies the conditional review of the preceding nonstatic bound. **Decision.** Test these quantities on the actual sequence and the large physical waits of the same witness. Keep nonlinear and unobserved directions. A total interacting match, the unselected simple vacuum and the full gap remain open.
 
 **28 December 2026 UTC, SD244 continuation.** On SD244 §4 inputs the nonstatic squared norm after $t$ is at most $C(t^{-4}+\epsilon t^{-2})\|w\|_1^2$. Indeed a scalar $k^4$ box average has variance $O(k^{-4})$ by the displayed exponential bound there with weights $\pm k^{-2}/4$ when $k\le\epsilon^{-1/2}$. Apply MT200 (4) to the normalized average with $k\asymp\min(\epsilon^{-1/2},c/|q|)$. Its multiplier stays bounded below, giving density $C(1+\epsilon/|q|^2)$ near zero. CC243 §§2–3 and positivity extend this to the six faces. Average the future sum forward over an $n^4$ box, $n\asymp c/\lambda$ for small lattice energy $\lambda$. The cone keeps its multiplier bounded below on $(0,\lambda]$. Subtract the identical static atom before raw contraction. The normalized box multiplier has squared integral $n^{-4}$ and inverse-square weighted integral $O(n^{-2})$ by splitting at $1/n$. Integrate the resulting cumulative bound against $2t e^{-2t\lambda}$. **Decision.** Check the atom separately. This still misses coherent four-volume smears. Same-family argument, independent check requested.
 
@@ -1360,6 +1362,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: CC245 on SD244, MT200 and CC243 -> one witness for the positive local linear sector and a separate static test.
+- open: positive weight and fixed-increment loss for that witness, nonlinear completion and absent hidden sectors -> total match and gap.
 - argued: EP242 on GI242 and CF242 (6) -> lower for every pure one-parity velocity construction.
 - argued: CF242 on GI242 and CC242 §8 on alternative smooth multipliers -> cost of adding two adapted fields and limits of interior windows.
 - argued: GI242 §6 on the free path and CC242 §7 on smooth alternative spatial weights -> limits of signed forward transport and of the interior gradient criterion.

@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead244
-lease_until: 2026-12-28T13:15:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead245
+lease_until: 2026-12-28T14:14:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**28 December 2026 UTC, 245.** [CC245](../../../../research/mass-gap/ym4d-20261215/followup/critic245.md). Given SD244, MT200 and CC243, one atom-free local sum dominates all fixed positive bands of every raw-unit linear face test in bounded physical boxes, up to vanishing errors. It generates the nonstatic sector of the extracted buffered two-point data. One value $\Delta(1/m)$ tests survival. The static fraction is comparable to $\theta/(1+\theta)$ with $\theta=A\lfloor m\rfloor^4/D(1/m)$. Section 6 supplies the conditional review of the preceding nonstatic bound. **Decision.** Test these quantities on the actual sequence and the large physical waits of the same witness. Keep nonlinear and unobserved directions. A total interacting match, the unselected simple vacuum and the full gap remain open.
 
 **28 December 2026 UTC, 244.** [PC244](../../../../research/mass-gap/ym4d-20261215/followup/current244.md). For $\nabla_\pi^* b=f$ the two-pin current has squared norm $U=2E b^tHb-\beta^2 E\operatorname{Var}_{p_h}((L-R)\cdot b)$ and dominates $2\langle f,P^2(I-P^2)^{-1}f\rangle$. A smooth two-well comparison pays an arbitrarily large raw cost while the projected test distinguishes its gapped and collapsing limits. Homogeneous SU(2) orbit controls can have identical large $2\beta J$. **Decision.** Target $U=O(m)$ on the slowest invariant unit. Bind the cross terms without the link count in (2) or estimate the removed variance for ND54 velocities. Keep the same pins on the two independent middle draws. A physical upper, simple unselected vacuum, total interacting match and general solution remain open.
 

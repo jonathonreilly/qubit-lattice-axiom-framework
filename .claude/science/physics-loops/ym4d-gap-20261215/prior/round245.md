@@ -1,0 +1,8 @@
+# Round 245. Conditional link losses and a local continuum test
+
+28 December 2026 UTC. Continue from ee4c08bfcd40964c19b8f9c90816aa86d27a1a85, rules on main de138ed5e845d9bce916d6c91d4e20b413fc55f6. Supplied Wilson SU(2) in four dimensions only. No empirical inputs or framework axioms. No independent verification. Locations below refer to [followup](../../../../../research/mass-gap/ym4d-20261215/followup/).
+
+* The previous gap part, lines 7–8, asks to “Check the atom separately”. SD244 §3 detects an arbitrary positive band with a variable spatial polynomial. MT200 (5) prevents positive mass collapsing locally into zero, and CC243 §6 supplies a finite filter. Seek one local witness of every band and control its static complement using AN34 (4). A hidden sector would defeat extrapolation to the total space.
+* PC244 (1) subtracts the middle covariance. Its (2) still pays the number of links. Use the six independent conditional colors in VC239 §1, ND54 (2) for propagation and PF54’s last refinement with all spatial staples fixed. Test joint survival under the same two pins. One common label can be recovered from many weak independent measurements.
+* GA30.5 asks for sublinear log heat at a logarithmic physical period. Its conclusion still leaves zero labels. Test the worst localized transfer assumption on gauge-invariant functions, and charge rare pin events under slow vectors of the original transfer. CR59 and MA59 are present and CR60 §1 already rules out the thin annulus implementation on its stated inputs.
+* Searches on main and open PRs for Wilson prefix martingale divergence, two-pin current Wilson transfer and conditional pin Poincare Wilson returned no matching entries. The source comparisons are recorded with the arguments.

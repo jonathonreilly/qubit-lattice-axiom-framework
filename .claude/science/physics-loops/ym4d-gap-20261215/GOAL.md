@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 232.** [IP232 (1)–(2)](../../../../research/mass-gap/ym4d-20261215/followup/isolated232.md) excludes isolated low staples from the adverse term. Only neighborhoods with two or more staples below $11/2$ can exhaust this estimate. Concentrate on their actual non-score cost and the signed Hessian.
+
 **28 December 2026 UTC, 232.** [GP232 (1)–(10)](../../../../research/mass-gap/ym4d-20261215/followup/gauss232.md) obtains a signed bound without an unestimated weak mixed term. The sharp Gaussian inequality with asymmetric weights transfers through CP232, charging each endpoint by its own inverse squared strength. The remaining negative non-score coefficient is confined to low staples. Test that term and the signed Hessian at order $X/\beta$.
 
 **28 December 2026 UTC, 232.** [BP232 (1)–(4)](../../../../research/mass-gap/ym4d-20261215/followup/binary232.md) removes pins violating two-sided tangential action bounds on any patch of side $\lceil\beta^{1/3+\epsilon}\rceil$ from a binary test, even after conditioning on the entire inner cube. A large collection of weak channels can make an arbitrary binary comparison too costly. Keep the actual common pin law as a competing approach.

@@ -78,3 +78,27 @@ for g in (0., 0.002, 1.):
     if g == 0:
         assert z == 2.
 print("GH250 finite gauge, influence, action and hidden-label controls passed")
+
+# GH250 (7)-(8). Two joined positive binary rings and interpolation slopes.
+for p in (F(1, 20), F(1, 4), F(1, 2)):
+    J = 3
+    row0 = row1 = F(0)
+    mid, delta0, delta1 = 0., 0., 0.
+    for c in product((0,1), repeat=2*J):
+        def weight(order):
+            w = F(1)
+            for a,b in enumerate(order):
+                w *= (1-p if c[a] == c[b] else p)
+            return w
+        a = weight((1,2,0,4,5,3))
+        b = weight((1,2,3,4,5,0))
+        row0 += a
+        row1 += b
+        change = log(b/a)
+        delta0 += float(a)*change
+        delta1 += float(b)*change
+    r = 1-2*p
+    assert row0 == (1+r**J)**2 and row1 == 1+r**(2*J)
+    assert 1+r**J <= row0/row1 <= (1+r**J)**2
+    assert delta0/float(row0) <= log(row1/row0)+1e-12 <= delta1/float(row1)+2e-12
+print("GH250 joined-pair and signed integral controls passed")

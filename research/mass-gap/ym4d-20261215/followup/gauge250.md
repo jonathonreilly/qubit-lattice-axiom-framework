@@ -112,3 +112,28 @@ For the comparison step see Patrick Rebeschini and Ramon van Handel, [Comparison
 The simultaneous comparison in [AR250 §7](all250.md) applies here to the **same** matrix after two different conditionings in (2), and to the same pressure before and after cycle closure in (4). The multiplicity $d^2$ is paid at inversion, whereas the cost of eliminating the conditional chains is paid at every temporal position. Neither arithmetic source supplies a pressure cancellation. [RC250](review250.md) tests why a loss from subnormalization alone is unsafe.
 
 **Decision.** At this scaling retire nontrivial local gauge types and long memory of the conditionally independent link chains as possible sources of a large log heat. Attack (6) with the true spatial direction law. Specifically bound the change of the log integral when closing a long cylinder compared with twice its length, retaining the $L_{ij,R}$ terms crossing both cuts and summing the resulting pressure differences to infinite length. For $a_j=\log A_{2^j n,R}$ this sum is $\sum_{j\ge0}2^{-j-1}(2a_j-a_{j+1})=a_0-np_R$ by telescoping. The sign of each difference is not assumed. The same bound on a first difference alone need not control hidden levels. Keep the centered test after arbitrary waits, the charged sign comparison, the unselected vacuum and interacting matching separate. Same-family working derivation and [finite checks](gauge250.py). No physical gap or general group result.
+
+## 6. A single joined pair suffices for the absolute heat test
+
+The infinite sum in §5 can in fact be avoided for (6). Use the original positive transfer for this step. Define
+$$
+ B_{n,R}=2\log A_{n,R}-\log A_{2n,R},\qquad
+ E_n=V\log[(1+z)/(1-z)^3]+2n\varepsilon+C nN\beta\theta^R .
+$$
+By (4), $|B_{n,R}-(2\log Z_n-\log Z_{2n})|\le2E_n+E_{2n}$. All eigenvalues of the original normalized transfer lie in $[0,1]$, with one constant slot, so
+$$
+       \log Z_n\le B_{n,R}+2E_n+E_{2n},\qquad
+       B_{n,R}\le2\log Z_n+2E_n+E_{2n}.                           \tag{7}
+$$
+There is no spectral assumption on the truncated direction model. This is a comparison of the joined and separate partition functions, not a loss of correlation on doubling the wait. A single extra static sign with a bounded log contribution can pass both heat bounds.
+
+Let $F_0$ denote the sum of the $L_{ij,R}$ on two separate $n$-circles and $F_1$ the sum after splicing them to one $2n$-circle by interchanging the two closing successors. Use the **same** $2n$ direction rows for both. Put $\Delta=F_1-F_0$, and tilt the base product of $\alpha$ by $e^{F_0+t\Delta}$ with its actual normalization. Then
+$$
+           B_{n,R}=-\int_0^1 E_t\Delta\,dt,\qquad
+                  |\Delta|\le B=C N\beta .                       \tag{8}
+$$
+Indeed the derivative of the log partition is $E_t\Delta$. The two closing bonds cost at most $2\beta$ each per link. For a common bond at distance $d$ from the nearest cut, the two windows agree out to distance $d-1$ or through the whole window. For $1\le d\le R+1$ condition on the exterior of the common interval and compare both expectations to the open one by §3, using the trivial bound at zero radius. This costs $C\beta\theta^{d-1}$, with only a bounded number of bonds at each distance. Summation gives the claimed bound **without** an $R$ factor.
+
+Since $\partial_t E_t\Delta=\operatorname{Var}_t(\Delta)\ge0$, a uniform left sum with $J=\lceil4B/h\rceil$ intervals has deterministic absolute error at most $h/2$. Use $l=\lceil4 B^2/(\eta J h^2)\rceil$ independent exact draws per point, independently across points. Chebyshev gives total error at most $h$ except with probability $\eta$. This does not price producing a tilted draw. There is no uniform cancellation from bounding (8) absolutely. On the binary controls its integral is minus $\sum_j [2\log(1+r_j^n)-\log(1+r_j^{2n})]$. It passes at the stated massive scaling and fails for massless dispersion by (7) with zero errors.
+
+**Revised next test.** Keep one pair and bound the signed integral (8) from below by $-L^{\delta+o(1)}$ for some $\delta<1$. Compare the two sides of the tilt at $t$ and $1-t$ with the shared interactions retained before taking absolute values. The uniform bound $C N\beta$ is much too large. The full physical edge and the separate vacuum and matching obligations remain open.

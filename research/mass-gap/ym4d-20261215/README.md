@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**28 December 2026 UTC, 238.** [NT238b – How much of the optimal response survives fixed observations](followup/posterior238.md) and [checks](followup/posterior238.py). In the three-row comparison it suffices up to fixed constants to keep both labels identical and to move only a bounded quadratic distance. Estimate the remaining variance under the actual posterior mixture. The signed upper, unselected vacuum and nontrivial total match stay open.
+
 **28 December 2026 UTC, 238.** [NT238 – Transport of the slowest signs on three rows](followup/nodal238.md) and [checks](followup/nodal238.py). Hidden slow signs must separate in a quadratic distance on a row and one sum of neighbors. Starting from one power of the signed amplitude passes the massive oscillator test that stationary restriction fails. The discriminating lower on the Wilson law and the matched continuum conclusions remain open.
 
 **28 December 2026 UTC, 238.** [WM238 – A spin range that preserves the unselected vacuum test](followup/match238.md) and [checks](followup/match238.py). A small multiple of $\beta$ spin choices on each selected link suppresses even coherent signals. At the UV235 slope a larger multiple retains the full static test on the same collar. An additional region with a vanishing fraction of exceptions retains both AP233 tests. Their decisive estimates remain open.

@@ -5,6 +5,8 @@ lease_until: 2026-12-28T06:15:00Z
 
 ## State of attack
 
+**28 December 2026 UTC.** [SN237](../../../../../research/mass-gap/ym4d-20261215/followup/spin237.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/spin237.py). A scalar with fixed nontrivial SU(2) spins on every edge of its connected support, normalized in the actual raw law, contributes at most $C_u\log^3(m)/m$ in nonstatic reflected norm at fixed physical buffer $u>0$, $\beta\asymp\log m$, on MT200 inputs. This includes centered normalization for single simple character loops. **Decision.** Do not replace the moving PS237 span by tests on individual connected spin assignments. Test the AP233 static norm and signed remainder on the full common lists, keeping their actual Gram conditioning. On finite cylinders attack UC237 (3) at its prescribed wait, or prove a signed TP237 (5) upper before taking any absolute values. AT237 and CE237 rule out pointwise domination in the indicated spatial regimes, and the UC237 power trajectory defeats a large early loss. No uniform physical edge, unique unselected vacuum or nontrivial total Yang–Mills identification is established.
+
 **28 December 2026 UTC.** [CE237](../../../../../research/mass-gap/ym4d-20261215/followup/entropy237.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/entropy237.py). A new independent draw conditional on the separating record costs at most twice the parent entropy. At fixed $\beta$ and lag $t$ the sum of true and false assignment errors is at most $C\exp[-s^3\exp(-\exp(C_\beta(t+1)))]$ for the whole-cube score. This sharpens AT237 at fixed coupling. **Decision.** Further evidence for correct assignments will not resolve the physical loss. Even a gapped product and a product with a tiny static bit permit this outcome. Test a signed estimate in TP237 (5), UC237 (3) at the prescribed later lag or the two AP233 bounds on PS237's moving polynomial spans. The physical edge and unselected vacuum on a total identified construction remain open.
 
 **28 December 2026 UTC.** [AT237](../../../../../research/mass-gap/ym4d-20261215/followup/tilt237.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/tilt237.py). On QR129i's local strip and extension estimates and SP235 (3), at $1\le\beta\le(\log s)^{1/20}$ and $b\le c\log\log s$ the two assignment errors are at most $\exp[-\exp((\log s)^{1/6})]$ and $e^{-s}$. Fixed $0<\beta<1$ is allowed with dependent constants. Conditioning costs relative entropy once over a plane. No diagonal approximation at the scale of a full score is needed. **Decision.** For TP237 (6) this excludes domination by a positive kernel through a growing number of integrated periods, including logarithmic running on the specified very large spatial sides. Even a genuinely gapped Wilson control at small fixed coupling has this obstruction. Work on the signed product itself, or the lower for UC237 (3) at the late wait. Keep PS237 under the AP233 vacuum and nonstatic tests. No physical loss, uniqueness or interacting field identification at logarithmic tuning follows.
@@ -1285,6 +1287,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: SN237 on Wilson conditional laws, MT200 and SH229 for (3) -> suppression after raw normalization for connected fixed spin supports.
+- open: coherent combinations and the full unselected static and positive spectrum -> matched physical construction and gap.
 
 - argued: CE237 given QR129i's local estimates -> exponential accuracy of the absolute-value obstruction at fixed lag.
 - open: cancellation without pointwise domination on Wilson circles -> physical loss.
@@ -2654,6 +2659,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check SN237, especially the tilted character variance, conditioning on a color class, the raw versus centered normalizations and the single-mark MT200 bound.
 
 - Check CE237, especially the twice-paid conditional entropy, restoring the raw variables, the Gaussian mark on the retained half, the second reflection for odd displacement and the mismatch coloring.
 

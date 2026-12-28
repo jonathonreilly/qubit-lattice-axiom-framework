@@ -5,6 +5,8 @@ lease_until: 2026-12-29T00:54:04Z
 
 ## State of attack
 
+**28 December 2026 UTC, 254.** [SC254 (1)–(23)](../../../../../research/mass-gap/ym4d-20261215/followup/slice254.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/slice254.py). On the LL247 cell and projection inputs the reverse entropy costs $C_a (T+r)r^3/L^4$ through $L=\lfloor\beta^{1/8}\rfloor$ with no whole-cylinder term. A second pass on the terminal links and conditional entropy subtraction are essential. Even $o(L)$ separated cubes of side $\lfloor L/100\rfloor$ at $T\asymp\beta$ cannot attain the true nodal prediction accuracy. **Next** keep the exterior transcript and attempt a likelihood bound that survives conditioning on a rare event there. RP248's hidden parity defeats a marginal argument. The full CW251 estimate, GA30.5, interacting total match, unselected vacuum and physical gap remain open.
+
 **28 December 2026 UTC, 254.** [Grounding](../prior/round254.md). The hardest open estimate is the fixed loss for every split of the full CW251 record, including a normalized rare side. In this block try to remove the additive cylinder error in AX253 (4), first by comparing the full actions, then by replacing only the observed directions of the conditional field. Require one common law, reverse entropy $O_a((T+r)r^3/L^4)$ at least through $L=\lfloor\beta^{1/12}\rfloor$ and no new small-overlap input. Test the terminal axial links, the accumulated color frame and a sign hidden across many sites. If the bound survives, attack the scale where the cell mean error becomes decisive and test the implication for a global split. Otherwise keep the failed term. Budget one proof and counterexample cycle, then an adversarial check request. The full interacting match, unselected vacuum, heat bound and physical gap are open.
 
 **28 December 2026 UTC, 253.** **Endpoint correction to [AX253 §2](../../../../../research/mass-gap/ym4d-20261215/followup/axial253.md).** At $L=\lfloor\beta^{1/12}\rfloor$ the pointwise chart remainder squared loses two logarithms. The tilted fourth moment of each framed link instead costs $O_a(L^8/\beta^2)$ by its filling, giving the needed averaged $O_a(L^{-4})$ linearization cost. The local score, cylinder conclusions, controls and next obligation below are unchanged.
@@ -1461,6 +1463,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: SC254 on LL247 §§2,4 and the stationary Wilson specification -> common comparison without the volume error in AX253 (4).
+- open: quantitative loss for the unrestricted CW251 split after every wait -> full spectral edge on a nontrivial total match.
 
 - argued: HM248 on AD248, ST227 and OT44 -> mixture obstruction on intermediate adjoint observations, including the specified rare return weights.
 - open: positive overlap between the two sign sublaws on short ends only -> charged physical loss with neutral contraction.

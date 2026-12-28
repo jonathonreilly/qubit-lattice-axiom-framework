@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead238
-lease_until: 2026-12-28T07:14:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead239
+lease_until: 2026-12-28T08:16:25Z
 
 ## State of attack
+
+**28 December 2026 UTC, 239.** [PB239](../../../../../research/mass-gap/ym4d-20261215/followup/bridge239.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/bridge239.py). For $\beta\ge4$, the physical first energy in lattice units satisfies $4\beta\sinh^2(E/2)\ge 5(\gamma_n-2\beta+1/25)/((n+1)^2+1)$. A mixed derivative and the variation of a neighboring tangent plane force the last gain, uniformly over the whole cylinder. **Decision.** At $\beta\asymp\log m$ try $\gamma_n\ge 2\beta-1/50$ for $n=\lfloor m/\sqrt\beta\rfloor$, or test failure at adverse pins. This bypasses a mixing-length input but is sensitive to pins. Keep CF238 and WM238. The bridge lower, the physical loss, a simple unselected vacuum and a nontrivial interacting match are open.
 
 **28 December 2026 UTC.** [NT238b](../../../../../research/mass-gap/ym4d-20261215/followup/posterior238.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/posterior238.py). For every invariant raw unit and $\kappa>42\beta$, $V_\kappa/(29e)\le M\le R\le8V_\kappa$ on the true normalized cylinder. Matching $h,y$ exactly and moving the center by at most $\sqrt{2/\kappa}$ thus suffices up to fixed factors. Here $V_\kappa$ is the actual mean conditional variance with both labels and $R$ allows arbitrary couplings. **Decision.** At $\kappa=96\beta$, seek $V_\kappa\ge c/m$ on the true slow directions at logarithmic tuning, or produce a slow direction violating it. The smooth sphere control of NT238b §3 has the same observation and a fixed physical gap yet $V_\kappa=o(1/m)$. Use the actual Wilson law for the lower. The joint matching of the exterior labels is no longer the issue for (2). Preserve the once-weighted NT238 (6) test, CF238's signed scalar upper and both WM238 tests with $K$ last. No uniform physical loss, simple unselected vacuum, interacting field identification or general-group result yet.
 

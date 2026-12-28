@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead238
-lease_until: 2026-12-28T07:14:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead239
+lease_until: 2026-12-28T08:16:25Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**28 December 2026 UTC, 239.** [PB239](../../../../research/mass-gap/ym4d-20261215/followup/bridge239.md) The complete transfer ratio obeys a weighted bridge estimate with an absolute gain $1/25$ over the flat threshold. At logarithmic running the needed long-bridge lower remains open, as do the unselected vacuum and identified nontrivial match.
 
 **28 December 2026 UTC, 238.** [NT238b](../../../../research/mass-gap/ym4d-20261215/followup/posterior238.md) In the three-row comparison it suffices up to fixed constants to keep both labels identical and to move only a bounded quadratic distance. Estimate the remaining variance under the actual posterior mixture. The signed upper, unselected vacuum and nontrivial total match stay open.
 

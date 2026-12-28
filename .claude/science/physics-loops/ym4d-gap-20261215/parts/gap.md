@@ -5,6 +5,8 @@ lease_until: 2026-12-28T06:15:00Z
 
 ## State of attack
 
+**28 December 2026 UTC.** [TP237](../../../../../research/mass-gap/ym4d-20261215/followup/upper237.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/upper237.py). The signed pair test (4)–(5) on $d$ copies at $b=m$ controls the full second level without a heat promise. A numerator for a fixed event uses $4d$ independent circles. At $d/\log(2+\beta s^3)\to\infty$ a uniform upper strictly below one suffices. **Decision.** Discard entrywise domination of the integrated determinant even after a fixed number of periods. On SP235 and QR129i its best normalized operator upper tends to one in the spatial-first limit, including when the copy count grows as in (7). Prove the signed binary upper at $b=m$ or at the GA30 length with the stated polynomial margin, retaining rare events, or attack UC237 (3) separately. The gapped product control also defeats the unsigned test. No strict physical upper, simple vacuum or total interacting construction yet.
+
 **28 December 2026 UTC.** [UC237](../../../../../research/mass-gap/ym4d-20261215/followup/unequal237.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/unequal237.py). Independent circles at $2(n\pm1)m$ estimate the worst loss via $R=EV/EU$ without any row-density bound. At $Z_k\le B$, $n=1+k+\lceil\max(4k,8(2\log B+2)/\delta)\rceil$, $R\ge\delta^2$ forces loss $1-q_m^2>\delta/4$ after every wait. With SH170i take $k=\lceil s/(2m)\rceil$ and $\log B=C\log(1+\beta)s^{3-p}$, $p>0.2151298712$. **Decision.** Attack this lower directly. At $\beta=m^3$, $L=s/m\sim(\log\beta)^A$, $A>0$, on SQ160i and WS158i, $R=1-\exp[-\pi^2 L^3/(10 n^5)]+o(1)$ for $1\ll n=o(L)$ despite collapsing physical gap. Drop the early curvature test alone. Retain the signed upper TG236 (4) at $2n\sim C_*\log L$, LF236 (7) with the actual derivatives and UV235 plus AP233 for total matching and zero energy. No uniform physical loss, simple unselected vacuum, interacting match or general-group result yet.
 
 **28 December 2026 UTC.** [EX236 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/exchange236.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/exchange236.py). A cut transposition gives $q_B\le\tanh(3\beta s^3\bar d)^{b-2}$ for every list width, with $\bar d\le2-cN^{-4/3}$ except on probability $6e^{-c'(b-2)s^3}$. Combined with FS236 this puts the logarithmic lifetime of the auxiliary assignment at order $s^3$ at fixed sufficiently large $\beta$ in that range of widths. **Decision.** Stop using conditional label persistence to diagnose physical states. At $L=s/m\to\infty$, $2b/m\sim C_*\log L$, seek probability strictly greater than $1/8$ in TG236 (4), in particular the relative second eigenvalue upper on the same matrix. As a competing direction prove $EV\ge\delta EU$ for the TC236 paired circles at the first prescribed wait. Keep LF236 (7) under actual derivative weighting. A tiny extra scalar can evade heat alone. Test UV235's cross Gram at fixed scale against candidate physical fields and retain AP233 for the unselected vacuum. No physical edge, simple unselected vacuum, total interacting construction or result for general groups is claimed.
@@ -1277,6 +1279,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: TP237 on the actual thermal normalization, SP235 and QR129i for the spatial obstruction -> signed test without heat promise and cost of entrywise domination.
+- open: signed upper TP237 (5) or late loss UC237 (3) -> physical edge.
 
 - argued: UC237 given ordinary Wilson transfer, SH170i for (4), SQ160i and WS158i for (5) -> prescribed late fraction with no density input and a false early signal.
 - open: fixed lower UC237 (3) at the stated wait on one total interacting trajectory -> simple vacuum and physical edge.
@@ -2634,6 +2639,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check TP237, especially binary projection, dyadic intervals, both endpoint laws in (6) and the sign restriction for the indefinite kernel in (7).
 
 - Check UC237, especially the orbit law, anchor-age charge, late sampling thresholds and the triangular second difference retaining the compact normalization.
 

@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 237.** [TP237](../../../../research/mass-gap/ym4d-20261215/followup/upper237.md) A binary test on independent thermal rows allows comparison at one physical period without a heat promise. Pointwise positive domination loses the entire separation on Wilson in the spatial-first order. Keep the determinant sign through integration.
+
 **28 December 2026 UTC, 237.** [UC237](../../../../research/mass-gap/ym4d-20261215/followup/unequal237.md) Two simultaneous exchanges remove the rare-row wait. On SH170i the sufficient wait is subvolume. At the logarithmic length the same read tends to one on SQ160i power trajectories with collapsing gap. Test the late fraction (3) and the earlier signed TG236 upper separately.
 
 **28 December 2026 UTC, 236.** [EX236 (1)–(2)](../../../../research/mass-gap/ym4d-20261215/followup/exchange236.md) bounds the assignment lifetime from the other side. At fixed sufficiently large inverse coupling and FS236 widths the logarithmic time is of volume order. Prioritize TG236 at GA30 length, TC236 on two ordinary circles and LF236 on the actual resolvent.

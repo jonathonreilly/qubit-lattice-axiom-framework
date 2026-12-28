@@ -109,3 +109,65 @@ if __name__ == "__main__":
     drops()
     sphere()
     print("CC243 faces, overlap, two branches, cone drops and radial variances passed")
+
+
+
+def scalar_reduction_test():
+    """CC243 extension. Fourier masks, time reflection and a lost phase."""
+    from cmath import exp
+    from itertools import combinations
+    from math import pi, prod, sin
+
+    faces = tuple(combinations(range(4), 2))
+    # Include both one-plane and two-plane zeros without inverting M.
+    samples = ((0., 0., 0., 0.), (pi, 0., 0., 0.),
+               (0.85, -0.2, 1.31, -1.82), (pi, pi, 1., 0.))
+
+    def split(q, w):
+        # Independently construct the face average from the four offsets.
+        z = tuple(-1 if abs(t) == pi else exp(1j*t) for t in q)
+        m = []
+        for a in faces:
+            i, j = sorted(set(range(4)) - set(a))
+            m.append((1 + z[i] + z[j] + z[i]*z[j])/4)
+        d = prod(m)
+        b = [d.conjugate()*prod(m[:i]+m[i+1:])*v for i, v in enumerate(w)]
+        mean = sum(b)/6
+        scalar = [a*mean for a in m]
+        traceless = [a*(v-mean) for a,v in zip(m,b)]
+        # Each axis occurs in three complementary masks.
+        hp = 1 - prod((1 - sin(t/2)**2)**3 for t in q)
+        high = [hp*v for v in w]
+        assert abs(sum(v-mean for v in b)) < 1.e-12
+        for i in range(6):
+            assert abs(scalar[i]+traceless[i]+high[i]-w[i]) < 1.e-12
+        return scalar, traceless, high
+
+    w = [complex(i-2, i % 2) for i in range(6)]
+    for q in samples:
+        parts = split(q, w)
+        rev = (-q[0], *q[1:])
+
+        def reflect(coeff):
+            return [v*exp(-1j*q[0]*(0 in a)) for v,a in zip(coeff, faces)]
+
+        for actual, original in zip(split(q, reflect(w)), split(rev, w)):
+            assert max(abs(v-u) for v,u in zip(actual, reflect(original))) < 1.e-12
+        if not any(q):
+            assert all(abs(v-sum(w)/6) < 1.e-12 for v in parts[0])
+            assert not any(parts[2])
+        if pi in q:
+            assert all(abs(v) < 1.e-12 for v in parts[0]+parts[1])
+
+    for u in (0.1, 0.01, 0.001):
+        # det M=( (1+exp(iu))/2 )^3 on this axis.
+        _, _, high = split((u, 0., 0., 0.), [1]*6)
+        assert 0.74 < high[0]/(u*u) < 0.751
+        # Without the conjugate determinant the residual can have order u.
+        wrong = 1 - ((1+exp(1j*u))/2)**3
+        assert abs(wrong)/u > 1.45
+    print("CC243 scalar split, mask zeros, reflection and phase control passed")
+
+
+if __name__ == "__main__":
+    scalar_reduction_test()

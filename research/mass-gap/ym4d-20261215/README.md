@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**28 December 2026 UTC, 237.** [Reflection of a conditioned half and the probability of a rare assignment](followup/entropy237.md) and [checks](followup/entropy237.py). At fixed coupling the unsigned obstruction is exponentially accurate in volume for each fixed lag. It persists through small multiples of log log s. Continue with the signed thermal upper and the late loss on the same physical trajectory.
+
 **28 December 2026 UTC, 237.** [Conditional reflection on rare planar events](followup/tilt237.md) and [checks](followup/tilt237.py). A tilted planar score separates true and crossed Wilson endpoints through lags of order log log s. Even after grouping that many steps, pointwise positive domination loses the signed spectral upper, also on a gapped Wilson control. Seek cancellation in TP237 or the later UC237 loss.
 
 **28 December 2026 UTC, 237.** [Wilson traces on a thin collar generate the buffered space](followup/polynomial237.md) and [checks](followup/polynomial237.py). One conditional sweep gives polynomial representatives of all buffered generators. On SH229 a list with subarea log size suffices at logarithmic running. Test the AP233 static norm and signed remainder on these spans. Identification with separately prescribed fields is open.

@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 237.** [CE237](../../../../research/mass-gap/ym4d-20261215/followup/entropy237.md) At fixed coupling the unsigned obstruction is exponentially accurate in volume for each fixed lag. It persists through small multiples of log log s. Continue with the signed thermal upper and the late loss on the same physical trajectory.
+
 **28 December 2026 UTC, 237.** [AT237](../../../../research/mass-gap/ym4d-20261215/followup/tilt237.md) A tilted planar score separates true and crossed Wilson endpoints through lags of order log log s. Even after grouping that many steps, pointwise positive domination loses the signed spectral upper, also on a gapped Wilson control. Seek cancellation in TP237 or the later UC237 loss.
 
 **28 December 2026 UTC, 237.** [PS237](../../../../research/mass-gap/ym4d-20261215/followup/polynomial237.md) One conditional sweep gives polynomial representatives of all buffered generators. On SH229 a list with subarea log size suffices at logarithmic running. Test the AP233 static norm and signed remainder on these spans. Identification with separately prescribed fields is open.

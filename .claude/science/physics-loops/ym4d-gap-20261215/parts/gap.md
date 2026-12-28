@@ -5,6 +5,8 @@ lease_until: 2026-12-28T06:15:00Z
 
 ## State of attack
 
+**28 December 2026 UTC.** [CE237](../../../../../research/mass-gap/ym4d-20261215/followup/entropy237.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/entropy237.py). A new independent draw conditional on the separating record costs at most twice the parent entropy. At fixed $\beta$ and lag $t$ the sum of true and false assignment errors is at most $C\exp[-s^3\exp(-\exp(C_\beta(t+1)))]$ for the whole-cube score. This sharpens AT237 at fixed coupling. **Decision.** Further evidence for correct assignments will not resolve the physical loss. Even a gapped product and a product with a tiny static bit permit this outcome. Test a signed estimate in TP237 (5), UC237 (3) at the prescribed later lag or the two AP233 bounds on PS237's moving polynomial spans. The physical edge and unselected vacuum on a total identified construction remain open.
+
 **28 December 2026 UTC.** [AT237](../../../../../research/mass-gap/ym4d-20261215/followup/tilt237.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/tilt237.py). On QR129i's local strip and extension estimates and SP235 (3), at $1\le\beta\le(\log s)^{1/20}$ and $b\le c\log\log s$ the two assignment errors are at most $\exp[-\exp((\log s)^{1/6})]$ and $e^{-s}$. Fixed $0<\beta<1$ is allowed with dependent constants. Conditioning costs relative entropy once over a plane. No diagonal approximation at the scale of a full score is needed. **Decision.** For TP237 (6) this excludes domination by a positive kernel through a growing number of integrated periods, including logarithmic running on the specified very large spatial sides. Even a genuinely gapped Wilson control at small fixed coupling has this obstruction. Work on the signed product itself, or the lower for UC237 (3) at the late wait. Keep PS237 under the AP233 vacuum and nonstatic tests. No physical loss, uniqueness or interacting field identification at logarithmic tuning follows.
 
 **28 December 2026 UTC.** [PS237](../../../../../research/mass-gap/ym4d-20261215/followup/polynomial237.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/polynomial237.py). One normalized conditional sweep and uniform polynomial approximation put every raw-bounded generator into the reflected span of fundamental traces on a two-step collar, with per-edge traversal bound $O(\log^2 m)$ at $\beta\asymp\log m$. This is whole-word replacement. Equations (4)–(5) also give an overlap on UV235's own inputs. On SH229, using a vanishing physical enlargement, a common polynomial list of log size $o(m^3)$ works for every DLR prior. **Decision.** Keep moving combinations and estimate the two AP233 suprema there, first at fixed $K$ in the same unselected completion, then $K\to\infty$. Single walks separately and a prescribed family of continuum fields need further bounds. For the cylinder norm seek UC237 (3) at the late wait or a signed TP237 bound through the simultaneous integration. No simple unselected vacuum, positive physical lower edge, interacting Yang–Mills identification or general-group result follows.
@@ -1283,6 +1285,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CE237 given QR129i's local estimates -> exponential accuracy of the absolute-value obstruction at fixed lag.
+- open: cancellation without pointwise domination on Wilson circles -> physical loss.
 
 - argued: AT237 given QR129i local strip and extension and SP235 (3) -> rare-event score separation and obstruction for integrated absolute determinants.
 - open: signed thermal contraction or late UC237 lower and PS237 continuum identification -> physical edge and vacuum.
@@ -2649,6 +2654,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check CE237, especially the twice-paid conditional entropy, restoring the raw variables, the Gaussian mark on the retained half, the second reflection for odd displacement and the mismatch coloring.
 
 - Check AT237, especially uniformity in coupling of (4), entropy on disjoint translates, extension depth, rare-event iteration in (6) and conditional independence for the mismatched law.
 

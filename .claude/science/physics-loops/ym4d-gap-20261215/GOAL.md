@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead246
-lease_until: 2026-12-28T15:14:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead247
+lease_until: 2026-12-28T15:45:10Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**28 December 2026 UTC, 247.** [LL247](../../../../research/mass-gap/ym4d-20261215/followup/local247.md). On DA33.1 and cell reflection, at logarithmic running the squared projection of any centered raw unit on $n$ arbitrary row links onto the entire physical band through fixed $b$ is $O_b(n^9/B^4)$ with $B=\lfloor\beta^{1/29}\rfloor$. A full box of side $r$ costs $O_b(r^4/B^4)$. This includes normalized rare events. **Decision.** Test many jointly observed regions after smoothing. A delocalized Gaussian model passes these local bounds with a simple gapless vacuum or even an extra invariant. Full loss, unselected vacuum uniqueness and the interacting match remain open.
 
 **28 December 2026 UTC, 246.** [HF246](../../../../research/mass-gap/ym4d-20261215/followup/flight246.md). On MS246, exact Hamiltonian motion on a stationary Wilson bond with exponential duration of mean $\sqrt{m/\beta}$ tests the full edge. A slowly varying real unit multiplied by **any** phase of a signed unit-coefficient-norm spatial action sum at frequency at least one pays a uniform positive loss, both in the motion and in the original one-step transfer. The phase changes even on the squared weight of a hypothetical collapsing unit. **Decision.** Test exit from rare invariant row events and the slowest unmodulated unit under the same motion. A gapless comparison with fast coordinates passes the phase test. Full loss after arbitrary waits, the simple unselected vacuum and a nontrivial interacting match remain open.
 

@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 232.** [BT232 (1)–(8)](../../../../research/mass-gap/ym4d-20261215/followup/tensor232.md) keeps the signed two-lag operator within constant factors by balanced signs on independent thinned copies with one pin list. The radial upper tolerates subquadratic growth in the vacuum test. Keep the positive difference separate. A tensor of weak bits can make the averaged radial bound vacuous.
+
 **28 December 2026 UTC, 232.** [VP232 (1)–(6)](../../../../research/mass-gap/ym4d-20261215/followup/vacuum232.md) prices two averaged interior predictions in finite free fields. At fixed cutoff the vanishing-source limit equals the diameter of all stationary DLR restrictions. The unselected extra vacuum would force near saturation even without an interchange of limits. Seek a strict deficit at one admissible size per cutoff.
 
 **28 December 2026 UTC, 232.** [EA232 (1)–(7)](../../../../research/mass-gap/ym4d-20261215/followup/agmon232.md) carries fixed force and second-instability exclusions to the actual update loss on stretched exponential neighborhoods. This reaches below the signed $1/\beta$ scale. Use the $6/5$ floor on every fully free star to attack the weak pairs in RP231. One unstable direction and the near-flat alternative remain.

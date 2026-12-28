@@ -5,6 +5,8 @@ lease_until: 2026-12-28T04:18:00Z
 
 ## State of attack
 
+**28 December 2026 UTC.** [UV235 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/outside235.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/outside235.py). Given the specified November push, delay, GL143i and same-law inputs, one selected exact-slope trajectory with period-cluster couplings admits ordinary subsequence matching on a separable subspace of finite-radius readings, with $b_K\ge c B_j^{-2}\exp(-2K^2/\ell_j)>0$ at every $K\ge4$ for one fixed sufficiently large $j$. A further small-distance limit yields separated Wick products. **Decision.** Test the orthogonalized cross Gram of §4 against candidate physical fields at fixed $j$. Both gapped and gapless spectra pass the ultraviolet comparisons. The all-state upper, unselected simple vacuum, native field identification and total matched construction remain open.
+
 **28 December 2026 UTC.** [SC235 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/signed235.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/signed235.py). On the HH234 logarithmic resolvent with bounded derivative cost the squared plaquette response costs at least $(3+8I-o(1))W/\beta$. The polynomially resolved signed term contributes $-(3+32I)W/\beta$ at leading order, enough to cover this and the HH234 threshold. **Decision.** Stop seeking a fixed surplus by keeping only the resolved part. For all HH234 sequences attack the unresolved signed term in (2), including small singular values and the kernel of the adjoint. Test the nonlinear Bianchi constraint there. The large-deficit alternative, physical loss after all waits, unselected simple vacuum and total nonzero match remain open.
 
 **28 December 2026 UTC.** [CF234 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/field234.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/field234.py). At logarithmic running the resolvent's signed term on failures of the adjoint color lower $c/\beta$ in nearby boxes of side $\lceil\sqrt\beta\rceil$ is $o(D/\beta)$, with the squared derivative there $o(D)$. This tolerates polynomially many prescribed nearby boxes per anchor. The covariant variation lower extends to the whole physical gradient test at arbitrary deficits. **Decision.** Seek the HH234 signed lower on the remaining fluctuating fields, using their block color estimate (5) jointly with (3) of HH234. HC193 still bars a pointwise sign inference, and TC234b uses the opposite scale order. Preserve AT234 (10) and the separate AP233 nonstatic rate and nonzero match tests. No fixed-interval physical loss, simple vacuum or nontrivial matched construction is established.
@@ -1249,6 +1251,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: UV235 given PN144, GL143i, RB143i, MS143i, MT200 and AP233 -> ordinary nonstatic matched subspace and ultraviolet comparisons on a selected run.
+- open: identification, totality and the all-state upper on these same laws -> physical construction and gap.
 
 - argued: SC235 given HH234, GF233 and RG233 -> signed thresholds on the actual resolvent.
 - open: lower on the SC235 (2) remainder or a different physical loss mechanism -> edge.
@@ -2564,6 +2569,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check UV235, especially payment before the first occurrence of each stage, uniformity in (2), normalization of the Wick products, positive buffers and ordinary subsequence identification.
 
 - Check SC235, especially the tested blocks in §1, corner symmetry, divergence in (4) and the two successive limit orders.
 

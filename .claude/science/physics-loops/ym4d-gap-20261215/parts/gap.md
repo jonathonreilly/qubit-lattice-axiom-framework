@@ -5,6 +5,8 @@ lease_until: 2026-12-28T04:18:00Z
 
 ## State of attack
 
+**28 December 2026 UTC.** [FK235 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/kernel235.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/kernel235.py). An explicit alternating SU(2) field has good transverse pairs, small face chords and an exact kernel of the SB235 face operator. The low signed response in the two horizontal directions has limits $-4$ and $+4$. **Decision.** Retire deterministic positivity based on CF234 alone. Test the coherence of these alternating products under actual Wilson weighting by the resolvent. The example has no low-update or probability claim. Physical loss, unselected simplicity and total matching remain open.
+
 **28 December 2026 UTC.** [SB235 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/bianchi235.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/bianchi235.py). The nonlinear Bianchi identity resolves the remaining fixed face frequencies of SC235 by a positive face operator. On bounded-cost HH234 sequences the undetermined part of every smooth signed response acts through evaluation at zero. At each fixed small $\epsilon$ the response supported at face eigenvalues at most $\epsilon$ must be negative with magnitude at least $\Xi(\chi_\epsilon)$, of order $\epsilon$. **Decision.** A fixed-frequency calculation alone permits full cancellation. Seek an estimate on the joint limit of the low face contribution and the positive excess $e_m$, with errors smaller than the retained term. The face operator is auxiliary. The physical loss, vacuum simplicity and identification and totality of the UV235 match remain open.
 
 **28 December 2026 UTC.** [UV235 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/outside235.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/outside235.py). Given the specified November push, delay, GL143i and same-law inputs, one selected exact-slope trajectory with period-cluster couplings admits ordinary subsequence matching on a separable subspace of finite-radius readings, with $b_K\ge c B_j^{-2}\exp(-2K^2/\ell_j)>0$ at every $K\ge4$ for one fixed sufficiently large $j$. A further small-distance limit yields separated Wick products. **Decision.** Test the orthogonalized cross Gram of §4 against candidate physical fields at fixed $j$. Both gapped and gapless spectra pass the ultraviolet comparisons. The all-state upper, unselected simple vacuum, native field identification and total matched construction remain open.
@@ -1253,6 +1255,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: FK235 using SB235 -> failure of a deterministic face lower even on transverse fields.
+- open: coherence after weighting by the actual resolvent -> signed test.
 
 - argued: SB235 given SC235 -> smooth face localization of the signed response.
 - open: the unresolved near-zero contribution jointly with the positive excess -> physical small-deficit test.
@@ -2574,6 +2579,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check FK235, especially the compressed derivative of the moving embedding, mixed signs and uniformity in the face cutoff.
 
 - Check SB235, including the order of factors in (3), flat symbol in both real and imaginary parts, uniform summability in the divergence and the coefficient in (2).
 

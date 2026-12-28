@@ -67,3 +67,5 @@ Nothing is closed by judgement: a line that stops is parked, with the step where
 **2026-12-28T14:50Z.** Line C (shape of the space of fields) is set aside: rows 2652 and 2658, two different models, both find that the geometry cannot force the gap, and row 2658 adds that an almost exact knowledge of the vacuum at one time cannot either. What decides is the rate of rare passages in time.
 
 **2026-12-28T16:00Z.** Row 2691 has ended: the new three-dimensional proof gives us tools and a sharp statement about short distances, and its way to a gap does not carry over to pure SU(2) in four dimensions. The best lead stays the twisted cube (rows 2690 and 2692). Laptop lane 3 goes on with rows 2636 and 2621.
+
+**2026-12-28T18:30Z.** Row 2631 (does the coupling run fast enough) has ended: an exact meter exists whose zero is the cold box, the one-loop speed is proved on the first O(log beta) doublings, and all of it can be copied by a table that never becomes cold. The stretch at coupling of order one is untouched. The Mini goes on with rows 2633, 2679 and 2690.

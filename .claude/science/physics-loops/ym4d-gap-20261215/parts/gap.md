@@ -5,6 +5,8 @@ lease_until: 2026-12-28T05:20:00Z
 
 ## State of attack
 
+**28 December 2026 UTC.** [TC236 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/circles236.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/circles236.py). At wait $nm$ the direct squared change of a swap score divided in mean by its squared size differs from $1-q_m^2$ by at most $88(2\log M+2)/(n-1)$. Use just two independent ordinary circles each of length $2(n+1)m$, no long pin and no lower density bound. **Decision.** Seek $EV\ge\delta EU$ for the first $n$ giving error at most $\delta/2$. A rare gapped bit forces the measured fraction to zero on $n=o(\log(1/p))$ despite bounded full heat. Retain RD236 for relative control on the loss itself. No uniform physical loss, simple unselected vacuum or total nontrivial match yet.
+
 **28 December 2026 UTC.** [FL236 (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/lift236.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/lift236.py). A positive perturbation annihilating $h$ supplies inverse moments under every low Wilson one-form. For $N/\log\beta\to\infty$ it recovers the entire signed response on the HH234 resolvent by a degree $O_K(\sqrt\beta\log\beta)$ divergence, up to $O_K(\beta^{-K})$ after normalization. **Decision.** Stop requiring a uniform lower on the original face operator. Test the derivative of the moving polynomial including the global terms in §3. Every fixed smooth limit is consistent with complete cancellation. Neither the physical late loss of RD236 nor vacuum simplicity nor total interacting matching follows.
 
 **28 December 2026 UTC.** [RD236 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/return236.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/return236.py). One thermal pair and one pinned return replace the SP235 permanent, with relative errors on both centered heat fraction and loss. At fixed $s,\beta,m$ one prescribed wait $b=nm$, $n\gtrsim(\log M+1)/\delta$, suffices to detect a fixed deficit $\delta$ subject to (4)–(5). The independent batch bound is uniform in the wait for exact arcs, but precision, return length and generation cost are separate. **Decision.** Attack $E_*V_*\ge\delta E_*U_*$ at this late wait. The actual lower (7) on NP171i or DP204 inputs decays too early. A single hidden bit passes the early test. Keep SB235 and the UV235 and AP233 obligations. No physical gap, simple unselected vacuum or total nontrivial match follows.
@@ -1265,6 +1267,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: TC236 on the finite positive Wilson law, using SP235 for batch pricing -> two ordinary circles measure the full loss with no pinned return.
+- open: positive fraction at the prescribed length of TC236 -> physical edge.
 
 - argued: FL236 given CF234, SB235 and RG233 -> Hodge-weighted inverse moments and a finite-degree divergence for the signed test.
 - open: moving divergence jointly with excess derivative cost -> small-deficit comparison.
@@ -2604,6 +2609,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check TC236, especially the two common pairings in (3), diagonal cost in (5), uniform error (7) and rare gapped bit (8).
 
 - Check FL236, particularly the mixed derivatives in (8), global rank-one terms in (9) and the two different Chebyshev estimates in (10).
 

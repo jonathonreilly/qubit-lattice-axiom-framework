@@ -5,6 +5,8 @@ lease_until: 2026-12-28T11:16:00Z
 
 ## State of attack
 
+**28 December 2026 UTC, 242.** [CC242](../../../../../research/mass-gap/ym4d-20261215/followup/critic242.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic242.py). A two-orbit SU(2) comparison with physical invariant edge tending to $1/4$ satisfies the BC241 marked tail and cut, yet its actual harmonic predictions cost $o(1/m)$ throughout the middle window in the integrated sense. Even the full-time integral of unrestricted supported infima misses this rate. The endpoint law is singular and inhomogeneous. **Decision.** Do not infer the retained-region lower from marked tails or even the spectral edge. Keep full-time linked predictions, and test GI242's signed recurrence on the Wilson spatial weights. This comparison is outside the Wilson model. Its physical edge does not settle the target vacuum, gap or interacting construction.
+
 **28 December 2026 UTC, 242.** [GI242](../../../../../research/mass-gap/ym4d-20261215/followup/inverse242.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/inverse242.py). The actual antisymmetric parity fluctuation costs $O(\beta\log(2N)/N^2)$ per $V$ under bounded $\beta q/C_r$. Reversal saves a factor $\beta$ on the symmetric fluctuation. The improved lower excludes the entire slow band if $J\le(2\beta-1/3)^{-1}$ there. Under the old row budget the actual residual costs at least $0.08V/\beta^2$. **Decision.** Keep the signed cross term or move physical links too. The floor $Q_+^*\ge c q/\beta$ rules out the unsigned price at row saturation. Retain the parity-conditioned source in the full inverse. The upper, unselected vacuum, nontrivial interacting match and general claim remain open.
 
 **28 December 2026 UTC, 242.** [RA242](../../../../../research/mass-gap/ym4d-20261215/followup/rare242.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/rare242.py). In the stated spatial-first limit every raw unit on $n\le\beta^{1/20}$ arbitrarily placed future links has nonstatic norm at most $C e^{-c\sqrt\beta}$ after any fixed positive physical buffer at logarithmic tuning. With SM241 the centered total norm vanishes for $n\le\beta^{1/1200}$. Equation (4) also bounds distant face tails under any full slow momentum eigenunit. **Decision.** Test the joint raw Gram cost of extensive sums. A small absolute norm does not control renormalization after the wait. Keep the stationary inverse for the physical edge. The unselected vacuum, interacting match and general case remain open.
@@ -1334,6 +1336,7 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: CC242 on the stated alternative endpoint laws -> obstruction to the converse of BC241 and to a lower from the marked tail alone.
 - argued: GI242 on PB241 and GB241 -> improved slow-band inverse threshold and upper for signed parity fluctuations.
 - argued: RA242 on ST227, MT200, AP233, SP203 and SM241 -> sparse raw matching and distant action tails under slow eigenunits.
 - argued: SN237 on Wilson conditional laws, MT200 and SH229 for (3) -> suppression after raw normalization for connected fixed spin supports.
@@ -2707,6 +2710,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 28 December 2026 UTC. Independent review requested for [CC242](../../../../../research/mass-gap/ym4d-20261215/followup/critic242.md). Check both orbit normalizers, uniformity in side and interpolation time, entropy derivative and the cut price relative to the rare variance.
 
 - 28 December 2026 UTC. Independent review requested for [GI242](../../../../../research/mass-gap/ym4d-20261215/followup/inverse242.md). Test the Hessian cost, the twist in the transported velocities, the reversal sign and the Gaussian counterexample.
 

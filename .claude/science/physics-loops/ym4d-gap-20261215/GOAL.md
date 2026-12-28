@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 239.** [VC239](../../../../research/mass-gap/ym4d-20261215/followup/variance239.md) Six unobserved changes suffice up to constants for the optimized posterior response. Using the same signal at all times also gains the integrated covariance. The physical lower on the six changes remains open.
+
 **28 December 2026 UTC, 239.** [PB239b](../../../../research/mass-gap/ym4d-20261215/followup/twist239.md) For $512\le N\le\beta$, one pair of endpoint rows defeats every positive temporal weight test (1) as $N/\beta\to0$. The scale required in PB239 (2) at logarithmic running is much longer.
 
 **28 December 2026 UTC, 239.** [PB239](../../../../research/mass-gap/ym4d-20261215/followup/bridge239.md) The complete transfer ratio obeys a weighted bridge estimate with an absolute gain $1/25$ over the flat threshold. At logarithmic running the needed long-bridge lower remains open, as do the unselected vacuum and identified nontrivial match.

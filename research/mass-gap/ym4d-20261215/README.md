@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**28 December 2026 UTC, 239.** [VC239 – Compare the Wilson posterior to six parallel updates without a coupling loss](followup/variance239.md) and [checks](followup/variance239.py). Six unobserved changes suffice up to constants for the optimized posterior response. Using the same signal at all times also gains the integrated covariance. The physical lower on the six changes remains open.
+
 **28 December 2026 UTC, 239.** [PB239b – Exclude all short positive profiles by one twisted Wilson bridge](followup/twist239.md) and [checks](followup/twist239.py). For $512\le N\le\beta$, one pair of endpoint rows defeats every positive temporal weight test (1) as $N/\beta\to0$. The scale required in PB239 (2) at logarithmic running is much longer.
 
 **28 December 2026 UTC, 239.** [PB239 – Use adjacent quaternion tangency to lower the Wilson bridge threshold](followup/bridge239.md) and [checks](followup/bridge239.py). The complete transfer ratio obeys a weighted bridge estimate with an absolute gain $1/25$ over the flat threshold. At logarithmic running the needed long-bridge lower remains open, as do the unselected vacuum and identified nontrivial match.

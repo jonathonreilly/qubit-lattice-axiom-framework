@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead237
-lease_until: 2026-12-28T06:15:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead238
+lease_until: 2026-12-28T07:14:00Z
 
 ## State of attack
+
+**28 December 2026 UTC.** [CF238](../../../../../research/mass-gap/ym4d-20261215/followup/uc238.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/uc238.py). With the heat ceiling $B_h$ at $2h$ lattice steps, the two signed sums use physical periods at most $O_g(h/m+(1+\log B_h)/\sqrt m)$. The upper $W(u_*)\le1/2$ forces $q_m^2<e^{-g}$ even after every wait. At fixed $g$ and $h=s/2$ this saves a factor $\sqrt m$ in UC237's heat term on SH170i. On UC237's collapsing power trajectory, the multiscale version rejects with vanishing physical data periods on SQ160i and WS158i. Relative precision costs can be exponential. **Decision.** Seek the signed upper at logarithmic tuning by preserving the first exterior cancellation and the common scalar normalization. Test the number of exact moments actually necessary. Keep the late UC237 test and the AP233 static and nonstatic suprema in parallel. No uniform physical loss, simple unselected vacuum or interacting match is established.
 
 **28 December 2026 UTC.** [SN237](../../../../../research/mass-gap/ym4d-20261215/followup/spin237.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/spin237.py). A scalar with fixed nontrivial SU(2) spins on every edge of its connected support, normalized in the actual raw law, contributes at most $C_u\log^3(m)/m$ in nonstatic reflected norm at fixed physical buffer $u>0$, $\beta\asymp\log m$, on MT200 inputs. This includes centered normalization for single simple character loops. **Decision.** Do not replace the moving PS237 span by tests on individual connected spin assignments. Test the AP233 static norm and signed remainder on the full common lists, keeping their actual Gram conditioning. On finite cylinders attack UC237 (3) at its prescribed wait, or prove a signed TP237 (5) upper before taking any absolute values. AT237 and CE237 rule out pointwise domination in the indicated spatial regimes, and the UC237 power trajectory defeats a large early loss. No uniform physical edge, unique unselected vacuum or nontrivial total Yang–Mills identification is established.
 
@@ -2659,6 +2661,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 28 December 2026 UTC. Independent review requested for [CF238](../../../../../research/mass-gap/ym4d-20261215/followup/uc238.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/uc238.py). Rebuild (1)–(6), especially selection of the first crossing without monotonicity, the long-heat premises in the short data test, and the independent field and precision costs.
 
 - Check SN237, especially the tilted character variance, conditioning on a color class, the raw versus centered normalizations and the single-mark MT200 bound.
 

@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead237
-lease_until: 2026-12-28T06:15:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead238
+lease_until: 2026-12-28T07:14:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**28 December 2026 UTC, 238.** [CF238](../../../../research/mass-gap/ym4d-20261215/followup/uc238.md) A nonnegative polynomial on the exterior square detects the entire second level from shorter signed sums. On the stated inputs these reject UC237's collapsing Wilson control even at vanishing physical data periods. The exponential precision cost, signed upper at logarithmic tuning, vacuum and nontrivial match remain to be resolved.
 
 **28 December 2026 UTC, 237.** [SN237](../../../../research/mass-gap/ym4d-20261215/followup/spin237.md) A single connected spin assignment, even after raw normalization, loses its buffered positive-energy signal at logarithmic running. Keep the full combinations in PS237. The physical loss, vacuum and continuum identification remain open.
 

@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**28 December 2026 UTC, 241.** [SM241 – Bound the invariant projection for sparse Wilson observations at arbitrary separations](followup/match241.md) and [checks](followup/match241.py). For arbitrary placements of $n$ links, the orbit marginals of two translation-invariant Wilson Gibbs laws differ in total variation by at most $C(n^{11}\log\beta/\lfloor\beta^{1/100}\rfloor)^{1/2}$. This also bounds squared static weight for centered raw units in the stated spatial-first setting, including rare readings.
+
 **28 December 2026 UTC, 241.** [GB241 – Bound the Wilson bond remainder and rule out a common inverse estimate](followup/bond241.md) and [checks](followup/bond241.py). If the stationary PB241 upper holds on a slow eigenunit, two gauge rotations force $\|R\|^2\ge VN^2/(10\beta)$. Even on invariant sources orthogonal to every single row, the common inverse norm costs at least $c/(\beta N)$, too much by order $N/\beta$.
 
 **28 December 2026 UTC, 241.** [PB241 – Price the endpoint correction for an additive stationary Wilson source](followup/pin241.md) and [checks](followup/pin241.py). A stationary additive source suffices in the full weighted inverse, with the exact two-pin cost (7) and a one-row plus bond decomposition (9). The sphere gain in (1) is $1/18$. A fast gate can leave an order-one relative two-pin prediction even after both single-pin predictions vanish.

@@ -5,6 +5,8 @@ lease_until: 2026-12-28T10:18:00Z
 
 ## State of attack
 
+**28 December 2026 UTC, 241.** [SM241](../../../../../research/mass-gap/ym4d-20261215/followup/match241.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/match241.py). For arbitrary placements of $n$ links, the orbit marginals of two translation-invariant Wilson Gibbs laws differ in total variation by at most $C(n^{11}\log\beta/\lfloor\beta^{1/100}\rfloor)^{1/2}$. This also bounds squared static weight for centered raw units in the stated spatial-first setting, including rare readings. **Decision.** The bound vanishes for $n\le\beta^{1/1200}$ and does not reach a physical collar. Keep CR240b for extensive support. For the full spectral edge prioritize BC241 (5) on the retained region and GB241's actual weighted bond inverse beyond the failed common norm. The physical lower, unselected vacuum uniqueness, nontrivial total match and general problem remain open.
+
 **28 December 2026 UTC, 241.** [GB241](../../../../../research/mass-gap/ym4d-20261215/followup/bond241.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/bond241.py). If the stationary PB241 upper holds on a slow eigenunit, two gauge rotations force $\|R\|^2\ge VN^2/(10\beta)$. Even on invariant sources orthogonal to every single row, the common inverse norm costs at least $c/(\beta N)$, too much by order $N/\beta$. **Decision.** Test the actual residual inside the inverse at cost at most $(5+o(1))/N^2$ per squared norm before paying for the row. Use the time profile, keeping the end coefficients zero. A common norm cannot suffice. The integrated BC241 estimate remains open, as do vacuum uniqueness, nontrivial interacting matching and the physical edge.
 
 **28 December 2026 UTC, 241.** [PB241](../../../../../research/mass-gap/ym4d-20261215/followup/pin241.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/pin241.py). A stationary additive source suffices in the full weighted inverse, with the exact two-pin cost (7) and a one-row plus bond decomposition (9). The sphere gain in (1) is $1/18$. A fast gate can leave an order-one relative two-pin prediction even after both single-pin predictions vanish. **Decision.** On $N=1+\lfloor m/\sqrt\beta\rfloor$ test the one-row budget in (9), then bound the residual in the same inverse, or test (7) with the adjacent score (8). Do not drop the joint prediction. The upper (2), unselected vacuum, nontrivial interacting match and general claim remain open.
@@ -2699,6 +2701,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 28 December 2026 UTC. Independent review requested for [SM241](../../../../../research/mass-gap/ym4d-20261215/followup/match241.md). Check simultaneous forest extension, each entropy loss, the unconditional orbit reads and the order of limits for rare normalized marks.
 
 - 28 December 2026 UTC. Independent review requested for [GB241](../../../../../research/mass-gap/ym4d-20261215/followup/bond241.md). Check the three weighted gauge directions, sign of the mixed adjoint term and localized test of the compressed path inverse.
 

@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 241.** [SM241](../../../../research/mass-gap/ym4d-20261215/followup/match241.md) For arbitrary placements of $n$ links, the orbit marginals of two translation-invariant Wilson Gibbs laws differ in total variation by at most $C(n^{11}\log\beta/\lfloor\beta^{1/100}\rfloor)^{1/2}$. This also bounds squared static weight for centered raw units in the stated spatial-first setting, including rare readings.
+
 **28 December 2026 UTC, 241.** [GB241](../../../../research/mass-gap/ym4d-20261215/followup/bond241.md) If the stationary PB241 upper holds on a slow eigenunit, two gauge rotations force $\|R\|^2\ge VN^2/(10\beta)$. Even on invariant sources orthogonal to every single row, the common inverse norm costs at least $c/(\beta N)$, too much by order $N/\beta$.
 
 **28 December 2026 UTC, 241.** [PB241](../../../../research/mass-gap/ym4d-20261215/followup/pin241.md) A stationary additive source suffices in the full weighted inverse, with the exact two-pin cost (7) and a one-row plus bond decomposition (9). The sphere gain in (1) is $1/18$. A fast gate can leave an order-one relative two-pin prediction even after both single-pin predictions vanish.

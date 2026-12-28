@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**28 December 2026 UTC, 237.** [Unequal Wilson circles and the failure of early loss](followup/unequal237.md) and [checks](followup/unequal237.py). Two simultaneous exchanges remove the rare-row wait. On SH170i the sufficient wait is subvolume. At the logarithmic length the same read tends to one on SQ160i power trajectories with collapsing gap. Test the late fraction (3) and the earlier signed TG236 upper separately.
+
 **28 December 2026 UTC, 232.** [Suppression near a large force or two instabilities](followup/agmon232.md), [conditional caps on weak pairs](followup/cap232.md) and [the signed comparison with separate endpoint strengths](followup/gauss232.md) leave a low-staple term and the signed Hessian. Separately [two-field pressure](followup/vacuum232.md), [balanced tests on independent copies](followup/tensor232.md) and [overlap between regular pins](followup/binary232.md) keep rare labels in the vacuum test. Finite controls appear in the individual notes. No strict physical upper, unique vacuum or nontrivial matched construction has been obtained.
 
 **27 December 2026 UTC, 227.** [Natural action on thin strips](followup/equilibrium227.md) uses a quantitative SU(2) pressure comparison on an auxiliary torus. The two-sided test after loss weighting requires very large boxes. The conditional low-space estimate remains open.

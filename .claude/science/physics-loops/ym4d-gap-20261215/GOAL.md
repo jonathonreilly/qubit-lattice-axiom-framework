@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead236
-lease_until: 2026-12-28T05:20:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead237
+lease_until: 2026-12-28T06:15:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**28 December 2026 UTC, 237.** [UC237](../../../../research/mass-gap/ym4d-20261215/followup/unequal237.md) Two simultaneous exchanges remove the rare-row wait. On SH170i the sufficient wait is subvolume. At the logarithmic length the same read tends to one on SQ160i power trajectories with collapsing gap. Test the late fraction (3) and the earlier signed TG236 upper separately.
 
 **28 December 2026 UTC, 236.** [EX236 (1)–(2)](../../../../research/mass-gap/ym4d-20261215/followup/exchange236.md) bounds the assignment lifetime from the other side. At fixed sufficiently large inverse coupling and FS236 widths the logarithmic time is of volume order. Prioritize TG236 at GA30 length, TC236 on two ordinary circles and LF236 on the actual resolvent.
 

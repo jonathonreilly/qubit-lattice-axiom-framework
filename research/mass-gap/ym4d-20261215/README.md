@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**28 December 2026 UTC, 243.** [DW243 – Use the same exterior Wilson amplitudes on every dyadic subinterval](followup/dyadic243.md) and [checks](followup/dyadic243.py). The full inverse lower improves to $2\beta J\ge 1+c/(\sqrt\beta\log(2\beta))$ on every real unit of the band in WI243. The minimum of the exterior weights pays both the window cutoff and the fourth moments at each join.
+
 **28 December 2026 UTC, 243.** [CC243 §6 – Reduce general Wilson plaquette sums to one scalar cube field](followup/critic243.md) and [checks](followup/critic243.py). For arbitrary face coefficients of raw norm at most one, a finite filter extracts a scalar cube sum of bounded raw norm with the same static projection. Under CC243’s hypotheses the remainder has squared reflected norm $O(t^{-1/2})$ after a diverging wait. The construction does not divide by any vanishing Fourier multiplier.
 
 **28 December 2026 UTC, 243.** [WI243 – Force a cost in the full Wilson inverse on the entire slow band](followup/inverse243.md) and [checks](followup/inverse243.py). The unrestricted stationary inverse obeys $2\beta J\ge1+c\beta^{-2/3}$ on every real unit of $0<E\le1/m$ at logarithmic running. For an eigenunit with $\beta q/C_r\le1+O(1/\beta)$ the actual residual costs at least $c'V\beta^{-5/3}$. A clipped endpoint test and weighted tail remove the restriction to one-parity velocities.

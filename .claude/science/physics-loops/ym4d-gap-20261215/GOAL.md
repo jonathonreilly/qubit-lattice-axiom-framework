@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 241.** [PB241](../../../../research/mass-gap/ym4d-20261215/followup/pin241.md) A stationary additive source suffices in the full weighted inverse, with the exact two-pin cost (7) and a one-row plus bond decomposition (9). The sphere gain in (1) is $1/18$. A fast gate can leave an order-one relative two-pin prediction even after both single-pin predictions vanish.
+
 **28 December 2026 UTC, 241.** [CC241](../../../../research/mass-gap/ym4d-20261215/followup/critic241.md) Four contractible polynomials defeat pointwise nonnegative curvature for every split when $\beta\ge7$, even after the BC241 cut for $k>140$. A two-state control has a gapless physical limit despite midpoint energy of order $1/m$. A separate positive Gaussian crossing hides a rare slow sign from every acceleration label.
 
 **28 December 2026 UTC, 241.** [BC241](../../../../research/mass-gap/ym4d-20261215/followup/cut241.md) Two endpoint predictions on a single intermediate Gaussian row give joint Wilson tails with no additive loss under the square of the new amplitude. Removing all connected defect sets of size $k=O_\delta(1+\log(mn)/\beta)$ retains variance $1-o(1)$ at integrated gradient cost $16W+o(1/m)$ on every $W\le1/m$.

@@ -5,6 +5,8 @@ lease_until: 2026-12-28T05:20:00Z
 
 ## State of attack
 
+**28 December 2026 UTC.** [RD236 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/return236.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/return236.py). One thermal pair and one pinned return replace the SP235 permanent, with relative errors on both centered heat fraction and loss. At fixed $s,\beta,m$ one prescribed wait $b=nm$, $n\gtrsim(\log M+1)/\delta$, suffices to detect a fixed deficit $\delta$ subject to (4)–(5). The independent batch bound is uniform in the wait for exact arcs, but precision, return length and generation cost are separate. **Decision.** Attack $E_*V_*\ge\delta E_*U_*$ at this late wait. The actual lower (7) on NP171i or DP204 inputs decays too early. A single hidden bit passes the early test. Keep SB235 and the UV235 and AP233 obligations. No physical gap, simple unselected vacuum or total nontrivial match follows.
+
 **28 December 2026 UTC.** [LS236 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/synchronization236.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/synchronization236.py). At $8\mid s$, $N\le c_0\sqrt{\beta/\log\beta}$ and $2\le w\le\min(s/2,b-1)$ the mean loss of the RC214 conditional label norm is at most $C b w^3 e^{-c w^3}$ on the true Wilson displays. This holds even with all intermediate groupings integrated out. **Decision.** Retire small-list contraction on typical displays. The same direction persists with independent physical rows, so it supplies no physical slow state. The larger widths needed for RC214 insertion are open. Seek the loss on the actual centered endpoint image or unconditioned SP235 (5), including arbitrarily late waits. Continue the separate SB235 low-frequency response, AP233 static test and UV235 totality obligation. The physical edge, unique unselected vacuum and total construction remain open.
 
 **28 December 2026 UTC.** [SP235 (1)–(6), (L1)–(L7), (O1)–(O5)](../../../../../research/mass-gap/ym4d-20261215/followup/shuffle235.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/shuffle235.py). On the true normalized Wilson law, under QR129i, one spatial line recovers the assignment between two unordered lists of full rows at fixed stride and coupling for $N=o(\log\log s)$. This defeats a whole-row contraction even at physical stride in the spatial-first limit. At $N\ge C M^2\log(2M)$ using the RE216 density bound, the expected excess assignment overlap estimates centered heat to relative error $O(M^2/N)$ uniformly for all waits $b\ge m$. **Decision.** Stop using fixed whole-row lists before the spatial limit. On one common larger list seek $E\|A-A'\|_F^2\ge\delta h_b$ in (5) with $\delta>0$ independent of $m,s,b$, particularly after very long waits. Tiny hidden components survive both tests of (6). The linkwise RC214 experiment remains separate. Keep SB235 on incoherent fields after AF235, AP233 for static sectors and UV235 for the overlap with candidate physical fields. No positive physical edge, unique unselected vacuum or total interacting match follows.
@@ -1261,6 +1263,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: RD236 on the ordinary Wilson law, using SP235 for the count, RE216 for its sharpening and NP171i or DP204 for the early lower -> finite relative measurement at one prescribed wait.
+- open: uniform lower at the wait of RD236 (4)–(5) -> all-wait loss.
 
 - argued: LS236 given OL222 (5) and the ordinary Wilson list law -> obstruction to small-list contraction even with separate erasure at each link.
 - open: large-list endpoint image and unconditioned all-wait loss -> physical edge.
@@ -2594,6 +2599,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check RD236, especially the tilted antipodes, the common pinned return, the loss-weighted perturbation in (3), and the separation between (4) and (7).
 
 - Check LS236, particularly the two marginal laws in (2), the relative parity cuts with free ends, congestion and the fixed reference in §4.
 

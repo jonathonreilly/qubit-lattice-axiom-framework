@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 236.** [RD236 (1)–(7)](../../../../research/mass-gap/ym4d-20261215/followup/return236.md) measures the unconditioned full loss with relative error on four rows at a prescribed wait. Push the Wilson lower past the earlier regime of (7).
+
 **28 December 2026 UTC, 236.** [LS236 (1)–(4)](../../../../research/mass-gap/ym4d-20261215/followup/synchronization236.md) rules out typical posterior contraction even after separate erasure at each Wilson link for small lists. Test the endpoint image at large replication or measure unconditioned loss.
 
 **28 December 2026 UTC, 235.** [SP235 (1)–(6)](../../../../research/mass-gap/ym4d-20261215/followup/shuffle235.md) shows that Wilson rows themselves disclose a fixed permutation at large spatial sides. At greater replication a second swap recovers relative centered heat through all waits. Attack the surviving fraction (5).

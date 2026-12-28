@@ -5,6 +5,8 @@ lease_until: 2026-12-28T09:19:25Z
 
 ## State of attack
 
+**28 December 2026 UTC, 240.** [PB240c](../../../../../research/mass-gap/ym4d-20261215/followup/bridge240c.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/bridge240c.py). The joint-orbit obstruction survives spatial defects $O(\beta^{-2})$ with intrinsic gap $O(m/s)+o(1)$. In the original end-pinned law, however, every unit of cost $O(\beta)$ has only $O(\beta^{-3/2})$ squared mass on such caps, including the stated positive-fraction test. **Decision.** Seek $J_{\rm out}\le(2\beta-1/100)^{-1}$ uniformly at long length with centering inside the inverse. A cutoff on spatial action alone cannot restore uniform joint-orbit control. The physical estimate remains open.
+
 **28 December 2026 UTC, 240.** [CR240b](../../../../../research/mass-gap/ym4d-20261215/followup/project240.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/project240.py). On the calibrated UV235 inputs a product-closed candidate missing any invariant has projected two-lag score at least half the uniform conditional lower. A mere linear subspace can evade this test. **Decision.** For the smeared product algebra estimate the projected difference in (4), keeping the changed Gram and taking the prefix limit after the cutoff. The upper and the internal vacuum, spectrum and identification remain open.
 
 **28 December 2026 UTC, 240.** [PB240b](../../../../../research/mass-gap/ym4d-20261215/followup/bridge240b.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/bridge240b.py). A central seam in a periodic two-well background gives vanishing weighted gap on fully fixed orbits at the long logarithmic scale. The separate parity bounds survive this conditioning. The trial uses two antipodal signs and respects the row stabilizers. **Decision.** Drop the worst joint-orbit estimate. Retain the original inverse in PB240 (2), including the cost of moving off a chosen orbit. The obstruction does not settle PB239 or the physical edge.
@@ -2687,6 +2689,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 28 December 2026 UTC. Independent review requested for [PB240c](../../../../../research/mass-gap/ym4d-20261215/followup/bridge240c.md). Test the loop congestion, inverse metric, interface clipping, normalization and cap suppression on the actual bridge, including the order of the two projections.
 
 - 28 December 2026 UTC. Independent review requested for [CR240b](../../../../../research/mass-gap/ym4d-20261215/followup/project240.md). Test the invariant algebra in the raw ultralimit, the event selected by conditional minority and the changed Gram projection at each finite prefix.
 

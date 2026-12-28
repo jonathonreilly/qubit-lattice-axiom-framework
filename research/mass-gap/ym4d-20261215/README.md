@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**28 December 2026 UTC, 240.** [PB240c – Test fixed orbits at vanishing spatial cost and bound their full-bridge weight](followup/bridge240c.md) and [checks](followup/bridge240c.py). The joint-orbit obstruction survives spatial defects $O(\beta^{-2})$ with intrinsic gap $O(m/s)+o(1)$. In the original end-pinned law, however, every unit of cost $O(\beta)$ has only $O(\beta^{-3/2})$ squared mass on such caps, including the stated positive-fraction test.
+
 **28 December 2026 UTC, 240.** [CR240b – Detect missing invariants after projection onto a bounded Wilson algebra](followup/project240.md) and [checks](followup/project240.py). On the calibrated UV235 inputs a product-closed candidate missing any invariant has projected two-lag score at least half the uniform conditional lower. A mere linear subspace can evade this test.
 
 **28 December 2026 UTC, 240.** [PB240b – Obstruct a uniform gap after fixing all spatial gauge orbits](followup/bridge240b.md) and [checks](followup/bridge240b.py). A central seam in a periodic two-well background gives vanishing weighted gap on fully fixed orbits at the long logarithmic scale. The separate parity bounds survive this conditioning. The trial uses two antipodal signs and respects the row stabilizers.

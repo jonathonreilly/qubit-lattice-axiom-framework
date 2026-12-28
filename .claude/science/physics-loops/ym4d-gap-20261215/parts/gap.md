@@ -5,6 +5,8 @@ lease_until: 2026-12-28T10:18:00Z
 
 ## State of attack
 
+**28 December 2026 UTC, 241.** [GB241](../../../../../research/mass-gap/ym4d-20261215/followup/bond241.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/bond241.py). If the stationary PB241 upper holds on a slow eigenunit, two gauge rotations force $\|R\|^2\ge VN^2/(10\beta)$. Even on invariant sources orthogonal to every single row, the common inverse norm costs at least $c/(\beta N)$, too much by order $N/\beta$. **Decision.** Test the actual residual inside the inverse at cost at most $(5+o(1))/N^2$ per squared norm before paying for the row. Use the time profile, keeping the end coefficients zero. A common norm cannot suffice. The integrated BC241 estimate remains open, as do vacuum uniqueness, nontrivial interacting matching and the physical edge.
+
 **28 December 2026 UTC, 241.** [PB241](../../../../../research/mass-gap/ym4d-20261215/followup/pin241.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/pin241.py). A stationary additive source suffices in the full weighted inverse, with the exact two-pin cost (7) and a one-row plus bond decomposition (9). The sphere gain in (1) is $1/18$. A fast gate can leave an order-one relative two-pin prediction even after both single-pin predictions vanish. **Decision.** On $N=1+\lfloor m/\sqrt\beta\rfloor$ test the one-row budget in (9), then bound the residual in the same inverse, or test (7) with the adjacent score (8). Do not drop the joint prediction. The upper (2), unselected vacuum, nontrivial interacting match and general claim remain open.
 
 **28 December 2026 UTC, 241.** [CC241](../../../../../research/mass-gap/ym4d-20261215/followup/critic241.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic241.py). Four contractible polynomials defeat pointwise nonnegative curvature for every split when $\beta\ge7$, even after the BC241 cut for $k>140$. A two-state control has a gapless physical limit despite midpoint energy of order $1/m$. A separate positive Gaussian crossing hides a rare slow sign from every acceleration label. **Decision.** Retire pointwise curvature and the single-time gradient comparison. Keep BC241 (5) integrated over a fixed interval. Separate within-component lower bounds do not exclude a slow phase indicator. No Wilson spectral conclusion follows from these obstructions.
@@ -2697,6 +2699,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 28 December 2026 UTC. Independent review requested for [GB241](../../../../../research/mass-gap/ym4d-20261215/followup/bond241.md). Check the three weighted gauge directions, sign of the mixed adjoint term and localized test of the compressed path inverse.
 
 - 28 December 2026 UTC. Independent review requested for [PB241](../../../../../research/mass-gap/ym4d-20261215/followup/pin241.md). Check the two Gaussian degrees, tangent gain, Schur complement, exact pin field and orthogonal bond expansion in (9) on the slowest band.
 

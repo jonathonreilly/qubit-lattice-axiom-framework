@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead239
-lease_until: 2026-12-28T08:16:25Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead240
+lease_until: 2026-12-28T09:19:25Z
 
 ## State of attack
+
+**28 December 2026 UTC, 240.** [CR240](../../../../../research/mass-gap/ym4d-20261215/followup/crit240.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/crit240.py). On UV235's inputs a rare invariant would force a uniformly positive normalized return difference at any two fixed positive times. The proof conditions the calibrated bounded mark on an exact invariant event and obtains a local replacement with relative error independent of its probability. **Decision.** Test vanishing of (1) for every fixed physical cube at one pair of times, with the cutoff limit before the small-mass limit. Keep MC239's countable-candidate and internal spectrum tests. A rare label without a conditional positive band evades the difference. No simple vacuum, physical gap or nontrivial total identification is proved.
 
 **28 December 2026 UTC, 239.** [VC239b](../../../../../research/mass-gap/ym4d-20261215/followup/row239.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/row239.py). The auxiliary observation is unnecessary to compare the path infimum and a single conditional row. At gradient price $\alpha/\beta$ their ratio lies between one and $1+2\alpha^2$. At $\alpha=1/2$ one gets $8D_{1/2}\ge\lambda\chi(1-m^{-2})^2$ on the full slow test. Frozen weak staples defeat the pointwise color comparison. **Decision.** Test $D_{1/2}\ge c/m$ on all centered row units with $W\le1/m$, using the integrated exterior and preserving the same input before differentiating. For PB239 try the uniform long lower with $n=\lfloor m/\sqrt\beta\rfloor$ and keep the mixed derivative terms if the worst pins fail. For the unselected construction estimate MC239 (1) off the proposed bounded fields and test their internal spectrum, with $K$ last. No uniform physical loss, simple unselected vacuum, identified nontrivial total match or general solution yet.
 
@@ -2679,6 +2681,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 28 December 2026 UTC. Independent review requested for [CR240](../../../../../research/mass-gap/ym4d-20261215/followup/crit240.md). Check the normalization in (3), transfer of positivity on a rare invariant event, and UV235's uniformity before conditioning. Distinguish totality of bounded families from separability.
 
 - 28 December 2026 UTC. Independent review requested for [NT238b](../../../../../research/mass-gap/ym4d-20261215/followup/posterior238.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/posterior238.py). Audit the tilted three-sphere supersolution, random refresh norm, constrained dual and local Lipschitz interpolation for the lower in (1).
 

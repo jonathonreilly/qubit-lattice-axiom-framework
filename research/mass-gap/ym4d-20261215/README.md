@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**28 December 2026 UTC, 240.** [CR240 – Test rare Wilson sectors at two fixed times, including a hidden vacuum](followup/crit240.md) and [checks](followup/crit240.py). On UV235's inputs a rare invariant would force a uniformly positive normalized return difference at any two fixed positive times. The proof conditions the calibrated bounded mark on an exact invariant event and obtains a local replacement with relative error independent of its probability.
+
 **28 December 2026 UTC, 239.** [VC239b – Control the full gradient infimum by a single Wilson row resolvent](followup/row239.md) and [checks](followup/row239.py). At cost $1/\beta$ one-row conditional smoothing recovers the full path infimum to a factor three. Its neighbor derivatives cost at most the central derivative for each side. The integrated covariance estimate needs no posterior gap input.
 
 **28 December 2026 UTC, 239.** [MC239 – Detect states missed by a proposed match with normalized Wilson events](followup/match239.md) and [checks](followup/match239.py). The buffered completion has a separability test. Against a countable bounded candidate, a single threshold after finite-prefix projection detects the complementary spectral edge on the stated inputs, even for shrinking probabilities. The upper on those returns remains open.

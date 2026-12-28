@@ -5,6 +5,8 @@ lease_until: 2026-12-28T15:14:00Z
 
 ## State of attack
 
+**28 December 2026 UTC, 246.** [CB246](../../../../../research/mass-gap/ym4d-20261215/followup/critic246_bond.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic246_bond.py). On the CC242 orbit comparison with the SU(2) crossing and changed spatial multiplier, the true slowest eigenunit can have mean squared gradient $O(\beta^2/m^2)$ and arbitrarily small MS246 response even as $mE_{\min}\to1/4$. A weight change permits collapse too. **Decision.** Use the Wilson spatial weight before inferring collapse or a gap from a bond response. Test the normalized directional score (3). A uniform rate and nontrivial match remain open.
+
 **28 December 2026 UTC, 246.** [MS246](../../../../../research/mass-gap/ym4d-20261215/followup/split246.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/split246.py). Mixed gradient identities give an upper on the exact six-color split via a joint triple inverse. A bounded response $k$ on one stationary bond at $t=\beta/m$ satisfies $k/(1-k)\le ((\beta-1/100)/2+t)(e^{2E}-1)/t$ on every centered invariant eigenunit. The limiting constant is sharp on a Gaussian control. A pentagon pinning rules out a uniform pairwise comparison on the Wilson triple. **Decision.** Bound $k$ below on one true slowest unit or bound its low-gradient spectral mass in §4. Redundant readings can make the test fail even with a positive edge in an enlarged model. Keep the all-waits heat test, the unselected vacuum and the interacting match open.
 
 **28 December 2026 UTC, 246.** [CC246](../../../../../research/mass-gap/ym4d-20261215/followup/critic246.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic246.py). With the stated compact curl and reflection inputs, no positive variance excess over the quadratic Maxwell comparison gives total variation decoupling from the distant exterior for any fixed number of overlapping signed elementary-face sums. Thus every bounded measurable function of them loses its centered reflected norm after any diverging wait. This includes pressure saturation and, with the SD244 inputs, any tuning on at most $\beta^{21/10-\delta}$ faces for fixed $\delta>0$. **Decision.** Exclude this bounded fixed-count class as a nontrivial buffered match on the indicated schedules. At exceptional tunings test (8) and the atom. Keep growing collections and other local observables. Full loss, unselected vacuum uniqueness and interacting construction remain open.
@@ -1376,6 +1378,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: CB246 on CC242 -> failure of the converse bounded response test for smooth alternative SU(2) multipliers.
+- open: Wilson directional score upper in CB246 (3) -> full physical loss.
 - argued: MS246 (1)–(5) on the stationary Wilson bond and triple -> bounded one-bond criterion and simultaneous exterior split.
 - open: positive lower for MS246 (5) on a true slowest invariant unit -> loss on the full complement after arbitrary waits.
 - argued: CC246 on the named curl, variance and regularity inputs -> nonlinear fixed-count exclusion on the stated schedules.

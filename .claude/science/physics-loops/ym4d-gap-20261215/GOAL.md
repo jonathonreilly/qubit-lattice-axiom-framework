@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 240.** [CR240b](../../../../research/mass-gap/ym4d-20261215/followup/project240.md) On the calibrated UV235 inputs a product-closed candidate missing any invariant has projected two-lag score at least half the uniform conditional lower. A mere linear subspace can evade this test.
+
 **28 December 2026 UTC, 240.** [PB240b](../../../../research/mass-gap/ym4d-20261215/followup/bridge240b.md) A central seam in a periodic two-well background gives vanishing weighted gap on fully fixed orbits at the long logarithmic scale. The separate parity bounds survive this conditioning. The trial uses two antipodal signs and respects the row stabilizers.
 
 **28 December 2026 UTC, 240.** [PB240](../../../../research/mass-gap/ym4d-20261215/followup/bridge240.md) For arbitrary pins on PB239's long logarithmic schedule, each witness of weighted cost $O(\beta)$ and unit norm has squared distance $m^{-1+o(1)}$ or smaller from invariance under either parity separately. An arbitrary sum reading one link in the middle half cannot realize PB239b's short-bridge obstruction.

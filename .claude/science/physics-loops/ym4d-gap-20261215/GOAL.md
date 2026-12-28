@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 238.** [NT238](../../../../research/mass-gap/ym4d-20261215/followup/nodal238.md) Hidden slow signs must separate in a quadratic distance on a row and one sum of neighbors. Starting from one power of the signed amplitude passes the massive oscillator test that stationary restriction fails. The discriminating lower on the Wilson law and the matched continuum conclusions remain open.
+
 **28 December 2026 UTC, 238.** [WM238](../../../../research/mass-gap/ym4d-20261215/followup/match238.md) A small multiple of $\beta$ spin choices on each selected link suppresses even coherent signals. At the UV235 slope a larger multiple retains the full static test on the same collar. An additional region with a vanishing fraction of exceptions retains both AP233 tests. Their decisive estimates remain open.
 
 **28 December 2026 UTC, 238.** [CF238b](../../../../research/mass-gap/ym4d-20261215/followup/uc238lower.md) Abstract positive reversible transfers with different physical edges can agree exactly through the order of the CF238 periods and to exponential accuracy on longer lists in the indicated regimes. Further improvement needs more than this information. The Wilson signed upper is open.

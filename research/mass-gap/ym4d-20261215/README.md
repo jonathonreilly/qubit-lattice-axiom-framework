@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**28 December 2026 UTC, 232.** [Suppression near a large force or two instabilities](followup/agmon232.md), [conditional caps on weak pairs](followup/cap232.md) and [the signed comparison with separate endpoint strengths](followup/gauss232.md) leave a low-staple term and the signed Hessian. Separately [two-field pressure](followup/vacuum232.md), [balanced tests on independent copies](followup/tensor232.md) and [overlap between regular pins](followup/binary232.md) keep rare labels in the vacuum test. Finite controls appear in the individual notes. No strict physical upper, unique vacuum or nontrivial matched construction has been obtained.
+
 **27 December 2026 UTC, 227.** [Natural action on thin strips](followup/equilibrium227.md) uses a quantitative SU(2) pressure comparison on an auxiliary torus. The two-sided test after loss weighting requires very large boxes. The conditional low-space estimate remains open.
 
 **27 December 2026 UTC, 227.** [Ising control of late labels](followup/ising227.md) shows how a positive isotropic local model can retain a second scalar through exponentially long waits even with sparse heat.

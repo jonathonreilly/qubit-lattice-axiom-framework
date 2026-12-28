@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead232
-lease_until: 2026-12-28T01:17:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead233
+lease_until: 2026-12-28T02:16:00Z
 
 ## State of attack
+
+**28 December 2026 UTC.** [RG233 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/resolvent233.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/resolvent233.py). At $X\ge cD>0$ a fixed $L\beta t$ gradient band carries the interior at all $F$. At $F=o(X)$ it recovers the scores to arbitrary fixed tolerance. A periodic update eigenvector with eigenvalue $\lambda$ in that alternative concentrates in every fixed relative gradient window about $6\beta\lambda$. **Decision.** Bypass IP232's unproved charge bound using the specific resolvent velocity in RG233 (3). Estimate its signed Hessian plus the full derivative cost above $-X/(3\beta)$ with fixed slack on the $X/\beta$ scale. Do not substitute the leading score there. The light scalar passes the spectral comparison. Retain the separate large-$F$ and actual pin tests. No physical loss over all waits, unique vacuum or nonzero total match follows.
 
 **28 December 2026 UTC.** [IP232 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/isolated232.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/isolated232.py). Reciprocal prices $(\lambda/\mu)^{2/3}$ leave $N/200$ and an adverse charge supported only on closed cofacial neighborhoods with at least two staples below $11/2$, even for a very low central staple. **Decision.** For $X\ge cD>0$, $F=o(X)$ in WD229, test whether $\sum_i q_i^2 E[1_{\{C_i>993/1000\}}|g_i-Z_i\cdot b_i|^2]=o(X/\beta)$ using the actual near-stationary Wilson fields of EA232. Two adjacent low entries defeat the purely algebraic comparison. Keep the signed Hessian and $Y$ through order $X/\beta$ even if this estimate succeeds. Retain BP232 and the separate positive difference in BT232. No uniform physical loss, unselected simple vacuum or nontrivial total match has been shown.
 
@@ -1227,6 +1229,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: RG233 given PC227, LK212c, NP194, UD229 and WD229 -> gradient band transfer and signed cancellation test.
+- open: RG233 signed lower at the stated resolvent and interior bound at large deficit -> PC227 (2).
 
 - argued: WF230 given WD229, CF229 and PC227 -> rooted fluctuation lower and restrictions on surviving backgrounds.
 - open: WF230 cancellation in the full signed form, CU230 large-deficit alternatives and neutral returns in MD230 -> physical loss and match.
@@ -2509,6 +2514,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check RG233 (1)–(9), including pinned small-staple fibers, the domain of (6), local weights and spectral uniformity for arbitrarily small eigenvalues.
 
 - Check WF230 anchored changes of measure, conditional score integration, gauge zero counts and the two successive trace limits.
 

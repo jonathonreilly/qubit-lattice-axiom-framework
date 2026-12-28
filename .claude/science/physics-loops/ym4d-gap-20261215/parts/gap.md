@@ -5,6 +5,8 @@ lease_until: 2026-12-28T16:15:35Z
 
 ## State of attack
 
+**28 December 2026 UTC, 248.** [CC248](../../../../../research/mass-gap/ym4d-20261215/followup/crit248.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/crit248.py). On the unselected reflection and mean inputs, at fixed-coupling spatial limits followed by $\beta\to\infty$, arbitrary centered raw units of $k=o((\log\beta/\log\log\beta)^2)$ traceless cube action sums have vanishing joint translation-invariant projection, including arbitrarily rare events. No diffuseness condition is required. The same holds for all face arrays at the stated pressure curvature bound. **Decision.** Attack mean differences and scalar low-frequency excess on invariant conditionings at exceptional couplings. Keep AP233 for the total static space. Independent hidden sectors still pass. Full contraction, vacuum uniqueness and the interacting match remain open.
+
 **28 December 2026 UTC, 248.** [RP248](../../../../../research/mass-gap/ym4d-20261215/followup/row248.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/row248.py). On the LL247 inputs at logarithmic running, after any exterior row record the squared gain in predicting any invariant unit of cost at most $b/m$ from a uniform disclosed location in a fresh cube of side $\asymp\beta^6$ is $O_b(d_r)$ in (1). On polynomial sides $k$ adaptively chosen distinct cubes cost $O_b(k d_r)$. This pays both charges in OR247 §3 without any tail assumption. **Decision.** Test the interaction missed by two complementary conditional projections. Distributed parities pass this gain bound even with massless dispersion or extra invariants. The full contraction, GA30.5, interacting match and simple unselected vacuum remain open.
 
 **28 December 2026 UTC, 247.** [OR247](../../../../../research/mass-gap/ym4d-20261215/followup/orbit247.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/orbit247.py). On the LL247 inputs, joint readings of $o(B^7/\sqrt{\log B})$ separated unit boxes have vanishing projection onto the centered physical band even for rare raw units. Rotation averaging cancels the linear cost before multiplying conditional comparisons. Revealing an arbitrary exterior subrecord adds the second charge of §3. **Decision.** Test the cross term of §3 on rare slow Wilson units. A two-bit selection defeats its omission. In parallel pursue the uniform adjoint disorder of CP247 (7) and neutral loss. Full contraction, a simple unselected vacuum and the interacting match remain open.
@@ -1392,6 +1394,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: CC248 on CC247, CC243, AP233, DA33.1 and ST227 -> static projection upper with concentrated directions, plus SD244 curvature bound in the scalar case.
+- open: invariant scalar excess at exceptional couplings and unrestricted pin law -> total vacuum uniqueness.
 - argued: RP248 on LL247 and OR247 -> exterior row prediction gain for rare slow units at random sites.
 - open: interaction remaining after complementary row predictions -> physical loss on all slow directions.
 - argued: HF246 on MS246 and the stationary Wilson bond -> uniform loss of all spatial action phase modulations of real slow units.
@@ -2791,6 +2795,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 28 December 2026 UTC. Independent review requested for [CC248](../../../../../research/mass-gap/ym4d-20261215/followup/crit248.md). Test invariant conditioning in (2)–(3), compact score interpolation in (5), shifted-grid inversion in (7) and total variation smoothing.
 
 - 28 December 2026 UTC. Independent review requested for [RP248](../../../../../research/mass-gap/ym4d-20261215/followup/row248.md). Test the endpoint comparison in (3), concurrent chart lower bounds in (4) and adaptive choice in (5).
 

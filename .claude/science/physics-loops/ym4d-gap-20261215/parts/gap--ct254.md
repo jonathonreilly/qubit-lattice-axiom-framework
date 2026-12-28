@@ -1,9 +1,11 @@
 # Wilson cylinder, pressure and matching tests
 
 lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead254
-lease_until: 2026-12-28T22:17:00Z
+lease_until: 2026-12-28T22:15:50Z
 
 ## State of attack
+
+**28 December 2026 UTC, 254.** [JC254 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/join254.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/join254.py) price a common law for the two true unprojected thermal closures at the GA30.5 period on the GH250 and ST227 inputs. Even on only four seam rows, the optimal mean reverse entropy is $\tfrac32 s^3\log\beta+O(s^3)$, while the signed log heat is at most $O(s^3)$. The leading cost survives a massless grid that fails GA30.5. **Decision.** Retire the raw common seam for this upper. Integrate the two independent endpoint gauge averages before testing the signed cancellation in GH250 (8), keeping both shrinking endpoint layers. For cylinder bounds keep SC254's rare-exterior test. CT254b gives a second argument for full patches, with a smaller radius constant and a residual term on thin patches. The heat target $O(\mathcal L^{\delta+o(1)})$, $\delta<1$, the uniform loss over the whole complement after every wait, nontrivial interacting total match, unselected vacuum and general groups remain open.
 
 **28 December 2026 UTC, 254.** [CT254b (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/ct_gain254.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/ct_gain254.py) give one common reading law at cost $C_a[(T+r)r^3/L^4+(T+L)L^7/\beta]$ for $L\le c_0\beta^{1/8}$ on CT254, DS254 and the marked ST227 inputs. The extra term is absorbed for **every** $T,r$ through $L\le\beta^{1/12}$. At $T\asymp\beta$, even $o(L)$ disjoint padded cubes of side $\lfloor L/100\rfloor$ at the larger scale cannot predict both true nodal parts at error $O(m^{-c})$ for any fixed $c>0$. **Decision.** Test joint conditioning across neighboring cylinders including every cycle formed by their union. DS254 allows complete hidden parities. The all-split physical loss at arbitrary waits, GA30.5, simple unselected vacuum, nonzero interacting total match and general groups remain open.
 

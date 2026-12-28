@@ -5,6 +5,8 @@ lease_until: 2026-12-28T05:20:00Z
 
 ## State of attack
 
+**28 December 2026 UTC.** [FS236 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/forest236.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/forest236.py). On LS236 inputs, fixed $\delta>0$ below $9/8$, $N\le\beta^{9/8-\delta}$ and sufficiently large fixed box size depending on $\delta$, the mean conditional norm loss is at most $C_\delta b w^3 e^{-c_\delta w^3\log\beta}$. **Decision.** Stop this particular count at $9/8$. Distinct labels at every edge saturate its limiting rank coefficient. The independent-row control has the same obstruction. Larger lists at the AV214 insertion cost remain open. Use TC236 to avoid label conditioning and retain the LF236 derivative test. No physical slow mode, gap, unique vacuum or total match is inferred.
+
 **28 December 2026 UTC.** [LF236 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/local236.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/local236.py). On HH234 sequences with $N/\log\beta\to\infty$ the full signed response to normalized error $O_K(\beta^{-K})$ uses a divergence with coefficients and velocity slots within $O_K(\sqrt\beta(\log\beta)^{5/4})$ at physical sizes. The velocity itself can be nonlocal. **Decision.** Test (7) under the true resolvent weighting. The remaining pointwise term after dropping the square can be at most $(-4+o(1))|v|^2$ even for a realizable horizontal velocity. This example can be force-exceptional. Continue TC236 independently. Physical loss, unselected simplicity and a total interacting match remain open.
 
 **28 December 2026 UTC.** [TC236 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/circles236.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/circles236.py). At wait $nm$ the direct squared change of a swap score divided in mean by its squared size differs from $1-q_m^2$ by at most $88(2\log M+2)/(n-1)$. Use just two independent ordinary circles each of length $2(n+1)m$, no long pin and no lower density bound. **Decision.** Seek $EV\ge\delta EU$ for the first $n$ giving error at most $\delta/2$. A rare gapped bit forces the measured fraction to zero on $n=o(\log(1/p))$ despite bounded full heat. Retain RD236 for relative control on the loss itself. No uniform physical loss, simple unselected vacuum or total nontrivial match yet.
@@ -1269,6 +1271,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: FS236 given LS236 -> larger range of replica widths with persistent conditional label transmission.
+- open: endpoint contraction beyond this range or unconditioned TC236 loss -> physical edge.
 
 - argued: LF236 given FL236, CF234, RG233 and SC235 -> local divergence estimate and a negative pointwise control.
 - open: combined signed lower including derivative slots -> small-deficit test.
@@ -2614,6 +2619,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check FS236, especially independence of the union of monochromatic forests, the density bound (2), and choosing boxes near the two ends.
 
 - Check LF236, especially the interior rows in (4), arbitrary aspect ratios, unaltered boundary coefficients in (6), and the parallel velocity trace in (8).
 

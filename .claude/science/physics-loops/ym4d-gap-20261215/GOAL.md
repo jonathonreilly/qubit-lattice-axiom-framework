@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead248
-lease_until: 2026-12-28T16:15:35Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead249
+lease_until: 2026-12-28T17:12:40Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**28 December 2026 UTC, 249.** [DE249](../../../../research/mass-gap/ym4d-20261215/followup/split249.md) and [checks](../../../../research/mass-gap/ym4d-20261215/followup/split249.py). Given the unpinned cell moment of ST227, the exact posterior mask removes at least $cN$ of any $N$ prescribed links sharing no face, outside squared-unit weight $O(W+e^{-cN})$. The erased links have independent cap laws even after integrating the two neighbors. Their interaction test (2) has exponential error on the full band. **Decision.** Use the positive density for the posterior split only. Retained values can reveal a common label. Test $\sum_C D_C\ge d/m$ on the true slowest centered eigenunit, keep the fully integrated end test of HM248 and GA30.5. No interacting match, unselected vacuum uniqueness or physical edge yet.
 
 **28 December 2026 UTC, 248.** [HM248](../../../../research/mass-gap/ym4d-20261215/followup/hide248.md). On AD248, any input-independent joint mixture of nonempty sets of these moves has affinity at most $C\sqrt{NS^2}\exp(-c s^2\log(2\beta))$ with the original law on intermediate slab adjoints alone. No lift, seed or orbit label is retained. One randomized slot attains the exponential order. This does not upper bound the overlap after integrating those slabs. **Decision.** Retire this family for full intermediate-adjoint overlap. Bound the affinity between the two sign sublaws on just the short ends in §5, after integrating all intervening links. Keep the neutral physical loss and GA30.5 live. Neither the interacting match, unselected vacuum uniqueness nor a physical gap is established.
 

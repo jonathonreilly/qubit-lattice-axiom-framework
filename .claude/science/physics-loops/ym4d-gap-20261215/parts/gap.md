@@ -5,6 +5,8 @@ lease_until: 2026-12-28T05:20:00Z
 
 ## State of attack
 
+**28 December 2026 UTC.** [EX236 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/exchange236.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/exchange236.py). A cut transposition gives $q_B\le\tanh(3\beta s^3\bar d)^{b-2}$ for every list width, with $\bar d\le2-cN^{-4/3}$ except on probability $6e^{-c'(b-2)s^3}$. Combined with FS236 this puts the logarithmic lifetime of the auxiliary assignment at order $s^3$ at fixed sufficiently large $\beta$ in that range of widths. **Decision.** Stop using conditional label persistence to diagnose physical states. At $L=s/m\to\infty$, $2b/m\sim C_*\log L$, seek probability strictly greater than $1/8$ in TG236 (4), in particular the relative second eigenvalue upper on the same matrix. As a competing direction prove $EV\ge\delta EU$ for the TC236 paired circles at the first prescribed wait. Keep LF236 (7) under actual derivative weighting. A tiny extra scalar can evade heat alone. Test UV235's cross Gram at fixed scale against candidate physical fields and retain AP233 for the unselected vacuum. No physical edge, simple unselected vacuum, total interacting construction or result for general groups is claimed.
+
 **28 December 2026 UTC.** [TG236 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/gram236.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/gram236.py). A single thermal row per ordinary circle and the integrated $2b$ arcs give a positive matrix. At $L=s/m$, $2b/m\sim C_*\log L$, $\log B=L^{\delta+o(1)}$, $0\le\delta<1$, $x=L^{-p}$, $p>0$, $O(BL^p\log(2BL^p))$ independent circles suffice per batch to test both heat and the entire second level, without assuming a heat bound. The hidden-label control needs order $B/x$ draws in this experiment. **Decision.** Seek probability strictly above $1/8$ for (4) on this actual Wilson law. Unlike GA30 alone, this would kill an extra scalar with arbitrarily small vacuum weight and give (6) on the whole complement. No such lower is proved. Keep TC236 as an alternative without a heat ceiling, LF236 (7) for the signed comparison, and the UV235 totality and AP233 unselected tests on the same trajectory. An accepted joint limit does not identify the spatial-first construction. The positive physical edge, simple unselected vacuum, total interacting construction and group generality are open.
 
 **28 December 2026 UTC.** [FS236 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/forest236.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/forest236.py). On LS236 inputs, fixed $\delta>0$ below $9/8$, $N\le\beta^{9/8-\delta}$ and sufficiently large fixed box size depending on $\delta$, the mean conditional norm loss is at most $C_\delta b w^3 e^{-c_\delta w^3\log\beta}$. **Decision.** Stop this particular count at $9/8$. Distinct labels at every edge saturate its limiting rank coefficient. The independent-row control has the same obstruction. Larger lists at the AV214 insertion cost remain open. Use TC236 to avoid label conditioning and retain the LF236 derivative test. No physical slow mode, gap, unique vacuum or total match is inferred.
@@ -1273,6 +1275,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: EX236 given RC214, LS236 and FS236 -> volume-order logarithmic lifetime for the conditional label at fixed inverse coupling in the stated range.
+- open: physical loss via TG236 or TC236, signed LF236 derivative and total matching -> nontrivial construction with a simple vacuum and positive edge.
 
 - argued: TG236 given the true Wilson circle law and AP233 (10) -> simultaneous relative spectral test at the GA30 period.
 - open: strict probability lower on TG236 (4) or the TC236 fraction, total match including zero sector -> physical edge and vacuum.
@@ -2624,6 +2629,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check EX236, especially the fixed crossing assignments, transposition orbit, count of transitions and product Haar law on each space-time matching.
 
 - Check TG236, especially use of the thermal diagonal in the sampling law, the relative perturbation estimate, the no-promise rejection argument and the hidden-site lower.
 

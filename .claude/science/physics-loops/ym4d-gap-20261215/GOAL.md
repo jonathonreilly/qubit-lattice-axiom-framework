@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 236.** [EX236 (1)–(2)](../../../../research/mass-gap/ym4d-20261215/followup/exchange236.md) bounds the assignment lifetime from the other side. At fixed sufficiently large inverse coupling and FS236 widths the logarithmic time is of volume order. Prioritize TG236 at GA30 length, TC236 on two ordinary circles and LF236 on the actual resolvent.
+
 **28 December 2026 UTC, 236.** [TG236 (1)–(6)](../../../../research/mass-gap/ym4d-20261215/followup/gram236.md) tests GA30 heat and the whole second level simultaneously at one physical period. Attack its spectral upper, keeping the direct loss TC236 and LF236 independently.
 
 **28 December 2026 UTC, 236.** [FS236 (1)–(2)](../../../../research/mass-gap/ym4d-20261215/followup/forest236.md) extends persistent label transmission to $N\le\beta^{9/8-\delta}$ by conditioning on one common tree. Beyond this rank count test integrated endpoint loss.

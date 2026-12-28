@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 240.** [PB240](../../../../research/mass-gap/ym4d-20261215/followup/bridge240.md) For arbitrary pins on PB239's long logarithmic schedule, each witness of weighted cost $O(\beta)$ and unit norm has squared distance $m^{-1+o(1)}$ or smaller from invariance under either parity separately. An arbitrary sum reading one link in the middle half cannot realize PB239b's short-bridge obstruction.
+
 **28 December 2026 UTC, 240.** [CR240](../../../../research/mass-gap/ym4d-20261215/followup/crit240.md) On UV235's inputs a rare invariant would force a uniformly positive normalized return difference at any two fixed positive times. The proof conditions the calibrated bounded mark on an exact invariant event and obtains a local replacement with relative error independent of its probability.
 
 **28 December 2026 UTC, 239.** [VC239b](../../../../research/mass-gap/ym4d-20261215/followup/row239.md) At cost $1/\beta$ one-row conditional smoothing recovers the full path infimum to a factor three. Its neighbor derivatives cost at most the central derivative for each side. The integrated covariance estimate needs no posterior gap input.

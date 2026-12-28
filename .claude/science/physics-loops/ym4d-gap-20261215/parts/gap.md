@@ -5,6 +5,8 @@ lease_until: 2026-12-28T16:15:35Z
 
 ## State of attack
 
+**28 December 2026 UTC, 248.** [HM248](../../../../../research/mass-gap/ym4d-20261215/followup/hide248.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/hide248.py). On AD248, any input-independent joint mixture of nonempty sets of these moves has affinity at most $C\sqrt{NS^2}\exp(-c s^2\log(2\beta))$ with the original law on intermediate slab adjoints alone. No lift, seed or orbit label is retained. One randomized slot attains the exponential order. This does not upper bound the overlap after integrating those slabs. **Decision.** Retire this family for full intermediate-adjoint overlap. Bound the affinity between the two sign sublaws on just the short ends in §5, after integrating all intervening links. Keep the neutral physical loss and GA30.5 live. Neither the interacting match, unselected vacuum uniqueness nor a physical gap is established.
+
 **28 December 2026 UTC, 248.** [CC248 §§7–8](../../../../../research/mass-gap/ym4d-20261215/followup/crit248.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/crit248.py). The CC248 static bound also covers arbitrary face arrays on at most $\beta^{5/4-\delta}$ faces at every tuning, or $\beta^{21/10-\delta}$ with UT34H (10), for fixed positive $\delta$ in range. Section 8 exhibits an invariant in a generated row algebra that escapes all rank $o(\sqrt d)$ linear projections of its $d$ normal coordinates in total variation. **Decision.** Retain the full pin test for vacuum uniqueness. At exceptional tunings bound the invariant scalar excess beyond this support threshold. The nontrivial interacting match and physical loss are open.
 
 **28 December 2026 UTC, 248.** [AD248](../../../../../research/mass-gap/ym4d-20261215/followup/adj248.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/adj248.py). On CP247, ST227, VT44 and OT44, the lower on the conditional variance of the decoded sign indicator improves to area cost $O(s^2\log(2\beta))$ in the exponent, with fixed sufficiently large $k$ at logarithmic running on polynomial sides. The finer orbit record has a matching upper at exponential order. This upper does not apply to the two short adjoint records alone. **Decision.** Drop the orbit label before testing overlap. Even the improved moves give vanishing disorder on their own orbits. Pursue a direct lower on CP247 (7) given only the short ends, neutral loss and GA30.5. A matched interacting theory, simple unselected vacuum and physical gap remain open.
@@ -1398,6 +1400,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: HM248 on AD248, ST227 and OT44 -> mixture obstruction on intermediate adjoint observations, including the specified rare return weights.
+- open: positive overlap between the two sign sublaws on short ends only -> charged physical loss with neutral contraction.
 - argued: CC248 §7 with AN34 (4) and either periodic mean estimate -> sparse scalar static control on every tuning.
 - open: unrestricted invariant scalar excess on exceptional couplings -> total static test.
 - argued: AD248 on CP247, ST227, VT44 and OT44 -> area cost for charged sign disagreement and two-sided bounds on the finer record.
@@ -2803,6 +2807,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 28 December 2026 UTC. Independent review requested for [HM248](../../../../../research/mass-gap/ym4d-20261215/followup/hide248.md). Check private face relabeling before restriction, conditional mixed derivatives with all exterior lifts removed, and the arrangement count on degenerate directions.
 
 - 28 December 2026 UTC. Independent review requested for [CC248 §§7–8](../../../../../research/mass-gap/ym4d-20261215/followup/crit248.md). Check signed pattern replication before the infinite-volume limit, the low-frequency cutoff at atoms, and the projection-preserving parity comparison.
 

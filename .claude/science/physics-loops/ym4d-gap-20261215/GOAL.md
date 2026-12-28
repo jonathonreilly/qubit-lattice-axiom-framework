@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 236.** [LF236 (1)–(8)](../../../../research/mass-gap/ym4d-20261215/followup/local236.md) replaces the global averages of FL236 by blocks in the signed test. Estimate (7) with the derivative slots retained.
+
 **28 December 2026 UTC, 236.** [TC236 (1)–(8)](../../../../research/mass-gap/ym4d-20261215/followup/circles236.md) removes the pinned return for additive control on two ordinary circles. Attack the fixed fraction there. A rare gapped bit rules out shortening the wait by heat alone.
 
 **28 December 2026 UTC, 236.** [FL236 (1)–(10)](../../../../research/mass-gap/ym4d-20261215/followup/lift236.md) captures the full signed test to every inverse power using a modified face operator. Bound the differentiated polynomial, including the global rank-one terms.

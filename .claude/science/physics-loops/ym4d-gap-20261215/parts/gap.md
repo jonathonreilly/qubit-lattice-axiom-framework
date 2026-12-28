@@ -5,6 +5,8 @@ lease_until: 2026-12-28T05:20:00Z
 
 ## State of attack
 
+**28 December 2026 UTC.** [LF236 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/local236.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/local236.py). On HH234 sequences with $N/\log\beta\to\infty$ the full signed response to normalized error $O_K(\beta^{-K})$ uses a divergence with coefficients and velocity slots within $O_K(\sqrt\beta(\log\beta)^{5/4})$ at physical sizes. The velocity itself can be nonlocal. **Decision.** Test (7) under the true resolvent weighting. The remaining pointwise term after dropping the square can be at most $(-4+o(1))|v|^2$ even for a realizable horizontal velocity. This example can be force-exceptional. Continue TC236 independently. Physical loss, unselected simplicity and a total interacting match remain open.
+
 **28 December 2026 UTC.** [TC236 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/circles236.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/circles236.py). At wait $nm$ the direct squared change of a swap score divided in mean by its squared size differs from $1-q_m^2$ by at most $88(2\log M+2)/(n-1)$. Use just two independent ordinary circles each of length $2(n+1)m$, no long pin and no lower density bound. **Decision.** Seek $EV\ge\delta EU$ for the first $n$ giving error at most $\delta/2$. A rare gapped bit forces the measured fraction to zero on $n=o(\log(1/p))$ despite bounded full heat. Retain RD236 for relative control on the loss itself. No uniform physical loss, simple unselected vacuum or total nontrivial match yet.
 
 **28 December 2026 UTC.** [FL236 (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/lift236.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/lift236.py). A positive perturbation annihilating $h$ supplies inverse moments under every low Wilson one-form. For $N/\log\beta\to\infty$ it recovers the entire signed response on the HH234 resolvent by a degree $O_K(\sqrt\beta\log\beta)$ divergence, up to $O_K(\beta^{-K})$ after normalization. **Decision.** Stop requiring a uniform lower on the original face operator. Test the derivative of the moving polynomial including the global terms in §3. Every fixed smooth limit is consistent with complete cancellation. Neither the physical late loss of RD236 nor vacuum simplicity nor total interacting matching follows.
@@ -1267,6 +1269,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: LF236 given FL236, CF234, RG233 and SC235 -> local divergence estimate and a negative pointwise control.
+- open: combined signed lower including derivative slots -> small-deficit test.
 
 - argued: TC236 on the finite positive Wilson law, using SP235 for batch pricing -> two ordinary circles measure the full loss with no pinned return.
 - open: positive fraction at the prescribed length of TC236 -> physical edge.
@@ -2609,6 +2614,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check LF236, especially the interior rows in (4), arbitrary aspect ratios, unaltered boundary coefficients in (6), and the parallel velocity trace in (8).
 
 - Check TC236, especially the two common pairings in (3), diagonal cost in (5), uniform error (7) and rare gapped bit (8).
 

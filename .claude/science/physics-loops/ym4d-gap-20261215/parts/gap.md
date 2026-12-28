@@ -5,6 +5,8 @@ lease_until: 2026-12-28T02:16:00Z
 
 ## State of attack
 
+**28 December 2026 UTC.** [GF233 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/green233.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/green233.py). For the RG233 small-deficit velocity, the required negative action Hessian has coefficient at least $1/4+2I>167/300$ in units $X/\beta$. The two flat derivative constraints alone attain this cost. **Decision.** Stop repeating them. Estimate the doubly horizontal remainder jointly with the action Hessian. Keep GV233 (6) and AP233's separate vacuum and nonstatic tests. No physical loss, simple vacuum or total match yet.
+
 **28 December 2026 UTC.** [GV233 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/gauge233.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/gauge233.py). A gradient in the physical band of RG233 (1) retaining fixed interior share requires $E B[v,v]\le-(222/71-o(1))\|v\|^2/\beta$ regardless of $F$. For the small-deficit resolvent it requires at most $-(65/124-o(1))X/\beta$. **Decision.** Include all gauge directions on successively larger neighborhoods before estimating the signed action Hessian. An instability in the unscaled Hessian can still cover the cost. Keep AP233's separate tests for extra vacua and nonstatic signals. No uniform physical loss or total match is established.
 
 **28 December 2026 UTC.** [AP233 (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/pins233.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/pins233.py). On the MT200 and SH229 inputs a common list of $l^3$ translated pins and two independent center indices give static compression up to $C/l^2$ uniformly over raw units. At $l=\lceil m\rceil$ subtract it before testing the one-lag norm. Exact draws and pinned integrals suffice with the sample cost of (7), including the empirical denominator. **Decision.** Seek $K\lim_\omega\Phi$ unbounded in (5), with the actual prior. A rare static bit survives the average. Bound $b_K\le e^{-cK^2}$ along unbounded $K$ and test $b_K>0$ separately. Retain the RG233 signed test on each surviving update. No cut lower, physical edge or nonzero total match is established.
@@ -1233,6 +1235,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: GF233 given RG233, GV233, WC231 and WD229 -> all-radius gauge cost.
+- open: signed lower beyond GF233 -> interior exclusion.
 
 - argued: GV233 given RG233 and free endpoint neighborhoods -> necessary negative curvature on the physical gradient band.
 - open: integrated lower against GV233 (1) or (6) -> interior exclusion.
@@ -2524,6 +2529,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check GF233 polynomial localization and the two-slot subtraction in (3).
 
 - Check the outgoing velocity frames, second-layer gauge directions, cyclic sign and derivative normalization in GV233.
 

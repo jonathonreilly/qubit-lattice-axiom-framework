@@ -5,6 +5,8 @@ lease_until: 2026-12-28T14:14:00Z
 
 ## State of attack
 
+**28 December 2026 UTC, 245.** [OC245](../../../../../research/mass-gap/ym4d-20261215/followup/color245.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/color245.py). A scalar conditional lift prices every link of one color in a simultaneous sum of squares without a link-count factor. Its diagonal operators obey $D_i\ge c\beta^{-4}e^{-(12-2\sqrt{26}-\eta)\beta}I$ with absolute $\eta>0$. The strict improvement of the PF54 exponent applies at every number of unknown staples. Gaussian comparisons separate losses within a color and across colors even for $D_i\ge 3I/4$. **Decision.** Target $\mathcal A\le M m$ in (4) on one slowest invariant unit. Price the split among the six exterior-complement spaces and the signed propagation in (2) separately. Further minor savings in the local exponent cannot decide this test. The full loss after all waits, simple unselected vacuum, interacting match and general problem remain open.
+
 **28 December 2026 UTC, 245.** [CA245](../../../../../research/mass-gap/ym4d-20261215/followup/calibration245.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/calibration245.py). On SD244 §§4–5 and CC245 inputs, for almost every common additive offset in the stated windows, all raw-unit linear face sums vanish after any diverging wait on a set of logarithmic density one. A positive convergent buffered return is also impossible along an entire continuous tuning tending to infinite coupling. A scalar comparison respecting the tilt bound allows exceptional physical drops for every offset. **Decision.** Exclude this raw-unit linear span as the nontrivial match on those schedules. Seek nonlinear or differently normalized readings and keep exceptional discrete tunings open. No full gap or unselected vacuum conclusion follows.
 
 **28 December 2026 UTC, 245.** [LP245](../../../../../research/mass-gap/ym4d-20261215/followup/alt245.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/alt245.py). At any positive precision the worst localized loss on a fixed set of contractible plaquettes can be below any prescribed inverse power on logarithmic running, with the set chosen for that power. Yet on ST227 (2) the very same standardized reading has exponentially small norm after one original transfer step. Equation (6) retains a uniform fraction of the slow variance off those exceptional configurations and outputs. **Decision.** Discard a common lower over almost all labels of this observation without cuts. Seek an integrated $b/m$ lower on the surviving variance of a slowest invariant unit. A long-wait lower, total interacting match, vacuum uniqueness and gap are open.
@@ -1366,6 +1368,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: OC245 (1)–(7) given the stationary Wilson law and PF54 -> simultaneous scalar lift and strict prefix improvement.
+- open: OC245 (4) upper on a slowest invariant unit, with propagation and color split -> uniform physical loss on the full complement.
 - argued: CA245 on SD244 and CC245 -> vanishing of buffered linear matches along the stated schedules.
 - open: matched nonlinear signals at an identified physical tuning -> nontrivial construction.
 - argued: LP245 (2), and (4)–(6) on ST227 (2) -> failure of the uniform noisy pin bound and removal of this pattern on true slow units.

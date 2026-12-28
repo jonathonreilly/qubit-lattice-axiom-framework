@@ -1,0 +1,8 @@
+# Round 246. Masks, exterior means and nonlinear action measurements
+
+28 December 2026 UTC. Starting head 574d1f28ba99781c138cbadb0e71f26c5ecfc107. Rules on main de138ed5e845d9bce916d6c91d4e20b413fc55f6. Supplied four-dimensional isotropic Wilson SU(2) only. No empirical premises, independent checks or formal verification. CR59 and MA59 and their checks are accounted for in the live defect-strips part, with the thin annulus obstruction in CR60.
+
+* [AC245](../../../../../research/mass-gap/ym4d-20261215/followup/aggregate245.md) keeps a common flag at logarithmic set size. XS56 conditions on a time interval. Keep a single row and test the squared error after mixing masks under OC245's product conditional. Reject any estimate that loses control under a rare normalized direction.
+* OC245 (2) and (4) leave both the exterior split and the propagated sums. Test the joint gradient on the bond and triple before projecting, allowing both signs in the mixed derivatives. A global harmonic estimate may fail on auxiliary bottlenecks.
+* CA245 and CC245 leave nonlinear readings and exceptional tuning sequences. Test fixed collections of overlapping sums against the remote exterior, including near-canceling coefficient directions.
+* Searches of main and open PRs for Wilson stationary erasure, shared mask, triple inverse, conditional color and pressure calibration gave no matching result. Unrelated records included #10129, #9868 and #10124. The external search for product contamination and latent-label imputation did not supply a Wilson statement. Source locations and restrictions accompany the arguments.

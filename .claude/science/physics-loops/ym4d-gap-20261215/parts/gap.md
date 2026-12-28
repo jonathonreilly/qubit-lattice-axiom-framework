@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead245
-lease_until: 2026-12-28T14:14:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead246
+lease_until: 2026-12-28T15:14:00Z
 
 ## State of attack
+
+**28 December 2026 UTC, 246.** [ME246](../../../../../research/mass-gap/ym4d-20261215/followup/mask246.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/mask246.py). On ST227 (2), for $N\ge m^d$ links sharing no spatial face at $\beta=O(\log m)$, a common projection drops at least $c\sqrt{N/\log m}$ links on acceptance. It retains the locations, other row links and one flag. Squared error including rejections is $O(\langle f,(I-P)f\rangle+m^{-4})$ for every invariant unit, averaged over masks. **Decision.** Use this to constrain hidden modes. Test the accepted variance divided by the erasure probability on a slowest unit. A gapped linear Gaussian mode can fail the unscaled lower, and high interaction degrees obstruct naive division. The physical edge, unselected simple vacuum and total interacting match are open.
 
 **28 December 2026 UTC, 245.** [AC245](../../../../../research/mass-gap/ym4d-20261215/followup/aggregate245.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/aggregate245.py). On ST227 (2) and CP24's marked crossing argument, a common conditional projection drops any prescribed set of $k\le c\log m$ links sharing no spatial face, retaining its cap indicator and exterior, with squared error $O_b(m^{-1/144})$ on the entire invariant physical band through $b$. It saves a logarithm in set size at logarithmic running. **Decision.** Estimate the exterior means and signed propagation in OC245 (2). Local insensitivity still admits a massless coherent mode. A full physical rate, simple unselected vacuum and interacting match are open.
 
@@ -1370,6 +1372,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: ME246 given ST227 (2) and the marked transfer argument -> one-row masked error on arbitrary invariant directions.
+- open: joint loss after accounting for the mask density -> full physical loss after all waits.
 - argued: AC245 on ST227 and CP24 -> aggregate cap for the full slow band.
 - open: simultaneous control of the retained exterior means -> OC245 (4) upper.
 - argued: OC245 (1)–(7) given the stationary Wilson law and PF54 -> simultaneous scalar lift and strict prefix improvement.

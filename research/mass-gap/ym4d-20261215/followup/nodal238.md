@@ -53,10 +53,10 @@ $$
 For linear tests $v\cdot z$ take $l_i=|v_i|$. Thus $\|E_{h,y}z-E_{h',y}z\|\le 3\beta\|h-h'\|/(\kappa-42\beta)$. Integrating the derivative of the posterior log normalizer along the segment in $h$ gives the second term in (1) for the conditional divergence. This proves (3) by the chain rule. Interpolating $y$ through zero would invalidate the argument.
 
 Put $D_f(u)=E_{L_u}|f(x)-f(z)|^2$. For the affinity $\rho=\int\sqrt{dL_u\,dL_{u'}}$, Jensen on the likelihood ratio gives $\rho^2\ge e^{-B_\kappa}$. Split $f(x)-f(x')$ at $f(z)$ before integrating against the geometric mean. Cauchy on the two terms gives
-$
+$$
  \rho |f(x)-f(x')|\le\sqrt{D_f(u)}+\sqrt{D_f(u')},
  \qquad e^{-B_\kappa}|f(x)-f(x')|^2\le 2[D_f(u)+D_f(u')] .
-$
+$$
 Choose invariant representatives. Gauge invariance makes $D_f$ invariant under the same simultaneous rotation, permitting the minimum in (1). At stationarity $E D_f=2E\operatorname{Var}(f(x)\mid h,y)\le2\langle f,(I-P^2)f\rangle$. Indeed conditioning on both exact outer rows, time links and $y$ gives the very same posterior, and conditioning on one raw outer row gives the bound by reversibility. This proves (2). This integrated comparison uses no choice of a preferred set of directions.
 
 ## 3. Testing opposite signs without a lower on their stationary masses
@@ -80,9 +80,9 @@ A joint draw requires two paths with the specified marginals including the restr
 ### A second initial law with the same entropy bound
 
 Let $f$ be the real second eigenfunction and $f_\pm$ its positive and negative parts, both taken nonnegative. For either sign put $A=A_\pm$, $u_0=f_\pm$. Run the **ordinary** chain from $\nu=u_0\pi/(\pi u_0)$, conditioning on survival in $A$ at both subsequent steps. Indeed $P_Au_0\ge q u_0$ for $P_A=1_A P1_A$ by the eigenfunction equation and positivity. Reversibility gives
-$
+$$
  \Pr_\nu(\text{survival})=\frac{\pi(P_A^2 u_0)}{\pi u_0}\ge q^2 .     \tag{6}
-$
+$$
 The path conditioned on survival has entropy at most $2g$ relative to the unrestricted path from the same initial law. Thus (4)–(5) hold for the two new triple laws as well. Either marginal can even be mixed with the corresponding old one since the error estimate is linear in its own law. No restricted eigenfunction is needed for (6). Exact sampling from the initial law still requires the second eigenfunction. With $u_0=v$ instead, the same argument gives survival exactly $\theta^2$ and the middle marginal $v(x)P1_A(x)\pi(dx)/(\theta\,\pi v)$, involving only one factor of $v$. The distinction changes the answer on a massive control below.
 
 ## 4. Two controls
@@ -98,18 +98,18 @@ by integrating the unit normal difference. At $w=2\pi/(mL)$ with $L\to\infty$ th
 **Changing the weight at the node.** At $w=c/m$ use the initial laws (6) for the positive and negative half-lines. The positive initial density is $x e^{-x^2/(2V)}/V$ on $x>0$. The event that all three coordinates lie in $[1,2]$ has probability at least $c_0/V$, since the transition density there is uniformly bounded below. Conditioning on survival preserves this lower. Couple the two survivors by negating the entire path. On this event both differences in (1) are bounded. Hence for $\kappa=96$ one gets $E e^{-B_\kappa}\ge c_1/m$. The gapless case fails by (4), since $g=w$.
 
 By contrast **every** coupling of the stationary restricted laws gives $o(1/m)$ here. We give details because this failure persists even with exact draws. Use the standardized variable $t=x/\sqrt V$ with standard Gaussian law $\gamma$ and let $v_w$ be the positive half-line restricted unit top vector, extended by zero. The restricted Gaussian operator is compact by the summable squared eigenvalues of the original, and positivity gives this eigenvector. In orthonormal Hermite coefficients set
-$
+$$
  \mathcal E_w(z)=\sum_{j\ge1}\frac{1-e^{-jw}}{w}|z_j|^2 .
-$
+$$
 Since $\theta\ge r$, $\mathcal E_w(v_w)\le1$. For fixed $J$ the limsup of the squared tail from $J$ onwards is at most $1/J$. Thus every sequence $w\downarrow0$ admits a strongly convergent subsequence with nonnegative unit limit $v$ supported in the positive half-line. Fatou gives $\sum j|v_j|^2\le1$. This is the squared Gaussian derivative norm by taking Hermite polynomial partial sums and using the lowering rule. In particular $v$ is locally absolutely continuous in its Sobolev representative, with trace zero at zero.
 
 The odd extension from the positive side has mean zero and squared norm two, with derivative energy at most two. For a Gaussian Sobolev function $z$, integration by parts with the Hermite polynomials gives derivative coefficients $\sqrt{j}z_j$ in degree $j-1$ (insert smooth cutoffs and use Cauchy for the tails). Hence equality is forced and only degree one remains. Thus $v(t)=\sqrt2\,t_+$, and $\mathcal E_w(v_w)\to1$ by Fatou and the upper. Also $\mathcal E_w(v)\to1$ by dominated convergence. For their mixed energy use finite-mode convergence followed by Cauchy on the tail with $\sum_{j>J}j|v_j|^2\to0$. Consequently $\mathcal E_w(v_w-v)\to0$ along every such subsequence.
 
 For any $z$ supported in the positive half-line,
-$
+$$
  \int_{t>0} z(t)^2 \Phi(-\sqrt{rV}\,t)\,d\gamma(t)
        \le w\mathcal E_w(z),
-$
+$$
 where $\Phi$ is the standard normal CDF. This is the contribution from opposite signs in the reversible Dirichlet form. For $z=v$ the integral is $O(V^{-3/2})$ by rescaling, and for $z=v_w-v$ it is $o(w)$. Hence for $v_w$ it is $o(w)$. Finally for $x>0>x'$ the integrand $e^{-B_\kappa}$ is at most $e^{-21x^2}\le C\Phi(-\sqrt r\,x)$, using the interval $[x,x+1]$ in the Gaussian tail. The claimed upper follows from the stationary positive marginal $v_w^2d\gamma$, uniformly in the opposite coupling. Thus weighting twice by the surviving amplitude can hide a narrow region that the once-weighted comparison needs.
 
 Even a physical gap need not make (4) useful. Consider the separate two-point chain $x=\pm1$ with transition proportional to $e^{\beta xz}$, $\beta=(\log m)/2$. Its centered physical ratio $(\tanh\beta)^m\to e^{-2}$. Its opposite restricted chains are constant, so (1) costs at least $84\beta$ for all couplings, and $E e^{-B_\kappa}\le m^{-42}$. The sufficient lower based on this quadratic cost fails. This is a control of the proposed test with a different local spin space. An additional static bit would escape observation if omitted from the projections, and must be included in any claimed complete comparison.

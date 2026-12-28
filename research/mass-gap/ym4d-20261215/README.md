@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**28 December 2026 UTC, 241.** [CC241 – Test pointwise Wilson curvature and the loss at one Gaussian midpoint](followup/critic241.md) and [checks](followup/critic241.py). Four contractible polynomials defeat pointwise nonnegative curvature for every split when $\beta\ge7$, even after the BC241 cut for $k>140$. A two-state control has a gapless physical limit despite midpoint energy of order $1/m$. A separate positive Gaussian crossing hides a rare slow sign from every acceleration label.
+
 **28 December 2026 UTC, 241.** [BC241 – Cut connected Wilson defects out of every slow direction](followup/cut241.md) and [checks](followup/cut241.py). Two endpoint predictions on a single intermediate Gaussian row give joint Wilson tails with no additive loss under the square of the new amplitude. Removing all connected defect sets of size $k=O_\delta(1+\log(mn)/\beta)$ retains variance $1-o(1)$ at integrated gradient cost $16W+o(1/m)$ on every $W\le1/m$.
 
 **28 December 2026 UTC, 240.** [AC240 – Control all Wilson row losses with arbitrarily small positive label rate](followup/blur240.md) and [checks](followup/blur240.py). One randomized label with at most $e^{\epsilon n}$ values for $n$ spatial links satisfies $D_h/3\le D_J\le C\epsilon^{-2}W+C e^{-c\epsilon n}$ for every invariant unit, including rare directions. A single Gaussian list suffices. The massless oscillator and collapsing Wilson tests fail the proposed physical lower.

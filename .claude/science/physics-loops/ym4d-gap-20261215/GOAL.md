@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**28 December 2026 UTC, 241.** [CC241](../../../../research/mass-gap/ym4d-20261215/followup/critic241.md) Four contractible polynomials defeat pointwise nonnegative curvature for every split when $\beta\ge7$, even after the BC241 cut for $k>140$. A two-state control has a gapless physical limit despite midpoint energy of order $1/m$. A separate positive Gaussian crossing hides a rare slow sign from every acceleration label.
+
 **28 December 2026 UTC, 241.** [BC241](../../../../research/mass-gap/ym4d-20261215/followup/cut241.md) Two endpoint predictions on a single intermediate Gaussian row give joint Wilson tails with no additive loss under the square of the new amplitude. Removing all connected defect sets of size $k=O_\delta(1+\log(mn)/\beta)$ retains variance $1-o(1)$ at integrated gradient cost $16W+o(1/m)$ on every $W\le1/m$.
 
 **28 December 2026 UTC, 240.** [AC240](../../../../research/mass-gap/ym4d-20261215/followup/blur240.md) One randomized label with at most $e^{\epsilon n}$ values for $n$ spatial links satisfies $D_h/3\le D_J\le C\epsilon^{-2}W+C e^{-c\epsilon n}$ for every invariant unit, including rare directions. A single Gaussian list suffices. The massless oscillator and collapsing Wilson tests fail the proposed physical lower.

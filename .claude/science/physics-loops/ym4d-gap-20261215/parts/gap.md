@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead233
-lease_until: 2026-12-28T02:16:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-lead234
+lease_until: 2026-12-28T03:20:00Z
 
 ## State of attack
+
+**28 December 2026 UTC.** [HH234 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/horizontal234.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/horizontal234.py). The differentiated diffusion equation forces an additional $(12I-3/2)W$ in the doubly horizontal block of the small-deficit Wilson derivative test. In particular $E B[v,v]\le-(4I-o(1))X/\beta$ on the RG233 resolvent. **Decision.** The two-slot comparison with the local derivative equation saturates at (7). Test the signed cancellation on a regular flat family under actual transverse fluctuations. Keep GV233 (6) for other deficits and AP233 for the separate static and nonstatic tests. No physical loss or total nonzero match yet.
 
 **28 December 2026 UTC.** [GF233 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/green233.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/green233.py). For the RG233 small-deficit velocity, the required negative action Hessian has coefficient at least $1/4+2I>167/300$ in units $X/\beta$. The two flat derivative constraints alone attain this cost. **Decision.** Stop repeating them. Estimate the doubly horizontal remainder jointly with the action Hessian. Keep GV233 (6) and AP233's separate vacuum and nonstatic tests. No physical loss, simple vacuum or total match yet.
 
@@ -1235,6 +1237,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: HH234 given GF233 and RG233 -> forced horizontal derivative and signed threshold.
+- open: surplus or cancellation on the physical small-deficit sequence -> interior exclusion.
 
 - argued: GF233 given RG233, GV233, WC231 and WD229 -> all-radius gauge cost.
 - open: signed lower beyond GF233 -> interior exclusion.
@@ -2529,6 +2534,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check HH234 (3), the two orders of limits in (6) and the parallel-frame derivative in (5).
 
 - Check GF233 polynomial localization and the two-slot subtraction in (3).
 

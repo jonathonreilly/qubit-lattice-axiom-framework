@@ -43,3 +43,13 @@ for r in (F(9,10),F(2,5),F(1),F(0)):
     for length in (1,2,63):
         assert 1-r**length <= length*(1-r)
 print("RE251 frame, distributed cost, smoothing and displacement controls passed")
+
+group=basis+[tuple(-t for t in x) for x in basis]
+for a,b,c in product(group,repeat=3):
+    s=mul(a,inv(b))
+    assert 1-s[0]*c[0] <= (1-s[0])+(1-c[0])
+# Two neighboring edges, shared frame, fixed root.
+for z,w in product(group, repeat=2):
+    targets={(mul(z,inv(b)),mul(mul(b,w),inv(c))) for b,c in product(group,repeat=2)}
+    assert len(targets)==len(group)**2
+print("RE251 simultaneous forest gauges passed")

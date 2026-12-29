@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp269-lead
-lease_until: 2026-12-29T12:16:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp270-lead
+lease_until: 2026-12-29T13:17:00Z
 
 ## State of attack
+
+**29 December 2026 UTC, 270.** [RC270 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/roots270.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/roots270.py). For $\log\beta\le V=s^3$, one deterministic positive Wilson table with $\exp(C_D V)$ addresses gives full normalized heat error at most $t e^{-DV}$ for all integer $t\ge2$. Every band unit survives the common local polynomial projection, with exponentially small error at fixed positive eigenratio. **Decision.** On UV235, $s=2M$, $8\mid M$, $M/m\to A_0>0$, bound the probability of total KL269 cost exceeding $1/20$ by $1/50$ in the limit, using the table's own stationary pair, both roots and both node labels. First test whether sampling the triangular coordinates independently loses the actual Wilson slow space. The absolute heat upper, interacting total match, unselected vacuum and physical edge remain open.
 
 **29 December 2026 UTC, 269.** [TI269 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/isometry269.md), [source transfer §6](../../../../../research/mass-gap/ym4d-20261215/followup/isometry269.md#6-source-transfer-replication-and-failure-tests) and [rational checks](../../../../../research/mass-gap/ym4d-20261215/followup/isometry269.py). A local signed isometry has a strictly positive two-row Wilson kernel, exact nonzero spectrum and exact powers. One finite restriction with at most $(C_L\beta^3)^n$ records gives exponentially small log heat error in $n=3s^3$ at fixed aspect, paying every time slice and the changed Perron divisor. **Decision for the next attempt.** On UV235, $s=2M$, $8\mid M$, $M/m\to A_0>0$, take $\eta=o(n^{-1/2})$ in the uncut rule. The details have vanishing total KL269 cost. Bound the stationary probability that the **two actual Wilson root records** cost more than $0.049$ by $0.02$ in the limit, retaining rare states. The small-activity proof inside the cells does not bound their joint weights. Separately test the scalar diameter RS269 (3). The required Wilson bounds, interacting total match, unselected uniqueness, physical edge and general groups remain open.
 
@@ -106,6 +108,9 @@ lease_until: 2026-12-29T12:16:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: RC270 given the ordinary Wilson transfer -> simultaneous full heat approximation with bounded bits per link
+- open: cumulative prediction cost in RC270 §4 -> OR263 on the physical tuning
 
 - argued: TI269 on the ordinary transfer -> exact product isometry and finite normalized heat with exponential accuracy
 - open: cumulative root likelihood at fixed physical aspect -> OR263 on the interacting tuning
@@ -1692,6 +1697,8 @@ lease_until: 2026-12-29T12:16:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Check RC270 independently, especially the complex chord extension, three winding seeds, every retained root mass and the change of Perron divisor.
 
 - 29 December 2026 UTC. Independently review the overshoot estimate in MX268, selection normalization, entire trace and limits. Also challenge RB268's dimension-free power and OC268's separation of the atom.
 

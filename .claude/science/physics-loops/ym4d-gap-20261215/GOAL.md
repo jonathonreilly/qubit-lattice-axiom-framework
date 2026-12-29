@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp269-lead
-lease_until: 2026-12-29T12:16:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp270-lead
+lease_until: 2026-12-29T13:17:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**29 December 2026 UTC, 270.** From ba5fffbc and [the prior work](prior/round270.md), test whether a single positive cubature can retain the complete heat with bounded bits per link, then challenge product sampling on its gauge coordinates. In parallel test unselected scalar survival by a finite change in pressure. See [the active part](parts/gap.md).
 
 **29 December 2026 UTC, 269.** From ca0cdf31 and [prior inputs](prior/round269.md), test simultaneous conditional erasure on one path, keeping every location and singular level. Require a stationary probability bound that still detects a rare slow state. Separately test the scalar remainder of physical sums. See [the active part](parts/gap.md).
 

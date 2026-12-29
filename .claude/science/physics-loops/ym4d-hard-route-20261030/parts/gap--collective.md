@@ -337,3 +337,34 @@ checked input. The Gaussian argument uses an expectation under
 the true law in one direction and under a separate boundary
 trial in the other. Neither estimate establishes a lower edge
 of the physical spectrum.
+
+15:34 UTC. The corrected score and curl sources are at 4c5cb478d8
+and the two hand arguments at 8de4f31902. Tested (G1) at fixed
+noise. Even its first term grows like N, and the linear small-noise
+cost already exceeds one. The charged sector cannot be inferred
+from local action arrays, which are exactly unchanged by a flat
+center flip as in gap-solve45 after (7). The proof controls only
+the two end intervals. I also checked the translation and
+normalization for independent seams. No assertion about physical
+decay follows.
+
+Return to (B2) for a stronger formal check. Prove the actual
+rectangle inequality with ordered edge products in an arbitrary
+normed ring, including the sum over all parallel lines and the
+pinning on the three observed sides.
+
+15:37 UTC. In 1798558510-79081 a recursive unfolding needed
+an explicit equality. Job 1798558552-79236 then accepted the
+rectangle and three-sided bounds. Job 1798558565-79382 was a
+name lookup with several missing quaternion lemmas. In
+1798558602-79596 the ordered products and plaquette action were
+checked directly with Quaternion ℝ. The theorem wilsonPlane uses
+unit norms and the three side pins. The paths are part of its
+formal definition. This discharges the plane geometry, with
+the application of the axial gauge still by hand.
+
+15:38 UTC. Full local suite 1798558632-79902 passed with all
+17 sources, 71 checked statements. Source and log hashes match
+the runner. Every source body occurs once. No new axiom,
+placeholder or native decision procedure. The checks were on
+the generated bundle with Mathlib.

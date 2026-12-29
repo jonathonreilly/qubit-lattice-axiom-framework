@@ -9,6 +9,7 @@ ORDER = (
     "Ball", "Response", "Comparison", "Multiply", "Loss", "Windows", "Estimate",
     "Wall", "Transport", "Memory", "Neutral",
     "Sphere", "Noise", "Curl",
+    "Rectangle", "Pin", "WilsonFace",
 )
 
 

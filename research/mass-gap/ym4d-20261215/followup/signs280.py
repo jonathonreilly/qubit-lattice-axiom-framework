@@ -64,7 +64,20 @@ def test_counts():
     R=P+float(slow)*(np.eye(2)-P)
     assert trpow(R,8*m)>10/9>trpow(P@R@P,8*m)
 
+
+def test_enlargement():
+    # Chosen sign changes need not have disjoint face supports.
+    image=[0,0b1111,0b111100,0b1111^0b111100]
+    H=[0, (1<<13)-1, ((1<<13)-1)<<13, (1<<26)-1]
+    t=Q(1,20)
+    k=2
+    S=sum(t**a.bit_count() for a in H if a)
+    lhs=sum(t**(z^a).bit_count() for z in H if z for a in image)
+    assert lhs<=2**k*t**(-4*k)*S
+    assert all((a^z).bit_count()>=z.bit_count()-4*k for z in H for a in image)
+
 if __name__=="__main__":
+    test_enlargement()
     test_polar()
     test_counts()
     print("SC280 erasure, singular list, code lower bound and hidden-level controls passed")

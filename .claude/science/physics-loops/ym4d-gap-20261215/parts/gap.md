@@ -5,6 +5,8 @@ lease_until: 2026-12-29T22:16:09Z
 
 ## State of attack
 
+**29 December 2026 UTC, 280.** [SC280 §6](../../../../../research/mass-gap/ym4d-20261215/followup/signs280.md) and [extended checks](../../../../../research/mass-gap/ym4d-20261215/followup/signs280.py). The same initial compression permits forgetting the signs on **any** further $k=o(e^{4\beta}/M)$ spatial links, chosen after the subgroup, including $k=\lfloor m^{0.48}\rfloor$ at the stated logarithmic running. The relative heat error still vanishes uniformly at physical aspect. **Decision.** This handles a single additional edge and a growing set. Disjoint four-face words stop the absolute power estimate at the indicated scale. Seek signed cancellation beyond it, or an upper for the actual BC280 fixed-increment ratio. No physical heat seed, interacting total match or simple vacuum is proved.
+
 **29 December 2026 UTC, 280.** [SC280 §§1–5](../../../../../research/mass-gap/ym4d-20261215/followup/signs280.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/signs280.py). On M19.4, TM138 and OC280, one subgroup permits simultaneous deletion of all but $O(s^3e^{-4\beta}+\log M)$ sign checks and the common orientation, preserving relative normalized heat at $j=M$, $s=2M$ on UV235. The estimate is simultaneous for all character choices and all surviving near-unit states. It keeps the continuous adjoint data and the three flat signs. The sign count is sharp in order for the sum of absolute overlap norms. Even the trivial compression before normalization can require order $s^3 e^{-6\beta}$ bits. **Decision.** Retire absolute deletion of all remaining signs. For one more independent nonflat flip, test whether the signed heat change after normalizing each transfer separately is summable over the remaining checks. Also test the BC280 (4) fixed-increment ratio on rare boundary events. An added collapsing bit passes the compression estimates. No actual heat upper below $10/9$, total interacting match, unselected simplicity or physical edge has been established.
 
 **29 December 2026 UTC, 280.** [RT280 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/threshold280.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/threshold280.py) and [sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources280.md). For the true row at time one with a second pin at $t\to\infty$ through $\beta^{1/240}$ the log redraw threshold is $(\pi^2/80+o(1))s^3/t^4$. The information estimate holds even on normalized positive and negative parts of arbitrarily slow states separately. [CT280 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/colour280.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/colour280.py) add a determinant column to the specified ultraviolet match, missed by the radial tangent. **Decision.** Drop short independent redraws. Use signed cancellation before estimating the physical likelihood. Keep the odd magnetic observable for matching. The leading information and tangent allow both massive and massless controls. The fixed-increment loss, unselected simplicity and interacting total match remain open.
@@ -222,6 +224,9 @@ lease_until: 2026-12-29T22:16:09Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: SC280 §6 on §§1–5 -> uniform further local sign deletions
+- open: normalized signed comparison beyond the absolute cost at physical aspect -> ordinary heat
 
 - argued: SC280 on M19.4, TM138 and OC280 -> simultaneous center sign and orientation compression
 - open: SC280 (4b) positive compressed physical heat strictly below 10/9 -> OR263 ordinary all-waits loss
@@ -1939,6 +1944,8 @@ lease_until: 2026-12-29T22:16:09Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Recheck SC280 §6 at the quotient by vertex signs, the support of the additional cycles, the enlarged coset sum and the uniform order of choices.
 
 - 29 December 2026 UTC. Check SC280 at the polar decomposition, deletion in every layer, common subgroup, shifts in the Perron lower, row-count restriction before summing all reversed words and errors after the heat power.
 

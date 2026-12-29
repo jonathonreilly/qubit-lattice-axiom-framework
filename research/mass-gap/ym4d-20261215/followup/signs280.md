@@ -129,3 +129,24 @@ It now suffices for [OR263 (1)](orbit263.md) that the normalized trivial positiv
 **Failure tests and decision.** An independent bit with ratio $e^{-1/m^2}$ carried along in the observation commutes with both operations and multiplies both heats by $2-o(1)$, regardless of its stationary mass. A static doublet gives exactly two. A bit at fixed physical energy $\mu>0$ gives $1+e^{-\mu A_0}+o(1)$ instead. The zero-mode-deleted even massless scalar in OR263 §5 contributes more than $1/9$ excited heat at this aspect, so the strict upper fails also with that tensor factor. The comparisons alone allow all these examples. Retire the absolute-overlap proof of deleting the last sign checks at this tuning. Seek cancellation of the normalized heat change on removing **one more parity constraint**, using the signed character pair on that constraint and retaining the flat labels. The full heat upper, nontrivial total interacting construction, unselected uniqueness and physical edge, including the general-group problem, remain open.
 
 [Tests](signs280.py) cover the erasure identity, character sums, necessary codimension, a false commutation and tensor controls. [Source comparison](sources280.md). The binary identity in §3 is the elementary character expansion underlying the MacWilliams identity. Main and open-PR searches for Wilson center sign subgroup compression and a targeted public search on these terms returned no matching Wilson result. [HE20](hard20.md) instead tests kinetic signs at one crossing. [M19](map19.md) tests a maximum-probability choice using thermal Hamming weights. No novelty or independent standing is claimed.
+
+## 6. One more check, uniformly over the choice of small support
+
+On the physical running of §5, one can already remove any single additional local check of the following form and even a growing list of them. Take any positive integers
+$$
+                 k=o(e^{4\beta}/M).
+$$
+This allows $k=\lfloor m^{0.48}\rfloor$. Choose **one** initial subgroup $H$ from §2 with
+$$
+ h=\lceil k+4k\log_2(1/t)+3\log_2 M\rceil,\qquad t=c_0 e^{-\beta}.
+$$
+The additional checks at the start cost $O(\beta k+\log M)=o(Ve^{-4\beta})$. After this choice take **any** set of at most $k$ spatial links, with no separation requirement. Let $L$ be the sign subspace they generate modulo vertex signs. Replace $H$ everywhere in §5 by $H'=H+L$. The relative heat conclusion and (3) with error $o(1/M)$ survive, with the same estimates simultaneously for every such choice, including choices made after inspecting the transfer. This means one may forget the sign on each of the chosen links in the invariant observation. It does not assert the same for their union over all choices.
+
+Indeed $L$ contains no nonzero flat since a flat with nonzero period must meet each of $s^2$ parallel coordinate cycles. Every $a\in L$ has $|\delta a|\le4k$. In particular $H\cap L=0$ since each nonzero member of $H$ has $t^{|\delta z|}\le 2^{-h}<t^{4k}$. Now
+$$
+ \sum_{z\in H'\setminus0} t^{|\delta z|}
+ \le \exp(C k t^4)-1+2^k t^{-4k}2^{-h}=o(1/M).
+$$
+For the first term use the cycle count of §2 rooted at the at most $4k$ dual edges incident to the chosen links, since the whole image of $L$ is supported on that list and $\delta$ is injective there on $L$. For the second term, adding $a$ to a nonzero word of $H$ reduces its weight by at most $4k$. This also proves $H'$ has no nonzero flat. Apply §§2,4–5 with the new small sum in place of $2^{-h}$.
+
+The scale $k t^4$ cannot be improved in order for the absolute sum uniformly in the choice, by taking $k$ disjoint four-face words in §3. Thus the accumulated absolute bound after the $M$th power stops at this scale. For a general new nonflat word $w$ the still unpaid charge in this method is the coset sum $\sum_{z\in H}t^{|\delta(w+z)|}$, in addition to the old sum. The next test is a signed estimate beyond $k\asymp e^{4\beta}/M$ with both Perron subtractions retained.

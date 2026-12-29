@@ -1,0 +1,1 @@
+Solve the Yang–Mills mass gap. This repo has all our progress so far. There is no time limit. Log your work as you go so we can see the progress as you work, and push findings to the repo as appropriate. Lean verification required.

@@ -5,6 +5,8 @@ lease_until: 2026-12-29T09:18:28Z
 
 ## State of attack
 
+**29 December 2026 UTC, 266.** [DP266 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/patch266.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/patch266.py) give an averaged conditional squared Hellinger bound $O_b((a/l)^4+(l/B)^4+\sqrt{B/m})$ for a dense Wilson patch with every complementary row link pinned. Two collars give decoupling from the entire distant quantum record and any reference on the physical energy band, $a=o(B)$, $B=\lfloor\beta^{1/29}\rfloor$. **Decision.** Test this against a local massless field with no hidden register. Keep [SP265 (6)](../../../../../research/mass-gap/ym4d-20261215/followup/spin265.md) above $41/50$ at $s=2M$ on UV235 as the global target. The purity lower, total interacting match, simple unselected vacuum and physical edge remain open.
+
 **29 December 2026 UTC, 265.** [IS265 §§1–3](../../../../../research/mass-gap/ym4d-20261215/followup/stationary265.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/stationary265.py) and [source comparisons and dense patch test](../../../../../research/mass-gap/ym4d-20261215/followup/sources265.md). Under the compact bound and stated smoothing inputs, one unselected reference suffices for the fixed traceless endpoint across stationary laws. **Decision.** Keep the whole ordinary purity including global sectors. At $s=2M$ on UV235 test [SP265 (6)](../../../../../research/mass-gap/ym4d-20261215/followup/spin265.md) above $41/50$ for some fixed positive $M/m$. For the separate local route bound the conditional Hellinger cost with the entire complementary row pinned as in the source note. [NF265](../../../../../research/mass-gap/ym4d-20261215/followup/finite265.md) rules out using separate local erasures alone. The decisive Wilson lower, compact premise, interacting total match, unselected simple vacuum and physical edge remain open.
 
 **29 December 2026 UTC, 265.** [NF265 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/finite265.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/finite265.py) exhibit twenty hidden slow directions in a local isotropic four-dimensional $S_3$ gauge control even when all but surface-order links are observed. At $s=2M\asymp m$ the purity is $1/21+O(m^{-20})$. This is a different gauge group, with no fixed-cutoff infinite-volume inference. **Decision.** Retire an inference from separate contractible erasures alone. Keep the full complementary exchange of [SP265 (6)](../../../../../research/mass-gap/ym4d-20261215/followup/spin265.md) on UV235, seeking a strict lower above $41/50$ for one fixed $M/m>0$. In particular retain noncontractible holonomy data. The ordinary Wilson lower, unselected vacuum, interacting total match and spectral edge remain open.
@@ -1580,8 +1582,11 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: DP266 on LL247, DA33 and ST227 -> dense patch with all pins and a distant quantum record.
+- open: global loss beyond shrinking patches -> complete slowest-mode test.
+
 - argued: IS265 given VG264, RA252 on a reference and the conditional smoothing inputs -> fixed-rank traceless endpoint across stationary laws.
-- open: conditional dense-patch estimate, with every complementary row pin -> test retaining a remote quantum record.
+- argued: the dense-patch test of sources265 in the DP266 range -> retained remote quantum record.
 
 - argued: NF265 finite-group control -> locality and separate erasures do not suffice for the ordinary purity.
 - open: distinguish the surviving global records on actual Wilson SU(2) -> SP265 and OR263.
@@ -3104,6 +3109,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independent review requested for DP266, especially the tree lift, wall conditioning, compact extension, odd reflection and two successive projections.
 
 - 29 December 2026 UTC. Independent review requested for CE264 including arc orientation, the full temporal coefficient, ordinary finite-box Gaussian comparison, and rare postselection in (7).
 

@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured excitation-20261229
-lease_until: 2026-12-29T17:15Z
+lease_until: 2026-12-29T18:15Z
 
 ## State of attack
 
@@ -88,3 +88,74 @@ The mixture value is strictly positive, whence the common main term
 is positive too. Prove the phase bound, then place two translates of
 a single bump in the two time half-spaces. This could rule out a
 purely static signal without any assumed purity for the mixture.
+
+16:43–16:49 UTC. Job 1798562157-2627 checked tangent and separate
+together, orbit_diff, fixed_of_equal, range_full and from_moved. Two
+type issues and one name error in other lemmas failed the job. Use
+real convergence for the dyadic times, the rank-one characterization
+and explicit complex casts for curvature. The installed
+vacuum_clustering_in_time statement concerns FunctionalReconstruction.
+I am using a direct argument for the other reconstruction. It suffices
+to take a time-fixed w orthogonal to the vacuum and pair it with each
+positive-time basis vector. After shifting and centering the latter,
+the square of the pairing is bounded by a constant times t⁻². Hence
+it is zero. Use density. I also drafted the conversion of the
+two-point connected function to a non-vacuum vector and the common
+positive finite upper bound.
+
+A check on the remaining lower bound uses the exact sequence
+1/((k+1)(k+2)), the moments of (1−q)dq on [0,1]. Its second
+differences have numerator 6 and denominator the four successive
+integers starting at k+1. Successive ratios (k+1)/(k+5) tend to 1.
+This does not describe the Wilson law. It tests the inference from
+an inverse-square estimate and spectral positivity in isolation.
+
+16:50–16:56 UTC. In job 1798562666-6345, rich with the sharpened
+error bound and positive_pairs checked, including the constant 48.
+The same holds for exp_readout and all_iff, which identifies the
+criterion for all components under fixed-vector uniqueness. The build
+failed on a name collision for the ambient space, ambiguous center,
+a pointwise congruence treated as an eventual equality, and exploratory
+lookups. Isolated the source sections and corrected the proof calls.
+
+The additional four-lag condition compares the two successive
+second differences at physical lags 0, 2, 4, 6. It should be automatic
+with a rate depending on each fixed finite-dimensional test subspace,
+by compactness after removing the null space. Check that in Lean.
+Independent arithmetic in checks.py (local Checks.log) passed on
+3,179 exact rational two-atom examples with an added static part,
+200 integrals of the cubically weighted scalar moments, and the error
+ratio at 101 points including the endpoint. These are finite checks of
+normalizations only. An alternate argument for phase separation uses
+Cauchy–Schwarz to give $a_{k+1}^2≤a_k a_{k+2}$. A strict first-ratio
+violation persists on an open neighborhood with both $a_0$ and the
+ratio excess bounded below. Its positive mass forces the integrated
+normalized tail to diverge geometrically. The formal proof instead
+uses the tangent estimate.
+
+16:57–17:00 UTC. In job 1798563230-9125 the cutoff passage
+readout_limit and test_iff, the four-time criterion four_iff,
+motion, mean_motion, ceiling and the inverse-square example checked.
+This build failed on support geometry, simp calls under the inner
+product, partition enumeration, order embeddings and the final
+witness assembly. The nonzero-vector target of contract §0.3 MS1
+calls for the same phase as the scalar Euclidean data. Added an
+explicit selection using the export's full-measure smooth
+non-Gaussian condition. Test the resulting vector at every finite
+time. No assertion of the full (E) or (G).
+
+17:02 UTC. Main3 verifies the direct fixed-vector argument in
+unique and the compactness estimate finite_rate. It failed in
+translating a supremum, computing the partition predicate with a
+noncomputable decision instance, and transferring finite generation
+to the Hilbert image. Use the explicit predicate for covering two
+entries, and Module.Finite for the algebraic domain. Submitted the
+whole development without the exploration commands through verify.py.
+
+17:06 UTC. Proof1, job 1798563731-11425, failed only on identifying
+the partitions of a two-element set. The equality used a classical
+decision procedure for a finite union. Switched to the elementwise
+statement of coverage. In this run positive_cross and restricted both
+passed with the standard three axioms. Proof2 adds the positive
+first-difference statement at every fixed lag for the same test
+used in the selected component. It is still in the queue.

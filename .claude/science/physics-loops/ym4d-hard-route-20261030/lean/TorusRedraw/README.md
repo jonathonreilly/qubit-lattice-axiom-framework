@@ -1,0 +1,121 @@
+# A sum of redraw variances on one periodic cube
+
+Research calculation for the gap problem. The two-wall identity below is
+finite. The Wilson interpretation and passage to limits are written
+arguments. The kernel proofs assume the inner product identities and
+do not prove a Wilson lower bound.
+
+## A common projection
+
+Take a real square-integrable insertion W strictly inside the positive
+time half of a Wilson torus of period 2h, for instance the lattice lift
+of the centered spatial shear. Translate it by i units to get W_i.
+All times are in a fixed unit that is a whole number of mesh steps.
+Keep the support of every insertion used strictly inside every relevant
+arm, including after translating by d. Let P(u,v) condition on the
+exterior of the open time interval (u,v), including the two spatial
+walls. Define
+
+\[
+ f_i=P(0,h)W_i,\quad b_i=P(-d,h-d)W_i,\quad g_i=P(-d,h)W_i,
+ \quad N_i=\|f_i\|^2,\qquad L_i=N_i-N_{i+1}.
+\]
+
+Given the two walls the open arms are independent. Indeed each plaquette
+belongs to one closed arm and Haar measure factors on the open arms.
+The weights of wall plaquettes cancel in conditional probabilities.
+Consequently f and b use just the two indicated walls. Both project to g
+on the common exterior by nesting. This proves both orthogonality
+hypotheses in `Cuts`. The two equal arms are exchanged by reflection,
+so \(\langle f_i,f_j\rangle=E[(\Theta W_i)W_j]\). Translation gives
+\(\langle f_i,f_{i+2}\rangle=N_{i+1}\), and moving the origin by d
+gives the shifted identities. These arguments use the same periodic
+measure throughout. See row 2710, `library/astra63-what-a-proof-needs.md`,
+(4)–(6), for the original difference of two losses.
+
+## A positive test
+
+For each \(i=k,\ldots,k+m-1\) redraw the interior of \((-d,h)\) from
+its conditional law, holding its exterior fixed. Measure the expected
+conditional variance of **the difference** \(f_i-f_{i+2}\). Equivalently
+take half the mean square change between independent draws. Denote the
+sum by R. This is a one-sided redraw of the moving wall with the distant
+wall fixed. The original slab and the original undifferenced prediction
+are different tests.
+
+Write B for the same sum with b in place of f, and
+\(G=\sum_i\|g_i-g_{i+2}\|^2\). The shared projection is the key.
+Pythagoras and the reflected pairing give the two exact accounts
+
+\[
+ R+G=L_k-L_{k+m},\qquad B+G=L_{k+d}-L_{k+m+d}.
+\]
+Thus
+\[
+ L_k-L_{k+m}-L_{k+d}+L_{k+m+d}\ \le R\le L_k-L_{k+m}.
+\]
+
+In particular an uncontrolled far-wall loss can only **increase** R from
+the lower bound by B. It need not vanish. No sign of L on a short
+periodic torus is presumed. This calculation uses the half-period
+predictions at all the specified translates, so each observation at age k
+requires a finite window.
+
+If \(L_{k+m}\ge0\) and \(R\ge(1-q)N_k\), \(0\le q<1\), then
+\(N_{k+1}\le q^{k+1} N_0\). Indeed
+\(N_{i+1}^2\le N_iN_{i+2}\) propagates the last ratio bound back.
+With \(d=m\) and \(L_{k+2m}\ge0\) the missed amount is at most
+\(2N_k/(m+1)\), since L decreases and the first m+1 drops sum to at most
+\(N_k\). For finite data the checks on the last drops matter.
+
+## Physical scope
+
+Take mesh to zero at fixed physical period, then volume to infinity,
+at fixed k,m,d. Suppose the reflected squares converge to moments
+\(N_i=\int_{[0,1]}x^i\,d\nu(x)\) with \(x=\exp(-2E)\) in the chosen
+time unit. The inequalities pass to the lower and upper limits of R
+even when R has no limit, and every limiting drop is nonnegative.
+Use the ratio proof on the limiting N. No cylinder limit or uniform
+control of the conditional predictors is needed.
+
+For a direct example take the reflected momentum density with
+\(N_i=S(2t+2i)\), \(t>0\), in a single rotation-invariant phase.
+Here S has the positive Wick sign of the physical momentum density.
+Its lattice representative and the vacuum threshold of
+`library/opus56-free-e.md` §3 are extra inputs. If the limiting lower
+bound for R above holds and \(q^{k+1} N_0\le c(2t+2k+2)^{-8a}\)
+at an allowed distance, with the constants of VT Corollary 2, that
+corollary gives a gap in the phase. For shear one needs a comparison
+such as row 2732 §3.3. A mixture estimate requires a separate phase
+argument. No threshold or matching is assumed established for the
+Wilson theory. The gain here is a finite positive test on the
+construction's geometry. Its dynamical premise remains open.
+
+## Kernel record
+
+Run `lean Binary.lean` and `lean Redraw.lean` from this directory with
+the project's Lean 4.33.1 (819816b2) and Mathlib. Only Mathlib is
+imported. The runner reported the Lean version. The Mathlib commit
+was not independently identified. The sources at this checkpoint have
+SHA-256
+
+```text
+Binary.lean  f170f6df1f6c7ef6935092a5e5c124971ed4baf269eb1fcb0ee09b9b81b67ef2
+Redraw.lean  0a7a3c7d8a08966f66d82d54b24f48674c0b4fa5a1c7200151ffa1daffcfa0d2
+```
+
+Binary evaluates a ring by summing over wall signs, with the two arcs
+of the ring carrying the two powers of the sign transition matrix.
+The probability after n steps is \((1+xy\,2^{-n})/2\) by multiplication.
+The strict third inequality tests how using the ordinary near redraw
+alone can overstate the drop. No compiled decision procedure is used
+as a proof. Both files exited zero with the following output.
+
+```text
+'TorusRedraw.Binary.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+"4.33.1"
+'TorusRedraw.Cuts.account' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Cuts.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Cuts.oneAge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Cuts.accuracy' depends on axioms: [propext, Classical.choice, Quot.sound]
+```

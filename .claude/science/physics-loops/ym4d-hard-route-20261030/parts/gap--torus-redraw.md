@@ -30,9 +30,36 @@ All physical and reconstruction inputs remain explicit. No framework
 axioms or primitives, target values, numerical fits or new physical inputs
 are used to justify estimates. No independent check yet.
 
+12:35 UTC. Found that bounding the far wall via thermal trace curvature
+or small communication has already been attempted (2717 §§86–87, 96–98
+in `library/astra63-information.md.gz`). Those assumptions remain open.
+A different calculation uses all predictions f_i on the same opposite
+cuts. Write N_i for their squared norms and L_i for N_i minus N_{i+1}.
+Reflection gives the square of f_i minus f_{i+2} as L_i minus L_{i+1}.
+After redrawing the near wall with its new pin d steps back, the retained
+square is at most the same difference at i+d by exterior nesting.
+Summing m terms from k should therefore put the total redraw loss between
+L_k − L_{k+m} − L_{k+d} + L_{k+d+m} and L_k − L_{k+m}. This changes the
+tested observable and leaves the original far-wall question open.
+Testing strict bounds at k=0, d=m=2 on a 16-site sign ring with stay
+probability 3/4. A negative control tests the uncorrected redraw against
+the reflected two-step drop. Lean run pending.
+
+The stand-alone machine preflight passed. The worker launch preflight
+requires a legacy model identifier and rejected the configured model
+label. No workers launched or model settings changed. A numeric job
+preflight also flagged machine load, so the control is exact Lean.
+
+12:41 UTC. Lean accepted the strict control and the general two accounts,
+bounds, finite error and one-age implication. See
+[the proof, assumptions and full outputs](../lean/TorusRedraw/README.md).
+No limit of conditional expectations is required. Next check the link
+to spectral support and the size of the corrected redraw in the actual
+stress channel.
+
 ## Obligations
 
-- open: CubeLoss -> one-age test without assuming a cylinder limit
+- argued: CubeLoss given reflected squares and nested projections -> one-age test for the changed probe
 - open: WilsonLoss -> sufficient decay for the shear
 - open: FullGap -> clause (G) on the same phase as (E), (F) and (S)
 

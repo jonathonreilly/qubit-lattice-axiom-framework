@@ -5,6 +5,8 @@ lease_until: 2026-12-29T18:46:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 276.** [SV276 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/survival276.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/survival276.py) and [source transfers](../../../../../research/mass-gap/ym4d-20261215/followup/sources276.md). Short local redraws preserve every upper spectral subspace of the opposite-display Markov operator in the quantitative sense of (1), even after two independent conditional lifts. The bound is uniform in support probability. This is a statement about the display kernel, not a spectral identification with the transfer. At zero propagation error a final trace of power $2/3$ controls the full heat. An abstract product of weak channels defeats every larger exponent from these inputs. **Decision.** Keep the exact nonlocal row projections in [AB276 §3](../../../../../research/mass-gap/ym4d-20261215/followup/bounded276.md) ahead of short local substitutes. On UV235 at $s=2M$, $8\mid M$, $M/m\to A_0>0$, bound $20(1-A)\le B_*$ for $M/32$ periods, or falsify it on the actual Wilson law. If using local sweeps, first test SV276 (2) and control the weak directions in (3). Keep WS275 (2) for the single-field static comparison separate. The Wilson upper, total nontrivial interacting match, simple vacuum and physical gap remain open.
+
 **29 December 2026 UTC, 276.** [AB276 (1), §§3–4](../../../../../research/mass-gap/ym4d-20261215/followup/bounded276.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/bounded276.py). One bounded reading of the original pair replaces all dyadic tails in AR276 (3) while keeping that clock and its single update. The allowed deficit for copied labels falls only as the reciprocal square root of the iterated logarithm of their count. Requiring an early affinity tending to one instead fails even for a massive bit and the full massive scalar at every fixed physical aspect. **Decision.** Prioritize $20(1-A)\le B_*$ of §3 for the two extreme row projections on $M/32$ periods of the AR276 tuning. Retain all short displacements and both density evaluations. No Wilson comparison, interacting total match, unselected vacuum simplicity or physical edge is established.
 
 **29 December 2026 UTC, 276.** [LM276 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/local276.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/local276.py). For ordered local Gibbs layers, the change of a distant correlation is exponentially small through subdiffusive times. On the UV235 inputs at $s=8\lceil m^5/8\rceil$, one fixed test has positive mean conditional width through $nb^2=o(m^2)$, for $n$ layers of block diameter $<b$ and a shared initial field. The signed four-field sensitivity bound also fails under the input limits of (4). **Decision.** Retire these short local samplers for the uniform width and the four-field estimate. Test the signed one-field sum or a nonlocal sampler. This adverse result does not transfer to the conditional display setup on the smaller AR276 cubes. Interacting total matching, unselected simplicity and the physical edge remain open.
@@ -176,6 +178,9 @@ lease_until: 2026-12-29T18:46:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: SV276 on AR276 and LM276 -> uniform survival under ordered local layers and a trace comparison
+- open: control of weak directions under the normalized Wilson law and AB276 §3 on the nonlocal projections -> physical heat upper
 
 - argued: AB276 on AR276 or MD275 with OR263 for the edge implication -> two bounded readings
 - open: AB276 §3 for Wilson -> physical contraction
@@ -1840,6 +1845,8 @@ lease_until: 2026-12-29T18:46:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independently check SV276, in particular the distinction between the auxiliary one-circle product and two conditional lifts, local support in the primitive variables, spectral compression and the power-loss control.
 
 - 29 December 2026 UTC. Independently test the bounded comparison of AB276 including both distributions, clock rounding and the massive fixed-aspect objection.
 

@@ -292,3 +292,44 @@ as indicated. All targeted checks for Offset have passed with
 the three usual axioms. The next Lean check, ObliqueShift,
 has been waiting on the serial wrapper. Process listing by ps
 was denied. Checked lockf via lsof. No change to the lock.
+
+## 16:26 UTC · Early terms cannot use this comparison
+
+Pushed 75a7dfdb7. ObliqueShift1.log passed the finite
+inequalities. The first draft tried a sum starting at seven.
+But the inner product of the second difference with the middle
+vector is −D1. Thus D1²≤N D2, and D2≤D1/4 forces 4D1≤N.
+Together with the displacement bound this requires k≥3,
+hence n≥18 for nonzero N. Fix by omitting a fixed prefix
+and comparing the tail sum with its own seam cost. No change
+to the threshold. Even for large n the homogeneous Maxwell
+case gives overlap ≥2481408/4826809 of N throughout k≤n/6.
+The critical scalar gives ≥16457472/33787663. The required
+decorrelation at a fraction of n remains a physical condition.
+
+The clean heat suite has been started using the serial wrapper
+under /tmp/ym4d-oblique/verify.py. It waits on a ready file
+for the final shift module. No passing module depends on that
+file. The local shared lock is busy.
+
+## 16:30 UTC · The finite implication
+
+The final targeted shift run, ObliqueShift2.log, checked the
+eight named declarations through Oblique.gap. It used the
+revised source with Oblique.Orbit.obstruction and .start.
+The queued draft with a fixed start at seven was replaced
+before this compile. The clean check pointed at the final
+source has now been released. See [oblique-shift](../library/oblique-shift.md)
+for the hand connection to Wilson contractions, one signed
+four-point comparison and the continuum control calculations.
+A fixed prefix is subtracted in the ordered limit. The gap
+theorem requires supplied cut data and a cofinal family of
+inequalities. I cannot infer these from the hand gluing alone.
+
+Current checks use Lean 4.33.1, revision
+819816b2e0a3bf405af45ae5c7af2491d8f5bee6. Fixture lake-manifest
+lists Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Manifest SHA-256
+1ce2275dec14d57fdbd5710d009d6854b79e0848d86c4e3b059d32a39e8bb6cf.
+The wrapper serializes every invocation. Full build logs under
+/tmp/ym4d-oblique/heat, progress /tmp/ym4d-oblique/verify.log.

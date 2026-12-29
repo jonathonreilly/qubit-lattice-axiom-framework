@@ -289,3 +289,38 @@ the direct continuity integral, scoped heartbeat increase on spread
 and explicit instances. Waiting for ProbeLocal3 including the
 refinement check. No license to infer anything for the required
 large β from this estimate.
+
+## 18:29 UTC · Testing the size of the response
+
+ProbeLocal3 failed on the integrated one-site bound and SU topology.
+ProbeLocal4 accepted the induced topology on the matrix subgroup
+but still timed out at composition with a constant. Separated out
+the continuity of a section on a general compact space. ProbeLocal5
+queued. The standalone suite checked WilsonFold, WilsonLoss and
+WilsonScore. All scratch diagnostics under /tmp/ym4d-fold.
+
+Another attack at large β. Does (3) contract at all with every
+single layer kept? The [box swap cost](../library/gap-solve15-astra62.md)
+tests a two-history move, and the [bare plaquette moment](../library/gap-wpar-fable-check-astra62.md)
+controls a single concentration scale. Neither would by itself
+bound the cost with the prediction squared as weight. Searched
+for related affinity estimates, including the adjacent-slab
+comparison in the first reference. Trying the following test for
+the actual SU(2) Wilson law on the straight torus.
+
+Use a cubical cut. On its positive 0 face choose an exterior
+tangent link at height r+1, far from corners. Try both a small
+rotation of its value of chord 1/β and no rotation. Then make a
+gauge change at its origin with each of the eight quaternion
+units. The true density is independent of the second choice and
+changes by at most a fixed factor under the first. In the
+exchanged law exactly one plaquette containing this link crosses
+the cut. Its normal staple comes from the other side of the mirror.
+The mixed change of log weight should have magnitude at least
+one for a suitable pair of gauge choices. Many separated patches
+allow simultaneous changes. The squared prediction is unchanged.
+If this works, the affinity divided by the prediction power is
+exponentially small in the number of patches, so the paid ratio
+in (3) is near one. This would constrain how the layers are
+chosen. No obstruction to the physical gap follows. Started the
+finite-product argument in WilsonOverlap.

@@ -118,6 +118,12 @@ Our endpoint is proved in the record. Cite beside it: Osterwalder and Seiler (se
   - M. Biskup, [Reflection Positivity and Phase Transitions in Lattice Spin Models](https://www.math.ucla.edu/~biskup/PDFs/papers/Biskup-Prague-notes.pdf), lecture notes.
   - R. Fernández, J. Fröhlich, A. D. Sokal, [Random Walks, Critical Phenomena, and Triviality in Quantum Field Theory](https://webspace.science.uu.nl/~ferna107/papers/root.pdf), section 13.4.
   - J. Fröhlich, R. Israel, E. H. Lieb, B. Simon, [Phase transitions and reflection positivity. I. General theory and long range lattice models](https://doi.org/10.1007/BF01940327), Communications in Mathematical Physics 62 (1978), 1-34.
+- Also for library/astra63-toolkit-new.md (row 2755), ideas of moving sections and of a common part of two laws:
+  - Shuyang Xu, [A superquadratic time scale for magnetization in the critical three-dimensional Ising model](https://doi.org/10.5281/zenodo.25650533), sections 6.2 and 6.3.
+  - Shuyang Xu, [A matching field scale for the Kertész line in the three-dimensional Ising model](https://doi.org/10.5281/zenodo.25649165), section 6, Lemma 6.1.
+- For library/astra63-leaving-free.md (row 2759), for context only, no result imported:
+  - M. Rizik, C. Monahan, A. Shindler, [Renormalization of CP-Violating Pure Gauge Operators in Perturbative QCD Using the Gradient Flow](https://arxiv.org/abs/1810.05637).
+  - M. Lüscher, P. Weisz, [Background field technique and renormalization in lattice gauge theory](https://arxiv.org/abs/hep-lat/9504006).
 - For the clock of the field-space diffusion and the table of estimates there: Laurent Baulieu, Daniel Zwanziger, [QCD_4 From a Five-Dimensional Point of View](https://arxiv.org/abs/hep-th/9909006), arXiv:hep-th/9909006 (1999); Diego M. Hofman, Juan Maldacena, [Conformal collider physics: Energy and charge correlations](https://arxiv.org/abs/0803.1467), arXiv:0803.1467 (2008); Diego M. Hofman, Daliang Li, David Meltzer, David Poland, Fernando Rejon-Barrera, [A Proof of the Conformal Collider Bounds](https://arxiv.org/abs/1603.03771), arXiv:1603.03771 (2016).
 - Goldstein and Guevara, [The mass gap of the three-dimensional Higgs models](https://github.com/marikgoldstein/qed3-mass-gap) (author names from our record).
 

@@ -122,3 +122,32 @@ The error term from finite-volumes is explicit once a common bound
 on the separated comparison is supplied. The first Fejér check
 accepted the trigonometric identity and global positivity but failed
 on an implicit sine bound.
+
+13:57 UTC. Pushed the second milestone 37ddef5c08. The correction to
+the sine lemma and the integral of a sum passed in 1798552565-45509.
+The density lower bound tolerates a singular remainder. Next combine
+this with a continuous part and an inequality that need hold only
+infinitely often on a regulator sequence. Then try to avoid exponential
+absolute precision by using the physical time as the spatial step.
+That changes the separation of the comparison samples as well as the
+effective momentum. The large-energy part of VT needs new control.
+
+14:01 UTC. 1798552643-46491 and 1798552742-47220 passed. The latter
+includes regulated with 29 axiom reports. The current criterion
+takes t and R in sample units. It can take t=1 on a grid with
+physical step H=z^l and R=z. A correlation error then costs a power
+of H instead of exp(πH), with the interpretation and scope in the note.
+
+Trying the actual SU(2) law. In gap-solve35-astra62.md (14)–(15),
+arbitrary two-observation likelihoods give a factor exp(−8kβ/3)
+for comparing resampling k links given two neighbours with redraw
+given the spatial exterior. For isolated links the posterior, in
+contrast to an arbitrary experiment, is an exponential on S³. At
+fixed spatial staple h, the two temporal staples sum to w of norm
+at most two. For two values w,w' choose a common point of S³
+with projection h/2 onto span(h,w,w') if |h|≤2. The loss of either
+score from its maximum is at most 2−|h|²/4 by completing a square.
+For |h|≥2 use the direction of h, with loss at most 2/|h|. This
+suggests a smaller exponent for the true two-neighbour comparison.
+Need verify integration, variance and scope, especially the remaining
+exterior term.

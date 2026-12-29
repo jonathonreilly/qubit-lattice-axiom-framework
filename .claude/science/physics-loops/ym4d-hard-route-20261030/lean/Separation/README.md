@@ -258,3 +258,79 @@ half the right side after weighting by taking k linear in t,
 since $\log z\le t$ and $4^{-k}=\exp(-k\log4)$.
 The absolute precision needed on the signed combination remains
 exponential.
+
+## From the physical density to measurements on finite tori
+
+Here is a way to discharge **primary**. Let ν be the finite longitudinal
+momentum measure of the time-separated pair, written in the coordinate
+$x=k_1-\pi$. Thus $C(i)=a+(-1)^i\int\cos(ix)\,d\nu(x)$, with a possible
+constant a. Assume ν dominates $g(x)\,dx$ on shrinking intervals about
+zero, with g continuous at zero. With the positive shell representation
+take g to be $3\pi/(4t)$ times the integral of $K(\pi+x,t,s)$ against
+μ. Polynomial growth and exponential damping give continuity by dominated
+convergence. On $|x|\le 1$ a constant times
+$(1+s)^2\exp(-t\sqrt{s})$ suffices as a majorant at fixed positive t.
+Then $t g(0)\ge\int K(\pi,t,s)\,d\mu$. The domination by ν follows
+from the pointwise comparison of the spin weights and the transverse
+integral above. This paragraph uses the physical representation as
+input, outside Lean.
+
+Sum $A_{2j+1}$ for $0\le j<m$. Its kernel against ν is
+
+$$P_m(x)=\sum_{j<m}\sum_{i=0}^{2j}
+  \big(\cos(ix)+\cos((i+1)x)\big).$$
+
+Multiplying by $2(1-\cos x)$ telescopes to $1-\cos(2mx)$.
+At multiples of $2\pi$ the sum equals $2m^2$. It is nonnegative
+everywhere. For $|x|\le1/(2m)$ each cosine is at least a half,
+so $P_m(x)\ge m^2$. Dividing by m, the left side converges to D
+by averaging the converging sequence of partial sums. The right
+side is at least $m\nu([-1/(2m),1/(2m)])$, whose lower limit is
+at least g(0). This proves primary even in the presence of other
+positive contributions. See [Peak](Peak.lean), [Fourier](Fourier.lean)
+and [Local](Local.lean).
+
+[Regulated](Regulated.lean) combines these bounds, allowing general
+t, R and z. Assume the samples converge along one sequence, the periods
+grow, the polarizations hold and $V_j(1)$ stays bounded. For $R,z\ge1$,
+$t(z/R)^2\le1$, $C R^8\le\varepsilon z^m$, $n\ge\max(6,m+d)$, test
+
+$$
+ A R^2 e^{1+t\pi} t \left(C_j(0)-F_k(\operatorname{rest} C_j)
+             +2 V_j(1)/4^k\right)\le\varepsilon\pi^4. \tag{2}
+$$
+
+It suffices for (2) to hold for arbitrarily large j, at fixed k.
+The expression in parentheses bounds the full finite coefficient
+above. The latter converges to D, so the same inequality holds with D.
+Apply the two energy estimates with cut $u=z/R$. The resulting lower
+bound is $1/(2R)$ in sample units. There is no volume prefactor or
+tuning of k against the regulator. This result supplies neither
+a cutoff error estimate for one j nor a proof of (2).
+
+### Keeping the exponent fixed
+
+Here is a change of units in the hand argument. Let the sampling step
+in physical units be $H=z^l$ for an integer $l\ge1$. Take an admissible
+step on the regulators (for instance a fixed positive integer dividing
+the chosen half periods). Use $t=1,\ R=z,\ m=8(l+1)+1$. Multiply both
+pair functions by $H^8$. With $W_H(E)=H^8 W(E/H)$, the shell measure
+becomes $H^2$ times the pushforward of μ by $s\mapsto H^2s$, by scaling
+the shell volume and the two degree-two weights. The new growth constant
+is at most $C H^8$. Hence $C\le\varepsilon z$ in physical units suffices.
+VT in these units follows by applying the original VT at HR. The
+physical lower bound would be $1/(2Hz)$.
+
+Thus (2) requires absolute precision of order $H^{-8-2/l}$ in the raw
+pairs at a single physical scale. When the lattice and probes respect
+interchange of axes 0 and 1 the two sign changes of the diagonal
+difference cancel, giving $V_j(1)=C_j(0)$. This test can have k=0,
+in which case it costs three times this pair and resembles the
+one-distance criterion in [VT, Corollary 2](../../library/opus56-free-e.md#L178-L194).
+For larger k it also uses the signed correlations. None of the powers
+or constants here is evidence that the test passes. In particular,
+for $d\mu=c\,ds$ on the positive half-line the primary lower bound
+gives $e^{1+\pi}D\ge c\pi^4$ at t=1 in *every* choice of H. Then
+(2) in the limit would require $A c z^2\le\varepsilon$. Reflection
+positivity and a massless continuum of this strength cannot furnish
+the required gain for growing z.

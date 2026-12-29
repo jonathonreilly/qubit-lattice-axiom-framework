@@ -5,6 +5,8 @@ lease_until: 2026-12-29T16:18:08Z
 
 ## State of attack
 
+**29 December 2026 UTC, 273.** [SG273 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/grid273.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/grid273.py). At the same amplitude the sufficient overlap discards repeated edges and all pairs closer than $\ell=\lfloor\beta^{3/5}\rfloor$, at log cost $O_D(\beta^{-13/90})$. The actual scalar information needs only conditional means on one frozen grid at the same order of cost with fixed amplitude slack. Large exponential moments on a rare bit can coexist with small information. **Decision.** At UV235, $s=2M$, $8\mid M$, $M/m\to A_0>0$, seek (5) first or the stronger (3) by controlling the conditional action means on that same grid. Retain the complete later square of DC271. The full heat upper, interacting match, vacuum uniqueness and physical edge remain open.
+
 **29 December 2026 UTC, 273.** [RA273 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/radial273.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/radial273.py). With $q_*=1/(2\beta^{35/36}\sqrt V)$, the scalar comparison reaches the full new angular scale on the ordinary Wilson circle. In the sufficient overlap upper, all repeated-edge powers may be removed with arbitrarily small fixed amplitude slack and $O_\eta(Vq^2)$ additive log cost. A transfer with many weak signs defeats linear pressure and heat estimates alone, even with zero linear error. It lacks the Wilson spatial Gibbs rule. **Decision.** On UV235 with $8\mid M$, $s=2M$, $M/m\to A_0>0$, first bound $E S=o(\beta^{35/36}\sqrt V)$, then $P(Dq_*)-1=o(1)$ for each fixed $D$. Retain the entire later square of DC271 with upper strictly below $\log(10/9)$, and GE272 (3) separately. No full upper, interacting total match, vacuum simplicity or gap follows.
 
 **29 December 2026 UTC, 273.** [LA273 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/critic273.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic273.py). The conditional angular information vanishes through fixed multiples of $\beta^{37/72}V^{-1/4}$ on the prescribed tuning without a short-period heat input. The same cell estimate suppresses prescribed coherent mixed and spatial square patterns in every positive transfer band, also after arbitrary waits. A shared sign of bounded action beats the local angular expansion alone at that scale. **Decision.** Keep the common grid for the angular term. Bound the radial term at the same scale on UV235 with $8\mid M$, $s=2M$, $M/m\to A_0>0$. A slow state with all reference means can survive these estimates. The full upper, matched interacting construction, unselected simplicity and physical edge are open.
@@ -146,6 +148,8 @@ lease_until: 2026-12-29T16:18:08Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: SG273 on RA273, LA273 and PC272 where specified -> separated-edge and sparse-grid bounds
 
 - argued: RA273 on DC271, PC272 and LA273 where specified -> scalar comparison, distinct-edge overlap estimate and pressure control
 - open: RA273 (7) on the Wilson trajectory -> radial information and retained heat test
@@ -1785,6 +1789,8 @@ lease_until: 2026-12-29T16:18:08Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Check SG273 independently for signed activity deletion, conditional product geometry, Gaussian transport and the order of the amplitude and mesh limits.
 
 - 29 December 2026 UTC. Independently check RA273 for crossing parity, conditional replication, the second centering in (5), the block-sign control and the Hölder cost in (7).
 

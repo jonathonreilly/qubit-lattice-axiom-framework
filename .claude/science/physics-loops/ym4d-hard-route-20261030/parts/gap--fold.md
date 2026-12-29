@@ -216,3 +216,40 @@ Compare the charge at j+4+⌊j/b⌋ to times before and after
 10/b powers at arbitrarily sparse j when D>5(b+1). Searched
 lean/heat and the oblique, charge and curl notes for prior
 isolated, single-offset and lacunary variants. Coverage partial.
+
+## 18:06 UTC · Signed tests, the minimum and a restricted regime
+
+Pushed cd4bb89f7. ProbeFold8.log passed with 60 axiom reports
+on 19 module bodies, all propext, Classical.choice and Quot.sound.
+The isolated-distance estimate, conditional physical implication,
+zero-coupling, missing-separator and spectator checks all passed.
+This was a combined elaboration with WilsonRead and OffsetFinite
+imported. Separate builds remain in progress under the shared lock.
+ProbeTrial1.log checked the minimum over one-layer corrections with
+one unused topology warning. Removed the unused instance.
+Proofs and constants going into library/oblique-fold.md.
+
+Testing two consequences. First, telescope to the last layer to
+express the sign of a finite expectation by the existence of a
+pointwise witness. This has to be equivalent to the finite test.
+An uncontrolled witness can depend on the full field.
+Second, try to combine the [gapless charge control](../lean/heat/StressControl.lean)
+with the six shell coefficients and an explicit Gamma integral.
+This tests whether a bounded rescaled pair alone can ever suffice
+given just the numerical premises. No gauge theory assigned.
+
+Also trying to prove actual exponential decay for small |β| by
+a site update and weighted oscillations. Each source has at most
+five possible predecessors, hence 25 neighbors and at most 80
+affected faces. The full change of action costs at most 160.
+A reversible Haar proposal with exponent βΔS/2−80|β| would reject
+with probability at most 1/400 for |β|≤1/64000. At an interior
+site, a weight growing like 2^depth increases by at most four
+across an affected face neighborhood. Try to lower the weighted
+oscillation sum by at least half the site's contribution. A
+near-minimizer argument would then give a bound independent of
+volume. This is strong bare coupling. No inference to the
+required weak-coupling limit. Searched Lean for Dobrushin,
+disagreement percolation, strong coupling and cluster expansion.
+The uniform-in-volume hits in GapChain/Stage3 concern different
+objects. No priority claim.

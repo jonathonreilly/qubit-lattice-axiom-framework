@@ -41,7 +41,7 @@ $$
 $$
 Expand the nonnegative second moment of $bS-E[bS\mid Y_n]-\sum D_j$. This lower bounds $b^2 E\operatorname{Var}(S\mid Y_n)$ by $W_n(c-C'e)$. Subtract it from the total variance. At smaller $b$ use total variance alone. The argument also holds for any record of the joint grid of cube walls taken with a coupling-independent kernel. Adapting a record to $b$ would introduce another derivative.
 
-For the integrated estimate let $K''=k$, with $K,K'$ continuous. Above $B_0$ one can take, modulo an affine function,
+For the integrated estimate let $K''=k$ almost everywhere, with $K'$ locally absolutely continuous. Above $B_0$ one can take, modulo an affine function,
 $$
  K(b)=-c\log b-\tfrac43 C_0 b^{-1/2}(\log b+8/3).
 $$

@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp270-lead
-lease_until: 2026-12-29T13:17:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp271-lead
+lease_until: 2026-12-29T14:18:00Z
 
 ## State of attack
+
+**29 December 2026 UTC, 271.** [RF271 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/frame271.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/frame271.py) and [source comparison](../../../../../research/mass-gap/ym4d-20261215/followup/sources271.md). For the stated reset masks, intermediate spins of order $\sqrt V$ carry the ordinary signed exchange in the mean. Every nonzero spin lies in the transfer null space. One joint singlet with $k$ auxiliary pairs recovers the complete purity to relative loss $O(1/k)$ and costs order $(kV)^{-3/2}$ in success probability. **Decision.** Retire low-spin truncation for these masks. On UV235 at $s=2M$, $8\mid M$, $M/m\to A_0>0$, bound negative-swap success by $9D_k/100-(D_k-D_{k+1})/2$ with fixed slack in units of $D_k$. Hidden slow signs pass the angular estimates and fail this bound. Ordinary heat, total interacting matching, unselected simplicity and the edge remain open.
 
 **29 December 2026 UTC, 270.** [NG270 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/grid270.md) and [rational controls](../../../../../research/mass-gap/ym4d-20261215/followup/grid270.py). Even after arbitrary positive reweighting and empirical Perron normalization, subexponential independent grids from the triangular one-face proposal have exponentially small overlap with the entire actual slow band, without ST227. **Decision.** Retire reweighting such sparse grids as a means of recovering the true directions. No eigenvalue-ratio obstruction follows from this alone. Prioritize EX270 (6) on the stated UV235 sequence, including its intermediate null space. For a sampling alternative enforce horizontal plaquette correlations in the proposal before drawing a row, then test its paired cost in TR270 (3). FS270 (1), the full physical heat upper, interacting total match, unselected uniqueness and edge remain open.
 
@@ -116,6 +118,9 @@ lease_until: 2026-12-29T13:17:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: RF271 given EX270 (3), RC270 and TR270 §2 -> spin localization and a shared-singlet estimate for ordinary purity
+- open: RF271 §5 absolute negative-swap upper -> OR263 all-wait contraction
 
 - argued: NG270 given TR270 §2 and the one-step Wilson bounds -> failure of normalized independent grids in the common Gram space
 
@@ -1716,6 +1721,8 @@ lease_until: 2026-12-29T13:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Recheck RF271 at the reset columns, quaternion orbit law, repeated spectral phases, two reflected scores and difference between joint and separate projections.
 
 - 29 December 2026 UTC. Independently check NG270, especially the all-residue anti-concentration, diagonal ratio, positive weight restriction and distinction between directions and normalized levels.
 

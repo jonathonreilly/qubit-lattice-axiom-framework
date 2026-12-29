@@ -1,0 +1,7 @@
+# Round 271. Intermediate gauge sectors and the scalar pressure
+
+29 December 2026 UTC. Branch input 45d85b3868932a2bad23ed61b4a9865c14afb1b6. Main de138ed5e845d9bce916d6c91d4e20b413fc55f6. [Prior digest](round270.md). Both [CR59](../../../../../research/mass-gap/ym4d-20261215/followup/critic59.md) and [MA59](../../../../../research/mass-gap/ym4d-20261215/followup/match59.md) present. No framework axiom or observation enters.
+
+* EX270 §4 (6) keeps the null space in the complementary term. TR270 §1 retains common conjugation after tree fixing. SP265 §1 concerns sparse prescribed link representations. Test the intermediate residual group instead on a positive density of slots. The consumer is the ordinary purity in OR263 §1, which would apply to every wait. Keep all multiplicities and the paired Perron normalization.
+* FS270 §4 asks for an upper at a nonzero scalar pressure increment. Test the actual extensive change before passing to the unselected law, including rare cell boundaries. A hidden zero-energy direction can pass all scalar tests.
+* Targeted main file and open-PR searches for Wilson partial conjugation gave no match. A broader open-PR search on Wilson, Casimir and swap returned the recovery index #10172, whose scope excludes the earlier Yang–Mills process material. No matching projected-heat argument was identified there. [External comparison and proof locations](../../../../../research/mass-gap/ym4d-20261215/followup/sources271.md). No priority inference.

@@ -34,7 +34,7 @@ theorem obstruction (hw : FixedObservableWitnesses L M g₀ K v ν S X₂ X₄)
         (σ (pair (place P (stencil Z 0)) k)).re < -ε := by
   have hn : ¬ QuarticTest L M g₀ K v P B δ :=
     fun ht => hf ((quartic_iff hw h ha P).mp ⟨B,hb,δ,hd,ht⟩)
-  unfold QuarticTest at hn
+  unfold QuarticTest quarticAt at hn
   simp only [not_forall,not_frequently,not_le] at hn
   obtain ⟨Z,k,ε,he,hf'⟩ := hn
   exact ⟨Z,k,ε,he,hf'⟩

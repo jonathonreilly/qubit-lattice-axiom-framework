@@ -38,17 +38,11 @@ theorem loss_dilation (h : Rich S) (ha : A.IsCanonical (centredOf S))
   simp_rw [he,mul_pow]
   rw [integral_const_mul,integral_const_mul]
 
-theorem form_iff (h : Rich S) (ha : A.IsCanonical (centredOf S)) (hb : 0 < B) :
-    (∀ Z, 0 ≤ quarticForm B δ (firstCost (centredOf S) Z) (obs (centredOf S) Z 1)
-      (moments (centredOf S) (stencil Z 0) 0 2 [])) ↔ AtCost (centredOf S) B δ := by
-  constructor
-  · intro hf Z hz
-    have he := hf Z
-    rw [hz,quarticForm] at he
-    apply le_of_mul_le_mul_left _ (show 0 < B^2 by positivity)
-    unfold loss
-    linarith only [he]
-  intro hf Z
+theorem form_at (h : Rich S) (ha : A.IsCanonical (centredOf S)) (hb : 0 < B)
+    (Z : PositiveSpan) (hf : ∀ t : ℝ, firstCost (centredOf S) ((t:ℂ) • Z) = B →
+      2/(B+2)+δ ≤ loss (centredOf S) ((t:ℂ) • Z)) :
+    0 ≤ quarticForm B δ (firstCost (centredOf S) Z) (obs (centredOf S) Z 1)
+      (moments (centredOf S) (stencil Z 0) 0 2 []) := by
   let Q := firstCost (centredOf S) Z
   have hq : 0 ≤ Q := first_nonneg h ha Z
   rcases hq.eq_or_lt with hz | hp
@@ -68,6 +62,19 @@ theorem form_iff (h : Rich S) (ha : A.IsCanonical (centredOf S)) (hb : 0 < B) :
     ring
   exact (mul_nonneg (sq_nonneg Q) (sub_nonneg.mpr he)).trans_eq hk.symm
 
+theorem form_iff (h : Rich S) (ha : A.IsCanonical (centredOf S)) (hb : 0 < B) :
+    (∀ Z, 0 ≤ quarticForm B δ (firstCost (centredOf S) Z) (obs (centredOf S) Z 1)
+      (moments (centredOf S) (stencil Z 0) 0 2 [])) ↔ AtCost (centredOf S) B δ := by
+  constructor
+  · intro hf Z hz
+    have he := hf Z
+    rw [hz,quarticForm] at he
+    apply le_of_mul_le_mul_left _ (show 0 < B^2 by positivity)
+    unfold loss
+    linarith only [he]
+  exact fun hf Z => form_at h ha hb Z (fun t => hf ((t:ℂ) • Z))
+
+#print axioms form_at
 #print axioms moment_two
 #print axioms loss_dilation
 #print axioms form_iff

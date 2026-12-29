@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured phase-8a5a
-lease_until: 2026-12-29T22:00Z
+lease_until: 2026-12-29T21:41Z
 
 ## State of attack
 
@@ -22,7 +22,10 @@ would suffice. [One fixed positive value of Q](../lean/Phase/README.md#fixing-on
 already suffices. The Wilson torus test is a polynomial in three
 readings, homogeneous in the coefficients of the test. Its zero-margin
 case is proved. The scalar comparison approaches the bound at every
-such Q.
+such Q. A [strict improvement](../lean/Phase/README.md#a-positive-margin-for-products-of-unbounded-degree)
+is proved on arbitrary complex combinations of separated products
+at one sequence of sites. The rate is common to all phases and
+all product degrees. It is a one-step estimate.
 
 ## Obligations
 
@@ -33,6 +36,8 @@ such Q.
 - unchecked: Phase.interior_gap in Lean, awaiting independent review.
 - unchecked: Phase.strict_weight, Phase.finite_band_iff and Phase.su2_band in Lean, awaiting independent review.
 - unchecked: Phase.su2_quartic and Phase.no_strict_improvement in Lean, awaiting independent review.
+- unchecked: Phase.su2_products and Phase.omitted_distance in Lean, awaiting independent review.
+- gap: Extend the strict improvement to unrestricted finite tests, including arbitrary time filters.
 - gap: Estimate the weight of G at some strictly positive rate in the calibrated limit.
 - gap: Obtain the required fields, short-distance laws and spectrum in one vacuum theory per group.
 
@@ -40,7 +45,9 @@ such Q.
 
 Check the use of compact subsets of the violation set, atoms on
 the threshold, and the almost-everywhere quantifier in Together.
-No external review yet.
+Check also the passage from a varying sequence of phases to one
+finite displacement in the product construction. No external
+review yet.
 
 ## Work log
 
@@ -417,3 +424,121 @@ translates already holds in the Excitation work. Include arbitrary
 cancellations between product tests. Keep the rate independent
 of the number of factors. Time stability of the resulting family
 would still need proof.
+
+21:15–21:17 UTC. Wrote a coefficient sphere compactness lemma
+for a strict quadratic inequality on a closed subspace. After
+fixing the sphere membership name it passed in 1798578977-98459.
+A general joint continuity proof of the Gram limit hit Lean's
+reduction limit twice. Changed to two finite sums of scalar
+limits and an explicit real part (the guessed re lemma was
+absent in 1798579017-98603). The block diagonal sum calculation
+passed. It splits coefficients into two arrays depending on
+whether they include the newest factor.
+
+21:17–21:19 UTC. 1798579032-98711 passed the variable
+coefficient limit. 1798579041-98781 accepted product by the
+empty tuple and the orthogonality of the new factor to the
+vacuum. Reordered the double sum to fix the Gram identity.
+Testing strictness on all 2^n coefficients at each step. An
+excitation gives a fixed r<1. At the next separation the two
+energies approach E_i(a)+E_i(b) E_i(X). When b is nonzero
+the second term alone has the strict bound. Otherwise use
+the previous estimate for a with its empty coefficient zero.
+Trying to place the sites uniformly over the decomposition.
+
+21:21–21:24 UTC. Job 1798579164-99327 caught implicit
+arguments in the single-phase step. Strengthened the step
+before the next test. Use a varying sequence of phases, with
+a convergent subsequence by compactness. The shared cluster
+bounds give factorization at that limit. The same placement
+now works for every phase. Job 1798579282-99848 passed the
+compactness lemma. 1798579355-286 returned 0 from Lean through
+common_products, but verify.py rejected the deprecation warning
+for ContinuousLinearMap.sub_apply. Expanded that definition.
+Testing the passage from the one-step bound to the quartic
+test, including combinations containing the empty product.
+
+21:25–21:28 UTC. 1798579476-1043 verified the common
+placements and the passage to moved vectors. The attempted
+subtraction of one coefficient did not distribute in PositiveSpan.
+Replaced it with addition of the opposite multiple. The weight
+calculation passed in 1798579624-1764. With d_i the number of
+insertions in slot i, e_k the raw one-vector energy, try
+W_k(z)=sum_i |z_i|² e_k^d_i at ages k=0 and 1. Carry both
+2 E_k > W_k and 2 W_k > E_k for nonzero coefficients. These
+inequalities are strict in the limiting split because e_k>0.
+Thus one can choose a finite distance preserving the constants.
+At minimum degree l the predicted ratio is at most 4 r^l.
+The verifier initially flagged a missing base_compare report
+before submitting. Added it and launched the combined check.
+
+21:30–21:32 UTC. 1798579709-2101 checked the removal of
+the empty coefficient but found a collision of weight with the
+earlier gap probability theorem. Used coeffWeight for the
+weighted sum. Added a separate condition on the finite word
+supports at each step. The Gram bounds also suggest a direct
+check on density. Omit the first site. The tail is still an
+infinite product family of the same kind. The missing singleton
+should be at strictly positive distance from its span, uniformly
+over the number of later factors.
+
+21:33 UTC. 1798579870-2863 passed all 378 reports including
+su2_products with the disjointness condition and degree bound.
+Source 59b289179d930b89833a8de22ba104d7b7dba64795b124fbfa394a52b9524de2
+and log f588d9480f45cceb5ab469f8d779e49777204c98ff2b7549dd2af5653c78c94f
+matched the queue. As a separate check on the moved ratio, use
+the spectral measure of T(2). The extra weight (1-x)² decreases
+on [0,1]. Twice the covariance of x and this weight is the
+double integral of (x-y)((1-x)²-(1-y)²), which is nonpositive.
+Thus weighting cannot increase the mean when the weighted
+mass is positive. If it vanishes, both moved energies vanish.
+
+21:35–21:36 UTC. 1798580003-3526 caught two rewrite
+errors in the lifting and distance lemmas. Wrote out the two
+extended families and specified which energy to expand.
+pivot_degree has an empty dependency list. Enabled the exact
+Lean message for that case while keeping the axiom allowlist.
+
+21:38 UTC. 1798580153-4188 still failed because the
+instance for Slot (n+1) did not match the product in the second
+rewrite, and a partially applied function was used in place of an
+equation. Composed equalities of the two branches explicitly and
+isolated the block energy identity. The parser accepted the two
+forms of valid report and rejected six invalid or excess examples,
+including an extra axiom, a duplicate and a warning.
+
+21:40 UTC. Lean 4.33.1 job 1798580303-5306 returned 0.
+All 384 reports matched, including 209 additional proofs since
+8a5a62de52. No warnings. Dependencies are contained in propext,
+Classical.choice and Quot.sound. The submitted file and the
+returned log match the local files byte for byte. Reassembled
+the source from the staged modules and checked its identity.
+Source 69d9ae4b24420f7f86f6d68b3144c4e6c10c77b246e5340a6c76ec40c4bb9cd3
+and log 99c8cd3858f0df8b8bc7afb2aab3078e1315791f4c9544215d21a40a2a95fb4c.
+The joint check includes the pinned Excitation proofs. It uses
+the supplied imports and does not rebuild the release. Checked
+the source and document links after fixing an escaping error in
+the local link script.
+
+The same strict bound on L holds when the first chosen site is
+omitted, by tail_lift. Every combination of the remaining products
+stays at squared distance at least E_0(X)/2 from the first
+singleton in every phase. Thus even the strict bound and access
+to all product degrees can coexist with failure of density.
+This does not decide density with all sites present. No iteration
+in time follows without control of time translates.
+
+Decision on the unrestricted estimate. The proof chooses sites
+after fixing each finite matrix. Bringing them back into a
+bounded physical box would require control of all its cross
+terms. Nor does it bound the full trace on such a box as required
+by [the box test](../library/astra63-new-tools.md#4-proved--a-larger-entrance-by-resolving-the-signs-of-momenta).
+Adding another fixed finite block or changing the rate would
+leave the same missing estimate. The highest priority is to
+bound the quartic polynomial at one normalization using the
+Wilson action across the intermediate coupling range. The
+critical tests include arbitrary signed sums of time translates
+and time differences. The scalar comparison already approaches the
+zero-margin infimum with these operations. A strict bound from
+the action on the full class is missing. No positive mass
+or change of status of the Clay problem is claimed.

@@ -58,6 +58,52 @@ def elem (σ : TupleFunctional) (p : IsPosSemidef (reflectionForm σ))
     (t : ℝ≥0) (X U : PositiveSpan) : ℂ :=
   ⟪posClass σ p X,timeShift σ p t (posClass σ p U)⟫_ℂ
 
+theorem packed_seq {C : SystemsWithFiveBounds.LimitConstants}
+    {τ : ℕ → TupleFunctional} {b : ∀ n, IsPosSemidef (reflectionForm (τ n))}
+    (hr : HasReconstruction σ p) (hr' : ∀ n, HasReconstruction (τ n) (b n))
+    (hs : ∀ n, (τ n).IsPermInvariant)
+    (hc : ∀ n, SystemsWithFiveBounds.InverseSquareClustering C (τ n))
+    (ht : ∀ W : SepTuple, Tendsto (fun n => τ n W) atTop (𝓝 (σ W)))
+    {m : ℕ → ℕ} (hm : Tendsto m atTop atTop)
+    (t : ℝ≥0) (X Y U V : Upper) :
+    Tendsto (fun n => elem (τ n) (b n) t (times (space (m n)) (posTupleVec X) (posTupleVec Y))
+      (times (space (m n)) (posTupleVec U) (posTupleVec V))) atTop
+      (𝓝 (elem σ p t (posTupleVec X) (posTupleVec U) *
+        elem σ p t (posTupleVec Y) (posTupleVec V))) := by
+  have he (A B : Upper) : Tendsto
+      (fun n => elem (τ n) (b n) t (posTupleVec A) (posTupleVec B)) atTop
+      (𝓝 (elem σ p t (posTupleVec A) (posTupleVec B))) := by
+    have heq (n) := matrix (hr' n) A B t
+    simp only [elem,heq,matrix hr]
+    exact (Complex.continuous_ofReal.tendsto _).comp (ht _)
+  let f := fun n => elem (τ n) (b n) t (times (space (m n)) (posTupleVec X) (posTupleVec Y))
+      (times (space (m n)) (posTupleVec U) (posTupleVec V))
+  let g := fun n => elem (τ n) (b n) t (posTupleVec X) (posTupleVec U) *
+    elem (τ n) (b n) t (posTupleVec Y) (posTupleVec V)
+  suffices h₀ : Tendsto (fun n => f n - g n) atTop (𝓝 0) by
+    have hh := h₀.add ((he X U).mul (he Y V))
+    simpa only [g,sub_add_cancel,zero_add] using hh
+  apply Metric.tendsto_nhds.mpr
+  intro ε hε
+  filter_upwards [hm.eventually (far_cluster C X.val Y.val hε),
+    hm.eventually (far_cluster C U.val V.val hε),
+    hm.eventually (far_cluster C (later U t).val (later V t).val hε),
+    hm.eventually (far_cluster C (sides X (later U t)) (sides Y (later V t)) hε)]
+    with n hx hu hg hh
+  let a := space (m n)
+  have h₁ : X.val.Composable (shifted Y a).val := (hx _ (hc n)).1
+  have h₂ : U.val.Composable (shifted V a).val := (hu _ (hc n)).1
+  have h₃ : (later U t).val.Composable (shifted (later V t) a).val := (hg _ (hc n)).1
+  have hd := hh _ (hc n)
+  rw [← sides_shift] at hd
+  have heq (A B : Upper) : elem (τ n) (b n) t (posTupleVec A) (posTupleVec B) =
+      (τ n (sides A (later B t)) : ℂ) := matrix (hr' n) A B t
+  dsimp only [f,g]
+  rw [times_tuple a X Y h₁,times_tuple a U V h₂,heq,heq,heq,later_attach U V a t h₂ h₃,
+    sides_attach (hs n) _ _ _ _ h₁ h₃ hd.1,dist_zero_right,← Complex.ofReal_mul,
+    ← Complex.ofReal_sub,Complex.norm_real,Real.norm_eq_abs]
+  exact hd.2
+
 theorem packed {C : SystemsWithFiveBounds.LimitConstants}
     (hr : HasReconstruction σ p) (hs : σ.IsPermInvariant)
     (hc : SystemsWithFiveBounds.InverseSquareClustering C σ)
@@ -66,24 +112,10 @@ theorem packed {C : SystemsWithFiveBounds.LimitConstants}
       (times (space n) (posTupleVec U) (posTupleVec V))) atTop
       (𝓝 (elem σ p t (posTupleVec X) (posTupleVec U) *
         elem σ p t (posTupleVec Y) (posTupleVec V))) := by
-  apply Metric.tendsto_nhds.mpr
-  intro ε he
-  filter_upwards [far_cluster C X.val Y.val he,far_cluster C U.val V.val he,
-    far_cluster C (later U t).val (later V t).val he,
-    far_cluster C (sides X (later U t)) (sides Y (later V t)) he] with n hx hu hg hh
-  let a := space n
-  have h₁ : X.val.Composable (shifted Y a).val := (hx σ hc).1
-  have h₂ : U.val.Composable (shifted V a).val := (hu σ hc).1
-  have h₃ : (later U t).val.Composable (shifted (later V t) a).val := (hg σ hc).1
-  have ht := hh σ hc
-  rw [← sides_shift] at ht
-  have hm (A B : Upper) : elem σ p t (posTupleVec A) (posTupleVec B) =
-      (σ (sides A (later B t)) : ℂ) := matrix hr A B t
-  rw [times_tuple a X Y h₁,times_tuple a U V h₂,hm,hm,hm,later_attach U V a t h₂ h₃,
-    sides_attach hs _ _ _ _ h₁ h₃ ht.1,dist_eq_norm,← Complex.ofReal_mul,
-    ← Complex.ofReal_sub,Complex.norm_real,Real.norm_eq_abs]
-  exact ht.2
+  exact packed_seq (τ := fun _ => σ) (b := fun _ => p) hr (fun _ => hr) (fun _ => hs)
+    (fun _ => hc) (fun _ => tendsto_const_nhds) tendsto_id t X Y U V
 
+#print axioms packed_seq
 #print axioms sides_shift
 #print axioms sides_attach
 #print axioms later_attach

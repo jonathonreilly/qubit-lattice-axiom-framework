@@ -597,7 +597,7 @@ In fact the following two statements are equivalent, by
 * For some $B>0$ and $\delta>0$, every $Z$ with $Q=B$ has
   $L\ge 2/(B+2)+\delta$.
 
-For the second implication put $s=1/(B+2)$ and $H=E[H_s]$.
+To get a mass from the second statement put $s=1/(B+2)$ and $H=E[H_s]$.
 If $Q\le B/2$, the square in $RH$ gives $H\ge s(1-2s)^2/2$.
 Otherwise set $t^2=B/Q<2$. [Rescale](Rescale.lean) uses the
 sum of the square and the positive quadratic form in $H_s$ to give
@@ -665,6 +665,98 @@ $1/(B+2)$ and $(B+1)/(B+2)$. Consequently $1-2v+u^2$ approaches
 $2/(B+2)$ for **every** $B>0$ using the same initial sequence.
 This comparison concerns the scalar decay estimate. It makes no
 claim about the Wilson moments.
+
+## A positive margin for products of unbounded degree
+
+[ProductTests](ProductTests.lean) proves the strict estimate on
+an infinite family in the calibrated SU(2) limit. Fix a canonical
+decomposition. There are one finite test $X$, one increasing
+sequence of integer spatial positions $a_j$, and $0<r<1$ common
+to every phase. Write $X_J$ for the product of the translates
+at the sites in $J$, and $X_\varnothing$ for the unit. At each
+insertion the two tuples [have disjoint supports](Disjoint.lean).
+At stage $n$ take
+
+$$
+Z=\sum_{J\subseteq\{0,\ldots,n-1\}} z_J X_J
+$$
+
+with arbitrary complex coefficients. No independence of the
+Wilson fields is assumed. In a phase put $E_i(Z)=\|T(i)[Z]\|^2$
+and $e_i=E_i(X)$ for $i=0,1$. Then
+
+* The $2^n$ vectors are linearly independent. If the empty
+  coefficient vanishes, $E_1(Z)\le r E_0(Z)$.
+* For $i=0,1$, $W_i=\sum_J |z_J|^2 e_i^{|J|}$ satisfies
+  $W_i/2\le E_i(Z)\le2W_i$. If only terms with at least $d$
+  factors occur, [Degree](Degree.lean) gives
+  $E_1(Z)\le 4 r^d E_0(Z)$.
+* For **all** coefficients the mixture has $L(Z)\ge b=1-r^2$.
+  The three-reading test above holds with $B=4/b$ and
+  $\delta=b/2$ on this entire family.
+
+All these constants are independent of $n$. The spacing is
+chosen recursively, with no upper bound. There is no analogous
+result here for arbitrary choices of locations, arbitrary local
+tests or all time translates. In particular neither density in
+the physical space nor invariance under evolution has been shown.
+The degree estimate concerns a single time step.
+
+There is a concrete obstruction to inferring density from these
+estimates alone. Drop $a_0$ and build the products starting at
+$a_1$. [TailSites](TailSites.lean) lifts every such combination
+$Y$ to the full family with a zero coefficient at the first
+singleton. The same lower bound on $L$ still holds. But in
+**every** phase [Omission](Omission.lean) gives
+
+$$
+\|[X_{\{0\}}]-[Y]\|^2 \ge e_0/2>0 .
+$$
+
+Indeed, the coefficient of the first singleton in the difference
+is one, so its contribution to $W_0$ is $e_0$. This rules out
+density for the smaller family even with the unit included. It
+leaves the density question for the original sequence open.
+
+### Preserving the constants at finite separation
+
+[Arrays](Arrays.lean) takes a common excitation and represents
+its image under $1-T(2)$ by $X$. It is orthogonal to the vacuum
+in every phase, with $0<e_1<r e_0$ uniformly by compactness.
+To add a new site, split the coefficients into $u$ for terms
+without that site and $v$ for those including it. At infinite
+separation the matrix elements give the two diagonal blocks
+
+$$
+E_i(u)+e_i E_i(v).
+$$
+
+Here $E_i(u)$ denotes the energy of the old combination with
+coefficients $u$. Cross terms vanish by the vacuum orthogonality.
+The [weight](Weights.lean) has exactly this recursion. The
+[contraction](Split.lean) and both [comparisons](Balance.lean)
+are strict for each nonzero allowed coefficient vector in the
+limit. For the contraction, if $v\ne0$ the new block gains the
+strict factor from $X$. If $v=0$ the old block gives strictness.
+
+One sufficiently large finite displacement works for all
+coefficients and phases at this stage. Otherwise take failing
+displacements tending to infinity. Normalize the coefficient
+vectors, extract convergent subsequences of them and of the
+phases, and use the [matrix limit](Insert.lean) and finite sums
+to contradict strictness. The [compactness argument](Sphere.lean)
+is repeated only for each finite stage. [Tower](Tower.lean)
+chooses one sequence realizing the estimates for all stages.
+
+Finally [BlockLoss](BlockLoss.lean) passes the same ratio to
+the moved vector. Put $s=1-r$. In each phase $E_1\le r E_0$
+implies $u=D(0)\ge sQ_x$ by expanding $\|(T(2)-r)[Z]\|^2$.
+The affine estimate gives $u-v\ge 2su-s^2Q_x\ge su$.
+[AllCoefficients](AllCoefficients.lean) removes the empty term,
+since moving kills the vacuum. Completing the square and
+averaging proves the common lower bound. The family is closed
+under scalar multiplication, which suffices for the normalized
+polynomial test.
 
 ## Verification
 

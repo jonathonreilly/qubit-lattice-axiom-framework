@@ -25,6 +25,8 @@ FILES = (
     "Band", "FiniteBand", "Window",
     "Dilation", "Rescale", "FixedCost", "Homogeneous", "QuarticTest",
     "Alternative", "Calibrated", "BetaMoment", "Comparison",
+    "Sphere", "Quadratic", "Block", "Insert", "Split", "Branch", "Weights", "Balance", "Disjoint", "Tower", "Arrays",
+    "BlockLoss", "AllCoefficients", "Degree", "TailSites", "Omission", "ProductTests",
 )
 BASE_HASH = "3b40c10f46b1d5c1b645003c231622b5d26016a966f0a9ec24224857ad11d386"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
@@ -70,8 +72,10 @@ def check(data, expected):
         if line == '"4.33.1"':
             versions.append(line)
             continue
-        m = re.fullmatch(r"'([^']+)' depends on axioms: \[([^\]]+)\]", line)
-        if not m or m[1] in reports or set(m[2].split(", ")) - ALLOWED:
+        m = re.fullmatch(
+            r"'([^']+)' (?:depends on axioms: \[([^\]]+)\]|does not depend on any axioms)", line
+        )
+        if not m or m[1] in reports or (m[2] and set(m[2].split(", ")) - ALLOWED):
             raise ValueError(f"unexpected output {line!r}")
         reports.add(m[1])
     if len(versions) != 1 or expected != reports:

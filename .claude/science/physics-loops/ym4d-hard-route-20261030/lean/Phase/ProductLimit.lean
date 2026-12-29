@@ -14,11 +14,15 @@ noncomputable section
 variable {σ : TupleFunctional} {p : IsPosSemidef (reflectionForm σ)}
 
 set_option maxHeartbeats 1600000 in
-theorem product_limit {C : SystemsWithFiveBounds.LimitConstants}
-    (hr : HasReconstruction σ p) (hs : σ.IsPermInvariant)
-    (hc : SystemsWithFiveBounds.InverseSquareClustering C σ)
+theorem product_seq {C : SystemsWithFiveBounds.LimitConstants}
+    {τ : ℕ → TupleFunctional} {b : ∀ n, IsPosSemidef (reflectionForm (τ n))}
+    (hr : HasReconstruction σ p) (hr' : ∀ n, HasReconstruction (τ n) (b n))
+    (hs : ∀ n, (τ n).IsPermInvariant)
+    (hc : ∀ n, SystemsWithFiveBounds.InverseSquareClustering C (τ n))
+    (ht : ∀ W : SepTuple, Tendsto (fun n => τ n W) atTop (𝓝 (σ W)))
+    {m : ℕ → ℕ} (hm : Tendsto m atTop atTop)
     (t : ℝ≥0) (X Y U V : PositiveSpan) :
-    Tendsto (fun n => elem σ p t (times (space n) X Y) (times (space n) U V)) atTop
+    Tendsto (fun n => elem (τ n) (b n) t (times (space (m n)) X Y) (times (space (m n)) U V)) atTop
       (𝓝 (elem σ p t X U * elem σ p t Y V)) := by
   induction X using span_rule with
   | hx X =>
@@ -27,7 +31,7 @@ theorem product_limit {C : SystemsWithFiveBounds.LimitConstants}
           induction Y using span_rule with
           | hx Y =>
               induction V using span_rule with
-              | hx V => exact packed hr hs hc t X Y U V
+              | hx V => exact packed_seq hr hr' hs hc ht hm t X Y U V
               | hz => simp [elem]
               | ha A B hA hB =>
                 simp only [elem,map_add,inner_add_right,mul_add]
@@ -57,6 +61,15 @@ theorem product_limit {C : SystemsWithFiveBounds.LimitConstants}
     simp only [elem,map_smul,LinearMap.smul_apply,inner_smul_left,mul_assoc]
     exact hA.const_mul (starRingEnd ℂ c)
 
+theorem product_limit {C : SystemsWithFiveBounds.LimitConstants}
+    (hr : HasReconstruction σ p) (hs : σ.IsPermInvariant)
+    (hc : SystemsWithFiveBounds.InverseSquareClustering C σ)
+    (t : ℝ≥0) (X Y U V : PositiveSpan) :
+    Tendsto (fun n => elem σ p t (times (space n) X Y) (times (space n) U V)) atTop
+      (𝓝 (elem σ p t X U * elem σ p t Y V)) := by
+  exact product_seq (τ := fun _ => σ) (b := fun _ => p) hr (fun _ => hr) (fun _ => hs)
+    (fun _ => hc) (fun _ => tendsto_const_nhds) tendsto_id t X Y U V
+
 def energy (σ : TupleFunctional) (Z : PositiveSpan) (k : ℕ) :=
   (σ.spanExtension (pair Z k)).re
 
@@ -76,6 +89,7 @@ theorem energy_product {C : SystemsWithFiveBounds.LimitConstants}
   simp_rw [elem_square hr,← Complex.ofReal_mul] at ht
   exact (Complex.continuous_re.tendsto _).comp ht
 
+#print axioms product_seq
 #print axioms product_limit
 #print axioms elem_square
 #print axioms energy_product

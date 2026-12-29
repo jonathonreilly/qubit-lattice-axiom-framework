@@ -18,17 +18,21 @@ variable {L M : ℕ} {g₀ : ℝ} {K v : ℕ → ℕ+} {ν : CutoffStates L K}
 
 /-- All three readings are taken at the same finite Wilson cutoff.
 No division by a potentially zero or negative reading. -/
-def QuarticTest (L M : ℕ) (g₀ : ℝ) (K v : ℕ → ℕ+) (P : Placement) (B δ : ℝ) :=
-  ∀ Z k, ∀ ε : ℝ, 0 < ε → ∃ᶠ j in atTop,
+def quarticAt (L M : ℕ) (g₀ : ℝ) (K v : ℕ → ℕ+) (P : Placement) (B δ : ℝ) (Z : PositiveSpan) :=
+  ∀ k, ∀ ε : ℝ, 0 < ε → ∃ᶠ j in atTop,
     let σ := torus L M g₀ K v j; -ε ≤ quarticForm B δ (σ (pair Z 0 - pair Z 1)).re (σ (stencil Z 1)).re
       (σ (pair (place P (stencil Z 0)) k)).re
 
-theorem quartic_fixed (hw : FixedObservableWitnesses L M g₀ K v ν S X₂ X₄)
-    (h : Rich S) (ha : A.IsCanonical (centredOf S)) (P : Placement) (hb : 0 < B) :
-    QuarticTest L M g₀ K v P B δ ↔ AtCost (centredOf S) B δ := by
-  rw [← form_iff h ha hb]
-  unfold QuarticTest
-  refine forall_congr' fun Z => ?_
+def QuarticTest (L M : ℕ) (g₀ : ℝ) (K v : ℕ → ℕ+) (P : Placement) (B δ : ℝ) :=
+  ∀ Z, quarticAt L M g₀ K v P B δ Z
+
+theorem quartic_at (hw : FixedObservableWitnesses L M g₀ K v ν S X₂ X₄)
+    (h : Rich S) (ha : A.IsCanonical (centredOf S)) (P : Placement) (hb : 0 < B)
+    (Z : PositiveSpan) :
+    quarticAt L M g₀ K v P B δ Z ↔
+      0 ≤ quarticForm B δ (firstCost (centredOf S) Z) (obs (centredOf S) Z 1)
+        (moments (centredOf S) (stencil Z 0) 0 2 []) := by
+  unfold quarticAt
   let σ := centredOf S
   let Q := firstCost σ Z
   let u := obs σ Z 1
@@ -52,6 +56,13 @@ theorem quartic_fixed (hw : FixedObservableWitnesses L M g₀ K v ν S X₂ X₄
       ((ht (pair (place P (stencil Z 0)) k)).const_mul (B^2))
   simpa only [zero_sub,quarticForm,Q,u,σ,firstCost,obs] using (limit_lower (b := 0) hr)
 
+theorem quartic_fixed (hw : FixedObservableWitnesses L M g₀ K v ν S X₂ X₄)
+    (h : Rich S) (ha : A.IsCanonical (centredOf S)) (P : Placement) (hb : 0 < B) :
+    QuarticTest L M g₀ K v P B δ ↔ AtCost (centredOf S) B δ := by
+  rw [← form_iff h ha hb]
+  unfold QuarticTest
+  exact forall_congr' fun Z => quartic_at hw h ha P hb Z
+
 theorem quartic_iff (hw : FixedObservableWitnesses L M g₀ K v ν S X₂ X₄)
     (h : Rich S) (ha : A.IsCanonical (centredOf S)) (P : Placement) :
     (∃ B > 0, ∃ δ > 0, QuarticTest L M g₀ K v P B δ) ↔
@@ -60,6 +71,7 @@ theorem quartic_iff (hw : FixedObservableWitnesses L M g₀ K v ν S X₂ X₄)
   exact exists_congr fun _ => and_congr_right fun hb =>
     exists_congr fun _ => and_congr_right fun _ => quartic_fixed hw h ha P hb
 
+#print axioms quartic_at
 #print axioms quartic_fixed
 #print axioms quartic_iff
 end

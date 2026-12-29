@@ -24,6 +24,7 @@ unconditional bound 2/(B+2) holds on Q ≤ B.
 
 - unchecked: Phase.localize and Phase.two_moments in Lean, awaiting independent review.
 - unchecked: Phase.su2_wilson and Phase.su2_floor in Lean, awaiting independent review.
+- unchecked: Phase.interior_gap in Lean, awaiting independent review.
 - gap: Estimate the weight of G at some strictly positive rate in the calibrated limit.
 - gap: Obtain the required fields, short-distance laws and spectrum in one vacuum theory per group.
 
@@ -257,3 +258,60 @@ be to exhibit a single open interval of forbidden transfer
 eigenvalues strictly inside (0,1). Check whether products of
 widely separated finite tests force every such interval to carry
 spectrum if the gap vanishes. No exclusion interval known.
+
+20:42–20:45 UTC. Testing the interior exclusion criterion on
+a single scalar phase. Use a direct argument with the measured
+squares, without spectral mapping. If a = D(k+1)/D(k) < 1 and
+b = D(k+2)/D(k), spatially separated copies should turn an
+exclusion at q into c ≤ b^n − 2 q a^n + q². Take the first
+power of a below q. If the one-step drop and curvature divided
+by the drop are both small, the expression on the right is too
+small. Job 1798576968-87204 found a rewrite on the wrong
+power and a failed API lookup. 1798576987-87540 accepted
+cross_power, power_spread and drop_ratio with ordinary axioms.
+Testing the passage to actual spatial products.
+
+20:46–20:47 UTC. 1798577041-87841 checked the tuple geometry
+and failed four steps proving bilinearity for the chosen positive
+representative. Applying its specification before simplification.
+The second arithmetic probe passed scaling and telescoping.
+Writing d(k)=D(k)−D(k+1), the power test implies
+d(k)−d(k+1) ≥ c d(k)/2. So c D(k)/2 − d(k) increases and is
+bounded above by c D(k)/2, which goes to zero. This would give
+a gap m=c/4 in a component avoiding q with squared margin c.
+
+20:48–20:49 UTC. 1798577158-88457 accepted the spatial product
+limit for all four arguments in the finite span and the induction
+on copies. One rewrite of a difference of two test vectors failed.
+Using an explicit sum with coefficient −1 as in Approximate.
+If the interior estimate passes, try to show that any strict
+improvement on the supporting line in Bound for a single fixed
+s in (0,1/2) is sufficient. The zero of the surplus requires
+an approximate eigenstate near q = 1−s. To transfer this to a
+mixture one also needs to select near minimizers on patches of
+phase space. No such improvement is assumed.
+
+20:50–20:52 UTC. Lean 4.33.1 job 1798577284-89009 passed all
+282 reports including Phase.interior_gap with m=c/4 and
+Phase.energy_distance. Same allowed axioms. Queue copies match
+ymphase8a5a/inter1. Source and log SHA-256
+
+    64bcab280b4c419c724eb0404ef853d367ed1d03adddd0827ca51b109df01640
+    b2ebca4b5692d53bae6fe2aebad151031778bdf61bb02d1a10f934e99da3e500
+
+Separate check of the power estimate. For a normalized spectral
+variable R with E R = a and E R² = b, the variance of a product
+of n independent copies is b^n−a^(2n), at most
+(b−a²)/(1−a²) by telescoping and b≤1. The first crossing is
+within 1−a of q. The joint small-drop and small-curvature case
+would thus contradict the squared distance inequality. In the
+construction the independence is replaced by iterated spatial
+separation, proved at the level of matrix elements.
+
+Testing the surplus
+H_s = penalty − 4s + 4s² + 2s² Q for 0 < s < 1/2.
+A one-phase lower bound δ in (0,1] should give an excluded
+interval about q=1−s with squared margin δ s²/8. A global
+integral bound should pass to a set of phases of positive
+probability by switching between finite tests with the continuous
+multipliers. No uniform surplus yet.

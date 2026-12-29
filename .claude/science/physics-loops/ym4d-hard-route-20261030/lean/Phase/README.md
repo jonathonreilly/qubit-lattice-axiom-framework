@@ -471,6 +471,58 @@ It gives no evidence that these eigenstates occur in a Wilson
 phase. A sequence with $L\to0$ must have $Q\to\infty$.
 Whether the Wilson interaction excludes such a sequence is open.
 
+## Excluding an interval inside the transfer spectrum
+
+[Interior](Interior.lean) gives a different sufficient condition
+on **one phase**. Write $T$ for its Euclidean time evolution. Fix
+$0<q<1$ and $0<c\le(1-q)^2$. It suffices to prove
+
+$$
+\|(T(2)-q)z\|^2\ \ge\ c\|z\|^2
+$$
+
+for every finite positive-time test vector $z$. The conclusion
+is a gap of at least $c/4$. [Repeat](Repeat.lean) calls this
+condition $\mathrm{Avoids}$ and uses only the three raw reflected
+squares at ages 0, 1 and 2. No such interval is currently excluded.
+
+### Why separated copies matter
+
+[SpatialProduct](SpatialProduct.lean) multiplies finite positive-time
+tests with one test translated far in space. [Pack](Pack.lean)
+reorders the two incoming and two outgoing tuples. Clustering gives
+factorization of the matrix elements in the limit at any fixed
+time. [ProductLimit](ProductLimit.lean) extends this to four
+arbitrary finite sums. Repeated use in a closed inequality gives
+the corresponding inequality for powers of the three squares.
+Each limit is taken with the other tests fixed. There is no
+uniformity assumption in the number of copies.
+
+Take as input $T(k)(1-T(2))z$, itself represented by a finite test.
+Write $x=D(k),\,y=D(k+1),\,z'=D(k+2)$ for its three squares.
+When $y<x$ put $a=y/x$ and $b=z'/x$. Then $a^2\le b\le1$ and
+the power inequalities give
+
+$$
+c\le b^n-2qa^n+q^2=(b^n-a^{2n})+(q-a^n)^2 .
+$$
+
+[Crossing](Crossing.lean) takes the first $n$ with $a^n\le q$.
+The overshoot is at most $1-a$. If
+$1-2a+b<(c/2)(1-a)$, then $1-a<c/2$ by curvature,
+and $b-a^2\le(c/2)(1-a^2)$. By induction
+$b^n-a^{2n}\le c/2$. The squared overshoot is strictly below
+$c/2$, a contradiction.
+
+Thus $x-2y+z'\ge(c/2)(x-y)$, also valid at $x=y$.
+[Telescope](Telescope.lean) shows that
+$(c/2)D(k)-(D(k)-D(k+1))$ is increasing. It is bounded above
+by $(c/2)D(k)$, which tends to zero by the fixed-test estimate.
+At age zero this gives $D(1)\le(1-c/2)D(0)\le e^{-c/2}D(0)$.
+The one-step criterion gives the claimed mass. In particular,
+if no mass works, finite vectors approximate every interior
+transfer eigenvalue to arbitrary relative accuracy.
+
 ## Verification
 
 Run `python3 verify.py "$(mktemp -d)/proof"` here with the Lean 4.33.1

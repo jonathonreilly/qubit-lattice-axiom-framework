@@ -48,3 +48,41 @@ positive stress shells would force there and seek a strict improvement
 from the action. I will keep the stress and scalar constructions distinct.
 Machine preflight and dry push passed. Using the configured model and
 the provided Lean queue. No dispatch, model change or numerical job.
+
+13:36 UTC. First Lean build accepted Separation.frequency and
+Separation.Mirrors.tail (standard axioms only). The sample is the sum
+of alternating successive drops from zero to the opposite site.
+For real C, take b_i = V(i) − V(i+1), g_i = C(i) − C(i+1).
+Reflected squares of adjacent differences for the sum and difference
+of the two probes give b_i − b_{i+1} ≥ |g_i − g_{i+1}|.
+Antipodal symmetry gives b_{n−1} ≥ |g_{n−1}|. Backward induction
+then bounds the absolute tail after k terms by b_k ≤ V(1)/k.
+The second build adds the limit transfer and the missing-mode control.
+The probe of the installed fixture printed torusSide L m = 2 L^m,
+compatible with alternating unit samples. Several exploratory #check
+names were absent. Lean reports version 4.33.1.
+
+13:41 UTC. MovingLimit and the zero full sum for the control passed.
+The next build added existence of the limit without any rates. It
+accepted noRate but the proof of the pointwise control limit needed
+an explicit unfolding of hole. The first shell check failed in a
+derivative conversion, a transitivity name and a finiteness condition.
+
+The proposed channel is the 00 stress component at time t. Integrating
+the two transverse momenta leaves an elementary positive polynomial
+times exp(−t sqrt(p²+s))/t, where s is mass squared. One alias at
+p = π then controls the mass of [0,1/t]. Testing a sufficient size
+of order exp(−πt) t^(−2−1/l) at a single t, given VT. The direct
+V(1)/k error would need exponentially many samples. Try Euler's
+transformation with reflected higher differences to get geometric
+accuracy. Search for Euler transform, alternating spatial frequencies
+and Nyquist in library, FINISH and the December returns found other
+uses of alternating series and frequency counts. Background
+[the DLMF on acceleration](https://dlmf.nist.gov/3.9).
+
+13:43 UTC. Axial.lean passed including noRate, hole_fixed and
+hole_full. All seven axiom reports contain just propext,
+Classical.choice and Quot.sound (Lean job 1798551642-38259).
+[Proof and scope](../lean/Separation/README.md). The stronger
+Euler argument is in the queue. It uses reflection of differences
+of order j to control differences of order 2j.

@@ -220,3 +220,68 @@ binomial series sums to (1−x)^(-n−1), which cancels the same power
 from the differences. At x = 1 the differences vanish term by term.
 This check uses spectral calculus. The Lean proof uses finite sums
 and monotone bounds and needs no such interchange.
+
+## Arbitrarily fast early steps
+
+[Separation](Separation.lean), `SpatialRank.su2_separation`, allows
+**any** pair of factors 0 < a < r < q in Signal. In particular r = q/2
+works and the early factor can be arbitrarily small. There is no
+assumption about the value of the gap. Here W can change with a, r
+and H. This improves the choice of factors in Signal while retaining
+the same Wilson quantifiers.
+
+[Products](Products.lean) starts at the last early time H. Take a
+test whose raw squared norm drops by a factor strictly below one
+there, uniformly in the components. For any two such tests one can
+multiply the two upper factors by taking a product of the tests
+sufficiently far apart. Otherwise a subsequence of the offending
+phases converges, and factorization at H and H+1 in that limit
+contradicts strictness. Repeat finitely many times. If the final
+raw ratio is less than a/(1+2a), the ratio for D is less than a,
+by expansion of the time difference. Convexity of D divided by
+the geometric sequence gives the earlier steps. The superposition
+argument in Signal supplies the late steps.
+
+## What has to be bounded at small spatial differences
+
+Fix N > 0, C = 2(2+N), K = 4C. For a test X and order m use
+
+    f(t) = D(B^m X,t)
+    g(t) = D(B^(m+1) X,t)
+    M(t) = ∑_{0 ≤ i < K} g(t+i).
+
+[Narrow](Narrow.lean) proves M(t) ≤ C f(t) by telescoping. In
+particular M(t) ≤ C g(t) when g(t) ≥ f(t). The first inequality
+also holds for the finite Wilson readings with arbitrarily small
+positive slack, eventually for each fixed X, N, m, t.
+
+The following pattern at a fixed δ > 0 is called `Failure`. One
+finite X works at **every** m. At all sufficiently large t depending
+on m, in all components and at all sufficiently late Wilson cutoffs
+after fixing t, both strict bounds hold
+
+    0 < g(t) < δ f(t)     and     M(t) > C g(t).
+
+[Criterion](Criterion.lean), `SpatialRank.su2_criterion`, proves
+that the existence of a component with positive scalar gap is
+equivalent to the absence of this pattern for some N > 0, δ > 0.
+If a component has factor q < 1, choose N so C(1−q) ≥ 1 and sum
+the geometric bound there. In the other direction, if q = 1 choose
+r < q so close to 1 that C(1−r) ≤ δ and r^K > 1/2. The common
+late violation at r in consecutive orders bounds g by C(1−r)f,
+strictly, and keeps each of K terms above g(t)/2. Both strict
+bounds pass to finite readings through the average.
+
+[Test](Test.lean), `SpatialRank.su2_test`, isolates the following
+**open sufficient condition** using the torus readings alone.
+Choose N > 0 and δ > 0 once. For every X there must exist an m and
+arbitrarily late t admitting arbitrarily late cutoffs j such that
+
+    0 < g_j(t) < δ f_j(t)  implies  M_j(t) ≤ C g_j(t).
+
+Here the subscript j replaces D with the second difference of the
+three torus readings. The same j is used for the entire finite sum.
+The condition would give a component of mass at least −log(r)/2
+for every 0 < r < 1 satisfying C(1−r) ≤ δ and r^K > 1/2. Such r
+exist by continuity. There is no converse claimed for this test
+on the torus alone. All conclusions concern the scalar sector.

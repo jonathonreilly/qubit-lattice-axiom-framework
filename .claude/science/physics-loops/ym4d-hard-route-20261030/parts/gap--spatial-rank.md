@@ -5,11 +5,11 @@ lease_until: 2026-12-30T09:46Z
 
 [The target](../library/cmtev-contract-r8.md#01-done-the-clay-contract)
 remains open. Work on the physical decay rate of the calibrated SU(2)
-scalar energy, with the Wilson cutoff and phase law fixed. Ask how
-many independent slow signals one failed contraction forces in a
-large three-dimensional array of copies of a single test. Target a
-bound proportional to volume, including arbitrary finite time filters.
-A line of copies would give a count proportional only to length.
+scalar energy, with the Wilson cutoff and phase law fixed. The [proofs](../lean/SpatialRank/README.md)
+give a volume count of slow probes, time moments, persistence of
+the exponential threshold and separation of early and late rates.
+There is now a specific sufficient bound on finite Wilson sums at
+small spatial differences. The change of normalization is open.
 
 ## Repo search
 
@@ -32,6 +32,8 @@ Claude and Codex on their release, for the supplied construction.
 
 - unchecked: Derive volume order for the dimension of simultaneous slow signals from a failure of the scalar bound, and transport it to genuine Wilson measurements.
 - unchecked: Estimate decay of finite spatial differences through a growing interval and on large subspaces.
+- unchecked: Preserve the exponential threshold in every finite spatial difference order and separate arbitrarily fast early steps from late violations.
+- unchecked: Isolate a sufficient sum bound for Wilson readings and an equivalent condition that also uses all components.
 - gap: Control such signals by the action at physical scales for some strictly positive rate.
 - gap: Prove the field, short-distance, reconstruction and spectral clauses in the same vacuum for each required group.
 
@@ -226,3 +228,30 @@ can be multiplied by very distant copies. Compactness should
 control all phases at once. A sufficiently small ratio for
 the raw norms implies a small ratio for their second differences.
 Then apply the already checked superposition argument.
+
+22:39 UTC. Pushed 3a44551555. Main9 failed when choosing points
+consumed the positivity hypothesis later needed for the product
+argument. Passed a copy to choose. The isolated finite sums passed
+in narrow1. Main10 passed job 1798583775-23338, 588 reports.
+Queued and local input SHA-256
+66dc1908a8ea6c1548ee28ffff82cf1a3a0db75fde8dc918c2ffad0d39685add
+and main10/Check.log SHA-256
+1f0e91087ad4c2fd37774bc3f606c9fca672183397ac10580226bcea9415785e.
+[Separation](../lean/SpatialRank/Separation.lean) proves the
+arbitrarily fast early bound for each fixed horizon. [Criterion](../lean/SpatialRank/Criterion.lean)
+proves a characterization of the existence of a gapped scalar
+component using finite sums at late times. Testing the sufficient
+condition in terms of Wilson readings alone.
+
+22:42 UTC. Main11 passed job 1798583943-23953, 592 reports
+including 133 new proofs, only propext, Classical.choice and
+Quot.sound allowed. Queued and local input SHA-256
+0deceb9eab3a0b9d452722f995658b4adf65b00cbc11af94ac415af8337956a2
+and main11/Check.log SHA-256
+bcdd42cad0f110fd13397a7e73c301827a1d71b4659d08e055f95d06f2d61684.
+[Test](../lean/SpatialRank/Test.lean) needs a fixed N and δ
+before the test, but allows choosing the order after it. The
+quantitative rate is −log(r)/2. The cheap vortex and signed
+trace approach [§4a](../library/opus56-twisted-growth.md#4a-a-second-number-that-takes-interacting-worlds-with-it-double-all-four-sides-of-the-twisted-cube)
+would require physical control of the neutral trace. I have
+no upper bound of this kind to apply here.

@@ -36,6 +36,11 @@ FILES = (
     "Repeated",
     "Integrated",
     "Moments",
+    "Products",
+    "Separation",
+    "Narrow",
+    "Criterion",
+    "Test",
 )
 
 

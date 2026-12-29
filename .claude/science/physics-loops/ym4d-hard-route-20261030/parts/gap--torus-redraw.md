@@ -100,11 +100,40 @@ explicit coefficient. Earlier failures concerned derivative
 normalization, order of factors under the integral, strict positivity
 on (0,1] and noncomputability. The final run has no warnings.
 
+12:59 UTC. The sequential comparison passes Lean. To avoid a
+separate momentum lift I checked the kernel of the diagonal difference
+X along its first axis (P of the scalar note). Its two spin densities
+divided by E⁵ appear increasing in E. P also looks at least 3S at
+the same time. Test before use on the spin-two shell near the
+minimum at squared speed 1/2, then verify all speeds. This would
+use a single grade-four token in the direction of the transfer.
+Precheck criteria are 3S ≤ P and a positive derivative for both
+polynomials at that speed.
+
+13:04 UTC. At squared speed 1/2 the two P−3S weights after
+division by z are 53/60 and 1/180, with derivatives of P in z
+9/4 and 7/6. Lean accepted P ≥ 3S at each positive energy after
+integrating the two mass measures. The first run needed the four
+real polynomials marked noncomputable. I also recomputed P₂−4S₂
+from the integrated-by-parts D_P identity in the scalar note §4.
+This test now uses just the diagonal difference along its own axis.
+The measured change still needs to be large. S1(b) controls the
+single-patch likelihoods in the separated reveal calculation, not
+the size of that response.
+
+The runner lacks the YangMills.Existence and Comparators.Existence.Solution
+modules used in the stress notes. The local generic Lean proofs use
+Mathlib. Checking the distinct fixed-observable reconstruction interface
+used by the earlier conditional SU(2) gap chain. Do not conflate the two
+constructions or their fields. No change to the yardstick.
+
 ## Obligations
 
 - argued: CubeLoss given reflected squares and nested projections -> one-age test for the changed probe
 - argued: Support given moment bounds -> spectral criterion for one measure
 - argued: Momentum given the positive shells -> fixed-age lower bound and conditional one-age threshold
+- argued: Diagonal given angular representation -> one transfer direction suffices
+- argued: Reports given S1(b) -> sum with one comparison cost per report
 - open: WilsonLoss -> sufficient decay for a stress component
 - open: FullGap -> clause (G) on the same phase as (E), (F) and (S)
 

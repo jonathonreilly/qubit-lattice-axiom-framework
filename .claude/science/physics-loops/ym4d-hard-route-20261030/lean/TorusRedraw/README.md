@@ -254,3 +254,132 @@ SHA-256 and full output on exit zero follow.
 'TorusRedraw.Momentum.floor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TorusRedraw.Momentum.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
+
+## Using just the original diagonal difference
+
+The momentum insertion can be dispensed with. Take
+\(X=J_{11}-J_{22}\) and **use axis 1 as transfer time**, in contrast
+to measuring X along a spectator axis. Denote its reflected reading
+by P as in `library/astra63-scalar-channel.md` §1. In each invariant
+phase the Euclidean diagonal difference has mean zero. At a positive
+energy, remove the common \(2\pi E^5\) from each radial density and use
+the same velocity z as above. The remaining weights are
+
+| Spin | P | S |
+| --- | --- | --- |
+| 0 | \(z+2z^3/3+z^5/5\) | \(z^3/3\) |
+| 2 | \(2z/3-8z^3/9+22z^5/15\) | \(5z^3/9-z^5/3\) |
+
+For example for spin two insert \(s/E^2=1-z^2\), \(q/E^2=z^2\)
+in \(q^2+s^2+2sq/3+q^2/5+2E^2q/3\) after dividing by \(E^4\),
+multiply by z and subtract one third of the scalar P entry. As a
+check, subtracting four times the S entry leaves
+\(z(30-140z^2+126z^4)/45\), which agrees with
+\((d-8)D_P\) in §4 of that note.
+
+Both P entries increase with z. The spin-two derivative is
+\((2-8z^2+22z^4)/3>0\). More importantly **P ≥ 3S at the same
+distance**. In spin two \(45(P-3S)=z(30-115z^2+111z^4)\), whose
+quadratic in \(z^2\) has negative discriminant. The scalar comparison
+follows from \(1-z^2/3+z^4/5>0\). These are pointwise comparisons, so
+both survive integration and mixing.
+
+Consequently the same cubic floor, the sixth-power earlier bound and
+the B>2 test apply with \(N_k=P(2k+2)\) and the allowable constant
+on the right tripled. This avoids the need for an off-diagonal lattice
+representative and for a change of distance. One still needs matching
+of **one** diagonal difference and the VT hypotheses. For the matching
+issue see §21 of the scalar note. A grade-four representative in that
+interface does not automatically identify a particular raw clover.
+Keep all common lattice normalizations in N and R, or divide both
+by the same squared factor before applying the estimate.
+
+`Diagonal.lean` checks the weights from the angular polynomials,
+monotonicity in E and domination integrated over *arbitrary* positive
+mass measures with the displayed support and integrability assumptions.
+The angular representation, integration against the common positive
+heat factor and the application to a physical theory are on paper.
+
+Run `lean Diagonal.lean` in this directory with the same toolchain.
+SHA-256 and full output on exit zero follow.
+
+```text
+8c262aaa9c1ad576dd754262b350a14dd5381e3f6026a145d5518368aa1cacf6  Diagonal.lean
+'TorusRedraw.Diagonal.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Diagonal.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## What can be charged to separated Wilson patches
+
+This calculation directly concerns the missing lower bound. Write
+\(U=W_k-W_{k+2}\), \(F=f_k-f_{k+2}\), \(D=\mathrm{ext}(-1,h)\).
+For the unit window the quantity to be bounded below is
+\(R=E|F-E[U\mid D]|^2\). Everything in this section starts at
+finite mesh and volume.
+
+Take n predetermined spatial patches on the time-zero wall. Each is
+inside a four-dimensional cube of fixed physical half-side r, with
+a surrounding empty collar of thickness τ. Choose r+τ<1 with strict
+room for rounding, and separate the patches so that D and the other
+patches are outside the enlarged cube of each patch. Reveal a
+measurable report from each patch in a fixed order. Write
+\(D_i\) for D and the first i reports and
+\(P_i=E[U\mid D_i]\). **The insertion U can be used directly.**
+All \(D_i\) are inside the conditioning information for F, so
+\(P_i=E[F\mid D_i]\) by nesting.
+
+Assume `ym4d-opus56-free/snapshots/unwind-20261224.md`
+Corollary S1(b), lines 696–700, on its calibrated sequence, or S2
+with its calendar. For each patch let ρ be the corresponding fixed
+reference law pushed onto its report. This law may depend on the
+mesh and patch. The conditional report law given \(D_i\) is between
+\(\alpha\rho\) and \(\rho/\alpha\) with
+\(\alpha=\exp[-C(\varepsilon,\tau)(1+r)^{3+\varepsilon}]\).
+Indeed first condition on the whole exterior of that enlarged cube,
+use the cited comparison and then average back over the unreported
+exterior. This application avoids contact with the pinned data.
+
+In term i keep the true distribution of \(D_i\), replacing **only**
+report i+1 by its independent reference. Keep the function
+\(P_{i+1}\) unchanged, evaluated on that input. Denote the new law
+by \(\nu_i\), and the true law by μ. If laws on full configurations
+are desired, complete by the true conditional distribution of the
+remaining variables given \(D_{i+1}\). This is legitimate on the
+finite compact lattice with standard Borel reports. Equivalently use
+the likelihood ratio on \(D_{i+1}\). The two-sided comparison
+gives \(\alpha\nu_i\le\mu\le\nu_i/\alpha\). With
+\(J=\sum_{i=0}^{n-1} E_{\nu_i}|P_{i+1}-P_i|^2\) one has
+
+\[
+  \alpha J \le R-E_\mu|F-P_n|^2 \le J/\alpha .
+\]
+
+In fact \(F-P_{i+1}\) is orthogonal to \(P_{i+1}-P_i\) in the
+original law. Expand each square and sum. The measure comparisons
+are made **after** the expansion. There is no factor exponential in
+the number of patches, and no independence of successive reports
+under μ. One can also lower bound J by the sum of the reference
+variances of \(P_{i+1}\) at fixed history.
+
+Thus a lower bound on \(\alpha J\) at the one-age threshold would be
+enough. The S1 input controls the cost of replacing one report. It
+does not bound the response to that report or control the residual
+\(E_\mu|F-P_n|^2\). For example constant reports give J=0 at any
+comparison cost. Allowing contacts in order to cover the entire wall
+would lose the stated application of S1. I do not infer a volume
+uniform lower bound on R from the patch comparison.
+
+`Reports.lean` checks the orthogonal sum and the lower inequality for
+measures satisfying the domination, with integrability and
+orthogonality explicit. The upper inequality follows by the same
+termwise integral comparison with measures interchanged. The Wilson
+conditional distributions and S1 input are outside this check.
+
+Run `lean Reports.lean` in this directory with the same toolchain.
+SHA-256 and full output on exit zero follow.
+
+```text
+22c431022f23e0ce38754db23da0ab6eed737c83034eda488b309a82a3f90f52  Reports.lean
+'TorusRedraw.Reports.Reveal.account' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Reports.Reveal.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+```

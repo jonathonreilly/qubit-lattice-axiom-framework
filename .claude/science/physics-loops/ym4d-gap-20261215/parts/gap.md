@@ -5,6 +5,8 @@ lease_until: 2026-12-29T02:18:05Z
 
 ## State of attack
 
+**29 December 2026 UTC, 258.** [CF258 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/flux258.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/flux258.py) show why a simultaneous gauge-invariant replacement of the absolute test [AR258](../../../../../research/mass-gap/ym4d-20261215/followup/adverse258.md) also has a limit. A constant flux survives $a\log\beta$ parallel star layers in every expected face trace relative to the starting trace difference. **Decision.** Drop worst starts in that metric for that range. Bound the signed integral [NS258 (6)](../../../../../research/mass-gap/ym4d-20261215/followup/star258.md) for $M/m$ tending to a positive constant, retaining the probability of coherent fields at each period. Use [VT258 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/vac258.md) at $n,7n$ for the separate local vacuum test. No physical time is identified with an update layer. The interacting construction, physical heat and general-group problem are open.
+
 **29 December 2026 UTC, 258.** [HT258](../../../../../research/mass-gap/ym4d-20261215/followup/heat258.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/heat258.py) give an abstract positive map and a separate four-list pairing that permit simultaneous saturation of the two angular contacts under the tested norm estimates. **Decision.** Drop this rank-only test unless a bound uses the Wilson triangle's common geometry with the open square. There is no Wilson realization or new heat upper here. Keep the signed continuation in NS258 (6) and the VT258 test.
 
 **29 December 2026 UTC, 258.** [AR258 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/adverse258.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/adverse258.py) and [sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources258.md) rule out the absolute individual exterior contraction (2) even averaged on ordinary Wilson fields for arbitrary deterministic weights on blocks of diameter or cardinality $o(\beta)$ on the PR176i input. Two transported gauge rotations and an exterior detour force a lower coefficient $2-o(1)$. At $o(\beta^{1/4})$ the weaker plaquette bound suffices. **Decision.** Retire this absolute continuation of NS258 at these scales. Compare signed face responses after removing simultaneous gauge rotations in NS258 (6) on the same physical calibration. The contraction failure detects gauge motion and gives no physical upper or lower edge.
@@ -1506,6 +1508,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: CF258 given star geometry -> no fixed worst-start contraction in the maximum face-trace difference through a short logarithmic schedule.
+- open: unselected ordinary stationary and thermal signed plaquette difference on the same interacting calibration -> physical-scale pressure bound.
+
 - argued: HT258 on AT181i exponent inputs -> coupled angular contacts compatible with the tested abstract norm and pairing budgets.
 
 - argued: AR258 given PR176i (1) -> obstruction to weighted absolute exterior transport on small blocks, including true averaged exteriors.
@@ -2952,6 +2957,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independently test CF258 on periodic seams, conditional minimizers, simultaneous coverage and the distinction between Gibbs layers and physical transfer.
 
 - 29 December 2026 UTC. Independently review HT258 including the trace normalization, rank exponents, separate pressure pairing and distinction from a Wilson triangle.
 

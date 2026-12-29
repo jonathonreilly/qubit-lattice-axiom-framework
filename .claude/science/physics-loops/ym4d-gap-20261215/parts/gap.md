@@ -5,6 +5,8 @@ lease_until: 2026-12-29T17:14:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 274.** [PS274 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/sweep274.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/sweep274.py) and [sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources274.md). Charging disjoint heat increments on one fixed spatial cube enlarges the omitted terminal width to order $\beta/\sqrt V$ with an explicit price. Only $\lceil\log_2\log s\rceil+\omega(1)$ successful periods are needed. The scalar recurrence alone permits double-logarithmic transients. **Decision.** At $s=2M$, $8\mid M$, $M/m\to A_0>0$ on UV235, keep $s$ fixed while varying $j\in[M/2,M]$ through multiples of eight. Seek $J_j\le2/25$ in PS274 at $x=1/10$ on that many periods, or a strict upper below $2/25$ on the §3 list mean. Start with the moving range near $m^{-1/2}$ and retain the entire remaining square. Separately test GP274 (4) on the fixed match. Neither upper, an interacting total construction, vacuum simplicity nor a physical gap has been obtained.
+
 **29 December 2026 UTC, 274.** [GP274 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/match274.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/match274.py). One common random choice gives a bounded witness to every surviving energy in HM273, with controlled cancellation at all waits. Four independent periodic fields give a finite tilted-pressure upper for every invariant profile difference. **Decision.** Seek $\liminf J_m=0$ in (4) on the fixed subsequence. It would force simplicity in the match. The one-step late ratio in (2) still needs a strict upper. Invisible exterior directions remain possible. Keep the entire TE274 §3 Wilson square under test. Neither an interacting total construction nor a physical lower edge follows.
 
 **29 December 2026 UTC, 274.** [TE274 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/end274.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/end274.py). Resampling at a common precision bounds both final strips by one heat increment and the residual coupling price. The ordinary single-row force response at zero noise divided by $\beta V$ is $O(\sqrt{\log(1+\beta)}s^{-(1+p_*)/2})$ on SH170i. **Decision.** At the UV235 values with $s=2M$, $8\mid M$, $M/m\to A_0>0$, keep the DC271 square from $\beta^2/\sqrt V$ on the CW272 inputs to $\beta(1-s^{-12/5})$, seeking limsup strictly below $\log(10/9)$. Test cancellation in (3) under the actual resampling. The full upper, interacting total match, unselected simple vacuum and physical edge remain open.
@@ -154,6 +156,9 @@ lease_until: 2026-12-29T17:14:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: PS274 on TE274, DC271 and OR263 -> sparse period implication at enlarged terminal width
+- open: PS274 (1) success count at the stated aspect -> full complement contraction
 
 - argued: GP274 on HM273 and AP233 -> a bounded common reading, static count and pressure upper
 - open: GP274 (4) vanishing on the fixed subsequence -> simplicity in the match
@@ -1803,6 +1808,8 @@ lease_until: 2026-12-29T17:14:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independently check PS274 at the common-side restriction, ordering and charging of increments, degree of the iteration, costs at the two ends and hidden output controls.
 
 - 29 December 2026 UTC. Independently test GP274 for shared versus independent seeds, totality in the stated match, rare profiles, centered return errors and the four-field seam price.
 

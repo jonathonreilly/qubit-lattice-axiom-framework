@@ -72,3 +72,56 @@ joint-spectrum inclusion for a pair of unbounded operators. It
 failed on two name lookups. It does not by itself give the heat
 and translation integrals against one scalar measure. More probes
 and a preliminary proof check are in the serial queue.
+
+18:11 UTC. Inventory job 1798566684-29239 returned 0. It exposed
+pairJointSpectrum, isJointSpectrum_energyMomentumPair and
+jointSpectralProperties_hold. Checking their types and how
+the support statement is represented before using any of them.
+The next test includes the combined Excitation source, pinned
+by SHA-256 3b40c10f46b1d5c1b645003c231622b5d26016a966f0a9ec24224857ad11d386.
+The new proofs remain drafts.
+
+Added the time interpolation, passage to every centered positive
+test and proposed phase statement. The proof of approximation
+uses the same window for all terms of a linear combination.
+For an independent check of the constant, on the sign-selected
+space one has 2 Re ⟨x,Ax⟩ ≤ ‖x‖². For each point of the cone,
+1 − cos u ≤ |u| by integrating sine, also ≤ 2. Hence
+(1+2E)(1−cos u) ≤ (N+4)E ≤ (N+2)2E and the previous step
+follows. This manual check shares the cone hypothesis. No
+independent review or grant of scientific status.
+
+18:24 UTC. The first operator test (1798567013-32455) failed.
+Lean accepted the closed kernel, cutoff membership, time invariance
+and positivity there. It rejected a trigonometric lemma application,
+a coercion when using symmetry and two inner product rewrites. The
+integrated estimate depends on the failed scalar proof. Replaced
+the scalar estimate with the quadratic lower bound on cosine near
+zero. The proof inventory (1798566889-31451) identified the
+functional calculus on the extended pair measure. Checking which
+provider facts give uniqueness and support for this measure. Probe
+exits with errors are diagnostics only.
+
+18:30 UTC. In the combined test (1798567611-36640), Lean
+checked the spatial means estimate and the squared cutoff error
+for each centered tuple. One time step on the window, interpolation
+and the integral estimate still had errors or timeouts. New check
+queued. The first spectral route attempted to identify the shift
+measure chosen by the provider. The reconstruction at the limit
+has direct identities for the two one-dimensional generators,
+whereas properties_of_axis has hypotheses on an earlier version of
+the reconstruction. The law probe 1798568619-42473 identified
+GeneratorFlowTheorem and the two marginal uniqueness statements
+despite two failed name lookups. Use calculus_imageMeasure on the
+joint measure from energy domination. Identify its marginals using
+only uniqueness of the one-dimensional coordinate spectral measure.
+No change to the reconstruction hypothesis.
+
+Investigating an additional test on one tuple at a time. For an
+orbit with squared norms D(k) a ratio above r at any age propagates
+to all later ages by curvature. If r ≥ 1 − 1/(4+2N), the cone
+estimate would make the signed correlation above D(k)/2 for
+*every* displacement |a| ≤ N at those later ages. Try to reduce
+the missing lower edge to an upper estimate at just one such
+displacement at arbitrarily late times per tuple. This would
+still require new physical input.

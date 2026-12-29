@@ -5,6 +5,8 @@ lease_until: 2026-12-29T11:19:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 268.** [OC268 (1)–(9), §7](../../../../../research/mass-gap/ym4d-20261215/followup/corner268.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/corner268.py). On the stated unselected stationary Wilson inputs, $k\le\beta^\gamma$ orthonormal plaquette rows for $\gamma<3/1400$ with inverse-square weighted scalar cost $O(\beta^{1/80})$ have zero limiting scalar residue for every measurable raw unit. The positive-band norm through physical $q\le1$ is at most $Cq(q^\eta+\beta^{-\xi})$. Conditioning on narrow bins removes the zero-frequency restriction for this positive band. Retain the separate total bound for the static and UV235 overlap tests. **Decision.** Address the surviving scalar cost of order $m^2$ for coherent physical averages. Subcritical gapless densities pass this estimate. The full matched construction, unconditional unselected uniqueness and edge remain open.
+
 **29 December 2026 UTC, 268.** [LS268 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/score268.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/score268.py). The selected support costs $o(1)$ and the forest then costs zero. On each remaining link, a bounded exchange between two conditional laws uses the six staples, with total truncation error $O(s^{-3})$ at the physical period. SH170i permits omitting a short interval in the sum, retaining all earlier pins. **Decision.** Bound the **sum** of these scores on the surviving histories. Vanishing individual charges occur on a local massless field and can coexist with an appreciable high-energy trace. Neither the absolute upper nor the total match is proved.
 
 **29 December 2026 UTC, 268.** [RB268 (1)–(8), source transfer §6](../../../../../research/mass-gap/ym4d-20261215/followup/rare268.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/rare268.py). A fixed block step contracts centered scalar averages strictly in the critical normalization when the first norm is small. This gives a uniform positive power in the rare-event bound on the whole band, including arbitrarily many independent copies on the stated laws. Even **without** the compact premise, positive-band norm of order $y=\ell E/m\to0$ on any stationary local units forces a bounded scalar with nonzero residue on some ergodic choices at those same couplings. **Decision.** Test that residue on Wilson rows. Neither selection of another component nor a smaller power-law weight decides the original spectral edge. Pursue the full conditional charges of HL268 separately.
@@ -94,6 +96,9 @@ lease_until: 2026-12-29T11:19:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: OC268 given CC248, CC249, SD244 and RB268 -> positive-band suppression for growing plaquette lists with a bounded weighted scalar cost
+- open: physical scalar averages -> remove the inverse-square cost restriction, test the full nonforest list of LS268 in parallel
 
 - argued: LS268 on the indicated local and heat estimates -> bounded pinned conditional scores and a bulk sum still required
 
@@ -1660,6 +1665,8 @@ lease_until: 2026-12-29T11:19:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Audit OC268's outer rectangle parameters, conditional centering in arbitrarily narrow bins, clipping before symmetrization and the residual spectral limits.
 
 - 29 December 2026 UTC. Check LS268's common-pin insertion and the order-uniform raw Gaussian comparison. Check the full trace separately from the maximal surviving level.
 

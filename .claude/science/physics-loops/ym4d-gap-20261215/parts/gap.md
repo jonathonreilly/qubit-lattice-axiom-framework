@@ -5,6 +5,8 @@ lease_until: 2026-12-29T06:15:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 263.** [VI263 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/vac263extra.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/vac263extra.py) show that the same single compact input [VP263 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/vac263.md) controls even the essential supremum over invariant components on the unselected volume-first law with MT200 geometry. Opposite penalties pay for rare Gibbs events without an inverse probability. This removes bounded totality for simplicity on the SH229 raw-second-norm completion. **Decision.** Keep this order of limits and attack the positive spectrum separately. A collapsing reset defeats exact-invariant tests without the uniform MT200 decay. The compact estimate on the tuning, edge on all raw units and interacting total identification remain open.
+
 **29 December 2026 UTC, 263.** [VP263 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/vac263.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/vac263.py) replace the auxiliary vacuum window by one dyadic side $m=o(n)$ with $\limsup Z_{9n/32}(n)<2$ or $\limsup Z_{n/2}(n)<8/7^{7/8}$, on the WV256 inputs. A symmetric penalty deletes the competing column before taking the three reciprocal pressure secants. **Decision.** Test whether the same deletion excludes even rare raw-normalized invariant vectors on the volume-first law. The faster massless grid passes a late test, so keep [HS263](../../../../../research/mass-gap/ym4d-20261215/followup/drift263.md) or WV256 (9) for the edge. Neither Wilson upper, unselected simplicity without it nor a total interacting match is proved.
 
 **29 December 2026 UTC, 263.** [HS263 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/drift263.md) and [rational certificate](../../../../../research/mass-gap/ym4d-20261215/followup/drift263.py) increase the sufficient ordinary excess at $M$ on side $2M$ from $1/31$ to $1/15$ for large even $M$. One common four-axis shift and ten small positive terms recover multiplicity on the mixed boxes if descent fails. A single unpermuted odd doublet reverses the scalar inequality. **Decision.** Attack the ordinary purity $113/128$ at fixed positive $M/m$ on the UV235 running, keeping the scalar label. No separate parity cap is needed in this range. The Wilson upper, interacting total match, unselected simple vacuum, physical lower edge and general problem are open.
@@ -1556,6 +1558,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: VI263 on VP263 and MT200 inputs -> vacuum simplicity on all raw-second-norm buffered families after space first.
+- open: positive edge on the same family -> relative contraction for rare local states.
+
 - argued: VP263 on WV256 inputs -> one auxiliary cube suffices for the bounded vacuum comparison.
 - open: VP263 (1) at growing physical side -> local agreement on the indicated laws.
 
@@ -3044,6 +3049,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independent check requested for VI263, especially positivity under invariant conditioning, the pressure infimum on even cells and essential supremum to second-norm transfer.
 
 - 29 December 2026 UTC. Independent check requested for VP263, particularly the joint zero projection, soft penalty, column normalization and order of the pressure limits.
 

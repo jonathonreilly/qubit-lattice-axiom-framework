@@ -5,6 +5,8 @@ lease_until: 2026-12-29T14:18:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 271.** [OB271 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/outer271.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/outer271.py). The signed-zero expression for the scalar pressure excess needs no UT34H mean estimate on a fixed disk for the grid variable or a window of radius comparable with $k^{-3/4}$ for the actual partition. Here $k=\lfloor\beta^{1/200}\rfloor$. **Decision.** Use the smaller window of FZ271 only when accepting its extra input. The actual physical tilt is much smaller even than that window. Bound the grid affinity cost in FZ271 (9) without discarding accumulated small-scale contributions. No interacting total match, vacuum uniqueness or gap follows.
+
 **29 December 2026 UTC, 271.** [DC271 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/critic271.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic271.py). The two full Gaussian displays on opposite temporal crossings of a single Wilson circle retain every positive level in a dual transfer. Removing the two initial precision strips through $a=\sqrt{\beta/V}$ costs $O(1/\beta+\beta^2/V)$ at $s=2M$ on UV235, $V=s^3$. **Decision.** Attack the integral of the squared posterior cross covariance over $[a,\beta]^2$, with target $J(a)<\log(10/9)$ with fixed slack. Vanishing on the axes permits a hidden slow state away from them. No required upper, total match, unselected simplicity or physical edge.
 
 **29 December 2026 UTC, 271.** [FZ271 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/match271.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/match271.py). The excess in FS270 equals the normalized negative log affinity cost on a deterministic grid of $O(V/\lfloor\beta^{1/200}\rfloor)$ links up to $o(1)$, here $V=s^4$. Under UT34H (10) it also equals a signed sum over nearby zeros up to $o(1)$. **Decision.** Test (9) on the two ordinary outer laws at $u=n^{-2}$ or the integrated count in (8) inside $\beta^{-1-1/40}$. Retire pointwise dilution alone, which permits a positive excess across many scales. Neither the excess upper nor full vacuum uniqueness or the interacting match follows. Keep RF271 for the entire complement.
@@ -122,6 +124,8 @@ lease_until: 2026-12-29T14:18:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: OB271 on the elementary cell calculation of FZ271 -> signed zero formula without UT34H for both transforms
 
 - argued: DC271 given CP110 (2) -> full thermal dual observation and a strip bound
 - open: DC271 (1) retained square upper -> OR263 physical loss
@@ -1731,6 +1735,8 @@ lease_until: 2026-12-29T14:18:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Recheck OB271 independently at the Haar Jacobian, absolute boundary cost, third cell scale, harmonic remainder and all three orders of magnitude.
 
 - 29 December 2026 UTC. Test DC271 independently at the crossing gauges, dual marginal density, mixed derivatives, radial cost, and distinct posterior replicas.
 

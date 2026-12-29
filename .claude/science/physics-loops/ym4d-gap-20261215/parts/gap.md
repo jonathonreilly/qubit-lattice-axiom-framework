@@ -5,6 +5,8 @@ lease_until: 2026-12-29T15:15:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 272.** [CW272 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/window272.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/window272.py) and [source comparison](../../../../../research/mass-gap/ym4d-20261215/followup/sources272.md). On SH170i and UT34H (10), at the prescribed UV235 coupling DC271 loses $o(1)$ by removing the two strips up to $\beta^2/\sqrt V$. A polynomial improvement to $s^{-7/5}$ holds outside exceptional sets only and cannot be substituted. **Decision.** At $s=2M$, $8\mid M$, $M/m\to A_0>0$, seek $J(\beta^2/\sqrt V)$ strictly below $\log(10/9)$ in limsup. Include the moving window up to $m^{-1/2}$. Test whether identical temporal radii can hide a class visible to the angles. Keep the separate GE272 (3) test. The full upper, total interacting match, unselected simplicity and physical edge remain open.
+
 **29 December 2026 UTC, 272.** [GE272 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/match272.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/match272.py). At the actual physical tilt the fine grid with $L=\lfloor\beta^{1/24}\rfloor$ loses $(9+o(1))/L$ per coarse restriction in normalized affinity cost. The scalar excess remaining after the fine restriction is bounded off an $\eta$ window of unit update ratios by $(9+o(1))/(L\eta)$. The update is a conditional resampling, distinct from Wilson time. **Decision.** Bound the integrated $H_{L^{-1/2}}$ on the full near-unit spectral measure in GE272 (3). An empty common record allows many weak overlaps with positive total. The scalar upper, interaction match, vacuum simplicity and physical gap remain open.
 
 **29 December 2026 UTC, 272.** [PC272 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/critique272.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critique272.py). A Gaussian kernel comparison gives conditional temporal-action moments on any set of links at residual precision $\beta-t$, and bounds transfer between separated invariant row sets. Two thin tubes restricted at every step, with their own normalization, put all asymptotic information $\log 2$ inside $[\sqrt{\beta/V},m^{-1/2}]^2$. This does not exhibit slow states of the unrestricted operator. **Decision.** Use the shared-record estimates in (3a) with FP272 (6), preserving all radii and the opposite display. A proof just on fixed precision windows could miss the decisive cost. The ordinary heat upper, interacting match, unselected simplicity and physical edge remain open.
@@ -134,6 +136,9 @@ lease_until: 2026-12-29T15:15:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: CW272 on FP272, PC272, SH170i and the stated scalar inputs -> exclusion of low precisions at the physical tuning
+- open: retained integral in CW272 at the actual coupling -> OR263 after arbitrary waits
 
 - argued: GE272 on FZ271 and FS270 periodic comparison -> scalar pressure localized to near-unit update ratios
 - open: GE272 integrated near-unit action bound -> FS270 pressure test
@@ -1757,6 +1762,8 @@ lease_until: 2026-12-29T15:15:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independently test CW272 with PC272 (3a), the orientation cost in FP272 (6), both orders of the thermodynamic limit and the difference between (2) and (4).
 
 - 29 December 2026 UTC. Independently test GE272 at the top vertical link, chart tails and centered variance at all three scales, the grid intersections and the shifted-pair spectrum.
 

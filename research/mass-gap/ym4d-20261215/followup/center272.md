@@ -51,10 +51,10 @@ using degradation conditional on $C$. The other strip obeys the same estimate. S
 ## 4. Exclusion under the actual normalization
 
 On the unrestricted operator let $P_f$ multiply by $\mathbf 1_{\{|F|\ge f\}}$, $f>0$. Since $\sum\sigma=0$, this event costs at least $\beta f V$ in the spatial action. In particular **the tubes above are not near-optimal diagonal blocks**. For absolute $C$,
-$
+$$
  \operatorname{Tr}(P_f R^j P_f)
      \le \exp[(C\log(2\beta)-\beta f)V]\qquad(j\ge1).              \tag{3}
-$
+$$
 Indeed $R^j\preceq R$ and the diagonal of $T$ is at most the spatial weight, by the integrated temporal action. Its trace on the set is the integral of that diagonal by the continuous positive kernel factorization. For the Perron lower test the normalized indicator that every spatial link has angle at most $\beta^{-1/2}$ and restrict every temporal link in this single step to the same ball. Each Haar price is at least $c\beta^{-3/2}$, and every square costs at most eight. This gives $\|T\|\ge e^{-CV\log(2\beta)}$. The same proof works for any fixed traceless sign mask on these faces. For the two tubes use $f=1/2$. In particular the norm of the restricted operator divided by the ordinary one tends exponentially to zero. On any unit in the ordinary band $[\rho,1]$, the squared projection on this event is at most the right side of (3) at $j=1$ divided by $\rho$ by the spectral order, including after any wait and renormalization in the band. This does not control classes whose spatial action is typical.
 
 **Decision.** The order $V a^4$ cannot generally be improved for the angles even with the full temporal action record asymptotically blind to a slow class. The critical scale $a\asymp V^{-1/4}$ lies inside the moving window of CW272. A single tube gives instead both normalized heats tending to one. Restricting the paths at every time can change the Perron divisor drastically. To use the adverse construction against the actual dynamics one would need two nearly maximal diagonal blocks on the **unrestricted** scale. Equation (3) rules that out for these particular tubes. Keep the actual Wilson pressure, in particular the spatial cost of the staggered negative faces, when estimating this window. No ordinary upper, matching or gap follows.

@@ -5,6 +5,8 @@ lease_until: 2026-12-29T15:15:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 272.** [AF272](../../../../../research/mass-gap/ym4d-20261215/followup/flat272.md). With the ordinary spatial action the angular part of the first strip is $o(1)$ through every fixed multiple of $V^{-1/4}$ by comparison to a single flat orbit at the actual radii. This is precisely where ZC272 fails under restriction. **Decision.** At the prescribed UV235 tuning and $s=2M$, $M/m\to A_0>0$, bound the remaining radial information at this scale and the entire larger-precision mixed integral in CW272. Keep GE272 separate. No full upper, interacting total match, vacuum uniqueness or gap follows.
+
 **29 December 2026 UTC, 272.** [ZC272 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/center272.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/center272.py) and [WC272 (A)–(E)](../../../../../research/mass-gap/ym4d-20261215/followup/outside272.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/outside272.py). Two restricted classes invisible even to the full temporal action record put $\log 2$ of information at precision of order $V^{-1/4}$. The ordinary Perron normalization exponentially suppresses these very tubes. At all prescribed couplings below this precision scale WC272 (E) reduces a strip to a Gaussian channel on temporal costs up to $O(Vt^4)$ and an amplitude change. **Decision.** At $s=2M$, $8\mid M$, $M/m\to A_0>0$ on UV235, bound the scalar information in (E) between $\beta^2/\sqrt V$ and $o(V^{-1/4})$. At $t\asymp V^{-1/4}$ estimate the angular part with the actual spatial action and ordinary normalization, including typical small signals. The target remains $\limsup J(\beta^2/\sqrt V)<\log(10/9)$, including all larger precisions. Keep GE272 (3) separate. The full upper, total interacting match, unselected simplicity, physical edge and group generality remain open.
 
 **29 December 2026 UTC, 272.** [CW272 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/window272.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/window272.py) and [source comparison](../../../../../research/mass-gap/ym4d-20261215/followup/sources272.md). On SH170i and UT34H (10), at the prescribed UV235 coupling DC271 loses $o(1)$ by removing the two strips up to $\beta^2/\sqrt V$. A polynomial improvement to $s^{-7/5}$ holds outside exceptional sets only and cannot be substituted. **Decision.** At $s=2M$, $8\mid M$, $M/m\to A_0>0$, seek $J(\beta^2/\sqrt V)$ strictly below $\log(10/9)$ in limsup. Include the moving window up to $m^{-1/2}$. Test whether identical temporal radii can hide a class visible to the angles. Keep the separate GE272 (3) test. The full upper, total interacting match, unselected simplicity and physical edge remain open.
@@ -138,6 +140,8 @@ lease_until: 2026-12-29T15:15:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: AF272 on PC272 and DC271 -> angular suppression at critical precision
 
 - argued: ZC272 on PC272 -> angular moving-window control and ordinary suppression of the two tubes
 - argued: WC272 given CW272 inputs as indicated -> weak square outside exceptional couplings and scalar Gaussian channel comparison
@@ -1767,6 +1771,8 @@ lease_until: 2026-12-29T15:15:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independently test AF272 at the fixed radius reference, connected set summation and conditional entropy step. A direct quantitative runner for this argument is still needed.
 
 - 29 December 2026 UTC. Recheck ZC272 independently for the common temporal record, residual conditional information and Perron normalization. Test WC272 (E) for arbitrary conditioning on the hybrid outputs, including both angular and fourth-order errors.
 

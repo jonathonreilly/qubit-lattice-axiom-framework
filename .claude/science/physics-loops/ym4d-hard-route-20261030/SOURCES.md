@@ -89,10 +89,14 @@ Our endpoint is proved in the record. Cite beside it: Osterwalder and Seiler (se
   - Biagio Lucini, Agostino Patella, Antonio Rago, Enrico Rinaldi, [Infrared conformality and bulk critical points: SU(2) with heavy adjoint quarks](https://arxiv.org/abs/1309.1614), arXiv:1309.1614 (2013).
 - For library/astra63-one-sign.md (row 2735). The author used abstracts only, for context, and no step rests on them:
   - Ricardo S. Schor, [Existence of glueballs in strongly coupled lattice gauge theories](https://doi.org/10.1016/0550-3213(83)90609-0), Nuclear Physics B 222 (1983), 71-82.
-  - A paper of 1982 on the SU(2) glueball dispersion, [Nuclear Physics B](https://doi.org/10.1016/0550-3213(82)90081-5) (**authors and title to be confirmed**).
+  - N. Kimura, A. Ukawa, [Energy-momentum dispersion of glueballs and the restoration of Lorentz invariance in lattice gauge theories](https://doi.org/10.1016/0550-3213(82)90081-5), Nuclear Physics B 205 (1982), 637-647.
   - Koichi Seo, Akira Ukawa, [Off-axis plaquette-plaquette correlation functions in a lattice gauge theory](https://doi.org/10.1016/0370-2693(82)90355-0), Physics Letters B 114 (1982), 329-332.
   - Ryuichi Nakayama, [Strong-coupling expansion for off-axis glueball masses in lattice gauge theories](https://doi.org/10.1103/PhysRevD.28.922), Physical Review D 28 (1983), 922-935.
-  - German Bernhart, Jan-Frederik Mai, [A Note on the Numerical Evaluation of the Hartman–Watson Density and Distribution Function](https://doi.org/10.1007/978-3-319-09114-3_19), Springer Proceedings in Mathematics &amp; Statistics None (2015), 337-345.
+  - German Bernhart, Jan-Frederik Mai, [A Note on the Numerical Evaluation of the Hartman–Watson Density and Distribution Function](https://doi.org/10.1007/978-3-319-09114-3_19), Springer Proceedings in Mathematics & Statistics (2015), 337-345.
+- For library/astra63-tools-on-field.md (row 2753): the paper of Cao, Nissim and Sheffield named in this section for the view by layers; and, known to the author only through others,
+  - B. Durhuus, J. Fröhlich, [A connection between ν-dimensional Yang-Mills theory and (ν-1)-dimensional, non-linear σ-models](https://doi.org/10.1007/BF01222514), Communications in Mathematical Physics 75 (1980), 103-151.
+  - K. Rémondière, [Zenodo record 25694870](https://doi.org/10.5281/zenodo.25694870) (**title to be confirmed**).
+  - Z. Khan, [Reducing the Four-Dimensional SU(2) Yang-Mills Mass Gap to a Finite-Box Inequality](https://github.com/zainkhan20078-spec/yang-mills-mass-gap-attempt).
 - For the clock of the field-space diffusion and the table of estimates there: Laurent Baulieu, Daniel Zwanziger, [QCD_4 From a Five-Dimensional Point of View](https://arxiv.org/abs/hep-th/9909006), arXiv:hep-th/9909006 (1999); Diego M. Hofman, Juan Maldacena, [Conformal collider physics: Energy and charge correlations](https://arxiv.org/abs/0803.1467), arXiv:0803.1467 (2008); Diego M. Hofman, Daliang Li, David Meltzer, David Poland, Fernando Rejon-Barrera, [A Proof of the Conformal Collider Bounds](https://arxiv.org/abs/1603.03771), arXiv:1603.03771 (2016).
 - Goldstein and Guevara, [The mass gap of the three-dimensional Higgs models](https://github.com/marikgoldstein/qed3-mass-gap) (author names from our record).
 

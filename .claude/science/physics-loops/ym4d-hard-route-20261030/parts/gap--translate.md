@@ -166,3 +166,78 @@ to center flips on parallel Wilson links. A useful inequality
 must control the part invariant under those flips as well as
 the fluctuations. Compare its length scale at large β with a
 physical displacement before using it.
+
+## 15:06 UTC · What is left by the signs
+
+Pushed e270faab4. Search covered center and centre sign changes,
+disagreements, slow sampling, the detectability lemma, Chebyshev
+filtering and columns. The [existing switch](../library/gap-solve7-astra62.md#L386)
+already controls the center at fixed adjoint data, including the
+winding issue. It leaves the adjoint correlations. Markov averaging
+on a single row of links can use the minorization exp(−2β) at
+each step because the individual normalized plaquette traces lie
+in [−1,1]. Even erase both rows independently and the conditional
+means still remain. The [existing projection argument](../library/gap-purity-strategy-mine-fable.md#L107)
+and [§356](../ym4d-fresh-attack-astra63/build.md#L23297) already
+use polynomials in a sampling operator. I tried to combine this
+with [the wall norm](../ym4d-fresh-attack-b-astra63/build.md#L1435).
+The two half-period interiors needed for that norm cannot be
+made disjoint with gaps on a single circle. No decay proof.
+
+Test a different observation of **all** the links. Hide each link
+among N−1 independent Haar samples in a uniform random position.
+Search for decoys, candidate lists, planted links, unordered lists,
+dummy links and Haar candidates turned up no implementation I
+could use. Compare [Group synchronization on grids](https://arxiv.org/abs/1706.08561)
+for a different experiment with noisy vertex differences.
+For a fixed open cube with L vertices per side, average coordinate
+trees. A link lies on at most a fraction (L+3)/(4L) of them.
+Thus among m changed slots, at least (3/4)(1−1/L)m have a
+flatness test against some tree. With the Haar volume of a small
+ball this suggests a threshold N = β^(9/8) up to powers β^ε.
+Try to transport distant correlations below it by the conditional
+swap on a collar. Above it try an independent calculation with
+two posterior indices and the Haar density on their common links.
+A successful local recovery need not give a positive two-point
+sign. Quantify this before using any argument based on weak signals.
+
+## 15:10 UTC · Two finite counts
+
+Lean passed HaarTree3.txt and HaarStrip2.txt, only the standard
+axioms. Earlier runs had sum and induction rewrite errors,
+a deprecated import and a power identity left to rewrite.
+Use a whole transverse slice plus all lines perpendicular to it
+as the known links. March away from the slice. Each new changed
+link has one plaquette check with three known inputs. Tests on
+other faces can be dropped. The opposite calculation keeps only
+parallel lines with a seam removed, an actual forest. One-link
+density costs are then needed on at most (3L+1)/(4L) of any
+specified set in the torus. Neither calculation needs a tree
+packing theorem. The one-link probabilities still need the
+geometric and Gibbs argument. For the high noise side, work
+with the exponential moment of the number of common slots in
+two posterior samples. Cauchy should cancel the random likelihood
+denominator completely.
+
+## 15:11 UTC · Open boxes instead of unknown exterior laws
+
+HaarPosterior3.txt passed. Runs 1 and 2 exposed a rewrite of
+the wrong square, tactic goal order and the cast of N > 0.
+With likelihood times prior w_i and Z = ∑w_i, the integrand
+(∑ w_i w_j t^overlap)/Z squared is at most ∑w_i w_j (t²)^overlap.
+Integrating over independent lists gives a bound by
+(1+(Dt²−1)/N)^m for the square of the planted moment on
+m links. D pays for the shared links. No reciprocal estimate
+for Z is needed.
+
+Improvement for recovery. Use the actual Wilson weights of just
+the internal faces as the decoder, with free boundary. For each
+fixed disagreement component and assignment compare to erasing
+that component. Use an eighth power of the weight ratio. Pay
+(9) of [solve7](../library/gap-solve7-astra62.md#L130) on the
+true configuration. Average the alternative slots by Haar,
+dropping all but the spine tests. Their integrals are the
+one-link normalizers z(β/8). Hence the rate is a constant
+times N β^(−9/8+9/(8L)), with no penalty growing with L. Need
+L at least of order log β. This also reaches a small constant
+times β^(9/8). Next check the exact discrete switch and erasure.

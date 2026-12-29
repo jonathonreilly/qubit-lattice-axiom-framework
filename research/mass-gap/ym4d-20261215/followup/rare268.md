@@ -101,21 +101,21 @@ For a bounded mark with $A>0$, its return decays as a positive constant times $t
 
 ## 5. Removing the compact hypothesis from a positive-energy test
 
-Let the original laws now be **arbitrary stationary Wilson Gibbs laws**, with no heat assumption or ergodic selection. Keep VG264's geometry at the fixed cutoffs. For $\ell_i/m_i\to d\in(0,\infty)$ and $y_i\downarrow0$, suppose for some raw units
-$
+Let the original laws now be **arbitrary stationary Wilson Gibbs laws**, with no heat assumption or ergodic selection. Keep VG264's geometry at the fixed cutoffs. For $\ell_i/m_i\to d\in(0,\infty)$ and $y_i>0$ decreasing to zero, suppose for some fixed $\epsilon>0$ and raw units
+$$
           \|1_{(0,y_i]}(-\ell_i\log R)Vf_i\|\ge\epsilon y_i .           \tag{7}
-$
+$$
 Then on the **same couplings**, after subsequence extraction, some choice of jointly ergodic stationary laws has a uniformly bounded scalar with positive residue as in §4. The selection can change the law. In particular a bound excluding all such bounded residues on all ergodic choices would imply $o(y_i)$ in (7) over the original full class of raw units and stationary laws. No analogous inference for the atom follows by this argument.
 
 Indeed disintegrate at each cutoff over joint translation invariants. Almost every ergodic component is Gibbs. An invariant event is exterior measurable modulo null sets for every finite window by approximating it by translated local events arbitrarily far away. Multiply the DLR identity by such events and disintegrate on a countable determining family. Use VG264 §1 on these stationary components. For one fixed mark its reflected spectral measure is exactly the mixture of its component measures. This follows for every nonnegative integer power of $R$, including the zeroth, by disintegrating raw reflected products. Polynomials determine finite measures on $[0,1]$ and bounded pointwise approximation then gives all spectral intervals. Component centering does not change the open-at-zero energy band. The mean component variance of $f_i$ is at most one. Thus (7) gives a component of positive variance with band norm at least $(\epsilon/2)y_i$ times its component standard deviation. Normalize there and apply §4 with $J=\infty$. This selects a component before taking the continuum limit and uses no lower on its original probability.
 
 More generally write $s_\alpha=\|f-E_\alpha f\|_{2,\alpha}$ and $t_\alpha=\|f-E_\alpha f\|_{1,\alpha}$ on components indexed by $\alpha$, with probability measure $\lambda$. For raw norm at most one, (1) and Hölder give
-$
+$$
    \|1_{(0,y]}(-\ell\log R)Vf\|
        \le C y\left(y^\eta+
                       \left(\int t_\alpha^2\,d\lambda\right)^{\theta/2}\right)
                   \qquad (0<y\le1).                                  \tag{8}
-$
+$$
 Indeed the squared mixed term integrates $s_\alpha^{2-2\theta} t_\alpha^{2\theta}$ and $\int s_\alpha^2\,d\lambda\le1$. Uniform component rarity suffices, for instance support on an event with conditional probability at most $p$ almost surely yields the factor $(4p)^{\theta/2}$. A small **mixture** probability alone does not bound this expression if the mark can be large on entire exceptional components. For a probability-space control put a centered sign divided by $\sqrt p$ on components of total mass $p$ and zero elsewhere. Its first norm is $\sqrt p$ but $\int t_\alpha^2\,d\lambda=1$. No Wilson realization is asserted.
 
 **Decision.** Retire rare concentration or independent replication as a way to hide a critical local coefficient from all bounded measurements under these hypotheses. Probe weaker spectral weights and directions requiring growing spatial support separately. In particular continue [HL268](hell268.md) on the full circle, where the local invariant estimate is not an input. This result neither establishes the compact premise for unselected Wilson laws nor rules out subcritical gapless weight. The complete matched construction, unconditional unique vacuum and physical lower edge remain open.

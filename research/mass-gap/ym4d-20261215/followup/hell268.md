@@ -41,13 +41,13 @@ A uniform perfect matching pairs each pair with probability $1/(N-1)$. Some merg
 ### The optimal predictor and the sampling cost
 
 At a true prefix $h$ let $a_i(h)$ be the probability of being live after the decision. When positive, let $Y_1,Y_2$ be **independent conditional** draws from this live opposite-row law. Write $v_y$ for the positive unit square root of the next-block density at $h,y$ and
-$
+$$
  D_i(h)=E[d^2(v_{Y_1}^2,v_{Y_2}^2)\mid h,\ \text{both live}].
-$
+$$
 The best predictor has square root $E v_{Y_1}/\|E v_{Y_1}\|_2$ in this live law. Its inner product with the conditional mean is maximal by Cauchy, and $\|E v_{Y_1}\|_2^2=1-D_i(h)$ by independent pairing. The optimal charge is
-$
+$$
  B_i=E_{p_{H_i}} \left[a_i(H_i)(1-\sqrt{1-D_i(H_i)})\right].          \tag{3}
-$
+$$
 Use zero contribution when $a_i=0$. This lies between one half and one times $E[a_iD_i]$. Draw a true prefix with its opposite row, score zero on stopping, and on a live path draw one more independent live opposite row conditional on that prefix and evaluate the squared distance. This estimates $E[a_iD_i]$. Reusing the same row gives zero even in the parity example below. Drawing two rows at the prefix before checking survival of both instead pays $a_i^2$.
 
 For $r$ blocks draw a uniform block index, then perform this experiment. If $D=\sum_i E[a_iD_i]>0$, the score has mean $D/r$ and variance at most $D/r$. Thus $\lceil r/(D\epsilon^2\zeta)\rceil$ independent exact trials suffice for relative error $\epsilon$ with failure probability at most $\zeta$. Rejection at a live prefix costs $1/a_i$ draws on average from the opposite-row law at that prefix. This excludes evaluating densities or obtaining exact conditional samples. On $k$ independent whole systems with no stopping, separate ordered tests pay $k$ times the sum, and $Z'$ becomes $(Z')^k$.

@@ -5,6 +5,8 @@ lease_until: 2026-12-29T11:19:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 268.** [LS268 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/score268.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/score268.py). The selected support costs $o(1)$ and the forest then costs zero. On each remaining link, a bounded exchange between two conditional laws uses the six staples, with total truncation error $O(s^{-3})$ at the physical period. SH170i permits omitting a short interval in the sum, retaining all earlier pins. **Decision.** Bound the **sum** of these scores on the surviving histories. Vanishing individual charges occur on a local massless field and can coexist with an appreciable high-energy trace. Neither the absolute upper nor the total match is proved.
+
 **29 December 2026 UTC, 268.** [RB268 (1)–(8), source transfer §6](../../../../../research/mass-gap/ym4d-20261215/followup/rare268.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/rare268.py). A fixed block step contracts centered scalar averages strictly in the critical normalization when the first norm is small. This gives a uniform positive power in the rare-event bound on the whole band, including arbitrarily many independent copies on the stated laws. Even **without** the compact premise, positive-band norm of order $y=\ell E/m\to0$ on any stationary local units forces a bounded scalar with nonzero residue on some ergodic choices at those same couplings. **Decision.** Test that residue on Wilson rows. Neither selection of another component nor a smaller power-law weight decides the original spectral edge. Pursue the full conditional charges of HL268 separately.
 
 **29 December 2026 UTC, 268.** [MV268 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/match268.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/match268.py). On CR267's stationary geometry, separation and harmonic covariance assumptions, a moving past event and the largest of many separated tails force $b=A$. The variance escape contemplated in CS267 is excluded. At stride $\ell/m\to d>0$, any positive limiting residue would yield one fixed bounded clip with physical cumulative weight asymptotic to $d^2 A_r E^2/(8\pi^2)$ on the indicated joint completion. **Decision.** Retire escape across amplitude ranges under these premises. Seek a power gain for rare arbitrary raw units and test the residue of bounded marks. The common completion can miss slow states and the Wilson residue, interacting identification and unselected vacuum remain open.
@@ -92,6 +94,8 @@ lease_until: 2026-12-29T11:19:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: LS268 on the indicated local and heat estimates -> bounded pinned conditional scores and a bulk sum still required
 
 - argued: RB268 on MV268 and the stated stationary geometry -> low-energy suppression of rare local directions with a power uniform in independent replication
 - open: unselected weak positive bands -> rule out arbitrarily slow weight below the critical scalar order and on growing supports
@@ -1656,6 +1660,8 @@ lease_until: 2026-12-29T11:19:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Check LS268's common-pin insertion and the order-uniform raw Gaussian comparison. Check the full trace separately from the maximal surviving level.
 
 - 29 December 2026 UTC. Check RB268's change of stride, dual sum over copies and selection of components before the cutoff limit.
 

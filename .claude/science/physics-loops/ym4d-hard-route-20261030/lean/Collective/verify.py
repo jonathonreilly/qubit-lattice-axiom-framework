@@ -10,6 +10,7 @@ ORDER = (
     "Wall", "Transport", "Memory", "Neutral",
     "Sphere", "Noise", "Curl",
     "Rectangle", "Pin", "WilsonFace",
+    "Skew", "Degree", "Moment", "Periodic", "Shift", "Frame", "Trace",
 )
 
 

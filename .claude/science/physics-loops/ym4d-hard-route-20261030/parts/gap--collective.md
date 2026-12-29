@@ -368,3 +368,83 @@ the application of the axial gauge still by hand.
 the runner. Every source body occurs once. No new axiom,
 placeholder or native decision procedure. The checks were on
 the generated bundle with Mathlib.
+
+15:43 UTC. New target from [row 1153](../library/gap-solve6-astra62.md),
+(21). Its reversible-chain fourth moment is a vacuum result. At
+finite period the bridge drift obstructs that argument. In temporal
+gauge the arc chord is a difference of quaternion coordinates. Try
+conjugating the positive transfer by exp(r f) on this arc. An
+even-kernel perturbation is quadratic in r. A skew perturbation
+should also cost only quadratically in the Schatten norm by a
+singular-vector inequality. Using the unprojected trace costs a
+ratio controlled by row 1145 (17) only on long periods.
+
+New way around that ratio. Insert a projection on degree ≤m in
+the two endpoint vertex gauges throughout the tilted arc. It
+preserves the first m derivatives from an invariant end. Its kernel
+as an average over gauges has a bound exponential in m. Charge
+this only once in the Schatten trace via spectral Jensen. For
+complex r leave its imaginary part as unitary conjugation before
+compressing each term. Test whether this proves moments of every
+order uniformly even on short even periods.
+
+15:45 UTC. Job 1798558981-81589 was a lemma lookup with
+missing names. Job 1798559064-82234 accepted the three statements
+in Skew.lean. For singular vectors u, written as w+z, and v=w−z
+of H+B, the squared singular value is at most
+‖Hw‖²+4‖Bw‖². Here H is positive and B skew. This follows by
+dropping the negative H energy on z, then Cauchy with the two
+lengths ‖w‖ and ‖z‖. The midpoints form a contraction frame.
+Use the even power n of the actual period. The key is that a
+projection C in ‖C T C‖_n costs only one insertion in
+Tr(C (T* T)^(n/2)), by spectral Jensen. Testing the coefficient
+preservation and Cauchy extraction.
+
+15:49 UTC. 1798559112-82488 and 1798559192-82988 were name
+lookups. 1798559164-82793 exposed the order of nsmul_mem arguments.
+After fixing this, 1798559220-83120 accepted Degree and Moment.
+In 1798559269-83402 periodicMoment also passed but a zero weight
+in Frame lacked a type annotation.
+
+Simplification. The unnormalized electric kernel on the embedded
+sphere is exactly exp(−β|x−y|²/2). A real linear tilt multiplies
+its Fourier Gaussian by a phase and the scalar exp(r²/(2β)).
+Thus the tilted step is this scalar times F U F* with U unitary.
+The imaginary part is a unitary conjugation. Schatten Hölder
+and the one-projection bound now work at *every* period, including
+odd. This gives a different check of the skew approach. In the
+long-direction regime (17) also yields a joint estimate for any
+real linear combination on a whole slice. Test both scopes.
+
+15:51 UTC. 1798559338-83697 accepted the finite frame bounds
+and exposed a missing square expansion in the Gaussian integral.
+1798559401-83943 accepted Shift, Frame and Trace. The direct
+translation of the real Gaussian features also avoids the Fourier
+transform. Prior-work correction after searching for P-TG. The
+Gaussian feature construction is already [row 1955](../library/gap-gdt-fable.md),
+§4.2. [Row 1969](../library/gap-conj-astra62.md) (3a) proves
+a sharper result for all sources on sufficiently large even
+cubes at each fixed coupling. It also implies the strip fourth
+moment there. The contribution sought here is the projection
+argument at arbitrary aspect and period with no size threshold,
+and its application to (G7). Row 1972 explains why a sharp
+general rectangle bound alone would not solve additive return.
+
+15:53 UTC. Full bundle 1798559491-84575 accepted 87 statements
+from 24 sources. Checked source and log against the queue, all
+bodies and log prefix. No extra axioms or placeholders.
+
+New use of the strip control. Keep the cubic term in the true
+minus linear action. In scaled logs X=√β z, it is a pairing
+of DX with a local quadratic Q(X), multiplied by 1/√β. Couple
+DX to the Gaussian curl G at cost twice the *unknown* relative
+entropy. Replacing DX by G costs order b times the square root of
+entropy per site. Write Q as a telescoping series of dyadic
+piecewise constants along the last tree axis. On intervals of
+length h the L² size of the changes is O(√(b h)) by the width-one
+strip estimates. A sum of Gaussian curls on that interval has
+L² size O(√h) by orthogonal projection. This would cost only
+O(√b log b) per site for the pairing, without assuming the two
+arrays independent. The error involving the entropy can be
+absorbed, and the trial cubic integrates to zero by symmetry.
+Aim at b comparable to β^(1/3).

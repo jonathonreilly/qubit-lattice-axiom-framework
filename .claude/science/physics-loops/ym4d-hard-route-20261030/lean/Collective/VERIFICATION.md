@@ -1,0 +1,88 @@
+# Local Lean verification
+
+Run from this directory with the supplied Lean 4.33.1 and Mathlib
+environment. Use a fresh directory for the input and output.
+
+```sh
+set -eu
+src="$PWD"
+tmpdir=$(mktemp -d)
+cd "$tmpdir"
+python3 "$src/verify.py" > Verified.lean
+lean Verified.lean > Verified.log 2>&1
+python3 "$src/verify.py" --check Verified.log
+```
+
+The script checks the list of files and the order of local
+dependencies. It combines the sources after a single Mathlib
+import. The reported run checks this combined source. There
+is no separate project build or pinned Mathlib commit here.
+The script checks the version line and every requested axiom
+report in order, including the absence of extra diagnostics.
+The Lean exit code is required separately.
+
+## Seven sources at f1a1c83f2729f76c373c7284533ff249e6ba6ce9
+
+Runner job `1798556509-69693` returned zero on 2026-12-29.
+Lean 4.33.1 release build `819816b2e0a3bf405af45ae5c7af2491d8f5bee6`.
+Both hashes matched the runner's saved input and output.
+
+```text
+14796c3d1d4b272d447e275f380757389e21427b6822fa20d81c8c88f539b8c8  Verified.lean
+641bff0d7e114383f1bec50c47890e6536d2d9945dd28c057aed41acb789fb47  Verified.log
+```
+
+Lean output in full
+
+```text
+"4.33.1"
+'Collective.pathBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.pathSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.edgeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.weightRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.weightDrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.largeField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.transmit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.pairAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.localTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.Cross.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.Cross.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.Cross.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.absCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.fourPaths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.averageFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.multiply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.averageRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.densityRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.productError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.panels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.amplify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.restoredPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.windowRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.propagationRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.middlePrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.conditionalDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.slab' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## How to interpret the result
+
+* Ball and Response establish implications from path, field and
+  update estimates. The graph construction and the existence of
+  the couplings with those estimates are hand arguments.
+* Comparison and Multiply give integral comparisons, restoration
+  of discarded mass and composition of the four-point bounds.
+* Windows checks aggregation and quantitative rate estimates.
+* Loss and Estimate compare two-end pairings. In particular
+  `Collective.slab` takes the factored relative ratios, their bounds
+  and the exceptional pairing bound as **hypotheses**. The product
+  experiment, its normalization and its relation to the actual path
+  law must be supplied by the application.
+
+There is no Lean construction of the Wilson measure, marked-face
+estimate, stationary vacuum, continuum theory or positive physical gap
+in these files.

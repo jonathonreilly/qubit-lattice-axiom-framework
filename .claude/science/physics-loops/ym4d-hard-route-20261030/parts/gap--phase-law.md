@@ -16,7 +16,9 @@ suffice with unrestricted finite tests. A [finite torus
 bound](../lean/Phase/README.md#a-lower-bound-without-choosing-a-trial-mass)
 now tests for positive probability at some positive mass without
 specifying a rate. The common lower bound remains open. The
-unconditional bound 2/(B+2) holds on Q ≤ B.
+unconditional bound 2/(B+2) holds on Q ≤ B. A [strict
+improvement on one bounded interval](../lean/Phase/README.md#a-strict-improvement-on-one-bounded-interval)
+would suffice.
 
 ## Obligations
 
@@ -25,6 +27,7 @@ unconditional bound 2/(B+2) holds on Q ≤ B.
 - unchecked: Phase.localize and Phase.two_moments in Lean, awaiting independent review.
 - unchecked: Phase.su2_wilson and Phase.su2_floor in Lean, awaiting independent review.
 - unchecked: Phase.interior_gap in Lean, awaiting independent review.
+- unchecked: Phase.strict_weight, Phase.finite_band_iff and Phase.su2_band in Lean, awaiting independent review.
 - gap: Estimate the weight of G at some strictly positive rate in the calibrated limit.
 - gap: Obtain the required fields, short-distance laws and spectrum in one vacuum theory per group.
 
@@ -315,3 +318,42 @@ interval about q=1−s with squared margin δ s²/8. A global
 integral bound should pass to a set of phases of positive
 probability by switching between finite tests with the continuous
 multipliers. No uniform surplus yet.
+
+20:53–20:55 UTC. Job 1798577468-89702 accepted the eight
+surplus and interior distance proofs but failed on an extra name
+lookup. The first finite minimum test passed. It was important
+to bound the approximating sequence even before capping by the
+cost of the zero test. A pointwise approximation alone need not
+pass through the integral. The sequence uses
+Y + g_n (Z−Y) with g_n = min(1,n max(H(Y)−H(Z),0)) and a
+uniform Hilbert error at most 1/(n+1). Its norms stay uniformly
+bounded. Testing the integration, finite cover and weight proof.
+
+20:57–21:00 UTC. Job 1798577728-91770 failed to expand the first
+difference when integrating. Added the expansion and submitted
+the band test. With R = Q+2 the identity
+R E[H_s] = RL − 2 + 2(1−sR)² localizes the remaining strictness
+question to 1/2 < sR < 2. This suggests testing an improvement
+on a *bounded* range independent of the test. Use the limiting
+first difference of the same extraction, with strict inequalities
+at both endpoints so each fixed test inside is eventually inside.
+
+21:01 UTC. Lean 4.33.1 job 1798577975-92720 passed all 305
+reports through FiniteBand. The rate is s³η/128 at weight at
+least sη/4. For a separate check, the scalar spectral measure
+of M = 1−T(2) gives the phase cost as
+(u−(1−2s))² + 2∫ y(y−s)² dμ_z(y). A mode close to y=s
+can make both terms small by rescaling z. The finite cover
+argument estimates how much probability excludes that mode.
+The implication from the cutoff condition uses no standard
+error estimates or interchanges of the cutoff and age limits.
+
+21:03 UTC. Lean 4.33.1 job 1798578106-93508 passed all 306
+reports including Phase.su2_band. Only propext, Classical.choice
+and Quot.sound. Matched both files to the queue, SHA-256
+f0b6ecb3b6f1961b08f952b9865ff22eaab41651a9b8eb864c9df812640c4f5b
+for the combined source and
+bb3ca16db26cb5c526ddf291e542ae041e14bb631bd9654fa03de150ded7cf69
+for the log. Testing a reduction from an interval to one fixed
+Q=B using homogeneity. The lower bound on R E[H_s] controls
+the error in rescaling by the square root of B/Q.

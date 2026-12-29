@@ -520,8 +520,73 @@ $(c/2)D(k)-(D(k)-D(k+1))$ is increasing. It is bounded above
 by $(c/2)D(k)$, which tends to zero by the fixed-test estimate.
 At age zero this gives $D(1)\le(1-c/2)D(0)\le e^{-c/2}D(0)$.
 The one-step criterion gives the claimed mass. In particular,
-if no mass works, finite vectors approximate every interior
-transfer eigenvalue to arbitrary relative accuracy.
+if no mass works, every $q\in(0,1)$ is an approximate eigenvalue
+of $T(2)$, witnessed by finite test vectors.
+
+## A strict improvement on one bounded interval
+
+Put $R=Q+2$. We have $RL\ge2$. Choose $0<s<1/2$ and $0<\eta\le1$.
+It would suffice to improve the constant from 2 to $2+\eta$ **only
+for tests satisfying $1/2<sR<2$**. [Band](Band.lean) gives
+
+$$
+P(G_{s^3\eta/128})\ge s\eta/4.
+$$
+
+[Window](Window.lean) applies this to the calibrated extraction.
+At finite cutoff $j$ use the first difference plus two for $R_j$
+and the reading before taking the infimum over ages for $L_{j,k}$.
+For each finite $Z$, each integer $k\ge0$ and each $\epsilon>0$,
+require arbitrarily late $j$ such that
+
+$$
+1/2<sR_j<2\quad\Longrightarrow\quad R_j L_{j,k}\ge 2+\eta-\epsilon.
+$$
+
+For any placement rule the existence of such $s,\eta$ is equivalent
+to some $P(G_m)>0$ at positive $m$. The forward direction uses the
+open interval and then the infimum over $k$. In the reverse direction
+use the common lower bound $b>0$ on $L$, take $s=\min(1,b)/8$
+and $\eta=1$. [FiniteBand](FiniteBand.lean) proves the equivalence
+with the existential quantifiers. It leaves the endpoints free.
+
+### Proof of the rate
+
+In a phase put $H_s=1-2v+u^2-4s+4s^2+2s^2Q_x$. This is nonnegative
+by the affine estimate. In the mixture,
+
+$$
+R E[H_s] = RL-2+2(1-sR)^2 .
+$$
+
+Inside the interval the improvement gives $E[H_s]\ge s\eta/2$.
+Outside, the last square already suffices.
+
+[Strict](Strict.lean) shows that $H_s\ge\delta$ for all tests in a
+single phase, $0<\delta\le1$, implies the interior exclusion with
+$q=1-s$ and $c=\delta s^2/8$. Indeed,
+$$
+H_s=(u-(1-2s))^2+2\langle (s-M)z,M(s-M)z\rangle.
+$$
+Scale the test to $u=1-2s$ when $u>0$. Undoing this scaling gives
+$\delta u\le 2\|(s-M)z\|^2$, valid also for $u=0$. Apply
+$s^2\|z\|^2\le 2u+2\|(s-M)z\|^2$ and the interior result.
+
+[Margin](Margin.lean) starts with $E[H_s]\ge b$ for every test and
+$0<b\le1$. For $m=bs^2/64$ every phase outside $G_m$ has a test
+with $H_s<b/2$. Cover any compact subset of this open set with
+finitely many such tests. Take their pointwise minimum together
+with the zero test, whose cost is at most one. Its integral is
+still at least $b$. Thus the compact subset has probability at
+most $1-b/2$. Inner regularity gives $P(G_m)\ge b/2$.
+
+For this last step [Choose](Choose.lean) approximates switching
+between $Y$ and $Z$ by approximating $Y+g_n(Z-Y)$ with
+$g_n=\min(1,n\max(H_s(Y)-H_s(Z),0))$ evaluated in each phase.
+Uniform norm bounds give dominated convergence. [Minimum](Minimum.lean)
+iterates the argument with the bound from the zero test. Selectors
+are used only to construct tests for this proof. The proposed torus
+bound has to hold for ordinary finite linear combinations.
 
 ## Verification
 

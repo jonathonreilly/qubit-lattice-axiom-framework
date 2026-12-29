@@ -385,3 +385,54 @@ entire interval of adjacent cuts is a fractional loss at most
 ρ^r/(1−ρ), ρ = 1−exp(−6)/3200, provided the last power is
 positive. A layer omitted between the two ends of a step would
 invalidate the raw-density argument.
+
+## 19:11 UTC · Combining the patches
+
+Pushed through 0ce40dd1c. ProbeBarrier1.log and the first eleven
+axiom reports in ProbeFaces2.log checked the interval estimate,
+SU(2) frame, packing and six-face calculation. ProbeFaces3.log
+failed on a redundant dsimp in the mixed-difference proof.
+The dependent reports with sorryAx give no verification of the
+conclusion. Removed that line and an unused hypothesis and
+restarted. Individual module checks continue under the lock.
+
+A refinement check can avoid an extra hypothesis of positive
+power. In a live matched limit the angular theorem gives strict
+negativity at each sufficiently large fixed dyadic index.
+The same holds on sufficiently fine cutoffs for that index,
+so the power at the final box is positive by the separated
+pair bound. Start at the first physical box. If the interval
+estimate holds, the consecutive-step upper estimate there
+stays above half the absolute reference pair on late cutoffs,
+even before multiplying by the large factor in (4). This
+would rule out that choice of steps for this proof of (4).
+The two-layer law at dyadic spacing is different.
+
+## 19:15 UTC · Consecutive layers and a different test
+
+Pushed through 37482993e. ProbeFaces4.log passed with twenty
+reports, including Overlap.thin and Overlap.late. Only propext,
+Classical.choice and Quot.sound. See §7 of the note. Independent
+checks on selected fields as above. No independent review of the
+proof. Standalone compilation continues.
+
+A new candidate for the critical sum in §3. Use the Wilson
+conditional projections P and Q retaining every second cubical
+wall at alternating radii in physical units, and put
+T=(2P-I)(2Q-I). This is an isometry. A source f at radius 4
+reaches at most radius 4+2j in j steps. Its pairing with a
+distant prediction should be unchanged up to that time.
+Try f=X at radius 4. Seek u with f=(I-T)^4 u and
+E u² ≤ C |g₀| uniform in cutoff. This asks for one estimate
+for the marked source. No bound on all observables is assumed.
+
+At n=2^k let Bₙ average the first n powers of T. Then
+Bₙ^5 f=n^(-4) (1-T^n)^4 Bₙu. One factor on the right gives
+||Bₙu||²-||B₂ₙu||² times four when squared. The others cost
+at most four each. Up to radius 128n there is room to pair
+this averaged field with the prediction without changing the
+pairing. If this works, the critical sum of n^8 P(128n)
+is bounded by 256 E u². I found prior block gap and Poisson
+arguments by searching the library. I have no proof of the
+uniform estimate and will test the exact finite implication
+and the obstructions to obtaining it.

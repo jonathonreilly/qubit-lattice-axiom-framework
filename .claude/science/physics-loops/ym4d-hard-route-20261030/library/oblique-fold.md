@@ -410,3 +410,181 @@ Thus this rate cannot be carried over to a live continuum with
 a normalization of at most fixed exponential growth. There is no
 large-$\beta$ estimate in (5). Even for $U'=U$ the acceptance
 in this proof is $\exp(-80|\beta|)$.
+
+## 7. An obstruction on the actual SU(2) law at large β
+
+Consider the **cubical** depth. Take $\beta\ge1$, $r\ge24$,
+$2r+6\le N$ and put $\rho=1-\exp(-6)/3200$. For the response
+computed with layers $r,r+1$,
+$$
+ (1-\rho^r)P(r)\le C(r,r+1)\le P(r).                          \tag{6}
+$$
+Consequently take any interval of consecutive layers from $r$
+to $r+k$, with $2(r+k)+6\le N$ and $P(r+k)>0$. Its entire
+product on the right of (3) is at least
+$$
+ 1-\rho^r/(1-\rho),                                           \tag{7}
+$$
+which tends to one uniformly in $k,N,\beta$ as $r$ grows.
+The lower bound concerns the **upper estimate** in (3).
+The actual power $P(r+k)$ can be much smaller. The loss
+$P(r)-C(r,r+1)$ measures how much the estimate improves after
+one step. It is small even though $P(r)-P(r+1)$ might be large.
+
+### Local test of two densities
+
+Write $T=T_r$, $X=X_r$, $p=w$, $p'=w\circ T$.
+For these consecutive layers the ratio $p'/p$ depends only on
+the retained coordinates. In fact the doubled action difference
+is a sum over straddling faces and their mirrors, and each term
+reads only those two layers. Change the omitted variables by
+the same exchange to see that the ratio is unchanged upon
+marginalization. Hence $q=(p-p')/(p+p')$ in §2.
+[WilsonAdjacent](../lean/oblique/WilsonAdjacent.lean)
+
+At fixed $U$ make simultaneous choices $s_i$ among 16 changes
+at each of $m$ patches. Write $U_s$ for the resulting field.
+Each change of variables for fixed $s$ preserves product Haar
+and $X$. Suppose
+$$
+ \log p(U_s)=x+\sum_i f_i(s_i),\qquad
+ \log p'(U_s)=y+\sum_i g_i(s_i)
+$$
+where all functions and constants can depend on $U$.
+For each $i$ suppose the range of $f_i$ has length at most
+six, and the range of $g_i-f_i$ has length at least $1/2$.
+Normalize the 16-vectors with entries $e^{f_i/2},e^{g_i/2}$
+to unit Euclidean length, calling the results $u,v$ locally.
+Every entry of $u$ is at least $c=e^{-3}/4$. The largest
+$v_j/u_j$ divided by the smallest is at least
+$e^{1/4}\ge5/4$. If all $|v_j-u_j|<c/10$, the ratio of
+the extremes is less than $11/9$. Thus
+$$
+ \langle u,v\rangle=1-\|u-v\|^2/2\le 1-c^2/200=\rho .
+$$
+The normalized vectors over the entire array of choices are
+tensor products. Their inner product is at most $\rho^m$.
+Using the arithmetic and geometric mean inequality twice gives
+$$
+ \sum_s (p+p')(U_s)(1-q(U_s)^2)
+ \le 2\sum_s\sqrt{p(U_s)p'(U_s)}
+ \le \rho^m\sum_s (p+p')(U_s).
+$$
+Multiply by $X(U)^2=X(U_s)^2$ and integrate over product Haar.
+The exchange $T$ fixes both $X^2$ and $q^2$ and interchanges
+$p,p'$. Divide by twice the partition integral and the number
+of choices. This bounds $P(r)-C(r,r+1)$ by $\rho^m P(r)$.
+There is no independence assumption on the Wilson field.
+[WilsonOverlap](../lean/oblique/WilsonOverlap.lean) ·
+[WilsonPerturb](../lean/oblique/WilsonPerturb.lean) ·
+[WilsonStall](../lean/oblique/WilsonStall.lean)
+
+### Producing the mismatch
+
+For $i=0,\ldots,r-1$, take
+$$
+ z_i=(r+1,0,3+3(i\bmod4),3+3\lfloor i/4\rfloor).
+$$
+A patch at $z$ uses two choices for the outgoing 2-link $V$
+and then eight choices of gauge $h$ at $z$. Replace $V$ by
+$R^bV$ for $b=0,1$. Here
+$$
+ R=\begin{pmatrix} a&d\\-d&a\end{pmatrix},\qquad
+ a=1-\frac{1}{2\beta^2},\qquad d=\sqrt{1-a^2}.
+$$
+For $h$ take the SU(2) matrices with first rows $\pm(1,0)$,
+$\pm(i,0)$, $\pm(0,1)$ and $\pm(0,i)$, with $i$ here the
+imaginary unit. For any $t$ in SU(2), let $\tau$ be the
+normalized real trace. The eight quantities
+$$
+ \beta\{\tau(hRt)-\tau(ht)\}
+$$
+are the four coordinates with both signs of a unit vector in
+$\mathbb R^4$. Indeed $\tau$ takes the real part of the top
+left entry. On the first column of $t$, the linear map
+$\beta(R-I)$ preserves norm by $\beta^2((a-1)^2+d^2)=1$.
+[WilsonFrame](../lean/oblique/WilsonFrame.lean)
+
+Each fixed choice acts by left and right translations of the
+links. The Haar integral is unchanged, by uniqueness of the
+normalized Haar probability on the compact group. The link
+rotation at depth $r+1$ fixes $X$ by layer dependence. The
+subsequent gauge transformation can also affect incoming links
+based on layer $r$. It commutes with filling the open interior
+by an independent field, since no link based at depth $<r$
+can reach a chosen vertex. It leaves the action invariant by
+conjugation and fixes the interior mark. Both integrals defining
+$X$ are therefore unchanged.
+[WilsonGauge](../lean/oblique/WilsonGauge.lean)
+
+The two last coordinates of every link origin on a face are
+those of the base or their successors. This holds also after
+exchange. Including the possible endpoint of the link adds at
+most one more forward step. Distinct centers are spaced by at
+least three in one of the last two coordinates, also across the
+periodic seam. Thus each face uses at most one label in either
+action. Sum the individual changes from the original field
+to get the stated additive decompositions.
+[WilsonPatch](../lean/oblique/WilsonPatch.lean) ·
+[WilsonPack](../lean/oblique/WilsonPack.lean)
+
+For one label, the ordinary action is independent of the
+gauge. Each of the six faces meeting the chosen 2-link has
+a change of log weight at most one in magnitude by the unit
+vector calculation, cyclicity and inversion. The length of the
+range of $f_i$ is at most six. Of those six faces, only the
+02-face based at $z-e_0$ straddles the cut. Its two interior
+origins are $z-e_0$ and $z-e_0+e_2$. They are reflected and
+their directions exchanged. The three reflected links do not
+touch $z$, since their initial and final 0-coordinates are zero.
+The remaining link is $hR^bV$. The exchanged face thus has
+trace $\tau(AhR^bVB)$ with $A,B$ fixed.
+[WilsonIncidence](../lean/oblique/WilsonIncidence.lean) ·
+[WilsonSingle](../lean/oblique/WilsonSingle.lean)
+
+The change in $g_i-f_i$ from $b=0$ to $1$ at fixed $h$ is
+a constant plus $\beta\{\tau(hRt)-\tau(ht)\}$ at $t=VBA$.
+The constant includes the change of the original crossing face.
+One coordinate has magnitude at least $1/2$, so two of these
+increments differ by at least one. The range of $g_i-f_i$
+has length at least $1/2$. This gives (6) with $m=r$.
+For (7) use $P(r+j)\ge P(r+k)>0$ and bound the deficit of
+the product by the sum of the deficits, at most
+$\sum_{j<k}\rho^{r+j}\le\rho^r/(1-\rho)$.
+[WilsonMixed](../lean/oblique/WilsonMixed.lean) ·
+[WilsonChord](../lean/oblique/WilsonChord.lean) ·
+[WilsonBarrier](../lean/oblique/WilsonBarrier.lean) ·
+[WilsonThin](../lean/oblique/WilsonThin.lean)
+
+**Separate finite check.** [The rational calculation](../checks/oblique_fold.py)
+uses quaternion multiplication on actual link words and a
+different choice of rotation. It enumerates the $16^2$
+assignments on two patches for each of three test fields at
+$\beta=5/2$. The first attempt checked the sum of squares of
+the eight increments without removing their common shift.
+That equality failed. The centered sum of squares equals two
+in all six tests. This checks the geometry and constants on
+those fields only.
+
+### Consequence for refinement
+
+Take a live heat law, the common matching used in §3, an
+inverse mesh $L^K$ tending to infinity, eventual $\beta\ge1$
+and room for every fixed dyadic index eventually. Start (3)
+at $r_0=128 L^K$ and take **all** consecutive layers through
+$r_k=2^k r_0$. Call that upper estimate $B^{(1)}_{ik}$.
+Then for all sufficiently large $k$, eventually in cutoff $i$,
+$$
+                    B^{(1)}_{ik} > |g_{i0}|/2.
+$$
+Indeed the [angular law](../lean/heat/OffsetAngle.lean) gives a
+strictly negative limit for the normalized pair for each such $k$.
+This forces the unscaled pair to be nonzero on late cutoffs,
+so $P(r_k)>0$ by §2. By monotonicity $P(r_0)>0$ as well.
+The factor in (7) exceeds $1/2$ once the mesh is sufficiently
+fine, and $P(r_0)\ge |g_{i0}|$. This obstructs using $B^{(1)}$
+in (4) even at tolerance $1/2$. It leaves open the signed test
+and the version using only the dyadically spaced layers. In
+the latter, the equality of marginal and full weight ratios
+used for (6) need no longer hold.
+[WilsonUnitSteps](../lean/oblique/WilsonUnitSteps.lean)

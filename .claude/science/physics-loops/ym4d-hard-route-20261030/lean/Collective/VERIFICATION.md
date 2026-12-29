@@ -272,3 +272,43 @@ of gauges, Gaussian transport, normalization, heat experiment
 and application to [Pressure.md](Pressure.md), including
 the determinants and asymptotics, are hand arguments.
 No theorem in this bundle asserts the physical gap.
+
+## Thirty-two sources at 37ab25b8a1aa011ce6bdbefc03b6e1e329171a37
+
+Job `1798560739-91480` returned zero on the same toolchain.
+All 112 axiom reports matched, without other diagnostics.
+Each source body occurred once in the generated input. Both
+files matched the runner byte for byte. The log extends the
+preceding one by these lines.
+
+```text
+92f3d49ff6797b09402ed82d83168b69e31abb41086d8f06e20d28ce9e8172c5  WallSpectrum.lean
+255c191b9ad610b3460981b312ee6f661887e3018cca6415a252a807736de247  WallSpectrum.log
+```
+
+```text
+'Collective.lagAmplify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.corrIntegrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.dropIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.dropIntegrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.lagIntegrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.lagOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.lagForward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.lagReverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.lagCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.excessLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.lagLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.physicalThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.restoreLags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.wallThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.detectsCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.spectrumFromWalls' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[Threshold.md](Threshold.md) describes the tested spectral
+implication. Its proof uses finite measures on the energy
+axis and real sequences. The spectral resolution of a specific
+Hamiltonian, its detection by the chosen family, realization of
+the comparison on the Wilson lattice, convergence and both
+decay and nontriviality tests are inputs. The combined run
+does not provide a Yang–Mills example satisfying them.

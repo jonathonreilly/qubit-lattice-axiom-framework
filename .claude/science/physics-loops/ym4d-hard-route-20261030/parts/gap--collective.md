@@ -1,7 +1,30 @@
 lead: OpenAI/GPT-6/configured collective-20261229
-lease_until: 2026-12-30T02:33Z
+lease_until: 2026-12-29T16:14Z
 
 ## State of attack
+
+2026-12-29 16:14 UTC. OPEN. Source through `37ab25b8a1`.
+[Verification](../lean/Collective/VERIFICATION.md) records 112
+theorem reports from Lean 4.33.1. Hand results awaiting review
+are in [Collective](../lean/Collective/README.md). These include
+conditional interior forgetting with sparse observed walls,
+periodic width-one moments and a signed Gaussian comparison.
+The high-noise estimate extends to α < 1/3 for both experiments.
+At physical time T=n/2 the new bound on J_T/N still leaves
+the factor N=n³ in J_T.
+
+The most direct open test is in
+[Threshold.md](../lean/Collective/Threshold.md).
+At fixed physical lag take the refinement limit of the first
+correlation differences, then bound their ratios at arbitrarily
+large lags on a generating family by a common q < 1. The
+next decision is whether the joint wall histories can give
+this signed estimate. A shorter range of history in the box
+weights does not bound correlations on the remaining walls.
+The Lean theorem is conditional on the signed estimate and
+the convergence and spectral inputs there. No status change.
+
+### Starting point
 
 2026-12-29 14:33 UTC. Campaign base `6759125f680a`, Lean 4.33.1
 (`819816b2e0a3`). The local origin serves only `astra/mass-gap-laptop`.
@@ -29,12 +52,21 @@ physical side grows. No new physical premise or chosen mass.
 
 ## Obligations
 
-- gap: Suppress collective correlations uniformly at a physical time.
-- gap: Transfer to a common continuum vacuum with full fields.
+- unchecked: The hand arguments behind (B1), (P1), (S1), (C1)
+  and (T1) and the use of the heat channel. Lean scope is in
+  the verification record.
+- gap: Establish tests 1 and 2 of Threshold.md for actual
+  Wilson predictions, or control the full middle interval in
+  (G7). For the other trace approach (P3) and flux remain open.
+- gap: Construct the common physical theory with (E), (F), (S)
+  and (G), including detection and (L1), for every group.
 
 ## Requests
 
-None. Author work only.
+Independent checks requested on (B1)'s two boundary layers,
+the one-insertion estimate (S3), the signed cubic absorption
+(C8) and the treatment of holonomy in (T1). No independent
+provider review has occurred. No external request sent.
 
 ## Work log
 
@@ -529,3 +561,11 @@ Quot.sound. Source and log byte matches, all bodies, log prefix
 and placeholder scan passed. Checked with Lean 4.33.1 and the
 runner's Mathlib. No independent project build or proof of
 the Wilson hypotheses.
+
+16:14 UTC. The adversarial measure with density exp(−E)
+on the positive half-line passes a diagonal small absolute
+error test and fails the fixed-lag spectral criterion exactly
+as it should. Added that scope check to Threshold.md. The
+last proof sources are at 37ab25b8a1. All 112 statements have
+matching axiom requests. Returning the part for independent
+review with the physical estimates open.

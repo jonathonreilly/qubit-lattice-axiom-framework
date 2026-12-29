@@ -7,6 +7,10 @@ The full gauge integral and its continuum limit are outside the check.
 For all three spatial directions together, see the subsequent
 [box calculation](Boxes.md) and [period comparison](Period.md).
 The latter isolates the open neutral trace test (P3).
+For a separate criterion on individual wall correlations see
+[Threshold.md](Threshold.md). The conditional Lean conclusion
+is in [SpectrumLink.lean](SpectrumLink.lean). It still requires
+a common limiting phase and measured decay on the walls.
 
 A second approach bounds the two ends of the integral in the
 observation noise. See [Heat.md](Heat.md) for the derivative and

@@ -23,6 +23,8 @@ FILES = (
     "Crossing", "Telescope", "Interior",
     "Surplus", "Strict", "Choose", "Minimum", "Margin",
     "Band", "FiniteBand", "Window",
+    "Dilation", "Rescale", "FixedCost", "Homogeneous", "QuarticTest",
+    "Alternative", "Calibrated", "BetaMoment", "Comparison",
 )
 BASE_HASH = "3b40c10f46b1d5c1b645003c231622b5d26016a966f0a9ec24224857ad11d386"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}

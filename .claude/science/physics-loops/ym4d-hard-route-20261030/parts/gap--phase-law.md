@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured phase-8a5a
-lease_until: 2026-12-29T21:30Z
+lease_until: 2026-12-29T22:00Z
 
 ## State of attack
 
@@ -18,7 +18,11 @@ now tests for positive probability at some positive mass without
 specifying a rate. The common lower bound remains open. The
 unconditional bound 2/(B+2) holds on Q ≤ B. A [strict
 improvement on one bounded interval](../lean/Phase/README.md#a-strict-improvement-on-one-bounded-interval)
-would suffice.
+would suffice. [One fixed positive value of Q](../lean/Phase/README.md#fixing-one-first-difference)
+already suffices. The Wilson torus test is a polynomial in three
+readings, homogeneous in the coefficients of the test. Its zero-margin
+case is proved. The scalar comparison approaches the bound at every
+such Q.
 
 ## Obligations
 
@@ -28,6 +32,7 @@ would suffice.
 - unchecked: Phase.su2_wilson and Phase.su2_floor in Lean, awaiting independent review.
 - unchecked: Phase.interior_gap in Lean, awaiting independent review.
 - unchecked: Phase.strict_weight, Phase.finite_band_iff and Phase.su2_band in Lean, awaiting independent review.
+- unchecked: Phase.su2_quartic and Phase.no_strict_improvement in Lean, awaiting independent review.
 - gap: Estimate the weight of G at some strictly positive rate in the calibrated limit.
 - gap: Obtain the required fields, short-distance laws and spectrum in one vacuum theory per group.
 
@@ -357,3 +362,58 @@ bb3ca16db26cb5c526ddf291e542ae041e14bb631bd9654fa03de150ded7cf69
 for the log. Testing a reduction from an interval to one fixed
 Q=B using homogeneity. The lower bound on R E[H_s] controls
 the error in rescaling by the square root of B/Q.
+
+21:04–21:05 UTC. Pushed through Phase.su2_band at 13e229c71e.
+1798578156-93820 accepted the scaling and normalization
+inequalities but a suggested half_nonneg name failed. Used
+div_nonneg instead. Testing the fixed Q claim. At Q=B set
+s=1/(B+2), so E[H_s]=L−2s exactly. For Q>B/2 take t²=B/Q.
+The error when completing the square after scaling is bounded by
+2((t²−1)(1−2s))² = 2 t⁴(1−sR)² ≤ (2B+8) E[H_s].
+For Q≤B/2 the square term alone gives a positive lower bound.
+A homogeneous quartic test should use three readings at a
+single cutoff, with no division by Q. The Q=0 limit has to be
+handled too.
+
+21:06–21:08 UTC. 1798578253-94454 passed the first single
+normalization criterion through fixed_iff, 314 checks. Added
+explicit constants and the homogeneous bridge. For a comparison
+try the very same slow(k)=1/((k+1)(k+2)) used to check the
+inverse square estimates. Apply a shifts of two to the squared
+sequence and b second differences. The beta moments of
+x^(2a+k)(1−x)^(2b+1) give this sequence. Set b=n and
+a=floor((B+1)(n+1)). Scale to Q=B. The first two ratios should
+tend to 1/(B+2) and (B+1)/(B+2). This would saturate every
+normalization inside one scalar example, using ordinary finite
+filters, with no actual Wilson identification.
+
+21:09–21:11 UTC. 1798578371-95038 passed through form_iff,
+then the parser read a minus sign as continuation of a let
+binding. Delimited it. 1798578419-95266 needed explicit
+real scalars and two ring identities in the comparison.
+1798578568-96191 passed the filter recurrences and the readings
+but failed to expand pointwise division of functions. Testing
+the repaired limit proof and the Wilson statement together.
+
+21:12–21:14 UTC. 1798578594-96294 passed the calibrated theorem
+and comparison but failed on the quantifier negation in the
+obstruction. Removed an ambiguous lemma and unpacked the
+existentials. Lean 4.33.1 job 1798578721-96911 passed all 336
+reports, only propext, Classical.choice and Quot.sound, queue
+bytes checked. SHA-256
+d4fc6a7e9205566cd08f4b27ccea106fa9345762feed47986a06dfe9570d7179
+for the combined source and
+2b04a75d9b5630557761100e81bfc3b4b5891e7648246a469ffba1b42fc7719d
+for the log. An independent calculation for the comparison uses
+the measure (1−x) dx weighted by x^(2a)(1−x)^(2b), and one
+further factor 1−x for the first drop. Integration by parts gives
+the same ratios as the factorial recursion. The comparison is a
+check at the scalar level only.
+
+Next try an unconditional strict contraction on products of
+arbitrarily many separated spatial translates in a single
+calibrated phase. A bound on linear combinations of individual
+translates already holds in the Excitation work. Include arbitrary
+cancellations between product tests. Keep the rate independent
+of the number of factors. Time stability of the resulting family
+would still need proof.

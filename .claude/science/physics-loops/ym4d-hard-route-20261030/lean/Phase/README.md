@@ -588,6 +588,84 @@ iterates the argument with the bound from the zero test. Selectors
 are used only to construct tests for this proof. The proposed torus
 bound has to hold for ordinary finite linear combinations.
 
+## Fixing one first difference
+
+In fact the following two statements are equivalent, by
+[FixedCost](FixedCost.lean).
+
+* For some $m>0$, $P(G_m)>0$.
+* For some $B>0$ and $\delta>0$, every $Z$ with $Q=B$ has
+  $L\ge 2/(B+2)+\delta$.
+
+For the second implication put $s=1/(B+2)$ and $H=E[H_s]$.
+If $Q\le B/2$, the square in $RH$ gives $H\ge s(1-2s)^2/2$.
+Otherwise set $t^2=B/Q<2$. [Rescale](Rescale.lean) uses the
+sum of the square and the positive quadratic form in $H_s$ to give
+
+$$
+\delta\le H(tZ)\le 8H(Z)+2((t^2-1)(1-2s))^2.
+$$
+
+The error is $2t^4(1-sR)^2\le t^4 R H(Z)\le (2B+8)H(Z)$
+by [Dilation](Dilation.lean). With
+$b=\min(1,s(1-2s)^2/2,\delta/(16+2B))$ the conclusion is
+$P(G_{bs^2/64})\ge b/2$. The opposite implication follows
+from the earlier common lower bound by choosing $B$ large.
+
+### Three readings from the same Wilson torus
+
+At cutoff $j$, take the first difference $Q_j$, the real stencil
+value $v_j$ at age one, and the reflected square $w_{j,k}$ at age
+$k$ of the placed age-zero stencil. [QuarticTest](QuarticTest.lean)
+tests the following inequality for each finite $Z$, each $k\ge0$,
+each $\epsilon>0$ and arbitrarily late $j$.
+
+$$
+(1-2/(B+2)-\delta)Q_j^2-2B Q_j v_j + B^2 w_{j,k}\ge -\epsilon.
+$$
+
+Pass to the limit at fixed $Z,k$, then take the infimum over $k$.
+When $Q>0$, [Homogeneous](Homogeneous.lean) identifies the resulting
+left side with $Q^2(L(\sqrt{B/Q}\,Z)-2/(B+2)-\delta)$.
+When $Q=0$ only a nonnegative term survives. This proves equivalence
+to the fixed normalization, with the **same** $B,\delta$.
+
+[Calibrated](Calibrated.lean) obtains this torus inequality at
+$\delta=0$ for every $B>0$. A common $\delta>0$ for even one
+$B>0$ would give the stated rate and simultaneous phase conclusions.
+If there is no positive probability of a positive gap, then for
+each $B,\delta>0$ a **fixed** $Z,k,\epsilon$ witnesses failure
+at every sufficiently late cutoff, by [Alternative](Alternative.lean).
+Which case occurs remains open.
+
+### Why the inverse-square bound is insufficient
+
+[Comparison](Comparison.lean) tests the fixed normalization on
+the scalar sequence $C(k)=1/((k+1)(k+2))$ from
+[Tail](../Excitation/Tail.lean). Take $a$ shifts of two and $b$
+second differences. The result is
+$$
+C_{a,b}(k)=\frac{(2a+k)!(2b+1)!}{(2a+k+2b+2)!}.
+$$
+[BetaMoment](BetaMoment.lean) checks the recurrences directly.
+Equivalently integrate $x^{2a+k}(1-x)^{2b+1}$ from zero to one.
+Thus these operations correspond to multiplying the original vector
+by $x^a(1-x)^b$ in the spectral representation.
+
+Scale the sequence by a positive constant so its first drop is $B$.
+For the resulting second differences at ages zero and one,
+
+$$
+u/B=(2b+3)/(2a+2b+4),\qquad
+v/u=(2a+1)/(2a+2b+5).
+$$
+
+Choose $b=n$ and $a=\lfloor(B+1)(n+1)\rfloor$. The ratios tend to
+$1/(B+2)$ and $(B+1)/(B+2)$. Consequently $1-2v+u^2$ approaches
+$2/(B+2)$ for **every** $B>0$ using the same initial sequence.
+This comparison concerns the scalar decay estimate. It makes no
+claim about the Wilson moments.
+
 ## Verification
 
 Run `python3 verify.py "$(mktemp -d)/proof"` here with the Lean 4.33.1

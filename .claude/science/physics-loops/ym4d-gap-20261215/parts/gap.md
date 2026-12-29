@@ -5,6 +5,8 @@ lease_until: 2026-12-29T22:16:09Z
 
 ## State of attack
 
+**29 December 2026 UTC, 280.** [RT280 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/threshold280.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/threshold280.py) and [sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources280.md). For the true row at time one with a second pin at $t\to\infty$ through $\beta^{1/240}$ the log redraw threshold is $(\pi^2/80+o(1))s^3/t^4$. The information estimate holds even on normalized positive and negative parts of arbitrarily slow states separately. [CT280 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/colour280.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/colour280.py) add a determinant column to the specified ultraviolet match, missed by the radial tangent. **Decision.** Drop short independent redraws. Use signed cancellation before estimating the physical likelihood. Keep the odd magnetic observable for matching. The leading information and tangent allow both massive and massless controls. The fixed-increment loss, unselected simplicity and interacting total match remain open.
+
 **29 December 2026 UTC, 280.** [BC280 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/binary280.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/binary280.py). On SH229's full buffered reconstruction a single near-maximizing indicator, kept fixed for both returns, recovers the exact slowest fixed-increment ratio. The nested crossing for a second invariant is $O(K^{-2})$. On AD164i extremely small masses below the threshold in §4 may be omitted. [AC280 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/cycles280.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/cycles280.py) recover the full orbit by twisted angular cycles and bound the actual finite resolution error uniformly on every slow vector. **Decision.** Attack the crossing in BC280 on the remaining rare events. The full HM273 cylinder list is generated on its inputs, with no totality in the larger completion. The fixed-increment upper, unselected simplicity and nontrivial total interacting match remain open.
 
 **29 December 2026 UTC, 280.** [OC280 (2)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/orientation280.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/orientation280.py). With a tree of full straight lines, inversion of all the remaining links together has Wilson matrix elements at most $\exp[-c s^3/\sqrt{\beta\log\beta}]$ between two normalized half steps. On the entire near-unit band the row Gram readings retain half of every squared norm up to exponentially small error. The corresponding compressed transfer preserves relative physical heat on UV235. **Decision.** Keep all wraps and all the labels in (1). Estimate the compressed ordinary heat at $s=2M$, $M/m\to A_0$ sufficiently large, with the two orientations integrated inside every kernel. A hidden slow factor still passes (2). No physical upper, total interacting match, unselected simplicity or physical gap follows.
@@ -218,6 +220,10 @@ lease_until: 2026-12-29T22:16:09Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: RT280 on ordinary finite Wilson integration -> row information and sampled likelihood threshold
+- argued: CT280 on strengthened UV235 and HM273 hypotheses -> oriented magnetic ultraviolet space
+- open: LD279 (4) with full partition on the interacting trajectory -> ordinary heat
 
 - argued: BC280 on SH229, MT200 and AD164i for the probability cutoff -> fixed-increment binary test
 - argued: AC280 on the Wilson conditional laws and HM273 for physical cylinders -> angular reconstruction
@@ -1928,6 +1934,8 @@ lease_until: 2026-12-29T22:16:09Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Check RT280 at the alternating trace, open-cell Gaussian domination, rotations, conditional sampling and end costs. Check CT280 at common history, clipping schedule, self contractions and scope of tangent totality.
 
 - 29 December 2026 UTC. Check BC280 at median trimming, the Fourier inequality, buffering the same indicator, the AD164i threshold and all limit orders. Check AC280 at cyclic degeneracies, a single exposed chord, the trace tangent and totality only within HM273.
 

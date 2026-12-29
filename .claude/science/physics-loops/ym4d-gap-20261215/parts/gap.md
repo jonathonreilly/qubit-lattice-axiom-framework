@@ -5,6 +5,8 @@ lease_until: 2026-12-29T03:16:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 260.** [ER260 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/turn260.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/turn260.py) improve the RR260 tail to $L' j^{-1/8}$ and include time-thick records on one transverse plane under swap positivity. This still needs a bounded physical heat. **Decision.** Test the joint enclosing surface, keeping correlations invisible on single faces. Prioritize the remaining [CT260](../../../../../research/mass-gap/ym4d-20261215/followup/triangle260.md) signed integral at the ordinary UV235 physical scale. A positive moving column there does not exclude a hidden slow state. Neither the uniform ordinary loss, total interacting match, unselected vacuum uniqueness nor the general-group problem is settled.
+
 **29 December 2026 UTC, 260.** [CT260 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/triangle260.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/triangle260.py) cancel the extensive quadratic term on a second path with the ordinary strength kept fixed. A three-cycle on one edge gives the cubic correction with a Wilson error $O((V+\log(1+b))w^3/b+Vw^4)$, $V=s^3$. **Decision.** On the actual logarithmic running take $w=\epsilon(b/V)^{1/3}$, costing $O(\epsilon^3)+o(1)$ in the signed endpoint comparison. Bound the remaining difference of the two weak-face means integrated from that point to $b$ at every SW259 mesh endpoint, retaining a fixed margin. A single nearly static state can escape a terminal test. The signed continuation, physical edge and interacting construction are open.
 
 **29 December 2026 UTC, 260.** [PW260 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/power260.md) gives the actual three-cut pressure $-3s^3\log(1+b\min(z,1-z))+O(s^3+\log(1+b))$ after Perron subtraction. [DS260 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/supplemental260.md) bounds the entire dyadic sum of absolute paired differences at one common truncation. A non-Wilson support realizes a volume-order reversal at $s=6h$ with fixed lattice contraction. [FV260 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/fluctuation260.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/fluctuation260.py) and [sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources260.md) give a curvature lower on every seam and optimal independent stratification cost $\asymp s^3\log^2(1+b)/\delta^2$ at rms log error $\delta\le1$. **Decision.** Retire equal-step estimation at large coupling. Bound the signed residual on the actual UV235 couplings using the common triple coefficients, with special attention to a single exceptional length. The volume-order upper cannot enforce the order-one overlap, the full physical loss or a nontrivial total match.
@@ -1524,6 +1526,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: ER260 given RR260 geometry and MT200 swap inputs for (3) -> stronger rare row tail and transverse-plane extension.
+- open: joint surface prediction tail at bounded heat -> all raw thick-record directions.
+
 - argued: CT260 on PW260 -> signed control in a shrinking weak-seam interval.
 - open: remaining signed integral with the two correct wirings at full strength -> SW259 (4).
 
@@ -2985,6 +2990,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independent review requested for ER260 (1)–(3), especially the two column probabilities and the infinite-volume diagonal turn.
 
 - 29 December 2026 UTC. Independent review requested for CT260 (1)–(2), especially the frozen gauge cumulants and the uniform tilted moment.
 

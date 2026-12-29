@@ -307,7 +307,81 @@ the smooth connected four-point measurement in the **same** phase.
 This is conditional. Even a nonzero connected four-point function
 of a composite would not alone identify the full interacting theory.
 The moments here use iterated separation after the cutoff limit.
-No finite cutoff or finite maximum moment order is claimed sufficient.
+The recursion can require arbitrarily high orders for a given $Z$.
+
+## A formula with two moments
+
+Allow the finite test to vary. [Two](Two.lean) gives the sharper
+description, stated in Lean as equivalence of the lower bounds
+for every $b\in\mathbb R$,
+
+$$
+P(G_m)=\inf_Z M_Z(1,2)=\inf_Z E[(1-f_Z)^2].
+$$
+
+Only the first and second moments enter. The test can still contain
+arbitrarily many fields and arbitrarily large translations. All
+moments here are in the continuum limit. Positivity of each number
+in the infimum would leave the uniform lower bound open.
+
+### How to weight a vector across phases
+
+For any continuous real $g$ on phase space and any finite
+positive-time test $Z$, [Localize](Localize.lean) constructs a single
+finite positive-time test $W$ at each tolerance $\epsilon>0$ with
+
+$$
+\|[W]_x-g(x)[Z]_x\|<\epsilon
+\quad\text{for every }x.
+$$
+
+First take a tuple $X$ as input and $g(x)=A_x(Y)$.
+[Product](Product.lean) translates $Y$ into positive time and
+controls the reflected lists including their [permutation](Permute.lean).
+Write $R_X$ for the reflection of $X$ followed by $X$.
+Translate $Y$ later in time to $V$, then far in space to $U$.
+Use the concatenation of $X$ and $U$ as the new test. Write
+$a=A_x(R_X)$, $d=A_x(R_V)$, $b=A_x(R_X U)$ and
+$c=A_x(R_X R_U)$, with juxtaposition denoting concatenation.
+Translations leave the phase mean unchanged. [Separate](Separate.lean)
+uses the common inverse-square estimates first to make $|d-g^2|$
+small, then to make both $|b-ag|$ and $|c-ad|$ small. The second
+choice may depend on the first. In particular no bound uniform
+over all translated tests was assumed.
+
+By [reflection positivity and the matrix elements](Estimate.lean)
+the squared error is
+
+$$
+g^2a-2gb+c=(c-ad)-2g(b-ag)+a(d-g^2).
+$$
+
+Continuity and compactness bound $|g|$ and $a$ uniformly, giving
+the desired error. [Multiply](Multiply.lean) extends from tuples
+to finite sums with complex coefficients and proves the algebra
+rules. Since tuple expectations separate phases, the real
+[Stone–Weierstrass theorem](Continuous.lean) then gives all $g$.
+
+### Sharpness
+
+[Approximate](Approximate.lean) controls the error in $D$ for
+**all** ages simultaneously. The difference operator costs at most
+two in norm and every time shift is contractive. Thus $f_W$ can
+approach $g^2 f_Z$ uniformly. For each compact $K\subset G_m^c$
+choose $Z$ with $f_Z\ge d>0$ there and set
+
+$$
+g=\frac{\sqrt{\max(f_Z,0)}}{\max(f_Z,d)}.
+$$
+
+Then $v=g^2 f_Z$ is in $[0,1]$ and equals one on $K$.
+[Gain](Gain.lean) bounds $2f_W-f_W^2$ from below by
+$v-3\epsilon$ when $|f_W-v|\le\epsilon\le1$. Inner regularity
+gives the upper bound on the infimum. The opposite bound holds
+pointwise since $f_W\le0$ on $G_m$. No assumptions on the
+boundary measure, discrete phases or purity are used. The missing
+estimate is a **common** $b>0$ for some $m>0$ in the calibrated
+limit. [Together](Together.lean) applies with ceiling $1-b$.
 
 ## Verification
 
@@ -316,5 +390,6 @@ environment of the [base proof](../Excitation/README.md). This checks
 the pinned combined source and all listed theorem dependencies against
 the supplied compiled imports. It does not rebuild the imported
 construction. The proof log and exact combined source stay in the new
-directory. See [the work log](../../parts/gap--infrared.md) for the
-verification record and open obligations.
+directory. The [infrared](../../parts/gap--infrared.md) and
+[phase probability](../../parts/gap--phase-law.md) logs record
+checks and open obligations.

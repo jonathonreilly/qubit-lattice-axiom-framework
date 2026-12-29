@@ -138,3 +138,31 @@ No existence of packets for physical words is assumed as a fact.
 The estimate has no dependence on the number of frequencies.
 Logs remain in /tmp/ym4d-slab-sign. Next connect the estimate to
 FaceTest.sound through the two orders of a commutator.
+
+## 14:57 UTC · From signs to the full energy set
+
+Pushed 543e6a690. Lean 4.33.1 now also accepts ChargeGap.lean,
+against FaceTest and ChargeDetect. In gap_from_sign a positive
+calibration c, matching and frequent signs give c/(2^25 π) as
+a lower bound on all positive energies, given the local charge
+law and a positive excitation. This proof takes no comparison
+between the V threshold and the full energy as input. It has
+a much weaker constant than the paper comparison. The local law
+and [its sufficient commutator inputs](../library/charge-translate.md#3-how-a-tempered-commutator-gives-the-finite-sums)
+still require physical verification. The construction of the
+finite sums for tempered commutators is on paper only.
+
+ChargeGap{1,2,3}.txt failed on implicit arguments, a remaining
+number equality and function coercions. ChargeGap4.txt passed
+including the separate support lemma. Only propext,
+Classical.choice and Quot.sound in the five printed checks.
+Used the earlier FaceTest objects for development. The hashes
+for FaceRay, FaceEdge and FaceTest match proofs.tsv there.
+The fixture lake-manifest.json git blob is
+4ca120c1aadc78f20e360233d6855fc6ec7009c3. Logs as above.
+
+Next return to the actual sign. Test disintegration with respect
+to center flips on parallel Wilson links. A useful inequality
+must control the part invariant under those flips as well as
+the fluctuations. Compare its length scale at large β with a
+physical displacement before using it.

@@ -86,3 +86,51 @@ Lean output in full
 There is no Lean construction of the Wilson measure, marked-face
 estimate, stationary vacuum, continuum theory or positive physical gap
 in these files.
+
+## Eleven sources at bdba72bac6baf9cb5caf810e387c7bfe153009a1
+
+Job `1798557311-73860` returned zero on the same toolchain.
+The combined file was named All.lean for this run. Its output
+begins with the exact 32 lines in the earlier log, followed by
+the 17 lines below, for 48 theorem reports in total. The input
+and log matched the saved runner copies. Each source body occurs
+in the combined input after stripping the imports.
+
+```text
+ef041b30c47b3d4dc3fac8d2c9de0e991f1d9f439dc0beb00d79fb237f0f165e  All.lean
+5080ffa264b7c902d199e672242cf9301a01ac1e6cca87f5fa1528c4f880cf27  All.log
+```
+
+```text
+'Collective.edgeCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.edgeForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.weightedForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.inverseLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.weightedPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.costBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.faceIBP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.transportSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.logRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.Cross.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.memory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.memoryUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.partitionError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.thermal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.neutralTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+* Wall and Transport verify the weighted quadratic form, the
+  one-coordinate boundary identity, the derivative comparison
+  and the response bound from the stated data. The axial gauge,
+  estimates of the Wilson Hessian and construction and substitution
+  of the conditional quantile map in [Boxes.md](Boxes.md) are
+  hand arguments. The elliptic check is also by hand.
+* Memory checks the exchange, summation over a period and log
+  error after integration from the two bounds on partition mass.
+  The path identifications, including the center seams, are in
+  [Period.md](Period.md).
+* Neutral checks the trace inequalities and the **implication**
+  from the strict numerical test. Neither the test on actual
+  Wilson data nor any continuum result is claimed.

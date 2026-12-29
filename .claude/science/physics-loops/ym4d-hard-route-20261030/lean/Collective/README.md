@@ -4,6 +4,10 @@ Research result, conditional support for the gap. This is a hand
 argument with [Lean checks](VERIFICATION.md) of the comparisons.
 The full gauge integral and its continuum limit are outside the check.
 
+For all three spatial directions together, see the subsequent
+[box calculation](Boxes.md) and [period comparison](Period.md).
+The latter isolates the open neutral trace test (P3).
+
 The result concerns **conditional** transmission. After the other
 links in a time slab are observed, even a connected strip can forget
 both end configurations. The strip can grow in both spatial directions.

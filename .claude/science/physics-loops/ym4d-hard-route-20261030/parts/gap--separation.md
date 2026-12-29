@@ -199,3 +199,33 @@ neighbours. It can use the two-step marked operator without a
 square-root error on changing which slice carries the square.
 Still hand work for the Wilson measure, including disintegration
 and trace bounds. See the [finite-volume note](../lean/Separation/Wilson.md).
+
+14:19 UTC. Pushed a348664c57. 1798553801-53594 passed the elementary
+likelihood estimates. 1798553822-53794 passed the rare-fibre example
+and scalar power estimate, with a sequencing warning to remove.
+The hand transfer argument, assuming row 1298's marked bounds, gives
+s of order n^(3/2)/log n with uniform squared error tending to zero
+and one extra bit. Without those bounds the worst-case ratio gives
+a smaller growing power. The bit-weighted conditional mean also
+gives an operator-norm comparison after propagation. A local plaquette
+bounds the all-test gap of ordinary conditional resampling by s/m,
+too small to close by a direct comparison. Testing the entire new
+Lean directory in a single file with a reproducible manifest.
+
+14:20 UTC. First full check, 19 modules, Lean 4.33.1, 51 reports
+all standard axioms (1798553985-54752). To check the operator argument
+without using the spectral theorem, write d(x)=‖x‖²−⟨x,Px⟩. Its drop
+in one step is ‖x−Px‖²+⟨x−Px,P(x−Px)⟩. Telescoping also gives
+‖x‖²−‖P^l x‖² ≤ 2l d(x). Thus the reconstruction bound would give
+a direct energy lower bound on centered tests from a strict contraction
+of the weighted retained map after physical propagation. Checking
+these steps as a further Lean module.
+
+14:22 UTC. The first propagation proof used a missing linear-map
+lemma. Its replacement initially selected the power of a norm
+instead of the iterate of P. Specifying P fixed it. 1798554098-55623
+passed the module. 1798554125-55829 passed the full 20-source bundle
+in Lean 4.33.1, 55 reports with just propext, Classical.choice and
+Quot.sound. See Separation.fromRetained
+for (7). Independently the pass estimate in (5) follows by a median
+of the refill law, as written in the note.

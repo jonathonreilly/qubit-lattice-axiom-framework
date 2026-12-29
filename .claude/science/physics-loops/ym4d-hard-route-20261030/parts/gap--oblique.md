@@ -186,3 +186,49 @@ coefficient is decreased. A search for one exact integer vector
 at that boundary with first component below 900 yielded none.
 This numerical search is not a proof. Instead pursue a test
 using only the difference of translates of the same two marks.
+
+## 16:05 UTC · A signed sum at the scalar boundary
+
+Pushed 086295a52. A direct integration check of the radial
+bound needs the derivative of E−m. Replacing that by q/(2E)
+loses a term. See [oblique-edge](../library/oblique-edge.md).
+
+New direction. Set L=D−4P−2Z. Bound n²(G₂−G₁) above by
+(15/2)D+18V−3L+O(n⁻²)D at t₁ using only monotonicity of
+P,Z and the heat tangent. The homogeneous scalar gives 540/7
+in units of V. Subtract exactly (540/7)V. The remainder seems
+to equal (−t∂t−8)W−(12/7)H for the **positive** primitive
+W=(15/2)V−(4/7)(a+2A/3)+(20/7)B. Here B is the spin-two
+mixed moment, H the shell curl. Try absorbing the error in the
+difference of (n+C)^8 W(t₁) at consecutive integers. This
+could allow cancellations in a signed sum over ordinary fixed
+offsets, with no required strict excess at the boundary.
+It still needs a dynamical lower bound. Test against Maxwell
+and the homogeneous scalar and verify all scalar steps in Lean.
+
+## 16:08 UTC · Pointwise cost
+
+OffsetTest2.log and OffsetCost2.log passed. In the first runs
+the sign limit had an implicit endpoint and the cost proof
+needed division distributed across addition. The matching
+theorem gives a conditional bound δ b/(60πd) with the local
+charge law and a passing raw test δ>0. In a separate calculation
+I checked all six entries of the proposed identity with rational
+arithmetic. Lean then proved it and an explicit finite error
+≤(24/n²)(−t∂t)W. The extra heat rows are F=4P+2Z+6V
+and W. No extra derivative on the original plaquettes.
+Next try the exact polynomial weight (n+16)^7 for n≥7.
+
+## 16:10 UTC · Telescoping and the charge
+
+OffsetSum2.log and OffsetCurl1.log passed. Run 1 of the sum had
+an unfolded reserve on just one side. SumProbe1.log contains the
+unsuccessful declaration guesses. The exact weight works at every
+n≥7. A subsequence of signed partial sums bounded below now
+implies summability of the integer samples of (n+16)^7 H(t₁).
+The block [2^i,2^(i+1)) lies between radii 2^i and 2^(i+4)
+at d=√50. Monotonicity of the curl heat gives a comparison by
+16^10 times each block sum. StressCharge.sparse applies with k=2,
+D≥20. Offset.full_gap uses all of those conditional charge inputs.
+Need to pass through the bare products with a common normalization
+and check against gapless controls. No physical lower bound yet.

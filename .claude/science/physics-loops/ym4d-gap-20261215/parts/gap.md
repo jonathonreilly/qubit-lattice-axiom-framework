@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp272-lead
-lease_until: 2026-12-29T15:15:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp273-lead
+lease_until: 2026-12-29T16:18:08Z
 
 ## State of attack
+
+**29 December 2026 UTC, 273.** [BW273 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/bridge273.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/bridge273.py), [PA273 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/pair273.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/pair273.py) and [sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources273.md). The opposite display costs one heat increment and the oriented pressure needs only two active-pair symmetries. The thermal term per site drops to $O(\log(1+\beta)s^{-1-p_*})$. A strip through $s^{-9/10}$ follows outside exceptional sets. **Decision.** Keep the exact conditional ratio, which cannot be dropped even in two states. At the prescribed UV235 values, $8\mid M$, $s=2M$, $M/m\to A_0>0$, still bound the linear pressure error in BW273 §2 and test the whole retained square with $\limsup J(\beta^2/\sqrt V)<\log(10/9)$. Do not substitute a nearby coupling. The interacting total match, unselected simplicity, full heat upper and physical edge are open.
 
 **29 December 2026 UTC, 272.** [AF272](../../../../../research/mass-gap/ym4d-20261215/followup/flat272.md). With the ordinary spatial action the angular part of the first strip is $o(1)$ through every fixed multiple of $V^{-1/4}$ by comparison to a single flat orbit at the actual radii. This is precisely where ZC272 fails under restriction. **Decision.** At the prescribed UV235 tuning and $s=2M$, $M/m\to A_0>0$, bound the remaining radial information at this scale and the entire larger-precision mixed integral in CW272. Keep GE272 separate. No full upper, interacting total match, vacuum uniqueness or gap follows.
 
@@ -140,6 +142,9 @@ lease_until: 2026-12-29T15:15:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: PA273 on the two active-pair corner estimates and FP272 -> finite pressure for one uniform orientation
+- argued: BW273 on PA273, DC271, PC272 and the stated pressure inputs -> thermal cost after conditioning
 
 - argued: AF272 on PC272 and DC271 -> angular suppression at critical precision
 
@@ -1771,6 +1776,8 @@ lease_until: 2026-12-29T15:15:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independently check PA273 for the rotations with two distinct internal coefficients and BW273 for the conditional entropy, marginal and heat increment. Confirm the stated exception in applying (4) on a chosen trajectory.
 
 - 29 December 2026 UTC. Independently test AF272 at the fixed radius reference, connected set summation and conditional entropy step. A direct quantitative runner for this argument is still needed.
 

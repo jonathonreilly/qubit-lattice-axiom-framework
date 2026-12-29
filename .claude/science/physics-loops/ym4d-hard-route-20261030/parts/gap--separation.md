@@ -151,3 +151,51 @@ For |h|≥2 use the direction of h, with loss at most 2/|h|. This
 suggests a smaller exponent for the true two-neighbour comparison.
 Need verify integration, variance and scope, especially the remaining
 exterior term.
+
+14:05 UTC. Pushed 4f40555a96. Lean accepted the common-point geometry
+after specifying the vector to which the norm and inner-product identities
+apply. It also accepted the loss within a product of caps of radius r,
+at most the sum of the individual prices plus 6kr. The density check
+failed to parse a measure variable, corrected to σ for the next check.
+For spatial staples of length at least 4−η the price per isolated link
+drops to at most 2/(4−η). Need compare error before and after revealing
+the two time neighbours without assuming anything about their distribution.
+
+14:12 UTC. 1798553168-50193 accepted geometry, overlap and the
+two variance lemmas with one linter warning. Removed an unused
+typeclass dependency. 1798553444-51499 accepts redraw, five, budget
+and the six earlier declarations without warnings. Five links with
+spatial staple norms ≥19/5 cost less than 8β/3 together at cap radius
+1/1000. To handle small staples without assumptions on the test's
+amplitude use the repeated spatial marks of gap-solve35, (8).
+
+A growing-set attempt. Row 1298 (gap-solve34-astra62.md (20)–(30))
+treats uniformly random masks of order n^(3/2)/log n for bounded
+tests. Its step from L^p to L² can fail as an estimate on normalized
+states with diverging amplitudes. Trying the following extra
+observation. Use the common completion drawn from the retained
+coordinates. Keep a single bit on the true slice saying whether,
+given this slice and the mask, the averaged likelihood on the
+refilled triple passes a cutoff with probability at least 3/4.
+On passing slices the accepted submeasures of any two such
+completions have at least half their mass in common. On failing
+slices predict zero. To bound their weight uniformly in a slow state,
+move one copy to each adjacent slice and bound the two-step kernel
+by the same marked moment as in row 1298, repeated in a trace.
+The bit must be chosen without knowing the slow state. Dropping
+it would require an estimate on rare exteriors that is missing.
+
+14:15 UTC. Five is already the number for the one-neighbour
+bound in row 1298 (10). Here it applies to the smaller variance after
+revealing *both* neighbours. Row 1315 (15) works even for adjacent
+links. The custom proof needs no two on the same plaquette.
+
+1798553618-52433 passed the fibre estimate with the pass bit.
+1798553678-52748 passes the joint error bound. A useful correction
+to the initial rejection estimate is
+F² ≤ (F−U)²+(F−V)²+2UV, with exact slack (F−U−V)².
+Thus the rejected term needs a signed matrix element between the
+neighbours. It can use the two-step marked operator without a
+square-root error on changing which slice carries the square.
+Still hand work for the Wilson measure, including disintegration
+and trace bounds. See the [finite-volume note](../lean/Separation/Wilson.md).

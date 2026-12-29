@@ -5,6 +5,8 @@ lease_until: 2026-12-29T09:18:28Z
 
 ## State of attack
 
+**29 December 2026 UTC, 266.** [IP266 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/pole266.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/pole266.py). On the single compact upper of VG264, all local events of mixture mass $\gtrsim J^{-2}$ transfer at relative precision between stationary laws. No finite-rank or smoothing input. A surviving discrepancy would require a positive occupation field with the massless covariance. Reflection and harmonic continuation force its vanishing. **Decision.** Seek a strict improvement in the exponent by averaging the axial comparison at a common spread of scales. The compact upper, interacting total match and all-wait physical loss remain open.
+
 **29 December 2026 UTC, 266.** [CR266 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/crit266.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/crit266.py). Two local scalar controls decouple a dense patch from the entire distant quantum record and an arbitrary reference on every fixed band. They share the limiting local comparison and retain the relative exchange formula. Yet one matches a genuinely massless field and fails the ordinary purity test at every fixed aspect. **Decision.** Retire an inference from local decoupling alone. Keep the complete Wilson purity on $s=2M$, as (8) forbids moving its lower to arbitrarily large volumes first. Neither the required Wilson lower, total interacting identification nor unconditional vacuum simplicity or edge follows.
 
 **29 December 2026 UTC, 266.** [DP266 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/patch266.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/patch266.py) give an averaged conditional squared Hellinger bound $O_b((a/l)^4+(l/B)^4+\sqrt{B/m})$ for a dense Wilson patch with every complementary row link pinned. Two collars give decoupling from the entire distant quantum record and any reference on the physical energy band, $a=o(B)$, $B=\lfloor\beta^{1/29}\rfloor$. **Decision.** Test this against a local massless field with no hidden register. Keep [SP265 (6)](../../../../../research/mass-gap/ym4d-20261215/followup/spin265.md) above $41/50$ at $s=2M$ on UV235 as the global target. The purity lower, total interacting match, simple unselected vacuum and physical edge remain open.
@@ -1584,6 +1586,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: IP266 given VG264 -> critical-amplitude transfer on the entire local algebra.
+- open: strict power gain at smaller event probabilities -> singular matches.
+
 - argued: CR266 -> local erasure survives a massless scaling limit.
 - open: strict limiting ordinary purity above $41/50$ on UV235 -> OR263 (1).
 
@@ -3114,6 +3119,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independent review requested of IP266, especially the coarse cone, localized occupation limit, support and harmonic continuation.
 
 - 29 December 2026 UTC. Independent review requested for DP266, especially the tree lift, wall conditioning, compact extension, odd reflection and two successive projections.
 

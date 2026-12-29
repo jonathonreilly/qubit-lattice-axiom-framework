@@ -5,6 +5,8 @@ lease_until: 2026-12-29T03:16:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 260.** [RR260 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/row260.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/row260.py) give a uniform $j^{-1/16}$ singular tail at lag $M$ for **all raw unit local row functions**, including rare ones, under a bounded physical heat. A whole time cycle is tiled in space before taking roots. [CO260 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/obstruction260.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/obstruction260.py) show why a spatial gap alone cannot localize a posterior. **Decision.** Test a finite-patch approximation to the thick-block posterior after positive smoothing on the actual Wilson law. Keep the ordinary pressure comparison at the same UV235 couplings. The uniform heat, general raw thick records, interacting identification and physical edge remain open.
+
 **29 December 2026 UTC, 260.** [TP260 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/paired260.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/paired260.py) give two partial traces of one normalized Wilson lift. An explicit positive chord transfer reverses the paired sign without bound even when the entire excited heat tends to zero. [BN260 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/net260.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/net260.py) give ordinary subsequence matching total on the bounded local span under one bounded physical heat, with the stated cone and reconstruction inputs. **Decision.** Drop a general sign claim on the paired score. Estimate the common Wilson singular weights in TP260. Keep the SW259 sweep and attack raw normalized rare directions outside the bounded match. The bounded heat on UV235, interacting identification, unselected simplicity and physical edge remain open.
 
 **29 December 2026 UTC, 259.** [PS259 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/seam259.md), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/seam259.py) and [source comparisons](../../../../../research/mass-gap/ym4d-20261215/followup/sources259.md) eliminate marginalized kernels from a different experiment for the SW259 antipodal overlap. Three changes of temporal successor give integrated Wilson variance asymptotic to $18bs^3$ at large coupling. This is the exact order of the independent stratified draw cost at fixed mean-square log error, assuming access to normalized modified ensembles. **Decision.** Bound the paired integrand in PS259 §2 after averaging at complementary interpolation parameters. Seek an integral above $2\log(8/9)+4\eta$ through the MP259 endpoint list, $h=t$, $s=6t$, $t/m$ fixed on the actual UV235 schedule. The separate endpoint means cost order $bs^3$. A rare static limit can escape a single comparison. Keep TC259 and stationary tests live. Neither overlap control, an interacting total match, vacuum uniqueness nor a physical gap has been established. Independent review requested for round 259, especially OB259 (4)–(5) and MP259 (3)–(4).
@@ -1518,6 +1520,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: RR260 given axial pressure comparisons -> a uniform raw single-row singular tail if BN260 (1) holds.
+- open: smoothed thick-block prediction by a local row in physical units -> raw separability on that heat input.
+
 - argued: TP260 and BN260 on their stated inputs -> a shared tensor with a sign obstruction and a conditional total bounded match.
 - open: SW259 (4) and compactness on raw second-norm families at the UV235 couplings -> whole-complement loss and matching.
 
@@ -2970,6 +2975,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independent review requested for RR260 (1)–(3), especially the nondivisible array, pressure exponents and reference change, and CO260 §3.
 
 - 29 December 2026 UTC. Independent review requested for TP260 (1),(4) and BN260 (2)–(4), including the gauge projection, extra state, information charge and totality in every indicated ultralimit.
 

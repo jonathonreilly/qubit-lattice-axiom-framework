@@ -5,6 +5,8 @@ lease_until: 2026-12-29T15:15:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 272.** [PC272 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/critique272.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critique272.py). A Gaussian kernel comparison gives conditional temporal-action moments on any set of links at residual precision $\beta-t$, and bounds transfer between separated invariant row sets. Two thin tubes restricted at every step, with their own normalization, put all asymptotic information $\log 2$ inside $[\sqrt{\beta/V},m^{-1/2}]^2$. This does not exhibit slow states of the unrestricted operator. **Decision.** Use the shared-record estimates in (3a) with FP272 (6), preserving all radii and the opposite display. A proof just on fixed precision windows could miss the decisive cost. The ordinary heat upper, interacting match, unselected simplicity and physical edge remain open.
+
 **29 December 2026 UTC, 272.** [FP272 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/fold272.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/fold272.py). Periodic nonnegative plaquette couplings have thermodynamic log pressure at most the face average of isotropic pressures. The skew torus for each fold matters. On the finite torus the surface cost is per tested face. The conditional mean square estimate pays the information of one common record once for the whole oriented array. **Decision.** Use the full opposite display and all first crossing radii to bound the initial DC271 strips at $s=2M$, $8\mid M$, $M/m\to A_0>0$ on UV235. Test the missed interval on a restricted slow sign. The ordinary heat upper, total interacting match, unselected uniqueness, physical edge and other groups remain open.
 
 **29 December 2026 UTC, 271.** [LP271 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/one271.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/one271.py). One centered spatial plaquette gives $r_1\ge c\beta^{-12}$ uniformly in the side at large $\beta$. Thus the exponentially small thermal exception in AB271 (2) disappears on $M\log(2\beta)=o(V)$, including the physical boxes. This finite energy upper cannot imply a physical lower edge. **Decision.** Stop refining detection and the lower. For the next attempt attack the opposite direction in DC271 (1) on UV235 at $s=2M$, $8\mid M$, $M/m\to A_0>0$. Bound the integrated squared posterior covariance off the two initial strips, preserving its full cross-link sum. The absolute AB271 §4 negative-swap upper is a competing target and FZ271 (9) is a separate match test. The Wilson heat upper, interacting total match, unselected uniqueness, physical edge and other groups remain open.
@@ -130,6 +132,8 @@ lease_until: 2026-12-29T15:15:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: PC272 on the DC271 displays -> conditional temporal moments, common information price and restricted moving-window control
 
 - argued: FP272 given Wilson positivity and the indicated scalar pressure envelope for (6) -> oriented prediction bound for DC271
 
@@ -1748,6 +1752,8 @@ lease_until: 2026-12-29T15:15:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independently test PC272 at the common posterior in (1), the cubic coefficient in (2), the residual Fourier change and the normalization of both restricted tubes.
 
 - 29 December 2026 UTC. Independently test FP272 at the skew periods, diagonal feature split, perpendicular disagreement graph and finite surface cost.
 

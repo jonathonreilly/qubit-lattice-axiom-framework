@@ -181,3 +181,29 @@ and the fourth-moment recurrence. This is a check on simpler laws.
 Next check whether the resulting threshold sum and the bill are
 comparable in both directions. Even then one needs a mechanism
 controlling the weight of the configurations above threshold.
+
+## 20:43 UTC · Comparison
+
+Dissipation pushed in 3bb0ed332. Lean checked WilsonExcess-2,
+WilsonCapped-1 and WilsonThreshold-1. An earlier attempt did not
+unfold the continuous map for the real identity. For L at n=j+2
+the new cost in place of R(j) is
+
+    E[fⱼ² max(0, ((2j+4)L − j²)/(4+L))].
+
+The multiplier is zero below threshold and bounded by 2j+4.
+Write T for 81 c₀ plus four times the sum of these costs with
+weights (j+4)² through 4^m−1. Wave.threshold_compare proves
+
+    W_{4^m} ≤ 16 T,    T ≤ 337 W_{4^m}.
+
+Thus the required improvement for this T is equivalent to the
+one for W. Proving either still requires new estimates.
+
+A possible improvement uses successive two-point conditional
+averages at the exchanges. Let qᵢ=(1−ρᵢ)/(1+ρᵢ). The hope is
+a dissipation lower bound with the square of the minimum of
+1−qᵢ² on the cuts needed by the source. That would depend on
+the worst cut alone. The last average of a fully antisymmetric
+observable need not be zero if the last cut is interior. Keep its
+square and try to pay for it by a telescoping estimate.

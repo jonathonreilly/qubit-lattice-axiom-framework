@@ -5,6 +5,8 @@ lease_until: 2026-12-29T11:19:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 268.** [RB268 (1)–(8), source transfer §6](../../../../../research/mass-gap/ym4d-20261215/followup/rare268.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/rare268.py). A fixed block step contracts centered scalar averages strictly in the critical normalization when the first norm is small. This gives a uniform positive power in the rare-event bound on the whole band, including arbitrarily many independent copies on the stated laws. Even **without** the compact premise, positive-band norm of order $y=\ell E/m\to0$ on any stationary local units forces a bounded scalar with nonzero residue on some ergodic choices at those same couplings. **Decision.** Test that residue on Wilson rows. Neither selection of another component nor a smaller power-law weight decides the original spectral edge. Pursue the full conditional charges of HL268 separately.
+
 **29 December 2026 UTC, 268.** [MV268 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/match268.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/match268.py). On CR267's stationary geometry, separation and harmonic covariance assumptions, a moving past event and the largest of many separated tails force $b=A$. The variance escape contemplated in CS267 is excluded. At stride $\ell/m\to d>0$, any positive limiting residue would yield one fixed bounded clip with physical cumulative weight asymptotic to $d^2 A_r E^2/(8\pi^2)$ on the indicated joint completion. **Decision.** Retire escape across amplitude ranges under these premises. Seek a power gain for rare arbitrary raw units and test the residue of bounded marks. The common completion can miss slow states and the Wilson residue, interacting identification and unselected vacuum remain open.
 
 **29 December 2026 UTC, 268.** [HL268 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/hell268.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/hell268.py) bound the complete normalized heat at $s=2M$ by a stopped one-row prediction cost. The optimal live predictor uses an independent pair at the same prefix. On the DP266 inputs sparse early and late patches cost $o(1)$. **Decision.** Attack the intervening conditional errors on the physical circle. Even exact predictions without the prefix miss a static parity. The Gaussian massless comparison fails even without its constant mode. Neither the absolute Wilson upper nor a nontrivial total match or unconditional simple vacuum follows.
@@ -90,6 +92,9 @@ lease_until: 2026-12-29T11:19:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: RB268 on MV268 and the stated stationary geometry -> low-energy suppression of rare local directions with a power uniform in independent replication
+- open: unselected weak positive bands -> rule out arbitrarily slow weight below the critical scalar order and on growing supports
 
 - argued: MV268 given CR267, IP266, VG264 and their geometric inputs -> the weak scalar retains all harmonic covariance, including its physical diagnostic on bounded clips
 
@@ -1651,6 +1656,8 @@ lease_until: 2026-12-29T11:19:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Check RB268's change of stride, dual sum over copies and selection of components before the cutoff limit.
 
 - 29 December 2026 UTC. Audit MV268's moving unbounded pairing, common extraction before increasing the number of translates, and physical clip construction. Same-family adversarial review of sections 1–4 found no failing step conditional on the cited inputs.
 

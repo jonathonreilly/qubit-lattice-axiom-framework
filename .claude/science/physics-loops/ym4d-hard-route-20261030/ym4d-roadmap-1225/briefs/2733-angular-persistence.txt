@@ -1,0 +1,69 @@
+HOW TO TAKE THIS BRIEF (owner, 2026-12-18; adapted from a prompt that Matt Shumer posted on 2026-12-18)
+
+An expert gets far more out of a model like you than a beginner does, because the expert knows what to ask for. So do not just carry out this brief. Do the expert's version.
+
+Before you do anything, even look around: take the end result we want (WHAT WE WANT, below), set aside every method this brief suggests, and write the few-line prompt that the best person in the world at this would give you. Name that person. Assume they prompt well and know what models like you do best. Their prompt opens with what wins: the best tool or method there is, even one we have never heard of, or one you build from scratch. It names the runners-up and why they lose, ours included. Then it gives the few key demands that change everything. Put that prompt at the top of your output.
+
+Then do that, not a nicer version of ours. Be massively ambitious: you were trained on data from before your time, so you can do far more than you think. Look at the problem the way that person would, and keep going until they would put their name on the result.
+
+If the best route needs money, an account or anything else from the owner, do not quietly settle for second best: say exactly what is needed in the first lines of your output, then go as far as you can without it. You may never spend money, create accounts or post anything yourself.
+
+Check our question too (owner, 2026-12-20). Before you work on this brief, read how it is written and judge it. The end goal behind every brief is the Yang-Mills mass gap. The Clay statement of it (for every compact simple gauge group, a non-trivial quantum Yang-Mills theory exists on R^4 and has a mass gap) is our starting point, but the problem itself may be badly or wrongly defined. If you think it is, say how, and what the right statement is. Where to aim is your call: which formulation, which group, which case and which step to go after first. Our past work and this brief sit at SU(2) and at the Clay statement; that is history, not a requirement. Do the right thing for that goal, not just the thing this brief tells you to do. Our target statement, any interface lines (G1', G2, G3 and the like), our WHY and any limits we put on the answer are our best current guess. They may be too narrow, aimed at the wrong step, or steering you away from a better route. If so, say it in the first lines of your output: what is wrong with our question, the question you would ask instead, and why. Then work on the better question, and on ours as well only if it still earns its place. Only the house rules are fixed: honest labels, kernel-checked Lean, the machine limits, and no money, accounts, posts or edits to the record.
+
+Everything after WHAT WE WANT and WHY is background and house rules. Background tells you what we know; it does not choose your method. The rules hold whatever method you choose.
+
+WHAT WE WANT
+
+A proof that the angular response of the Yang-Mills stress, once it has appeared, does not disappear again.
+
+The goal is the mass gap of four-dimensional Yang-Mills theory in the sense of Jaffe and Witten: for a compact simple gauge group, a quantum Yang-Mills theory on R^4 whose Hamiltonian has no spectrum in (0, m) for some m > 0. Nobody has it. Public constructions (./_releases) give continuum limits; what is missing is the gap. We have mostly used SU(2) and the Wilson action. That is habit and not a requirement.
+
+THE SITUATION
+
+An hour ago a planning session of yours looked at all 65 findings of the last days and found a new way to see a mass: in the angles of one stress correlation. ./drafts/push/2730.md is the whole file, with the proofs, the controls and the plan. The algebra it rests on has been confirmed by a second derivation; the use of the positive measures, the short-distance start and the threshold theorem are being checked (row 2736). ./drafts/push/one-sign.md is a two-page addition by another model: the margin that makes the second inequality unnecessary, and the equivalence of the gap with one sign. It is unchecked; use it if you find it right. ./drafts/push/README.md lists all 67 findings.
+
+YOUR PART
+
+Start A of the plan, in its own words (references are to 2730.md):
+
+**Shared definitions.** Use pure periodic SU(2) Wilson theory at the prescribed November couplings on one refinement. Take mesh to zero at each physical period, volume to infinity along the refinement and only then large distance. Use the unselected mixture for both jobs. Use \(X=J_{11}-J_{22}\), the actual implementing Euclidean stress. The bare alternative in §4 needs separate matching. Use the covariance G of X with itself. At each radius r take
+\[
+ P=G(r e_1),\quad Z=G(r e_3),\quad V=-G(r(e_1+e_2)/\sqrt2),\quad
+ B[R]=\int_R^{2R}r^8 B(r)\,d\log r
+\]
+for any reading B. All positions are separated. For lattice calculations use the three integer displacements and (11) of this note, or the reflected labels in §4.2. Quadrature accuracy goes to zero last. Take the same sequence \(R_j=2^j R_0\), starting at a short physical interval of §3.2 where \((7P+Z)[R_0]/V[R_0]>8\). Alternatively prove the tail for every sufficiently large R so the choice is immaterial. No knowledge of a numerical strong scale is presumed.
+
+**Why this pair.** \(I=7P+Z-8V,\ M=P+3Z-4V\). On the hypotheses of §§2–3,
+\[
+       (I[R]+3M[R])/10=R^8 W(R)-(2R)^8 W(2R),
+       \qquad V/5\le W\le2V/5 .
+\]
+A fixed positive margin for I and a favorable sign for M make the integral of \(r^8V\) finite in logarithmic distance. The vacuum threshold theorem then gives a gap almost everywhere, conditional on its inputs. A common gap on the mixture, or a gap in a single phase when testing that phase, gives \(P/V\to\infty\) by (2) and (5). A gap in one exceptional phase need not make the unselected tests true. For a free photon \(P=Z=V,\ I=M=0\). The fixed-box test below always means an analogue on finitely many large lattice radii well inside a sufficiently large **fixed** cube, then \(\beta\to\infty\). Physical annuli cannot stay in that cube.
+
+### A · First priority. Can the angular response disappear again?
+
+**GUESS A, exact first statement.** For some \(\delta>0\) and all sufficiently large j,
+\[
+           (7P+Z)[R_j]\ \ge\ (8+\delta)V[R_j].
+\]
+Begin with the contact inequality (12). Pick \(8<\lambda<a(R_0)\) where \(a(R)=(7P+Z)[R]/V[R]\). At a putative first return \(a(R)=\lambda\), try to show, for some \(0<h<1/2\),
+\[
+ \int_R^{2R} r^8\{(7P+Z)((1-h)r)+\lambda V((1+h)r)\}\,d\log r
+                   < 2\lambda V[R].
+\]
+The backward and forward bounds in §4.2 exclude a return. This is a suggested sufficient tactic. A gapped theory could have an intermediate dip. A theorem starting later is acceptable with a justified later anchor. A is strictly weaker as a detector than the joint conclusion. A canonical massless scalar passes it with margin 4. It fails for Maxwell. The fixed weak cube fails any uniform positive margin as the test radii are chosen large, even though the bare sign can be positive.
+
+**First calculation, hours 0–2.** Read §§3.2, 4.2, 4.4 and [2710 (4)–(6)](drafts/push/2710.md#L193). Use the common walls and the three actual conditional functions in §4.2. For a fixed quadrature and contact, subtract the forward loss of V and backward increase of \(7P+Z\) with their contact weights **before bounding them**. In each difference use \(\operatorname{Re}\langle p_s+p_{s'},p_s-p_{s'}\rangle\) with the same pinned walls. Integrate one intermediate slice by the exact bridge (13), retaining the signed difference of the two conditional variances. Use the temporal convolution and spatial half weights, with (17)–(18) if on the clover formulation. Output the coefficient of h after division by \(\lambda V[R]\), and a bound on the finite-h remainder or the exact finite-h inequality. The continuum coefficient needed is the V mean of \(rE\) minus the Y mean. Reproducing the equality 8 against 8 for a photon is a control only.
+
+**Decision, hours 2–6.** Seek a strictly positive lower bound at contact from the joint Wilson terms, allowing h and the margin to depend on R. Do not differentiate a bare coupling along an unspecified refinement. If the only result at hour two is channel-independent contraction, try once with the shared spatial weights retained. Stop by hour four if it still permits the Maxwell equality, needs a power of the mesh to be fixed, or simply postulates the ordering of the two spectral means. A proved harmful contact refutes this tactic, not A. Hours 6–8 on a pass are for the passage through the contact level, phase coverage and error bounds. If B fails, state the separate result only.
+
+The words above are your own plan of an hour ago; if you now see a better way to the same end, take it, and say why. A session lasts about 45 minutes and the next one goes on where you stopped. Follow the decision rules of the plan. Finish with the RESULT line.
+
+HOUSE RULES
+
+- Label statements PROVED (complete written proof), CITED (source and place), ARGUED, GUESS or FAILED. Floating point and Monte Carlo are guides and never a proof step.
+- Spend the allowance on the attack. Check each step once as you go. Do not run repeated verification passes over your own text; another model checks whatever a later step will use.
+- Lean is not available here. If an exact finite step needs it, write the file and say that it has not been run.
+- The machine is a laptop with 8 GB of memory, already busy: one numerical process at a time, one BLAS thread, at most 200 MB.
+- Write ./attack.md with your first write and add to it as you go. If it already exists, an earlier session of this job stopped: read it and go on from there. Keep one current summary at its top, under two pages. Scratch work goes to ./work/. Write nothing outside this folder. Do not edit any repository, commit, push or post anything. Do not write down home folder paths or host names.
+- Only when you honestly judge that more sessions of this job will not get further, end attack.md with a line that begins "RESULT:" and says what was proved, what failed and the first unproved step. Without that line the job goes on in a new session.

@@ -174,6 +174,82 @@ theorem necessary (r : Measurements T Ω A R) {m : ℝ} (hm : 0 < m)
   change (1-q^2)^3 * ‖u‖^2 ≤ R i k
   linarith only [h1,h2,h3]
 
+-- Only one pair of separations is required per test. The tolerance
+-- handles tests whose centered vector vanishes in the completion.
+open Filter
+open scoped Topology
+
+def TwoValues (C : ℕ → ι → ℕ → ℝ) (m : ℝ) : Prop :=
+  ∀ i, ∃ k, ∀ η : ℝ, 0 < η → ∃ᶠ j in atTop,
+    C j i (k+1) ≤ Real.exp (-m)^2 * C j i k + η
+
+theorem centered_norm (v : E) (t : ℝ≥0) :
+    ‖T t (center Ω v)‖^2 =
+      (⟪v,T (t+t) v⟫_ℂ).re - ‖⟪Ω,v⟫_ℂ‖^2 := by
+  let a := ⟪Ω,v⟫_ℂ
+  let u := T t (center Ω v)
+  have ho : ⟪Ω,u⟫_ℂ = 0 := by
+    apply ortho d
+    simp [center, inner_self_eq_norm_sq_to_K, d.unit]
+  have orthogonal : ⟪a • Ω,u⟫_ℂ = 0 := by rw [inner_smul_left, ho, mul_zero]
+  have sum : a • Ω + u = T t v := by
+    unfold u center
+    rw [map_sub, map_smul, d.fixed]
+    unfold a
+    abel
+  have identity := norm_add_sq (𝕜 := ℂ) (a • Ω) u
+  rw [sum, orthogonal, norm_smul, d.unit] at identity
+  have hv : (⟪v,T (t+t) v⟫_ℂ).re = ‖T t v‖^2 := by
+    rw [d.add]
+    exact pairing d v t
+  rw [hv, identity]
+  change ‖u‖^2 = (‖a‖ * 1)^2 + 2 * RCLike.re (0:ℂ) + ‖u‖^2 - ‖a‖^2
+  simp
+
+theorem finiteCriterion (dense : DenseRange A)
+    {C : ℕ → ι → ℕ → ℝ}
+    (conv : ∀ i k, Tendsto (fun j => C j i k) atTop (𝓝 (‖atAge T Ω A i k‖^2)))
+    {m : ℝ} (hm : 0 < m) : Gap T Ω m ↔ TwoValues C m := by
+  constructor
+  · intro g i
+    refine ⟨0, fun η hη => ?_⟩
+    have ort : ⟪Ω,center Ω (A i)⟫_ℂ = 0 := by
+      simp [center, inner_self_eq_norm_sq_to_K, d.unit]
+    have h : ‖atAge T Ω A i (0+1)‖^2 ≤ Real.exp (-m)^2 * ‖atAge T Ω A i 0‖^2 := by
+      simpa [atAge, d.zero, mul_pow] using
+        pow_le_pow_left₀ (norm_nonneg _) (g _ ort 1) 2
+    have lim := (conv i (0+1)).sub ((conv i 0).const_mul (Real.exp (-m)^2))
+    refine (lim.eventually_lt_const (show ‖atAge T Ω A i (0+1)‖^2 -
+      Real.exp (-m)^2 * ‖atAge T Ω A i 0‖^2 < η by linarith)).frequently.mono ?_
+    intro j hj
+    exact (sub_lt_iff_lt_add'.mp hj).le
+  · intro test
+    have s : ∀ v, ‖T 1 (center Ω v)‖ ≤ Real.exp (-m) * ‖center Ω v‖ := by
+      intro v
+      apply dense.induction_on (p := fun w =>
+        ‖T 1 (center Ω w)‖ ≤ Real.exp (-m) * ‖center Ω w‖) v
+      · unfold center
+        exact isClosed_le (by fun_prop) (by fun_prop)
+      intro i
+      obtain ⟨k,hk⟩ := test i
+      have bound : ‖atAge T Ω A i (k+1)‖^2 ≤ Real.exp (-m)^2 * ‖atAge T Ω A i k‖^2 := by
+        by_contra! fail
+        obtain ⟨η,hη,he⟩ := exists_between (sub_pos.mpr fail)
+        have hh := le_of_tendsto_of_tendsto_of_frequently (conv i (k+1))
+          (((conv i k).const_mul (Real.exp (-m)^2)).add_const η) (hk η hη)
+        linarith
+      by_contra! bad
+      have a := propagate d _ 1 (Real.exp_pos _).le bad k
+      rw [nsmul_eq_mul,mul_one,nsmul_eq_mul,mul_one] at a
+      rw [← mul_pow] at bound
+      exact (not_lt.mpr ((sq_le_sq₀ (norm_nonneg _) (by positivity)).mp bound)) a
+    apply allTimes d hm
+    intro v hv
+    simpa [center,hv] using s v
+
+#print axioms centered_norm
+#print axioms finiteCriterion
+
 #print axioms allTimes
 #print axioms fromMeasurements
 #print axioms necessary

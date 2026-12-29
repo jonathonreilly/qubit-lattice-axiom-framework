@@ -1,9 +1,17 @@
-# A sum of redraw variances on one periodic cube
+# Periodic Wilson predictions and the mass gap
 
-Research calculation for the gap problem. The two-wall identity below is
-finite. The Wilson interpretation and passage to limits are written
-arguments. The kernel proofs assume the inner product identities and
-do not prove a Wilson lower bound.
+**The mass gap is open.** The strongest direct statement here is
+[the finite-torus test](#a-test-directly-on-the-calibrated-finite-wilson-tori)
+in [Fixed.lean](Fixed.lean). It gives an equivalence on the
+fixed-observable SU(2) space in the supplied Lean construction.
+The required uniform estimate on its finite Wilson moments remains
+unproved. [Reproduction instructions](#reproducing-the-checks) are below.
+
+The stress calculation takes a separate route. Its finite identity
+assumes reflected inner products and projections. The interpretation
+of the redraw in terms of Wilson conditional expectations and the
+matching to a continuum stress are written arguments with explicit
+inputs. The fixed-observable theorem does not use those assumptions.
 
 ## A common projection
 
@@ -384,7 +392,6 @@ SHA-256 and full output on exit zero follow.
 'TorusRedraw.Reports.Reveal.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-
 ## An exact check on using patch probabilities
 
 An attempted step is to infer a common lower fraction from fixed
@@ -496,12 +503,137 @@ of the predictor itself. A single P measurement is insufficient for
 this argument. The hypothesis here ranges over a **dense family**
 with a common fraction, regardless of how late each measurement is.
 
-Run `lean Transfer.lean` in this directory with the same toolchain.
-SHA-256 and full output on exit zero follow.
+## A test directly on the calibrated finite Wilson tori
+
+This statement uses the Sussman–Alpoge SU(2) fixed-observable limit
+from `Formulation.FixedObservableContinuum`, the same interface
+as `lean/gapchain`. Fix the **same** six witnesses \(K,v,\nu,S,X_2,X_4\)
+and initial parameters as in that limit. Here S denotes a cumulant
+family. There is no identification with the momentum density or the
+stress construction elsewhere in this note.
+
+Let \(E_j\) be the linear extension of the exported centered moments
+on the finite Wilson torus with volume parameter \(v_j\), cutoff
+\(K_j\) and the calibrated inverse squared coupling. For a finite
+complex span element Z of separated positive-time tuples, put
+\[
+ C_j(Z,k)=\operatorname{Re} E_j[(\Theta Z)\,\tau_{2k} Z]
+                 - |E_j Z|^2 ,
+\]
+where Θ includes conjugation. These are the actual finite-torus
+functionals in `Fixed.torus` and `Fixed.values`. They do not assume
+a transfer estimate at any cutoff.
+
+For any m>0, `Fixed.finite_iff` identifies the semigroup gap at
+rate m on the completed OS space of this family with the following
+precise inequality.
+
+> For every Z there exists a nonnegative integer k such that, for
+> every η>0, there are arbitrarily late indices j with
+> \[
+>   C_j(Z,k+1)\le e^{-2m} C_j(Z,k)+\eta .
+> \]
+
+The order matters. The age cannot drift with j. The absolute
+tolerance accommodates zero-norm vectors. The same m must apply to
+all complex linear combinations, including cancellations.
+
+Indeed the finite sums converge to the continuum centered pairing
+at each of the two fixed times, by the finite-torus clause of the
+witness theorem. This limit is exactly \(\|v_k\|^2\) by the matrix
+element formula, the vacuum mean and self-adjointness. Passing the
+inequality to the limit gives one successful ratio per test. A
+strictly larger initial ratio would propagate to all ages. Density
+and the all-times proof above finish the implication, with no loss
+in m. Conversely the gap gives the limiting inequality at k=0, so
+every positive tolerance holds eventually.
+
+`Fixed.su2` attaches this equivalence to the release's witnesses.
+It also checks the two window implications in `Fixed.Criterion`,
+including vacuum uniqueness in the sufficient direction.
+The finite two-value statement does not require identifying any
+redraw on that construction. It remains a criterion. **No positive
+m has been shown to pass it.** No bound on additional field sectors
+or extension to other gauge groups is inferred.
+
+## Reproducing the checks
+
+The single-file runner supports Mathlib and the installed YM4 release.
+The runner exposes the Sussman–Alpoge fixture under the short revision
+3932084a. I did not independently audit its imported proofs or identify
+the full Mathlib revision. The separate stress modules
+`YangMills.Existence` and `Comparators.Existence.Solution` were unavailable.
+The fixed-observable proof uses neither of those imports.
+
+`Fixed.lean` is written with local module imports. For the runner,
+`bundle_fixed.py` copies the proof bodies verbatim, including the
+relevant declarations of `GapChain/Stage0.lean` and
+`GapChain/Stage2.lean` from the adjacent gapchain directory.
+The script pins those two files by SHA-256. Its selected lines exclude
+unrelated placeholder declarations. It does not recompile the full
+gapchain project. The kernel checks this combined source against
+the external compiled dependencies. The individual kernel outputs
+above are for the companion files before bundling.
+
+Run these commands from this directory with the same installed runner
+and Python 3. The temporary directory keeps the generated file separate
+from the source modules.
+
+```sh
+python3 pins_exact.py
+build_dir=$(mktemp -d)
+python3 bundle_fixed.py --suite > "$build_dir/Verify.lean"
+(cd "$build_dir" && lean Verify.lean)
+```
+
+The combined check covers all nine Lean files in this directory.
+The direct criterion and SU(2) witness extraction are checked as part
+of the bundle. For just those and the transfer proof omit `--suite`.
+
+The suite exited zero. The following are the inventory, hashes and
+full Lean output. Regenerating the bundle gave byte-identical source.
+The scan of that source found no placeholders or new axioms. The
+axiom reports concern proof dependencies. Hypotheses remain part of
+each theorem's statement.
 
 ```text
-3b5c0131b504b21900ec55bb2c775b78152840828aa1dae810bc93ec817c32c0  Transfer.lean
+30 axiom reports
+9 Lean sources
+Program bytes 69690
+Source and suite hashes
+f1ed4b1b1d6eda50f56b4d2f081e76267f334c6c3d1b1b5a59312c7ec907d3cc Transfer.lean
+85fd880d3f381e56c4c10ebf39fed5ad0d7c3e04011950b47262b1073560d7c2 Fixed.lean
+76f5b942468dda27826ad2efdbc7c620a4abb809c0c05e0835c07c9c608247b9 bundle_fixed.py
+008199bacc97f881c8af12e9f6506fdb2f664640f517b763e2de1cf6a63bb34e Verify.lean
+'TorusRedraw.Binary.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+"4.33.1"
+'TorusRedraw.Cuts.account' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Cuts.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Cuts.oneAge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Cuts.accuracy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Spectral.one_age' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Spectral.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Spectral.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Spectral.to_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Momentum.explicit_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Momentum.spin_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Momentum.floor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Momentum.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Diagonal.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Diagonal.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Reports.Reveal.account' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Reports.Reveal.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Pins.eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Pins.markov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Pins.pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Pins.slow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Pins.check_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Transfer.centered_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Transfer.finiteCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TorusRedraw.Transfer.allTimes' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TorusRedraw.Transfer.fromMeasurements' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TorusRedraw.Transfer.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Fixed.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Fixed.finite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Fixed.su2' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```

@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured torus-redraw-20261229
-lease_until: 2026-12-29T14:14:00Z
+lease_until: 2026-12-29T13:23:00Z
 
 # From a prediction on a periodic cube to a mass gap
 
@@ -175,8 +175,8 @@ This checks a proposed implication about patch data only. It cannot
 decide the Wilson bound. No closure or rejection is based on it.
 
 13:19 UTC. The sharpened statement passed Lean, with an unused
-simp argument removed for the final build. For each of the six
-witnesses together and every m>0, the fixed-observable gap of size
+simp argument removed for the final build. For the same six
+witnesses and every m>0, the fixed-observable gap of size
 m is equivalent to the TwoValues test on the actual finite-torus
 centered moments. The test needs a single fixed k per span element,
 then for every tolerance arbitrarily late cutoffs. A passing
@@ -192,6 +192,42 @@ probabilities dominate 1/729 of the fair law. The model has spatially
 nonlocal interactions. The new Pins section gives the proof and
 scope. It does not rule out use of the specific Wilson interaction.
 
+13:23 UTC. Combined Lean check passed on the nine sources using
+the supplied fixed-observable fixture, with 30 axiom reports. All
+list only propext, Classical.choice and Quot.sound. Source, hashes,
+script, exact statement and full output are in
+[the proof directory](../lean/TorusRedraw/README.md).
+The combined source has 69,690 bytes. Regeneration matched exactly.
+The preexisting GapChain declarations used in the bundle are pinned
+in the script. The full unrelated project and the missing stress
+release were not built. No other-provider review. No registry decision,
+post or PR. The completed part is the tested analysis of the two
+criteria. The physical estimates remain open.
+
+## Decision and remaining work
+
+The priority is a bound using the pure gauge interaction that is
+uniform in the test, on the **same** finite Wilson moments as
+`Fixed.values`. Merely replacing the time unit or changing the order
+of a difference does not address this. Given m>0, for every span
+element Z one needs an age k fixed before taking cutoffs such that
+C_j(Z,k+1) ≤ exp(−2m) C_j(Z,k) + η at arbitrarily late cutoffs for
+every η>0. This is exactly equivalent to the gap on that restricted
+space, so the equivalence earns no change to the physical yardstick.
+
+Three attempted estimates leave the size problem unresolved.
+The positive stress kernels give order k⁻³ in the redraw fraction,
+compatible with a gapless power law. The all-pin estimate S3
+deteriorates with the size of the wall. S1(b) keeps a uniform
+comparison on separated patches, but does not estimate the changes
+of conditional means or the variance left in unreported links.
+The next substantive question there is whether the Wilson plaquette
+interaction gives a lower bound on that sum for the actual diagonal
+representative, at a sufficiently late age. It would need to use
+more than the single-patch probabilities. The two constructions
+must still be kept separate. Even success on the restricted SU(2)
+space would leave the full field content and other groups to prove.
+
 ## Obligations
 
 - argued: CubeLoss given reflected squares and nested projections -> one-age test for the changed probe
@@ -200,6 +236,8 @@ scope. It does not rule out use of the specific Wilson interaction.
 - argued: Diagonal given angular representation -> one transfer direction suffices
 - argued: Reports given S1(b) -> sum with one comparison cost per report
 - argued: Transfer given the common test on a dense family -> all semigroup times
+- argued: Fixed given the supplied SU(2) release -> exact equivalence on its OS space
+- open: TwoValues for any common m>0 on the calibrated witnesses
 - open: WilsonLoss -> sufficient decay for a stress component
 - open: FullGap -> clause (G) on the same phase as (E), (F) and (S)
 

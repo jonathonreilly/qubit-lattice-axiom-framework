@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp277-lead
-lease_until: 2026-12-29T19:15:25Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp278-lead
+lease_until: 2026-12-29T20:17:30Z
 
 ## State of attack
+
+**29 December 2026 UTC, 278.** [CR278 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/critic278.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic278.py). A gapped two-state family fails the earlier ST277 and UC277 uppers despite heat tending to one at every fixed positive fraction of the physical period. Taking the square root after averaging the amplitude of two independent redraws gives a sharp upper from the three-quarter heat for the exact projection. **Decision.** Retain the root test for general schedules. For exact projections avoid the earlier heat. Both growing multiplicities in (4) should pass if the original heat tends to one. The Wilson upper at a large fixed aspect, nontrivial total identification, simple vacuum and physical edge are open.
 
 **29 December 2026 UTC, 277.** [ST277 (6)](../../../../../research/mass-gap/ym4d-20261215/followup/trace277.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/trace277.py). On the actual mixed law a forward heat ratio alone bounds the original predictor overlap. A family of positive transfers makes that bound approach one as the earlier heat ratio diverges. Larger multiplicity can still exhaust (6). **Decision.** Keep the tilted estimate (1) ahead of (6) for detecting hidden states. At one fixed large physical aspect bound the mean of $h^2$ at two independent conditional redraws from a common display by $10/9$ as in ST277 (5), or seek a Wilson lower violating that threshold. The [uniform displacement test](../../../../../research/mass-gap/ym4d-20261215/followup/uniform277.md) and the separate [static pressure](../../../../../research/mass-gap/ym4d-20261215/followup/signed277.md) remain alternatives. No such Wilson upper, total interacting identification, unselected simplicity or physical gap is proved.
 
@@ -190,6 +192,9 @@ lease_until: 2026-12-29T19:15:25Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: CR278 on ST277 and AR276 -> root comparison and rare fast countercontrols
+- open: Wilson physical-scale estimate on the full complement -> contraction after all waits
 
 - argued: SV276 on AR276 and LM276 -> uniform survival under ordered local layers and a trace comparison
 - open: control of weak directions under the normalized Wilson law and AB276 §3 on the nonlocal projections -> physical heat upper
@@ -1857,6 +1862,8 @@ lease_until: 2026-12-29T19:15:25Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Test CR278 on the actual half kernels, conditional independence of the two outputs and both multiplicity regimes.
 
 - 29 December 2026 UTC. Independently check SV276, in particular the distinction between the auxiliary one-circle product and two conditional lifts, local support in the primitive variables, spectral compression and the power-loss control.
 

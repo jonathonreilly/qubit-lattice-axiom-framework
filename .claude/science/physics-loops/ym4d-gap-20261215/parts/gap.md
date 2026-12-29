@@ -5,6 +5,8 @@ lease_until: 2026-12-29T21:20:30Z
 
 ## State of attack
 
+**29 December 2026 UTC, 279.** [JD279 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/joining279.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/joining279.py). At fixed cutoff the pressure as the tilt tends to zero with $su\to\infty$ equals the weighted squared diameter of stationary Gibbs means, on ET54. Signed pressure also bounds the average absolute prediction under every pinned exterior. **Decision.** The derivative permits adaptive boxes but does not justify the prescribed one. For the fixed physical words test whether passing to a repeated reflected array before changing the volume removes the seam term in [SG279](../../../../../research/mass-gap/ym4d-20261215/followup/matching279.md). The actual static comparison, nontrivial total match and [LD279 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/longer279.md) remain open.
+
 **29 December 2026 UTC, 279.** [EP279 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/endpoint279.md), [HC279 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/cube279.md) and [two](../../../../../research/mass-gap/ym4d-20261215/followup/endpoint279.py) [checks](../../../../../research/mass-gap/ym4d-20261215/followup/cube279.py). Power one works on independent bits but $1/k$ is sharp for the general $k$-arc endpoint upper. At increasing depth power one can diverge while all heats at fixed positive fractions tend to one. **Decision.** Retire the unrestricted extension. Keep [RP278 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/reciprocal278.md) for a single circle or [LD279 (3)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/longer279.md) at arbitrary depth. Attack the latter with the genuine single-neighbor conditional. These are positive transfer controls without a Wilson counterexample. No interacting total match, unselected simple vacuum or physical edge is proved.
 
 **29 December 2026 UTC, 279.** [SG279 (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/matching279.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/matching279.py). Reflection in four axes bounds the GP274 pressure by signed products on one grid. After averaging whole words, vanishing signed roots at the smaller seam order are equivalent to vanishing pressure at some admissible tilt. On a single UV235 choice with strengthened delays the signed and squared roots and pressure vanish for moving ultraviolet words in the stated iterated limit. **Decision.** For unselected simplicity attack (4) on one fixed physical joint word first. The moving stencil cannot be held at fixed radius with the current tile estimate. Keep [LD279 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/longer279.md) for the entire physical complement. No fixed-word upper, unselected simplicity, nontrivial total interacting identification or physical gap is proved.
@@ -208,6 +210,9 @@ lease_until: 2026-12-29T21:20:30Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: JD279 on ET54, CU52, GP274 and SG279 -> remote prediction and fixed-cutoff pressure derivative
+- open: agreement of all stationary Gibbs means on fixed physical words -> unselected static profile
 
 - argued: EP279 and HC279 on RP278 -> endpoint power threshold over positive half factors
 - open: normalized Wilson probability in LD279 (4) -> ordinary heat seed
@@ -1902,6 +1907,8 @@ lease_until: 2026-12-29T21:20:30Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Recheck JD279 at the exterior sigma algebra inclusion, stationary joining, bounded local tests and fixed-cutoff order.
 
 - 29 December 2026 UTC. Check the cleared bidegree and harmonic endpoint in EP279 and the label and long-jump counts, perturbation and increasing-depth limits in HC279.
 

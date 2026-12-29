@@ -5,6 +5,8 @@ lease_until: 2026-12-29T10:18:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 267.** [CS267 (14)–(15)](../../../../../research/mass-gap/ym4d-20261215/followup/critic267shell.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic267shell.py). Under CR267's geometric assumptions, bounded grid mark and indicated totality of amplitude readings, even variance lost in a weak scalar limit with $A>b$ detects a positive band approaching zero. One rare amplitude interval has two-return difference at least $c/\log L$ before normalization. **Decision.** The positive residue is still missing. Target its sign and a simultaneous physical match. No conclusion on modes outside these readings.
+
 **29 December 2026 UTC, 267.** [RS267 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/extra267b.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/extra267b.py). At any $M/m$ bounded below, one local filter with reference success $a\gg(j/B)^2$ preserves the full log heat and every ordered normalized level to additive $O(j/(B\sqrt a))$. A separate one-cut comparison pays for the discarded trace. **Decision.** Pursue an absolute heat upper or an obstruction on these filtered systems. Testing the filter success alone misses a static factor. The proof does not repeat the filter at every time step.
 
 **29 December 2026 UTC, 267.** [CR267 (1)–(13)](../../../../../research/mass-gap/ym4d-20261215/followup/critic267.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic267.py). On the stated stationary geometry and a harmonic covariance limit, every signed scalar weak limit is Gaussian, possibly zero. A second spatial direction rules out time jumps. Independent copies exclude loss of a finite fraction of variance in a single amplitude range. On the bounded matched words of §9 a positive first absolute moment along the iterated limit forces positive spectral mass at energies of order $1/L$ even with a degenerate vacuum. **Decision.** Test that first moment on UV235 and try to rule out variance spread across arbitrarily many scales. Vanishing permits hidden gapless states. The full ordinary heat, total interacting identification, unselected vacuum and physical edge remain open.
@@ -80,6 +82,9 @@ lease_until: 2026-12-29T10:18:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: CS267 given CR267 and bounded grid mark on the indicated match -> variance escape with positive residue detects a low positive band
+- open: Wilson scalar residue -> prove or exclude a positive residue and justify the matched readings
 
 - argued: RS267 given RP267 -> all ordered normalized levels and log heat survive a single rare local outcome
 - open: absolute filtered heat -> prove a strict upper below 10/9 for some fixed physical period or exhibit a slow normalized level
@@ -1628,6 +1633,8 @@ lease_until: 2026-12-29T10:18:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Challenge the iterated limit and the uniform constant in the rare interval selection of CS267.
 
 - 29 December 2026 UTC. Review RS267's widened auxiliary band and full one-cut trace separately, including the many-level counterexample.
 

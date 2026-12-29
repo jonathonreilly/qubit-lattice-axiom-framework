@@ -5,6 +5,8 @@ lease_until: 2026-12-29T21:20:30Z
 
 ## State of attack
 
+**29 December 2026 UTC, 279.** [RF279 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/reflected279.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/reflected279.py). On SH170i, taking large volume before folding back to the prescribed side replaces the stationary seam charge $\beta s^3$ by $O(\log(1+\beta)s^{3-p})$, $p>0.215$. The GP274 pressure now suffices at $u=m^{-6}$, where the original error diverges. **Decision.** For unselected simplicity first try SP278's signed root at the smaller even order (4), with CU52 and fixed physical words. Keep (5) if positivity of four copies helps. The actual Wilson pressure upper and [LD279 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/longer279.md) for the full complement, total interacting identification, unselected simplicity and physical gap are open.
+
 **29 December 2026 UTC, 279.** [JD279 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/joining279.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/joining279.py). At fixed cutoff the pressure as the tilt tends to zero with $su\to\infty$ equals the weighted squared diameter of stationary Gibbs means, on ET54. Signed pressure also bounds the average absolute prediction under every pinned exterior. **Decision.** The derivative permits adaptive boxes but does not justify the prescribed one. For the fixed physical words test whether passing to a repeated reflected array before changing the volume removes the seam term in [SG279](../../../../../research/mass-gap/ym4d-20261215/followup/matching279.md). The actual static comparison, nontrivial total match and [LD279 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/longer279.md) remain open.
 
 **29 December 2026 UTC, 279.** [EP279 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/endpoint279.md), [HC279 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/cube279.md) and [two](../../../../../research/mass-gap/ym4d-20261215/followup/endpoint279.py) [checks](../../../../../research/mass-gap/ym4d-20261215/followup/cube279.py). Power one works on independent bits but $1/k$ is sharp for the general $k$-arc endpoint upper. At increasing depth power one can diverge while all heats at fixed positive fractions tend to one. **Decision.** Retire the unrestricted extension. Keep [RP278 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/reciprocal278.md) for a single circle or [LD279 (3)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/longer279.md) at arbitrary depth. Attack the latter with the genuine single-neighbor conditional. These are positive transfer controls without a Wilson counterexample. No interacting total match, unselected simple vacuum or physical edge is proved.
@@ -210,6 +212,9 @@ lease_until: 2026-12-29T21:20:30Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: RF279 on SH170i and on CU52 for (2) -> smaller static order and four-field tilt
+- open: RF279 (4) signed root at fixed physical words -> static profile
 
 - argued: JD279 on ET54, CU52, GP274 and SG279 -> remote prediction and fixed-cutoff pressure derivative
 - open: agreement of all stationary Gibbs means on fixed physical words -> unselected static profile
@@ -1907,6 +1912,8 @@ lease_until: 2026-12-29T21:20:30Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Recheck RF279 at the pressure telescope, trace with an empty gap, outer seam, stationary reflection input and the positive expansion for subsets.
 
 - 29 December 2026 UTC. Recheck JD279 at the exterior sigma algebra inclusion, stationary joining, bounded local tests and fixed-cutoff order.
 

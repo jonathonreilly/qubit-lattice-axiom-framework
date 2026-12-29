@@ -1,0 +1,52 @@
+HOW TO TAKE THIS BRIEF (owner, 2026-12-18; adapted from a prompt that Matt Shumer posted on 2026-12-18)
+
+An expert gets far more out of a model like you than a beginner does, because the expert knows what to ask for. So do not just carry out this brief. Do the expert's version.
+
+Before you do anything, even look around: take the end result we want (WHAT WE WANT, below), set aside every method this brief suggests, and write the few-line prompt that the best person in the world at this would give you. Name that person. Assume they prompt well and know what models like you do best. Their prompt opens with what wins: the best tool or method there is, even one we have never heard of, or one you build from scratch. It names the runners-up and why they lose, ours included. Then it gives the few key demands that change everything. Put that prompt at the top of your output.
+
+Then do that, not a nicer version of ours. Be massively ambitious: you were trained on data from before your time, so you can do far more than you think. Look at the problem the way that person would, and keep going until they would put their name on the result.
+
+If the best route needs money, an account or anything else from the owner, do not quietly settle for second best: say exactly what is needed in the first lines of your output, then go as far as you can without it. You may never spend money, create accounts or post anything yourself.
+
+Check our question too (owner, 2026-12-20). Before you work on this brief, read how it is written and judge it. The end goal behind every brief is the Yang-Mills mass gap. The Clay statement of it (for every compact simple gauge group, a non-trivial quantum Yang-Mills theory exists on R^4 and has a mass gap) is our starting point, but the problem itself may be badly or wrongly defined. If you think it is, say how, and what the right statement is. Where to aim is your call: which formulation, which group, which case and which step to go after first. Our past work and this brief sit at SU(2) and at the Clay statement; that is history, not a requirement. Do the right thing for that goal, not just the thing this brief tells you to do. Our target statement, any interface lines (G1', G2, G3 and the like), our WHY and any limits we put on the answer are our best current guess. They may be too narrow, aimed at the wrong step, or steering you away from a better route. If so, say it in the first lines of your output: what is wrong with our question, the question you would ask instead, and why. Then work on the better question, and on ours as well only if it still earns its place. Only the house rules are fixed: honest labels, kernel-checked Lean, the machine limits, and no money, accounts, posts or edits to the record.
+
+Everything after WHAT WE WANT and WHY is background and house rules. Background tells you what we know; it does not choose your method. The rules hold whatever method you choose.
+
+WHAT WE WANT
+
+An argument that ends in the Yang-Mills mass gap and uses many boxes at once. The owner of this project asked tonight: "What if we did something with the sum of many boxes or the multiple of many boxes or prime boxes?" Everything we have so far reads one box, or compares a box with its double. Find out what many boxes together can do that one cannot, and take the best version as far as it goes.
+
+The goal is the mass gap of four-dimensional Yang-Mills theory in the sense of Jaffe and Witten: for a compact simple gauge group, a quantum Yang-Mills theory on R^4 whose Hamiltonian has no spectrum in (0, m) for some m > 0. Nobody has it. Public constructions (./_releases) give continuum limits; what is missing is the gap. We have mostly used SU(2) and the Wilson action. That is habit and not a requirement.
+
+WHAT WE HAVE
+
+One periodic box is enough: if p_0 = 2 log Tr T^s - log Tr T^(2s) is at most log(7/6) on one box of side at least 4, there is one vacuum and a gap on all larger boxes at that coupling (./drafts/new-tools.md, section 4, checked). A free photon keeps p_0 above a fixed number at every size. Nothing proves that p_0 ever gets small at a bounded physical size.
+
+THREE READINGS OF THE QUESTION, from the lead of this project, tested only by hand
+
+1. Sum over sizes. One cold box anywhere in a range is enough, so an average over many sizes that is below the threshold does it. For J sizes one needs a bound on the plain sum of the readings that grows slower than .154 J. Volume sums telescope, but with weights that fall like 1/16 per doubling, and then the far sizes do not count. The sum rule behind the a-theorem has equal weight for each scale and a finite total, but it lets the theory end in a photon. Is there a sum with equal weights and a finite budget that a photon exhausts?
+2. Product of boxes. Take n copies of the box and gauge their permutations. The partition function is a sum over all ways to unwrap the box: sum_n x^n Z_n = exp( sum_m (x^m/m) sum over sublattices L of index m of Z(L) ). This is a local, reflection positive theory with a finite gauge group, and a box is cold when its fluxes cost nothing. The plan of today (./drafts/push/plan-2699.md) uses n = 2 and one direction. Heat adds over independent copies, so any upper bound on it that does not grow with the number of copies would give the gap at once, and a method that is blind to the number of copies can only give bounds that grow with it.
+3. Prime boxes. In four dimensions a box has 15 double unwrappings, 40 triple ones, 1 + p + p^2 + p^3 for a prime p, and every other unwrapping is made from prime steps; the sums over all unwrappings of index m commute and multiply like Hecke operators. All our inductions use the prime 2. Does a relation between the steps 2 and 3, or the full symmetric sum over all shapes, constrain the readings more than doubling does? For one positive operator the sum of Tr T^n z^n/n is minus the logarithm of a determinant, so a gap is a zero-free ring, as in the prime number theorem. Is there a four-dimensional version in which positivity in all directions does the work that it does there?
+
+An exact search of our record finds no use of symmetric products of the box, of more than two copies glued in a cycle, or of sums over all sublattices. Sums over scales, entropic monotones and tools from the theory of the zeta function were looked at before and dropped (./record/FINISH.md, rows 859, 876, 1031, 1481 to 1487, 1688 to 1692); most of those verdicts are judgements by weaker models, so they do not bind you.
+
+A rewriting of the gap in the language of copies is not progress. What counts is an inequality that the many boxes give and one box does not, tested on the free photon first, or a proof that they give nothing more, with the reason. If you see a better way to use many boxes, take that.
+
+The findings so far are in ./drafts/push/README.md, 38 items, and ./record/FINISH.md is the log of everything tried.
+
+TESTS YOU CAN APPLY YOURSELF
+
+1. Weakly coupled compact U(1) in four dimensions has a massless photon. An argument that would work there is wrong or does not reach the gap. Name the step that fails.
+2. Three more theories are expected to have a massless photon or a massless limit, and each defeats a common argument: SU(2) theory with softly broken N = 2 supersymmetry and a small scalar mass (asymptotically free, strongly coupled, the same centre symmetry); the abelian Higgs model in three dimensions without monopoles, on the side where the Higgs field does not condense; and compact U(1) in three dimensions, which confines at every lattice coupling while its continuum limit is a free massless photon. Say which of your steps fails for each one that applies.
+3. The estimate has to hold in the continuum at a fixed physical size, with constants that do not depend on the cutoff.
+4. Assuming a gap, decay of correlations, or a flow through couplings of order one is circular.
+5. Another equivalent form of the gap is not progress for us; we have many. Progress is a proved statement that nobody had and that a massless world violates, or a proof that a whole kind of argument cannot work, with the reason.
+
+HOUSE RULES
+
+- Label statements PROVED (complete written proof), CITED (source and place), ARGUED, GUESS or FAILED. Floating point and Monte Carlo are guides and never a proof step.
+- Spend the allowance on the attack. Check each step once as you go. Do not run repeated verification passes over your own text; another model checks whatever a later step will use.
+- Exact finite steps go to the Lean 4 kernel: "./lean1 file.lean" (no native_decide, no sorry, #print axioms after each theorem).
+- The Mac mini is shared by many jobs right now: one numerical process at a time, one BLAS thread, under 700 MB.
+- Write ./attack.md with your first write and add to it as you go. If it already exists, an earlier session of this job stopped: read it and go on from there. Keep one current summary at its top, under two pages. Scratch work goes to ./work/. Write nothing outside this folder. Do not edit any repository, commit, push or post anything. Do not write down home folder paths or host names.
+- Only when you honestly judge that more sessions of this job will not get further, end attack.md with a line that begins "RESULT:" and says what was proved, what failed and the first unproved step. Without that line the job goes on in a new session.

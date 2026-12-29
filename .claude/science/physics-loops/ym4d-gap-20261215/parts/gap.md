@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp274-lead
-lease_until: 2026-12-29T17:14:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp275-lead
+lease_until: 2026-12-29T18:14:00Z
 
 ## State of attack
+
+**29 December 2026 UTC, 275.** [DR275 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/display275.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/display275.py). Three separated periods on one cube suffice with the terminal relative width approaching $2\sqrt{\log s/(12s^3)}$. The two earlier budgets diverge. The Gaussian likelihood threshold is sharp for an arbitrary bounded test, leaving improvement possible on the specific Wilson predictor. **Decision.** On UV235 with $s=2M$, $8\mid M$, $M/m\to A_0>0$, test $J_{j_1}=O(s\log s)$, $J_{j_2}=O(\log s)$ and $\limsup J_{j_3}\le1/10$ at $x_i=(2\sqrt{\log s}-8)_+$ as in (2), including the range near $m^{-1/2}$. In parallel test smoothing which preserves the display marginal to bypass the Gaussian likelihood cost. The actual upper, interacting total match, vacuum simplicity and physical edge are open.
 
 **29 December 2026 UTC, 274.** [PS274 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/sweep274.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/sweep274.py) and [sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources274.md). Charging disjoint heat increments on one fixed spatial cube enlarges the omitted terminal width to order $\beta/\sqrt V$ with an explicit price. Only $\lceil\log_2\log s\rceil+\omega(1)$ successful periods are needed. The scalar recurrence alone permits double-logarithmic transients. **Decision.** At $s=2M$, $8\mid M$, $M/m\to A_0>0$ on UV235, keep $s$ fixed while varying $j\in[M/2,M]$ through multiples of eight. Seek $J_j\le2/25$ in PS274 at $x=1/10$ on that many periods, or a strict upper below $2/25$ on the §3 list mean. Start with the moving range near $m^{-1/2}$ and retain the entire remaining square. Separately test GP274 (4) on the fixed match. The [direct history draws](../../../../../research/mass-gap/ym4d-20261215/followup/match274.md#direct-draws-in-the-four-field-test) add at most $8u$ to that normalized log moment, with an exponential sampling bound. Neither upper, an interacting total construction, vacuum simplicity nor a physical gap has been obtained.
 

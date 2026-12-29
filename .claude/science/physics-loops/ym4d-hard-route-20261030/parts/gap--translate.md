@@ -52,3 +52,89 @@ No external post, change to the queue or independent provider review.
   commutator. If quantitative, test the same bound at finite scales
   for the Wilson readings. None of these implications supplies a
   physical stress spectrum.
+
+## 14:41 UTC · A discrete propagation estimate
+
+Pushed a2500a64b. First probe. A charge cut off at radius of order
+nT commutes with the local word after any j ≥ n shifts by 4T,
+if all time tests lie in [−nT,nT] and the local region is small
+enough. The commutator C(j) at zero shift is the fixed charge
+matrix element. If D is the forward difference with either sign,
+backward summation gives
+    |C(0)| ≤ 4^n max_{0≤j<n} |D^n C(j)|.
+Test on an array supported at j=0 and on constant values up to n−1.
+The first gives a unit difference and the second has last difference
+of modulus one, both consistent. The characteristic plane wave
+at frequency k pays |1−exp(4iTk)| for each difference.
+
+Thus seek a compact time kernel with Fourier transform W, W(0)=1,
+such that |(1−exp(4iTk)) W(w)| ≤ 1/8 whenever w ≥ M or
+w ≤ b−|k|. Use the nth convolution. A simple time average cannot
+both attenuate at w ≈ −1/(32T) and pass zero. The earlier
+[first fresh attack](../ym4d-fresh-attack-astra63/build.md#L128)
+already uses a compact cosh time window and harmonic comparison.
+I will use a polynomial of a shifted sinc so the time support
+can be verified recursively. Normalize M = π. Take s=π/2,
+a=s−d, and W proportional to T_m(s sinc(w−a)), where T_m
+is Chebyshev with m a power of two. Outside [−d,π] the input
+has modulus at most one. At zero it is above 1 by order d.
+Take d ≪ 1/m with m²d large. Also need an upper bound near
+zero for w ≤ b. The cost to check is finite without large powers
+of a field. This would give a proof from a fixed smeared word
+and finite translations, and a quantitative test for a small
+but nonzero low-energy tail. It would lose the sharp constant
+of the hand proofs. No claim of a new threshold statement.
+
+## 14:44 UTC · A verified filter
+
+Lean 4.33.1 accepted ChargeWindow.lean. d = 1/262144,
+b = d/16, m = 2048 and T = m. For w ≥ π or w ≤ b−|k|
+the scalar multiplier has modulus at most 1/8. The filter is
+normalized at zero. The proof uses doubling and the ratio
+(x−1)/(x+5) near 1. FilterProbe{1,2}.txt in /tmp/ym4d-slab-sign
+include a root path error and failed API searches. ChargeWindow1.txt
+caught a mismatch in d and rewriting the wrong power. ChargeWindow2.txt
+reports propext, Classical.choice and Quot.sound, no diagnostics.
+
+Next prove propagation for complex spectral amplitudes. For tempered
+commutators first smear in position by a fixed compact test, then
+multiply by a slowly varying function with compact Fourier support.
+This preserves exact vanishing at the distant shifts. Arrange high
+moment cancellation so the change to the charge is small after
+filtering. A cost exponential in n with base strictly below 2
+is affordable. Test against an approximate commutator with a
+separate low-energy error term.
+
+## 14:51 UTC · Support and the cost of recovering the charge
+
+ChargeTime3.txt and ChargeGrid1.txt passed with the three usual
+axioms. The time lemma verifies the compact support estimate on
+arbitrary finite exponential sums with a uniform error. It integrates
+the seed on [−1,1] and composes the error estimate, including the
+subtracted constant. The first two runs on ChargeTime had a norm
+rewrite issue, implicit type mismatches and deterministic timeouts.
+Abstracting the induction over the multiplier and cost fixed it.
+The grid proof propagates from the edge r=n of the difference table
+and the edge j=n of the translation table. It requires the unfiltered
+readings only at j=0 and j=n,…,2n. No accuracy demanded between.
+
+For the full-space application use the energy density itself.
+Row A of the [charge note](../library/heat-stress-charge.md#2-the-contraction)
+satisfies 4A ≤ 3V, since the differences in each shell are nonnegative
+multiples of sq. This makes time translation available directly,
+without the comparison of the spatial curl to the full energy.
+The earlier Theorem 92 in the first fresh attack has a power estimate
+for small low spectral mass. Here I seek a finite inequality using
+only bounded translations and explicit constants, allowing errors
+in both the charge and the locality law.
+
+14:52 UTC. ChargeDetect1.txt passed. Packet.estimate gives
+|v| ≤ 2⁻ⁿ ∑|aᵢ| + 2(8 cost)ⁿ ε, for n ≥ 0. Here ε includes
+the uniform time errors at the named shifts and the aᵢ are arbitrary
+complex weights with the two frequency branches in ChargeWindow.
+Theorem vanish gives v = 0 on any sequence along which this upper
+bound tends to zero. A packet is allowed to change at every length.
+No existence of packets for physical words is assumed as a fact.
+The estimate has no dependence on the number of frequencies.
+Logs remain in /tmp/ym4d-slab-sign. Next connect the estimate to
+FaceTest.sound through the two orders of a commutator.

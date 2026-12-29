@@ -31,6 +31,11 @@ FILES = (
     "Rates",
     "Superposition",
     "Signal",
+    "Threshold",
+    "Fixed",
+    "Repeated",
+    "Integrated",
+    "Moments",
 )
 
 

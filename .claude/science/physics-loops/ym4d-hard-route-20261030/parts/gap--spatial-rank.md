@@ -207,3 +207,22 @@ a single initial test across all horizons. Gave Lean the order-zero
 identity before expanding translated sums and explicitly simplified
 the pointwise negative. In the moment bound fixed two indices of
 Pascal's identity. Testing the combined statements in main8.
+
+22:32 UTC. Pushed 139288c031. Main8 passed job 1798583305-20928,
+570 reports. Input SHA-256
+6593d37b4cb5231497d793bd175b020337c36d9d7554594f520a0a78c6eba5f6
+matches queued source. Log SHA-256
+503cc24353d6b1c71ea0ce81ca0b68a15967b1c937a214a7250ae405eb532315
+in main8/Check.log. [Moments](../lean/SpatialRank/Moments.lean)
+applies to arbitrary tests. One test per r below the optimum
+keeps a late violation through every finite spatial difference
+order, despite the polynomial bounds. See the [spectral check](../lean/SpatialRank/README.md).
+
+The fixed early factor above need not be below q. A different
+construction could make the early factor arbitrarily small.
+Use [Phase.product_seq](../lean/Phase/ProductLimit.lean) at the
+last two lags. A common strictly contracting test at one age
+can be multiplied by very distant copies. Compactness should
+control all phases at once. A sufficiently small ratio for
+the raw norms implies a small ratio for their second differences.
+Then apply the already checked superposition argument.

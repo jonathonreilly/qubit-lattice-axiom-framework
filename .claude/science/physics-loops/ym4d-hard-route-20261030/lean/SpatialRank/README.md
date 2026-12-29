@@ -160,3 +160,63 @@ The theorem does not establish a < q. If q = 1, one could keep a fixed
 and choose r arbitrarily close to 1. In that case a long record of fast
 early steps could hide a slow tail even in the calibrated observables.
 This is conditional. There is no conclusion here about whether q = 1.
+
+## How much decay survives taking differences
+
+[Threshold](Threshold.lean), `SpatialRank.threshold`, applies to
+**each** positive-time test in **each** clustering component.
+For every r > 0, every positive integer axial stride N and every
+finite order m,
+
+    (∀ k, D(B^m X,k+1) ≤ r D(B^m X,k))
+    ↔ (∀ k, D(X,k+1) ≤ r D(X,k)).
+
+A geometric bound with an arbitrary constant in front is equivalent
+to the step bound, by convexity of D(X,k)/r^k. Consequently a bound
+at all sufficiently late times gives the same threshold.
+
+To see the reverse transfer from the first difference to X, sum j
+consecutive translates. The sum is (I−U^j)X. The squared norm costs
+a factor j², which can be removed for each fixed j by convexity.
+Now send j to infinity at each fixed k. Clustering gives 2D(X,k).
+Iteration handles every finite m.
+
+[Repeated](Repeated.lean), `SpatialRank.su2_repeated`, fixes N and
+a in (0,1) for the decomposition. For each 0 < r < q, one can choose
+**one** X before choosing H.
+
+* For each H, all sufficiently large m give the early bound above for
+  W = B^m X through H.
+* For every m, W violates the step bound at r for all sufficiently
+  late times. The onset may depend on m.
+
+Both statements hold throughout the component space. In the Wilson
+readings the cutoff follows the finite choices as in Signal.
+
+## A bound for the whole time sum
+
+[Moments](Moments.lean), `SpatialRank.su2_moments`, proves for every
+X, integer N ≥ 0 and n ≥ 0, in each component and in the phase average,
+
+    ∑_{t≥0} binom(t+n,n) D(B^(n+1) X,t) ≤ C^(n+1) D(X,0).
+
+Each fixed partial sum satisfies the inequality with arbitrary positive
+slack at all sufficiently late Wilson cutoffs. The proof sums the
+cone bound by parts. Pascal's identity lowers the weight by one
+degree at each step. The weight is strong enough that just inserting
+the earlier pointwise power estimate would leave a divergent harmonic
+majorant.
+
+For the X selected in Repeated the series ∑ D(B^m X,t) / r^t fails to
+converge for **every** m in every component. There is no conflict.
+Higher polynomial moments here involve increasing the order of the
+test. For a fixed test the exponential threshold is unchanged.
+
+A separate spectral check of the summation constant uses the commuting
+normal operators U and T(1). In a joint spectral representation write
+u for the spatial multiplier and x for the squared time multiplier.
+The cone bound gives |1−u|² ≤ C(1−x) almost everywhere. For x < 1 the
+binomial series sums to (1−x)^(-n−1), which cancels the same power
+from the differences. At x = 1 the differences vanish term by term.
+This check uses spectral calculus. The Lean proof uses finite sums
+and monotone bounds and needs no such interchange.

@@ -175,3 +175,76 @@ an inequality over all surroundings or check the continuum argument.
 
 Next decision. Test the relevance of the block comparison to the physical
 clock, retaining the massive-control obstruction of 2719 §7.3.
+
+## 12:58 UTC · Return to the physical distance
+
+Pushed 45f53e03c. The stronger SU(5) estimate alone leaves the count
+in 2719 (32) open. Section 7.3 has a gapped control with that count
+too small. I am leaving that criterion open and returning to an actual
+two-point function. See also (1796),(1803) in transfer. The cube-root
+bound above concerns the excited-state comparison, and should not be
+substituted for the stronger vacuum criteria under rotation inputs.
+
+Take a fixed component of the spatial curl of momentum density.
+Two coordinates rotate the displacement, keeping the label fixed.
+The scalar channel cancels. Let C denote the positive transverse
+pair and −B the longitudinal pair in Euclidean conventions. I get
+2B = −rC' − 2C. At a ray (1,k) this tests the mean energy of C at
+2(1+k²)/r. Possible advantage over the shear test of 2730 is that
+one measurement now supplies the exact logarithmic slope.
+
+- unchecked: shell contraction, rotations and derivatives → the ray identity.
+- aim for a Lean proof from a positive Laplace law to decay of the
+  physical curl pair for successful measurements at separated radii.
+- gap: obtain those signs on the matched Yang–Mills sequence.
+  The contact example in library/astra63-angular-persistence.md is a
+  warning against carrying a finite-mesh sign to physical separations.
+
+## 13:11 UTC · A density criterion
+
+[The curl measurement](../library/heat-curl-ray.md) at physical
+radii 2,4,8,… and slope 3 needs the nonpositive sign on at least
+half of arbitrarily long initial lists. For isolated successes there
+is a different sufficient condition on the squared slope, exceeding
+the logarithm of the radius by a fixed relative margin. The sign
+test at slope 2 alone admits Maxwell. I used the rotation detector
+(AT.2) at each large exponent and the finite positive spin-two mass
+measure on bounded mass intervals. No estimate counts the successes
+in the actual Yang–Mills phase.
+
+- unchecked: the stress representation, high-energy and compact charge
+  inputs → the measured ray, moment bound and detector in the same phase.
+- unchecked by another provider, kernel checked: positive measure with
+  finite first heat moment, bounds (4),(6) → the list obstruction, isolated
+  test and dyadic count. The additional integrated shell inequality gives
+  the half-frequency conclusion. The transfer of (7) from a positive
+  set of phases to the mixed law uses just integer log radii and an
+  upper bound on the mixture.
+- gap: enough oblique signs in the physical law. A gap almost everywhere
+  under a mixture still requires identifying the construction in a
+  qualifying phase.
+
+Run lean lean/heat/CurlRay.lean. Local logs ray1 through ray8 with
+suffix .txt are in the same directory. Intermediate failures included
+a function sum under an integral, a sign in a linear combination,
+coercions in the count and nonnegativity in the missed-sign calculation.
+Final exit zero with the following output.
+```text
+'CurlRay.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurlRay.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurlRay.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurlRay.accumulate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurlRay.two_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurlRay.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurlRay.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurlRay.dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurlRay.sparse_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurlRay.shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurlRay.baseline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurlRay.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurlRay.mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+Next I will test whether a weaker slope condition can still discriminate
+light. A positive measure could put a large narrow mass peak above a
+gapless background. Bound the compulsory peak at a signed sample.

@@ -5,6 +5,8 @@ lease_until: 2026-12-29T06:15:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 263.** [VP263 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/vac263.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/vac263.py) replace the auxiliary vacuum window by one dyadic side $m=o(n)$ with $\limsup Z_{9n/32}(n)<2$ or $\limsup Z_{n/2}(n)<8/7^{7/8}$, on the WV256 inputs. A symmetric penalty deletes the competing column before taking the three reciprocal pressure secants. **Decision.** Test whether the same deletion excludes even rare raw-normalized invariant vectors on the volume-first law. The faster massless grid passes a late test, so keep [HS263](../../../../../research/mass-gap/ym4d-20261215/followup/drift263.md) or WV256 (9) for the edge. Neither Wilson upper, unselected simplicity without it nor a total interacting match is proved.
+
 **29 December 2026 UTC, 263.** [HS263 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/drift263.md) and [rational certificate](../../../../../research/mass-gap/ym4d-20261215/followup/drift263.py) increase the sufficient ordinary excess at $M$ on side $2M$ from $1/31$ to $1/15$ for large even $M$. One common four-axis shift and ten small positive terms recover multiplicity on the mixed boxes if descent fails. A single unpermuted odd doublet reverses the scalar inequality. **Decision.** Attack the ordinary purity $113/128$ at fixed positive $M/m$ on the UV235 running, keeping the scalar label. No separate parity cap is needed in this range. The Wilson upper, interacting total match, unselected simple vacuum, physical lower edge and general problem are open.
 
 **29 December 2026 UTC, 262.** [JP262 (8)](../../../../../research/mass-gap/ym4d-20261215/followup/parity262.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/parity262.py) show that on actual Wilson cubes $s\asymp m$, $\beta\asymp\log m$, **all eight** half-translation parities are within $(7/8)e^{-c s^3\psi}$ of uniform through a small constant times $\beta^{1/6}\log s$ at even periods. Thus even exponentially good agreement between nonzero labels permits the all-ones score to fail after both arcs are integrated. **Decision.** On $s=16t$ at fixed positive $t/m$ attack the common mass in (7) itself, including the $569/1089$ base purity. Keep the independent [conditional bit](../../../../../research/mass-gap/ym4d-20261215/followup/extra262.md) and compact vacuum test live. The short-period obstruction has vanishing physical duration. No decisive Wilson upper, interacting match, unselected simple vacuum or positive physical edge is proved.
@@ -1554,6 +1556,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: VP263 on WV256 inputs -> one auxiliary cube suffices for the bounded vacuum comparison.
+- open: VP263 (1) at growing physical side -> local agreement on the indicated laws.
+
 - argued: HS263 given CR141, JP262 and DP256 -> ordinary sufficient heat excess 1/15.
 - open: HS263 input on UV235 -> fixed physical contraction on every larger cube.
 
@@ -3039,6 +3044,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independent check requested for VP263, particularly the joint zero projection, soft penalty, column normalization and order of the pressure limits.
 
 - 29 December 2026 UTC. Independent check requested for HS263, especially (3) on skew spatial quotients, the total negative variation estimate, Fourier inversion in (5), and the uniform margins as the two scales change.
 

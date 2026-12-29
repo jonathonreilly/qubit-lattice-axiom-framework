@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp266-lead
-lease_until: 2026-12-29T09:18:28Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp267-lead
+lease_until: 2026-12-29T10:18:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**29 December 2026 UTC, 267.** From 7fa5558d and [prior work](prior/round267.md), test the cumulative cost of the overlapping projections on a common Wilson record, use joint translation characters on the complete ordinary thermal trace and challenge the surviving scalar distribution separately. See [the active part](parts/gap.md).
 
 **29 December 2026 UTC, 266.** Starting from 93c0fd9a and [the prior record](prior/round266.md), compare the conditional patch law using a joint record inside a larger box. Challenge the inference to the complete slow-band contraction with a gapless field and examine the surviving scalar separately. See [the active part](parts/gap.md).
 

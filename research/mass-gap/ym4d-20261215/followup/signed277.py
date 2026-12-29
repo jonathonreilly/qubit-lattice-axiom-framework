@@ -80,6 +80,14 @@ def ring():
     # instead returns the ordinary score at every starting point.
     assert score(start)/4 == F(1,4)
     assert sum(w * (score(x)-mean) for x,w in wt.items()) == 0
+    # Tilt fields 1 and 3 to the four translates of the periodic start.
+    # With 2 and 4 ordinary the four-field score is a genuine square.
+    orbit = {start[i:] + start[:i] for i in range(n)}
+    assert len(orbit) == 4 and all(score(x) == 1 for x in orbit)
+    assert sum(wt[x] for x in orbit) == 4 * 3**6
+    assert (1-mean)**2 > F(9,16)
+    # Tilting both members of a difference instead gives zero.
+    assert (1-1) * (1-mean) == 0
 
 
 def doubling():

@@ -98,6 +98,12 @@ $$
 $$
 Thus a subvolume defect requires $B\gtrsim m^4 V$. Likewise [WM275 (2)](match275.md) applied to the lifted law gives $c\le\overline w+C'\sqrt{k/m^4}$ by comparing conditional upper endpoints to their reference means, so vanishing mean width needs occurrence $k\gtrsim m^4$. This restriction survives arbitrary decompositions of the input randomness. It leaves a factor of order $m/\log m$ below the sufficient budget in WS275 (2). The stronger (1) uses the shared structure of the initial inputs.
 
+The same cost restricts the choice of tilt in [GP274 §4](match274.md). Write $J_m(u)$ for its four-field quantity with any $u>0$. Then
+$$
+                     J_m(u)\ge c_1-C_1/(u m^4).                     \tag{7}
+$$
+Indeed average the conditional law in (6) over all translations, obtaining a law $\nu$ with the same rise in $S$ and no more entropy. Approximate the bounded continuous output test for (5), shifted to positive time, within $c/4$ by a fixed finite linear combination of GP274 tests on that list. Conditional averaging preserves this error. For some $c_1>0$, weighted Cauchy therefore gives $\sum_i p_i^2(\nu F_i-W F_i)^2\ge c_1$ on the included list eventually, since all the finitely many weights are positive. Use $\nu\otimes W\otimes\nu\otimes W$ in the entropy variational lower bound for the exponential mean. Its entropy cost is at most $2CV/m^4$ and the four-field mean is the sum of squares at every site. This proves (7). It excludes $u m^4\to\infty$ for vanishing pressure. It leaves the proposed $u=m^{-9/2}$ untouched.
+
 ## 7. Controls, prior work and choice
 
 The [finite controls](signed277.py) enumerate a positive twelve-site ring with edge weights three for equal signs and one otherwise. For a two-step difference of the bit and progression of pitch four and length three, averaging over one parity redraw gives score $7/12$ at a repeating $++--$ start. Its ordinary mean is below $1/4$. Three alternating layers test the projection residual and its failure to vanish one step early. The script also checks reflection with a wrong-sign control, the scale comparison and hidden stationary weights. It is no simulation of the Wilson scaling limit.

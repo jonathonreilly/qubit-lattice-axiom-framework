@@ -466,3 +466,60 @@ uses spin coefficients and the transition law. Three runs
 at t=1/3, −3/4 and 31/32 passed including the moments through
 16, trial residual, telescoping, and failure one site beyond
 the protected range. Does not test large Wilson volumes.
+
+## 19:39 UTC · The rate still needed
+
+Pushed through a6f30a047. ProbeWalls3.log checked the finite
+trial test and Wave.gap with the three standard axioms. Replaced
+a proof-local letI with let. ProbeWalls4.log also checked
+Wave.sweeps. It failed on two noncommutative identities in
+WilsonGreen and a reserved token in WilsonReverse. The reports
+of gap_of_sweeps and comparison in that run are invalid.
+The full standalone checks for the first 44 modules are
+complete. Of the new modules, the first individual passes are
+WilsonMixed, WilsonPack, WilsonAverage, WilsonPrimitive and
+WilsonProject.
+
+On the same chain as the check, let each state also carry the
+same random t with density 8(1−t)^7 on (0,1). This chain uses
+a shared parameter, so the comparison to Wilson is limited to
+the separation and projection identities. Prediction power
+is 8! divided by (2r+1)⋯(2r+8). Conditioning a combination of
+site signs on the opposite parity contracts its coefficient
+one-norm by at least the factor 2t/(1+t²) in the sense that
+the result is bounded above by that factor times the input.
+Integrating gives cⱼ ≤ 24/j⁴. The predicted sum at distances
+128·2^k grows linearly in the number of scales nevertheless.
+The fourth power needs an improvement even with positivity
+and exact conditional independence. This example is on paper.
+No implication to the actual mass gap follows from it.
+
+Next finish the two-sided finite comparison, check the standalone
+module imports and test whether anything in the finite law
+controls the normalized long-time tail of the alternating
+averages. A finite-volume minorization from positivity alone
+deteriorates with the total action range. Do not pass that
+constant through a physical limit.
+
+## 19:51 UTC · Two-sided comparison
+
+Pushed through 7e0bb3e42. ProbeWalls5.log checked the reverse
+bound for every trial. It failed on an operator-ring rewrite
+of the square of a negative. Expanding on functions fixed it.
+ProbeWalls6.log passed with 30 axiom reports including the
+construction and Wave.gap_of_sweeps. Axiom reports in these
+successful proofs list only propext, Classical.choice and
+Quot.sound. All standalone modules through WilsonUnitSteps,
+WilsonPropagation, WilsonSums and WilsonLazy passed.
+See [§8](../library/oblique-fold.md#8-alternating-conditional-expectations-at-fixed-physical-spacing).
+
+For the actual law the sum W of the positive moments on the
+first 4^m updates is bounded by 12288 times the cost of *any*
+continuous trial. The polynomial trial costs at most 11 W.
+Thus optimizing over the trials cannot improve the order of
+this condition. This is a comparison within one sufficient
+test. It gives no lower estimate on actual long-range
+correlations. To use it one still needs o(m) in units of
+the absolute reference correlation, with the quantifiers in
+§8. The mass gap and the construction and identification of
+the continuum theory are still open.

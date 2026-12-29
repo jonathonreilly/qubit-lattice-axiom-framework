@@ -588,3 +588,272 @@ and the version using only the dyadically spaced layers. In
 the latter, the equality of marginal and full weight ratios
 used for (6) need no longer hold.
 [WilsonUnitSteps](../lean/oblique/WilsonUnitSteps.lean)
+
+## 8. Alternating conditional expectations at fixed physical spacing
+
+Here is another approach to the critical power in §3. It requires
+a bound for one source. The quantity to control is a sum of
+**nonnegative** correlations of that source under alternating
+updates of the Wilson field. No estimate uniform in the cutoff
+for this sum is known here. All constructions up to the passage
+to a limit are at finite period, with no restriction on $\beta$.
+
+### Retaining the sign until the last pairing
+
+Use cubical depth and inverse mesh $b=L^K$. Retain the even
+walls $0,2b,4b,\ldots$ for one conditional expectation $P$ and
+the odd walls $b,3b,5b,\ldots$ for another $Q$. These act on
+continuous real functions on the torus field space, with
+the inner product of the Wilson law. They integrate all
+unretained coordinates with the Wilson weight and divide by
+the corresponding integral of the weight. Set
+$$
+ f=X_{4b},\qquad T=(2P-I)(2Q-I),\qquad D=I-T.
+$$
+Both factors are orthogonal reflections, so $T$ is an isometry
+with inverse given by reversing the order. We have $Pf=f$.
+The reflections act on **functions**, and their values can
+have either sign.
+
+If a function uses only depths through $r$, and the mask
+retains $r$, conditioning on the mask still gives a function
+supported through $r$. To see this, enlarge the mask temporarily
+by retaining all depths above $r$. Hold its prescribed values
+through $r$ fixed and vary the exterior. The ratios of weights
+are independent of all variables still being integrated by the
+same plaquette argument as in §2. These ratios cancel between
+numerator and denominator. Removing the extra exterior data now
+does nothing, by iterated Haar integration in the two integrals.
+Thus the projection preserves the original pairing with *every*
+test on the exterior from $r$ out, including data on $r$ itself.
+Its reflection preserves it too.
+[WilsonProject](../lean/oblique/WilsonProject.lean) ·
+[WilsonWall](../lean/oblique/WilsonWall.lean)
+
+A step with the odd mask followed by the even mask can move the
+outermost depth from $4b$ to $6b$, and so on. For $s\ge(4+2j)b$
+this proves
+$$
+                  \langle T^j f,X_s\rangle=P(s).                    \tag{8}
+$$
+Here and below $P(s)$ still denotes the prediction power from
+§2. At $j=0$ use the defining test identities for $X_{4b}$ and
+$X_s$. In each induction step use the next two walls.
+[WilsonPropagation](../lean/oblique/WilsonPropagation.lean)
+
+### Why five averages
+
+At $n=2^k$ let $B_n=n^{-1}\sum_{j<n}T^j$. For $s=128nb$
+we can take every $j\le5n$ in (8). Thus
+$$
+                  P(s)\le\|B_n^5 f\|^2
+$$
+by subtracting $X_s$ and expanding the square. The conclusion
+also holds when $P(s)=0$.
+
+Take a continuous trial function $v$. Averaging $D^4v$ five times
+gives $n^{-4}(I-T^n)^4 B_n v$. Put $y=B_n v$. By the
+parallelogram identity and $B_{2n}v=(y+T^ny)/2$,
+$$
+ \|(I-T^n)y\|^2=4(\|B_n v\|^2-\|B_{2n}v\|^2).
+$$
+Each remaining difference costs at most four in squared norm.
+Therefore
+$$
+ n^8\|B_n^5 D^4v\|^2\le
+             256(\|B_n v\|^2-\|B_{2n}v\|^2).                      \tag{9}
+$$
+This last average lets the contributions telescope. For
+$e=f-D^4v$ use $\|B_n^5 e\|\le\|e\|$. Splitting the square
+at cost two and summing $0\le k<m$ yields
+$$
+ \sum_{k<m} 2^{8k} P(128\cdot 2^k b)
+ \le 512\,\mathcal E_m(v),\qquad
+ \mathcal E_m(v)=\|v\|^2+2^{8m}\|f-D^4v\|^2.                    \tag{10}
+$$
+The trial can depend on cutoff and $m$. In particular an
+exact solution of a Poisson equation is unnecessary.
+[WilsonAverage](../lean/oblique/WilsonAverage.lean) ·
+[WilsonPrimitive](../lean/oblique/WilsonPrimitive.lean)
+
+On cutoffs with room for all $k<m$, (10) controls
+$\sum_{k<m}R_{k+7}^8(-g_{ik})$ with the extra factor $128^8$
+by §2. Under the common matching and charge assumptions of §3
+with $d_*\ge6$, the following suffices for the numerical gap.
+For each $\epsilon>0$ there must be arbitrarily large $m$ and
+for each such $m$ frequently late cutoffs $i$ with room and
+a trial satisfying
+$$
+                   \mathcal E_m(v)\le\epsilon m|g_{i0}|.           \tag{11}
+$$
+Multiply by the common square normalization and pass the finite
+sum through the limit at fixed $m$. The normalized absolute
+reference pair has finite limit. This bounds the first sum of
+§3 at arbitrarily small linear cost along a subsequence. The
+charge floor gives the exclusion. The only Wilson hypothesis
+used beyond the estimates and geometry in that passage is
+the common matching of one offset.
+[WilsonWindow](../lean/oblique/WilsonWindow.lean) ·
+[WilsonWave](../lean/oblique/WilsonWave.lean)
+
+### Constructing the trial from positive correlations
+
+Let $H=(I+T)/2$, $A=H^*H=(2I+T+T^{-1})/4$. Expanding the
+reflections gives $A=I-P-Q+PQ+QP$. On even-wall functions,
+$A=PQ$, which returns an even-wall function. Thus with the
+original $f$ the following numbers use conditional averages only,
+$$
+ c_j=\langle f,(PQ)^j f\rangle=\langle f,A^j f\rangle
+       =\|H^j f\|^2,\qquad
+ W_J=\sum_{j<J}((j+1)^4-j^4)c_j .
+$$
+Indeed $H,H^*$ commute. In particular $c_j$ are nonnegative
+and nonincreasing.
+[WilsonLazy](../lean/oblique/WilsonLazy.lean)
+
+For $J=4^m$, put $S_J=\sum_{j<J} A^j$ and use
+$$
+                v=T^{-2} S_J^2 f/16.
+$$
+Since $D^2 T^{-1}=4(A-I)$, the residual is
+$2A^J f-A^{2J}f$. The square norm is at most $10 c_{2J}$.
+Also $\|S_J^2 f\|^2=\langle f,S_J^4 f\rangle$. Group the
+four indices in $S_J^4$ by their maximum $j$. Each term has
+index sum at least $j$, so its contribution is at most $c_j$.
+This accounts for the exact weight in $W_J$. Thus
+$$
+       256\|v\|^2\le W_J,\qquad
+       J^4 c_{2J}\le W_J,\qquad
+       \mathcal E_m(v)\le 11 W_J .
+$$
+This proves the sufficient test (11) with $W_{4^m}$ in place
+of $\mathcal E_m(v)$ since the tolerance is arbitrary.
+[WilsonSums](../lean/oblique/WilsonSums.lean) ·
+[WilsonGreen](../lean/oblique/WilsonGreen.lean) ·
+[WilsonDynamics](../lean/oblique/WilsonDynamics.lean)
+
+For example a uniform bound
+$c_j\le C |g_{i0}|/(j+1)^{4+\delta}$ with fixed $\delta>0$
+on the indicated windows would suffice. Even a uniform
+little-oh improvement over the fourth power would work by
+splitting the sum at a fixed index, provided each fixed prefix
+is uniformly controlled in the same units. Strictly positive
+weights on a finite torus by themselves give no such estimate
+uniform in cutoff and physical volume.
+
+### Checks on the exponent
+
+A reverse comparison for (10)'s **cost** follows by summation
+by parts. For a general function $x$ put $a_j(x)=\|H^j x\|^2$.
+The parallelogram identity gives $a_j(Dx)=4(a_j(x)-a_{j+1}(x))$.
+For nonnegative weights $w$ let $(Cw)_j=\sum_{i=0}^j w_i$.
+Through $J-1$ the sum of $a_j(Dx)$ against $(Cw)_j$ is at
+most four times the sum of $a_j(x)$ against $w_j$. The dropped
+term is $-4a_J(x)\sum_{j<J}w_j$. For the constant sequence
+$w_j=24$,
+$$
+ (j+1)^4-j^4\le4(j+1)(j+2)(j+3)=(C^3 w)_j.
+$$
+Apply summation by parts three times, then telescope the last
+difference with weight 24. Hence
+$W_J(D^4v)\le 4^4\cdot24\|v\|^2$, with $W_J(x)$ defined
+using $a_j(x)$. For the residual, $W_J(e)\le J^4\|e\|^2$.
+Thus $W_{4^m}(f)\le12288\,\mathcal E_m(v)$ for every trial.
+This check uses neither the polynomial trial nor (8).
+It compares two sufficient conditions. No converse from a
+physical gap is asserted.
+[WilsonReverse](../lean/oblique/WilsonReverse.lean)
+
+The [finite calculation](../checks/oblique_wave.py) uses the
+open two-state chain with transitions $(1+txy)/2$, unit wall
+spacing and source sign at zero. All functions used are linear
+combinations of single-site signs. Conditioning one sign on
+its neighbors gives their sum times $t/(1+t^2)$, and the
+endpoint coefficient is $t$. Two-site moments are $t^{|i-j|}$
+by the transition law. The calculation checks (8), its failure
+one site past the allowed range, the identities for the
+trial, and (9) with rational arithmetic for three values of
+$t$. It is a separate implementation on a simpler measure.
+
+### Why a critical upper bound alone would be insufficient
+
+Here is a separate model check on paper. Give every site of a
+finite chain the same parameter $t\in(0,1)$, with marginal law
+$8(1-t)^7\,dt$. Conditional on $t$, take the preceding open
+chain on $0,\ldots,L$ with unbiased first sign. Every wall
+includes $t$. The chain has the separation property, although
+its law on the enlarged variables is singular with respect to
+the product of site marginals. It is no model of the Wilson
+action. It tests the use of locality, projection identities and
+positivity alone.
+
+For any $r\le L$, $X_r=t^r s_r$, where $s_r$ is the site sign,
+so the prediction power is
+$$
+                8\int_0^1 t^{2r}(1-t)^7dt
+                =\frac{8!}{(2r+1)\cdots(2r+8)} .
+$$
+This follows by integrating by parts seven times. At fixed $t$
+each odd or even projection on a linear combination supported on
+the opposite parity reduces its coefficient one-norm by a factor
+at most $2t/(1+t^2)$, including the endpoints. Initially $f=t^4s_4$.
+Consequently $c_j$ is at most
+$$
+ 8\int_0^1(1-t)^7 t^8
+          \left(\frac{2t}{1+t^2}\right)^{2j}\,dt
+ \le 8\int_0^\infty u^7 e^{-ju^2}\,du=\frac{24}{j^4}
+ \quad(j\ge1).
+$$
+Here $1-2t/(1+t^2)\ge(1-t)^2/2$. The upper bound yields
+$W_{4^m}=O(m)$ with absolute constants. For $L\ge128\cdot2^m$
+the left side of (10) is bounded **below** by a positive
+absolute constant times $m$ by the formula for $P(r)$. The
+proofs of (8)–(10) use only conditional independence on this
+chain and squared norms, and the polynomial trial still
+applies. Thus $W_{4^m}$ has at least linear growth as well.
+In this example $j^4c_j$ is bounded and (11) fails even with
+an order-one reference. Passing from this bound to the needed
+improvement will require further information about the measure.
+
+### Direct bound from positivity and where it fails
+
+Here is the result of trying to prove the rate just from the
+Wilson density, on paper. Let $\lambda$ be product Haar and
+let $0<a\le d\mu/d\lambda\le b'$ on the whole finite field
+space. Put $\delta=a/b'$. A uniform value for these bounds
+on one fixed torus exists by strict positivity and compactness.
+For a centered function $z$ on the even walls,
+$$
+ \|(I-Q)z\|_\mu^2
+ \ge a\,\mathop{\rm Var}_\lambda z
+ \ge \delta\,\mathop{\rm Var}_\mu z=\delta\|z\|_\mu^2.
+$$
+Indeed $Qz$ uses only the odd walls, which are independent
+of the even ones under $\lambda$. The Haar square error
+against any such function dominates the Haar variance.
+Evaluating the Wilson error against the constant Haar mean
+gives the second inequality. The same argument works in
+the other direction.
+
+The source has mean zero by exchange of the two axes and the
+projection identity. Each conditional expectation preserves
+this mean. Each application of the opposite projection
+reduces squared norm by a factor at most $1-\delta$.
+For even $j=2l$, $c_j=\|(PQ)^l f\|^2$, and for $j=2l+1$,
+$c_j=\|Q(PQ)^l f\|^2$. Hence
+$c_j\le(1-\delta)^j P(4b)$. On any single fixed period the
+weighted sum over all updates is finite.
+
+Even for the defining SU(2) trace this argument based on
+the full density ratio loses uniformity. If the period $N$
+is even, the center-valued field
+$U_0(x)=(-I)^{x_1}$ with all other directions equal to $I$
+has all 01-plaquettes equal to $-I$ and all other plaquettes
+equal to $I$. It has action $2N^4$. The identity field has
+action zero. The ratio of the minimum to maximum density
+is therefore at most $\exp(-2|\beta| N^4)$. This explains
+why even the best global density ratio in the displayed
+argument does not give the desired uniform tail estimate.
+No loss of this size has been proved for the true spectrum of
+the alternating updates. One must also control the ratio of
+the source power to the reference pair in the estimates above.

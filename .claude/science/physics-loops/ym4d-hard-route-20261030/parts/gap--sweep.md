@@ -207,3 +207,33 @@ a dissipation lower bound with the square of the minimum of
 the worst cut alone. The last average of a fully antisymmetric
 observable need not be zero if the last cut is interior. Keep its
 square and try to pay for it by a telescoping estimate.
+
+## 20:48 UTC · Sequential averaging
+
+Capped comparison pushed in b49704758. Lean checked WilsonOrbit-2,
+WilsonRelay-1, WilsonAverageCuts-2 and WilsonOrbitBound-1. Earlier
+errors were a referenced section variable, rewriting sewn fields
+with the wrong second argument and a mismatch of integral forms.
+
+With qᵢ as above, average h and h∘Tᵢ with probabilities (1±qᵢ)/2,
+in increasing order of i. Just before step i write hᵢ for the
+current function and xᵢ=(hᵢ−hᵢ∘Tᵢ)/2. The square loss on this
+step in expectation is E[(1−qᵢ²)xᵢ²], also after multiplication
+by any invariant weight. If successive exchanges agree on h,
+then xᵢ₊₁=qᵢ xᵢ. This happens at even i for f on even walls
+and at odd i for y on odd walls. For y the initial odd part at
+step zero is zero.
+
+Orbit.separation proves, for even-wall f odd under T₂ₙ, arbitrary y on
+odd walls and invariant continuous a with 0 ≤ a ≤ 1−qᵢ² for
+each i ≤ 2n,
+
+    E[a² f²] ≤ 8 E[(f−y)²].
+
+The coefficient 8 is independent of n. The final square retained
+in the telescoping inequality is essential when q₂ₙ is nonzero.
+
+Next take a to be the smallest of the displayed upper bounds
+through 2j+4 for fⱼ. Use fourth-power contraction under conditioning
+and test for an estimate in terms of the distribution of a and the
+original prediction alone. No estimate on that distribution yet.

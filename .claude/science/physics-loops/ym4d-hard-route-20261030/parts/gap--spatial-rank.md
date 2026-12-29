@@ -31,6 +31,7 @@ Claude and Codex on their release, for the supplied construction.
 ## Obligations
 
 - unchecked: Derive volume order for the dimension of simultaneous slow signals from a failure of the scalar bound, and transport it to genuine Wilson measurements.
+- unchecked: Estimate decay of finite spatial differences through a growing interval and on large subspaces.
 - gap: Control such signals by the action at physical scales for some strictly positive rate.
 - gap: Prove the field, short-distance, reconstruction and spectral clauses in the same vacuum for each required group.
 
@@ -114,3 +115,65 @@ Searched the same refs for spatial finite differences, high pass
 and exponential time windows. Found comparison-field estimates and
 other uses of differences. Next try a linear convexity inequality
 so that the decay argument also works after phase averaging.
+
+22:06 UTC. Pushed 133af0f546. In power3/Test.log Lean accepted
+the recurrence after adding the missing equality ‖U²v‖ = ‖Uv‖.
+Put e(n,t) = ‖T(t) B^n v‖². Then e(n,0) is convex in n. A single
+step costs at most C times the loss e(n,t)−e(n,t+1), with C=2(2+N).
+Summing b steps and iterating k times gives
+b^k e(n+k,bk) ≤ C^k e(n,0). If e(0,0) ≤ e(1,0), convexity
+lets us use e(n+k,0) on the right. This yields both a 4^(-k)
+bound for b=4C and a high power for large b. Testing the actual
+test vectors with the merged Phase and Momentum dependencies.
+
+22:10 UTC. Job 1798581939-13619 accepted the recurrence and
+the joint import, with a failure in the spatial translation of
+a difference. I changed subtraction on the positive span to
+addition with coefficient −1 and an explicit class identity.
+Testing against a local compiled prefix of the combined check.
+
+Possible test of the limit of this method. Assume all components
+lack a gap. Given a proposed rate close enough to 1, add a small
+copy of the uniform slow witness to each rapidly decaying order
+n. At time bn the fast contribution is bounded by (C/b)^n times
+the original energy. Take b large enough for the added signal to
+dominate by time bn while preserving rapid early decay. A strict
+positive defect then persists. This would demonstrate the failure
+of a finite window inference on these same measurements under the
+gapless hypothesis. No assertion that the hypothesis holds.
+
+22:13 UTC. The remote runner compiled ArrayBase.olean but its Lean
+search path did not include the job directory. Used the whole source
+for main3. A stronger idea for individual time steps follows.
+For B = I−U the subspace of x with bounded ‖B^m x‖ is closed by
+convexity of the squared norms. T(t) preserves this subspace and
+its orthogonal complement. Injectivity therefore means that T(t)
+cannot take an unbounded orbit to a bounded one. For any fixed
+finite list of lags, compactness of the component space should
+give one order past which all differences raise the norm at each
+lag. The cone inequality would then control every one-step ratio.
+There is no bound yet on the order as a function of the lags.
+
+22:17 UTC. In main3 the recurrence, integration and passage to
+finite readings checked. Corrected the initial phase proof, the
+integral of a sum, the finrank coercion and two reducibility
+issues. Compiled the pinned prefix and used Lean's module setup
+to resolve that local import for waves5. It accepted the 27
+reports for the additions including the closed-subspace argument.
+Replaying the whole source with the step-by-step bound now.
+For the late signal it should suffice to add a small spatially
+distant slow test. Any negative defect of the early test at age
+k is bounded below by r^k times its initial defect. A positive
+one at s > r eventually dominates uniformly over the components.
+
+22:19 UTC. [SpatialRank.su2_windows](../lean/SpatialRank/Wilson.lean)
+and [finite_horizon](../lean/SpatialRank/Rates.lean) passed full
+job 1798582604-17246. All 533 axiom reports accepted including 39
+additional proofs. Input SHA-256
+a098c2ee9531a7c65cef04d361f7324196c0d9ab02852b452f151b7cb2ec2186
+matches queued source. Log SHA-256
+3aac100da26c55acfdcd77dd345acd45d5cabb0229871a3825af8cda9b39f478
+in main4/Check.log. See the [bounds](../lean/SpatialRank/README.md).
+In particular the order of the probe can depend on the horizon.
+The order of quantifiers is too weak for a mass. Testing a
+separation of early and late steps using one finite probe.

@@ -20,6 +20,15 @@ FILES = (
     "Arrays",
     "Slow",
     "Limit",
+    "Power",
+    "Differences",
+    "Average",
+    "Seed",
+    "Window",
+    "Finite",
+    "Wilson",
+    "Persistence",
+    "Rates",
 )
 
 
@@ -37,9 +46,20 @@ def assemble():
     phase, source, reports = load(
         "Phase", "69d9ae4b24420f7f86f6d68b3144c4e6c10c77b246e5340a6c76ec40c4bb9cd3"
     )
+    other, extra, additional = load(
+        "Momentum", "1d5e9d2f8b7f65e9e611ed8bb536b7572aee80842a9144bd6864091c08d00c50"
+    )
+    # The two bundles have exactly the same Excitation prefix.
+    common = run(
+        [sys.executable, str(phase.BASE / "bundle.py")], check=True, capture_output=True
+    ).stdout
+    if not source.startswith(common) or not extra.startswith(common) or other.BASE != phase.BASE:
+        raise ValueError("different constructions")
+    source += extra[len(common):]
+    reports |= additional
     if {f.stem for f in HERE.glob("*.lean")} != set(FILES):
         raise ValueError("unexpected file list")
-    loaded = {"Mathlib", "Mixing", "Uniform"}
+    loaded = {"Mathlib", "Mixing", "Uniform", "Decay"}
     for name in FILES:
         text = (HERE / (name + ".lean")).read_text(encoding="utf-8")
         imports = re.match(r"(?:import \w+\n)+", text)

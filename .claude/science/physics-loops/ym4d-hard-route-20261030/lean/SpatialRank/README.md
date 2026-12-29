@@ -3,7 +3,8 @@
 Run `python3 -B verify.py /tmp/new-result-directory` here with the
 repo's Lean runner, Mathlib and the compiled fixed-observable construction.
 The directory must be new. The script joins the local proofs to the
-pinned source of [Phase](../Phase/README.md), saves the input and output
+pinned sources of [Phase](../Phase/README.md) and
+[Momentum](../Momentum/README.md), saves the input and output
 and checks each expected theorem's axiom report.
 
 ## Many slow probes
@@ -64,3 +65,68 @@ Apply this estimate once at k = 0. [Slow](Slow.lean) uses the Phase
 persistence inequality for F to keep the subspace for all k. For
 finite measurements, entrywise convergence on each fixed grid implies
 uniform convergence over its unit sphere.
+
+## Spatial differences and finite times
+
+[Wilson](Wilson.lean), `SpatialRank.su2_windows`, starts with a
+single positive-time tuple in the calibrated SU(2) construction.
+For each canonical decomposition choose one displacement N along the
+first spatial axis. Write U for this translation, B = I − U,
+C = 2(2+N) and K = 4C. For any array as above set
+
+    v = T(1)(I − T(2))[X(z)]
+    e(n,t) = ‖T(t) B^n v‖².
+
+The tests in [Differences](Differences.lean) use positive-span
+representatives of translated vectors. The translation identities
+hold in each reconstruction. The cutoff evaluations use the chosen
+representatives. No uniform physical support bound is assumed.
+
+For each ε > 0 all sufficiently coarse arrays admit a subspace of
+dimension at least (1−ε) times the site count with the following
+estimates. There is a common d > 0. On the entire unit sphere of
+the subspace, for **all** n, 0 ≤ k ≤ n and integer b ≥ 0,
+
+    e(n,0) ≥ d/2
+    4^k e(n,Kk) ≤ e(n,0)
+    b^k e(n,bk) ≤ C^k e(n,0).
+
+The subspace is independent of n, k and b. There is one such subspace
+per component and one for the phase average. For each fixed n,k,b
+the Wilson readings on a subspace of the same minimum dimension
+eventually satisfy the first and third bounds with d/4 and 2 C^k.
+See [Finite](Finite.lean). Taking k = n gives a power bound at
+arbitrarily late times along multiples of n.
+
+The cone inequality from Momentum gives
+
+    e(n+1,t) ≤ C (e(n,t) − e(n,t+1)).
+
+Sum over b steps and iterate. Convexity of e(n,0) in n follows
+from the parallelogram identity. Equivalently its second difference
+is ‖(I−U+U²) B^n v‖², as one can check by expansion. The first
+difference is nonnegative on the intersection of just two large
+subspaces, one for the original probe and one for its first difference.
+All these inequalities survive averaging.
+
+## Consecutive steps
+
+[Rates](Rates.lean), `SpatialRank.finite_horizon`, strengthens
+the decay statement for the one tuple. For each finite H and all
+sufficiently large orders n, the squared norm at each of the first H
+successive steps is strictly less than (1−1/C) times the preceding
+squared norm, simultaneously in every component. There is no explicit
+bound on the required order in this result.
+
+Here is the key use of injectivity. Vectors with bounded B powers form
+a closed subspace because convexity makes boundedness equivalent to
+never exceeding the starting norm. T(t) commutes with B and is
+symmetric. It preserves this subspace and its orthogonal complement.
+It is injective, so a vector with unbounded B powers keeps that property
+at any finite lag. Convexity and compactness now give an order that
+works for the selected lags and all components. See
+[Persistence](Persistence.lean).
+
+None of these estimates gives exponential decay for one fixed order
+at all times or for the entire vacuum complement. The fixed-order
+late-time estimate above has a polynomial right-hand side.

@@ -4,13 +4,16 @@ lease_until: 2026-12-29T19:50Z
 ## State of attack
 
 The [target](../library/cmtev-contract-r8.md) remains open.
-Start on the calibrated SU(2) scalar theory. Seek a positive rate
-independent of temporal translates. An estimate for spatially filtered
-states could give a partial result if it is uniform in time, holds on
-actual nonzero states and specifies the unresolved low momenta.
+[Spatial windows](../lean/Momentum/README.md) now give an all-time
+rate on nonzero invariant subspaces in each calibrated SU(2) scalar
+phase. A one-tuple criterion is equivalent to a positive gap. The
+required uniform estimate remains open. The rates proved here tend
+to zero as the windows approximate all centered tests.
 
 ## Obligations
 
+- argued: All-time decay on each spatial window and approximation of centered tests.
+- argued: One-tuple criterion, simultaneous low-energy obstruction and scalar control.
 - gap: Exclude arbitrarily small positive energies on the whole vacuum complement of one phase.
 - gap: Establish all required fields, axioms and short distance predictions on one theory for each required group.
 
@@ -125,3 +128,80 @@ estimate would make the signed correlation above D(k)/2 for
 the missing lower edge to an upper estimate at just one such
 displacement at arbitrarily late times per tuple. This would
 still require new physical input.
+
+18:39 UTC. Job 1798568780-43524 now verifies the scalar estimate,
+the one-step implication from the two translation costs, and
+interpolation to every nonnegative real time. It failed on
+Tendsto.congr, a span induction timeout and measurability in the
+cone-to-cost direction. Separated out induction on a general
+predicate and the centered linear map, and made the scalar measure
+explicit. Integral identities via the initially proposed shift
+measure were accepted conditionally. The shorter alternative now
+in Bridge.lean goes directly through the two coordinate pushforwards.
+Interop job 1798569054-44943 confirmed the type of the support
+theorem but both guessed proof names failed. Looking them up in
+the environment alongside the next combined test. Drafted Sparse,
+Recurrence and Limit. No unconditional phase result yet.
+
+18:48 UTC. The joint test 1798569542-47134 verified spatial_cost,
+compression, decay, perpendicular, from_coordinate, shift_law
+and read_correlation. It found the provider's
+projectionValuedMeasure_concentrated_on_support theorem.
+Remaining failures concerned span induction, the measurable
+heat function, arithmetic simplifications and a name lookup.
+Started the strict check including an explicit comparison with
+Excitation.sample. The comparison tests the scalar cost bound
+and all displacements simultaneously.
+
+Further question. Can one choose a single sufficiently large N
+working in all components of a given decomposition, with a lower
+norm bound on every finite linear combination of the filtered
+translates at stride N? Average over shifts 0 through N−1.
+Each coefficient is spread across N distinct integer slots. An
+upper Gram bound on the full line should then control the change
+for arbitrary coefficients, including cancellations. A lower
+bound on the unfiltered translates follows from the same Gram
+bound with the nonzero differences rescaled by N. This would
+produce a uniform rate on families of unbounded dimension. The
+rate on their complement would still be unknown.
+
+18:52 UTC. Strict combined check 1798569981-48658 exited 1
+on sample_cost. Every other report including Momentum.cone,
+Momentum.su2 and sample_obstruction contained only propext,
+Classical.choice and Quot.sound. Unfolded the auxiliary quantity R
+in the hypothesis as well as the target. Rerunning the check before
+recording the result. The proved equivalence does not assert Sparse
+for any component.
+
+18:54 UTC. Separate manual check of the criterion by spectral
+projection. With r_N and m_N from the proof, log(1+u) ≤ u gives
+N m_N ≤ N/(6+4N) < 1/4. Thus on 0 ≤ E < m_N and |a| ≤ N,
+cos(ap) ≥ 31/32 by the cone. For a centered tuple with positive
+weight below m_N, some [0,b] with b < m_N has mass w > 0.
+The joint spectral integral at time 2k is bounded below throughout
+the displacement interval by
+
+    (31/32) w exp(−2kb) − ‖x‖² r_N^k.
+
+This quantity divided by r_N^k tends to infinity. If no tuple has
+that low spectral weight, the low-energy projection vanishes on
+their closed span. This derivation uses the spectral calculus and
+density, independently of the curvature and slope argument in
+Sparse.lean. It does not check the imported construction itself.
+No lower edge follows from this dichotomy alone.
+
+18:55 UTC. Lean 4.33.1, job 1798570306-50087, exit 0. Combined
+verification checked all 164 axiom reports, including 58 local
+theorems. Only propext, Classical.choice and Quot.sound. No warnings.
+Staged Lean sources matched the bundle, and both source and log
+matched the worker copies byte for byte. Five altered logs were
+rejected for an extra axiom, a missing or duplicate theorem, a
+wrong version and a warning. Full files on this machine in
+leanq/done-1798570306-50087/f/Check.lean and leanq/out/1798570306-50087/log.
+SHA-256 digests in that order
+
+    f60f59db5611f4a75a177cb1b835d5a758f4f68fdd83dd19477aca7228846eb0
+    a008a84f4ec0c4d6e04424014b0765fbd0e8c5522f43fe1e7da5a46da2899a63
+
+Reproduce in lean/Momentum with python3 verify.py "$(mktemp -d)/proof".
+Next check the simultaneous lower bound at stride N.

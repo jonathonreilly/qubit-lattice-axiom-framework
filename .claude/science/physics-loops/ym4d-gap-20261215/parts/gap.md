@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp279-lead
-lease_until: 2026-12-29T21:20:30Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp280-lead
+lease_until: 2026-12-29T22:16:09Z
 
 ## State of attack
+
+**29 December 2026 UTC, 280.** [OC280 (2)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/orientation280.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/orientation280.py). With a tree of full straight lines, inversion of all the remaining links together has Wilson matrix elements at most $\exp[-c s^3/\sqrt{\beta\log\beta}]$ between two normalized half steps. On the entire near-unit band the row Gram readings retain half of every squared norm up to exponentially small error. The corresponding compressed transfer preserves relative physical heat on UV235. **Decision.** Keep all wraps and all the labels in (1). Estimate the compressed ordinary heat at $s=2M$, $M/m\to A_0$ sufficiently large, with the two orientations integrated inside every kernel. A hidden slow factor still passes (2). No physical upper, total interacting match, unselected simplicity or physical gap follows.
 
 **29 December 2026 UTC, 279.** [LR279 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/likelihood279.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/likelihood279.py). On the actual Wilson inputs at the [LD279 (3)](../../../../../research/mass-gap/ym4d-20261215/followup/longer279.md) aspect the conditional information of two consecutive rows given the preceding one is of order $s^3$. An unbiased average over the next row drawn without seeing the predicted row requires $\exp(\Theta(s^3))$ ideal draws for typical relative accuracy. With too few draws it falsely passes even with an added slow bit. **Decision.** Drop that implementation. For $j=M$, side $s=2M$, $M/m\to A_0$ sufficiently large on UV235, bound the probability in LD279 (4) by cancelling the raw partition and conditional log density before estimation. Keep [RF279 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/reflected279.md) for the reduced static test and [SG279 §4](../../../../../research/mass-gap/ym4d-20261215/followup/matching279.md) for the moving ultraviolet result. The physical heat upper, total interacting identification, unselected simplicity and gap remain open.
 
@@ -214,6 +216,9 @@ lease_until: 2026-12-29T21:20:30Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: OC280 on finite Wilson integration -> complete slow-space compression and relative heat
+- open: OC280 (7) compressed normalized heat strictly below 10/9 on UV235 -> OR263
 
 - argued: LR279 on finite Wilson integration and LD279 -> conditional information and ideal independent redraw cost
 - open: LD279 (4) with exact normalization -> physical loss on the whole complement
@@ -1917,6 +1922,8 @@ lease_until: 2026-12-29T21:20:30Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Check OC280 at (6), the segment exposure order, the two repeated events and the normalized trace tail.
 
 - 29 December 2026 UTC. Recheck LR279 at the temporal frame disintegration, uniform one-link bound, two adjoints, conditioning of the classification test, and truncated likelihood upper.
 

@@ -5,6 +5,8 @@ lease_until: 2026-12-29T00:54:04Z
 
 ## State of attack
 
+**29 December 2026 UTC, 256.** [OW256 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/oriented256.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/oriented256.py). The WV256 conditional local-law and vacuum comparison needs only a finite window of long-axis neutral partitions below twice the ordinary Perron power. Four copies restore positive integer multiplicities in the crossed readings. Neutral singular vectors suffice for the local event. **Decision.** Test this compact upper with the separate subcubic early bound. Use the full ordinary [DP256](../../../../../research/mass-gap/ym4d-20261215/followup/drift256.md) seed for finite-cutoff uniform loss because the projected argument leaves winding sectors. Neither Wilson upper, the nontrivial interacting match nor a physical edge is established.
+
 **29 December 2026 UTC, 256.** [DP256 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/drift256.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/drift256.py). Subtracting the cube pressure before the side increment raises the sufficient heat excess from $1/44$ to $1/31$ for all sufficiently large $M$ at side $2M$. The ordinary condition gives relative contraction on the entire cutoff complement after every wait on every larger cube. The signed option covers the ordinary neutral sector. **Decision.** Bound the ordinary purity below by $481/512$ at some fixed physical $M/m$ on the same interacting tuning. The even massless control fails the excess bound. The Wilson seed, matched construction and physical conclusion are open.
 
 **29 December 2026 UTC, 256.** [WV256 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/window256.md), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/window256.py) and [source record](../../../../../research/mass-gap/ym4d-20261215/followup/sources256w.md). Given the axial, angular and marked comparisons there, a finite list of auxiliary half-period heats uniformly below two suffices for local agreement and a simple vacuum on total bounded matches. No heat premise on the final larger rectangles or stationary cylinders is needed for this step. The excited entropy selects a side, adjacent agreements transfer with bounded relative entropy, and both singular endpoints exclude rare competing plateaux. **Decision.** Test the separate subcubic log heat (9) on one slowly growing auxiliary cube at the same coupling. A faster massless grid passes the late tests and fails (9). Neither heat input, the interacting total construction, uniform relative loss on the full cutoff complement nor the general-group result has been obtained.
@@ -1488,6 +1490,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: OW256 on WV256, CP142 and CR141 -> compact neutral heat criterion for local agreement and simple vacuum on a total match.
+
 - argued: DP256 on CR141 and the pressure secants -> relative loss given an ordinary fixed-size heat seed.
 - open: ordinary excess at most 1/31 in DP256 (1) on an interacting scale -> all larger cubes.
 
@@ -2909,6 +2913,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independently review DP256 (1)–(6), especially the subtraction and the initial barrier, and OW256 (2)–(3), especially the crossed multiplicities and neutral endpoint restrictions.
 
 - 29 December 2026 UTC. Independently check WV256, especially the mixed secants, stride changes and transfer of adjacent agreements before the penalty limit.
 

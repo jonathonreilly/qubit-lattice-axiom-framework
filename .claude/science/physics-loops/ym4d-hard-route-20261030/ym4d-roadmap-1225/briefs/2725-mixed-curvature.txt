@@ -1,0 +1,42 @@
+HOW TO TAKE THIS BRIEF (owner, 2026-12-18; adapted from a prompt that Matt Shumer posted on 2026-12-18)
+
+An expert gets far more out of a model like you than a beginner does, because the expert knows what to ask for. So do not just carry out this brief. Do the expert's version.
+
+Before you do anything, even look around: take the end result we want (WHAT WE WANT, below), set aside every method this brief suggests, and write the few-line prompt that the best person in the world at this would give you. Name that person. Assume they prompt well and know what models like you do best. Their prompt opens with what wins: the best tool or method there is, even one we have never heard of, or one you build from scratch. It names the runners-up and why they lose, ours included. Then it gives the few key demands that change everything. Put that prompt at the top of your output.
+
+Then do that, not a nicer version of ours. Be massively ambitious: you were trained on data from before your time, so you can do far more than you think. Look at the problem the way that person would, and keep going until they would put their name on the result.
+
+If the best route needs money, an account or anything else from the owner, do not quietly settle for second best: say exactly what is needed in the first lines of your output, then go as far as you can without it. You may never spend money, create accounts or post anything yourself.
+
+Check our question too (owner, 2026-12-20). Before you work on this brief, read how it is written and judge it. The end goal behind every brief is the Yang-Mills mass gap. The Clay statement of it (for every compact simple gauge group, a non-trivial quantum Yang-Mills theory exists on R^4 and has a mass gap) is our starting point, but the problem itself may be badly or wrongly defined. If you think it is, say how, and what the right statement is. Where to aim is your call: which formulation, which group, which case and which step to go after first. Our past work and this brief sit at SU(2) and at the Clay statement; that is history, not a requirement. Do the right thing for that goal, not just the thing this brief tells you to do. Our target statement, any interface lines (G1', G2, G3 and the like), our WHY and any limits we put on the answer are our best current guess. They may be too narrow, aimed at the wrong step, or steering you away from a better route. If so, say it in the first lines of your output: what is wrong with our question, the question you would ask instead, and why. Then work on the better question, and on ours as well only if it still earns its place. Only the house rules are fixed: honest labels, kernel-checked Lean, the machine limits, and no money, accounts, posts or edits to the record.
+
+Everything after WHAT WE WANT and WHY is background and house rules. Background tells you what we know; it does not choose your method. The rules hold whatever method you choose.
+
+WHAT WE WANT
+
+The size of the curvature that couples time links to space links, on the slow gradients that Wilson's measure really has.
+
+The goal is the mass gap of four-dimensional Yang-Mills theory in the sense of Jaffe and Witten: for a compact simple gauge group, a quantum Yang-Mills theory on R^4 whose Hamiltonian has no spectrum in (0, m) for some m > 0. Nobody has it. Public constructions (./_releases) give continuum limits; what is missing is the gap. We have mostly used SU(2) and the Wilson action. That is habit and not a requirement.
+
+THE SITUATION
+
+This morning you proved, in another session, a lower bound for Wilson's SU(2) measure that is uniform in volume and coupling, uses that the links do not commute, and fails for a free photon: (57) in ./drafts/push/2719.md. A form on configuration space that has no component in one of the four directions costs at least a constant in the weighted Hodge operator. You then followed what this gives for the prediction from two receding walls: a two-sided comparison with exactly bounded propagation (53) to (55), and a lower bound (62) on an integrated curvature that may still concentrate at diffusion energies far below the physical scale. Another model is checking (57) and its consequences now (row 2722). ./drafts/push/README.md lists all 58 findings.
+
+YOUR PART
+
+The third start of the plan in 2719.md, section 15, in its own words (the references are to that file):
+
+3. **GUESS · Size of the mixed curvature on the actual slow gradients.** Set \(t=\beta a^2\). Target \(\overline{\Gamma_t(f_s)}\le K U_i+o(1)\) for one absolute \(K\) at all sufficiently late fixed \(i\). First try to beat \(\beta\) at \(i=1\). Use both formulas in (44) and the local negative-direction estimate (61). Its use on a full gradient needs a replacement for (59), since the small energy is now that of \(A\), not either block. Session one must either prove \(o(\beta)U_1+o(1)\) or identify a specific family of gradients of the Wilson resolvent preventing this step. Session two must reach an order-one bound on that window or prove an obstruction for this trial. This line decides if the shorter test (39) is worth reviving. It cannot substitute for the first two. Drop this line first if capacity is scarce.
+
+Read sections 3, 6, 7, 14 and 15 of 2719.md first. The words above are your own plan of an hour ago; if you now see a better way to the same end, take it.
+
+If the question is the wrong one, say so and answer the right one. A session lasts about 45 minutes and the next one goes on where you stopped. After the second session decide as the plan says; without a result for Wilson's action that goes beyond 2719.md write the RESULT line with what was learned.
+
+HOUSE RULES
+
+- Label statements PROVED (complete written proof), CITED (source and place), ARGUED, GUESS or FAILED. Floating point and Monte Carlo are guides and never a proof step.
+- Spend the allowance on the attack. Check each step once as you go. Do not run repeated verification passes over your own text; another model checks whatever a later step will use.
+- Lean is not available here. If an exact finite step needs it, write the file and say that it has not been run.
+- The machine is a laptop with 8 GB of memory, already busy: one numerical process at a time, one BLAS thread, at most 200 MB.
+- Write ./attack.md with your first write and add to it as you go. If it already exists, an earlier session of this job stopped: read it and go on from there. Keep one current summary at its top, under two pages. Scratch work goes to ./work/. Write nothing outside this folder. Do not edit any repository, commit, push or post anything. Do not write down home folder paths or host names.
+- Only when you honestly judge that more sessions of this job will not get further, end attack.md with a line that begins "RESULT:" and says what was proved, what failed and the first unproved step. Without that line the job goes on in a new session.

@@ -5,6 +5,8 @@ lease_until: 2026-12-29T04:22:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 261.** [WT261 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/ym261signed.md), [WA261 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/ym261all.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/ym261signed.py) bound the actual signed error by $CVw^3(\delta_b+w/\sqrt b)/b$ on a fixed weak disk. Here $\delta_b=b^{-5/8}\log^K(2b)$ on DA33.1. The same variation transports the tree itself. Conditioning retains all three correct face factors before the score square. **Decision.** Sharpen the ordinary mean on physical tori by pressure secants and test the cubic moments under the remainder tilt. The weak disk does not cover the full path to $w=b$. One slow bit still escapes the final-coupling test. The necessary Wilson upper, full match and physical result remain open.
+
 **29 December 2026 UTC, 261.** [FI261 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/fisher261.md), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/fisher261.py) and [source readings](../../../../../research/mass-gap/ym4d-20261215/followup/sources261.md) remove the leading coupling information even when every link on two opposite rows is visible. One subtraction for all three pressures gives $O(1+\sqrt{W/\eta})$ exact mesh comparisons, $W=ts^3$, dropping MP259's growing logarithm. Rescaled sampling can still be expensive. **Decision.** Estimate the relative angle velocity near its first crossing, keeping the common part of both row derivatives. Seek $p_t>(8/9)e^{2\eta}$ on this mesh at the physical UV235 tuning. The squared-speed upper alone allows an isolated slow bit. The signed bound, total interacting match, vacuum uniqueness and physical edge remain open.
 
 **29 December 2026 UTC, 260.** [ER260 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/turn260.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/turn260.py) improve the RR260 tail to $L' j^{-1/8}$ and include time-thick records on one transverse plane under swap positivity. This still needs a bounded physical heat. **Decision.** Test the joint enclosing surface, keeping correlations invisible on single faces. Prioritize the remaining [CT260](../../../../../research/mass-gap/ym4d-20261215/followup/triangle260.md) signed integral at the ordinary UV235 physical scale. A positive moving column there does not exclude a hidden slow state. Neither the uniform ordinary loss, total interacting match, unselected vacuum uniqueness nor the general-group problem is settled.
@@ -1528,6 +1530,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: WT261 and WA261 given CT260, PW260 and DA33.1 -> common weak-seam expansion on the ordinary Wilson law.
+- open: signed continuation beyond the disk through the sweep -> ordinary overlap.
+
 - argued: FI261 given HS203, ST227 and SQ160i or EQ227 -> conditional row information and a smaller deterministic SW259 mesh.
 - open: relative angular velocity at the first crossing -> ordinary DP256 seed.
 
@@ -2995,6 +3000,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independent review requested for WT261 (1)–(4) and WA261 (1)–(4), particularly the varied tree axes, support of the analytic coefficients and change of tilted measure.
 
 - 29 December 2026 UTC. Independent review requested for FI261 (1)–(4), especially the block-wall disintegration, finite-pressure secants and the common subtraction.
 

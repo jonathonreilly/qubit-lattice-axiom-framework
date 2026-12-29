@@ -1,0 +1,23 @@
+t^-p two-point function; F at time t0 (difference with step 1); near walls every d; far wall forgotten
+ F_12, free photon      t0=  1 d=1 : v_1/v_0=0.0354 ; (18) r=3/2,C=4 holds up to k=23, first failure k=24
+ F_12, free photon      t0=  1 d=2 : v_1/v_0=0.0044 ; (18) r=3/2,C=4 holds up to k=30, first failure k=31
+ F_12, free photon      t0=  1 d=4 : v_1/v_0=0.0003 ; (18) r=3/2,C=4 holds up to k=36, first failure k=37
+ F_12, free photon      t0=  4 d=1 : v_1/v_0=0.2957 ; (18) r=3/2,C=4 holds up to k=8, first failure k=9
+ F_12, free photon      t0= 16 d=1 : v_1/v_0=0.7023 ; (18) r=3/2,C=4 holds up to k=1, first failure k=2
+ F_12, free photon      t0= 64 d=1 : v_1/v_0=0.9118 ; (18) r=3/2,C=4 holds up to k=0, first failure k=1
+ F_12, free photon      t0=256 d=1 : v_1/v_0=0.9769 ; (18) r=3/2,C=4 holds up to k=0, first failure k=1
+ two-photon stress X    t0=  1 d=1 : v_1/v_0=0.0030 ; (18) r=3/2,C=4 holds up to k=45, first failure k=46
+ two-photon stress X    t0=  1 d=2 : v_1/v_0=0.0001 ; (18) r=3/2,C=4 holds up to k=57, first failure k=58
+ two-photon stress X    t0=  1 d=4 : v_1/v_0=0.0000 ; (18) r=3/2,C=4 holds up to k=59, first failure k=None
+ two-photon stress X    t0=  4 d=1 : v_1/v_0=0.1294 ; (18) r=3/2,C=4 holds up to k=24, first failure k=25
+ two-photon stress X    t0= 16 d=1 : v_1/v_0=0.5547 ; (18) r=3/2,C=4 holds up to k=2, first failure k=3
+ two-photon stress X    t0= 64 d=1 : v_1/v_0=0.8574 ; (18) r=3/2,C=4 holds up to k=0, first failure k=1
+ two-photon stress X    t0=256 d=1 : v_1/v_0=0.9618 ; (18) r=3/2,C=4 holds up to k=0, first failure k=1
+ (24) R=1.01 F_12 : partial sum first exceeds 2N_0 at k=2332
+ (24) R=1.01 X    : partial sum first exceeds 2N_0 at k=4135
+ (24) R=1.05 F_12 : partial sum first exceeds 2N_0 at k=358
+ (24) R=1.05 X    : partial sum first exceeds 2N_0 at k=652
+ (24) R=1.20 F_12 : partial sum first exceeds 2N_0 at k=68
+ (24) R=1.20 X    : partial sum first exceeds 2N_0 at k=130
+ (24) R=1.50 F_12 : partial sum first exceeds 2N_0 at k=23
+ (24) R=1.50 X    : partial sum first exceeds 2N_0 at k=46

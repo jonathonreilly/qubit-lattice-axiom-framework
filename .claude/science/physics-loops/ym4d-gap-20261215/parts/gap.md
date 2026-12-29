@@ -5,6 +5,8 @@ lease_until: 2026-12-29T07:20:28Z
 
 ## State of attack
 
+**29 December 2026 UTC, 264.** [VG264 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum264.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum264.py) improve the invariant variance at unit raw second norm from $O_K(\ell/n)$ to $O_K((\ell/n)^2)$ under either [VP263](../../../../../research/mass-gap/ym4d-20261215/followup/vac263.md) compact bound. Use [PH70 §1](../../../../../research/mass-gap/ym4d-20261215/followup/phase70.md) for the geometry of every stationary Gibbs law and apply the bounded median estimate at an intermediate side. Joint reflected Grams now transfer between all these selections for normalized events of mass $\gg (m/n)^2$ on fixed physical windows. At comparable mass a binary control defeats this inference. **Decision.** Keep the compact test for the unselected vacuum. It still admits a massless grid. Seek the separate [OR263](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.md) lower after integrating the arcs. No compact upper on the required tuning, total interacting match or unconditional gap.
+
 **29 December 2026 UTC, 264.** [UF264 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/fold264.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/fold264.py) give $-\log A,-\log D=(3/2+o(1))s^3\log\beta$ for the affinity and overlap of the separate and joined Wilson histories even after forgetting the sheet at **each** link, including time links. A connected parity witness and two reciprocal gauge integrations avoid enumerating all assignments. **Decision.** Retire direct matching of the unordered raw histories in these limits. On [UV235](../../../../../research/mass-gap/ym4d-20261215/followup/outside235.md) seek [OR263 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.md) at $M/m$ fixed positive after integrating both arcs, first testing partial assignments at the output row. Raw overlap does not bound the target from above. The ordinary Wilson lower, total interacting match, unselected simple vacuum and physical spectral edge are open.
 
 **29 December 2026 UTC, 263.** [VM263 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/median263.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/median263.py) and [source comparisons and replication](../../../../../research/mass-gap/ym4d-20261215/followup/sources263.md). Under either VP263 bound and VI263 geometry the full local invariant discrepancy, even in essential supremum over components, is at most $C_K\ell/n$ on dyadic reading side $\ell$. Threshold the simultaneous triangular average before transferring it. **Decision.** Test [OR263 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.md) on the UV235 running first. Bound the full two-pair assignment mean below by $41/50$ at fixed $M/m>0$, or find a persistent failure across those physical choices. Keep [SC262 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/cover262.md) with VP263 for the distinct volume-first route. The later compact test alone permits a massless grid. Both Wilson inputs, interacting total matching, unselected simplicity without assumptions, the physical edge and the general-group problem remain open.
@@ -1564,6 +1566,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: VG264 on PH70, VM263 and MT200 -> quadratic invariant variance and cross-law transfer of rare readings.
+- open: compact heat on the same coupling trajectory -> unselected simplicity for these matches.
+
 - argued: UF264 given ST227 (2) and JC254 (4) -> cost of arbitrary linkwise matching on the two covers.
 - open: integrated assignment lower on UV235 -> full relative contraction after any wait.
 
@@ -3064,6 +3069,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independent review requested on VG264 including common stationary DLR geometry, the larger-window median, normalization of prior contraction and the rare-event endpoint.
 
 - 29 December 2026 UTC. Independent check requested for UF264 on the joined and ordinary normalized fields, particularly (2), the lift at a seam and ordering the gauge integrations.
 

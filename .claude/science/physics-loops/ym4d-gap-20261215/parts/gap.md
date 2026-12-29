@@ -5,6 +5,8 @@ lease_until: 2026-12-29T04:22:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 261.** [WG261 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/ym261wide.md), [SG261 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/gauge261.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/gauge261.py) treat all real $w\ge0$ on the actual coupling path. The three spin components have a product constraint. On the physical tori the expected minimum squared frame error is comparable to $V/b$ and the signed contribution up to $w=o(b)$ is $o(V)$. **Decision.** At $w=b$ the absolute alignment method still pays order $V$. Test whether the actual separate flat log deficits have this order using independent conditional incoming links. The signed difference, ordinary uniform loss, interacting identification and unselected vacuum are open.
+
 **29 December 2026 UTC, 261.** [WS261 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/sharp261.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/sharp261.py) give $|G_P-G_Q|\le C_\epsilon Vw^3 b^{-2+\epsilon}$ on a fixed weak disk on the physical tori, using SQ160i and ST227 instead of DA33.1. Estimating the remainder under its own tilt closes an entropy inequality. **Decision.** Through $w=\alpha(b^{2-\epsilon}/V)^{1/3}$ the cost is $O_\epsilon(\alpha^3)$. Test the common constrained three-cycle spin measure beyond the analytic disk. At the UV235 scale the bound still grows with volume for fixed $w$. No full signed comparison, interacting match, unselected vacuum or physical gap follows.
 
 **29 December 2026 UTC, 261.** [JS261 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/surface261.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/surface261.py) extend the conditional compactness test to any raw joint record in a box with one vanishing physical width. On one bounded ordinary heat and MT200, the limiting average low-energy mass of growing orthonormal lists costs at most $32 b_0 b_1 b_2 b_3 q^4/\pi^3$ at energy $q$. The stronger inverse moment is for nonnegative disjoint readings. FI261 now specifies the derivative at the switching point in the almost-everywhere sense. **Decision.** Attack the surviving two-point overlap for thick records. The fourth power does not constrain a fixed rare bit or prove a gap. The heat input, total interacting identification and unselected vacuum remain open.
@@ -1534,6 +1536,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: WG261 and SG261 given DG98, SQ160i, ST227 and WT261 -> all-strength comparison with a common constrained spin integral.
+- open: signed difference after the flat loss is removed -> SW259 (4).
+
 - argued: WS261 given WT261, WA261, ST227 and SQ160i -> signed weak-seam loss to near second order in the inverse coupling.
 - open: relative pressure beyond the weak disk -> FI261 (4).
 
@@ -3010,6 +3015,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independent review requested for WG261 (1)–(2) and SG261 (1)–(4), especially the ordered triple, common-root covariance and bad-scale selection.
 
 - 29 December 2026 UTC. Independent review requested for WS261 (1)–(4), especially the self-consistent entropy bound, ordered face product and derivatives of the moving color frame.
 

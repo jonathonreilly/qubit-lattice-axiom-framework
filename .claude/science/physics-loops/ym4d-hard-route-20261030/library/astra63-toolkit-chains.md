@@ -1,4 +1,4 @@
-*Row 2756, gpt-6.3-astra max, state after its first session, 29 December 2026, 17:08 UTC. Written by the author, NOT CHECKED by another model, Lean drafts not run. The job goes on; the final file will replace this one.*
+*Row 2756, gpt-6.3-astra max, state during its third session, 29 December 2026, 18:25 UTC. Written by the author, NOT CHECKED by another model, Lean drafts not run. The job goes on; the final file will replace this one.*
 
 # A neutral estimate for the Wilson field
 
@@ -7,21 +7,26 @@
 
 ## Current summary
 
-**ARGUED.** Keep the Clay target, including existence, identification and nontriviality. I chose SU(2) because both the corner bracket and the full four-coordinate face calculation can be paid explicitly. The immediate question is how much an arbitrarily slow **neutral scalar** must change under an update that leaves the Wilson action *exactly fixed*. No purchase, account or other owner resource is needed for this attack.
+**ARGUED.** Keep the Clay target, including existence, identification and nontriviality. I chose the ordinary SU(2) Wilson law on finite four-tori at \(\beta\ge1\), with all periods larger than an absolute constant. The sharper question is whether a slow neutral signal has to respond **jointly** to two changes even when they are conditionally independent and preserve the exact action. No owner resource is needed for this work.
 
-**PROVED on paper, main result (50), (58), (59).** Consider the ordinary finite four-dimensional periodic Wilson law, \(\beta\ge1\), with lengths as in §§4 and 11, or the law after arbitrary noisy observations of parallel spatial walls as in §5. Pick a deterministic sparse set of time links, split it into seven classes with no shared plaquette within a class, and choose one class uniformly. At each chosen link keep its angle relative to its staple and independently redraw only the direction on the two-sphere. The exterior is unchanged. Write \(\mathcal D(f)=E|f(U')-f(U)|^2/2\) for this **one simultaneous step**, and \(L\) for the positive scalar diffusion generator of the true law. Then
+**PROVED on paper, (106)–(120).** Fix two links with no shared plaquette and at most an absolute distance \(R_0\) apart. Freeze all other links. At each of the two links keep the angle relative to its staple and independently redraw the direction on the two-sphere. Call the four readings of a scalar \(f\) with neither, either or both changes \(f,f_i,f_j,f_{ij}\). All four fields have exactly the same action. Let \(\mathcal A_2(f)\) be the sum over such pairs of
 \[
- \mathcal D(f)\le C\|df\|^2,\qquad
- \|df\|^2\le A_*\big(\mathcal D(f)+\|Lf\|^2\big),\qquad
- A_*\le(C\beta(\ell+1))^{C(\ell+1)} .
+                     \tfrac14 E|f_{ij}-f_i-f_j+f|^2 .
 \]
-The list has at most \(99V/\ell^3\) entries in the ordinary law, with \(V\) sites. In a posterior its size is at most \(CV/\ell^3+22V_{\rm wall}\), uniformly in the values and noise. A unit slow eigenfunction of rate \(0<\lambda\le1/(2A_*)\) therefore loses at least \(\lambda/(2A_*)\) in this step. An even gauge-invariant Maxwell wave has exactly zero loss, arbitrarily slow rate and a nonvanishing separated correlation (§9).
+For an invariant scalar and the positive scalar diffusion generator \(L\) of the actual law,
+\[
+ \mathcal A_2(f)\le C\|df\|^2,\qquad
+ \|df\|^2\le C\beta^C\big(\mathcal A_2(f)+\|Lf\|^2\big).
+\]
+A unit slow eigenfunction of rate \(\lambda\le c\beta^{-C}\) must therefore pay at least \(c\beta^{-C}\lambda\) in a **mixed** difference. Summing after removing double counts in simultaneous classes also works. The constants and \(R_0\) are existence bounds, with no claim of practical size.
 
-**How the proof works.** Two differentiated inputs isolate one face. A Lie bracket recovers the rotation missing at a corner. Testing the iterated identities backwards avoids a double exponential in the cell length (§§2–4). On eleven time links the angular tests leave a common radial coefficient. A second harmonic of the squared Wilson drift, two compensating time links and the positive sphere eigenvalue remove it. Conditional polynomial sublevel bounds pay for all divisions (§11). A one-link heat estimate at the opposite pole permits arbitrarily precise wall reports (§5).
+**Mechanism.** Two derivatives at distance two see competing paths, including terms three steps away. One derivative on the intermediate link removes the competing terms. Four quaternion coordinates, exactness of gradient rows and the site gauge identity recover the signal from the remaining path. That gives full draws in (97). Constraining both angles leaves a common radial term. Taking the second radial commutator and then a derivative at a third distant site gives \(3\kappa\) times that term, with the sphere eigenvalue sum \(\kappa=12\), in (114). This eliminates it. For the shortest route to (107) read §§2–3, §11.1–2, §12.1 and §§13.14, 13.17–18.
 
-**PROVED on paper, physical separation.** The exact-action version of (39) iterates with telescoping errors. At distances \(R\) with \(\beta=O(\log R)\) take \(\ell\) of order \(\sqrt{\log R}\). The price is \(R^{o(1)}\). A normalized mark with order-one wall prediction must incur at least \(c/A_*\) integrated loss **after** field diffusion time \(R^{2-\epsilon}\) for any fixed \(0<\epsilon<1\). Equations (61)–(63) control the whole wall prediction by the scalar Poisson change, with an optimal ordering of the angular averages. Equations (44), (46), (48) bound imbalanced counts, order tests and individual count groups in the covariance expansion. The Gaussian control in §9.2 passes those latter tests and retains a large common sum.
+**PROVED on paper, physical separation.** Consider marks \(G\) of unit variance retaining order-one prediction from a wall at distance \(R\) with \(\beta=O(\log R)\). Write \(h_t=e^{-tL}(G-EG)\). The mixed loss integrated after \(T=R^{2-\epsilon/4}\), \(0<\epsilon<1\), must be at least \(c/\beta^C\). In (118)–(119) this holds even retaining only rates up to \(R^{-2+\epsilon}\) of diffusion on the exterior of a neighborhood of radius about \(R^{1-\epsilon/8}\) around each tested pair. The discarded, conditionally fast part costs \(O(R^{-3\epsilon/4}\log R)\). Equation (92) bounds all orders of joint response in separated regions. For a three-color Maxwell square with nonvanishing prediction, the entire mixed loss, even from time zero with **all** orientations and full link draws available, is at most \(C_{R_0}/(\beta n^3)\) at separation \(n/4\), (121).
 
-**FAILED so far.** There is no small upper bound on the surviving slow contribution, no one-box start, and no physical mass proved. The diffusion rate is not the Hamiltonian energy. Next, control the outer tail and the conditional middle term of (63). The late loss in (40) with (50) avoids a global inverse moment. This is an open job. Proofs are by the author, with finite checks described at the end, no independent review and no Lean run. [TRIED.md](TRIED.md) records the attempts. [Input fingerprints](work/sources.sha256) identify the local snapshot.
+**PROVED on paper, spatial step.** The local polynomial projection and finite smoothing argument of §§13.2–6 remove the global Poisson tail. One star fills a box by vertex and square identities. With one fixed pair stencil per cell of side \(\ell\), (123) costs \((C\beta(\ell+1))^{C(\ell+1)^3}\) and uses at most \(CV/\ell^4\) pairs for \(V\) sites. Equation (124) can be repeated over successive neighborhoods. Equation (125) preserves the exact wall prediction after integrating away both banks. It bounds the squared forcing of a scalar on the remaining shell by \(R^{-2+o(1)}\) times the variance lost across that shell, with \(\ell\asymp(\log R)^{1/4}\). The forcing consists of doubly centered contributions slow in their respective exteriors, plus an exponentially small remainder in source norm. The original single-direction results and the exceptional wall reports are in §§4–11.
+
+**FAILED so far.** No small upper bound on the surviving slow, conditionally centered response, no one-box start and no physical mass gap. Small forcing can have a large inverse. The coefficient on the carried error in (124) is small, but the added slow terms are unpaid. Field diffusion time is not Hamiltonian time. A local conjugation of a Gaussian diffusion passes the mixed lower bound while keeping a gapless limit, §13.23. The next calculation has to use more of the Wilson generator. The job remains open. These are author proofs, unreviewed and not kernel checked. [TRIED.md](TRIED.md) records attempts, [the source manifest](work/sources.sha256) the local inputs. §14 lists sources, checks and unrun Lean files.
 
 ## 1. Decision and controls
 
@@ -1082,18 +1087,1161 @@ Here the only redrawn time directions are in a \(C(\ell+1)\)-neighborhood of the
 
 At \(\beta=O(\log R)\) take, for instance, \(\ell\) of order \((\log R)^{1/4}\). Then \(K_{\rm loc}=R^{o(1)}\). For a unit mark retaining fixed positive prediction variance, **every** macroscopic separating band of the stated type must carry at least \(R^{2-o(1)}\) squared Poisson change. In §9.1 the Poisson solution is independent of every temporal variable and the prediction variance is bounded below. Thus (73) fails for light. This deduction does not use a lower bound on the field diffusion rate.
 
+### 13.8 Arbitrary exterior potentials and exact integration of both banks
+
+**PROVED.** There is a stronger way of removing remote variables. Use graph distance in the original link graph. Retain a subset of links and allow an arbitrary smooth real potential on a subset of the retained links called the boundary. In the interior keep precisely (1). More explicitly, every link away from the boundary has its original six complete faces with their original weights, and all other action terms can be arbitrary smooth functions of the boundary alone. There is no independence requirement on the boundary variables for (64). If \(I\) has distance at least \(C_1(\ell+1)\) from the boundary and from any omitted links then (64) holds for this marginal-type law with the **same** bound, without any derivative constant of the boundary potential. Use an absolute \(C_1\) large enough also to include the construction of \(B\). The norms, adjoints and generators use this law. One needs a local replacement for (65). Applying its global version to the new density could give false uniformity.
+
+Here are the details. Use \(W^j\) defined by the new scalar \(L\), with no comparison constant to Haar in those norms. For a specified interior derivative \(D_i\) and a smooth multiplier \(a\) of bounded support with derivatives of orders up to \(r+2\) bounded by \(M\ge1\), the operators
+\[
+      D_i:W^{j+1}\longrightarrow W^j,\qquad a:W^j\longrightarrow W^j
+                                                                  \tag{74}
+\]
+have norms bounded by \(M(C\beta(r+1))^{C(r+1)^2}\) for \(0\le j\le r\), provided a neighborhood of radius \(C(r+1)\) is interior. For \(D_i\) take \(M=1\). In these statements use the fixed sizes of the local factors of the proof, not products collected into a single factor of growing support.
+
+At order zero use the scalar energy. At order one multiplication uses Leibniz. For a derivative at order one, integrate
+\[
+ \|D_i h\|_{W^1}^2
+   =\langle D_i^* D_i h,(1+L)h\rangle
+                  +\langle D_i h,[L,D_i]h\rangle .
+\]
+The first factor on the right has norm at most \(\|D_i h\|_{W^1}+C\beta\|h\|_{W^1}\); (10) bounds the commutator by \(C\beta\|h\|_{W^1}\). Here and in (74) all drift derivatives in the commutator are local. Absorption proves the base. To pass from \(j-2\) to \(j\), commute \(1+L\) through the specified operation. For \(D_i\) use (10) and (74) at order \(j-2\) on the adjacent derivatives and their coefficients. For \(a\) use \((La)h-2\sum (D_b a)D_b h\), using the assertion at order \(j-2\). To make the constants explicit in this induction, the derivative bound at order \(j\) uses a product of the derivative and multiplier bounds at \(j-2\), with coefficient derivatives \(O(C^{r+1}\beta)\). The multiplier bound at order \(j\) likewise uses their product. The following direct count avoids iterating that coarse product.
+
+For a word of local derivatives and coefficient factors, expand \((1+L)^k\) on its output by moving the innermost copy to the right as in §3.2. The remaining rightmost powers applied to \(h\) are kept as powers. A commutator consumes **one** power, adding at most one derivative for a multiplier and none in net order for a derivative. At each step keep coefficient factors separate. Through \(k\) commutations there are at most \((C(r+k+1))^{C(r+k+1)}\) terms for initial length at most \(r+1\), with total derivatives on the coefficient factors at most \(2k\), cost \(M(C\beta(r+k+1))^{C(r+k+1)}\) for the single exceptional multiplier. For the ordinary local polynomials this follows from (10), the product rule and bounded support of each factor. The same count for derivatives of the exceptional multiplier follows by differentiating it as a single factor, keeping drift factors separate. For clarity, a direct way to close the derivative estimate without even this word count is the following local array bound.
+
+For every ordered word \(D^\alpha\) of \(n\) specified interior frame derivatives,
+\[
+               \|D^\alpha h\|\le C_n\|h\|_{W^n},\qquad
+               C_n\le (C\beta(n+1))^{C(n+1)^2}.
+\]
+For \(n\ge2\) omit the first derivative to get \(D^\gamma\). Estimate \(\|D^\gamma h\|_{W^1}^2\) by commuting \(1+L\) to the right in its quadratic form. In the main term move the leftmost derivative of \(D^\gamma(1+L)h\) onto the test. This costs at most \((\|D^\gamma h\|_{W^1}+C\beta\|D^\gamma h\|)\,C_{n-2}\|h\|_{W^n}\). Each term in the single commutator has through \(n-1\) specified derivatives on \(h\), with coefficients and counts bounded in sum by \((C\beta(n+1))^{C(n+1)}\), by (10) and Leibniz. Absorb to obtain the claim with the stated \(C_n\), starting from \(C_0=C_1=1\) for these derivative bounds. The same argument bounds the full \(W^1\) norm of \(D^\gamma h\). Now expand the powers in the preceding paragraph with \(k=\lfloor j/2\rfloor\). For a term with \(b\) powers remaining on \(h\) and \(a'\) specified derivatives, \(2b+a'\le 2k+1\) for an initial derivative, \(2b+a'\le 2k\) for a multiplier. For odd \(j\) use also the \(W^1\) bound on those words and ordinary Leibniz on their coefficients. This proves (74) at the stated price. Every commutation moves the needed neighborhood by at most a constant. Negative orders follow by local adjunction. In a composition at orders up to \(m+2\) the same scalar scale is used at each step, so all supports need their own \(C(m+1)\) neighborhoods, not an iterated enlargement at each application of the norm bound.
+
+For the finitely many box operations of (68), the order zero estimates are unchanged. At order one, a free exterior derivative passes through each integration except for the local differentiated kernel, and the moving endpoint terms are as in §13.4. At higher integer orders commute \(1+L\) as above. More explicitly write \(L=L_{\rm ext}+L_x+\sum_{k\text{ exterior neighbor}} b_k D_k\), with \(L_{\rm ext}\) independent of \(x\), \(L_x\) the second and first derivatives on the patch, and \(b_k\) coming from faces meeting it. The only part of \(L_{\rm ext}\) that fails to commute with a box operation differentiates its local kernel coefficients. The resulting terms have a local drift, up to two coefficient derivatives, or one specified exterior derivative of the input. The other two terms of \(L\) on either side of the operation use at most two specified derivatives. On the output side a derivative of a variable endpoint gives a local evaluation as in §13.4, a second one at most a first derivative there. Thus each commutator maps \(W^j\) to \(W^{j-2}\) by (74) and the box bounds through order \(j-2\), absorbing smooth kernel factors into the same class of operations. The same is true for adjoints, since their density ratio uses only original nearby action terms. Equivalently one can use the individual coordinate primitives, bump averages and local multiplications separately. This proves the required fixed-order bounds by induction.
+
+In (66) and the angular testing, a collected divergence of a field supported in the interior uses only interior Hessian entries in (8). Its full first derivative norm uses exactly the scalar \(W^1\) norm. In (67) and (72) the tests under the final divergence only require this one global derivative after the local words, except for the Lie derivatives following a contraction. There one can commute specified Lie derivatives through the final differential by \({\cal L}_i d=dD_i\) and use \({\cal L}_i^*=-{\cal L}_i+g_i\) for a Killing field. Differentiating the new multipliers uses local derivatives only. The first-leg counts are unchanged. The sublevel bound in (70) uses only patch derivatives. In §13.6 the scalar inverse gains two orders by definition, and every coefficient in (66) used there is interior. These observations prove the assertion, including arbitrary large or nonlocal boundary derivatives. They also show why the support margin required is linear in \(\ell+1\).
+
+**Exact shell law.** Let \(d(e)\) be graph distance to a set \(X\) supporting \(F\). Suppose \(G\) is supported in \(d\ge R\). Keep just
+\[
+                   S_{a,b}=\{e:a\le d(e)\le b\},\qquad 0<a<b<R .
+\]
+In this paragraph \(a,b\) are integer levels. Integrating the smaller and larger levels produces two separate smooth positive factors on levels \(a,b\), respectively. Indeed the sides of any face form a clique and cannot differ by more than one level. The two discarded regions are conditionally independent, and the two predictors \(F_a=E[F\mid S_{a,b}],\,G_b=E[G\mid S_{a,b}]\) depend only on their respective end levels. Hence
+\[
+      \operatorname{Cov}(F,G)
+             =\operatorname{Cov}_{S_{a,b}}(F_a,G_b),\qquad
+       N_{F_a}\le N_F,\quad N_{G_b}\le N_G.                         \tag{75}
+\]
+This is the true marginal. Unknown factors may correlate **all** links of one end. They cannot couple the two ends directly. Taking another shell inside this one gives exactly the same marginal and predictors as discarding the whole exterior at once, by conditional expectation and separation. This is an exact spatial iteration, without a claim of strict contraction of (75).
+
+Set \(D=b-a\ge C_2(\ell+1)\) with \(C_2\) large. Take a cutoff equal to one through the first third, zero from the last third, linearly varying in between. Use the band of its changing pairs and (64) on the shell. For \(p=L_{S_{a,b}}^{-1}(G_b-EG_b)\), with no variables from the two discarded regions,
+\[
+  |\operatorname{Cov}(F,G)|^2
+     \le {C\beta K_{\rm loc}\over D^2}\,N_{F_a}^2
+                    \big(N_{G_b}^2+\mathcal D_B(p)\big).            \tag{76}
+\]
+Indeed all new boundary Hessian terms have equal cutoff values at their two indices. The cutoff pairing against \(dG_b\) is zero. This proves (76) as in (34) and (73). In particular one can take the supremum over unit wall tests \(F\) and replace \(N_{F_a}\) by one. The estimate now has **no exterior variables even in the scalar being redrawn**. \(p\) is recomputed with the true marginal generator. Equating it with the conditional expectation of the old Poisson solution would require a false general commutation rule. This bypasses the exterior term of (63) for the purpose of prediction without estimating that term on the original scalar.
+
+### 13.9 The local source and an exact prediction with small angular forcing
+
+**PROVED.** The preceding argument gives more than an inverse moment inequality. In any of the shell laws let \(\mathsf P_a\) be expectation onto the first end and work on centered real scalars. Write \(g=G_b,\ g_a=\mathsf P_a g\) and
+\[
+      \Delta_{a,b}=\|g\|^2-\|g_a\|^2=\|g-g_a\|^2,\qquad
+      r={C\sqrt{\beta K_{\rm loc}}\over D} .
+\]
+It suffices to take \(r\le1\) in the following statement. There is a scalar \(q\) on the retained shell, obtainable by a **linear** map of \(g\), and an array \(z\) indexed by the time links of \(B\), such that
+\[
+ \boxed{\begin{gathered}
+  \mathsf P_a q=g_a,\qquad \|q-g\|\le C\sqrt{\Delta_{a,b}},\\
+  L q=(T_B d)^*z,\qquad
+  \|z\|\le C r\sqrt{\Delta_{a,b}},\qquad
+  \|dq\|\le\|z\|,\quad \|Lq\|\le\|z\| .
+ \end{gathered}}                                                   \tag{77}
+\]
+The scalar has mean zero. Equivalently,
+\[
+       |\langle dq,df\rangle|
+             \le C r\sqrt{\Delta_{a,b}}\,\sqrt{\mathcal D_B(f)}
+                       \quad\text{for every smooth } f.            \tag{78}
+\]
+In particular the source \(Lq\) averages to zero conditional on the full action and all variables off \(B\) together. The estimate is on the **unmodified** marginal diffusion. No price has been added to it. The cost is the variance actually lost across this shell. The whole prediction at the near end, against every test there at once, is preserved exactly. As a scalar on the original field \(q\) depends only on the shell and has exactly the original prediction from every variable on the near bank. Its gradient norm is unchanged by this lift. The equation for \(Lq\) is for the marginal generator, unless one uses the full-field version below.
+
+**Proof.** Put \(W=T_B d\), a bounded map on scalars of norm at most one by (59) and the definition of the simultaneous loss. The following refinement of (64) is decisive. For \(U\) any centered scalar put \(h=U-\mathsf P_a U\), \(v=d L^{-1}U\). Then
+\[
+       \|1_A v\|^2\le K_{\rm loc}
+               \left(\|h\|^2+\|W L^{-1} U\|^2\right).              \tag{79}
+\]
+Indeed \(dv=0\) and every occurrence of the scalar error in §§13.2–6 is differentiated at an interior index **before** the word acts on it. In (66) it is \(D_i U=D_i h\). In (3) and the higher brackets the same is true of the innermost derivative. Only interior errors are used for \(A\). The collected divergence bound therefore costs \(\|h\|\), and the fiber calculation is exact on \(v\). This proves (79), also by smooth approximation at fixed lattice. Every smooth end function has zero derivative throughout the required neighborhood. The same proof permits replacing \(\mathsf P_a U\) by **any** scalar independent of that neighborhood. In particular there is no source charge at all for a Poisson response to a wall mark measured far from the wall.
+
+Choose \(\chi\) zero near level \(a\), one near \(b\), changing in the central third, with values the sine of a linear ramp from zero to \(\pi/2\). Both \(\chi\) and its cosine partner have neighbor differences \(O(1/D)\). Write \(A\) for the changing pairs' endpoints. By (8) and \(Hv=dU\),
+\[
+  Y^2:=Q(\chi v)\le \langle h,\delta(\chi^2 v)\rangle+M^2,\qquad
+      Q(\chi^2 v)\le Y^2+M^2,\qquad
+             M^2=C\beta D^{-2}\|1_Av\|^2 .
+\]
+For the first inequality the part \(d\mathsf P_a U\) is killed by \(\chi^2\). The second follows by splitting \(\chi v\) by the sine and cosine and dropping the cosine energy. Both costs vanish on all boundary blocks of the Hessian. Thus \(Y^2\le\|h\|\sqrt{Y^2+M^2}+M^2\), whence \(Y\le\|h\|+\sqrt2 M\) by solving for the square root. Now the crucial signed pairing is
+\[
+  \langle g,U\rangle
+     =\langle g-g_a,\delta(\chi v)\rangle .
+\]
+Indeed \(\chi\) keeps \(dg\) and kills \(dg_a\), and \(\delta v=U\). This step saves the full projection variance without any derivative cost on a predictor. Hence, increasing \(C\) in \(r\) if needed,
+\[
+ |\langle g,U\rangle|\le \sqrt{\Delta_{a,b}}\,
+     \left[\|h\|+r\sqrt{\|h\|^2+\|W L^{-1}U\|^2}\right].           \tag{80}
+\]
+For general square-integrable end marks one can first approximate \(g\) by smooth end functions and use the smooth positive marginal kernels, then use duality. The scalar source \(U\) is treated by smooth approximation in the whole shell. All inverses at this point are on a fixed compact product.
+
+To make the linear construction explicit, map \(U\) to \((h,r W L^{-1}U)\) in the direct sum of the orthogonal complement of end functions and the array space. Equation (80) defines a bounded functional there on the closure of this range, of norm at most \(3\sqrt{\Delta_{a,b}}\). Take its Hilbert representative in that closed subspace. It depends linearly on \(g\). Calling the components \(h_0,z/r\), we obtain
+\[
+        g=h_0+L^{-1}W^*z,\qquad
+        \mathsf P_a h_0=0,\qquad
+        \|h_0\|^2+\|z\|^2/r^2\le 9\Delta_{a,b}.
+\]
+Take \(q=L^{-1}W^*z\); \(W\) kills constants. The \(Lq\) bound uses \(\|W\|\le1\). Testing its equation with \(q\) gives \(\|dq\|^2=\langle T_Bdq,z\rangle\le\|dq\|\|z\|\). This proves (77)–(78). On each class \(W\) consists of successive scalar differences, so \(W^*z\) is a sum of differences centered over that class. In particular \(W\) kills every \(L^2\) function of the exterior and the action, proving the conditional assertion. For invariant input the conclusion may be made invariant by gauge averaging, since both the shell law and \(\mathcal D_B\) are invariant. Equivalently the differences of the scalar conditional expectations in \(W\) commute with the gauge action, so the Hilbert construction is equivariant.
+
+**A strengthened direct bound.** With \(U=F_a\) in (80) there is no \(\|h\|\) term, even if \(r>1\):
+\[
+    |\operatorname{Cov}(F,G)|^2\le
+    {C\beta K_{\rm loc}\over D^2}\,
+          \Delta_{a,b}\ \mathcal D_B(L^{-1}F_a).                   \tag{81}
+\]
+Use centered predictors in the inverse. This is the other orientation from (76). It charges the variance **drop** of one side and only the exact-action change on the other. There is also an original-law version. Take \(U=F\), \(g=G\), replace \(g_a\) by \(E[G\mid d\le a]\) and run exactly the same proof without integrating anything out. The true cost is now \(\|G-E[G\mid d\le a]\|^2\). In (77) the projection can keep the entire near bank and the equation uses the original \(L\), though \(q\) then need not be measurable on just the shell. One can also start in the original law with \(g=G_b\). Thus the drop in (81) can be kept while using the original Poisson solution of \(F\). No estimate in this paragraph substitutes a Poisson solution of a conditional mean for a conditional mean of a Poisson solution.
+
+### 13.10 One estimate for a whole run of moving walls
+
+**PROVED.** There is no need to make the shell cost small before starting the iteration. One can also use **the same update** for all the walls, and work entirely in the unmodified law. Write \(G\) for the centered distant mark, \(g_j=E[G\mid d\le j]\), \(j<R\). This is a function of level \(j\) alone, by the face separation in (75). The numbers
+\[
+                   \Delta_j=\|g_j\|^2-\|g_{j-1}\|^2
+                            =\|g_j-g_{j-1}\|^2
+\]
+are nonnegative. The same convention works with any sequence of successive separating layers for which the predictors use disjoint link sets and the indicated conditional expectations are nested. For example, moving pairs of **spatial** slices as in [2719 §6.1, (30)](drafts/push/2719.md) work in the direction towards the mark. Here a spatial slice includes no time link and separates the two adjacent steps in time since no plaquette uses both steps. Both advancing slices must be moved to have disjoint supports. Use internal layers with a previous layer, so all the predictors below have this property.
+
+Let \(J_0\) be the union of the supports of the readings \(g_j\), \(j\in\mathcal I\), a finite run of distinct such layers. Take \(B\) as in (64) for \(J_0\). Let \(N\) contain the \(C_1(\ell+1)\)-neighborhood of \(J_0\), chosen large enough for all the local errors. Write \(\mathsf P_{\rm out}\) for conditioning on all variables off \(N\). For any centered scalar \(U\) set \(h=U-\mathsf P_{\rm out}U\). Then
+\[
+ \boxed{\quad
+ \sum_{j\in\mathcal I}\frac{|\langle g_j,U\rangle|^2}{\Delta_j}
+     \le C\beta K_{\rm loc}
+        \left(\|h\|^2+\mathcal D_B(L^{-1}U)\right).
+ \quad}                                                          \tag{82}
+\]
+A term with zero denominator has zero numerator and can be omitted. The law is strictly positive on a finite product, so equality of two centered functions of disjoint variables also implies both are zero. The single \(\mathcal D_B\) is generally smaller than a sum of independent layer costs.
+
+Indeed let \(v=d L^{-1}U\), and let \(\chi_j\) be the indicator of layer \(j\) in link indices. Then
+\(\langle g_j,U\rangle=\langle g_j-g_{j-1},\delta(\chi_j v)\rangle\).
+By Cauchy–Schwarz it suffices to pay \(\sum_j Q(\chi_j v)\). Formula (8) gives
+\[
+  \sum_j Q(\chi_j v)
+    \le C\left(\sum_{e\in J_0}\|\nabla v_e\|^2
+                    +\beta\|1_{J_0}v\|^2\right).
+\]
+Here the rough derivative of the link block uses its own sphere connection. Another useful calculation avoids even a derivative price. Put \(\chi=1_{J_0}\). Splitting the energy of \(\chi v\) into the disjoint layers changes only off-diagonal blocks, at cost \(C\beta\|\chi v\|^2\). Moreover
+\[
+ Q(\chi v)\le \langle h,\delta(\chi v)\rangle
+                   + C\beta\|1_{J_0^+}v\|^2
+\]
+where \(J_0^+\) includes one more layer of neighbors, by the cutoff identity and \(\chi^2=\chi\). Absorb half this energy. Apply (79) on \(J_0^+\), enlarging \(B,N\) by the one layer in their construction. This is the convention for \(B,N\) in (82). Every layer is now paid by a single application of the simultaneous estimate. The full-field version also follows with \(B\) the full grid of §11 and \(h=U\), using (59) on all indices in place of (79). Then \(K_*\) replaces \(K_{\rm loc}\).
+
+In particular for any real weights \(a_j\), let \(f=\sum a_j g_j\) and \(\mathcal E=\sum a_j^2\Delta_j\). There is a centered \(q\) on the original field with
+\[
+ \mathsf P_{\rm out}q=\mathsf P_{\rm out} f,\qquad
+ Lq=W^*z,\qquad
+ \|q-f\|^2+\|z\|^2\le C\beta K_{\rm loc}\mathcal E,\qquad
+      \|dq\|,\|Lq\|\le\|z\|.                                     \tag{83}
+\]
+Apply weighted Cauchy–Schwarz to (82) and represent the functional of \((h,W L^{-1}U)\) as in (77). For the average of \(n\) consecutive predictors this gives
+\[
+ \mathcal E
+    =\frac{\|g_{\rm last}\|^2-\|g_{\rm before}\|^2}{n^2}
+    \le \frac{N_G^2}{n^2}.                                        \tag{84}
+\]
+The factor \(n^{-2}\) uses both the squared average weight and a telescoping budget. With a fixed fraction of a separation \(R\) available, the forecast of the average on the original wall is **exactly** that of \(G\), since the near bank can be kept off \(N\). Thus the mean-square error of (83), the squared gradient and the squared forcing can all be \(R^{-2+o(1)}N_G^2\) at logarithmic \(\beta\). The estimates apply at each lattice size, with the sum of the drops on any disjoint subintervals bounded by the same \(N_G^2\).
+
+**Test in light.** Use the moving pairs of spatial slices on both sides of \(X\), with the distant single-slice mark \(G=F_{n/4}\) and near test \(U=F_0\) of §9.1. Take levels \(1\le j<n/4\), using the two slices at \(\pm j\); use, for instance, \(n/16\le j\le n/8\) on suitable divisible periods. In the Gaussian comparison use the unconstrained gauge completion there, with a positive mass on the constant mode if needed. For the conditional projections, the nonconstant transverse spatial mode is independent of all the other spatial modes, and its precision on the time circle has nearest-neighbor range. Thus these same projections are nested as asserted, even if a harmonic penalty in another sector is nonlocal. Each numerator in (82) equals the square of the same correlation, bounded below independently of \(n\) for large \(n\). The sum on the left is at least \(c n^2\) by Cauchy–Schwarz and the drop budget of one. The time-link change of \(L^{-1}U\) is zero for any temporal update, including after conditioning, and \(h=0\) for the local version. Even the full-grid bound with \(h=U\) would give just \(n^{o(1)}\). Likewise, a proposed (83) in this comparison has \(\langle q,U\rangle=\langle z,W L^{-1}U\rangle=0\), whereas the projection equality keeps that correlation positive. This contradiction uses the exact angular source restriction. A small gradient alone does not distinguish the fields.
+
+### 13.11 How much joint dependence on distant directions survives
+
+**PROVED.** Turn now to the upper bound problem. We bound an entire part of the **late, unmodified neutral response**, including times arbitrarily large compared to any lattice length. There are two different operations below. One erases every angular subset of large spatial diameter in a simultaneous update. The other tests the remaining dependence on the *full exterior field*, including radial and spatial variables, by conditional diffusion with the nearby links frozen.
+
+For any real one-form on (1), and any \(\rho\ge10\),
+\[
+  \sum_{\operatorname{dist}(i,j)>\rho}\|D_j u_i\|^2
+      \le C\left(Q(u)+\frac{\beta}{\rho^2}\|u\|^2\right).           \tag{85}
+\]
+To see this, use a family \(\phi_l\) of real functions of link index with \(\sum_l\phi_l^2=1\), supports of graph diameter at most \(\rho\), and \(\sum_l|\phi_l(i)-\phi_l(j)|^2\le C/\rho^2\) for neighbors. For instance use centers in a maximal separated net at distance \(\lfloor\rho/5\rfloor\), take cones decreasing linearly from one to zero over twice this radius, then normalize by the square root of the sum of their squares. The overlap is bounded on these tori. Indeed one graph step moves the base site by at most two lattice steps, and one site step at fixed link direction costs at most a fixed number of graph steps by changing direction first when necessary. Changing direction at the same site costs one. Thus ball volumes at radius \(t\ge1\) are between absolute multiples of \(\prod_{\mu=0}^3\min(1+t,n_\mu)\) for periods \(n_\mu\). Disjoint smaller balls around the net centers give the overlap bound. By (8),
+\[
+   \sum_l Q(\phi_l u)\le Q(u)+C\beta\rho^{-2}\|u\|^2 .
+\]
+For a pair further apart than \(\rho\), the two terms of \(d(\phi_l u)\) on that pair cannot occur in the same \(l\). Their summed squares recover both ordered terms on the left of (85). This is a bound on derivatives of the *coefficients*, including all distant variables in their arguments.
+
+For each class \(C\) of the full grid of §11 write \(f_J\) for the orthogonal component of \(f\) on the subset \(J\subset C\) used in (62), understood separately for that class. Put \(\mathcal D_{\le 2\rho}(f)=\frac17\sum_C\sum_{J\ne\varnothing,\ {\rm diam}(J)\le 2\rho}\|f_J\|^2\). Then
+\[
+\begin{split}
+ 0\le\mathcal D(f)-\mathcal D_{\le 2\rho}(f)
+  &\le C\left(\|Lf\|^2+\beta\rho^{-2}\|df\|^2\right),\\
+ \int_T^\infty \big(\mathcal D(h_t)-\mathcal D_{\le 2\rho}(h_t)\big)\,dt
+  &\le C\left(T^{-1}+\beta\rho^{-2}\right)N_G^2 .                  \tag{86}
+\end{split}
+\]
+In fact the first bound holds also with an extra factor \(|J|\) in each discarded summand. Every \(i\in J\) has another \(j\in J\) further than \(\rho\) away if the diameter exceeds \(2\rho\). The sum of the squared norms involving an ordered pair is \(\|(I-E_i)(I-E_j)f\|^2\). First use the one-sphere bound from (50) and then its counterpart on the other sphere. The two links have no common face, so the differentiations in the two variables commute with averaging the other direction, with no derivative of its staple. This costs \(C\|D_iD_j f\|^2\) using full link gradients. Sum by (85) on \(df\). Finally \(\int_T^\infty\|Lh_t\|^2dt=\|dh_T\|^2/2\le N_G^2/(4eT)\) and \(\int_T^\infty\|dh_t\|^2dt\le N_G^2/2\), proving the second bound.
+
+For \(\beta=O(\log R),\ \ell\asymp\sqrt{\log R},\ T=R^{2-\epsilon},\ \rho=R^{1-\epsilon/2}\), the total discarded loss is \(O(R^{-2+\epsilon}\log R)N_G^2\). By (40) with (50), for a unit mark retaining order-one prediction the retained part is at least \(c/A_*\). In particular a large-diameter joint change of far angles cannot be responsible for that lower bound. Small diameter **does not** limit the dependence on the fixed angles or on the other links.
+
+### 13.12 Keeping only responses slow even with nearby links frozen
+
+**PROVED.** Let \(i\) now index a link of a class \(C\), with a chosen ordering. Keep the subtraction at \(i\), but average only the earlier members within distance \(\rho\). Write
+\[
+  B_i f=(I-E_i)\prod_{\substack{j<i,\ j\in C\\ {\rm dist}(i,j)\le\rho}} E_j f,\qquad
+  F_i=\{j:{\rm dist}(i,j)>\rho+1\}
+                      \ \cup\ \{j\in C:{\rm dist}(i,j)>\rho\}.
+\]
+Indices in \(F_i\) are *all* links of the first set and the additional class links of the second. There is no face from any link averaged or subtracted in \(B_i\) to any link of \(F_i\). For \(0<\tau\le1\) let \(\Pi_i\) keep rates \([0,\tau]\) of the true Wilson scalar diffusion on \(F_i\) with everything else frozen, including its constant mode. In the full Hilbert space this is the spectral projection for the form \(\sum_{j\in F_i}\|D_j f\|^2\). It acts conditionally, since all other variables are parameters. For instance on the fixed finite products the positive resolvent on each fiber varies measurably by solving in finite harmonic spans and passing to the limit by energy minimization. Continuous spectral filters of the resolvent and then bounded pointwise limits give the projection. At fixed remaining variables the moved class factors and \(F_i\) have product conditional law. Hence \(\Pi_i B_i=B_i\Pi_i\).
+
+Define
+\[
+                 \mathscr W f=(7^{-1/2}\Pi_i B_i f)_i .
+\]
+There is no global spectral projection of \(f\) in this definition. The region on which the diffusion runs changes with the location being tested. We have the following simultaneous estimates:
+\[
+ \boxed{\begin{split}
+ \|\mathscr W f\|^2&\le (1+C\tau)\|f\|^2,\\
+ \sum_i\|(I-\Pi_i)B_i f\|^2
+   &\le C\tau^{-1}(\|Lf\|^2+\beta\rho^{-2}\|df\|^2),\\
+ \mathcal D(f)&\le\|\mathscr W f\|^2+
+                C\tau^{-1}(\|Lf\|^2+\beta\rho^{-2}\|df\|^2).
+ \end{split}}                                                      \tag{87}
+\]
+The second estimate follows by the spectral theorem and (85), since the derivatives on \(F_i\) commute with \(B_i\) and \((I-E_i)\) costs a single \(i\)-gradient. For the last, in the subset decomposition each nonempty subset is counted by the first member in \(\sum_i\|B_i f\|^2\), possibly also by others. Use orthogonality of the rate cut.
+
+The first bound requires more care because many distant members of a subset can all be first **locally**. For one class test the adjoint sum with arbitrary inputs, writing \(\eta_i=B_i\Pi_i z_i\). On a subset \(J\), the indices with a contribution belong to \(J\) and any two are further apart than \(\rho\), otherwise the later one has already averaged the earlier. Consequently, for each contributing \(i\) their number is at most \(1+|J\cap F_i|\). By Cauchy–Schwarz on each subset and orthogonality,
+\[
+ \begin{split}
+ \left\|\sum_{i\in C}\eta_i\right\|^2
+ &\le \sum_{i\in C}\left(\|\eta_i\|^2+
+                \sum_{j\in C\cap F_i}\|(I-E_j)\eta_i\|^2\right)\\
+ &\le (1+C\tau)\sum_{i\in C}\|\eta_i\|^2 .
+ \end{split}                                                       \tag{88}
+\]
+Use the one-sphere inequality at the far links and the conditional rate band of \(\eta_i\). Each \(\eta_i\) has norm at most \(\|z_i\|\). Sum the seven classes with the normalization in \(\mathscr W\). This proves (87). The extra class links in \(F_i\) avoid a missing layer in the counting argument.
+
+**Actual late response.** In the same notation as (86),
+\[
+   \int_T^\infty \sum_i\|(I-\Pi_i)B_i h_t\|^2\,dt
+            \le \frac{C}{\tau}(T^{-1}+\beta\rho^{-2})N_G^2.         \tag{89}
+\]
+For any fixed \(0<\epsilon<1\), take \(T=R^{2-\epsilon/4}\), \(\rho=\lceil R^{1-\epsilon/8}\rceil\), \(\tau=R^{-2+\epsilon}\). Then (89) is \(O(R^{-3\epsilon/4}\log R)N_G^2\) in the logarithmic regime. Integrating (87) and using (40) shows that a normalized mark with order-one wall prediction must retain at least \(c/A_*\) in \(\int_T^\infty\|\mathscr W h_t\|^2dt\). Thus the response is forced into modes slow even under conditional evolution **outside a ball of vanishing relative radius about the tested link**. This is not just a cutoff on the original diffusion frequency. The conditional constant part, which depends on the frozen ball alone, remains among these modes.
+
+There is a stronger reading of (83). On forms replace \((I-E_i)f\) by \(R_i u_i\) of (60) in \(\mathscr W\), calling the resulting operator \(\mathscr T\). It is a contraction by the sum of the separate component norms. Earlier local averages and \(R_i\) commute with far derivatives, the latter because the fiber metric, coordinate map and inverse depend only on the staple and the link. Dropping distant preceding averages increases the unfiltered norm. Hence by (85)
+\[
+ \|Tu\|^2\le\|\mathscr T u\|^2+
+           C\tau^{-1}\big(Q(u)+\beta\rho^{-2}\|u\|^2\big).
+\]
+Use (59). If \(\tau\rho^2\ge C_3\beta K_*\) for a sufficiently large absolute \(C_3\), absorption gives
+\[
+       \|u\|^2\le C K_*
+              \left(\tau^{-1}Q(u)+\|\mathscr T u\|^2\right).
+                                                                  \tag{90}
+\]
+Thus in the full-grid proof of (82) we may use \(C\beta K_* (\tau^{-1}\|U\|^2+\|\mathscr W L^{-1}U\|^2)\) on the right. The same Hilbert representation as (83), now without the outside constraint, gives
+\[
+ Lq=\mathscr W^* z=7^{-1/2}\sum_i \eta_i,\qquad
+ \tau\|f-q\|^2+\|z\|^2\le C\beta K_*\mathcal E,\qquad
+ \|dq\|\le\|z\|,\quad\|Lq\|\le(1+C\tau)^{1/2}\|z\| .               \tag{91}
+\]
+Here \(\eta_i=B_i\Pi_i z_i\) has zero mean over the individual fixed-action direction at \(i\), and is **exactly** in its own conditional exterior band. Its summed squared norm is bounded by \(\|z\|^2\); its total exterior gradient square, summed over all \(i\), by \(\tau\|z\|^2\). Unlike a triangle inequality, (88) costs no volume factor when the sources are assembled. For \(n\asymp R\) in (84) with the choices in (89), (91) gives mean-square error \(R^{-\epsilon+o(1)} N_G^2\), with squared forcing \(R^{-2+o(1)}N_G^2\). Here the prediction is accurate only in norm to the stated tolerance. Use (83) for the exact version. The same Maxwell test rules out (91) for the temporal readings, because its Poisson velocity is zero on all these links.
+
+### 13.13 A repeatable upper bound for interactions of separated regions
+
+**PROVED.** The mixed-difference question behind the card `determinant-tour` can be answered here without assuming entrywise decay of an inverse. There is no such decay available for the slow modes. Use successive spatial margins and the conditional form energy in each occupied region. Unlike a Taylor expansion in the independent link noises, this calculation is after evolution by the interacting Wilson diffusion.
+
+For \(k\ge1\) set
+\[
+ A_k(s,f)=\sum_{i_1,\ldots,i_k\ {\rm pairwise\ at\ distance}>s}
+      \|D_{i_1}\cdots D_{i_k} f\|^2 .
+\]
+Use ordered frame indices with distances of the underlying links. For \(k=1\) use all indices. For \(k\ge2,\ r\ge C_4 k,\ T>0\),
+\[
+ \boxed{\quad
+ \int_T^\infty A_k(r,h_t)\,dt
+       \le \left[C k(T^{-1}+\beta k^2/r^2)\right]^{k-1}N_G^2 .
+ \quad}                                                          \tag{92}
+\]
+There is no imposed cutoff at large times. In a scalar spectral interval \(0\le L\le m\), for \(f\) in that interval we also have
+\[
+         A_k(r,f)\le
+        \left[C(m+\beta k^3/r^2)\right]^{k-1}\|df\|^2 .            \tag{93}
+\]
+The band assertion includes arbitrarily small nonzero \(m\). These statements do not use a gap. They bound the mixed part even in models where the additive part can propagate freely.
+
+**Proof of the step.** Put \(s=r/k\) and take a family \(\phi_l\) as in (85) with support diameter at most \(s/8\) and summed squared differences \(C/s^2\); take \(C_4\) sufficiently large. At level \(j\), \(1\le j< k\), use ordered \(j\)-tuples of supports \(P_1,\ldots,P_j\) from this family at pairwise distance greater than \((j-1)s+2\). For each label tuple \(l_1,\ldots,l_j\) use the product multiplier \(p_{\mathbf i}=\prod_a\phi_{l_a}(i_a)\) and put \(U_{\mathbf i}=D_{i_1}\cdots D_{i_j} f\) on that product and its one-step neighbors. These indices are separated. Write \(M_j(f)=\sum_{\mathbf l,\mathbf i}p_{\mathbf i}^2\|U_{\mathbf i}\|^2\), so \(M_j(f)\le A_j((j-1)s,f)\). The following is the key bound:
+\[
+ \begin{split}
+ A_{j+1}(js,f)
+ &\le \operatorname{Re}\sum_{\mathbf l,\mathbf i} p_{\mathbf i}^2
+     \langle U_{\mathbf i},D_{i_1}\cdots D_{i_j} L f\rangle
+      + C j\beta s^{-2} A_j((j-1)s,f).                            \tag{94}
+ \end{split}
+\]
+For \(j=1\) ignore the pairwise restrictions on the single slot.
+
+To prove it, commute \(L\) once. The expression for \(D_{i_1}\cdots D_{i_j} L f\) is \(L U_{\mathbf i}\) plus a sum of the matrices \(K_{i_a b}=D_b D_{i_a} S\), one per slot, acting by replacement of that slot by \(b\). Only indices at distance at most one can enter. No derivative hits another slot's coefficient: a nonzero mixed action derivative would need a face containing two separated indices. In particular the commutator has no quadratic term in \(U\).
+
+For fixed labels regard \(V_{\mathbf i}=p_{\mathbf i} U_{\mathbf i}\) as zero off the product. The form of \(L+\sum_a K^{(a)}\) on \(V\) dominates the sum of \(\|D_b V_{\mathbf i}\|^2\) over links \(b\) outside the union of the supports. Indeed split the scalar energy into those derivatives and the derivatives on each \(P_a\). For the latter fix all other slots and take the conditional one-form on \(P_a\). On each individual link its components constitute an exact link gradient times a constant, because the other derivatives are on different links and the multiplier depends only on the link indices. The quadratic form for this slot, including \(K^{(a)}\), is exactly the nonnegative conditional form energy. To check this last assertion use (66) on the conditional variables with the slot field \(v\):
+\[
+ \sum_i\langle v_i,L_{P_a} v_i+\sum_b K_{ib}v_b\rangle
+     =\|\delta_{P_a}v\|^2-\sum_i\langle d_{P_a} v_i,i_{D_i}d_{P_a}v\rangle
+     =\|\delta_{P_a}v\|^2+\|d_{P_a}v\|^2 .
+\]
+The indices in this display are in \(P_a\). Within one link the curl vanishes by exactness there. Across different links the two orders combine into the squared alternating derivative with the indicated sign. This check avoids identifying a componentwise scalar Laplacian with a form Laplacian on arbitrary higher tensors.
+
+Move one multiplier back across the form to obtain the first term on the right of (94). The only errors are off-diagonal \(K\) entries across distinct links in the changed slot. They are symmetric under swapping the two indices, and cost \(C\beta\) times the squared multiplier difference times the sum of the two squared entries of \(U\), by polarization. The separation margin of two allows all these entries in \(A_j((j-1)s,f)\). Sum over labels, dropping restrictions in the nonnegative error bound. In the changed slot use \(C/s^2\), in every other slot the partition sum of one. This proves the stated error by bounded incidence. Finally every tuple with \(j+1\) indices separated by more than \(js\) has, for the first \(j\) indices, only admissible tuples among the nonzero multipliers. Their squared sum is one, and its last index is outside the supports. Its full contribution is paid by the derivative bound on \(V\). This proves (94).
+
+For \(f=h_t\) the first term on the right is exactly \(-\tfrac12\partial_t M_j(h_t)\). Multiply by a ramp increasing from zero to one over \([(j-1)T/k,jT/k]\), constant thereafter, and integrate. The cost is at most \(k/(2T)\) times the preceding time integral, added to \(Cj\beta/s^2\) times the same integral. Start with \(\int_0^\infty A_1(0,h_t)dt=N_G^2/2\). The final integral starts no later than \(T\), with separation threshold no greater than \(r\). This proves (92). One may start with smooth \(G\), then truncate the spectral expansion and use smooth convergence for positive times and lower semicontinuity. For (93) take the best upper constant for \(A_j((j-1)s,f)\) relative to \(\|df\|^2\) on the band. By Cauchy–Schwarz the first term in (94) costs this constant times \(m\|df\|^2\), since \(Lf\) stays in the band and \(\|dLf\|\le m\|df\|\). This proves (93) by induction. Constants and empty bands cause no difficulty.
+
+**Two field interpretations.** If \(J\) is a subset of a class in (62), let \(n_k(J,r)\) be the number of its unordered \(k\)-subsets with pairwise distances greater than \(r\). The sum
+\[
+ \frac17\sum_C\sum_J n_k(J,r)\int_T^\infty\|(h_t)_J\|^2\,dt
+ \le {C^k\over k!}
+            [C k(T^{-1}+\beta k^2/r^2)]^{k-1} N_G^2              \tag{95}
+\]
+follows from (92). For each specified \(k\)-subset apply the \(k\) commuting angular differences and bound by the corresponding mixed derivatives as in (86); each unordered tuple is counted \(k!\) times in the derivative sum. Thus every subset with at least \(k\) mutually separated active directions counts at least once. For \(T\) large and \(k=\lfloor c r/\sqrt\beta\rfloor\ge2\) with \(c\) sufficiently small the bound is \(C e^{-c'k}N_G^2\), using \(k!\ge(k/e)^k\) by integrating \(\log x\). This conclusion concerns angular directions, not harmonic degree within a direction.
+
+More generally take an arbitrary family of link sets \(D_l\) at pairwise distances greater than \(r\). Given their complement their laws are independent. Set \(H_l(t_0)=I-e^{-t_0 L_{D_l}}\) using the true diffusion with everything else frozen. For \(t_0\ge0\), (93) gives
+\[
+ \sum_{|J|=k}\left\|\prod_{l\in J} H_l(t_0) f\right\|^2
+ \le \frac{t_0^k}{k!}\,[C(m+\beta k^3/r^2)]^{k-1}\|df\|^2 .       \tag{96}
+\]
+Indeed \((1-e^{-x})^2\le x\) on the positive axis. Use the independent conditional spectral expansions on each block, then integrate. The product of the \(k\) form energies is the mixed derivative square because differentiation in distinct blocks commutes with the other blocks' weighted adjoints. The distinct block tuples are disjoint subcollections in the ordered derivative sum. This works for blocks of **any size or shape**. There is an integrated version with (92) in place of (93). At fixed \(k\), if \(m\le \beta/r^2\), a normalized band vector has right side at most \(C_k(t_0\beta/r^2)^k\). This bounds genuinely simultaneous nonlinear changes of slow scalars under long conditional evolutions. A sum of functions of separate blocks can have all these mixed differences zero and still have large first differences. No multiplicative contraction of the first differences follows from (96).
+
+### 13.14 The first nonlinear term cannot disappear
+
+**PROVED on paper.** There is also a lower bound, at the first separation at which two links are independent when the others are fixed. It uses the actual Wilson interaction twice. Suppose all periods are at least eight. Write \(E_i^{\rm link}\) for the **full** one-link conditional average, \(\partial_i^0=I-E_i^{\rm link}\) in this section only, and let \(\mathcal P\) be the unordered link pairs at graph distance exactly two. Thus two such links share no plaquette but have a common neighbor. Set
+\[
+                  \mathcal I_2(f)=
+              \sum_{\{i,j\}\in\mathcal P}\|\partial_i^0\partial_j^0 f\|^2 .
+\]
+The two averages commute. Each summand is one quarter the expected square of the four-term difference obtained by redrawing the two links independently, subtracting each single change from the joint change. This follows by taking two independent copies in each factor of the conditional product. In particular, additive dependence on the two links contributes zero. For the ordinary law (1),
+\[
+ \boxed{\quad
+  \mathcal I_2(f)\le C\|df\|^2,\qquad
+  \|df\|^2\le C\beta^C\left(\mathcal I_2(f)+\|Lf\|^2\right)
+       \quad\text{for gauge-invariant }f .
+ \quad}                                                          \tag{97}
+\]
+The full draws used in (97) can change the action. Their importance is the **subtraction**. This is a lower bound on interaction between conditionally independent variables in the slow signal itself. It is different from a bound on how often a single update must be used in a resolvent series.
+
+The upper bound follows by contraction, bounded pair degree and the one-link Poincaré inequality. For the last inequality, in the polar law of §4 the angular variance is controlled by the angular gradient, and the radial density \(\sin^2\theta\, e^{t\cos\theta}\) is unimodal. Indeed the sign of its derivative inside is the sign of \(2c-t(1-c^2)\), with exactly one root in \((-1,1)\) for \(t\ge0\). Use the two monotone arcs from the mode as in §7, and Jensen for the radial derivative of the angular mean. This is uniform in \(t\). The first inequality needs no invariance.
+
+**Proof of the hard direction.** The outward variation idea of `extreme-layer` encounters two paths of exactly the same length. We keep both until they can be separated. Use \(i,j,k\) for links and \(a,b,c\) for the three axes on them. Write, for distinct links,
+\[
+ M_{ij}^{ab}=D_{i,a}D_{j,b} f,\qquad
+ K_{ij}^{ab}=\beta^{-1}D_{i,a}D_{j,b} S .
+\]
+Here \(K\) is the mixed matrix **divided by** \(\beta\), unlike (66). Both matrices transpose under interchange. Work modulo linear differential words, of bounded local length and multiplicity, on the entries of
+\[
+     M_{ij}\quad({\rm dist}(i,j)=2),\qquad D_{i,a}D_{j,b}Lf
+                              \quad({\rm dist}(i,j)=2).
+\]
+Write \(\equiv\) for this equality. Use the alphabet of §3 with local polynomial coefficients and bounded powers of \(\beta,\beta^{-1}\). In particular differentiating an identity is permitted. For distance two, commuting \(L\) through two derivatives as in (10) yields
+\[
+       \sum_{h\sim i} K_{ih}M_{hj}+
+       \sum_{h\sim j} M_{ih} K_{hj}\equiv0 .                         \tag{98}
+\]
+The sums are over distinct plaquette neighbors. There is no face containing both \(i,j\), so the derivative of the other commutator coefficient is zero. Terms on the input link itself are multiples of \(M_{ij}\) and have already been removed. For example in the first sum \(D_b D_{j,c}f\) is used on the intermediate link \(h\); this commutes in these distinct links. Divide by \(\beta\). A first attempt to keep just common neighbors in (98) **fails**: links at distance three from the other endpoint can also contribute, and the hypothesis on \(M\) does not cover them.
+
+Fix a link \(k\) along \(\mu\). Use for \(i,j\) any distinct two of its six parallel translates by signed transverse unit steps. They have distance two. For perpendicular steps there are two parallel paths between them, via \(k\) and via the translate by their sum. Apply **one derivative on \(k\)** to (98). In the first sum any \(h\ne k\) adjacent to \(k\) has distance at most two from \(j\). A neighbor of both \(i\) and \(k\) must be one of the two joining sides of the square between them. Neither of those sides can share a face with \(j\): each goes between corresponding endpoints of \(i,k\), while \(j\) is at a different transverse site. Thus this term already uses a distance-two error. For every other \(h\ne k\), \(K_{ih}\) is independent of \(k\), and \(h\) has distance two from \(k\) via \(i\). Hence \(D_k M_{hj}=D_j M_{hk}\) in component notation, an allowed derivative of an error. This also kills the alternative common neighbor. The second sum is identical with endpoints interchanged. We obtain
+\[
+             D_{k,c}\big(K_{ik}M_{kj}+M_{ik}K_{kj}\big)
+                        \equiv0\qquad(c=1,2,3).                  \tag{99}
+\]
+The parentheses themselves have **not** been shown to vanish at this stage. The derivative instead of a value at one exterior configuration is important for quantitative bounds.
+
+Write \(n=U_k\in S^3\) in ambient coordinates, and \(E=E(n)\) the four-by-three matrix of its orthonormal frame columns, so \(E E^\top=I-nn^\top\). The normalized action contribution on the \(i,k\) square, up to a constant, has the form \(x^\top O_i n\), \(x=U_i\), with \(O_i\) an orthogonal matrix depending just on the two joining sides. For each \(i\) form a four-row matrix \(\widehat M_i\) from \(M_{ik}\) by appending \(D_{i,1}\) of its first row. Use the same operation on \(K_{ik}\), giving \(\widehat K_i=B_i E\), with \(B_i\) orthogonal, independent of \(n\): its rows are \((D_{i,a}x)^\top O_i\) followed by \(-x^\top O_i\). Here \(B_i\) is a numerical matrix, unrelated to the averaging operator in (87). Define
+\[
+            A_i=B_i^\top\widehat M_i E^\top,\qquad A_i n=0 .
+\]
+Each row of \(A_i\), viewed as an ambient tangent vector to \(S^3\), is the gradient on that sphere of a scalar. Indeed it is the gradient of the same linear combination of \(D_{i,a}f\) and \(D_{i,1}^2 f\), with \(n\)-independent coefficients.
+
+Complete the rows in (99) at \(i\) and the columns at \(j\) by these additional derivatives. Derivatives on the other endpoint's \(K\) vanish. Derivatives on the other endpoint's \(M\) are errors by commuting the \(k\) derivative to the outside of \(M_{ij}\). This works also when both additions are used, by differentiating the error identities. Now multiply by \(B_i^\top,B_j\), respectively. They commute with \(D_{k,c}\). Using \(M_{kj}=M_{jk}^\top\), the resulting equations are simply
+\[
+               D_{k,c}(A_i+A_j^\top)\equiv0,\qquad i\ne j .        \tag{100}
+\]
+There has been no inversion at a small face real part.
+
+Compare two equations with a common third neighbor. All \(D_{k,c}(A_i-A_{i'})\equiv0\). Since \((A_i-A_{i'})n=0\), differentiating gives \((A_i-A_{i'})D_{k,c}n\equiv0\). The frame columns and \(n\) form an orthonormal basis, so \(A_i\equiv A_{i'}\). Denote a common representative by \(A\). The symmetric matrix \(S_0=A+A^\top\) now satisfies \(D_{k,c}S_0\equiv0\) and \(n^\top S_0 n=0\). One differentiation of the latter gives zero mixed normal-tangent entries modulo the errors, hence \(S_0 n\equiv0\); differentiating that gives \(S_0 E\equiv0\). Thus \(A\) is skew modulo errors.
+
+Finally let \(F_B\) be the four scalar row potentials of a chosen \(A_i\). The one-form \(\sum_B n_B d_n F_B\) vanishes modulo errors because \(n^\top A_i\equiv0\). Its exterior derivative is \(\sum_B d n_B\wedge d_n F_B\). On two tangent vectors \(x,y\) this says \(x^\top(A_i-A_i^\top)y\equiv0\), by exactness of each row. Use the frame for \(x,y\). Both normal components already vanish and \(A_i\) is skew, so \(A_i\equiv0\). Consequently \(M_{ik}\equiv0\) on every pair of opposite parallel sides of a face.
+
+**Use the gauge constraint last.** If \(h\) is perpendicular to \(k\) on a common square, act at the endpoint of \(h\) away from \(k\). The infinitesimal gauge rotation kills each entry of \(u_k=D_k f\) by invariance of \(f\) and disjointness from \(k\). Of the other incident links there, the only one adjacent to \(k\) is the opposite parallel side just treated. Every remaining link has distance two from \(k\). Indeed each shares a face with \(h\) or with that opposite side, by choosing the incident direction perpendicular to its own. The no-wrap geometry follows from the period assumption. Thus \(D_h u_k\equiv0\) as well. At a vertex the three gauge generators use left or right multiplication on every incident link with the appropriate sign, an orthogonal change of frame for the three entries. Apply the gauge identity to \(f\) at the **tail of \(k\)**, then differentiate by \(D_{k,c}\). All derivatives of the other-link terms are now errors and the coefficient on \(k\) is constant in the left multiplication frame. Therefore \(D_{k,c}u_{k,a}\equiv0\) for all \(a,c\). The within-link bracket \([D_{k,a},D_{k,b}]=-2D_{k,c}\) in cyclic order gives \(u_{k,c}\equiv0\). This step would leave constant gradients on a flat abelian link.
+
+**Quantitative passage.** We have expressed every \(u_{k,c}\) by absolutely bounded words on the stated inputs. All displacements, overlaps, orders and differentiations of coefficients are bounded absolutely. Pair against \(u=df\) on the scalar band \(L\le1\), so \(u\) belongs to the form band. Use (12) on the adjoint words, also with two further full derivatives. The \(D_{i,a}D_{j,b}Lf\) terms cost \(C\beta^C\|df\|\|Lf\|\): keep the innermost derivative, collect tests by its index and use (8) on this one test field. For the \(M_{ij}\) terms move the two derivatives onto their individual tests. Each resulting scalar has mean zero conditional on all links except \(i\), and also except \(j\), because the adjoints on these two links commute and each adjoint has that property in its own variable. Thus they pair with \(\partial_i^0\partial_j^0 f\). Each pair occurs boundedly often. This costs \(C\beta^C\|df\|\sqrt{\mathcal I_2(f)}\) by Cauchy–Schwarz. All statements in the word calculation used derivatives of identities, so no evaluation on a measure-zero set is being estimated by an integral. Divide by \(\|df\|\) when nonzero and square. The projection onto the scalar band preserves gauge invariance. For the part above the band use the upper bound in (97) and \(\|df_{>1}\|\le\|Lf\|\), and apply the triangle inequality in the array of mixed changes. This proves (97).
+
+### 13.15 Sparse pairs, no double counting, and a local version
+
+**PROVED.** In (97) we can require that at least one member of every tested pair is a **time link**, and use only pairs in a sparse set. Moreover we can remove multiple counting of simultaneous signals. These two restrictions are useful together.
+
+Given output set \(I\), start with the centers on the time grid of §4.1 within \(C_5(\ell+1)\) steps of \(I\). Keep the pairs at distance exactly two having a time member and lying within a fixed number (say six) of steps of a common such center. Enlarge the absolute \(C_5\) as needed. This uses at most \(CV/\ell^3\) pairs even for the full lattice. Color these pairs with an absolute constant \(b_0\) of colors so that in each color **all endpoints** are distinct and share no plaquette. This is possible by greedy coloring since a link has bounded degree, hence bounded second neighborhoods, and each pair conflicts with only boundedly many others. For a pair \(p=(i,j)\) put \(Q_p=\partial_i^0\partial_j^0\), and for one color \(c\) set
+\[
+     P_c=I-\prod_{p\in c}(I-Q_p),\qquad
+     W_2 f=b_0^{-1/2}(P_c f)_c,\qquad
+     \mathcal J_2(f)=\|W_2 f\|^2 .
+\]
+The endpoints conditionally have a product of their true one-link laws, so the factors commute and \(P_c\) is an orthogonal projection. In the orthogonal subset expansion now on the **full links** of that color it keeps each component containing at least one complete pair just once. In particular
+\(\mathcal J_2(f)\le\min(\|f\|^2,\mathcal I_2(f))\).
+It also has the following four-configuration upper bound: simultaneously redraw all the first endpoints and, independently conditional on the retained links, all the second endpoints. One quarter the mean square of the joint change less both single changes keeps every subset involving at least one endpoint on each side. That includes every complete pair, so this upper bound on \(\mathcal J_2\) after averaging colors gives another valid measurement, though it may count unrelated changes.
+
+For gauge-invariant \(f\), if \(h\) differs from \(Lf\) only by a function of the variables outside a \(C_6(\ell+1)\)-neighborhood of \(I\), then in the ordinary law
+\[
+            \|1_I df\|^2\le K_2(\|h\|^2+\mathcal J_2(f)),\qquad
+            K_2\le (C\beta(\ell+1))^{C(\ell+1)^3}.                \tag{101}
+\]
+For \(I\) the whole lattice take \(h=Lf\). In particular one may take \(\ell=1\) at polynomial cost in \(\beta\).
+
+To prove this, use (98)–(100) only with \(k\) a time center. All error pairs contain one of the parallel \(i,j,k\), hence a time member. This remains true in the last gauge argument, where the errors are mixed with \(k\). The same is true for the inputs on \(Lf\), whose innermost derivative therefore kills the exterior term. No pivot denominator occurs. To recover the three entries at each center in a fixed \(W^{-s}\) norm, test all words there as in (67), using (65) with sufficiently large fixed \(s\). For the pair errors in the scalar proof of (97), sum the doubly adjointed tests in each color **before** pairing. Each lies in the range of \(Q_p\), hence of \(P_c\). The sum has norm at most \(C\beta^C\) times the original array test norm. Indeed move just one derivative first, taking also one further full derivative on the resulting test. This costs at most a fixed power by (65), bounded local derivatives of the adjoint drift, and the bound on multiplicity per remaining link. Collect the tests by that remaining index, and take a single divergence using (8). Thus the scalar charge for each color is only \(\|P_c f\|\). The \(Lf\) errors collect as in §13.14 with \(h\) instead. This proves (71)'s weak conclusion on the chosen time centers with \(\|h\|^2+\mathcal J_2(f)\) on the right. Apply §13.6 using only interior errors as in (79) to get (101). For non-smooth data in its Poisson use, approximate the load and its exterior component by smooth functions and gauge average. Projection onto the invariant sector is a contraction preserving supports because the gauge action operates separately on each link.
+
+In the original-law (77)–(84) one may now substitute \(W_2,\mathcal J_2,K_2\) for \(W,\mathcal D_B,K_{\rm loc}\), for invariant marks and invariant tests. In (79) take \(f=L^{-1}U\); the spatial cutoff arguments need the observation only on this exact form. For the Hilbert representation work on the invariant subspace. The conditional averages and the projections onto the specified link sets commute with gauge transformations, so equality of two invariant predictions there is equality against all tests by gauge averaging. In particular (83) gives an approximation to the moving spatial forecast by an actual scalar whose **entire forcing is doubly centered**. More explicitly, expand \(P_c=\sum_{p\in c}Q_p\prod_{p'<p}(I-Q_{p'})\) in any order of the color. The summands are orthogonal projections. Thus \(Lq=b_0^{-1/2}\sum_p z'_p\) with
+\[
+ E_i^{\rm link}z'_p=E_j^{\rm link}z'_p=0\quad(p=\{i,j\}),\qquad
+       \sum_p\|z'_p\|^2\le C\beta K_2\mathcal E .                 \tag{102}
+\]
+This is separate from the fixed-action construction. It imposes zero conditional mean at either of two noninteracting links.
+
+### 13.16 Nonlinear response at late times, including a frozen-neighborhood test
+
+**PROVED.** On the ordinary field take the full sparse grid in (101). For \(h_t\) of an invariant mark,
+\[
+ \begin{split}
+   \|h_T\|^2&\le 2K_2\int_T^\infty \mathcal J_2(h_t)\,dt
+                         +K_2\|dh_T\|^2,\\
+   \int_T^\infty\mathcal J_2(h_t)\,dt&\le C N_G^2 .
+ \end{split}                                                       \tag{103}
+\]
+Use the scalar differentiation in (39) and the first inequality of (97). The same holds on every interval \([T,T']\) with the two endpoint differences. In particular this forces a nonlinear contribution at arbitrarily slow rates if a prediction survives. To quantify which part can support it, fix the order within each color. For \(p\) put
+\[
+ B_p=Q_p \prod_{\substack{p'<p\ {\rm in\ the\ color}\\
+                    {\rm dist}(p,p')\le\rho}}(I-Q_{p'}).
+\]
+Distance between pairs is the least distance of their endpoints. Let \(F_p\) consist of all links at distance greater than \(\rho+3\) from \(p\), together with both endpoints of every pair of that color at distance greater than \(\rho\). The diameter of a pair is two. Thus no moved link of \(B_p\) belongs to or shares a face with \(F_p\). Let \(\Pi_p\) denote the conditional rate projection of §13.12 on \(F_p\) and set \(\mathscr W_2 f=b_0^{-1/2}(\Pi_p B_p f)_p\). Then
+\[
+ \begin{split}
+ \|\mathscr W_2 f\|^2&\le(1+C\tau)\|f\|^2,\\
+ \mathcal J_2(f)&\le\|\mathscr W_2 f\|^2+
+    b_0^{-1}\sum_p\|(I-\Pi_p)B_p f\|^2,\\
+ \int_T^\infty \sum_p\|(I-\Pi_p)B_p h_t\|^2dt
+       &\le C\tau^{-1}(T^{-1}+\beta/\rho^2)N_G^2.                 \tag{104}
+ \end{split}
+\]
+For the first bound repeat (88) on the orthogonal subset expansion in full links. The contributing pairs must be complete in the subset and mutually further apart than \(\rho\). Each other contributing pair supplies at least one distinct active link in \(F_p\). Use the full one-link bound of (97) there. For the second bound the first complete pair is always counted. For the last, differentiate only on \(F_p\), use the contraction of all other factors and the single-link bound at one endpoint of \(p\), then (85) and bounded endpoint multiplicity. This proves the assertions, including the norm bound needed when the sources are summed.
+
+For example let \(m>0,\ f\) an invariant scalar in \(0\le L\le m\). If
+\[
+              C K_2\big[m+\tau^{-1}(m+\beta/\rho^2)\big]\le1/2
+\]
+with a sufficiently large absolute \(C\), then
+\[
+           \|\mathscr W_2 f\|^2\ \ge\ \|df\|^2/(2K_2).           \tag{105}
+\]
+Indeed the unintegrated error from the last proof is at most \(C\tau^{-1}(\|Lf\|^2+\beta\rho^{-2}\|df\|^2)\). Use (101). At \(m=R^{-2+\epsilon/4}\) and the parameters of (89), with \(\ell\asymp(\log R)^{1/4}\), the hypothesis holds eventually. Equations (40), (103) and (104) with that \(T\) give the integrated version: a normalized distant invariant mark with order-one prediction must retain at least \(c/K_2\) in \(\int_T^\infty\|\mathscr W_2 h_t\|^2dt\). The cost can be taken on the slow exterior by (104), while (92) excludes many mutually distant active changes. There is still no lower bound here on the rate \(m\) itself.
+
+### 13.17 Two separate changes at **exactly fixed action**
+
+**PROVED on paper.** We can impose both restrictions at once. Use the ordinary Wilson law, \(\beta\ge1\), all periods sufficiently large by an absolute constant. For two links sharing no face, their individual direction redraws of §4 commute. Let
+\[
+   \mathcal A_2(f)=
+     \sum_{\{i,j\}:\ 2\le {\rm dist}(i,j)\le R_0}
+                    \|(I-E_i)(I-E_j)f\|^2 ,                       \tag{106}
+\]
+where \(E_i\) means the fixed-angle average in §11, and \(R_0\) is a sufficiently large **absolute** integer. This time either link can be spatial. Both staple angles are kept. The four configurations in the difference have identical total action. Then for invariant \(f\)
+\[
+ \boxed{\quad
+       \mathcal A_2(f)\le C\|df\|^2,\qquad
+       \|df\|^2\le C\beta^C\big(\mathcal A_2(f)+\|Lf\|^2\big).
+ \quad}                                                          \tag{107}
+\]
+Each term in (106) is again one quarter the expected square of the four-term difference. It vanishes for any sum of separate responses at the two directions conditional on all retained data. The first inequality uses the one-sphere bound and bounded pair degree. A separate argument is needed for the second. In particular one cannot majorize full two-link losses by angular losses on a conditional product with arbitrary radial dependence.
+
+Here is the differential calculation. Letters \(i,j,k\) below are links. Use \(g=dS,\ V_2=|g|^2,\ \kappa=12\) as in (51). At a single link write \(Y_i\) for any of the fields \(g_{i,a}D_{i,b}-g_{i,b}D_{i,a}\) and set
+\[
+            Z_i=g_{i,1}^{-1}D_{i,1},\qquad R_i=Z_i-Z_i^2 .
+\]
+In §§13.17–18 \(R_i\) is a radial differential operator, not the fiber inverse of (60). Thus \(Z_i S=1\). Say two links are separated here if they are distinct and share no face, and say they are distant if their graph distance is at least ten. The proof uses only bounded configurations of links, as specified below. Work off the polynomial exceptions, modulo bounded differential words on
+\[
+        Y_iY_j f\quad (i,j\ {\rm separated}),\qquad
+        D_{i,a}Lf .                                               \tag{108}
+\]
+Both operators in a separated product commute, because their coefficients involve no differentiated link of the other. We will also need that a commutator \([Y_i,L]\) or \([Z_i,L]\) or \([R_i,L]\) commutes with \(Y_j,Z_j,R_j\) for distant \(j\). This follows by expanding the commutator: only links within one step can be differentiated by the commutator and its coefficients use at most two steps. The undifferentiated \(Lf\) is never used as a repeated source.
+
+**Radial rule.** If \(H\) obeys \(Y_l H\equiv0\) on a connected set of links, then there are common coefficients \(c,c',\ldots\) such that \(D_lH\equiv c g_l,\ D_l c\equiv c' g_l,\ldots\) on the set. This is the pivot and adjacent two-plane curl calculation of §11.1. It works for every adjacent pair, since a four-link face is a real bilinear pairing through an orthogonal map in any two of its variables, allowing inverses. The within-link bracket cancels in the curl. Equivalently \(Z_l H\equiv c,\ Z_l c\equiv c'\) at every site of the set. Primes in this calculation denote these common radial derivatives. At any \(j\) with all its neighbors in the set the full-component rule of (53) is
+\[
+ D_j L H\equiv (L c+\kappa c)g_j+(c-c')D_j V_2 .
+                                                                    \tag{109}
+\]
+Indeed \(\sum_b g_b D_b g_{j,a}=D_{j,a} V_2/2\), and only neighboring entries are needed. Hence
+\[
+ Y_j L H\equiv(c-c')Y_j V_2,\qquad
+ [Z_j,L]H\equiv\kappa Z_j H+(R_j H) Z_j V_2 .                       \tag{110}
+\]
+
+**Apply the rule twice.** For a fixed \(i\) and choice \(Y_i\), the function \(F_i=Y_i f\) is radial on the separated sites. Write \(c_i=Z_j F_i,\ b_i=c_i-Z_j c_i\) there, common for the separated \(j\)'s used. For distant \(i,j\) we have
+\[
+  0\equiv Y_jY_i L f
+    \equiv Y_j L F_i+[Y_i,L]F_j
+    \equiv b_i\,Y_j V_2+b_j\,Y_i V_2 .                             \tag{111}
+\]
+For the last equality \(Y_i F_j\equiv0\). Choose two other sites mutually distant and distant from \(i\), with choices of angular fields giving nonzero \(Y V_2\). The three pair equations give \(b_i\equiv0\): for the chosen fields divide by the two factors in each pair and the three resulting ratios are negatives of one another. For an arbitrary choice at \(i\) use the equation against one chosen nonzero factor. This gives
+\[
+         D_j c_i\equiv c_i g_j,\qquad
+         Y_i R_j f\equiv0 \quad(i,j\ {\rm separated}).            \tag{112}
+\]
+For the second equality use \(R_j F_i\equiv b_i\) and commutation. In particular \(R_j f\) itself obeys the radial rule on the sites separated from \(j\).
+
+For distant \(i,j\) apply \(Z_j\) to \(Y_i L f\equiv0\). By (109) on \(F_i\), (112), and commutation,
+\[
+        0\equiv Lc_i+\kappa c_i+[Y_i,L]Z_j f .
+\]
+Apply \(Z_j\) once more and subtract the previous equation. Since (109) on \(c_i\) gives \(Z_j L c_i\equiv Lc_i+\kappa c_i\), the result is
+\[
+       \kappa c_i\equiv [Y_i,L]R_j f
+                \equiv (R_i R_j f)\,Y_i V_2 .                    \tag{113}
+\]
+The last use of (110) is legitimate by (112). There is still a possible common term, which would not be eliminated by dividing (111) again.
+
+**A third site kills that term.** Write \(D=R_iR_j f,\ s_i=Z_i R_j f,\ s_j=Z_j R_i f\). These two \(s\)'s are scalar functions, unrelated to report times. For positions separated from \(i\) the first equality of (112) and (113) show
+\[
+                      D_l D\equiv g_l D
+\]
+whenever \(l\) is sufficiently far from \(i\) that it does not differentiate \(Y_i V_2\); take a choice at \(i\) with that factor nonzero. Here \(D_l D\) denotes the three derivatives of the scalar called \(D\). Use (113) with \(i,j\) interchanged to obtain the same identity near \(i\). In particular \(Z_iD\equiv Z_jD\equiv D\), and (109) is available on \(D\) about a third mutually distant site \(k\).
+
+For \(H\) radial near \(i\) use \([R_i,L]=[Z_i,L]-Z_i[Z_i,L]-[Z_i,L]Z_i\) and (110) on \(H,Z_iH\). Thus
+\[
+ [R_i,L]H\equiv
+ \kappa(Z_i-2Z_i^2)H+
+ (R_iH-2Z_iR_i H) Z_i V_2-(R_i H)Z_i^2 V_2 .
+\]
+Use \(H=R_j f\) and the other order. Since the two commutators have separated supports,
+\[
+ \begin{split}
+ 0\equiv R_iR_j L f\equiv
+ LD+\kappa(4D-s_i-s_j)
+       -D\big((Z_i+Z_i^2)V_2+(Z_j+Z_j^2)V_2\big).                \tag{114}
+ \end{split}
+\]
+Apply \(Z_k-I\). The final term vanishes. The first term gives \(\kappa D\) by (109). By the common radial rule on \(R_j f\), \(Z_k s_i\equiv Z_i s_i\equiv s_i-D\), and likewise \(Z_k s_j\equiv s_j-D\). So the middle term gives \(2\kappa D\). This proves \(3\kappa D\equiv0\), hence by (113) \(c_i\equiv0\). All separated first derivatives \(D_j Y_i f\) have now been recovered. It mattered that the radial rule holds on connected sets reaching the third site.
+
+**Return to full mixed entries.** For separated \(i,j\), \(Y_i D_{j,b} f=D_{j,b}Y_i f\equiv0\). The same holds interchanging the two links. Consequently
+\[
+                  M_{ij}\equiv a\,g_i g_j^\top .                  \tag{115}
+\]
+The scalar is \(a=Z_i Z_j f\), common under moving either link along a path separated from the other: use the radial rule on \(Z_j f\) and on \(Z_i f\). Using a spare distant site this relates any required pair to the same distant reference pair. It also gives \(D_l a\equiv a' g_l\) with common \(a'\) on the needed neighborhoods. Explicitly, represent \(a=Z_i Z_j f\) with one endpoint \(j\) distant from the sites where derivatives are to be taken, and use the second common derivative of \(Z_j f\) along the connected set separated from \(j\). Different representatives give the same derivative by differentiating their congruence.
+
+For two distant sites \(i,j\), expand \(D_{i,p}D_{j,q} Lf\) as in (98) before discarding the \(L M_{ij}\) term. All pairs in the expansion are separated, including after a one-step replacement. Substitution of (115), (51) and the product rule gives, in matrix form,
+\[
+ 0\equiv (La+2\kappa a)g_i g_j^\top
+    +(a-a')\big((D_i V_2) g_j^\top+g_i(D_j V_2)^\top\big).         \tag{116}
+\]
+Indeed \(g_i,g_j\) have disjoint derivative supports. Each endpoint supplies one half-derivative of \(V_2\) from \(L g\) and one from its commutator term, while differentiating \(a\) in the product subtracts \(a'D V_2\). Contract at \(i\) with an angular field and use a pivot at \(j\). This gives \(a'\equiv a\) and then \(La+2\kappa a\equiv0\). Applying \(Z_i\) and subtracting, (109) gives \(\kappa a\equiv0\). Thus all the mixed entries needed by (98)–(100) at distance two have indeed been obtained from (108).
+
+### 13.18 Geometry, divisions and the bounded measurement in (107)
+
+**PROVED.** We specify why only a fixed finite stencil of (108) was used. On the infinite four-dimensional lattice the link graph after excluding one link \(i\) and its plaquette neighbors is connected. To see this, place \(i\) along axis 0 at the origin. The excluded links are \(i\), its six parallel transverse neighbors, and all transverse edges at its endpoints. For any remaining link in direction \(\mu\) choose a transverse coordinate different from \(\mu,0\) and translate the link in that coordinate away from zero, one step at a time. For a link parallel to \(i\), increase the absolute transverse coordinate. If the time base is zero the original transverse displacement already has \(\ell^1\) norm at least two, and this remains true. For a transverse link the chosen coordinate does not change along the link, and once nonzero excludes all contact with the endpoints of \(i\). Thus these parallel translates stay admissible. Outside a sufficiently large cube the escaping rays can be joined by admissible paths: go to a larger cube with a spare coordinate held outside the inner one, change direction at a common vertex and move along its faces. To implement a base-site step along the link's own direction, change direction to a perpendicular one at the same base, translate, and change back. Taking a margin of two lattice spacings keeps all the moves outside the excluded region. This proves connectivity. In particular it includes the collinear continuation of \(i\), which need not lie on a face with \(i\).
+
+For a single output in §13.14 start with its finite set of required distance-two pairs. For each, to compare with a distant pair in (115), move one endpoint to a spare distant link, the other to a new reference, and the spare to a second reference. Choose them off all the indicated bounded neighborhoods. Each move uses the preceding connectivity with the other link fixed. For derivatives of \(a\) at the reference pair and its neighbors, use yet another distant link as stationary endpoint, connecting the finitely many required sites away from it. These are finite uses of the conclusion \(D_jY_i f\equiv0\) for separated links. For each needed \(i\), prove that conclusion with the two distant sites of (113)–(114) and the paths for \(F_i\) reaching all the required \(j\)'s. The uses there of radiality of \(R_j f\) or \(R_i f\) along a finite path only require (112) at the links of the path. To obtain (112) at any specified link use (111) for a triple of distant sites, and connect the finitely many neighbors and evaluation sites for the radial rule on each \(F_l\). This last operation uses (108) directly. There is no recursive call to (113). The number of levels of this construction is fixed. Choose one such finite witness in each of the four output directions at the origin. Take \(R_0\) larger than the diameters of their unions including the action neighborhoods, then require all periods large enough for injective copies with a spare collar. This existence convention, even if highly inefficient, gives absolute constants. Translation gives bounded multiplicities for every input. It does not require a connectivity estimate growing with the torus.
+
+The denominators are the pivots, the two-plane readings of §11.1 and the selected \(Y_i V_2\)'s. A suitable choice for the last exists at each link by (54): if every pivot-free angular derivative vanished identically, the same would hold for the rotation there on the open set of regular angles, contradicting its third-plus-first derivative test. Equivalently that rotation is tangent to the level of the face sum, spanned by the angular fields on this open set. All these quantities, with powers of \(\beta\) removed, are polynomials of absolutely bounded degree in a bounded number of links. They are nonzero as functions of the full local product. The pivot and rank tests follow from §11.1 by permuting axes. A finite product is nonzero by analyticity. The sublevel calculation (57) applies to the **whole finite set of variables entering the product**, with no external variables needed in the polynomial. We do not claim a uniform sublevel bound with all spatial links fixed in this argument.
+
+Use the resulting word identities for \(u_k\) from (98)–(100) and (108)–(116) on the scalar band \(L\le1\). Pair with the same component of \(df\), cut off away from the zeros as in §11.2. On the cutoff all derivatives through the fixed required order cost a power of \(C\beta/\eta\) for a removed squared fraction \(\eta\). To see that the discarded fraction can be taken as small as claimed even for overlapping stencils, conjugate to local Haar on each finite product. The derivative of the square root costs \(C\beta\) on an absolutely bounded set of indices. The sum of the test derivative squares costs at most \(C\beta^C\|df\|^2\) by (7). Apply (57) and the same finite harmonic cutoff to get a squared loss bounded by \(C(N^C t^\gamma+\beta^C/N^2)\|df\|^2\) with cutoff threshold \(t\). Choose \(N\) then \(t^{-1}\) polynomially large. The letter \(L\) in each adjoint word uses (12), with the fixed smooth cutoff multipliers handled by Leibniz just as in (56). Each scalar error \(D_{i,a} Lf\) uses a collected divergence. For \(Y_iY_j f\) move both operators to the tests. The two adjoints commute since the links share no face; their coefficients and divergences at one link are independent of the other. Each test has mean zero over either direction because each field is tangent to the retained angle. Thus it pairs with precisely the double difference of (106). Bounded multiplicity gives the claimed inequality on the band by absorption. Projecting off the high band as in (97) proves (107) for general invariant \(f\).
+
+The argument in fact proves the simultaneous projection version. Color the new pairs as in §13.15, with a possibly larger **absolute** color count. In (101)'s definition of \(W_2\) replace \(Q_p\) by \((I-E_i)(I-E_j)\), now using full knowledge of the exterior and fixed angles. Denote the resulting map by \(W_{\rm ang}\) and its squared norm by \(\mathcal J_{\rm ang}\). The sum of the adjointed tests in a color has norm bounded by \(C\beta^C\|df\|\) in the band calculation: move one tangential derivative with its adjoint, retain one full derivative of that test, and collect at the remaining derivative into a single divergence as in §13.15. The sum lies in the range of the corresponding \(P_c\). This proves
+\[
+  \mathcal J_{\rm ang}(f)\le \min(\|f\|^2,C\|df\|^2),\qquad
+  \|df\|^2\le K_{\rm ang}\big(\mathcal J_{\rm ang}(f)+\|Lf\|^2\big),
+                   \qquad K_{\rm ang}\le C\beta^C .              \tag{117}
+\]
+Here and for the lower bounds below the scalar is gauge invariant. These constants account for the entire fixed stencil. No numerical value for its size is asserted.
+
+### 13.19 Applying the two-angle estimate to the actual remote mark
+
+**PROVED.** With invariant \(G\) the full heat evolution, the scalar Poisson solution and the resolvent of \(L\) are invariant. This follows from uniqueness and the isometric gauge action on the probability. Thus (103) and its interval versions hold with \(\mathcal J_{\rm ang},K_{\rm ang}\). The upper bound on the late loss uses (117) and the integral of the gradient energy, so has no inverse moment. The frozen-neighborhood version of (104) holds as well: use the new \(Q_p\), the corresponding order and \(F_p\) with \(\rho+R_0+1\) in place of \(\rho+3\). The proof needs only commutation at nonincident links, the conditional sphere Poincaré inequality, bounded endpoint multiplicity and that every counted subset contains the complete pair. Take \(\rho\ge 2R_0+10\). Write \(\mathscr W_{\rm ang}\) for this version of the map. For example
+\[
+ \int_T^\infty
+       \left(\mathcal J_{\rm ang}(h_t)-\|\mathscr W_{\rm ang}h_t\|^2\right)_+
+        dt\le C\tau^{-1}(T^{-1}+\beta/\rho^2) N_G^2 .             \tag{118}
+\]
+Using the parameters of (89), if \(N_G=1\) and the squared prediction from \(X\) at distance \(R\) is at least a fixed positive constant, then
+\[
+             \int_T^\infty\|\mathscr W_{\rm ang}h_t\|^2 dt
+                          \ \ge\ c/\beta^C                        \tag{119}
+\]
+for all sufficiently large \(R\). In fact the first part of the proof of (40) with \(m=R^{-2+\epsilon/8}\) gives \(\|h_T\|\) bounded below. Use \(\|dh_T\|^2\le 1/(2eT)\) in (103) and subtract (118). Every retained reading involves **two** mixed directions, all four fields have exactly the same action, and the measurement takes place after arbitrarily long interacting evolution. The exterior filter need not preserve the four individual field values, since it acts on the resulting difference. The elementary unfiltered bound also gives for every invariant unit eigenfunction of sufficiently small rate
+\[
+              \mathcal J_{\rm ang}(f)\ge\lambda/(2K_{\rm ang})
+                 \qquad (0<\lambda\le1/(2K_{\rm ang})).            \tag{120}
+\]
+Thus (119) is not explained by a lower time cutoff on the rates.
+
+One can also repeat the full-grid proof of (82)–(84) with \(h=U\), replacing \(K_*,\mathcal D\) by \(K_{\rm ang},\mathcal J_{\rm ang}\) on \(L^{-1}U\) by (117). The result is (83) **without** the exterior projection equality, at mean-square error \(C\beta K_{\rm ang}\mathcal E\), with \(Lq=W_{\rm ang}^*z\). Now each summand of (102) is centered over *either* single direction even at fixed action. This last claim needs only the scalar estimate, not a local all-forms version of (117).
+
+### 13.20 A test with rotating photon colors, even allowing every link
+
+**PROVED.** It would be too easy to pass the new test just by choosing a wave with no time polarization if only temporal readings were allowed. We test (107)–(120) with **all orientations** and a genuine two-sphere redraw. Take three independent copies of real noncompact Maxwell on the periodic \(n^4\) lattice. Use the positive regulator
+\[
+       \frac{\beta}{2}\big(\|d_{\rm lat}A\|^2+\mu^2\|A\|^2\big),
+                         \qquad 0<\mu\le n^{-2}.
+\]
+This keeps the ambient link conditionals well defined. The nonconstant transverse observables below have their Maxwell limit as \(\mu\downarrow0\) by the explicit precision on that subspace. The action is the sum over the colors. At one link, given the rest, the law is a three-dimensional Gaussian with covariance \(\sigma^2 I,\ \sigma^2=1/(\beta(6+\mu^2))\). Fix the radius about its conditional mean and redraw the direction on the two-sphere. This preserves the action exactly, and separated links have independent product conditionals with mutually unchanged centers. Every mixed angular squared change is bounded by the corresponding **full** mixed change, by nesting the conditional projections on that product. The mass term used only for the calculation does not create additional off-diagonal couplings.
+
+Take the three color versions of \(Z_t\) from §9.1 and use the mark
+\[
+      G_t=\frac{\sum_{c=1}^3(Z_{t,c}^2-V)}{\sqrt6 V},\qquad
+ V=E Z_{t,c}^2,\qquad
+ M=\Delta_{\rm time}+(\omega_n^2+\mu^2)I .
+\]
+It is centered of norm one, invariant under global color rotation, and built from gauge-invariant curls. The normalized covariance at lag \(n/4\) has the positive limit in §9.1, by replacing \(\omega_n^2\) by \(\omega_n^2+\mu^2\) there. In particular the clean prediction variance stays bounded below. We have \(V\ge 1/(\beta n(\omega_n^2+\mu^2))\ge c n/\beta\) from the zero time frequency. In the field heat \(h_t\) of \(G_0\), the linear test vector in each square becomes
+\(v_e(t)=\phi_x(e^{-\beta t M}e_0)_s\) on links of polarization 2 with spatial site \(x\) and time \(s\), zero otherwise. Here \(\phi\) is the unit spatial wave with \(\|\phi\|_\infty\le\sqrt2 n^{-3/2}\). Only the centering constant changes in addition to this replacement, as follows by applying the Gaussian generator to the centered square.
+
+For separated links \(i,j\), the full mixed projection is precisely
+\[
+       \frac{2 v_i(t)v_j(t)}{\sqrt6 V}\,
+            (A_i-E_i^{\rm link}A_i)\cdot(A_j-E_j^{\rm link}A_j) .
+\]
+Its squared norm is \(2\sigma^4 v_i(t)^2v_j(t)^2/V^2\). The sum on all the tested pairs costs at most \(C_{R_0}\max_i v_i(t)^2\sum_j v_j(t)^2\) times \(\sigma^4/V^2\), by bounded pair degree. The two vector bounds follow from \(\|e^{-\beta t M} e_0\|\le e^{-c\beta t/n^2}\). Consequently
+\[
+       \int_0^\infty\mathcal A_2(h_t)\,dt
+           \le C_{R_0} n^{-5}\int_0^\infty e^{-c\beta t/n^2}dt
+           \le \frac{C_{R_0}}{\beta n^3}.                         \tag{121}
+\]
+This also bounds the left of (119) because the additional projections in a given \(B_p\) and the final rate projection are contractions on each tested difference. Thus light fails the lower bound by a power even if the entire diffusion time axis and every orientation are offered. No angular projection on a gauge-fixed nonproduct fiber is assumed. The estimate is uniform down to vanishing positive regulator.
+
+For a direct test of (107), use the same mark on the normalized **constant** time wave, as at the end of §9.1. Then \(V=1/(\beta(\omega_n^2+\mu^2))\), \(\lambda=2\beta(\omega_n^2+\mu^2)\), and \(\max_i v_i^2\le2n^{-4}\) initially. The calculation gives \(\mathcal A_2(f)\le C_{R_0}n^{-8}\), even for full redraws. Thus \(C\beta^C(\mathcal A_2(f)+\lambda^2)=o(\lambda)\) for every fixed power at logarithmic \(\beta\). In particular the first-order change required in (120) cannot be manufactured from a diffuse quadratic wave. The same test works for (97).
+
+**ARGUED, scope of the controls.** The marginal shell factorization needs the exact conditional independence across the two ends, which is lost in the hidden-sign control of item 82. The two-step relation (98) and its completion use the weight of each individual face. A removed face in the thin-grid control leaves zero columns where the orthonormal frame was used. In (111)–(114) one needs a common nonzero eigenvalue and a locally varying squared drift. The pair-of-stresses ambiguity of item 83 gives none of these inputs. These checks identify where the mechanisms differ. They do not establish that every inequality here fails in every modified model. In particular (85) and (92) are useful upper bounds even for quadratic models. The separation from light uses the **lower** bounds.
+
+### 13.21 Growing a whole box from one star and localizing the two-angle bound
+
+**PROVED.** For invariant scalars there is an additional propagation rule. Besides the two-input square rule (3)–(6), use the site identity
+\[
+             \sum_{e\ {\rm incident\ at}\ x} O_{x,e} u_e=0 ,
+                            \qquad u=df .                          \tag{122}
+\]
+Here each \(O_{x,e}\) is either the identity or the signed adjoint change to an incoming frame. This is just differentiation of the vertex gauge rotation in three axes. All matrices are orthogonal with bounded-degree entries. Thus if seven incident links are known, the eighth is a word of order zero in them. This rule is for the actual invariant gradient. It is not a claim about arbitrary forms in (2).
+
+Start from the eight links at an origin. Squares first fill the cube \([-1,1]^4\) in every orthant. At the center of each three-dimensional face of a filled cube \([-j,j]^4,\ j\ge1\), seven incident links are in the cube. Recover the last outward one by (122). All eight half axes of the next cube are now known. To keep the depth linear rather than quadratic in the side, use (122) **simultaneously with** the square rule in the following induction. All links in an orthant with starting point \(x\) measured away from the origin and pointing further outward are known at depth at most \(\sum_\mu |x_\mu|\), up to an absolute initial constant. For an off-axis start, use the two links with start one step nearer in a different nonzero coordinate, as in §4.1. For an axis start at distance \(j\), the inward incident axis link starts at distance \(j-1\). The six transverse links start at the axis site, but each is obtained by a square using the axis link from \(j-1\) and the corresponding transverse link at \(j-1\). Hence one can first do the off-axis and transverse additions at each sum, then the outward axis additions by (122). More precisely a bound of \(2\sum |x_\mu|+1\) suffices, since transverse additions at positive sum \(s\) use only starts of sum \(s-1\), and the remaining axis additions cost one further round. This proves linear depth. The induction in a translated chart on the covering lattice projects to the torus: each identity is on an actual single face or vertex with distinct links, even if several names have the same projection. An output displacement of size \(l\) needs only \(C(l+1)\) rounds and that much neighborhood. The expanding-axis rule would fail if the site identity had a nonzero matter charge.
+
+**Use to handle the exceptional factors locally.** At a single seed star use (98)–(116) to recover its eight components (three entries per link), with the two-angle data (108) in a fixed stencil. Take a product \(p\) of all the cleared nonvanishing factors there, normalized independently of \(\beta\). Take a fixed larger cube \(J\) of links containing the star, all variables entering \(p\) and the finite stencils. It can be taken to contain the entire neighborhoods used in the construction of the seed. Assume large enough periods for this fixed enlargement. By the analytic argument of §13.18,
+\[
+                       \max_{U_J}|p|\ge c>0
+\]
+uniformly with the exterior fixed, now for the simple reason that \(p\) has no exterior argument. To apply the box argument of (68) we need weak data for **every** link of \(J\), not only the central star. Run the propagation just proved to fill \(J\) from the eight seed links. Do this as word identities with rational coefficients, then clear a common fixed power \(P=p^a\) of the denominators at the very end. No new division was used in growing the cube. The alphabet and the derivative orders are still fixed. Consequently \(P u_i\), for every \(i\) in this enlarged cube, has the weak bound of (67) with the following changes:
+* The inputs \(Y_iY_j f\) use the two successive adjoints and **one** collected divergence per color as in §13.18.
+* All source errors have an interior derivative first on \(Lf\), so they cost only \(\|h\|\) if \(Lf-h\) depends on the exterior alone.
+* There is no curl error. All bounds apply to the sum over boundedly overlapping copies of the seed stencils, with the colors formed on their **union**.
+
+The conditions for (68)–(71) are now exactly satisfied, with \(x\) all the variables in \(J\), \(P\) in place of the former product and \(Z\) the corresponding gradient entries. In particular each exterior neighbor still acts through a fixed finite space of polynomials in \(x\); making the fixed cube larger changes only absolute constants. The remainder argument uses only the equations on \(J\). It does not assume that \(f\) is a sum of local functions. Thus we have the weak control of every seed star, with no global norm of \(df\) on the right.
+
+**Placement and bound.** Use centers at the corners of the product partition of §4.1, one per half-open cell. Their number is at most \(V/\ell^4\). For a desired set \(I\) of output links keep only centers within \(C_7(\ell+1)\) of \(I\). Use the union of the two-angle pair stencils about those centers, colored as in §13.18, and denote its simultaneous map by \(W_I\). It uses at most \(C V/\ell^4\) pairs, all in a \(C_8(\ell+1)\)-neighborhood of \(I\). As in (79), \(h\) may be \(Lf\) minus **any** function of the exterior beyond a sufficiently large such neighborhood. Then
+\[
+ \boxed{\quad
+       \|1_I df\|^2\le K_{\rm pair}\big(\|h\|^2+\|W_I f\|^2\big),
+       \qquad K_{\rm pair}\le(C\beta(\ell+1))^{C(\ell+1)^3}.
+ \quad}                                                          \tag{123}
+\]
+Indeed propagate from the nearest retained star to every link needed in (72) by the linear-depth induction and finish by the inward smoothing of §13.6. The required weak order \(m\) there is \(C(\ell+1)\), since each intermediate output can use its own nearest center at distance \(O(\ell+1)\), regardless of its distance from \(I\). Choose the radius of retained centers to cover that enlargement after fixing \(m\). Multiplicities of paths and the fixed stencil sizes are absorbed exactly as in (72). In a shell put all used neighborhoods strictly in the interior. The same proof works by (74) for gauge-invariant scalars under gauge-invariant marginal laws. Interior site identities use only sites whose incident links are retained, and the local face, bracket and harmonic computations are unchanged.
+
+**Consequences.** In (77)–(84) on invariant marks, in the original law or on the indicated exact shells, take \(W_I,K_{\rm pair}\) for the observation and its constant. In (82) use \(I=J_0^+\); in (77) use the transition set \(A\). Now we have the **exact** prediction equality together with forcing centered over each of two separate fixed-angle directions. In particular (81) holds with \(\|W_I L^{-1} F_a\|^2\) as the entire measurement. The conditional expectations in the color expansion used in (102) are now the direction averages, so for every summand even revealing all other variables and both staple angles leaves zero conditional mean when averaging either one direction. With \(\ell\asymp(\log R)^{1/4}\), the deterministic list has vanishing density, the squared error and squared source cost in (83)–(84) for \(n\asymp R\) are at most \(R^{-2+o(1)}N_G^2\), and the prediction is unchanged. The number of variables on a boundary was never used. Equations (118)–(120) also hold with the sparse full-volume placement and \(K_{\rm pair}\) in place of \(K_{\rm ang}\); the explicit lower bound in (119) is then \(c/K_{\rm pair}\). The pair degree and support radii in (104) still use only the fixed stencil. The counterestimate (121) permits even all pairs of the specified bounded range.
+
+### 13.22 Across space as well as across the diffusion intervals
+
+**PROVED.** The exterior spectral cut and the exact shell calculation can be used together. This gives an iteration on spatial neighborhoods with a strict factor on the error carried to the next size. The additive term in this iteration is a measured slow response. It is not known to be small.
+
+Use first the ordinary law and fixed \(0<\tau\le1\). Write \(K=K_{\rm pair}\), choose \(\rho\ge C(\ell+R_0+1)\), \(I_{j+1}\) the \(5\rho\)-neighborhood of \(I_j\), \(j=0,\ldots,J-1\), and
+\[
+ A_j=\|1_{I_j}df\|^2,\qquad W_j=W_{I_j},\qquad
+ \mathscr W_j=\text{the map of (118) on the pairs of } W_j .
+\]
+Increase the absolute constant in the lower bound for \(\rho\) to cover the margins in (123). Let \(Lf-h\) depend only on the exterior beyond the required margin of \(I_J\). Then
+\[
+ \begin{split}
+ A_j&\le C K\big(\tau^{-1}\|h\|^2+\|\mathscr W_j f\|^2\big)
+                     +\theta A_{j+1},\qquad
+                  \theta=C_9\beta K/(\tau\rho^2),\\
+ A_0&\le C K\left(\tau^{-1}\|h\|^2+
+        \sum_{j<J}\theta^j\|\mathscr W_j f\|^2+
+                                \theta^J\|W_J f\|^2\right)
+                               \quad(\theta\le\tfrac12).          \tag{124}
+ \end{split}
+\]
+To see the local upper bound behind the first line, put \(v=df\). Cut it by \(\chi\) equal to one on the \(\rho\)-neighborhood of \(I_j\), zero outside the \(3\rho\)-neighborhood, using a sine and cosine ramp as in (80). Its energy costs at most \(C(\|h\|^2+\beta A_{j+1}/\rho^2)\), since \(Hv=dLf\) and all changes are interior. Apply (85) to this cut form. For all tested endpoints in \(W_j\) the differentiated coefficient is unchanged. The additional \(\beta\rho^{-2}\|\chi v\|^2\) is already covered. This proves
+\[
+ \sum_{p\ {\rm at}\ j}\|(I-\Pi_p) B_p f\|^2
+              \le C\tau^{-1}(\|h\|^2+\beta A_{j+1}/\rho^2)
+\]
+by the proof of (104). Use (123) and iterate, paying the last \(A_J\) with (123) itself. This proves (124). It holds in an exact shell as well if all these enlarged neighborhoods stay interior. In (85) applied to \(\chi v\), the new boundary Hessian blocks make no contribution since both entries there are zero. The conditional exterior diffusion in (104) must then use the true marginal including the end potentials. Its positivity and commutation with the separated interior averages still hold; no gap for that diffusion has been assumed.
+
+**Exact prediction with a quantitative remainder in the source.** In (77) take \(I_0\) the changing pairs' endpoints and use (124) on \(f=L^{-1}U\). The proof of (80) now gives, with the same \(\Delta=\Delta_{a,b}\),
+\[
+ |\langle g,U\rangle|
+ \le\sqrt{\Delta}\left[
+ (1+C\sqrt{\beta K/\tau}/D)\|U-\mathsf P_a U\|
+ +{C\sqrt{\beta K}\over D}
+  \left(\sum_{j<J}\theta^j\|\mathscr W_j f\|^2+
+                          \theta^J\|W_J f\|^2\right)^{1/2}\right].
+\]
+Use the direct sum of these weighted outputs in the Hilbert argument. When \(\sqrt{\beta K/\tau}/D\le1\), it produces an exact predictor \(q\) with
+\[
+ \begin{gathered}
+  \mathsf P_a q=\mathsf P_a g,\qquad \|q-g\|\le C\sqrt\Delta,\qquad
+  Lq=\sum_{j<J}\theta^{j/2}\mathscr W_j^* z_j+
+                                \theta^{J/2}W_J^* z_J,\\
+                   \sum_{j\le J}\|z_j\|^2\le C\beta K\Delta/D^2 .
+                                                                    \tag{125}
+ \end{gathered}
+\]
+This is an estimate with **no uncontrolled exterior norm** attached to the last coefficient. Indeed \(\|W_J\|\le1\), so the terminal source has norm at most \(C\theta^{J/2}\sqrt{\beta K\Delta}/D\). Each earlier source is a sum over individual pairs, centered over either direction, with each summand in the actual conditional band on \(F_p\). This follows by commuting \(\Pi_p\) with \(B_p\). The sum of the squared norms of these summands before the color normalization is bounded by \(\|z_j\|^2\) at that step. Since \(\|\mathscr W_j\|^2\le 1+C\tau\) by (88)'s pair argument, geometric Cauchy–Schwarz gives \(\|Lq\|\le C\sqrt{\beta K\Delta}/D\). Also \(\|\mathscr W_j f\|^2\le C\|df\|^2\) by contraction at one endpoint and bounded multiplicity, so testing with \(q\) gives \(\|dq\|\le C\sqrt{\beta K\Delta}/D\). These statements concern \(q\) **with** the terminal term.
+
+For \(D\asymp R,\ \beta=O(\log R)\), take the choices of (89), \(\ell\asymp(\log R)^{1/4}\), and \(J=\lfloor cD/\rho\rfloor\) with \(c\) small. The neighborhoods remain inside the shell with room for (123). Then \(\theta=R^{-3\epsilon/4+o(1)}\) and \(J\ge c'R^{\epsilon/8}\) eventually. The terminal source norm is at most \(C\exp(-c'R^{\epsilon/8})\sqrt\Delta\). All other sources have the exterior cutoff \(R^{-2+\epsilon}\). Thus both the exact conditional prediction and a power-scale separation of the exterior rates can be had in one construction. Applying \(L^{-1}\) to the terminal source alone and declaring its forecast small would be invalid. In a scalar eigenmode with rate \(\lambda\) even a source of norm \(\lambda\) can give a unit output. Equation (125) gives a small remainder in the **source**, not in its inverse.
+
+**Which part is bounded for the actual signal.** Equations (86), (89), (92) and (118) are upper bounds on specified portions of the unmodified late evolution itself. Equation (125) is an exact representation of the transmitted prediction with controls on its forcing, including its variance-drop dependence. It does not imply that the slow exterior contribution in (119) goes away. The latter problem survives even though (124) can be repeated across \(R^{\epsilon/8}\) spatial enlargements.
+
+### 13.23 A gapless control that pays the nonlinear loss
+
+**PROVED.** The new lower bound is genuinely different from the behavior of the Gaussian field with its ordinary diffusion. It still does not imply a physical gap on the strength of its size and the exact-action condition. Here is a control illustrating what a further argument must use. Keep the equilibrium law and change the field diffusion by a **local**, action-preserving conjugation. This example is separate from the two input failures in §9.3.
+
+On the periodic even \(n^4\) lattice take a three-component real Gaussian \(\phi\) with precision \(M=\Delta_{\rm lat}+n^{-2}I\) on each component. At every even site \(x\) (even coordinate sum) append two independent uniform unit vectors \(a_x,b_x\in S^2\). They cost zero action and are mutually independent also across sites. The ordinary generator \(L_0\) is the positive Gaussian diffusion with identity mobility plus the positive sphere Laplacians. Given the odd sites, the even sites are conditionally independent isotropic Gaussians with mean \(m_x=\sigma^2\sum_{y\sim x}\phi_y\) and variance \(\sigma^2=(8+n^{-2})^{-1}\) per component. Let \(R_a=2aa^\top-I\). Use the change of variables \(T\)
+\[
+       \phi_x\longmapsto m_x+R_{a_x}R_{b_x}(\phi_x-m_x)
+                 \quad(x\ {\rm even}),
+\]
+fixing all other variables. This is smooth, invertible, rotation equivariant and preserves the full action and probability by conditional orthogonality. Both directions have range one. Write \(\mathcal U g=g\circ T\), \(L'=\mathcal U L_0\mathcal U^{-1}\). The new diffusion has the same spectrum and its coefficients remain local by the chain rule. It no longer has the specified Wilson metric. Each of the two auxiliary direction redraws separately preserves the action.
+
+Let \(Q_x=(I-E_{a_x})(I-E_{b_x})\), and \(P=I-\prod_{x\ {\rm even}}(I-Q_x)\). Then with \(E'(f)=\langle f,L'f\rangle\),
+\[
+         \|P f\|^2\le C E'(f),\qquad
+         E'(f)\le C(\|P f\|^2+\|L'f\|^2) .                        \tag{126}
+\]
+The constants are independent of \(n\). Here is a calculation for the simultaneous measurement, which does not count a signal several times.
+
+On the band \(L'\le1\), write \(f=\mathcal U g\). Since the first sphere rate is two, \(g\) depends on the Gaussian alone. Moreover at each configuration its gradient as an array of sites belongs to the spatial Fourier modes with eigenvalue of \(M\) at most one. Indeed diagonalize \(M\) by the lattice Fourier basis. In each real Gaussian coordinate the normalized Hermite polynomials have rates given by the degree times the precision eigenvalue. This follows by expanding \(\exp(tX-t^2/2)\) for a standardized Gaussian and applying the generator. Orthogonality follows by integrating two generating functions. Completeness follows since a square-integrable function orthogonal to every polynomial has identically zero Gaussian-weighted Laplace transform by its entire Taylor series and thus vanishes by Fourier uniqueness. Products give the joint assertion. No coordinate above rate one can enter \(g\). Shifting a Fourier mode by \((\pi,\pi,\pi,\pi)\) replaces its Laplacian eigenvalue \(l\) by \(16-l\), so the two bands do not meet. Multiplication by the parity sign makes the gradient orthogonal to itself in this pairing. Hence
+\(\sum_{x\ {\rm even}}\|\nabla_xg\|^2=E'(f)/2\).
+
+Project \(g\) conditionally on the odd field onto total degree one in the standardized even residuals. Its squared norm is at least
+\[
+         \tfrac12\sigma^2 E'(f)-\sigma^4\|L_0g\|^2 .
+\]
+Indeed the first derivative square in residual units weights degree \(d\) by \(d\), and the squared full second derivative array weights it by \(d(d-1)\), by differentiating the same generating functions. Subtract to get a lower estimate of the degree-one weight. The ordinary full Hessian square is bounded by \(\|L_0g\|^2\) by integration by parts as in (8), since \(M\) is positive. Conjugation by \(T\) preserves total degree in the conditional orthogonal decomposition, and so does \(P\), which touches only auxiliary angles. In the degree-one part each term is linear in one residual with coefficient depending on the odd field, and receives the rotation \(R_a R_b\). Its complete-pair projection replaces this matrix by \((R_a+I/3)(R_b+I/3)\). By isotropy \(E R_a=-I/3\) and \(E(R_a+I/3)^\top(R_a+I/3)=8I/9\). Thus the retained fraction is exactly \((8/9)^2\), also for the sum by orthogonality in the residuals. This proves the second bound of (126) on the band. For the upper bound there, \(P\) kills the conditional degree-zero term, and all higher degrees together cost at most \(\sigma^2 E'(f)/2\) by the first derivative estimate. Off the band use \(\|P\|\le1\), \(\|f_{>1}\|^2\le E'(f_{>1})\le\|L'f\|^2\), and the triangle inequality, proving (126).
+
+Take the centered normalized square of the spatially constant wave on a slice, summed over the three colors as in §13.20, then apply \(\mathcal U\). It depends on at most three time slices. The normalized covariance at lag \(n/4\) is unchanged by the conjugation, with \(n b_n\to1\) in §9.1's inverse calculation, so has a positive limit. There is also a unit invariant quadratic eigenfunction of rate \(2/n^2\) from the constant four-dimensional wave. Thus mixed loss of order the slow rate and nondecay on the scale of the box coexist. One can replace \(T\) and \(L'\) by the identity and \(L_0\) while keeping the same equilibrium law; then the measured auxiliary loss on the Gaussian waves is exactly zero. This control does not have the Wilson nearest-neighbor geometry, gauge constraint or generator. In particular it does not disprove (107) on its actual hypotheses or test every conclusion of (123). It invalidates an inference from (126) alone, even for action-preserving pairs and a local diffusion.
+
+**FAILED / first unproved step.** The additive slow term in (124) has no small upper bound. In particular the part of \(\Pi_p\) constant in the exterior variables is unrestricted. It can still depend on the nearby field. A putative improvement justified only by the size of a mixed difference has to account for (126). There is no one-box start or Hamiltonian lower edge proved here.
+
+**GUESS for continuation.** Split the conditional projection in (118) into the constant exterior part and the positive rates at most \(\tau\). The constant part of the adjoint source is a strictly local, doubly centered scalar. Its covariance with any function omitting either endpoint vanishes. Test this part first with the Wilson equation in the original frame, keeping the coefficient \(D_k g_i\) in (66) when moving the source to a neighboring link. The control above has extra second-order mixed derivatives in this equation after conjugation. A bound on the actual Wilson evolution of these local sources, uniform through the first conditional exit time, would use information lost in (126). No such gain is being assumed.
+
+### 13.24 Resumption question
+
+**ARGUED.** Separate the exterior constant in (118) before applying the inverse. For a single local source the relevant question is how much of an almost harmonic **gradient** can be predicted inside a ball. This keeps both the curl and the weighted divergence equation available. Test the boundary terms of local integration explicitly. The conjugated field of §13.23 is a control for this step too.
+
+### 13.25 A mixed change at a prescribed growing separation
+
+**PROVED on paper, new step.** The observation can be moved away from the diagonal. Work on (1), without signs for simplicity, choosing **one** coordinate called time. Let \(s\ge4\) be integral, all periods at least \(C(s+1)^2\). A link occupies its closed time interval of length zero for a spatial link and one for a time link. The span of two links is the length of the smallest interval covering both in a common lift, minimized around the circle. Spatial links with the same spatial edge lie in the same column. Take
+\[
+   {\cal P}_s=\{\{i,j\}:s\le {\rm span}(i,j)\le C_0s,\quad
+                  {\rm spatial\ base\ distance}\le C_0s\}
+\]
+using periodic spatial \(\ell^1\) distances. Sufficiently large absolute constants suffice. The two links are conditionally independent given the rest. Even their nearest times are at least \(s-2\) apart. Put \(Q_{ij}=(I-E_i^{\rm link})(I-E_j^{\rm link})\) for **full** link contrasts, \(I_s(f)=\sum_{{\cal P}_s}\|Q_{ij} f\|^2\). Then for invariant \(f\)
+\[
+ \boxed{\begin{split}
+ I_s(f)&\le C s^4\|df\|^2,\\
+ \|df\|^2&\le K_s\big(\|Lf\|^2+I_s(f)\big),\qquad
+ K_s=(C\beta(s+1))^{C(s+1)^2}.
+ \end{split}}                                                     \tag{127}
+\]
+The second line also holds with simultaneous projections as in (101). Their color count is included. These are lower bounds on the part of the slow response involving **both** regions. An upper bound on the transmitted signal does not follow by dropping that part.
+
+**ARGUED, choice of tools.** For (118)'s constant exterior, first try to remove dependence confined to a short interval. The idea of local primitives on the card *patch-variation* meets a boundary error. For \(m=E[f\mid B]\), differentiation at a retained link gives \(D_i m=E[D_i f\mid B]-{\rm Cov}(f,D_i S\mid B)\) by differentiation of the finite integral. The covariance is zero in the interior but can involve the entire exterior at the inner boundary. The moving projections of *overlap-projections* would need an estimate on precisely those forecasts. Instead use *extreme-layer* on the **mixed derivative**, making the error for the larger span the input to the next step. A single subtraction fails. There are two ends. Even after many shifts there is a genuine alternating solution to the outer equation. The design idea of *exterior-telescope* is to sum shifts before testing a variable that the two end terms cannot see. Here the sum has to transport tangent spaces and the obstruction will be a three-link variation of a spatial Wilson face.
+
+### 13.26 The two ends of a strip
+
+**PROVED.** Work locally in a lift. At step \(r\ge1\) write \(\equiv\) for equality modulo sums of linear words on any of
+\[
+  D_iD_j f\quad({\rm span}(i,j)>r),\qquad D_i Lf.                 \tag{128}
+\]
+For different links omit the three component indices in displays. The words allow scalar \(L\), frame derivatives and multiplication by bounded-degree local polynomials as in §3, with powers of \(\beta^{\pm1}\). Only the inputs actually used are needed. In particular write \(D_iD_j Lf\) with a specified innermost derivative. We prove that mixed derivatives of span \(r\) are words on (128), with bounds below. We differentiate identities throughout, without evaluating an arbitrary smooth function at a prescribed configuration.
+
+For two spatial links at times \(t,t+r\), put \(A_t=M_{x_t,y_{t+r}}\) with \(M\) as in (98). Here \(x,y\) name columns and occasionally their quaternion variables. A derivative of \(A_t\) on a link extending strictly outside \([t,t+r]\) is zero modulo (128), by commuting it next to the opposite endpoint. Call this confinement to the displayed interval **modulo (128)**. It does not assert genuine measurability.
+
+For column \(x\) write the time face trace as
+\[
+ H_t=x_t^\top O_t x_{t+1},\qquad
+ B_t=E_t^\top O_t E_{t+1},\qquad P_t=E_t E_t^\top=I-x_tx_t^\top .
+\]
+Here \(E_t=E(x_t)\) is the four-by-three left multiplication frame and \(O_t\) is left and right multiplication by the two joining time links or their inverses. Thus \(H_t={\rm Re}\,P_p\) in (1) and the mixed action derivative is \(-\beta B_t\). Use \(B^x[a,b)=B^x_a\cdots B^x_{b-1}\), empty product the identity.
+
+On \(x_t,y_{t+r+1}\) expand \(D_iD_jLf\) by (10). There is no common face and no derivative on a coefficient of the other endpoint. The \(L M_{ij}\) term is an error. In a commutator only the inward **parallel** link reduces the span. Even the joining time links reach an original extreme. Hence
+\[
+ B^x_t A_{t+1}+ A_t B^y_{t+r}\equiv0,\qquad
+ A_t B^y[t+r,t+r+d)\equiv (-1)^d B^x[t,t+d) A_{t+d}.             \tag{129}
+\]
+The second identity is a sum of \(d\) transported first identities.
+
+Here is the substitute for division. A linear occurrence of a unit quaternion \(q\) can be replaced by any prescribed \(v\in\mathbb R^4\) by taking the readings \(1,D_1,D_2,D_3\) and their linear combination with coefficients \(v\cdot q,v\cdot D_1q,v\cdot D_2q,v\cdot D_3q\). To kill a term independent of \(q\) use \(-D_1^2\) instead of \(1\). Inverses of unit quaternions are real linear. A coefficient annihilated by these derivatives modulo the inputs acts as constant in the replacement. For the two joining variables of one \(O\) this spans every real four-by-four matrix. Indeed the sixteen maps \(z\mapsto a z b\), \(a,b\in\{1,i,j,k\}\), have Hilbert–Schmidt Gram \(4I\), by \(\sum_q qv\bar q=4{\rm Re}\,v\) on this basis. In particular replace \(B\) by any three-by-three matrix \(X\), by taking \(E_t X E_{t+1}^\top\) for \(O\). Multiple replacements use different time links with coefficients on the left of all derivatives. This is exact at a singular \(B\) as well. If only one joining variable is available its four readings \(B_\nu\) satisfy \(\sum_\nu B_\nu B_\nu^\top=3I\). For each of the three input frame vectors the four images are an orthonormal basis before projection.
+
+**Distinct columns.** Take \(d=r+1\). The face in column \(y\) at step \(t+r\) has a joining link absent from the \(x\) face at that step. Two distinct spatial edges cannot have both endpoints in common here. The link is outside both intervals for \(A_t,A_{t+d}\). Take the four positive-order readings on it in (129). The right side vanishes. On the left replace every subsequent \(B^y\) by the identity using its two joining links, also outside the first interval. The four equations and \(3I\) give \(A_t\equiv0\).
+
+**Same column.** Write \(C_t=B[t,t+r)\). Taking both joining variables of the intervening step gives, for all matrix units \(X\),
+\[
+        A_t X C_{t+r+1}\equiv(-1)^{r+1} C_t X A_{t+r+1}.          \tag{130}
+\]
+Replace all factors in \(C_{t+r+1}\) by the identity, applying the same differential operation to the right side. It touches neither \(C_t\) nor \(A_t\) modulo (128). Thus \(A_t X\equiv C_t X H\) for a matrix \(H\) common to all \(X\), confined to the interval on the right. Sum after multiplication on the right by \(X^\top\). Since \(\sum X H X^\top=({\rm tr}\,H)I\), we get \(A_t\equiv c_t^+ C_t\), \(c_t^+={\rm tr}\,H/3\). Using (130) starting at \(t-r-1\) and replacing the left product similarly gives \(A_t\equiv c_t^- C_t\) with a coefficient confined strictly to the left. Both operations use just derivatives and polynomial multipliers in the respective disjoint intervals.
+
+Apply the substitutions on \(C_t\) to \((c_t^+-c_t^-)C_t\equiv0\). This gives equality of the coefficients modulo errors. **Every needed individual derivative** of the common representative \(c_t\) therefore vanishes modulo errors, by choosing the representative on the opposite side. The same holds for \(D_i Lc_t\) by (10), using only neighbors of \(i\). We have not inferred \(Lc_t\equiv0\) by summing over the field. Substitution in (129) and one more identity replacement gives
+\[
+       A_t\equiv c_t C_t,\qquad D_i c_t\equiv0,\qquad
+                   c_{t+1}\equiv-c_t .                          \tag{131}
+\]
+This is a real obstruction for the **first equation alone**. For example take
+\[
+ T_t=x_t^\top O_t P_{t+1}O_{t+1}\cdots P_{t+r-1}O_{t+r-1}x_{t+r}.
+\]
+Its endpoint mixed derivative is \(C_t\). The sum with coefficients \((-1)^t\) on an even circle of length greater than \(2r+2\) realizes this pattern, has no larger span and satisfies (129). Each \(T_t\) is gauge invariant because the projections transform orthogonally and the intermediate rotations cancel. Trying to bound an alternating term just by iterating the outer equation fails.
+
+**Time endpoints.** If at an extreme the tested link is temporal, apply the gauge identity (122) at its outer vertex to the derivative on the other link when that link is disjoint from the vertex. This expresses the temporal slot by the six spatial ones at the extreme and the temporal one continuing outwards. The latter has larger span. This works at either end for \(r\ge2\), and for a temporal and a spatial link at opposite ends for \(r=1\). Two distinct temporal links of the same step have different outer vertices, so one can use the same rule there, too. All coefficient changes are orthogonal and polynomial. Thus for \(r\ge2\) a mixed entry involving a temporal end is already expressed by spatial entries (131) and errors. For \(r=1\) the diagonal within one temporal link will be handled separately.
+
+### 13.27 A transverse face removes the alternating term
+
+**PROVED.** Let \(r\ge2\). Stay on one column. Put \(N_t=M_{x_t,x_{t+r-1}}\). In the equation for \(D_{x_t}D_{x_{t+r}}Lf\), the only terms of smaller span are \(-\beta(B_t N_{t+1}+N_t B_{t+r-1})\). Denote the other terms divided by \(\beta\) by \(F_t\), so
+\[
+ B_t N_{t+1}+N_t B_{t+r-1}\equiv F_t .
+\]
+Multiply on the left by \(B[a,t)\), on the right by \(B[t+r,b+r)\), and sum with weights \((-1)^{t-a}\), \(a\le t\le b\). This gives
+\[
+ N_a B[a+r-1,b+r)+(-1)^{b-a}B[a,b+1)N_{b+1}
+ \equiv \sum_{t=a}^b(-1)^{t-a}B[a,t)F_t B[t+r,b+r).              \tag{132}
+\]
+Take \(a=k-r-2,\ b=k+2\). At time \(k\) choose a spatial face \(p\) containing \(x_k\), with trace \(x_k^\top w\). Write \({\cal V}\) for the product of one positive-order reading from §13.26 on **each of its other three spatial links**. All transports are untouched. Both end terms vanish under \({\cal V}\) modulo errors. In \(N_a\) commute a reading next to the first slot and in \(N_{b+1}\) next to the last. The resulting spans exceed \(r\). The three other links single out this face even in a sum of spatial staples.
+
+Here are the terms on the right, with the sign fixed by \(S_p/\beta=1-x_k^\top w\). For \(k\notin[t,t+r]\) the reading vanishes. Otherwise it is
+\[
+ {\cal V}F_t\equiv
+ c_t\, {\cal V}D_{x_t}D_{x_{t+r}}
+           \langle d(-x_k^\top w),dT_t\rangle .                  \tag{133}
+\]
+To verify this directly, the \(L A_t\) term gives \(c_t L C_t+C_t Lc_t\) before dividing by \(\beta\). The cross derivative vanishes by (131), since \(C_t\) has only the strip variables. The second term is killed by \({\cal V}\) using \(D_i Lc_t\equiv0\). In \(L C_t\) only the drift on \(x_k\) from \(p\) contains all three other spatial links. A temporal face contains at most two spatial links. In the two commutator sums, outward entries have too large a span. Temporal end entries are given by the outer vertex rule, with just time-link or constant frame coefficients when the six spatial slots use frames based at the vertex. In fixed left frames an incoming spatial slot also has its own rotation, but only the spatial slot on the chosen column survives (131). No other spatial variable is then present in these entries. Their mixed action coefficients come from temporal faces. Spatial entries at the same end in a different column vanish. The remaining same-link commutators contain the \(p\) term exactly when \(x_k\) is an endpoint. They are precisely the coefficient derivatives in (133), by (10) applied to the drift of this single face. This proves the formula, including the endpoint case. In particular there is no appeal to independence between \(c_t\) and a face.
+
+The four readings on just one of the other links span every value of \(w\) once fixed nonsingular quaternion multiplications are used on the remaining two (take \(-D_1^2\) there). Recombine **after** differentiation. Since \((-1)^{t-a}c_t\equiv c_a\), the surviving \(r+1\) positions have the same coefficient. Write \(x=x_k,\ P=I-xx^\top\). With the common surrounding \(O\)'s and projections, the matrix at position \(k\) is as follows.
+\[
+\begin{array}{c|c}
+ t<k<t+r&P w x^\top+x w^\top P\\
+ k=t&P w x^\top+(x^\top w)P\\
+ k=t+r&x w^\top P+(x^\top w)P .
+\end{array}
+\]
+Indeed the interior drift differentiates \(P\) in direction \(-P w\). At the left end it differentiates \(x^\top\) to \(-w^\top P\). Differentiating this in a tangent direction \(v\) gives \((w^\top v)x^\top+(w^\top x)v^\top\), followed by projection from the transport entering the endpoint. The right computation is its transpose. The net insertion is therefore
+\[
+ r(P w x^\top+x w^\top P)+2(x^\top w)P .                           \tag{134}
+\]
+Choose \(w=x\) in the recombination. All interior terms vanish. The two ends give \(2P\). Thus \(2c_a B[a,b+r)\equiv0\). Replace the joining links on the entire product to give identity matrices, using (131) on \(c_a\). This gives \(c_a\equiv0\) for every start. All entries of span \(r\ge2\) are recovered. This step needs a spatial face leaving the column. The first relation (129) and transport in the column alone would miss the factor two.
+
+### 13.28 The last time step
+
+**PROVED.** For \(r=1\) keep (129)–(131). Work on a fixed neighborhood of a time link \(h\) and take the local sum \(U=\sum_p c_p H_p\) over time faces there, with the coefficient in (131) for that column and time step. Include all faces needed at \(h\), its neighbors and their incident vertices, with a spare collar. The coefficients act as constants under all the individual differentiations below. In particular (122) holds for \(f_0=f-U\) modulo errors since each trace is gauge invariant. Opposite-time spatial entries of span one vanish for \(f_0\) by (131), including distinct columns. No term in the sum has larger span after discarding derivatives of its coefficient.
+
+For any spatial link at either end of \(h\), differentiate the vertex equation at the *other* end as in §13.26. This kills its mixed derivative with \(h\) on \(f_0\). At the tail of \(h\) itself, differentiate (122) for \(f_0\) by \(D_{h,b}\). Its own coefficient is the identity. All spatial terms just vanished, and the incoming temporal link makes span two. Hence \(D_{h,b}D_{h,a} f_0\equiv0\) in every order. The bracket of two axes gives \(D_h f_0\equiv0\). This calculation works on every time link in the smaller neighborhood.
+
+Take a time face \(p\) through \(h\) and let \(j\) be its opposite time link. On \(D_hLf\equiv0\) use
+\[
+ D_h L f_0\equiv\sum_l (D_l D_h S) D_l f_0,\qquad
+ D_h L U\equiv\sum_q(c_q D_h L H_q+(Lc_q)D_h H_q).
+\]
+Here \(l\) includes frame indices. The cross derivatives in \(L(c_q H_q)\) are local and vanish modulo errors, as do \(D_h Lc_q\). In the first sum only spatial entries survive and \(D_l f_0\) is constant under \(h,j\) derivatives modulo errors. Thus this sum has degree at most one separately in \(h,j\). So do the \(Lc_q\) terms under these derivatives. Apply on both links the operator \(\Lambda(\Lambda-3)/40\), where \(\Lambda=-\sum_a D_a^2\) at that link. This selects the degree-two part for degrees at most two by the eigenvalues \(0,3,8\). It commutes with \(D_h\). In \(L H_q\) the only term quadratic in **both** \(h,j\) is from the drift of \(p=q\). Indeed each of the two faces must contain both links. The unique common face contributes
+\[
+               -\beta |d H_p|^2=-4\beta(1-H_p^2).
+\]
+Also \(H_p^2-1/4\) has degree two in either link. It follows that \(c_p D_h H_p^2\equiv0\). To remove this factor without division write \(z=H_p^2\). Then \(|d_h z|^2=4z(1-z)\), \(\Lambda_h z=8z-2\). Differentiate the equations once to get \(c_p(8z-2)\equiv0\). Since \(4z(1-z)=3/4+(z-1/4)(3-4z)\), this forces \(c_p\equiv0\).
+
+Thus \(D_h f\equiv0\) on the time links. On any desired spatial link use its time face and the two opposite time links as inputs in (6) with \(u=df\). This recovers the spatial entry as well. In particular the argument uses no matter term in (122), and no small singular value of a face has been inverted.
+
+### 13.29 Cost of moving the observation
+
+**PROVED.** Here is explicit bookkeeping for the passage from the algebra to (127). At one step \(r\), on an entry of span \(r\), the conclusions above use words of length \(C(r+1)\) with at most
+\((C(r+1))^{C(r+1)}\) terms per output. We count every fixed degree factor, \(\beta^{\pm1}\), and each frame derivative individually, and \(L\) once per occurrence. The coordinates lie within time \(C(r+1)\) of the original interval. When the input columns are different all mixed errors have their columns within constant spatial distance of one or other original column, with **each** endpoint represented, or both near just one original column. For coincident columns all sites are in one constant spatial neighborhood.
+
+Indeed (129) uses \(O(r+1)\) equations with a single \(L\) and bounded-degree local matrices, multiplied by at most \(O(r+1)\) matrices. Expanding fixed-dimensional products is exponential in that length. A sequence of the substitutions of §13.26 adds \(O(r+1)\) multipliers and derivatives in each term, at most exponentially many choices. Leibniz expansion on that many letters costs at most \((C(r+1))^{C(r+1)}\). Confinement errors for \(A_t\) are one extra derivative on an input in (128) by commuting distinct links. Those of the right or left representative use the same operation on the differentiated \(A\) in its shifted interval. The two representatives, comparison, one-step sign relation, (132), and final removal of \(c_a\) are a bounded number of these expansions. A shift of the sign by several steps is a sum of shifted one-step errors, with no repeated substitution of product inverses. In (132) all \(O(r+1)\) terms are added, and (133) uses a single commutation or product rule on the column and on (131). These facts give the length and count just stated. In particular, although confinement was described for arbitrary individual derivatives, it is used only on the columns or their bounded neighborhoods and within the indicated time range. Every time an \(L\) is left unexpanded it is a letter, not a list of sites. The last time step and the vertex rules have only bounded additional cost.
+
+Now start at the last time step and substitute on any terminal mixed pair of span less than \(s\), using its own span for the new \(r\). Every branch strictly increases span. It stops at a source derivative or at a pair of span in \([s,C_0s]\), with spatial base separation at most \(C_0s\) by the one-step bound. The total displacement from the output is \(O((s+1)^2)\), and the word length has that same bound. The logarithm of the term count is \(O((s+1)^2\log(s+1))\). The period hypothesis suffices for all the computations in a lift. Any input link has at most \(C(s+1)^8\) possible output links before counting the terms per output.
+
+Pair this identity for \(df\) with \(df\) itself on the scalar band \(L\le1\). The form lies in \(H\le1\) by intertwining. Use (7)–(12) on the adjoint words with two further derivatives. At each terminal pair leave the two input derivatives to the end. Their adjoints commute and give a test of conditional mean zero in each variable, by conditional integration by parts. This test pairs with \(Q_{ij}f\). Cauchy–Schwarz, the multiplicity bound and (12) cost at most
+\[
+        (C\beta(s+1))^{C(s+1)^2}\|df\|\sqrt{I_s(f)} .
+\]
+At a source collect the tests by the last derivative index into a single field, as in §3.3. One divergence by (8) costs the same factor with \(\|Lf\|\) in place of \(\sqrt{I_s(f)}\). No factor of volume occurs. Divide and square, increasing \(C\). In the other direction each summand costs at most \(C\|D_i f\|^2\) by the one-link argument of (97) and independence. Each endpoint has at most \(Cs^4\) partners. This also deals with the part above the band since \(\|df_{>1}\|\le\|Lf\|\). Use spectral approximation as in §12.1. This proves (127).
+
+For the simultaneous variant color the pairs so that all endpoints of a color are distinct and share no face. At most \(b_s\le Cs^4\) colors suffice by the same degree count. Write
+\[
+       P_c=I-\prod_{p\in c}(I-Q_p),\qquad
+                   J_s(f)=b_s^{-1}\sum_c\|P_c f\|^2 .
+\]
+Within each color the adjointed tests belong to the range of \(P_c\). To sum them first perform one of the two final adjunctions, then collect at the remaining derivative index as for the source. One further full derivative on the tests suffices by (8). This bounds the norm of the sum per color by the same enlarged factor times \(\|df\|\). The \(b_s\) factor is absorbed in \(K_s\), giving (127) with \(J_s\) as claimed. Also \(J_s(f)\le\min(\|f\|^2,C\|df\|^2)\) since a color uses an endpoint only once.
+
+**One strict subtraction from a local prediction.** For each \(i\) project the three gradient components onto functions of *all* links in the time slab within \(\lfloor s/4\rfloor\) of its own interval, using conditional expectation \({\cal C}_{i,s}\). For \(s\ge8\) this slab omits every partner. Then
+\[
+ \sum_i\|{\cal C}_{i,s}D_i f\|^2
+ \le (1-K_s^{-1})\|df\|^2+\|Lf\|^2 .                             \tag{135}
+\]
+Enlarge \(K_s\) throughout as necessary. Indeed the one-link Poincaré estimate on \((I-E_j^{\rm link})f\) costs \(C\|(I-E_j^{\rm link})D_i f\|^2\) since the \(j\) law is independent of \(i\) given the rest. This in turn costs at most \(C\|(I-{\cal C}_{i,s})D_i f\|^2\) by projection onto nested spaces. Sum with the degree bound and use (127), choosing \(K_s\) at least the coefficient of \(\|Lf\|^2\) before this last enlargement. Orthogonality proves (135). The same holds for any smaller retained sets. For a unit eigenfunction with \(\lambda\le1/(2K_s)\), at least \(1/(2K_s)\) of its squared velocity is missed by these separate predictions. Thus even unlimited spatial information in a short time slab cannot explain the entire slow gradient. Projections in (135) are component by component. A projected gradient need not be a gradient in the same low band, so powering this strict factor is unjustified.
+
+### 13.30 The same step inside a higher derivative
+
+**PROVED.** The step can actually be repeated. The relevant conservation here is that a derivative in a distant region can move by a neighbor when \(L\) is commuted, but cannot disappear. This requires a calculation with the source terms. Merely applying (127) to \(D_j f\) would incur \(\|[D_j,L]f\|\), which need not be small.
+
+Let \(Z\) be a product of \(p\) fixed frame derivatives at different links. Suppose their time intervals are at distance greater than \(B(s+1)^2\) from one another and from an active link \(e\), for an absolute \(B\) sufficiently large. The following identity is meant as a finite **sum of words**. On the left take \(D_e Z f\) with a single specified component per derivative. Its inputs can be restricted to
+\[
+ \begin{array}{ll}
+ D_iD_j Z' f,& \{i,j\}\in{\cal P}_s,\quad
+       i,j\text{ within }B(s+1)^2\text{ of }e,\\
+ D_l Z' Lf,& l\text{ in the same neighborhood}.
+ \end{array}                                                       \tag{136}
+\]
+In both lines \(Z'\) has one slot per original distant derivative, possibly with changed axes and displaced by at most \(C(s+1)^2\) link steps each. The constants in the separation condition can be taken large enough that all neighborhoods used to compute the coefficients on the active links stay disjoint from the moving slots and their plaquette neighbors. More precisely, first fix the absolute movement and active support bound \(B_0(s+1)^2\) in the proof, then take \(B>10 B_0\) in the hypotheses. The word length per branch is \(C(s+1)^2\), and the number including coefficient choices is at most \((C(p+1)(s+1))^{C(s+1)^2}\).
+
+To prove this, write \(f_Z=Zf\). It obeys the vertex identity at active vertices, since these rotations commute with \(Z\). With frame slots now indicated by single indices,
+\[
+       L f_Z=Z Lf-\sum_{\nu=1}^p\sum_b
+              (D_bD_{z_\nu}S) f_{Z[\nu:b]}.                       \tag{137}
+\]
+Here \(Z[\nu:b]\) replaces just that derivative by \(D_b\). No derivative on another distant link can touch the coefficient and \(b\) belongs to the same link or a neighbor. This uses the actual second-order part and (10). At one span step perform the following operations for all indicated choices of the distant slots in parallel as algebraic identities.
+
+* In (129) the extra terms are multipliers on shifted mixed entries of span \(r+1\), already admissible. The confinement proof uses just commutation at a distinct link. Thus (130)–(131) hold separately for the different \(Z\)'s. Derivatives of their coefficients on the active neighborhood vanish modulo the enlarged errors. To commute an active derivative with \(L\) on a coefficient use (10) directly on that scalar. No source for the coefficient is postulated.
+* In the equation for (132), (137) adds a sum of distant coefficients times \(A_t\) with a displaced slot. Substitute (131) on **that** slot choice. The product \(C_t\) has no other spatial column, the distant multiplier is untouched by \({\cal V}\), and the coefficient is constant under those readings modulo errors. Thus every added term is killed in (133). Everything through (134) remains unchanged.
+* At \(r=1\) first obtain \(D_h f_Z\equiv\sum c_{q,Z}D_h H_q\) for temporal \(h\) by the vertex proof, also for the once-displaced choices. The additional terms of \(D_h L f_Z\) are therefore at most first harmonic at \(h\) modulo errors. The two quadratic projections still give \(c_{p,Z}\equiv0\). Finally the expansion of (6) uses derivatives of \(L f_Z\) with at least one temporal input. The added terms use only displaced versions of the already recovered temporal entries. Use the last time step on those choices first.
+  
+This proves the single step with a bounded number of one-neighbor displacements per branch before going to a **strictly larger** span. The dependence on shifted choices in (132) uses only the outer relation for those choices, not the conclusion of (134). At the last time step the temporal calculation with a displaced slot requires at most the once further displaced outer and vertex calculations. There is no recursion at fixed span. All active derivatives on \(Z Lf\) have an innermost active index. This proves (136) by the count of §13.29, allowing \(C(p+1)\) choices at each commutation. In fact the shifts of any distant slot have length at most \(C(s+1)\) since there are at most \(s\) span steps. The coarser bound in (136) suffices below.
+
+### 13.31 A family of many separated changes
+
+**PROVED.** Choose a final time separation \(d\ge10\) and an order \(k\ge2\). Define integers by
+\[
+    s_{k-1}=4d,\qquad s_j=\lceil A(s_{j+1}+1)^2\rceil
+        \quad(j=k-2,\ldots,1),\qquad M=(s_1+1)^2
+\]
+where \(A\) is a sufficiently large absolute constant. Require all periods at least \(C M\). Use all unordered \(k\)-sets \(J\) of links with pairwise **time interval distance** at least \(d\) and graph diameter at most \(C M\). Write \({\cal U}_{k,d}\) for this collection, and
+\[
+ Q_J=\prod_{i\in J}(I-E_i^{\rm link}),\qquad
+ {\cal I}_{k,d}(f)=\sum_{J\in{\cal U}_{k,d}}\|Q_J f\|^2 .
+\]
+The link factors have a product conditional law. In the alternating sum over the \(2^k\) subsets of independent conditional redraws of these \(k\) links, all terms omitting even one of the links cancel. The expected square of this change is \(2^k\|Q_J f\|^2\), by the conditional variance identity in each variable.
+
+For invariant \(f\) on (1) we have
+\[
+ \boxed{\quad \|df\|^2
+    \le K_{k,d}\big(\|Lf\|^2+{\cal I}_{k,d}(f)\big),\qquad
+ K_{k,d}=(C\beta M)^{C M}.\quad}                                  \tag{138}
+\]
+One can again replace the sum by the color average \({\cal J}_{k,d}\) of the squared norms of \(I-\prod_{J\in c}(I-Q_J)\) applied to \(f\). Each color uses disjoint links without face contacts. In particular \({\cal J}_{k,d}\le\min(\|f\|^2,C\|df\|^2)\). No conjectured decay of any correlation is used.
+
+Start with one component of \(df\). At step \(j\) apply (136) with \(s=s_j\) to one active derivative, leaving the other \(j-1\) derivatives as \(Z\). Continue with one of the two new links as active, for example the earlier in the lift. Stop each source branch immediately. Two new slots are at time interval distance at least \(s_j-2\). Later displacements of their descendants, including displacements of the inactive slots, have total length per lineage at most \(B_0\sum_{a>j}(s_a+1)^2\le 2 B_0 s_j/A\), with an enlarged \(B_0\) to cover the graph metric. Thus the separation hypothesis is always met by taking \(A\) sufficiently large, and every final pair is at least \(d\) apart. The sum of all lengths in any word is \(O(M)\), including the final \(k\) adjunctions, since \(\sum(s_a+1)^2\le2M\) and \(k\le M\). The number of terms is \((C M)^{C M}\). Every branch remains within graph distance \(CM\) of the output.
+
+The proof by testing is exactly as follows. On the scalar band through one, pass all derivatives of a terminal mixed term to the tests. They commute between slots, including the adjoints, and give a function with mean zero in each link. For the source pass all but the innermost derivative to the test. Collect by that remaining index and apply (8). For a color of mixed terms one can do the same collection, summing before taking the norm. Every individual fully adjointed test lies in the color range. For each test through one further full derivative (12) applies with \(C M\) letters, including the final single adjunctions expanded into derivatives and drift. There are at most \((C M)^{4k}\) sets through a link by graph volume, hence at most \(C k(C M)^{4k}\) colors by the degree bound. These and the multiplicities are covered by the displayed constant. Cauchy–Schwarz and division as in §13.29 give (138) on the band. The upper bound on a color follows by the one-link bound at one endpoint of each disjoint set and the orthogonal subset decomposition. It gives the same extension above the band. This proves (138) and its simultaneous version.
+
+In particular no fixed additive order, even with arbitrary interactions allowed **within** slabs shorter than \(d\), suffices for all the low modes. More precisely a sum of functions each depending on links in at most \(k-1\) such slabs has zero contrast for every \(J\), by the alternating sum, irrespective of overlap between different summands. If it is invariant and in the generator domain, \(\|Lf\|^2\ge K_{k,d}^{-1}\|df\|^2\). This is a bound for that class. Projection onto a low spectral band need not preserve the class.
+
+### 13.32 Keep the action fixed at every one of the separated changes
+
+**PROVED on paper.** A different argument is required for fixed angles. The following result uses spatial as well as temporal room for moving the links. Fix \(k\ge2,\ d\ge10\). Put \(m_d=(d+1)^{2^{k-1}}\) in §§13.32–36. There are finite constants depending only on \(k\) such that on periods at least \(C_k m_d\), with invariant \(f\), we have
+\[
+ \begin{split}
+ {\cal V}_{k,d}&=\{J: |J|=k,\ \text{all pairwise graph distances at least }d,\
+                                {\rm diam}\,J\le C_k m_d\},\\
+ Q_J^{\,a}&=\prod_{i\in J}(I-E_i),\qquad
+ {\cal A}_{k,d}(f)=\sum_{{\cal V}_{k,d}}\|Q_J^{\,a} f\|^2,\\
+ \boxed{\quad\|df\|^2\le K^a_{k,d}\big({\cal A}_{k,d}(f)+\|Lf\|^2\big),
+ \qquad K^a_{k,d}=(C_k\beta(d+1))^{C_k m_d} .\quad}                \tag{139}
+ \end{split}
+\]
+Here \(E_i\) keeps the staple angle and averages just the axis. One can again take the color average \({\cal J}^a_{k,d}\) instead of the sum in the lower bound, with \({\cal J}^a_{k,d}\le\min(\|f\|^2,C\|df\|^2)\). All \(2^k\) evaluations in any one contrast have exactly equal Wilson action. The separation in (139) is in the **link graph**, allowing the witnessing links to be at equal time. The time-only conclusion in (138) uses full redraws. At \(k=2\) the exponent in (139) has order \(d^2\), as in (127). We will not need uniformity in \(k\) of the constants in (139).
+
+**Problem in trying to use (107) repeatedly.** When an angular derivative is kept as a distant slot, \([Y_i,L]\) need not contain that angular derivative again. Replacing one slot and carrying angular slots as if they were inert loses the angular constraint. Instead convert a group of angular derivatives into one full derivative and one fewer angular derivative. Carry **only full derivatives** as passive slots in the next conversion. The new issue is how to do the conversion in the presence of any number of other angular derivatives.
+
+### 13.33 Angular and radial equations for several sites
+
+**PROVED.** For the algebra use \(Y_i,Z_i,R_i,V_2,\kappa\) of (108)–(110), and write
+\[
+        W_i=Z_i-I,\qquad R_i=-Z_i W_i,\qquad y_i=Y_i V_2 .
+\]
+These \(Z_i\) are radial differential operators, distinct from the product of passive frame derivatives now denoted by \(P\). Set \(u=P f\). All sites named together are well separated, including the passive ones. The room required along paths and at auxiliary sites is specified below. We work on the open set of nonzero pivots and the indicated other polynomial factors. For an angular list \(J\) write \(Y_J=\prod_{i\in J}Y_i\). At a conversion of order \(p\ge1\), work modulo words on
+\[
+           Y_J u\quad (|J|=p),\qquad D_l Lf .                     \tag{140}
+\]
+Allow the indicated passive derivatives also with the bounded displacements from (137). We aim to recover \(D_i Y_J u\) when \(|J|=p-1\). Every operation has at least one active derivative on the source \(P Lf\) when it occurs. All the passive coefficients of (137) commute with all active operators. In particular this source convention includes the case \(p=1\) and no passive slots.
+
+We detail the algebra for handling the common radial derivative. If \(Y_l H\equiv0\) for all choices at \(l\) in a connected set, then \(D_l H\equiv g_l H'\) with one \(H'\) and the same rule for subsequent primes. Indeed division by the one-axis pivot first gives individual coefficients. The two-plane curl of §11.1 identifies neighboring coefficients. The ordinary exterior identity \(d^2 H=0\) on that set then gives \(d H'\wedge d S\equiv0\), with derivatives restricted to that set. This also proves the successive rule. In particular a \(Z\) on such a function can be evaluated at any site of the set. Locally at a site with all neighbors included,
+\[
+ \begin{split}
+ [Y_i,L]H&\equiv y_i R_i H,\qquad
+ [W_i,L]H\equiv \kappa Z_i H+(R_iH) Z_i V_2,\\
+ [R_i,L]H&\equiv \kappa(2R_i-Z_i)H+
+       (R_iH-2 Z_iR_iH)Z_i V_2-(R_iH) Z_i^2 V_2 .                \tag{141}
+ \end{split}
+\]
+These are (109)–(110) and expansion of \(Z_i-Z_i^2\). In the first line use \(Y_i H\equiv0\), including its \(L\) derivative. All applications below use radiality on a neighborhood, not just on the indicated site.
+
+We use the following elementary linear algebra on a pool of \(n\) sites. If
+\[
+       \sum_{i\in T} y_i b_{T\setminus i}\equiv0\qquad (|T|=h+1)
+                                                                     \tag{142}
+\]
+for the indicated assignments, then \(b_J\equiv0\) for all \(h\)-sets in the pool when \(n>2h\) and the \(y_i\)'s are invertible. Divide by their product over \(T\), rescaling \(b_J\) by the reciprocal product on \(J\). The inclusion sum \(U_h\) from \(h\)-sets to \(h+1\)-sets satisfies
+\[
+        U_h^\top U_h-U_{h-1}U_{h-1}^\top=(n-2h)I
+\]
+by counting the diagonal and the single replacements. Take \(U_{-1}=0\). This proves existence of a constant left inverse for the unweighted matrix by the Euclidean norm, so the implication also holds for linear congruences. Use at each link a spanning list of angular fields with non-identically-zero \(y_i\). To get such a list add a constant multiple of a field with nonzero polynomial \(y_i\) to each generator if necessary, keeping that field as well. One exists by (54) and the tangent span on regular levels. The algebra applies separately for every assignment from these lists. Linearity restores the original choices.
+
+**Start.** For \(|J|=p-1\), \(F_J=Y_J u\) is radial on the remaining sites by (140). Put
+\[
+                 D_{1,J}=Z_i F_J,\qquad b_J=R_i F_J .
+\]
+Both are independent of the auxiliary site \(i\) by radiality. Here \(D_{m,J}\) is the name of a scalar, distinct from the single frame derivatives. On commuting \(Y_T\), \(|T|=p\), through \(L\), the shifted terms in (137) vanish by (140), so (141) gives (142) with \(h=p-1\). Consequently \(b_J\equiv0\) and \(Z_l D_{1,J}\equiv D_{1,J}\), \(Y_l D_{1,J}\equiv0\) on the remaining region. We call these last two relations the radial equations in this argument. In particular \(W_l D_{1,J}\equiv0\).
+
+Commute \(R_i Y_J\) through \(L\) instead. The term \(L R_i F_J\) and the shifted terms of (137) vanish since \(b_J\equiv0\) also for the shifted choices. The radial commutator at \(i\) gives \(-\kappa D_{1,J}\). For \(j\in J\) the function \(R_i Y_{J\setminus j}u\) is radial at the available sites because applying any further angular derivative gives a vanished \(b\). Thus
+\[
+  -\kappa D_{1,J}+\sum_{j\in J} y_j D_{2,J\setminus j}\equiv0,
+       \qquad D_{2,H}=R_i R_l Y_H u\quad (|H|=p-2).              \tag{143}
+\]
+The two auxiliary indices in \(D_{2,H}\) can each be moved while fixing the other by the same radiality. For \(p=1\) the sum is empty and the proof is already finished.
+
+### 13.34 Why there is no last radial term at any order
+
+**PROVED.** For \(2\le m\le p,\ |J|=p-m\) use distinct auxiliary sites outside \(J\) to define
+\[
+       D_{m,J}=\prod_{a=1}^{m} R_{i_a}
+                     \prod_{b=1}^{m-2} W_{l_b}\ Y_J u .           \tag{144}
+\]
+We prove independence of the auxiliary positions, the radial equations on the remaining region, and
+\[
+  (2m-1)\kappa D_{m,J}
+                 +\sum_{j\in J} y_j D_{m+1,J\setminus j}\equiv0.    \tag{145}
+\]
+An empty sum does not require defining the next order. Thus at the last step \((2p-1)\kappa D_{p,\varnothing}\equiv0\), and descending through (145) and (143) kills \(D_{1,J}\). The radial rule on \(F_J\) then gives \(D_i F_J\equiv0\), the desired conversion. The three-site factor \(3\kappa\) in (114) is the first nontrivial instance.
+
+Here are details of the induction.
+
+1. **Motion.** For \(m=2\) use (143)'s proof. For \(m>2\) remove a single \(R\) in (144). The result is radial on the free region because applying one further \(Y\) gives \(W_l D_{m-1,J'}\) for \(J'\) augmented by that site, zero by the preceding radial equations. Removing a single \(W\) instead works because the angular derivative is \(R_i D_{m-1,J'}\), also zero. Thus each factor can be moved separately using radiality of its argument. An unused position permits exchanges. The same argument permits taking radial derivatives on (144) near any free site, or after moving an auxiliary index out of the way. In particular applying \(Y\) at a new site gives zero, by commuting it past the last factor and using the radiality just shown.
+2. **Exponential derivative.** Apply \(W_z\) at a spare site to (143) or the preceding (145), with the *same* \(z\) for all subsets of the pool. It annihilates the first scalar. Since it commutes with multiplication by all the \(y_j\) in the pool, (142) implies \(W_z D_{m,J}\equiv0\). This uses the independence of the choices of auxiliary positions just established. Together with motion this gives the radial equations. In particular \(Z_{i_a} D_{m,J}\equiv D_{m,J}\) even at an occupied position, by moving that position first.
+3. **Commutation.** Apply the operator of (144) to \(Lu\), commute \(L\) to the left, and then apply \(W_z\) at a new site. The shifted terms of (137) are killed by step 2 for the shifted choices. This only uses the radial equations at level \(m\), not (145) at that level. The first term \(W_z L D_{m,J}\) gives \(\kappa D_{m,J}\) by (141). For a removed \(R_i\) let \(H\) be its argument. The \(Z_i V_2,Z_i^2 V_2\) terms of (141) have coefficients \(-D_{m,J}\), so disappear under \(W_z\). On the remaining part use \(W_z Z_i H\equiv (Z_i^2-Z_i)H=-D_{m,J}\) by radiality of \(H\) jointly at \(i,z\). Each of the \(m\) factors contributes \(\kappa D_{m,J}\). For a removed \(W_i\), \(R_i H=-Z_i D_{m,J}\equiv-D_{m,J}\), and \(W_z Z_i H\equiv Z_i W_i H\equiv D_{m,J}\). Thus each of the \(m-2\) such factors contributes the same amount. The count is \(1+m+(m-2)=2m-1\).
+4. **Angular terms.** For \(j\in J\) move \(W_z\) through \([Y_j,L]\), valid by separation. The argument is now the product of the \(m\) operators \(R\), the \(m-2\) operators \(W\), one additional \(W_z\) and the remaining angular derivatives on \(u\). It is radial about \(j\) because inserting one more \(Y\) gives \(W_z D_{m,J'}\equiv0\). Thus (141) gives precisely \(y_j D_{m+1,J\setminus j}\). This proves (145).
+
+The induction is triangular in the stated sense. First prove a level's motion and radial equations, then its commutation equation, and only then use that equation for the next level. There is no use of a gap or smallness at any point.
+
+### 13.35 Room, denominators and order of the estimate
+
+**PROVED.** We give the details needed when \(d\) grows. In the conversion of §§13.33–34 an application at well separated positions produces a finite list of requests at smaller separations. All path requests can be made in parallel as sums. The following observations quantify this statement.
+
+* Use the maximum coordinate distance of base sites on a lift, comparable to link graph distance up to universal multiplicative and additive constants, by the coordinate-step construction in §13.11. Given \(q\le C(k+1)\) specified positions separated by at least \(D\) in this metric, \(D\) sufficiently large, extra positions for any one pool, reserve positions, and temporary exchanges can be put at mutual and existing distances at least \(D\) within an enlarged box of side \(C_k(H+D)\), where \(H\) bounds the original diameter. For example use a line beyond the largest first coordinate, with step \(2\lceil D\rceil\). Only \(2h+1\) pool members are needed in (142). Keep the other fixed slots apart from the entire pool. Auxiliary slots can be moved to fresh positions before taking a derivative at a previously used site.
+* To compare at two free sites keep all **other** fixed sites forbidden. Follow coordinate paths between the free sites, detouring around cubes of radius \(\lfloor D/4\rfloor\) about the forbidden sites along the faces of the cubes. The cubes and their one-step enlargements are disjoint for large \(D\). A coordinate segment crosses each cube at most once, and any two boundary sites can be joined there by \(O(D)\) coordinate steps since at least two directions are available. A coordinate path can be realized by links sharing faces as in §13.18, with at most a constant displacement and number of additional steps per site. Thus the comparison uses \(O_k(H+D+1)\) steps at distance at least \(D/10\) from the fixed sites. For derivatives and the neighbors in the radial rule keep a constant extra margin. The comparison of two values of \(Z H\) is a **sum** of adjacent differences. In the two-plane test each difference is obtained from a bounded local word on the angular errors with one local division. No derivative is transported through the length of the path. For higher primes first write \(D_l H\equiv c g_l\) with the common \(c\), then use the curl for \(c\); only a fixed number of such operations is used per (141). Coherence of a choice of reference is obtained by comparing both choices to the same fresh position. Comparisons at nearby free sites need separation from the stationary sites only, not from one another.
+* In particular, for (142) one can represent every \(b_J\) or every \(W_z D_{m,J}\) with auxiliaries outside the whole pool. For two representations in one comparison first move each to fresh positions outside both lists. Move one slot at a time, with all slots that remain stationary at that move avoided. This also works if a position in one list coincides with a different position of the other. Only the mutual separations in each actual list matter. For radiality on the path, apply the earlier level with the free site at the current path link; no other path link has to be treated as a simultaneous slot. For \(W_z D_{m,J}\) near a previously occupied auxiliary site use the same comparison before differentiating, then a pool avoiding \(z\).
+* For fixed \(k\) the number of **successive** uses of these constructions on any one term is bounded by a number depending only on \(k\). To see this, in one conversion (142) at the start uses the radial rule on \(Y_J u\) directly from (140). At increasing \(m\), motion uses the previous radial equations, the new radial equations use the preceding commutation and motion, and the new commutation uses just these and (141). The final descent uses only the commutation equations. A shifted passive slot at a commutation uses the already obtained same-level equations on that slot choice. Thus substituting earlier identities gives a finite expression tree of depth bounded in terms of \(p\) alone when a path sum is counted as one level. An adjacent difference uses only the original angular errors for that invocation of the radial rule. Differentiating a previously obtained identity adds the indicated orders to its word length, irrespective of the number of summands. There are just \(k\) conversions. In particular passive displacement is bounded in terms of \(k\). All local uses have spare room by starting at separation \(C'_k(d+1)\) with \(C'_k\) sufficiently large, allowing a factor, for example 100, in separation for each successive construction. Boxes enlarge by at most a factor depending on \(k\) each time. Periods at least \(C_k m_d\) suffice after increasing the constant to cover these lifts.
+
+Start the proof of (138) with final time distance \(\lceil C''_k(d+1)\rceil\) chosen for this room. Its \(M\) is bounded by \(C_k m_d\) by the explicit recurrence. In each terminal \(k\)-derivative leave \(k-1\) slots passive and apply the conversion with \(p=1\). Then leave \(k-2\) passive and convert one angular and one full slot using \(p=2\). Continue to \(p=k\), commuting only separated factors. On a terminal derivative of \(Lf\) no conversion is needed. This expresses every desired entry of \(df\) by words on \(D_l Lf\) and the angular products \(Y_J f\) of (139). All conversions together add orders bounded in terms of \(k\) and multiply term counts by at most \((C_k m_d)^{C_k}\) before expanding outer words. These bounds follow from the finite depth just established, the length of each path sum and the fixed pool left inverses. There is no product of the denominators of a whole path.
+
+**Estimating the words.** All divisions in these conversions use the individual local polynomials of §13.18 or the finitely many nonzero choices of \(y_i\) specified at (142), removing powers of \(\beta\). They have bounded degree and support, each nonzero on a fixed product of spheres. Thus (57) applies individually. For each output use a smooth cutoff which is zero when any required absolute polynomial value is below \(t\) and one if all exceed \(2t\), multiplying the separate cutoffs. One can include every translate of every type in the \(C_k m_d\) neighborhood. There are at most \(C_k m_d^4\) such factors. Conjugate one test component to conditional Haar on the **fixed support of a single factor** as in §13.18. The summed high-frequency cost through one derivative is \(C\beta^C\|df\|^2\) per relative placement on the low band, by (7) and the bounded drift on that support. The low-frequency cost on the sublevel is \(C N^C t^\gamma\|df\|^2\) by (57) and §12.1. A union bound thus costs at most
+\[
+      C_k m_d^4(N^{C_k}t^{\gamma_k}+\beta^{C_k}/N^2)\|df\|^2 .
+\]
+Choose \(N\) and then \(t^{-1}\) polynomially large in \(C_k\beta m_d\) for a loss below \(1/2\). This costs no exponential of the volume in a conditional density comparison.
+
+In pairing with the cutoff times \(df\), use (12) with \(C_k m_d\) letters. The rational coefficients are used only on the support of these tests, with smooth extensions away from it. To check the price, the derivative of order \(j\) of a fixed inverse factor there is bounded by \((C_k(j+1)/t)^{C_k(j+1)}\) by Leibniz. Cutoffs through order \(n=C_k m_d\) can be made with derivative bounds \((C(n+1)/t)^{Cj}\) at positive orders \(j\le n\): convolve a step with \(n+1\) probability boxes of widths \(t/(C(n+1))\) and a final smooth probability kernel of comparable width, placing each derivative on a different box. Apply to both signs. Use \(n\) large enough for twice the word length and the final adjunctions. Each differentiated cutoff factor costs one choice out of \(C_k m_d^4\), while undifferentiated cutoff factors cost at most one. Moving \(L\) through a cutoff differentiates at most two factors and sums only over the same support. Thus the counting of (12), including the two free final derivatives used in the adjoint estimate, is within \((C_k\beta m_d)^{C_k m_d}\). Absorb the factor \(2^{k-1}\) from \(\log m_d\) into \(C_k\).
+
+Each terminal angular test after all \(k\) adjunctions has zero mean on every individual direction, conditional on its staple angle and all other links, as in §13.18. Each \(Y_i\) annihilates functions of the retained data and the adjoints commute across the separated sites. Collecting the last derivative as a divergence for each color works exactly as for (138), writing \(Y_i\) as its frame combination before that adjunction. The color count and all placement multiplicities are polynomial in \(m_d\) at fixed \(k\). For the upper bound within a color use the single-link bound and the fact that the angular losses are bounded by the full-link losses on this conditional product. The same argument extends above the band. This proves (139). The denominators, cutoffs and passive commutations are needed only for the lower bound.
+
+### 13.36 A loss for the original nearby pair when only a bounded number of remote links are withheld
+
+**PROVED.** We can use the two-slot and three-slot calculations differently. This is an upper bound on the **predictable part** of the original angular reading, with the rest of the field revealed except for a sparse list. It does not require measuring a change to a whole slab.
+
+Use \(s\) sufficiently large and periods \(\ge C(s+1)^2\). Partition each coordinate into intervals of lengths between \(\ell\) and \(2\ell\), with \(\ell=\lfloor c_0 s\rfloor\) for an absolute sufficiently small positive constant. Use the product corners as a deterministic grid. Take all nearby pairs \(p\) of (106), increasing the absolute \(R_0\) as needed. Write
+\[
+ U_p=(I-E_{p_1})(I-E_{p_2}),\qquad
+ A(f)=\sum_p\|U_p f\|^2 .
+\]
+For each \(p\) omit only links in fixed-radius cubes about grid points, at time interval distance from \(p\) between \(s\) and \(C_1s\), and spatial base distance at most \(C_1s\) from \(p\). Distances to the pair take the nearer endpoint. Denote the list by \(D(p)\), and conditional expectation given **every other link** by \(P_p^0\). The cube radius and \(C_1\) are sufficiently large absolute constants. Then
+\[
+ \begin{split}
+ |D(p)|&\le C,\qquad |\bigcup_p D(p)|\le C V/s^4,\\
+ \boxed{\quad \|df\|^2
+  \le K_s\left(\|Lf\|^2+
+       \sum_p\|(I-P_p^0)U_p f\|^2\right).\quad}                  \tag{146}
+ \end{split}
+\]
+Here \(V\) is the number of vertices and \(K_s\) has the order in (127) with enlarged constants. This is for the original invariant scalar. By orthogonality the sum is precisely \(A(f)-\sum_p\|P_p^0 U_p f\|^2\). Thus for \(\|Lf\|^2\le\|df\|^2/(2K_s)\),
+\[
+       \sum_p\|P_p^0 U_p f\|^2
+               \le (1-c/K_s) A(f).                              \tag{147}
+\]
+We used \(A(f)\le C\|df\|^2\) by bounded degree. The constants are independent of the size, the coupling and the placements within the stated partition rule. There can be a large absolute number of links on one list. The point is its independence of \(s\).
+
+**Proof.** Use the word construction for (127) at \(4s\). On a terminal pair \(D_i D_j f\), move the second slot to the eight-link star at a grid point within \(C\ell\) of \(j\), with the first slot passive. Here is the verification of that movement. Starting with a star, fill to distance \(C\ell\) by the linear-depth vertex and square construction of §13.21. The depth bound can also be seen by induction on the sum of absolute starting coordinates in an orthant. For a link pointing away from the origin, if another coordinate is nonzero, the two known links at the start one step back in that other coordinate complete its face. At an axis site obtain all transverse links this way before using the vertex rule on the outward axis link. Hence at most two rounds per unit of coordinate sum suffice.
+
+Use that construction on \(D_i f\). All its active vertex identities hold. For the face rule (3)–(6) the source \(L D_i f\) in an innermost differentiated error equals \(D_i Lf\) minus the commutator in (137). Every such source term has a derivative on a **listed input link** of that face. Active derivatives commute with the distant coefficient, so the new terms are just listed entries with a shifted passive slot, possibly with outer derivatives. In detail, expanding the nested brackets gives a term with all input derivatives on \(L D_i f\), plus terms with \(L\) on a nonempty word of input derivatives of \(D_i f\). In the latter use the innermost input as the earlier entry. The subtractions on the left of (3) are on listed entries as well. Thus this is a genuine induction on rounds, with passive displacement at most a constant per round. Each branch costs \(C(\ell+1)\) letters and at most \((C(\ell+1))^{C(\ell+1)}\) choices. Make \(c_0\) small so the original distance \(4s-2\) in time permits all shifts and still leaves separation greater than \(2s\). Spatial distances remain \(O(s)\).
+
+Now take the displaced first slot as active and the star slot as passive. Apply (136) once at a **fixed** sufficiently large separation, then the two conversions of §§13.33–35 with \(p=1,2\) on the new nearby pair. In this use keep all auxiliary sites and paths within an absolute distance of the active column. The remote slot is already outside this entire construction and needs no path to it. The conversions concern only the two active indices. We are left with
+\[
+                     Y_{p_1}Y_{p_2} D_j f,\qquad j\in D(p),
+\]
+and the ordinary differentiated source errors. Both the displacement from the star and the new pair diameter are bounded by absolute constants. Packing gives the cardinality bounds in (146).
+
+Test as in (139). The order is \(C(s+1)^2\) and all required cutoffs are on individual fixed-size factors in the \(C(s+1)^2\) neighborhood. The last three adjunctions give a test centered at both directions and in the full conditional link \(j\). It therefore pairs with \((I-E_j^{\rm link})U_p f\), whose norm is at most \(\|(I-P_p^0) U_p f\|\) by nesting. There are only boundedly many choices of \(j\) per \(p\). Summing and treating the high band as in (139) proves (146). Equivalently, \(P_p^0\) commutes with \(U_p\) here by conditional independence. No action constraint on the withheld links has been asserted. Only the two observed angular changes are required to preserve it.
+
+### 13.37 What this removes on the late, unmodified response
+
+**PROVED.** The split also holds **within** the exterior rate test up to a quantified error. Put \(A_t=A(h_t)\), \(h_t=e^{-tL}(G-EG)\), and take \(G\) invariant. Set \(F_p\) here to all links further than \(\rho\) from pair \(p\), with \(\rho\ge C_2 s\) so large that \(D(p)\) and its one-step neighborhood are disjoint from \(F_p\). Use \(\Pi_p\) for rates in \([0,\tau]\) of the actual conditional diffusion on \(F_p\) as in (87). We use **individual** \(U_p\)'s, without the earlier-pair products in (118). They have bounded multiplicity. Because the conditional laws on \(F_p,D(p)\) and the two endpoints factor given the rest, \(U_p,\Pi_p,P_p^0\) commute. Define
+\[
+ \begin{split}
+ B_t&=\sum_p\|\Pi_p U_p h_t\|^2,\qquad
+ B_t^0=\sum_p\|P_p^0\Pi_p U_p h_t\|^2,\qquad
+ B_t-B_t^0=\sum_p\|(I-P_p^0)\Pi_p U_p h_t\|^2 .
+ \end{split}
+\]
+By (85) with \(u=dh_t\),
+\[
+ \int_T^\infty (A_t-B_t)\,dt
+       \le C\tau^{-1}(T^{-1}+\beta/\rho^2)N_G^2.                 \tag{148}
+\]
+Indeed use the conditional spectral estimate above \(\tau\), commute each exterior derivative through \(U_p\), and bound the angular difference at one endpoint by its full derivative. There are boundedly many pairs per endpoint. On any interval \(0<T<T'\), integration of (146) then gives
+\[
+ \boxed{\begin{split}
+ \int_T^{T'} (B_t-B_t^0)\,dt
+ &\ge {\|h_T\|^2-\|h_{T'}\|^2\over 2 K_s}
+       -{\|dh_T\|^2-\|dh_{T'}\|^2\over2}
+       -\int_T^{T'}(A_t-B_t)\,dt .
+ \end{split}}                                                     \tag{149}
+\]
+This uses \(-\partial_t\|dh_t\|^2=2\|Lh_t\|^2\). In particular the errors telescope or integrate once on consecutive intervals. There is no inverse diffusion moment in this inequality.
+
+For a unit-variance mark with \({\rm sd}\,E[G\mid X]\ge a>0\) across distance \(R\), take \(\beta=O(\log R)\) and
+\[
+ 0<\epsilon<1,\quad T=R^{2-\epsilon/4},\quad
+ \rho=\lceil R^{1-\epsilon/8}\rceil,\quad\tau=R^{-2+\epsilon},
+ \qquad s=\lfloor(\log R)^{1/3}\rfloor .
+\]
+Assume the period condition in (146). By (30) with \(H+mI\), \(m=R^{-2+\epsilon/8}\), and the first step of (40), \(\|h_T\|\ge a-2e^{-c R\sqrt{m/\beta}}-mT\ge a/2\) eventually. Since \(K_s=R^{o(1)}\) and \(\|dh_T\|^2\le 1/(2eT)\), (148) costs \(O(R^{-3\epsilon/4}\log R)\). Taking \(T'=\infty\) gives
+\[
+   \int_T^\infty(B_t-B_t^0)\,dt\ge c_a/K_s,\qquad
+   \int_T^\infty B_t^0\,dt\le
+         (1-c'_a/K_s)\int_T^\infty B_t\,dt.                        \tag{150}
+\]
+For the last inequality use \(\int_T^\infty B_t\,dt\le C\). Thus a fraction at least \(R^{-o(1)}\) of the retained response cannot be predicted even given the whole field except boundedly many chosen links per pair, at a distance tending to infinity in lattice units. Prediction from all links **within** time distance \(s/2\), or all links outside the indicated remote time bands, can do no better. On an invariant scalar band \(L\le m\) the same loss holds without the prediction premise, relative to \(\|df\|^2\), whenever
+\[
+                K_s[m+C\tau^{-1}(m+\beta/\rho^2)]\le1/2
+\]
+by the unintegrated version of (148). The exact constant part for a diffusion resampling the small set \(D(p)\) is removed by \(I-P_p^0\). The constant part for the **much larger distance cutoff** \(F_p\) can still depend on \(D(p)\), and may pay the entire lower bound. These two constants must not be identified.
+
 ## 14. Evidence, scope and sources
 
-**Evidence status.** PROVED in this file means an author proof on paper under the stated finite-law hypotheses. The two counterexamples test different implications. Neither a second model nor a proof checker has certified the argument. No result here relies on floating point, a fitted exponent, or Monte Carlo. I did not run a continuum comparator, a simulation or a repository test suite. I used the local physics-loop and no-go-discipline guidance for keeping the claims and controls separate. No repository workflow was run. The local job files are the only outputs.
+**Evidence status.** PROVED in this file means an author proof on paper under the stated finite-law hypotheses. The controls in §§9, 13.20 and 13.23 test different implications. Neither a second model nor a proof checker has certified the argument. No result here relies on floating point, a fitted exponent, or Monte Carlo. I did not run a continuum comparator, a simulation or a repository test suite. I used the local physics-loop and no-go-discipline guidance for keeping the claims and controls separate. No repository workflow was run. The local job files are the only outputs.
 
 [grid.py](work/grid.py) enumerated all squares independently of the coordinate-sum proof for four-cubes of sides 1 through 6, and explicitly checked the intersections and cardinalities of the modular families for odd moduli 3 through 13. [The log](work/grid.log) records the results. These are exact finite examples, with no implication for untested sizes. [Sparse.lean](work/Sparse.lean) contains only finite algebra, including the central signs, power sum, radial and angular algebra, part of the pole comparison, the scalar product calculation and several cancellations in §11. **Unrun** because Lean is unavailable. It does not formalize the analytic estimates, the geometric rank argument or the lattice proof. [sources.sha256](work/sources.sha256) gives the fingerprints of the principal local inputs. The TSV was queried for the inputs and outputs of the calculations, without a separate sweep of the newest entries.
+
+[star.py](work/star.py) independently enumerates actual faces and the adjacent-link sets used at (98)–(100). On each of periods 8, 9 and 12 it tested 120 ordered choices with 96 alternative paths, found 1,512 terms beyond distance two in the counted first sum and checked 48 outer-vertex incidences. [Exact log](work/star.log). [grow.py](work/grow.py) enumerates both closure rules simultaneously without using the coordinate-order proof of §13.21. The [log](work/grow.log) gives full coverage in 3, 8, 13 and 18 rounds on cubes of radii 1 through 4. The integer checks are finite examples only. [Interaction.lean](work/Interaction.lean) supplies additional finite scalar algebra for (68), the contrast, cutoff cost, (100), (111)–(116), the growth rounds and absorption. **Unrun.** It does not certify the differential module, the finite stencil existence argument, spectral estimates or field claims. The local physics-loop repository checklist was absent here. No repository workflow or review was undertaken.
 
 ### Directly read for statements and context
 
 * Arthur Jaffe and Edward Witten, [Quantum Yang–Mills Theory](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6), §4, p. 6, problem statement and mass gap. Read the relevant passage. The opening prompt is my own reconstruction, not a quotation or endorsement by the named experts.
 * OpenAI, [Wilson Yang–Mills comparators](./_releases/OpenAI-YM-20261104/README.md), “What the comparators verify”, lines 1–15. Read the local description of the scope, including the explicit gap and uniqueness exclusions. I have not certified the claims of the release.
 * Local research sessions, [Found by the parallel sessions](drafts/push/README.md), items 1, 56, 61, 62, 78, 82–87, for problem selection and provenance. The following links identify the authors by the local session records, with no inferred human attribution. I read the indicated passages, not the entire long files.
-* Session 2719, [What can be bounded before exponential decay?](drafts/push/2719.md), §§2.1–2.4 including (5), (8)–(10), §3.2 (15), §14 (57). Session 2722, [Check of the one-form bound (57) of 2719.md](drafts/push/2722.md), §§3, 7. Mixed differentiation, divergence bookkeeping and the fixed-box control. The mixed word argument for growing lists and the scalar estimate in this file give their own proofs.
+* Session 2719, [What can be bounded before exponential decay?](drafts/push/2719.md), §§2.1–2.4 including (5), (8)–(10), §3.2 (15), §6.1 (30) on predictions of two moving walls, §14 (57). Session 2722, [Check of the one-form bound (57) of 2719.md](drafts/push/2722.md), §§3, 7. Mixed differentiation, divergence bookkeeping and the fixed-box control. The mixed word argument for growing lists and the scalar estimate in this file give their own proofs.
 * Session 2746, [The sign and the saving](drafts/push/2746.md), §§25–27, §28 including (120) and §28.1 (121), §30. The report model, heat images, force and slow mark define the target. The exceptional score calculation in (120) is cited as motivation only. The heat and force identities used in the proof are derived here.
 * Session 2732, [An input that fails for a photon and in a fixed box, and what it gives](drafts/push/2732.md), §§4.9–4.10. Session 2744, [The signed rotation on the two bent faces](drafts/push/2744.md), §§14.1 and 14.3 including (B71). Used as controls in §§1 and 9.3. No theorem about either model is needed in §11.
 * Context for the alternatives only. Session 2723, [One physical length of the signed forcing](drafts/push/2723.md), §21. Session 2743, [The flat ring](drafts/push/2743.md), §4. Session 2735, [The sign at one angle](drafts/push/2735.md), §62 and (216). Session 2753, [What survives integration over the links?](drafts/push/2753.md), §§1 and 12. I used none of their proposed continuum or gap inferences.
@@ -1110,3 +2258,14 @@ I read the local cards linked below. For the named outside works in this subsect
 * [Nonbacktracking compression](./_math-tools/tools/nonbacktracking-compression.md), compressed operator sum. OpenAI, [Ordinary two-point correlations of multiplicative functions](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026/final.pdf), Part I §8 transfer lemma and §5 trace construction. [Frustration parity](./_math-tools/tools/frustration-parity.md), endpoint records and limits of complementary sign pairing. Yan Ru Pei, [Gaussian fluctuations of free and ground-state energies in two-dimensional disordered quantum spins](https://hexagonmath.org/2612.05715v1), §4 “Cost of frustration”.
 * Two local results used directly as design leads. The Codex library entries [Conditional variance from a finite list of rotation angles](./_math-tools/tools/axis-quadrature.md), “Statement” and “Why it works”, lines 13–26, and [Fixed and random circle redraws under a linear tilt on SU(2)](./_math-tools/tools/circle-redraw-2026-12-24-b00.md), lines 13–35, “A fixed triple and its large-tilt limit” and “Limits”, lines 64–96. Each entry identifies its rotation or Wilson calculation as a separate local derivation. I used those local questions about angles and axes, not results from the chemistry or topology works listed as their background. The half-turn minorization, circle bound and simultaneous products here are proved in §§4, 7 and 11.
 
+
+### Additional sources for §13
+
+I read the local cards listed here, and the attributed works are leads through the record. I consulted the arXiv title and abstract pages for author metadata and the scalar QED repository description. I did not use any unverified estimate from the papers. The formulae for the Wilson law, the mixed upper and lower bounds and the conjugated Gaussian calculation are derived in this file.
+
+* [Exterior response](./_math-tools/tools/exterior-response.md), “Statement” and “Limits”. Matthias Schlottbom, [Convergence of diffusion synthetic acceleration in several space dimensions](https://arxiv.org/abs/2612.40690), Lemmas 3.1–3.2, 3.7 and Theorems 2.5, 3.9. I tested the comparison of a restricted response with the minimum exterior energy in §13.1.
+* [Smoothing inverse](./_math-tools/tools/smoothing-inverse.md), “Why it works”, finite-power variant. Zhong Tan, Yucong Wang and Yunshun Wu, [Global well-posedness for the no-slip Navier–Stokes equations in a half-plane with measure-valued initial vorticity](https://arxiv.org/pdf/2612.40261v1#page=13), §3, Lemmas 3.2–3.3 and (3.13), pp. 13–15. The iteration at (70) uses a finite expansion only.
+* [Exterior primitive](./_math-tools/tools/exterior-primitive.md), the zero-moment correction in “Why it works”. OpenAI, [Quantitative Near-Kerr Evolution and Generic C² Future Inextendibility](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Quantitative-Near-Kerr-Evolution-and-Generic-C2-Future-Inextendibility-September-23-2026/paper.pdf), Appendix D, exterior right inverse and §9, protected correction. Context for local primitives. The coordinate integral in §13.4 has no asserted gain of a derivative.
+* [Averaged end flux](./_math-tools/tools/averaged-end-flux.md), “Why it works”, integration of a cutoff error. Žan Bajuk, [Area formula and uniqueness for non-compact curve shortening flow](https://arxiv.org/pdf/2612.41310#page=15), §5, Proposition 5.2, Lemma 5.3, Theorem 5.4 and Appendix B, Proposition B.2. Context for integrating a leakage estimate. The positive energies in (85)–(89) supply their own bounds.
+* [Determinant tour](./_math-tools/tools/determinant-tour.md), “Statement” and “Limits”. M. Goldstein and A. Guevara, [The mass gap of the three-dimensional Higgs models](https://github.com/marikgoldstein/qed3-mass-gap/blob/ae798153b56caf21b5efdfac843fa8aeece07744/paper/mass_gap_abelian_higgs_3d.pdf#page=34), Lemma 8.3, p. 34, and [repository attribution](https://github.com/marikgoldstein/qed3-mass-gap). Used the question about summation over separated changes, without the determinant formula or its inverse decay assumption.
+* [Extreme layer](./_math-tools/tools/extreme-layer.md), “Why it works” and the Yang–Mills warning on coincident characters. Z. C. Tu, [Absence of Finite-Range Additive Conserved Quantities in the Three-Dimensional Ising Transfer Matrix: A Lorentz-Geometric Approach](https://arxiv.org/pdf/2612.32158#page=6), Theorem 1 and Lemmas 3–6. The exterior subtraction motivated (98). The competing-path derivative, four-row completion, row curl and third radial derivative here are separate Wilson calculations.

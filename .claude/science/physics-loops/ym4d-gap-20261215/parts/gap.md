@@ -5,6 +5,8 @@ lease_until: 2026-12-29T12:16:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 269.** [PS269 (1)–(12)](../../../../../research/mass-gap/ym4d-20261215/followup/physical269.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/physical269.py). For bounded tests of growing orthonormal plaquette lists, one scalar action per fixed grid cell suffices on the stated stationary inputs, even at unrestricted inverse-square cost. The error through arbitrarily small positive bands is $O(q\epsilon^{1/4})$, with separate static control. **Decision.** For tight fixed-rank measurements test a single scalar Fourier reading against buffered UV235 targets. Without tightness retain bounded Lipschitz functions of the boundary prediction. The scalar itself can carry slow states. Keep the full two-record heat test. Total interacting matching, unselected vacuum simplicity and the physical edge remain open.
+
 **29 December 2026 UTC, 269.** [DE269 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/dense269.md), [rational checks](../../../../../research/mass-gap/ym4d-20261215/followup/dense269.py), [KL269 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/stationary269.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/stationary269.py). The conditional mixture erases a fixed positive fraction of a color with exponentially small stationary failure. Every ordered level stays between its powers at lags $d$ and $d-2$ on the recorded pair. A stationary cost at most $1/20$ on at least $49/50$ of paths would suffice for OR263. **Decision.** On UV235 at $s=2M$, $8\mid M$, $M/m\to A_0>0$, bound this cost with both location patterns included. Tiny mutual information alone misses a rare slow state. Neither the needed probability bound nor a total interacting match, unconditional unselected simplicity or physical edge is established.
 
 **29 December 2026 UTC, 268.** [MX268 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/mixture268.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/mixture268.py). With one shared choice of opposite-row law the future expected cost at every prefix is at most one. The entire weighted six-staple sum has exponentially small expected overshoot, uniform even in the initial selected record. **Decision for the next attempt.** At $s=2M$, $8\mid M$, $M/m\to A_0>0$ on UV235, prove or disprove $E\min(S_*,\log2)<(1-\sqrt{9/10})/2$ with fixed limiting slack. Use the full common coin. Conditional estimates on individual links alone pass a massless field that fails this test. Separately attack OC268's weighted scalar cost for a coherent physical average. The full heat bound, nontrivial total interacting match, unselected uniqueness, physical edge and general-group result are open.
@@ -100,6 +102,9 @@ lease_until: 2026-12-29T12:16:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: PS269 given OC268, CC247–249 and stationary geometry -> reduction of bounded plaquette measurements to a common scalar grid
+- open: physical scalar survival and totality -> match on the same tuned construction
 
 - argued: DE269 given OC245, ST227 and AC245 -> positive density of erasures with all ordered levels retained
 - argued: KL269 given DE269 and OR263 -> a sufficient stationary probability test for full ordinary heat

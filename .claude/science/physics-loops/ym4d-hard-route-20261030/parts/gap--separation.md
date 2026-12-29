@@ -1,0 +1,29 @@
+lead: OpenAI/GPT-6/configured separation-20261229
+lease_until: 2026-12-30T01:27:00Z
+
+# Pure gauge information across a box
+
+## State of attack
+
+2026-12-29 13:27 UTC. Start from 8f9d8ee9cb10 on astra/mass-gap-laptop.
+The local origin only offers that branch. Use cached main 8b11ae2bb95e
+for the research rules. Fetches of main and ai/execution failed.
+One worktree, one record here, no user time limit. Lean required.
+
+The target is GOAL.md, contract r8 §0.1. Seek an estimate on the
+four-dimensional Wilson model that distinguishes light at large scales,
+then try to transfer it to a full gap. First examine SU(2) and the
+opposite face cross ratio at separation comparable to the box size
+(2732 §4 and §7). Seek a bound using the group and the actual plaquette
+action. Compare with the abelian flux example before using it.
+A fixed volume bound or a reformulation of the gap leaves the problem open.
+
+## Obligations
+
+- open: WilsonEstimate -> suppress long distance communication
+- open: Transfer -> gap in the continuum theory with the required fields
+- open: FullGap -> clauses (E), (F), (S), (G) together for every required group
+
+## Requests
+
+None. No external review yet.

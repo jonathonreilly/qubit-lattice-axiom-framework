@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-ob260-lead
-lease_until: 2026-12-29T03:16:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-ob261-lead
+lease_until: 2026-12-29T04:22:00Z
 
 ## State of attack
+
+**29 December 2026 UTC, 261.** [FI261 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/fisher261.md), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/fisher261.py) and [source readings](../../../../../research/mass-gap/ym4d-20261215/followup/sources261.md) remove the leading coupling information even when every link on two opposite rows is visible. One subtraction for all three pressures gives $O(1+\sqrt{W/\eta})$ exact mesh comparisons, $W=ts^3$, dropping MP259's growing logarithm. Rescaled sampling can still be expensive. **Decision.** Estimate the relative angle velocity near its first crossing, keeping the common part of both row derivatives. Seek $p_t>(8/9)e^{2\eta}$ on this mesh at the physical UV235 tuning. The squared-speed upper alone allows an isolated slow bit. The signed bound, total interacting match, vacuum uniqueness and physical edge remain open.
 
 **29 December 2026 UTC, 260.** [ER260 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/turn260.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/turn260.py) improve the RR260 tail to $L' j^{-1/8}$ and include time-thick records on one transverse plane under swap positivity. This still needs a bounded physical heat. **Decision.** Test the joint enclosing surface, keeping correlations invisible on single faces. Prioritize the remaining [CT260](../../../../../research/mass-gap/ym4d-20261215/followup/triangle260.md) signed integral at the ordinary UV235 physical scale. A positive moving column there does not exclude a hidden slow state. Neither the uniform ordinary loss, total interacting match, unselected vacuum uniqueness nor the general-group problem is settled.
 
@@ -1526,6 +1528,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: FI261 given HS203, ST227 and SQ160i or EQ227 -> conditional row information and a smaller deterministic SW259 mesh.
+- open: relative angular velocity at the first crossing -> ordinary DP256 seed.
+
 - argued: ER260 given RR260 geometry and MT200 swap inputs for (3) -> stronger rare row tail and transverse-plane extension.
 - open: joint surface prediction tail at bounded heat -> all raw thick-record directions.
 
@@ -2990,6 +2995,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independent review requested for FI261 (1)–(4), especially the block-wall disintegration, finite-pressure secants and the common subtraction.
 
 - 29 December 2026 UTC. Independent review requested for ER260 (1)–(3), especially the two column probabilities and the infinite-volume diagonal turn.
 

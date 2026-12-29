@@ -448,3 +448,25 @@ O(√b log b) per site for the pairing, without assuming the two
 arrays independent. The error involving the entropy can be
 absorbed, and the trial cubic integrates to zero by symmetry.
 Aim at b comparable to β^(1/3).
+
+15:57 UTC. Pushed 9bee24b908. In Boxes §2, n=X rows require
+a final layer of faces beyond the strip ending at x=X−1. Append
+an artificial zero-deficit row with identity rails and a duplicate
+horizontal link. No pin is needed on H. Jobs 1798559720-85659 and
+1798559778-86050 accepted the dyadic pairing for arbitrary real
+Hilbert spaces and the cubic product remainder respectively.
+Testing the entropy absorption with the *signed* log normalizer.
+This should give a two-sided pressure bound also for short period s
+by matching to a Gaussian conditional on each remaining temporal
+root holonomy. The wrap rotates its spatial links by Ad(h).
+
+15:59 UTC. Job 1798559828-86648 passed the signed entropy and
+pressure implications. The combined local suite 1798559867-86953
+accepted all 96 reports in 27 source files. Source and output
+SHA-256 values match the queue. Each body occurs exactly once.
+No extra axioms, placeholders or native decisions. The signed
+entropy estimate retains the term 2(log ZG−log Z). This also
+gives the upper pressure bound, by nonnegativity. Wrote the
+open-half calculation through α < 1/3. The two couplings are
+different. The first pays for the cubic, the second has to be
+independent of the other half given the cuts and seam signs.

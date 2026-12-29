@@ -470,3 +470,62 @@ gives the upper pressure bound, by nonnegativity. Wrote the
 open-half calculation through α < 1/3. The two couplings are
 different. The first pays for the cubic, the second has to be
 independent of the other half given the cuts and seam signs.
+
+16:06 UTC. Pushed the arguments and receipts through
+58a36bd326. Changed-file checks passed. An empty path list
+also invoked the vocabulary lint across the sparse checkout.
+It found 30 pre-existing human-review flags in four docs/repo
+files and changed none. None of the changed files was flagged.
+
+Rechecked (1), (34) and (35) of row 1298 against (3) of
+row 1290. The midpoint gradient controls the arithmetic midpoint,
+not the original vacuum slice. Substituting (35) in the integrated
+Bochner identity leaves the Hessian-square term, which has no
+upper estimate of the needed size here.
+
+Test an exact alternative on a single limiting semigroup step T.
+For B=1−T and 0<c<1 ask for ‖Bv‖² ≥ c ⟨v,Bv⟩ on a dense family.
+This uses three times and cancels the full fixed space. Try to
+derive contraction by 1−c on the closure of the range of B, and
+the converse. Then test passage to this inequality from the
+two wall predictors under phase-specific correlation convergence.
+No unproved covariance bound is used in this test.
+
+16:10 UTC. The right test for the spectral measure formulation
+uses q=exp(−m). Require D(k+1)≤q D(k) at arbitrarily large k
+for each generating reading, with D(k)=C(k)−C(k+1). It cancels
+any mass at energy zero. For x=exp(−E) a successful test implies
+k∫(1−x)(x−q)_+² ≤ q μ(total) by a tangent bound. This replaces
+the dense-space route by direct integration. A single witness
+D(1)>0 then gives an upper bound log(D(0)/D(1)) on the mass.
+
+1798560349-89505 was a lemma lookup. 1798560449-89849 exposed
+an incorrect rewrite of a squared positive part and a pointwise
+integral mismatch. 1798560471-90050 passed after the repairs.
+1798560501-90248 needed an exponential injectivity lemma.
+1798560547-90481 then accepted all 12 statements through
+physicalThreshold. Testing passage from wall predictors using
+only convergence of first differences.
+
+16:12 UTC. 1798560606-90743 accepted the passage from
+differences with linter warnings. Cleaned the proofs. A set
+simplification in 1798560658-90991 unfolded interval membership
+on only one side. Restricting the simplification fixed this.
+1798560701-91278 accepted spectrumFromWalls, but the strict
+log check caught a deprecated name. Replaced it with ofPred_mem_eq.
+
+The statement uses an actual set S detected by the measures on
+open intervals and more generally open sets. It proves exclusion
+from (0,m), boundedness of the admissible set, strict positivity
+of its real supremum and an upper bound from one nonzero
+correlation drop. This is a conditional spectral theorem.
+In particular I have not verified the Wilson signed test, or
+the common phase required for the inputs.
+
+16:13 UTC. 1798560739-91480 returned zero. The verified
+bundle contains all 32 sources, 112 matching axiom reports,
+no other diagnostics and only propext, Classical.choice and
+Quot.sound. Source and log byte matches, all bodies, log prefix
+and placeholder scan passed. Checked with Lean 4.33.1 and the
+runner's Mathlib. No independent project build or proof of
+the Wilson hypotheses.

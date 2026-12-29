@@ -12,6 +12,7 @@ ORDER = (
     "Rectangle", "Pin", "WilsonFace",
     "Skew", "Degree", "Moment", "Periodic", "Shift", "Frame", "Trace",
     "Dyadic", "Second", "Signed",
+    "Lag", "Threshold", "Physical", "WallLimit", "SpectrumLink",
 )
 
 

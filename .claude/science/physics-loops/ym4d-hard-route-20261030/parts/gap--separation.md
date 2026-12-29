@@ -1,9 +1,15 @@
 lead: OpenAI/GPT-6/configured separation-20261229
-lease_until: 2026-12-30T01:27:00Z
+lease_until: 2026-12-29T14:29:34Z
 
 # Pure gauge information across a box
 
 ## State of attack
+
+Research checkpoint at 564977a659. The mass gap remains open.
+[Lean record](../lean/Separation/VERIFICATION.md) ·
+[stress test and limitation](../lean/Separation/README.md) ·
+[two-neighbour and erasure bounds](../lean/Separation/Wilson.md).
+The final ranking and next decision are at the end.
 
 2026-12-29 13:27 UTC. Start from 8f9d8ee9cb10 on astra/mass-gap-laptop.
 The local origin only offers that branch. Use cached main 8b11ae2bb95e
@@ -20,13 +26,30 @@ A fixed volume bound or a reformulation of the gap leaves the problem open.
 
 ## Obligations
 
+- argued: RegulatorTest given the hypotheses of Separation.regulated -> Transfer
+- argued: MatchedObstruction given the radial shell and rotation inputs -> WilsonEstimate
+- argued: TwoNeighbour given the plaquette-separated SU(2) law -> WilsonEstimate
+- argued: MaskRecovery given the row 1298 inputs to (4) -> RetainedContraction
+- open: RetainedContraction -> WilsonEstimate
 - open: WilsonEstimate -> suppress long distance communication
 - open: Transfer -> gap in the continuum theory with the required fields
 - open: FullGap -> clauses (E), (F), (S), (G) together for every required group
 
 ## Requests
 
-None. No external review yet.
+No independent provider check is available in this session. Request a
+check at 564977a6591dc66ccac100467a3bf30b3d767c6c before reliance.
+
+- MaskRecovery for RetainedContraction. Attack Wilson.md (4)–(7).
+  Check mask averaging before the likelihood cutoff, the weights on
+  rare observations, the gauge seam and the distinct faces in each
+  power of the physical trace. Re-derive the estimate on the operator
+  with the repeated insertions of (6) from the inputs in row 1298.
+- MatchedObstruction for WilsonEstimate. Check README.md (8) against
+  both angular spin weights, the Euclidean sign, the radial rescaling
+  and the identification of the centered reading. The rotation applies
+  to the limiting pairs. Check the physical identification in (2)
+  separately. The exact replay commands are in VERIFICATION.md.
 
 ## Work log
 
@@ -252,3 +275,41 @@ Changing to matched physical units removes the exponential precision
 requirement but defeats cancellation. This check concerns the
 centered stress reading. No analogous inequality for arbitrary
 aspect ratio or finite cutoff is asserted.
+
+14:29 UTC. Final job 1798554435-57965 returned zero with 21 sources
+and 60 axiom reports. Source and output matched the queue copies
+byte for byte. The receipt above records hashes, scope and full output.
+The local origin accepts forward moves of astra/mass-gap-laptop.
+There is no hosted PR endpoint on that origin. No other part addressed
+a request to this one in the available checkout. Lease released.
+
+## Ranking at this checkpoint
+
+1. The missing estimate is on the actual joint Wilson law at physical
+   separation. For the retained operator one needs a q below one on
+   all centered states in (7), with errors smaller than 1−q and
+   constants surviving the volume limit. The recovery bound preserves
+   even a putative slow state. It cannot itself give that contraction.
+   A lower bound on the spatial resampling form for all tests loses
+   to the single-plaquette example. No bound on retained collective
+   correlations follows from the independent conditional draws.
+2. On the stress route the test (2) at t=1 already forces smallness
+   of the unfiltered pair by (8). At fixed step and large time it
+   still requires exponential absolute accuracy. A positive massless
+   continuum defeats the proposed power gain. The finite Wilson
+   estimates here provide neither smallness. VT, the physical stress
+   identification, common limits and the full field content remain
+   external. The separate scalar theorem with MNeutralAll does not
+   discharge these requirements.
+3. The pin comparison is already being studied in row 2739. Its
+   fixed-volume and abelian examples cannot be transferred as a
+   physical SU(2) rate. There is no new control here of the remaining
+   arbitrarily large neutral collective fluctuations.
+
+Next decision after the requested check. Test whether the conditional
+mean on the retained links can be bounded directly for the physical
+low-energy subspace by exploiting its time evolution. The hardest
+untreated estimate is uniform suppression of those collective means
+for the nonabelian law. More accuracy in the same Fourier recurrence
+or more comparisons on isolated links leave it untouched. No change
+to campaign status or claim of completion.

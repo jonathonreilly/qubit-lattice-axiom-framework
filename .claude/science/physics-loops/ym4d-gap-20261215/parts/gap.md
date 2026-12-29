@@ -5,6 +5,8 @@ lease_until: 2026-12-29T18:46:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 276.** [AB276 (1), §§3–4](../../../../../research/mass-gap/ym4d-20261215/followup/bounded276.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/bounded276.py). One bounded reading of the original pair replaces all dyadic tails in AR276 (3) while keeping that clock and its single update. The allowed deficit for copied labels falls only as the reciprocal square root of the iterated logarithm of their count. Requiring an early affinity tending to one instead fails even for a massive bit and the full massive scalar at every fixed physical aspect. **Decision.** Prioritize $20(1-A)\le B_*$ of §3 for the two extreme row projections on $M/32$ periods of the AR276 tuning. Retain all short displacements and both density evaluations. No Wilson comparison, interacting total match, unselected vacuum simplicity or physical edge is established.
+
 **29 December 2026 UTC, 276.** [LM276 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/local276.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/local276.py). For ordered local Gibbs layers, the change of a distant correlation is exponentially small through subdiffusive times. On the UV235 inputs at $s=8\lceil m^5/8\rceil$, one fixed test has positive mean conditional width through $nb^2=o(m^2)$, for $n$ layers of block diameter $<b$ and a shared initial field. The signed four-field sensitivity bound also fails under the input limits of (4). **Decision.** Retire these short local samplers for the uniform width and the four-field estimate. Test the signed one-field sum or a nonlocal sampler. This adverse result does not transfer to the conditional display setup on the smaller AR276 cubes. Interacting total matching, unselected simplicity and the physical edge remain open.
 
 **29 December 2026 UTC, 276.** [CA276 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/critic276.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic276.py). A fixed probability $39/400$ of retaining the original pair allows one affinity test, including the AR276 integer updates. The other branch must be exponentially close to independent at large log heat. Any smaller fixed atom permits an abstract full-spectrum counterexample with a hidden slow bit under the MD275 energy constraints. **Decision.** Keep AR276 (3) as the weaker large-heat demand. Test the single CA276 affinity at $19/20$ if short-time mass can be controlled sharply. Neither comparison supplies the Wilson upper, total interacting match, unselected simplicity or physical edge.
@@ -174,6 +176,9 @@ lease_until: 2026-12-29T18:46:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: AB276 on AR276 or MD275 with OR263 for the edge implication -> two bounded readings
+- open: AB276 §3 for Wilson -> physical contraction
 
 - argued: LM276 given UV235 and HM273 for fixed coefficients -> memory obstruction to WM275 and to WS275 applied to the four-field score
 - open: WS275 (2) on the single-field translated tests or GP274 (4) by another route -> unselected simplicity
@@ -1835,6 +1840,8 @@ lease_until: 2026-12-29T18:46:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independently test the bounded comparison of AB276 including both distributions, clock rounding and the massive fixed-aspect objection.
 
 - 29 December 2026 UTC. Independently test LM276, in particular the change of volume in §2, the admissible coupling in §4 and the polynomial identities in §6.
 

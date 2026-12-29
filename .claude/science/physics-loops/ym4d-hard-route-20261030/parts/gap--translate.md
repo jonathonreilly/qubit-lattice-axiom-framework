@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured translate-20261229
-lease_until: 2026-12-30T02:39Z
+lease_until: 2026-12-29T15:35Z
 
 # Can local translations detect the light states?
 
@@ -290,3 +290,95 @@ These steps and the reflection argument are on paper.
 The unplanted list law would give a zero two-point product.
 The true joint list likelihood remains in the expectation.
 Check that term directly before inferring any infrared result.
+
+## 15:26 UTC · Taking the list likelihood directly
+
+Pushed bb1a9d098. Test the unknown sign on the two boxes
+directly by integrating one slot per face edge. First check
+N=1, where the reading is just the raw mark. For N=2 there
+are 16 selections. Put the true elements first on each link,
+allowed for any symmetric list reading. Every choice except
+the all-first choice uses a fresh Haar variable on each
+plaquette. For SU(2), order links of every marked face by
+incident or opposite and by the direction groups {0,1},
+{2,3}. Flipping the center sign at a chosen nonfirst slot
+in a single category changes the whole mark's sign. The
+product picks out just the true term. Check the size of this
+reading under independent lists as well. If the surviving
+term contains the full raw likelihood, this linear test still
+needs a signed estimate on it at the moving placements.
+
+## 15:29 UTC · Try to locate the sign at the time wall
+
+HaarRead2.txt passed. First run mixed inner and outer sums
+and needed explicit integrability for a difference. A symmetric
+unbiased reading under the independent reference law pays at
+least N^4/4 in second moment. It reproduces the original product
+under the true law before any scale limit. The direct reading
+still integrates against the unknown joint likelihood.
+
+In [the time-wall comparison](../library/face-link.md#L388)
+try proving strict positivity in each spatial momentum other
+than an identifiable kernel, directly on the periodic action.
+Take direction 0 as time. For a real spatial linear combination
+of marks test the two-step insertion with a character of a
+spatial rectangle in the 12 or 13 plane. If an irreducible
+representation first occurs in tensor power k, its convolution
+coefficient has logarithmic derivative at least k/β−1. Magnetic
+multiplication is bounded. Look for two parallel edges whose
+electric coefficients sum to a nonzero number. The exact small
+case with alternating signs in both directions 2 and 3 kills
+both the electric and magnetic insertions, so that mode must
+be excluded. This checks for a real wall signal. To get the
+sign one would still need quantitative control of its location
+in momentum. Compare the usual transfer construction of
+[Lüscher](https://doi.org/10.1007/BF01614090).
+
+## 15:35 UTC · Surviving modes and open obligations
+
+[Face modes](../library/face-modes.md) records the actual
+transfer calculation. For finite volume and positive coupling,
+every spatial mode of the mark has positive time correlation
+at 2 through n−2 steps, except the modes alternating along both
+directions 2 and 3. The proof tests with loop characters and
+does not control the size of the resulting norm at small mesh.
+It is a hand proof. Lean checks the nonnegative-series estimate,
+operator contradiction and preservation by time evolution
+given the specified inputs. WallCharacter1.txt had a bad index
+type and binder notation. Run 2 warned on a deprecated theorem.
+Run 3 needed the operator norm import. WallCharacter4.txt passed.
+WallBoundary2.txt passed after removing unused instances. The
+two signs of the boundary tilt use auxiliary couplings only.
+Neither one changes the sign question for the full Wilson law.
+
+The combined suite now has 35 sources and 148 axiom prints,
+including the three new modules. Checked unchanged source hashes
+for the 32 already built. The first inventory script for the
+expanded suite flagged a verb inside a comment. Verified that
+single match, then restricted that scan to code. The new import
+of all 35, with 15 key checks, also passed. Same Lean version
+and three standard axioms. Logs and scripts more.py, all.txt,
+all2.txt, heat/AllHeat.lean and heat/AllHeat.log in
+/tmp/ym4d-slab-sign. For reproduction, compile the sources
+in lean/heat in local import order with Lean 4.33.1 and the
+matching Mathlib, a common output directory in LEAN_PATH,
+and -R lean/heat. Each file contains its printed checks.
+
+**Hardest remaining step in this attack.** For the actual Wilson
+coupling of the two boundaries prove (7) in the face modes note
+at the [placements (1)](../library/face-sign.md#1-one-mark-and-two-tests)
+for some d and unbounded j with arbitrarily late periods and fine
+meshes. Equivalently one needs the cosine average of the
+relative weights in (6) to be nonnegative. To test a proposed comparison, integrate
+the links in the complement of the two boxes with their
+boundaries held fixed. The required sign concerns the centered
+part of this exterior kernel against the two predictions.
+The component swap cancels interior errors before that integral.
+The two opposite tilts in §3 agree on every single-box
+experiment above, so an argument based on these estimates has
+to use a property of the intervening Wilson weight.
+
+This remains a gap. LocalLaw, nontriviality, product matching
+and the same-phase E, F and S obligations have not been supplied
+here either. No G, endpoint move, general exclusion, acceptance
+of a prior claim, or independent review is recorded.

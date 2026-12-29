@@ -1,7 +1,9 @@
-lead: OpenAI/Codex, configured session, wall attempt
-lease_until: 2026-12-30T01:47Z
-
 # Physical stress and the cost of the far wall
+
+OpenAI Codex, configured session. Attempt only. No active lease.
+The [edge sign](../library/face-sign.md) is the shortest statement
+of the remaining Wilson problem. The [link calculation](../library/face-link.md)
+shows what happens on integrating individual links.
 
 ## State of attack
 
@@ -198,3 +200,101 @@ FaceTest{1,2}.txt a reserved identifier. The last runs pass.
 EdgeProbe.txt included a failed search for Integrable.max.
 Next test the bare sign directly by conditioning out the links
 appearing in the plaquette differences, at positive coupling.
+
+## 14:22 UTC · Testing sign retention on the SU(2) action
+
+Pushed c9da50251. I can integrate each of the four signed
+spectator links of M separately in its summand. The resulting
+mark G has exactly the same separated pairs by conditioning.
+Each summand involves the difference between two squared staple
+sums with a positive coefficient. The first pointwise sign trial
+fails. At identity replacing a parallel link offset by e0 by
+minus identity gives a positive mark, while using e1 gives a
+negative one. These can be chosen independently at distant sites.
+
+Test for a stronger obstruction. On a periodic cube of side L
+at large beta with log beta ≤ L, expect both positive and negative
+parts of either product to cost at least const/beta², uniformly
+in the separation. Try a spanning tree lower partition bound
+and temporal chains for the upper bound to get tight local
+sqrt(beta) times face chords. Then rotate one offset link at
+each site through a fixed multiple of that width. The action
+cost of this change should be bounded. LinkProbe.txt includes
+failed searches for continuous integration lemmas.
+
+14:24 UTC. FaceLink1.txt passes. Corrected two comments about the
+orthogonal reflection and the 2r bound in cap. The two signs can
+be forced using a 16δ link rotation when initial local face chords
+are at most δ. Also test a translation average. Choose parallel
+2-links at x+e0 and x+y−e0. Exactly two translated products have
+a joint dependence on these two links, with equal sign. Score
+against the product of their two centered one-link projections.
+This would give a variance lower bound of order 1/(L⁴(1+β)⁴)
+from conditional independence, with no entropy argument.
+
+
+## 14:33 UTC · Local action calculation and verification
+
+[FaceLink](../lean/heat/FaceLink.lean) checks the one-link symmetry
+and local rotation inequalities. [FacePrice](../lean/heat/FacePrice.lean)
+checks the partition ratio and entropy implications.
+[FaceVariance](../lean/heat/FaceVariance.lean) checks the projection
+and the exact variance reduction by subtraction. See §6 of the
+link note for what stays on paper. The resulting estimator has
+the same expectation, and its variance is smaller. I have no
+relative bound against the desired physical signal.
+
+Local logs in /tmp/ym4d-wall-logs. FaceLink{1,2}.txt passed,
+with the second run after correcting comments. FacePrice1.txt
+failed on the indicator rewrite and FaceVariance1.txt on the
+pointwise representation of products under the integral.
+FacePrice2.txt and FaceVariance2.txt passed. FaceVariance3.txt
+passed after strengthening the projection to exact subtraction.
+
+Combined verification at this revision of the sources. Lean 4.33.1
+imported all eleven new modules together. AllWall.lean and
+AllWall.txt check the 75 theorem names with only propext,
+Classical.choice and Quot.sound. The source hashes and counts
+are in proofs.tsv. No admitted steps in these Lean files. There
+is no pack-wide runner here. I did not build the separate gapchain
+Lake project or an external field construction. No independent
+cross-provider review. This is work by Codex, unchecked by another
+model. For replay with the same Lean wrapper and Mathlib fixture,
+from the directory containing parts/ and lean/
+
+~~~sh
+set -eu
+out=$(mktemp -d)
+export LEAN_PATH="$out"
+for module in StressCharge CurlRay WallSymbol WallMoment WallStep WallGap \
+    FaceRay FaceGap FaceEdge FaceTest FaceLink FacePrice FaceVariance
+do
+    lean -o "$out/$module.olean" "lean/heat/$module.lean"
+done
+~~~
+
+**Decision.** Yardstick unchanged. The single-phase sign
+criterion is equivalent to the edge under the stated joint
+hypotheses. It does not establish a weaker sufficient dynamical
+input. The local rotation proof and independent coordinate
+variance bound are direct finite-action estimates, with no
+inequality between the positive and negative integrals. The
+last test in the link note tries the second spatial moment after
+conditioning on both walls. Its cosine lower bound is negative
+even in a gapped theory. This is a limit of that estimate only.
+I have no further derivation of the long-distance sign from
+these estimates. Changing the integer directions, the charge
+exponent or the estimator alone would leave the same problem.
+
+The outstanding comparison on a fixed family is
+E[(M(0)M(y))₊] ≥ E[(−M(0)M(y))₊] at the placements and with
+the quantifiers in [§1](../library/face-sign.md). A possible
+reopening input is a signed bound on the spatial Fourier
+transform of the entire wall prediction retaining the
+oscillatory terms. The other obligations are the actual
+matching and physical detection or charge inputs and the
+same-phase construction for all contract groups. No conclusion
+on (G), no rejection recorded against another attempt and
+no suggestion that all approaches are exhausted. The scope
+check in the link note is a partial attempt, with no general
+negative-claim packet or PR.

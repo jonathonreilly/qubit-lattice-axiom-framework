@@ -5,6 +5,8 @@ lease_until: 2026-12-29T13:17:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 270.** [EX270 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/swap270.md), [rational controls](../../../../../research/mass-gap/ym4d-20261215/followup/swap270.py) and [source transfer](../../../../../research/mass-gap/ym4d-20261215/followup/sources270.md). At $\log\beta\le V=s^3$ an alternating exchange and all but an exponentially small fraction of the triangular coordinate masks have exponentially small norm between two first-copy Wilson half steps. This removes ST227 and all coefficient restrictions for the given splits. The full thermal swap still travels through the complementary intermediate levels, including possible null directions. **Decision for the next attempt.** Retire intermediate positive-time smoothing and low Schmidt rank across these splits. At $s=2M$, $8\mid M$, $M/m\to A_0>0$ on UV235, lower bound the signed term in EX270 (6) by $41/50$ with fixed slack, without projecting its middle back to the physical space. Alternatively bound the full RC270 conditional cost using correlated coordinates. The partial-swap bound holds even with a hidden arbitrarily slow bit. Separately test FS270 (1). Ordinary physical heat, total interacting matching, unselected vacuum simplicity, the edge and group generality remain open.
+
 **29 December 2026 UTC, 270.** [TR270 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/spin270.md) and [rational controls](../../../../../research/mass-gap/ym4d-20261215/followup/spin270.py). On ST227 the indicated product proposals, even mixtures with exponentially many components at a sufficiently small rate, are separated exponentially from every normalized Wilson slow unit including the vacuum. Independent vertical runs of length $h$ still pay an exponent of order $s^3/h$. The distinct-index trace estimate fails at subexponential sampling size. **Decision.** Retire those proposals for the raw traces. Test whether a common exchange of alternating increments also excludes arbitrarily ill-conditioned signed sums. Seek a comparison relative to the vacuum before inferring slow-state loss from a cost already present on the vacuum. The full physical heat, nontrivial match, simplicity and edge remain open.
 
 **29 December 2026 UTC, 270.** [FS270 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/probe270.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/probe270.py). A single finite symmetric pressure difference on the physical tuning has lower bound $9/2-o(1)$ on the stated inputs. The matching upper would eliminate the scalar residue in fixed-rank measurements on fixed physical boxes, uniformly over the indicated invariant restrictions. **Decision.** Test the raw partition ratio at $u=1/\lfloor m\rfloor^2$ in §4. It permits singular infinitesimal curvature. A hidden independent sign passes, so retain the complete RC270 heat test. The pressure upper, full match, unselected vacuum and physical edge remain open.
@@ -112,6 +114,9 @@ lease_until: 2026-12-29T13:17:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: EX270 on the ordinary transfer and TR270 §2 -> exponential one-sided swap loss and a complementary term in full purity
+- open: EX270 (6) lower with fixed slack -> OR263 full all-wait contraction
 
 - argued: TR270 given ST227 (2) -> exponential separation of triangular products from all normalized slow states
 - open: jointly correlated root and node cost -> physical contraction and unselected uniqueness
@@ -1707,6 +1712,8 @@ lease_until: 2026-12-29T13:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Test EX270 independently, especially all terminal-layer residues, arbitrary replacements under tree fixing, one-sided norm compression and the null space after crossing.
 
 - 29 December 2026 UTC. Check TR270 independently, especially the vertical reconstruction, repeated narrow tests, transfer trace roots at fixed coupling and the shared-index second moment.
 

@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured fold-20261229
-lease_until: 2026-12-29T19:30Z
+lease_until: 2026-12-29T21:30Z
 
 # Exchanging two directions inside the Wilson torus
 
@@ -253,3 +253,39 @@ required weak-coupling limit. Searched Lean for Dobrushin,
 disagreement percolation, strong coupling and cluster expansion.
 The uniform-in-volume hits in GapChain/Stage3 concern different
 objects. No priority claim.
+
+## 18:17 UTC · Tests with and without a signal
+
+Pushed through db4d53f99. The [hand argument](../library/oblique-fold.md)
+covers the results so far. ProbePoint2.log passed the minimum
+and the equivalence to the finite signed test. ProbePlain1.log
+checked the one-offset theorems and the gapless control together,
+including the Gamma integral and all six shell entries. ProbePoint1
+had a support rewrite and a misplaced doc comment. ProbeControl1
+needed a beta reduction in the integral. These earlier probes
+are failed builds. The per-file checks completed the first eight
+modules and WilsonScale. Extended the working lease to cover
+the remaining checks on the shared machine.
+
+The control with V(t)=1/(3t⁸), H(t)=1/t⁸ shows that bounded
+rescaled samples on every sufficiently late scale do not imply
+a gap under the numerical premises. The actual field construction
+and matching are absent in that example. Another check is to
+compare any strong-coupling estimate to late-grid matching to a
+live heat law. [Offset.endpoint](../lean/heat/OffsetMean.lean) and
+[Offset.offset_limit](../lean/heat/OffsetRead.lean) give a strict
+negative continuum pair for sufficiently large argument. A
+volume-independent exponential bound **in lattice units** on fine,
+growing grids would then force the same square normalization to
+beat every fixed exponential in L^K on those grids.
+
+ProbeLocal1.log found a negated equality rewrite and two shift
+cancellations. ProbeLocal2 checked the near-minimizer comparison,
+the site and face counts, initial oscillations, detailed balance
+and the one-move estimate. Outstanding in that run were a continuity
+rewrite, an elaboration timeout on the integrated bound, an instance
+for the source sum and second countability for SU(r). Revised with
+the direct continuity integral, scoped heartbeat increase on spread
+and explicit instances. Waiting for ProbeLocal3 including the
+refinement check. No license to infer anything for the required
+large β from this estimate.

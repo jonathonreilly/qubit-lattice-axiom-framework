@@ -1,0 +1,318 @@
+# Axis exchange and sparse tests on the Wilson torus
+
+Research note for [the gap attempt](../parts/gap--fold.md).
+The [target](cmtev-contract-r8.md#01-done-the-clay-contract) remains open.
+All results below concern finite integrals or conditional implications.
+In particular the estimates for the actual weak-coupling family,
+its construction and the identifications with continuum data are gaps.
+
+The displacement and mark come from [the earlier finite test](oblique-wilson.md).
+The [two-offset score](oblique-sum.md) and the one-offset tests below
+ask for different inequalities. No claim of equivalence between them.
+All Lean file links are relative to this worktree.
+
+## 1. Parity at arbitrary thickness
+
+Use the straight periodic lattice, normalized product Haar measure
+$dU$ and weight $w=\exp(-\beta S)$ of Formulation.WilsonDefinitions.
+Write $E$ for its normalized weighted integral. There is no condition on
+$\beta$. The trace is continuous and invariant under inversion. See
+[WilsonMarks](../lean/oblique/WilsonMarks.lean) for the mark $M_x$,
+the sum of the 02 and 03 corner-averaged energies less that of 12 and
+13, and [WilsonFaces](../lean/oblique/WilsonFaces.lean) for inversion
+in the special unitary models. The integration statements use second
+countability of the group.
+
+Let the mirror interchange axes 0 and 1. Give a site $x$ depth
+$d(x)$, a nonnegative integer invariant under the mirror, with
+$d(0)=0$. For a plaquette the depths of its three outgoing link
+origins must have diameter at most one. Use either circle distance
+of $x_0+x_1$ from zero, or the largest of the four coordinate
+circle distances. Both include the return across the periodic seam.
+An exchange $T_i$ acts on sites and directions of outgoing links
+at depths $\le i$. The site map is an involution and the direction
+map at each site is a permutation. Thus $T_i$ preserves $dU$.
+The mark at zero changes sign for $i\ge2$ and a mark with
+$d(x)>i+2$ is fixed. The two extra steps cover all corner shifts.
+See [WilsonExchange](../lean/oblique/WilsonExchange.lean) and
+[WilsonDepth](../lean/oblique/WilsonDepth.lean).
+
+Group a face with its mirror, counting the action twice. A reversed
+ordering of the reflected plane inverts the holonomy. The real trace
+is unchanged. The block energy is therefore invariant unless the
+three origins straddle the cut. At most one cut per block can do so.
+In particular the mixed second difference of the action vanishes
+for two distinct cuts.
+
+Keep a set $K$ of depths. Put
+$$
+ m(U)=\int w(U_K V_{K^c})\,dV .
+$$
+For $i<j$ with $j\in K$,
+$$
+ m(T_i T_j U)m(U)=m(T_i U)m(T_j U).                 \tag{1}
+$$
+To see this, expand the two integrals on the left. In the two
+auxiliary fields turn the interiors through $j$, and swap the
+exteriors. Use these as the fields on the right. This preserves
+product Haar measure. A block through at most $j$ has merely
+turned in both copies. For a block at or beyond $j$ the copies
+have exchanged, including their common prescribed boundary at
+$j$. Every block is of one of these types. This proves (1)
+after integrating. See [WilsonIntegrate](../lean/oblique/WilsonIntegrate.lean)
+and [WilsonMarginal](../lean/oblique/WilsonMarginal.lean).
+
+For $i\in K$ set $q_i=(m-m\circ T_i)/(m+m\circ T_i)$.
+Then $|q_i|<1$. It changes sign under its own exchange and
+is invariant under all other retained exchanges by (1). If $f$
+is a continuous observable on $K$, odd for every cut in a finite
+$I\subset K$, then
+$$
+ E f=E(f Q),\qquad Q=\prod_{i\in I}q_i .           \tag{2}
+$$
+For one cut the integrand $mf(1-q_i)$ is odd with respect to
+the Haar-preserving map. Apply this in succession, each time
+using invariance of the preceding factors. As a separate check,
+if the four weights are $ac,ad,bc,bd$, the signed sum equals
+the total times $(a-b)(c-d)/((a+b)(c+d))$.
+See [WilsonParity](../lean/oblique/WilsonParity.lean) and
+[WilsonFold](../lean/oblique/WilsonFold.lean).
+
+With $K\subset L$ and $J\subset I$, let $Q'$ use $L,J$.
+The support of $f$ must still be retained on $K$. Applying
+(2) to $f^2 Q$ in each system gives
+$E(f^2Q)=E(f^2Q^2)=E(f^2QQ')$. Consequently
+$$
+ E[(fQ')^2] = E[(fQ)^2] + E[(fQ'-fQ)^2] .
+$$
+For the diagonal depth both placements of the old signed score
+have the same height, so one can keep the same cuts on their
+difference. See [WilsonLoss](../lean/oblique/WilsonLoss.lean)
+and [WilsonScore](../lean/oblique/WilsonScore.lean).
+
+## 2. Bounding the actual pair
+
+Put $X_r=E[M_0\mid d\ge r]$ using the explicit quotient of the
+two interior Haar integrals, and $P(r)=E[X_r^2]$. For $r>2$,
+$X_r$ is a continuous function of layer $r$ alone. Given two
+exteriors equal there, their weights have a ratio independent of
+the open interior. Indeed no plaquette sees both open sides.
+The factor cancels, and the mark is interior. The test-function
+identity for this quotient follows by exchanging the unretained
+coordinates of two independent Haar fields.
+
+For $2<r<s$ keep only $r,s$, and let $q$ be the response
+at $r$. The product $X_r X_s$ is odd for $T_r$. Conditioning
+and (2) give
+$$
+ P(s)=E[M_0 X_s]=E[X_r X_s]=E[(X_r q) X_s].
+$$
+Thus $P(s)\le C(r,s)=E[(X_r q)^2]\le P(r)$. For a sequence
+of increasing radii $r_j>2$ it follows that
+$$
+ P(r_k)\le P(r_0)\prod_{j<k}\frac{C(r_j,r_{j+1})}{P(r_j)} .       \tag{3}
+$$
+A zero denominator gives zero, as all later powers then vanish.
+See [WilsonPredict](../lean/oblique/WilsonPredict.lean),
+[WilsonStep](../lean/oblique/WilsonStep.lean) and
+[WilsonChain](../lean/oblique/WilsonChain.lean).
+
+If $d(y)\ge r+2$ and $d(x-y)\ge r$ whenever $d(x)=r$,
+first condition $M_0$ against $M_y$, then translate and
+condition the latter against $X_r$. The result is
+$$
+ G(y)=E[M_0M_y]=E[X_r(U) X_r(U(y+\cdot))],\qquad |G(y)|\le P(r).
+$$
+Both factors have the same second moment by translation of the
+Wilson law. For $n=2^{k+7}$ use $y=L^K(5n+5,5n-5,6,8)$
+and cubical $r_k=L^K n$ on the period $2L^{m+K}$.
+The first coordinate alone gives separation if $5n+5\le L^m$.
+See [WilsonPair](../lean/oblique/WilsonPair.lean) and
+[WilsonBox](../lean/oblique/WilsonBox.lean).
+
+**Checks and limitation.** At $\beta=0$ every $q_i=0$
+and $G(y)=0$ at depth above four. At a constant field the
+response vanishes as well. For two binary bonds $1+txy$,
+eliminating the middle sign gives $1+t^2xy$. Both cuts then act
+on the same retained sign. Their mixed determinant is $4t^2$,
+so (1) would fail without the separator. Finally consider two
+inner signs $x,z$ given two outer signs $y,w$ with density
+$(1+sxy)(1+tzw)$ relative to uniform. The prediction of $x$
+is $sy$. At $s=0$, flipping both inner signs gives squared
+response $t^2$ despite zero prediction. Taking $0<t<1$ close
+to one keeps the weights positive. This is a check against a
+universal converse to (3), outside the gauge theory.
+See [WilsonCheck](../lean/oblique/WilsonCheck.lean).
+
+## 3. The two continuum tests
+
+Assume [FaceRay.Data](../lean/heat/FaceRay.lean) with its six
+nonnegative shell coefficients, heat $V$ and first-moment
+identity $D(t)=-t V'(t)$ in integral form. Assume a
+[StressCharge.Rotation](../lean/heat/StressCharge.lean) on the
+physical energy set with exponent $d_*$, with signal $H(t)$
+from the same shells. This includes the charge comparison, local
+rotation inequality, threshold property and positive spectral
+witness. The assignment of these quantities to a *full* theory
+is essential. A restricted sector would give only a sector result.
+
+Write $R_j=2^j$, $t_j^2=50(R_j^2+3)$, and let $G_j$ be
+the first-offset continuum correlation at integer argument $R_j$
+in [the angular law](../lean/heat/OffsetAngle.lean). Put
+$v_j=R_j^8 V(t_j)$, $s_j=-R_j^8 G_j$.
+The sign is part of the test. For $4u\le3v$ the heat tangent
+at tilt zero gives $D(v)\le4V(u)$. For $j\ge7$,
+$4t_{j-1}\le3t_j$, so the elementary shell estimate gives
+$$
+ R_j^2 (G_j+V(t_j)) \le 4P+2Z+6V \le 3D(t_j)
+ \le 12V(t_{j-1}).
+$$
+Here $P$ in the shell formula is the radial coefficient.
+Since $12/128^2\le 1/1024$,
+$v_j\le v_{j-1}/4+s_j$. Also
+$R_{j+4}^8 H(R_{j+4})\le 4\cdot16^8 v_j$
+by the tangent again and $H\le D$.
+
+### Critical power with a sum
+
+For $d_*\ge6$, let $W$ and $F>0$ be the charge envelope and
+floor, $a=16384\cdot16^8$ and $C_j=W_{j+4}+a v_j$.
+By [the envelope step](../lean/heat/OffsetFinite.lean) and the
+two inequalities above,
+$$
+ C_{j+1}\le C_j/2 + a s_{j+1} \quad(j\ge6).
+$$
+An energy in $(0,1/(4R_{m+10}))$ would imply
+$C_j>F$ for $6\le j\le m+6$. Summing the recurrence, or
+multiplying through by successive powers of two, yields respectively
+$$
+ mF/2 + C_{m+6} \le C_6 + a\sum_{k<m}s_{k+7},\qquad
+ R_m C_{m+6}\le C_6+a\sum_{k<m}R_{k+1}s_{k+7}.
+$$
+Thus a subsequence along which either sum divided by its respective
+factor $m$ or $R_m$ has limsup at most zero suffices. The
+second inequality also gives a finite exclusion test with explicit
+constants. See [WilsonScale](../lean/oblique/WilsonScale.lean).
+
+### Isolated distances with an exponent loss
+
+Let $b$ be a positive integer, $5(b+1)<d_*$, $q=\lfloor j/b\rfloor$.
+One sufficient condition is
+$$
+ \liminf_{j\to\infty} R_q^{10}\,s_j \le 0 .
+$$
+There is no density requirement. The power beyond eight costs at
+most $10/b$. This statement requires a charge comparison at the
+specified exponent.
+
+Here is why one measurement can suffice. Either $v_j\le2s_j$
+or $R_j^2 V(t_j)\le6D(t_j)$. In the latter case
+$12\cdot64j\le R_j^2$ and $t_j\ge2$. Apply the supporting
+line of exp with tilt $64j$ between times 1 and $t_j$.
+The bracket multiplying $\exp(64j)$ dominates $V(t_j)$,
+so $2^{64j} V(t_j)\le V(1)$.
+
+Set $s=j+4$ and $h=s+q$. For $t\ge R_s$ use
+monotonicity of the charge heat $Q$ to bound
+$R_h^{10} Q(t)\le R_q^{10} R_s^8 H(R_s)$.
+For $0<t\le R_s$ the initial bound is
+$Q(t)\le B\max(1,1/t)^{2d_*}$. Since $R_h/t$
+dominates $R_q\max(1,1/t)$, this part costs
+$R_h^{10}B/R_q^{2d_*}$ in the charge comparison.
+It tends to zero by the exponent condition.
+For all sufficiently large selected $j$ both parts cost at most
+$F$. The charge is then at most its budget, excluding positive
+energies below $1/(4R_h)$.
+See [WilsonIsolated](../lean/oblique/WilsonIsolated.lean).
+
+### Reading either test before a limit
+
+Require the first-offset correlations multiplied by a *common*
+$w_i^2$ to converge at each fixed $k$ to $G_{k+7}$ along
+the cutoff filter. This follows from Offset.Common, and is still
+an input. Write $g_{ik}$ for the corresponding unscaled pair
+on cutoff $i$, and $B_{ik}$ for the right side of (3).
+For each $\epsilon>0$ require arbitrarily large $k$ with
+frequently late $i$ satisfying
+$$
+ 2^{10\lfloor(k+7)/b\rfloor+8(k+7)} (-g_{ik})
+ \le \epsilon |g_{i0}|.                            \tag{4}
+$$
+This suffices for the isolated test. A stronger alternative
+replaces $-g_{ik}$ by $B_{ik}$ under the box separation
+condition. For the weighted test use the left side
+$\sum_{k<m} R_{k+1} R_{k+7}^8(-g_{ik})$ and the right side
+$\epsilon R_m |g_{i0}|$, with arbitrarily large $m$.
+Only finite sums are passed through the limit. Multiplication
+by $w_i^2$ respects the inequalities, and the reference pair
+has finite normalized limit even if that limit is zero.
+No interchange of an infrared and a cutoff limit occurs.
+See [WilsonBridge](../lean/oblique/WilsonBridge.lean) and
+[WilsonSparse](../lean/oblique/WilsonSparse.lean).
+
+## 4. Removing the response loss at finite cutoff
+
+Denote integration over **only** layer $i$ with unweighted Haar
+by $J_i$. Use a list of continuous functions $h_i$ satisfying
+$J_i h_i=0$, for $0\le i<r$. Each may depend on the whole
+field. One way to meet the constraint is to take $a_i-J_i a_i$.
+Form a trial field
+$$
+ Y=M_0-w^{-1}\sum_{i<r}h_i.
+$$
+The correction pairs to zero under the Wilson law with any continuous
+observable on depths at least $r$. In particular $E[Y X_r]=P(r)$.
+This gives $E[Y^2]\ge P(r)$.
+
+Equality is attainable. Write $J_{<i}$ for simultaneous Haar
+integration at depths below $i$. For $h=w(M_0-X_r)$ take
+$h_i=J_{<i}h-J_{<i+1}h$. The projections compose by product
+Haar, so $J_i h_i=0$. Also $J_{<r}h=0$ by the definition of
+$X_r$. The sum telescopes to $h$. This gives the exact
+minimum with the same field space and the same Wilson measure.
+The minimizing construction involves the very prediction one
+needs to estimate. A useful upper bound needs more accessible
+trials. See [WilsonTrial](../lean/oblique/WilsonTrial.lean)
+and [WilsonOptimum](../lean/oblique/WilsonOptimum.lean).
+
+To certify a **signed** expectation $E f\ge0$, use all layers
+up to the maximum site depth inclusive and ask for
+$\sum h_i\le w f$ pointwise. Integrating gives sufficiency.
+For necessity, telescope $h=w f$ over that entire range. The
+omitted final term is the constant $\int w f\,dU\ge0$.
+In (4) use the observable
+$$
+ M_0\left(2^{10\lfloor(k+7)/b\rfloor+8(k+7)} M_{y_k}
+       +\epsilon a M_{y_0}\right)
+$$
+for some $a\in\{-1,1\}$, which allows either sign of the
+reference pair. The witnesses need not remain local in space
+as the period grows. Proving (4) in this formulation still
+requires their construction with the stated quantifiers.
+See [WilsonCertificate](../lean/oblique/WilsonCertificate.lean)
+and [WilsonPoint](../lean/oblique/WilsonPoint.lean).
+
+## 5. A gapless check on the numerical implications
+
+Take the nonnegative heat variable $x$ with measure
+$x^7\,dx/15120$ on $(0,\infty)$. The Gamma integral gives
+$V(t)=1/(3t^8)$ and first moment $8/(3t^9)$.
+Put the scalar column equal to zero and use
+$(A,B,C)=(3/16,3/40,1/10)t^{-8}$.
+Then $P=Z=V$, $D=8V$, $H=t^{-8}$.
+The last expression agrees with the signal in
+[StressControl](../lean/heat/StressControl.lean), whose energy set
+is $[0,\infty)$ and whose charge inequalities hold for every
+exponent at least five.
+
+Here $4P+2Z+6V=12V$. The angular inequalities imply
+$V(t_j)/2\le -G_j\le V(t_j)$ for $j\ge7$. Thus
+$$
+ \frac{1}{6\cdot100^4} \le s_j \le \frac{1}{3\cdot50^4}.
+$$
+In particular bounded rescaled samples are consistent with no
+gap under these numerical hypotheses. This combines the heat
+law and the charge comparison on a common signal. It makes no
+claim about matching to a gauge action, existence of local
+fields or any Yang–Mills counterexample.
+See [WilsonControl](../lean/oblique/WilsonControl.lean).

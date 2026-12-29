@@ -5,6 +5,8 @@ lease_until: 2026-12-29T07:20:28Z
 
 ## State of attack
 
+**29 December 2026 UTC, 264.** [CE264 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/exchange264.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/exchange264.py) and [source readings and replication](../../../../../research/mass-gap/ym4d-20261215/followup/sources264.md) give the same relative factor $(c_*\beta^{-3/2})^k(1+o(1))$ for exchanging $k=o(\log\beta)$ separated links and for undoing that exchange on the joined Wilson circle. Their ratio recovers the full ordinary purity even when tiny. In contrast, even rare postselections on the block sign measurements in (7) reveal asymptotically no parity information unless the queries span the full mask. **Decision.** At $s=2M$, $M/m$ fixed positive on [UV235](../../../../../research/mass-gap/ym4d-20261215/followup/outside235.md), use a single spatial link $e$ and bound $\liminf\beta^{3/2}A_{e^c}>(41/50)c_*$, or find a failure for every fixed physical choice. This keeps the complete long exchange. Absolute partial readings and labeled matching do not suffice. The Wilson lower, total interacting identification, unselected simplicity, physical spectral edge and general-group problem remain open.
+
 **29 December 2026 UTC, 264.** [PF264 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/flow264.md) and [rank and geometry checks](../../../../../research/mass-gap/ym4d-20261215/followup/flow264.py) match **every labeled plaquette trace** across the two closures with normalized overlap at least $e^{-CV}\beta^{-9/2}$, $V=s^3$. A local right inverse moves the links while fixing the traces. Under SJ262 the labeled overlap is at most $e^{-cV}$ at $s=2M\ge\beta^4$. **Decision.** The logarithmic factor in [UF264](../../../../../research/mass-gap/ym4d-20261215/followup/fold264.md) is avoidable by changing values, but the remaining labeled cost is prohibitive. Leave the unlabeled scalar upper open. Compare complementary exchanges on the actual opposite rows at physical lag next. The heat input, unconditional vacuum and edge, and total interacting match remain open.
 
 **29 December 2026 UTC, 264.** [VG264 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum264.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum264.py) improve the invariant variance at unit raw second norm from $O_K(\ell/n)$ to $O_K((\ell/n)^2)$ under either [VP263](../../../../../research/mass-gap/ym4d-20261215/followup/vac263.md) compact bound. Use [PH70 §1](../../../../../research/mass-gap/ym4d-20261215/followup/phase70.md) for the geometry of every stationary Gibbs law and apply the bounded median estimate at an intermediate side. Joint reflected Grams now transfer between all these selections for normalized events of mass $\gg (m/n)^2$ on fixed physical windows. At comparable mass a binary control defeats this inference. **Decision.** Keep the compact test for the unselected vacuum. It still admits a massless grid. Seek the separate [OR263](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.md) lower after integrating the arcs. No compact upper on the required tuning, total interacting match or unconditional gap.
@@ -1568,6 +1570,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: CE264 on ST227, the LL247 box estimates and EQ227 pressure comparison -> relative complementary exchange cost.
+- open: CE264 (8) on UV235 -> all-side, all-wait contraction by OR263.
+
 - argued: PF264 on ST227, JC254 and SJ262 -> local motion on exact plaquette traces and cost with labels.
 - open: order of the matching cost after discarding scalar labels -> test of the common-record route.
 
@@ -3074,6 +3079,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independent review requested for CE264 including arc orientation, the full temporal coefficient, ordinary finite-box Gaussian comparison, and rare postselection in (7).
 
 - 29 December 2026 UTC. Independent review requested on PF264, in particular the local minor, incidence across both seams, gauge fixing, simultaneous patches, Jacobian and labeled adjacent-row estimate.
 

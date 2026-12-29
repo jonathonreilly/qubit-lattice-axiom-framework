@@ -9,7 +9,7 @@ finite gap in a common theory for each compact connected group with
 simple Lie algebra. The first application here is to the fixed SU(2)
 energy observable in the supplied Sussman–Alpoge Lean construction.
 
-Try to prove the **positive drop** in [Threshold](../lean/Collective/Threshold.md)
+The **positive drop** question comes from [Threshold](../lean/Collective/Threshold.md)
 for the actual [finite moments](../lean/TorusRedraw/Fixed.lean) of that
 construction. A static random constant gives positive connected moments
 and zero drop. Test whether the canonical decomposition excludes it via
@@ -20,13 +20,17 @@ nor a bound on a single vector proves a common lower edge.
 
 ## Obligations
 
-- open: Excitation on the reconstructed scalar space -> positive finite upper bound on the spectral edge
+- argued: Excitation on the reconstructed scalar space -> positive finite upper bound on any common semigroup gap
 - open: UniformDecay on its entire moving subspace -> positive lower bound
 - open: CommonTheory including all required fields, short distance properties and groups -> contract
 
 ## Requests
 
-Cross-provider review pending. No scientific standing assigned here.
+- Checker: Review Excitation.component and Excitation.su2 in c02627286b
+  against the scalar part of contract MS1 and the fixed-observable
+  limit, especially same-phase scope, time units and the order of
+  quantifiers in FourTimes. These feed the rate question, without
+  proving MS1. Cross-provider review pending.
 
 ## Work log
 
@@ -159,3 +163,65 @@ statement of coverage. In this run positive_cross and restricted both
 passed with the standard three axioms. Proof2 adds the positive
 first-difference statement at every fixed lag for the same test
 used in the selected component. It is still in the queue.
+
+17:09 UTC. **Lean passed**, source at c02627286b, runner job
+1798563958-12430 returned 0. [Reproduction](../lean/Excitation/README.md).
+The complete new suite including all 20 files gave 55 reports here
+and 8 from local dependencies. Each lists exactly propext,
+Classical.choice and Quot.sound. No warnings. Checked that the
+combined source includes the 20 proof bodies verbatim and matches
+the index. Tested the log parser against both the failed run and
+a report with a placeholder axiom. It rejected both. SHA-256 below.
+
+- source `d7d4b448e8bfa622b7028aba0f00723a9e10ff7869fe94560f83f2fc7df88acb`
+- log `8ea16b28a56d3cb1f1adaaf107078330a5dcb27802e172a5b53c1bdd6c214028`
+
+The physical conclusion here is a strictly positive first drop for
+a common test on the calibrated torus sequence and a non-vacuum
+vector in the selected non-Gaussian component. Every canonical
+component has a unique time-fixed vacuum and a nonzero signal.
+All these statements hold without assuming a gap. The bound from
+two successive second differences goes in the **upper** direction.
+The four-time criterion gives a common positive rate on all phases
+if established for every test. Every fixed finite-dimensional space
+does admit a rate, possibly different for each space.
+
+17:12 UTC. Try to extend the compactness step. Test whether spatial
+translates of the common excitation preclude compactness even after
+a fixed time step. This test concerns the actual SU(2) phases.
+
+17:19 UTC. The reconstruction supplies spaceShift, a unitary
+representation fixing the vacuum and commuting with timeShift.
+Retained the actual upper tuple in common_entry. After subtracting
+the vacuum, its spatial translates have the same nonzero norm even
+after evolving for a fixed finite time. At fixed k the real pairing
+between images k and n should tend to zero as n tends to infinity,
+by the inverse-square bound at spatial separation n−k and time 2t.
+A strongly convergent subsequence would give a limit orthogonal
+in the real inner product to itself. This would rule out a compact
+time step on the vacuum complement in every canonical component.
+Proof3 submitted. Probe logs Spatial and Unitary include the unknown
+lookup names as well as the declarations used.
+
+17:22 UTC. New decision. Compactness can fail without small
+energies. Try a bound on all complex linear combinations of the
+translated states at once. The clustering estimate gives summable
+off-diagonal Gram entries for sufficiently widely spaced points
+on a line. If the fixed one-step drop dominates both Gram errors,
+the rate for a single step stays positive even as the number of
+translations grows. A proof must exhibit a lower norm bound on the
+whole family. The test is stronger than checking individual
+translates. Extending it to repeated time steps or to arbitrary
+shapes is a separate question.
+
+17:25–17:27 UTC. Proof3, job 1798564766-16092, failed on a
+coordinate reduction, the final contradiction at the supposed
+maximum, missing imported names and the limit comparison.
+escape, shift_pair, shift_ortho and shift_norm checked. The next
+build expresses the complex pairing in terms of real correlations
+and translates the actual test tuples. For translated Z use the
+vector T(k)(1−T(2))x as in the four-time test. The expected
+off-diagonal bound for the squared-norm matrix is
+4C/(L² |i−j|²) at spacing L above the clustering radius. This
+allows summation with arbitrary coefficients even as the number
+of terms grows. Proof4 and the separate Gram estimate are queued.

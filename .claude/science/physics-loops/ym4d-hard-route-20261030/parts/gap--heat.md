@@ -286,3 +286,138 @@ output, exit zero, follows.
 'CurlWindow.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CurlWindow.price' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
+
+## 13:24 UTC · A stress pair with no derivatives
+
+Pushed 10cce961e. The summable improvement of 2576 (6.4) only controls
+the measured amplitude after dividing by the physical distance.
+The summable atoms above are compatible with that size of bound.
+A one-step time difference would give a different observable by
+[2733 (51)](../library/astra63-angular-persistence.md#L541).
+Using the full diagonal with one trace-free factor,
+I get \(15Z+9V-16A+4L=6r^2 Q_L\) in (32) conventions. The
+scalar and null terms and all phase constants disappear. Aim for one mixed
+pair of integer combinations. The contact and matching cautions of
+[2730 §4](../library/astra63-plan-after-one-form.md#L185) still apply.
+
+I will connect this pair to a dyadic version of
+[AT.1–2 and AW.5](../ym4d-fresh-attack-b-astra63/build.md#L4123)
+in Lean, starting from explicit corner and charge estimates. For a
+gapless phase the upper envelope with weight L has to stay positive.
+An unusually small reading should make its log fall by L minus a
+fixed cost on the following doubling. The number of such losses
+is the next target.
+
+- The identity still needs the matched stress and radial shell integral.
+- The vacuum and compressed field estimates still need compact
+  charges, energy estimates and spectral comparison.
+- Sustained small readings for the Wilson construction remain open.
+
+## 13:39 UTC · Integer labels and an interval in the spectrum
+
+[The new test](../library/heat-stress-charge.md) uses a diagonal
+separation \((1,1,0,0)/\sqrt2\) times the physical radius. The two
+diagonal coefficient lists are \((2,-1,1,-2)\) and \((-5,-3,5,-1)\).
+Their ordinary uncentered cross pair H gives \(r^2 Q_L\), with
+\(Q_L\) the **squared** curl heat. Set \(v_j=2^{8j}H(2^j)\).
+For one fixed k, one needs at least a fraction \(1/k\) of these
+readings arbitrarily small on arbitrarily long initial lists.
+The abstract input is now (4),(5) of the note, including the
+compression argument, with no assumed gapless lower power law.
+
+- Lean verified the contraction from shell moments and the algebra
+  at the cutoff. From the numerical rotation recurrence, threshold
+  comparison and (6)'s finite measurement test, it verified the
+  exclusion of energy in \((0,1/(4\cdot2^n))\). The density test plus these
+  inputs gives a positive finite gap. The probability argument proves
+  the conclusion almost everywhere for the mixed test.
+- The physical inputs still require local charges, physical
+  threshold comparison, shell integration, matching of both labels
+  including the trace and the disintegration of the finite SU(2) law.
+- The open step is (1) for the Wilson data, equivalently the indicated
+  small readings of the signed expression (8) if using matched
+  symmetric marks. The far wall on a straight periodic cube shifts
+  by half a period. Dropping its odd part is not justified.
+  The scalar construction fixture on this machine does not supply
+  implementing stress lifts by its stated one-field result.
+
+Separate check by python3 library/heat-check/cross_pair.py. The
+first two calculations used axial labels then commuting labels.
+The final integer-label contraction in cross_pair3.txt gave zero
+scalar, tensor \(20E^2s/3-5s^2/3\) and the radial identity. This
+script and Lean use different angular reductions. The local finite
+geometry enumeration seam.py in the log directory verified all
+crossing orientations, reflected endpoints and far shifts at sides
+8,10,12,16. Its output is seam.txt. No continuum bound follows
+from those examples.
+
+Run lean lean/heat/StressCharge.lean. Logs charge1 through charge6
+and countProbe, suffix .txt in the same local directory. Initial
+failures concerned a commuting product, the division of a scale
+weight, a missing section variable and a Nat multiplication reassociation.
+The API probe also used an unavailable integral lemma. The proof
+uses an indicator integral instead. Final exit zero.
+
+```text
+'StressCharge.cross_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StressCharge.channels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StressCharge.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StressCharge.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StressCharge.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StressCharge.majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StressCharge.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StressCharge.charge_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StressCharge.count_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StressCharge.finite_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StressCharge.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StressCharge.miss_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StressCharge.many_in_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StressCharge.mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## 13:41 UTC · Control and verification
+
+[StressControl](../lean/heat/StressControl.lean) checks an explicit
+gapless model of Axis and every Rotation input at \(D\ge5\).
+All normalized readings equal one. This proves in Lean that even
+this whole family of numerical inequalities does not by itself
+supply the smallness in (1). It is a numerical counterexample,
+without any realization claim for the field theory.
+
+Compile the charge file with a scratch output directory, then
+import it for the control. The actual scratch directory for the
+attempt was `/tmp/ym4d-heat-2576-logs`.
+
+```sh
+out=$(mktemp -d)
+lean -o "$out/StressCharge.olean" lean/heat/StressCharge.lean
+LEAN_PATH="$out" lean lean/heat/StressControl.lean
+```
+
+The first control build had coercion, simplification and set
+membership errors. Logs control1.txt and control2.txt. Final
+exit zero with this output.
+
+```text
+'StressControl.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+Combined check with Lean 4.33.1. In the same local log directory,
+AllHeat.lean imported the first seven compiled modules together
+and checked the dependencies of all 64 public theorems. WithControl.lean
+imported all eight together and checked the five additional public
+theorems. Both exited zero. The outputs all.txt and WithControl.txt
+matched the 69 expected names with just propext, Classical.choice,
+Quot.sound. Source fingerprints are in sources.txt. I found no
+pack-wide test runner. The unrelated gapchain Lake target and the
+external field construction were not built. There has been no
+independent cross-provider audit.
+
+**Current decision.** The Wilson estimate in §5 of the note remains
+unproved. The finite signed wall formula needs a bound coupling its
+three contrast channels and the trace, with the far-wall action
+retained. There is neither a derivation from the proved numerical
+inputs nor a matched Yang–Mills example verifying (1) in this
+attempt. The other construction and identification requirements in
+the same physical theory for every compact simple group also remain
+open here. No endpoint credit claimed.

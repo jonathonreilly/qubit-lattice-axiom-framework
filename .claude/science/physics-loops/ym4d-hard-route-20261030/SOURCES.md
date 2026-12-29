@@ -1,0 +1,110 @@
+# Sources to cite
+
+Kept by the lead, started 29 December 2026 (Claude Opus 5.6), at the owner's request: "Make sure we reference the sources for our publication if we get this".
+**The mass gap is not proved.** This list exists so that credit is complete on the day a proof is.
+
+**How it is kept.** Every result that is filed here names the outside statements and ideas it uses, and the lead adds them to this list in the same commit. A source goes in when we use it, when it proves something close to a result of ours, or when an idea came from it. Authors, titles and years of the arXiv and journal entries were taken from arXiv and from the DOI records on 29 December 2026; exceptions are marked. We claim no priority. No complete priority search has been made.
+
+## 1. What any proof here would stand on
+
+- **The problem.** Arthur Jaffe and Edward Witten, [Quantum Yang-Mills Theory](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf), the Clay Mathematics Institute's statement.
+- **Construction N** (most current routes, among them the threshold theorem). OpenAI, [Wilson Yang-Mills comparators, submission of 4 November 2026](https://github.com/yang-mills-group/OpenAI-YM-20261104), revision c1bb5a5566b2, Apache-2.0; its NOTICE names the Mathlib authors whose text it adapts. Assessment: [Yang-Mills group](https://github.com/yang-mills-group/YM).
+- **Construction O** (parts of rows 2453 and 2456). OpenAI, [submission of 27 October 2026](https://github.com/yang-mills-group/OpenAI-YM-20261028), revision 3456e5e75cf8.
+- **Construction SA** (the owner's laptop session, item 80, and the earlier seed work). Ethan Sussman and Levent Alpöge, [Yang-Mills LLM experiment](https://github.com/ethanwsussman/Yang--Mills-LLM-experiment), revision 0507d38d206d, continued in [QFT](https://github.com/ethanwsussman/QFT). Its README attributes the new mathematical ideas to Claude under Alpöge's guidance, and describes the work as an extension of Balaban's program. Follow that wording.
+- **Balaban's program,** behind the constructions. Cite in every public text:
+  - T. Bałaban, [Spaces of regular gauge field configurations on a lattice and gauge fixing conditions](https://doi.org/10.1007/BF01466594), Communications in Mathematical Physics 99 (1985), 75-102.
+  - T. Balaban, [The variational problem and background fields in renormalization group method for lattice gauge theories](https://doi.org/10.1007/BF01229381), Communications in Mathematical Physics 102 (1985), 277-309.
+  - Tadeusz Bałaban, [Renormalization group approach to lattice gauge field theories I](https://doi.org/10.1007/BF01215223), Communications in Mathematical Physics 109 (1987), 249-301.
+  - T. Balaban, [Renormalization group approach to lattice gauge field theories II](https://doi.org/10.1007/BF01239022), Communications in Mathematical Physics 116 (1988), 1-22.
+  - T. Bałaban, [Convergent renormalization expansions for lattice gauge theories](https://doi.org/10.1007/BF01217741), Communications in Mathematical Physics 119 (1988), 243-285.
+  - T. Balaban, Large field renormalization I and II, Communications in Mathematical Physics 122 (1989), from pages 175 and 355 (**details still to be confirmed**).
+- **Lattice theory, positivity and reconstruction:**
+  - Kenneth G. Wilson, [Confinement of quarks](https://doi.org/10.1103/PhysRevD.10.2445), Physical Review D 10 (1974), 2445-2459.
+  - Konrad Osterwalder, Robert Schrader, [Axioms for Euclidean Green's functions](https://doi.org/10.1007/BF01645738), Communications in Mathematical Physics 31 (1973), 83-112.
+  - Konrad Osterwalder, Robert Schrader, [Axioms for Euclidean Green's functions II](https://doi.org/10.1007/BF01608978), Communications in Mathematical Physics 42 (1975), 281-305.
+  - K. Osterwalder, E. Seiler, [Gauge field theories on a lattice](https://doi.org/10.1016/0003-4916(78)90039-8), Annals of Physics 110 (1978), 440-471.
+  - M. Lüscher, [Construction of a selfadjoint, strictly positive transfer matrix for Euclidean lattice gauge theories](https://doi.org/10.1007/BF01614090), Communications in Mathematical Physics 54 (1977), 283-292.
+
+## 2. The routes, and what stands next to each
+
+### The threshold theorem (one correlation of the energy-momentum field decides; row 2607, items 76 to 79)
+
+Our statement: with S(t) the two-point function of the momentum density, there is a gap if and only if t^8 S(t) tends to 0.
+
+- **The idea** of applying a local generator to its own density: Kai Xu, [The Chiral Ring and the Mass Gap in Four-Dimensional Super Yang-Mills Theory](https://arxiv.org/abs/2612.20720), arXiv:2612.20720 (2026), section 7 and Appendix E. Named in our proof from the start.
+- **Closest results by others, public before our file of 23 December 2026, and to be cited beside the theorem:**
+  - Nazeeh Abdul-Hadi, [From the energy density to the full vacuum gap](https://github.com/nazeeh111/open-physics/blob/bc8674e06329415e7b04e124ef47a57aa0d20e52/problems/yang-mills-existence-mass-gap/paper/ward-gap.pdf), preprint, December 2026 (first public revision 12 December 2026, UTC). If m is the lowest energy above the vacuum and M the lowest energy seen by the energy density, then m <= M <= 2m, and 2 is the best factor.
+  - [A single shear correlation and the full positive-energy threshold](https://gist.github.com/Magicalliuning/f82c6c8e697f44584fb7d79e40320b01), research note of 12 December 2026 by the account Magicalliuning; the note of Abdul-Hadi names its author as Liuning Peng. The same comparison for one shear component, by real-time charges.
+  - *Difference, as far as read.* Both start from an empty energy interval, or from an exponential rate, in one channel. Ours starts from a decay faster than one power. We did not find the power form in the parts we read (Abdul-Hadi: sections 1, 2 and the stability section; the note: its summary, and a search of its Chinese text). Both have an estimate for small low-energy weight that may come close. Our own versions in the record go back to runs started on 12 and 15 December. **Before publication:** compare the three proofs in full, and do not write "first".
+- Classical background: K. Fredenhagen, [A remark on the cluster theorem](https://doi.org/10.1007/BF01213409), Communications in Mathematical Physics 97 (1985), 461-463.
+- Energy positivity used in rows 10, 11 and 20 of the table in library/opus56-free-e.md, section 3.7:
+  - Thomas Hartman, Sandipan Kundu, Amirhossein Tajdini, [Averaged Null Energy Condition from Causality](https://arxiv.org/abs/1610.05308), arXiv:1610.05308 (2016).
+  - Thomas Faulkner, Robert G. Leigh, Onkar Parrikar, Huajia Wang, [Modular Hamiltonians for Deformed Half-Spaces and the Averaged Null Energy Condition](https://arxiv.org/abs/1605.08072), arXiv:1605.08072 (2016).
+  - Clay Cordova, Shu-Heng Shao, [Light-ray Operators and the BMS Algebra](https://arxiv.org/abs/1810.05706), arXiv:1810.05706 (2018).
+  - Horacio Casini, Eduardo Teste, Gonzalo Torroba, [Modular Hamiltonians on the null plane and the Markov property of the vacuum state](https://arxiv.org/abs/1703.10656), arXiv:1703.10656 (2017).
+  - Thomas Hartman, Grégoire Mathys, [Averaged Null Energy and the Renormalization Group](https://arxiv.org/abs/2309.14409), arXiv:2309.14409 (2023).
+  - Thomas Hartman, Grégoire Mathys, [Light-ray sum rules and the c-anomaly](https://arxiv.org/abs/2405.10137), arXiv:2405.10137 (2024).
+  - Thomas Hartman, Grégoire Mathys, Andreas Stergiou, [A Positive Metric on Four-Dimensional QFTs](https://arxiv.org/abs/2611.23370), arXiv:2611.23370 (2026).
+- Short-distance formulas and spectral forms used by the plans: M. F. Zoller, K. G. Chetyrkin, [OPE of the energy-momentum tensor correlator in massless QCD](https://arxiv.org/abs/1209.1516), arXiv:1209.1516 (2012); Vladimir Prochazka, Roman Zwicky, [On the Flow of $\Box R$ Weyl-Anomaly](https://arxiv.org/abs/1703.01239), arXiv:1703.01239 (2017); D. Anselmi, [Central functions and their physical implications](https://arxiv.org/abs/hep-th/9702056), arXiv:hep-th/9702056 (1997).
+
+### One cold box gives the gap
+
+The detailed credit list, with places in each work, is library/prior/outside-credit-2026-12-12.md (items 1 to 12, from three separate readings). In short, cite beside ours:
+
+- Ikailo John Sessford's library, versions 0.3.0 to 0.4.1 (November 2026); T. Rayn-McLean's note, version 1.3 (22 November 2026); Zeng's Valency compilation.
+- Deep Bhattacharjee, Ushashi Bhattacharya, James Montgomery Lockwood, Tristan Romanov, Ikailo John Sessford, Sanjeevan Singha Roy, [The Yang-Mills Mass Gap from One Bound at One Scale](https://doi.org/10.5281/zenodo.24147967), version 5.0.0 (November 2026), and the same authors' preprint with Lean files.
+- OpenAI, [Sharp mass bounds for the two-dimensional O(4) model](https://github.com/openai/math/tree/main/preprints/Sharp-mass-bounds-for-the-two-dimensional-O4-model-September-23-2026), Proposition 2.2.
+- Tarun Grover, [Extensions of the Haldane gap proof: higher dimensions, near degeneracy, fermions and tensor-network states](https://arxiv.org/abs/2611.07400), arXiv:2611.07400 (2026), section III.
+
+### Twisted boxes and centre flux
+
+- G. 't Hooft, [A property of electric and magnetic flux in non-Abelian gauge theories](https://doi.org/10.1016/0550-3213(79)90595-9), Nuclear Physics B 153 (1979), 141-160.
+- E. T. Tomboulis, L. G. Yaffe, [Finite temperature SU(2) lattice gauge theory](https://doi.org/10.1007/BF01206134), Communications in Mathematical Physics 100 (1985), 313-341.
+- Takuya Kanazawa, [Generalizing the Tomboulis-Yaffe Inequality to SU(N) Lattice Gauge Theories and General Classical Spin Systems](https://arxiv.org/abs/0808.3442), arXiv:0808.3442 (2008).
+- Yuya Tanizaki, Mithat Ünsal, [Center vortex and confinement in Yang-Mills theory and QCD with anomaly-preserving compactifications](https://arxiv.org/abs/2201.06166), arXiv:2201.06166 (2022).
+- Tatsuhiro Misumi, [Glueball bound state and mass gap at weak coupling in SU(2) lattice gauge theory on $\mathbb R^2 \times T^2$ with 't Hooft flux](https://arxiv.org/abs/2612.00849), arXiv:2612.00849 (2026).
+
+### Strong coupling, and the area law
+
+Our endpoint is proved in the record. Cite beside it: Osterwalder and Seiler (section 1); Sky Cao, Ron Nissim, Scott Sheffield, [Dynamical approach to area law for lattice Yang-Mills](https://arxiv.org/abs/2509.04688), arXiv:2509.04688 (2025); Hao Shen, [Anisotropic lattice Yang-Mills: mass gap at semi-strong couplings](https://arxiv.org/abs/2611.39042), arXiv:2611.39042 (2026); Aleksandar Mihajlovic, [SU(2) Yang-Mills: Spectral Bounds, Vacuum Concentration, and Criteria for the Continuum Limit](https://arxiv.org/abs/2611.11534), arXiv:2611.11534 (2026).
+
+### Examples and models that shaped the tests
+
+- A. C. D. van Enter, S. B. Shlosman, [Provable first-order transitions for liquid crystal and lattice gauge models with continuous symmetries](https://arxiv.org/abs/cond-mat/0306362), arXiv:cond-mat/0306362 (2003).
+- Sourav Chatterjee, [The leading term of the Yang-Mills free energy](https://arxiv.org/abs/1602.01222), arXiv:1602.01222 (2016).
+- Jeffrey Giansiracusa, David Lanners, Tin Sulejmanpasic, [Emergent photons and mechanisms of confinement](https://arxiv.org/abs/2505.00079), arXiv:2505.00079 (2025).
+- Tejasvi Singh Tomar, [Area law for three-dimensional U(1) lattice gauge theory with the Wilson action at every coupling](https://arxiv.org/abs/2611.38488), arXiv:2611.38488 (2026).
+- Sourav Chatterjee, [A short proof of confinement in three-dimensional lattice gauge theories with a central $\mathrm{U}(1)$](https://arxiv.org/abs/2602.00436), arXiv:2602.00436 (2026).
+- Jian Ding, Fenglin Huang, Peng Yang, [Exponential decay for the two-dimensional Heisenberg model](https://arxiv.org/abs/2611.04908), arXiv:2611.04908 (2026).
+- Masaki Oshikawa, [Faster-than-power-law decay of order parameter correlations in the two-dimensional RP$^2$ model: a rigorous result by vibe-proving](https://arxiv.org/abs/2610.41256), arXiv:2610.41256 (2026).
+- Erich Poppitz, Mithat Unsal, [Conformality or confinement (II): One-flavor CFTs and mixed-representation QCD](https://arxiv.org/abs/0910.1245), arXiv:0910.1245 (2009).
+- E. T. Tomboulis, [Confinement for all values of the coupling in four-dimensional SU(2) gauge theory](https://arxiv.org/abs/0707.2179), arXiv:0707.2179 (2007).
+- Goldstein and Guevara, [The mass gap of the three-dimensional Higgs models](https://github.com/marikgoldstein/qed3-mass-gap) (author names from our record).
+
+## 3. Methods taken from other fields
+
+Each entry of the public library [math-tools](https://github.com/jonathonreilly/math-tools) names its source. If a proof uses a tool, cite that source here. In use now: the anonymous repository [gln](https://github.com/constantterm/gln) (rows 2746 and 2747), and OpenAI's [mathematics collection](https://github.com/openai/math).
+
+## 4. Numbers used as a guide, never as a proof step
+
+- Andreas Athenodorou, Michael Teper, [SU(N) gauge theories in 3+1 dimensions: glueball spectrum, string tensions and topology](https://arxiv.org/abs/2106.00364), arXiv:2106.00364 (2021).
+- Further sources of numbers stand in the notes that use them.
+
+## 5. Read, and not used
+
+- Lluis Eriksson, [Exact adjoint string breaking](https://doi.org/10.5281/zenodo.25744995), version 2 (December 2026). Row 2750.
+- Arshid Shabir, Bobby Eka Gunara, Mir Faizal, [Spectral Convergence and Continuum Gap Persistence in Yang-Mills Theory](https://arxiv.org/abs/2612.30552), arXiv:2612.30552 (2026).
+- Yannick Meurice, [Roadmap for proving the Yang--Mills gap with the Tensor Renormalization Group](https://arxiv.org/abs/2612.06189), arXiv:2612.06189 (2026).
+
+## 6. Software and models
+
+- Lean 4 and Mathlib, with the versions in each Lean folder.
+- The proofs and checks were written by AI models: Claude (Anthropic), GPT (OpenAI) and Gemini (Google). FINISH.md names the model of each row. A publication must say so.
+
+## 7. To settle before anything is published
+
+1. Take the final proof line by line. Give each cited statement its exact place, and check it against the source.
+2. Compare the threshold theorem in full with the two works named in section 2.
+3. Make a priority search for each statement that we would call new.
+4. Confirm the entries that are marked, and the names taken from our record.
+5. Ask the authors of the constructions how they want to be cited.

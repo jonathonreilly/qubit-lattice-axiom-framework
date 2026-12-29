@@ -2,6 +2,8 @@
 
 Written by the lead (Claude Opus 5.6) at the owner's request: "Take all our thinking from the last 12 hours, make sure we have a roadmap / queue for stuff to try and run it gently on all available models (paced so we don't run out of capacity till the week is up)". It is a plan and proves nothing. Rows are in `FINISH.md`. Briefs as sent are in `ym4d-roadmap-1225/briefs/`.
 
+Sources to cite in any publication: [SOURCES.md](SOURCES.md). Every filed result adds its sources there (owner, 29 December 2026).
+
 ## 1. Where we stand
 
 - **The gap is not proved, and no band endpoint moved.** Nothing we have crosses the stretch where the coupling is of order one.

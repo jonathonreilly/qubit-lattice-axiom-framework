@@ -1109,6 +1109,8 @@ The levels of a box come in towers, and the ceilings of 4.3 fall faster with m t
 - *Around null energy (read in part by Referees I and J, not by me).* [arXiv:1610.05308](https://arxiv.org/abs/1610.05308) (Hartman, Kundu, Tajdini) derives the positivity of averaged null energy from causality for interacting theories and says that the argument does not immediately cover asymptotically free ones.
   [arXiv:1605.08072](https://arxiv.org/abs/1605.08072) (Faulkner, Leigh, Parrikar, Wang) gets it from relative entropy. [arXiv:1810.05706](https://arxiv.org/abs/1810.05706) (Cordova, Shao) has the commutator rule (1490) of run 2456, with an assumption on the operators that may appear; [arXiv:1703.10656](https://arxiv.org/abs/1703.10656) (Casini, Teste, Torroba) agrees with it. Run 2456 argues by hand and without that assumption.
 - I found no proof of the gap for SU(2) at all couplings.
+- *Added 29 December 2026 by the lead: two results next to Theorem VT that the searches above missed.* Nazeeh Abdul-Hadi, From the energy density to the full vacuum gap (preprint, public since 12 December 2026), and a research note of 12 December 2026 by the account Magicalliuning,
+  prove m <= M <= 2m, where m is the lowest energy above the vacuum and M the lowest energy in one component of the stress tensor, each under its own hypotheses. They start from an empty interval or an exponential rate, VT from a power law. The proofs have not been compared in full. Links and the scope of the reading: SOURCES.md, section 2. Cite both beside VT.
 
 ## 9. What I read, and the duplicate check
 

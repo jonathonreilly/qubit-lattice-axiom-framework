@@ -5,6 +5,8 @@ lease_until: 2026-12-29T01:17:25Z
 
 ## State of attack
 
+**29 December 2026 UTC, 257.** [MX257 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/mixed257.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/mixed257.py). Transverse Fourier positivity gives a second selector from the two orientation averages, available from $k=12$. It can pass on crossed data with long purity below .27. Either DP256 branch gives strict success at every sufficiently enlarged scale for each fixed admissible aspect. **Decision.** Bound the mixed ratio at a fixed physical $M/m$ and the elementary twist above .008 on the same cube. Keep DT257 if the thermal count is too large and LV257 for the local vacuum. No physical-scale upper on an interacting trajectory is established.
+
 **29 December 2026 UTC, 257.** [LV257 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/critic257.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic257.py). The ordinary WV256 entropy step extends to a period about $.73914 n$, sharp for that scalar inequality. One long orientation reaches $4n/7$. Full-period entropies with one bounded starter also suffice. **Decision.** Test (6) directly on two volumes at a single coupling, preserving the bulk correction that excludes a static copy. The separate early heat upper and nontrivial matched construction remain open.
 
 **29 December 2026 UTC, 257.** [SE257 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/seed257.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/seed257.py). On the long-orientation purity premise at $k\ge49$, a single elementary twist distinguishes the full ordinary DP256 seed from seven slow winding sectors on large even cubes. The choice is constant across each connected interval of strict successes, even with changing geometry. **Decision.** Test $S$ and $q_*$ together. A value of the latter in $[.008,.998]$ disproves the former threshold. Neither bound nor a nontrivial interacting match is proved.
@@ -1496,6 +1498,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: MX257 given CR142, CP142, SE257, DP256 and TH44 -> alternative mixed-orientation test and strict success after enlargement.
+- open: MX257 (1) and the twist selector on a nontrivial total interacting calibration -> ordinary full-complement loss.
+
 - argued: LV257 on WV256, OW256, CR141 and TV195 -> simple vacuum on a total bounded match under auxiliary finite-volume tests.
 - open: LV257 (6) on a growing auxiliary side and WV256 (9) at the same coupling -> local agreement and edge on a nontrivial matched space.
 
@@ -2928,6 +2933,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independently check MX257, especially the sign projection after crossing, the power normalization and the independent cyclic assignments.
 
 - 29 December 2026 UTC. Independently review LV257, especially the scalar endpoint, crossed entropy, order of choosing the finite range in (5), and the four secants in (6).
 

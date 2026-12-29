@@ -149,3 +149,35 @@ at T₂ₖ₊₁ and T₂ₖ, for k ≤ n, should be f times the sum of the
 two signed changes of ratios. Test whether this makes the cost
 depend only on the fraction of fⱼ² carried by fields with large
 changes of ratios.
+
+## 20:39 UTC · Bounded multiplier
+
+Fourth moment pushed in a18561beb. WilsonDifference-2,
+WilsonTiltSquare-1 and WilsonDamp-2 passed with standard axioms.
+Earlier diagnostics in this group involved simplification of an
+if expression and an argument of the identity moving a multiplier
+across a pairing.
+
+For k ≤ n take the two differences δᵢ = ρᵢ∘Tᵢ − ρᵢ at i=2k,2k+1.
+Use the sum J of the signed differences through 2n+1 and the
+sum L of their absolute values. For a multiplier a on the mask
+fixed by each exchange, Lean verifies the square formula
+
+    E[(a Fₙ)²] = 4 E[a² f²] + E[J a² f²].
+
+Taking a=2/(4+L) works because L is fixed by every exchange.
+For every odd-wall test y covered by the last cut and even-wall
+source f antisymmetric under the full exchange, Wave.dissipation
+gives
+
+    E[(f−y)²] ≥ E[4 f²/(4+L)].
+
+The separate rational check checks/oblique_sweep.py passed, log
+logs/chain.log. It computes the conditional means by enumeration
+for three open chains with 1024 configurations each. The check
+includes varying L, a nonlinear source, signed jumps, orthogonality
+and the fourth-moment recurrence. This is a check on simpler laws.
+
+Next check whether the resulting threshold sum and the bill are
+comparable in both directions. Even then one needs a mechanism
+controlling the weight of the configurations above threshold.

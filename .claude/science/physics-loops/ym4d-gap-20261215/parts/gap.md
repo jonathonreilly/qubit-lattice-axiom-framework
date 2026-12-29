@@ -5,6 +5,8 @@ lease_until: 2026-12-29T10:18:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 267.** [SG267](../../../../../research/mass-gap/ym4d-20261215/followup/signed267.md) and [rational checks](../../../../../research/mass-gap/ym4d-20261215/followup/signed267.py). Two symmetric lists rule out every signed linear correction by the four-axis shift to the OR263 single-barrier pointwise argument at purity $0.7988$. This is a limit of the entropy relaxation, not of the model or even the $0.8$ target. **Decision for the handoff.** Deprioritize coefficient searches. Seek a strict absolute CM267 selected heat upper at fixed physical period, retaining the entire trace and testing a static sector. In parallel estimate the scalar residue and verify the simultaneous physical match required for CS267. Neither a vacuum choice nor a positive edge is presupposed.
+
 **29 December 2026 UTC, 267.** [CM267 (1)–(3), sources §3](../../../../../research/mass-gap/ym4d-20261215/followup/common267.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/common267.py). Coherent sums can range across the torus using a common reference on separated cubes. For one entangled contraction on $k$ cells, $a\gg k(j/B)^2$ suffices for all ordered levels, normalized log heat and additive purity, plus a relative purity lower, with no assumed heat upper. For sums charge the explicit interference cost. **Decision.** Test an absolute upper below $10/9$ on selected heat at $s=2M$, $M/m\to A_0>0$, including the high-energy trace. The even massless list fails the absolute test. Merely recovering the reference after conditioning allows a hidden static bit. Match and unselected uniqueness remain separate.
 
 **29 December 2026 UTC, 267.** [CS267 (14)–(15)](../../../../../research/mass-gap/ym4d-20261215/followup/critic267shell.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic267shell.py). Under CR267's geometric assumptions, bounded grid mark and indicated totality of amplitude readings, even variance lost in a weak scalar limit with $A>b$ detects a positive band approaching zero. One rare amplitude interval has two-return difference at least $c/\log L$ before normalization. **Decision.** The positive residue is still missing. Target its sign and a simultaneous physical match. No conclusion on modes outside these readings.
@@ -84,6 +86,9 @@ lease_until: 2026-12-29T10:18:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: SG267 given only the stated pointwise entropy relaxation -> signed four-axis term cannot extend this single barrier to 0.7988
+- open: absolute physical heat and total matched spectrum -> bound omitted trace and slow eigenratios on the same running, or detect a positive scalar residue
 
 - argued: CM267 given RP267 and RS267 -> coherent spatial averaging with all ordered levels and an absolute purity comparison
 - open: CM267 full selected heat -> bound the tail in trace and exclude the slowest normalized level at one fixed physical interval, uniformly through the volume and matched limits
@@ -1638,6 +1643,8 @@ lease_until: 2026-12-29T10:18:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Audit SG267's spectator charge and distinguish its relaxation from any assertion of realizability. Prioritize CM267 and CS267 over further coefficient searches.
 
 - 29 December 2026 UTC. Check the common Gram comparison including the stationary tilt and interference, then seek an absolute heat estimate or a Wilson obstruction.
 

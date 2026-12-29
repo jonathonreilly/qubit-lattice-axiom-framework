@@ -232,3 +232,63 @@ at d=√50. Monotonicity of the curl heat gives a comparison by
 D≥20. Offset.full_gap uses all of those conditional charge inputs.
 Need to pass through the bare products with a common normalization
 and check against gapless controls. No physical lower bound yet.
+
+## 16:13 UTC · The raw sum and a finite test
+
+Pushed 9fdedff0d. OffsetRaw1.log passed. A common scale on the
+two families passes the sign of each selected finite sum. The
+phase variant uses the identification of the averaged dyadic
+curl, D≥40 and phase assumptions almost everywhere. It gives
+no uniform gap over phases. Try lowering D and allowing unbounded
+negative partial sums. With no gap the charge estimate forces
+W_j above a positive floor, whereas W_{j+1} ≤ W_j/4+1024 r_j
+for D≥6. Sum this directly to force a negative cost proportional
+to log distance, or exclude a soft level by one finite test.
+Here W_j is the charge majorant, distinct from the heat row W.
+
+## 16:17 UTC · What follows without a mass floor
+
+OffsetFinite2.log passed. The first run missed the explicit
+charge parameter in one theorem. For D≥6 a single finite
+comparison gives the quantitative bound 1/(4·2^(N+4)).
+Without a full gap the signed sum to 2^N is ≤C−cN for some
+c>0. This strengthens the qualitative criterion in one phase.
+
+OffsetBase1.log passed. The lower tangent on V, monotonicity of
+the mean of a second positive heat row, and integration of
+(2q−9s)² give a pointwise lower bound with coefficient 60,
+no charge or gap assumed. Both G₁ and G₂ are then negative on
+the tail, with G₂−G₁ positive. The 60 remains below 540/7.
+Check the physical meaning with Maxwell and a scalar/tensor
+mixture, then examine whether a shift-energy lower bound on
+the actual diagonal cut can provide the missing excess.
+
+## 16:19 UTC · How much transverse change is needed
+
+OffsetControl2.log passed. The first run needed simplification
+of pointwise operations in the derivative check. SlopeProbe1.log
+used one missing name. For a homogeneous shell mixture with
+tensor share r of V the limit of n²(G₂−G₁)/(−G₁) is exactly
+540/7−36r/7, hence 72 for Maxwell. Every smaller threshold
+admits some positive tensor share at the level of this test.
+This concerns the stress table only.
+
+On the actual rotated Wilson geometry try the prediction u on
+a diagonal cut. Use one physical tangent step U, squared norm
+N and squared differences D1, D2 of orders one and two. The
+critical combination at n becomes
+(3n²+c)D1/2−n² D2/2−cN. A translation by floor(n/6)
+that leaves overlap ≤N/5 forces D1≥(288/5)N/n².
+If D2≤D1/4 this pays 2N beyond the critical value, which
+could pay for the straight-period error. Try the finite inequalities
+and check how much of this is forced by the transfer construction.
+
+## 16:23 UTC · Review of the signed test
+
+Recorded the constants, controls and non-uniformity in
+[oblique-sum](../library/oblique-sum.md). The kinetic test uses
+exactly the ordered limit at each fixed pair or finite prefix,
+as indicated. All targeted checks for Offset have passed with
+the three usual axioms. The next Lean check, ObliqueShift,
+has been waiting on the serial wrapper. Process listing by ps
+was denied. Checked lockf via lsof. No change to the lock.

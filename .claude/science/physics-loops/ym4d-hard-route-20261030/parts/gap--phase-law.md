@@ -9,17 +9,22 @@ let G be the set of phases with semigroup gap at least m. The
 [one-phase criterion](../lean/Phase/Selection.lean) detects whether
 G is empty. The [nonzero connected four-point property](../lean/Excitation/Component.lean)
 is available almost everywhere. A single point of G could have
-probability zero. Try to recover the probability of G from the
-original Wilson limit and bound it away from zero for some m.
+probability zero. [The exact formula](../lean/Phase/README.md#probability-of-a-gap-and-a-four-point-measurement)
+now recovers the probability of G from the original Wilson limit.
+Its strict positivity for some m remains open.
 
 ## Obligations
+
+- unchecked: Phase.distribution and Phase.su2_distribution in Lean, awaiting independent review.
 
 - gap: Estimate the weight of G at some strictly positive rate in the calibrated limit.
 - gap: Obtain the required fields, short-distance laws and spectrum in one vacuum theory per group.
 
 ## Requests
 
-No interface change. The missing estimate concerns long distances.
+Check the use of compact subsets of the violation set, atoms on
+the threshold, and the almost-everywhere quantifier in Together.
+No external review yet.
 
 ## Work log
 
@@ -60,3 +65,54 @@ to control the low momentum contribution by spatial estimates.
 Lean API probe and compilation of PhaseBase from the combined
 source f159344d79dc0e69d6e799da845e192d4d5148c5a53424bf4ef71aeb567f96b2
 are in the serial queue. No new checked theorem yet.
+
+20:10–20:14 UTC. The API probe 1798574873-73378 confirmed compact
+metrizability, Borel sets, the probability law and uniform
+clustering. Some guessed lemma names failed. The Phase base
+compiled in 1798574908-73700 with log SHA-256
+aab983fd1b62871c081f60347999e2b6ff230bd64f21b11bb137bbba6a56808f.
+The remote search path excludes the job directory, so the attempt
+to import the base object failed. Use the combined source.
+
+The new test uses h(x) = x + x²(1−x²)/2. Each positive iterate
+is at most 1 on the line and nonpositive on the negative half.
+Starting from |x| ≤ 1/2, the iterates increase to the indicator
+of x > 0. Apply this to a f for arbitrary a > 0, shrinking a only
+in the proof of sharpness. Each step uses a finite recursion over
+moments. This avoids a polynomial approximation theorem, a variable
+sign convention on atoms and the choice of a weight near zero.
+
+The sign and bounded convergence proofs elaborated on the first
+probe 1798575069-74557, with two warnings since addressed and
+failed API lookups. The first combined test of the moment recursion
+and the compact selection is pending. Trying to recover the whole
+weight with just two moments will need a way to change the test
+by a factor depending on the phase, without knowing the phase.
+
+20:16 UTC. Job 1798575176-75271 caught two rewrites (integrable
+pointwise difference and membership in an intersection), one
+unused instance and failed API lookups. After repairs Lean 4.33.1
+job 1798575307-76575 returned 0. The [Phase verifier](../lean/Phase/verify.py)
+checked 194 axiom reports including all 19 new proofs against
+the supplied compiled imports. Only propext, Classical.choice and
+Quot.sound allowed. No rebuild of the imported construction.
+Full source and log in ymphase8a5a/dist1 under the temporary
+directory match the queue copies. SHA-256 in that order
+
+    8828e48f4d17e030c67ed8137f1a53b64ec96eee83d6d719d10e94a4cb540cd2
+    9d2702ae01f3dbc9b109a4881128a5611c7cfce6f1e85c007b23f2713bc74661
+
+An alternate check of the sign limit uses the increment itself.
+On [d,1−d], 0 < d < 1/2, the gain is at least d³/2. On
+[−1/2,−d] it is at least 3d²/8. Thus the orbit exits each of
+these intervals in finitely many steps, and cannot cross zero
+from below. At zero it is constant. This agrees with the Lean
+fixed point argument. No independent research gate.
+
+Next try to replace the moments of arbitrary order by the score
+2 E f − E f² for a different finite test. This is bounded above
+by P(f > 0). To attain the supremum, approximate a continuous
+factor multiplying a test vector simultaneously in every phase.
+A distant translated tuple, sent far forward in time before use,
+should supply its own phase mean as the factor. This would leave
+a two-moment Wilson estimate, still to be proved.

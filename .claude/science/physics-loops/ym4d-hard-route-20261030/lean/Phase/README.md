@@ -241,6 +241,74 @@ difference $D(k)=6/((k+1)(k+2)(k+3)(k+4))$ has the stated order
 and fails even a sparse exponential bound. This checks the inference.
 There is no identification of that example as a Wilson correlation.
 
+## Probability of a gap and a four-point measurement
+
+In [the construction](../Excitation/Component.lean), almost every
+phase has a smooth quadruple with nonzero connected four-point
+function. An optimizer for the contraction factor could lie in
+the exceptional set. Any **strictly positive probability** of gapped phases would
+resolve this particular issue. The size of that probability is unknown.
+
+Fix $m>0$, $r=e^{-2m}$ and $G_m=\{x:\mathrm{HasMassGap}(A_x,m)\}$.
+[Weight](Weight.lean) proves the identity
+
+$$
+1-P(G_m) = \sup_Z P(f_Z>0),\qquad f_Z(x)=F_x(Z,0).
+$$
+
+The supremum ranges over single finite tests. The failure set is
+the union of their open violation sets, possibly uncountably many.
+On any nonempty compact subset of the failure set, amplify a finite
+subcover and separate the translated summands as in the one-phase
+argument. This gives one test strictly violating the bound everywhere
+on that subset. Inner regularity gives the identity. The compact
+subset itself need not support a canonical decomposition.
+
+There is a formula in the original mixture alone. Write
+$h(s)=s+s^2(1-s^2)/2$. For every real $s$,
+
+$$
+1-h(s)=(1-s)^2((s+1)^2+1)/2,\qquad
+s\le0\ \Longrightarrow\ h(s)\le0 .
+$$
+
+Hence $h$ and every positive iterate are bounded above by the
+indicator of $s>0$. For $|s|\le 1/2$ the iterates increase, stay
+in $[-1/2,1]$ and converge to a fixed point. Only $0$ and $1$
+are possible there. The limit is $1$ exactly for $s>0$. In particular
+an atom at zero contributes zero. Apply [bounded convergence](Sign.lean)
+to $s=a f_Z$ with $a>0$ small enough for this one test. Continuity
+and compactness allow that choice.
+
+[ReadSign](ReadSign.lean) evaluates the iterates using finite
+arithmetic on moments. From the moments $M_j$ of a variable $s$,
+start with $R_{0,j}=M_j$ and use
+
+$$
+R_{i+1,j}=R_{i,j+1}+(R_{i,j+2}-R_{i,j+4})/2.
+$$
+
+These are the moments of $h(s)^i s^j$. Replace the input sequence
+by $R_{i,0}$ and repeat. Start with $(-a)^j M_Z(0,j)$ from the
+separated words above. After $n+1$ replacements take moment one.
+[Distribution](Distribution.lean) calls this number
+$\mathrm{statistic}(\sigma,m,Z,a,n)$ and proves, for every real $b$,
+
+$$
+\big(\forall Z,\ a>0,\ n\ge0,\quad
+\mathrm{statistic}(\sigma,m,Z,a,n)\le b\big)
+\iff P(G_m)\ge 1-b.
+$$
+
+This determines the gap probabilities identically for every
+canonical decomposition. [Together](Together.lean) uses $b<1$ to
+obtain the gap, the scalar OS properties, motion off the vacuum and
+the smooth connected four-point measurement in the **same** phase.
+This is conditional. Even a nonzero connected four-point function
+of a composite would not alone identify the full interacting theory.
+The moments here use iterated separation after the cutoff limit.
+No finite cutoff or finite maximum moment order is claimed sufficient.
+
 ## Verification
 
 Run `python3 verify.py "$(mktemp -d)/proof"` here with the Lean 4.33.1

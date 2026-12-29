@@ -5,6 +5,8 @@ lease_until: 2026-12-29T01:17:25Z
 
 ## State of attack
 
+**29 December 2026 UTC, 257.** [SE257 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/seed257.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/seed257.py). On the long-orientation purity premise at $k\ge49$, a single elementary twist distinguishes the full ordinary DP256 seed from seven slow winding sectors on large even cubes. The choice is constant across each connected interval of strict successes, even with changing geometry. **Decision.** Test $S$ and $q_*$ together. A value of the latter in $[.008,.998]$ disproves the former threshold. Neither bound nor a nontrivial interacting match is proved.
+
 **29 December 2026 UTC, 257.** [DT257 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/direction257.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/direction257.py) and [sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources257d.md). Retaining the actual conditional direction gives a five-arc polynomial test for relative loss after every wait. The same threshold survives independent products where even two copies break OF55 (2). **Decision.** Seek the pin variance lower (2) including mixtures on both sides of the cutoff. A single hidden slow bit fails it. No estimate on the interacting tuning, nontrivial construction or physical gap yet.
 
 **29 December 2026 UTC, 256.** [OW256 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/oriented256.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/oriented256.py). The WV256 conditional local-law and vacuum comparison needs only a finite window of long-axis neutral partitions below twice the ordinary Perron power. Four copies restore positive integer multiplicities in the crossed readings. Neutral singular vectors suffice for the local event. **Decision.** Test this compact upper with the separate subcubic early bound. Use the full ordinary [DP256](../../../../../research/mass-gap/ym4d-20261215/followup/drift256.md) seed for finite-cutoff uniform loss because the projected argument leaves winding sectors. Neither Wilson upper, the nontrivial interacting match nor a physical edge is established.
@@ -1492,6 +1494,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: SE257 given CP142, PU142, CR142, DP256 and TH44 -> conditional separation of the full contraction and slow winding alternatives.
+- open: SE257 (1) with elementary twist ratio above .008 at fixed physical $M/m$ on interacting tuning -> ordinary DP256 seed.
+
 - argued: DT257 on OF55 §§1–2 -> whole-complement loss from the directional pin test.
 - open: DT257 (2) at a fixed physical stride, uniformly in volume and cutoff, on a nontrivial matched tuning -> physical edge and simple vacuum.
 
@@ -2918,6 +2923,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independently review SE257, especially counting entries with each multiplicity, simultaneous magnetic and electric singleton powers, changes of axis, the common ordinary divisor and the TH44 limits.
 
 - 29 December 2026 UTC. Independently test DT257 (1)–(5), especially the resolvent compression, the product blocks and the distinction between independent draws and reused pins.
 

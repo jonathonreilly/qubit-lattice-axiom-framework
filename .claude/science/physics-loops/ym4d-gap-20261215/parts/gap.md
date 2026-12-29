@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp276-lead
-lease_until: 2026-12-29T18:46:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp277-lead
+lease_until: 2026-12-29T19:15:25Z
 
 ## State of attack
+
+**29 December 2026 UTC, 277.** [CW277 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/crit277.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/crit277.py). On the selected UV235 inputs, at each fixed physical aspect $(1-A)/B_*$ stays above a strictly positive constant off an arbitrarily small fraction of periods. The constant may depend on that fraction and the aspect. At sufficiently small aspect the AB276 threshold itself fails on too many periods. **Decision.** Drop a vanishing normalized deficit. At larger fixed aspect bound the actual residual dependence in CW277 (3)–(4) and its discarded mass, or use a common spectral comparison that avoids the shorter period. The fixed-threshold upper, total interacting construction, unselected simple vacuum and physical gap remain open.
 
 **29 December 2026 UTC, 276.** [SV276 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/survival276.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/survival276.py) and [source transfers](../../../../../research/mass-gap/ym4d-20261215/followup/sources276.md). Short local redraws preserve every upper spectral subspace of the opposite-display Markov operator in the quantitative sense of (1), even after two independent conditional lifts. The bound is uniform in support probability. This is a statement about the display kernel, not a spectral identification with the transfer. At zero propagation error a final trace of power $2/3$ controls the full heat. An abstract product of weak channels defeats every larger exponent from these inputs. **Decision.** Keep the exact nonlocal row projections in [AB276 §3](../../../../../research/mass-gap/ym4d-20261215/followup/bounded276.md) ahead of short local substitutes. On UV235 at $s=2M$, $8\mid M$, $M/m\to A_0>0$, bound $20(1-A)\le B_*$ for $M/32$ periods, or falsify it on the actual Wilson law. If using local sweeps, first test SV276 (2) and control the weak directions in (3). Keep WS275 (2) for the single-field static comparison separate. The Wilson upper, total nontrivial interacting match, simple vacuum and physical gap remain open.
 

@@ -5,6 +5,8 @@ lease_until: 2026-12-29T09:18:28Z
 
 ## State of attack
 
+**29 December 2026 UTC, 266.** [CR266 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/crit266.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/crit266.py). Two local scalar controls decouple a dense patch from the entire distant quantum record and an arbitrary reference on every fixed band. They share the limiting local comparison and retain the relative exchange formula. Yet one matches a genuinely massless field and fails the ordinary purity test at every fixed aspect. **Decision.** Retire an inference from local decoupling alone. Keep the complete Wilson purity on $s=2M$, as (8) forbids moving its lower to arbitrarily large volumes first. Neither the required Wilson lower, total interacting identification nor unconditional vacuum simplicity or edge follows.
+
 **29 December 2026 UTC, 266.** [DP266 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/patch266.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/patch266.py) give an averaged conditional squared Hellinger bound $O_b((a/l)^4+(l/B)^4+\sqrt{B/m})$ for a dense Wilson patch with every complementary row link pinned. Two collars give decoupling from the entire distant quantum record and any reference on the physical energy band, $a=o(B)$, $B=\lfloor\beta^{1/29}\rfloor$. **Decision.** Test this against a local massless field with no hidden register. Keep [SP265 (6)](../../../../../research/mass-gap/ym4d-20261215/followup/spin265.md) above $41/50$ at $s=2M$ on UV235 as the global target. The purity lower, total interacting match, simple unselected vacuum and physical edge remain open.
 
 **29 December 2026 UTC, 265.** [IS265 §§1–3](../../../../../research/mass-gap/ym4d-20261215/followup/stationary265.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/stationary265.py) and [source comparisons and dense patch test](../../../../../research/mass-gap/ym4d-20261215/followup/sources265.md). Under the compact bound and stated smoothing inputs, one unselected reference suffices for the fixed traceless endpoint across stationary laws. **Decision.** Keep the whole ordinary purity including global sectors. At $s=2M$ on UV235 test [SP265 (6)](../../../../../research/mass-gap/ym4d-20261215/followup/spin265.md) above $41/50$ for some fixed positive $M/m$. For the separate local route bound the conditional Hellinger cost with the entire complementary row pinned as in the source note. [NF265](../../../../../research/mass-gap/ym4d-20261215/followup/finite265.md) rules out using separate local erasures alone. The decisive Wilson lower, compact premise, interacting total match, unselected simple vacuum and physical edge remain open.
@@ -1581,6 +1583,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CR266 -> local erasure survives a massless scaling limit.
+- open: strict limiting ordinary purity above $41/50$ on UV235 -> OR263 (1).
 
 - argued: DP266 on LL247, DA33 and ST227 -> dense patch with all pins and a distant quantum record.
 - open: global loss beyond shrinking patches -> complete slowest-mode test.

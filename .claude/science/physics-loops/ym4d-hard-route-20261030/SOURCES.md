@@ -131,6 +131,32 @@ Our endpoint is proved in the record. Cite beside it: Osterwalder and Seiler (se
 
 Each entry of the public library [math-tools](https://github.com/jonathonreilly/math-tools) names its source. If a proof uses a tool, cite that source here. In use now: the anonymous repository [gln](https://github.com/constantterm/gln) (rows 2746 and 2747), and OpenAI's [mathematics collection](https://github.com/openai/math).
 
+Works behind the tools tried in library/astra63-toolkit-chains.md (row 2756). Most trials failed or were changed on the way; the file says for each what was used. Titles from arXiv and Hexagon records, those of OpenAI from its collection:
+
+- Afonso S. Bandeira, Yuansi Chen, Almut Rödder, [Mixing of Symmetry-Aware Markov Chains](https://arxiv.org/abs/2612.35953).
+- Matthias Schlottbom, [Convergence of diffusion synthetic acceleration in several space dimensions](https://arxiv.org/abs/2612.40690).
+- Zhong Tan, Yucong Wang, Yunshun Wu, [Global well-posedness for the no-slip Navier-Stokes equations in a half-plane with measure-valued initial vorticity](https://arxiv.org/abs/2612.40261).
+- Žan Bajuk, [Area formula and uniqueness for non-compact curve shortening flow](https://arxiv.org/abs/2612.41310).
+- Z. C. Tu, [Absence of Finite-Range Additive Conserved Quantities in the Three-Dimensional Ising Transfer Matrix: A Lorentz-Geometric Approach](https://arxiv.org/abs/2612.32158).
+- Haibo Chen, Yang Chen, Xiaoling Liao, Yucai Su, [Central extensions and positive-energy representations of the Lie algebra of generalized Jacobi matrices](https://arxiv.org/abs/2612.40246).
+- Noema Nicolussi, Miloš Puđa, [Spectral estimates for Dirichlet-to-Neumann operators on the Royden boundary of infinite graphs](https://arxiv.org/abs/2612.02731).
+- Lorenzo Baldi, Khazhgali Kozhasov, Lucas Slot, [Positive polynomials on the sphere: average-case degree bounds for sum-of-squares representations](https://arxiv.org/abs/2612.39852).
+- Mark Gladden, [Sparse-port rigidity of calibrated nonlinear diffusions](https://hexagonmath.org/2612.07493v1) and [Positive preimages and terminal-noise obstructions for quantum Gibbs states](https://hexagonmath.org/2612.07494v1).
+- Yan Ru Pei, [Gaussian fluctuations of free and ground-state energies in two-dimensional disordered quantum spins](https://hexagonmath.org/2612.05715v1).
+- S. Armstrong and others, [balaban-lean](https://github.com/scottnarmstrong/balaban-lean), low-temperature renormalization group for O(N) spin models in Lean 4.
+- Anthropic, [formal-math, vp-vnp](https://github.com/anthropics/formal-math/tree/main/vp-vnp).
+- OpenAI, [A spectral gap throughout the high-temperature Sherrington-Kirkpatrick phase](https://github.com/openai/math/tree/main/preprints/A-spectral-gap-throughout-the-high-temperature-Sherrington-Kirkpatrick-phase-September-24-2026).
+- OpenAI, [Stretched exponential barriers for typical SK initial states](https://github.com/openai/math/tree/main/preprints/Stretched-exponential-barriers-for-typical-SK-initial-states-September-24-2026).
+- OpenAI, [An L3 bound for the trilinear Hilbert transform](https://github.com/openai/math/tree/main/preprints/An-L3-bound-for-the-trilinear-Hilbert-transform-October-5-2026).
+- OpenAI, [Bounded scalar curvature and smooth extension of four-dimensional Ricci flow](https://github.com/openai/math/tree/main/preprints/Bounded-scalar-curvature-and-smooth-extension-of-four-dimensional-Ricci-flow-September-24-2026).
+- OpenAI, [Ordinary two-point correlations of multiplicative functions](https://github.com/openai/math/tree/main/preprints/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026).
+- OpenAI, [Quantitative Near-Kerr Evolution and Generic C2 Future Inextendibility](https://github.com/openai/math/tree/main/preprints/Quantitative-Near-Kerr-Evolution-and-Generic-C2-Future-Inextendibility-September-23-2026).
+- OpenAI, [The Gaussian free field limit of the balanced six-vertex model with variance multiplier 1 over arcsin(c/2)](https://github.com/openai/math/tree/main/preprints/The-Gaussian-free-field-limit-of-the-balanced-six-vertex-model-with-variance-multiplier-1-over-arcsin-c-over-2-September-23-2026).
+- OpenAI, [The critical dimension for one-phase Bernoulli minimizers](https://github.com/openai/math/tree/main/preprints/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026).
+- OpenAI, [Uniform quasipolynomial-time trace reconstruction](https://github.com/openai/math/tree/main/preprints/Uniform-quasipolynomial-time-trace-reconstruction-October-5-2026).
+- OpenAI, [A latest-anchor induction with spectrally compact masks for worst-case trace reconstruction](https://github.com/openai/math/tree/main/preprints/A-latest-anchor-induction-with-spectrally-compact-masks-for-worst-case-trace-reconstruction-October-5-2026).
+- OpenAI, [Positive scalar curvature and uniform codimension two width](https://github.com/openai/math/tree/main/preprints/Positive-scalar-curvature-and-uniform-codimension-two-width-September-23-2026).
+
 ## 4. Numbers used as a guide, never as a proof step
 
 - Andreas Athenodorou, Michael Teper, [SU(N) gauge theories in 3+1 dimensions: glueball spectrum, string tensions and topology](https://arxiv.org/abs/2106.00364), arXiv:2106.00364 (2021).

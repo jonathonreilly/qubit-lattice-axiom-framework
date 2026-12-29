@@ -1,30 +1,31 @@
-*Row 2759, gpt-6.3-astra max, state during its second session, 29 December 2026, 19:30 UTC. Written by the author, NOT CHECKED by another model, Lean drafts not run. The job goes on; the final file will replace this one.*
+*Row 2759, gpt-6.3-astra max, state after its third session, 29 December 2026, 20:20 UTC. Written by the author, NOT CHECKED by another model, Lean drafts not run. The job goes on; the final file will replace this one.*
 
 # 2759 · A neutral signal and its scale dependence
 
-> **Expert prompt · imagined for Michael Aizenman, not a quotation**  
-> Win with an exact inequality for a gauge-invariant observable in the interacting measure, with a free comparator fixed before taking limits. Perturbative running loses control of the remainder, a strong-coupling expansion loses the weak-coupling regime, and the proposed pair estimate loses the signal to absolute errors. Find a sign that survives conditioning or reflection, sum it across scales, and prove which limits preserve it. Test the result against three free colours and state precisely what it says about the spectrum.
+> **Expert prompt · imagined for David Brydges, not a quotation**  
+> Start with an exact, gauge-invariant comparison across scales on the interacting measure. Find a signed contribution that survives subtraction of the full three-colour Gaussian answer and bound the remainder on the scale of that contribution. A formal running coupling leaves the error open, and absolute bounds on a tiny separated pair lose the signal. Prove what accumulates, specify the order of limits, and test whether the effect can really say anything about a gap.
 
 ## Current summary
 
-**ARGUED · choice of question.** Keep the Jaffe–Witten goal. A band exit alone needs a control on the same geometry, in the same state preparation, with the same reading for three free colours. Even a true difference at fixed cutoff could disappear on a continuum trajectory. Seek a signed cumulative difference with an explicit scale interval and separate its origin from the question of a physical mass.
+**ARGUED · question.** Keep the Jaffe–Witten target. Ask which changes of a neutral signal survive removing the lower-dimensional local operators that the Wilson interaction brings into it. A first band exit can be genuine and still select a massless limiting energy law. No money, account or owner action was needed.
 
-**PROVED on paper, subject to review.** There is an **upper exit** on the actual isotropic four-dimensional $SU(2)$ Wilson law. Take any infinite-volume limit from periodic hypercubes with sides powers of two. Write $B_{ij}$ for the average of the four equally oriented scaled magnetic plaquettes at a vertex and $T$ for covariant time shift. Read
-\[
-         O=((2-T-T^{-1})B_{12})\cdot(B_{13}\times B_{23}).
-\]
-It uses three time slices. There is no added quadratic term. Let $P_n$ be its centered correlation at separation $2n$ and $G_n$ the same experiment on three independent Maxwell colours with ordinary shifts. For any fixed $1/9<\alpha\le\beta<1/6$, uniformly at $t^\alpha\le n\le t^\beta$,
-\[
- G_n\sim A_* n^{-16},\qquad P_n-G_n\sim D_* t^{-1} n^{-8},
- \qquad A_*,D_*>0.
-\]
-The constants are given in (26), (31), (38). With $x=(D_*/A_*)n^8/t$, the doubling ratio divided by the free one exceeds one by $(255+o(1))x/(1+x)$. The first exit from $(2^{-17},2^{-15})$ starting at a large fixed delay occurs at $n\sim(A_* t/(254D_*))^{1/8}$. The signed log excess sums to $(8\beta-1)\log t+O(1)$ from below crossover to $t^\beta$ for $1/8<\beta<1/6$. See §§6 and 8. Section 11 pushes the upper exponent for this comparison a little further, to any fixed $\beta<1/6+1/60000$.
+**PROVED on paper, pending independent review and Lean.** For the **original unnormalized detector and the states of row 2754**, the first exit is on the **high side**. After the fixed local subtraction in (82) there is a **second upper exit**. After both subtractions the free band persists through every fixed power below $t^{1/3}$. These are estimates in lattice units under the actual four-dimensional $SU(2)$ Wilson law of §17, including the two-stage limits proposed in the question and periodic-limit states. No equality of the states is assumed.
 
-**Mechanism.** A localized equation at each endpoint preserves the small free term and exposes the first interaction before taking norms. The quadratic coefficient is a sum of two same-sign integrals from the Wilson action after the common-frame cancellation. The delayed overlap with $|B_{13}|^2+|B_{23}|^2$ tends to $-1$ past crossover. Subtracting the calculated admixture restores the faster free power (§7). At first exit the limiting energy probability has weight $1/255$ in a slower component and reaches zero energy (§10). Separated products have a free composite-field description there. This identifies operator mixing and gives no physical mass.
+Write $g=t^{-1/2}$. The three fixed neutral readings are $J_{\rm old}$ of §9.1 (the question's determinant times $g^{-3}$), $J_1=J_{\rm old}-gL_5$, and $J_2=J_1-gL_6$. The coefficients in $L_5,L_6$ are given by convergent lattice sums, without a fit to any correlation. For delay $2n$ let $G_n\sim A n^{-16}$ be the original three-colour free lattice pair. For every fixed $1/8\le\beta<1/3$, uniformly for $t^{1/8}\le n\le t^\beta$, the following leading pairs have relative error $O(t^{-\zeta})$ for some $\zeta>0$.
 
-**PROVED on paper for the question's original detector.** Its axis interchange cancels this coefficient. Rederiving its linearization and free calibration gives free-band retention through every fixed power below $t^{1/6}$ in the state used here (§9). In a narrow power interval (58) also resolves its pair up to $o(t^{-1}n^{-10})$ with a nonnegative correction. Strictness and the sign of the change in that ratio are open. Equality with row 2754's state is open.
+| Reading | Pair to leading order | First integer exit after a sufficiently large fixed launch | Ratio past crossover within this window |
+|---|---|---|---|
+| $J_{\rm old}$ | $G_n+c_5 t^{-1}n^{-10}$ | $\sim (At/(62c_5))^{1/6}$ | $2^{-10}$ |
+| $J_1$ | $G_n+c_6 t^{-1}n^{-12}$ | $\sim (At/(14c_6))^{1/4}$ | $2^{-12}$ |
+| $J_2$ | $G_n$ | none in this range | $2^{-16}$ |
 
-**FAILED as a gap proof.** The smaller signed correction in the original determinant, a running coupling over exponential scales, matching to a physical continuum trajectory and a uniform positive gap remain open. The next calculation is specified at the end. No imported draft theorem, numerical inference, independent review or Lean run. The finite algebra source is [work/Mixing.lean](work/Mixing.lean). No owner action or paid resource was needed. The physics-loop repository guides are absent here. This is a standalone paper attack, with no change to the supplied record.
+**PROVED · sign and accumulation.** With $x=c_5 n^6/(At)$ the excess of the original ratio relative to the exact free ratio is $(63+o(1))x/(1+x)$ on $t^\alpha\le n\le t^\beta$ for $3/20<\alpha\le\beta<1/3$. For $J_1$ it is $(15+o(1))y/(1+y)$ with $y=c_6 n^4/(At)$ from some fixed power below $1/4$ through any fixed power above $1/4$ and below $1/3$. The signed log excesses sum to $(6\beta-1)\log t+O(1)$ and $(4\beta-1)\log t+O(1)$ respectively when straddling the corresponding crossover on these intervals. See §§13, 16, 24–26, especially (118)–(121). **Averaging the original detector with its spatial inversion gives the same second exit without putting any subtraction coefficient into the reading** (§28). Equation (125) treats the distinct comparison with the subtraction retained in the free experiment. The signed cross-correlations (126) isolate the action coefficients before squaring.
+
+**Mechanism.** The cubic action couples two legs of the determinant. A symmetry kills the constant quadratic response. First and second spatial moments are nonzero, tested on explicit Maxwell fields in (63), (110). These two slower components have respectively one and two derivatives on two field strengths. The same integral controls both strict signs. The other reading (1) has an earlier upper exit at order $t^{1/8}$ from a quadratic with no derivative (§§5–7, 16). The obstacles in §§12 and 20 are historical. Sections 21–23 use the local cube identity, line sums and the position of a differentiated transport to pass the old quarter-power limit. Section 25 keeps Wick degrees separate while moving the subtraction to the observation scale.
+
+**FAILED as a gap proof.** In their respective first-exit units the energy laws converge to $(62\,\Gamma(16,2)+\Gamma(10,2))/63$ and $(14\,\Gamma(16,2)+\Gamma(12,2))/15$, with rate two. Both charge every neighbourhood of zero. The first unresolved correlation scale is $n$ comparable to $t^{1/3}$ where $g n^{3/2}$ no longer shrinks. Section 30 proves an actual loop bound $\|1-U_{\rm loop}\|_p\le\mathcal L gD^{5/4}$ for a fixed number of straight segments through every power below $t^{2/5}$. Repeated differentiated products still need a bound (§30.4). No low-side exit of the twice-subtracted signal, running coupling, matched continuum scale or mass gap has been established.
+
+**Verification.** The sign checks use [integers](work/jet.log) in §13.4 or a shorter [polynomial square](work/certificate.log) in §27. [Square.lean](work/Square.lean), [Jet.lean](work/Jet.lean) and [Mixing.lean](work/Mixing.lean) are **unrun**. There is no kernel check or independent review of the analysis. No verification of the continuum releases or edits to the source record.
 
 ## 1. Target and design
 
@@ -848,9 +849,9 @@ Now (51) times $\mathcal L n^{-8}$ divided by $g^2 n^{-10}$ costs at most $\math
 \]
 In fact choose $n=\lfloor t^\beta\rfloor$. The parameter $x_n$ has a limit, possibly infinite. For every fixed $\varepsilon>0$ the probability of $(\varepsilon/2,\varepsilon)$ in (53) is strictly positive and the endpoints are continuity points. For all sufficiently large $t$ the actual spectral measure therefore has positive weight in that interval in units of $1/n$. The positive shift reweighting cannot create support there. This proves the assertion even if a vacuum atom were present. It is an upper bound in lattice units, consistent with much smaller energies. There is no lower bound on the spectrum of all states in physical units here.
 
-## 12. Remaining calculation and verification status
+## 12. Earlier obstruction, before the solution in §§13–18
 
-**FAILED · original signed drift.** For $J_{\rm old}$ the leading constant-array coefficient vanishes by a symmetry of the ordered words. In (58) positivity gives no strict lower bound and does not compare two consecutive scales. More precisely, writing $q_n^{\rm old,0}=G_{2n}^{\rm old}/G_n^{\rm old}$, (58) gives
+**FAILED at this stage · original signed drift.** For $J_{\rm old}$ the leading constant-array coefficient vanishes by a symmetry of the ordered words. In (58) positivity gives no strict lower bound and does not compare two consecutive scales. More precisely, writing $q_n^{\rm old,0}=G_{2n}^{\rm old}/G_n^{\rm old}$, (58) gives
 \[
  \frac{P_{2n}^{\rm old}/P_n^{\rm old}}{q_n^{\rm old,0}}-1
   =t^{-1}\left(\frac{C_{2n}^{\rm old}}{G_{2n}^{\rm old}}
@@ -861,9 +862,9 @@ Indeed the error of linearizing the denominator is $O(t^{-2}n^{12}(1+\log n)^C)=
 
 **ARGUED · next decision.** Compute that moment on the affine curvature jets that actually occur in a separated free contraction. These obey $dY=d^*Y=0$ off contact. Retain the boundary terms in (30) until after combining the two differentiated rows. For example, with expansion about the origin, one admissible test jet has constant $Y_{yz}$ together with $Y_{yx}(z)=z_x v$ and $Y_{yu}(z)=-z_u v$ for a fixed colour $v$, other independent components zero. Its curls vanish since the only varying coordinates repeat an index, and the two divergence terms cancel. It tests the interchange-odd product of the constant field with the difference of derivatives. Neither elimination of the boundary terms for this jet nor a nonzero coefficient is claimed. If $n^{10}C_n^{\rm old}$ tends to a strictly positive number $c$, the displayed ratio excess will be $(63c/A_{\rm old}+o(1))t^{-1}n^6$ there. If it vanishes, the determinant may require still higher terms. This conditional observation is not counted as the result.
 
-**FAILED · mass gap.** There is no estimate here of running-coupling drift after projection away from lower-dimensional operators at exponentially large distances. At $g n^3$ of order one the error in the subtracted representative (45), even with §8.3, can equal its entire $n^{-8}$ size. There is also no matching of these polynomial scales to a fixed Yang–Mills continuum trajectory. The state is an ordinary periodic limit with site positivity. I did not use the diagonal-reflection construction or assume uniqueness. A first exit of a single composite observable, even one followed by a growing interval of signed excesses, cannot by this argument identify the physical mass scale.
+**FAILED · mass gap.** There is no estimate here of running-coupling drift after projection away from lower-dimensional operators at exponentially large distances. At $g n^3$ of order one the error in the subtracted representative (45), even with §8.3, can equal its entire $n^{-8}$ size. There is also no matching of these polynomial scales to a fixed Yang–Mills continuum trajectory. Through this section the state is an ordinary periodic limit with site positivity. Section 17 gives the extension to the other construction without assuming uniqueness. A first exit of a single composite observable, even one followed by a growing interval of signed excesses, cannot by this argument identify the physical mass scale.
 
-**Verification.** PROVED means a written proof here, pending independent review. The algebra file [Mixing.lean](work/Mixing.lean) covers the component identity (32)–(33), numerator and positivity in (31), the spanning determinant in §9.1, the pair factor, ratio arithmetic and some power inequalities. **Unrun, no kernel check.** It does not formalize the field estimates. No floating-point computation, Monte Carlo, external solver, subagent or separate review pass was used. The releases and their Lean proofs were not verified. No money, account, publication or changes to the source record were required. This file is the sole checkpoint.
+**Verification through §12.** PROVED means a written proof here, pending independent review. The algebra file [Mixing.lean](work/Mixing.lean) covers the component identity (32)–(33), numerator and positivity in (31), the spanning determinant in §9.1, the pair factor, ratio arithmetic and some power inequalities. **Unrun, no kernel check.** It does not formalize the field estimates. No floating-point computation, Monte Carlo, external solver, subagent or separate review pass was used. The releases and their Lean proofs were not verified. No money, account, publication or changes to the source record were required. This file is the sole checkpoint.
 
 ## 13. Continuing the original calculation
 
@@ -932,7 +933,1059 @@ times the exponential plane wave measured at the face centre relative to its roo
 
 Change variables to $p=k/n$ and multiply each curl by $n$. The rescaled one-wave measure, after extracting $n^{-2}$, tends to $e^{-2|k|}d^3k/(2|k|(2\pi)^3)$. The curl and measure together supply $n^{-4}$ per crossing. By (61) and polarization, $n$ times the quadratic evaluation on rescaled curls tends to the evaluation of (60) on the continuum waves with their first derivatives. The convergence of the polarization sums can use the transverse projections, or continuous frames away from an axis of measure zero. For domination, the wave bounds in (61), including the two scaled differences, cost at most $C(1+|k|)^3 e^{n\omega/2}$ per wave since the working balls fit within that time radius. The estimates are bilinear with the product of these costs, by applying them to each factor or polarizing after normalizing each input separately. The remaining measure is bounded by $C e^{-c|k|}d^3k/|k|$ per wave since $\omega$ is comparable to $|p|$ on the spatial cube. This proves convergence of the quadratic part. The four-crossing part is $O((1+\log n)^C n^2 n^{-16})$ by §9.2 and separation, which disappears in (62). Thus the next task is a strict inequality, with no undifferentiated logarithm left in the leading coefficient.
 
+### 13.3 A nonzero jet entirely from the action
+
+**PROVED.** A useful choice differs from the example in §12 by using the other transverse axis. With a fixed unit colour $H$ take
+\[
+    (Y_0)_{yz}=H,\qquad
+    P_z(r)=\tfrac12(r_x^2-r_u^2)H,\quad P_{\mu\ne z}=0,
+    \qquad Y_1=dP.                                           \tag{63}
+\]
+The linear components in face-centre coordinates are $(Y_1)_{xz}=r_x H$ and $(Y_1)_{uz}=-r_u H$. Both discrete Maxwell equations hold by exactness and cancellation of the two second differences. All relevant edges of the original words have **zero** $P$. Moreover $\ell_{f_i}(Y_1)=0$ for all three rows and only $\ell_b(Y_0)=-2H$ survives on the constant field. Thus only the response of $h_x,h_u$ to $Y_1$ is needed. In particular no explicit loop variation can give a positive result on this test.
+
+At linear order write $h_i=h_{\rm c}+k_i$, where $h_{\rm c}$ is the common $yz$ combination in (50) and $k_i$ the $yi$ part. In $\mathscr S$ the $h_{\rm c},h_{\rm c}$ term vanishes by antisymmetry in the two scalar stencils after factoring $(e_a\times e_d)\cdot H$. The $k_x,k_u$ term vanishes by $z$ reflection, under which both stencils are even and $P$ is odd. Interchange of $x,u$ negates $P$, so the two remaining terms add. Put $I$ equal to the scalar coefficient of $\mathscr S(P,V_{h_{\rm c}} e_a,V_{k_x}e_d)$. With the minus sign in (28) we get $W(h_x,h_u;P)^{ad}=2 I(e_a\times e_d)\cdot H$ and
+\[
+                      \mathcal D(Y_0,Y_1)=-8 I .              \tag{64}
+\]
+
+Here is an explicit calculation of $I$. Write $V=V_{h_{\rm c}}, W=V_{k_x}$ in scalar components. In (32)–(33) the curvature may vary on faces. Indeed in the commutator of $\mathcal T_\mu,\mathcal T_\nu^{-1}$ the negative square is based one step back in $\nu$, and shifting it forward in the sum places the curvature at precisely the face of $r',q'$. All other terms were computed word by word. The change to left increments still contributes zero since $P$ vanishes on the source edges. The integrations by parts converge by the affine bounds of §13.2. The common link direction is $y$, and among faces with background only $xz$ can couple the $x$ and $z$ components. Consequently the diagonal and curvature terms give respectively
+\[
+ I=\sum_r(r_x^2-r_u^2) V_y(T_z-T_z^{-1})W_y
+       -\sum_r(r_x+\tfrac12)((1+T_x)V_z)((1+T_z)W_x).       \tag{65}
+\]
+In the diagonal term we have used $T_z P_z=P_z$. In the curvature term the order of the two colours is reversed. No terms of the form $p'\times r'$ or $q'\times s'$ mix the $x,z$ components.
+
+For clarity put $a=s_x^2,\ d=s_u^2,\ b=s_y^2,\ c=s_z^2$, $A=1-a/4,\ D=1-d/4,\ C=1-c/4$ and $L=a+d+b+c$, using (31). The two face multipliers in the negative-exponential transform are
+\[
+ h=e^{\mathrm i(p_y+p_z)/2}-e^{\mathrm i(3p_y-p_z)/2},
+ \qquad k=\tfrac{\mathrm i}2s_x e^{-\mathrm i p_y/2}.
+\]
+Thus $(\widehat V_y,\widehat V_z)=(\mathrm i s_z,-\mathrm i s_y)h/L$ and $(\widehat W_y,\widehat W_x)=(\mathrm i s_x,-\mathrm i s_y)k/L$. Use $\mathrm i\partial_x$ for the midpoint $r_x+1/2$ at the $xz$ face, and $-\partial_x^2+\partial_u^2$ for the coordinate square difference on the $y$ link. Before averaging phases, (65) is the integral with common factor $c_z\bar h e^{-\mathrm i p_y/2}$ of
+\[
+ -\frac{c}{L}(-\partial_x^2+\partial_u^2)\frac aL
+             +\frac{2 b A}{L^2}\left(1-\frac{2a}{L}\right).
+\]
+In particular the sign of $k$ follows from $-\tfrac12(1-e^{\mathrm i p_x})$ at the lower corner. The derivatives in this display are momentum derivatives. The differentiated first-order symbol $\sin p_z\,a/L$ has second derivatives $O(|p|^{-1})$, so the Fourier operation is justified in $L^2$ by excision as in §5.4. Averaging the phase in $y,z$ gives $C(\cos p_y-\cos 2p_y)=C b(3-b)/2$. Integrate the diagonal part by parts once, using $\partial_x a=2s_x c_x$. Its integrand inside the common factor becomes $4c[aA/L^3-a(aA-dD)/L^4]$. The boundary of a ball about zero contributes $o(1)$ by the displayed orders, and the periodic faces cancel. Average the result under $a\leftrightarrow d$. This gives the real integral
+\[
+ \begin{split}
+ I&=\mathbb E\left[C\,\frac{b(3-b)}2
+             \left(\frac{T_3}{L^3}+\frac{T_4}{L^4}\right)\right],\\
+ T_3&= b[(A+D)(b+c)+(a-d)^2/4],\\
+ T_4&= 2c[(aA+dD)(b+c)+2ad(A+D)].                            \tag{66}
+ \end{split}
+\]
+Here $\mathbb E$ uses independent uniform momenta on the four circles. The numerators are nonnegative. The factor $3-b$ changes sign. Replacing the whole integrand by its absolute value would not prove strictness.
+
+### 13.4 A rational lower bound
+
+**PROVED on paper by finite integer calculation, Lean source unrun.** For $k=3,4$ replace $L^{-k}$ by
+\[
+  \sum_{m=0}^{160}{m+k-1\choose k-1}(16-L)^m/16^{m+k}.
+\]
+Call the resulting integral $I_{160}$. The inequalities used below are
+\[
+             10^9 I_{160}>28000,\qquad
+             10^9{164\choose3}(13/16)^{161}<3.                \tag{67}
+\]
+For $b\le3$ this replacement is a lower bound. For $b>3$ we have $L>3$. With $q=1-L/16$ the relative tail equals the probability that at most $k-1$ successes have occurred in $160+k$ independent trials of success probability $1-q$, by counting failures before success number $k$. In particular some set of $161$ trials failed, so a union bound gives at most $\binom{164}{3}(13/16)^{161}$. On this region $|C b(3-b)/2|\le2$, $T_3\le 3L^2$ and $T_4\le 4L^3$ by the defining expressions and $0\le a,d,b,c\le4$. For $T_3$ one may use $(a-d)^2/4\le a+d$. For $T_4$ use $4ad\le(a+d)^2$. The absolute integrand there is at most $14/3<5$. It follows that $I>(28000-15)/10^9>0$.
+
+For reproducibility here is the integer calculation of (67), with no trigonometric evaluations. Define arrays indexed by $0\le m\le160$,
+\[
+ p_j(m)=\sum_{i=0}^j(-1)^i{j\choose i}4^{j-i}{2(m+i)\choose m+i},
+ \quad q_j=4p_j-p_{j+1},\quad r_j=3p_{j+1}-p_{j+2}.
+\]
+Indeed $p_j(m)$ is the mean of $x^j(4-x)^m$ on one circle with $x=2-2\cos p$, since the constant term of $(2+z+z^{-1})^m$ is $\binom{2m}{m}$. For arrays use $(v*w)_m=\sum_{i=0}^m{m\choose i}v_i w_{m-i}$ and
+\[
+ [v,w,r,s]_k=\sum_{m=0}^{160}{m+k-1\choose k-1}16^{164-m-k}
+                               ((v*w)*(r*s))_m.
+\]
+Expand $(16-L)^m$ by the multinomial theorem. Equation (66), using $a,d$ symmetry, gives the following numerator over $32\cdot16^{164}$:
+\[
+\begin{split}
+  &2[q_0,p_0,r_2,q_0]_3+2[q_0,p_0,r_1,q_1]_3
+   +2[p_2,p_0,r_1,q_0]_3-2[p_1,p_1,r_1,q_0]_3\\
+  &\quad +4[q_1,p_0,r_1,q_1]_4+4[q_1,p_0,r_0,q_2]_4
+                  +8[q_1,p_1,r_0,q_1]_4.
+\end{split}
+\]
+Integer division after multiplication by $10^9$ gives $28109$. The ceiling of the other left side of (67) is $3$ with a nonzero remainder before rounding up. See [integer calculation](work/jet.py) and [full integers](work/jet.log). The computation used a single process. The sign needs the finite inequalities, not a floating-point approximation of (66).
+
+**PROVED · strict reflected norm.** In (62), if the norm vanished, the continuous bilinear wave evaluations would vanish for every pair of nonzero momenta and transverse polarizations, by positivity of the measure on open sets. They would therefore vanish on the complex span of their constant and linear jets. At any fixed direction a wave with frequency scale $r$ has constant term proportional to $r$ and derivative proportional to $r^2$. Two distinct positive scales isolate either part. Take polarization $\hat z$ with the chosen colour. The difference for directions $\pm\hat y$ isolates a pure constant $yz$ component after projection onto constants. The average for directions $\pm\hat x$ in the derivative part has just $\partial_x F_{xz}=-1$ and $\partial_u F_{uz}=1$ at unit scale, since the mixed derivatives cancel. Thus the two inputs in (63) are in the span. Their polarized value is half of (64), nonzero by (67). This contradiction proves
+\[
+                                c_{\rm old}>0.                 \tag{68}
+\]
+The sign comes from a squared matrix element of the cubic Wilson interaction. No input about a running coupling has been used.
+
+## 14. Crossing the old detector's threshold
+
+### 14.1 The third order
+
+**PROVED.** In (51) the cost $g^3 n$ is avoidable. In fact at order three the centered representative costs at most $\mathcal L g^3$ whenever (10) holds in the required fixed moments. Here and below enlarge the fixed support budget by decreasing the fraction in $R$ if needed.
+
+An ordinary point replacement of positive cost $j$ in (17) costs at most $\mathcal L n^{j+1}$, by the actual radial bounds of §4.2, hence saves at least one power against $n^{2j}$ for $j\ge2$. For the first differentiated row the corresponding bound is $\mathcal L n^j$, saving one against $n^{2j-1}$ for $j\ge2$. For the second or third row in the initial replacements the preceding residuals give the bounds of §9.2, saving at least one for a positive cost there. An initial derivative of either fixed root word costs $O(1)$ at order one, and on a residual the path sum of the root kernel is bounded as in §9.3. The derivative in any later positive-cost rule costs at most $\mathcal L n^j$ and also saves a power. Expanding a remaining fixed root word costs $O(1)$ at every fixed order. These savings are relative to the total budget $n^{2j-1}$ at order $j$. Zeroth-order contractions and smoothing do not increase it.
+
+Thus terms of coefficient size potentially exceeding $\mathcal L n^4$ at third order arise only from $R_{h_x}$ with two other raw root rows, followed by two order-one $R$ replacements and otherwise only zero-cost steps. Terms with four or more final factors already suffice by (10). To end at degree two these exceptional terms require two scalar incidence contractions, since each $R$ adds one factor to the initial three.
+
+Here are the absolute kernel details for the saving in these terms. Think of each $R$ as creating two new point slots, discarding its input. Divide the absolute coefficients of the first such operation by $n$ and the other two by $n^2$. For fixed input the resulting mass is at most $\mathcal L$. Each of the two new slots has single-point marginal mass at most $\mathcal L/n$. For a tree link expanded by peeling this follows by counting at most a bounded number of occurrences of a prescribed face instead of $C s$ occurrences of arbitrary faces, $s=1+|z|$ about the tree root. For the $q$ terms on the first row the remaining weighted sum is bounded by
+\[
+ \frac Cn\left(1+\sum_{s\le Cn}s^3 s^{-5}s+n^{-5}n^5\right)
+ \le C(1+\log n)/n.
+\]
+For $Xq'v$ on that row, fixing the tree slot leaves $n^{-1}\sum_s C s^3 s^{-4}$, and fixing the explicit $X$ leaves at most $C s^{-4}s/n$ at its location. For the other two operations use $\|dv\|_1+\|r\|_1\le C(1+\log n)$, $\|v\|_1\le Cn$, $\|v\|_\infty\le C$ and at most $Cn$ terms in any tree slot. These prove the same marginal bounds, including a fixed input face's $q^\circ$. If **both** slots of one operation are paired with each other, the same gain holds after weighting by the incidence kernel. In a product of two tree slots fix the location of the word and the second slot, then sum the kernel on the first strip at cost $C$ instead of $Cs$. In $Xq'v$ use the strip with the explicit $X$ held fixed. The bounds just given apply. The local root term of the first operation costs only $C/n$ to begin with.
+
+Indeed the absolute incidence kernel between raw slots is bounded by $C(1+|z-z'|)^{-4}$ with total mass $O(\log(2n))$ in the ball by (16). A contraction against a previously smoothed slot costs $O(n^{-4}\log(2n))$. Of the two contractions at least one uses a created slot, since only two original slots remain after the first $R$. If its two slots have different birth steps use the marginal bound at the later step with the earlier position fixed. Subsequent operations can be summed out first at their uniform mass bounds, discarding other scalar contractions by their sup bounds. The selected slot cannot have been replaced before its contraction. If the birth steps agree use the same-operation estimate above. The elimination order can be fixed by slot labels, independently of the positions. This proves the extra $n^{-1}$ up to logarithms. The centered quadratic term therefore costs at most $\mathcal L n^4 n^{-4}$ before the factor $g^3$. This proves the assertion.
+
+### 14.2 First consequence
+
+**PROVED on paper.** Provided the finite inequalities (67) are used as above, the specific determinant (176) in its **unnormalized** version has an **upper exit** in the state of §2. Already the estimates of §11.1 suffice for the following uniform result, where $\gamma_+=1/6+1/60000$:
+\[
+ \begin{split}
+ P_n^{\rm old}-G_n^{\rm old}
+    &=(c_{\rm old}+o(1))\,t^{-1} n^{-10},\\
+ 1/6-1/120000&<\alpha\le\beta<\gamma_+,\qquad
+                        t^\alpha\le n\le t^\beta.             \tag{69}
+ \end{split}
+\]
+To see this, keep through order seven. The degree is at most ten. The averaging proof of §11.1 works through moment $22=2\cdot11$ by interpolating the quadratic error between 2 and 60 instead of 2 and 36. The interpolation weight of the 2-norm is $(1/22-1/60)/(1/2-1/60)>1/30$. All other bounds there hold for this fixed moment. Thus by (51), §14.1, parity at even orders and the geometric factor $g n^2$, the centered representative after $H_{\rm old}+gQ_{\rm old}^\sharp$ costs at most
+\[
+       \mathcal L (g^2 n^{-3}+g^3+g^4 n+g^5 n^5+g^8 n^{15}).   \tag{70}
+\]
+Here the fourth order uses at least three slots, the fifth and later retained orders at least two. Write $\sigma=n^{-8}+g n^{-5}$. Multiplying (70) by $\mathcal L\sigma$ and dividing by $g^2 n^{-10}$ gives, apart from logs, the sums of the two rows
+\[
+ \begin{array}{ccccc}
+ n^{-1}&g n^2&g^2 n^3&g^3 n^7&g^6 n^{17}\\
+ g n^2&g^2 n^5&g^3 n^6&g^4 n^{10}&g^7 n^{20}.
+ \end{array}
+\]
+All vanish with a strict power margin in (69), so the quadratic error from (70) also suffices. The two leading terms have normalized coefficient mass at most $\mathcal L\sigma$ as proved in §11.2. The comparison cost after division is at most $\mathcal L(t^{1-2\gamma_+}n^{-4}+n^2 t^{-2\gamma_+})$. It vanishes in precisely the indicated strict range. Undo the Gaussian replacements as in (58) and apply (62), (68). This proves (69).
+
+Put $x^{\rm old}_n=(c_{\rm old}/A_{\rm old}) n^6/t$. Uniformly there,
+\[
+ \frac{P_{2n}^{\rm old}/P_n^{\rm old}}{G_{2n}^{\rm old}/G_n^{\rm old}}-1
+           =(63+o(1))\frac{x^{\rm old}_n}{1+x^{\rm old}_n},
+ \qquad n^{\rm old}_{\rm exit}\sim
+        \left(\frac{A_{\rm old} t}{62 c_{\rm old}}\right)^{1/6}.       \tag{71}
+\]
+Indeed the relative pair increments have leading parts $x^{\rm old}_n,64x^{\rm old}_n$. The increasing limit $(1+64x)/(1+x)$ reaches two at $x=1/62$. The free ratio tends to $2^{-16}$ with error $O(n^{-1})$ by §9.1 and §5.1, negligible even compared with the small excess here. Combine (69) with §9.4 on overlapping powers and use the first-integer argument of (41), starting at any sufficiently large fixed delay. For bounded $x^{\rm old}_n$ the excess increases on doubling, its increment asymptotic to $63^2 x^{\rm old}_n/((1+x^{\rm old}_n)(1+64x^{\rm old}_n))$. The sum of the log excesses from a starting power below $1/6$ to the last doubling at or below $t^\beta$ for $\beta>1/6$ is $(6\beta-1)\log t+O(1)$, by the same telescoping proof as §6. This answers the signed question left in §12. The continuum issue there remains.
+
+## 15. A larger interval from the equations inside the moments
+
+**PROVED.** For every fixed $0<\beta<1/4$, all fixed finite moments in (10) are bounded there for $4\le N\le t^\beta$. For any fixed product of normalized averages as in (11), including invariant products at separate nearby roots, the error on this range is bounded by
+\[
+                           \mathcal L \sqrt g\, N .            \tag{72}
+\]
+This argument uses only the original tree. It avoids the progressively smaller power gains of §§8 and 11. The point is to do the elimination of a *vector error* while retaining the moment against which it is tested. A constant cannot survive that elimination. A derivative that reaches the test has a separate small bound.
+
+### 15.1 A weak estimate for vector errors
+
+Work first with scale $B$, radius $C_0 B$ about a tree root and possibly a larger working radius $C_1 D$ with $B\le D$, $D\le C t^\lambda$ for some fixed $\lambda<1/4$. Constants such as $C_0,C_1$ may be enlarged a fixed number of times. Put $\epsilon=gD^2$. In addition to lower-corner framed faces allow an average of faces read from another corner, always using the tree path to that corner and then a cyclic traversal of the unit face. Averages use real deterministic coefficients bounded by $C B^{-4}$. Let $U_p(B,C_0)$ be the supremum of their component $L^p$ norms with coefficient bound $B^{-4}$, over locations within $C_0B$ of the root, orientations, corners, roots and orders. A bounded sum of such tests changes constants only. Initially $U_p\le\mathcal L$ by (2).
+
+For a fixed component $F$ of such a sum, $a=\|F\|_p$, take even $p\ge 2$. Let $E$ be the same component of an equivariant vector error in the lower-corner tree, consisting of positive orders $g^j$, with degrees bounded at each order and coefficient sums $\le\mathcal L D^{2j}$ before the factor $g^j$, retained to any needed fixed order, with $L^q$ tails $\le\mathcal L\epsilon^j$ starting at order $j$ in every fixed norm. The following inequality holds with arbitrarily large fixed $M$, some fixed $P\ge p$, and enlarged $C_2$:
+\[
+ \begin{split}
+ |\mathbb E E F^{p-1}|\le \mathcal L\big[
+   (\epsilon U+t^{-M})a^{p-1}
+       +\epsilon(B^{-4}+g U)a^{p-2}\big],
+ \qquad U=U_P(B,C_2).                                         \tag{73}
+ \end{split}
+\]
+As usual fix all power margins before choosing the order. The $P,C_2$ can depend on these choices and on $p,C_0$.
+
+Here is the proof. Smooth raw factors in $E$ by the point algorithm following (22), with cutoff radius $B$. All new point slots lie within $C_1 D+O(B)$ of the root per step. For using $U$ at distance $O(D)$ rather than $O(B)$ there is a detail: in (73) take $U$ to include **all centres within $C_2 D$** of the root, with support of each average in a ball of radius $C_2 B$ about its centre. The same convention applies to $F$, and will be maintained in the iteration below. More precisely write $U_p(B,D,C_0)$ for this enlarged supremum. For tests away from the root the tree path has length $O(D)$ but still at most four straight segments. This is the only enlargement needed.
+
+The bounds in §4.2 apply with $D$ in place of $n$ since $\|v_{\rm point}\|_1\le CB$, $\|dv_{\rm point}\|_1\le C(1+\log B)$ and all framed edges have peeling length $O(D)$. Every positive increment $j$ costs at most $\mathcal L\epsilon^j$ and a zeroth-order step has bounded cost. Stop a branch **immediately** if a derivative hits an exterior factor $F$ (here exterior means outside the polynomial being eliminated, even on overlapping links). Otherwise continue to smoothed slots, cutting off at a fixed order large enough that all the raw tails cost at most $\mathcal L t^{-M}$. The number of steps is bounded by degree and order as in §4.3. Terms reaching only smoothed slots still form an equivariant vector, since the internal rules commute with colour rotations and the slots are chosen in fixed order. Thus the total constant is zero. Each remaining monomial has at least one average at scale $B$. Hölder with $P$ large and (2) on the other factors bounds its $L^p$ norm by $\mathcal L U$. This gives the first term of (73).
+
+For the stopped terms, with a point kernel $v$ and any of the allowed $F$,
+\[
+                 \|D_vF\|_{p}\le
+                   \mathcal L(B^{-4}+g U).                   \tag{74}
+\]
+The derivative on the face edges costs at most $CB^{-4}(1+\log B)$ by (16), if its incidence and correction are estimated separately: the incidence uses $|dv|$, and the correction costs at most $\mathcal L B^{-4}g D\|v\|_1$ by (3) and the insertion formula. This is within the bound since $gDB\le\epsilon$. This applies to a different base corner as well since the incidence is unchanged and only a bounded number of edges enter. On the path to that corner the infinitesimal rotations in the tree are exactly $g$ times the deterministic signed sums of $v$ on its edges, since the tree links are identity. The sums are bounded by $C$ from the inverse cube along each of the four segments. Consequently that part of the derivative is $g$ times a bounded combination of new allowed averages, with the same corner convention. No random rotation is pulled out of an average here. Hölder with the remaining bounded-degree raw factors, $F^{p-2}$ and (74) gives the second term of (73), since $1/p+1/p+(p-2)/p=1$. Enlarging the moment index for (74) if needed does not affect the argument. This proves (73).
+
+Examples of admissible $E$ include the positive-order remainder in the first line of (17) after leaving $(r_f,X)$ and $D_v S$ exact, summed for any tests of bounded coefficient mass. Another example is the difference between the same face average in two trees after joining their roots by one path, or between two corners. To check this, in the first tree the path mismatch is a product of $O(D)$ framed links. Each is a product of $O(D)$ framed faces by peeling. Expand its conjugation on the scaled face using §4.2 with $O(D^2)$ letters. A common rotation used in joining the roots is included in that word. This produces precisely positive-order equivariant errors of the indicated size, even if letters repeat. The same argument works term by term for multiple nearby roots, with a bound on the sum of the absolute weights.
+
+### 15.2 Closing the estimate by reflection
+
+Choose $\lambda_0<1/4$, $4\le B\le C t^{\lambda_0}$, and $D=\lceil B t^\delta\rceil$ for fixed $\delta>0$ with $\lambda_0+\delta<1/4$. We claim
+\[
+ U_p(B,D,C_0)\le
+       \mathcal L\{B^{-2}+\epsilon^{1/2}U_P(B,D,C_2)\}.        \tag{75}
+\]
+It suffices to prove this for $p=2h$ with $h$ odd, arbitrarily large. Increase $P$ also to such an index.
+
+First take a lower-corner component $F=(X,f)$ of a fixed $k$th long difference of a translate of $r_B$ in a tree rooted at its centre with the differenced direction first, as in §3.2. The arrays $v=d^*Df,w=dDf$ here use the **inverse Laplacian** denoted by $D$ in §3.2, distinct from the working length. Cut them off at a small fixed fraction of the working length. By the tail calculation of §8.2, $f=dv+d^*w+e$ with $\|e\|_1\le C_k(B/D)^k\le C_k t^{-M}$ by taking $k$ large, $\|v\|_1+\|w\|_1\le C_k B$, $\|v\|_\infty+\|w\|_\infty\le C_k B^{-3}$. Also $\|dv\|_1\le C_k(1+\log B)$ by the derivative kernel bound in the near region and the differenced tail outside. On the support of $f$ the full projected incidence is unchanged. The corresponding compact identity is
+\[
+                        F=D_v S+ E+O_{L^q}(\mathcal L t^{-M}).
+\]
+Indeed use $(f-e-dv,dA)=0$ with the cochain $A$ of §3.1 since $d^*(f-e-dv)=0$, then expand $X-dA$ and $D_v S-(X,dv)$ as in (17). The $|f-e|+|dv|$ bound costs at most logarithms times $D^{j+1}$ at order $j\ge1$, and the generator correction costs at most $\mathcal L B D^j$. These fit (73). The $e$ term pairs directly with $X$.
+
+Test against $F^{p-1}$. The action derivative gives the deterministic incidence $O(B^{-4})$ plus an error at most $\mathcal L g D B^{-3}\le\mathcal L B^{-4}$ in each fixed norm, from the pointwise insertion and tree path bounds since $gDB\le\epsilon$. Thus (73) implies
+\[
+ a^p\le\mathcal L\{(\epsilon U+t^{-M})a^{p-1}
+                +(B^{-4}+\epsilon g U)a^{p-2}\}.
+\]
+This implies (75) for these $F$, since $\sqrt{\epsilon g U}\le(\epsilon U+g)/2$ and $g\le B^{-2}$. For the difference of the two corner choices in the symmetrization of §3.2 the same bound holds by (73) with $F$ itself the difference and $E=F$, with no action term. By the isometry and odd-tensor reflection argument of §§3.2–3.4 the symmetrized average has norm bounded by a constant times that of its $k$th long difference. Tree paths with the reflected direction first concatenate exactly under the long translations for **both** corner choices. The difference estimate and the estimate for the lower-corner long difference therefore bound the symmetrized average and hence the lower one by the right side of (75).
+
+For a general lower-corner average near any of the allowed centres use $v=d^*(a_B*f)$ and $(r_B*f,X)$ as residual, with the corresponding formula (17). The deterministic incidence is $O(B^{-4})$ by the projection bound, the sup norm of $v$ is $O(B^{-3})$, and the path and incident error is again at most $\mathcal L g D B^{-3}$. Write the residual as a sum of centered-at-each-site $r_B$ averages with total absolute weights bounded, using a tree at that site with the chosen face direction first, rotated back by the path from the global root. Each vector norm satisfies the just-proved estimate. Replacing the local trees by the global one in this identity costs an error of type (73), as verified after (74). Thus Hölder against $F^{p-1}$ and the same quadratic inequality give (75). Other corners follow from (73) on the difference itself. This reasoning applies uniformly to all centres within $C_0 D$ of the global root. The additional constants in the supremum at the next step are independent of $t$.
+
+Finally $\epsilon\le C t^{-\xi}$ for some fixed $\xi>0$. Iterate (75) a fixed number of times with successive larger moment indices and support constants, until the product of the small factors is $O(\mathcal L t^{-1})$. At that point (2) suffices. This proves (10) all the way to every strict power below $1/4$. In particular there is no circular use of an improved moment on an unbounded sequence of larger boxes.
+
+### 15.3 Quantitative Gaussian comparison
+
+For normalized averages of scale $N$ in a common tree near all the centres choose
+\[
+                       B=\lceil (N^2/g)^{1/4}\rceil .
+\]
+This lies below a fixed power strictly less than $1/4$ for $N\le t^\beta$, $\beta<1/4$. For this calculation take the working radius a fixed multiple of $B$. Apply (17) to the first unnormalized test with cutoff $B$. Its residual costs $\mathcal L B^{-2}$ by (75). In the action derivative normalize both slots by $N^2$. The incidence differs from the full projection by $O(N^2/B^2)$ by the $\ell^2$ bound on $r_B*f$. The derivative error is $\mathcal L g N^2$ by the calculation of §3.4 using $\|d^*(a_B*f)\|_\infty\le C/N$ and trees of length $O(N)$ at the differentiated tests.
+
+For the vector error of this first test use the proof of (73) with the other normalized factors as tests, smoothing the error at scale $B$. With no derivative hitting them, the cost including the first normalization is $\mathcal L N^2 g B^2 B^{-2}$, up to arbitrarily small tails. On the first derivative hitting another normalized slot stop as before. Equation (74) at test scale $N$, with kernel cutoff $B$, gives $\mathcal L N^{-2}$ **after** that slot's normalization. Indeed the incidence is summed with the inverse fourth power on the test support, the path sum is bounded, and the incident correction is bounded by $\mathcal L g B^2 N^{-4}$ before normalization. The path contribution uses the now proved $N^{-2}$ average bound. The cost including the first normalization is therefore $\mathcal L g B^2$. The recursion of §3.3 gives total error $\mathcal L(N^2/B^2+g B^2)$, as claimed.
+
+For separate trees let $A,B'$ be the same unnormalized vector average in two trees and $U$ the rotation along a common joining path from the first to the second. Then
+\[
+ \|A-U B'\|_2^2
+     =\mathbb E A\cdot(A-U B')+\mathbb E B'\cdot(B'-U^{-1}A).
+\]
+Apply (73) with $p=2$ at scale and working length $N$ to each summand **in its own tree**. The difference is the admissible equivariant error described there. With the proved moment estimates this costs $\mathcal L g N^2 N^{-4}$ in total. Thus a normalized change costs $\mathcal L\sqrt g N$ in $L^2$. Common joining rotations cancel inside each invariant product. Telescoping the changes with Hölder on all other slots proves (72), also for reflected balls and bounded changes of base corner. No independence of the joining rotation and the field is assumed.
+
+## 16. Following both signals up to every power below one quarter
+
+### 16.1 Two powers in the quadratic terms
+
+**PROVED.** For the old determinant at every fixed odd order $j\ge3$ the degree-two part after smoothing has coefficient mass
+\[
+                            \le\mathcal L n^{2j-3}.             \tag{76}
+\]
+Here the symbols in the result are the unnormalized smoothed point slots, as in (23). Take the fraction in the smoothing radius small enough for the fixed truncation order. The estimate strengthens §14.1 by one more power. To prove it we need to keep track of two contractions instead of just one.
+
+Call a scalar incidence contraction a pairing. Treat a positive-cost operation as consuming its input slots and creating the raw slots in its output. Keep slot labels independent of locations. If a smoothed slot is reexpanded into point slots for a later operation, its location is summed with a kernel of bounded mass and sup norm $O(n^{-4})$. Such an extra displacement before a pairing only helps: convolution of the absolute incidence kernel with this kernel is bounded by $C n^{-4}\log(2n)$ uniformly. A slot that passes straight through a step retains its birth label. Zero-cost pairings consume two slots. All these statements refer to the algorithm of §4.3 and apply term by term to the bounded list of possible patterns, with sums over locations implicit.
+
+Use the budget $n^{2j-1}$ of §9.2, ignoring logarithms. For an initial order $i$ the budget is $n^{2i-1}$ and for each later increment $i$ it is $n^{2i}$. We need two powers of saving. We detail every pattern which has fewer than two already.
+
+* With no saving, the initial operation is the nonlocal part of $R_{h_x}$, followed by ordinary order-one point $R$ operations. The other two root words are still linear when brought into the raw algorithm. Call their slots the two original slots. The fixed $q^\circ_{h_x}$ term already saves one power and is treated below. All other created slots satisfy the one-pair bounds of §14.1. A pairing between the two original slots is zero: it identifies two indices of the same alternating tensor. This is true as long as neither has been consumed by any positive operation, even if one was smoothed, since its colour has not changed.
+* For an ordinary order-one point $R$, if the **two** new slots are paired to two earlier positions, its normalized weight summed against these two kernels is $O(\mathcal L n^{-2})$ uniformly in the input and the earlier positions. In the terms with two tree links, each strip can be summed against its own kernel at cost $C$ and the outer weight has mass at most $\mathcal L$. For the $Xq'v$ term, the strip costs $C$ and the location of $X$ sums $|v|$ against the other kernel at cost at most $\mathcal L$ by the sup bound on $v$. Divide by $n^2$. This argument holds for coincident earlier positions as well. No such double bound is needed for the first $R_{h_x}$.
+* In the no-saving case there are $j-1\ge2$ pairings to finish at degree two. Select two. Assign each to the later birth step of its endpoints, or to the common step if equal. Sum in reverse order of birth, discarding unselected pairing kernels by their sup bounds. A single assignment gives the one-power gain of §14.1, including for a pair born together. A double assignment to an ordinary point operation gives the preceding two-power bound. A double assignment to the first operation would use up both its new slots and both original slots. There would then be no input for **any** further positive operation, impossible for $j\ge3$. This gives the required two powers. In this summation it is essential that a selected endpoint survives unmodified to its pairing. If a descendant is used instead, it is the descendant's own birth step to which the rule applies.
+
+It remains to handle patterns with exactly one saving before pairings. Only one further power is needed. The following list gives the size and the necessary contraction count.
+
+1. An initial order-two nonlocal replacement of $h_x$ costs $\mathcal L n^2$, or an ordinary order-two point replacement costs $\mathcal L n^3$. The other operations are of the no-saving type. Their order-two output has three slots. Any assignment of **one** pairing to this output saves a further power, also for two of its own slots. In detail, in the terms from a fixed-length loop minus its linear link sum there are three strip letters with weight $|dv|+|r|$ or the input stencil. In the action term there are two strip letters and one explicit $X$ with weight $|v|$. These descriptions follow by the degree count in §4.2, with a strip letter a factor from the face product for a link. Terms using two powers of one letter from the real-part expansion already save a strip sum. Otherwise drop ordering restrictions after taking absolute values. A kernel on a strip saves a factor of its length bound, also when its partner is in the same product by holding that partner fixed. For an ordinary point, the three-strip cost thus becomes $\mathcal L n^2$ and the action cost at most $\mathcal L n^2$, using $\|v\|_1\le Cn$ or summing $|v|$ against the pairing kernel for a paired explicit $X$. For the first row use the unit shell sums with $s=1+|z|$. After one strip saving they cost at most
+\[
+    C\left(1+n^{-5} n^4 n^2+
+           \sum_{s\le Cn}s^3(s^{-5}s^2+s^{-4}s)\right)
+                      \le C' n(1+\log n).
+\]
+For a paired explicit $X$ use $\sup_s s^{-4}s^2\le1$ times the kernel mass $O(\log(2n))$. Thus here too one assignment suffices. All operations increase degree by their cost in this case, so there are $(j+1)/2$ pairings, with the direct original-original pairing zero.
+2. A later positive derivative of order one costs at most $\mathcal L n$. It consumes two slots and creates one. Its path term costs only $O(1)$ in coefficient mass since a point kernel has bounded sum on every tree path, giving the second saving already. The incident term at order one has a single strip letter by the first-order generator formula on a face. The weight on that strip is bounded by $C$ at fixed inputs. Thus a pairing assigned to the created slot saves the required power. The total number of pairings is $(j-1)/2\ge1$, and the two original slots still cannot be paired directly.
+3. An initial fixed quadratic $q^\circ_{h_x}$ leaves four local slots. An initial order-one root derivative leaves two local slots. A positive replacement on the second or third initial row with the previous residuals present costs at most $\mathcal L$ at order one and leaves at most four slots. In these cases we may regard all initial slots as arbitrary, using only the coefficient mass bound. All later operations are ordinary order-one $R$ steps. With four initial slots we need $(j+1)/2\ge2$ pairings. At least one initial slot must be consumed by a later positive operation, leaving at most three of the four available for direct pairing. With two initial slots the same argument leaves at most one available and $(j-1)/2\ge1$ pairings are needed. Thus some pairing is assigned to a later birth. This supplies the last saving.
+
+For exhaustion, an initial nonlocal order $i$ costs $\mathcal L n^i$ on the first row and $\mathcal L n^{i-1}$ on either subsequent row including previous residuals. A subsequent initial derivative on a residual has the extra residual mass and a bounded path sum at order one, with the higher incident powers bounded as in §4.2. Root derivatives and additional fixed root-word expansions have bounded costs. Ordinary point increments cost $\mathcal L n^{i+1}$ or, for a derivative, $\mathcal L n^i$. Thus any omitted pattern already has the two powers. This proves (76).
+
+### 16.2 The long signed interval
+
+**PROVED.** For every fixed
+\[
+                         3/20<\alpha\le\beta<1/4               \tag{77}
+\]
+the original determinant satisfies (69) and (71), including the comparison to $2^{-16}$, uniformly on $t^\alpha\le n\le t^\beta$. Both the free-plus-slower-power asymptotic and the energy conclusion below apply down to any diverging delay in this upper range.
+
+Indeed truncate before a sufficiently high fixed order $J$ depending on $\beta$. With $\sigma=n^{-8}+g n^{-5}$ the centered representative error after $H_{\rm old}+gQ_{\rm old}^\sharp$ is at most
+\[
+             \mathcal L\{g^2 n^{-3}+g^3 n^{-1}
+                                    +g^J n^{2J-1}\}.           \tag{78}
+\]
+Even positive orders have at least three slots by parity and invariance. Odd orders from three on use (76) for two slots and the original budget for four or more. This proves (78) by (10), (75) and $g n^2=o(1)$. The raw tail divided by any required fixed inverse power of $t$ can be made negligible since $g n^2\le t^{-1/2+2\beta}$. All moments and lengths of elimination branches remain fixed once $\beta$ is fixed. The argument uses smaller fixed support fractions for larger $J$. The leading constant in (62) is independent of that fraction by (59)–(61).
+
+Multiply (78) by $\mathcal L\sigma$ and divide by $g^2 n^{-10}$. The first two terms cost at most $\mathcal L(n^{-1}+g n^2+g n+g^2 n^4)$. These vanish. Use (72) on the normalized coefficients from §11.2. The comparison error divided by the same target is bounded by
+\[
+                      \mathcal L(t^{3/4} n^{-5}+t^{-1/4}n).
+\]
+This vanishes in (77), proving (69). Also $n^{-1}=o(x_n^{\rm old}/(1+x_n^{\rm old}))$ there, so all the ratio statements of (71) follow. For smaller delays use §9.4 on the overlap. In particular
+\[
+ \boxed{\displaystyle P_n^{\rm old}
+     = A_{\rm old} n^{-16}+c_{\rm old} t^{-1}n^{-10}
+                      +o(n^{-16}+t^{-1}n^{-10}) .}            \tag{79}
+\]
+The signed cumulative log excess from below $t^{1/6}$ in (77) to the last doubling at or below $t^\beta$, $1/6<\beta<1/4$, is $(6\beta-1)\log t+O(1)$. Every term is positive for large $t$. The limiting ratio beyond crossover in this interval is $2^{-10}$.
+
+For (1) the same extension to **every $\beta<1/4$** holds in (14), (39), (40) with the previous lower restriction $\alpha>1/9$. To see this it suffices to extend from $n\ge t^{1/7}$. There $s_n\le Cg n^{-4}$, (72) gives relative error $o(1)$ and the positive orders from two on cost at most $\mathcal L g^2 n^{-2}=o(g n^{-4})$ in the representative by the same geometric bound, with an arbitrarily small raw tail. This proves the extension. The log sum there can grow as $(8\beta-1)\log t+O(1)$.
+
+**PROVED · spectrum at the old exit.** For the original determinant reuse the positive spectral measure of §3 with $m=1$. For $n\to\infty$, $n\le t^\beta$, $\beta<1/4$ and $x_n^{\rm old}\to x$ in $[0,\infty]$, the probabilities of §10.1 converge to
+\[
+                \frac{\Gamma(16,2)+x\,\Gamma(10,2)}{1+x}.      \tag{80}
+\]
+This follows directly from (79) by the moment proof of (53). At first exit the slow weight is $1/63$. The strictly positive support has infimum $o(t^{-\beta})$ in lattice units for each such positive $\beta$, by §11.3. The same extension holds for (53) and that support bound for (1). In particular neither first exit has a limiting positive threshold in these units. This is a statement about the displayed spectral experiments on polynomial scales. It neither supplies nor contradicts a gap in a continuum theory with a different physical scale.
+
+## 17. Including the actual state of row 2754
+
+**PROVED.** No equality of thermodynamic limits is needed. The estimates through §16 hold uniformly in **every translation-invariant Wilson Gibbs state on the full lattice that is invariant and reflection positive on link functions in coordinate site planes**. For a vanishing mean of the old determinant also require the $x,u$ interchange. Otherwise use its centered pair. In particular (69), (71), (77), (79) and (80) apply to the two-stage limits of 2754 §33 on $\mathbb Z^4$, with no choice of subsequence based on the delay.
+
+To prove the extension, mark a single unit cube by $\exp[t(1-\operatorname{Re}U_p)/8]$ as in §3. In infinite volume double the marked box across its outer site plane each time, using reflection Cauchy–Schwarz against one. After doubling each direction to length $L$ a power of two, the one-mark expectation is at most the $1/L^4$ power of the expectation of the product. Now condition on the exterior of all links internal to the closed box. In the conditional numerator all marked charges are paid by the internal action, since any one face is used at most four times. The remaining factors are at most one in the convention of §2. In the conditional denominator restrict all internal links to the radius-$g$ ball. Interior plaquettes then cost at most a constant each, and the $O(L^3)$ plaquettes involving exterior links cost at most $2t$ each. The denominator is at least $\exp[-C L^4(1+\log t)-CtL^3]$ uniformly in the conditioning. Take $L\to\infty$ at fixed $t$ before using the resulting tail bound. This proves (2) with no finite-volume assumption. The other inputs of the moment and elimination proofs are the finite-set Gibbs identity, stationarity, and site reflection on all colour components. The permutation arguments in (28)–(38), (50), (59)–(66) concern deterministic words and the Gaussian kernel. Only the stated zero mean used a further symmetry of the actual state. This proves the extension.
+
+For precision here is a derivation that the state in question qualifies. Fix transverse $y,z$ periods even and at least four. On the two infinite $u,x$ axes give a face with projected centre $w$ the coupling $t f_L(w)$, where $f_L$ equals one up to radius one, equals $1-\log |w|/\log L$ from radius one to $L$, and zero beyond. This is a finite density relative to product Haar. It is invariant under $x,u$ interchange and coordinate reflections at zero. For each coordinate site reflection there, given the plane links the halves have reflected product densities, using both fixed planes in a periodic direction. This proves the needed positivity including open colour components.
+
+For each grid of projected centres the sum of absolute values of the **two-dimensional Laplacian** of $f_L$ is $O(1/\log L)$. On the bounded inner region every difference is of that size. The outer annulus of width four has $O(L)$ points with first differences $O(1/(L\log L))$. Elsewhere in the support the second derivatives of the logarithm cancel in the Laplacian, and Taylor remainders are $O(|w|^{-4}/\log L)$ by homogeneity of fourth derivatives. This proves the sum. With density $p$ and four unit translates $p_e$, the sum of their relative entropies from $p$ is bounded by $Ct|\Lambda_{yz}|/\log L$: subtract the log densities, whose normalizers agree by translation, sum the four differences **before** taking absolute values and use $|\operatorname{Re}U_p|\le1$. Each entropy is nonnegative by Jensen, and $\int\sqrt{p p_e}\ge\exp[-\tfrac12\int p\log(p/p_e)]$ by Jensen again. Hence $\int|p-p_e|\to0$ by Cauchy–Schwarz on the difference and sum of square roots. All first-stage limits as $L\to\infty$ are stationary. They inherit the reflections at zero, thus also their translates. On any fixed finite link set the conditional Gibbs integrals converge uniformly in exterior links because the incident couplings converge, the groups are compact and the normalizations are bounded away from zero. Testing against continuous exterior functions proves the homogeneous conditional identity, extended by measure uniqueness. Now send both periods to infinity by local subsequences. Compactness gives the limits and the same identities hold once every tested neighbourhood embeds. This proves all the required hypotheses directly. No diagonal or half-integer positivity is needed for this use of that construction.
+
+Thus the upper exit in (71) is for the specific unnormalized three-word reading in its originally proposed state as well. The factor $g^{-3}$ cancels in the ratio. No claim about the version divided by the length of the cross product is made.
+
+## 18. Removing the contaminant of the original reading
+
+**PROVED.** The leading difference in (79) can be removed by subtracting **one fixed local quadratic reading** with coefficients computed from the action. On each power interval ending strictly below $t^{3/14}$ this recovers the original faster correlation, including after the exit. We prove this on the Wilson law in §17. The proof requires control of a small difference of correlated readings, beyond the individual leading asymptotics.
+
+### 18.1 The local counterterm
+
+For $j=y,z$ let $Y_1^{(j)}$ be the linear curvature from (63) with $P_j=(r_x^2-r_u^2)H/2$ in place of $P_z$. In both tests keep $(Y_0)_{yz}=H$ with $|H|=1$. Define
+\[
+ b_j=\tfrac12\mathcal D(Y_0,Y_1^{(j)}),\qquad
+ b_z=-4I,\qquad
+ \mathcal D(F,\partial F)=
+ F_{yz}\cdot\sum_{j=y,z} b_j(\partial_x F_{xj}-\partial_u F_{uj}).       \tag{81}
+\]
+The last equality holds on closed, coclosed affine inputs, the only ones needed. Indeed in (60) the unpaired last row is proportional to $F_{yz}$ on constants. The response of $h_x,h_u$ to constants vanishes. In the other two terms the unpaired row vanishes on constants and the response of $h_i,b$ to constants can involve only $F_{yz}$ by $x,u$ signs. The resulting derivative factor is even under each of those reflections and odd under their interchange. To have even signs a derivative with index $x$ or $u$ must repeat that index of the curvature and avoid the other. With derivative $y,z$ only the $yz$ component is allowed and its coefficient is killed by interchange. This leaves precisely the two differences in (81). These symmetry operations on (60) are legitimate by the primitive independence in §13.2. Equivalently one may average the linear functional on all affine arrays over these signed permutations with the required character to obtain a symmetric extension from the Maxwell subspace. The two test jets evaluate the two differences as twice the corresponding coordinate vectors. Colour contraction gives the dot product. In particular both $b_j$ are fixed absolutely convergent lattice sums specified by (28), (50), (60), with no fit to correlations.
+
+Use the clover of §2 on any coordinate pair, including temporal faces. Write $\delta_i=(T_i-T_i^{-1})/2$ with **covariant** shifts in direction $i$. Set
+\[
+       L_5=B_{yz}\cdot\sum_{j=y,z}b_j(\delta_x B_{xj}-\delta_u B_{uj}),
+       \qquad J_{\rm sub}=J_{\rm old}-g L_5.                  \tag{82}
+\]
+Both are time even and interchange odd. Write $L_5^0(Y)$ for its linear-face quadratic polynomial (identity transports). It agrees with (81) on affine fields, since clover averaging gives the face-centred affine value at the vertex. The following statements hold uniformly for $n\to\infty,\ n\le t^\beta,\ \beta<3/14$:
+\[
+ \begin{split}
+    \operatorname{Cov}(J_{\rm sub},J_{\rm sub})
+                      &=(1+o(1))G_n^{\rm old},\\
+    \operatorname{Cov}(L_5,L_5)&=(c_{\rm old}+o(1))n^{-10},\\
+    \operatorname{Cov}(J_{\rm sub},L_5)&=o(n^{-13}).           \tag{83}
+ \end{split}
+\]
+As always these are centered pairs at distance $2n$. In particular for $n/t^{1/6}\to\infty$ in this interval the delayed overlap of the original $J_{\rm old}$ and $L_5$ tends to $+1$. These assertions do not require that the numerical value of $b_y$ be known in decimal form.
+
+### 18.2 Projecting the two slots onto actual solutions of the free equations
+
+Here we use a finite projection only as an intermediate operation in an identity against exterior tests. In a cubical complex of side $l$ comparable with $n$, with room between the original smoothing supports and its boundary, use counting inner products. Take the orthogonal projection $\mathsf H$ of face arrays onto the complement of the following two mutually orthogonal spaces:
+* curls $dv$ of edge arrays with tangential boundary edges zero,
+* boundaries $d^*w$ of arbitrary arrays of three-cells in the complex.
+
+The arrays in the definitions are extended by zero. The stated boundary condition makes $dv$ vanish outside the complex. A boundary of three-cells uses only their own faces. The spaces are orthogonal by $d^2=0$, and $\mathsf H$ has closed and coclosed outputs in the interior. For $f$ supported in the complex write
+\[
+     f-\mathsf H f=dv+d^*w,\qquad
+             \|v\|_2+\|w\|_2\le C l\|f\|_2.                  \tag{84}
+\]
+To see the bound use the difference complexes of an interval with vertices $0,\ldots,l$. With all vertices allowed the kernel on vertices is constant and the sum of squared deviations from the mean is at most $C l^2$ times the sum of squared edge differences by telescoping and Cauchy–Schwarz. With endpoint values zero the same inequality follows by telescoping from zero. Thus all positive singular values of both difference matrices are at least $c/l$. In the tensor product of four such complexes the Laplacian is the sum of the four one-dimensional Laplacians since the alternating exterior signs cancel mixed terms. This uses all vertices for the unrestricted complex and only interior vertices in each vertex factor for the relative one, giving exactly the zero tangential condition. Diagonalize each one-dimensional Laplacian, whose positive edge eigenvalues are the same as on vertices. The smallest positive product Laplacian eigenvalue is at least $c^2/l^2$. On the orthogonal complement of the kernel of a differential, the preceding adjoint vanishes and the Laplacian is the squared differential there. The corresponding assertion holds for an adjoint. Take the minimum-norm preimages on the two orthogonal ranges. This proves (84).
+
+Choose smaller fixed smoothing fractions as needed so that the ball for (59), thickened by the support of $r_R$, is in the inner part of this complex. Use a further scalar kernel $r_{l'}$ as in §3.2 with $l'$ another small fixed fraction of $n$. Everything including the extra point eliminations below fits strictly inside the exterior-test ball, by fixing the number of orders first and then choosing the fractions. For any real average test $f$ at scale $n$ supported in the complex, the replacement
+\[
+       (f,X)\quad\longmapsto\quad
+       (f,\mathsf H(r_{l'}*X))                                \tag{85}
+\]
+has an exact test displacement $dV+d^*W$, with
+\[
+  V=d^*(a_{l'}*f)+r_{l'}*v,\qquad
+  W=d(a_{l'}*f)+r_{l'}*w,\qquad
+  \|V\|_\infty+\|W\|_\infty\le C n^{-3},\quad
+  \|V\|_1+\|W\|_1\le Cn.
+\]
+Indeed $r_{l'}$ is even and commutes with differences, so this follows from (84) and $1-r_{l'}=\Delta a_{l'}$ in convolution notation. For the sup bounds use $\|f\|_2\le Cn^{-2}$, $\|r_{l'}\|_2\le C n^{-2}$ and Cauchy–Schwarz on the projected pieces, and (8) for the other pieces. Each of $dV,d^*W$ has bounded absolute mass by the $\ell^2$ estimate on the projected pieces and the Fourier projection bound on the other pieces, followed by Cauchy–Schwarz on the support. The new test $r_{l'}*(\mathsf H f)$ is again an average by the same $\ell^2$ bounds. These facts avoid any regularity assumption on the projection near the box boundary.
+
+In a **centered invariant quadratic** of two averages at scale $n$, replacing either slot by (85) costs at most
+\[
+                \mathcal L(g n^{-4}+g^2+g^J n^{2J})           \tag{86}
+\]
+in a representative in every fixed $L^p$, with $J$ arbitrarily large and fixed. In fact use $d^*(dV+d^*W-dV)=0$ in the argument of (17) to remove the displacement. Its action derivative on the other test gives a scalar at zero order, removed by centering. All other terms have the same budgets $n^{2j}$ as ordinary rows by the bounds on $dV,d^*W,V$ and §4.2. The derivative on the other slot fits those budgets by the point rule and its bounded test mass. Smooth the raw factors as before. At order one the degree is odd and there is no invariant linear term, so there are at least three slots, costing $n^{-6}$ up to logs. At higher orders there are at least two slots after centering. Sum using $g n^2=o(1)$. This proves (86), including the error from changing two slots successively.
+
+### 18.3 Computing the small difference
+
+Set $\bar X=r_R*X$. The centered first-order representative from §9.3 differs from $[\mathcal B_{Q_{\rm old}}(\bar X)]$ by at most $\mathcal L n^{-7}$ in every fixed norm, by (44) with the raw coefficient norm of §9.2. Both this quadratic form and $L_5^0(\bar X)$ have representations by invariant products of two averages at scale $n$ with coefficient sum $\le\mathcal L/n$. For the former this is the deterministic translation-difference expansion in §11.2, before multiplying each slot by $n^2$. For the latter move the one difference to the kernel. Thus (86) can be applied to their difference at cost
+\[
+                   \mathcal L(g n^{-5}+g^2 n^{-1}+g^J n^{2J-1}).
+\]
+After these replacements the common input to the two quadratics is exactly
+\[
+                    Y=r_R*\mathsf H(r_{l'}*X).
+\]
+In the inner region this is closed and coclosed, since convolution commutes with both equations away from the boundary. Each fixed $k$th difference is $O_{L^p}(\mathcal L n^{-2-k})$ there. Indeed move the differences to $r_R$ before applying (85) and use (10) on the resulting test. Consequently (61) and (81) give
+\[
+       \|\mathcal B_{Q_{\rm old}}(Y)-L_5^0(Y)\|_p
+                                      \le\mathcal L n^{-6}.
+\]
+For this application one can take Taylor differences at the nearest face centre of each component. Discrete Taylor remainders follow by two telescopings, with the half-site offsets included in the constant part. These affine jets obey the continuum Maxwell equations up to $O_{L^p}(\mathcal L n^{-4})$ because the actual equations involve the first differences at bounded offsets. Project the derivatives onto the kernel of the finite linear system of Maxwell constraints, changing them by at most that error by the fixed finite-dimensional inverse on the kernel complement. The resulting jets obey the discrete affine equations exactly. The proof of (61) now applies term by term with Hölder on the two random inputs, using the uniform moment bound on each Taylor remainder **before** summing the absolute shell bounds. No random supremum over the box is needed. The local stencil agrees on these jets by (81)–(82).
+
+To relate this to the actual $L_5$, eliminate its differentiated row first. The zeroth-order result after centering is $[L_5^0(\bar X)]$. At positive order $j$ the coefficient bound is $\mathcal L n^{2j-1}$ by the one-difference estimate of §9.2, including the residual preceding the second row. Parity at order one and centering at all orders give the same error $\mathcal L(g n^{-5}+g^2 n^{-1}+g^J n^{2J-1})$ as above. Finally the order-two term of $J_{\rm old}$ in (78) can be bounded by $\mathcal L g^2 n^{-4}$. Indeed a degree-three term at order two needs only **one** power saved against the budget. In a full-cost pattern the two $R$ operations give degree five and there must be one incidence pairing to reach three. The two original slots cannot be paired with one another, so §14.1 gives that saving. All cheaper patterns already have it, and degree five suffices without a saving. The even orders starting at four cost at most $\mathcal L g^4 n$ together, within $\mathcal L g^3 n^{-1}$.
+
+Combining these facts and taking $J$ sufficiently large yields
+\[
+ [J_{\rm sub}]\equiv [H_{\rm old}]+
+              O_{L^p}\big(\mathcal L(g n^{-6}+g^2 n^{-4}+g^3 n^{-1})\big)
+                                                                    \tag{87}
+\]
+with negligible raw tails absorbed. After division by $n^{-8}$ these costs are $\mathcal L(g n^2+g^2 n^4+g^3 n^7)=o(1)$ for $\beta<3/14$. The error for $L_5$ itself is $o(n^{-5})$. Its leading representative has normalized coefficient sum $O(n^{-5})$, while that of $H_{\rm old}$ is $O(n^{-8})$. Apply (72) to the two leading representatives at disjoint ends. Undo the Gaussian elimination, which for the quadratic has only a constant internal contraction. The Gaussian cross term is zero by odd degree. The leading quadratic pair has limit $c_{\rm old}$ after scaling by $n^{10}$ by (81) and the wave proof of (62), or by the differentiated kernel limit in §5.1. This proves (83), including control of the smaller signal **after** subtraction. For fixed delays the term multiplied by $g$ vanishes in the limit by (2), so the subtracted ratio stays in the free band from a sufficiently large fixed delay through this power range.
+
+## 19. Transporting the subtraction through the full interval
+
+**PROVED.** The restriction $\beta<3/14$ in (83) can be relaxed to **every fixed $\beta<1/4$**. The expensive third-order error in (87) need only be paid at the crossover. At later scales transport the first-order response instead of expanding again from the point source. This is useful because the first-order calculation (59) composes exactly on the Maxwell subspace.
+
+### 19.1 A bound for moving smooth polynomials
+
+At scale $m$ call $m^2(f,X)$ a normalized slot if $f$ is supported in the working box of side $O(m)$ with $\|f\|_\infty\le m^{-4}$. Constants in this bound can be moved to the coefficients. Use the sum of absolute coefficients in these slots, including sums over deterministic component labels, as a bound on a polynomial. This is a representation bound. By §15 it implies the same $L^p$ bound up to $\mathcal L$. Conversely we will use actual coefficient estimates below, not an inference from a moment estimate. In the rest of this section all working scales are between a fixed multiple of $t^{1/6}$ and $C t^\beta$ with $\beta<1/4$. Choose all orders fixed. Absorb bounded powers of logarithms into $\mathcal L$.
+
+Here are two rules for these representations.
+
+1. Move a centered invariant polynomial of bounded degree $d$ from scale $l$ to $m\ge l$, in the same tree, by smoothing with a fixed small fraction of $m$. If its bound is one, the zero-order centered output has bound $C_d(l/m)^4$ at scale $m$. The order-$i$ output for $i>0$, **including its coupling factor**, has bound at most
+\[
+                  \mathcal L (m/l)^{2d} (g m^2)^i.             \tag{88}
+\]
+The degree increases by at most $i$. Arbitrarily small raw tails can be obtained at sufficiently high fixed order.
+2. At a common scale $m$, replace every slot by (85) using a box at that scale. The zero-order part after centering is obtained simply by substitution for a quadratic. Positive orders satisfy (88) with $l=m$. Here the comparison is against exterior tests as throughout §4.
+
+For the first zero-order assertion the Gaussian incidence contractions between normalized inputs are bounded by $C$ by $\ell^2$ projection, including a previously smoothed input since the smoothing kernel has bounded mass. A surviving normalized input costs $C(l/m)^2$ at the new scale by the sup bound on the smoothing kernel and the original mass. At least two survive by centering and invariance. For (88) first charge $(m/l)^2$ per slot to view the inputs as normalized at $m$, using their sup bounds. It suffices to prove the positive-order statement at a common scale.
+
+Here are details controlling the normalization factors in this last step. Select one smooth input to eliminate, treating all the others, including previously finished smooth slots, as external to this one operation. Its zeroth-order residual has bounded normalized cost. Its generator acting on a second smooth input has bounded incidence by the $\ell^2$ bounds, and the positive derivative costs at most $\mathcal L(gm^2)^i$. Indeed the normalized generator has sup norm $C/m$ and the incident coefficient of order $i\ge1$ costs $C_i m^i$ per unit direction before the other input's factor $m^2$, giving $C_i m^{i+1}\le C_i m^{2i}$. On the tree path the order-one contribution is $g$ times a normalized test reweighted by a bounded sum along that path. The same estimates apply with the generator in (85). The positive vector error of the selected input has raw coefficient bound $\mathcal L m^2(g m^2)^i$; the extra $m^2$ is the normalization still to be discharged.
+
+Smooth **all raw factors of this error first**. The internal raw rules cost $\mathcal L(gm^2)^j$ for increment $j$ as before. Each raw survivor smoothed at this scale supplies a factor $m^{-2}$ on writing it as a normalized slot. If no derivative reaches an external smooth input, a constant in this vector vanishes by equivariance, so at least one such factor is available. If a point generator reaches an external normalized input it instead costs at most
+\[
+                          \mathcal L m^{-2}(g m^2)^j
+\]
+at increment $j$, in raw coefficients with any reweighted smooth path slot kept normalized. For $j=0$ sum the absolute incidence kernel against the bound $m^{-2}$ on normalized weights. For an incident term $j\ge1$ use $m^{-2}\|v_{\rm point}\|_1 m^j\le C m^{j-1}\le C m^{2j-2}$. For the path derivative the signed sum of the point generator on each path is bounded, hence the factor $g$ times a reweighted normalized test gives exactly the required order-one bound. Thus the extra $m^2$ is paid in either case. When a derivative reaches a raw factor already smoothed within this operation, it may be kept normalized by the same estimates. Prior to any external derivative the internal constant cancellation is for the entire vector, independently of the external factors. After such a derivative there is no further need for that cancellation. Finish the raw operation and continue on any remaining unprocessed smooth inputs. Newly produced point residuals count as finished. A reweighted path slot produced at positive cost can be smoothed again if needed. At each order zero-cost operations reduce the number of unfinished slots, and only a bounded number of increments is allowed. This proves (88), including the second rule, where the zeroth-order derivative on the other quadratic slot is constant. For the first rule the same argument allows a prescribed residual on a selected input if the test displacement is $dV+d^*W$ with the bounds following (85), and the residual is another average with bounded cost at the common scale. For tails, before finishing an operation one can lose a fixed power of $m$ from the bounded number of original normalized slots and the one active vector. More directly keep the raw remainder in the one active operation and use (2) on its raw factors, (10) on the other normalized ones. This loses at most the active $m^2$ up to logs. The strict power margin in $gm^2$ allows either loss.
+
+### 19.2 A representation that composes
+
+For a scale $l$ let $s_i(l)=r_{R_l}*f_i$ with $R_l$ a small fixed fraction of $l$. Use the actual transported face words. Write $H_l$ for the determinant of these three rows. In an inner box define the linear map on fields
+\[
+                 \mathcal P_l X=\mathsf H_l(r_{l'}*X)
+\]
+as in (85), with all radii fixed fractions of $l$. Choose the box large enough to contain the residuals, the first-order kernels and their smoothing supports with a fixed buffer. For a Maxwell field $Y$ there, write
+\[
+ D_l(Y)=\sum_{i<j}\epsilon_{a_1a_2a_3}
+       \{W(f_i,f_j;P)-W(s_i(l),s_j(l);P)\}^{a_i a_j}
+                         \ell_{f_k}(Y)^{a_k} - L_5^0(Y).      \tag{89}
+\]
+Use the compact difference interpretation of (59). This depends only on the field on the indicated box. The polynomial $D_l(\mathcal P_l X)$ has normalized coefficient bound $\mathcal L l^{-6}$. To see this, every test of $\mathcal P_l X$ in the interior may first be smoothed by a further $r$ of radius a small fraction of $l$ there, since $(1-r)Y=\Delta a*Y=0$ on interior Maxwell fields. Thus the value and its $j$th differences have normalized coefficient bounds $C_j l^{-2-j}$ exactly as in §18.3. Use the proof of (61) with these bounds instead of $L^p$ bounds. Products multiply coefficient bounds, and the finite-dimensional correction of the Taylor derivatives is a fixed linear map. The constant and linear terms cancel by (81). The same shell sums now give the claimed coefficient bound. This argument uses only evaluations inside the buffer. Also $H_l$ has normalized bound $C l^{-8}$.
+
+At $l_0=\lceil t^{1/6}\rceil$ the proof of §18 gives the following centered representative for $J_{\rm sub}$:
+\[
+             [H_l+gD_l(\mathcal P_l X)]+E_l,\qquad
+                \|E_{l_0}\|_{\rm coeff}\le\mathcal L g^2 l_0^{-4}.    \tag{90}
+\]
+Here and below we omit arbitrarily small raw tails from the display. The symbol $\|\,\|_{\rm coeff}$ is the normalized bound at the current scale. For clarity, stop §18.3 just **before** estimating the projected difference by its Taylor remainder. The projected argument $r_R*\mathcal P_l X$ is $\mathcal P_l X$ in the interior. Thus what was retained is exactly (89). The quartic and contraction errors are bounded in normalized coefficients by $\mathcal L g l^{-7}$ and the other errors by $\mathcal L(g^2l^{-4}+g^3l^{-1})$ from §18.3. All are within (90) at $l_0$. These are coefficient estimates because each used only sums of kernels, numbers of smoothed slots and their normalizations, including the translation differences in (52). When an error was estimated in §18 after smoothing, retain its smoothed polynomial instead and take the raw tails to an arbitrarily high fixed order.
+
+Now move $l$ to $m$ with $K=m/l$ sufficiently large that the entire preceding box, including its smoothing neighbourhoods, lies in the Maxwell interior at the next step. We claim the new error in (90) **besides propagation of $E_l$** has bound
+\[
+                          \mathcal L K^C g^2 m^{-4}            \tag{91}
+\]
+for a fixed $C$. In moving $H_l$ prescribe exactly the three new residuals $s_i(m)$. This is possible since
+\[
+     s_i(l)-s_i(m)=\Delta\big((a_{R_m}-a_{R_l})*f_i\big).
+\]
+The two first differences of the parenthesized potential, meaning $d$ and $d^*$ applied separately, satisfy the bounds for $W,V$ of (85) after charging a fixed power of $K$ and the row masses $l^{-l_i}$, by (16). Their differentiated arrays have at most logarithmic absolute mass times those factors. The zeroth-order contractions vanish by colour. At orders $i\ge2$ the normalized estimate is $\mathcal L K^C l^{-8}(g m^2)^i$, within (91). For these three prescribed replacements one may charge $K^C$ directly on the original rows and their three kernels. All later point steps are at scale $m$.
+
+The order-one polynomial before point smoothing is obtained by the same three eliminations as in (19)–(21), with old and new residual words as input and output. Its **raw** coefficient mass is at most $\mathcal L K^C$: the original three tests have product mass $O(l^{-2})$, and a single positive rule costs at most $\mathcal L K^C m^2$ by §4.2, including the derivatives of the paths. Its smoothed representation has normalized bound $\mathcal L K^C m^{-6}$ before the factor $g$ by the common-scale proof of (88). In that proof for order one, after the first positive operation use precisely the zero-order point algorithm, with all remaining inputs expanded to raw slots if desired. For the coefficient bound with that convention, a contraction onto an external normalized input is the incidence estimate in the proof of (88), and an uncontracted external input becomes its smoothed test with bounded normalized cost. Thus no change of the free quadratic rule is required. Quartic survivors and the error from substituting full free contractions for the localized ones cost at most $\mathcal L K^C m^{-8}$ in normalized coefficients by the argument of (44). Their contribution with $g$ is within (91), since $g m^4\ge c$ at these scales.
+
+Project the surviving quadratic by (85). The positive changes cost at most $\mathcal L K^C g m^{-6}(gm^2)$ by (88), as required. For the zero-order substitution evaluate the Wick coefficient on $Y=\mathcal P_m X$; further point smoothing on this field is identity in the interior. The contraction error bound remains valid on substitution by the normalized test bounds. The derivation of (59) now gives exactly
+\[
+  \sum_{i<j}\epsilon_{a_1a_2a_3}
+       \{W(s_i(l),s_j(l);P)-W(s_i(m),s_j(m);P)\}^{a_i a_j}
+                       \ell_{f_k}(Y)^{a_k}.
+\]
+Indeed both initial and final stencils are now tree-transported words. Their difference has the compact potential just displayed, their circulation on $Y$ is the same, and the rooted derivatives enter (30) exactly as in §13.1.
+
+Finally apply (85) directly to $gD_l(\mathcal P_l X)$ using its normalized representation. Its positive errors obey (91) by (88) and the $l^{-6}$ bound. Its zero-order centered part is $gD_l(Y)$, since $\mathcal P_l Y=Y$ on the previous box. For this identity, the convolution is unchanged by harmonicity throughout its neighbourhood, and restriction of a Maxwell field is orthogonal to both ranges in (84) by the defining sums against their zero extensions. Adding the last two expressions telescopes exactly to $g D_m(Y)$. This proves (91). In using representations of polynomials on the Maxwell subspace, all substitutions here are applied to the underlying linear tests on $X$ after the earlier projection. Hence the identity $\mathcal P_l Y=Y$ justifies the substitution even for representations which used Taylor cancellation.
+
+
+### 19.3 Choosing the scales and controlling degree
+
+**PROVED.** It suffices to handle $t^{1/5}\le n\le t^\beta$ with $1/5<\beta<1/4$, by overlap with §18. Fix $\xi=1/2-2\beta>0$, so $g m^2\le C t^{-\xi}$ throughout. Assign each error monomial of degree $d$ the additional weight $t^{\rho d}$, with $0<\rho<\xi/100$. A constant factor from centering can be charged at every step; keep the uncentered polynomial modulo constants and center the final identity. For the initial error and for each newly generated error (91) the weighted bounds are at most
+\[
+                      \mathcal L K^C t^{10\rho} g^2 m^{-4},   \tag{92}
+\]
+with $K=1$ initially. Indeed the explicitly listed quartic and contraction errors have degree at most four, and orders $i\ge2$ from a cubic have degree at most $3+i$, with a factor $(g m^2)^{i-2}$ remaining after charging the second order. The corrections from a quadratic start one order later including the outside factor $g$, with degree at most two plus the additional order. At initialization the order-three saving in (76) is used first, after which higher odd orders have the geometric factors from the proof of (78). The even orders from four on have the bound $\mathcal L g^4 m$ times the geometric factors, within (92) at $m=l_0$. Thus a fixed weight loss for the first few degrees suffices.
+
+Choose an integer degree cutoff $d_*$ with $\rho d_*>20$. In each operation retain through an order large enough to make raw tails $O_{L^p}(t^{-10})$ for the needed fixed moments, possible by (88) and $g m^2\le C t^{-\xi}$. Then discard smoothed degrees above $d_*$ using their weighted bound and (10). In choosing parameters, first fix these degree and order bounds with $K^{2d_*}$ and the fixed powers of $K$ allowed a loss of at most $t^{\xi/4}$ each. In (91) the only extra powers for prescribed kernels are from a bounded number of original rows, or one may take the maximum over the fixed orders. The point tail estimates in §19.1 involve the one extra normalization $m^2$ and no factor growing with the number of later scales. Thus these choices can be made before fixing the step ratio. Now choose $\delta>0$ small enough that for $K\le 2t^\delta$ all the fixed powers in (92) cost at most $C t^{\xi/4}$ and
+\[
+                          K^{2d_*+4}\le C t^{\xi/4}.
+\]
+For propagation of a previous error, the zeroth-order weighted bound is multiplied by at most $C K^{-4}$, since the degree cannot increase. The positive increments multiply it in total by at most $\mathcal L K^{2d_*} t^{-\xi+\rho}\le\mathcal L K^{-4}$. This also bounds newly discarded high degrees before removing their weights. A discarded degree therefore costs at most $\mathcal L t^{-20}$ times the weighted bound. These estimates explain why charging the full change of scale for every surviving input at zero order would not suffice.
+
+Take a fixed number $b$ of steps with $(1/4-1/6)/b<\delta$, rounding the geometric progression from $l_0$ to $n$ to integers. Every ratio tends to infinity uniformly since the last exponent is at least $1/5$, so the previous working regions fit in the next interior. Constants, smoothing fractions and numbers of operations are now fixed, independent of $t$. Normalize the error bounds by multiplying by $m^4$. The factor $K^{-4}$ just proved cancels the change of this normalization. The finite iteration of (92) therefore bounds the final error by
+\[
+                 \mathcal L\, t^{10\rho+\xi/4}g^2 n^{-4}
+                             + O_{L^p}(t^{-9}) .
+\]
+Here the first term bounds ordinary norms as well by §15; the second accounts for all discarded representatives, which can be left unchanged inside the successive larger boxes. Relative to $n^{-8}$ the first term costs at most $\mathcal L t^{10\rho+\xi/4-2\xi}=o(1)$. The retained $gD_n(\mathcal P_n X)$ has relative size $\mathcal L g n^2=o(1)$ by §19.2. We conclude that $[J_{\rm sub}]\equiv[H_n]+o_{L^p}(n^{-8})$ throughout this interval. The corresponding $L_5$ estimate of §18.3 has relative error at most $\mathcal L(g+g^2 n^4)$ plus arbitrarily small tails, so is already sufficient. Applying the same separated Gaussian comparison as at the end of §18 proves the extension of all of (83).
+
+## 20. Earlier obstruction and verification before §§21–30
+
+**FAILED · physical scale.** Even in the original state the upper exit is explained by a fixed lower-dimensional local field. After subtracting it the free band survives every strict power below $t^{1/4}$. The first remaining scale in this approach is $n$ comparable with $t^{1/4}$. At that scale the parameter $g n^2$ used for truncating the path expansion and for absorbing the vector error in (75) is no longer small. Nor does (72) then yield a vanishing error. This is a loss of the proof, not evidence of physical strong coupling there. A low-side exit after subtraction, a matched continuum scale and the physical mass gap are all unproved.
+
+**ARGUED · next attack.** Retain the vector cancellation in (73) but avoid expanding a change of path of area $O(n^2)$ at full absolute cost. The exact identity at the end of §15.3 reduces that question to two tests in single trees. A possible gain is to use cancellation along strips of curvature inside each change of frame while the other end is still a normalized average. One must also control generator derivatives on the other tests at that accuracy. A line bound alone does not provide the needed mixed moments. This is a possible route beyond the present range.
+
+**Verification.** PROVED denotes a written proof here, subject to review. The exact integer program [jet.py](work/jet.py) produced [jet.log](work/jet.log), with $10^9 I_{160}$ between $28109$ and $28110$ and the scaled relative tail bound below $3$. [Jet.lean](work/Jet.lean) encodes the finite arithmetic, symmetrization algebra and old threshold. It and [Mixing.lean](work/Mixing.lean) are **unrun, no kernel check**. Resource use of the Lean reductions has not been tested. Neither file formalizes the analytic estimates. No floating-point or Monte Carlo step is used in the proof. No independent review or verification of the public continuum constructions was performed. The source record was left untouched.
+
+## 21. A different expansion above the quarter power
+
+**ARGUED · choice of scale.** The following continuation starts at digest `595b1fda159c10e9`. The area bound in §20 is avoidable. We will use the cube relation in place of expanding $X-dA$ at arbitrary points. Each correction can then leave one **point** curvature and a **line** sum. The long-distance estimates must include the cost of differentiating such a line. The new small parameter at working length $D$ is
+\[
+                       e=gD^{3/2}.                             \tag{93}
+\]
+Here and below $D$ as a length is unrelated to the inverse in §3.2. Assume $4\le D\le C t^\lambda$, for any fixed $0<\lambda<1/3$. All boxes have fixed multiples of the indicated lengths, and all orders and moments are fixed after choosing strict power margins. We use the law of §17. Its required inputs are just (2), Haar integration by parts, translation and coordinate site reflection.
+
+### 21.1 A line in a distant tree
+
+**PROVED.** In the ordered tree, for any segment of length at most $C D$ at distance at most $C D$ from its root and any component weights of absolute value at most one,
+\[
+ \Big\|\sum_{p\ \mathrm{on\ segment}} h_p X_p\Big\|_q
+         \le \mathcal L\sqrt D,\qquad
+                 \|1-V_a\|_q\le\mathcal L g\sqrt D .           \tag{94}
+\]
+Boundedly many segments, signs and orientations are allowed. Here $a$ denotes an edge. No independence along a strip is assumed.
+
+Put $b=\lceil\sqrt D\rceil$ and denote the supremum of the first norms by $M_q$ with the support constant implicit. By peeling and two telescopings as in §3.5,
+\[
+             \|1-V_a\|_q\le Cg M_q+\mathcal L g^2D^2.
+\]
+Enlarge the support constant by a fixed amount on the right. Test the segment $F=(f,X)$ against $F^{p-1}$ for even $p$, using the compact split $f=dv+d^*w+r_b*f$, $v=d^*(a_b*f)$, $w=d(a_b*f)$. Both potentials have sup norm $O(1)$ by summation on a line and absolute mass $O(Db)$. In the action and cube estimates (4)–(6) the local error in $L^p$ per incidence is at most $\mathcal L g(1+M_{2p}+gD^2)$ by the preceding bound, Hölder and (2). The translated averages of $r_b$ in their own local trees cost $\mathcal L b^{-2}$ by §15 since $b\le C t^{\lambda/2}$. To compare one with the global tree, join at its centre by the global tree path. In the global frame only the $O(b)$ further links of the local path remain. The cost per average is at most $\mathcal L gb(1+M_{2p}+gD^2)$ by the same link estimate, with a harmless increase of moment index. The joining rotation is common to the local average.
+
+The deterministic derivative costs $C D$ by projection on $\ell^2$. The derivative error on $F$ costs $\mathcal L gD^2$ by the crude (3) and the path length, which is at most $\mathcal L D$. Consequently with $a=\|F\|_p$ the moment inequality has right side
+\[
+ a^p\le\mathcal L\left[
+ (D b^{-2}+gDb(1+M_{2p}+gD^2))a^{p-1}+D a^{p-2}\right].
+\]
+Since $gD^2=e\sqrt D$, this gives $M_p\le\mathcal L(\sqrt D+e M_{2p})$. Iterate a fixed number of times up to the crude $\mathcal L D$ bound, as $e$ has a strict power saving. This gives (94). This derivation uses the earlier subcritical estimate only at the smaller scale $b$.
+
+### 21.2 Local rules with one curvature left explicit
+
+**PROVED.** Work in the same frame, with the variation (5). Use lower-corner faces as point variables. If a compact displacement of a face test is $f-s=dv+d^*w$, the exact identity is
+\[
+ (f,X)=(s,X)+D_vS+
+                 ((dv,X)-D_v S)+(w,dX).                     \tag{95}
+\]
+An attached colour index is implicit. We describe positive-order errors in the last two terms. At order $g^i$, $i\ge1$, each local summand before multiplication by $v$ or $w$ is a sum of the following type, with constants depending on $i$:
+
+* a point face within a bounded distance of the summation site, times $i$ more faces, each either local there or on one of the peeling strips of a nearby edge. Its absolute raw coefficient sum is at most $C_i D^i$.
+* At $i=1$ the nonlocal second face occurs as a **whole signed strip sum**. In the strip of an edge in direction $\mu$ the varying coordinate is $\nu$ later than $\mu$ in the tree order. Its $\mu$ coordinate equals that of the edge up to a bounded offset.
+
+For the action this follows from the exact incident insertion against the scaled imaginary face, expanding the short transports by peeling. For the cube, bring its six outward-oriented faces to one vertex along bounded paths so their product is one, in a suitable order. One construction removes the top square, then successively attaches the four sides to a growing disk before attaching the bottom. On attaching a side, replace the shared boundary arc of the disk by the complementary arc by multiplying by the based square conjugated along the boundary to the arc. The last square cancels the boundary. Thus the identity follows by cancellation of link words. In the imaginary part divided by $g$, the signed sum of the six lower-corner $X$'s is $dX$ up to the global choice of sign. All corrections contain at least one imaginary face, with a rotation differing from identity or additional face deviations. At first order the latter give only local products of two faces. Use the real-part expansion of §4.2 on the six squares and peel the bounded transports. This proves the stated form and homogeneity. At truncation before order $i$ the local tail in $L^q$ is bounded by $\mathcal L g^i D^i$ by that same telescoping proof, using (2). All claims use expansions of words in identities, never of the probability density.
+
+A derivative on a point face gives incidence, plus at order $i\ge1$ an incident term with $i$ local or strip letters of mass at most $C_i D^i$ per unit generator on incident edges. At $i=1$ a nonlocal letter is again a whole strip. There is also the **exact** path derivative
+\[
+                g\left[\sum_{a\in\pi_p}\pm v_a,X_p\right],    \tag{96}
+\]
+where $\pi_p$ is the tree path. Indeed every tree link is one in its frame. Other base corners are allowed in the derivative, taking the corresponding path and the actual face at that corner on the right. In (95) the point and the generator need not be near the tree root.
+
+### 21.3 Cost of smoothing a vector
+
+Here is the accounting used below. It is important for truncation, since a bound only on the low orders after all pairings would leave an uncontrolled remainder. For point smoothing take cutoff radius $B$ or a fixed fraction of $B$, $4\le B\le D$. As in (15) the two point potentials have absolute mass $O(B)$ and point bound $C(1+|z-z_0|)^{-3}$, and the incidence has bound $C(1+|z-z_0|)^{-4}$. In particular the absolute sum of a point generator on any ordered tree path is bounded.
+
+Use three kinds of internal slot in smoothing the errors. They are a point $X$, a sum on a segment with weights bounded by $D^{-1/2}$, and a finished average with weights bounded by $C B^{-4}$ on a box of size $O(B)$. The latter is a point residual or its bounded reweighting. Count only unfinished points for parity. For $h$ such points use
+\[
+                  w(h)=
+        \begin{cases}1& h\ \text{even},\\ D^{-1/2}&h\ \text{odd}.\end{cases}       \tag{97}
+\]
+Always choose an unfinished point first, then a line when there are no unfinished points. Multiply each absolute coefficient by (97) and an additional $D^{-1/2}$ for **each** finished average. The full weight is therefore
+\[
+                   D^{-(h_{\rm raw}\bmod2)/2-h_{\rm fin}/2}.   \tag{98}
+\]
+Formula (97) applies to the unfinished points alone. For ordinary estimates each finished average must now be bounded by $\mathcal L D^{-1/2}$, or the corresponding norm left in the estimate. We give below a way of avoiding any dependence on the number of finished averages when their full-scale moments are still being proved.
+
+**PROVED · preliminary bound.** When $D/B\le C t^\delta$ and $B$ is large enough that $B\ge\sqrt D$, each such average is bounded in every fixed norm by $\mathcal L D^{-1/2}$. Partition the box into boxes of scale $b=\lceil D^{1/4}\rceil$, charging $C (b/B)^4$ per box. In a tree local to that box apply §15, giving $\mathcal L b^{-2}$, then use the comparison along the $O(b)$ remaining links in the proof of (94). The added error is $\mathcal L g b\sqrt D\le\mathcal L D^{-1/2}$. This proves the assertion, including arbitrary deterministic reweightings. It suffices that $B\ge D^{1/4}$ up to constants. For the uses below with $B$ smaller we will use the previously established §15 directly or take $D$ comparable to $B$.
+
+**PROVED · internal steps.** With (98) the order-zero rules cost at most $\mathcal L$ and a positive increment $i$ at most $\mathcal L e^i$ in weighted coefficients. The zeroth-order residual on a point adds a finished slot with loss at most $\sqrt D$ from parity, canceled by its weight. On a line the sum of input weights is $O(\sqrt D)$, also canceled. A zero-order contraction between two points costs $O(1)$, between a point and a line $O(D^{-1/2})$ by the kernel sum, and between two lines $O(1)$ by summing first on one segment. A contraction into a finished slot costs at most $\mathcal L B^{-4}$ for a point generator and $\mathcal L\sqrt D B^{-4}$ for a line generator. The weight loss is at most $D$ or $\sqrt D$, respectively. We use $B\ge\sqrt D$ in these estimates.
+
+For a point input in (95) the nonlocal order one creates one point and one line with coefficient $O(gD\sqrt D)$. Parity is unchanged. The local two-point terms cost $O(gD)$ with at most $\sqrt D$ loss. At $i\ge2$ expand to raw points, costing $C_i g^i D^{i+1}$. Even $i$ preserve parity and odd $i\ge3$ allow the $\sqrt D$ loss. For a line input first multiply the same costs by $\sqrt D$ for its mass. There were no unfinished points, so creation of one at nonlocal order one or of $i+1$ at even $i$ gains $D^{-1/2}$. The other cases fit $e^i$ directly.
+
+For positive incident derivatives with a point generator on another point the cost is $C_i g^i D^i$ with at most $\sqrt D$ parity loss. On a line gain $D^{-1/2}$ by summing the generator along it. With a line generator on a line undo this gain by the generator mass. For a finished slot the point-generator bound before the weight change is $\mathcal L g^i D^i B^{-4}D$, by summing the generator, with an extra $\sqrt D$ for a line generator. The weight loss is at most $D$ for a point generator and $\sqrt D$ for a line generator. These fit by $B^4\ge D^2$. For (96) a bounded reweighting leaves a line or finished slot of the same type and one pays $C g$ for a point generator or $C g\sqrt D$ for a line generator. To justify the reweighting one may sum over the choice of generator point first in absolute coefficients, keeping the differentiated slot a sum for each such choice. Thus all the asserted internal costs hold. For a fixed positive order the number of steps is bounded since zero-cost operations reduce the number of unfinished slots, and an increment $i$ increases the total degree by at most $i$.
+
+Two kinds of starting vectors will be needed. The first is the error in (95) with $\|v\|_1+\|w\|_1\le C D$. The second is the difference of one vector average in two trees or corners after joining the roots as in §15. Both have weighted coefficient cost
+\[
+                         \mathcal L D^{-1/2}e^i
+                   \quad\text{at order }i\ge1.                 \tag{99}
+\]
+For the first use the point bounds just proved with no initial point weight to divide out. For the second the conjugation uses $O(D)$ framed links in one tree. Each order-one link gives a line at cost $C\sqrt D$ before the factor $g$, while order $j\ge2$ gives $j$ points at cost $C_jD^j$. Allow $C D$ choices per link. Each link thus fits $D^{3j/2}$. If all orders beyond one are even, the original face still gives odd point parity. If any odd order at least three occurs, that link already saves $D^{1/2}$. Local changes of corner obey these bounds as well. For tails telescope first in whole link deviations, whose norms cost $\mathcal L g\sqrt D$ by (94). In terms with fewer deviations expand each link by §4.2, using $D^{j+1}\le D^{3j/2}$ for a tail starting at $j\ge2$, and use (94) for a whole order-one deviation. This proves arbitrarily high fixed-order control without expanding $D^2$ plaquettes at absolute cost.
+
+In all these algorithms a tail cut at total order $J$ can be made $O_{L^q}(t^{-M})$ for any prescribed fixed $M$. Indeed (98) on the previously produced monomial loses at most $\sqrt D$ in ordinary norms by the preliminary bound, and breaking open one generator and one target, or a fixed local tail, loses at most a fixed additional power of $D$ independent of $J$. More explicitly removing a line costs at most $\sqrt D$ in point mass, releasing a finished slot from its weight at most $\sqrt D$, and the local tails cost $C_J\mathcal L g^i D^{i+1}\le C_J\mathcal L D e^i$. All other finished factors retain the preliminary bound in Hölder. Thus a fixed power such as $D^5$ times $\mathcal L e^J$ suffices here. The number of successive support enlargements is fixed after this choice, as in §4.3.
+
+## 22. Averaging past the former barrier
+
+**PROVED.** Under the hypotheses of §17, for every fixed $\beta<1/3$ the moment bound (10) holds through $t^\beta$, with the following refinement. A test on an $O(B)$ box, with sup norm $C B^{-4}$ and absolute mass at most $H\le1$, satisfies
+\[
+                   \|(f,X)\|_p\le
+              \mathcal L B^{-2}\sqrt{\max(H,B^{-1})}.          \tag{100}
+\]
+The box may lie within $C D$ of the root, $B\le D\le C t^\lambda$, $\lambda<1/3$, $B\ge\sqrt D$, with a strict power margin $D/B\ge c t^\delta$ available for the large-difference cutoff. This last margin can be created by enlarging the working region whenever $B$ is a positive power and $\sqrt D\le B$ still holds up to constants. Below, the use for comparable $D,B$ permits that enlargement. The unweighted (10) for bounded or smaller $B$ with root distance $O(B)$ already follows from §15. Reflected versions and other corners are included.
+
+### 22.1 The same-colour test
+
+Let $U$ be the enlarged supremum $U_P(B,D,C_2)$ of §15, and $R=\max(U,B^{-2})$. The preliminary bound of §21.3 also holds for other corners by changing a bounded number of links using (94). For the moment first take $H=1$. Write $F$ for a real component of an average or fixed bounded sum of averages in one tree, possibly with different corner conventions but **one common colour index** $a$. Test an error $E^a$ of (99) against $F^{p-1}$, $p$ even. The following estimate replaces (73), with $A=\|F\|_p$:
+\[
+ |\mathbb E E^a F^{p-1}|
+      \le\mathcal L e\!\!\sum_{r=1}^{\min(3,p)} R^r A^{p-r}
+                           +O(t^{-M}) A^{p-1}.                \tag{101}
+\]
+Here and below a tail arising after a derivative on an external test can instead be charged inside the corresponding $r\ge2$ term, since $R\ge B^{-2}$ and tails can be made arbitrarily small. The statement holds with an additional factor $H$ on the main bound if the vector error has that factor in its starting masses.
+
+To prove (101), smooth internal slots by §21.3. Use the following rule for derivatives on the $p-1$ external tests. Stop on the first **incident** derivative or on the second **path** derivative. Retain the first path derivative as an external slot with changed deterministic component weights, with its bracket tensor still explicit. In applying the rules a sum on a line can be opened at its turn to generate an operation, with point choice charged in absolute mass. The following are costs relative to the current internal weight, before the initial $D^{-1/2}$ of (99).
+
+* On an external test the incident derivative costs $\mathcal L\sqrt D B^{-4}$. For the point generator, the incidence kernel sums at logarithmic cost. The actual incident correction costs $\mathcal L g\sqrt D B\cdot B^{-4}$ by (94), (2) and the insertion formula. Use the $L^q$ bound here because this branch stops. For an incoming point, dropping its weight costs at most $\sqrt D$; for a line, its mass costs $\sqrt D$ with no point parity change. The other raw slots, if evaluated by their ordinary norms at a stop, require a joint check of this loss. With $h$ unfinished points before an incoming point the original denominator is at worst $D^{-1/2}$, and no weight is needed for the remaining points at a stop. With an incoming line there are no unfinished points. Thus the same single $\sqrt D$ suffices.
+* A path derivative costs $C g\sqrt D$ with the reweighted external test retained, by the absolute path sum for the point generator and (96). This bound holds in the remaining internal weight. At a second path derivative, stopping and using ordinary norms gives the same bound for that step by the preceding parity check.
+
+With no external derivative and all internal slots finished, a constant vector vanishes by colour equivariance. Each surviving average can use the preliminary bound, except for one that uses $U$ and costs $\sqrt D U$ in weighted units. Together with (99) this gives the $r=1$ term. An immediate incident stop gives $\mathcal L e B^{-4} A^{p-2}$.
+
+After exactly one external path derivative there is a possible term with **no** remaining internal slot. It is zero. In fact before contracting the bracket on the external factor the remaining constant tensor has two free colour indices, the original output $a$ and the generator colour $b$. It is a multiple of $\delta_{ab}$ by rotations. The bracket entry on the external component is proportional to $\epsilon_{abc}$, giving zero. This argument holds with fixed external location and path, since all internal choices use position and slot labels only. It applies to finite-order sums, with no symmetry assumption on the distribution of a truncated expansion. It is essential here that the external component is $a$. With a surviving internal slot the cost is at most $\mathcal L e g\sqrt D U^2 A^{p-2}$ by (99).
+
+After a path derivative and an incident stop one pays at most $\mathcal L e g\sqrt D B^{-4}$ times $A^{p-2}$ if the same factor is consumed, or $U A^{p-3}$ if another is consumed. After two path derivatives the corresponding bounds are $\mathcal L e g^2\sqrt D$ times $U A^{p-2}$ or $U^2 A^{p-3}$. These fit (101) since $g\sqrt D\le1$ and $g^2\sqrt D B^2\le e^2$. All Hölder bounds here use the moment $p$ on unchanged factors, increasing the other indices a fixed amount. Each displayed $A^{p-r}$ leaves $r/p$ in Hölder, sufficient for the bounded number of remaining variables. This proves (101).
+
+### 22.2 Reflection and small test mass
+
+Use the long differences in §15.2 with working length $D$ and enough differences that the tail is $O(t^{-M})$. In (95) the compact displacement is now $f$ up to this tail, with $\|v\|_\infty+\|w\|_\infty\le C B^{-3}$, $\|v\|_1+\|w\|_1\le C B$. For this $F$, or a general average with $v=d^*(a_B*f)$, the action derivative tested on another copy of $F$ costs $\mathcal L B^{-4}$ in the needed norm. The incidence uses the projection bound. The incident correction costs $\mathcal L g\sqrt D B^{-3}$ by (94). The path part is bounded by $\mathcal L g D B^{-3}D^{-1/2}$ by the preliminary bound on the reweighted average. Both are within the stated estimate. The errors in (95) satisfy (101). Thus the long difference obeys
+\[
+                   A\le\mathcal L(B^{-2}+e^{1/3}U).           \tag{102}
+\]
+Indeed from the inequality for $A^p$ some term bounds a fixed fraction of it, and the roots taken for the error terms are at most third roots. This uniformity in the number of roots matters when $p$ increases.
+
+For the difference of the two corner readings in the reflection proof, the starting vector is itself an error of (99) and the same argument applies without an action term. The odd tensor isometry proof of §§3.2, 3.4 and 15.2 now gives (102) for each $r_B$ average in its local tree. For general lower-corner averages, write $r_B*f$ as a sum of those local averages joined to the global root. Their norms suffice by Hölder. The replacement by the global tree costs (101) with the original component $F$ as test. This is why no estimate against a product of differently rotated external tests was needed. Other corners follow by the difference bound. Thus (102) holds for the supremum, increasing the moment index and support constant at each step. Since $e\le C t^{-\eta}$ for fixed $\eta>0$, a fixed number of iterations starting with arbitrarily large even $p=2h$, $h$ odd, suffices by (2). This proves the unweighted assertion, including every required higher moment at an enlarged fixed support constant. For $D$ comparable to $B$ and $B\ge t^{1/8}$ take a slightly larger working power by increasing $D$ by a factor $t^{\delta}$ with $\delta$ sufficiently small. For smaller $B$ with root nearby use §15 as stated.
+
+Finally let $B^{-1}\le H\le1$. For a general test at this mass the residual has norm $\mathcal L H B^{-2}$ by the unweighted bound directly in the given tree. The deterministic incidence costs $C H B^{-4}$ by $\ell^2$ projection. The incident correction has the factor $H$ from the test mass. The path part costs $\mathcal L gD B^{-3}B^{-2}\le\mathcal L H B^{-4}$. Apply (101) with factor $H$ since the convolution potentials have absolute mass at most $C B H$. The $r=1,2$ terms suffice as written with $R\le\mathcal L B^{-2}$. For $r=3$ retain the extra $g\sqrt D$ or $g^2\sqrt D B^2$ in its proof. Both are at most $C D^{-1/2}\le C\sqrt H$, so this term has the necessary $H^{3/2}$. Solving the inequality gives (100), also for smaller mass by using $H=B^{-1}$. The same proof applies to an additional corner by expanding its difference and using (101) with factor $H$ on the difference test. In this last argument, for the difference the pointwise subtraction is itself the starting error, exactly as above.
+
+## 23. The path that rotates a different colour
+
+The Kronecker delta argument in §22.1 need not apply to two different components. The potentially large term after normalization is a *single* path derivative with no internal survivors. We estimate it in position space. This also supplies the coefficient bound needed to move operators to larger delays.
+
+### 23.1 A marked test
+
+**PROVED.** At common scale $D$ call $D^2(f,X)$ an ordinary normalized slot as in §19. Permit one slot with $\|f\|_\infty\le C D^{-4}$, $\|f\|_1\le C H$, $D^{-1}\le H\le1$, at cost $\sqrt H$ in place of one. Call it marked. By (100) this cost bounds its norm up to logs. Use lower-corner points. Write
+\[
+     u_z(y)=\sum_{a\in\pi_y} (1+|z-a|)^{-3},\qquad
+     h_z=D^{-1}+D^{-4}\sum_{y\ \mathrm{in\ box}}u_z(y),       \tag{103}
+\]
+with an enlarged box of size $C D$. Edges can be represented by either endpoint. Then $u_z(y)$ and $h_z$ are bounded. The path derivative with point generator at $z$ leaves a reweighted external normalized slot of cost $C\sqrt{h_z}$ after factoring out $g$. This follows from (96), (103) and the point kernel bound.
+
+For each peeling segment $I$ of an edge as in §21.2, and for each point $x$,
+\[
+ \sum_{z\in I} h_z\le C,\qquad
+       \sum_{z\ \mathrm{in\ box}}(1+|z-x|)^{-3} h_z\le C.     \tag{104}
+\]
+For the first bound, a segment in $\pi_y$ not parallel to $I$ gives a double sum bounded by the summable inverse cube on a two-dimensional plane. For a parallel segment in direction $\nu$, the earlier coordinate $\mu$ of the peeling edge on that segment of $\pi_y$ is **already $y_\mu$**. Summing along that segment costs at most $C(1+|y_\mu-z_\mu|)^{-2}$. This has average $O(1/D)$ over $y$, and $z_\mu$ is fixed on the strip up to bounded shifts. There are $O(D)$ strip sites. This proves the first assertion, including the floor $D^{-1}$. For the second bound the convolution of two inverse cubes in four dimensions is bounded by $C(1+|x-a|)^{-2}$. Split the sum into the two half-distance balls and dyadic annuli in the remainder to see this directly. Sum that bound on the path and use its bounded number of segments. The floor costs $O(1)$ here too. Both assertions tolerate bounded shifts. By Cauchy–Schwarz both sums with $h_z$ replaced by $\sqrt{h_z}$ are $O(\sqrt D)$ instead of the trivial $O(D)$. With a smoothed point of weights bounded by $C D^{-4}$ the mean of $\sqrt{h_z}$ is $O(D^{-1/2})$, by summing the inverse cube about each path edge or by the second assertion.
+
+### 23.2 One exceptional coefficient
+
+**PROVED.** Start with a vector error of the first type in (99), obtained using (95) for an unnormalized input. Require additionally that the initial $|v|+|w|$ be bounded by a sum of translates of $C(1+|z|)^{-3}$ with coefficient mass at most $H$ (up to fixed constants). A sup bound $C H D^{-3}$ on the working box also suffices, by comparison with one translate. In particular convolution with the point potentials for a test of mass $H$ suffices. Smooth internally. Consider terms with exactly one external path derivative and no other derivative on external slots, ending with no internal survivor. Assume the targeted slot is ordinary. If $k$ is the sum of all increments except the external derivative, the sum of coefficients, **including** the resulting marked-slot cost and including $D^2$ for normalization of the original vector input, is bounded by
+\[
+                          \mathcal L H e^{k+1}.               \tag{105}
+\]
+Here $k\ge1$. The estimate concerns the actual coefficient representation even if the reweighted external test is needed in a later elimination.
+
+To prove this, open the internal line sums, keeping labels. At a fixed order all choices of position-independent operation patterns are finite. Name the following operations, counting the first defect among them.
+
+* A defect at order $i$ consumes one slot and produces $i+1$ slots. Before coupling factors its raw budget is $D^{i+1}$ by (95).
+* An internal positive incident derivative of order $i$ consumes two slots and produces $i$, of budget $D^i$. An internal path derivative consumes its generator, retains the target and has budget one at order one. A bounded reweighting can be dropped in absolute estimates.
+* A scalar incidence contraction consumes two slots. Smoothing a slot preserves its label until it is used. Its average kernel has bounded mass.
+
+Write $a,b$ for the numbers of positive internal incident and internal path derivatives. Since the initial count is one, the external path removes one and there are no survivors, the number of scalar contractions is $k/2-a-b$. In particular $k$ is even. Dividing the raw budgets by $D^{2k}$ already saves
+\[
+       \sum_{\rm defects}(i-1)+\sum_{\rm incident}i+2b
+\]
+powers. Every scalar contraction saves **one more power**, and in case of equality with $a+b$ in the last display the marked slot saves a further **half** power.
+
+Here is the simultaneous summation proof. Assign a contraction to the later birth of its endpoints, or the common birth for a pair of siblings. Sum in reverse order of birth with earlier positions fixed. A selected endpoint retains its location until its contraction except for a possible residual smoothing. The incidence kernel is bounded by $C(1+|z-z'|)^{-4}$. A smoothed endpoint gives a uniform bound $\mathcal L D^{-4}$ after summing its smoothing displacement. Otherwise the budget of a defect has one factor $D$ for the point location summed with a translated inverse cube, and $i$ factors $D$ for the additional letters. A local letter or a repeat constrained to a previous letter can instead be charged as local at cost one or its equality restriction can be dropped for an upper bound. In particular one can allow independent strip sums by dropping ordering and coincidence restrictions. Each assigned pair using a local letter saves its missing strip factor. On any remaining assigned strip, sum the incidence against that strip at bounded cost, holding its partner fixed, including for two siblings. Distinct pairs use disjoint slots. At most the explicit point of the defect remains to be charged against an earlier endpoint, in which case use the sup bound of its inverse cube and the logarithmic total mass of the incidence. These estimates work also for two assignments at one birth because the strip estimates are uniform in the explicit point. For an incident derivative there is no explicit point sum at its birth, only the $i$ additional letters with a bounded prefactor at fixed inputs. This proves the saving there too. Internal path operations create no new site. When a smoothed site is used for a later birth the subsequent estimate is uniform in the site, so its smoothing kernel costs only bounded mass. This verifies the assignment argument including dependencies between operations.
+
+If no full extra power has already been saved, only first-order defects and first-order incident derivatives occur, without internal path derivatives. The endpoint used for the external path has no scalar contraction assigned to it. Charge (103) at its birth. For a strip use the first bound of (104) with the square root. For an explicit point use the second bound after summing any sibling-strip contraction uniformly. A local additional letter already saves a full power, and a smoothed endpoint uses the last bound after (104). This proves the extra half power in all cases. The argument only charges the marked test after the other dependencies on its generator site have been removed. No averaging of the unmodified random field along the external path is presumed.
+
+The resulting raw bound is $\mathcal L H D^{2k-k/2-1/2}$. Multiplication by $D^2 g^{k+1}$ gives (105). This is where the order of coordinates on the paths enters the mixed-colour estimate.
+
+### 23.3 Moving arbitrary smooth polynomials
+
+**PROVED.** The two movement rules of §19.1 hold with $gm^2$ in (88) replaced by $g m^{3/2}$, for any fixed powers below $1/3$ in the large-scale regime $t^{1/8}\le l\le m$. The assertion includes prescribed displacement potentials of (85) and §19.2 with the stated fixed powers of $K=m/l$. It also gives an estimate for a single ordinary elimination in the presence of other normalized factors, whether the product is invariant or not. We give details since a small moment of a change of frames alone would not prove these coefficient estimates.
+
+First use common scale $D=m$. Choose the marked input first if present. On ordinary convolution its residual costs $C H$ because of the sup bound of the smoothing kernel. An incidence contraction onto any ordinary slot costs $C\sqrt H$ by $\ell^2$ projection. For the positive derivative directly from $D_v S$, include the input normalization. The potential has mass $C H D^3$ and sup bound $C/D$ by convolution. The direct path derivative costs $C g$ with bounded reweighting, within $C\sqrt H e$ even at $H=D^{-1}$. The direct incident coefficient at order $i$ has mass $C_i H g^i D^{i+1}$ using the target's normalized sup bound $C D^{-2}$. At $i=1$ use a line for the nonlocal letter and the bounded cost for a local letter, reducing $D^2$ to $D^{3/2}$. These bounds fit $\mathcal L\sqrt H e^i$ in the internal weight (98). Subsequent internal smoothing preserves these estimates in normalized output slots by the rules below.
+
+For the vector error of (95) the starting weighted bound including normalization is $\mathcal L H D^{3/2}e^i$ by (99). Each **internal** finished survivor now costs at most $C D^{-3/2}$ in going from (98) to a normalized slot, since the unnormalized average costs $D^{-2}$. A derivative on any **external** normalized slot has the following weighted costs, which apply also to the internal smoothing of a direct incident coefficient.
+\[
+ \begin{array}{c|c}
+ \text{incidence or positive incident term of order }j\ge0
+                     &\mathcal L D^{-3/2}e^j\\
+ \text{path term}   &C g\sqrt D .
+ \end{array}                                                   \tag{106}
+\]
+Indeed the incidence costs $\mathcal L D^{-2}$ per point generator. A positive incident term costs $C_j g^j D^{j-1}$ per point since the generator has mass $O(D)$. For $j=1$ keep the strip as a line, gaining $D^{-1/2}$, or use the smaller local cost. Allow $\sqrt D$ for the generator from parity or line mass, never both since points go first. At a positive incident derivative on a line generator with no points present the new point parity can only help. For (96) use the same bound as in (101), retaining the reweighted external slot without expanding it. All resulting incident letters are internal and are smoothed before starting another external slot. This proves (106).
+
+Thus a single internal survivor or a single incident hit pays the $D^{3/2}$ in the starting vector bound. Two external path hits also suffice since $(g\sqrt D)^2 D^{3/2}\le e^2$. No survivor and no external hit gives zero by equivariance. The sole outstanding case is (105). Its output is charged as a marked slot in the external list. Choose that slot next even if its predecessor was a finished external input. It has deterministic weights once the other summation labels are fixed. All remaining external slots are ordinary. In particular a first path hit inside an unfinished operation is retained with bounded ordinary weights until it is known to be the exceptional case. At that point charge the mark. A mark is always consumed before another one is created. Continue until only ordinary normalized finished slots remain. A zero-order action strictly reduces the number of unfinished inputs. Every additional marking of a previously finished input costs positive order. This proves termination at any fixed order. The degree increases by at most the total order, and rotation equivariance is preserved.
+
+For prescribed displacements on ordinary inputs, the first generator bounds just used hold by (85) or §19.2, including the initial majorant needed for (105) by the sup bound. The residual is prescribed only at the original replacement. New marked or internally generated inputs always use ordinary smoothing. The order-zero derivative between normalized tests is bounded by the stated $\ell^2$ estimates. With different scales charge $C K^2$ per ordinary input by sup bounds at scale $m$, as in (88). All prescribed displacements are charged separately only on their original rows. On the zero-order branch for **ordinary convolution** the sharper $C_d K^{-4}$ remains valid after centering an invariant, by the two surviving slots and bounded contractions as in §19.1. For independent support choices a marked replacement can use a fresh small fixed smoothing fraction. The number of choices is fixed before setting these fractions.
+
+For tails, one active vector may still have the $D^{3/2}$ and an unfinished mark may cost $\sqrt D$ prior to its replacement. The ordinary norm of an internal active operation incurs at most the fixed loss of §21.3. All other normalized inputs use (100), including the larger fixed moments required by Hölder. A truncated incident expansion uses the corresponding word remainder with the same powers as before, allowing one extra $D$ if a first-order strip is estimated crudely. Consequently the loss before $e^J$ is bounded by a fixed power of $D$ independent of $J$, besides the initial scale-change charges. Taking the order sufficiently large and then all support fractions sufficiently small gives any needed raw tail. This proves the strengthened (88). The proof for a single ordinary elimination can leave the one marked output without further processing if only a norm estimate is needed.
+
+### 23.4 Gaussian moments with a power margin
+
+**PROVED.** On $t^{1/8}\le N\le C t^\beta$, $\beta<1/3$, any fixed joint moment of ordinary normalized averages in one tree differs from its projected Gaussian value by $O(t^{-\zeta})$ for some $\zeta>0$ depending on the moment and $\beta$. The assertion includes invariant products in separate nearby trees, and allows different corners. 
+
+In a common tree eliminate the first normalized input with cutoff $D=\lceil N t^\delta\rceil$. The residual has norm $\mathcal L (N/D)^2$ by (100). The incidence on other inputs differs from the full projection by $O((N/D)^2)$ by $\ell^2$ Cauchy–Schwarz, as in §15.3. All positive terms in this one elimination have norm or expectation bounded by $\mathcal L (D/N)^{2d} gD^{3/2}$ by §23.3, treating the other $d-1$ factors as ordinary normalized external tests after charging for the scale difference. Choose $\delta>0$ sufficiently small that both exponents give strict savings. This proves the Gaussian recursion, since full contractions are bounded. For separate trees apply the squared norm identity of §15.3 at common scale $N$ with $p=2$ in (101), using (100) and $A\le\mathcal L N^{-2}$ for the single-tree factor. The squared error after normalization is at most $\mathcal L g N^{3/2}$ up to arbitrarily small tails. The same argument works for a change of corner. The invariances cancel joining rotations as in §15.3. Hölder on the unaffected factors proves the assertion. This proof needs neither an independence assumption on transported colours nor a Gaussian estimate on the large path itself.
+
+## 24. A second interaction in the original determinant
+
+**PROVED on paper, using the sign in (67).** There is another nonzero local term even after the subtraction in (82). It has two derivatives in total. We give its coefficient without fitting to any pair, and identify a finite local reading realizing it. The sign of its effect in the measured pair will require the transport argument in §25.
+
+### 24.1 Second derivatives on a Maxwell field
+
+Write $Y_j$ for the homogeneous degree-$j$ part in face-centre coordinates about the source. On polynomials of degree at most two the lattice Maxwell equations are exactly the continuum ones at the natural centres of the three-cells and links, since all their differences are centred. In particular homogeneous components of a polynomial solution are solutions. Use $\mathcal W(Y)$ for (60) with all its $W$'s computed at the tree primitive $a(Y)$ and its last factors at $Y$. Define
+\[
+ \mathcal D_6(Y_0,Y_1,Y_2)
+    =[s^2]\big\{\mathcal W(Y_0+sY_1+s^2Y_2)
+                        -L_5^0(Y_0+sY_1+s^2Y_2)\big\}.         \tag{107}
+\]
+Here $[s^2]$ extracts a coefficient and does not denote centering. $L_5^0$ is the actual linear-face version of (82). Its displayed second-order coefficient is zero by the parity of the clover and centred derivative under inversion of all four coordinates. The $W$'s in (107) converge absolutely. A degree-$j$ input has potential $O(r^{j+1})$ and curl $O(r^j)$ at $r=1+|z|$; the shell in §13.2 costs $C r^{j-3-l_i-l_k}$ on a pair $i,k$ and $l_i+l_k\ge1$. Even at $j=2$ the sum converges. Changing the primitive by a gradient of a site function of growth $O(r^4)$ leaves boundary errors $O(r^{-l_i-l_k})$ in (30), which tend to zero. Thus the coefficient transforms as the words do on polynomial solutions. In particular the whole scalar is even in $u,x$ and odd under their interchange.
+
+For bounded inputs with differences through third order $\le C_j m^{-j}$ on the working interior, the expansion (61) on solutions can be sharpened to
+\[
+ \mathcal B_{Q_{\rm old}}(Y)-L_5^0(Y)
+       =\mathcal D_6(Y_0,Y_1,Y_2)+O(m^{-3}\log(2m)),           \tag{108}
+\]
+with smoothing radius a fixed small fraction of $m$. Here take the degree-two interpolating polynomial near the root, corrected to satisfy Maxwell. For clarity, use the ten types of constant, linear and second differences in four variables with the constant and four linear entries counted separately (there are ten second entries and fifteen entries in all). In each orientation the grid of face centres is a translate of the integer grid. Newton interpolation using offsets of total degree at most two gives value error at most $C r^3 m^{-3}$ and first-difference error at most $C r^2 m^{-3}$ in the interior. This follows by telescoping the second differences from their initial values using the third differences, then telescoping twice more. The interpolating polynomial's two Maxwell errors are affine with coefficients $O(m^{-3})$ by evaluation on a fixed spanning set of sites. Subtract their preimage in a fixed complement to the kernel of the polynomial Maxwell map. This changes all coefficients by $O(m^{-3})$. These same estimates hold for the corrected polynomial, with each homogeneous part of size $O(m^{-j})$ in its finite coefficient norm.
+
+In (59) the terms with two residual words are $O(m^{-2-l_i-l_k})$ times the remaining bounded row by §13.2. The cutoff and omitted tails in the first $W$ cost $O(m^{-2-l_i-l_k})$ by the same shell estimates with $m^{-j}r^j$ included. The tree primitive of the Taylor error costs $C r^4 m^{-3}$ with curl $O(r^3 m^{-3})$. Thus its polarizations cost at most $C m^{-3}\sum_{r\le C m}r^{-l_i-l_k}$, within (108). The fixed words have Taylor error $O(m^{-3})$, as do all products of total degree at least three. The constant term vanishes by §9.3 and the first-order term cancels by (81). This proves (108). It also proves it in normalized coefficient bounds upon inserting $\mathcal P_m X$ from §19.2 and multiplying the error by $m^{-4}$, since each tested value and its $j$th differences have coefficient bound $C_j m^{-2-j}$. The argument is termwise linear algebra, kernel sums and products of two tests, as for (89).
+
+Define $L_6$ locally as follows. For each oriented component use the fifteen interpolation values just described starting at the lower-corner face at the origin, using positive coordinate steps, and transport those faces to the origin by the same fixed coordinate order. Compute their polynomial coefficients with the true face-centre offsets. Apply the bilinear expression (107) to those homogeneous parts, extending to all polynomial inputs by the tree formula in (60) without a Maxwell correction. On a nonclosed polynomial use $P=a(Y)$ with $dP$ in the action and the indicated face input for the last row. This is a fixed finite set of coefficients, given by absolutely convergent sums, on a finite set of local measurements. Finally average the resulting reading over the signs of $x,u$ and their interchange, weighting by $-1$ for interchange, $+1$ otherwise. This preserves (107) on solutions by the symmetry just proved. It makes the actual reading time even and interchange odd. It is colour neutral because all inputs rotate at the same point and the resulting quadratic uses only dot products. Denote the linear-face quadratic by $L_6^0$. Every term is a product of rows of difference orders adding to two. Indeed extracting a degree-$j$ homogeneous part annihilates polynomials below degree $j$ and hence uses a sum of stencils with at least $j$ differences, by the finite Newton formulas. This remains true after signed permutations. In particular (108) gives
+\[
+ \|\mathcal B_{Q_{\rm old}}(\mathcal P_m X)
+              -L_5^0(\mathcal P_m X)-L_6^0(\mathcal P_m X)\|_{\rm coeff}
+                                 \le\mathcal L m^{-7}.         \tag{109}
+\]
+Here no correction of the measured data is required, since the uncorrected interpolation on the projected field differs from the corrected one by a coefficient error of order $m^{-5}$ per slot.
+
+### 24.2 A second nonzero test from the same action integral
+
+Use the **pure derivative** $Y$ of (63), omitting its constant companion, so $(Y)_{xz}=xH$, $(Y)_{uz}=-uH$. Define the following other pure derivative $Z$, giving only nonzero components up to antisymmetry, in the same unit colour $H$:
+\[
+ \begin{split}
+ Z_{yz}&=(3y+4z)H,\quad Z_{yx}=-2xH,\quad Z_{yu}=-2uH,\\
+ Z_{xz}&=-\tfrac32 xH,\qquad Z_{uz}=-\tfrac32 uH .
+ \end{split}                                                   \tag{110}
+\]
+Closure holds since every derivative repeats an index. The two possibly nonzero divergences cancel by $-4+2+2=0$ and $3-3/2-3/2=0$. Each $h_i$ on $Z$ is $3-4+1=0$ by (50), whereas the rectangle gives $(2\partial_y-\partial_z)Z_{yz}=2H$ from its two centres. All three rows vanish on $Y$. Consequently in $\mathcal D_6(0,Y+Z,0)$ the mixed term, subtracting the two diagonal values, is **$+8I$**. Only $W(h_x,h_u; a(Y))$ times the rectangle on $Z$ remains. This is the calculation in (64) with $+2H$ in place of $-2H$. It has no contribution from a source-word variation or $L_5^0$. It is strictly nonzero by (67).
+
+Let $c_6$ denote the continuum reflected Wick norm of the polarized second-derivative expression (107) at times $\pm1$, in the normalization of (62). Then
+\[
+               \operatorname{Cov}_0(L_6^0,L_6^0)
+                     \sim c_6 n^{-12},\qquad c_6>0 .           \tag{111}
+\]
+For existence of the limit use the two-wave integral in §13.2. After rescaling each curl by $n$, the quadratic evaluated on it is multiplied by $n^2$, owing to two differences. Taylor expansion of the finite stencils gives (107) on the continuum wave jets. Equivalently the constant, linear and quadratic jets of a wave of frequency scale $r$ are proportional to $r,r^2,r^3$, respectively. The rescaled stencils are bounded by a polynomial in the two rescaled momenta times the same exponential factors as in (62), giving an integrable majorant. Two crossings give $n^{-8}$ and the two quadratic evaluations a further $n^{-4}$. Centering discards internal constants.
+
+For strictness, if the integral of the squared evaluations were zero they would vanish everywhere on pairs of transverse waves by continuity, and hence on their complex linear span in jet space. Three distinct positive frequency scales isolate each of the three orders by an invertible Vandermonde matrix. For $i,j$ distinct spatial axes let $D_{ij}$ denote the pure derivative obtained by averaging directions $\pm\hat i$ with polarization $\hat j$ at unit scale. Its only entries are $\partial_i F_{ij}=-H$ and $\partial_u F_{uj}=H$. Thus $Y=-D_{xz}$ and
+\[
+              Z=-3D_{yz}+\tfrac32 D_{xz}+4D_{zy}-2D_{xy}.
+\]
+The mixed evaluation on $Y,Z$ just computed precludes vanishing. This proves strictness without a second numerical integral.
+
+## 25. Transport after two subtractions
+
+Define the fixed local readings
+\[
+            J_1=J_{\rm sub},\qquad
+            J_2=J_{\rm old}-g L_5-g L_6 .                    \tag{112}
+\]
+No coefficient depends on the delay. The subscript here counts subtractions, not a power of a local random variable. We work uniformly on $t^{1/8}\le n\le Ct^\beta$ for $1/8\le\beta<1/3$.
+
+**PROVED.** For some $\zeta>0$ depending only on the strict power margins and fixed moment requirements, there are representatives in the two disjoint balls with
+\[
+ \begin{split}
+ [J_2]&\equiv[H_n]+O_{L^p}(t^{-\zeta}n^{-8}),\\
+ [L_j]&\equiv[B_{j,n}]+O_{L^p}(t^{-\zeta} n^{-j}),\qquad j=5,6 .
+ \end{split}                                                   \tag{113}
+\]
+$H_n$ is the determinant on the three ordinary residuals of §19.2. $B_{j,n}$ uses the linear-face stencils of $L_j^0$ on $r_{R_n}*X$ with $R_n$ a fixed small fraction of $n$. In particular the smaller remainder after **both** subtractions can still be resolved when the second signal exceeds it. We supply the coefficient argument. Merely comparing two pair asymptotics with a common leading term would not yield (113).
+
+### 25.1 Keeping the fourth degree separate
+
+Use Wick polynomials with the infinite-lattice covariance $\Pi$ even while writing polynomials of the **actual** $X$. This is an algebraic choice of basis. For a displacement $f-s=dv+d^*w$, $\Pi(f-s)=dv$. At order zero in (95), replacing a slot $f$ by $s$ in a Wick product gives **exactly** the Wick product with that substitution. To see it, expand the Wick product as the alternating sum over partial matchings, with factor $-(f,\Pi h)$ for a matched pair. If $f$ is unmatched its incidence derivative against each unmatched partner $h$ adds $(dv,h)$. Group with the match to $h$, leaving $-(s,\Pi h)$. All matchings not involving $f$ are unchanged. This argument also works on a fixed polynomial via successive substitutions. At zero order on a raw monomial the same result for each Wick coefficient follows by first expressing the monomial as a sum over partial matchings with positive contractions times Wick products, or by the same recursion. In particular when only the value of a quadratic Wick coefficient on a Maxwell input is needed, the sequence of compact zero-order replacements does not change that value. Each displacement annihilates the input on the working interior. The argument applies to each fixed selection of sites in a coefficient sum, including at a slot reached after reweighting a line.
+
+For the order-one vector in (95) evaluated on a closed array the formula agrees with the first-order vector in (17) for the same prescribed displacement and words. Indeed take the tree primitive $A=a(X)$ on the box and links $\exp(gA)$ with tree edges identically one. In the expansion of the exact identity (95) on these data the face is $X+g q(A)+O(g^2)$ and the same incident insertion gives $D_v S=(dv,X)+g((dv,q(A))+(X,q'(A)v))+O(g^2)$. The difference of the two face tests contributes the two word quadratics in (17). The zeroth-order identity vanishes identically in the remainder, so this is precisely the first coefficient of the new rule evaluated on $X$. A finite closed array on a box has such a primitive by the peeling construction, or by successively setting the last-direction links to zero and using closure on each cube to extend one layer at a time. In particular the calculation applies on sums of Gaussian curls and deterministic Maxwell inputs. It suffices for contractions in (59), since the Wick quadratic is the quadratic part in the deterministic input of the Gaussian average. The derivatives on the other residual words still include their entire paths. Thus the compact-difference calculation leading to (59) is the same with (95).
+
+### 25.2 Representatives at successive scales
+
+Write $e_m=gm^{3/2}$. Let $D_m^{(2)}$ be the polynomial (89) with $L_6^0$ also subtracted, evaluated at $\mathcal P_m X$ when used as an insertion. By (109) its normalized coefficient bound is $\mathcal L m^{-7}$. At scale $m$ keep, modulo constants, the following representative of $J_2$:
+\[
+       H_m+gD_m^{(2)}(\mathcal P_m X)
+                   +W_m+E_{2,m}+E_{\ge3,m}.                  \tag{114}
+\]
+$W_m$ is a Wick polynomial of pure fourth degree including its factor $g$. $E_{2,m}$ is the homogeneous **coupling order** two, a polynomial of odd degree parity. After summing it has no linear term by invariance under common colour rotations. $E_{\ge3,m}$ comprises higher orders. Constants can always be retained until the final centering. All claims about coefficients of a Wick polynomial below bound its expansion in ordinary slots also, by $\ell^2$ bounds for the contractions of normalized tests. Conversely extracting Wick degrees at bounded degree is bounded in this representation. Higher-order tails will be controlled separately.
+
+For initialization take $l_0=\lceil t^\eta\rceil$ with $\eta>0$ sufficiently small. The proof of the common-scale movement estimates (100)–(106) works at every fixed positive lower exponent: in (102) take the exponent of enlargement smaller than that lower exponent and the available upper margin. At the first scale one can also use §15 directly for (10). Eliminate the three original words as in (19)–(22) with the order and stencils of §9.2, using the original rule (17) near the source. At order one smooth the remaining points by zero-order convolution, then project the Wick quadratic by (85). The calculation of (59) and §25.1 gives exactly the $W$-difference in (89) on the projected input. Treat $-gL_5,-gL_6$ in the same way at coupling order one, so their linear-face quadratics there are evaluated on the very same projected input. All stencils are inside its Maxwell interior. This yields $gD_{l_0}^{(2)}$. The remaining fourth Wick degree is $W_{l_0}$, bounded by $\mathcal L g l_0^{-7}$ from the raw order-one coefficient mass $\mathcal L l_0$ in §9.2 and four factors $l_0^{-2}$. In particular **no** fourth-degree contraction error of order $g$ is propagated as an arbitrary quadratic.
+
+At initialization higher orders may be estimated crudely. For each fixed $J$ there is a fixed $C_J$ such that the normalized bounds through order $J-1$ at $j\ge2$ are $\mathcal L g^j l_0^{C_J}$, parity $3+j$ modulo two and degree at most $3+j$. The raw tail is at most $\mathcal L g^J l_0^{C_J}$. To see this use the finite rules and summation bounds of §§4.2–4.3 with (85) on the quadratic, expanding the fixed extra words by peeling, and retain all the smoothed outputs. The order costs and degrees in those rules justify these polynomial bounds without an estimate uniform as $J$ increases. Parity is preserved because an insertion of order $i$ adds $i$ to degree modulo two and a scalar contraction removes two. This observation also applies to (95)–(96), and the two subtractions begin at coupling order one with even degree.
+
+Now move $l$ to $m$, $K=m/l$ large enough for all the previous boxes to fit in the Maxwell interior. For the three slots of $H_l$ prescribe exactly $s_i(m)$ as in §19.2. Their compact potentials are the two differences applied to $(a_{R_m}-a_{R_l})*f_i$. The sup and mass bounds for prescribed replacements follow also directly since this kernel difference vanishes inside radius $R_l-O(1)$ and each further row difference gains $C/l$ there. Charge a fixed power of $K$. Zeroth-order contractions vanish by the determinant. At positive order $i$ the normalized bound from §23.3 is
+\[
+                         \mathcal L K^C m^{-8} e_m^i .         \tag{115}
+\]
+For order one retain its quadratic Wick coefficient and project both its inputs by (85). Prior to projection their normalized coefficient bound, now including $g$, is at most (115) for $i=1$. That bound is for the **whole smoothed polynomial**, and extracting the quadratic costs only a fixed factor. Extra coupling increments from the projection again satisfy (115) at the resulting orders by §23.3. The pure fourth Wick part goes into $W_m$ with bound (115) for $i=1$. For this application one may finish the zero-order operations on all slots after the first positive step, using ordinary smoothing on any raw factors. The proof of §23.3 covers this choice. In particular line slots can be opened at the moment of smoothing and their surviving linear tests summed with the line weights. Zero-order contractions of a line were already counted in §21.3.
+
+Evaluate the projected quadratic on $Y=\mathcal P_m X$. By §25.1 the value is exactly $g$ times
+\[
+   \sum_{i<j}\epsilon_{a_1a_2a_3}
+   \{W(s_i(l),s_j(l);P)-W(s_i(m),s_j(m);P)\}^{a_i a_j}
+                          \ell_{f_k}(Y)^{a_k} .                \tag{116}
+\]
+Here $dP=Y$ on the box. Both initial and final words are actual tree transports of faces and the intermediate zero-order smoothings do not affect their on-shell Wick coefficient. Explicitly, for a pair the first elimination contributes $W(s_i(l)-s_i(m),s_j(l);P)$ and the later one $W(s_i(m),s_j(l)-s_j(m);P)$. The root derivative and action terms combine as in (59). The unpaired slot agrees on $Y$ because all prescribed displacements vanish there. This proves (116) before discarding any contraction term.
+
+Apply (85) to the two slots of $g D_l^{(2)}(\mathcal P_l X)$. At zero order this adds $gD_l^{(2)}(Y)$ up to a constant since $\mathcal P_l Y=Y$ on the previous box as proved in §19.2. Together with (116) it gives exactly $gD_m^{(2)}(Y)$. The starting bound $\mathcal L g l^{-7}$ is at most $\mathcal L K^7 m^{-8} e_m$, so positive orders fit (115) as well. Transfer $W_l$ by ordinary convolution, coherently on its Wick factors. At zero order it remains a pure fourth Wick degree with coefficient bound multiplied by $C K^{-8}$, by the residual sup estimate per slot. All positive increments are bounded by $\mathcal L K^C e_m^i$ times its input bound, using §23.3 at increment $i$. This establishes the transport of both first-order pieces, including the fourth degree.
+
+### 25.3 Higher orders and the choice of margins
+
+Here are explicit power budgets for the iteration. Up to losses specified next, the respective bounds for $W_m,E_{2,m},E_{\ge3,m}$ are
+\[
+       m^{-8}e_m=g m^{-13/2},\qquad
+       m^{-8}e_m^2=g^2 m^{-5},\qquad
+       m^{-8}e_m^3=g^3 m^{-7/2}.                              \tag{117}
+\]
+Their zero-order propagation factors are at most $C K^{-8}$, $C K^{-6}$ and $C K^{-4}$. For the middle estimate, an invariant odd polynomial after zero-order substitution has no term of degree one, even after contractions. For the last estimate a centered invariant has at least two surviving slots. The power in each propagation factor suffices for the corresponding power of $m$ in (117).
+
+For detail put $\xi=1/2-3\beta/2>0$ and choose $a>0$ so small that $100a<\xi$. Give coefficients an additional weight $t^{\rho d}$ at degree $d$, $0<\rho<a/20$. For $W_m$ assign degree four to the whole Wick product. Choose fixed $d_*$ with $\rho d_*>30$. All movement estimates through a sufficiently high fixed order can be used with any required $L^p$ tail $O(t^{-12})$ by §23.3. Choose that order first with all extra scale-change factors allowed a loss $t^a$. This is possible since $e_m\le C t^{-\xi}$, the raw tail loss in $m$ is fixed, and $d_*$ is fixed. Choose the initialization order likewise, and then $0<\eta<1/16$ so small that the initialization powers $l_0^{C_J+10}$ cost at most $C t^a$. For example the contributions from orders $j\ge3$ at initialization, after weighting, are then at most $\mathcal L t^{2a}g^3 l_0^{-7/2}$ by the factor $g^{j-3}t^{\rho(3+j)}$. Order two and $W_{l_0}$ fit their weighted bounds in (117) with the same loss.
+
+Choose $\delta>0$ so small that for $K\le2t^\delta$ every fixed product of scale-change factors used within one transition costs at most $C t^a$, including the conversion of the powers in (117) from $l$ to $m$ for positive increments, and $K^{2d_*+8}\le C t^a$. The choices are finite. Use a fixed number of steps on the geometric progression from $l_0$ to $n$ exceeding $(1/3-\eta)/\delta$, rounded to integers. Then $K$ tends to infinity uniformly because $n\ge t^{1/8}$. All support fractions and buffers may be chosen fixed for the required operations. The last box and its additional smoothing supports lie strictly in the disjoint insertion ball.
+
+The positive propagation of any previous high-order error on degrees $\le d_*$ multiplies its weighted bound in total by at most $\mathcal L K^{2d_*} t^{-\xi+\rho}\le\mathcal L K^{-4}$. This uses the increase of at most $i$ degrees at increment $i$. Contributions of (115), including the extra projection, cost at most $\mathcal L t^{2a}$ times the respective budgets after weighting, by degree $\le3+i$ and the extra powers of $e_m$ for $i>3$. For transport of $W_l$ a positive increment deposits into order two or higher, and for $E_{2,l}$ only into higher orders. These deposits cost at most $\mathcal L t^{2a}$ times the new budget times the preceding budget's loss factor, by the increments in §23.3 and the allowed $K$ factors. Thus **only two** transfers between the three budgets can multiply losses along a branch. All same-budget propagation costs only fixed constants and logarithms after the corresponding normalization (117). Since the number of scales is fixed, a common loss $\mathcal L t^{8a}$ suffices. Discard newly produced degrees above $d_*$ after each step using the weighted bound and (100), for an additional loss at most $\mathcal L t^{-30}$ times that bound in ordinary norm. This operation can be done by homogeneous degree and preserves invariance. Raw and discarded errors can be left in their original boxes, with all subsequent replacements performed on the other summands. This proves (117) with the asserted harmless losses. The retained $g D_m^{(2)}$ costs at most $\mathcal L g m^{-7}$, also within the first budget. Since $t^{8a}e_n$ has strict power decay, the first assertion of (113) follows.
+
+For $L_j$ the same proof is shorter. Use the finitely many products of two differentiated rows of total difference order $j-4$. At each step prescribe their new ordinary residuals exactly. The zeroth-order internal contraction is constant. The leading normalized bounds are $C m^{-j}$ and the positive deposits at order $i$ are bounded by $\mathcal L K^C m^{-j}e_m^i$ since the row orders in the displacement estimates are now $0,1$ or $2$. At initialization use the fixed local words, giving the same crude fixed-order bounds with the small initialization loss as above. Group the errors into first order and higher with budgets $g m^{3/2-j}$ and $g^2 m^{3-j}$. First order is odd, hence has propagation factor $C K^{-6}$. Higher orders use $C K^{-4}$. Both suffice since $j\le6$. The weighted argument just given has only one transfer between budgets. This proves the other assertions of (113).
+
+## 26. The two upper exits and the later spectral scale
+
+**PROVED on paper.** Let $P_n^{(r)}$ be the centered pair of $J_r$ at delay $2n$ for $r=1,2$ and $P_n^{(0)}=P_n^{\rm old}$. Continue to use the *same* three-colour free determinant pair $G_n^{\rm old}$ for the linearization at $g=0$. The additional local terms in (112) explicitly carry $g$, and (113) and the cross correlations below separate their effects. In particular the second exit concerns exactly the diagnostic (82) which was fixed before the second calculation. For every fixed $1/8\le\beta<1/3$ there is a $\zeta>0$ such that, uniformly on $t^{1/8}\le n\le C t^\beta$,
+\[
+ \begin{split}
+ P_n^{(2)}&=G_n^{\rm old}+O(t^{-\zeta} n^{-16}),\\
+ P_n^{(1)}&=G_n^{\rm old}+c_6 g^2 n^{-12}
+               +O\big(t^{-\zeta}(n^{-16}+g^2 n^{-12})\big),\\
+ P_n^{(0)}&=G_n^{\rm old}+c_{\rm old} g^2 n^{-10}
+               +O\big(t^{-\zeta}(n^{-16}+g^2 n^{-10})\big).
+ \end{split}                                                   \tag{118}
+\]
+Here the actual laws can be chosen anew at each $t$ as in §17. No matching of the choices across $t$ is needed.
+
+Apply §23.4 to (113) at the two ends, absorbing logarithms by decreasing $\zeta$. The leading representatives have normalized coefficient sums $O(n^{-8}),O(n^{-5}),O(n^{-6})$. Undo the free replacements against the exterior as in §4.4. In particular the two mixed pairs $\operatorname{Cov}(J_2,L_j)$ are $O(t^{-\zeta} n^{-8-j})$ by odd total Gaussian degree. The free quadratic pair estimates for $j=5,6$ have errors $O(n^{-1})$ relative to their displayed leading terms. Indeed these are now **fixed finite stencils**, so apply the differentiated kernel estimate of §5.1 and Taylor expansion after moving each difference to its cross kernel. There are two crossings, and the leading values are the ones computed in (83) and (111). For $j=5$ or $6$ all row differences survive on crossing kernels since the internal contractions are removed by centering. Thus
+\[
+ \operatorname{Cov}(L_j,L_j)
+       = (c_j+O(t^{-\zeta}))n^{-2j},\qquad c_5=c_{\rm old}.
+\]
+The remaining mixed quadratic pair is $O(n^{-11})$ by the same normalized bounds and comparison. Expand (112), using $2ab\le a^2+b^2$ for the mixed errors. This proves (118). For instance the delayed correlation coefficient of $J_1$ with $L_6$ tends to $+1$ whenever $n/t^{1/4}\to\infty$ in this range. This is a test on the interacting law of the origin of the second exit.
+
+In particular (69), (71), (77)–(80) for the original determinant extend to **every fixed $\beta<1/3$** with the same lower restriction $\alpha>3/20$ for the signed comparison. Below a fixed power between $1/6$ and $1/4$ use §16. Above that power (118) already gives the relative error needed for the slow term. The original signed log excess can therefore reach $(6\beta-1)\log t+O(1)$ throughout the enlarged range.
+
+For the second exit put
+\[
+       y_n=\frac{c_6 n^4}{A_{\rm old}t},\qquad
+       q_n^{(r)}=\frac{P_{2n}^{(r)}}{P_n^{(r)}} .
+\]
+For each $1/4<\beta<1/3$ there exists a fixed $\alpha<1/4$ such that on $t^\alpha\le n\le t^\beta$
+\[
+ \boxed{\displaystyle
+  P_n^{(1)}-G_n^{\rm old}=(c_6+o(1))t^{-1}n^{-12},\qquad
+      \frac{q_n^{(1)}}{2^{-16}}-1=(15+o(1))\frac{y_n}{1+y_n}.} \tag{119}
+\]
+The ratio formula holds also relative to the exact free lattice ratio. Indeed take $\alpha>1/8$ with $1-4\alpha<\min(\zeta,\alpha)$ in (118), allowing the fixed enlargement for the doubled delay. The error relative to the excess then vanishes, including the lattice error $O(n^{-1})$. The increase of the normalized ratio on doubling is $(15^2+o(1))y_n/((1+y_n)(1+16y_n))$ on every bounded $y_n$ interval in this range, as follows by subtraction. Each log excess is positive throughout (119), and by telescoping against the lattice pair their sum to the last doubling at or below $t^\beta$ is
+\[
+                         (4\beta-1)\log t+O(1) .              \tag{120}
+\]
+For the constant free reference, summing the $O(n^{-1})$ errors on dyadic scales leaves this unchanged.
+
+The first integer exit after any sufficiently large fixed launch is on the **high side**, at
+\[
+                n_1\sim (A_{\rm old} t/(14 c_6))^{1/4}.       \tag{121}
+\]
+Indeed $(1+16y)/(1+y)=2$ at $y=1/14$. Use (118) and the fixed-fraction margins in the first-exit argument of §6. The smaller scales for $J_1$ are covered by §§18–19 and the fixed-delay limit. The twice-subtracted reading stays in the band from such a launch through every $t^\beta$, $\beta<1/3$. To cover $n<t^{1/8}$ for this last assertion one needs a bound for $L_6$ there. For a diverging such $n$ smooth its two rows by §4.3. The centered zeroth-order representative costs $\mathcal L n^{-6}$ by moving their two differences to the kernels. The positive-order cost is at most $\mathcal L g n^{-2}$ by the point budget $n^{2i}$ and at least two surviving slots, plus an arbitrarily small raw tail. Thus the change $g L_6$ relative to the $n^{-8}$ scale costs at most $\mathcal L(g n^2+g^2 n^6)$, tending to zero. In applying this estimate one can take the $J_1$ representative of §18.3 on the same disjoint balls. At fixed delays (2) suffices for both subtractions. This proves the band assertion without assuming a monotone ratio on integer scales.
+
+**PROVED · spectral limit.** The two-step spectral probability for $J_1$ at the first exit tends to
+\[
+                    \frac{14\,\Gamma(16,2)+\Gamma(12,2)}{15} . \tag{122}
+\]
+More generally for $y_n\to y$ the mixture has weights $1/(1+y),y/(1+y)$ in the extended range. For $J_2$ there is only $\Gamma(16,2)$. For the original determinant the law (80) now holds through all these powers. To see this, use the reflected Hilbert space argument of §3 with any fixed initial shift large enough for the whole local source. The ratio of correlations at $(j+1)n$ and $n$ for each fixed integer $j\ge0$ is still the $j$th moment of $e^{-2E}$ in the probability weighted at $n$. Equation (118) or its smaller-delay versions give those moments exactly in the limit. Polynomial density and the Gamma integral as in §10.1 prove the assertions, including the infinite-weight-ratio case. In particular in **each of these three channels** the infimum of the strictly positive lattice-energy support is $o(t^{-\beta})$ for each $0<\beta<1/3$ by testing $(\varepsilon/2,\varepsilon)$ at $n=\lfloor t^\beta\rfloor$. All these conclusions concern those channels in lattice units. Even the second exit does not place a positive lower edge under the energy law in its own units.
+
+## 27. A shorter finite sign certificate
+
+**PROVED on paper by exact integers, Lean unrun.** Here is a second, variational proof of the strict sign used by both exit calculations. It replaces the large partial sum and tail bound of (67). It shares the reduction to (66) and the one-circle moment identity, so it does not independently check the derivation of (65)–(66).
+
+Set
+\[
+ P=C b(3-b)(L T_3+T_4)/2,\quad Q=b^4/64,\quad H=P+L^4 Q .
+\]
+Then $H\ge0$. For $b\le3$ this follows from the signs. For $b>3$, (66) and the bounds $T_3\le3L^2,T_4\le4L^3$ of §13.4 give $-P/L^4\le(7/2)(b-3)$, since $b/L\le1$. Also $b^4-256(b-3)=(b-4)^2(b^2+8b+48)$. For **any** polynomial $z$ we therefore have
+\[
+ I\ \ge\ \mathbb E[ H(2z(L)-L^4 z(L)^2)-Q].
+                                                               \tag{123}
+\]
+The difference of the integrands is $H(1-L^4 z(L))^2/L^4$ off the null set $L=0$. There is no series remainder.
+
+Take $z(L)=\sum_{j=0}^{25} v_j (L/16)^j/2^{40}$ with the explicit integers $v_j$ listed as `witness` in [Square.lean](work/Square.lean) and in [certificate.log](work/certificate.log). Here is the full arithmetic specification of the check. Write $M_j(n)=\binom{2(n+j)}{n+j}$, $W_j=4M_j-M_{j+1}$, $R_j=3M_j-M_{j+1}$. Use a product of four arrays to denote the binomial convolution of §13.4 in all four factors, **without** the sum over $m$ there. With subscripts on arrays in the order $a,d,b,c$, put
+\[
+\begin{split}
+ u&=2(W_0M_0R_3W_0+W_0M_0R_2W_1+M_2M_0R_2W_0-M_1M_1R_2W_0),\\
+ v&=4(W_1M_0R_2W_1+W_1M_0R_1W_2+2W_1M_1R_1W_1),\\
+ h_n&=2(u(n+1)+v(n))+(M_0M_0M_4M_0)(n+4).
+\end{split}
+\]
+Here $v$ without a subscript is a moment array distinct from the witness integers. The constant Fourier coefficients of $x^{n+j}$ give $M_j(n)$, so these are the ordinary moments in powers of $L$. Direct expansion of $T_3,T_4$ with $a,d$ symmetry gives $h_n=64\mathbb E[H L^n]$, and $64\mathbb E Q=70$. Put $d_0=2^{40}16^{25}$ and $z_i=v_i16^{25-i}$. The integer numerator of (123) over $64d_0^2$ is
+\[
+       2d_0\sum_i z_i h_i-\sum_{i,j}z_i z_j h_{i+j+4}-70d_0^2
+        =3091890325458951685429024482985170646721763635046397965804991673412204967496253440.
+\]
+The largest $h$ index needed is 54, hence the arrays before shifts need indices only through 58. Integer division gives $24868$ after scaling the bound by $10^9$ and rounding down. In particular $I>24000/10^9>0$.
+
+[variational.py](work/variational.py) selects a witness by solving $ \sum_j h_{i+j+4}\lambda_j=h_i$ over the rationals. The exploratory [log](work/variational.log) includes negative lower bounds at shorter lengths, including 24. [certificate.py](work/certificate.py) rounds the 26 scaled coefficients exactly, evaluates the displayed quadratic using the rounded values, and writes [Square.lean](work/Square.lean). Optimality of the witness and the linear solver are irrelevant to the proof. The Lean source uses integer convolution, the cleared square and endpoint identities, and the second threshold. **No Lean file has been run.** This is an alternative smaller check of the sign, not a kernel result.
+
+## 28. Seeing the second exit without any subtraction in the detector
+
+**PROVED.** Let $\iota$ invert the spatial coordinates at the insertion, reversing every affected oriented link. Since $J_{\rm old}$ is even in time, this has the same effect there as full inversion. Take
+\[
+           J_+=\tfrac12(J_{\rm old}+\iota J_{\rm old}).
+                                                               \tag{124}
+\]
+Use exactly this word average in both experiments, replacing every face by its ordinary linear curl in the three-colour free experiment as in the question. Even the overall $g^{-3}$ may be omitted from the two actual terms. There is no coupling-dependent admixture. The entire second-exit result (119)–(122) holds for $J_+$ with its **own** free lattice pair $G_n^+$ in place of $G_n^{\rm old}$.
+
+Indeed $L_5$ is odd under full inversion, including its actual transports. Conjugated clovers are even under reversing both face axes and the covariant central difference is odd. Thus
+\[
+ J_+=(J_2+\iota J_2)/2+g(L_6+\iota L_6)/2 .
+\]
+The leading free determinant is unchanged on inversion: the two differentiated rows each change sign and the rectangle does not. Hence $G_n^+=A_{\rm old} n^{-16}(1+O(n^{-1}))$ by the free kernel calculation, also for the cross terms between the two choices of orientation. The leading quadratic (107) is even under inversion by its total of two derivatives. The same calculation at this end gives $c_6 n^{-12}(1+O(n^{-1}))$ for the free pair of the averaged quadratic. Apply the two representative identities (113) and their inverted versions at either end. The joint moment estimate §23.4 includes different corners and orders, so the parity cancellation of the mixed Gaussian term still holds. This proves the middle line of (118) with $P_n^+,G_n^+$ in place of $P_n^{(1)},G_n^{\rm old}$. Below $t^{1/8}$ use (87) and its reflected version for $J_1$, whose spatial inversion average is also $J_+$. Its leading free representatives give the stated free lattice pair by undoing the disjoint eliminations. For fixed delays the convergence follows from (9). This proves the first-exit and energy assertions by the same inequalities as in §26. The result uses only coordinate reflections of the actual state.
+
+**PROVED · a different calibration for (82).** The $g=0$ reference for $J_1$ suppresses its explicit counterterm. If the free experiment **also** subtracts $g L_5^0$ at each $t$, the conclusion about the direction of the first relative change is different. Let $\widehat G_n$ be that pair and $\widehat q_n=\widehat G_{2n}/\widehat G_n$. Then, exactly, by odd Gaussian degree,
+\[
+                   \widehat G_n=G_n^{\rm old}
+                                      +g^2\operatorname{Cov}_0(L_5^0,L_5^0).
+\]
+For any fixed $1/6<\beta'<1/4$ and some $\alpha'<1/6$, uniformly on $t^{\alpha'}\le n\le t^{\beta'}$,
+\[
+      \frac{q_n^{(1)}}{\widehat q_n}-1
+             =-(63+o(1))\frac{x}{1+64x},
+             \qquad x=c_5 n^6/(A_{\rm old}t).                 \tag{125}
+\]
+Indeed the calibrated free ratio divided by the original free ratio is $(1+64x)/(1+x)$ up to relative $O(n^{-1})$ by the differentiated free kernel estimate. In the actual pair the extra term from $L_6$ relative to $G_n^{\rm old}$ is $O(n^4/t)$, and the remaining relative error $O(t^{-\zeta})$ by (118). Choose $\alpha'>1/8$ such that $1-6\alpha'<\min(\zeta,\alpha',1-4\beta')$. These errors are then $o(x/(1+x))$. The sum of the log ratios in (125) from that lower power to the last doubling at or below the upper power is $-(6\beta'-1)\log t+O(1)$ by telescoping. This is a downward change **relative to the modified comparator**. The actual pair still has no low-side exit there. Formula (124) avoids this distinction altogether.
+
+## 29. Reading the sign before squaring it
+
+**PROVED.** There are fixed local quadratic probes that give the two opposite signed matrix elements of the action calculated in (64) and (110), now as cross-correlations of actual neutral readings. We construct the probes by finite linear algebra in the *free* theory. Their definitions use neither $I$ nor Wilson expectations.
+
+For $j=5,6$ take the finite-dimensional real space of colour-dot-product quadratic differential expressions on two Maxwell curvatures with a total of $j-4$ derivatives, even in time and $x$ and odd under their interchange. Give this space the positive semidefinite symmetric form from the reflected free pair at times $\pm1$, with internal constants discarded and the full two-matchings normalization of (62). On its null space the evaluations on any two transverse wave jets vanish by the squared-integral argument. Define linear functionals on expressions as follows.
+
+* For $j=5$ take the mixed coefficient on the constant and derivative inputs of (63), including the constant $yz$ field.
+* For $j=6$ take the mixed coefficient on the two pure derivatives of §24.2.
+
+Here a mixed coefficient of a quadratic $Q$ is $Q(A+B)-Q(A)-Q(B)$. Both functionals annihilate the null spaces, since all indicated inputs are in the respective spans of the wave jets by §§13.4 and 24.2. Choose any basis modulo that null space from the dimension's elementary dot products averaged with the stated symmetry signs, and solve the finite Gram system with the functional values as right side. Equivalently discard each dependent element of a fixed lexicographic list in order. The restricted Gram matrix is positive definite, so this defines an expression $T_j^0$. Its pairing with any expression of the indicated symmetry is precisely the corresponding mixed coefficient. This construction uses only derivatives of the free kernel at displacement two. Realize $T_j$ as an actual local reading by the interpolation, transport and signed averaging of §24.1, extracting orders adding to $j-4$ even for $j=5$.
+
+The proof of (113) for $L_j$ uses only its order of differences, two colour slots and finite local stencil. It applies unchanged to $T_j$. Using that comparison and the definition of the Gram pairing gives, for each fixed $b>0$ and $\beta<1/3$ on the respective nonempty intervals,
+\[
+ \begin{array}{ll}
+ \displaystyle \frac{n^{10}}g\operatorname{Cov}(J_{\rm old},T_5)
+                       =-8I+o(1),& b\,t^{1/6}\le n\le t^\beta,\\[4pt]
+ \displaystyle \frac{n^{12}}g\operatorname{Cov}(J_+,T_6)
+                       =+8I+o(1),& b\,t^{1/4}\le n\le t^\beta .
+ \end{array}                                                    \tag{126}
+\]
+Indeed $\operatorname{Cov}(J_2,T_j)=O(t^{-\zeta} n^{-8-j})$ since the Gaussian part is odd, and likewise for the inversion averages with the chosen time parity. Dividing by $g n^{-2j}$ costs only a bounded factor on each indicated interval. The $gL_6$ contribution to the first line costs $O(n^{-1})$ after this division. The remaining pairs are exactly the two reflected Gram evaluations to vanishing error by (113) and the fixed-stencil limit. This proves (126). Both corresponding three-colour Gaussian cross pairs vanish at every separation by parity with the cubic linearization of (124) or §9.1. Thus the two signs can be detected at the level of the measured fields without recovering them from a squared norm. These signs are in the conventions of the explicitly specified probes.
+
+**PROVED · measuring the fraction that is left.** For instance use just $L_5,L_6$ as the lower-order comparison space at delay $2n$. Let
+\[
+ V_n=\inf_{a,b\in\mathbb R}\operatorname{Cov}
+       (J_{\rm old}-aL_5-bL_6,J_{\rm old}-aL_5-bL_6)
+\]
+with the same delay on both arguments. Then uniformly on the power interval of (118),
+\[
+                V_n=(1+O(t^{-\zeta'})) G_n^{\rm old}           \tag{127}
+\]
+for some $\zeta'>0$. Indeed the Gram matrix of $n^5 L_5,n^6 L_6$ tends to $\mathrm{diag}(c_5,c_6)$. Its off-diagonal leading term vanishes by spatial inversion of the continuum fields, since the total derivative orders are one and two and both are time even. Positivity of the diagonal terms was proved above. The cross vector with $n^8 J_2$ is $O(t^{-\zeta})$ by §26. The span of the adjustable terms is unchanged on translating the coefficients by those in (112). Completing the square in the positive definite matrix proves (127). This variational measurement of the faster component does not require accurate knowledge of the magnitudes of the two coefficients in (112). Since optimizing at each delay changes the observable, no transfer spectral measure for the sequence $V_n$ itself is assumed.
+
+## 30. Attacking the next loss at the third power threshold
+
+The expansion in §21 counts $D$ framed links at cost $g\sqrt D$ each. Is there an actual loss of frame coherence at that scale? The following bounds give a partial answer in the **original** Wilson law. They do not yet extend (118).
+
+**PROVED.** In this section take any fixed $\lambda<2/5$, $4\le D\le Ct^\lambda$. In one ordered tree in an $O(D)$ box the following hold in every fixed $L^p$, with deterministic weights bounded by one. A line or plane may be any coordinate line or plane, with any fixed face orientation.
+\[
+ \begin{split}
+  \left\|\sum_{\text{line segment of length }r} f_z X_z\right\|_p
+                          &\le\mathcal L \sqrt r,\qquad 1\le r\le C D,\\
+  \left\|\sum_{\text{planar set of }M\text{ sites}} f_z X_z\right\|_p
+                          &\le\mathcal L(\sqrt M+M D^{-3/4}),\\
+  \|1-U_{\rm loop}\|_p    &\le\mathcal L gD^{5/4}.
+ \end{split}                                                   \tag{128}
+\]
+The last bound is for a closed path of a fixed bounded number of straight coordinate segments of total length $O(D)$. It includes a change of tree with a bounded-segment joining path. Consequently $1-\mathbb E\operatorname{Re}U_{\rm loop}\le\mathcal L g^2 D^{5/2}$ even at the former barrier. Here $\mathcal L$ can depend on $\lambda,p$ and the fixed number of segments. We use $gD^{5/4}\le C t^{-\epsilon}$ for some $\epsilon>0$.
+
+### 30.1 Short smoothing on a long line
+
+Repeat §21.1 with $b=\lceil D^{1/4}\rceil$. The crude two-deviation estimate for the framed edge itself would be insufficient. For the ordered product of peeled faces $P_i$ put $A_k=\sum_{i\le k}(P_i-1)$. The suffix expansion followed by summation by parts gives
+\[
+   \left|\prod_i P_i-1-A_{\rm last}\right|
+                     \le\sum_{k<{\rm last}} |A_k|\,|P_{k+1}-1|.
+\]
+Indeed telescope with the unexpanded suffix on the right, and difference successive suffixes. Every prefix has the same bounded-segment property as the full strip. Its imaginary sum costs $C g M_q$ and its real sum costs $\mathcal L g^2 D$, where $M_q$ is the line supremum of §21.1. Hence $\|1-V_a\|_q\le\mathcal L g(1+M_{2q})$ since $gD$ is bounded. The right side may use enlarged support constants as there.
+
+For a length $r$ line the bounds in the moment inequality of §21.1 now give
+\[
+ \|F\|_p\le\mathcal L(\sqrt r +r b^{-2}
+                                      +g r b(1+M_{4p})).
+\]
+Indeed the incidence is $O(r)$ and the derivative error is at most $\mathcal L grD\le\mathcal L r$ by (3) and the pointwise potential bound. The residual uses local averages and the last $O(b)$ links just as before. Taking the supremum first, $Db^{-2}\le C\sqrt D$ and $gDb$ has a power saving. Iterate with larger moments a fixed number of times, obtaining $M_p\le\mathcal L\sqrt D$ and $\|1-V_a\|_p\le\mathcal L g\sqrt D$. Returning to the inequality with length $r$ gives the first line of (128) since $r/\sqrt D\le C\sqrt r$. The same comparison of trees at a local average gives, directly for any scale $s$ used below,
+\[
+             \|(f_s,X)\|_p\le
+                   \mathcal L (s^{-2}+g\sqrt D\,s),           \tag{129}
+\]
+where $f_s$ has mass $O(1)$ and sup bound $C s^{-4}$ in an $O(s)$ box. The local estimate uses §15 since $s\le C D^{2/5}\le C t^{4/25}$ here. In particular at $s=b$ this costs $\mathcal L D^{-1/2}$.
+
+### 30.2 One further equation inside the surface error
+
+Put $B=\lceil D^{2/5}\rceil$. Test a component $F$ of the planar sum against $F^{p-1}$, $p$ even. Use (95) with the compact point convolution at $B$. The two potentials have mass at most $C M B$ and bounded sup by summing the inverse cube on the plane. The deterministic incidence derivative on $F$ is $O(M)$ by projection, and the derivative errors cost $\mathcal L gD M\le\mathcal L M$ by (3). For the residual we need a better bound than taking (129) directly at $B$. Subdivide the residual averages by testing the equation inside them, as follows.
+
+At either the first step or any displacement with potentials of mass $O(M B)$, the action and cube errors per unit of potential have the form
+\[
+                     \sum X_z K_z + O_{L^q}(\mathcal L g),    \tag{130}
+\]
+with boundedly many terms and deterministic component contractions. Here $K_z$ is an entry of a bounded product of nearby framed links or its rotation matrix minus the identity entry, so $\|K_z\|_q\le\mathcal L g\sqrt D$. This follows **without expanding a strip** by the incident insertion and the transported cube product in §21.2. Products with two face deviations after division by $g$ cost $\mathcal L g$ by (2). For a point generator $v'$ of cutoff $b$,
+\[
+                         |D_{v'} K_z|\le C g
+\]
+pointwise. Each framed edge has its own bounded incident variation plus the two path sums, bounded by the inverse cube on a line. All group factors have norm one.
+
+Now apply (95) to the explicit $X_z$ in (130) with this smaller cutoff $b$. Its residual and new action and cube errors cost $\mathcal L D^{-1/2}$ in norm by (129) and $g\sqrt D\, b\le C D^{-1/2}$. The derivative on $K_z$ costs $C g$. A derivative reaching $F$ costs at most $\mathcal L(1+gM)$: the incidence is summable on the plane, the incident correction costs $\mathcal L g\sqrt D$ by the inverse cube on that plane, and each path rotation costs $O(g)$ before the face norm. This gives
+\[
+ |\mathbb E\, X_z K_z F^{p-1}|
+   \le\mathcal L\{g A^{p-1}+g\sqrt D(1+gM)A^{p-2}\},
+               \qquad A=\|F\|_p.                              \tag{131}
+\]
+In particular one power of $D^{1/2}$ was removed from the linear error. The derivative on the other test has been kept, including the full path factor.
+
+For the residual at $B$ we use an estimate for a global-frame average at $B$ that avoids the last term of (129). Partition a cube containing that average into dyadic subcubes down to unit size (start with a power of two comparable to $B$). At each size $s$ use for each subcube the average in its own ordered tree, joined to the large root by its global path, and sum with the original weights. The local bound is $\mathcal L(s/B)^4 s^{-2}$ per subcube by §15 and (2). For parent and child trees, insert the parent-tree path from parent root to child root. The rotation discrepancy from the two joining paths costs $\mathcal L g\sqrt D\,s$, common on that child. For the remaining discrepancy between the parent path and the concatenated local paths inside the parent, the loop has length $O(s)$ and lies entirely in a box of size $O(s)$. We claim its norm of deviation from one is at most $\mathcal L g s$.
+
+To verify this local claim directly, use a tree inside the parent and (95) for a planar sum there with cutoff $s$ and at most $C s^2$ faces. Each potential has bounded sup norm and mass at most $C s^3$. The translated residual averages in the same local tree cost $\mathcal L s^{-2}$ each by §15, the action and closure errors in ordinary norm cost $\mathcal L g s^{7/2}$ by the local line estimate (94), and the derivative in the moment calculation costs $\mathcal L s^2$ by the same argument as for $F$. Since $s\le C D^{2/5}$ and $g s^{5/2}$ is bounded, this gives norm $\mathcal L s$ for the planar sum. Peel each link on a straight segment in this tree. Its linear part summed on the segment uses a bounded number of planar sums with bounded weights: the varying segment coordinate $\mu$ fixes that coordinate on each of the strips in later directions. Hence it costs $\mathcal L g s$. The crude peeling remainder costs $\mathcal L g^2 s^3$ on the segment. The product error beyond adding its link deviations costs $\mathcal L g^2 s^3$ as well by two telescopings with (94). Since $g s^2$ is bounded these estimates prove the local claim by summing over the bounded number of segments. Conjugation by a common frame preserves the distance from identity.
+
+Thus the change between parent and child sums, over all children at one scale, costs at most $\mathcal L(g\sqrt D/s +g s)$ by Hölder, using the child average for the common discrepancy and the raw face moment for the local discrepancy. At unit size the root at the lower corner gives exactly the original global frame. Summing dyadically, the residual average at $B$ has norm bounded by
+\[
+        \mathcal L(B^{-2}+g\sqrt D+g B).
+\]
+This is at most $\mathcal L D^{-3/4}$. In particular the $M$ translated residuals of the surface test cost at most $\mathcal L M D^{-3/4}$, including the case of irregular planar weights.
+
+It remains to combine the bounds. Using (130)–(131) in the moment test gives
+\[
+ A^p\le\mathcal L\big[
+   M(D^{-3/4}+g B) A^{p-1}
+      +(M+ M B g\sqrt D(1+gM))A^{p-2}\big].
+\]
+Here $gB\le C D^{-17/20}$, $Bg\sqrt D\le C$ and $Bg^2\sqrt D\le C D^{-8/5}$. Solving gives the second estimate of (128). In particular this bound contains a cost for a derivative on the external test even if its path shares a long initial portion with the others.
+
+### 30.3 From sums of links to path products
+
+For any subinterval of $r$ links on one straight segment, write the sum of the link deviations $V_a^{\pm1}-1$. Its linear part from peeling is $g$ times a bounded number of weighted planar sums of at most $C r D$ sites as in the local argument above. The remainder at a single edge has norm $\mathcal L g^2 D^{3/2}$ by the prefix summation by parts in §30.1 and the proved line norms, including the sum of real deviations. Thus the sum on this interval costs
+\[
+   \mathcal L \big(g\sqrt{rD}+g rD^{1/4}+ g^2 rD^{3/2}\big)
+              \le\mathcal L gD^{5/4}\sqrt{r/D}.                \tag{132}
+\]
+It would be insufficient here to bound the product error by the square of the sum of absolute link deviations.
+
+Bisect the interval recursively into a balanced binary tree. Pad by identities to a power of two of size comparable to $D$, including subsegments as needed. Let $Z$ be the maximum of the absolute sums in (132) divided by $\sqrt{r/D}$ over these dyadic intervals. For any fixed $p$ one can bound this maximum without a power loss in the conclusion by the following two-step argument. At first use a large moment $q$ and the union bound, so $\|Z\|_q\le\mathcal L D^{1/q}gD^{5/4}$. Outside an event of probability $O(t^{-M_0})$ for arbitrarily large fixed $M_0$, we therefore have $Z\le t^{-\epsilon/2}$ by choosing $q$ sufficiently large. On that good event, every dyadic subproduct differs from identity by at most $2Z\sqrt{r/D}$. Indeed expand the product minus one as the sum of all singleton deviations plus at each inner node the product of its two child deviations. By induction on depth the latter terms inside an interval of size $r$ sum in norm to at most $C Z^2(r/D)\log(2D)$, since counts times child lengths are bounded by $r$ per level. This fits the second copy of $Z\sqrt{r/D}$ for large $t$. For the whole segment use (132) itself for the linear sum, and bound the accumulated error in $L^p$ by $C\log(2D)\|Z\|_{2q}^2$ with $q\ge p$ large enough that $D^{1/q}gD^{5/4}$ stays bounded. The bad event costs at most twice its probability to power $1/p$ by unitarity. This proves the segment bound in (128) up to logs and hence the closed-loop bound, since in the tree the product of the segments around a closed path is conjugate to its holonomy. The trace assertion follows from the unit quaternion identity in §3.
+
+### 30.4 What is still missing
+
+**FAILED · next step.** The estimate (128) controls the actual rotation, including loops larger than $t^{1/3}$. It does not justify charging only that norm inside a differentiated identity. At $D$ comparable to $t^{1/3}$ a point step of (95) can still produce $g\sum_z v_z X_z$ times a strip at $z$ with absolute mass $O(D)$ in $v$ and line norm $O(\sqrt D)$. A chain of these steps with the explicit point repeatedly selected costs $(gD^{3/2})^k$ before the chain terminates. Formula (131) gains on a single such interaction at shorter smoothing radii, but the powers in (132) do not bound a chain of differentiated products against other normalized averages. The first missing bound here is a decaying tail for these repeated vector replacements at $D\asymp t^{1/3}$, with the mixed-colour path derivatives retained. The next calculation would use intermediate smoothing of the active point while keeping its strip as an actual framed-link function, as in (130)–(131), and estimate the derivative on each earlier link before expanding any of them. No control of the twice-subtracted ratio at that scale, still less a low-side exit or the continuum gap, follows yet.
+
+## 31. Beyond the reach of the absolute strip estimate
+
+**ARGUED · checkpoint.** Starting from the draft with SHA-256 prefix `076380b53cb1e522`, keep the readings fixed. The present issue is whether, after the two quadratic subtractions, the free comparison survives the scale where the absolute bound on a repeated strip stops shrinking. A bound just on the actual angle of an ordered product is insufficient for this proof. The missing calculation is on products *inside* the Haar identity.
+
 ## Sources and places used
+
+**Scope of the continuation.** Sections 21–30 use the local definitions and identities in the indicated sections of this same attack, continuing snapshot `595b1fda159c10e9`. The row 2754 source for the task and the detector is listed below. I consulted §33.1, §42.1 equation (176), §47 and §49 directly in this continuation. No theorem or estimate of that row is an input. No new outside paper was used for §§21–30. The direct outside readings listed below are those recorded by the earlier sessions. The new exact integer and Lean sources are linked in §27. The analytic estimates are written proofs subject to review, with no independent verification claimed.
 
 **CITED · read directly in the places indicated.**
 
@@ -940,7 +1993,7 @@ Change variables to $p=k/n$ and multiply each curl by $n$. The rescaled one-wave
 * Matthew Rizik, Christopher Monahan and Andrea Shindler, [Renormalization of CP-Violating Pure Gauge Operators in Perturbative QCD Using the Gradient Flow](https://arxiv.org/pdf/1810.05637), §1 paragraph on lower-dimensional mixing and §3.1, equations (3.1)–(3.5). Context for mixing of three- and two-curvature operators. Their operator, symmetry and regularization differ. No coefficient or theorem from there is used.
 * Martin Lüscher and Peter Weisz, [Background field technique and renormalization in lattice gauge theory](https://arxiv.org/abs/hep-lat/9504006), abstract only, for background gauge symmetry context. The finite-word polarization and gauge cancellations in §5 are derived here. No perturbative renormalizability assertion is a premise.
 * Owner, [brief for 2759](BRIEF.txt), WHAT WE WANT through HOUSE RULES, SHA-256 prefix 7a97fe117afc02bd. Supplied [push index](drafts/push/README.md#L192), items 85–101, prefix aa2f516cc9940c81, for orientation and the stated comparison. The expert prompt is an original proposal, not a quote or an endorsement.
-* Astra, [Slow neutral signals on the Wilson field](drafts/push/2754.md), row 2754, prefix ba789e785d532733. Read the summary, §33 for the state distinction and reflection idea, §42.1 for the three words, §§43–44 for the framed curl and free comparison, §§47–49 for the band, linear equations, open colour line and outstanding relative error. The finite statement used from the row is the definition of its observable. The estimates and free powers used in this note have been derived above.
+* Astra, [Slow neutral signals on the Wilson field](drafts/push/2754.md), row 2754, prefix ba789e785d532733. Read the summary, §33 including (135)–(136) for the state definition, translation and reflection argument rederived in §17, §42.1 for the three words, §§43–44 for the framed curl and free comparison, §§47–49 for the band, linear equations, open colour line and outstanding relative error. Inputs from this row are its state construction and the definition of its observable. The estimates and free powers used in this note have been derived above.
 * Astra, [What survives integration over the links?](drafts/push/2753.md#L21), row 2753, prefix d988ef98e825c008. Consulted selected passages, especially the single-plaquette first-moment discussion in the opening transfer calculation near line 34. The weaker logarithmic all-moment estimate (2) is derived independently by reflection on the periodic cube.
 
 No other work known only through the supplied record is used as a source of a statement or idea. The two public release directories were located but supply no hypothesis. The calculations use standard elementary Haar integration, Fourier, probability and Hilbert-space identities as detailed in the text.

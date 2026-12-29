@@ -124,3 +124,28 @@ weighted sum. Then try to cap the cost of atypically large ratios
 by averaging against a function invariant under all exchanges.
 No independent review or endpoint change. The vocabulary YAML
 blob was unavailable for the cached lint script.
+
+## 20:32 UTC · Fourth moment
+
+Integrated estimate pushed in d746ed315. Lean checked WilsonProfile-1
+and WilsonBudget-1 with the same standard axioms. For fⱼ after j
+sweeps write R(j) for R_{j+2} with source fⱼ. Localization of Q fⱼ
+to depth (2j+5)b suffices. Wave.pay gives
+
+    (j+4)² c_{2j+2} ≤ j² c_{2j} + 4 R(j).
+
+Multiplication by (j+3)² yields a telescoping estimate for
+the fourth moment. Wave.bill_le bounds the bill at J=4^m by
+
+    16 [81 c₀ + 4 ∑_{j<J} (j+4)² R(j)].
+
+Wave.gap_of_cuts accepts the corresponding smallness assumption
+in the existing continuum interface. This leaves a substantive
+problem even on the lattice. R(j) can see extremely large ratios.
+
+WilsonTilt-1 and WilsonJump-1 passed. For each j try a multiplier
+invariant under all the exchanges. The difference of Fₙ evaluated
+at T₂ₖ₊₁ and T₂ₖ, for k ≤ n, should be f times the sum of the
+two signed changes of ratios. Test whether this makes the cost
+depend only on the fraction of fⱼ² carried by fields with large
+changes of ratios.

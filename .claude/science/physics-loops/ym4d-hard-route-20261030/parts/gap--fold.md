@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured fold-20261229
-lease_until: 2026-12-29T21:30Z
+lease_until: 2026-12-29T20:04Z
 
 # Exchanging two directions inside the Wilson torus
 
@@ -523,3 +523,46 @@ correlations. To use it one still needs o(m) in units of
 the absolute reference correlation, with the quantifiers in
 §8. The mass gap and the construction and identification of
 the continuum theory are still open.
+
+## 20:04 UTC · Verification and handoff
+
+Code through 7e0bb3e42, main note through b0acd93f2 on
+astra/mass-gap-mini. Started from 1b8db1bee. The additional
+strictly positive product-chain example in §8 removes the
+shared parameter by using independent sign modes at dyadic
+correlation lengths. It and the comparison from the full
+Wilson density are hand checks, with no downstream Lean use.
+
+The complete affected suite passed. All 60 files under
+lean/oblique, including the two original modules, were checked
+separately. A new joint import of all 60 reported the same
+178 distinct declarations. Every report used exactly propext,
+Classical.choice and Quot.sound. No error or warning in those
+final compilations. The source scan found no proof holes or
+new axioms. Verified the fixture and manifest digests above
+again. Reused the prebuilt 52 heat objects after verifying
+the 52 source hashes against their local manifest. No clean
+rebuild of heat, Mathlib or the rest of the repository. No
+independent review, audit verdict, landing or off-machine PR.
+
+Reproduction guidance is in [§9](../library/oblique-fold.md#9-verification-instructions-and-scope).
+Temporary logs are on this machine under /tmp/ym4d-fold.
+The separate compiler logs are build/Wilson*.log. The build
+batches are suite1.log through suite17.log. suite18.log
+checks all source and dependency stamps and reuses the
+unchanged passes. build/Final.lean is the combined import,
+with output Final.log and summary join.log. The separate
+rational checks are quaternions2.log and wave1.log. Earlier
+failed probes and the failed uncentered check are retained.
+
+**Open decision.** To advance §8 one needs an estimate using
+the plaquette dynamics on the physical sequence, beyond the
+Markov property and positivity. On each fixed period the global
+density comparison gives exponential decay under the sweeps,
+but its constant for even-period SU(2) is at most
+exp(−2|β|N⁴). I do not have the required bound on the
+source-weighted moments or the alternative signed test. Neither
+the assumed common normalization nor the continuum premises
+are constructed here. E, F, S and G on a common physical phase
+for all required groups remain open. No claim of exhaustion
+of other approaches.

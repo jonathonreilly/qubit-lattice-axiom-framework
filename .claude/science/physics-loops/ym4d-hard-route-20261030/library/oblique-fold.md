@@ -857,3 +857,84 @@ argument does not give the desired uniform tail estimate.
 No loss of this size has been proved for the true spectrum of
 the alternating updates. One must also control the ratio of
 the source power to the reference pair in the estimates above.
+
+### Removing the shared parameter from the chain check
+
+The singularity in the first example can be avoided. Here is
+a second check on paper, with strictly positive nearest-neighbor
+weights on a finite product space. For $m\ge1$ use $m+8$
+independent copies of the open sign chain, indexed by
+$\ell=1,\ldots,m+8$. Take $L\ge128\cdot 2^m$ and
+$$
+ u_\ell=2^{-\ell},\qquad t_\ell=1-u_\ell,\qquad
+ M_i=\sum_\ell u_\ell^4 s_{\ell,i}.
+$$
+Every site state is a vector of signs and has full support.
+Every transition has strictly positive probability. The marks
+have magnitude at most $1/15$. Each is odd under simultaneous
+sign reversal. All walls have unit spacing.
+
+Independence across copies gives
+$X_r=\sum_\ell u_\ell^4 t_\ell^r s_{\ell,r}$ and
+$P(r)=\sum_\ell u_\ell^8 t_\ell^{2r}$. For $r=128\cdot2^k$,
+$0\le k<m$, choose $\ell=k+9$. Then $u_\ell=1/(4r)$,
+so $t_\ell^{2r}\ge1-2r u_\ell=1/2$. Thus every summand on
+the left of (10) is at least $2^{-73}$. This forces strictly
+positive average cost per scale for every choice of trial.
+
+Conditional averaging preserves the sum of single-copy sign
+functions, and the cross terms vanish. The same coefficient
+estimate as above gives, for $j\ge1$,
+$$
+ c_j\le\sum_\ell u_\ell^8 e^{-j u_\ell^2}
+ \le\frac{8}{1-2^{-8}}\int_0^\infty u^7 e^{-ju^2}\,du
+ =\frac{24}{(1-2^{-8})j^4}.
+$$
+For the middle inequality integrate on the disjoint intervals
+$(u_\ell/2,u_\ell]$. Even relative to the fixed-distance
+pair $E[M_0 M_{128}]$ the bound is uniform, by its strictly
+positive contribution from $\ell=9$. The lower bound on
+(10) and the polynomial trial again imply linear growth of
+$W_{4^m}$. The alphabet grows with $m$ and the example has
+no plaquette action. It only isolates the limitation of
+strict positivity, a bounded source and the Markov property.
+
+## 9. Verification instructions and scope
+
+Use the Lean and Mathlib revisions and WilsonDefinitions digest
+in [the checkpoint](../parts/gap--fold.md#1730-utc--arbitrary-thickness).
+The Lean executable must resolve Mathlib and
+Formulation.WilsonDefinitions from the fixture. The files under
+lean/heat and lean/oblique use the filename stems as module
+names. In a fresh build put an empty output directory on the
+Lean search path before the fixture paths. For each local module
+in import order, run the following with its source directory
+as ROOT and its filename stem as NAME.
+
+```sh
+lean -R "$ROOT" -o "$OUT/$NAME.olean" "$ROOT/$NAME.lean"
+```
+
+Start with the transitive local dependencies of OffsetFinite,
+OffsetRaw and StressControl, then those three heat modules,
+then all of lean/oblique, always respecting import order.
+One can equivalently give the checked heat output directory
+on the search path after OUT. The reported run reused those
+heat objects and checked their source digests. It compiled
+the oblique modules individually. Each contains axiom queries.
+To inspect the main claims together, import WilsonDynamics,
+WilsonReverse, WilsonRefine, WilsonUnitSteps and WilsonControl.
+For the finite checks on other data run the following from
+the worktree root.
+
+```sh
+python3 checks/oblique_fold.py
+python3 checks/oblique_wave.py
+```
+
+The Python checks are diagnostics. The proofs do not call them.
+The sign-chain examples and the full-density ratio estimate
+at the end of §8 are hand checks outside the Lean dependency
+chain. No check here verifies continuum existence, local field
+identification, all-order short-distance laws, the physical
+charge comparison or the needed uniform improvement in decay.

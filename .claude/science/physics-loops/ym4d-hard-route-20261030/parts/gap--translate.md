@@ -241,3 +241,52 @@ one-link normalizers z(β/8). Hence the rate is a constant
 times N β^(−9/8+9/(8L)), with no penalty growing with L. Need
 L at least of order log β. This also reaches a small constant
 times β^(9/8). Next check the exact discrete switch and erasure.
+
+## 15:18 UTC · Which correlations and which guesses
+
+Pushed 83198bc28. HaarSwitch1.txt, HaarContour3.txt and
+HaarSigns2.txt passed. HaarContour first warned on unneeded
+arguments, then needed an explicit weight positivity proof.
+HaarSigns1 used an invalid constant name for π. The deterministic
+switch selects reached differences, checks the common faces,
+leaves a boundary cost untouched and charges escapes. The
+erasure inequality also covers components hitting the boundary.
+Tail.bound and Transfer.matching require the actual component
+price and a vanishing scaled error. No noisy signs proved.
+
+HaarGuess2.txt and HaarRange1.txt passed. First guess run had
+an exponential rewrite on the wrong side. For any rule finding
+a fraction p of positions in mean, 2p² ≤ (D exp(2)−1)/N.
+On a short open cube keep an extra family of lines in one
+slice. The exponent 3/4 is reduced by 1/(4L). This prevents
+success by *any* rule on boxes of side o(log β) at fixed
+N/β^(9/8) > 0. A small enough positive value of this ratio
+allows high success on boxes of side O(log β) by the component
+bound. Drafting the hand proof, including an alternate proof
+of the joint action estimate by pressure and unit tiles. This
+one needs even periods and log(1+β) at most a period. Started
+a clean, serial suite in /tmp/ym4d-slab-sign/heat.
+
+## 15:22 UTC · Clean build and current boundary
+
+The complete lean/heat directory passed from source in a clean
+object directory, including the older imports used by ChargeGap.
+Lean 4.33.1 commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6.
+32 modules, 136 printed axiom lists, then a separate import of
+all 32 with ten key results. No errors or warnings. Only
+propext, Classical.choice and Quot.sound. Script verify.py,
+complete.txt, heat/sources.sha256, heat/Joint.lean, heat/Joint.log
+and per-module logs in /tmp/ym4d-slab-sign. No repository-wide
+Lake run in the sparse pack. These are kernel checks of the
+statements with their hypotheses. No cross-provider review.
+
+[Haar lists](../library/haar-lists.md) now records the wider
+pressure proof. For a fixed faithful representation use h for
+the group dimension. This gives 3h/8 on even cubes with
+log(1+β) ≤ side. The three transverse families of plaquettes
+in the pressure upper bound have independent successive Haar
+integrals. The lower bound first fixes a tree by vertex gauges.
+These steps and the reflection argument are on paper.
+The unplanted list law would give a zero two-point product.
+The true joint list likelihood remains in the expectation.
+Check that term directly before inferring any infrared result.

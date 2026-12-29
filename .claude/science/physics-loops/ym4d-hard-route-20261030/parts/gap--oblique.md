@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured oblique-20261229
-lease_until: 2026-12-30T03:39Z
+lease_until: 2026-12-29T17:12Z
 
 # The two diagonal directions of the marked Wilson pair
 
@@ -381,3 +381,70 @@ The original many-block statement has stricter divisibility.
 The clean suite is sharing the one-job Lean wrapper with other
 work. Eight heat modules checked so far. The separate fixture
 check will use clean objects, not the targeted build cache.
+
+## 17:12 UTC · Clean verification and remaining work
+
+Pushed and verified 15dfbdf66a48a8187da3aa41532c00ce5925432a.
+The following are reproducible checks of the affected modules,
+with no local object reuse from the targeted runs.
+
+- With Lean and the fixture above, make an empty output directory.
+  Use it as LEAN_PATH ahead of the wrapper's package paths.
+  Compile each lean/heat/*.lean in local import order with
+  `lean -R lean/heat -o "$out/$module.olean" "lean/heat/$module.lean"`.
+  Then use the analogous command with root lean/oblique for
+  WilsonMarks and WilsonRead in that order. All 52 heat modules
+  and both fixture modules passed. No warnings or errors.
+- 222 axiom reports in heat and eight in oblique, including
+  82 reports across the 19 new sources. A joint import of all
+  heat files checked another 25 reports. Importing that bundle
+  with WilsonRead checked six, including ObliqueWilson.gap,
+  Oblique.gap, Offset.sublinear and RadialFloor.dichotomy.
+  Only propext, Classical.choice and Quot.sound appeared.
+  No proof holes, added axioms or native_decide found in new
+  files. This checks the stated conditional conclusions.
+- /tmp/ym4d-oblique/{verify,fixture-check,check-sources}.log
+  and the per-module logs in its heat directory are machine
+  artifacts. Checked SHA-256 against both working files and git
+  blobs for all 54 sources. Digest of heat/sources.sha256
+  89aed3ce90aee21c720ab7aedba7180dddc452b539e32b15ad898d3f2d6d8fa6.
+  Digest of heat/fixture.sha256
+  da186371f152910ed9e082855c71e18bf5af59d7ce832b71785966f320468e73.
+  Installed Formulation/WilsonDefinitions.lean SHA-256
+  459555bb5c673a4d395d784b2e563dedcb99747299adee73d13fbe56b723c3f2.
+  The imported fixture and Mathlib were prebuilt. Did not
+  recompile them or the other research directories. Checked
+  changed Markdown file targets and git diff whitespace.
+- Hand checks include radial integration by parts, direct mode
+  and homogeneous controls, and an exact rational calculation
+  of the six coefficients. Compilation with the same kernel
+  is not an independent check. No second provider review,
+  framework acceptance or public release. Local origin only.
+
+### Open
+
+**Yang–Mills existence and the mass gap remain unsolved here.**
+The [signed test](../library/oblique-sum.md) gives a concrete
+residual. Derive a lower bound for the weighted sum from the
+actual non-Abelian action along one physical family. For example,
+with the rotation inputs at exponent ≥6, it would suffice to
+exclude a negative loss linear in N along every sufficiently
+late dyadic prefix ending at 2^N. The new lower estimate with
+coefficient 60 permits the Maxwell value 72. The required
+coefficient in the cumulative test is 540/7. I have no estimate
+bridging this difference. In particular positivity of the four
+[modified partitions](../library/oblique-wilson.md) loses the
+signed cancellations. The [cut route](../library/oblique-shift.md)
+still needs a relative bound on transverse overlap and a
+comparison between the two periodic geometries.
+
+A next decision is whether one can control that signed sum
+directly on straight tori by comparing the two local changes
+at fixed normal distance. This would avoid assuming separate
+overlap and period estimates. Control of just the marginal
+of each mark would still miss their joint response.
+Independently, construct and match the separated traceless
+stress, implement the charge and identify a nontrivial full
+energy spectrum, with E, F and S verified in the same phase
+for every group in the contract. Nothing above supplies these
+inputs from the scalar fixture. No ledger promotion claimed.

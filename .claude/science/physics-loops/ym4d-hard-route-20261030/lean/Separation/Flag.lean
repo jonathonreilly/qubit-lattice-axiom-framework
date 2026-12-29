@@ -47,15 +47,15 @@ theorem passRisk (ρ : Measure X) [IsProbabilityMeasure ρ]
 
 /-- Transfer the two estimates from the joint law. inc is the mean
 squared one-step increment, K is the likelihood cutoff, and tail
-bounds the second moment of a neighbouring reading on rejections. -/
+is the rejected cross moment of the two neighbours in Coupling. -/
 theorem flagBound {inc K tail risk pass fail : ℝ}
     (hg : pass ≤ 4*risk)
     (hi : risk ≤ 2*inc + 2*K*inc)
     (hb : fail / 4 ≤ 2*inc + 2*tail) :
     pass + fail ≤ (16+8*K)*inc + 8*tail := by linarith
 
-/-- The variational predictor using only the kept data and pass flag
-has norm independent of any pointwise bound on the original test. -/
+/-- Substitute the bound on the rejection term. No pointwise bound on
+the original test enters the estimate. -/
 theorem maskBudget {inc K tail risk pass fail B : ℝ}
     (hk : 0 < K) (hg : pass ≤ 4*risk)
     (hi : risk ≤ 2*inc + 2*K*inc)

@@ -394,3 +394,10 @@ The accepted squared error therefore bounds one quarter of the
 squared error of this median predictor. The conditional mean on
 passing slices is at least as accurate. This gives the factor four
 in (5) by a different argument without pairs of original slices.
+
+For a fixed colour the all-test comparison has an even simpler
+obstruction. A face in the transverse plane never loses a link,
+so its conditional variance vanishes. Randomizing over the six
+direction and parity choices prevents this particular argument.
+The local test still has quotient at most $4s/m$ by a union bound
+on its four edges, retaining the mismatch of powers.

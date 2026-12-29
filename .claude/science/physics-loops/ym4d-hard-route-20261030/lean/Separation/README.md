@@ -334,3 +334,63 @@ gives $e^{1+\pi}D\ge c\pi^4$ at t=1 in *every* choice of H. Then
 (2) in the limit would require $A c z^2\le\varepsilon$. Reflection
 positivity and a massless continuum of this strength cannot furnish
 the required gain for growing z.
+
+## Equal spacing gives no cancellation gain
+
+This is a limitation of (2) under the continuum stress hypotheses.
+It concerns the aspect ratio $t=1$ in sampling units. For the
+centered pair at this ratio,
+
+$$ C(0)\le D\le \tfrac52 C(0). \tag{8} $$
+
+In fact every $A_j(C)$ with $j\ge2$ lies in this interval. Thus,
+with the same normalization and thresholds, the estimate in (2)
+forces a bound at least as stringent on the original axial pair.
+The price of removing the exponential in t by this particular
+change of units is the loss of a possible cancellation mechanism.
+
+Here are the physical inputs to [Rotation](Rotation.lean).
+Use [the angular convention in §1 of the scalar note](../../library/astra63-scalar-channel.md#L40-L70).
+Let P be the axial pair of the diagonal difference and V four times
+the positive momentum-density pair. In the positive shell formula
+above their angular means are
+
+| Spin | P | V |
+|---|---|---|
+| 0 | $s^2+8sq/3+28q^2/15$ | $4(q^2+sq)/3$ |
+| 2 | $2s^2/3+4sq/9+56q^2/45$ | $(8q^2+20sq)/9$ |
+
+Substitute the means $q/3,q^2/5$ for $k_1^2,k_1^4$ in the two
+diagonal weights. Both columns have nonnegative coefficients.
+In each row $V\le(4/3)P$ pointwise, checked by `spin_ratio`.
+For the tensor row the difference is
+$(12s-11q)^2/162+19q^2/810$. In either column the radial pair
+multiplied by the squared distance is nonincreasing. Indeed change
+variables from momentum k to $u=rk$ in the integral at distance r.
+After multiplication by $r^2$ the common factor against $d^3u$
+is $\exp(-\sqrt{r^2s+|u|^2})/(2\sqrt{r^2s+|u|^2})$, and each power
+of $q=|u|^2/r^2$ also decreases. The origin in u is null.
+
+Take $r_i=\sqrt{1+i^2}$, $P_i=r_i^2 P(r_i)$ and $V_i=r_i^2 V(r_i)$.
+Rotate the separation $(1,i)$ to the time axis. The traceless
+diagonal test rotates through twice the angle, its mixed term with
+the shear vanishes by spatial reflection, and the Euclidean time-space
+component contributes a minus sign. Thus
+
+$$ C(i)=\frac{(i^2-1)^2}{(1+i^2)^3}P_i
+         -\frac{4i^2}{(1+i^2)^3}V_i. $$
+
+The diagonal coefficient vanishes at one and decreases on the integers
+from two onward. The shear coefficient decreases from one onward.
+Clearing denominators and expanding the two forward drops at $i=2+x$
+and $i=1+x$ respectively gives polynomials with positive coefficients.
+Both tails therefore start with a positive sign after alternation.
+Let p be the first positive sequence starting at index two, and v the
+second one starting at index one, both reindexed from zero. Denote
+the length-j alternating sum starting with plus by $S_j$. Then
+$A_{j+2}(C)-C(0)=S_{j+1}(p)+S_j(p)+S_{j+2}(v)+S_{j+1}(v)$.
+Each sum is between zero and its first term. Their combined upper
+bound is $18 P_2/125+V_1\le(18/125+4/3)P_0$. This proves (8),
+including the antipodal correction before passage to the limit.
+No assertion about other aspect ratios or a bare lattice rotation
+through an arbitrary angle follows.

@@ -229,3 +229,26 @@ in Lean 4.33.1, 55 reports with just propext, Classical.choice and
 Quot.sound. See Separation.fromRetained
 for (7). Independently the pass estimate in (5) follows by a median
 of the refill law, as written in the note.
+
+14:24 UTC. Pushed b7e7774aa5. A different check on the first
+route now looks decisive for matched steps. For the Wick-rotated
+diagonal difference, rotation through arctan(i) gives the diagonal
+and the shear, with opposite signs. See astra63-scalar-channel.md
+§1 and (20)–(21). Put the radial factor r² in each positive pair,
+so each decreases by rescaling spatial momentum. The remaining
+diagonal coefficient (i²−1)²/(i²+1)³ decreases for integer i≥2
+and vanishes at 1. The shear coefficient 4i²/(i²+1)³ decreases for
+i≥1. Both alternating tails then add a nonnegative amount to
+the axial reading at time one. Checking that no cancellation gain
+at all is possible at this aspect ratio.
+
+14:27 UTC. The first rotation check passed the spin weights and
+monotonicity but failed on one sum length in resolve. 1798554360-57609
+passed matched and all four subsidiary checks after the correction.
+At t=1 even the limiting Fourier reading D is between C(0) and
+5 C(0)/2 under the stated shell and rotation hypotheses. Every
+truncation from the second one already satisfies both inequalities.
+Changing to matched physical units removes the exponential precision
+requirement but defeats cancellation. This check concerns the
+centered stress reading. No analogous inequality for arbitrary
+aspect ratio or finite cutoff is asserted.

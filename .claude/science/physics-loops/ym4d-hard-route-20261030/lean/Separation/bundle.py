@@ -9,7 +9,7 @@ import sys
 MODULES = """
 Axial Euler Reflection Weights Shell Threshold Bridge
 Peak Fourier Local Regulated Staple Overlap Variance Redraw
-Mask Flag Coupling Compression Propagation
+Mask Flag Coupling Compression Propagation Rotation
 """.split()
 
 

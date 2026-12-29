@@ -5,6 +5,8 @@ lease_until: 2026-12-29T10:18:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 267.** [CR267 (1)–(13)](../../../../../research/mass-gap/ym4d-20261215/followup/critic267.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic267.py). On the stated stationary geometry and a harmonic covariance limit, every signed scalar weak limit is Gaussian, possibly zero. A second spatial direction rules out time jumps. Independent copies exclude loss of a finite fraction of variance in a single amplitude range. On the bounded matched words of §9 a positive first absolute moment along the iterated limit forces positive spectral mass at energies of order $1/L$ even with a degenerate vacuum. **Decision.** Test that first moment on UV235 and try to rule out variance spread across arbitrarily many scales. Vanishing permits hidden gapless states. The full ordinary heat, total interacting identification, unselected vacuum and physical edge remain open.
+
 **29 December 2026 UTC, 267.** [RP267 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/extra267.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/extra267.py). Any contraction on one radius-$j=o(B)$ row cube with reference success $a\gg j/B$ preserves the entire thermal purity to relative $O(j/(Ba))$. This includes simultaneous star postselections with $1\ll k/l^4\ll\log(B/j)$, even though their success vanishes by PF267. **Decision.** The two rare losses can cancel. Retire this local filter as a source of absolute gain on its own. Keep all global labels on the common cover and seek a physical purity lower at one fixed aspect. Neither this lower nor the interacting match, simple unselected vacuum or physical gap follows.
 
 **29 December 2026 UTC, 267.** [PF267 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/purity267.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/purity267.py). On a common record of radius $j=o(B)$ the chance of restoring all $k$ separated stars from their collars of radius $l$ vanishes if $k/l^4\to\infty$, even for a joint rank-one preparation and on the entire fixed physical band. **Decision.** Retire a high-success pass over a dense subgrid. Test cancellation between two rare successes on the same long circle before inferring anything about the normalized purity. The ordinary Wilson lower, total interacting match, unselected simplicity and physical gap remain open.
@@ -76,6 +78,9 @@ lease_until: 2026-12-29T10:18:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: CR267 given the IP266, MT200 and stated stationary inputs -> weak Gaussianity and conditional detection of positive energies near zero.
+- open: nonvanishing on the physical match or exclusion of all slower fields -> physical edge.
 
 - argued: RP267 given DP266, PF267 and CQ266 -> relative Wilson purity under rare local contractions.
 - open: global ordinary purity on UV235 after these contractions -> complete all-wait bound.
@@ -1618,6 +1623,8 @@ lease_until: 2026-12-29T10:18:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Review CR267 independently at the half-space locality step, discontinuous increments, martingale conditioning and the dimension-free replication used for (11).
 
 - 29 December 2026 UTC. Independently check RP267 at the two opposite cuts, complex conjugation, the conditional Gaussian entropy bound, and the relative errors when success vanishes.
 

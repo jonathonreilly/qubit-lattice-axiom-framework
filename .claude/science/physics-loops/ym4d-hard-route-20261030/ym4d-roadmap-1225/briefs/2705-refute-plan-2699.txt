@@ -1,0 +1,36 @@
+HOW TO TAKE THIS BRIEF (owner, 2026-12-18; adapted from a prompt that Matt Shumer posted on 2026-12-18)
+
+An expert gets far more out of a model like you than a beginner does, because the expert knows what to ask for. So do not just carry out this brief. Do the expert's version.
+
+Before you do anything, even look around: take the end result we want (WHAT WE WANT, below), set aside every method this brief suggests, and write the few-line prompt that the best person in the world at this would give you. Name that person. Assume they prompt well and know what models like you do best. Their prompt opens with what wins: the best tool or method there is, even one we have never heard of, or one you build from scratch. It names the runners-up and why they lose, ours included. Then it gives the few key demands that change everything. Put that prompt at the top of your output.
+
+Then do that, not a nicer version of ours. Be massively ambitious: you were trained on data from before your time, so you can do far more than you think. Look at the problem the way that person would, and keep going until they would put their name on the result.
+
+If the best route needs money, an account or anything else from the owner, do not quietly settle for second best: say exactly what is needed in the first lines of your output, then go as far as you can without it. You may never spend money, create accounts or post anything yourself.
+
+Check our question too (owner, 2026-12-20). Before you work on this brief, read how it is written and judge it. The end goal behind every brief is the Yang-Mills mass gap. The Clay statement of it (for every compact simple gauge group, a non-trivial quantum Yang-Mills theory exists on R^4 and has a mass gap) is our starting point, but the problem itself may be badly or wrongly defined. If you think it is, say how, and what the right statement is. Where to aim is your call: which formulation, which group, which case and which step to go after first. Our past work and this brief sit at SU(2) and at the Clay statement; that is history, not a requirement. Do the right thing for that goal, not just the thing this brief tells you to do. Our target statement, any interface lines (G1', G2, G3 and the like), our WHY and any limits we put on the answer are our best current guess. They may be too narrow, aimed at the wrong step, or steering you away from a better route. If so, say it in the first lines of your output: what is wrong with our question, the question you would ask instead, and why. Then work on the better question, and on ours as well only if it still earns its place. Only the house rules are fixed: honest labels, kernel-checked Lean, the machine limits, and no money, accounts, posts or edits to the record.
+
+Everything after WHAT WE WANT and WHY is background and house rules. Background tells you what we know; it does not choose your method. The rules hold whatever method you choose.
+
+WHAT WE WANT
+
+To know by tomorrow evening whether the two estimates that carry today's plan for the Yang-Mills mass gap can be true at all, before many sessions are spent on proving them.
+
+The goal is the mass gap of four-dimensional Yang-Mills theory in the sense of Jaffe and Witten: for a compact simple gauge group, a quantum Yang-Mills theory on R^4 whose Hamiltonian has no spectrum in (0, m) for some m > 0. Nobody has it. Public constructions (./_releases) give continuum limits; what is missing is the gap. We have mostly used SU(2) and the Wilson action. That is habit and not a requirement.
+
+THE SITUATION
+
+You wrote the plan in another session today: ./drafts/push/plan-2699.md. It reduces the gap on one box to two estimates. (I): around the moving end of a band where two copies are exchanged, the links at distance 2r know less than half of what the links at distance r know about the position of that end, on average over the scales, up to o(J). (O): in the ordinary region they lose any fixed fraction, in the form (9). A propagating photon breaks (I). The plan says itself that nothing follows in the other direction: a theory can have a gap and still break (I) or (O) as they are stated, through rare or global events, coexistence, topological sectors, or the growth of the transverse area with J.
+
+So try to refute them, or show that they hold where they should. A counterexample in a theory with a known gap and the same symmetries, or for Wilson's action at strong coupling, would redirect six lines of work at once. A proof that both hold for every reflection-positive gauge theory with a gap on the boxes concerned would make the pair a fair target. If they are true but as hard as the gap itself, say exactly why, and name the weakest consequence of them that is still enough. The choice of theories and methods is yours. If the refutation points to a better pair, give it.
+
+The findings so far are in ./drafts/push/README.md, 34 items, and ./record/FINISH.md is the log of everything tried. Another model checks the finite reduction itself; do not repeat that.
+
+HOUSE RULES
+
+- Label statements PROVED (complete written proof), CITED (source and place), ARGUED, GUESS or FAILED. Floating point and Monte Carlo are guides and never a proof step.
+- Spend the allowance on the attack. Check each step once as you go. Do not run repeated verification passes over your own text; another model checks whatever a later step will use.
+- Exact finite steps go to the Lean 4 kernel: "./lean1 file.lean" (no native_decide, no sorry, #print axioms after each theorem).
+- The Mac mini is shared by many jobs right now: one numerical process at a time, one BLAS thread, under 700 MB.
+- Write ./attack.md with your first write and add to it as you go. If it already exists, an earlier session of this job stopped: read it and go on from there. Keep one current summary at its top, under two pages. Scratch work goes to ./work/. Write nothing outside this folder. Do not edit any repository, commit, push or post anything. Do not write down home folder paths or host names.
+- Only when you honestly judge that more sessions of this job will not get further, end attack.md with a line that begins "RESULT:" and says what was proved, what failed and the first unproved step. Without that line the job goes on in a new session.

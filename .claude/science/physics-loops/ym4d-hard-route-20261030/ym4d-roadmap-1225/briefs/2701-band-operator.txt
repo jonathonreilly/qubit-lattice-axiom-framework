@@ -1,0 +1,69 @@
+HOW TO TAKE THIS BRIEF (owner, 2026-12-18; adapted from a prompt that Matt Shumer posted on 2026-12-18)
+
+An expert gets far more out of a model like you than a beginner does, because the expert knows what to ask for. So do not just carry out this brief. Do the expert's version.
+
+Before you do anything, even look around: take the end result we want (WHAT WE WANT, below), set aside every method this brief suggests, and write the few-line prompt that the best person in the world at this would give you. Name that person. Assume they prompt well and know what models like you do best. Their prompt opens with what wins: the best tool or method there is, even one we have never heard of, or one you build from scratch. It names the runners-up and why they lose, ours included. Then it gives the few key demands that change everything. Put that prompt at the top of your output.
+
+Then do that, not a nicer version of ours. Be massively ambitious: you were trained on data from before your time, so you can do far more than you think. Look at the problem the way that person would, and keep going until they would put their name on the result.
+
+If the best route needs money, an account or anything else from the owner, do not quietly settle for second best: say exactly what is needed in the first lines of your output, then go as far as you can without it. You may never spend money, create accounts or post anything yourself.
+
+Check our question too (owner, 2026-12-20). Before you work on this brief, read how it is written and judge it. The end goal behind every brief is the Yang-Mills mass gap. The Clay statement of it (for every compact simple gauge group, a non-trivial quantum Yang-Mills theory exists on R^4 and has a mass gap) is our starting point, but the problem itself may be badly or wrongly defined. If you think it is, say how, and what the right statement is. Where to aim is your call: which formulation, which group, which case and which step to go after first. Our past work and this brief sit at SU(2) and at the Clay statement; that is history, not a requirement. Do the right thing for that goal, not just the thing this brief tells you to do. Our target statement, any interface lines (G1', G2, G3 and the like), our WHY and any limits we put on the answer are our best current guess. They may be too narrow, aimed at the wrong step, or steering you away from a better route. If so, say it in the first lines of your output: what is wrong with our question, the question you would ask instead, and why. Then work on the better question, and on ours as well only if it still earns its place. Only the house rules are fixed: honest labels, kernel-checked Lean, the machine limits, and no money, accounts, posts or edits to the record.
+
+Everything after WHAT WE WANT and WHY is background and house rules. Background tells you what we know; it does not choose your method. The rules hold whatever method you choose.
+
+WHAT WE WANT
+
+The estimate (I) of the plan by a second route that shares nothing with the first: a bound on the operator itself through (5) and the projected kernel.
+
+The goal is the mass gap of four-dimensional Yang-Mills theory in the sense of Jaffe and Witten: for a compact simple gauge group, a quantum Yang-Mills theory on R^4 whose Hamiltonian has no spectrum in (0, m) for some m > 0. Nobody has it. Public constructions (./_releases) give continuum limits; what is missing is the gap. We have mostly used SU(2) and the Wilson action. That is habit and not a requirement.
+
+WHERE THIS COMES FROM
+
+Today you read the 34 findings of the last four days and the state of all running lines, and wrote a plan for the rest of the day: ./drafts/push/plan-2699.md. Read it first, in full. It proves on paper that the gap in a box follows from two estimates on how well distant links predict which of two band positions was used, and that a propagating photon breaks one of them. Its finite reduction, equations (1) to (15), is being checked by another model; read what you use of it once with fresh eyes. The words below are the plan's own. If you find that it asks for the wrong thing, say so in a few lines and do the right thing.
+
+YOUR PART, FROM THE PLAN
+
+**ARGUED · Common convention for the first two.** Use the swap path, midpoint assignment and actual caps above. For each large integer \(J\) take an unbounded subsequence of the allowed β in the one-coupling interface. Write \(d_\beta=L^{K(\beta)}\). Start with \(m\) the next even integer at least \(\max(64,(J+1)^2 d_\beta)\). More generally the two workers may choose the **same** \(m\) between that value and twice it. This polynomial in \(J\) is my choice to let an early part of the run absorb growth in transverse area. Neither it nor the constants 64 and 32 are physical predictions. Demand the estimates on the same boxes. A bound for all sufficiently large β with a threshold depending on \(J\) would do. A theorem with explicit constants on just one \(J\) meeting (3) wins immediately. This is a search for sufficient estimates. There is no converse from a gap to these particular estimates.
+
+### 1 · Bound agreement on successive square boundaries of the double cover
+
+**GUESS I.** For some \(\epsilon>0\) and \(0\le e_J=o(J)\), independent of β and the move, on every nonzero I run prove or refute
+\[
+          \sum_{i<j} T_{*,i}\ \le\ (1/8-\epsilon)j+e_J.       \tag{I}
+\]
+Use the one symmetrized law for this entire run. Normalize the two readings as in (11) at each step. If \(s_i\) is the expected slack of the scalar inequality in (11), it is sufficient to get the same bound after replacing each \(T_{*,i}\) by \(T_{*,i}-3s_i/4\). That last version just tests the mean of the actual \(v_i\). Prefer a genuine bound on the two signed set probabilities. Even the stronger assertion about all odd functions is a means to this goal only.
+
+**ARGUED · Why first.** A field that survives in the interior can be neutral under every ordinary centre test. Here its transverse fluctuations affect two different positive integrals, with the local seam cost divided out. The Gaussian calculation above contradicts even the resulting I rate. Seek a quantitative loss in propagating **orientation** in a common fluctuating non-Abelian background. The Wilson spatial faces couple transverse plaquette orientations through the same links as the radial transport. A free Maxwell polarization has no such random color rotation. Rotation of a single open color by itself proves nothing for an invariant function. The calculation (6) exhibits cancellation after the invariant projection, (11) specifies how much has to remain in the measure seen by the bit, and (3) gives its payoff.
+
+**First work, including the next two sessions.** The change from an endpoint trace to (1)–(4), the tube and projection calculation (6), the two controls and the set calculation (11)–(12) are my first step. Next separate the two probabilities at every threshold into centre and continuous parts. Write a link on the cover as \(s_e U_e\) by choosing one lift of each adjoint link. Fixing the latter leaves signs with exact weights \(\prod_p\exp(\beta q(U_p)\prod_{e\in p}s_e)\) in the annulus, and the original cap factors. This follows face by face. Keep the signs **on both surfaces** until the subtraction is made. For a signed indicator \(a_t=1_{A_t}\operatorname{sgn}f\) and \(b_t\) defined likewise, condition on all adjoint links. Tabulate the two terms
+\[
+ \int E[E(a_t\mid{\rm Ad})E(b_t\mid{\rm Ad})]\,dt,\qquad
+ \int E[\operatorname{Cov}(a_t,b_t\mid{\rm Ad})]\,dt .        \tag{13}
+\]
+Their sum is exact by conditioning. In parallel try (5) on the projected kernel for **blocks** of shells. For each attempted upper bound keep the comparison after replacing the signed kernel by its absolute value alongside it. A gain that is lost on taking absolute values needs a surviving signed calculation.
+
+**Stop test.** By session two require an inequality for (13) retaining the actual cap weights, or a bounded trial weight in (5) with a saving on a positive fraction of the weighted rows, independent of transverse multiplicity. A bound from the sign sum alone which leaves the first term at one fails even on adjoint readings. An absolute loss proportional to the inverse number of plaquettes, or a gain only from fixing the rare pins of (6), kills that implementation. A lower witness to (I) must use the incoming bit and violate the rate by order \(J\) along arbitrarily large \(J\). A slow, unrelated singular function kills only the stronger operator route. If (I) fails, retain (4) and test for loss in normalization at the first surface or in several steps together. Do not keep computing strong-coupling coefficients.
+
+The line of the plan's allocation table for this work:
+
+| Assignment | First two sessions, including a decision | Up to eighteen more only after a positive test |
+|---|---|---|
+| 2 | Attack 1 independently through (5) and the projected kernel, retaining both orientations | Block several shells, compare against the two-cap weights and bound the exceptional rows in \(L^2\). |
+
+At each two-session decision require the exact remaining factor, its dependence on β, radius and transverse size, and the control it fails on. If a test fails, move that capacity to a surviving calculation with a separate named unknown. If no estimate survives, spend the next pair constructing a counterexample to the **specific** lost inference, with the true caps or a proved comparison to them. Do not fund a general search for more countermodels. Use the later sparse sessions on the first inequality that survives, followed by a different derivation and kernel checks where available. A repeat run of the same method would not supply an independent check.
+
+Another session works on the two terms of (13). Yours is the second assignment in the table, the operator route.
+
+The other parts run at the same time in other sessions. The findings so far are in ./drafts/push/README.md, and ./record/FINISH.md is the log of everything tried.
+
+A session lasts about 45 minutes and the next one goes on where you stopped. After the second session apply the plan's stop test. If the work fails it, write the RESULT line with what was learned, so that the capacity moves to another calculation.
+
+HOUSE RULES
+
+- Label statements PROVED (complete written proof), CITED (source and place), ARGUED, GUESS or FAILED. Floating point and Monte Carlo are guides and never a proof step.
+- Spend the allowance on the attack. Check each step once as you go. Do not run repeated verification passes over your own text; another model checks whatever a later step will use.
+- Lean is not available here. If an exact finite step needs it, write the file and say that it has not been run.
+- The machine is a laptop with 8 GB of memory, already busy: one numerical process at a time, one BLAS thread, at most 200 MB.
+- Write ./attack.md with your first write and add to it as you go. If it already exists, an earlier session of this job stopped: read it and go on from there. Keep one current summary at its top, under two pages. Scratch work goes to ./work/. Write nothing outside this folder. Do not edit any repository, commit, push or post anything. Do not write down home folder paths or host names.
+- Only when you honestly judge that more sessions of this job will not get further, end attack.md with a line that begins "RESULT:" and says what was proved, what failed and the first unproved step. Without that line the job goes on in a new session.

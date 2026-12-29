@@ -5,6 +5,8 @@ lease_until: 2026-12-29T02:18:05Z
 
 ## State of attack
 
+**29 December 2026 UTC, 258.** [HT258](../../../../../research/mass-gap/ym4d-20261215/followup/heat258.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/heat258.py) give an abstract positive map and a separate four-list pairing that permit simultaneous saturation of the two angular contacts under the tested norm estimates. **Decision.** Drop this rank-only test unless a bound uses the Wilson triangle's common geometry with the open square. There is no Wilson realization or new heat upper here. Keep the signed continuation in NS258 (6) and the VT258 test.
+
 **29 December 2026 UTC, 258.** [AR258 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/adverse258.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/adverse258.py) and [sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources258.md) rule out the absolute individual exterior contraction (2) even averaged on ordinary Wilson fields for arbitrary deterministic weights on blocks of diameter or cardinality $o(\beta)$ on the PR176i input. Two transported gauge rotations and an exterior detour force a lower coefficient $2-o(1)$. At $o(\beta^{1/4})$ the weaker plaquette bound suffices. **Decision.** Retire this absolute continuation of NS258 at these scales. Compare signed face responses after removing simultaneous gauge rotations in NS258 (6) on the same physical calibration. The contraction failure detects gauge motion and gives no physical upper or lower edge.
 
 **29 December 2026 UTC, 258.** [VT258 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/vac258.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/vac258.py) give a conditional simple vacuum from a strictly subcritical difference of two ordinary log partitions at $n,7n$, without an earlier starter. All sixteen images of each label survive the shortening step. A static bit attains equality. **Decision.** Test (1) with $m=o(n)$ well below both final periods. A fast massless comparison passes the vacuum test, so keep the physical heat upper separate. Neither the upper on the interacting tuning nor a nontrivial total match is proved.
@@ -1504,6 +1506,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: HT258 on AT181i exponent inputs -> coupled angular contacts compatible with the tested abstract norm and pairing budgets.
+
 - argued: AR258 given PR176i (1) -> obstruction to weighted absolute exterior transport on small blocks, including true averaged exteriors.
 - open: signed gauge-invariant response in NS258 (6) -> ordinary heat at the interacting scale.
 
@@ -2948,6 +2952,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independently review HT258 including the trace normalization, rank exponents, separate pressure pairing and distinction from a Wilson triangle.
 
 - 29 December 2026 UTC. Independently test AR258, especially cycle transport with arbitrary holonomies, the common tangent law, detour geometry and the precise scope of (2).
 

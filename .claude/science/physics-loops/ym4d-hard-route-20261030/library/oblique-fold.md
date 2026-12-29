@@ -316,3 +316,97 @@ law and the charge comparison on a common signal. It makes no
 claim about matching to a gauge action, existence of local
 fields or any Yang–Mills counterexample.
 See [WilsonControl](../lean/oblique/WilsonControl.lean).
+
+## 6. A bound uniform in volume in the strong coupling region
+
+Assume also that the normalized real trace has magnitude at most
+one. The assumptions hold for the special unitary models of
+every rank $r\ge2$ in the fixture. For all periods $N>0$ and
+either depth from §1,
+$$
+ |\beta|\le 1/64000\qquad\Longrightarrow\qquad
+ |E[M_0 M_y]|\le 128000\, 2^{-d(y)}.                     \tag{5}
+$$
+The rate is in **lattice units**. Here $\beta$ multiplies the action.
+
+For a continuous $f$ with $E[f M_y]=E[M_0 M_y]$, let $c_i\ge0$
+bound the change in $f$ when only the four outgoing links at site
+$i$ vary. Translate the global mirror to $y$ to get $E[M_y]=0$.
+Subtract a fixed value of $f$, telescope over the sites and use
+$|M_y|\le4$ to get $|E[M_0 M_y]|/4\le\sum_i c_i$.
+Put $a_i=4\cdot 2^{d(i)-d(y)}$. When $a_i<1$ we can vary site $i$
+without changing $M_y$.
+
+Propose replacing that site by the outgoing links of an independent
+Haar field, producing $U'$. Accept with probability
+$$
+ \alpha(U,U')=\exp\left\{\frac\beta2(S(U)-S(U'))-80|\beta|\right\}.
+$$
+At most five face bases and at most 16 ordered direction labels
+per base can contribute to the difference of actions. Each face
+cost is in $[0,2]$. Thus the absolute difference is at most 160
+and $1-1/400\le\alpha\le1$. The Wilson weight times the acceptance
+probability is symmetric under interchange of the two fields at
+this site. The interchange preserves the product Haar integral.
+Consequently replacing $f$ by the mean after this proposal and
+acceptance retains its pairing with $M_y$.
+
+For two inputs differing at $i$ use the same proposal. The proposed
+fields coincide, so the new oscillation there is at most
+$2c_i/400$. At a different site $j$, the difference is a convex
+combination of two changes of magnitude at most $c_j$ plus a term
+bounded by $c_i$ times the change in acceptance. This last term
+vanishes unless $j$ belongs to the set $B_i$ of origins read by
+the affected faces, enlarged to all outgoing directions at the
+five bases and their four forward neighbors. Thus the new bounds
+can be taken to be
+$$
+ c'_j = {\bf1}_{j\ne i} c_j + {\bf1}_{j\in B_i} c_i/200.
+$$
+Each $j\in B_i$ has $d(j)\le d(i)+2$ and $|B_i|\le25$. The cost
+$\sum_j a_j c_j$ drops by at least $a_i c_i/2$.
+
+Take the infimum over admissible $f,c$. Within $\epsilon$ of
+the infimum, every $i$ with $a_i<1$ must have
+$c_i\le 2\epsilon/a_i$. On all remaining sites $c_i\le a_i c_i$.
+First let $\epsilon$ decrease to zero with the lattice fixed.
+It follows that the infimum bounds $|E[M_0 M_y]|/4$ from above.
+For the initial $M_0$ there are at most $5^3$ sites, at depths
+at most three, with $c_i\le8$. This gives (5).
+
+A check by another argument uses a cyclic sweep of all sites
+with $a_i<1$. Before its update each such $c_i$ can only increase
+during the sweep. The drops dominate half the sum of the initial
+interior contributions. Each sweep halves the remaining interior
+cost, and the total cost never increases. At fixed period the
+smallest weight is positive, so the unweighted interior sum tends
+to zero. This gives the same comparison without a minimization.
+Both arguments rely on the same estimates for the update.
+
+[WilsonOsc](../lean/oblique/WilsonOsc.lean) proves the infimum
+argument. [WilsonLocal](../lean/oblique/WilsonLocal.lean) and
+[WilsonSource](../lean/oblique/WilsonSource.lean) count the
+sites and center the mark. [WilsonUpdate](../lean/oblique/WilsonUpdate.lean)
+and [WilsonInfluence](../lean/oblique/WilsonInfluence.lean) prove
+the preservation and influence estimates.
+[WilsonDecay](../lean/oblique/WilsonDecay.lean) proves (5).
+
+**Refinement check.** Suppose the inverse mesh $m_i=L_i^{K_i}$
+tends to infinity with room for each fixed displacement eventually,
+and suppose the common matching of §3 to a live heat law
+($V(t)>0$ at every positive time). For every natural $b$,
+eventually
+$$
+ |\beta_i|\le1/64000 \quad\Longrightarrow\quad w_i^2>2^{b m_i}.
+$$
+Indeed, [OffsetRead](../lean/heat/OffsetRead.lean) gives strict
+negativity of $G_{k+7}$ for large $k$. Choose one such $k$ with
+$n=2^{k+7}\ge b+1$. Once the first coordinate fits without
+wrapping, $d(y_k)\ge n m_i$ for the box depth. With the opposite
+bound on $w_i^2$, (5) bounds the magnitude of the normalized
+correlation by $128000\,2^{-m_i}$, eventually below half the
+limiting magnitude. See [WilsonRefine](../lean/oblique/WilsonRefine.lean).
+Thus this rate cannot be carried over to a live continuum with
+a normalization of at most fixed exponential growth. There is no
+large-$\beta$ estimate in (5). Even for $U'=U$ the acceptance
+in this proof is $\exp(-80|\beta|)$.

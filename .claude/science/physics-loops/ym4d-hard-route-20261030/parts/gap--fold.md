@@ -324,3 +324,28 @@ exponentially small in the number of patches, so the paid ratio
 in (3) is near one. This would constrain how the layers are
 chosen. No obstruction to the physical gap follows. Started the
 finite-product argument in WilsonOverlap.
+
+## 18:33 UTC · Strong coupling proof
+
+Pushed through c57749406. ProbeLocal5.log passed with 22 axiom
+reports for the seven new module bodies, including SU(r), all
+using propext, Classical.choice and Quot.sound. The comparison
+gives |pair| ≤ 128000/2^depth at |β| ≤ 1/64000 uniformly in the
+period. [Section 6](../library/oblique-fold.md#6-a-bound-uniform-in-volume-in-the-strong-coupling-region)
+has the derivation, an alternate check by cyclic sweeps and the
+refinement contradiction at bounded exponential normalization.
+Both comparisons share the single-move inequality. No new
+independent review. Standalone imports still pending.
+
+For the adjacent-layer test, at fixed field take the finite sum
+over simultaneous changes at all patches. Normalize the two
+square-root vectors u,v on each patch separately. If the true
+log weight has span ≤ 6 on 16 choices then u ≥ exp(−3)/4.
+A difference ≥ 1/2 between two log likelihood ratios forces
+the ratios v/u to differ by a factor at least 5/4. This gives
+1 − ⟨u,v⟩ ≥ exp(−6)/3200. Sum over the choices first. Under
+additive changes of both log weights the affinities multiply.
+Then integrate over the field. The first combined check passed
+the single-vector estimate and harmonic inequality, failing
+at a parenthesis rewrite for the product. Testing again with
+the log-weight lemma and the adjacent marginal identity.

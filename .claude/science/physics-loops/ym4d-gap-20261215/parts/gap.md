@@ -5,6 +5,8 @@ lease_until: 2026-12-29T04:22:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 261.** [FL261 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/flat261.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/flat261.py) show the separate flat log deficits are at least $V[(3/4)\log(1+w/(6b))-o(1)]$ for $w/b$ bounded below and at most one. This holds after averaging the ordinary field. At $w=b$, together with SG261 each costs order $V$. **Decision.** Retire estimates that add the two absolute deficits. Retain the same three smoothed bonds and both neighboring layers before spatial Hölder, preserving their conditional centers. The signed difference must still exceed $\log(8/9)+2\eta$ through the FI261 mesh. A single rare bit can pass at the terminal coupling. The Wilson seed, total interacting identification, unselected vacuum, physical edge and general groups remain open.
+
 **29 December 2026 UTC, 261.** [WG261 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/ym261wide.md), [SG261 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/gauge261.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/gauge261.py) treat all real $w\ge0$ on the actual coupling path. The three spin components have a product constraint. On the physical tori the expected minimum squared frame error is comparable to $V/b$ and the signed contribution up to $w=o(b)$ is $o(V)$. **Decision.** At $w=b$ the absolute alignment method still pays order $V$. Test whether the actual separate flat log deficits have this order using independent conditional incoming links. The signed difference, ordinary uniform loss, interacting identification and unselected vacuum are open.
 
 **29 December 2026 UTC, 261.** [WS261 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/sharp261.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/sharp261.py) give $|G_P-G_Q|\le C_\epsilon Vw^3 b^{-2+\epsilon}$ on a fixed weak disk on the physical tori, using SQ160i and ST227 instead of DA33.1. Estimating the remainder under its own tilt closes an entropy inequality. **Decision.** Through $w=\alpha(b^{2-\epsilon}/V)^{1/3}$ the cost is $O_\epsilon(\alpha^3)$. Test the common constrained three-cycle spin measure beyond the analytic disk. At the UV235 scale the bound still grows with volume for fixed $w$. No full signed comparison, interacting match, unselected vacuum or physical gap follows.
@@ -1536,6 +1538,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: FL261 given the WG261 orbit and GH250 multipliers -> separate flat pressure losses of spatial volume order.
+- open: common smoothing without separate spatial Hölder losses -> FI261 (4).
+
 - argued: WG261 and SG261 given DG98, SQ160i, ST227 and WT261 -> all-strength comparison with a common constrained spin integral.
 - open: signed difference after the flat loss is removed -> SW259 (4).
 
@@ -3015,6 +3020,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independent review requested for FL261 (1)–(4), particularly the conditional incoming-link selection, the constrained feature contraction, the number of independent coordinates and the sign in (1).
 
 - 29 December 2026 UTC. Independent review requested for WG261 (1)–(2) and SG261 (1)–(4), especially the ordered triple, common-root covariance and bad-scale selection.
 

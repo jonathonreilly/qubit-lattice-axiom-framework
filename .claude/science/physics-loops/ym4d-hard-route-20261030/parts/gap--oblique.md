@@ -333,3 +333,51 @@ Manifest SHA-256
 1ce2275dec14d57fdbd5710d009d6854b79e0848d86c4e3b059d32a39e8bb6cf.
 The wrapper serializes every invocation. Full build logs under
 /tmp/ym4d-oblique/heat, progress /tmp/ym4d-oblique/verify.log.
+
+## 16:39 UTC · Checking the November Wilson definitions
+
+Pushed 588d4ffe1. I inspected the fixture's README, Challenge,
+Formulation/WilsonSubsequence and compared its actual definitions
+to the statement. Its observation volume is 2L^(m+K) with L
+odd. The supplied convergence is for the smeared centered
+**scalar** energy summed over orientations, in infinite volume
+then continuum or along growing tori, for SU(2). Neither the
+directional mark nor the matching or charge input in this
+attempt can simply be cited from that theorem. Also the period
+is twice an odd number. The initial gluing note assumed four
+divided the period. Check the odd half-period in a separate
+argument. The ordered filter used here is a deliberate input.
+
+Testing actual finite observables by importing the fixture's
+Formulation.WilsonDefinitions into lean/oblique, separate from
+the pure Mathlib heat suite. Try an exact difference of four
+positive local changes to the Wilson weight, keeping track of
+the overall factor and lattice positions.
+
+## 16:45 UTC · Positive changes of the finite action
+
+WilsonMarks2.log passed. Run 1 needed explicit matrix coercions,
+pointwise subtraction of integrable functions and linter cleanup.
+Lean proved that for a second-countable fixture gauge with
+continuous trace the actual law has mass one. For SU(r), r≥2,
+the normalized trace is continuous and bounded by one in absolute
+value. Each local multiplier lies between 1/2 and 3/2. The four
+terms in their alternating combination give exactly the directional
+pair divided by 16. This is a finite identity with strictly
+positive reweightings. The sign of the alternating combination
+still depends on the action between the marks.
+
+## 16:55 UTC · Actual placements and the parity issue
+
+WilsonRead2.log passed with the usual three axioms. Run 1
+supplied an implicit exponent positionally. See
+[oblique-wilson](../library/oblique-wilson.md). This checks
+the exact lattice contrast, divisibility and transfer into
+Offset.gap_of_sum for a supplied cutoff family. It does not
+prove that any family passes. The two-boundary gluing and the
+one-step Gram kernel for odd temporal half-length are on paper.
+The original many-block statement has stricter divisibility.
+
+The clean suite is sharing the one-job Lean wrapper with other
+work. Eight heat modules checked so far. The separate fixture
+check will use clean objects, not the targeted build cache.

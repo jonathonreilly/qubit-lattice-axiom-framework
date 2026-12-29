@@ -5,6 +5,8 @@ lease_until: 2026-12-29T12:16:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 269.** [SM269 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/smooth269.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/smooth269.py), [RS269 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/rare269.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/rare269.py). A smooth positive-density erasure on SU(2) permits uniform local approximation of the lifted prediction laws. Separately, a common finite rule approximates the normalized log heat to $O(s^{-16})$ at the physical aspect. For rare static tests with arbitrary invariant reweighting the scalar reduction costs $O(\sqrt\epsilon)$, sharp even on binary channels. **Decision.** Bound the sum in KL269, keeping both masks and every survivor. On the static side test the bounded-Lipschitz diameter of the boundary action. Failure there alone leaves the original invariant weights undecided. Neither required bound, total interacting match, unselected vacuum uniqueness nor physical edge is established.
+
 **29 December 2026 UTC, 269.** [PS269 (1)–(12)](../../../../../research/mass-gap/ym4d-20261215/followup/physical269.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/physical269.py). For bounded tests of growing orthonormal plaquette lists, one scalar action per fixed grid cell suffices on the stated stationary inputs, even at unrestricted inverse-square cost. The error through arbitrarily small positive bands is $O(q\epsilon^{1/4})$, with separate static control. **Decision.** For tight fixed-rank measurements test a single scalar Fourier reading against buffered UV235 targets. Without tightness retain bounded Lipschitz functions of the boundary prediction. The scalar itself can carry slow states. Keep the full two-record heat test. Total interacting matching, unselected vacuum simplicity and the physical edge remain open.
 
 **29 December 2026 UTC, 269.** [DE269 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/dense269.md), [rational checks](../../../../../research/mass-gap/ym4d-20261215/followup/dense269.py), [KL269 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/stationary269.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/stationary269.py). The conditional mixture erases a fixed positive fraction of a color with exponentially small stationary failure. Every ordered level stays between its powers at lags $d$ and $d-2$ on the recorded pair. A stationary cost at most $1/20$ on at least $49/50$ of paths would suffice for OR263. **Decision.** On UV235 at $s=2M$, $8\mid M$, $M/m\to A_0>0$, bound this cost with both location patterns included. Tiny mutual information alone misses a rare slow state. Neither the needed probability bound nor a total interacting match, unconditional unselected simplicity or physical edge is established.
@@ -102,6 +104,10 @@ lease_until: 2026-12-29T12:16:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: SM269 given DE269 and KL269 -> smooth retained laws or a finite approximation to ordinary heat
+- argued: RS269 given PS269 -> rare static test uniformly over invariant reweightings
+- open: scalar diameter and full stationary cost -> unselected simplicity and all-wait physical contraction
 
 - argued: PS269 given OC268, CC247–249 and stationary geometry -> reduction of bounded plaquette measurements to a common scalar grid
 - open: physical scalar survival and totality -> match on the same tuned construction

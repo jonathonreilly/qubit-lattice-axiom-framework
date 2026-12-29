@@ -5,6 +5,8 @@ lease_until: 2026-12-29T20:17:30Z
 
 ## State of attack
 
+**29 December 2026 UTC, 278.** [SP278 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/alternative278.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/alternative278.py). On the stated UV235 inputs the four-field pressure is at least $c\min(um^4,1)$ uniformly in $u>0$. Vanishing therefore requires $um^4\to0$. For static simplicity a signed product on one ordinary field at even order $k\sim\beta s^3$ on distinct blocks suffices if its absolute $k$th root has liminf zero for each fixed test on the common subsequence. **Decision.** Attack that one-field average first for the static comparison, and test (3) for the pressure at $u=m^{-9/2}$. The latter lower is $c/\sqrt m$ and does not rule out vanishing. Neither product upper, unselected simplicity, total interacting identification nor full physical contraction is established.
+
 **29 December 2026 UTC, 278.** [RP278 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/reciprocal278.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/reciprocal278.py). At one period a reciprocal moment of the display and row kernels lies between two powers of the ordinary heat at that very period. The four-arc read has second moment at most one, and both growing rare examples of [CR278](../../../../../research/mass-gap/ym4d-20261215/followup/critic278.md) now pass. **Decision.** For the exact projection use (4) with all marks retained on one ordinary circle. At $j=M$, $8\mid M$, side $2M$, sufficiently large fixed $M/m\to A_0$ on UV235, lower bound $E W^{-1/8}$ by $(9/10)^{1/16}$. Do not demand a limit of one at fixed aspect. Its Wilson lower, nontrivial total match, unselected simplicity and physical gap remain open.
 
 **29 December 2026 UTC, 278.** [CR278 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/critic278.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic278.py). A gapped two-state family fails the earlier ST277 and UC277 uppers despite heat tending to one at every fixed positive fraction of the physical period. Taking the square root after averaging the amplitude of two independent redraws gives a sharp upper from the three-quarter heat for the exact projection. **Decision.** Retain the root test for general schedules. For exact projections avoid the earlier heat. Both growing multiplicities in (4) should pass if the original heat tends to one. The Wilson upper at a large fixed aspect, nontrivial total identification, simple vacuum and physical edge are open.
@@ -194,6 +196,9 @@ lease_until: 2026-12-29T20:17:30Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: SP278 on UV235, LM276 and GP274 -> pressure floor and one-field condition for simplicity
+- open: SP278 (2) signed root on each fixed test -> static match
 
 - argued: RP278 on DR275 and OR263 for the implication -> reciprocal heat bounds with no earlier period
 - open: RP278 (4) on UV235 -> full physical-scale loss
@@ -1867,6 +1872,8 @@ lease_until: 2026-12-29T20:17:30Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Recheck SP278 at the distinct-root barrier, off-axis tile error with fixed slack, all four positive buffers and tensor projection over common signs.
 
 - 29 December 2026 UTC. Recheck RP278 at the raw Perron cancellation, two conditional laws, reversed entropy comparison and both endpoint powers.
 

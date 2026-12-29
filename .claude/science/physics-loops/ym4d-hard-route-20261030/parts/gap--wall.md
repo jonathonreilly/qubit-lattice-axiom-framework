@@ -130,3 +130,71 @@ one-sided recovery on compact separated convergence. A second
 option for the dynamics is projecting the traceless diagonal
 along a single bisector. This kills the scalar on that momentum
 plane and uses a common bare normalization if (799) applies.
+
+## 14:11 UTC · A signed product of bare faces
+
+Pushed 4ab51555e. A simpler use of the diagonal labels avoids
+differentiation and an infinite-line projection. The rotation of
+J00−J11 on a unit ray n gives a P + (1−w) Z − (w−a) V in (32),
+a=(n0²−n1²)², w=n0²+n1². Keep all four coordinates nonzero
+as in (779). On the ray (k+1,k−1,1,1), multiply by (k²+2)².
+I get 4k² P + (k²+2) Z − (k⁴−k²+2) V. Using the identity
+under (51) this is k² dV − (k⁴+2)V − (2k²−2)Z − 2k² H,
+H = t² Q. Hence a nonnegative sign implies dV ≥ k² V.
+Test k=6. By (799) the same mark at both ends needs just
+P02+P03−P12−P13 with one common normalization. I will check
+the implication for sparse signs, including the phase average.
+
+This combines the signed test idea in [CurlRay](../library/heat-curl-ray.md)
+with the diagonal lift and [2733](../library/astra63-angular-persistence.md).
+The exploratory search for the separate one-sign draft relative
+to library failed. It is not used. The preceding mixed pair with
+two complementary differences has a negative Z coefficient and
+can fail even on a massive tensor shell, so I dropped that choice.
+
+14:12 UTC. Correction to the preceding entry. FaceRay1.txt
+caught a wrong Z sign in my algebra. Substituting for 4P gives
+**+(4k²+2)Z**, so the sign implication as written there was
+unsupported. Instead 5Z ≤ V + 2H entry by entry. This yields
+dV ≥ (k²−1)V, still enough at k=6. The first run also left
+a support-tangent parameter implicit. The failed file reported
+sorryAx and is excluded from all verification claims.
+
+## 14:15 UTC · Dyadic implication and another ray
+
+FaceRay2.txt and FaceGap1.txt pass with just propext,
+Classical.choice and Quot.sound on the printed theorems.
+CurlRayimport.txt builds the spectrum and tangent dependency.
+On (7,5,1,1), 2^24 times the later V is at most the earlier V
+whenever the measured pair is nonnegative. With half the signs
+on arbitrarily long initial lists, the last eighth of each list
+has small normalized V and hence small curl readings four
+dyadic steps later. FaceRay.phases applies the existing
+almost-everywhere argument. The signs remain unproved.
+
+A way to measure the threshold itself uses the same mark but
+displacement (5j+5,5j−5,6,8) at scale l. The spectator squares
+sum to 100. This makes the Z coefficient approach 2 after
+scaling P to 4. The combination 4P+2Z differs from dV by at
+most 4V, on both columns. Try l proportional to j so t grows
+quadratically, then the sign should locate the mean energy
+within O(1/t) of j²/t at the change of sign. Next check this
+and the passage from the tilted mean to spectral support.
+
+## 14:19 UTC · Spectral edge from signs
+
+The sign calibration works conditionally. [FaceEdge](../lean/heat/FaceEdge.lean)
+excludes every energy below c almost everywhere in the V measure
+from arbitrarily late nonnegative signs at radii j sqrt(j²+3)/c.
+[FaceTest](../lean/heat/FaceTest.lean) proves the equivalence of
+existence of a positive V edge and existence of a passing calibration
+in any positive sequence tending to zero, assuming convergence of
+the matched pairs and nonzero V. A separate detection hypothesis
+then gives c/2 for the full energy set. No evidence for a particular
+positive c was supplied by these calculations.
+
+FaceEdge{1,2}.txt corrected a beta reduction under integral_mono,
+FaceTest{1,2}.txt a reserved identifier. The last runs pass.
+EdgeProbe.txt included a failed search for Integrable.max.
+Next test the bare sign directly by conditioning out the links
+appearing in the plaquette differences, at positive coupling.

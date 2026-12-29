@@ -80,11 +80,32 @@ in row 2615 line 725 has a constant depending on volume, as pointed
 out in 2732 §4.4. Seek a replacement that uses only changes where
 the signal is appreciable.
 
+12:55 UTC. For the momentum density at unit offset I obtain a floor
+of order 336/k³ from the two positive shells. The one-age threshold
+can be taken to be B²(log k/k)² with B>2 and k sufficiently large,
+under the stated VT inputs. The floor falls short. A power law with
+exponent eight remains compatible. Checking the endpoint x=0 in Lean
+matters because the multiplier can be unbounded there. I changed its
+domain to (0,1] and added the reference coefficient.
+
+Next use S1(b) from 2615 at a fixed physical size instead of S3 on
+the whole wall. Reveal a sequence of spatially separated patches on
+the near wall. In a martingale difference the probability comparison
+cost should occur once per summand, with no product over the patches.
+The insertion can be used directly since all data are on the
+exterior of the positive arm. Check how much size is gained for Wilson.
+
+12:56 UTC. Lean accepted the momentum comparisons including the
+explicit coefficient. Earlier failures concerned derivative
+normalization, order of factors under the integral, strict positivity
+on (0,1] and noncomputability. The final run has no warnings.
+
 ## Obligations
 
 - argued: CubeLoss given reflected squares and nested projections -> one-age test for the changed probe
 - argued: Support given moment bounds -> spectral criterion for one measure
-- open: WilsonLoss -> sufficient decay for the shear
+- argued: Momentum given the positive shells -> fixed-age lower bound and conditional one-age threshold
+- open: WilsonLoss -> sufficient decay for a stress component
 - open: FullGap -> clause (G) on the same phase as (E), (F) and (S)
 
 ## Requests

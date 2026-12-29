@@ -173,3 +173,84 @@ e8ff44035afd4971e22fb557ccd52b164b20919ab35500a46c1056c1c0aba055  Spectrum.lean
 'TorusRedraw.Spectral.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TorusRedraw.Spectral.to_support' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
+
+## Separating the kinematic estimate from the missing dynamics
+
+Use the point momentum density at time offset one and the positive
+reflected sign. In a rotation invariant phase take \(N_k=S(2k+2)\),
+where S is the single component in the VT note. One can also use the
+same positive average of phases throughout. Assume the separated
+stress representation of `library/astra63-scalar-channel.md` §1 with
+locally finite positive measures and no constant in this channel.
+The reason to switch from spatial shear to momentum here is that the
+spin-two density has the following monotonicity. For \(s=m^2\), put
+\(z=\sqrt{(1-s/E^2)_+}\) at positive E. Write
+
+\[
+ S(2k+2)=\int_0^\infty E^5 e^{-2(k+1)E} H(E)\,dE,\qquad
+ H(E)=\frac{\pi}{2}\left[
+ \int \tfrac43 z^3\,d\rho_0(s)
+ +\int \tfrac19(20z^3-12z^5)\,d\rho_2(s)\right].
+\]
+
+Indeed (1) there gives **four** times the momentum reading. The shell
+density in E is \(2\pi\sqrt{E^2-s}\). Substituting \(q=E^2-s\) in the
+two entries for V and dividing by four gives the formula. Both
+integrands are nondecreasing in E, since the second polynomial has
+derivative \(60z^2(1-z^2)\). Thus the weight h on \(x=e^{-2E}\) is
+antitone for \(0<x\le1\). No bound on h at zero is needed.
+
+Take the probability reference proportional to
+\(E^5 e^{-2tE}dE\), transported to x, where t=k+1. Its i-th moment is
+\(A_i=(t/(t+i))^6\), by scaling the integration variable. Compare two
+independent samples. The product of the differences of h and
+\((1-x)^3\) is nonnegative. Integrating gives, for m=d=1,
+
+\[
+   R_k\ \ge\ N_k (1-3 A_1 + 3 A_2 - A_3).
+\]
+The coefficient is positive and is \(336/t^3+O(t^{-4})\) by Taylor
+expansion. It is exact for the lower integral with constant h. That
+case tests only the representation, without the field or charge
+axioms. For a check, at \(S(2t)=C t^{-8}\) the same lower integral
+gives \(720/t^3+O(t^{-4})\) as a fraction. The upper integral then
+gives \(72/t^2+O(t^{-3})\). A gapless power law is compatible with
+the kinematic estimate.
+
+The same argument with \(-x^j\) at base age zero yields
+\(N_j\le N_0/(j+1)^6\). Combine it with the sharp one-age inequality.
+For a specified j, m, δ satisfying its restrictions and k=j+2m it
+suffices for VT Corollary 2 that
+\[
+    R_k\ge \delta^2 N_k,\qquad
+    \frac{(1-\delta)^{k-j}N_0}{(j+1)^6}
+           \le c (2k+2)^{-8a}.
+\]
+For a mixture take c/2 and the uniform hypotheses of Corollary 5.
+For any B>2 choose a permitted \(a=L/(L-4)\) with \(8a<6+B\).
+Use \(j\sim k/\log k\) of the same parity as k and
+\(\delta=B\log k/k\). Then \(m\delta\to\infty\) and the second
+left side is \(O(N_0 k^{-6-B}(\log k)^6)\). Thus just **one**
+sufficiently late value with
+\(R_k\ge (B\log k/k)^2 N_k\) would work. The required age still
+depends on the VT constants and on \(N_0\). This is a sufficient
+condition. No optimality of B for physical theories is claimed.
+
+`Momentum.lean` proves monotonicity of the spin-two polynomial and
+the two integral comparisons, including the cubic coefficient from the
+reference moments. In applying these, absorb the normalizing integral
+of the reference into h. The stress representation, matching a Wilson
+insertion to it, the moment evaluation by scaling, the asymptotics and
+the VT application are outside that check. No lower bound of order
+\((\log k/k)^2\) on the physical redraw has been proved.
+
+Run `lean Momentum.lean` in this directory with the same toolchain.
+SHA-256 and full output on exit zero follow.
+
+```text
+589561f7d42ae3aa7f286ea3d87b2c42de2777738c32a41b20c504063a2da25f  Momentum.lean
+'TorusRedraw.Momentum.explicit_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Momentum.spin_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Momentum.floor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Momentum.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+```

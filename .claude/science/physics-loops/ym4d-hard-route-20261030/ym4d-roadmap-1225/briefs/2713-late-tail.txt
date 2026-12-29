@@ -1,0 +1,47 @@
+HOW TO TAKE THIS BRIEF (owner, 2026-12-18; adapted from a prompt that Matt Shumer posted on 2026-12-18)
+
+An expert gets far more out of a model like you than a beginner does, because the expert knows what to ask for. So do not just carry out this brief. Do the expert's version.
+
+Before you do anything, even look around: take the end result we want (WHAT WE WANT, below), set aside every method this brief suggests, and write the few-line prompt that the best person in the world at this would give you. Name that person. Assume they prompt well and know what models like you do best. Their prompt opens with what wins: the best tool or method there is, even one we have never heard of, or one you build from scratch. It names the runners-up and why they lose, ours included. Then it gives the few key demands that change everything. Put that prompt at the top of your output.
+
+Then do that, not a nicer version of ours. Be massively ambitious: you were trained on data from before your time, so you can do far more than you think. Look at the problem the way that person would, and keep going until they would put their name on the result.
+
+If the best route needs money, an account or anything else from the owner, do not quietly settle for second best: say exactly what is needed in the first lines of your output, then go as far as you can without it. You may never spend money, create accounts or post anything yourself.
+
+Check our question too (owner, 2026-12-20). Before you work on this brief, read how it is written and judge it. The end goal behind every brief is the Yang-Mills mass gap. The Clay statement of it (for every compact simple gauge group, a non-trivial quantum Yang-Mills theory exists on R^4 and has a mass gap) is our starting point, but the problem itself may be badly or wrongly defined. If you think it is, say how, and what the right statement is. Where to aim is your call: which formulation, which group, which case and which step to go after first. Our past work and this brief sit at SU(2) and at the Clay statement; that is history, not a requirement. Do the right thing for that goal, not just the thing this brief tells you to do. Our target statement, any interface lines (G1', G2, G3 and the like), our WHY and any limits we put on the answer are our best current guess. They may be too narrow, aimed at the wrong step, or steering you away from a better route. If so, say it in the first lines of your output: what is wrong with our question, the question you would ask instead, and why. Then work on the better question, and on ours as well only if it still earns its place. Only the house rules are fixed: honest labels, kernel-checked Lean, the machine limits, and no money, accounts, posts or edits to the record.
+
+Everything after WHAT WE WANT and WHY is background and house rules. Background tells you what we know; it does not choose your method. The rules hold whatever method you choose.
+
+WHAT WE WANT
+
+An upper bound on everything that a receding wall still learns at late distances, with a rate that is linear in the distance, for Wilson's own action.
+
+The goal is the mass gap of four-dimensional Yang-Mills theory in the sense of Jaffe and Witten: for a compact simple gauge group, a quantum Yang-Mills theory on R^4 whose Hamiltonian has no spectrum in (0, m) for some m > 0. Nobody has it. Public constructions (./_releases) give continuum limits; what is missing is the gap. We have mostly used SU(2) and the Wilson action. That is habit and not a requirement.
+
+WHERE THIS COMES FROM
+
+An hour ago you read all 43 findings of the last days in another session, sorted what a proof has to respect, and found a first question that avoids most of what failed: ./drafts/push/2710.md. Read it first, sections 3, 5 and 6 in full. It uses one ordinary periodic field, one word of local fields, and its prediction from a receding wall; its inequality (24) for all words with one rate is equivalent to a common gap, so the content has to come from Wilson's action. Another model checks sections 3, 5 and 6 at the same time (row 2714); look once at what you use. The words below are the plan's own. If it asks for the wrong thing, say so in a few lines and do the right thing.
+
+YOUR PART, FROM THE PLAN
+
+**GUESS · 2. Bound the tail instead.** Work on (24) with \(d=1\). Use a scale \(m\) in positive integer lags. Seek \(R>1\) common and \(C_F\) such that
+\[
+  \limsup_h\limsup_a \sum_{i=m}^{2m-1}\ell_i
+                   \le C_F R^{-2m}\qquad(m=1,2,4,\ldots).     \tag{33}
+\]
+By (25) the left side is the supremal squared response to a unit sum of score costs on just this interval, supremum taken before limits. For \(1<R'<\sqrt R\), the sum of \((R')^{4m}R^{-2m}\) over dyadic \(m\) converges. Thus (33) suffices for (24) with \(R'\). In particular the job is to estimate the entire *late* signal, with no lower bound demanded on the incoming prediction.
+
+**Two-session decision.** First test for a scale-independent \(q<1\) in the reduced recursion \(v(2m)-v(4m)\le q^m[v(m)-v(2m)]+o(1)\) on the ordered tails for large dyadic \(m\), using the \(d=1\) notation of §6.2. Multiplication gives \(q^{m-m_0}\), sufficient for (33). This test is stronger than (33). By session two require a bound with a positive coefficient of \(m\) in the negative logarithm, uniform over a specified class of probes, or a rigorous failure of the proposed comparison on that class. Stop a calculation yielding only a fixed factor per doubling, which can give a power law. Check any proposed implication on a visible continuous band with positive density down to zero in (9). Such a control cannot pass (33) at a common rate.
+
+The findings so far are in ./drafts/push/README.md, 44 items, and ./record/FINISH.md is the log of everything tried.
+
+A session lasts about 45 minutes and the next one goes on where you stopped. After the second session apply the plan's own decision. If the work fails it, write the RESULT line with what was learned, so that the capacity moves to another calculation.
+
+HOUSE RULES
+
+- Label statements PROVED (complete written proof), CITED (source and place), ARGUED, GUESS or FAILED. Floating point and Monte Carlo are guides and never a proof step.
+- Spend the allowance on the attack. Check each step once as you go. Do not run repeated verification passes over your own text; another model checks whatever a later step will use.
+- Lean is not available here. If an exact finite step needs it, write the file and say that it has not been run.
+- The machine is a laptop with 8 GB of memory, already busy: one numerical process at a time, one BLAS thread, at most 200 MB.
+- Write ./attack.md with your first write and add to it as you go. If it already exists, an earlier session of this job stopped: read it and go on from there. Keep one current summary at its top, under two pages. Scratch work goes to ./work/. Write nothing outside this folder. Do not edit any repository, commit, push or post anything. Do not write down home folder paths or host names.
+- Only when you honestly judge that more sessions of this job will not get further, end attack.md with a line that begins "RESULT:" and says what was proved, what failed and the first unproved step. Without that line the job goes on in a new session.

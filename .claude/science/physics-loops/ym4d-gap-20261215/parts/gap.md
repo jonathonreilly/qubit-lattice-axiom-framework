@@ -5,6 +5,8 @@ lease_until: 2026-12-29T14:18:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 271.** [LP271 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/one271.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/one271.py). One centered spatial plaquette gives $r_1\ge c\beta^{-12}$ uniformly in the side at large $\beta$. Thus the exponentially small thermal exception in AB271 (2) disappears on $M\log(2\beta)=o(V)$, including the physical boxes. This finite energy upper cannot imply a physical lower edge. **Decision.** Stop refining detection and the lower. For the next attempt attack the opposite direction in DC271 (1) on UV235 at $s=2M$, $8\mid M$, $M/m\to A_0>0$. Bound the integrated squared posterior covariance off the two initial strips, preserving its full cross-link sum. The absolute AB271 §4 negative-swap upper is a competing target and FZ271 (9) is a separate match test. The Wilson heat upper, interacting total match, unselected uniqueness, physical edge and other groups remain open.
+
 **29 December 2026 UTC, 271.** [AB271 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/band271.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/band271.py). One joint singlet with **one** independent auxiliary pair preserves at least $c\rho^C$ of its auxiliary success scale on every normalized pair in the Wilson band $[\rho,1]$, $\rho\ge e^{-bV}$, even after arbitrary waits. The negative sign probability divided by that scale has lower $c[(1-P)/2]^C$ down to an exponentially small threshold for the entire thermal law. **Decision for the next attempt.** Detection has a lower. No upper follows from the spin law, which survives tensoring with a hidden static bit. On UV235 at $s=2M$, $8\mid M$, $M/m\to A_0>0$, use all eligible slots on the tested pair and prove $n_A/D$ small enough for AB271 §4, or directly bound DC271 $J(\sqrt{\beta/V})$ below $\log(10/9)$ with fixed slack by estimating the posterior covariance away from the zero axes. Test FZ271 (9) separately. Ordinary heat, total interacting matching, unselected simplicity, the physical edge and general groups remain open.
 
 **29 December 2026 UTC, 271.** [OB271 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/outer271.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/outer271.py). The signed-zero expression for the scalar pressure excess needs no UT34H mean estimate on a fixed disk for the grid variable or a window of radius comparable with $k^{-3/4}$ for the actual partition. Here $k=\lfloor\beta^{1/200}\rfloor$. **Decision.** Use the smaller window of FZ271 only when accepting its extra input. The actual physical tilt is much smaller even than that window. Bound the grid affinity cost in FZ271 (9) without discarding accumulated small-scale contributions. No interacting total match, vacuum uniqueness or gap follows.
@@ -126,6 +128,8 @@ lease_until: 2026-12-29T14:18:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: LP271 given the actual finite Wilson action -> removal of the AB271 thermal exception on the physical boxes
 
 - argued: AB271 given RF271 and RC270 -> one-pair singlet lower on every band unit and the full thermal antisymmetric part
 - open: absolute negative-swap upper with one auxiliary pair -> OR263 complete all-wait loss
@@ -1740,6 +1744,8 @@ lease_until: 2026-12-29T14:18:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Recheck LP271 independently at gauge absorption on invariant endpoints, the four-link Schur product, mixture normalization under the Perron law, and the direction of the Rayleigh inequality.
 
 - 29 December 2026 UTC. Independently check AB271, especially the odd Fourier nodes, shell mass before the two-label average, the imaginary shifts of two adjacent steps, the common group constraint, and the unnormalized negative density.
 

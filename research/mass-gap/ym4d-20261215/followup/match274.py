@@ -25,4 +25,9 @@ for sign in (-1,1):
     assert sum(x*sign*x for x in (-1,1))==2*sign
 # Near cancellation: no deterministic lower at a selected seed.
 assert (F(1)+F(-1))**2==0 < F(1)**2+F(-1)**2
+# The index choice is shared even when the four fields are independent.
+weights = (F(1,8), F(1,8))
+differences = (F(-1), F(1))
+assert sum(p*d*d for p,d in zip(weights,differences))==F(1,4)
+assert sum(p*d for p,d in zip(weights,differences))**2==0
 print("GP274 late weights, paired static sign and independent replicas passed")

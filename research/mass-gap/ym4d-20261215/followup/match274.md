@@ -53,19 +53,27 @@ On $n=\lfloor\sqrt l\rfloor$ independent fields count the largest subset of the 
 ## 4. A finite Wilson upper for the whole profile
 
 Here is an alternative to sampling invariant components. It uses no comparison of typical torus and infinite-volume readings. At depth $N$, put $m=m_N$, $s=8\lceil m^5/8\rceil$, $u=m^{-9/2}$. Use the ordinary periodic four-cube of side $s$, **four independent fields** and the actual $x_N$. Keep $i$ with $d_i\le\log m$ whose local support at this depth fits in the cube of radius $d_i m$ around the chosen origin, enlarging the original $d_i$ to include placement. Every fixed $i$ eventually qualifies. At each lattice site $x$ use the translates $F_i^j(x)$ of the same conditional readings on fields $j=1,2,3,4$. Define
-$
+$$
  Q_x=\sum_i p_i^2(F_i^1(x)-F_i^2(x))(F_i^3(x)-F_i^4(x)),
  \qquad J_m=(u s^4)^{-1}\log E\exp(u\sum_x Q_x).
-$
+$$
 Then $J_m\ge0$ by Jensen. For **any** two translation-invariant Gibbs laws $\mu,\nu$ at that coupling,
-$
+$$
  \sum_i p_i^2|\mu F_i-\nu F_i|^2
    \le J_m+C\left(\frac{x_N}{s u}+\frac{m\log m}{s}\right)
    =J_m+o(1).                                                     \tag{4}
-$
+$$
 Indeed restrict $\mu\otimes\nu\otimes\mu\otimes\nu$ to links based in the box and identify periodic coordinates. Even given exterior links the log density ratio to periodic Wilson law is bounded above by $C x_N s^3$ including normalization. Only seam faces change and each action is bounded by $2x_N$. Apply the entropy inequality. Away from a seam of width $O(m\log m)$ the expected product equals the square in (4) by independence and stationarity. The omitted fraction costs the second error by boundedness.
 
 Conditioning on invariant events of positive mass preserves Gibbs specifications since the events are exterior measurable modulo null sets by translating local approximations. Thus if $\liminf J_m=0$ along the fixed HM273 subsequence, every limiting $H_i$ is constant. For example apply (4) to conditioning above and below two fixed thresholds of a nonconstant limiting coordinate, choosing continuity points of positive tail mass. This contradicts the upper on a further subsequence. A **single** square $(F^1-F^2)^2$ would already have positive mean for an independent fluctuating reading, making the zero test fail. Four replicas remove that bias but leave exponential tilt fluctuations. No sampler or bound tending to zero for $J_m$ is claimed.
+
+### Direct draws in the four-field test
+
+One can use the actual randomized histories in (4) without evaluating their conditional expectations. At each lattice site independently choose $i$ with probability $p_i^2$ on the included list, otherwise score zero. Given a choice, use four signs, one per field, with fresh histories and coins as in §1 but mean $f_i$ without the seed sign. Use the same $i$ for all four. Take the product of the first and second pair differences. At fixed fields these scores are conditionally independent across sites, bounded by four in absolute value, and have conditional means exactly $Q_x$. If $\widetilde J_m$ denotes the normalized log moment with the scores replacing $Q_x$, then
+$$
+                   0\le\widetilde J_m-J_m\le8u .
+$$
+Indeed each conditional log moment has second derivative equal to a tilted variance, bounded by sixteen. Taylor's formula and conditional multiplication give the inequalities before the field average. Thus real history draws give the same zero test. A shared history between sites would invalidate the product step. Relative error $\epsilon$ for the exponential mean at failure probability $\eta$ costs at most $\lceil e^{4us^4}/(\eta\epsilon^2)\rceil$ independent four-field trials by Chebyshev, since the exponential is bounded by $e^{4us^4}$ and its mean is at least one. This bound is extremely large.
 
 ## 5. Failure tests and decision
 

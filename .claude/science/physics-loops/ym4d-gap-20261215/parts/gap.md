@@ -5,6 +5,8 @@ lease_until: 2026-12-29T17:14:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 274.** [GP274 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/match274.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/match274.py). One common random choice gives a bounded witness to every surviving energy in HM273, with controlled cancellation at all waits. Four independent periodic fields give a finite tilted-pressure upper for every invariant profile difference. **Decision.** Seek $\liminf J_m=0$ in (4) on the fixed subsequence. It would force simplicity in the match. The one-step late ratio in (2) still needs a strict upper. Invisible exterior directions remain possible. Keep the entire TE274 §3 Wilson square under test. Neither an interacting total construction nor a physical lower edge follows.
+
 **29 December 2026 UTC, 274.** [TE274 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/end274.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/end274.py). Resampling at a common precision bounds both final strips by one heat increment and the residual coupling price. The ordinary single-row force response at zero noise divided by $\beta V$ is $O(\sqrt{\log(1+\beta)}s^{-(1+p_*)/2})$ on SH170i. **Decision.** At the UV235 values with $s=2M$, $8\mid M$, $M/m\to A_0>0$, keep the DC271 square from $\beta^2/\sqrt V$ on the CW272 inputs to $\beta(1-s^{-12/5})$, seeking limsup strictly below $\log(10/9)$. Test cancellation in (3) under the actual resampling. The full upper, interacting total match, unselected simple vacuum and physical edge remain open.
 
 **29 December 2026 UTC, 273.** [HM273 (1) and §3](../../../../../research/mass-gap/ym4d-20261215/followup/match273.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/match273.py). On the specified history and reconstruction inputs, independent histories on the same unselected field retain overlapping products in an enlarged UV235 match. The limiting diagonal of two separated blocked records counts its static directions. A static sign can be invisible to each type of reading alone. **Decision.** Test a liminf strictly below two in HM273 §3 before subtracting one, depth first at each resolution. Simplicity here leaves totality and interaction open. For the full complement prioritize [SG273 (5)](../../../../../research/mass-gap/ym4d-20261215/followup/grid273.md) at $s=2M$, $8\mid M$, $M/m\to A_0>0$ on UV235, and the entire later DC271 integral with strict upper below $\log(10/9)$. The scalar GE272 estimate, full heat bound, vacuum uniqueness and physical edge remain open.
@@ -152,6 +154,9 @@ lease_until: 2026-12-29T17:14:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: GP274 on HM273 and AP233 -> a bounded common reading, static count and pressure upper
+- open: GP274 (4) vanishing on the fixed subsequence -> simplicity in the match
 
 - argued: TE274 given DC271 and SH170i for the asymptotic claim -> joint terminal information and row force estimates
 
@@ -1798,6 +1803,8 @@ lease_until: 2026-12-29T17:14:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independently test GP274 for shared versus independent seeds, totality in the stated match, rare profiles, centered return errors and the four-field seam price.
 
 - 29 December 2026 UTC. Rebuild TE274 independently for the projected and unprojected seam, sign in the conditional entropy identity, spherical generator, change of terminal precision and the distinction between the two observations.
 

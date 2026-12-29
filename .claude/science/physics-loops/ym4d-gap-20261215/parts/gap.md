@@ -5,6 +5,8 @@ lease_until: 2026-12-29T20:17:30Z
 
 ## State of attack
 
+**29 December 2026 UTC, 278.** [RP278 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/reciprocal278.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/reciprocal278.py). At one period a reciprocal moment of the display and row kernels lies between two powers of the ordinary heat at that very period. The four-arc read has second moment at most one, and both growing rare examples of [CR278](../../../../../research/mass-gap/ym4d-20261215/followup/critic278.md) now pass. **Decision.** For the exact projection use (4) with all marks retained on one ordinary circle. At $j=M$, $8\mid M$, side $2M$, sufficiently large fixed $M/m\to A_0$ on UV235, lower bound $E W^{-1/8}$ by $(9/10)^{1/16}$. Do not demand a limit of one at fixed aspect. Its Wilson lower, nontrivial total match, unselected simplicity and physical gap remain open.
+
 **29 December 2026 UTC, 278.** [CR278 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/critic278.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic278.py). A gapped two-state family fails the earlier ST277 and UC277 uppers despite heat tending to one at every fixed positive fraction of the physical period. Taking the square root after averaging the amplitude of two independent redraws gives a sharp upper from the three-quarter heat for the exact projection. **Decision.** Retain the root test for general schedules. For exact projections avoid the earlier heat. Both growing multiplicities in (4) should pass if the original heat tends to one. The Wilson upper at a large fixed aspect, nontrivial total identification, simple vacuum and physical edge are open.
 
 **29 December 2026 UTC, 277.** [ST277 (6)](../../../../../research/mass-gap/ym4d-20261215/followup/trace277.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/trace277.py). On the actual mixed law a forward heat ratio alone bounds the original predictor overlap. A family of positive transfers makes that bound approach one as the earlier heat ratio diverges. Larger multiplicity can still exhaust (6). **Decision.** Keep the tilted estimate (1) ahead of (6) for detecting hidden states. At one fixed large physical aspect bound the mean of $h^2$ at two independent conditional redraws from a common display by $10/9$ as in ST277 (5), or seek a Wilson lower violating that threshold. The [uniform displacement test](../../../../../research/mass-gap/ym4d-20261215/followup/uniform277.md) and the separate [static pressure](../../../../../research/mass-gap/ym4d-20261215/followup/signed277.md) remain alternatives. No such Wilson upper, total interacting identification, unselected simplicity or physical gap is proved.
@@ -192,6 +194,9 @@ lease_until: 2026-12-29T20:17:30Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: RP278 on DR275 and OR263 for the implication -> reciprocal heat bounds with no earlier period
+- open: RP278 (4) on UV235 -> full physical-scale loss
 
 - argued: CR278 on ST277 and AR276 -> root comparison and rare fast countercontrols
 - open: Wilson physical-scale estimate on the full complement -> contraction after all waits
@@ -1862,6 +1867,8 @@ lease_until: 2026-12-29T20:17:30Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Recheck RP278 at the raw Perron cancellation, two conditional laws, reversed entropy comparison and both endpoint powers.
 
 - 29 December 2026 UTC. Test CR278 on the actual half kernels, conditional independence of the two outputs and both multiplicity regimes.
 

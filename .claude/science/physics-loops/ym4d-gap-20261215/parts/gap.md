@@ -5,6 +5,8 @@ lease_until: 2026-12-29T09:18:28Z
 
 ## State of attack
 
+**29 December 2026 UTC, 266.** [HG266](../../../../../research/mass-gap/ym4d-20261215/followup/gain266.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/gain266.py) and [replication and sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources266.md). Given VG264's compact upper, the local contrast has $p$th moment $O(J^{-2-\delta_p})$ for each $p>2$ and some $\delta_p>0$. This reaches rarer events. The ergodic block estimate (2) needs no heat bound but admits massless decay. **Decision.** At $s=2M$ on UV235 bound the full ordinary purity strictly above $41/50$ for one fixed positive $M/m$. CR266 blocks inferring it from patch erasure. The compact premise, total interacting match, unconditional unselected simplicity and physical edge are open.
+
 **29 December 2026 UTC, 266.** [IP266 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/pole266.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/pole266.py). On the single compact upper of VG264, all local events of mixture mass $\gtrsim J^{-2}$ transfer at relative precision between stationary laws. No finite-rank or smoothing input. A surviving discrepancy would require a positive occupation field with the massless covariance. Reflection and harmonic continuation force its vanishing. **Decision.** Seek a strict improvement in the exponent by averaging the axial comparison at a common spread of scales. The compact upper, interacting total match and all-wait physical loss remain open.
 
 **29 December 2026 UTC, 266.** [CR266 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/crit266.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/crit266.py). Two local scalar controls decouple a dense patch from the entire distant quantum record and an arbitrary reference on every fixed band. They share the limiting local comparison and retain the relative exchange formula. Yet one matches a genuinely massless field and fails the ordinary purity test at every fixed aspect. **Decision.** Retire an inference from local decoupling alone. Keep the complete Wilson purity on $s=2M$, as (8) forbids moving its lower to arbitrarily large volumes first. Neither the required Wilson lower, total interacting identification nor unconditional vacuum simplicity or edge follows.
@@ -1586,8 +1588,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: HG266 given IP266 and VG264 -> strict power gain on singular readings.
+
 - argued: IP266 given VG264 -> critical-amplitude transfer on the entire local algebra.
-- open: strict power gain at smaller event probabilities -> singular matches.
+- open: compact Wilson heat on UV235 -> singular matches.
 
 - argued: CR266 -> local erasure survives a massless scaling limit.
 - open: strict limiting ordinary purity above $41/50$ on UV235 -> OR263 (1).
@@ -3119,6 +3123,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Review HG266, especially diagonal limits and common scale duality.
 
 - 29 December 2026 UTC. Independent review requested of IP266, especially the coarse cone, localized occupation limit, support and harmonic continuation.
 

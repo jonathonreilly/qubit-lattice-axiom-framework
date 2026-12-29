@@ -436,3 +436,33 @@ is bounded by 256 E u². I found prior block gap and Poisson
 arguments by searching the library. I have no proof of the
 uniform estimate and will test the exact finite implication
 and the obstructions to obtaining it.
+
+## 19:27 UTC · A finite trial using only positive moments
+
+ProbeWalls2.log checked Wave.five, read_pow and critical, and
+the projection identities tower, near and trim. The trace
+calculation in the projection still failed on the measurable
+space instance and the operator power needed a type. Correcting
+these before using the new files. Individual lean modules
+through WilsonRefine, WilsonSingle and WilsonBarrier passed.
+
+Instead of asking for an exact fourth primitive, pay for
+E u² + 2^(8m) E(f-(1-T)^4 u)² on a finite window of m
+scales. A cost o(m)|g₀| along the same quantifiers as in (4)
+should suffice. For a candidate use the positive moments
+cⱼ = E[f (PQ)^j f]. On even-wall functions PQ is the restriction
+of A=(2+T+T⁻¹)/4. Let J=4^m and S=I+A+…+A^(J−1). Take
+u=T⁻² S² f / 16. Since (1-T)² T⁻¹=4(A−1), the residual
+is 2A^J f−A^(2J) f. The squared norm of S²f counts quadruples
+with maximum j at cost at most cⱼ each. The residual costs
+at most 10 c₂ⱼ at j=J. Thus the desired bound follows from
+a sublinear estimate on the sum of ((j+1)^4−j^4)cⱼ for j<J
+in units of |g₀|. This is still an open normalized estimate
+on the interacting Wilson dynamics.
+
+Ran python3 checks/oblique_wave.py, log wave1.log. This
+separate exact calculation on free-ended two-state chains
+uses spin coefficients and the transition law. Three runs
+at t=1/3, −3/4 and 31/32 passed including the moments through
+16, trial residual, telescoping, and failure one site beyond
+the protected range. Does not test large Wilson volumes.

@@ -5,6 +5,8 @@ lease_until: 2026-12-29T11:19:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 268.** [MX268 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/mixture268.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/mixture268.py). With one shared choice of opposite-row law the future expected cost at every prefix is at most one. The entire weighted six-staple sum has exponentially small expected overshoot, uniform even in the initial selected record. **Decision for the next attempt.** At $s=2M$, $8\mid M$, $M/m\to A_0>0$ on UV235, prove or disprove $E\min(S_*,\log2)<(1-\sqrt{9/10})/2$ with fixed limiting slack. Use the full common coin. Conditional estimates on individual links alone pass a massless field that fails this test. Separately attack OC268's weighted scalar cost for a coherent physical average. The full heat bound, nontrivial total interacting match, unselected uniqueness, physical edge and general-group result are open.
+
 **29 December 2026 UTC, 268.** [OC268 (1)–(9), §7](../../../../../research/mass-gap/ym4d-20261215/followup/corner268.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/corner268.py). On the stated unselected stationary Wilson inputs, $k\le\beta^\gamma$ orthonormal plaquette rows for $\gamma<3/1400$ with inverse-square weighted scalar cost $O(\beta^{1/80})$ have zero limiting scalar residue for every measurable raw unit. The positive-band norm through physical $q\le1$ is at most $Cq(q^\eta+\beta^{-\xi})$. Conditioning on narrow bins removes the zero-frequency restriction for this positive band. Retain the separate total bound for the static and UV235 overlap tests. **Decision.** Address the surviving scalar cost of order $m^2$ for coherent physical averages. Subcritical gapless densities pass this estimate. The full matched construction, unconditional unselected uniqueness and edge remain open.
 
 **29 December 2026 UTC, 268.** [LS268 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/score268.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/score268.py). The selected support costs $o(1)$ and the forest then costs zero. On each remaining link, a bounded exchange between two conditional laws uses the six staples, with total truncation error $O(s^{-3})$ at the physical period. SH170i permits omitting a short interval in the sum, retaining all earlier pins. **Decision.** Bound the **sum** of these scores on the surviving histories. Vanishing individual charges occur on a local massless field and can coexist with an appreciable high-energy trace. Neither the absolute upper nor the total match is proved.
@@ -96,6 +98,9 @@ lease_until: 2026-12-29T11:19:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: MX268 given LS268 and the indicated transfer and comparison inputs -> full-trace test with uniformly bounded path cost after capping
+- open: cumulative Wilson prediction -> strict MX268 (4) at one physical period or a matching obstruction
 
 - argued: OC268 given CC248, CC249, SD244 and RB268 -> positive-band suppression for growing plaquette lists with a bounded weighted scalar cost
 - open: physical scalar averages -> remove the inverse-square cost restriction, test the full nonforest list of LS268 in parallel
@@ -1665,6 +1670,8 @@ lease_until: 2026-12-29T11:19:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independently review the overshoot estimate in MX268, selection normalization, entire trace and limits. Also challenge RB268's dimension-free power and OC268's separation of the atom.
 
 - 29 December 2026 UTC. Audit OC268's outer rectangle parameters, conditional centering in arbitrarily narrow bins, clipping before symmetrization and the residual spectral limits.
 

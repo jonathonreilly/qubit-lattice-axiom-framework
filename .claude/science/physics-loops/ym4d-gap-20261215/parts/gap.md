@@ -5,6 +5,8 @@ lease_until: 2026-12-29T07:53:09Z
 
 ## State of attack
 
+**29 December 2026 UTC, 265.** [IR265 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/infrared265.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/infrared265.py) show that saturating VG264's invariant variance forces scalar positive-band mass comparable to $q^2$ at **every** small $q$ in a limit. On the compact and RA252 inputs this gives transfer even at the critical probability $(\ell/n)^2$ for a fixed number of traceless Wilson sums with arbitrary measurable processing. **Decision.** The surviving scalar can have a massless $t^{-2}$ return. Test it on normalized rare records outside this class. Continue the separate ordinary heat attack for the full complement. The compact Wilson upper, total interacting match, unselected simplicity and physical edge remain open.
+
 **29 December 2026 UTC, 265.** [OP265 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/operator265.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/operator265.py) give relative operator compression for rare prescribed electric sectors on the **entire** Wilson band up to any fixed physical energy. Joint selected links decouple in trace norm from an arbitrary purifying reference. No dimension or stationary overlap factor. **Decision.** Individual sparse erasures cannot resolve a hidden slow bit. Test dense patches by retaining a common square root of their conditional law. Challenge the inference with a local isotropic gauge control. Seek [SP265 (6)](../../../../../research/mass-gap/ym4d-20261215/followup/spin265.md) above $41/50$ on the stated tuning. The Wilson lower, interacting total match, unselected simplicity and physical edge remain open.
 
 **29 December 2026 UTC, 265.** [SP265 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/spin265.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/spin265.py) preserve the full ordinary purity to **relative** error after a coherent projection on prescribed separated Wilson link representations with $k+\sum_i d_i^2/\beta=o(\log\beta)$. This includes the rare all-singlet event. Dephasing the selected labels can instead lose nearly everything. **Decision.** Test the same insertions on every vector in the slow band, and retain the joint reference on dense boxes. A polynomial code defeats inference of a gap from all individually successful erasures. On [UV235](../../../../../research/mass-gap/ym4d-20261215/followup/outside235.md), $s=2M$, fixed positive $M/m$, seek the coherent singlet purity strictly above $41/50$ or disprove this for all such choices. The Wilson lower, total interacting match, unselected vacuum and physical edge are open.
@@ -1573,6 +1575,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: IR265 given VG264, plus RA252 for (5) or JM262 for (6) -> infrared weight forced by critical invariant variance.
+- open: exclude the remaining scalar on general rare readings -> transfer at the critical amplitude.
 
 - argued: OP265 on SP265, LL247, CE264 and ST227 -> rare projections and slow-band decoupling with a reference.
 - open: global control beyond individually decoupled links -> slowest surviving signal.

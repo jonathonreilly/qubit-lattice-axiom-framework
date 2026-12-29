@@ -222,3 +222,54 @@ solving the Neumann equation there. Conjugating its gradient
 form by a weight increasing by 1+b^(-2) per layer costs O(b^(-4))
 by symmetry. This is below the coercivity bound. Testing the
 weighted comparison in Lean.
+
+15:09 UTC. The first Wall.lean run 1798556843-71260 had a
+tokenization error where the absolute value touched a product.
+In 1798556905-71750 the scalar bound passed but associativity
+blocked the sum. Revised the parentheses. The two uses of one
+exchange, including the log estimate for a period, passed in
+1798556930-71868. The first hand derivation of decay in a
+coordinate cube uses a weighted Neumann identity. A second
+derivation is shorter. Match each successive conditional quantile
+in triangular order. The map and its inverse fix the two faces
+in their own coordinate. Two integrations by parts give a
+nonpositive cost from 2 minus a derivative minus its reciprocal.
+Use the weighted Hessian on the segment between matched points.
+
+15:10 UTC. Job 1798556946-72001 accepted the weighted form.
+Testing the transport step, including integration by parts
+along one coordinate and the resulting displacement estimate.
+For the temporal approximation I can keep strict positivity
+even on bad windows. Replace the local normalizer by a lower
+bound on the one-step kernel when its h-step past fails.
+Open the trace at a passing window if one exists. At each
+failure the surrogate factor can only underestimate the true
+open increment. With no passing window the whole product is
+a lower bound directly. Use the Wilson cost of the union of
+failures only for the opposite inequality.
+
+15:12 UTC. 1798557034-72401 failed at the expansion of an
+integral of a sum in response. After making the pointwise sum
+explicit, 1798557079-72628 accepted all 19 reports in the
+Wall, Transport, Comparison and Memory bundle. The first two
+sections of the box argument are in lean/Collective/Boxes.md.
+Ground-state factors may still couple boxes at one end.
+A wall gauge is required only within one box and window.
+
+15:15 UTC. Boxes.md now includes the Neumann derivation as
+a separate check of the weighted response. For the period test,
+if D is the positive neutral trace at p in vacuum units and E
+at 2p, then E ≤ D and E ≤ 1+(D−1)². Thus D²/E < 9/5 implies
+D < 3/2. This is sharp for these two moments alone. Job
+1798557269-73607 checked the three spectral inequalities with
+an unused lower bound in margin. Removed it for the expanded
+suite. The strict inequality itself still has to be proved
+on Wilson walls at a fixed physical aspect.
+
+15:16 UTC. Full source bundle in 1798557311-73860 returned
+zero, 48 theorem reports with only the three standard axioms.
+Checked the hashes against the queue and matched each of the
+eleven source bodies to the checked input. No placeholders or
+native decision procedures found. The wall period construction
+includes the eight center seams, with the failed-history cost
+bounded against the ordinary trace before neutral averaging.

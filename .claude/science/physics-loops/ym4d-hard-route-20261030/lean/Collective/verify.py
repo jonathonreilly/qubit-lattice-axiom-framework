@@ -5,7 +5,10 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parent
-ORDER = ("Ball", "Response", "Comparison", "Multiply", "Loss", "Windows", "Estimate")
+ORDER = (
+    "Ball", "Response", "Comparison", "Multiply", "Loss", "Windows", "Estimate",
+    "Wall", "Transport", "Memory", "Neutral",
+)
 
 
 def bundle():

@@ -5,6 +5,8 @@ lease_until: 2026-12-29T18:46:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 276.** [CA276 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/critic276.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic276.py). A fixed probability $39/400$ of retaining the original pair allows one affinity test, including the AR276 integer updates. The other branch must be exponentially close to independent at large log heat. Any smaller fixed atom permits an abstract full-spectrum counterexample with a hidden slow bit under the MD275 energy constraints. **Decision.** Keep AR276 (3) as the weaker large-heat demand. Test the single CA276 affinity at $19/20$ if short-time mass can be controlled sharply. Neither comparison supplies the Wilson upper, total interacting match, unselected simplicity or physical edge.
+
 **29 December 2026 UTC, 276.** [AR276 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/anchor276.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/anchor276.py). Resampling a Wilson sheet while preserving one row costs the heat decrement over the interval reaching that row, even for an arbitrarily long palindromic block. A random distance permits a logarithmic tail at dyadic thresholds in (3), with extra weight on short distances. **Decision.** On UV235 at $s=2M$, $8\mid M$, $M/m\to A_0>0$, use the full conditional projections at the two extreme rows given the common distance. Bound the affinity below by $19/20$ and the tails in (3) on $M/32$ periods, or defeat it with a surviving Wilson reading as in §3. This avoids the posterior diffusion coefficient but needs independent conditional lifts. The massless scalar fails. The Wilson decorrelation, total interacting match, simplicity and physical edge are open.
 
 **29 December 2026 UTC, 275.** [CM275 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/metric275.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/metric275.py). The second MD275 matrix can use the larger multiplier in (4) with no increase in the heat budget. An orthogonal family of Gaussian half kernels defeats a universal pointwise entropy estimate for the full covariance inverse. This leaves the integrated Wilson comparison open. **Decision.** Prioritize LT275 (1) with the identity matrix as specified below. At the longer time, test (4) under the actual marginal before estimating exceptional tilts. Continue WS275 (2) for the static directions. Neither the decisive Wilson bound, the interacting total construction, simplicity nor a physical gap is established.
@@ -170,6 +172,9 @@ lease_until: 2026-12-29T18:46:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: CA276 on MD275 or AR276, and OR263 for the final implication -> an affinity test and a sharp large-heat cost
+- open: CA276 (1) on UV235 -> physical contraction
 
 - argued: AR276 on DC271, DR275, TE274 and OR263 for the edge implication -> conditional row cost and heat test
 - open: AR276 (3) for the full conditional projections on UV235 -> physical contraction
@@ -1825,6 +1830,8 @@ lease_until: 2026-12-29T18:46:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independently test CA276 (1)–(4), especially the critical atom, varying distances and full-spectrum control.
 
 - 29 December 2026 UTC. Independently check AR276 (1)–(5), especially temporal frames, the actual conditional density, displaced anchors, early mass and every entry in the full display.
 

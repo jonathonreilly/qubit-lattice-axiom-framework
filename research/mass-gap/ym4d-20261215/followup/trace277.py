@@ -29,6 +29,9 @@ def test_half(K, j, a, repeats):
     mixed = (joint*((Y*x**(-a))@H.T)).sum()
     assert abs(mixed-(A*L**2/np.outer(f,g)).sum()/Z)<1e-11
     assert mixed>=1-1e-11
+    plain = (joint*(Y@H.T)).sum()
+    forward = (x**(j+a/2)).sum()/Z
+    assert plain >= 2*forward**2-1-1e-11
     # Conjugate all operators on the two probabilities to counting measure.
     M = joint/np.sqrt(np.outer(px,p))
     U = power(M.T@M,repeats)

@@ -103,3 +103,31 @@ Indeed the correlation to its anchor is $(C_r+C_{r+1})/\sqrt{v C_0}$ in that not
 For mass $\lambda/m$ with fixed $\lambda>0$, the full trace is $\prod_\omega(1-\nu_\omega)^{-1}$. In one standardized Gaussian coordinate the conditional expectation takes $\exp(tz-t^2/2)$ to $\exp(t\nu_\omega z-t^2\nu_\omega^2/2)$, giving eigenvalues $\nu_\omega^n$ on the Hermite basis. Completeness follows by uniqueness of the Fourier transform of a function times Gaussian measure, since all exponential moments exist by Cauchy. Take tensor products. The log of the product tends to zero in the mesh limit followed by large aspect, since $\nu_\omega\le 2e^{-M\omega/2}$, $M\omega\ge c|i|$ on centered nonzero spatial indices and every fixed mode tends to zero in correlation. Thus (5) passes at sufficiently large fixed aspect.
 
 **Decision.** Prioritize (5) or the sharper power in (1) with $D=a$ for this same deterministic displacement. There is no small-displacement atom. The experiment needs the whole spectrum of the conditional operator or, for (5), an integrated return density. Neither upper has been proved for Wilson. Keep the bounded comparison AB276 available if this stronger tail sensitivity fails. The total interacting construction, unselected simple vacuum and positive physical edge are open. No conclusion is drawn for arbitrary compact simple groups.
+
+## 5. A forward estimate on the actual predictor, without any earlier heat
+
+There is also a way to keep the original, untilted $H,Y$ in (2). For a single anchor write $F=E\langle H(z),Y(y)\rangle$ under the true mixed law. Then
+$$
+  F\ \ge\ 2(Z_{j+a/2}/Z_j)^2-1,\qquad
+  \sum_i w_i\langle u_i,S u_i\rangle\ \ge\ (F_+)^2 .                 \tag{6}
+$$
+The second inequality follows from row projection and Cauchy. For the first define
+$$
+ d_{ikl}=Z^{-1/2}\int\phi_i\phi_k\phi_l/g\,d\gamma,\qquad
+ e_{ikl}'=Z^{-1/2}\int e_i e_k e_l/f\,dy .
+$$
+Take a common finite initial segment of the positive spectral list. Inside this segment set
+$$
+ W_{ikl}=x_i^a(x_k^{j-a}x_l^j+x_l^{j-a}x_k^j)/2,\qquad
+ J_{ikl}=x_i^a(x_k x_l)^{j-a/2}.
+$$
+Then $0\le J\le W$ and $\sum W d^2,\sum W(e')^2\le1$. Indeed use symmetry in $k,l$, bound $x_i^a x_k^{j-a}$ by $(a/j)x_i^j+(1-a/j)x_k^j$, then apply Bessel on the free index. For example summation over $k$ in the first term leaves at most $Z^{-1}\int \sum_{i,l}x_i^j x_l^j\phi_i^2\phi_l^2/g^2\le1$ before its coefficient. Thus
+$$
+ 1+\sum W d e'\ge \tfrac12\sum W(d+e')^2
+ \ge \tfrac12\sum J(d+e')^2\ge2\sum J d e'.
+$$
+All the sums with $d e'$ converge absolutely by the same estimates. In taking the limit one can therefore sum over $i$ first with $k,l$ fixed. This inserts the kernel $A$ from (2), using $PK$ at $r=0$ since $e_k e_l/f$ is invariant. The two test functions of index $i$ are square integrable since $\phi_k/g$ and $e_k/f$ are bounded by $x_k^{-j/2}$. The $W$ sum is $F$ by expanding the long arc and the feature pairing. To justify this last identification, first fix $l$ and take the long-arc sum in second norm against $A$ times bounded functions. Then sum over $l$ using the unit-length fields.
+
+For the $J$ sum insert $A$ first, keeping $k,l$ in a common finite segment. This gives $\int A L_*^2/(Zfg)$ with $L_*=\sum_k x_k^{j-a/2}e_k\otimes\phi_k$ truncated there. As in (2) the result is at least $(\int A L_*/Z)^2$. Now $\int A L_*\to Z_{j+a/2}$. This proves (6) without assuming nonnegativity of fractional kernel powers.
+
+For instance take one fixed symmetric sign with ratio $e^{-1/j^2}$ and $\lfloor 2^{j-1}\rfloor$ further signs with ratio $1/2$, with $j\to\infty$ and $a\sim j/8$. The backward heat ratio $Z_{j-2a}/Z_j$ diverges. The forward ratio tends to $e^{-1/2}$, so (6) alone gives no positive lower in this example. Reducing the multiplicity to $\lfloor 2^j/j\rfloor$ keeps the divergent backward ratio and makes (6) tend to one. This separates the controls but leaves (5) as the primary target.

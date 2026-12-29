@@ -5,6 +5,8 @@ lease_until: 2026-12-29T06:15:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 263.** [VM263 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/median263.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/median263.py) and [source comparisons and replication](../../../../../research/mass-gap/ym4d-20261215/followup/sources263.md). Under either VP263 bound and VI263 geometry the full local invariant discrepancy, even in essential supremum over components, is at most $C_K\ell/n$ on dyadic reading side $\ell$. Threshold the simultaneous triangular average before transferring it. **Decision.** Test [OR263 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.md) on the UV235 running first. Bound the full two-pair assignment mean below by $41/50$ at fixed $M/m>0$, or find a persistent failure across those physical choices. Keep [SC262 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/cover262.md) with VP263 for the distinct volume-first route. The later compact test alone permits a massless grid. Both Wilson inputs, interacting total matching, unselected simplicity without assumptions, the physical edge and the general-group problem remain open.
+
 **29 December 2026 UTC, 263.** [OR263 (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.md) and [exact certificate](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.py) raise the single ordinary excess threshold to $1/9$ at $M$ on side $2M$, large even $M$. Summing eleven shifted amplitudes before differentiation gives a $7,-1$ split, retains the scalar and bounds four spectator terms on the same cover. The massless even Gaussian fails. Growing multiplicity can also fail with a growing physical gap. **Decision.** Prioritize an actual ordinary purity lower of $41/50$ at some fixed positive $M/m$ on the UV235 running. This is sufficient on every larger side even for vanishing overlaps. Keep the separate [VI263](../../../../../research/mass-gap/ym4d-20261215/followup/vac263extra.md) conditional vacuum test. Neither upper, interacting total matching nor a physical gap is established.
 
 **29 December 2026 UTC, 263.** [VI263 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/vac263extra.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/vac263extra.py) show that the same single compact input [VP263 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/vac263.md) controls even the essential supremum over invariant components on the unselected volume-first law with MT200 geometry. Opposite penalties pay for rare Gibbs events without an inverse probability. This removes bounded totality for simplicity on the SH229 raw-second-norm completion. **Decision.** Keep this order of limits and attack the positive spectrum separately. A collapsing reset defeats exact-invariant tests without the uniform MT200 decay. The compact estimate on the tuning, edge on all raw units and interacting total identification remain open.
@@ -1560,6 +1562,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: VM263 on VP263 and MT200 geometry -> quantitative whole-record invariant bound.
+- open: ordinary assignment lower 41/50 on UV235 -> OR263 all-side contraction and simple vacuum on a total match.
+
 - argued: OR263 on HS263 geometry and DP256 -> 1/9 sufficient ordinary excess at one aspect.
 - open: OR263 (1) on the matched running -> all-wait physical contraction.
 
@@ -3054,6 +3059,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independent check requested for VM263, especially the finite punctured joint cube estimate, the median transfer in stationary coordinates and the bound after conditioning on an arbitrarily rare invariant event.
 
 - 29 December 2026 UTC. Independent check requested for OR263, especially mixed-box labels (6), spectator count (9), endpoint rounding in (10) and projected Gaussian discrimination.
 

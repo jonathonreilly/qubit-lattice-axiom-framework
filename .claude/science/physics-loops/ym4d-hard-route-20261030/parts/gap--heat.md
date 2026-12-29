@@ -77,3 +77,101 @@ The final output follows.
 Next I will try to control the measurement at a single physical spacing.
 The earlier charge argument (transfer (1796)) uses a compactly supported
 time filter. Its high-frequency cost needs a separate test.
+
+## 12:39 UTC · Rank and the mixed squares
+
+Pushed d2b4c4ce2. At the original height the time filter in transfer
+(1796)–(1809) and (1841)–(1844) still costs a divergent integral for
+linear weight. The exponentially small moving-charge error has a support
+problem when used inside the local detector. This test did not give a dip.
+
+I am turning to a finite-volume input in [2719 §§5,8](../ym4d-roadmap-1225/push-20261227/2719.md).
+The tangent length inequality there is false when 4 divides n. The
+counterexample and sign correction are in §12 of
+[library/astra63-mixed-curvature.md.gz](../library/astra63-mixed-curvature.md.gz).
+I will test whether a square with two minus eigenvectors forces a negative
+Hessian on a three-dimensional space regardless of its surroundings.
+This could exclude the counterexample in the norm of low-energy forms.
+Start with §29 of [2725](../ym4d-roadmap-1225/push-20261227/2725.md)
+and try Hilbert–Schmidt distances on a two-plane in place of quaternion angles.
+
+- unchecked: the 24-link variation on SU(n) → negative index for one bad face.
+- unchecked: negative index and the mixed difference estimate → 2719 (23).
+- gap: the regularity of the block with one direction omitted does not
+  control the subtraction when restoring all directions. Even a bound on
+  the full stochastic operator would need a connection to the physical gap.
+
+## 12:44 UTC · A negative two-plane
+
+On the 24 links use speeds 1, 1/6 outside and 1/9 on the four displaced
+copies. With a rank-two projector in the minus eigenspace the displaced
+Hessian terms have unit endpoints in Hilbert–Schmidt space and a path
+of four replacements. This gives the Rayleigh upper bound −2/349.
+The real Hilbert space estimate in lean/heat/NegativePlane.lean and
+the spectral alternative in lean/heat/TangentException.lean pass
+Lean after fixing a sum expansion and complex sign simplifications.
+An enumeration over geometric faces of periods 5, 6 and 8 matches the
+incidence count. Full paths and compiler output to follow.
+
+The tangent classification suggests a stronger fixed case. For n = 5,
+a diagonal two-block null with a negative pairing would need more
+negative than positive eigenvalue real parts. Test the determinant
+constraint together with the new exclusion. Aim for (57) at n = 5.
+The missing-axis condition is still essential.
+
+## 12:53 UTC · SU(5), the cutoff and a control
+
+[Paper argument](../library/heat-negative-plane.md), with fixed ranks,
+periods at least six and all omitted links kept in the measure.
+The tangent test plus a box estimate for configurations with two
+negative directions gives (1) for all defining SU(n), n ≥ 3. In
+SU(5) the only noncentral two-class spectrum left at a nonzero
+tangent null has block sizes 4,1 and cosine 1/2. Its pairing is
+3/10 of the squared length. This gives (2) without a cutoff on paper.
+SU(4) allows zero pairing and SU(6) allows a negative one (§7).
+I did not establish the unrestricted estimate in either case.
+
+- unchecked: 2719 polynomial and localized tangent estimates,
+  finite-patch geometry and weighted Bochner localization → (1),(2).
+- unchecked by another provider, kernel checked: path inputs → patch
+  bound, diagonal and matrix-unit equations → spectral restrictions,
+  determinant and trace → pairing for the two blocks, signs → bound,
+  cyclic shifts and string hypothesis → deficit estimate.
+- gap: relative size of the omitted-direction coupling on physical
+  sources and a physical spectral lower bound in the continuum.
+
+Run each Lean file in the note separately with the same wrapper as
+above. Full local logs in the same directory as HeatDelay are plane1
+to plane3, tangent1 to tangent4, strings1 to strings4, suffix .txt.
+Intermediate failures involved a sum expansion, complex signs and
+Boolean case splits. Successful final outputs follow.
+
+```text
+'NegativePlane.four_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NegativePlane.term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NegativePlane.copy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NegativePlane.patch_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TangentException.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TangentException.classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TangentException.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TangentException.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TangentException.spectrum_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TangentException.pairing_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonStrings.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonStrings.string_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonStrings.sign_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+Direct verification used python3 library/heat-check/negative_plane.py.
+Logs direct.txt through direct4.txt in the same local directory. I
+discarded the first run after spotting a connector indexed by the
+stored tail instead of the oriented start. The second checked random
+surroundings. The third failed the new equality check at side 5
+because the periodic return sheet touches the trial there. The final
+run checked the counts and sampled bounds in all nine cases and
+the sheet equality in the six with period at least six. This is
+a different calculation from the path estimate. It does not prove
+an inequality over all surroundings or check the continuum argument.
+
+Next decision. Test the relevance of the block comparison to the physical
+clock, retaining the massive-control obstruction of 2719 §7.3.

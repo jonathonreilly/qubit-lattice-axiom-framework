@@ -54,3 +54,73 @@ decay and block dynamics supplied no premise. No novelty claim.
 
 These are prospective tests. The intended use is upstream support
 for Wave.gap_of_sweeps. No rate or mass gap inferred.
+
+## 20:18 UTC · Orthogonality
+
+Opening log pushed at f80494e5f. Reused the 60 oblique Lean objects
+and the 52 heat dependencies after checking source and dependency
+stamps on the former and source hashes on the latter. Lean 4.33.1,
+819816b2e0a3bf405af45ae5c7af2491d8f5bee6. Successful individual
+checks to date in logs/Wilson{Transport,Route,Current}-3.log.
+Their axiom reports list only propext, Classical.choice, Quot.sound.
+The earlier attempts include name collisions, an incorrectly
+specified integrand for rewriting a marginal, a multiplication
+cancellation in the wrong argument and a rewrite of the wrong
+side of a pairing. Disregard reports in failed builds.
+
+For an even-wall source f, push f times the Wilson law forward by
+the exchange through wall j, and take its density against the
+original law, after integrating links outside the mask. The
+difference between the pushes at walls 2j+1 and 2j pairs to zero
+with every even-wall test. It is orthogonal to all other such
+differences. The key fact is invariance of each of the other cut
+ratios under both exchanges. This holds for every mask retaining
+the walls. No second independent field is needed.
+
+Next check the last odd wall and compute the squared norm. For
+general even-wall functions one cannot replace their square at
+a partially reflected field by the original square. The starting
+source at depth 4b does have that property. Keep this distinction
+if applying the estimate to evolved sources.
+
+## 20:26 UTC · Integrated moments
+
+Lean checked WilsonPath-3, WilsonResistance-2, WilsonIterate-1
+and WilsonWeighted-2 in the same log directory. Only the three
+standard axioms reported. Earlier diagnostics include the missing
+hypothesis at both uses of a telescoping identity, an unexpanded
+local name for the measure and a polynomial base case.
+
+Let Tᵢ reflect the interior through depth ib. For any mask keeping
+every wall, write ρᵢ for the ratio of the marginal weight at TᵢU
+to that at U. For any even-wall f put
+
+    eⱼ = ρ₂ⱼ₊₁ f∘T₂ⱼ₊₁ − ρ₂ⱼ f∘T₂ⱼ
+    Fₙ = 2f + e₀ + … + eₙ
+    Rₙ = E[e₀²] + … + E[eₙ²].
+
+Here the subscripts on F and R name the last included step. The
+Lean arguments for flow and resistance count the steps, so use
+n+1 there. Fₙ has squared norm 4 E[f²] + Rₙ. It pairs on the even
+walls as 2f and on the odd walls as zero for a source odd under
+the full reflection, provided the last cut covers the test.
+
+For the starting prediction f take n large enough to cover the
+torus. Wave.integrated gives for every J
+
+    ∑_{0 ≤ j < J} cⱼ ≤ P(4b) + Rₙ/4.
+
+The j-th summand of Rₙ here is E[f²(ρ₂ⱼ₊₁−ρ₂ⱼ)²].
+This estimate uses changes of weight at individual cuts. Its size
+under refinement is unknown. The weighted sum remains the target.
+For a general evolved even source use the edge as written, without
+moving the square. A scratch derivation that replaced the reciprocal
+density by the forward density there was incorrect and was dropped.
+
+For the next test take f after j sweeps, y its odd projection,
+and stop at n=j+2. The nonnegative square of Fₙ−a(f−y)
+gives a recurrence when a=(j+4)/2. Check the passage to the
+weighted sum. Then try to cap the cost of atypically large ratios
+by averaging against a function invariant under all exchanges.
+No independent review or endpoint change. The vocabulary YAML
+blob was unavailable for the cached lint script.

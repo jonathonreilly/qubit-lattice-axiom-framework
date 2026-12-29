@@ -17,7 +17,8 @@ Kept by the lead, started 29 December 2026 (Claude Opus 5.6), at the owner's req
   - Tadeusz Bałaban, [Renormalization group approach to lattice gauge field theories I](https://doi.org/10.1007/BF01215223), Communications in Mathematical Physics 109 (1987), 249-301.
   - T. Balaban, [Renormalization group approach to lattice gauge field theories II](https://doi.org/10.1007/BF01239022), Communications in Mathematical Physics 116 (1988), 1-22.
   - T. Bałaban, [Convergent renormalization expansions for lattice gauge theories](https://doi.org/10.1007/BF01217741), Communications in Mathematical Physics 119 (1988), 243-285.
-  - T. Balaban, Large field renormalization I and II, Communications in Mathematical Physics 122 (1989), from pages 175 and 355 (**details still to be confirmed**).
+  - T. Balaban, [Large field renormalization I, The basic step of the R operation](https://doi.org/10.1007/BF01257412), Communications in Mathematical Physics 122 (1989), 175-202.
+  - Tadeusz Balaban, [Large field renormalization. II. Localization, exponentiation, and bounds for the R operation](https://doi.org/10.1007/BF01238433), Communications in Mathematical Physics 122 (1989), 355-392.
 - **Lattice theory, positivity and reconstruction:**
   - Kenneth G. Wilson, [Confinement of quarks](https://doi.org/10.1103/PhysRevD.10.2445), Physical Review D 10 (1974), 2445-2459.
   - Konrad Osterwalder, Robert Schrader, [Axioms for Euclidean Green's functions](https://doi.org/10.1007/BF01645738), Communications in Mathematical Physics 31 (1973), 83-112.
@@ -79,6 +80,14 @@ Our endpoint is proved in the record. Cite beside it: Osterwalder and Seiler (se
 - Masaki Oshikawa, [Faster-than-power-law decay of order parameter correlations in the two-dimensional RP$^2$ model: a rigorous result by vibe-proving](https://arxiv.org/abs/2610.41256), arXiv:2610.41256 (2026).
 - Erich Poppitz, Mithat Unsal, [Conformality or confinement (II): One-flavor CFTs and mixed-representation QCD](https://arxiv.org/abs/0910.1245), arXiv:0910.1245 (2009).
 - E. T. Tomboulis, [Confinement for all values of the coupling in four-dimensional SU(2) gauge theory](https://arxiv.org/abs/0707.2179), arXiv:0707.2179 (2007).
+- For the worlds without a gap in library/opus56-beyond-light.md (row 2732), several known to its author only through the record or from excerpts:
+  - Jürg Fröhlich, Thomas Spencer, [Massless phases and symmetry restoration in abelian gauge theories and spin systems](https://doi.org/10.1007/BF01213610), Communications in Mathematical Physics 83 (1982), 411-454.
+  - A. H. Guth, [Existence proof of a nonconfining phase in four-dimensional U(1) lattice gauge theory](https://doi.org/10.1103/PhysRevD.21.2291), Physical Review D 21 (1980), 2291 (**title and pages to be confirmed**).
+  - Hugo Duminil-Copin, Romain Panis, [New lower bounds for the (near) critical Ising and $\varphi^4$ models' two-point functions](https://arxiv.org/abs/2404.05700), arXiv:2404.05700 (2024).
+  - Michael Aizenman, Hugo Duminil-Copin, Vladas Sidoravicius, [Random Currents and Continuity of Ising Model's Spontaneous Magnetization](https://arxiv.org/abs/1311.1937), arXiv:1311.1937 (2013).
+  - A. Lubotzky, R. Phillips, P. Sarnak, [Ramanujan graphs](https://doi.org/10.1007/BF02126799), Combinatorica 8 (1988), 261-277.
+  - Biagio Lucini, Agostino Patella, Antonio Rago, Enrico Rinaldi, [Infrared conformality and bulk critical points: SU(2) with heavy adjoint quarks](https://arxiv.org/abs/1309.1614), arXiv:1309.1614 (2013).
+- For the clock of the field-space diffusion and the table of estimates there: Laurent Baulieu, Daniel Zwanziger, [QCD_4 From a Five-Dimensional Point of View](https://arxiv.org/abs/hep-th/9909006), arXiv:hep-th/9909006 (1999); Diego M. Hofman, Juan Maldacena, [Conformal collider physics: Energy and charge correlations](https://arxiv.org/abs/0803.1467), arXiv:0803.1467 (2008); Diego M. Hofman, Daliang Li, David Meltzer, David Poland, Fernando Rejon-Barrera, [A Proof of the Conformal Collider Bounds](https://arxiv.org/abs/1603.03771), arXiv:1603.03771 (2016).
 - Goldstein and Guevara, [The mass gap of the three-dimensional Higgs models](https://github.com/marikgoldstein/qed3-mass-gap) (author names from our record).
 
 ## 3. Methods taken from other fields

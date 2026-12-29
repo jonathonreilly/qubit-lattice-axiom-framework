@@ -383,6 +383,94 @@ boundary measure, discrete phases or purity are used. The missing
 estimate is a **common** $b>0$ for some $m>0$ in the calibrated
 limit. [Together](Together.lean) applies with ceiling $1-b$.
 
+## Fixed finite torus measurements
+
+[Place](Place.lean) turns a formal span $H$ into a positive-time
+test $Y$ by replacing its coefficients by their real parts and
+translating each tuple above the reflection plane. Any one such
+rule works. The vacuum mean in each phase is
+$h_x=\operatorname{Re} A_x(H)$. For the mixed functional $\sigma$ write
+
+$$
+R(H,k)=\operatorname{Re}\sigma(\operatorname{pair}(Y,k))
+=E\big[h_x^2+\|T_x(k)([Y]_x-h_x\Omega_x)\|^2\big].
+$$
+
+The second term is nonnegative and tends uniformly to zero for
+this $Y$. [Project](Project.lean) proves this on tuples by
+inverse-square clustering. Contraction lets us use the latest
+of finitely many sufficient times. Linearity and the norm bound
+extend the argument to the finite span. Thus
+[Reflected](Reflected.lean) gives $\inf_k R(H,k)=E[h_x^2]$.
+
+Take $H$ to be the unit minus the signed four-time word for $f_Z$.
+[Wilson](Wilson.lean) proves that the following finite-torus
+condition is **equivalent** to $b\le P(G_m)$. For every $Z$, every
+integer $k\ge0$ and every $\epsilon>0$, the real torus value of
+$\operatorname{pair}(Y,k)$ is at least $b-\epsilon$ at arbitrarily late
+cutoffs of the same extraction. The limit exists for each such
+fixed test. The common lower bound is the issue, with no common
+cutoff required. The formulas are independent of the placement
+rule. There is no assumed identification between different Wilson
+subsequences.
+
+## A lower bound without choosing a trial mass
+
+Write $u=D_x(Z,0)$ and $v=D_x(Z,1)$. [Loss](Loss.lean) studies
+
+$$
+L(Z)=E[1-2v+u^2]=E[(1-u)^2+2(u-v)].
+$$
+
+Both terms on the right are nonnegative. To measure $L$ use
+$1-2\operatorname{Re}\sigma(\operatorname{stencil}(Z,1))+R(H,k)$
+with $H=\operatorname{stencil}(Z,0)$ and take the infimum over
+$k$. [Threshold](Threshold.lean) gives the same finite-cutoff
+quantifiers as above for this expression.
+[Mass](Mass.lean) proves that a common lower bound $b>0$ implies
+
+$$
+P(G_{b/8})\ge b/4.
+$$
+
+In particular there would be a phase at that rate with the
+nonzero connected four-point measurement. Conversely any
+$P(G_m)>0$ with $m>0$ gives the common lower bound
+$(1-e^{-4m})P(G_m)$ by completing the square on $G_m$.
+
+For the forward implication take $g=1/\sqrt{\max(u,1/2)}$ and
+$r=e^{-2m}$. Then $g^2u\le1$ and $2f_Z-f_Z^2\le g^2v+1-r$.
+For $u\le1/2$ use $2f_Z\le2v$. For $u>1/2$ and $f_Z>0$ use
+$v/u>r$. Otherwise the left side is nonpositive.
+[Penalty](Penalty.lean) checks the errors in both readings.
+Approximation by finite tests gives
+$b\le2E[(1-f_Z)^2]+2(1-r)$. The two-moment identity yields
+$P(G_m)\ge b/2-(1-r)$. Set $m=b/8$ and use $1-r\le2m$.
+
+### An unconditional estimate and its limitation
+
+Let $Q$ be the mixed first difference
+$\operatorname{Re}\sigma(\operatorname{pair}(Z,0)-\operatorname{pair}(Z,1))$.
+[Bound](Bound.lean) proves, for every $B\ge0$,
+
+$$
+Q\le B\quad\Longrightarrow\quad L(Z)\ge\frac{2}{B+2}.
+$$
+
+This bound is independent of the support, number of fields and
+number of terms. In a phase put $M=1-T_x(2)$, $z=[Z]_x$ and
+$Q_x=\langle z,Mz\rangle$. Positivity on $sz-Mz$ gives
+$2su\le s^2 Q_x + u-v$. Add $(u-(1-2s))^2\ge0$, average and
+set $s=1/(B+2)$.
+
+The bound deteriorates with $B$. As a check, take a single
+transfer eigenvalue for $T(2)$ equal to $1-1/(B+2)$ and choose
+$\|z\|^2=B(B+2)$ for $B>0$. Then $Q=B$, $u=B/(B+2)$ and
+$L=2/(B+2)$. This scalar calculation tests the inequality alone.
+It gives no evidence that these eigenstates occur in a Wilson
+phase. A sequence with $L\to0$ must have $Q\to\infty$.
+Whether the Wilson interaction excludes such a sequence is open.
+
 ## Verification
 
 Run `python3 verify.py "$(mktemp -d)/proof"` here with the Lean 4.33.1

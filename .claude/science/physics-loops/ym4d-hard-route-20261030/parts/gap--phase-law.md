@@ -12,14 +12,18 @@ is available almost everywhere. A single point of G could have
 probability zero. [The exact formula](../lean/Phase/README.md#probability-of-a-gap-and-a-four-point-measurement)
 now recovers the probability of G from the original Wilson limit.
 [Two moments](../lean/Phase/README.md#a-formula-with-two-moments)
-suffice with unrestricted finite tests. Its strict positivity
-for some m remains open.
+suffice with unrestricted finite tests. A [finite torus
+bound](../lean/Phase/README.md#a-lower-bound-without-choosing-a-trial-mass)
+now tests for positive probability at some positive mass without
+specifying a rate. The common lower bound remains open. The
+unconditional bound 2/(B+2) holds on Q ≤ B.
 
 ## Obligations
 
 - unchecked: Phase.distribution and Phase.su2_distribution in Lean, awaiting independent review.
 
 - unchecked: Phase.localize and Phase.two_moments in Lean, awaiting independent review.
+- unchecked: Phase.su2_wilson and Phase.su2_floor in Lean, awaiting independent review.
 - gap: Estimate the weight of G at some strictly positive rate in the calibrated limit.
 - gap: Obtain the required fields, short-distance laws and spectrum in one vacuum theory per group.
 
@@ -120,7 +124,6 @@ A distant translated tuple, sent far forward in time before use,
 should supply its own phase mean as the factor. This would leave
 a two-moment Wilson estimate, still to be proved.
 
-
 20:21–20:23 UTC. The first two moments should suffice by the
 following calculation. For a compact K disjoint from G take a test
 with f ≥ d > 0 there. Multiply its vector by the continuous factor
@@ -135,7 +138,6 @@ For the factor proof I am testing the order of the reflected tuples
 and the extension from tuple expectations to all continuous functions.
 Neither extension nor two-moment identity checked yet.
 
-
 20:25 UTC. Job 1798575676-78618 accepted the five Multiplies
 proofs with ordinary axioms. It failed on two unused probe names.
 1798575687-78786 passed the two list proofs. The Hilbert estimate
@@ -146,7 +148,6 @@ squared error is at most (1 + 2B + D)δ. Choose the time shift
 first because the spatial cluster constants may depend on it.
 Contractions propagate norm error u to pulse error at most 2u
 for every time. Testing the Lean versions.
-
 
 20:29 UTC. Product job 1798575760-79275 caught an ambiguous
 translation, an existing name for join and an extensionality
@@ -164,7 +165,6 @@ at least (1−exp(−4m)) P(G). Conversely if there is never a
 positive weight of such phases, we can try to normalize D(0) near
 one and force D(1) near one on compact subsets of arbitrarily high
 probability. This would remove the choice of m from the estimate.
-
 
 20:32 UTC. 1798576103-81697 verified localization but failed on
 propagating the scaled pulse, simplifying the integral identity,
@@ -191,3 +191,69 @@ In each phase its vacuum mean is unchanged. The norm square at
 age k should bound the phase mean square from above and approach
 it at large k. This would let us state an exact criterion on
 fixed finite Wilson tests without iterated separations.
+
+20:34 UTC. Testing a direct Wilson formula at rate m. For
+F = 1 − (stencil(Z,1) − r stencil(Z,0)), put each tuple of F
+wholly in positive time by its own translation and take the real
+part of each coefficient to get W. In each phase the vacuum
+mean is 1 − f. For each integer k ≥ 0, pair W with its reflection
+at separation 2k. If the projection argument passes, the infimum
+of the limits over k and Z will equal P(G). The bound is then on
+the actual finite torus words, with k and Z fixed before cutoff
+removal and no chosen ergodic component in the test.
+
+20:35 UTC. 1798576374-83642 passed the placement and expectation
+proofs. The real part rewrite and a scalar multiple of the
+centered vector needed explicit steps. Projection test pending.
+
+The mass-independent expression is E[1−2D(1)+D(0)²]. The lower
+bound on G is 1−r² by completing the square. For an upper estimate
+use the new factor 1/sqrt(max(D(0),1/2)). This brings the initial
+norm square below one. The new D(1) plus 1−r dominates 2f−f²
+pointwise. For D(0) at most 1/2 this is from 2f−f² ≤ 2D(1).
+Otherwise split by the sign of f. With approximation this predicts
+a common lower bound b on this mass-independent expression forces
+P(G_m) ≥ b/2 − (1−exp(−2m)). In particular try m=b/8.
+
+20:36–20:38 UTC. Phase verifier job 1798576481-84072 succeeded,
+245 reports including the placed real span, the projection identity,
+the uniform centered remainder and Phase.su2_wilson. Queue copies
+match ymphase8a5a/wilson1. Combined source and log SHA-256
+
+    cb88c30fdf94c85e93bcb7edfe576e5880e48ae1690517f31091dcaefe5cc3c7
+    755be9827007d296c3932a479e7f22956a5c65d74158df097de926394e639c84
+
+For a genuine lower bound on the proposed mass-independent
+expression, write Q for the mixed first difference of the
+unfiltered autocorrelation. If Q ≤ B try to prove the bound
+2/(B+2), independent of the number of fields, support radius
+and age. Expand the contraction inequality on s Z − (1−T²) Z,
+use (D(0) − (1−2s))² ≥ 0 and choose s = 1/(B+2).
+This would force Q to grow along any sequence approaching
+zero cost. It would still leave the unbounded Q regime.
+
+20:41 UTC. 1798576618-84735 accepted the elementary normalized
+inequality and finite reading equivalence but failed to rewrite an
+integral and simplified an exponential without unfolding a local
+definition. After repairs, Phase verifier job 1798576743-85335
+returned 0 with 262 reports. Lean 4.33.1, same allowed axioms
+and supplied compiled imports. Queue copies match ymphase8a5a/floor2.
+Source and log SHA-256
+
+    9927e3c94036f1f0de6b81733d021542ae21b9bdd14eb6585fd956acdf4662bc
+    aa0171da4df2385284b16ec305cff9de60a3a7bddc0eca8b79f9e340fcb3e5c3
+
+Independent check on the lower bound. For a spectral distribution
+of 1−T(2), the first three moments are Q, D(0), D(0)−D(1).
+Cauchy–Schwarz gives the square of the second at most the first
+times the third. The loss then dominates (1−D(0))² + 2 D(0)²/B
+when 0 < Q ≤ B in one phase. Minimizing gives 2/(B+2), attained
+by the comparison scalar in the README. For mixtures one can
+use the joint spectral distribution and Jensen. The Lean argument
+uses the linear lower support directly, including B = 0.
+
+Next attack the unbounded Q case. One way to force a gap would
+be to exhibit a single open interval of forbidden transfer
+eigenvalues strictly inside (0,1). Check whether products of
+widely separated finite tests force every such interval to carry
+spectrum if the gap vanishes. No exclusion interval known.

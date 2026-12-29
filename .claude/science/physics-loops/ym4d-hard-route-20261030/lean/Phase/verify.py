@@ -17,6 +17,8 @@ FILES = (
     "Sign", "ReadSign", "Weight", "Distribution", "Together",
     "Permute", "Product", "Multiply", "Continuous", "Separate", "Estimate",
     "Localize", "Approximate", "Gain", "Two",
+    "Place", "Project", "Reflected", "Wilson",
+    "Penalty", "Loss", "Threshold", "Bound", "Mass",
 )
 BASE_HASH = "3b40c10f46b1d5c1b645003c231622b5d26016a966f0a9ec24224857ad11d386"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}

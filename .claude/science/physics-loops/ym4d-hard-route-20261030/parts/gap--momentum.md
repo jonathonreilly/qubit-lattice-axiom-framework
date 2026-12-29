@@ -49,3 +49,26 @@ selection from separated moments and a relative variance estimate
 on Wilson links. An average over the full phase law could impose
 a stronger condition than the requested single phase. No estimate
 on that average is being assumed.
+
+17:58 UTC. Drafted Cost, Window, Mean and Spatial. For N ≥ 1,
+let A be the mean of shifts 0 through N−1 along one spatial axis.
+Set B = I − A − A*. The candidate subspace is the kernel of the
+negative part of B. It is closed and time invariant if the time
+and space operators commute. On it the real correlation with A is
+at most half the squared norm. On a joint spectral point with
+|p| ≤ E, the inequality
+
+    1 − cos(ap) ≤ (2 + N)(1 − exp(−2E))    for |a| ≤ N
+
+follows from 1 − cos(ap) ≤ min(2,2NE) and 1+2E ≤ exp(2E).
+Together these give squared contraction factor 1 − 1/(4+2N).
+Try to approximate centered local vectors by applying the positive
+part of B. The error is at most the norm of (A+A*)x. Inverse-square
+clustering bounds its square by a constant depending on the tuple,
+divided by N. The rate deteriorates as N grows.
+
+The first Lean probe confirmed that EnergyDominatesMomentum is a
+joint-spectrum inclusion for a pair of unbounded operators. It
+failed on two name lookups. It does not by itself give the heat
+and translation integrals against one scalar measure. More probes
+and a preliminary proof check are in the serial queue.

@@ -8,6 +8,11 @@ For all three spatial directions together, see the subsequent
 [box calculation](Boxes.md) and [period comparison](Period.md).
 The latter isolates the open neutral trace test (P3).
 
+A second approach bounds the two ends of the integral in the
+observation noise. See [Heat.md](Heat.md) for the derivative and
+[Gaussian.md](Gaussian.md) for the large-noise comparison and the
+open interval in (G7).
+
 The result concerns **conditional** transmission. After the other
 links in a time slab are observed, even a connected strip can forget
 both end configurations. The strip can grow in both spatial directions.

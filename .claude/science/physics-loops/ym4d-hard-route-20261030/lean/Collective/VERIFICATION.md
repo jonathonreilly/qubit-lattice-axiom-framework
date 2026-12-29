@@ -134,3 +134,43 @@ ef041b30c47b3d4dc3fac8d2c9de0e991f1d9f439dc0beb00d79fb237f0f165e  All.lean
 * Neutral checks the trace inequalities and the **implication**
   from the strict numerical test. Neither the test on actual
   Wilson data nor any continuum result is claimed.
+
+## Fourteen sources at 4c5cb478d8d91d8fa999ea6c180a2041938fa5cf
+
+Job `1798558247-77931` returned zero on the same toolchain.
+All 61 axiom reports matched. The log is the preceding eleven-source
+log followed by these thirteen lines. Source bodies, input digest
+and output digest were checked as in the previous run.
+
+```text
+d1433de043bb63fc35c2bf8ed768222256e1f763159038ee88b30ee84d714b87  Thermal.lean
+264411c6ca6adec36bf3e9905bb0475fa219ca2412e893b4a15fa5df749729b9  Thermal.log
+```
+
+```text
+'Collective.fluxD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.fluxSquareD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.sphereCenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.sphereMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.scoreSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.affinitySpeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.scoreProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.speedBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.heatBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.pathFourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.linearProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.radiusCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.meanCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+* Sphere proves the centered angular integral and second moment
+  bound at any field strength. Noise checks the six-color sum
+  from orthogonality, the projection inequality, the covariance
+  bound and a mean-value implication. Identification with heat
+  flow on a Wilson experiment in [Heat.md](Heat.md) is by hand.
+* Curl checks the fourth-power path bound, the ordered product
+  remainder for an arbitrary normed ring given the single-factor
+  bounds, and the mean action comparison. [Gaussian.md](Gaussian.md)
+  uses further hand estimates, including the path construction,
+  Gaussian normalization and coupling, and the observation channel.
+  The integral in (G7) is still uncontrolled in the middle.

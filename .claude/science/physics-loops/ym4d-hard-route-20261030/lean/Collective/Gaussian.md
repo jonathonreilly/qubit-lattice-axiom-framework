@@ -1,5 +1,9 @@
 # A mean action estimate for the high-noise end
 
+The separate [signed estimate](Cubic.md) builds on this
+construction and improves the range of (G7) to $\alpha<1/3$.
+This version gives a comparison using only one-face tails.
+
 This argument builds on the open-box comparison of
 [row 1151](../../library/gap-solve5-astra62.md#L266-L276) and the
 conditional two-cut comparison in

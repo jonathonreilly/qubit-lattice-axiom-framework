@@ -174,3 +174,101 @@ d1433de043bb63fc35c2bf8ed768222256e1f763159038ee88b30ee84d714b87  Thermal.lean
   uses further hand estimates, including the path construction,
   Gaussian normalization and coupling, and the observation channel.
   The integral in (G7) is still uncontrolled in the middle.
+
+## Seventeen sources at 64ea22060da8cb20fc35cf54cb54b8ca09929955
+
+Job `1798558632-79902` returned zero on the same toolchain.
+All 71 axiom reports matched. The source bodies and both digests
+were checked. The log extends the preceding one by these lines.
+
+```text
+d34238429005e83be70361f4f3926537fdc4db2c92c11a2761bbe1baeef06029  Collective.lean
+bca1ca10610d6d2c2f13cd904de199480b21d8d18b9c13e8675999e56d401791  Collective.log
+```
+
+```text
+'Collective.lineNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.linePin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.moveStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.threeSides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.planeCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.spinNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.spinDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.faceAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.wilsonPlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[WilsonFace.lean](WilsonFace.lean) checks the quaternion action
+and the sum over ordered holonomies from the hypotheses on three
+sides. The axial-gauge assembly of (B2) in [Boxes.md](Boxes.md)
+is by hand.
+
+## Twenty-four sources at 9bee24b9083b4aeb39de2d08891f9f6d89ca1c7f
+
+Job `1798559491-84575` returned zero on the same toolchain.
+All 87 axiom reports matched. The source bodies and both digests
+were checked. The log extends the preceding one by these lines.
+
+```text
+1d3c54c07b000a79cbef605fc708f3e1275191919386d85cf91fe52798b87480  PeriodicSuite.lean
+249279468b5b94a476bd88d6f6c27ff977961d7907a79ad1cfc13ffcc1a2524f  PeriodicSuite.log
+```
+
+```text
+'Collective.skewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.powerAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.skewSums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.arcPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.arcDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.arcDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.readDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.cauchyMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.insertCompression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.periodicMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.tiltShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.sameGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.electricGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.weightPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.framePower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.crossTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[Strip.md](Strip.md) separates the finite spectral-weight
+inequality, pointwise Gaussian identities, compression in a
+normed algebra and Cauchy estimate from the hand steps.
+The realization by gauge polynomials, trace-class arguments,
+Schatten Hölder and Wilson law identification are outside Lean.
+In particular periodicMoment needs a growth estimate on a
+compressed trace. Skew is an auxiliary check.
+
+## Twenty-seven sources at 70fd44c77a45f224fb6d5466aa7384f214addb42
+
+Job `1798559867-86953` returned zero on the same toolchain.
+All 96 axiom reports matched. The source bodies and both digests
+were checked. The log extends the preceding one by these lines.
+
+```text
+2336392f44ea58d34a0d143abe45daab69049feaf533bf11dea1b6239d4e16fe  SignedSuite.lean
+59ab998191a498af06600d92eb628db87e9a53f8461e28ca1c6b75acadb45060  SignedSuite.log
+```
+
+```text
+'Collective.segmentSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.pairingCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.dyadicChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.dyadicPairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.secondBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.cubicError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.signedEntropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.symmetricTrial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.pressureInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[Cubic.md](Cubic.md) uses the Hilbert space pairing,
+noncommutative product and signed entropy inequalities. They
+are checked with their displayed inputs. The strip law, choice
+of gauges, Gaussian transport, normalization, heat experiment
+and application to [Pressure.md](Pressure.md), including
+the determinants and asymptotics, are hand arguments.
+No theorem in this bundle asserts the physical gap.

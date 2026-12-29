@@ -126,6 +126,18 @@ once per face. Squaring by Cauchy–Schwarz and adding gives (B2).
 This also works for temporal steps incident to spatial end slices
 already in axial gauge, irrespective of the free end values.
 
+[WilsonFace.lean](WilsonFace.lean), theorem
+`wilsonPlane`, checks the ordered products for one plane.
+For horizontal length m and n rows, starting at the bottom,
+it bounds the sum of squared chords of the horizontal products by
+$2n((m+2n)^2\eta^2+2mn\sum_p(1-w_p))$. Use $m=X,n=Y$
+for H. For a transverse or temporal strip use $m=1$ and rows
+$x=0,\ldots,X-1$. To match the theorem's n face layers with
+$n=X$, append an artificial last layer with identity rails and
+duplicate the preceding horizontal link on top. Its deficit is
+zero. This avoids a pin on the actual final axial link H. The
+assembly and gauge choices are hand arguments.
+
 With all pinned links equal to identity, linearize (B2) at identity
 using unit imaginary quaternion coordinates. The squared face chord
 to second order is the squared norm of the signed sum around the

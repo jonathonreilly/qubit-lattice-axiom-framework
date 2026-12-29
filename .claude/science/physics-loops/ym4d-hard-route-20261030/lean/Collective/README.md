@@ -11,7 +11,13 @@ The latter isolates the open neutral trace test (P3).
 A second approach bounds the two ends of the integral in the
 observation noise. See [Heat.md](Heat.md) for the derivative and
 [Gaussian.md](Gaussian.md) for the large-noise comparison and the
-open interval in (G7).
+open interval in (G7). The [periodic strip moments](Strip.md)
+and [signed cubic comparison](Cubic.md) extend (G7) to
+$0<\alpha<1/3$. The [short-period estimate](Pressure.md)
+gives a two-sided pressure bound and an application to the
+actual periodic trace. Its error at physical time is still
+extensive. [Verification details](VERIFICATION.md) distinguish
+the checked statements from each application.
 
 The result concerns **conditional** transmission. After the other
 links in a time slab are observed, even a connected strip can forget

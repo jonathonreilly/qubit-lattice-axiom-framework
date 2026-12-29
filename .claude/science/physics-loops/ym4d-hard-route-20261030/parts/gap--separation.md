@@ -86,3 +86,39 @@ Classical.choice and Quot.sound (Lean job 1798551642-38259).
 [Proof and scope](../lean/Separation/README.md). The stronger
 Euler argument is in the queue. It uses reflection of differences
 of order j to control differences of order 2j.
+
+13:45 UTC. The detector can use the diagonal difference J11−J00 on
+the 1,0 plane, which continues to T11+T00 up to sign. In both spin
+channels its weight dominates three quarters of the energy-density
+weight pointwise. Testing the algebra with s the mass squared, P the
+longitudinal momentum squared, r the transverse momentum squared.
+This bypasses a separate trace representative. The finite action still
+has to supply a small enough answer.
+
+13:49 UTC. Lean accepted the spin-zero and spin-two inequalities,
+the primitive for integrating transverse momentum, the light-mass bound
+and oneScale with the vacuum threshold as a premise. The initial sum
+estimate for the Euler recurrence missed the last three entries.
+Applying a generic bound there would give 5/2 instead of 2. Use
+the exact one-entry sum after taking the last second difference.
+Corrected proof in the queue. [Osterwalder and Seiler](https://doi.org/10.1016/0003-4916(78)90039-8)
+treat physical positivity. The finite Wilson argument in the note
+will spell out which reflections and supports it uses.
+
+13:51 UTC. The exact endpoint correction passed Lean. The remainder
+after k pairs of Euler terms is at most 2 V(1) / 4^k at every
+finite period with half period greater than k. Checking the link
+to the stress bound. To avoid assuming a pointwise Poisson summation
+identity, take the sum of the first n odd truncations at π. Its
+kernel at offset x from π is (1−cos(2nx))/(2(1−cos x)), and is at
+least n² on |x| ≤ 1/(2n). This should give a lower bound from
+continuity at one point of the ordinary longitudinal density.
+
+13:54 UTC. Combined check 1798552201-43148 passed the first
+seven sources, 21 declarations including finiteTest. It assumes a
+bound on the single signed reading, a positive shell comparison,
+and VT. No such small value has been proved on the physical family.
+The error term from finite-volumes is explicit once a common bound
+on the separated comparison is supplied. The first Fejér check
+accepted the trigonometric identity and global positivity but failed
+on an implicit sine bound.

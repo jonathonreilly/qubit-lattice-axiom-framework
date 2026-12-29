@@ -5,6 +5,8 @@ lease_until: 2026-12-29T00:54:04Z
 
 ## State of attack
 
+**29 December 2026 UTC, 256.** [DP256 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/drift256.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/drift256.py). Subtracting the cube pressure before the side increment raises the sufficient heat excess from $1/44$ to $1/31$ for all sufficiently large $M$ at side $2M$. The ordinary condition gives relative contraction on the entire cutoff complement after every wait on every larger cube. The signed option covers the ordinary neutral sector. **Decision.** Bound the ordinary purity below by $481/512$ at some fixed physical $M/m$ on the same interacting tuning. The even massless control fails the excess bound. The Wilson seed, matched construction and physical conclusion are open.
+
 **29 December 2026 UTC, 256.** [WV256 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/window256.md), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/window256.py) and [source record](../../../../../research/mass-gap/ym4d-20261215/followup/sources256w.md). Given the axial, angular and marked comparisons there, a finite list of auxiliary half-period heats uniformly below two suffices for local agreement and a simple vacuum on total bounded matches. No heat premise on the final larger rectangles or stationary cylinders is needed for this step. The excited entropy selects a side, adjacent agreements transfer with bounded relative entropy, and both singular endpoints exclude rare competing plateaux. **Decision.** Test the separate subcubic log heat (9) on one slowly growing auxiliary cube at the same coupling. A faster massless grid passes the late tests and fails (9). Neither heat input, the interacting total construction, uniform relative loss on the full cutoff complement nor the general-group result has been obtained.
 
 **28 December 2026 UTC, 255.** [AV255 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/angular255.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/angular255.py). On the CR113 and UF255 geometric inputs at dyadic $s=m^{12}$, bounded $Z_{s/2}$ removes the nonzero low-frequency strip of bounded local marks. A strict $\limsup Z_{s/2}<2$ would give a simple vacuum on a total **stationary** match without assuming convergence to one. Keep all oriented spectral pairs before using a shift of $s/8$ to remove the exact zero plane. Together with UF255 this gives a conditional stationary physical edge. **Decision.** Bound the ordinary thermal zero plane separately, including rare diagonal excited contributions. A massless grid passes the late numerical bound at higher speed but fails the early one. Both Wilson heat estimates, unrestricted relative loss, nontrivial interacting matching and general groups remain open.
@@ -1485,6 +1487,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: DP256 on CR141 and the pressure secants -> relative loss given an ordinary fixed-size heat seed.
+- open: ordinary excess at most 1/31 in DP256 (1) on an interacting scale -> all larger cubes.
 
 - argued: WV256 given AV255, SG194, TV195, MV196 and (1) -> ordinary and stationary vacuum on a total match, with UF255 and (9) for the edge.
 - open: compact half-period heat below two across the WV256 window and subcubic early log heat at one larger auxiliary side -> matching transfer and physical edge.

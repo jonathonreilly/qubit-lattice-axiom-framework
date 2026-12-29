@@ -12,7 +12,7 @@ BASE = HERE.parent / "Excitation"
 FILES = (
     "Amplify", "Shift", "Mixing", "Combine", "Selection",
     "Powers", "Moments", "Optimum", "Uniform",
-    "Growth", "Difference", "Quartic", "Peak",
+    "Growth", "Difference", "Quartic", "Peak", "Dissipation",
     "Perturb", "Series", "Profile",
 )
 BASE_HASH = "3b40c10f46b1d5c1b645003c231622b5d26016a966f0a9ec24224857ad11d386"

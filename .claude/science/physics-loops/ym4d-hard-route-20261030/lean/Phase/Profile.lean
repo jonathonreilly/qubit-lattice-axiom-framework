@@ -1,5 +1,6 @@
 import Series
 import Peak
+import Dissipation
 
 /-! A single preparation detects the optimal exponential factor. Both
 the component and the approximant may be chosen after the lag. -/
@@ -104,6 +105,10 @@ def Result (L M : ℕ) (g₀ : ℝ) : Prop :=
           ∀ Z, ∃ ξ, defect (A.comp ξ) (Real.exp (-m)^2) Z 0 ≤ 0)) ∧
       (∀ r : ℝ, 0 < r → r < q → Slow A (values L M g₀ K v) r) ∧
       (∀ Z, ∃ B : ℝ, 0 ≤ B ∧ Weighted A Z B) ∧
+      (∀ Z B, Weighted A Z B → ∀ ξ k,
+        obs (A.comp ξ) Z k ^ 5 ≤ 32 * B^2 * (obs (A.comp ξ) Z k - obs (A.comp ξ) Z (k+1))^4) ∧
+      (∀ Z B, Weighted A Z B → ∀ ξ r, 0 < defect (A.comp ξ) r Z 0 →
+        obs (A.comp ξ) Z 0 ≤ 32 * B^2 * (1-r)^4) ∧
       (∃ Z, Prepared A Z ∧ ∀ r : ℝ, 0 < r → (Occurs A Z r ↔ q ≤ r)) ∧
       ((∃ N, Peaks A N) ↔ ∃ m : ℝ, 0 < m ∧ ∃ ξ, HasMassGap (A.comp ξ) m) ∧
       (∀ N, Peaks A N → ∃ ξ, HasMassGap (A.comp ξ) (mass N)) ∧
@@ -125,7 +130,9 @@ theorem su2 : FixedObservableLimit Result := by
   exact ⟨A,D,q,hA,hD,hq,fun ξ => ⟨moving (all ξ).1 (all ξ).2.1,hseq ξ⟩,
     positive_iff hs hA hq,fun m hm => ⟨best_rates hs hA hq hm,trial_iff hs hA hm,select hs hA hm⟩,
     (fun r hr hu => uniform hw hs hA hq hr hu),
-    bounded hA (fun ξ => (all ξ).1) (fun ξ => (hp A hA ξ).clustering),profile hs hA hq,
+    bounded hA (fun ξ => (all ξ).1) (fun ξ => (hp A hA ξ).clustering),
+    (fun _ _ => dissipation (fun ξ => (all ξ).1)),
+    (fun _ _ hw' ξ _ => small_initial (fun x => (all x).1) hw' ξ),profile hs hA hq,
     peaks_iff hs hA,(fun _ => from_peaks hs hA),pointwise_iff hs hA hq⟩
 
 #print axioms propagate

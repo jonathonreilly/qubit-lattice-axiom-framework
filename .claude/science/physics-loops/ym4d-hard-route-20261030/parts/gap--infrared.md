@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured infrared-2975
-lease_until: 2026-12-29T21:30Z
+lease_until: 2026-12-29T20:05Z
 
 ## State of attack
 
@@ -19,10 +19,15 @@ least log(4)/(2N+1). One normalized sequence of finite tests
 detects the best exponential factor even when the phase is
 allowed to change with the time and the sequence index.
 
+With (k+1)^4 D(k) ≤ B², the one-step loss u = D(k) − D(k+1)
+obeys D(k)^5 ≤ 32 B² u^4. This is a nonlinear lower bound
+on u. The uniform linear lower bound is open.
+
 ## Obligations
 
 - argued: Phase.select, Phase.trial_iff and Phase.su2 for the SU(2) scalar limit.
 - argued: Phase.bounded, Phase.from_peaks and Phase.profile.
+- argued: Phase.dissipation, Phase.small_initial and Phase.comparison_loss.
 - gap: Bound the location of a peak for all Wilson tests.
 - gap: Find one common positive rate for all tests. Keep zero-norm
   tests, continuous spectrum and non-atomic phase laws.
@@ -246,3 +251,43 @@ proofs, checked. Verified the quartic bound, the peak criterion
 and constant, the scalar comparison, the weighted sequence
 and the pointwise criterion. This extends 2b5209f624. The
 separate loss inequality is in the queue.
+
+20:03 UTC. Pushed the quartic estimate and the criteria in
+2fea40b265. Full Phase check 1798574315-70120 on Lean 4.33.1
+returned 0. The source and log hashes in order are
+
+    f159344d79dc0e69d6e799da845e192d4d5148c5a53424bf4ef71aeb567f96b2
+    aab983fd1b62871c081f60347999e2b6ff230bd64f21b11bb137bbba6a56808f
+
+Both matched the runner copies. Files in ymir-check/whole6
+in the temporary directory. All 175 axiom reports checked,
+including the 69 Phase proofs. No warning, placeholder or
+dependency outside propext, Classical.choice and Quot.sound
+reported. This checks the [combined proof](../lean/Phase/verify.py)
+against supplied imports. It does not check a fresh build of
+the external construction or unrelated repository tests.
+
+For a separate check on the one-step estimate normalize the
+spectral measure at age k by a > 0. Its mean is 1 − u/a.
+Jensen and Bernoulli give D(k+n) ≥ a (1−u/a)^n ≥ a−n u,
+recovering the input to the bound in Dissipation.
+
+## Next decision
+
+The remaining scalar question is whether the calibrated Wilson
+law prevents almost stationary states at **small** initial norm.
+For a simultaneous violation at r with B = 1 in every phase,
+each D(0) is at most 32(1−r)^4. Each positive initial defect is
+then at most 32(1−r)^5 by contraction. An absolute error that
+does not resolve the initial norm cannot give a uniform
+relative loss by this argument.
+
+To use [the retained links](gap--separation.md) one would need
+control of these small signals in the conditional means through
+the calibrated limit. To use [the momentum windows](gap--momentum.md)
+one would need a corresponding estimate on the discarded small
+momenta. Neither follows from the quartic bound. The scalar
+comparison shows why this attempted inference fails. No proof
+of a common peak time or of q < 1. No extension here to the
+other required fields and groups or to all predictions on the
+same state. No external review or gate change.

@@ -134,6 +134,40 @@ For an independent check on the exponents, in the scalar spectral
 measure of the centered vector the comparison amounts to
 $n^2(1-s)^2s^{3n}\le s^n$. Indeed $n(1-s)s^n\le1$ for $0\le s\le1$.
 
+## How much must a state lose in one step?
+
+[Dissipation](Dissipation.lean) gives a nonlinear estimate valid in
+every component at every time. Write $a=D_x(Z,k)$ and
+$u=D_x(Z,k)-D_x(Z,k+1)$. For any valid $B_Z$ above,
+
+$$
+a^5\le 32 B_Z^2 u^4.
+$$
+
+Convexity gives $D_x(Z,k+n)\ge a-nu$. If $a>0$ then $u$ is positive,
+since otherwise the quartic upper bound fails at large $n$. Take
+$n=\lfloor a/(2u)\rfloor$. At least $a/2$ remains at time $k+n$,
+and $n+1>a/(2u)$. The weighted bound gives the inequality.
+
+In particular if $D_x(Z,1)>rD_x(Z,0)$ then
+
+$$
+D_x(Z,0)\le 32 B_Z^2(1-r)^4.
+$$
+
+This shows where a uniform gap could fail. Scale a simultaneous
+witness from [Uniform](Uniform.lean) so $P(Z)\le1$, where
+$P(Z)=\sup_{x,k}(k+1)^2\sqrt{D_x(Z,k)}$. As $r$ approaches one,
+its initial squared norm must go to zero in **every** component.
+Renormalizing it in Hilbert norm can make the quartic constant
+diverge. The desired one-step loss would be linear in $a$ with
+a positive uniform coefficient.
+
+The exponent cannot be improved using this power bound and curvature
+alone. For the scalar comparison below, $u=4a/(k+5)$ and
+$6u^4\le256a^5$. As $a$ goes to zero this excludes any fixed
+positive lower bound $u\ge c a^\alpha$ for $\alpha<5/4$.
+
 ## A bound from the location of a maximum
 
 The distinction between a finite envelope and a uniform bound on
@@ -163,8 +197,7 @@ no maximum at any finite time.
 
 ## A rate chosen after the state
 
-Let $P(Z)=\sup_{x,k}(k+1)^2\sqrt{D_x(Z,k)}$. The bound above makes
-$P$ finite. A preparation is a sequence of finite tests with
+A preparation is a sequence of finite tests with
 $P(Z_i)\le1$ and $P(Z_j-Z_i)\le 2^{-i}$ for $j\ge i$. In particular
 the moved vectors are Cauchy in each physical space. Only finite
 readings are used in the theorem.
@@ -203,10 +236,10 @@ $r<q$, take $n$ with $b_n>B$ and $r_n>r$.
 
 The quartic estimate by itself cannot supply the missing exponential.
 The [scalar comparison](../Excitation/Tail.lean) in the base proof
-has $a(k)=1/((k+1)(k+2))$. Its second difference is
-$6/((k+1)(k+2)(k+3)(k+4))$, of the stated order, and fails even a
-sparse exponential bound. This is a check on the inference, with
-no identification of that example as a Wilson correlation.
+starts with the correlation $C(k)=1/((k+1)(k+2))$. Its second
+difference $D(k)=6/((k+1)(k+2)(k+3)(k+4))$ has the stated order
+and fails even a sparse exponential bound. This checks the inference.
+There is no identification of that example as a Wilson correlation.
 
 ## Verification
 

@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-mini63
-lease_until: 2026-12-29T00:54:04Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-dt257
+lease_until: 2026-12-29T01:17:25Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**29 December 2026 UTC, round 257.** Continue at e66f8c19 and [the active part](parts/gap.md). Test the operator inequality [DT257 (1)](../../../../research/mass-gap/ym4d-20261215/followup/direction257.md) on the full normalized Wilson law. Separate maximization at each pin fails under independent replication even on two gapped bits. Keep the ordinary DP256 heat route and its separate matching obligation live.
 
 **28 December 2026 UTC, round 254 handoff.** OpenAI working arguments on the ordinary isotropic Wilson law, anchored at lane 2f9754e3 and [current main inputs](prior/round254.md). The proof and counterexample cycle reached a loss for a restricted class. Independent review is requested on the active part. No change to the contract.
 

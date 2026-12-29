@@ -273,3 +273,67 @@ eleven source bodies to the checked input. No placeholders or
 native decision procedures found. The wall period construction
 includes the eight center seams, with the failed-history cost
 bounded against the ordinary trace before neutral averaging.
+
+15:23 UTC. Pushed the box and period arguments at 039cf34e79.
+Another route is the positive noise integral of row 1337.
+The conditional score of the vacuum after a noisy observation
+does not equal the observed conditional mean of the derivative
+of a test. It contains a covariance with the vacuum force.
+I have no volume-independent estimate on that covariance or
+a way to remove the erasure bit by that route.
+
+For the periodic thermal test, try differentiating the observation
+*density* in its heat time. Given the entire complement of one
+color on the first slice, the link heat scores are centered and
+independent. Their individual squared norms cost order β² by
+spherical integration by parts. This suggests an O(β√N) speed
+in Hellinger distance for the whole experiment, improving the
+small-noise region of row 1337 (15). Here N=n³. Check this for
+the crossed experiment and for the neutral trace too.
+
+15:25 UTC. For a spin x with density proportional to exp(t),
+t=h·x and r=|h|, the score W=r²−t²−3t has mean zero and
+E W²=r²+5 E t². The identity comes from a total derivative
+in polar angle. An independent route applies symmetry of the
+spherical Laplacian to W and the density. The first Lean run
+1798557848-76307 exposed unresolved typeclass equality goals
+in the derivative comparison. Testing their reduction by
+reflexivity together with the aggregation over six colors.
+
+15:28 UTC. 1798557919-76567 exposed pointwise function powers
+in the derivative and a missing integral lemma. After expanding
+the powers and using a nonnegative square, 1798557972-76813
+accepted Sphere and the sum over colors. 1798558022-77062
+accepted all Noise statements with an unused simp argument.
+I replaced it by the explicit pointwise goal.
+
+At large noise the last result in gap-solve45 uses γ < 1/12
+for trees in the Gaussian comparison. Test a bound on the
+*mean log density* directly. Each link on an ordered tree gauge
+costs a path of O(b) plaquettes, so its fourth moment is
+O(b^4/β²) from individual face moments. The action discrepancy
+should then cost O(b²/√β) per face. A boundary-restricted Gaussian
+trial can give the needed lower bound on the normalizer. This
+would allow γ=1/6 for both the ordinary and neutral experiments.
+
+15:30 UTC. For the larger Gaussian boxes the true bootstrap
+needs no exceptional chart. Use principal logarithms off a null
+set. Their Haar Jacobian is ≤1 after its constant tangent factor.
+For the lower bound on normalization, a Gaussian in tree
+coordinates with boundary tangents pinned has single-coordinate
+variance O(b/β) by the linear version of the same paths. Restrict
+to a unit chart on each box only in this trial. This permits
+b of order β^(1/6). For the neutral two-slice density put a
+uniform center seam in each half before normalizing. Both halves
+then have product conditional law given the two cuts and seams.
+Testing the mean action error in Lean.
+
+15:32 UTC. 1798558186-77636 passed Noise and found a missing
+lemma name for a list norm in Curl. Replaced it with a direct
+induction. 1798558247-77931 checked the full 14-source bundle.
+All 61 reports use only the three standard axioms. Source and
+log digests match the runner, and all source bodies match the
+checked input. The Gaussian argument uses an expectation under
+the true law in one direction and under a separate boundary
+trial in the other. Neither estimate establishes a lower edge
+of the physical spectrum.

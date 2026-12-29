@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parent
 ORDER = (
     "Ball", "Response", "Comparison", "Multiply", "Loss", "Windows", "Estimate",
     "Wall", "Transport", "Memory", "Neutral",
+    "Sphere", "Noise", "Curl",
 )
 
 

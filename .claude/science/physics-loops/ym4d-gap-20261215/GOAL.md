@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-uf264-lead
-lease_until: 2026-12-29T07:20:28Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp265-lead
+lease_until: 2026-12-29T07:53:09Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**29 December 2026 UTC, 265.** From 9c24331a and [the prior record](prior/round265.md), resolve the complementary exchange by spin before any power limit. Test band compression and erasure with an arbitrary reference system, including the common-period cost. See [the active part](parts/gap.md).
 
 **29 December 2026 UTC, 264.** From 8387a068 and [the prior record](prior/round264.md), compare the common two-sheet assignment before and after integrating the arcs. Preserve the full normalized heat and the different unselected vacuum comparison. See [the active part](parts/gap.md).
 

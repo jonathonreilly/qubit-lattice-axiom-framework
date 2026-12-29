@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-uf264-lead
-lease_until: 2026-12-29T07:20:28Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp265-lead
+lease_until: 2026-12-29T07:53:09Z
 
 ## State of attack
+
+**29 December 2026 UTC, 265.** [SP265 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/spin265.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/spin265.py) preserve the full ordinary purity to **relative** error after a coherent projection on prescribed separated Wilson link representations with $k+\sum_i d_i^2/\beta=o(\log\beta)$. This includes the rare all-singlet event. Dephasing the selected labels can instead lose nearly everything. **Decision.** Test the same insertions on every vector in the slow band, and retain the joint reference on dense boxes. A polynomial code defeats inference of a gap from all individually successful erasures. On [UV235](../../../../../research/mass-gap/ym4d-20261215/followup/outside235.md), $s=2M$, fixed positive $M/m$, seek the coherent singlet purity strictly above $41/50$ or disprove this for all such choices. The Wilson lower, total interacting match, unselected vacuum and physical edge are open.
 
 **29 December 2026 UTC, 264.** [CE264 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/exchange264.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/exchange264.py) and [source readings and replication](../../../../../research/mass-gap/ym4d-20261215/followup/sources264.md) give the same relative factor $(c_*\beta^{-3/2})^k(1+o(1))$ for exchanging $k=o(\log\beta)$ separated links and for undoing that exchange on the joined Wilson circle. Their ratio recovers the full ordinary purity even when tiny. In contrast, even rare postselections on the block sign measurements in (7) reveal asymptotically no parity information unless the queries span the full mask. **Decision.** At $s=2M$, $M/m$ fixed positive on [UV235](../../../../../research/mass-gap/ym4d-20261215/followup/outside235.md), use a single spatial link $e$ and bound $\liminf\beta^{3/2}A_{e^c}>(41/50)c_*$, or find a failure for every fixed physical choice. This keeps the complete long exchange. Absolute partial readings and labeled matching do not suffice. The Wilson lower, total interacting identification, unselected simplicity, physical spectral edge and general-group problem remain open.
 
@@ -1569,6 +1571,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: SP265 on CE264 and ST227 -> prescribed electric sectors on the ordinary circle.
+- open: SP265 (6) strictly above $41/50$ on UV235 -> full OR263 contraction.
 
 - argued: CE264 on ST227, the LL247 box estimates and EQ227 pressure comparison -> relative complementary exchange cost.
 - open: CE264 (8) on UV235 -> all-side, all-wait contraction by OR263.

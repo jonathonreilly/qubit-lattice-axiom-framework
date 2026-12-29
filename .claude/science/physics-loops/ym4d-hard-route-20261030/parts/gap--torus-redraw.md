@@ -57,9 +57,33 @@ No limit of conditional expectations is required. Next check the link
 to spectral support and the size of the corrected redraw in the actual
 stress channel.
 
+12:47 UTC. Fixed m=d=1 and proved the support criterion in Lean.
+If the reflected squares are Hausdorff moments on the unit interval, the
+fraction stays above a positive constant at arbitrarily large ages iff
+the chosen spectral measure stays below some r<1. This includes the
+zero measure. It says nothing by itself about other states. The first
+run failed on a noncomputable integral and a function subtraction in a
+rewrite. After correction the second run checked the criterion, with
+an unused parameter warning. Now testing a stronger one-age estimate
+to avoid demanding a constant fraction. With a measured fraction δ²
+at k and mδ ≥ 1−δ the conjectured sharp estimate is
+N_k ≤ (1−δ)^(2m) N_{k−2m}. Also testing a universal lower bound in
+the momentum channel, where the angular kernels of
+`library/astra63-scalar-channel.md` (1) have a useful order.
+
+12:52 UTC. Lean accepted the one-age estimate as stated, after
+removing unused section variables and factoring the power before
+integrating. The spectral criterion and both quantitative bounds now
+check cleanly. See the Spectrum record. Working on the sizes of both
+sides under the stress representation. The S3 estimate for every pin
+in row 2615 line 725 has a constant depending on volume, as pointed
+out in 2732 §4.4. Seek a replacement that uses only changes where
+the signal is appreciable.
+
 ## Obligations
 
 - argued: CubeLoss given reflected squares and nested projections -> one-age test for the changed probe
+- argued: Support given moment bounds -> spectral criterion for one measure
 - open: WilsonLoss -> sufficient decay for the shear
 - open: FullGap -> clause (G) on the same phase as (E), (F) and (S)
 

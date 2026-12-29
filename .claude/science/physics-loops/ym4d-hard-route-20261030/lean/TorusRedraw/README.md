@@ -119,3 +119,57 @@ as a proof. Both files exited zero with the following output.
 'TorusRedraw.Cuts.oneAge' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TorusRedraw.Cuts.accuracy' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
+
+## A single difference of two predictions
+
+With m=d=1, the interval for any ordered limit R_k becomes
+
+\[
+ \int x^k(1-x)^3\,d\nu \le R_k \le \int x^k(1-x)^2\,d\nu .
+\]
+
+The lower and upper powers differ. No assumption on joint convergence of
+different windows is needed. In `Spectrum.lean` both inequalities are
+encoded by expanding these polynomials. They imply the equivalence
+
+* There is an r in [0,1) with x ≤ r almost everywhere.
+* For some ε > 0 there are arbitrarily late k with R_k ≥ ε N_k.
+
+This detects a gap for that measure only. It includes the zero measure.
+An invariant atom at x=1 would prevent the test. For the reverse
+direction split the upper integral at any t with (1−t)² < ε. Then
+\((\varepsilon-(1-t)^2)N_k\le t^k\nu([0,1])\). Any mass strictly
+above t contradicts this on such a subsequence.
+
+There is a more useful bound from just one measured value. Let k=j+2m,
+m positive, \(0<\delta<1\), \(r=1-\delta\), \(m\delta\ge r\). Then
+
+\[
+   R_k\ge \delta^2 N_k \quad\Longrightarrow\quad
+       N_k\le r^{2m} N_j .
+\]
+
+Indeed \(m(r-x)x^m\le r(r^m-x^m)\) by the tangent inequality for
+negative powers, or by induction including x=0. Therefore
+
+\[
+   m(1-x)x^m\le (m\delta-r)x^m+r\,r^m .
+\]
+Cauchy–Schwarz with the two nonnegative weights bounds
+\(m(1-x)^2 x^{2m}\) by
+\(\delta(m\delta-r)x^{2m}+\delta r\,r^{2m}\). Multiply by
+\(x^j\), integrate and use the upper bound. The estimate is sharp
+using only that upper bound, by a single atom at r and equality on
+the upper side. This example concerns abstract moments. It need not
+be a torus redraw.
+
+Run `lean Spectrum.lean` in this directory with the same toolchain.
+SHA-256 and full output on exit zero follow.
+
+```text
+e8ff44035afd4971e22fb557ccd52b164b20919ab35500a46c1056c1c0aba055  Spectrum.lean
+'TorusRedraw.Spectral.one_age' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Spectral.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Spectral.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Spectral.to_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+```

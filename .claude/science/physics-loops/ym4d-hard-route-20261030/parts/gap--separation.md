@@ -27,3 +27,24 @@ A fixed volume bound or a reformulation of the gap leaves the problem open.
 ## Requests
 
 None. No external review yet.
+
+## Work log
+
+13:32 UTC. Row 2739 already targets the power of the all-pin
+cross ratio. I am leaving that attempt to its author. The estimate
+in 2678 Proposition 4 uses abelian flux. Neither it nor the argument
+at fixed volume in 2732 §4.3 supplies a physical rate for SU(2).
+
+A different question is whether slow modes can occupy very few spatial
+momenta. Try a single axial momentum, with transverse momenta integrated.
+Use the alternating sum at spacing one on even tori. If separated
+point correlations converge, do their Fourier values converge at
+exactly this frequency? Weak convergence of spectral measures would
+allow even a completely missing bin. Try to control the tail of the
+alternating sum by reflection in the spatial direction. The test is
+a bound independent of the period and of the cutoff using only
+reflected pairs at fixed physical separations. Next test what the
+positive stress shells would force there and seek a strict improvement
+from the action. I will keep the stress and scalar constructions distinct.
+Machine preflight and dry push passed. Using the configured model and
+the provided Lean queue. No dispatch, model change or numerical job.

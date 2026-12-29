@@ -5,6 +5,8 @@ lease_until: 2026-12-29T07:53:09Z
 
 ## State of attack
 
+**29 December 2026 UTC, 265.** [NF265 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/finite265.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/finite265.py) exhibit twenty hidden slow directions in a local isotropic four-dimensional $S_3$ gauge control even when all but surface-order links are observed. At $s=2M\asymp m$ the purity is $1/21+O(m^{-20})$. This is a different gauge group, with no fixed-cutoff infinite-volume inference. **Decision.** Retire an inference from separate contractible erasures alone. Keep the full complementary exchange of [SP265 (6)](../../../../../research/mass-gap/ym4d-20261215/followup/spin265.md) on UV235, seeking a strict lower above $41/50$ for one fixed $M/m>0$. In particular retain noncontractible holonomy data. The ordinary Wilson lower, unselected vacuum, interacting total match and spectral edge remain open.
+
 **29 December 2026 UTC, 265.** [IR265 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/infrared265.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/infrared265.py) show that saturating VG264's invariant variance forces scalar positive-band mass comparable to $q^2$ at **every** small $q$ in a limit. On the compact and RA252 inputs this gives transfer even at the critical probability $(\ell/n)^2$ for a fixed number of traceless Wilson sums with arbitrary measurable processing. **Decision.** The surviving scalar can have a massless $t^{-2}$ return. Test it on normalized rare records outside this class. Continue the separate ordinary heat attack for the full complement. The compact Wilson upper, total interacting match, unselected simplicity and physical edge remain open.
 
 **29 December 2026 UTC, 265.** [OP265 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/operator265.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/operator265.py) give relative operator compression for rare prescribed electric sectors on the **entire** Wilson band up to any fixed physical energy. Joint selected links decouple in trace norm from an arbitrary purifying reference. No dimension or stationary overlap factor. **Decision.** Individual sparse erasures cannot resolve a hidden slow bit. Test dense patches by retaining a common square root of their conditional law. Challenge the inference with a local isotropic gauge control. Seek [SP265 (6)](../../../../../research/mass-gap/ym4d-20261215/followup/spin265.md) above $41/50$ on the stated tuning. The Wilson lower, interacting total match, unselected simplicity and physical edge remain open.
@@ -1575,6 +1577,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: NF265 finite-group control -> locality and separate erasures do not suffice for the ordinary purity.
+- open: distinguish the surviving global records on actual Wilson SU(2) -> SP265 and OR263.
 
 - argued: IR265 given VG264, plus RA252 for (5) or JM262 for (6) -> infrared weight forced by critical invariant variance.
 - open: exclude the remaining scalar on general rare readings -> transfer at the critical amplitude.

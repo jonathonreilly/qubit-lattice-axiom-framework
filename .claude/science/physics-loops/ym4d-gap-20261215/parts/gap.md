@@ -5,6 +5,8 @@ lease_until: 2026-12-29T21:20:30Z
 
 ## State of attack
 
+**29 December 2026 UTC, 279.** [SG279 (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/matching279.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/matching279.py). Reflection in four axes bounds the GP274 pressure by signed products on one grid. After averaging whole words, vanishing signed roots at the smaller seam order are equivalent to vanishing pressure at some admissible tilt. On a single UV235 choice with strengthened delays the signed and squared roots and pressure vanish for moving ultraviolet words in the stated iterated limit. **Decision.** For unselected simplicity attack (4) on one fixed physical joint word first. The moving stencil cannot be held at fixed radius with the current tile estimate. Keep [LD279 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/longer279.md) for the entire physical complement. No fixed-word upper, unselected simplicity, nontrivial total interacting identification or physical gap is proved.
+
 **29 December 2026 UTC, 279.** [LD279 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/longer279.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/longer279.py) and [source transfers](../../../../../research/mass-gap/ym4d-20261215/followup/sources279.md). At period $4j$ the two one-sided mean errors in estimating the original $G_j$ are each at most $(Z_j-1)^3$, even with one true adjacent pair reused throughout. A fixed enlargement removes the rare fast cost of [CR279](../../../../../research/mass-gap/ym4d-20261215/followup/critic279.md) for fresh draws. Every vanishing fractional enlargement can still fail. **Decision.** At $j=M$, side $2M$, sufficiently large fixed $M/m\to A_0$ on UV235, lower bound the probability in (4) by $23/50$. Start with (3), keeping the raw partition cancellation to accuracy $O(1/j)$ per step. For GA30 use the median at its logarithmic period. No such Wilson upper, nontrivial total interacting match, unselected simplicity or physical gap has been obtained.
 
 **29 December 2026 UTC, 279.** [CR279 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/critic279.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic279.py). Set the stationary rare mass equal to its thermal eigenweight. At growing depth the fresh reciprocal moment can vanish and the CE278 information difference diverge although both the target heat and the heat one arc earlier tend to one. **Decision.** Drop a uniform same-period lower for the fresh read over this class. Keep the target period $j=M$ and use a longer period for every conditional, testing whether the charge per length $a$ can be limited to $(a/j)\log Z_j$ with no loss from depth. Keep [RP278 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/reciprocal278.md) for fixed depth. No Wilson physical upper, nontrivial total interacting construction, unselected simplicity or mass gap follows.
@@ -204,6 +206,9 @@ lease_until: 2026-12-29T21:20:30Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: SG279 on SP278 and GP274, with UV235 and GL143i for moving words -> signed grid pressure upper and ultraviolet control
+- open: SG279 (4) at fixed physical level -> unselected static profile
 
 - argued: LD279 on RP278 and OR263 for the physical consequence -> fixed quantile with any dependence across pairs
 - open: LD279 (4) on UV235 -> all-waits physical loss
@@ -1892,6 +1897,8 @@ lease_until: 2026-12-29T21:20:30Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Recheck SG279 at the arbitrary empty gaps, seam comparison, parity multiplier, smoothed grid tails, and uniformity of the two ultraviolet limits.
 
 - 29 December 2026 UTC. Check LD279 at the raw normalization, short arcs, both signs of the logarithm, the quantile secants, vanishing fractional displacement and the two limit orders.
 

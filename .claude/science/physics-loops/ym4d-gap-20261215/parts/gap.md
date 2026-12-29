@@ -5,6 +5,8 @@ lease_until: 2026-12-29T16:18:08Z
 
 ## State of attack
 
+**29 December 2026 UTC, 273.** [HM273 (1) and §3](../../../../../research/mass-gap/ym4d-20261215/followup/match273.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/match273.py). On the specified history and reconstruction inputs, independent histories on the same unselected field retain overlapping products in an enlarged UV235 match. The limiting diagonal of two separated blocked records counts its static directions. A static sign can be invisible to each type of reading alone. **Decision.** Test a liminf strictly below two in HM273 §3 before subtracting one, depth first at each resolution. Simplicity here leaves totality and interaction open. For the full complement prioritize [SG273 (5)](../../../../../research/mass-gap/ym4d-20261215/followup/grid273.md) at $s=2M$, $8\mid M$, $M/m\to A_0>0$ on UV235, and the entire later DC271 integral with strict upper below $\log(10/9)$. The scalar GE272 estimate, full heat bound, vacuum uniqueness and physical edge remain open.
+
 **29 December 2026 UTC, 273.** [SG273 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/grid273.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/grid273.py). At the same amplitude the sufficient overlap discards repeated edges and all pairs closer than $\ell=\lfloor\beta^{3/5}\rfloor$, at log cost $O_D(\beta^{-13/90})$. The actual scalar information needs only conditional means on one frozen grid at the same order of cost with fixed amplitude slack. Large exponential moments on a rare bit can coexist with small information. **Decision.** At UV235, $s=2M$, $8\mid M$, $M/m\to A_0>0$, seek (5) first or the stronger (3) by controlling the conditional action means on that same grid. Retain the complete later square of DC271. The full heat upper, interacting match, vacuum uniqueness and physical edge remain open.
 
 **29 December 2026 UTC, 273.** [RA273 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/radial273.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/radial273.py). With $q_*=1/(2\beta^{35/36}\sqrt V)$, the scalar comparison reaches the full new angular scale on the ordinary Wilson circle. In the sufficient overlap upper, all repeated-edge powers may be removed with arbitrarily small fixed amplitude slack and $O_\eta(Vq^2)$ additive log cost. A transfer with many weak signs defeats linear pressure and heat estimates alone, even with zero linear error. It lacks the Wilson spatial Gibbs rule. **Decision.** On UV235 with $8\mid M$, $s=2M$, $M/m\to A_0>0$, first bound $E S=o(\beta^{35/36}\sqrt V)$, then $P(Dq_*)-1=o(1)$ for each fixed $D$. Retain the entire later square of DC271 with upper strictly below $\log(10/9)$, and GE272 (3) separately. No full upper, interacting total match, vacuum simplicity or gap follows.
@@ -148,6 +150,9 @@ lease_until: 2026-12-29T16:18:08Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: HM273 on the history, static projection and buffered reconstruction inputs -> joint blocked match and ordered static trace
+- open: HM273 separated diagonal strictly below two in liminf -> simplicity in the blocked match
 
 - argued: SG273 on RA273, LA273 and PC272 where specified -> separated-edge and sparse-grid bounds
 
@@ -1789,6 +1794,8 @@ lease_until: 2026-12-29T16:18:08Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independently check HM273 for gauge covariance of the limiting transitions, positive-time margins, the static projection in the specified unselected law and spatial amplification before inferring any vacuum conclusion.
 
 - 29 December 2026 UTC. Check SG273 independently for signed activity deletion, conditional product geometry, Gaussian transport and the order of the amplitude and mesh limits.
 

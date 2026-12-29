@@ -64,16 +64,16 @@ which closes the first bound for the complete spectrum. Using a single parity bi
 ## 4. One nonzero label and a bounded observation
 
 For even $t$ one may instead test just the all-ones labels, requiring
-$
+$$
                \pi_1\le .19,\qquad \pi_{11}\le .1299,\qquad
                     \pi_{111}\le .08115                             \tag{7}
-$
+$$
 on the successive boxes, with the same base condition. Indeed (5) is available **before** the current cap is used. Multiplying each bound in (7) plus $\epsilon_i$ by $N$ gives (1).
 
 For the opposite rows $(X,Y)$ of an ordinary $t$-circle, let $s$ run over the $2^i$ products of the long half shifts and put $a_s=T^{t/2}(X,U_sY)$. Return
-$
+$$
  \frac{(\sum_s (-1)^{s\cdot v}a_s)^2}{2^i\sum_s a_s^2}\ \in[0,1].
-$
+$$
 The mean is $\pi_v$. Indeed the score is constant on the $Y$ orbit. Average its sampling density over this orbit before integrating. This replaces $a_0^2$ by $2^{-i}\sum_s a_s^2$. The remaining integrated squared sum is the Hilbert–Schmidt norm squared of the character projection of $T^{t/2}$ after division of the sum by $2^i$, with the ordinary trace divisor still present. This operation squares a simultaneous **difference of amplitudes**. No independence between the $2^i$ responses is assumed. Use independent ordinary pairs across trials as in HC262 §3.
 
 The even massless control fails (7) directly. For each nonempty product of the three half shifts on $B_3$, some unit axis has odd character. In the notation of [SC262 §3](cover262.md) the two real unit oscillators on that axis give $a_-\le(\pi/16)^2$, and the six real oscillators at twice a unit give $a_+\le(\pi/8)^6$ since $\tanh u\le u$. Thus every nontrivial translated trace ratio is below $1/20$. Fourier inversion gives $\pi_{111}>(1-7/20)/8>.08115$. No rectangular change of variables for the projected massless model was used.
@@ -89,11 +89,21 @@ The even massless control fails (7) directly. For each nonempty product of the t
 The preceding inequalities alone cannot force the next cap, even with every shifted reading. Give each site of a four-dimensional torus four bits indexed by the axes. For every positive bond in direction $j$ use the matrix element of the symmetric reset matrix $A$ between the two endpoint bits indexed by $j$, with diagonal $(1+\rho)/2$ and off-diagonal $(1-\rho)/2$, $0<\rho<1$. Simultaneous axis and species permutations preserve the model, as do coordinate reflections. All the ordinary and shifted partition comparisons by reorientation are exact.
 
 In any time reading the spatial species give a rank-one factor, since each row's weight splits between its two neighboring transfers. Its top vector is translation invariant. The remaining transfer is $A^{\otimes V_i}$ for $V_i=8^i V_0$ and $V_0=(2t)^3$. Every nonidentity product of long half shifts consists of $V_i/2$ disjoint swaps on the sites. Hence for $z=\rho^t$,
-$
+$$
  Z_{B_i}(t)=(1+z)^{V_i},\qquad
  d_{B_i}(t)=\sqrt{P_{B_i}(t)}
       =\left(\frac{1+z^2}{(1+z)^2}\right)^{V_i/2}.
-$
+$$
 Here $d$ is for any of those nonidentity shifts, using $\operatorname{Tr}[\operatorname{swap}(A^t\otimes A^t)]=\operatorname{Tr} A^{2t}$. In particular all nonzero joint labels on a given box have exactly equal probability. Set $m=t$, $z=c/V_0$ on the whole comparison. Then $P_{B_0}(t)\to e^{-2c}$, $p_i\to(1-e^{-8^i c})/2$ and $u_{B_i}(M)\to0$. The physical gap is $\log(V_0/c)$, tending to infinity. For $c=1/10,1/50,1/250$ respectively, the base and all preceding caps hold eventually but cap one, two, three respectively fails. Indeed $e^{-a}\ge 1-a$ suffices at all earlier tests, and $e^{-a}\le(1+a)^{-1}$ suffices at each failure. This isolates the missing amplitude estimate even in a local system. The example is a spin model and makes no assertion of a Wilson counterexample.
+
+### The common value can obstruct the test on actual Wilson boxes
+
+Take an even Wilson cube of side $s$ with $4\mid s$, all three half translations and an even time $B\ge4$. In this paragraph allow $s/B$ to vary. With $r,\psi,D_*$ as in [SC262 (2)](cover262.md), suppose $\beta$ is sufficiently large and $s\ge 8D_*$. For **every** parity label $v$ one has
+$$
+       |\pi_v-1/8|\le (7/8)\exp(-c s^3\psi).                         \tag{8}
+$$
+Indeed every nonidentity product of the three half shifts has maximum displacement $s/2$. Bound all seven translated traces by SC262 and invert the eight characters **on one thermal law**. In this geometry the first bound of SC262 (2) needs no packing. In SC262 (1) choose one shifted axis as the new time. The other indicated half shifts remain in the crossed closure, so the same single-bond comparison gives the identical $12\beta B s^2$ error since the new spatial half weight is invariant under that entire translation. Apply HD210b as there.
+
+Thus even the actual amplitude score for $111$ approaches $1/8$ and exceeds $.08115$ at $s\asymp m$, $\beta\asymp\log m$ through $B\le(\alpha/C_1)r\log s$, $0<\alpha<1$ fixed, even as **all** nonzero-label differences are exponentially small. This uses fully integrated arcs. It rules out using near equality of labels alone as evidence for their smallness. It makes no assertion that the ratio $s=16B$ of (1) lies in this range, or that this failure persists at a fixed positive physical time. The next estimate must suppress their common value as the time increases to that scale.
 
 **Decision.** Test the common size of the nonzero momentum labels on the UV235 tuning. Equations (3)–(5) constrain their differences even before bounding the current box's odd weight. The base, the odd caps on that tuning, interacting total match, simple vacuum and physical edge remain open.

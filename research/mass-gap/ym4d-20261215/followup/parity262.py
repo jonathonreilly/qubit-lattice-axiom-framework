@@ -149,3 +149,21 @@ def orbit_checks():
 if __name__ == "__main__":
     orbit_checks()
     print("JP262 orbit score and scalar rejection passed")
+
+
+def flat_labels():
+    # Complete character inversion, including all simultaneous signs.
+    for signs in product((-1, 1), repeat=7):
+        epsilon = Q(1, 100)
+        shifts = [Q(1)] + [epsilon*s for s in signs]
+        probs = [sum((-1)**((s & v).bit_count())*a
+                     for s, a in enumerate(shifts))/8 for v in range(8)]
+        assert sum(probs) == 1
+        assert max(abs(p-Q(1, 8)) for p in probs) <= 7*epsilon/8
+        assert probs[7] > Q(8115, 100000)
+    assert probs[7] == (1-epsilon)/8
+
+
+if __name__ == "__main__":
+    flat_labels()
+    print("JP262 all simultaneous parity errors passed")

@@ -179,3 +179,40 @@ Use a fixed reference pair at finite cutoff to cancel the unknown
 normalization on passage to the limit. Need to prove an estimate
 on the two-layer responses and enough control at a starting box.
 No continuum matching or phase construction follows from locality.
+
+## 17:52 UTC · What the cut can lose
+
+Pushed a8e225e46. ProbeFold6 checked the translated pair and the
+chain of ratios. It found a topology warning and errors in the
+maximum and the periodic cast. ProbeScale1 had an early rewrite
+of R(i+1) under the radius. ProbeFold7 checked box_pair after
+those repairs, the signed Scale.finite and Bridge.gap_of_boxes.
+That run also reported one unused simp lemma and a missing
+nonzero proof in the extra isolated-scale argument, with a
+misplaced end in its scratch wrapper. Testing those separately
+from the successful declarations. suite1.log now through WilsonFaces.
+
+At a fixed cutoff put P(r) = E Xᵣ², C(r,R) = E (Xᵣ q)².
+Lean checked P(R) ≤ C(r,R) ≤ P(r), hence the product bound
+using C/P with zero at P=0. This avoids a worst-case exterior.
+A binary check shows a loss. Take x,z independent signs with
+density (1+sxy)(1+tzw) at fixed y,w relative to uniform.
+At s=0 the mean of x is zero, while the likelihood under
+(x,z) ↦ (−x,−z) has square t² for any 0<t<1. No universal
+converse by the cut response. This example is outside Wilson.
+
+New route to remove that loss. Correct w M by a sum of terms
+hᵢ−Jᵢhᵢ, with Jᵢ Haar integration on just layer i, i<r.
+Divide the result by w to form a trial field. Expect its
+mean square to bound P(r), with equality for a telescoping
+choice of the hᵢ. Look for trials requiring only local data.
+This by itself does not prove smallness.
+
+For an isolated distance use the slope alternative. If
+V(tⱼ)>−2 pairⱼ then n² V ≤ 6D, so the heat tangent with
+tilt 64j at time 1 should force V(tⱼ) ≤ 2^(−64j)V(1).
+Compare the charge at j+4+⌊j/b⌋ to times before and after
+2^(j+4). Seek a test of one rescaled pair with loss of
+10/b powers at arbitrarily sparse j when D>5(b+1). Searched
+lean/heat and the oblique, charge and curl notes for prior
+isolated, single-offset and lacunary variants. Coverage partial.

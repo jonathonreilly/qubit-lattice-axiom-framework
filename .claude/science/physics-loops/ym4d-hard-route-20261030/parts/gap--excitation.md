@@ -1,7 +1,14 @@
 lead: OpenAI/GPT-6/configured excitation-20261229
-lease_until: 2026-12-29T18:15Z
+lease_until: 2026-12-29T17:44Z
 
 ## State of attack
+
+**The mass gap remains open.** The [proofs and their scope](../lean/Excitation/README.md)
+at 02ad525f1f cover the vacuum and excitation in the calibrated
+SU(2) energy construction, a uniform one-step estimate on spaced
+sums, the failure of global compactness and a scalar comparison.
+The four-time criterion is proved. Its positive-rate inequality
+for all tests is open. The last section ranks what is missing.
 
 2026-12-29 16:20 UTC. Started from f348b67fde3b on astra/mass-gap-laptop.
 [Contract §0.1](../library/cmtev-contract-r8.md) requires the positive
@@ -21,6 +28,9 @@ nor a bound on a single vector proves a common lower edge.
 ## Obligations
 
 - argued: Excitation on the reconstructed scalar space -> positive finite upper bound on any common semigroup gap
+- argued: Uniform one-step bound on all spaced translates of one test -> restricted four-time estimate
+- argued: Failure of compactness for every fixed time -> test of one proposed argument
+- argued: Polynomial comparison kernel -> separated sums alone cannot certify exponential decay
 - open: UniformDecay on its entire moving subspace -> positive lower bound
 - open: CommonTheory including all required fields, short distance properties and groups -> contract
 
@@ -31,6 +41,14 @@ nor a bound on a single vector proves a common lower edge.
   limit, especially same-phase scope, time units and the order of
   quantifiers in FourTimes. These feed the rate question, without
   proving MS1. Cross-provider review pending.
+- Checker: At 02ad525f1f review Excitation.line_tests for the
+  four-time estimate, Excitation.noncompact for the compactness
+  argument, and sample_passes plus sample_fails for the scope of
+  that estimate. Check the order of the spacing and coefficient
+  choices, passage from the phase integrals to torus differences,
+  the subtraction of the vacuum and the time units. Check the
+  separate cone representation by hand. These results bear on
+  UniformDecay. The comparison is external to Wilson theory.
 
 ## Work log
 
@@ -225,3 +243,106 @@ off-diagonal bound for the squared-norm matrix is
 4C/(L² |i−j|²) at spacing L above the clustering radius. This
 allows summation with arbitrary coefficients even as the number
 of terms grows. Proof4 and the separate Gram estimate are queued.
+
+17:31 UTC. Gram1 job 1798565080-17756 found issues with a
+subtraction injectivity lemma, summability of the integer kernel
+under unfolding, and the order of a double sum. Fixed these for
+the joint run. Independent stress test for the next implication:
+at times 2k and squared distance r² use the scalar kernel
+1/((k+1)(k+2)+r²/4). At zero distance this is exactly the sequence
+in Tail. Its off-diagonal entries are bounded by 4/r², so the
+spaced tests should all pass despite the failure of any positive
+exponential rate. Check that claim separately from the SU(2)
+construction.
+
+17:33 UTC. Exact rational checks outside Lean (arrays.py,
+Arrays.log) used spacing 32, transverse offsets optional. All
+3,125 coefficient choices among 0, ±1, ±i on five locations,
+then 200 irregular arrays with Gaussian-integer coefficients,
+passed both expected inequalities. At k=995 the singleton ratio
+is 249/250. This is a test of the attempted inference, with no
+physical conclusion from sampled cases. The analytical comparison
+uses the full quadratic form, including off-diagonal terms. Wrote
+the separate forward-cone calculation by hand in the README. I
+also found that two auxiliary lemmas checked as part of the proof
+had no individual axiom request. Added requests for coord, advance
+and a complete coverage check to the runner.
+
+17:34–17:35 UTC. Proof4 job 1798565215-18652 checked the
+conditional compactness proof compact_rate but failed on the
+centered pairing, the representation of a spatially shifted test
+and rewriting vacuum invariance. To identify the shifted vector,
+apply the reconstruction law also at spatial shift zero to that
+translated test. Proof5 includes the bounds for sums in arbitrary
+locations with one spaced coordinate, the finite cutoff assertion
+and the scalar comparison, with 106 requested reports.
+
+17:39 UTC. Proof5 job 1798565706-21823 verified noncompact,
+vector_shifted, signal_sub, the summable kernel proof, batch_estimate
+and both sample_passes and sample_fails. The full build failed
+because uniform_margin required a Nonempty instance for the phase
+space. Obtain a member explicitly from the probability law in
+arrays. Started Proof6. All prior logs are retained with the
+combined sources outside the repository.
+
+17:43 UTC. **Full excitation suite passed** at 02ad525f1f,
+Proof6, job 1798565992-22821, status 0. All 27 sources and 98
+local theorem reports, plus 8 reports for local dependencies.
+No warnings. Every report lists exactly propext, Classical.choice
+and Quot.sound. The input and log match the runner copies byte
+for byte. All source bodies match the staged versions. Checked for
+placeholders, new axioms and native decision procedures.
+Reproduce with `python3 verify.py "$(mktemp -d)/proof"` from
+[the proof directory](../lean/Excitation/README.md).
+
+- source `3b40c10f46b1d5c1b645003c231622b5d26016a966f0a9ec24224857ad11d386`
+- log `d8870f40f901a4a309c856592e4608fcba27f1ff15263e38806f4fa0d3887511`
+
+The scope is the combined proof on the supplied Lean 4.33.1
+installation. The imported November construction and Mathlib
+were not rebuilt. Unrelated repository projects were not run.
+The only advertised local origin branch is astra/mass-gap-laptop.
+No hosted PR, outside posting, cross-provider check, finding on
+other groups or review of the entire campaign. Returning the part
+for independent review.
+
+## Ranking and next decision
+
+1. **Common lower edge for the calibrated scalar observable.** The
+   strongest remaining target here is a Wilson estimate which
+   survives changing the temporal shape of the test. Already for
+   one tuple, include every positive-time translate of that tuple
+   with the *same* rate. At integer translates this would require
+   $D_X(k+1)≤r D_X(k)$ for all $k$, for a single $r<1$. Even this
+   is open. The scalar comparison passes the separated-sum test
+   and violates this requirement. For the full four-time route
+   the rate must also be independent of the tuple and valid on
+   all positive-time linear combinations. The common-phase
+   conclusion here would be stronger than the request for one
+   gapped phase of this observable.
+2. **Physical input.** The main alternative is to use a
+   conditional variance inequality for the actual Wilson
+   transfer. The unresolved step is uniform suppression of the
+   collective conditional means on retained links. The individual
+   patch comparisons in [TorusRedraw](gap--torus-redraw.md) and
+   the retained-link tests in [Separation](gap--separation.md)
+   do not furnish this estimate. One would need to match the
+   estimates to this observable and limit. The direct physical
+   estimate through the regime of order-one coupling remains the
+   hardest untreated step. There is no argument here to extend
+   strong-coupling bounds through it.
+3. **Full theory.** Even a positive answer to 1 would leave the
+   construction and identification of the full field content on
+   the same phase, the required short-distance assertions and
+   the other compact simple groups open here. No assertion of
+   MS1 or a change to the campaign endpoints.
+
+After review, test a relative loss estimate on the finite Wilson
+observables at increasing time shifts, using the plaquette
+interaction. The clustering constant bounds absolute errors.
+These can be much larger than the quantity being tested. Taking
+more spatial translates or increasing the spacing leaves the
+singleton test unchanged. Further iterations of that summation
+argument alone give no evidence of a lower edge.
+The obstructions are scoped checks of particular inferences.
+No route is being retired by this part.

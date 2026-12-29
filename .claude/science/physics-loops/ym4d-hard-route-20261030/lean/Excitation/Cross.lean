@@ -109,12 +109,12 @@ theorem reflect_entry {X : TestSpaces.SepTupleOfCard 2} (h : Cross X) :
   funext x
   simp only [Function.comp_apply, hinv x]
 
-theorem common_test {S : CumulantFamily} (hs : Rich S) :
-    ∃ Z : PositiveSpan, ∀ A : DecompositionData, A.IsCanonical (centredOf S) →
-      ∀ ξ, Excites (A.comp ξ) Z := by
+theorem common_entry {S : CumulantFamily} (hs : Rich S) :
+    ∃ r : Upper, ∀ A : DecompositionData, A.IsCanonical (centredOf S) →
+      ∀ ξ, Excites (A.comp ξ) (posTupleVec r) := by
   obtain ⟨X,hx,hpos,hbound⟩ := positive_cross hs
   obtain ⟨l,r,hl,hr⟩ := reflect_entry hx
-  refine ⟨posTupleVec r,fun A ha ξ hp hrec => ?_⟩
+  refine ⟨r,fun A ha ξ hp hrec => ?_⟩
   rintro ⟨c,hc⟩
   have hmean := (hrec.1.2.2 r).2
   rw [hc,inner_smul_right,inner_self_eq_norm_sq_to_K,hrec.1.2.1,hr] at hmean
@@ -127,9 +127,16 @@ theorem common_test {S : CumulantFamily} (hs : Rich S) :
   rw [connected_two,hz.symm,mul_comm (A.comp ξ (entry X 1)),sub_self] at hu
   linarith
 
+theorem common_test {S : CumulantFamily} (hs : Rich S) :
+    ∃ Z : PositiveSpan, ∀ A : DecompositionData, A.IsCanonical (centredOf S) →
+      ∀ ξ, Excites (A.comp ξ) Z := by
+  obtain ⟨r,hr⟩ := common_entry hs
+  exact ⟨posTupleVec r,hr⟩
+
 #print axioms blocks
 #print axioms connected_two
 #print axioms reflect_entry
+#print axioms common_entry
 #print axioms common_test
 end
 end Excitation

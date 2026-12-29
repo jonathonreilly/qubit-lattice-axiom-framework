@@ -21,8 +21,9 @@ satisfying the release's scalar OS predicate, a nonzero connected smooth
 four-point test, a unique time-fixed vacuum and a nonzero orthogonal
 vector. [First](First.lean) gives a positive limiting *first* difference
 of the torus correlations at every fixed integer lag for the same test
-that excites this phase. The last implication in OnePhase to the semigroup gap requires the four-time
-inequality. No full Wightman reconstruction is claimed here.
+that excites this phase. The implication in OnePhase to the semigroup
+gap requires the four-time inequality. Full Wightman reconstruction
+remains separate.
 
 ## Why consider second differences?
 
@@ -96,6 +97,59 @@ uniform cutoff in the coefficients in this statement. The gap question
 asks whether one can keep $m_V$ bounded below away from zero as V
 varies. A check at a single finite V cannot settle this.
 
+## What happens to translated excitations?
+
+[Compact](Compact.lean) shows why relative compactness of the
+unit-time image of the vacuum-complement ball would give a gap.
+The image lies in a compact set in that ball. The maximum norm
+after one further step is strictly less than one by vacuum
+uniqueness. Symmetry turns this into a strict norm bound for the
+first step.
+
+[Spatial](Spatial.lean) rules out that hypothesis in every canonical
+phase of the calibrated limit. Translate the centered excitation by
+successive integers along one spatial direction. At any fixed finite
+time its images have constant positive norm. Their pairings with
+each fixed member of this sequence tend to zero by clustering. A
+norm-convergent subsequence would give a limit orthogonal to itself.
+This obstruction is compatible with a gap.
+
+There is nevertheless a **uniform one-step inequality on an
+infinite family**. [Line](Line.lean) gives the statement line_tests.
+Fix a canonical decomposition. One upper tuple $X$, spacing $L>0$,
+coefficient bound $\delta>0$ and rate $m>0$ work in all its phases
+and in their mixture. For spatial locations $a_i$ indexed by
+integers with $|(a_j-a_i)_0|\ge L|j-i|$, form any finite combination
+$Z=\sum_i c_i U(a_i)X$ of the translated tests. The other two
+spatial coordinates can be arbitrary. Then
+
+$$
+D_Z(0)\ge\delta\sum_i |c_i|^2,\qquad
+D_Z(1)\le e^{-2m}D_Z(0).
+$$
+
+The first inequality also gives linear independence after applying
+$I-T(2)$. On each fixed choice of locations and coefficients, the
+finite torus values eventually satisfy both inequalities with
+arbitrarily small positive additive slack. The constants are
+existential. The cutoff may depend on the choice and slack.
+
+* [Positions](Positions.lean) translates actual positive-time tests.
+  [Translates](Translates.lean) expresses $D_Z(k)$ as a squared norm.
+  Its Gram matrix has constant diagonal $D_X(k)$ and off-diagonal
+  entries bounded in absolute value by $4C/(L^2|j-i|^2)$ once
+  $L$ exceeds the common clustering radius.
+* [Gram](Gram.lean) bounds the quadratic form error by the sum of
+  this majorant over nonzero integer offsets times $\sum_i |c_i|^2$.
+  The bound is independent of the number of terms. Compactness of
+  the phase space and continuity give a positive minimum of
+  $D_X(0)-D_X(1)$. Increase the spacing until the error coefficient
+  is at most a quarter of this minimum.
+* Time translation of such a sum need not belong to this family.
+  Iterating the one-step inequality would require a further result.
+  The bound leaves open the rate for general positive-time tests,
+  including those in which the test shape or the time support varies.
+
 ## What clustering alone misses
 
 Take the scalar moments
@@ -105,6 +159,36 @@ moments have successive ratios $(k+1)/(k+5)$ approaching one.
 [Tail](Tail.lean) checks the rational sequence directly. This tests
 the inference from power decay and positivity alone. It makes no
 claim about the spectrum of the Wilson theory.
+
+[Example](Example.lean) strengthens this check. Even after imposing
+the inequalities for all sufficiently spaced sums, a scalar kernel
+can fail the exponential test. Take
+
+$$
+K(k,x)=\frac1{(k+1)(k+2)+|x|^2/4}.
+$$
+
+At $x=0$ this is the preceding sequence. Off the diagonal bound
+each term by $4/|x|^2$. The resulting estimate for second
+differences is $16/|x|^2$. At large enough spacing the error
+coefficient is at most $1/16$. The diagonal second differences at
+zero and one are $1/4$ and $1/20$, so the ratio bound $3/5$ works
+for all these sums. A singleton fails every positive exponential
+rate. The Lean statements concern these real quadratic forms for
+complex coefficients.
+
+As a separate check by hand, this comparison has a positive
+energy-momentum representation. Set $t=2k$ and
+$F=((3/2+t/2)^2+|x|^2/4)^{-1}$. Take energy $\lambda/2$ and
+momentum $(\lambda/2)u$, with $u$ uniform on the unit two-sphere
+and measure $\lambda e^{-3\lambda/2}\,d\lambda$ on $\lambda>0$.
+Averaging the Fourier factor gives
+$\sin(\lambda |x|/2)/(\lambda |x|/2)$, with value one at zero.
+Integrating it with the time factor $e^{-t\lambda/2}$ gives $F$.
+The series $K=\sum_{n\ge0}4^{-n}F^{n+1}$ converges even at the
+origin. Each term corresponds to convolution of positive measures
+in the forward cone. This interpretation is outside the Lean check.
+No identification with a Yang–Mills field is made.
 
 ## Checking
 

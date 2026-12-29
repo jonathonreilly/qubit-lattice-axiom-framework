@@ -41,12 +41,24 @@ def main():
                  check=True, capture_output=True).stdout
     (directory / "Check.lean").write_bytes(source)
     names = re.findall(r"^#print axioms (\w+)$", source.decode(), re.MULTILINE)
-    expected = {f"Excitation.{n}" for n in names[8:]}
+    # Check that every local proof has a report and occurs once in the bundle.
+    proofs = []
+    for path in sorted(HERE.glob("*.lean")):
+        body = re.sub(r"^(?:import [^\n]+\n)+", "", path.read_text(encoding="utf-8"))
+        if source.count(body.encode("utf-8")) != 1:
+            raise ValueError(f"source coverage for {path.name}")
+        proofs.extend(re.findall(r"^(?:theorem|lemma) (\w+)", body, re.MULTILINE))
+    if sorted(proofs) != sorted(names[8:]):
+        raise ValueError("proof inventory differs from axiom requests")
+    expected = {f"Excitation.{n}" for n in proofs}
     expected.update("TorusRedraw.Transfer." + n for n in
                     ("centered_norm", "finiteCriterion", "allTimes", "fromMeasurements", "necessary"))
     expected.update("TorusRedraw.Fixed." + n for n in ("criterion", "finite_iff", "su2"))
     required = {"Excitation.su2", "Excitation.component", "Excitation.slow_fails",
-                "Excitation.four_iff", "Excitation.restricted", "Excitation.common_test"}
+                "Excitation.four_iff", "Excitation.restricted", "Excitation.common_test",
+                "Excitation.noncompact", "Excitation.compact_rate",
+                "Excitation.line_tests", "Excitation.batch_estimate",
+                "Excitation.sample_passes", "Excitation.sample_fails"}
     if len(expected) != len(names) or not required.issubset(expected):
         raise ValueError("incomplete theorem inventory")
     print("source", sha256(source).hexdigest(), flush=True)

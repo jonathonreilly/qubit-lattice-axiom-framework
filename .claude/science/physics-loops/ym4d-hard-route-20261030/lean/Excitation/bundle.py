@@ -53,6 +53,13 @@ def build():
         ("Final", ["Motion", "Cross", "Unique", "Four", "Finite"]),
         ("First", ["Final"]),
         ("Component", ["First"]),
+        ("Compact", ["Component"]),
+        ("Spatial", ["Compact"]),
+        ("Positions", ["Spatial"]),
+        ("Gram", ["Mathlib"]),
+        ("Translates", ["Positions", "Gram"]),
+        ("Line", ["Translates"]),
+        ("Example", ["Line", "Tail"]),
     ]:
         text = (HERE / f"{name}.lean").read_text(encoding="utf-8")
         prefix = "".join(f"import {dep}\n" for dep in imports)

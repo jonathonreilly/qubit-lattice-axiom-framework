@@ -84,6 +84,7 @@ theorem from_moved [CompleteSpace E] (d : Dynamics T Ω) (hs : Simple T Ω)
   rintro _ ⟨y,rfl⟩
   exact hstep y
 
+#print axioms advance
 #print axioms orbit_diff
 #print axioms curved
 #print axioms range_full

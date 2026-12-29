@@ -130,6 +130,7 @@ theorem positive_cross {S : CumulantFamily} (h : Rich S) :
   · rw [he]
     exact hpair
 
+#print axioms coord
 #print axioms positive_cross
 #print axioms slide_bump
 #print axioms split

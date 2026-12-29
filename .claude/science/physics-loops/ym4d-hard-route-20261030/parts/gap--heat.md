@@ -248,3 +248,41 @@ Final exit zero with the following output.
 Next I will test whether a weaker slope condition can still discriminate
 light. A positive measure could put a large narrow mass peak above a
 gapless background. Bound the compulsory peak at a signed sample.
+
+## 13:17 UTC · A required interval of masses
+
+Pushed 7e689b506. [The window calculation](../library/heat-curl-window.md)
+uses \(D=2(1+k^2)\) and the positive measure for the transverse curl.
+At signs with \(k^2=\alpha\log r,\ 0<\alpha<1\), a gapless spectrum
+needs at least \(c_\eta r^{-2+2\alpha-\eta}(\log r)^{-9/2}\) of
+spin-two weight in the interval \([D-7,3\log r]/r\) for every
+small fixed \(\eta>0\). This implies a large earlier pair at
+\(r/\log r\). I have no proof that the Wilson vacuum either attains
+those late signs or avoids these peaks.
+
+A Maxwell background with a summable sequence of positive atoms
+passes the sign test infinitely often even at squared slope
+\(\log r+b\log\log r\) for each fixed \(b<9/4\). This is a spectral
+control, without implementation of the charges on a local theory.
+With the stronger geometric-mean hypothesis of transfer (1796)
+the coefficients 1 and 9/4 are sharp to this order for this class.
+
+- unchecked: radial integration, late asymptotics and the extra
+  detector for the refinement → the two separate tests and (9).
+- unchecked by another provider, kernel checked: rational weight
+  inequality, shell comparison inputs → the window bound (4),(5).
+- gap: signed samples in the same phase plus upper control on the
+  earlier physical pair, or one of the stronger sign counts above.
+
+Run lean lean/heat/CurlWindow.lean. Logs window1 through window4
+with suffix .txt are in the same local directory. The first two
+had exponential rewrite and integral simplification errors. Final
+output, exit zero, follows.
+```text
+'CurlWindow.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurlWindow.far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurlWindow.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurlWindow.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurlWindow.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurlWindow.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+```

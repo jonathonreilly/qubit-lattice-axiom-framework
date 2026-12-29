@@ -5,6 +5,8 @@ lease_until: 2026-12-29T10:18:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 267.** [RP267 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/extra267.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/extra267.py). Any contraction on one radius-$j=o(B)$ row cube with reference success $a\gg j/B$ preserves the entire thermal purity to relative $O(j/(Ba))$. This includes simultaneous star postselections with $1\ll k/l^4\ll\log(B/j)$, even though their success vanishes by PF267. **Decision.** The two rare losses can cancel. Retire this local filter as a source of absolute gain on its own. Keep all global labels on the common cover and seek a physical purity lower at one fixed aspect. Neither this lower nor the interacting match, simple unselected vacuum or physical gap follows.
+
 **29 December 2026 UTC, 267.** [PF267 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/purity267.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/purity267.py). On a common record of radius $j=o(B)$ the chance of restoring all $k$ separated stars from their collars of radius $l$ vanishes if $k/l^4\to\infty$, even for a joint rank-one preparation and on the entire fixed physical band. **Decision.** Retire a high-success pass over a dense subgrid. Test cancellation between two rare successes on the same long circle before inferring anything about the normalized purity. The ordinary Wilson lower, total interacting match, unselected simplicity and physical gap remain open.
 
 **29 December 2026 UTC, 266.** [CQ266](../../../../../research/mass-gap/ym4d-20261215/followup/overlap266.md) keeps relative purity under overlapping dense projections. Next bound its (1) above $41/50$ at the physical aspect below. Global heat remains open.
@@ -74,6 +76,9 @@ lease_until: 2026-12-29T10:18:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: RP267 given DP266, PF267 and CQ266 -> relative Wilson purity under rare local contractions.
+- open: global ordinary purity on UV235 after these contractions -> complete all-wait bound.
 
 - argued: PF267 given DP266, CQ266 and the local Gaussian comparison -> failure count for separated star projections.
 - open: relative cost of two rare successes -> global ordinary purity.
@@ -1613,6 +1618,8 @@ lease_until: 2026-12-29T10:18:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independently check RP267 at the two opposite cuts, complex conjugation, the conditional Gaussian entropy bound, and the relative errors when success vanishes.
 
 - 29 December 2026 UTC. Independently check PF267, particularly the lifted tree, mixed precision columns and the growing family of disjoint annuli.
 

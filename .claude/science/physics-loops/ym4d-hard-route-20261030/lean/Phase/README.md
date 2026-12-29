@@ -110,6 +110,104 @@ suffice. A power-law upper bound alone permits them. An exceptional
 minimizer also need not enjoy properties established only almost
 everywhere.
 
+## Decay for a fixed observable
+
+[Difference](Difference.lean) and [Quartic](Quartic.lean) give an
+unconditional bound. For every finite test $Z$ there is a finite
+$B_Z$ such that for every component and every integer $k\ge0$,
+
+$$
+(k+1)^4 D_x(Z,k)\le B_Z^2.
+$$
+
+To see the gain in the power, let $a(n)$ be the squared norm at
+time $n$ of the class of one tuple with its vacuum projection
+removed. Its second difference $D$ is decreasing and nonnegative.
+Sum the second difference over an $n$ by $n$ square, starting at $n$.
+This gives $n^2D(3n)\le a(n)-2a(2n)+a(3n)\le a(n)$. The connected
+correlation $a(n)$ is at most $C/n^2$ beyond the clustering radius,
+uniformly in the phase. Monotonicity handles times between multiples
+of three. Compactness supplies a uniform initial bound for that tuple.
+Use the triangle inequality for finite complex sums.
+
+For an independent check on the exponents, in the scalar spectral
+measure of the centered vector the comparison amounts to
+$n^2(1-s)^2s^{3n}\le s^n$. Indeed $n(1-s)s^n\le1$ for $0\le s\le1$.
+
+## A bound from the location of a maximum
+
+The distinction between a finite envelope and a uniform bound on
+**where it peaks** is decisive. [Peak](Peak.lean) gives an equivalent
+condition involving finite tests alone. Write
+$W_x(Z,k)=(k+1)^4 D_x(Z,k)$. Suppose that for some common $N$,
+
+$$
+\forall Z\ \exists x\ \exists i\le N\ \forall k,\qquad
+W_x(Z,k)\le W_x(Z,i).
+$$
+
+Then one phase has a gap at least $\log(4)/(2N+1)$ in physical
+time units. In fact put $r=\exp(-2\log(4)/(2N+1))$. A positive
+initial defect in the selected component would imply
+$D_x(Z,2N+1)>r^{2N+1} D_x(Z,0)= D_x(Z,0)/16$ by persistence.
+The weight at that time is $16(N+1)^4$. This contradicts the
+maximum since $D_x(Z,i)\le D_x(Z,0)$. Apply phase selection.
+Conversely if a phase has a gap, a polynomial times the corresponding
+exponential is bounded by one at all sufficiently late times,
+uniformly for every test after factoring out $D_x(Z,0)$. A maximum
+then occurs within the same finite interval for each test.
+
+The unresolved issue is a common $N$ for the Wilson limit. The
+comparison below has bounded, strictly increasing $W(k)$ with
+no maximum at any finite time.
+
+## A rate chosen after the state
+
+Let $P(Z)=\sup_{x,k}(k+1)^2\sqrt{D_x(Z,k)}$. The bound above makes
+$P$ finite. A preparation is a sequence of finite tests with
+$P(Z_i)\le1$ and $P(Z_j-Z_i)\le 2^{-i}$ for $j\ge i$. In particular
+the moved vectors are Cauchy in each physical space. Only finite
+readings are used in the theorem.
+
+[Profile](Profile.lean) constructs **one** preparation such that for
+every $r>0$, $q\le r$ holds exactly when
+
+$$
+\exists B\in\mathbb R\ \forall K\ \exists k\ge K\
+\forall I\ \exists i\ge I\ \exists x,\qquad D_x(Z_i,k)\le B r^k.
+$$
+
+For $r\ge q$ the minimizing phase works for every preparation, with
+$B=1$. Consequently to prove a positive gap in one phase it suffices
+to prove this displayed estimate for every preparation with some
+$0<r<1$ **chosen after the preparation**. Both the phase and the
+approximant may depend on the time. The order of the two unbounded
+indices matters. An isolated pair with both indices large does not
+give the displayed estimate.
+
+Here is how the single preparation is built. At stage $n$ let
+$r_n=q-q/(n+2)$ and $b_n=n+2$. Take a common positive defect at
+$r_n$ and scale its test to make $P$ as small as needed. The
+[normalized tangent estimate](Growth.lean) still gives a time $k$
+with squared norm above $5b_n r_n^k$ everywhere. At this fixed time
+a [spatial translate](Perturb.lean) adds it to the previous test
+with loss less than $b_n r_n^k$. Translation leaves $P$ unchanged.
+The resulting norm exceeds $2\sqrt{b_n r_n^k}$. The
+[remaining budget](Series.lean) is at most $\sqrt{b_n r_n^k}$ and
+at most half the preceding budget. Every later approximant then
+has squared norm above $b_n r_n^k$ at time $k$. Its initial norm is
+at most one. The secant inequality therefore forces a positive
+normalized slope at $k$, and the lower bound persists at every
+later time with the corresponding power of $r_n$. Given $B$ and
+$r<q$, take $n$ with $b_n>B$ and $r_n>r$.
+
+The quartic estimate by itself cannot supply the missing exponential.
+The [scalar comparison](../Excitation/Tail.lean) in the base proof
+has $a(k)=1/((k+1)(k+2))$. Its second difference is
+$6/((k+1)(k+2)(k+3)(k+4))$, of the stated order, and fails even a
+sparse exponential bound. This is a check on the inference, with
+no identification of that example as a Wilson correlation.
+
 ## Verification
 
 Run `python3 verify.py "$(mktemp -d)/proof"` here with the Lean 4.33.1

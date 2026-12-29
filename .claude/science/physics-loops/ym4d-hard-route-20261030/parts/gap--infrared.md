@@ -3,7 +3,8 @@ lease_until: 2026-12-29T21:30Z
 
 ## State of attack
 
-The [Clay target](../library/cmtev-contract-r8.md) is open. The [phase selection result](../lean/Phase/README.md) concerns
+The [Clay target](../library/cmtev-contract-r8.md) is open.
+The [phase selection result](../lean/Phase/README.md) concerns
 the calibrated SU(2) scalar limit. For a fixed m > 0, one phase
 has gap m exactly if every finite positive-time test satisfies
 D(1) ≤ exp(−2m) D(0) in some phase, which can depend on the
@@ -11,9 +12,18 @@ test. D is the second difference of its reflected correlation
 at times 2k, 2k+2 and 2k+4. The optimal squared contraction q is
 attained and lies in (0,1]. Its strict upper bound remains open.
 
+For every fixed test, (k+1)^4 D(k) is bounded uniformly over
+the phases. A uniform bound N on a peak location, with the
+phase allowed to depend on the test, gives a phase of gap at
+least log(4)/(2N+1). One normalized sequence of finite tests
+detects the best exponential factor even when the phase is
+allowed to change with the time and the sequence index.
+
 ## Obligations
 
 - argued: Phase.select, Phase.trial_iff and Phase.su2 for the SU(2) scalar limit.
+- argued: Phase.bounded, Phase.from_peaks and Phase.profile.
+- gap: Bound the location of a peak for all Wilson tests.
 - gap: Find one common positive rate for all tests. Keep zero-norm
   tests, continuous spectrum and non-atomic phase laws.
 - gap: Prove the full field, short-distance and spectral statements
@@ -24,7 +34,9 @@ attained and lies in (0,1]. Its strict upper bound remains open.
 Checker requested for Phase.su2. Review the phase and test
 quantifiers, the use of clustering constants uniform in the phase,
 the product formula at iterated infinite separation and the finite
-torus cutoff order. No external review yet.
+torus cutoff order. Check that the approximant index remains
+unbounded after choosing the time in Phase.Occurs. No external
+review yet.
 
 ## Work log
 
@@ -166,3 +178,71 @@ formula and the persistent lower witnesses for 0 < r < q. The
 sign q < 1 stays open. No external review or promotion. Next
 seek an unconditional quartic decay estimate for every fixed
 test and a preparation respecting even that estimate.
+
+19:44 UTC. Pushed the first verified result in 2b5209f624.
+Attempt an estimate on all time lags, using the actual
+inverse-square constants from the construction. Let a(j) be the
+squared norm at j of the centered class. Its second difference
+D(j) is nonnegative and decreasing. Summing twice gives
+
+    n² D(3n) ≤ a(n).
+
+Clustering bounds a(n) by C/n² for large n for each single
+tuple. At bounded times compactness bounds D(0) uniformly
+over the phases. Extend by the triangle inequality to every
+finite Z with its own constant. As a different check, if s is
+the spectral variable of T(1)² then n²(1−s)²s^(3n) ≤ s^n
+by the geometric sum estimate. This checks the power gain.
+
+In the sequence construction try charging every perturbation
+by sup over x,k of (k+1)² sqrt(D_x(Z,k)). This quantity is
+unchanged under spatial translation. A sufficiently small
+coefficient can pay the charge before choosing the time or
+the translation. The goal is one sequence with uniformly
+bounded fourth-power tails detecting all factors below q.
+
+19:49 UTC. Job 1798572983-64852 returned 1 on the unweighted
+version of the sequence argument. Five errors, involving negation
+and subtraction on the span, a square root and the order of two
+summands. Weighted proof 1798573617-67964 queued after repairs.
+
+Test the extra step needed for the quartic route. If for every
+finite Z some phase has a maximum of (k+1)^4 D(k) by one common
+time N, choose m = log 4/(2N+1). Then exp(−2m)^(2N+1) = 1/16.
+A positive initial defect forces D(2N+1) > D(0)/16. The weight
+there is 16(N+1)^4, above the allowance for every earlier
+k ≤ N. Conversely a gap makes the weighted tail uniformly
+smaller than its initial value. Test on Excitation.slow. The
+weighted second difference is bounded but strictly increasing,
+so boundedness does not localize its maximum. This comparison
+has no Wilson identification.
+
+19:54–19:57 UTC. Check 1798573617-67964 returned 1 on a
+scalar action instance and on conversion of a fourth-power
+identity. Moved the sign change into the Hilbert space and
+used an explicit multiplication identity. Peak test submitted.
+Independent check of the peak constant. When D(0)>0 the ratio
+D(k)/D(0) is the k-th moment of a probability on [0,1]. At
+k = 2N+1 the peak bound forces this ratio ≤ 1/16. Jensen
+bounds its first moment by (1/16)^(1/k). When D(0)=0 the
+contraction already suffices.
+
+Try a direct estimate of the one-step loss u at any age, with
+a = D(k) and quartic norm bound B. Convexity gives
+D(k+n) ≥ a − n u. At n = floor(a/(2u)) at least half remains,
+so a^5 ≤ 32 B² u^4. If r fails at zero the normalized initial
+reading is at most 32 (1−r)^4 for B = 1. This allows the
+competing almost stationary tests to vanish in the physical
+norm as r tends to one. In Excitation.slow the loss is exactly
+4a/(k+5) and 6u^4 ≤ 256a^5. The exponent 5/4 in the loss
+therefore cannot simply be replaced by 1 on these data.
+
+19:58 UTC. Lean 4.33.1 job 1798574060-69357 returned 0.
+Source f76f809de87c4bcdd740c2dc1c2dd167ad970103d66e52fbd833160a79003256
+and log c6adb3b0fdfb9e1d3e3e2a8c3fdea40c9bdf0c808a33dd300391205789ed8467
+matched the runner copies. Files in ymir-check/whole5 in
+the temporary directory. 170 reports, including 64 Phase
+proofs, checked. Verified the quartic bound, the peak criterion
+and constant, the scalar comparison, the weighted sequence
+and the pointwise criterion. This extends 2b5209f624. The
+separate loss inequality is in the queue.

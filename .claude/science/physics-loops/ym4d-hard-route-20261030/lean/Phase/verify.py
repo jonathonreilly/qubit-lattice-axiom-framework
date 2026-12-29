@@ -12,6 +12,8 @@ BASE = HERE.parent / "Excitation"
 FILES = (
     "Amplify", "Shift", "Mixing", "Combine", "Selection",
     "Powers", "Moments", "Optimum", "Uniform",
+    "Growth", "Difference", "Quartic", "Peak",
+    "Perturb", "Series", "Profile",
 )
 BASE_HASH = "3b40c10f46b1d5c1b645003c231622b5d26016a966f0a9ec24224857ad11d386"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
@@ -30,7 +32,7 @@ def assemble():
     expected = ["TorusRedraw.Transfer." + n for n in names[:5]]
     expected += ["TorusRedraw.Fixed." + n for n in names[5:8]]
     expected += ["Excitation." + n for n in names[8:]]
-    imports = {"Mathlib", "Orbit", "Positions", "Final", "Component"}
+    imports = {"Mathlib", "Orbit", "Positions", "Final", "Component", "Tail"}
     for module in FILES:
         text = (HERE / (module + ".lean")).read_text(encoding="utf-8")
         header = re.match(r"(?:import \w+\n)+", text)

@@ -5,6 +5,8 @@ lease_until: 2026-12-29T02:18:05Z
 
 ## State of attack
 
+**29 December 2026 UTC, 258.** [AR258 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/adverse258.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/adverse258.py) and [sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources258.md) rule out the absolute individual exterior contraction (2) even averaged on ordinary Wilson fields for arbitrary deterministic weights on blocks of diameter or cardinality $o(\beta)$ on the PR176i input. Two transported gauge rotations and an exterior detour force a lower coefficient $2-o(1)$. At $o(\beta^{1/4})$ the weaker plaquette bound suffices. **Decision.** Retire this absolute continuation of NS258 at these scales. Compare signed face responses after removing simultaneous gauge rotations in NS258 (6) on the same physical calibration. The contraction failure detects gauge motion and gives no physical upper or lower edge.
+
 **29 December 2026 UTC, 258.** [VT258 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/vac258.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/vac258.py) give a conditional simple vacuum from a strictly subcritical difference of two ordinary log partitions at $n,7n$, without an earlier starter. All sixteen images of each label survive the shortening step. A static bit attains equality. **Decision.** Test (1) with $m=o(n)$ well below both final periods. A fast massless comparison passes the vacuum test, so keep the physical heat upper separate. Neither the upper on the interacting tuning nor a nontrivial total match is proved.
 
 **29 December 2026 UTC, 258.** [NS258 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/star258.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/star258.py) bound ordinary periodic log heat exponentially on even cubes up to $\beta=9/25$. Four paired leaves share one center. The nine-link conditional comparison includes all line holonomies by moving them separately for each face before pairing the period derivatives. **Decision.** The resulting full relative loss kills every bounded centered physical signal on this coupling interval. Test the signed action difference (6) above it on an interacting calibration. The worst-field coefficient already fails at .362. Keep DT257 and the two-volume vacuum route live. No nontrivial continuum match or physical gap established.
@@ -1502,6 +1504,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: AR258 given PR176i (1) -> obstruction to weighted absolute exterior transport on small blocks, including true averaged exteriors.
+- open: signed gauge-invariant response in NS258 (6) -> ordinary heat at the interacting scale.
+
 - argued: VT258 given TV195, AV255 and the stated total match -> vacuum multiplicity from two auxiliary cubes.
 - open: VT258 (1) at $b=2,L=7$ on the interacting calibration -> simple unselected vacuum.
 
@@ -2943,6 +2948,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independently test AR258, especially cycle transport with arbitrary holonomies, the common tangent law, detour geometry and the precise scope of (2).
 
 - 29 December 2026 UTC. Independently review VT258, particularly the exact zero plane, positivity of the reflected cell transfer and all exponents in the compact label comparison.
 

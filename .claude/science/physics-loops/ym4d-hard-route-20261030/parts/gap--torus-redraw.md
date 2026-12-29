@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured torus-redraw-20261229
-lease_until: 2026-12-29T13:25:00Z
+lease_until: 2026-12-29T14:14:00Z
 
 # From a prediction on a periodic cube to a mass gap
 
@@ -150,6 +150,47 @@ It controls probabilities relative to a fixed reference, while the
 relevant functions are conditional means, with the unrevealed
 variance still present. No bound converting a local insertion's
 ordinary variance to its centered reflected norm has been proved.
+
+13:14 UTC. The first full bundle passed on the actual supplied
+SU(2) fixture, including the two implications for arbitrary admissible
+readings and uniqueness under the common positive fraction. The
+bundle used exactly the reconstruction declarations from the local
+GapChain stages and excluded their placeholders. Next replace the
+abstract readings in a separate criterion by two explicit values
+on the original finite Wilson tori, at times 2k and 2k+2. Check
+both directions, allowing the age to depend on the test and the
+cutoffs to depend also on the absolute tolerance. The aim is to pin
+the missing estimate to actual measures without any assertion of
+a full Yang–Mills construction from this restricted observable.
+
+13:17 UTC. To test whether patch likelihood bounds alone can
+supply a common fraction, try a reversible transfer with n observed
+signs that are noisy readings of one hidden sign. Use two product
+laws (biases 9/10 and 1/10) and the Markov step that resamples
+the hidden sign then all n readings. Criteria fixed before running
+the test are a conditional likelihood ratio at most 9³ per changed
+coordinate and a squared-difference fraction smaller than 9⁻³ at
+n=10. Compare the exact binomial sum with the product affinity.
+This checks a proposed implication about patch data only. It cannot
+decide the Wilson bound. No closure or rejection is based on it.
+
+13:19 UTC. The sharpened statement passed Lean, with an unused
+simp argument removed for the final build. For each of the six
+witnesses together and every m>0, the fixed-observable gap of size
+m is equivalent to the TwoValues test on the actual finite-torus
+centered moments. The test needs a single fixed k per span element,
+then for every tolerance arbitrarily late cutoffs. A passing
+reading at common rate m is unproved. See Fixed.finite_iff and
+Fixed.su2. The exact ten-sign enumeration met both criteria. Its
+Lean check is running.
+
+13:21 UTC. The sign model passed the separate rational enumeration
+and the Lean estimate after a Boolean sum rewrite. At n=10 the
+squared difference fraction on the nonconstant eigenfunction lies
+strictly below 1/729, while all one-coordinate conditional
+probabilities dominate 1/729 of the fair law. The model has spatially
+nonlocal interactions. The new Pins section gives the proof and
+scope. It does not rule out use of the specific Wilson interaction.
 
 ## Obligations
 

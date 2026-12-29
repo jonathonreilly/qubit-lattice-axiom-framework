@@ -384,6 +384,74 @@ SHA-256 and full output on exit zero follow.
 'TorusRedraw.Reports.Reveal.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
+
+## An exact check on using patch probabilities
+
+An attempted step is to infer a common lower fraction from fixed
+one-coordinate conditional probability bounds and positivity of the
+transfer. Here is a check in a different model, without the spatial
+Wilson interaction. This tests only the proposed step.
+
+Use n signs per wall and the two product laws A,B with probabilities
+9/10 and 1/10 for a plus sign respectively. Put
+\(\pi=(A+B)/2\), \(g=(A-B)/(A+B)\). From x infer the posterior
+of the bias with equal prior, then draw the next wall with that bias.
+The transition is
+\[
+ K(x,y)=\frac{A(x)A(y)+B(x)B(y)}{A(x)+B(x)}
+       =\pi(y)(1+g(x)g(y)).
+\]
+The last formula gives reversibility and positivity on the real
+space with weight π. Its quadratic form on f is
+\((E_\pi f)^2+(E_\pi fg)^2\). In particular g is centered and is
+an eigenfunction at \(\lambda=E_\pi g^2\).
+
+Pin the two neighboring walls to l,r. Flipping any one coordinate
+of x changes \(K(l,x)K(x,r)\) by a ratio at most \(9^3\), using
+one factor 9 for each of the two varying numerators and the one
+varying denominator. This holds given all other signs, and in
+either direction. Hence the conditional distribution of that
+coordinate dominates \(9^{-3}\) times the fair sign law. The same
+conclusion holds after forgetting any of the other data. The
+corresponding comparison for b coordinates costs at most \(9^{3b}\).
+
+Nevertheless
+\[
+ 1-\lambda=\sum_x\frac{2A(x)B(x)}{A(x)+B(x)}
+ \le \sum_x\sqrt{A(x)B(x)}=(3/5)^n .
+\]
+On g, at every age with nonzero norm, the **upper** squared-difference
+fraction is \((1-\lambda^2)^2\le4(3/5)^{2n}\). At n=10 this is
+already smaller than the one-coordinate comparison constant.
+The transfer is spatially nonlocal and the slow mode is collective.
+There is no assertion here about a failure of the Wilson inequality.
+
+`Pins.lean` checks stochasticity, the eigenfunction identity, the
+pin inequality, the eigenvalue bound and the strict ten-sign check.
+The application of the eigenfunction and the conditional probability
+interpretation are the arguments above. An independent enumeration
+by Hamming weights, using both directions of every neighboring pair,
+gave the following output from `python3 pins_exact.py`.
+
+```text
+Signs 10
+Eigenvalue 796258332057297235889312/797909141312642357021321
+Largest conditional ratio 18761935323400361/25748161202889
+Squared difference fraction below 1/729
+```
+
+Run `lean Pins.lean` in this directory with the same toolchain.
+SHA-256 and full output on exit zero follow.
+
+```text
+90bfa207d6a34d85691689c2295676d6f916329c9f663f13d33778f62a960c31  Pins.lean
+'TorusRedraw.Pins.eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Pins.markov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Pins.pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Pins.slow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Pins.check_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
 ## What is enough on a whole Hilbert space
 
 Here is a separate use of the same test. It does not rely on the

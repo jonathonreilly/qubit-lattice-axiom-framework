@@ -5,6 +5,8 @@ lease_until: 2026-12-29T18:46:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 276.** [LM276 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/local276.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/local276.py). For ordered local Gibbs layers, the change of a distant correlation is exponentially small through subdiffusive times. On the UV235 inputs at $s=8\lceil m^5/8\rceil$, one fixed test has positive mean conditional width through $nb^2=o(m^2)$, for $n$ layers of block diameter $<b$ and a shared initial field. The signed four-field sensitivity bound also fails under the input limits of (4). **Decision.** Retire these short local samplers for the uniform width and the four-field estimate. Test the signed one-field sum or a nonlocal sampler. This adverse result does not transfer to the conditional display setup on the smaller AR276 cubes. Interacting total matching, unselected simplicity and the physical edge remain open.
+
 **29 December 2026 UTC, 276.** [CA276 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/critic276.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic276.py). A fixed probability $39/400$ of retaining the original pair allows one affinity test, including the AR276 integer updates. The other branch must be exponentially close to independent at large log heat. Any smaller fixed atom permits an abstract full-spectrum counterexample with a hidden slow bit under the MD275 energy constraints. **Decision.** Keep AR276 (3) as the weaker large-heat demand. Test the single CA276 affinity at $19/20$ if short-time mass can be controlled sharply. Neither comparison supplies the Wilson upper, total interacting match, unselected simplicity or physical edge.
 
 **29 December 2026 UTC, 276.** [AR276 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/anchor276.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/anchor276.py). Resampling a Wilson sheet while preserving one row costs the heat decrement over the interval reaching that row, even for an arbitrarily long palindromic block. A random distance permits a logarithmic tail at dyadic thresholds in (3), with extra weight on short distances. **Decision.** On UV235 at $s=2M$, $8\mid M$, $M/m\to A_0>0$, use the full conditional projections at the two extreme rows given the common distance. Bound the affinity below by $19/20$ and the tails in (3) on $M/32$ periods, or defeat it with a surviving Wilson reading as in §3. This avoids the posterior diffusion coefficient but needs independent conditional lifts. The massless scalar fails. The Wilson decorrelation, total interacting match, simplicity and physical edge are open.
@@ -172,6 +174,9 @@ lease_until: 2026-12-29T18:46:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: LM276 given UV235 and HM273 for fixed coefficients -> memory obstruction to WM275 and to WS275 applied to the four-field score
+- open: WS275 (2) on the single-field translated tests or GP274 (4) by another route -> unselected simplicity
 
 - argued: CA276 on MD275 or AR276, and OR263 for the final implication -> an affinity test and a sharp large-heat cost
 - open: CA276 (1) on UV235 -> physical contraction
@@ -1830,6 +1835,8 @@ lease_until: 2026-12-29T18:46:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independently test LM276, in particular the change of volume in §2, the admissible coupling in §4 and the polynomial identities in §6.
 
 - 29 December 2026 UTC. Independently test CA276 (1)–(4), especially the critical atom, varying distances and full-spectrum control.
 

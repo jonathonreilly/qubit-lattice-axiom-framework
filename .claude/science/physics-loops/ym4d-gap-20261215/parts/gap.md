@@ -5,6 +5,8 @@ lease_until: 2026-12-29T13:17:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 270.** [TR270 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/spin270.md) and [rational controls](../../../../../research/mass-gap/ym4d-20261215/followup/spin270.py). On ST227 the indicated product proposals, even mixtures with exponentially many components at a sufficiently small rate, are separated exponentially from every normalized Wilson slow unit including the vacuum. Independent vertical runs of length $h$ still pay an exponent of order $s^3/h$. The distinct-index trace estimate fails at subexponential sampling size. **Decision.** Retire those proposals for the raw traces. Test whether a common exchange of alternating increments also excludes arbitrarily ill-conditioned signed sums. Seek a comparison relative to the vacuum before inferring slow-state loss from a cost already present on the vacuum. The full physical heat, nontrivial match, simplicity and edge remain open.
+
 **29 December 2026 UTC, 270.** [FS270 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/probe270.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/probe270.py). A single finite symmetric pressure difference on the physical tuning has lower bound $9/2-o(1)$ on the stated inputs. The matching upper would eliminate the scalar residue in fixed-rank measurements on fixed physical boxes, uniformly over the indicated invariant restrictions. **Decision.** Test the raw partition ratio at $u=1/\lfloor m\rfloor^2$ in §4. It permits singular infinitesimal curvature. A hidden independent sign passes, so retain the complete RC270 heat test. The pressure upper, full match, unselected vacuum and physical edge remain open.
 
 **29 December 2026 UTC, 270.** [RC270 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/roots270.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/roots270.py). For $\log\beta\le V=s^3$, one deterministic positive Wilson table with $\exp(C_D V)$ addresses gives full normalized heat error at most $t e^{-DV}$ for all integer $t\ge2$. Every band unit survives the common local polynomial projection, with exponentially small error at fixed positive eigenratio. **Decision.** On UV235, $s=2M$, $8\mid M$, $M/m\to A_0>0$, bound the probability of total KL269 cost exceeding $1/20$ by $1/50$ in the limit, using the table's own stationary pair, both roots and both node labels. First test whether sampling the triangular coordinates independently loses the actual Wilson slow space. The absolute heat upper, interacting total match, unselected vacuum and physical edge remain open.
@@ -110,6 +112,9 @@ lease_until: 2026-12-29T13:17:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: TR270 given ST227 (2) -> exponential separation of triangular products from all normalized slow states
+- open: jointly correlated root and node cost -> physical contraction and unselected uniqueness
 
 - argued: FS270 given PS269 and the stated covariance and reflection inputs -> finite pressure test for fixed-rank scalar readings
 - open: FS270 (1) on UV235 -> physical-box static and buffered scalar control
@@ -1702,6 +1707,8 @@ lease_until: 2026-12-29T13:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Check TR270 independently, especially the vertical reconstruction, repeated narrow tests, transfer trace roots at fixed coupling and the shared-index second moment.
 
 - 29 December 2026 UTC. Check FS270 independently, particularly the paired restrictions, clipped exponential remainder, passage from one Fejér mean to all fixed physical boxes and centering in the original law.
 

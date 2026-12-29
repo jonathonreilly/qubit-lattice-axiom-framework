@@ -5,6 +5,8 @@ lease_until: 2026-12-29T21:20:30Z
 
 ## State of attack
 
+**29 December 2026 UTC, 279.** [LR279 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/likelihood279.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/likelihood279.py). On the actual Wilson inputs at the [LD279 (3)](../../../../../research/mass-gap/ym4d-20261215/followup/longer279.md) aspect the conditional information of two consecutive rows given the preceding one is of order $s^3$. An unbiased average over the next row drawn without seeing the predicted row requires $\exp(\Theta(s^3))$ ideal draws for typical relative accuracy. With too few draws it falsely passes even with an added slow bit. **Decision.** Drop that implementation. For $j=M$, side $s=2M$, $M/m\to A_0$ sufficiently large on UV235, bound the probability in LD279 (4) by cancelling the raw partition and conditional log density before estimation. Keep [RF279 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/reflected279.md) for the reduced static test and [SG279 §4](../../../../../research/mass-gap/ym4d-20261215/followup/matching279.md) for the moving ultraviolet result. The physical heat upper, total interacting identification, unselected simplicity and gap remain open.
+
 **29 December 2026 UTC, 279.** [RF279 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/reflected279.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/reflected279.py). On SH170i, taking large volume before folding back to the prescribed side replaces the stationary seam charge $\beta s^3$ by $O(\log(1+\beta)s^{3-p})$, $p>0.215$. The GP274 pressure now suffices at $u=m^{-6}$, where the original error diverges. **Decision.** For unselected simplicity first try SP278's signed root at the smaller even order (4), with CU52 and fixed physical words. Keep (5) if positivity of four copies helps. The actual Wilson pressure upper and [LD279 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/longer279.md) for the full complement, total interacting identification, unselected simplicity and physical gap are open.
 
 **29 December 2026 UTC, 279.** [JD279 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/joining279.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/joining279.py). At fixed cutoff the pressure as the tilt tends to zero with $su\to\infty$ equals the weighted squared diameter of stationary Gibbs means, on ET54. Signed pressure also bounds the average absolute prediction under every pinned exterior. **Decision.** The derivative permits adaptive boxes but does not justify the prescribed one. For the fixed physical words test whether passing to a repeated reflected array before changing the volume removes the seam term in [SG279](../../../../../research/mass-gap/ym4d-20261215/followup/matching279.md). The actual static comparison, nontrivial total match and [LD279 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/longer279.md) remain open.
@@ -212,6 +214,9 @@ lease_until: 2026-12-29T21:20:30Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: LR279 on finite Wilson integration and LD279 -> conditional information and ideal independent redraw cost
+- open: LD279 (4) with exact normalization -> physical loss on the whole complement
 
 - argued: RF279 on SH170i and on CU52 for (2) -> smaller static order and four-field tilt
 - open: RF279 (4) signed root at fixed physical words -> static profile
@@ -1912,6 +1917,8 @@ lease_until: 2026-12-29T21:20:30Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Recheck LR279 at the temporal frame disintegration, uniform one-link bound, two adjoints, conditioning of the classification test, and truncated likelihood upper.
 
 - 29 December 2026 UTC. Recheck RF279 at the pressure telescope, trace with an empty gap, outer seam, stationary reflection input and the positive expansion for subsets.
 

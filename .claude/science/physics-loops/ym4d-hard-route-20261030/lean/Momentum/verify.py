@@ -12,6 +12,7 @@ BASE = HERE.parent / "Excitation"
 FILES = (
     "Cost", "Window", "Mean", "Spatial", "Time", "Approximation", "Decay", "Application",
     "Bridge", "Recurrence", "Sparse", "Limit", "Comparison",
+    "Blocks", "Normal", "Arrays", "Uniform",
 )
 BASE_HASH = "3b40c10f46b1d5c1b645003c231622b5d26016a966f0a9ec24224857ad11d386"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}

@@ -133,6 +133,47 @@ the whole vacuum complement. The rates proved for the windows are
 $m_N\to0$. Substituting these into the density argument would give
 only contractivity. This is where a uniform inference fails.
 
+## A common window for arbitrarily many translates
+
+[su2_uniform](Uniform.lean) uses one positive-time tuple $X$ for
+each canonical decomposition. There are constants $\delta,K>0$
+and an integer threshold such that the following holds for every
+larger $N$, every component, every finite $s\subset\mathbb Z$ and
+every choice of complex coefficients. Set
+
+$$
+v=\sum_{i\in s} c_i U(iN)x,\qquad w=P_N v,\qquad
+Q=\sum_{i\in s}|c_i|^2.
+$$
+
+[Arrays](Arrays.lean) gives the simultaneous estimates
+
+$$
+\|v\|^2\le KQ,\qquad \|v-w\|^2\le\frac{4K}N Q,\qquad
+\|w\|^2\ge\delta Q,\qquad
+\|T(t)w\|\le e^{-m_N t}\|w\| \quad(t\ge0).
+$$
+
+The third bound prevents cancellation after filtering. In particular
+the filtered translates are linearly independent since $P_N$ is
+linear. Within each component, a **single** invariant space contains
+arbitrarily large linearly independent families. All components
+share the rate at fixed $N$. The norm bounds and threshold depend on the
+chosen decomposition. The assertion is about the filtered sums.
+It gives no all-time estimate at that rate on the original sums.
+
+For the lower bound before filtering, the squared norm of $x$ is
+a positive continuous function of the component. Compactness gives
+a positive minimum. In the Gram estimate the off-diagonal error at
+stride $N$ is at most a constant times $Q/N^2$. For the change
+under filtering, [Blocks](Blocks.lean) writes $A_Nv$ as a sum over
+the disjoint blocks $iN+j$ with $0\le j<N$. Each coefficient
+$c_i/N$ occurs $N$ times, so the full-line upper bound gives
+$\|A_Nv\|^2\le KQ/N$. The mean commutes with its adjoint because
+the translations commute. [Normal](Normal.lean) therefore bounds
+the error from the two means together by $4KQ/N$ in squared norm.
+Choose the threshold so the error cannot exhaust the lower bound.
+
 ## Control case
 
 [Comparison](Comparison.lean) uses the scalar kernel from

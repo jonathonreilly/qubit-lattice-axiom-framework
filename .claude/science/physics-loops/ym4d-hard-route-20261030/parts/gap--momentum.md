@@ -1,21 +1,34 @@
 lead: OpenAI/GPT-6/configured momentum-20261229
-lease_until: 2026-12-29T19:50Z
+lease_until: 2026-12-29T19:05Z
 
 ## State of attack
 
 The [target](../library/cmtev-contract-r8.md) remains open.
 [Spatial windows](../lean/Momentum/README.md) now give an all-time
 rate on nonzero invariant subspaces in each calibrated SU(2) scalar
-phase. A one-tuple criterion is equivalent to a positive gap. The
+phase. A test applied separately to each tuple is equivalent to a positive gap. The
 required uniform estimate remains open. The rates proved here tend
 to zero as the windows approximate all centered tests.
+[Uniform](../lean/Momentum/Uniform.lean) provides a common window
+threshold for arbitrarily many filtered translates across the
+components of one decomposition.
 
 ## Obligations
 
 - argued: All-time decay on each spatial window and approximation of centered tests.
-- argued: One-tuple criterion, simultaneous low-energy obstruction and scalar control.
+- argued: Criterion on individual tuples, simultaneous low-energy obstruction and scalar control.
+- argued: Lower norm and approximation bounds for finite sums of filtered translates at stride N.
 - gap: Exclude arbitrarily small positive energies on the whole vacuum complement of one phase.
 - gap: Establish all required fields, axioms and short distance predictions on one theory for each required group.
+
+## Requests
+
+- Checker: Review Momentum.su2 and Momentum.su2_uniform against
+  [the scalar contract](../library/cmtev-contract-r8.md). Check
+  the joint measure in Bridge, the order of choices in Sparse and
+  Uniform, the role of centering and the physical time units. The
+  open inequality concerns each original tuple. The all-time
+  bound on its filtered version does not discharge it.
 
 ## Repo search
 
@@ -205,3 +218,69 @@ SHA-256 digests in that order
 
 Reproduce in lean/Momentum with python3 verify.py "$(mktemp -d)/proof".
 Next check the simultaneous lower bound at stride N.
+
+18:56 UTC. Pushed 01b6675a8b with the check above. Testing
+Blocks, Normal, Arrays and Uniform together with the preceding
+proofs. The local observable X from common_entry has positive
+centered norm in each component. It has a positive minimum for
+each fixed decomposition by compactness and continuity of
+correlation at zero. For a finite coefficient family c let v be
+the sum of the translates at locations iN with those coefficients.
+The proposed estimate is simultaneous over phases, coefficients
+and sufficiently large N. It bounds ‖v−P_N v‖² by 4K/N times
+the coefficient energy, and ‖P_N v‖² from below by a fixed
+positive multiple of that energy. The rate is still m_N.
+
+19:01 UTC. 1798570550-51373 failed in placed, norm_dual and
+cut_lower. The last bounded the wrong norm. Swapped the
+arguments to bound the norm of v, made the choice in placed explicit
+and specialized mean_dual to the intended pair of vectors.
+The new run includes all proofs. An independent check on the
+coefficient estimate follows by viewing the operation on coefficients
+as inserting N−1 zeros between successive entries and convolving
+with the N-point mean. Disjoint supports give exactly 1/N times
+the original squared norm. The backward mean has disjoint
+supports as well. No time-translation closure of the unfiltered
+coefficient family is implied.
+
+19:05 UTC. The combined check passed including su2_uniform.
+Job 1798570871-52541 returned 0 on Lean 4.33.1. All 181 reports
+including 75 in Momentum use only propext, Classical.choice and
+Quot.sound. No warnings. Staged sources, runner input and result
+copies matched. The verifier rejected the five damaged log variants.
+The release libraries were imported. No full rebuild of those
+libraries or independent audit. Reproduction command as above.
+Full runner input at leanq/done-1798570871-52541/f/Check.lean
+and log at leanq/out/1798570871-52541/log. SHA-256 in that order
+
+    1d5e9d2f8b7f65e9e611ed8bb536b7572aee80842a9144bd6864091c08d00c50
+    94791ad974e587cd75c98e4d4b4f74500c156e19ce5bdd3ed8ac625f93fb00d1
+
+## Next decision
+
+The most direct open estimate is Sparse on one phase at one N.
+A bound on the **unfiltered** connected correlation for each
+tuple at an unbounded sequence of ages would suffice. The age,
+the displacement inside the interval and the prefactor may vary
+as stated in Sparse. The exponential rate must be common.
+
+The new array estimate does not close this. For even a single
+tuple it gives a norm bound for its evolution of the form
+
+    exp(−m_N t) ‖P_N x‖ + 2 sqrt(K/N).
+
+For fixed N the second term persists as t grows. With N growing
+the first rate goes to zero. Changing the number of translates
+does not remove this defect. The comparison kernel passes the
+diagonal displacement cost and the separated one-step test
+while violating the requested estimate over the entire interval.
+It tests the inference from these inequalities alone.
+
+The next physical question is whether the Wilson interaction
+controls the small spatial momenta removed by the filter. In the
+[retained-link approach](gap--separation.md) the conditional means
+of widely supported observables remain a problem. A bound would
+have to survive the calibrated limit and apply to the same
+component, or to a nonnegative mixture that controls it.
+Neither such a bound nor the extension to the full theory and
+group list is established here.

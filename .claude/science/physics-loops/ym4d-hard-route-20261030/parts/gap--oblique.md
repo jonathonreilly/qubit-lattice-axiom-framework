@@ -115,3 +115,74 @@ correlation between the spin-two moments A,B,C for the last
 terms. Compare this approach with a direct radial integration
 by parts. If this works, derive the cost of nearly invariant
 diagonal predictions. A positive edge is still to be proved.
+
+## 15:54 UTC · Dilation on one shell
+
+Pushed d41271403. Oblique trace, probability and cut bounds.
+Lean verified RadialFloor.strengthened in RadialFloor2.log.
+The first attempt needed a nonnegative product, explicit membership
+proofs and parentheses on a nested integral. A declaration search
+in RadialProbe1.log used a wrong namespace for Haar scaling.
+The new proof gets the rest mass bound from the energy bound
+by testing the positive part with one unit of heat. Put E=m+x².
+The density has the form x⁴ g(x²) with g positive and nondecreasing
+away from zero. Dilating x and using a tangent gives
+D ≥ (ct+5/2)V with these radial inputs.
+Now combine with the angular mark. The residual after using
+ct ≥ j²+3/2−9/(8j²) includes a negative spin-two B coefficient.
+Use 2B ≤ A+C, from (s−q)² ≥ 0. The earlier equality question
+concerns a positive trial c. This alone cannot produce that c.
+
+## 15:55 UTC · Equality resolved under the shell inputs
+
+RadialSign2.log passed with only the same three axioms. Run 1 had
+a tactic scope error in proving the radius positive. For j≥2,
+if the energy edge is at least c, the continuum reading times
+(j²+3)² is ≥ 7 V/8. In particular a nonzero V gives strict
+positivity at the exact calibration, at **every** j≥2. Under
+matching this determines the finite signs at each fixed j in
+the ordered limit. A nonpositive limit at even one j would
+exclude that candidate c. This conclusion requires the shell
+representation and the mixed moments. It leaves the existence
+of any positive c open. Next test how small the difference of
+two predictions along the tangent must be in a gapless phase.
+
+## 15:58 UTC · Fixed offsets instead of a moving tangent shift
+
+Search for fixed tangent offsets, angular differences, diffusive
+translations and parabolic directions in the library, both fresh
+attacks and the heat sources found no use of the following limit.
+Row 2688 §29 instead moves links by an equilibrium diffusion.
+Use n as the normal parameter and two shifts a=1,2 on
+(5,−5,6,8). For normal distance d n the radius is
+tₐ=d√(n²+3a²). In particular d=√50 works on exact integer sites.
+Each coordinate difference is nonzero for n>2. Seek the limit of
+n(G₂−G₁)/(−G₁). If m is the lower energy edge of V, the
+angular terms should give 3 d m and the radial increment
+(9/2) d m. No positive edge required for the limit. A positive
+lower bound is a separate obligation.
+
+OffsetMean2.log passed, including existence and convergence to
+the lower edge. OffsetMean1 used ineffective field simplification
+and LimitProbe1 missed some declarations. The proof rules out
+recurrently high heat means by the integrated deficit. Secants
+are squeezed between the two tangents.
+
+## 16:04 UTC · Leading coefficient
+
+OffsetAngle2.log and OffsetRead3.log passed, same three axioms.
+The first angle proof needed function application and tactic fixes.
+The reading proof needed a namespace, division and square-root
+normalizations and removal of linter warnings. The result is
+n(G₂−G₁)/(−G₁) → (15/2)d m. No isolation or assumed
+positivity of m enters. Matching and obtaining any positive
+lower bound remain open. Test the next scale n² in case m=0.
+The Maxwell control gives 72 there, so positivity alone will fail.
+
+An alternate plan to use P+Z−2V as a scaling derivative is
+already covered by [§6.2](../library/astra63-angular-persistence.md#62-the-one-sign-boundary-including-equality).
+That paper also gives a positive curl remainder if the Z
+coefficient is decreased. A search for one exact integer vector
+at that boundary with first component below 900 yielded none.
+This numerical search is not a proof. Instead pursue a test
+using only the difference of translates of the same two marks.

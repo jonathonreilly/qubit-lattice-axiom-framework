@@ -5,6 +5,8 @@ lease_until: 2026-12-29T02:18:05Z
 
 ## State of attack
 
+**29 December 2026 UTC, 258.** [VT258 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/vac258.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/vac258.py) give a conditional simple vacuum from a strictly subcritical difference of two ordinary log partitions at $n,7n$, without an earlier starter. All sixteen images of each label survive the shortening step. A static bit attains equality. **Decision.** Test (1) with $m=o(n)$ well below both final periods. A fast massless comparison passes the vacuum test, so keep the physical heat upper separate. Neither the upper on the interacting tuning nor a nontrivial total match is proved.
+
 **29 December 2026 UTC, 258.** [NS258 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/star258.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/star258.py) bound ordinary periodic log heat exponentially on even cubes up to $\beta=9/25$. Four paired leaves share one center. The nine-link conditional comparison includes all line holonomies by moving them separately for each face before pairing the period derivatives. **Decision.** The resulting full relative loss kills every bounded centered physical signal on this coupling interval. Test the signed action difference (6) above it on an interacting calibration. The worst-field coefficient already fails at .362. Keep DT257 and the two-volume vacuum route live. No nontrivial continuum match or physical gap established.
 
 **29 December 2026 UTC, 257.** [MX257 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/mixed257.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/mixed257.py). Transverse Fourier positivity gives a second selector from the two orientation averages, available from $k=12$. It can pass on crossed data with long purity below .27. Either DP256 branch gives strict success at every sufficiently enlarged scale for each fixed admissible aspect. **Decision.** Bound the mixed ratio at a fixed physical $M/m$ and the elementary twist above .008 on the same cube. Keep DT257 if the thermal count is too large and LV257 for the local vacuum. No physical-scale upper on an interacting trajectory is established.
@@ -1500,6 +1502,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: VT258 given TV195, AV255 and the stated total match -> vacuum multiplicity from two auxiliary cubes.
+- open: VT258 (1) at $b=2,L=7$ on the interacting calibration -> simple unselected vacuum.
+
 - argued: NS258 given PE56 (6) -> ordinary heat and full cutoff loss on even sides through $\beta=9/25$.
 - open: NS258 (6) at interacting running -> ordinary physical-scale DP256 seed.
 
@@ -2938,6 +2943,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independently review VT258, particularly the exact zero plane, positivity of the reflected cell transfer and all exponents in the compact label comparison.
 
 - 29 December 2026 UTC. Independently review NS258, especially the joint marginal coupling, exchange of leaf roles, exact incidence counts and conditioning on periodic prescribed links before pressure integration.
 

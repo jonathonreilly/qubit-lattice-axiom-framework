@@ -5,6 +5,8 @@ lease_until: 2026-12-29T20:17:30Z
 
 ## State of attack
 
+**29 December 2026 UTC, 278.** [DP278 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/delete278.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/delete278.py) and [source transfers](../../../../../research/mass-gap/ym4d-20261215/followup/sources278.md). For $u=m^{-9/2}$, deleting every contact changes the normalized four-field pressure by at most $O(m^{-1/2})$. Keeping isolated pairs reduces this to $O(m^{-1})$, relatively vanishing on SP278 (4). **Decision.** For the four-field upper first prove the exact root threshold (2) on separated products, with nonzero roots allowed. For static simplicity keep the weaker one-field [SP278 (2)](../../../../../research/mass-gap/ym4d-20261215/followup/alternative278.md). The full physical priority remains [RP278 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/reciprocal278.md) on one circle, including the rare states in [CR278](../../../../../research/mass-gap/ym4d-20261215/followup/critic278.md). No pressure upper, interacting total match, unselected uniqueness or physical edge is proved.
+
 **29 December 2026 UTC, 278.** [SP278 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/alternative278.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/alternative278.py). On the stated UV235 inputs the four-field pressure is at least $c\min(um^4,1)$ uniformly in $u>0$. Vanishing therefore requires $um^4\to0$. For static simplicity a signed product on one ordinary field at even order $k\sim\beta s^3$ on distinct blocks suffices if its absolute $k$th root has liminf zero for each fixed test on the common subsequence. **Decision.** Attack that one-field average first for the static comparison, and test (3) for the pressure at $u=m^{-9/2}$. The latter lower is $c/\sqrt m$ and does not rule out vanishing. Neither product upper, unselected simplicity, total interacting identification nor full physical contraction is established.
 
 **29 December 2026 UTC, 278.** [RP278 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/reciprocal278.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/reciprocal278.py). At one period a reciprocal moment of the display and row kernels lies between two powers of the ordinary heat at that very period. The four-arc read has second moment at most one, and both growing rare examples of [CR278](../../../../../research/mass-gap/ym4d-20261215/followup/critic278.md) now pass. **Decision.** For the exact projection use (4) with all marks retained on one ordinary circle. At $j=M$, $8\mid M$, side $2M$, sufficiently large fixed $M/m\to A_0$ on UV235, lower bound $E W^{-1/8}$ by $(9/10)^{1/16}$. Do not demand a limit of one at fixed aspect. Its Wilson lower, nontrivial total match, unselected simplicity and physical gap remain open.
@@ -196,6 +198,9 @@ lease_until: 2026-12-29T20:17:30Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: DP278 on the ordinary GP274 pressure, SP278 (4) only for relative error -> removal of overlapping supports
+- open: DP278 (2) on separated products -> vanishing pressure
 
 - argued: SP278 on UV235, LM276 and GP274 -> pressure floor and one-field condition for simplicity
 - open: SP278 (2) signed root on each fixed test -> static match
@@ -1872,6 +1877,8 @@ lease_until: 2026-12-29T20:17:30Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Recheck DP278 at the repeated-letter factorial, scaled activity bound on pairs, common disk and threshold orders.
 
 - 29 December 2026 UTC. Recheck SP278 at the distinct-root barrier, off-axis tile error with fixed slack, all four positive buffers and tensor projection over common signs.
 

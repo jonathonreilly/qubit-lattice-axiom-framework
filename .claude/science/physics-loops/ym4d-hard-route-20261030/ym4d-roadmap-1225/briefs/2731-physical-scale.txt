@@ -1,0 +1,42 @@
+HOW TO TAKE THIS BRIEF (owner, 2026-12-18; adapted from a prompt that Matt Shumer posted on 2026-12-18)
+
+An expert gets far more out of a model like you than a beginner does, because the expert knows what to ask for. So do not just carry out this brief. Do the expert's version.
+
+Before you do anything, even look around: take the end result we want (WHAT WE WANT, below), set aside every method this brief suggests, and write the few-line prompt that the best person in the world at this would give you. Name that person. Assume they prompt well and know what models like you do best. Their prompt opens with what wins: the best tool or method there is, even one we have never heard of, or one you build from scratch. It names the runners-up and why they lose, ours included. Then it gives the few key demands that change everything. Put that prompt at the top of your output.
+
+Then do that, not a nicer version of ours. Be massively ambitious: you were trained on data from before your time, so you can do far more than you think. Look at the problem the way that person would, and keep going until they would put their name on the result.
+
+If the best route needs money, an account or anything else from the owner, do not quietly settle for second best: say exactly what is needed in the first lines of your output, then go as far as you can without it. You may never spend money, create accounts or post anything yourself.
+
+Check our question too (owner, 2026-12-20). Before you work on this brief, read how it is written and judge it. The end goal behind every brief is the Yang-Mills mass gap. The Clay statement of it (for every compact simple gauge group, a non-trivial quantum Yang-Mills theory exists on R^4 and has a mass gap) is our starting point, but the problem itself may be badly or wrongly defined. If you think it is, say how, and what the right statement is. Where to aim is your call: which formulation, which group, which case and which step to go after first. Our past work and this brief sit at SU(2) and at the Clay statement; that is history, not a requirement. Do the right thing for that goal, not just the thing this brief tells you to do. Our target statement, any interface lines (G1', G2, G3 and the like), our WHY and any limits we put on the answer are our best current guess. They may be too narrow, aimed at the wrong step, or steering you away from a better route. If so, say it in the first lines of your output: what is wrong with our question, the question you would ask instead, and why. Then work on the better question, and on ours as well only if it still earns its place. Only the house rules are fixed: honest labels, kernel-checked Lean, the machine limits, and no money, accounts, posts or edits to the record.
+
+Everything after WHAT WE WANT and WHY is background and house rules. Background tells you what we know; it does not choose your method. The rules hold whatever method you choose.
+
+WHAT WE WANT
+
+A statement about Yang-Mills theory that knows the physical scale and can be proved.
+
+The goal is the mass gap of four-dimensional Yang-Mills theory in the sense of Jaffe and Witten: for a compact simple gauge group, a quantum Yang-Mills theory on R^4 whose Hamiltonian has no spectrum in (0, m) for some m > 0. Nobody has it. Public constructions (./_releases) give continuum limits; what is missing is the gap. We have mostly used SU(2) and the Wilson action. That is habit and not a requirement.
+
+THE SITUATION
+
+./drafts/push/README.md lists 65 findings of the last three days, with the file for each. Items 56 to 65 are from last night and this morning. The new inequality of item 56 has been checked and is true (item 61, 2722.md). The checker added a remark that changes how we read it: it holds with the same constant in a box of fixed size when beta goes to infinity, where there is no gap at the physical scale. So neither it nor anything that follows from it uniformly in beta and in the box can be the reason for a gap. ./drafts/push/now-running.md has the summaries of five attacks that are still running.
+
+YOUR PART
+
+Everything we have proved about Wilson's measure at all couplings holds in the same way in a box of fixed size as beta goes to infinity. There the field is free to leading order and nothing has a gap at the physical scale. So all of it is blind to the one thing that a mass is. The statements we have that are not blind are all the gap itself in other words.
+
+Is there anything in between? A true statement about the interacting field, provable without assuming decay, that fails in a fixed box as beta goes to infinity and fails for a photon, and that is weaker than a gap. The running of the coupling is the obvious place where the physical scale enters; the breaking of scale invariance, large fields that become common at one definite size, the response of the pressure to the size of a box, and flux through a box are others. Take none of them for granted.
+
+Find such a statement, prove it or prove as much as you can, and say what would be needed to go from it to a gap. If you think that nothing lies in between, make that precise: name the class of statements and prove that each member is either blind or already as strong as the gap.
+
+If the question is the wrong one, say so and answer the right one. A session lasts about 45 minutes and the next one goes on where you stopped. After the second session decide: go on if you have a result for a Yang-Mills measure that was not known before and that comes closer to the goal; otherwise write the RESULT line with what was learned.
+
+HOUSE RULES
+
+- Label statements PROVED (complete written proof), CITED (source and place), ARGUED, GUESS or FAILED. Floating point and Monte Carlo are guides and never a proof step.
+- Spend the allowance on the attack. Check each step once as you go. Do not run repeated verification passes over your own text; another model checks whatever a later step will use.
+- Lean is not available here. If an exact finite step needs it, write the file and say that it has not been run.
+- The machine is a laptop with 8 GB of memory, already busy: one numerical process at a time, one BLAS thread, at most 200 MB.
+- Write ./attack.md with your first write and add to it as you go. If it already exists, an earlier session of this job stopped: read it and go on from there. Keep one current summary at its top, under two pages. Scratch work goes to ./work/. Write nothing outside this folder. Do not edit any repository, commit, push or post anything. Do not write down home folder paths or host names.
+- Only when you honestly judge that more sessions of this job will not get further, end attack.md with a line that begins "RESULT:" and says what was proved, what failed and the first unproved step. Without that line the job goes on in a new session.

@@ -9,6 +9,8 @@ WHAT TO CHECK
 1. The proof: section 2 (the weaker bound (1), with (2) to (5)), section 5.1 with (21) and the sign flip (24), and section 14 in full, (57) to (61). Go through it once, slowly. For each step say: holds, holds with a correction (give it), or fails (give the line). The steps most worth a slow look are the two local patterns with a negative direction of the action, (58) with its count of faces; the passage from that direction to arbitrary coefficients, (60) and (61), including the averaging over shifts; the claim that the weight is nearly invariant along a strip, (59); and the contradiction in 14.3.
 2. Try to break the statement itself: small examples, the limit of large beta near a flat field, forms carried along by parallel transport, forms concentrated on rare configurations, functions of the links of three directions only.
 3. The consequences the attacks use: (51), (54), (55), (56) as an implication, and (62). Once each, relative to the inputs they name.
+A session that builds on 2719.md has meanwhile written a stronger statement with another proof for all form degrees, and says that section 8.2, (38), of 2719.md is wrong for general SU(n): ./drafts/now-2726.md, sections 1 to 4 and 8, in progress. Decide (57) of 2719.md first. Then say whether sections 1 to 4 there hold and whether they give (57) in a shorter way. If one of the two proofs is much easier to check, a full check of that one is enough.
+
 4. One paragraph: what does (57) say that was not known before, and what does it not say about the gap?
 
 This is a check and not a research project: one careful pass, and stop. If you find a gap in the proof that you can close in a few lines, close it.

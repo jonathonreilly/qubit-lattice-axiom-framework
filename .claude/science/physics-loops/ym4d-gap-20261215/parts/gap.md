@@ -5,6 +5,8 @@ lease_until: 2026-12-29T14:18:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 271.** [FZ271 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/match271.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/match271.py). The excess in FS270 equals the normalized negative log affinity cost on a deterministic grid of $O(V/\lfloor\beta^{1/200}\rfloor)$ links up to $o(1)$, here $V=s^4$. Under UT34H (10) it also equals a signed sum over nearby zeros up to $o(1)$. **Decision.** Test (9) on the two ordinary outer laws at $u=n^{-2}$ or the integrated count in (8) inside $\beta^{-1-1/40}$. Retire pointwise dilution alone, which permits a positive excess across many scales. Neither the excess upper nor full vacuum uniqueness or the interacting match follows. Keep RF271 for the entire complement.
+
 **29 December 2026 UTC, 271.** [RF271 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/frame271.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/frame271.py) and [source comparison](../../../../../research/mass-gap/ym4d-20261215/followup/sources271.md). For the stated reset masks, intermediate spins of order $\sqrt V$ carry the ordinary signed exchange in the mean. Every nonzero spin lies in the transfer null space. One joint singlet with $k$ auxiliary pairs recovers the complete purity to relative loss $O(1/k)$ and costs order $(kV)^{-3/2}$ in success probability. **Decision.** Retire low-spin truncation for these masks. On UV235 at $s=2M$, $8\mid M$, $M/m\to A_0>0$, bound negative-swap success by $9D_k/100-(D_k-D_{k+1})/2$ with fixed slack in units of $D_k$. Hidden slow signs pass the angular estimates and fail this bound. Ordinary heat, total interacting matching, unselected simplicity and the edge remain open.
 
 **29 December 2026 UTC, 270.** [NG270 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/grid270.md) and [rational controls](../../../../../research/mass-gap/ym4d-20261215/followup/grid270.py). Even after arbitrary positive reweighting and empirical Perron normalization, subexponential independent grids from the triangular one-face proposal have exponentially small overlap with the entire actual slow band, without ST227. **Decision.** Retire reweighting such sparse grids as a means of recovering the true directions. No eigenvalue-ratio obstruction follows from this alone. Prioritize EX270 (6) on the stated UV235 sequence, including its intermediate null space. For a sampling alternative enforce horizontal plaquette correlations in the proposal before drawing a row, then test its paired cost in TR270 (3). FS270 (1), the full physical heat upper, interacting total match, unselected uniqueness and edge remain open.
@@ -118,6 +120,9 @@ lease_until: 2026-12-29T14:18:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: FZ271 on Wilson conditioning, additionally UT34H for (4)–(5) -> finite grid and complex zeros for FS270
+- open: FZ271 (9) vanishing normalized cost -> fixed-rank scalar test
 
 - argued: RF271 given EX270 (3), RC270 and TR270 §2 -> spin localization and a shared-singlet estimate for ordinary purity
 - open: RF271 §5 absolute negative-swap upper -> OR263 all-wait contraction
@@ -1721,6 +1726,8 @@ lease_until: 2026-12-29T14:18:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Check FZ271 independently at conditional cell ranks, bad cells under tilted Wilson laws, the analytic remainder and aggregation across scales.
 
 - 29 December 2026 UTC. Recheck RF271 at the reset columns, quaternion orbit law, repeated spectral phases, two reflected scores and difference between joint and separate projections.
 

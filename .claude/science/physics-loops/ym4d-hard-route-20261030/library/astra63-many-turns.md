@@ -1,4 +1,4 @@
-*Row 2760, gpt-6.3-astra max, state during its third session, 29 December 2026, 21:50 UTC. Written by the author, NOT CHECKED by another model, no Lean run. The job goes on; the final file will replace this one.*
+*Row 2760, gpt-6.3-astra max, state after its third session, 29 December 2026, 22:20 UTC; the job waits for the account. Written by the author, NOT CHECKED by another model, no Lean run. The final file will replace this one.*
 
 # What a turn costs in the Wilson field
 
@@ -6,17 +6,33 @@
 
 ## Current summary
 
-**PROVED on paper, §§25–30.** At unit Wilson coupling for SU(2), even if every single link may reach arbitrarily high spin, there is a volume-independent price for missing one *joint* band on a square. For each time link fix any one incident square. On a visit to the time block measure the potential of just that row. In the measured part all four degrees (twice the spins) are \(n+O(n^{1/4})\), their sum is between \(4n\) and \(4n+7\), and the two spins at each corner combine to degree \(O(n^{1/4})\). All other variables are free. This is an orthogonal resolution in the energy of the **actual** intervening inverse, with no small label weight. It also works in §7's split, where light and three free colours carry a neutral signal through order \(R^2\) returns without ever using that band.
+**PROVED on paper, §§25–41.** On the ordinary SU(2) Wilson four-torus at unit coupling there is a price per return for avoiding a prescribed rare part of the field. A return consists of two mixed Hessian crossings. Choose any one incident square for each time link. On that row's potential measure just four consecutive totals \(4n,\ldots,4n+3\) of the four link degrees (twice the spins), when all four degrees are \(n+O_\beta(n^{1/4})\) and each pair combines nearly to a singlet at its corner. Require the measurement **only** when a specified exterior plaquette is in a ball of Haar volume \(e^{-\sqrt n}\). The ball can be fixed in advance. Every other total, corner and exterior is left open.
 
-**Size of the loss.** At any fixed positive \(\beta\), write \(L_n=2n\log(2n/(e\beta))\). One return consists of two crossings. Omitting the band costs at least \(\exp[-L_n-C_\beta n^{1/4}]\) of the norm per return. If the unrestricted return norm is within \(e^{-L_n}\) of one, the resulting deficit is at most \(\exp[-L_n+C_\beta n^{1/4}]\). This last hypothesis has not been verified. See (126)–(128) for the unconditional operator bounds and their dependence on \(\beta\). The normalization follows from a corner calculation placing the exact factor \(1/2\) on four simultaneous rises. The exterior derivative costs are summed separately.
+Write \(L_n=2n\log(2n/(e\beta))\). For each fixed \(\beta>0\) and sufficiently large \(n\), omitting this part of the intervening inverse costs at least
+\[
+                       g=\exp[-L_n-C_\beta n^{3/4}]
+\]
+of the operator norm per return, uniformly in the volume. Even allowing up to \(g\ell/4\) visits in \(\ell\) returns costs \(e^{-g\ell/4}\) per grouped count. This uses orthogonal projection in the actual intervening energy, with no label weight. See (174)–(175) for arbitrary events on a bounded number of exterior links and (179) for the extreme values of the twenty surrounding staples. Light and three free colours in §7's alternating split transmit a neutral square through order \(d^2\) returns without any such visits.
 
-**Order matters.** For \(k/2\le\ell\le k\) returns and \(L_n/\log k\) in a fixed compact subinterval of \((0,1)\), the signal needs \(j=k\exp[-L_n+O_\beta(n^{1/4})]\) such visits. After grouping by the number of very short gaps as specified in §30, even a collection of \(\exp[j(L_n-C_\beta n^{1/4})]\) prescribed orders cannot carry the signal. The number available is at most \(\exp[j(L_n+C'_\beta n^{1/4})]\). This charges families of *ordinary* gaps with the right sizes. The grouping is part of the theorem.
+**Why the exterior matters.** A different result in §§37–39 shows actual concentration. As all four degrees rise together the amplitude changes with a specified real reading \(B\) of the twenty neighbouring staples. On the slow part of the original response, averaged over heights \(N\) to \(2N\), almost all of a projected amplitude's square lies in intervals of probability \(O_\beta(N^{-1/16})\). These intervals depend on the response. See (170)–(171) for the exact averaging and (173) for a source-dependent counting bound. The result for a ball fixed in advance instead uses propagation of harmonic coefficients from a small set. It makes no claim that every ball captures almost all the amplitude.
 
-**Earlier author results.** Sections 16–23 use one conditional scalar on one link, in a different resolution. They charge missing this scalar even on sparse links in the middle with all exterior returns summed, (98)–(104). Sections 12–14 give an unrestricted strong-coupling estimate. For SU(4) with exponent \((\beta/4)\sum_p\operatorname{ReTr} U_p\), \(0<\beta\le1\), the reported crossing factor and lattice transfer ratio are at most \(72/73\) and \(e^{-1/10}\). For SU(\(N\)) with exponent \((\beta/N)\sum_p\operatorname{ReTr} U_p\), \(0<\beta\le N^2/16\), they are at most \(225/227\) and \(e^{-1/12}\). At SU(2) this reaches only \(1/4\).
+**Relative law in a separate, simultaneous expansion (156).** At any fixed \(\beta>0\), the amplitudes of the next four degrees and the previous four have opposite signs after the isometric identification in (149), up to an error controlled there. Take \(k/2\le\ell\le k\) returns and \(L_n=2n\log(2n/(e\beta))\) with \(L_n/\log k\) in any fixed compact subinterval of \((0,1)\). Apart from an absolute sum \(\le e^{-k^\delta}\) of grouped coefficients, the visit counts satisfy
+\[
+   j_n\ge k\exp[-L_n-C_\beta n^{1/4}],\qquad
+   {j_{n+1}\over j_n}=\left({\beta\over2n}\right)^2
+                                      (1+O_\beta(n^{-3/4})).
+\]
+Even with correct counts, a rule using all earlier labels to bias where the upper label appears pays an exponential price, (160)–(166). Here all gaps are summed at fixed length before taking absolute values on the ordered binary strings. The comparison distribution in §36 is a bound on signed sums. It assigns no probabilities to individual field paths.
 
-**ARGUED / open.** Keep Jaffe and Witten's question. A cost for each order does not yet beat the number of orders in the unrestricted SU(2) sum. The next issue is how ordinary gaps combine, including their correlations. There is no proof of an unrestricted price at unit SU(2) coupling, no construction of a slow Wilson signal and no bound in physical units under refinement.
+**Without the rare event.** Equation (109) uses eight totals with the same type of angular restrictions. The norm deficit per return is at least \(\exp[-L_n-C_\beta n^{1/4}]\), with no volume dependence. If the unrestricted norm is within \(e^{-L_n}\) of one, the deficit is at most \(\exp[-L_n+C_\beta n^{1/4}]\). That hypothesis has not been verified. The unconditional bounds are (126)–(128). Sections 30–32 charge sparse lists of ordinary spacings, excessive clumping and alternation, and prediction of residues from preceding gaps.
 
-**Evidence.** Author arguments without independent review. Lean is unavailable here. The finite drafts have not been run. No money, account or outside action was needed. The source and evidence inventory is at the end.
+**Through the middle.** Section 33 uses a different split and just four totals of a whole spatial square there. For unit spatial marks distance \(d\) apart the absolute sum through \(L-1\) measured visits is at most \(C\exp[-c\min(x,x^2/L)]\), \(x=d\exp[-L_n/2-C_\beta n^{1/4}]\) at fixed coupling. All other turns, even in the exterior, have been summed at each count. This holds for arbitrary spatial readings on the two planes. In the alternating split light and three free colours carry a neutral signal through order \(d^2\) returns without any such visits.
+
+**Earlier work.** Sections 12–14 give an unrestricted estimate through \(\beta=N^2/16\) for SU(\(N\)) with normalized fundamental trace. This includes SU(4) at unit coupling. It reaches only \(1/4\) for SU(2). Sections 16–23 use single-link tests.
+
+**FAILED for the full SU(2) cost at unit coupling.** The remaining signed sum can still use all the required bands with the correct signs, frequencies and order. No slow Wilson signal is constructed. I retain Jaffe and Witten's continuum question. There is no positive mass in physical units proved here. See §41 for the outstanding calculation.
+
+**Evidence.** Author proofs without independent review. A direct integer-polynomial check passed on 1,296 small corner vectors. The three Lean files are unrun drafts. No money, account or outside action was needed. The source inventory is at the end.
 
 ## Investigation
 
@@ -2236,7 +2252,555 @@ This proves (143). The use of \(F_{m_*}^{-1}\) is important for retaining the co
 For all rows at least two layers inside \(I\), (143) holds with the same type of right side. Indeed for any \(X\) row use the two direction-1 sides of its square in §8.1. The commutator there tests the two known entries with at most four more derivatives including a scalar \(L\). One may include repeated-axis insertions at both links to obtain all four quaternion readings at each. The reconstruction is then a polynomial by the full Gram identity of §4. Thus one can use up to five extra derivative orders, enlarging \(r_0\) by a fixed amount. Fixed derivatives and \(L\) on tests in the norm of order \(r\) cost a polynomial in \(b+n\), by §28.2 in the full law. The scale change from \(r\) to \(r+5\) costs at most \((1+5\epsilon/(C_\epsilon b+\epsilon(r+1)))^r\le e^5\). The direct source and curl errors of the commutator cost just a polynomial times \(q\). This proves the claim, increasing \(C\) in (143). In particular the single same-plane weight used below preserves the four-row constraints.
 
 
+#### 33.3 Getting back to the interior norm
+
+A direct fixed-order reduction of (143) could lose an exponential in \(n\). The following use of the full low band avoids it. First get a crude bound on all rows in an interval \(J_0\) obtained by removing \(C(n+1)\) more boundary layers from \(I\),
+\[
+               \|u_{J_0}\|\le e^{C n\log(2+n)}q .              \tag{144}
+\]
+Indeed at the large fixed scale \(Z_0=C_1 b(n+1)^2\) of (21) the ratio of the test norms through \(r_0\) is at most \((C_1 b(n+1)^2)^{r_0}\). Use (21) one layer per order in the tested row equation. More explicitly, commute \(J_j\) through \((Z_0^2+L)^{-1}\) up to order \(s-1\). The commutator \(C b j(1+C/Z_0)^j\) is absorbed by \(Z_0^2\) for \(s\le r_0\). The scalar second derivative bound gains two orders with scaled cost \(C/Z_0^2\). Thus testing \((Z_0^2+L)u=Hu+(Z_0^2-V_{\rm frame})u-A_{\rm frame}D_{\rm frame}u\) against the scalar resolvent costs at most a constant times the preceding bound, as in §8.1, plus \(C q\) by form Cauchy–Schwarz. Only one layer of new rows occurs. Iteration proves (144).
+
+Write \(z=1_{[0,1]}(H)u\), without a size assumption on \(u\). If \(J'\) is at least \(r_0+2\) layers inside \(J\), then
+\[
+             {\cal T}(z_{J'})\le C(\|u_J\|+q).                  \tag{145}
+\]
+To see this, \(\|z_J\|\le\|u_J\|+q\) and \(Hz\) is in the band with norm at most \(q\). For a fixed order \(r\le r_0\) use \(Z=C_\epsilon b+\epsilon(r+1)\) for all induction steps up to \(r\). On the full band, §28.2's bound gives \(\|J_j Hz\|\le Z^j q\) through this order. For \(z\) itself, bound the \(j\)-th derivative array on the rows obtained by deleting \(j\) layers from \(J\). When pairing to get the next derivative, the differentiated equation on the smaller set only uses rows in the preceding set, by the support of \(V_{\rm frame}\). The constant frame derivative stays on the same row. The free derivatives still run over **all** field variables. The same inequality as in §28.2, after division by \(\|u_J\|+q\), closes the induction. Taking the top order for each \(r\) proves (145).
+
+Test (143) on the smaller set with \(z_{J'}\), using \(\|u-z\|\le q\). For \(B=F_{4n}e^{C h_n}\) large enough this gives
+\[
+                  (\|u_{J'}\|+q)^2\le B q (\|u_J\|+q) .         \tag{146}
+\]
+Indeed the replacement error is at most \(q\|u_{J'}\|\), absorbed on the right. Starting at (144) and taking \(C_2\log(n+2)\) successive square roots reduces its excess factor to a constant, since \(2^{-C_2\log(n+2)} n\log(n+2)\) is bounded for \(C_2\) large. A zero \(q\) is already covered by (144). The total width used is \(O((n+1)\log(n+2))\). Thus in the middle quarters \(\Omega\) of the arcs
+\[
+              Q(u)\ge p_n e^{-C h_n}\|1_\Omega u\|^2             \tag{147}
+\]
+when the arcs are long enough. This is a bound on a form with no restriction on the size of its exterior response.
+
+#### 33.4 Returning to the covariance
+
+Take \(\mu_*=p_n e^{-C h_n}\le c/b\) in (147). The positive bottom \(D\ge c/b\) follows from (5) because \(Y\) omits time. Only fixed-volume positivity of the other block is needed. For real \(0<t<1\) the inverse with \(J_c+(1-t)(J-J_c)\) in (18) comes from \(t Q(x+y_c)+(1-t)Q(x+y)\), with a common \(X\) row block and one constrained \(Y\) block. This is verified by eliminating the two \(Y\) unknowns separately. The squared-norm variance identity bounds \(t(1-t)Q(y-y_c)\) by this energy. Together with (147) it gives (22) with \(\mu_*\). A row weight constant on each plane preserves (139) exactly, including the sum over four rows. Ramp its log by at most \(c\sqrt{t\mu_*/\beta}\) per layer inside \(\Omega\), from zero to at least \(c'd\sqrt{t\mu_*/\beta}\) on each arc. The real-part cost from off-diagonal blocks is quadratic in this increment, by pairing opposite entries. By (22) and (1) it is at most half the energy. Testing at the two ends gives (23) with \(x\) as in §33, adjusting \(C\).
+
+The remaining analytic step is precisely §8.2–3. The positive contraction obtained by normalizing \(K^*(J-J_c)K\) by \(A-K^*J_c K\) gives sector boundedness of the generating function at \(1-t\) and a total absolute bound one on the coefficient sum. Interpolating (23) in the fixed log rectangle and using the sides \(1-a+y\pm i y\) of §8.3 gives \(C(j+1)^{-1}e^{-c\min(x,x^2/(j+1))}\), hence (140). For shorter arcs \(x\) is bounded, so use the total absolute bound. Inserting (141) into (140) proves the assertion there. The alternating free comparison can keep both marks on even planes and polarization 3. Its wave and linear coefficient sector still reduces the blocks, since the extra change at those planes affects only other polarizations. The joint test is again absent in the polynomial comparison.
+
+For clarity about the upper approximation mentioned after (141), work now with §7's original partition and test (139) on its covering squares everywhere. On each affected row remove the union of tails for all incident tested squares. These projections commute since the totals are functions of the separate Haar degrees. In the law removing the faces touching their union of links they are orthogonal degree projections and commute with all frame derivatives. The union cost in squared first derivative norm is bounded by the sum of the individual costs in that law. All changes of measure cost \(e^{Cb}\) since a row has at most six incident squares. The approximant has zero (139) on every square, as the inside divergence preserves link degrees. Apply (114) and the high-energy estimate of §29 to get the same upper inequality in (126) for this new complement. This upper estimate concerns lengths where the total is recorded. It has not been used to truncate the exterior of (140).
+
+
+### 34. The relative sign and rate in two adjacent bands
+
+**PROVED.** At fixed coupling there is a more precise local result than dividing two estimates with \(e^{C_\beta n^{1/4}}\) errors. Move the four-degree window by four. After a known change of normalization, the new signal must be **opposite in sign** to the old one transported by the four simultaneous rises, up to relative error \(O_\beta(n^{-3/4})\) and an error controlled by the energy. This statement is on the Wilson response before taking the squares that count visits. In this section constants may depend on a fixed \(0<\beta<\infty\). Use either partition of §28, one arbitrary incident square per \(Y\) row, and all the copies and removed laws of (116).
+
+Write \(m\) on a projection for total degree exactly \(m\). Use (108) and define
+\[
+ \begin{split}
+   X_n(u)&=\left(F_m\Pi_{p,m} f_p\right)_{i\in Y,\ 4n\le m<4n+4},\\
+   Y_n(u_Y)&=\left({F_m\over F_{4n+3}}\Pi_{p,m} B_i u_i
+                           \right)_{i\in Y,\ 4n\le m<4n+4},\\
+   r_n&=F_{4n+3}/F_{4n+7}
+           ={\beta\over2n}\big(1+O_\beta(1/n)\big).
+ \end{split}                                                     \tag{148}
+\]
+Here \(p=p(i)\), and \(f_p\) is the four-row potential of §33.1. All corner labels are allowed. Norms use the orthogonal sum of scalar Haar blocks and the exterior probabilities. The \(X_n\) are used in the proof. Only \(Y_n\) will be measured, even on squares which also use \(X\) rows. Denote by \(S_n\) the isometry shifting each tuple by \({\bf1}\), given on each corner block by \(R_{\bf d}\) divided by its singular value (110). Thus carriers have an identified target space at the next total, with no phase choice. The estimate is
+\[
+ \boxed{\quad
+   \|Y_{n+1}(u_Y)+r_n S_n Y_n(u_Y)\|
+      \le C n^{-3/4} r_n\|Y_n(u_Y)\|+{C\over n}\sqrt{Q(u)} .
+       \quad}                                                    \tag{149}
+\]
+There is also a lower bound at a single group of **four**, on just these own-row readings,
+\[
+       \|u\|\le F_{4n+3} e^{C n^{1/4}}
+                         \big(\sqrt{Q(u)}+\|Y_n(u_Y)\|\big).     \tag{150}
+\]
+We give the proof since the two absolute bounds on \(X_n\) alone do not imply the relative precision in (149).
+
+#### 34.1 Exterior frequencies on the band
+
+**PROVED.** Put \(h=\lceil n^{1/4}\rceil\) in this section. For \(z=1_{[0,1]}(H)z\), and \(4n-8\le m\le4n+12\), the following parts of \(F_m\Pi_{p,m} f_p(z)\) have summed norm at most \(e^{-A h}\|z\|\) for any preassigned \(A\), with \(K=K(A,\beta)\) sufficiently large.
+* A corner degree exceeds \(K h\).
+* The scalar exterior \(L^\circ\) in the corresponding removed law exceeds \(K^2 h^2\).
+
+The bounds also hold for \(F_m\Pi_{p,m}B_i z_i\), and for the first exterior derivative of the potential **after** the stated spectral cut. For the corner cut the derivative is on the selected scalar blocks. All estimates in this paragraph sum over the indicated copies and totals. An imbalance \(\max |d_i-m/4|>C K h\) implies one of the corner violations because adjacent differences are at most the corresponding corner degree.
+
+Here are details of the stronger version of (114) used for this claim. For \(s\le h\), take the maximum over such \(s\) in the definition of \(A_D\) in §27 after replacing the projected vector by \(Z^{-s}J_s^{\rm out}\Pi_{p,D} z\), \(Z=C_\beta h\). Denote this supremum by \(A_D'\). Then
+\[
+              A_D'\le F_m^{-1}\exp(C_\beta m^{1/4}
+                         +C_\beta h-J),\qquad m\ge C_\beta\sqrt h+8 .
+                                                                    \tag{151}
+\]
+To verify it, commute only the exterior derivatives through the projected equation. They leave the two principal square drift coefficients exactly unchanged, including (115) and the two mixed vertices. The scalar exterior commutator contributes \(C_\beta s(1+C/Z)^s\) times the maximum of the scaled undifferentiated norms on this same block, by §3. It therefore costs \(C_\beta h/m^2\) in the paired estimate. The exterior one-form terms can be left on the scalar side as errors. The constant frame first derivatives cost \(C/m\) in the estimate, since the full derivative of \(J_s^{\rm out}\) occurs on the left. For an ordered word with a prescribed exterior derivative at its right end, use the full ordered array of length \(s+1\) (for a row-dependent derivative use the subarray with that specified last index). Its norm is bounded by the same full gradient norm. No commutation of the individual frame letters is needed. Exterior potential matrices and commutators of local multipliers cost bounded constants before pairing by \((1+C/Z)^s\) and bounded incidence, hence \(C_\beta/m^2\) for zero order terms with unchanged total. All changed multipliers and other-face terms of §27 have their previous bounds times a fixed constant by the same product rule. The band source \(Hz\) belongs to the band with norm at most \(\|z\|\).
+
+For explicit comparison start at \(m_*= \lceil C_1\sqrt h\rceil+8\). For \(m\ge m_*-4\) use
+\[
+     F_m^{-1}\exp\!\left(B_1 m^{1/4}
+                   +B_2\sum_{v=m_*-4}^{m}{h\over v^2}-J\right).
+\]
+The factor \(e^{-J}\) is unchanged on the principal inputs and costs a bounded factor elsewhere. The ratio for four rises now gains the additional factor \(\exp[-cB_2 h/m^2]\). Choose \(B_1,B_2\) large enough for the table of §27 and the added commutator, then \(C_1\) large and \(n\) large, so the comparison decreases in \(m\) with \(J\) fixed. For the supremum argument freeze the total-dependent part at \(M\), and **also** replace \(J\) by \(\min(J,M)\). This preserves the ratio bounds and makes the reciprocal majorant bounded at fixed \(M\). The suprema tend to zero at infinity before division, using one extra derivative on the full unit band as in §27. For the initial totals \(A_D'\le e^{C_\beta h}\) by the full derivative estimate of §28.2 through \(h+2\) and the positive square gap. To sum over copies here, apply one inside derivative to the full array with the projected inside degree removed by the gap, then sum using the bounded incidences. Taking the full derivative norm of the projection uses the scalar inside Casimir, so the same comparison applies when this derivative is inside. The possible initial factor \(F_{m_*}e^{m_*}\) costs \(e^{O_\beta(\sqrt h\log(2+h))}\le e^{C_\beta h}\). Finally the extra sum in the exponent is \(O_\beta(\sqrt h)\). Removing the freeze gives (151).
+
+Both potential maps use at most one inside derivative and division by a positive eigenvalue. A frame derivative changes the vertex labels by bounded amounts. Thus (151) gives the first assertion by summing the polynomial number of blocks. For the second, \(L^\circ\) costs \(C_\beta Z^2\) for two orders in the scaled norm through \(h\), by the commutator and divergence bound of §28.2. Take \(a=\lfloor h/2\rfloor\) powers. On the part above \(K^2 h^2\) the spectral bound gains \((K h)^{-2a}\), or \((K h)^{1-2a}\) for a first derivative. This dominates \(e^{C_\beta h}(C_\beta h)^{2a}\) with the desired exponential saving on choosing \(K\) large. These estimates use no differentiation of a spectral cutoff with respect to the exterior.
+
+#### 34.2 Controlling the forward error by one window
+
+**PROVED.** For any \(u\), on a given list of squares, the high tail calculation of (142) without a hole gives
+\[
+ \left(\sum_p\|d\Pi_{p,\ge4n+4} f_p\|^2\right)^{1/2}
+ \le C_\beta\left(q+
+           \left[\sum_{p,\ 4n\le m<4n+4}\|\Pi_{p,m} f_p\|^2
+                      \right]^{1/2}\right).                    \tag{152}
+\]
+The change is the touching drift paired against the derivative of the four intermediate totals. In that term move the derivative off the intermediate potential using the removed adjoint. The multiplier and its derivative and the removed drift on the finitely many touched links are bounded at fixed coupling. The result costs \(C_\beta A\) times the indicated intermediate norm, with \(A\) as in §33.1. This proves (152). It avoids any derivative assumption on the measured window.
+
+For now use \(u=z\) in the unit band and \(q=\sqrt{Q(z)}\). From (117), (118) and (152),
+\[
+                 \|z\|\le e^{C h}\big(\|X_n(z)\|+F_{4n}q\big).    \tag{153}
+\]
+Indeed (117) tests only balanced tuples with \(d_i>0\). On those, \(B_i z_i\) agrees with \(f_p\) up to the bounded operator on the error (118). For the upper four totals use (152) and the inside gap, and for the lower four use \(F_m\ge F_{4n}\). Consequently the \(e^{-A h}\|z\|\) remainders of §34.1 can be made smaller than \(e^{-c h}(\|X_n\|+F_{4n}q)\). Fix \(A\) and then \(K\) this way throughout the next calculation.
+
+For \(4n+4\le m<4n+8\), project the scalar equation of §28.3 on the output at total \(m\), keeping \(J\le Kh\) and exterior \(L^\circ\le K^2 h^2\). The exterior projection is the same for predecessor and successor on each square. The principal terms at each tuple \({\bf d}\) are
+\[
+       (E_{\bf d}+L^\circ) f_{\bf d}
+                   +\beta(m-4) R_{{\bf d}-{\bf1}}
+                                         f_{{\bf d}-{\bf1}} .    \tag{154}
+\]
+All four predecessor degrees are nonnegative. In this region \(E_{\bf d}=m^2/4+O_K(m+h^2)\). The factor in (110) satisfies \(r_v=1+O_K((h+1)^2/m^2)\) by its maximum and the numerator difference in §26. Since \(F_m/F_{m-4}=(m/(2\beta))(1+O(1/m))\), multiplying (154) by \(4F_m/m^2\) gives the corresponding entries of \(X_{n+1}+S_n X_n\), up to \(C_\beta/n\) times the two norms. The **plus** sign comes from the negative sign of the action and the \(-m\) in (112). The principal transport has no missing output on this cut. Indeed \(s=(a+c-j)/2\ge1\) at every corner, so all output blocks there have predecessors.
+
+We bound all the other entries of the projected equation in the same units.
+* In testing its scalar source \(\delta z\), the divergence construction in (142) on arbitrary unit tests in the output has cost \(C_\beta q\) before multiplication by \(4F_m/m^2\). Indeed an output test has first derivative norm at most \(C_K n\), and its square inverse gradient has first derivative norm bounded by \(C_K\) by the two separate inside and exterior bounds. The divergence terms on (118)'s errors cost \(C_\beta n q\). The total normalized cost is \(\le C_\beta F_{4n+7}q/n\).
+* For input totals \(m'\in[4n,4n+7]\), a touching face different from \(p\) has \(m'=m\pm1\). Its inside derivative costs \(C_\beta n\) and its exterior derivative can be moved to the test at cost \(C_\beta(1+Kh)\). The largest normalization ratio is \(F_m/F_{m-1}\le C_\beta n^{1/4}\). Hence the cost is at most \(C_\beta n^{-3/4}\) times the two window norms.
+* For another sign choice on \(p\) with \(m'=m-2\), the square preserves \(J\) and §26 supplies the extra factor \(C_K(h/n)^2\). Even with \(F_m/F_{m-2}\le C_\beta n^{1/2}\) this fits the preceding bound. For \(m'\ge m\) within those two windows the ratio is at most one, so the cost is \(O_\beta(1/n)\).
+* For all future inputs above \(4n+7\), use (152) **starting at \(n+1\)**. The drift costs at most \(C_\beta\) times the full derivative norm there. The result costs at most
+\[
+     C_\beta {F_{4n+7}\over n^2}
+             \big(q+\|X_{n+1}\|/F_{4n+4}\big).
+\]
+The ratio of the two \(F\)'s is \(O_\beta(n^{3/4})\). No still later window has to be estimated by dividing two absolute factorial bounds.
+
+There are only boundedly many neighbouring harmonic blocks and shifts. In the few estimates using just total degrees, use the orthogonal direct sum and the bounded multiplier before projection. On removing the output cut in the two principal terms, §34.1 and (153) give the stated negligible error. The predecessor term is controlled on exactly the same labels and exterior frequencies because \(S_n\) preserves them. Thus
+\[
+ \|X_{n+1}+S_n X_n\|\le
+       C_\beta n^{-3/4}(\|X_n\|+\|X_{n+1}\|)
+                             +C_\beta F_{4n+7}q/n .              \tag{155}
+\]
+This is a local evolution in the four degrees, with a uniform error for the whole low band. By the triangle inequality and the isometry, the term involving \(\|X_{n+1}\|\) can be removed on enlarging the constants for \(n\) large.
+
+
+#### 34.3 Returning to one row
+
+On \(J\le K h\) all four link degrees are at least \(n/2\) for large \(n\). Here \(B_i\) acting on the error in (118) costs at most \(C/n\), by the Haar eigenvalue on the chosen link. On the omitted part bound both \(B_i z_i\) and \(f_p\) by §34.1. Thus for \(a=n,n+1\),
+\[
+ \|F_{4a+3}Y_a(z_Y)-X_a(z)\|
+          \le C_\beta F_{4a+3}q/n+e^{-A h}\|z\| .
+\]
+Apply (153), absorbing the small multiple of \(\|X_n\|\) for the \(a=n\) identity. Substitution in (155) and division by \(F_{4n+7}\) proves (149) on the band. The same substitution in (153) gives (150) there. For arbitrary \(u\) use \(z=1_{[0,1]}(H)u,\ w=u-z\). Then \(\|w\|\le q=\sqrt{Q(u)}\), \(Q(w)\le q^2\), and \(\|J_1 w\|\le C_\beta q\) by (1). The \(Y_a\) tests on \(w_Y\) cost at most \(C_\beta q/n\), by the inside gap on the tested total degrees applied **before** \(B_i\), which preserves total. The scaled weights \(F_m/F_{4a+3}\) are at most one. Sum by the single chosen row per square copy and use bounded density comparison. This proves (149)–(150) on the whole form domain.
+
+### 35. A relative law for the actual counts
+
+**PROVED.** At a fixed \(\beta>0\), fix a sufficiently large integer \(n_0\) and a sufficiently small constant \(\epsilon_\beta>0\). Define for all \(n\ge n_0\) at once, with \(x,y\) from §29,
+\[
+       Z_n h=\sqrt{\epsilon_\beta}\,Y_n(y),\qquad
+       W_n=Z_n^* Z_n,\qquad W_*=R-\sum_{n\ge n_0} W_n .          \tag{156}
+\]
+The input to \(Z_n\) is the normalized \(X\) vector \(h\), not the order parameter \(h_n\). The sum is at most \(R/2\) as forms since the four-total windows are disjoint, the weights in (148) are at most one, and
+\[
+  \sum_i\|B_i y_i\|_{\mu_p^\circ}^2
+        \le C_\beta\|y\|^2\le C_\beta'\|D^{1/2}y\|^2 .
+\]
+For example one can take \(1/(2C_\beta')\) using the bound \(e^{42\beta}/(3\inf D)\) for \(C_\beta'\) with any uniform lower bound from (5) used for \(\inf D\). Indeed there are at most 21 faces meeting a square, each of action magnitude \(\le\beta\). Keep the same constant for every \(n\). These positive operators resolve fractions of the actual energy in the intervening solve. The \(W_n\) are a new resolution, different from \(V\) in §29. The four weights in (148) are included to compare adjacent bands at relative precision.
+
+Write \(D_R=I-R\). Equations (149)–(150) and the completed square in §29 give
+\[
+ \begin{split}
+ \|(Z_{n+1}+r_n S_n Z_n)v\|
+   &\le C_\beta n^{-3/4}r_n\|Z_n v\|+
+                           C_\beta n^{-1}\|D_R^{1/2}v\|,\\
+ D_R+W_n&\ge p_n e^{-C_\beta n^{1/4}} I .                        \tag{157}
+ \end{split}
+\]
+For the second inequality use \(H_{\rm diag}\le H+C_\beta I\) and absorb polynomial factors into the exponential. In particular the norm of the *sum* on the first line is small even though neither output has been thrown away. Squaring with a relative tolerance \(n^{-3/4}\), using the reverse triangle inequality for the lower comparison, yields
+\[
+ -C_\beta n^{-5/4} D_R-C_\beta n^{-3/4}r_n^2 W_n
+    \ \le\ W_{n+1}-r_n^2 W_n\
+    \le C_\beta n^{-5/4}D_R+C_\beta n^{-3/4}r_n^2 W_n .           \tag{158}
+\]
+For example use \(2AB\le n^{-3/4}A^2+n^{3/4}B^2\) on the contribution from \(n^{-1}D_R^{1/2}\). One can equally use a decomposition testing the sum and difference of the two amplitudes in (157) instead of their two squares. The parallelogram law keeps their total unchanged when using \(Z_{n+1}\) and \(r_n S_n Z_n\), leaving \((1-r_n^2) W_n\) in the remainder. The sum channel is suppressed by the **square** of the relative error on slow inputs. This is a sign-sensitive loss.
+
+Fix \(0<\theta_0<\theta_1<1\) as in §30. In a single expansion record all \(n\) in the indicated range and their successors, counting \(W_n\) uses as \(j_n\). Sum the orders with those counts at each \(\ell\). For \(k/2\le\ell\le k\), up to an absolute sum \(\le e^{-k^\delta}\) over the excluded count vectors and lengths, simultaneously
+\[
+ \boxed{\qquad
+ j_n\ge k p_n e^{-C_\beta n^{1/4}},\qquad
+ \left|{j_{n+1}\over j_n}\left({2n\over\beta}\right)^2-1\right|
+                               \le C_\beta n^{-3/4} .\qquad}     \tag{159}
+\]
+This determines a ratio to vanishing relative error where (129) alone allows factors diverging exponentially in \(n^{1/4}\). There is no assumption that at least one count vector carries a surviving signal.
+
+Here is the joint coefficient bound. Every unrecorded label is included in the positive remainder. As in §29, on a product of circles the operator norm of the polynomial for one return is bounded by its value at the radii, using the positive square roots of **all** summands. Taking just one radius \(1/2\), (157) proves the first estimate with exponentially small error as in (129). For the ratio, put \(p=r_n^2,\ e=n^{-3/4}\), and take radii \(e^{\sigma t}\) at \(n+1\) and \(\exp[-\sigma t p(1+\sigma B e)]\) at \(n\), where in the exponential notation the base is Euler's number. Here \(\sigma=\pm1,\ t=c e\), \(B\) is sufficiently large and \(c\) sufficiently small, both fixed. All other radii are one. The positive polynomial is bounded by
+\[
+ R+\sigma t(W_{n+1}-p W_n)-t B e p W_n
+                         +C t^2(W_{n+1}+p^2 W_n).
+\]
+By (158) the \(W_n\) increment is nonpositive and the \(D_R\) increment is at most \(D_R\), so the norm is at most one. When \(\sigma(j_{n+1}-p j_n)>2B e p j_n\), coefficient extraction gives \(\exp[-c' n^{-3/2}p j_n]\). With the first estimate already imposed this exponent has magnitude at least a fixed positive power of \(k\). The number of count vectors times lengths is at most \((k+1)^{O(\log k)}\). Decreasing \(\delta>0\) absorbs it. The \(O_\beta(1/n)\) in (148) is smaller than the error in (159).
+
+For example take any \(l=o(n^{3/4})\) with the whole interval in range. Multiplying the ratios and using the exact telescope of \(r_n\) gives on the same retained vectors
+\[
+                j_{n+l} F_{4(n+l)+3}^2
+                  =(1+o(1)) j_n F_{4n+3}^2 .
+\]
+At unit coupling the leading fraction passed to the next band is \(1/(4n^2)\) under (156). This is a ratio of counts of positive **pieces of the inverse**, not a law of successive classical spin measurements.
+
+
+### 36. How freely the two heights can be ordered
+
+**PROVED.** The relative loss in (157) also prices highly organized orders **with the right counts**. It is possible to keep the exact ordered string of the two labels, then take absolute values on those strings. Here the gaps between their uses are summed at the specified total length. Unlike the residue test of §32, these labels describe properties of the field solve.
+
+In the expansion (156) keep the two labels \(n,n+1\), summing all other labels into \(U=R-W_n-W_{n+1}\). Group by total length \(\ell\), number \(j\) of the two recorded labels together, and their binary string \(\sigma\) of length \(j\). Denote the coefficient by \(b_{\ell,j,\sigma}\). Give the upper label probability
+\[
+                     \pi={r_n^2\over 1+r_n^2}.
+\]
+Write \({\bf P}_\pi\) for the product probability on those strings. This is only a **comparison** distribution. At fixed coupling in §30's range of \(k,n,\ell\), for every choice of sets \(\mathcal E_{\ell,j}\) with
+\[
+           {\bf P}_\pi(\mathcal E_{\ell,j})
+                   \le \exp[-C_\beta n^{-2/3}\log(n)\,\pi j],
+                                                                    \tag{160}
+\]
+one has, for some \(\delta_0>0\),
+\[
+           \sum_{\ell,j}\ \sum_{\sigma\in\mathcal E_{\ell,j}}
+                       |b_{\ell,j,\sigma}|\le e^{-k^{\delta_0}}. \tag{161}
+\]
+For \(j=0\) the empty string is allowed. For example choose any deterministic rule using the preceding labels, and mark some positions for attention just before their current label is exposed. If \(B\) positions were marked, the strings with \(B\ge j/3\) and an upper-label fraction there differing from \(\pi\) by more than \(C'_\beta n^{-1/3}\sqrt{\log n}\,\pi\) satisfy (160). Thus even a rule adapted to the past cannot impose such a bias on a substantial part of a surviving sequence. This statement is about an absolute sum of the actual grouped coefficients. No concentration of individual field configurations is being assumed.
+
+**Proof.** All constants below may depend on \(\beta\). Put \(V=W_n+W_{n+1}\), \(G=(I-U)^{-1}\). By (157), \(0\le U\le (1-g)I\) with \(g=p_n e^{-C n^{1/4}}\). In these energy coordinates put
+\[
+       P=G^{1/2} V G^{1/2},\qquad D'=I-P=G^{1/2}D_R G^{1/2}.
+\]
+These operators are positive contractions. The normalized label operators are
+\[
+      C_1=G^{1/2}W_{n+1}G^{1/2}=\pi P+\Delta,\qquad
+      C_0=G^{1/2}W_n G^{1/2}=(1-\pi)P-\Delta .
+\]
+Take \(\varepsilon=n^{-2/3}\) in the squared comparison after (157). The cross term costs \(C n^{-2}/\varepsilon\) on \(D_R\), by Young's inequality. Thus
+\[
+        -E\le\Delta\le E,\qquad
+         E=C_\beta\big(\varepsilon\pi I+n^{-4/3}D'\big).         \tag{162}
+\]
+In particular \(\Delta=E^{1/2}B_0 E^{1/2}\) with \(\|B_0\|\le1\). The second term in (162) can be much larger than \(\pi\). Treating it as a scalar error would not prove (161).
+
+For \(|z|=1\) let \(S=(I-U)(I-zU)^{-1}\). The string coefficient is the coefficient at \(z^\ell\) of
+\[
+ z^j\langle G^{1/2}s_F,\,
+       S C_{\sigma_1}S C_{\sigma_2}\cdots S C_{\sigma_j} S
+                                        G^{1/2}s_G\rangle .      \tag{163}
+\]
+This follows by summing each intervening run of \(U\)'s and includes both end runs. The two source norms cost together at most \(g^{-1}\). Crucially,
+\[
+        S^*S\le\operatorname{Re}S,\qquad
+       \|D'^{1/2} S (P S)^m D'^{1/2}\|\le C/\sqrt{m+1} .          \tag{164}
+\]
+For the first inequality check the scalar \((1-u)/(1-zu)\), since \(1-u\le1-u\operatorname{Re}z\). It also gives \(\|S\|\le1\). To prove the second put \(Q_0=P^{1/2}S P^{1/2}\). Then \(Q_0^*Q_0\le\operatorname{Re}Q_0\), so \(2Q_0-I\) is a contraction. The binomial expansion of \((I-Q_0)Q_0^v\) gives
+\[
+           \|(I-Q_0)Q_0^v\|\le C/\sqrt{v+1}.
+\]
+Indeed the coefficients are half the successive differences of the binomial probabilities, including the end differences with zero, whose absolute sum is the largest probability after the factor \(1/2\). At even \(v=2s\) that maximum is \(\prod_{j=1}^s(1-1/(2j))\le(s+1)^{-1/2}\) by the harmonic sum. An extra fair step cannot increase it. Also
+\[
+ P^{1/2}S^* D' S P^{1/2}\le I-Q_0^*Q_0 .
+\]
+Therefore \(\|D'^{1/2}S P^{1/2}Q_0^v\|^2\le 2\|(I-Q_0)Q_0^v\|\), by the difference of the two norm squares on a unit vector. Use the adjoint estimate at the other end, since \(S^*\) satisfies the same first inequality. Split \(S P^{1/2} Q_0^{m-1}P^{1/2}S\) at the midpoint for \(m\ge1\). This proves (164), and \(m=0\) follows by contraction.
+
+It follows that
+\[
+        \|E^{1/2} S(P S)^m E^{1/2}\|
+                  \le C_\beta\left(\varepsilon\pi+
+                               {n^{-4/3}\over\sqrt{m+1}}\right). \tag{165}
+\]
+For the mixed terms the one-sided bound from the same proof is \(C/(m+1)^{1/4}\). Apply it and the geometric mean inequality. More explicitly, factor \(E\) as the row times its adjoint with entries \(\sqrt{C_\beta\varepsilon\pi}\, I,\sqrt{C_\beta}n^{-2/3}D'^{1/2}\). The sandwiched norm is the norm of the resulting two-by-two matrix by the polar decomposition of the row. This proves (165) with its full dependence on \(m\).
+
+Expand (163) at the positions carrying \(\pm\Delta\). Suppose there are \(t\ge1\) such positions, with \(m_1,\ldots,m_{t-1}\) unmarked positions between them. Factoring \(\Delta\) as in (162) bounds the product, apart from the scalar label weights and source norms, by \(C\) times the product of (165) at the internal spacings. Both end runs cost a constant. The \(t=0\) product is bounded by one. For
+\[
+                         \lambda=C_1\varepsilon\pi
+\]
+choose \(C_1\) large enough that the sum over \(m\ge0\) of \(e^{-\lambda m}\) times the bound (165) is at most \(1/8\). Indeed this sum is at most \(C_\beta(\varepsilon\pi/\lambda+n^{-4/3}/\sqrt\lambda)\) by integral comparison, and \(\pi\asymp_\beta n^{-2}\). The exponent \(2/3\) in \(\varepsilon\) balances the two terms.
+
+At the \(t\) error positions there are two choices each with no scalar probability factor. Elsewhere there are the product weights. Consequently the absolute sum of the scalar factors over an event \(\mathcal E\) is at most
+\[
+               \min\{2^t,\ \pi^{-t}{\bf P}_\pi(\mathcal E)\}
+\]
+for large \(n\), since the smaller label probability is \(\pi\). Sum over the positions by their gap lengths, bounding the number of choices for the two end lengths with fixed sum by \(j+1\). The exponential damping costs at most \(e^{\lambda j}\) on restoring the terms. Thus the total for \(t\ge1\), at the coefficient as well as on the circle, is bounded by
+\[
+ C_\beta g^{-1}(j+1)e^{\lambda j}
+          \sum_{t=1}^j 8^{1-t}
+                    \min\{2^t,\ \pi^{-t}{\bf P}_\pi(\mathcal E)\}.
+                                                                    \tag{166}
+\]
+For \(t=0\) use \(g^{-1}{\bf P}_\pi(\mathcal E)\). Split (166) at \(t_*=\lceil C_2\lambda j\rceil\) with fixed large \(C_2\). Above this use the geometric tail of \(2^t/8^t\), below use \(\pi^{-t_*}{\bf P}_\pi(\mathcal E)\). Since \(\log(1/\pi)\le C_\beta\log n\), (160) with large enough constant makes the result at most a polynomial in \(k,g^{-1},1/\pi\) times \(e^{-c\lambda j}\).
+
+For the very small \(j\)'s we must retain absolute values over strings here as well. Each individual word with \(j\) recorded positions has norm at most \((1-g)^{\ell-j}\) by the \(U\) bound. For \(j\le k g/(100\log k)\) even \(2^j\binom{\ell}{j}\) times this is \(e^{-c k g}\) for large \(k\). Otherwise \(\lambda j\) dominates a fixed positive power of \(k\). Summation proves (161). For the adaptive example, under the comparison product law, if \(X\) counts upper labels on marked trials, the expectation of \(\exp[t(X-\pi B)-C t^2\pi B]\) is at most one for \(|t|\le1\). Condition one step at a time, using the scalar Bernoulli generating function and the fact that selection precedes the label. Take \(t\) of either sign of size a small constant times the relative deviation. On \(B\ge j/3\) this gives (160) with the claimed choice of \(C'_\beta\).
+
+**Interpretation.** The intervening runs in (163) include every other mode of the field. The comparison survives the exact length extraction because (164) holds on the whole circle. The Wilson input is the relative transport (149). A single-threshold norm bound would allow the two labels to select disjoint slow spaces, which would not give this conclusion.
+
+
+### 37. The first contribution of the neighbouring faces
+
+**PROVED.** One can compute the evolution through order \(n^{3/4}\) adjacent windows instead of accumulating the error in (149). Keep fixed coupling and the notation of §34. Orient the distinguished square cyclically, and for each of its four vertices take a unit complex two-vector \(\xi_v\) with uniform probability on the unit three-sphere, independently of the other three and of the removed exterior law. These are coordinates for harmonic coefficients. For a scalar on a tuple of exact degrees take its homogeneous harmonic representatives as in §5 and evaluate at
+\[
+                 X_{v,v+1}=\xi_v\xi_{v+1}^\dagger .
+\]
+Use the adjugate for a reversal in a polynomial. Write \({\cal C}\) for this operation. For a chosen fourth root \(\zeta\) of \(-1\) set, in each copy,
+\[
+ \begin{split}
+  \Psi_n(u)&=\sum_{r=0}^3\zeta^r F_{4n+r}\,
+                         {\cal C}\Pi_{p,4n+r} f_p(u),\\
+  B_p(\xi,U_{\rm out})&=\sum_{q\ne p,\ q\cap p\ {\rm has\ a\ link}}
+                               {\cal C} h_q,\qquad
+  B=\operatorname{Re}(\zeta B_p),\qquad
+  \tau_n={2^{1/4}\over4}(\beta/n)^{3/4} .
+ \end{split}                                                      \tag{167}
+\]
+The scalar \({\cal C}h_q\) means to substitute just on the common link. There are twenty terms, of absolute value at most \(1/2\) by the rank-one trace bound. Norms below sum over copies and integrate these unit spinors and the actual removed exterior. For \(u\) in the unit band of \(H\), \(q_0=\sqrt{Q(u)}\),
+\[
+ \boxed{\quad
+ \|\Psi_{n+1}+(1-\tau_n\zeta B_p)\Psi_n\|
+       \le {C_\beta\over n}\big(\|\Psi_n\|+F_{4n+7}q_0\big).
+             \quad}                                               \tag{168}
+\]
+Consequently for \(0\le l\le T n^{3/4}\) with \(T\) fixed, \(l\) integral,
+\[
+ \|\Psi_{n+l}-(-1)^l e^{-l\tau_n\zeta B_p}\Psi_n\|
+ \le C_{\beta,T} n^{-1/4}
+                  \big(\|\Psi_n\|+ F_{4(n+l)+3}q_0\big).         \tag{169}
+\]
+The sign, coefficient and exterior dependence here do not follow by a ratio of factorial upper estimates.
+
+**The coordinates.** At a vertex \({\cal C}\) substitutes a unit spinor and its antisymmetric conjugate in \(x,y\), so \(t\) has value one with signs chosen in the invariant pairing. For a direct normalization check use the highest vector in §26. Its squared factorial norm is
+\(s!(j+2)_s(a-s)!(c-s)!\) by the determinant commutator. Its evaluated squared norm is \((a-s)!(c-s)!/(j+1)!\), by integrating the powers of the two squared moduli, uniform on the segment by polar coordinates. The local divisor in passing from the factorial squared norm to the original Haar squared norm is \(a!c!\sqrt{(a+1)(c+1)}\) by splitting the link divisor between the two endpoints. Thus the ratio is exactly \(w^2\) in (113). The vertex rotations act unitarily, so the calculation holds on the irreducible summand and different spins are orthogonal. The phases of the four unit spinors give the four consecutive differences of link degrees as their integer weights. Equal differences require that the two tuples differ by a constant, impossible at distinct totals less than four apart. Hence the four totals in (167) and distinct tuples at each such total are mutually orthogonal. We have realized precisely the norm of §26.1. Moreover \({\cal C}(2R_{\bf d})={\cal C}\), and a rise on one link by a neighbouring face becomes multiplication by \({\cal C} h_q\). In both cases the discarded lower harmonics have a determinant factor which vanishes on the rank-one inputs.
+
+By (110), (113) on \(J\le K h\) the weights are bounded below by a fixed positive constant for large \(n\). In detail, shift both incident degrees and \(s\) by the same integer \(v\ge0\). The successive weight ratios are \(1/r_v\), and the weights tend to one by the finite factorial ratios with \(a-s,c-s\) fixed. The sum of the deficits from one of the \(r_v\)'s is \(O((1+K h)^2/n)\) by (110), summing \((n+v)^{-2}\). Together with §34.1 and (153) this gives
+\[
+             \|X_n(u)\|\le C_\beta(\|\Psi_n(u)\|+
+                                               e^{-c h} F_{4n} q_0).
+\]
+
+**Computing the leading error.** In §34.2 retain the rise of one degree for each other touching face. At output total \(m=4n+4+r\), the coefficient from the common link at input degree \(d_i-1\), in units \(4F_m/m^2\), is
+\[
+           {4\beta(d_i-1)\over m^2}\,{F_m\over F_{m-1}}
+              =\tau_n(1+O_\beta(n^{-3/4}))
+\]
+on the balanced region. This is (112) at one link. Its exterior drift after adjunction costs only \(C(1+K h)\) before normalization, giving \(O_\beta(n^{-3/2})\) after the largest ratio \(F_m/F_{m-1}\). A lowering on that link costs \(O_\beta(n^{-5/4})\) for an input in either window. All other errors of §34.2 already cost \(O_\beta(1/n)\) or less relative to the two window norms, with the same \(C_\beta F_{4n+7}q_0/n\) source bound. The principal four-rise factor can be kept as \(2R_{\bf d}\) to this precision. The omitted exterior and corner cuts can be removed on the single-link raising term too. Indeed for the corner cut the input labels move by at most one. For the spectral cut, multiplication by one exterior staple has derivatives of order \(v\) bounded by \(C^{v+1}\) on its bounded support. The \(Z^{-s}J_s^{\rm out}\) estimate in (151) survives this multiplication by the product rule with \(s/Z\) bounded. Apply the same high spectral estimate from §34.1 to this product, increasing \(K\) first. This avoids commuting the spectral cut with multiplication.
+
+Write \(x_r\) and \(y_r\) for the four evaluated summands without their phases at heights \(n\) and \(n+1\). The four equations, up to the stated errors, are
+\[
+ y_0=-x_0-\tau_n B_p x_3,\qquad
+ y_r=-x_r-\tau_n B_p y_{r-1}\quad(1\le r\le3).
+\]
+Replacing \(y_{r-1}\) in the last term by \(-x_{r-1}\) costs \(O_\beta(\tau_n^2)\) times the window norms plus the source error. Use (155) to bound the next norm by the present one and the source. Summing with \(\zeta^r\) gives (168), since \(\zeta^4=-1\). Iterating the pointwise multipliers costs at most \(\exp(10\sum \tau_m)\le C_{\beta,T}\). The sum of their squared sizes \(\sum \tau_m^2\) is \(O_{\beta,T}(n^{-3/4})\) over the interval, and \(\sum|\tau_m-\tau_n|=O_{\beta,T}(n^{-1/4})\) by differentiation of the power. Summing the errors in (168), using the same product bound also on the intermediate norms and the increasing \(F\)'s, proves (169).
+
+**PROVED consequence.** On a sequence with \(F_{4(n+l)+3} q_0\le\|\Psi_n\|\ne0\), the squared-amplitude measures at the two ends, each normalized to mass one, differ by \(O_{\beta,T}(n^{-1/4})\) in total variation **after** tilting the first by \(e^{-2l\tau_n B}\) and renormalizing. This follows by Cauchy–Schwarz on the difference of squared moduli in (169). The multiplier has modulus bounded above and below by positive constants depending on \(\beta,T\). In particular if \(l/n^{3/4}\) stays bounded below, the mean of \(B\) decreases by at least \(c_{\beta,T,l/n^{3/4}}\operatorname{Var}_n(B)-C_{\beta,T} n^{-1/4}\), with a positive uniform constant if that ratio has a positive lower bound. Differentiate the mean under the tilt \(e^{-s B}\). Its derivative is minus the variance there. All such variances dominate a fixed multiple of the original variance by the bounded density ratio and the minimum over constant approximants. This is a drift of the **actual exterior factor in the harmonic amplitude**. No lower bound independent of \(n\) for that variance is asserted.
+
+
+### 38. A rare set of the actual exterior on a putative slow band
+
+**PROVED.** The spinors in (167) can be fixed in advance, separately at each square. There is a concentration cost on the remaining Wilson field. The following statement concerns the **unmodified** return. Work at a fixed positive coupling and use the original split or §7's split. Let \(N\) be a large integer, \(k\) so large that
+\[
+                   L_{2N+2}\le \tfrac13\log k,\qquad
+           \mathcal L_k=1_{[1-k^{-1/2},1]}(R).
+\]
+Take any finite family \(v_a\) of gauge-invariant inputs in the range of \(\mathcal L_k\), not all zero. Allow arbitrary positive weights by scaling the vectors. For each take the original intervening row \(y_a=-D^{-1}K A^{-1/2}v_a\). Use only this row block and define
+\[
+     P_{n,i}(y)=\sum_{r=0}^3\zeta^r F_{4n+r}\,
+               {\cal C}\Pi_{p(i),4n+r} B_i y_i .
+\]
+In this formula all the spinors are now fixed. Let \(\nu_n\) be the probability on the real line obtained by reading \(B\) of (167) under the sum of the exterior measures
+\[
+             \sum_{a,i}|P_{n,i}(y_a)|^2\,d\mu_{p(i)}^\circ ,
+\]
+divided by its total mass. Read the relevant \(B\) in each copy. Then
+\[
+             {1\over N}\sum_{n=N}^{2N-1}
+                    \operatorname{Var}_{\nu_n} B\le C_\beta N^{-1/4}.
+                                                                    \tag{170}
+\]
+In particular for each such family, write \(b_n=\int B\,d\nu_n\) and choose
+\(E_{n,i}=\{|B-b_n|\le N^{-1/16}\}\) in the exterior of each copy. With the **same center** for all links and inputs at a given \(n\),
+\[
+ \begin{split}
+  \mu_{\rm exterior}(E_{n,i})&\le C_\beta N^{-1/16}
+                               \quad\text{on every copy},\\
+  {1\over N}\sum_{n=N}^{2N-1}
+      {\sum_{a,i}\|1_{E_{n,i}^c}P_{n,i}(y_a)\|_{\mu_{p(i)}^\circ}^2
+           \over\sum_{a,i}\|P_{n,i}(y_a)\|_{\mu_{p(i)}^\circ}^2}
+                           &\le C_\beta N^{-1/8}.                \tag{171}
+ \end{split}
+\]
+The first bound holds in both the original exterior marginal and the removed one, and even with all but one specified exterior link fixed. The second holds also if all removed marginal norms there are replaced by original exterior marginal norms, at a change of the fixed-coupling constant and keeping the original centers. In particular, a band transmitting without the unrestricted price cannot just excite lots of spins in a typical portion of each conditional link law. Its **projected amplitudes** must concentrate on thin sets of a specific surrounding staple reading. The centers depend on the family. No fixed set has been shown to work for every possible input.
+
+**Proof.** Write \(u_a=A^{-1/2}v_a+y_a\), \(z_a=1_{[0,1]}(H)u_a\) and normalize \(\sum_a\|v_a\|^2=1\). By the completed square, \(\sum_a Q(u_a)\le k^{-1/2}\), while \(c_\beta\le\sum_a\|u_a\|^2\le C_\beta\). For the lower bound use \(H_{\rm diag}\le H+C_\beta I\) and the unit input energy. Thus \(\sum_a\|z_a\|^2\ge c'_\beta>0\). Equations (153) and (167)'s norm comparison give, for the direct sum of the \(\Psi_n(z_a)\),
+\[
+                  \|\Psi_n\|\ge e^{-C_\beta N^{1/4}}
+                         \qquad(N\le n\le 2N).
+\]
+Indeed \(F_{4n+7} k^{-1/4}\le k^{-1/12}\) in the indicated range. The constants in estimates of the low band are uniform on this direct sum, by the squared sum norm. The error in (168) is therefore at most \(C_\beta\|\Psi_n\|/n\). The same holds at every step in this interval.
+
+Let \(m_n\) and \(s_n^2\) be the mean and variance of \(B\) under the normalized squared \(\Psi_n\) in these copies, for the moment integrating the independent spinors. Squaring (168) changes that probability to the one tilted by \(1-2\tau_n B+\tau_n^2 |B_p|^2\) up to total variation \(C_\beta/n\), by Cauchy–Schwarz and the bounded multiplier. Expanding the numerator and the normalizing denominator for the mean, and using \(|B_p|\le10\), gives
+\[
+                m_{n+1}=m_n-2\tau_n s_n^2+O_\beta(1/n).
+\]
+Here \(\tau_n^2=O_\beta(n^{-3/2})\). Sum from \(N\) to \(2N-1\). The means stay in \([-10,10]\), and the sum of the errors is bounded. Since \(\tau_n\ge c_\beta N^{-3/4}\), this proves (170) for these amplitudes.
+
+Replace \(\Psi_n(z_a)\) by \(P_{n,i}(y_a)\) with the spinors still integrated. The comparison in §34.3 applies before evaluation, separately on the balanced blocks. On the other blocks §34.1 bounds both terms. Evaluation in the indicated direct sum norm is a contraction by (113) and the phase orthogonality. The sum norm of the change is at most
+\[
+            C_\beta F_{4n+3} k^{-1/4}
+                   +C_\beta e^{-A n^{1/4}}
+\]
+for any fixed \(A\), since \(\sum_a\|u_a-z_a\|^2\le k^{-1/2}\). In using §34.1 the cutoff \(K\) may be enlarged for this choice. Take \(A\) larger than the constant of the lower norm bound times \(2^{1/4}\) plus one. The relative error is exponentially small in \(N^{1/4}\). Thus all the variances of this bounded real reading change by a negligible amount.
+
+Every \(v_a\) and hence \(u_a,z_a,y_a\) is invariant as a form under simultaneous gauge pullback. This holds for the solves since gauge acts separately on each link by isometries, preserving the action and the component blocks. The inside Haar potential and all degree projections in the preceding comparison are equivariant. A gauge change acts on the four evaluation spinors by the independent vertex matrices because \(\xi_v\xi_{v+1}^\dagger\) transforms by left and right multiplication. It acts on the exterior variables in the ordinary way, preserving the removed law. The scalar \(B_p\) is unchanged under this joint action, since every continued trace still contracts its indices at every vertex. Any four unit spinors can be taken to any other four by these independent rotations. Therefore the integrals of the squared amplitudes times any bounded function of \(B\), on a single copy, are independent of the chosen unit spinors. This proves (170) with fixed spinors. Chebyshev's inequality gives the second line of (171).
+
+For the first line choose a side of the square and a transverse axis outside its plane. On its neighbouring face in that direction choose the opposite parallel exterior link. It belongs to no other one of the twenty terms. Indeed a face adjacent to the square uses either an edge incident at the square or a translate of its common edge by one transverse step. The chosen link has neither endpoint on the square, and the other parallel side is displaced by a different axis. Periods at least four preclude an identification. With all other links fixed this term in \(B\) is half the real part of a phase times an inner product of two unit complex spinors with one Haar SU(2) matrix between them, allowing inversion and absorbing fixed matrices into the spinors. The image of a fixed unit spinor under Haar is uniform on the real unit three-sphere. The real coordinate has density \(2\sqrt{1-x^2}/\pi\) on \([-1,1]\) by slicing the sphere. Thus every interval of width \(2N^{-1/16}\) has probability at most \(C N^{-1/16}\). The conditional Wilson density costs at most \(e^{12\beta}\) in either law, by the six incident faces. For the original exterior marginal first condition also on the four square links, then average this uniform bound. The change of norms in the last assertion uses the bounded density ratios. This proves (171).
+
+**Application to the actual long sum.** For gauge-invariant centered unit marks \(F,G\), \(s_F,s_G\) are invariant. In (127), for \(k/2\le\ell\le k\), removing \(I-\mathcal L_k\) from the pairing costs at most \(e^{-\sqrt{k}/2}\) per coefficient by the spectral theorem. For example take as the family in (170) both \(\mathcal L_k R^{\lfloor\ell/2\rfloor}s_G\) and \(\mathcal L_k R^{\lceil\ell/2\rceil}s_F\) over all these lengths. If they are all zero the whole interval already has the stated small bound. Otherwise the concentration holds for the family together. This localizes a part of the response of the original coefficients without putting a penalty into the law. It does not bound those coefficients by the small probability of the sets. A square-integrable function depending on a link can have a large conditional norm on a rare set.
+
+
+### 39. Turning that concentration into an actual charge
+
+**PROVED.** One can select the rare measurements **before expanding any of the histories they charge**. Here is a source-dependent version. It has a deterministic schedule of operators, the same for every history and every final length. No choice uses a field sample. The cost holds in either split of §28, for a given centered gauge-invariant sending mark \(G\) of norm at most one and **all** centered receiving marks \(F\) on \(X\) of norm at most one. Work at fixed coupling. Fix \(N\) large, \(J=\lceil N^{7/8}\rceil\). At position \(t\) of the product, starting at the sending end, use one height \(n_t\in[N,N+J)\) and one interval \(I_t\subset\mathbb R\) of width \(2N^{-1/32}\). On every chosen square keep just the four-total amplitude at that height from §38, only on the exterior event \(B\in I_t\). Its conditional probability at the link specified in §38 is at most \(C_\beta N^{-1/32}\). Put
+\[
+ \begin{split}
+ \langle v,W(n,I)v\rangle
+   &=c_\beta(n+1)^{-C_0} F_{4n+3}^{-2}
+       \sum_i \|1_{\{B\in I\}} P_{n,i}(-D^{-1}K A^{-1/2}v)\|_{\mu_p^\circ}^2,\\
+  W_t&=W(n_t,I_t),\qquad U_t=R-W_t .
+ \end{split}                                                      \tag{172}
+\]
+One can and will use gauge averaging of the quadratic form on the right, by applying the field gauge group to the **input** \(v\) and integrating its quadratic form. This gives the same number as displayed on invariant inputs and preserves that space as an operator. Equivalently, work in the invariant energy spaces, compressing all operators to them. This last convention is used below. The factor \(c_\beta>0\) is fixed sufficiently small, independently of \(N\). One may take \(C_0=20\). Indeed at fixed degrees a normalized Haar matrix basis takes values of magnitude at most \(\sqrt{d_i+1}\) on the rank-one inputs on each link by the symmetric-power formula. The number of basis entries through degree \(4n+3\) per link is \(O((n+1)^3)\). Cauchy–Schwarz over four links therefore costs at most \(C(n+1)^{16}\) in squared norm. The remaining bounded density, own potential and energy comparisons are those of (156). Thus \(0\le W(n,I)\le R/2\) even before compression, with a positive resolution inside the intervening inverse. In particular the schedule does not change the field law or the return on adding back the two pieces.
+
+There is a choice of the schedule with
+\[
+ \begin{split}
+        g_N &= \exp[-L_N-C_\beta N^{7/8}\log N],\\
+ \sum_{\ell\ge k}\sum_{j\le g_N\ell/8}
+   \left|[z^j]\left\langle s_F,
+       (U_\ell+zW_\ell)\cdots(U_1+zW_1)s_G\right\rangle\right|
+       &\le C g_N^{-2} e^{-c g_N k} .                            \tag{173}
+ \end{split}
+\]
+At each length the sum over all counts is exactly the original coefficient. The schedule is constructed to capture a fraction \(1-O_\beta(N^{-1/16})\) of the **whole chosen height's squared amplitude** on the vectors described next, whenever those vectors have low energy. Merely partitioning the possible \(B\)'s into intervals and taking the largest could only guarantee a fraction comparable to the width.
+
+**Proof.** First strengthen (170) for a finite family of invariant inputs with \(\sum_a\|v_a\|^2=1\). There is no spectral support requirement here. Suppose
+\[
+ \sum_a\langle v_a,D_R v_a\rangle\le
+             \kappa=F_{4(N+J)+7}^{-2}\exp[-C_1 N^{1/4}].
+\]
+Take \(C_1\) large enough. The entire proof of (170) applies on these \(J\) steps. In fact the only use of the old spectral condition was to make \(F_{4n+7}(\sum_a Q(u_a))^{1/2}\) negligible compared with \(e^{-C N^{1/4}}\). That follows now by the choice of \(C_1\). The telescoped mean is still bounded by a constant, giving average variance \(C_\beta N^{3/4}/J\le C_\beta N^{-1/8}\). Hence for some \(n\) an interval of radius \(N^{-1/32}\) about the mean captures at least \(1-C_\beta N^{-1/16}\) by Chebyshev. The total norm at that height is at least \(e^{-C_\beta N^{1/4}}\) by (153) and the comparison in §38. Thus (172) at that choice has summed quadratic form at least \(c_\beta(n+1)^{-20}F_{4n+3}^{-2} e^{-C_\beta N^{1/4}}\). Both this lower bound and \(\kappa\) exceed \(2g_N\) with \(C_\beta\) in (173) sufficiently large, by integrating the derivative of \(L_s\) from \(N\) to \(N+J+2\).
+
+Start with \(v(z)=s_G\). At every position use as a family the coefficient vectors of the polynomial constructed so far, multiplied at degree \(j\) by \(2^{-j}\). Normalize their summed squared norms to one. If the sum is zero, the product has already vanished on this source. If the normalized family has energy above \(\kappa\), any permitted measurement works. Otherwise make the preceding choice, using the whole family together. Freeze this choice, and replace \(v(z)\) by \((U_t+zW_t)v(z)\). This defines a deterministic sequence by induction. For instance use the first minimizing height for the variance and the corresponding mean, with a fixed default in the high-energy case. No position depends on the realized label of any history.
+
+On \(|z|=1/2\) the squared output norm is bounded by \(\langle v,(R-W_t/2)v\rangle\). Indeed test against a unit vector, use Cauchy–Schwarz on the two stacked positive square roots with the modulus weights, and use \(R-W_t/2\le I\) on the test. Integrating on the circle sums the weighted coefficient squares exactly. In both cases the integral contracts by at least \(g_N\) of its previous value. Consequently each coefficient at step \(\ell\) costs at most \(2^j(1-g_N)^{\ell/2}\) in norm. Pair with \(s_F\) and sum in the indicated range to obtain (173). Noninvariant components of the receiving input pair to zero, since the sending input and all products are invariant. For the comparison with the free transverse square, every sufficiently high four-total projection vanishes on its affine row sector, as in §29. Any further restriction on the exterior still gives zero there.
+
+**Scope.** The intervals are a property of the deterministic expansion for the source. They are neither assumed from measurements nor uniform in all sources. The test in (172) extracts a harmonic coefficient before restricting the exterior. Its squared norm is not the probability of seeing a path through a rare random set of spatial locations. In particular (173) does not follow by multiplying Wilson probabilities of rare events.
+
+
+### 40. Prescribing the rare sets in advance, without a source or a label weight
+
+**PROVED.** There is a different way to restrict the exterior. It gives a **single orthogonal split**, the same on every visit, for every input, with no need to find a center from the signal. One can demand a specified exterior event of arbitrarily small positive conditional probability, even one shrinking with the degree.
+
+Fix a positive coupling, an integer \(M\ge1\) independent of the volume, and use either partition of §28. Choose an incident square \(p(i)\) per \(Y\) row, and at most \(M\) exterior links per copy. These links need not be near that square. Choose a measurable exterior event \(E_i\), depending on these links and allowed to use the **entire remaining exterior** as parameters. Require that it has conditional probability at least \(\eta\), \(0<\eta\le1\), in these links given the remaining exterior. Use either the original or removed marginal. Equivalently for the proof, its Haar measure in those links must be at least \(c_{\beta,M}\eta\) almost everywhere. This follows by the bounded change from Haar on the chosen links, also after integrating the square.
+
+Use (109) with \(4n\le m\le4n+3\) in place of its eight totals, the same width \(K n^{1/4}\) on degrees and corners for a sufficiently large fixed \(K\), and call its scalar projection \(P_{p,n}\). In the variational \(Y\) inverse impose **only**
+\[
+                  1_{E_i}\,P_{p(i),n} B_i y_i=0
+                                             \quad (i\in Y).    \tag{174}
+\]
+Every higher and lower total, every other angular label, and even the tested block off the event is left open. Let \(U_E,V_E\) be the corresponding orthogonal resolution of \(R\) as in §29. The constants below can depend on \(\beta,M\), independently of the sets and links. For \(n\) sufficiently large,
+\[
+ \boxed{\begin{split}
+     I-U_E&\ge p_n\exp[-C n^{1/4}(1+\log(1/\eta))]\,I ,\\
+     V_E&\le C n^{-2}(I-R)+p_n e^{C n^{1/4}}I .
+ \end{split}}                                                     \tag{175}
+\]
+This charges a part of every actual many-turn coefficient as in §29 with the first displayed deficit. For example, on every return one can test just when a chosen exterior plaquette lies in a specified ball of Haar volume \(\exp[-\sqrt n]\) in SU(2). Take its four links disjoint from \(p(i)\). Even given all but one of its links its probability is between \(e^{-12\beta}\) and \(e^{12\beta}\) times that volume. The deficit is still at least
+\[
+                 \exp[-2n\log(2n/(e\beta))-C_\beta n^{3/4}].
+\]
+This keeps even the linear term in the log price. The event can be gauge invariant, for instance a ball about the identity for the round metric. No particular choice of such a ball is needed. The result is not a claim that almost all amplitude lies in an arbitrarily prescribed ball. That would be incompatible with disjoint choices. The estimate concerns the loss on **omitting** that ball's part of the solve.
+
+#### 40.1 Derivatives through a large multiple of the fourth-root scale
+
+**PROVED.** Write \(h=\lceil n^{1/4}\rceil\), \(z=1_{[0,1]}(H)z\), \(g_i=F_{4n+3}P_{p(i),n} B_i z_i\). For every fixed sufficiently small \(\epsilon>0\), any integer \(s\) between \(h\) and \(A h\), with \(A\) any fixed constant, and \(0\le v\le s+2M\), one has
+\[
+ \left(\sum_i\|J_v^{\rm out}g_i\|_{\mu_p^\circ}^2\right)^{1/2}
+ \le Z^v \exp[C_\epsilon h+
+           C_{\epsilon,M}\sqrt{s+2M}\log(2+s+2M)]\,\|z\|,
+ \qquad Z=C_\epsilon+\epsilon(s+2M+3).                           \tag{176}
+\]
+The constants in the exponent are independent of \(A\), though the starting \(n\) can depend on it. This independence is needed below.
+
+Here is the scale check on the derivation of (151). Use \(r=s+2M\) in place of its highest exterior order \(h\), and the \(Z\) displayed in (176). The initial full derivative induction up to \(r+2\) still holds by §28.2, with \(C_\epsilon\) large. All the product-rule sums previously bounded by a constant are at most \(\exp(C/\epsilon)\), independently of \(r\). The added commutator now costs \(C_\epsilon r/m^2\), and all the principal four-rise and mixed-vertex factors stay unchanged since they contain no exterior variables. Start at \(m_*= \lceil C_\epsilon'\sqrt{r+1}\rceil+8\). Use the comparison in (151)'s proof with \(B_1 m^{1/4}+B_2\sum_{j=m_*-4}^m r/j^2\) in the exponent, increasing both constants according to \(\epsilon\) before choosing \(C_\epsilon'\). The added sum is \(O_\epsilon(\sqrt{r+1})\). The initial derivative cost **after dividing by \(Z^v\)** through order \(r\) is only \(C_\beta Z^2\), from the two extra full derivatives bounding the square sum over copies. Thus the initial reciprocal weight including \(e^{m_*} F_{m_*}\) costs at most \(\exp[C_\epsilon\sqrt{r+1}\log(2+r)]\). There is no factor \(C^r\) on that initial bound. The remaining comparison is the same decreasing-majorant argument of §27. At the four selected totals the term \(B_1 m^{1/4}\) is at most \(C_\epsilon h\). The polynomial number of blocks, ratio \(F_{4n+3}/F_{4n}\), and inside operator \(B_i\) cost at most a polynomial in \(n\), absorbed by increasing \(C_\epsilon\). This proves (176).
+
+For sufficiently large \(K\) the **unrestricted** norm of these particular tests has the following lower bound:
+\[
+          \|z\|\le e^{C h}
+             \left(F_{4n+3}\sqrt{Q(z)}
+                       +\big(\sum_i\|g_i\|^2\big)^{1/2}\right).   \tag{177}
+\]
+Indeed start with (150) on \(z\). In \(F_{4n+3} Y_n(z_Y)\) the deleted corner blocks and all degree imbalances outside the width cost at most \(e^{-A' h}\|z\|\) by §34.1 for \(A'\) larger than the constant in (150), since a large imbalance forces a large incident spin. Fix \(K\) accordingly and absorb. On the retained blocks replace \(F_m\) by the larger \(F_{4n+3}\) in the squared norm. This proves (177).
+
+#### 40.2 Extrapolation from an arbitrary measurable event
+
+**PROVED.** For a smooth Hilbert-valued \(g\) on a product of at most \(M\) unit three-spheres with normalized Haar \(\sigma\), and \(E\) of measure at least \(b_0>0\), the following elementary inequality holds for every integer \(s\ge1\):
+\[
+ \|g\|_{L^2(\sigma)}
+ \le (C_M/b_0)^{s+1}\|1_Eg\|_{L^2(\sigma)}
+            +{C_M^{s+1}\over s!}
+                     \sum_{v=0}^{2M}\|J_{s+v}g\|_{L^2(\sigma)} . \tag{178}
+\]
+In particular the second term does **not** pay the small measure. A polynomial approximation followed by applying a small-set bound to its entire error would lose this feature.
+
+Take a point of maximum norm, and pair with a unit vector attaining this norm there, taking the real part. On a subset of \(E\) of measure at least \(b_0/2\) the vector norm is at most \((2/b_0)^{1/2}\|1_Eg\|\). Use product exponential coordinates centered at the maximum, in the product of tangent balls of radius \(\pi\). The measure has density bounded by a constant depending only on \(M\) against Euclidean volume, by the separate factors \((\sin r/r)^2\). The cut loci have measure zero. In polar coordinates in the full tangent space, some outward radial line meets the good subset in length at least \(c_M b_0\), since the total radius is at most \(\pi\sqrt M\) and the radial Jacobian is bounded there. Pick \(s\) points in that one-dimensional set with spacing at least \(c_M' b_0/s\), by successively excluding intervals of twice that radius in length. Interpolate the scalar pairing on this ray back to zero. In their sorted order the product of differences at point \(j\), numbered from zero, is at least
+\((c_M'b_0/s)^{s-1} j!(s-1-j)!\). The sum of the absolute Lagrange coefficients is at most \((C_M/b_0)^s\), by the binomial sum. The remainder costs at most \((\pi\sqrt M)^s/s!\) times the maximum absolute \(s\)-th derivative, by applying Rolle's theorem successively after subtracting the interpolating polynomial and an appropriate multiple of the monic vanishing polynomial. If the maximum point is a node the first term alone suffices.
+
+A unit-speed product geodesic is a product of one-parameter rotations with constant frame coefficients of squared sum one. Its \(s\)-th derivative is bounded by the norm of the ordered frame array \(J_s g\) by tensor Cauchy–Schwarz. On these products the supremum norm of that array is bounded by \(C_M\sum_{v\le2M}\|J_{s+v}g\|\). For example on one sphere use Cauchy–Schwarz in the harmonic series with multiplier \(1+\Delta\). The diagonal sum of squared evaluations on degree \(l\) is \((l+1)^2\), constant by rotations and integration. Thus \(\sum_l(l+1)^2/(1+l(l+2))^2\) converges. Take the product estimate and expand the product of \(1+\Delta_i\) on the array entries, using \(\Delta_i=-\sum_a D_{ia}^2\). The resulting finite contractions cost constants independent of the number of entries in the array. This proves (178), including vector-valued tests. It also covers zero selected links by the trivial full-measure case.
+
+#### 40.3 The charge
+
+Apply (178) to each \(g_i\) with the selected variables of that copy, conditioning on the rest. The inside square coordinates may be left as a Hilbert space. Both conditional density comparisons cost \(e^{C_\beta M}\), since only \(6M\) faces are at issue. Integrate and sum in square. By (176) the remainder in summed norm is at most
+\[
+ {C_{\beta,M}^{s+1}\over s!} Z^{s+2M}
+       e^{C_\epsilon h+C_{\epsilon,M}\sqrt{s+2M}\log(2+s+2M)}
+       \|z\|.
+\]
+Choose \(\epsilon\) so small that \(2e C_{\beta,M}\epsilon<1/4\). **Afterwards** take \(s=\lceil A h\rceil\) with \(A\) a large fixed constant. For large \(n\), \(Z\le2\epsilon s\). By \(s!\ge(s/e)^s\) the remainder can be made less than \(\tfrac12 e^{-C h}\|z\|\) with \(C\) from (177), because the square-root term is \(o(h)\) for every fixed \(A\). Hence (177) holds with the rare restrictions added and its prefactor replaced by \(\exp[C_{\beta,M} h(1+\log(1/\eta))]\).
+
+For a form satisfying (174), put \(z=1_{[0,1]}(H)u\). The restricted tests of \(z\) then equal those on \(z-u\), costing in summed norm at most \(C_\beta F_{4n+3}\sqrt{Q(u)}\). Use the bounded own-row operators in the removed norms and \(\|u-z\|\le\sqrt{Q(u)}\). This proves the analogue of (117) with the asserted log cost. Minimization gives the first line of (175), absorbing \(F_{4n+3}/F_{4n}\) into the exponential. The same high-tail approximant as in §29 satisfies (174) whatever the sets, giving the second line. The constraints are closed in the form norm even for measurable sets, since all tested maps are bounded into \(L^2\). A time weight constant on each row preserves these constraints. Thus §7.1 also gives the distance bound (17) with this deficit and the corresponding restriction on counts.
+
+The distinction from §39 is substantive. Equation (175) permits arbitrary advance choices and uses the full orthogonal complement. Equations (170)–(173) instead find narrow intervals carrying almost the entire projected amplitude. Neither estimate replaces the same exterior variable on successive returns by fresh independent samples.
+
+**PROVED, a prescribed extreme of the same reading.** Take the twenty opposite links, one on each touching face of §37. They are all different, and each occurs only in its own term of \(B_p\). Indeed each has both endpoints off the square, whereas the two side connectors of every touching face have a square endpoint. Opposite links based on different parallel sides have distinct displacements, including the two outward translates in the plane of \(p\), by periods at least four. Conditional on the rest, in product Haar each of the twenty real summands of \(B\) is half an independent first coordinate on a three-sphere, by §38. For \(0<\delta<1/4\),
+\[
+ c_\beta\delta^{30}\le
+        {\mathbb P}(10-B\le\delta\mid\text{remaining exterior})
+                         \le C_\beta\delta^{30}.                 \tag{179}
+\]
+The same holds at the negative extreme. For the upper bound every deficit is at most \(\delta\), and for the lower bound require each deficit at most \(\delta/20\). Each one-coordinate probability is comparable to \(\delta^{3/2}\) by the sphere density. Apply bounded comparison on the twenty links only once. They need not be conditionally independent under Wilson. Thus at any preassigned unit spinors even the extreme opposite to a proposed concentration center can be required in (174). For \(\delta=e^{-\sqrt n/30}\) this has the same log price bound as the small ball example of §40. This tests the entire indicated angular projection on the specified exterior. It does not substitute the one evaluated scalar of (167) for that projection.
+
+
+### 41. What still escapes the charge
+
+**FAILED for the full sum at unit SU(2) coupling.** The new price in (149) is a relation between two amplitudes. After squaring it gives a loss on the sum channel and a very specific way to use the difference channel. The total operator in (156) adds both back. An ordered signal can use the bands at the required rates. The counting entropy in (161) is measured against a product probability of total mass one. Dropping the small sets and then summing the large set with a norm bound of one does not give a strict contraction. Nothing proved here rules out a persistent correlation inside that set. Nor has any such Wilson correlation been constructed. The scalar check in §31 does not implement the gauge law.
+
+**ARGUED.** The sign also explains why simply imposing the two neighbouring tests as if they were independent constraints would be risky. On a low-energy input, the two weighted images are almost collinear under \(S_n\). The gap between separate upper and lower factorial estimates would have hidden this. The first unpaid sum is the one over ordinary strings in which the four-link amplitude actually follows this near-isometry. The proof has no loss there after the whole sum.
+
+**FAILED on multiplying rare probabilities.** The weight in (172) is a function of the same field on every return. Equations (170)–(171) control its concentration, not an independent redraw in each gap. In particular even a successful predictor of the exterior level \(B\) need not pay its one-link probability repeatedly. The first unproved estimate for this approach is a loss after letting the next intervening solve recover a concentrated amplitude on its own selected interval.
+
+**GUESS for the next calculation.** Use two incident squares with one common side. In the projection for the first, the opposite link of the second is still a free exterior variable. In the projection for the second, it is one of the four measured links. Compute the overlap of the two concentrated projections in the energy of the intervening inverse, retaining the dependence in (167) before averaging that opposite link. A small overlap by itself would only separate the tests. One must follow the common scalar potential from (118) through the next solve, or through a whole ordinary gap of §30. The pure raising multipliers already commute in the rank-one variables, so their leading terms alone do not supply this estimate.
+
+**CITED / ARGUED on the target.** The operator with the claimed mass gap in Jaffe and Witten §4 is the physical Hamiltonian. \(H\) here is a weighted differential operator on a finite configuration space. Even an unrestricted positive estimate for this \(H\) at one bare coupling would still need a physical comparison and control under refinement. I see no reason to change the Clay statement on the evidence here. The narrower question worth testing is which part of a neutral covariance must enter a lossy component of the *full inverse*. The estimates above address that question without identifying lattice-time units with physical units.
+
+
 ### Evidence and sources
+
+**Continuation, §§25–41.** These are author arguments, not checked by another model. I used the preceding file identified in §25, especially the metric, commutator, harmonic and resolvent calculations in §§2–5, 7–8, 11.2, 12.4, 16–18, 20–21 and 23–24. I read the relevant passages. I have not independently certified the other sections or the earlier strong-coupling endpoints. The new corner factors, the two weighted descents, the adjacent-band transport, order estimates and exterior continuation were derived here. [corners.py](work/corners.py) applies literal polynomial multiplication and differentiation to all 204 triples with both degrees from 0 through 7 and all allowed contraction indices. Its [log](work/corners.log) records the 1,296 vectors, the mixed-vertex, determinant, endpoint and dimension checks, all passed. This finite check is separate from the general proofs. [Corners.lean](work/Corners.lean) is an **unrun** draft on the scalar identities of §§26, 31, 33 and 35–40. It gives no kernel certificate of any part of this work. No spectral numerics or simulations were used.
+
+**Direct reading for this continuation.** Arthur Jaffe and Edward Witten, [Quantum Yang–Mills Theory](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6), §4 and opening of §5 on p. 6, for the statement, physical spectrum and role of clustering. No theorem on Wilson fields was taken from that paper. The prompt at the top is imagined, with no quotation, consultation or endorsement. I used no other outside paper in this continuation.
+
+**Local record, direct reading for ideas or comparison.** Research session 2756, [Chains of tools on the Wilson field](drafts/push/2756.md), §§13.88–89, especially (279)–(286), for the signed crossing convention, rederived in §29. Its [full file](drafts/push/2756-full.md), §§13.11–12 around (85)–(86), 13.23–26, 13.31 and 13.47–48 through (171), for the comparison with distant mixed tests and the issue of exterior dependence. I did not import those estimates. I consulted the local lead's [Yardstick](record/FINISH.md#L73), first strong-coupling entry, and [parallel-session index](drafts/push/README.md), item 86, for orientation. The numerical endpoint in that record and the confinement result described there are known here through the record only, and neither is a premise. I searched local headings and the [tool index](_math-tools/INDEX.md) for other approaches. No result was imported from a tool card. The following earlier inventories are retained for their respective sections.
 
 **Continuation, §§16–24.** The incoming proof file was read in full. Its digest is in §16. The supplied 2756 excerpt and full-file hashes agree with the values below. On resumption I read 2756 §§13.88–89 for the crossing convention, §§2.1–2.3 and 4.1 for cell propagation, §4.2 for a different one-link measurement, §§13.48–49 (through (174)) for the gauge and conditional-law comparison, and §5.1 for comparison with a heat-kernel tilt. I read 2754 §§12–14 for its SO(3) conditional gap approach. I used no numerical bound from those sections. The single-height completion (63), the conditional moment calculation, the polynomial norm, the count and spacing estimates and the local weighted inverse here were derived on the page. I also consulted the supplied brief, the yardstick in the research record and the local index for orientation. No additional outside paper was used in this continuation.
 

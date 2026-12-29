@@ -29,6 +29,8 @@ FILES = (
     "Wilson",
     "Persistence",
     "Rates",
+    "Superposition",
+    "Signal",
 )
 
 

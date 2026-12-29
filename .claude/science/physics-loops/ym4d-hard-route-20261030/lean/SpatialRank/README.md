@@ -130,3 +130,33 @@ works for the selected lags and all components. See
 None of these estimates gives exponential decay for one fixed order
 at all times or for the entire vacuum complement. The fixed-order
 late-time estimate above has a polynomial right-hand side.
+
+## Fast early steps and late violations
+
+[Signal](Signal.lean), `SpatialRank.su2_signals`, supplies a fixed
+factor a in (0,1) for the canonical decomposition under study.
+Recall D from the beginning of this note. For every 0 < r < q and
+every finite horizon H, there are one positive-time test W and k > H
+such that in **every** component
+
+    D(W,i+1) < a D(W,i)    for 1 ≤ i ≤ H
+    D(W,t+1) > r D(W,t)    for every t ≥ k.
+
+The Wilson readings satisfy the first list simultaneously at all
+sufficiently late cutoffs. They satisfy the second for each fixed t
+at all sufficiently late cutoffs, possibly with a different threshold.
+
+For the proof, start with a finite difference which has the first
+property. Increase its amplitude enough that the early defects remain
+negative after adding the defects of a test that is slow at an
+intermediate factor s in (r,q). At a sufficiently late time the
+positive contribution of order s^t dominates any negative contribution
+of order r^t. [Superposition](Superposition.lean) uses a distant
+spatial translate to realize these strict inequalities simultaneously
+with one test. The normalized defect is nondecreasing, so the late
+violation persists.
+
+The theorem does not establish a < q. If q = 1, one could keep a fixed
+and choose r arbitrarily close to 1. In that case a long record of fast
+early steps could hide a slow tail even in the calibrated observables.
+This is conditional. There is no conclusion here about whether q = 1.

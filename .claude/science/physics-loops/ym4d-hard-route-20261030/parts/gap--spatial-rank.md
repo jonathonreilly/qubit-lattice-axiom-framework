@@ -177,3 +177,33 @@ in main4/Check.log. See the [bounds](../lean/SpatialRank/README.md).
 In particular the order of the probe can depend on the horizon.
 The order of quantifiers is too weak for a mass. Testing a
 separation of early and late steps using one finite probe.
+
+22:22 UTC. Pushed the window result at c48a880ed3. In main5
+job 1798582759-17978 the same-test early and late result passed.
+543 reports. Queued SHA-256
+31f605d451ac0fd51cc7776fa2db7a3e1b8e607da933c9f0dc4dda68a6681255
+and main5/Check.log SHA-256
+507deff49d3a9c82333cf9a6d4ffc1aa4fcc5c67044c5c98ce74864df463fe62.
+Next test a sharper statement. For a fixed positive integer N the
+step factor threshold of every probe should be unchanged by B^m.
+Indeed, if the difference has a geometric envelope, its sum over
+j consecutive translates has one with prefactor j². Log-convexity
+removes that prefactor. As j grows, clustering at displacement
+jN gives twice the original energy at each fixed time. This avoids
+any exchange of the limits in time and displacement.
+
+22:26 UTC. Main6 failed at the zero displacement simplification
+and an extra rfl. Repaired those. Submitted main7 with the fixed
+test formulation. A separate estimate may strengthen the power
+bound. Sum the cone inequality against choose(t+n,n) and apply
+summation by parts. This should control the entire nth time
+moment after n+1 spatial differences by C^(n+1) times the initial
+reading, uniformly over all tests. The pointwise bound alone
+would allow a harmonic divergence.
+
+22:28 UTC. Threshold and its four preliminary proofs are clean
+in main7. Errors remain there in the separate argument that chooses
+a single initial test across all horizons. Gave Lean the order-zero
+identity before expanding translated sums and explicitly simplified
+the pointwise negative. In the moment bound fixed two indices of
+Pascal's identity. Testing the combined statements in main8.

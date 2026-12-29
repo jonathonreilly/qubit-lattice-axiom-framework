@@ -61,3 +61,121 @@ and searched for Wilson plaquette decay and weak coupling. Context only.
 
 All three are probes. No implication from the Wilson dynamics to the
 required infrared rate established. Logs under /tmp/ym4d-fold.
+
+## 17:24 UTC · Integrating first
+
+Pushed b82ada73a. Wrote WilsonExchange, WilsonDepth, WilsonFaces,
+WilsonParity. Awaiting diagnostics under the shared lock. The
+declaration probe gave several name errors including ZMod.val_add_one.
+Use the natural cast of the successor instead.
+
+Take an arbitrary mirror-invariant integer depth with zero at the
+origin, such that the three link origins of a plaquette differ in
+depth by at most one. The diagonal circle distance works. Exchange
+axes on all outgoing links at sites of depth ≤ i by Tᵢ. The Haar
+reference should be invariant. The action difference for cut i
+uses only depths i and i+1. Thus for distinct i,j the Boltzmann
+weights obey w(TᵢTⱼU)w(U)=w(TᵢU)w(TⱼU). For F odd under all these
+exchanges, integrate F times the product of signed ratios
+(w−w∘Tᵢ)/(w+w∘Tᵢ) without changing its mean. Raw costs could
+saturate at weak coupling.
+
+Proposed way past that cost. Keep only some depths including the
+marks and the cuts, integrating *all other links* with an independent
+field V. Write m(U) for the resulting positive marginal density.
+For i<j keep depth j. In the product m(TᵢTⱼU)m(U) introduce two
+integration variables. Turn both inside depth j, exchange them
+outside it. At the common retained layer j the prescribed fields
+match. On the inside a plaquette and its mirror keep their combined
+energy, on the outside the two copies exchange contributions.
+This should give exactly m(TᵢU)m(TⱼU). It compares the two possible
+orders after arbitrary thicknesses of integration on the straight
+torus. Test the separator condition on three binary layers after
+deleting the middle one. In a chain of two nonzero Ising bonds
+the resulting effective bond sees both cuts, violating the identity.
+So one must prove that the two cuts are separated on the retained
+graph. No size estimate on the effective ratio yet.
+
+## 17:30 UTC · Arbitrary thickness
+
+ProbeFold3.log checked the source through Fold.marginal_flat,
+including Fold.su_symm, Fold.splice and both Haar changes of
+variables. Also checked the abstract Parity.Model.extract.
+The next theorem fold_int still had two syntactic mismatches on
+pointwise multiplication. Earlier diagnostics in WilsonExchange1/2,
+WilsonParity1 and ProbeFold1/2 include a dependent unit vector,
+a sorted direction pair, a product permutation and the boundary
+case r=j. Do not use these failed builds as evidence. The individual
+module build started after checking digests against 52 heat sources.
+
+Lean 4.33.1 commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6.
+Mathlib in the fixture manifest is 0df444a360eaa60ab8c11dca51a86af692955474.
+Manifest SHA-256 1ce2275dec14d57fdbd5710d009d6854b79e0848d86c4e3b059d32a39e8bb6cf.
+Finite model from Formulation/WilsonDefinitions.lean in the 3932084a
+fixture, SHA-256 459555bb5c673a4d395d784b2e563dedcb99747299adee73d13fbe56b723c3f2.
+
+Next use the ratio product as a prediction. Compare the mean
+square after omitting more layers with that before omission.
+Test the identity by direct finite orbit summation and a chain
+with an exactly integrated two-bond segment.
+
+## 17:35 UTC · Which boundary data matter
+
+To test the response between **just two layers**, let Xᵣ denote
+the prediction of M(0) given all outgoing links at depth ≥ r,
+r>2. Use the explicit quotient of Haar integrals. When two
+exteriors agree at r, the ratio of their weights is independent
+of the interior by face locality. Thus Xᵣ is a function of
+layer r alone. For r<R use the response q at r after keeping
+only r and R. Seek
+
+    E Xᴿ² = E (Xᵣ q Xᴿ) ≤ (E (Xᵣ q)² E Xᴿ²)^(1/2).
+
+Here Xᴿ denotes the prediction at R. It is fixed when the inner
+layer is turned, whereas Xᵣ is odd. The first equality should
+follow by the marginal identity on these two layers. If it does,
+one can estimate the loss at each step using only the mean of
+q² biased by Xᵣ², allowing rare exterior values and discarding
+no exterior fields. Compare [earlier §(5)-(6)](../library/gap-solve31-astra62.md)
+which conditions on narrow cell labels outside an inner box.
+The hits for concentric boxes in the library included [the cube
+argument](../library/gap-cub6-astra62.md) using good plaquettes
+in two copies. No such restriction is proposed here.
+
+Planned test of usefulness. Predict at both ends to get a bound
+on a distant pair by the prediction power. Try to prove that any
+soft spectrum forces a nonzero lower limit of a geometric average
+of rescaled powers on late grids. A quantitative estimate for the
+actual Wilson law is still needed.
+
+## 17:44 UTC · A test on one offset
+
+ProbeFold5.log checked through step_cross and step, with two
+unused-section warnings and two errors at the final translation
+argument. Corrected for ProbeFold6, also testing a general chain
+and a cubical depth. Each coordinate of a plaquette origin shifts
+by 0 or 1. Thus the maximum of the four circle distances sees
+at most two adjacent depths, even across the return. The first
+coordinate of the first offset already separates two open boxes
+of physical radius n once 5n+5 ≤ L^m. This avoids using layers
+whose area grows with the total period for a fixed physical radius.
+
+The separate build so far passed WilsonMarks, WilsonParity and
+WilsonExchange with only propext, Classical.choice and Quot.sound.
+The modules use Formulation.WilsonDefinitions from the fixture.
+The lock is shared and the queue contains other jobs. The command
+to inspect a process (ps) was denied. No policy changes.
+
+Idea for a continuum test. With n = 2^j write tⱼ² = 50(n² + 3).
+For j ≥ 7, the angular error n²(pair+V) ≤ F ≤ 3D and the tangent
+estimate D(tⱼ) ≤ 4 V(tⱼ₋₁) would give
+
+    n⁸ V(tⱼ) ≤ (n/2)⁸ V(tⱼ₋₁)/4 − n⁸ pairⱼ.
+
+This even works with the signed last term. Pay the curl charge
+from V four scales back. Try a weighted sum with geometrically
+fading memory, so occasional sufficiently small values suffice.
+Use a fixed reference pair at finite cutoff to cancel the unknown
+normalization on passage to the limit. Need to prove an estimate
+on the two-layer responses and enough control at a starting box.
+No continuum matching or phase construction follows from locality.

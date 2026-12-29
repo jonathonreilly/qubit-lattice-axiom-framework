@@ -5,6 +5,8 @@ lease_until: 2026-12-29T03:16:00Z
 
 ## State of attack
 
+**29 December 2026 UTC, 260.** [CT260 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/triangle260.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/triangle260.py) cancel the extensive quadratic term on a second path with the ordinary strength kept fixed. A three-cycle on one edge gives the cubic correction with a Wilson error $O((V+\log(1+b))w^3/b+Vw^4)$, $V=s^3$. **Decision.** On the actual logarithmic running take $w=\epsilon(b/V)^{1/3}$, costing $O(\epsilon^3)+o(1)$ in the signed endpoint comparison. Bound the remaining difference of the two weak-face means integrated from that point to $b$ at every SW259 mesh endpoint, retaining a fixed margin. A single nearly static state can escape a terminal test. The signed continuation, physical edge and interacting construction are open.
+
 **29 December 2026 UTC, 260.** [PW260 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/power260.md) gives the actual three-cut pressure $-3s^3\log(1+b\min(z,1-z))+O(s^3+\log(1+b))$ after Perron subtraction. [DS260 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/supplemental260.md) bounds the entire dyadic sum of absolute paired differences at one common truncation. A non-Wilson support realizes a volume-order reversal at $s=6h$ with fixed lattice contraction. [FV260 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/fluctuation260.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/fluctuation260.py) and [sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources260.md) give a curvature lower on every seam and optimal independent stratification cost $\asymp s^3\log^2(1+b)/\delta^2$ at rms log error $\delta\le1$. **Decision.** Retire equal-step estimation at large coupling. Bound the signed residual on the actual UV235 couplings using the common triple coefficients, with special attention to a single exceptional length. The volume-order upper cannot enforce the order-one overlap, the full physical loss or a nontrivial total match.
 
 **29 December 2026 UTC, 260.** [RR260 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/row260.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/row260.py) give a uniform $j^{-1/16}$ singular tail at lag $M$ for **all raw unit local row functions**, including rare ones, under a bounded physical heat. A whole time cycle is tiled in space before taking roots. [CO260 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/obstruction260.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/obstruction260.py) show why a spatial gap alone cannot localize a posterior. **Decision.** Test a finite-patch approximation to the thick-block posterior after positive smoothing on the actual Wilson law. Keep the ordinary pressure comparison at the same UV235 couplings. The uniform heat, general raw thick records, interacting identification and physical edge remain open.
@@ -1522,6 +1524,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: CT260 on PW260 -> signed control in a shrinking weak-seam interval.
+- open: remaining signed integral with the two correct wirings at full strength -> SW259 (4).
+
 - argued: PW260, DS260 and FV260 -> shared leading seam pressure, dyadic budget and stratified variance bounds.
 - open: uniform signed overlap on SW259 (3) or (4) at physical stride -> ordinary DP256 heat seed.
 
@@ -2980,6 +2985,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 29 December 2026 UTC. Independent review requested for CT260 (1)–(2), especially the frozen gauge cumulants and the uniform tilted moment.
 
 - 29 December 2026 UTC. Independent review requested for PW260 (1), DS260 (1) and FV260 (1)–(5) including the simultaneous gauges, cap counts and conditioning.
 

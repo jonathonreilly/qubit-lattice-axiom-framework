@@ -349,3 +349,39 @@ Then integrate over the field. The first combined check passed
 the single-vector estimate and harmonic inequality, failing
 at a parenthesis rewrite for the product. Testing again with
 the log-weight lemma and the adjacent marginal identity.
+
+## 18:50 UTC · Removing a mistake in the patch check
+
+Pushed through 24fcb780e. ProbeOverlap4.log checked 12 reports
+including the full-density identity for adjacent cuts, conditional
+loss bound, 16-choice test and the Haar integral. ProbeGauge2.log
+checked four reports including gauge invariance of the prediction.
+All used only the three standard axioms. Earlier errors were the
+square-root normalizer, integrability rewritten under composition,
+an unexpanded prediction and loss of the Haar probability instance
+after unfolding. Suite2 has checked each module through WilsonBox.
+
+Ran python3 checks/oblique_fold.py. This check forms actual changed
+face words on two patches in each of three fields with rational
+unit quaternions. For every assignment it evaluates the full
+change of log density in the original and exchanged arrangements.
+It uses direct multiplication with rational entries, independently
+of the tensor argument. The first test of the sum of squares
+failed (quaternions1.log). The original crossing face contributes
+a common shift. After centering, every sum of eight squares is
+two. All six checks passed (quaternions2.log) including the
+unshifted likelihood spans and additivity. Finite checks cannot
+supply the hypotheses on every field. No Wilson integral estimated.
+
+Next test the formal assignment on SU(2). For r ≥ 24 and period
+at least 2r+6, take r centers with coordinates
+(r+1,0,3+3(i mod 4),3+3⌊i/4⌋). On each patch use one of two
+rotations of the forward 2-link and one of eight gauge choices.
+One occurrence in six crosses the positive 0 face. The two last
+coordinates are fixed by exchange, so distinct patches never
+share a plaquette before or after exchange. Testing the packing,
+matrix and interval estimates. The conjectured bound on an
+entire interval of adjacent cuts is a fractional loss at most
+ρ^r/(1−ρ), ρ = 1−exp(−6)/3200, provided the last power is
+positive. A layer omitted between the two ends of a step would
+invalidate the raw-density argument.

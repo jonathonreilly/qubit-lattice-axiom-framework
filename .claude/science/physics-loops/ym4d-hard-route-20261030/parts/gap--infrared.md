@@ -3,16 +3,17 @@ lease_until: 2026-12-29T21:30Z
 
 ## State of attack
 
-The [Clay target](../library/cmtev-contract-r8.md) is open. Work on the
-lower spectral edge in one canonical SU(2) plaquette-energy phase.
-Fix a candidate physical rate m > 0 and set r = exp(−2m).
-For a positive-time test Z let D(k) be the second difference of
-its reflected correlation at times 2k, 2k+2 and 2k+4.
-The immediate question is whether for each Z some phase satisfies
-D(1) ≤ r D(0). Can the phase depend on Z?
+The [Clay target](../library/cmtev-contract-r8.md) is open. The [phase selection result](../lean/Phase/README.md) concerns
+the calibrated SU(2) scalar limit. For a fixed m > 0, one phase
+has gap m exactly if every finite positive-time test satisfies
+D(1) ≤ exp(−2m) D(0) in some phase, which can depend on the
+test. D is the second difference of its reflected correlation
+at times 2k, 2k+2 and 2k+4. The optimal squared contraction q is
+attained and lies in (0,1]. Its strict upper bound remains open.
 
 ## Obligations
 
+- argued: Phase.select, Phase.trial_iff and Phase.su2 for the SU(2) scalar limit.
 - gap: Find one common positive rate for all tests. Keep zero-norm
   tests, continuous spectrum and non-atomic phase laws.
 - gap: Prove the full field, short-distance and spectral statements
@@ -20,8 +21,10 @@ D(1) ≤ r D(0). Can the phase depend on Z?
 
 ## Requests
 
-Check the order of the phase and test quantifiers before relying on
-any proposed change. No external review yet.
+Checker requested for Phase.su2. Review the phase and test
+quantifiers, the use of clustering constants uniform in the phase,
+the product formula at iterated infinite separation and the finite
+torus cutoff order. No external review yet.
 
 ## Work log
 
@@ -118,3 +121,48 @@ late cutoffs depending on k. Polynomial decay is compatible
 with this lower bound at every r < 1. Next test whether even
 the choice of a rate can depend on the prepared state when
 arbitrarily small, summable additions of distant tests are allowed.
+
+19:34 UTC. Partial check 1798571904-58967 returned 1 on the
+old amplify name and an extra API probe. Clean reports for all
+ten proofs of Shift, Mixing and Combine. The complete draft run
+1798572219-61167 is still pending.
+
+New test. Require normalized preparations Z_i, with the moved
+norm of Z_j − Z_i at most 2^(−i) in every component for j ≥ i.
+Allow the factor r < 1 and the prefactor B to depend on the
+sequence. For arbitrarily late k, allow arbitrarily late i to
+give D_x(Z_i,k) ≤ B r^k in some x that can vary with k and i.
+
+To challenge such a rate let r_n = q − q/(n+2). Add a tiny
+multiple of a test with positive defect at r_n everywhere.
+The tangent estimate eventually beats 5(n+2) r_n^k in every
+phase. Translate far enough at that fixed k, then keep the
+total future norm below sqrt((n+2) r_n^k). Reserve half the
+remaining budget at every step. For every later approximant
+the readout then exceeds (n+2) r_n^k. The secant inequality
+propagates this last bound to all later times. This would
+give one preparation witnessing all rates below q. Draft only.
+
+19:35–19:42 UTC. Check 1798572219-61167 returned 1. Fixed the
+curvature rewrite at function type, the continuity induction,
+subtraction congruence and membership in the compact feasible
+set. Used a typed function equality in the new obs_curved.
+A local script error interrupted adding the sequence extension,
+so the next check covered exactly the nine original modules.
+
+Lean 4.33.1 job 1798572953-64662 returned 0. Combined source
+8572a1a855d29e9452e136a1de55ccb42e50f6a5e565c936ff593572d346188c
+and log 7a8a0fddde449da489f14ab1f0024c1da1413034b6ee14b40ba038eb8f2503cb
+match the runner copies byte for byte. Local files under
+ymir-check/whole2 in the temporary directory.
+138 axiom reports including all 32 new proofs. Only propext,
+Classical.choice and Quot.sound allowed. The verifier rejected
+a wrong version, a duplicate, an extra axiom, a warning and a
+truncated log. Supplied compiled imports trusted, no rebuild
+of the external construction. Lint skips the hidden pack.
+
+This verifies Phase.su2 including the rate criterion, the moment
+formula and the persistent lower witnesses for 0 < r < q. The
+sign q < 1 stays open. No external review or promotion. Next
+seek an unconditional quartic decay estimate for every fixed
+test and a preparation respecting even that estimate.

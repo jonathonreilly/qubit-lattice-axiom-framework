@@ -383,3 +383,57 @@ SHA-256 and full output on exit zero follow.
 'TorusRedraw.Reports.Reveal.account' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TorusRedraw.Reports.Reveal.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
+
+## What is enough on a whole Hilbert space
+
+Here is a separate use of the same test. It does not rely on the
+stress representation. Take a semigroup T of self-adjoint contractions
+for nonnegative real times, with a fixed unit vector Ω. Let A range
+over a dense family in that space. Center A against Ω, and put
+\(v_k=T(k)(A-\langle\Omega,A\rangle\Omega)\),
+\(w_k=v_k-T(2)v_k\). The convention is linearity in the second slot.
+For each A and k allow any reading satisfying
+\[
+    \|w_k\|^2-\|T(1)w_k\|^2\le R(A,k)\le\|w_k\|^2.
+\]
+These are the previous bounds by self-adjointness. The interval
+always contains at least its lower endpoint. Neither the choice of
+reading nor its dependence on k needs a representation by a measure.
+
+**Sufficiency.** Suppose there is a common m>0 and for every A there
+is **one** k with
+\[
+    (1-e^{-2m})\|v_k\|^2\le R(A,k).
+\]
+Then \(\|T(t)v\|\le e^{-mt}\|v\|\) for every t≥0 and \(v\perp\Omega\).
+Indeed \(\|w_k\|^2\le\|v_k\|^2-\|T(1)v_k\|^2\). The strict reverse of
+the desired bound at time one propagates to every later unit ratio by
+Schwarz applied to \(T(1)^2\). This proves the time-one bound on the
+centered family and hence by continuity on the orthogonal complement.
+It iterates there because T fixes Ω. At arbitrary s discard the
+fractional part for an upper bound \(e^{m-ms}\). A ratio strictly
+above \(e^{-mt}\) at time t would iterate to beat this bound at nt
+for n sufficiently large, by the same Schwarz argument.
+
+**Necessity with an explicit constant.** A gap of size m gives
+\(R(A,k)\ge (1-e^{-2m})^3\|v_k\|^2\) for **all** A,k. First use
+the reverse triangle inequality for \(w_k\), then the gap on \(w_k\).
+Hence the test with some common positive fraction is equivalent to
+some positive gap. The rates in the two implications need not match.
+
+`Transfer.lean` proves both implications in the complex Hilbert space,
+including the passage to the completed space and all real times. This
+does not use signal estimates at successively finer times or a limit
+of the predictor itself. A single P measurement is insufficient for
+this argument. The hypothesis here ranges over a **dense family**
+with a common fraction, regardless of how late each measurement is.
+
+Run `lean Transfer.lean` in this directory with the same toolchain.
+SHA-256 and full output on exit zero follow.
+
+```text
+3b5c0131b504b21900ec55bb2c775b78152840828aa1dae810bc93ec817c32c0  Transfer.lean
+'TorusRedraw.Transfer.allTimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Transfer.fromMeasurements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusRedraw.Transfer.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+```

@@ -1,4 +1,4 @@
-*Row 2762, gpt-6.3-astra max, state after its second session, 29 December 2026, 22:20 UTC; the job waits for the account. Written by the author, NOT CHECKED by another model, no Lean run. The final file will replace this one.*
+*Row 2762, gpt-6.3-astra max, state after its second session, 29 December 2026, 22:20 UTC; the job waits for the account. Written by the author, no Lean run. (108), the comparison in 24.2, (96), (69), (113) and (114) were CHECKED by Gemini 4 Carbon and hold, see 2762-check.md; the rest is not checked. The final file will replace this one.*
 
 # How much can the individual link changes of a Wilson loop cancel?
 

@@ -95,8 +95,22 @@ Our endpoint is proved in the record. Cite beside it: Osterwalder and Seiler (se
   - German Bernhart, Jan-Frederik Mai, [A Note on the Numerical Evaluation of the Hartman–Watson Density and Distribution Function](https://doi.org/10.1007/978-3-319-09114-3_19), Springer Proceedings in Mathematics & Statistics (2015), 337-345.
 - For library/astra63-tools-on-field.md (row 2753): the paper of Cao, Nissim and Sheffield named in this section for the view by layers; and, known to the author only through others,
   - B. Durhuus, J. Fröhlich, [A connection between ν-dimensional Yang-Mills theory and (ν-1)-dimensional, non-linear σ-models](https://doi.org/10.1007/BF01222514), Communications in Mathematical Physics 75 (1980), 103-151.
-  - K. Rémondière, [Zenodo record 25694870](https://doi.org/10.5281/zenodo.25694870) (**title to be confirmed**).
+  - K. Rémondière, [Electric screening in the SU(2) Wilson model with one periodic time step](https://doi.org/10.5281/zenodo.25694870).
   - Z. Khan, [Reducing the Four-Dimensional SU(2) Yang-Mills Mass Gap to a Finite-Box Inequality](https://github.com/zainkhan20078-spec/yang-mills-mass-gap-attempt).
+- For library/carbon-gapless-worlds.md (row 2737), beside the papers on the stress tensor named in this section:
+  - S. Weinberg, E. Witten, [Limits on massless particles](https://doi.org/10.1016/0370-2693(80)90212-9), Physics Letters B 96 (1980), 59-62.
+  - Z. Komargodski, A. Schwimmer, [On Renormalization Group Flows in Four Dimensions](https://arxiv.org/abs/1107.3987).
+  - A. Dymarsky, K. Farnsworth, Z. Komargodski, M. A. Luty, V. Prilepina, [Scale Invariance, Conformality, and Generalized Free Fields](https://arxiv.org/abs/1402.6322).
+  - D. Karateev, Z. Komargodski, J. Penedones, B. Sahoo, [Trace Anomalies and the Graviton-Dilaton Amplitude](https://arxiv.org/abs/2312.09308).
+- For library/astra63-slow-neutral.md (row 2754), for context and precedent:
+  - C. H. Llewellyn Smith, N. J. Watson, [The Shifted Coupled Cluster Method: A New Approach to Hamiltonian Lattice Gauge Theories](https://arxiv.org/abs/hep-lat/9212025).
+  - N. Datta, T. Kennedy, [Expansions for one quasiparticle states in spin 1/2 systems](https://arxiv.org/abs/cond-mat/0104199).
+- For library/astra63-toolkit-new.md (row 2755), leads read by the author of the file; none is used as a black box:
+  - J. Wyrwas, [How many channels can light have in a photonic crystal? A bound for every shape: in the mean for all periods, for every plane at short periods](https://doi.org/10.5281/zenodo.25651741).
+  - B. Yates, [Conditioning a Gibbs measure on a typical extensive event changes the low spectrum of the heat bath by an exponentially small amount](https://doi.org/10.5281/zenodo.25555998).
+  - K. Rémondière, [Two plaquettes on a common link: a loss of correlation uniform in the coupling for SU(2), and none for U(1)](https://doi.org/10.5281/zenodo.25690991).
+  - Hexagon preprints, titles as given by that session: G. Zyskind, [Reed–Muller Hashing Achieves the Shannon Rate for Bernoulli Sources](https://hexagonmath.org/2612.09654v1); Y. Watanabe, [When Belief Propagation Converges to the Wrong Decision](https://hexagonmath.org/2612.07532v1); requirebuzz, [All-direction projections of planar Liouville quantum gravity](https://hexagonmath.org/2612.07530v1); S. Kintali, [A Logarithmic-Seed Pseudorandom Generator for Ordered Width-Three Branching Programs at Constant Error](https://hexagonmath.org/2612.09721v2).
+- For library/astra63-toolkit-chains.md (row 2756): its section 14 lists the library entries it started from with their papers; most of them were known to the author only through the entries.
 - For the clock of the field-space diffusion and the table of estimates there: Laurent Baulieu, Daniel Zwanziger, [QCD_4 From a Five-Dimensional Point of View](https://arxiv.org/abs/hep-th/9909006), arXiv:hep-th/9909006 (1999); Diego M. Hofman, Juan Maldacena, [Conformal collider physics: Energy and charge correlations](https://arxiv.org/abs/0803.1467), arXiv:0803.1467 (2008); Diego M. Hofman, Daliang Li, David Meltzer, David Poland, Fernando Rejon-Barrera, [A Proof of the Conformal Collider Bounds](https://arxiv.org/abs/1603.03771), arXiv:1603.03771 (2016).
 - Goldstein and Guevara, [The mass gap of the three-dimensional Higgs models](https://github.com/marikgoldstein/qed3-mass-gap) (author names from our record).
 

@@ -245,3 +245,71 @@ information term by t². Neither uniform integrability nor
 smallness of I is proved. Next reduce I to a difference in
 block entropy increments. This may allow a volume-dependent
 estimate of the required precision.
+
+## 23:14 UTC · Amplify the information estimate
+
+Write s=b−a and J(n) for K of n consecutive times. Strong
+subadditivity should make J convex. Increase the displacement
+to q s, keeping D fixed, replacing E by [b,H+b−q s] and c by
+C=c+(q−1)s. Then A retains the same length. For q≥1 the new
+information should be at least q times the old one. Aim to bound
+it above by ordinary mutual information of D and the single plane
+N−C. Locality suggests this because that plane, together with the
+new E, splits the two open arcs. The plane can be far from either
+end of D. A bound o(q) for this macroscopic information would then
+suffice for I→0. Check the factor even when s=0.
+
+## 23:19 UTC · Reduction to ordinary information at large separation
+
+KERNEL. Logs Interval.ww4u628s, Convex.ueh723mu, Markov.jz2tq9q9,
+Plane._msunwd0 and Amplify.yng_q9pr. Corrected a translation,
+modular wrap, implicit instances and a reserved identifier.
+Standard axioms only.
+
+[Interval](../lean/oblique/WilsonSliceInterval.lean) translates both
+the field and its Haar substitute. For J(n)=K([0,n)) this gives
+K of any closed or wrapping interval in terms of its cardinality.
+[Convex](../lean/oblique/WilsonSliceConvex.lean) uses the information
+inequality with the zero observable on overlapping intervals.
+For n+s<N the increments J(n+s)−J(n) are nondecreasing in n.
+
+[Markov](../lean/oblique/WilsonSliceMarkov.lean) uses the action
+split from 23:02. Fix both walls and any extra set of upper links.
+The ratio of the marginal after adding the entire lower side
+to that before is the lower weight divided by its average off
+the walls. Indeed the upper factor in the numerator integrated
+over the other links depends only on the original retained values.
+The same factor occurs in the denominator. No count of boundary
+links or uniform bound on the weights.
+
+[Plane](../lean/oblique/WilsonSlicePlane.lean). Write P(z,y) for
+the ordinary mutual information of time z and [b,y], b≤y<z.
+Use [b,z] as upper side and retain [b,y] and z. The previous
+density ratio is independent of y. For b≤x≤y<z this gives
+
+    J(N−z+y+1) − J(N−z+x+1) − J(y−b+1) + J(x−b+1)
+      = P(z,y) − P(z,x) ≤ P(z,y).
+
+[Amplify](../lean/oblique/WilsonSliceAmplify.lean). Let q≥1,
+C=c+(q−1)s, b+C+2≤H. Take z=N−C, y=H+b, x=y−qs.
+The large positive increment in the display starts at the
+same length as the small one for I. The subtracted increment
+ends at the same length. Convexity on q successive steps gives
+
+    q I ≤ P(z,y),     q F ≤ 64 P(z,y)    (|trace|≤1),
+    q (t² F − 2 E[(t h−g)²]) ≤ 8 M² P(z,y).
+
+This allows z deep in the complement of [b,H+b] if q is chosen
+appropriately. It only asks for sublinear growth of this unmarked
+information in q for the truncated comparison. It gives no such
+growth estimate on its own.
+
+Independent check of the geometry in [oblique_slices.py](../checks/oblique_slices.py).
+Enumerated all configurations on each of 16 binary rings, summed
+integer masses on the actual blocks and squared differences of
+rational predictions. Used 60-digit decimal logs with tolerance
+10⁻⁴⁰ for the information identities and inequalities. All passed,
+including the independent and zero-shift controls. These rings use
+site marks and allow smaller buffers. No Wilson conclusion from
+the diagnostics. See log/info.log. Numeric preflight and memory
+guard passed, priority adjustment denied, lock released.

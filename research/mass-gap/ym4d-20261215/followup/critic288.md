@@ -24,7 +24,7 @@ $$
  \boxed{\quad 1-r\le 2^{25}B+\eta/4,\qquad B\le 2\Lambda,
           \qquad B\le2C,\quad C\le3B .\quad}                       \tag{1}
 $$
-The extra transition provides the last neighbor. It has no physical effect. Individual squared changes can be capped at $a_0^2$ before summing. In particular an arbitrarily rare large jump at an unobserved neighbor does not receive its full squared weight in $C$. The test needs neither a factor counting the possible observation times in the error nor a separate total return estimate. Computing the stationary transform and the exterior weights remains substantive.
+The extra transition provides the last neighbor. It adds $1/m$ to the physical duration. Individual squared changes can be capped at $a_0^2$ before summing. In particular an arbitrarily rare large jump at an unobserved neighbor does not receive its full squared weight in $C$. The test needs neither a factor counting the possible observation times in the error nor a separate total return estimate. Computing the stationary transform and the exterior weights remains substantive.
 
 For the upper, undo the initial tilt and use $E_\pi L_i=2d$. To compare the two readings, use $Y_i=1\wedge(L_i/a_0^2)$ and its predictable mean $Z_i=g_{a_0}(X_{i-1})/a_0^2$ given the past. Up to any finite end,
 $$
@@ -73,7 +73,7 @@ $$
  2D_n=EU^2\le(256/\epsilon)B+(64/K+1024\epsilon)nd
                    \le 2^{24} B+nd/8.
 $$
-Now (3) gives (1). Only the last comparison with $B,C$ changes the path law. No backward martingale under $\nu$ has been used.
+Now (3) gives (1). The lower also holds with $B$ restricted to the first $n+1$ steps, since only those steps entered. Only the last comparison with $B,C$ changes the path law. No backward martingale under $\nu$ has been used.
 
 ## 3. Actual conditional fillings and controls
 
@@ -95,4 +95,70 @@ At $M/m\to A_0>0$, $\rho=e^{-g/m}$ and rare mass tending to zero this tends to $
 
 At any $s\ge2M$ take even $p$ with $\log Z=o(p)$ as in AH286. A fixed positive lower on any of the three bounded means is necessary and sufficient for a uniform strict interval margin along those sequences. By the spectral theorem the resulting bound applies to every centered unit after every prior wait with nonzero surviving norm. A matched continuum inference still requires stationary convergence and totality on the intended interacting completion.
 
-**Decision.** Test (5) under its free future before requiring any new randomness left after the pins. The [CE287](critic287cube.md) and [OF287](critic287flag.md) bounds on erasing spatial masks address different conditional errors. The interacting lower, a total match, vacuum simplicity and the physical gap remain open.
+## 4. A test of actual uncertainty with two one-step alternatives
+
+A further result uses [LP271 (1)](one271.md). Let $M/m\to A_0\in(0,\infty)$, $\beta\asymp\log m$, $s\ge2M$, $\log Z+\log\beta=o(p)$. For each current row $x$ take two **independent** next rows $Y,Y'$ from $P(x,\cdot)$ and put
+$$
+ v_t(x)=E_x[t^2\wedge\|F(Y)-F(Y')\|^2],\qquad l=\lceil\beta^{25}\rceil ,
+$$
+$$
+ J=E_\nu\left[1\wedge
+     \frac{l v_{a_0}(X_0)+\sum_{i=0}^{M}v_{a_0}(X_i)}{a_0^2}\right].
+$$
+These comparisons do not count deterministic motion of the predicted mean. They concern the one-neighbor law with the full Perron factor, not a two-neighbor interior fill. Along every indicated sequence,
+$$
+               \boxed{\quad J\to0\quad\Longleftrightarrow\quad r\to1.\quad}         \tag{6}
+$$
+Equivalently one can actually draw the $M+1+l$ pairs independently given the path, divide their squared changes by $a_0^2$ and clip the sum at one. The expected result lies between $(1-e^{-1})J$ and $J$ by the product and Jensen bounds of (5). Each pair draws its own two alternatives. No prediction from the initial state out to time $M$ is used to form a single pair.
+
+Indeed $v_t\le4g_t$ and $v_\infty\le2g_\infty$ by the triangle and variance identities. Thus $J\le4C+2ld$, tending to zero at collapse. Conversely suppose $J\to0$. Put $\rho=r^{1/M}$. Write $G=F-E_\pi F$, $b_x=\|G(x)\|$. We have $\|G\|_2^2\in[1,2]$. For the nonconstant one-step levels $\rho_k$, the log cost argument in PS287 §1 gives
+$$
+ \|(P-\rho)G\|_2^2\le\rho^2\sum_{k\ge1}H_k\log(\rho/\rho_k)
+      \le \rho^2\big[(-\log\rho)/(p-1)+\eta/M\big].                 \tag{7}
+$$
+Zero-inclusion levels are omitted. This uses $(1-u)^2\le-\log u$ and subtracts at least one unit of the first excited cost from the total.
+
+For almost every row $x$ and $t>0$ choose a value $z$ of $F(Y')$ with both
+$$
+ E_x[t^2\wedge\|F(Y)-z\|^2]\le3v_t,\qquad
+ E_x\|F(Y)-z\|^2\le3v_\infty.
+$$
+Such a value exists by Markov, treating zero moments separately. Splitting at $t$ and applying Cauchy gives
+$$
+ \|PF(x)-z\|\le\sqrt{3v_t}+3\sqrt{v_t v_\infty}/t,\qquad
+ g_t(x)\le27v_t+54v_t v_\infty/t^2+3\|PF(x)-F(x)\|^2.             \tag{8}
+$$
+No measurable choice is needed.
+
+**If $\rho\to1$**, take $n$ from (3). Then $nd=O(1)$ and $n(-\log\rho)=O(1)$ by its choice. By (7),
+$$
+ (n+1)\|(I-P)F\|_2^2\le
+  2(n+1)\big[(1-\rho)^2\|G\|_2^2+\|(P-\rho)G\|_2^2\big]=o(1).
+$$
+In (8) sum through $n$, take $t=a_0$ and divide by $a_0^2$. Under $\nu$ the sum of $v_t/a_0^2$ tends to zero in probability by the hypothesis on $J$. The sum of $v_\infty/a_0^2$ has bounded expectation at most $2(n+1)d$ by undoing the tilt. The product of these sums therefore tends to zero in probability. The drift term tends to zero in mean by the last display. This gives $C\to0$ on the shortened horizon, hence $r\to1$ by (2) and the shortened lower in §2.
+
+**If $\rho\le1-\delta$** for some $\delta>0$, use $\rho\ge c\beta^{-12}$ from LP271. By (7), $\|(P-\rho)G\|_2=o(\rho)$. There is a set $A_*$ of rows with $\int_{A_*} b_x^2d\pi\ge1/2$ on which
+$$
+ b_x^2\ge a(x)^2/16,\quad v_{a(x)}(x)\le a(x)^2/l,\quad
+ v_\infty(x)\le64 a(x)^2,\quad
+ \|PG(x)-\rho G(x)\|\le (\delta/8)\rho b_x .
+$$
+The first failure costs at most $1/8$ in that integral. The second costs at most $2J$, the third at most $4/64$ by $\int v_\infty d\pi\le4$, and the last costs $o(1)$ by (7). Here $b_x\le a(x)$ pointwise by the orthogonal vacuum coordinate.
+
+On this set (8)'s comparison point satisfies $\|PF(x)-z\|\le C a(x)/\sqrt l$. Consequently
+$$
+               P(x,\{y:b_y>(1-\delta/2)b_x\})\le C_\delta/l.
+$$
+Indeed $\|PG(x)\|\le(1-7\delta/8)b_x$ and the clipped second moment around $z$ controls deviations above $\delta b_x/4$ for large $l$. Put $f=1_{A_*}G$. Every pair of rows in $A_*$ violates the shrinkage bound in at least one direction. By reversal and Cauchy the absolute pairing $|\langle f,Pf\rangle|$ is at most $2(C_\delta/l)^{1/2}\|f\|_2^2$. But positivity as an operator gives
+$$
+ \langle f,Pf\rangle\langle G,PG\rangle\ge\langle f,PG\rangle^2,
+ \quad\langle f,PG\rangle\ge(1-\delta/8)\rho\|f\|_2^2,
+ \quad\langle G,PG\rangle\le2\rho .
+$$
+This contradicts $l^{-1/2}=o(\rho)$. Thus no such subsequence exists. The two cases prove (6).
+
+The extra initial trials matter. In the two-state control take $\rho=\beta^{-12}$ and rare weight $u=m^{-3}$. The second physical ratio tends to zero. Given the common state, the two alternatives disagree with probability at most $2u$. Given the rare state, they disagree with probability at most $2(\rho+u)$. Under $\nu$ the expected number of rare rows through time $M$ is at most $(M+1)u+1/(1-\rho)$. Thus deleting the $l$ initial repeats makes $J\to0$ despite this strict margin, even while respecting the polynomial lower on $\rho$. With those repeats, starting on the rare state gives a clipped contribution tending to one. A gapped rare bit at fixed physical energy and a collapsing bit are distinguished already by (6).
+
+Primary comparison for the stopping step appears in §1. Targeted searches of main and open PRs for Wilson predictable variation, clipped martingale and one-step alternatives returned no matches. The conditional jump query returned #10124 and #10172 on open PRs. No result from either enters. Run `python3 -B -W error critic288.py` for finite rational controls of the Gram and stationary path identities, (2), (5), (8), the changed starting and terminal laws and the short-memory failure. The controls do not certify the stopping or limit arguments.
+
+**Decision.** Seek a fixed positive chance that the sum in (6) reaches a fixed positive level. This requires variation under two genuine future alternatives. A mask covering only interior links in (5) can instead count drift already visible on the fixed data. The [CE287](critic287cube.md) and [OF287](critic287flag.md) spatial erasure errors do not supply the lower in (6). The interacting estimate, a total match, vacuum simplicity and the physical gap remain open.

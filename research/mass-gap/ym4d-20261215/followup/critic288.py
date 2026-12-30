@@ -62,6 +62,18 @@ def paths(pi, groups, rho, sigma, m, p=2):
     loss = [[size[i]+size[j]-2*gram[i][j] for j in states] for i in states]
     d = sum(h*(1-z) for h,z in zip(inclusion,terms))
     assert sum(pi[i]*trans[i][j]*loss[i][j] for i,j in product(states,repeat=2)) == 2*d
+    # Compare the two fresh neighbors with the single observed displacement.
+    for i in states:
+        row = trans[i]
+        mean = sum(row[j]*row[k]*gram[j][k] for j,k in product(states,repeat=2))
+        drift = size[i] - 2*sum(row[j]*gram[i][j] for j in states) + mean
+        variance = sum(row[j]*size[j] for j in states) - mean
+        v_inf = sum(row[j]*row[k]*loss[j][k] for j,k in product(states,repeat=2))
+        assert drift >= 0 and v_inf == 2*variance
+        for t2 in size:
+            g = sum(row[j]*min(t2,loss[i][j]) for j in states)
+            v = sum(row[j]*row[k]*min(t2,loss[j][k]) for j,k in product(states,repeat=2))
+            assert v <= 4*g and g <= 27*v + 54*v*v_inf/t2 + 3*drift
     b = c = raw = end = total = Q(0)
     parity = [defaultdict(list),defaultdict(list)]
     for path in product(states, repeat=m+2):
@@ -114,6 +126,22 @@ def rare_control():
     assert clip(100*Q(1,100)) > 3*Q(1,100)*clip(100)
 
 
+def short_memory():
+    # Exact upper without initial repeats. Starting rare, the repeated
+    # two-neighbor contribution is computed from the transition itself.
+    beta, m = 4, 64
+    u, rho = Q(1,m**3), Q(1,beta**12)
+    trans = [[rho*(i==j) + (1-rho)*p for j,p in enumerate([u,1-u])] for i in range(2)]
+    visits = [Q(1,2),Q(1,2)]
+    change = [2*row[0]*row[1] for row in trans]
+    raw = Q(0)
+    for _ in range(m+1):
+        raw += sum(x*y for x,y in zip(visits,change))
+        visits = [sum(visits[i]*trans[i][j] for i in range(2)) for j in range(2)]
+    assert raw < Q(1,1000) and rho**m < Q(1,1000)
+    assert clip(beta**25*change[0]) == 1
+
+
 def main():
     k, eps = 1024, Q(1,2**16)
     assert (2+2*32)**2*eps < Q(1,4)
@@ -122,6 +150,7 @@ def main():
     paths([Q(1,9),Q(2,9),Q(2,3)], [0,0,1], Q(7,8), Q(1,2), 4)
     paths([Q(1,5),Q(2,5),Q(1,10),Q(3,10)], [0,0,1,1], Q(3,5), Q(1,5), 3)
     rare_control()
+    short_memory()
     print("PQ288: exact Gram, path, clipped conditional and parity controls agree."
           " Stationary-start, pinned-end and uncapped alternatives fail.")
 

@@ -5,6 +5,8 @@ lease_until: 2026-12-30T08:35:15Z
 
 ## State of attack
 
+**30 December 2026 UTC, 288.** [PQ288 (6)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/critic288.md) and [tests](../../../../../research/mass-gap/ym4d-20261215/followup/critic288.py). The free future permits two independent next-row alternatives at each visited row, excluding drift of their common prediction. At logarithmic running the clipped cumulative variation including the stated repeated initial trials vanishes exactly at a collapsing interval edge. The polynomial one-step bound alone still permits a fast rare reset without those repeats. **Decision.** Try to remove the extra trials using an actual weak-coupling lower on the one-step Wilson ratio. The strict variation lower and interacting match remain open.
+
 **30 December 2026 UTC, 288.** [OC288 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/orbit288.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/orbit288.py). Two independent ordinary periodic circles suffice. Randomize only the alternatives. A second positive prior discounts large joint orbits of charge and momentum without a charge comparison, retaining 81/625 of the generic weight. **Decision.** Test the signed difference of assignment probabilities in (1), with success at least 5/13. The stronger one-sided odds test can fail even when (1) passes. Neither lower has been proved at physical scale.
 
 **30 December 2026 UTC, 288.** [FD288 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/fifth288.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/fifth288.py). A squared fifth minor on five independent circles needs no subtraction for magnetic coincidences. The six Wilson sums raise its sufficient upper by a factor 41/25 over the individual cap, to 9609375/164089192. Stopped estimates at a prescribed small scale replace the quadratic trial power in RC287 by a linear power up to logs, with the displayed exponential Haar costs. **Decision.** Test cancellation on the full half arc, with the two-row variant for AH288. The physical upper and total match are still open.
@@ -310,6 +312,9 @@ lease_until: 2026-12-30T08:35:15Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: PQ288 (6) on the spectral and clipping estimates and LP271.
+- open: Lower-bound the actual conditional two-alternative variation in (6), with no selection on overlap.
 
 - argued: OC288 on the ordinary cube symmetries, AH288 scalar argument and OR263.
 - open: Lower-bound the randomized ordinary success probability in OC288, keeping the common unmodified divisor.
@@ -2141,6 +2146,8 @@ lease_until: 2026-12-30T08:35:15Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Test (7) and the fast-chain alternative in (6) against stationary laws with rare fast states.
 
 - 30 December 2026 UTC. Check OC288 on the exceptional joint orbits, the inverse pair masses and the effect of using the same transformation on both branches.
 

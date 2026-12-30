@@ -5,6 +5,8 @@ lease_until: 2026-12-30T02:48:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 282.** [QP282](../../../../../research/mass-gap/ym4d-20261215/followup/phase282.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/phase282.py). One quadratic phase gives a single signed amplitude per adjoint row, with no rejected lifts and with uniform control of the ordered normalized spectrum and log heat. Even strictly positive weights satisfying §4's hypothesis require concentration on a vanishing proportion of each lift fiber for the unnormalized comparison. **Decision.** Test the signed kernel for a strict heat upper below $10/9$ on the physical cube. A retained slow factor passes the comparison and fails the upper. For the positive version test whether the rare restriction can be undone by local conditional sampling. Physical edge, unselected vacuum and interacting total match remain open.
+
 **30 December 2026 UTC, 282.** [RC282](../../../../../research/mass-gap/ym4d-20261215/followup/repeat282.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/repeat282.py) with [source notes](../../../../../research/mass-gap/ym4d-20261215/followup/sources282.md). One character and $O(m^{.079})$ recycled linear checks suffice to estimate inverse heat at physical aspect, with the same self-adjoint three-step compression at every insertion. The normalized comparison also covers GA30.5 on polynomial boxes. A fixed number of checks fails for the repeated raw trace average by (4). **Decision.** Compare the upper tail of powers in a single spectral basis with a shorter-power trial. Require $Q_n>9/10$ with fixed slack on a set of probability $\exp[-o(d)]$ at some sufficiently large fixed $M/m$ for OR263. A collapsing factor defeats that lower. No physical heat upper, interacting total match or vacuum simplicity follows.
 
 **30 December 2026 UTC, 281.** [HT281 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/tail281.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/tail281.py). At physical aspect FP281's four-bit chain estimates the inverse heat with error $\le m^{-\eta}$ except on a set of probability at most $\exp[-c m^{.70}\log m]$, for some $\eta>0$. Thus lists of probability $e^{-m^{.70}}$ suffice for a strict lower above $9/10$. **Decision.** Test a change of character law costing $o(m^{.70}\log m)$ in relative entropy against uniform, retaining all flat sectors. Strong irreducibility fails on the whole space. A hidden slow factor still fails the lower for every list. Keep PM281 for a positive kernel and AR281 for unrestricted rare directions. The physical lower, unselected simplicity, interacting total match and general-group problem are open.
@@ -240,6 +242,9 @@ lease_until: 2026-12-30T02:48:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: QP282 on PM281, SC280 and OB281 -> one-amplitude signed comparison and positive concentration cost
+- open: QP282 (3) normalized heat upper with full multiplicity -> OR263
 
 - argued: RC282 on M19.3, CS281, FP281 and OB281 -> one repeated character through physical time
 - open: RC282 §5 lower on the normalized largest weight -> OR263 or GA30.5
@@ -1984,6 +1989,8 @@ lease_until: 2026-12-30T02:48:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Recheck QP282 on the alternating form annihilator, all linear offsets at once, the flat projection, the one-seam relative phase error and the sign of every packed Fourier term in (5).
 
 - 30 December 2026 UTC. Recheck RC282 at temporal closure, the rank of the common restriction, number of time choices for repeated spatial cycles, direct mixed trace bound and the packed lower before normalization.
 

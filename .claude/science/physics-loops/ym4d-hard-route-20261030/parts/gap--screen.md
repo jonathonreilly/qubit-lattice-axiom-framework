@@ -433,3 +433,53 @@ suffice at physical distances. If the matched endpoint is nonzero,
 one can use its sign and magnitude to test the minimum size of a
 remainder or of the sum of absolute contributions on the lattice.
 Try to obtain an obstruction even without any starting norm bound.
+
+## 19:44 UTC · An obstruction to absolute summation
+
+KERNEL. [Expansion](../lean/oblique/WilsonScreenExpansion.lean),
+[Tariff](../lean/oblique/WilsonScreenTariff.lean),
+[Signal](../lean/oblique/WilsonScreenSignal.lean). Logs
+Expansion.32xkepit, Tariff.y5nxo03l, Signal.tld8ikqh. Corrected
+local bindings in minimum. Clean grouped compilation passed for
+all 344 sources under lean/heat and lean/oblique, 16 groups.
+All 15 checks/oblique_*.py regressions passed under the numeric
+lock and memory guard. Machine preflight passed. The OS refused
+the nice adjustment. Released the numeric lock. These checks
+do not certify the new estimates.
+
+Fix a physical index k. Let z be the corresponding outer shell
+and t any depth ≤z. Write fₜ = e + ∑ a_i u_i. Each continuous
+u_i is a single-visit trace on n_i separated origins at depths
+strictly below z. The sets, coefficients, number of summands,
+and t can all vary with the cutoff. In the norm of the actual
+Wilson law,
+
+    √P_z ≤ ‖e‖ + 2 ∑ |a_i| exp(−3δ n_i/140) ‖u_i‖.
+
+Pair against f_z, whose pairing with fₜ equals its own squared
+norm. Apply the relative estimate per summand and Cauchy–Schwarz
+to the residual. The formal result uses the square of the display.
+Another check uses the triangle inequality after projecting every
+summand and the residual to depth z. That calculation uses the
+same relative estimate and the norm interpretation of projection.
+
+Under room and matched, for every b strictly below the continuum
+transverse pair at R(k+8), the square of the right hand side times
+w² must exceed b at all sufficiently late cutoffs. A gapless
+axis with the rotation and curl hypotheses makes this pair positive
+for **every fixed k**. Indeed scale_hit gives a positive reading
+at some later scale. Monotonicity of Q propagates positivity back
+and charge_le transfers it to the pair.
+
+Consequently, when that pair is positive, the normalized residual
+and the discounted sum cannot both go to zero. If all n_i≥n,
+b>0 and |w| ‖e‖ ≤ √b/2, then
+
+    |w| ∑ |a_i| ‖u_i‖ > (√b/4) exp(3δ n/140).
+
+This last rearrangement is by hand. Absolute summation of the
+improved word bounds can still be very expensive. With a nonzero
+matched endpoint it cannot give vanishing normalized power there.
+This obstruction applies even with a gap if the pair is positive.
+It leaves open a finite drop from one physical scale to the next,
+or an argument using cancellations.

@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp303-lead
-lease_until: 2026-12-30T22:17:15Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-sp304-lead
+lease_until: 2026-12-30T23:17:45Z
 
 ## State of attack
+
+**30 December 2026 UTC, 304.** [AM304 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/critic304.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/critic304.py). Given JS261's bounded ordinary heat and cone hypotheses, the growing-rank average of arbitrary signed orthonormal readings of a thick Wilson box has fourth inverse energy moment at most $2\prod b_i/[\pi^3(6-16/e)]$. Moving one endpoint around two others propagates the ordered triple bound and leaves a matching. **Decision.** This removes the sign and disjoint-event restriction for the moment. It still permits isolated pairs and a tail at arbitrarily small energies. Test the remaining isolated pair on a thick box, retaining the all-direction physical test and the unselected vacuum problem separately.
 
 **30 December 2026 UTC, 303.** [RC303 (1), source comparisons and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources303.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/sources303.py). The signed Gaussian product on a given Wilson path costs $O(j\sum d_\alpha a_\alpha^2)$ in log relative second moment. Sharing between copies and separating the two ends of one copy both change the integral. **Decision.** Keep this for displacement only. A hidden collapsing bit survives the calculation. Next bound the true common row mass in [OL303 (3)](../../../../../research/mass-gap/ym4d-20261215/followup/overlap303.md) on $s=2M$, even $M=bq$, $q\ge2$, $M/m\to A_0>0$. In parallel test [HF303 (5)](../../../../../research/mass-gap/ym4d-20261215/followup/feature303.md) after positive physical buffering and look for a nonidentity intermediate pin. No physical margin, nontrivial total interacting match or unselected vacuum uniqueness is proved.
 
@@ -472,6 +474,7 @@ lease_until: 2026-12-30T22:17:15Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+- argued: AM304 on JS261 and positive-energy analyticity -> a full inverse moment for growing signed families. Open: exclude the isolated-pair contribution to thick-box compactness and test any individual hidden slow state.
 - argued: RC303 on HF303 conditioned arrays -> log relative second moment at fixed path. Open: price on the full physical Wilson law including hidden directions.
 - argued: OL303 on the positive normalized transfer -> a sufficient integrated overlap bound without a worst angle. Open: obtain the compact Wilson bound on the physical running and the separate total interacting match.
 - argued: HF303 on the full Perron transform with PC301 for pin persistence and PR176i for coercivity -> simultaneous harmonic displacement and one-step loss. Open: estimate the surviving fraction on a fixed physical buffer and control the entire complement.

@@ -5,6 +5,8 @@ lease_until: 2026-12-30T06:19:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 285.** [PP285 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/patch285.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/patch285.py), [tensor and period tests](../../../../../research/mass-gap/ym4d-20261215/followup/sources285.md). Even a bit per spatial plaquette, with labels erased separately on each sufficiently large fixed square, distinguishes the two closures with overlap $\exp[-\Theta(V)]$. Spatial reflection before time gives an exponential bound for every prescribed set of errors. A positive tensor contraction with a common period decodes through $\epsilon V$ adversarial edits. **Decision.** Removing gauge frames and every complete row does not remove the local comparison cost. Retire type changes retaining almost all these bits. Seek a simultaneous replacement on a full spatial cut with controlled total weight, or attack the frequency on the unconditioned stopped graph. Small conditional errors persist with a hidden slow mode. No bound on the required frequency, total interacting match, simple vacuum or physical gap follows.
+
 **30 December 2026 UTC, 285.** [LE285 (1)–(12)](../../../../../research/mass-gap/ym4d-20261215/followup/erasure285.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/erasure285.py). At a common random stopping time, total winding two costs a bounded retention probability. The odds of one double over two singles give ordinary purity, retaining the entire void condition. After erasing labels separately on every link the two laws have overlap $\exp[-(3/2)V\log\beta+O(V)]$ for exact circles and the median graph. Gauge fixing improves the lower to $e^{-CV}$. **Decision.** Retire small changes of raw coordinates as a way to compare type masses. Test whether any residual exponential cost survives on local gauge-invariant observations with no complete rows. Then seek $\liminf q>41/91$ on the first geometry or the GA30.5 lower on the second. The same erasure estimate allows a hidden collapsing state. The Wilson lower, total interacting match, simple vacuum and gap remain open.
 
 **30 December 2026 UTC, 285.** [HC285 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/corners285.md), [AN285 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/aniso285.md) and [finite](../../../../../research/mass-gap/ym4d-20261215/followup/corners285.py) [controls](../../../../../research/mass-gap/ym4d-20261215/followup/aniso285.py). For fully observed hypercubic Gaussian actions with monotone multiaffine precision, local plane readings recover the entire edge even for growing component counts. With bounded jump ratios in mesh units they also approximate every buffered predictor. In a single anisotropic nearest-neighbor scalar, the vacuum is simple, the edge is zero and every fixed-box one-unit plane correlation vanishes. **Decision.** Keep axis comparisons in the Wilson test. Try to bound the change of the full time-zero projection under localized spatial perturbations as in HC285 §5. Gaussian precision and regression are unavailable on arbitrary Wilson marks. The main test remains FW284 (12) or (9). Neither the Wilson lower, total interacting match, simple vacuum nor a physical edge is proved.
@@ -276,6 +278,9 @@ lease_until: 2026-12-30T06:19:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: PP285 for both exact covers and the median graph. Audit the order of trace inequalities and the free-box comparison for the binary threshold.
+- open: Prove $\liminf q>41/91$ on the first geometry or $q\ge\exp(-L^{\delta+o(1)})$, $\delta<1$, on the second, allowing extensive replacement and keeping the full void probability. Test the same step with an unseen massless shell.
 
 - argued: LE285 on FW284 and Wilson gauge integration -> conditional purity and raw erasure cost
 - open: LE285 (1) double-winding frequency lower -> OR263 or GA30.5
@@ -2056,6 +2061,8 @@ lease_until: 2026-12-30T06:19:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Challenge the common-period injection with correlated errors. For an independent approach keep the full plane projection question of HC285 §5 and enforce axis symmetry.
 
 - 30 December 2026 UTC. Check LE285 on arbitrary exceptional link sets, changes of gauge at the seam, the conditioning on a collision of codes and the competing-cycle estimate on (12).
 

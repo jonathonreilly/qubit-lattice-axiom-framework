@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp286-lead
-lease_until: 2026-12-30T07:16:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp287-lead
+lease_until: 2026-12-30T08:12:34Z
 
 ## State of attack
+
+**30 December 2026 UTC, 287.** [PS287 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/critic287.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/critic287.py). A collapsing interval edge forces the same exterior sign at every intermediate row for both retained probes with probability tending to one. The bound has no factor counting observations. After conditioning on all but separated rows, the sum of conditional probabilities of an opposite fill tends to zero in probability. **Decision.** Test a fixed lower on the probability that this sum exceeds a fixed positive constant, retaining the total return as well. A gapped rare bit defeats necessity of the conditional test. The zero-deleted massless shell fails the desired lower. No interacting lower, total match, simple vacuum or physical gap is established.
 
 **30 December 2026 UTC, 286.** [AH286 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/signal286.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/signal286.py), [sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources286.md). The squared two-minor tensor and one common Gaussian direction give two disjoint nonnegative probes with retention at least $1/5$, even at arbitrarily small stationary overlap. A collapsing interval edge makes both return almost entirely. The clipped one-row loss has a uniform two-sided estimate. This works directly on normalized Wilson and separately on one side of the pruned graph, with the stated long power cost. **Decision.** Seek a fixed lower on $\Pr(Y\le1-\eta\mid\text{retained})$ over a fixed physical interval on every $s\ge2M$. Discard the route through atypical short information on either side by (3). A hidden collapsing bit and a massless shell pass the short estimate but fail the required lower. Keep the corrected CY286 count and LV286 test separate. The actual lower, the interacting total match, vacuum uniqueness without extra assumptions and the physical gap are open.
 
@@ -290,6 +292,9 @@ lease_until: 2026-12-30T07:16:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: PS287 on AH286, using EX283 for the chosen long weight.
+- open: A fixed positive loss for the killed return in PS287 (1) on the interacting tuning, uniformly over all larger sides.
 
 - argued: AH286 on the normalized transfer, with EX283 for short information and SG286 or CP286 for the finite graph version.
 - open: Prove a fixed positive probability of loss under both stages of AH286 selection, or the corrected ordinary heat upper in CY286.
@@ -2091,6 +2096,8 @@ lease_until: 2026-12-30T07:16:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Check the path maximum under stationary sampling before restoring the two end weights, and the conditioning on every pin in PS287 (5).
 
 - 30 December 2026 UTC. Audit the common sign retention and clipped conditional mean of AH286. Test whether the exterior weighting can be localized while keeping both side masses, without an assumed heat or overlap bound.
 

@@ -819,3 +819,41 @@ mean of the two sums by the tensor product calculation of §7.
 Use the arithmetic mean instead, then integrate and undo every
 change of variables. This gives ρʳ E[g]. This check shares the
 patch computation with the Lean proof.
+
+## 03:23 UTC · Which grids fail the rate test for SU(2)
+
+WilsonScreening-1.log and WilsonContactRate-1.log passed
+separately as well. For the defining SU(2) Wilson model, β≥1
+and any grid of spacing b, set r=(4+2j)b. Whenever 24≤r,
+2r+6≤N and the grid retains r+1, Orbit.at_boundary and
+Two.frame give
+
+    E[f² Bⱼ(aⱼ²)] = E[gⱼ aⱼ²] ≤ ρʳ c₀.
+
+This is a finite estimate on the actual law. No assumption
+about correlations between distinct Wilson patches enters it.
+For t≥24 with ρᵗ/(1−ρ)≤128 and room 2(4+4t)b+6≤N, suppose
+that the grid retains (4+2j)b+1 for each t≤j<2t. The sum of
+the right sides is at most ρᵗ c₀/(1−ρ) because r≥t+(j−t).
+Orbit.screened gives Y(t,t)≥c₀/2. With m>0 and t=2^m,
+room(c,m) ensures the needed space. This window is among the
+terms in pathCost. If pairₘ≠0 then c₀>0 by box_pair and the
+prediction bound. With room(c,0) the reference is at most c₀
+in absolute value. Thus Wave.contact_cost gives
+
+    pathCost(c,K,m) > m |pair₀|.
+
+Wave.contact_late takes the limits in this order. Assume a
+live FaceRay, matching of the one offset, eventual β≥1 and
+eventual room for each fixed index. For every sufficiently
+large m, eventually in the cutoff filter the strict inequality
+holds for **every** grid that keeps the indicated neighbors.
+Liveness supplies the sign of the scaled pair at m through the
+angular law. It is unnecessary to assume that the reference
+is nonzero, or that b tends to infinity. This rules out using
+the all-layers mask in gap_of_blocks under those hypotheses.
+
+The result bounds the cost of a particular upper estimate
+from below. It supplies no lower bound on W, on the actual
+mass spectrum, or on the cost with just the required grid
+when b>1. Other tests, including gap_of_sweeps, stay open.

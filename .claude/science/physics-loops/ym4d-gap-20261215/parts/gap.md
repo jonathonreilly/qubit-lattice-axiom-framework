@@ -5,6 +5,8 @@ lease_until: 2026-12-30T05:14:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 284.** [ST284 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/stride284.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/stride284.py). The scaled excess recovers the two edges at growing stride with no restriction on the number of overlaps, taking the mesh limit first. With full visibility on finite parts of a single slice, the cubic correction to the one-unit loss recovers the edge. Slice Markovity suffices in the stated Gaussian class. Without visibility, bounded cubic excess still bounds a second inverse moment for even readings of each fixed duration uniformly in spatial size. **Decision.** Test visibility (5) by comparing a future predictor on a bounded plane with the full stationary predictor before the mesh limit. Retain FW284 (12) as the physical finite-volume test. A mixture of unobserved masses can defeat visibility. No uniform Wilson predictor comparison, total interacting match, unselected simplicity or physical gap is established.
+
 **30 December 2026 UTC, 284.** [FW284 (1)–(12)](../../../../../research/mass-gap/ym4d-20261215/followup/winding284.md), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/winding284.py) and [sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources284.md). On ordinary Wilson, the first cycle of a directed graph from independent short thermal rows gives the joint winding, clock and long path law with exponentially small absolute error. The ordering cancels the Perron factor. Even winding is a rank drop at the single prime three, and the long-winding tail retains the determinant after removing only one vacuum. [CG284 §§4–6](../../../../../research/mass-gap/ym4d-20261215/followup/clip284.md) now also gives an uncut matrix product at the unequal threshold and short integral costs. **Decision.** Attack FW284 (12) by comparing closures of opposite parity conditional on no earlier directed cycle. For GA30.5 first seek (9) with the same prime. Massless oscillators and arbitrarily rare collapsing factors retain the graph comparison and fail the relevant physical lowers. No Wilson lower, total interacting match, vacuum uniqueness or spectral gap is established.
 
 **30 December 2026 UTC, 284.** [CG284 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/clip284.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/clip284.py). One independent sample of short thermal rows has a sharp logarithmic width threshold for the cyclic average over distinct indices, including unequal lengths. The maximum uses all gaps made by omitting positions. The same rows recover every cycle weight through exponentially many sheets and permit cancellation of the unknown Perron factor. Below threshold, a single reversed edge can overwhelm the matrix trace while the unbiased average vanishes in probability. **Decision.** Use (8) to seek a log upper $L^{\delta+o(1)}$ with fixed positive probability, $\delta<1$, keeping complete cycles. A hidden collapsing bit passes the sampling bounds. No Wilson physical heat upper, total interacting match, simple vacuum or gap is established.
@@ -266,6 +268,9 @@ lease_until: 2026-12-30T05:14:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: ST284 from CQ284, MT200 and OV283 -> unrestricted overlap count, cubic response under plane visibility and necessary even-reading moment
+- open: ST284 (5) on the all-family Wilson match -> one-unit converse
 
 - argued: FW284 given PA283 and EX283 -> true marked first-cycle law, one-prime determinant and rare-sector test
 - open: FW284 (12) on the interacting calibration -> OR263 full vacuum-complement contraction
@@ -2032,6 +2037,8 @@ lease_until: 2026-12-30T05:14:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Challenge ST284 at (2) after kernel subtraction, the fixed-box order of limits in (5)–(6), the bound (6a) without slice visibility, and the Gaussian mass-window approximation.
 
 - 30 December 2026 UTC. Rebuild FW284 at the saturation cut, all shared-vertex runs, marked replacement, long winding tail, integral elimination and scalar clock cancellation.
 

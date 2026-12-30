@@ -5,6 +5,8 @@ lease_until: 2026-12-30T08:35:15Z
 
 ## State of attack
 
+**30 December 2026 UTC, 288.** [SF288 (1)–(3), sources and decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources288.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/sources288.py). A common tuple gives a conditional sign test with all assignment and collision weights. In OC288 the fair bit defeats every single odds threshold based only on inversion, even selected after seeing the law. Full-length kernels instead give a bounded nonnegative deficit. **Decision.** Favor the exact joint OC288 comparison on ordinary periodic circles and [NR288 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/return288.md) on a free future. Test actual loss on the interacting tuning at fixed physical duration. Neither lower, total construction, unconditional uniqueness nor a physical gap has been proved.
+
 **30 December 2026 UTC, 288.** [NR288 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/return288.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/return288.py). A local estimate retaining the annular variance makes the one-step ratio approach one for all joint limits of growing coupling and integer side. This removes every extra initial pair in PQ288. One pair of independent next rows per visited row gives a linear comparison in both directions to the entire interval loss, up to the exterior entropy error. **Decision.** Retire the fast rare reset for this Wilson limit. Seek a positive probability of a fixed sum of actual squared alternatives at fixed physical duration on every larger side. The local estimate alone passes collapsing products. No interacting lower, total match, unconditional vacuum uniqueness or physical gap.
 
 **30 December 2026 UTC, 288.** [PQ288 (6)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/critic288.md) and [tests](../../../../../research/mass-gap/ym4d-20261215/followup/critic288.py). The free future permits two independent next-row alternatives at each visited row, excluding drift of their common prediction. At logarithmic running the clipped cumulative variation including the stated repeated initial trials vanishes exactly at a collapsing interval edge. The polynomial one-step bound alone still permits a fast rare reset without those repeats. **Decision.** Try to remove the extra trials using an actual weak-coupling lower on the one-step Wilson ratio. The strict variation lower and interacting match remain open.
@@ -314,6 +316,9 @@ lease_until: 2026-12-30T08:35:15Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: SF288 on FD288 and the ordinary shift identities of OC288.
+- open: Prove OC288 (1) at 5/13, or a uniform strict lower in NR288 (1) after restoring the stationary tilts and matching.
 
 - argued: NR288 on CE287 face moments, W10 local identities, the AH286 weights and PQ288 stopping and conditional comparisons.
 - open: A positive lower on NR288 (1) along a total nontrivial match at a common physical duration, including arbitrarily rare survivors.
@@ -2151,6 +2156,8 @@ lease_until: 2026-12-30T08:35:15Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Check the common tuple weighting in SF288 and test the two positive terms in (3) jointly on Wilson, without direct and crossed roots on different laws.
 
 - 30 December 2026 UTC. Audit NR288 (4) for both annular derivatives and the use of polarization, then the tilt cancellation in (7). Check all side parities and the shortened horizon before a continuum inference.
 

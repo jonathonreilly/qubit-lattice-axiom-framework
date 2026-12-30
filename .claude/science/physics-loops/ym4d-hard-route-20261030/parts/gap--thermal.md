@@ -248,3 +248,30 @@ argument is now a_j n / k = 24 a_j·4^q. This stays bounded for suitable
 growing q even with arbitrary p. Trying a bound uniform in p and a
 criterion at this scale that captures a missing majority without
 assuming a fixed shift.
+
+05:18 UTC. Third replay cleared exact_tail_gap and the sharp test. One
+ambiguous natural-number power in order_upper was left. Supplied the
+base explicitly. Fourth replay includes a comparison with the sign
+example. Its log ratio is at most 2 x^(8 n^4) with 0 ≤ x < 1 for
+each fixed coupling. This suggests a separation between the bounded
+physical range and the new test at large volumes.
+
+Next question. Can a high ordinary spectral gap on a sparse subsequence
+of even cubes suffice instead of a quantitative pressure estimate?
+Try to prove a limit at fixed coupling before sending the cutoff away.
+A positive starting rate of any size gives control of all large cubes
+by S3′. On the cube of side 2n first take time t = ceil(n/2). The
+crossing estimate costs a fixed factor once the trace is small.
+The remaining n−t steps can use the largest excited ratio on this
+same cube. If better gaps occur along any subsequence, this should
+increase the best lower rate. Without a positive starting rate, check
+the loss in the crossing estimate before drawing a spectral conclusion.
+
+05:21 UTC. Replay4 passed the 21 modules through SignCheck.lean on
+Lean 4.33.1. All 231 axiom reports (94 new) passed, with the 79
+inherited warnings. The two tests separate on the sign model.
+The checked source hash is
+983f44912e6614f09779dec12ccb56e3f36d2b95bdea22a8d9d13bc4a2c6e1e0.
+Log hash
+215ad9c0dc8ae37bbe867f927780611c2fe9d5206e72436da68098f01583fa90.
+The spectral limit work is separate and still in progress.

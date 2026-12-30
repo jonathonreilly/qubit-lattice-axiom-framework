@@ -1,0 +1,72 @@
+"""Check the thermal results on top of the pinned ShortSteps source."""
+
+from argparse import ArgumentParser
+from hashlib import sha256
+from pathlib import Path
+import re
+from subprocess import run
+import sys
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent / "ShortSteps"))
+from bundle import assemble
+from verify import check
+
+BASE = "3e96f09664125eb94b7a2f91f14405b8f317281394ee5d17e8478d654a5f8b9d"
+ORDER = (
+    "Difference", "Window", "Regularity", "Decay", "Bands", "Contacts",
+    "Frontier", "Sublinear", "Scale", "Physical", "Neutral", "Separate",
+    "Mixed", "Rates", "Envelope", "Exclusion", "Tail",
+    "Sharp", "Comparison", "OrderScale", "SignCheck",
+)
+
+
+def build():
+    source, expected = assemble()
+    if sha256(source).hexdigest() != BASE:
+        raise ValueError("review changed ShortSteps source")
+    if {p.stem for p in HERE.glob("*.lean")} != set(ORDER):
+        raise ValueError("review proof order")
+    imports = {"Mathlib"} | {
+        "ShortSteps." + p.stem for p in (HERE.parent / "ShortSteps").glob("*.lean")
+    }
+    for name in ORDER:
+        text = (HERE / (name + ".lean")).read_text(encoding="utf-8")
+        header = re.match(r"(?:import [\w.]+\n)+", text)
+        if not header or set(re.findall(r"import ([\w.]+)", header[0])) - imports:
+            raise ValueError(f"review imports of {name}")
+        imports.add("Thermal." + name)
+        body = text[header.end():]
+        proofs = re.findall(r"^theorem (\w+)", body, re.M)
+        reports = re.findall(r"^#print axioms (\w+)$", body, re.M)
+        if not proofs or sorted(proofs) != sorted(reports):
+            raise ValueError(f"missing axiom reports in {name}")
+        if re.search(r"\b(sorry|admit|axiom|native_decide|sorryAx|unsafe|extern|lemma|opaque|import)\b"
+                     r"|type_of%|^#(?!print axioms )", body, re.M):
+            raise ValueError(f"review source of {name}")
+        expected.extend("GapChain.Thermal." + n for n in proofs)
+        source += ("section\n" + body + "\nend\n").encode()
+    if len(expected) != len(set(expected)):
+        raise ValueError("duplicate names")
+    return source, expected
+
+
+def main():
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("work", type=Path, help="new directory for Check.lean and Check.log")
+    work = parser.parse_args().work.resolve()
+    source, expected = build()
+    work.mkdir(parents=True, exist_ok=False)
+    (work / "Check.lean").write_bytes(source)
+    print("source", sha256(source).hexdigest(), flush=True)
+    log = work / "Check.log"
+    with log.open("wb") as out:
+        result = run(["lean", "Check.lean"], cwd=work, stdout=out, stderr=out)
+    data = log.read_bytes()
+    print("log", sha256(data).hexdigest(), flush=True)
+    result.check_returncode()
+    check(data, expected)
+
+
+if __name__ == "__main__":
+    main()

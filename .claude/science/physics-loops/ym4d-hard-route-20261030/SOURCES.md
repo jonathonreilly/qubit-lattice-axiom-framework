@@ -124,6 +124,34 @@ Our endpoint is proved in the record. Cite beside it: Osterwalder and Seiler (se
 - For library/astra63-leaving-free.md (row 2759), for context only, no result imported:
   - M. Rizik, C. Monahan, A. Shindler, [Renormalization of CP-Violating Pure Gauge Operators in Perturbative QCD Using the Gradient Flow](https://arxiv.org/abs/1810.05637).
   - M. Lüscher, P. Weisz, [Background field technique and renormalization in lattice gauge theory](https://arxiv.org/abs/hep-lat/9504006).
+- For library/opus56-gln-method.md (row 2747), beside the repository gln and the sources of the threshold theorem. Its section 10 says for each whether it was read, read in part or only found:
+  - Known relatives of its Theorem A, a finite constant that gives a gap:
+    - Laurent Miclo, [On hyperboundedness and spectrum of Markov operators](https://doi.org/10.1007/s00222-014-0538-8), Inventiones mathematicae 200 (2014).
+    - Feng-Yu wang, [Criteria of Spectral Gap for Markov Operators](https://arxiv.org/abs/1305.4460), arXiv:1305.4460 (2013).
+    - Jochen Glück, [Spectral gaps for hyperbounded operators](https://arxiv.org/abs/1802.09422), arXiv:1802.09422 (2018).
+    - Aernout C. D. van Enter, [One-sided versus two-sided stochastic descriptions](https://arxiv.org/abs/1812.06155), arXiv:1812.06155 (2018).
+    - A Guillin, W Liu, B Nectoux, L Wu, [From one particle to N particles: uniform transport-information and log-Sobolev inequalities for Coulomb gases on the torus](https://arxiv.org/abs/2610.35350), arXiv:2610.35350 (2026).
+  - Entropy and the order of scales:
+    - Horacio Casini, Eduardo Teste, Gonzalo Torroba, [Markov property of the CFT vacuum and the a-theorem](https://arxiv.org/abs/1704.01870), arXiv:1704.01870 (2017).
+    - Horacio Casini, Eduardo Teste, Gonzalo Torroba, [All the entropies on the light-cone](https://arxiv.org/abs/1802.04278), arXiv:1802.04278 (2018).
+    - Oliver Johnson, Yurii Suhov, [Entropy and Convergence on Compact Groups](https://doi.org/10.1023/A:1007818830500), Journal of Theoretical Probability 13 (2000).
+  - The hierarchical model:
+    - V. F. Müller, J. Schiemann, [Convergence of Migdal-Kadanoff iterations: A simple and general proof](https://doi.org/10.1007/BF00419586), Letters in Mathematical Physics 15 (1988).
+  - Correlation inequalities for O(n) spins (the paper of Lees was withdrawn by its author and is named for that reason):
+    - Garrett S. Sylvester, [The Ginibre inequality](https://doi.org/10.1007/BF01198120), Communications in Mathematical Physics 73 (1980).
+    - Peter Orland, [Griffiths Inequalities for some O(n) Classical Spin Models with $n\ge 3$](https://arxiv.org/abs/hep-lat/0205028), arXiv:hep-lat/0205028 (2002).
+    - Abdelmalek Abdesselam, [Non-Abelian correlation inequalities and stable determinantal polynomials](https://arxiv.org/abs/2207.07603), arXiv:2207.07603 (2022).
+    - Benjamin Lees, [Griffiths inequalities for the $O(N)$-spin model](https://arxiv.org/abs/2205.12928), arXiv:2205.12928 (2022).
+  - Confinement in anti-de Sitter space and flow equations there:
+    - Riccardo Ciccone, Fabiana De Cesare, Lorenzo Di Pietro, Marco Serone, [Exploring Confinement in Anti-de Sitter Space](https://arxiv.org/abs/2407.06268), arXiv:2407.06268 (2024).
+    - Lorenzo Di Pietro, Stefanos R. Kousvos, Marco Meineri, Alessandro Piazza, Marco Serone, Alessandro Vichi, [A Bootstrap Study of Confinement in AdS](https://arxiv.org/abs/2512.00150), arXiv:2512.00150 (2025).
+    - Manuel Loparco, Grégoire Mathys, Joao Penedones, Jiaxin Qiao, Xiang Zhao, [QFT as a set of ODEs](https://arxiv.org/abs/2601.04310), arXiv:2601.04310 (2026).
+    - Fabiana De Cesare, Manuel Loparco, [QFT as a set of ODEs: higher dimensions](https://arxiv.org/abs/2607.00079), arXiv:2607.00079 (2026).
+  - Measured running couplings, used as a guide and never as a proof step:
+    - Martin Lüscher, Peter Weisz, Rainer Sommer, Ulli Wolff, [Computation of the Running Coupling in the SU(2) Yang-Mills Theory](https://arxiv.org/abs/hep-lat/9207010), arXiv:hep-lat/9207010 (1992).
+    - G. de Divitiis, R. Frezzotti, M. Guagnelli, M. Luescher, R. Petronzio, R. Sommer, P. Weisz, U. Wolff, [Universality and the approach to the continuum limit in lattice gauge theory](https://arxiv.org/abs/hep-lat/9411017), arXiv:hep-lat/9411017 (1994).
+    - Stefano Capitani, Martin Lüscher, Rainer Sommer, Hartmut Wittig, [Non-perturbative quark mass renormalization in quenched lattice QCD](https://arxiv.org/abs/hep-lat/9810063), arXiv:hep-lat/9810063 (1998).
+    - Jochen Heitger, Hubert Simma, Rainer Sommer, Ulli Wolff, [The Schroedinger functional coupling in quenched QCD at low energies](https://arxiv.org/abs/hep-lat/0110201), arXiv:hep-lat/0110201 (2001).
 - For the clock of the field-space diffusion and the table of estimates there: Laurent Baulieu, Daniel Zwanziger, [QCD_4 From a Five-Dimensional Point of View](https://arxiv.org/abs/hep-th/9909006), arXiv:hep-th/9909006 (1999); Diego M. Hofman, Juan Maldacena, [Conformal collider physics: Energy and charge correlations](https://arxiv.org/abs/0803.1467), arXiv:0803.1467 (2008); Diego M. Hofman, Daliang Li, David Meltzer, David Poland, Fernando Rejon-Barrera, [A Proof of the Conformal Collider Bounds](https://arxiv.org/abs/1603.03771), arXiv:1603.03771 (2016).
 - Goldstein and Guevara, [The mass gap of the three-dimensional Higgs models](https://github.com/marikgoldstein/qed3-mass-gap) (author names from our record).
 

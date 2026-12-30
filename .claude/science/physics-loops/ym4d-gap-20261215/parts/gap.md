@@ -5,6 +5,8 @@ lease_until: 2026-12-30T09:12:35Z
 
 ## State of attack
 
+**30 December 2026 UTC, 289.** [BD289 (3)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/bond289.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/bond289.py). The Gaussian bridge Gram determinant gives a heat upper on a compact bond. Weighting the initial Gram with the actual circle marginal cancels the Perron factor. Dividing by the surviving excited weight gives the all-waits test from one positive periodic marginal, with no exterior selection. **Decision.** Bound the first invariant gradient level below by a constant times the coupling divided by the inverse spacing on every larger side at the long period in (6). At the shorter period test (5) for GA30. The free massless and rare slow controls still obstruct the interval lower. Neither gradient estimate nor an interacting total match is established.
+
 **30 December 2026 UTC, 289.** [JS289 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/joint289.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/joint289.py). One common shift measures the squared mass per joint label. Two fresh shifts and a swap control the remaining trivial character. This weakens OC288 §2, strictly on dispersing reset controls, and still fails on the even massless scalar and a hidden collapsing bit. **Decision.** Bound the actual shifted-trace variance together with the trivial-character purity deficit at one physical size. Retain the shared shift on the same ordinary roots. The interacting comparison, total nontrivial match, unconditional uniqueness and gap remain open.
 
 **30 December 2026 UTC, 288.** [SF288 (1)–(3), sources and decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources288.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/sources288.py). A common tuple gives a conditional sign test with all assignment and collision weights. In OC288 the fair bit defeats every single odds threshold based only on inversion, even selected after seeing the law. Full-length kernels instead give a bounded nonnegative deficit. **Decision.** Favor the exact joint OC288 comparison on ordinary periodic circles and [NR288 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/return288.md) on a free future. Test actual loss on the interacting tuning at fixed physical duration. Neither lower, total construction, unconditional uniqueness nor a physical gap has been proved.
@@ -318,6 +320,9 @@ lease_until: 2026-12-30T09:12:35Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: BD289 on the ordinary Wilson transfer and the indicated classical gradient operators.
+- open: Prove the uniform first-level lower in BD289 (6) or the heat upper in (5) with the separate vacuum and matching inputs.
 
 - argued: JS289 on OR263 and the ordinary joint symmetry identities.
 - open: Bound the joint cost at the end of JS289 on the interacting tuning.
@@ -2161,6 +2166,8 @@ lease_until: 2026-12-30T09:12:35Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Check BD289 at the singular time endpoint, jointly invariant Gaussian trace, both unnormalized Gram endpoints and division by the excited mass without a lower bound.
 
 - 30 December 2026 UTC. Audit JS289 (1) at singleton labels, the common shift in (2) and both conditional covariance costs in (3).
 

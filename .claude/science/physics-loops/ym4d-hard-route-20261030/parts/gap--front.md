@@ -496,3 +496,62 @@ All nine checks/oblique_*.py passed (log/suite.log). These are
 the full local diagnostics for the line. Logs and grouped sources
 are in /tmp/ym4d-front. No whole monorepo run, PR, milestone gate,
 external submission, or change to endpoint status.
+
+## 04:16 UTC · Trying to remove arbitrarily rare events
+
+After 0480c0aec searched the branch for conductance, disagreement,
+conditional independence, clipping and uniform integrability.
+The fixed-density argument in oblique-fold §8 cannot supply a
+uniform estimate through its global ratio. The finite margin
+in WilsonFiniteDelay has no scale-independent bound. A direct
+attempt to compare via an exchange of one whole list would pay
+the overlap with the conditionally turned law. It must work on
+A itself, which may be very rare. The patch calculations in
+gap--sweep show why one should not expect a large overlap from
+such a pointwise comparison. This is a difficulty of the
+attempt and gives no decision on the event test.
+
+Try to use the size of the stress readout to avoid small sets.
+Let F be the fourth moment of the prediction at the first shell.
+For each interval k require only 384 Pr(A)≤n Pr(A Δ B) when
+Pr(A)≥δₖ, n≥128. For the witnesses at p=P_{k+1}>0 clip g,h to
+[−t,t] with t²=p/(65536 δₖ). Call these G,H. Integrate threshold
+events for their signed squares. The target estimate is
+
+    E[G²] ≤ p/16384 + 3δₖ t² ≤ p/8192.
+
+Pair G with the inner prediction, and g−G with the prediction X
+at the very first radius. Both pairings use the same mark. Try
+
+    X(g−G) ≤ g²/2 + 4 X⁴/t².
+
+If p>Pₖ/1024 then E[M₀ G]≤3p/8, so p²≤2²¹ δₖ F.
+Taking δₖ=1/(2²¹·1024^(2(k+1))) would give a mesh-independent
+probability threshold at fixed k for a family with a uniform
+first-shell fourth moment in reference units. This assumption
+does add a tail requirement. It too has to be proved for the
+Wilson family. The comparison itself is now the issue.
+
+## 04:21 UTC · Integrating a probability threshold
+
+Generalized the positive threshold integral to carry an integrable
+error function. WilsonThresholdSets and WilsonBandL1 each pass
+individually. The first cap_tail attempt bounded |cap t x| while
+needing |x−cap t x|, corrected by splitting the real order.
+On |x|≥t one can pay just X⁴/t², using
+
+    (x−cap t x) X ≤ (x−cap t x)²/4 + X²,
+    X² ≤ t²/4 + X⁴/t².
+
+This would replace 2²¹ by 2¹⁹ in the floor. Checking the signed
+integral, clipping and the original zero-error special case.
+
+## 04:24 UTC · Counting with a moving floor
+
+Lean verifies clip_loss and test_of_majorant. The main idea is
+to control max(Pₖ,H/1024ᵏ), H=|C| times the absolute value of
+the reference pair. This avoids accumulating the same fourth
+moment error afresh at each step. The first new threshold
+calculation missed a rewrite for an empty event and had a
+nested absolute value parse error. Checking the corrected version,
+the single-annulus alternative and the abstract gap implication.

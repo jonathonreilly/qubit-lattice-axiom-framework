@@ -57,20 +57,27 @@ theorem bit_prod (f : C(X,ℝ)) :
   exact (f.continuous.max continuous_const).integrable_of_hasCompactSupport
     (HasCompactSupport.of_compactSpace _)
 
-theorem positive_compare (f g : C(X,ℝ)) (a b : ℝ)
-    (h : ∀ t : ℝ, a * (∫ u, bit (f u) t ∂μ) ≤ b * ∫ u, |bit (f u) t - bit (g u) t| ∂μ) :
-    a * (∫ u, max (f u) 0 ∂μ) ≤ b * ∫ u, |max (f u) 0 - max (g u) 0| ∂μ := by
+theorem positive_error (f g : C(X,ℝ)) (a b : ℝ) {e : ℝ → ℝ} (he : Integrable e volume)
+    (h : ∀ t : ℝ, a * (∫ u, bit (f u) t ∂μ) ≤ b * (∫ u, |bit (f u) t - bit (g u) t| ∂μ) + e t) :
+    a * (∫ u, max (f u) 0 ∂μ) ≤ b * (∫ u, |max (f u) 0 - max (g u) 0| ∂μ) + ∫ t, e t := by
   have x := bit_prod μ f
   have y : Integrable (uncurry fun u t => |bit (f u) t - bit (g u) t|) (μ.prod volume) :=
     (x.sub (bit_prod μ g)).abs
-  have l := integral_mono (x.integral_prod_right.const_mul a) (y.integral_prod_right.const_mul b) h
-  rw [integral_const_mul,integral_const_mul] at l
+  have l := integral_mono (x.integral_prod_right.const_mul a) ((y.integral_prod_right.const_mul b).add he) h
+  simp only [Pi.add_apply] at l
+  rw [integral_add (y.integral_prod_right.const_mul b) he,integral_const_mul,integral_const_mul] at l
   have p := integral_integral_swap x
   have q := integral_integral_swap y
   simp only [uncurry_apply_pair] at l
   rw [← p,← q] at l
   simpa only [area,difference] using l
 
+theorem positive_compare (f g : C(X,ℝ)) (a b : ℝ)
+    (h : ∀ t : ℝ, a * (∫ u, bit (f u) t ∂μ) ≤ b * ∫ u, |bit (f u) t - bit (g u) t| ∂μ) :
+    a * (∫ u, max (f u) 0 ∂μ) ≤ b * ∫ u, |max (f u) 0 - max (g u) 0| ∂μ := by
+  simpa using positive_error μ f g a b (integrable_zero ℝ ℝ volume) (by simpa using h)
+
+#print axioms positive_error
 #print axioms area
 #print axioms difference
 #print axioms positive_compare

@@ -60,10 +60,14 @@ variable {G : GaugeModel} [SecondCountableTopology G.Carrier]
   (space : ∀ k, ∀ᶠ i in l, room (u i) k) (C : ℝ)
   (base : ∀ᶠ i in l, power (u i) G 0 ≤ C * |bare G u 1 (index 0) i|)
 
-include ct s space base in
-theorem test_of_counts
+include space in
+theorem test_of_majorant (G : GaugeModel) [SecondCountableTopology G.Carrier]
+    (ok : ι → ℕ → Prop)
+    (bound : ∀ᶠ i in l, ∃ x : ℕ → ℝ, power (u i) G ≤ x ∧
+      x 0 ≤ C * |bare G u 1 (index 0) i| ∧ Antitone x ∧
+      ∀ k, ok i k → x (k+1) ≤ x k / 1024)
     (good : ∀ L : ℕ, ∃ᶠ m in atTop, ∃ᶠ i in l,
-      10 * failures (expanded (u i) G) m + L ≤ m) :
+      10 * failures (ok i) m + L ≤ m) :
     powerTest u l G := by
   intro ε ep
   obtain ⟨L,hl⟩ := pow_unbounded_of_one_lt (2 * coeff 0 * C / ε) (by norm_num : (1:ℝ) < 2)
@@ -72,18 +76,19 @@ theorem test_of_counts
   intro m hits
   have avail : ∀ᶠ i in l, ∀ k ∈ range m, room (u i) k :=
     (eventually_all_finset _).mpr (fun k _ => space k)
-  refine (hits.and_eventually (avail.and base)).mono ?_
-  rintro i ⟨large,h,b⟩
-  let ok := expanded (u i) G
-  let j := 10 * failures ok m
+  refine (hits.and_eventually (avail.and bound)).mono ?_
+  rintro i ⟨large,h,x,dom,b,anti,drop⟩
+  let j := 10 * failures (ok i) m
   let v := |bare G u 1 (index 0) i|
   have vp : 0 ≤ v := abs_nonneg _
   have a : R j * R L ≤ R m := by
     rw [show R j * R L = R (j+L) from (pow_add _ _ _).symm]
     exact pow_le_pow_right₀ (by norm_num) large
   refine ⟨fun k hk => h k (mem_range.mpr hk),?_⟩
-  refine (count_bound _ ok (power_nn (u i) G) (power_anti ct (u i))
-    (fun _ e => shrink ct s (u i) e) m).trans ?_
+  have nn (k) := (power_nn (u i) G k).trans (dom k)
+  have upper : cost (power (u i) G) m ≤ cost x m :=
+    sum_le_sum (fun k _ => mul_le_mul_of_nonneg_left (dom k) (cp k).le)
+  refine upper.trans ((count_bound x (ok i) nn anti drop m).trans ?_)
   calc
     _ ≤ R j * (2 * coeff 0 * (C * v)) := mul_le_mul_of_nonneg_left
       (mul_le_mul_of_nonneg_left b (mul_nonneg (by norm_num) (cp 0).le)) (R_pos _).le
@@ -92,6 +97,14 @@ theorem test_of_counts
       (mul_le_mul_of_nonneg_left lt (R_pos j).le) vp
     _ = ε * (R j * R L) * v := by ring
     _ ≤ ε * R m * v := mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_left a ep.le) vp
+
+include ct s space base in
+theorem test_of_counts
+    (good : ∀ L : ℕ, ∃ᶠ m in atTop, ∃ᶠ i in l,
+      10 * failures (expanded (u i) G) m + L ≤ m) :
+    powerTest u l G := by
+  refine test_of_majorant u l space C G (fun i => expanded (u i) G) ?_ good
+  exact base.mono fun i h => ⟨_,le_rfl,h,power_anti ct (u i),fun _ => shrink ct s (u i)⟩
 
 include ct s space base in
 theorem many_failures {α : Type*} [MeasurableSpace α] (p : FaceRay.Data α)
@@ -108,6 +121,7 @@ theorem many_failures {α : Type*} [MeasurableSpace α] (p : FaceRay.Data α)
     ((tests ct s u l).mpr (test_of_counts ct s u l space C base good)))
 
 #print axioms count_bound
+#print axioms test_of_majorant
 #print axioms test_of_counts
 #print axioms many_failures
 end ObliqueWilson.Wave.Band

@@ -43,10 +43,13 @@ theorem hit_event {K : ℕ → Bool} {f : Obs G N} (k : Kept d K f)
     rw [a U] at h'
     linarith only [h.1,h.2,h'.2]
 
-theorem hit_ineq {r : ℕ → ℕ} {k : ℕ} (bound : eventGap d β G r k)
-    (f g : Obs G N) (kf : Kept d (mask r k 0) f) (kg : Kept d (mask r k 1) g)
+theorem hit_measures {r : ℕ → ℕ} {k : ℕ} (f g : Obs G N)
+    (kf : Kept d (mask r k 0) f) (kg : Kept d (mask r k 1) g)
     (af : antisymmetric f) (ag : antisymmetric g) (t : ℝ) :
-    96 * (∫ U, bit (f U) t ∂law G N β) ≤ R k * ∫ U, |bit (f U) t - bit (g U) t| ∂law G N β := by
+    let μ := law G N β
+    (∫ U, bit (f U) t ∂μ) = μ.real (hit f t) ∧
+    (∫ U, |bit (f U) t - bit (g U) t| ∂μ) = μ.real ((hit f t \ hit g t) ∪ (hit g t \ hit f t)) := by
+  dsimp only
   let A := hit f t
   let B := hit g t
   have a := hit_event d kf af t
@@ -62,38 +65,56 @@ theorem hit_ineq {r : ℕ → ℕ} {k : ℕ} (bound : eventGap d β G r k)
   have x : MeasurableSet A := a.1.measurableSet
   have y : MeasurableSet B := b.1.measurableSet
   rw [i,e]
-  change 96 * (∫ U, A.indicator (1 : Field G N → ℝ) U ∂law G N β) ≤
-    R k * ∫ U, ((A \ B) ∪ (B \ A)).indicator (1 : Field G N → ℝ) U ∂law G N β
-  rw [integral_indicator_one x,integral_indicator_one ((x.diff y).union (y.diff x))]
-  exact bound A B a b
+  exact ⟨integral_indicator_one x,integral_indicator_one ((x.diff y).union (y.diff x))⟩
 
-theorem from_events [IsProbabilityMeasure (law G N β)] {r : ℕ → ℕ} {k : ℕ}
-    (bound : eventGap d β G r k) : absoluteGap (G := G) d β r k := by
-  intro f g kf kg af ag
+theorem hit_ineq {r : ℕ → ℕ} {k : ℕ} (bound : eventGap d β G r k)
+    (f g : Obs G N) (kf : Kept d (mask r k 0) f) (kg : Kept d (mask r k 1) g)
+    (af : antisymmetric f) (ag : antisymmetric g) (t : ℝ) :
+    96 * (∫ U, bit (f U) t ∂law G N β) ≤ R k * ∫ U, |bit (f U) t - bit (g U) t| ∂law G N β := by
+  obtain ⟨a,b⟩ := hit_measures d β f g kf kg af ag t
+  rw [a,b]
+  exact bound _ _ (hit_event d kf af t) (hit_event d kg ag t)
+
+theorem signed_compare [IsProbabilityMeasure (law G N β)] (f g : Obs G N)
+    (c n : ℝ) {e : ℝ → ℝ} (he : Integrable e volume)
+    (h : ∀ u v : Obs G N, (u = f ∧ v = g) ∨ (u = -f ∧ v = -g) →
+      ∀ t : ℝ, c * (∫ U, bit (u U) t ∂law G N β) ≤
+        n * (∫ U, |bit (u U) t - bit (v U) t| ∂law G N β) + e t) :
+    c * (∫ U, |f U| ∂law G N β) ≤
+      n * (∫ U, |f U - g U| ∂law G N β) + 2 * ∫ t, e t := by
   let μ := law G N β
-  have a := positive_compare μ f g _ _ (hit_ineq d β bound f g kf kg af ag)
-  have neg {K : ℕ → Bool} {u : Obs G N} (h : Kept d K u) : Kept d K (-u) :=
-    fun U V => congrArg Neg.neg (h U V)
-  have odd {u : Obs G N} (h : antisymmetric u) : antisymmetric (-u) :=
-    fun U => congrArg Neg.neg (h U)
-  have b := positive_compare μ (-f) (-g) _ _
-    (hit_ineq d β bound _ _ (neg kf) (neg kg) (odd af) (odd ag))
+  have a := positive_error μ f g c n he (h f g (Or.inl ⟨rfl,rfl⟩))
+  have b := positive_error μ (-f) (-g) c n he (h _ _ (Or.inr ⟨rfl,rfl⟩))
   have p (u : Obs G N) : Continuous (fun U => max (u U) 0) := u.continuous.max continuous_const
   have i (u : Obs G N) := (p u).integrable_of_hasCompactSupport (μ := μ)
     (HasCompactSupport.of_compactSpace _)
   have l (u v : Obs G N) : Integrable (fun U => |max (u U) 0 - max (v U) 0|) μ :=
     ((p u).sub (p v)).abs.integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _)
   have h := add_le_add a b
-  rw [← mul_add,← mul_add,← integral_add (i f) (i (-f)),
+  rw [← mul_add,add_add_add_comm (n*_) _ (n*_),← mul_add,← two_mul,← integral_add (i f) (i (-f)),
     ← integral_add (l f g) (l (-f) (-g))] at h
-  have e (x : ℝ) : max x 0 + max (-x) 0 = |x| := by
+  have pair (x : ℝ) : max x 0 + max (-x) 0 = |x| := by
     rw [abs_eq_max_neg]
     grind
   have u (x y : ℝ) : |max x 0 - max y 0| + |max (-x) 0 - max (-y) 0| = |x-y| := by
     simp only [abs_eq_max_neg]
     grind
-  simpa only [ContinuousMap.neg_apply,e,u] using h
+  simpa only [ContinuousMap.neg_apply,pair,u] using h
 
+theorem from_events [IsProbabilityMeasure (law G N β)] {r : ℕ → ℕ} {k : ℕ}
+    (bound : eventGap d β G r k) : absoluteGap (G := G) d β r k := by
+  intro f g kf kg af ag
+  have neg {K : ℕ → Bool} {u : Obs G N} (h : Kept d K u) : Kept d K (-u) :=
+    fun U V => congrArg Neg.neg (h U V)
+  have odd {u : Obs G N} (h : antisymmetric u) : antisymmetric (-u) :=
+    fun U => congrArg Neg.neg (h U)
+  have z := signed_compare β f g 96 (R k) (integrable_zero ℝ ℝ volume) (by
+    rintro u v (⟨rfl,rfl⟩|⟨rfl,rfl⟩)
+    · simpa using hit_ineq d β bound _ _ kf kg af ag
+    · simpa using hit_ineq d β bound _ _ (neg kf) (neg kg) (odd af) (odd ag))
+  simpa using z
+
+#print axioms signed_compare
 #print axioms hit_event
 #print axioms hit_ineq
 #print axioms from_events

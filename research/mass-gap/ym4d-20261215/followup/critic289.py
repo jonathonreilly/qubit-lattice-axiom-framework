@@ -154,3 +154,90 @@ if __name__ == '__main__':
     check_matching()
     check_scale()
     print('assignment invariance, separated signs and root divergence checked')
+
+
+def check_skew_cycles():
+    # A small skew torus. Positive time wrap adds s to spatial coordinates.
+    n, t, s = 8, 2, (3, 2, 1)
+    sites = list(product(range(t), range(n), range(n), range(n)))
+    def move(x, i, sign=1):
+        y = list(x)
+        y[i] += sign
+        wrap, y[0] = divmod(y[0], t)
+        for j in range(1, 4):
+            y[j] = (y[j] + wrap*s[j-1]) % n
+        return tuple(y)
+    def period(face):
+        # Return all three elementary electric seam cochains as one bitmask.
+        x, i, j = face
+        return (1 << (j-1)) if i == 0 and x[0] == t-1 and x[j] == n-1 else 0
+    def sweep(origin, i):
+        x, faces = origin, set()
+        path = [(0, 1)]*t
+        for j in range(1, 4):
+            path += [(j, -1)]*s[j-1]
+        for j, sign in path:
+            y = move(x, j, sign)
+            z = x if sign > 0 else y
+            if j != i:
+                for _ in range(n):
+                    faces.symmetric_difference_update([(z, min(i,j), max(i,j))])
+                    z = move(z, i)
+            x = y
+        assert x == origin
+        return faces
+    for x in sites:
+        for i in range(4):
+            a, b, c = [j for j in range(4) if j != i]
+            value = 0
+            for j, k, h in ((a,b,c), (a,c,b), (b,c,a)):
+                value ^= period((x,j,k)) ^ period((move(x,h),j,k))
+            assert value == 0
+    for i in range(1, 4):
+        visits = {}
+        for x in sites:
+            faces = sweep(x, i)
+            value = 0
+            for face in faces:
+                value ^= period(face)
+                visits[face] = visits.get(face, 0) + 1
+            assert value == 1 << (i-1)
+            if x == sites[0]:
+                edges = set()
+                for z, j, k in faces:
+                    edges.symmetric_difference_update([(z,j), (z,k),
+                        (move(z,k),j), (move(z,j),k)])
+                assert not edges
+                defect = next(f for f in faces if period(f))
+                assert (value ^ period(defect)) == 0
+        assert max(visits.values()) <= n*(t+3*n//2)
+
+
+if __name__ == '__main__':
+    check_skew_cycles()
+    print('skew seam cochains and all translated winding pairings verified')
+
+def check_false_gluings():
+    n = 5
+    vertices = list(product(range(n),repeat=3))
+    def plus(x,y):
+        return tuple((a+b)%n for a,b in zip(x,y))
+    e = (1,0,0)
+    for shift in vertices[1:]:
+        kept = 0
+        seen = set()
+        for x in vertices:
+            y = plus(x, shift)
+            marked = (x,plus(x,e),y,plus(y,e))
+            assert any(marked.count(v)==1 for v in marked)
+            if seen.isdisjoint(marked):
+                seen.update(marked)
+                kept += 1
+        assert 16*kept >= len(vertices)
+    assert F(25,81) < F(3,4)
+    assert len(vertices)*F(1,64) <= F(kept,4)
+
+
+if __name__ == '__main__':
+    check_false_gluings()
+    print('false gluing packings and unmatched vertices verified')

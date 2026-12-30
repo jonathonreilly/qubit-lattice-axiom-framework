@@ -84,4 +84,45 @@ One ordinary root has density proportional to $L_1(x,y)^2\xi^{J(x,y)}$ with $J$ 
 
 Compare Maciej Skórski, [Birthday Estimators Are Uniformly Optimal for Renyi Entropy](https://arxiv.org/abs/2610.28581), Theorem 5 and [§4.2, pp. 9–11, (3)–(5)](https://arxiv.cnoctave.top/pdf/2610.28581#page=9). His fixed-spike calculation squares a likelihood under independent observations, then the mixture proof separates coincident spike locations from different ones. Here the rare state is visible. Diagonal rescaling protects the sampling lower even when the additional pair observations are supplied.
 
-**Decision.** Test $z_c$ with the error in (2) on the same physical boxes. A strict limiting margin above $9/10$ for $k a^2=o(B_*^2)$ would suffice. The unobserved patches are sparse, and no such lower, interacting total match, unselected uniqueness or physical gap has been established.
+## 4. Revealing one adjoint history forces an electric label
+
+In the net-shift law of §2, $g=(s,e)$ has probability proportional to $Z_{s,e}^2$. Reveal the spatial shift $s$ and **one** circle of all adjoint links, temporal links included, in seam coordinates. For the electric posterior $p$ on eight values and $F(p)=(\sum_e\sqrt{p_e})^2/8$,
+$$
+               E F(p)\le1/8+e^{-c\beta n^2}.                         \tag{4}
+$$
+Before revealing the history, $F(\Pr(e\mid s))=(\sum_e Z_{s,e})^2/(8\sum_e Z_{s,e}^2)$. Its mean in the selected $s$ law is at least $h_0^2/S$ by Cauchy. Concavity permits using the posterior mean for a lower. Equation (4) rules out reaching even $h_0^2/S\ge9/10$ that way. The marginal inequality itself remains possible.
+
+Use the skew torus with translation $s$ and no electric signs in the cell identifications. Choose measurable lifts of its adjoint links. Write $w_0$ for their negative plaquette trace indicators, omitting null ties. The actual bad set has bits $w=w_0+d\tau+\eta_e$ over $\mathbb F_2$, with link signs $\tau$ and temporal seam signs $\eta_e$. These seam signs are closed by spatial flatness. Minimize Hamming weight over $w_0+$ **all** closed two-cochains, resolving ties deterministically, to get $u$.
+
+For each direction $i$, sweep the spatial $i$-loop along a time winding closed by a spatial correction of length at most $3n/2$. This gives a two-cycle of at most $n(t+3n/2)$ faces by taking one strip per step and ignoring steps parallel to $i$. Its pairing with $w+w_0$ is $e_i$, since the exact term vanishes and the seam strip reads the flat period. Predict using $u+w_0$ instead. Every translate of the cycle is homologous by sweeping one more step.
+
+Join faces in a common elementary three-cube. Each connected component $D$ of $w+u$ is closed separately by the cube equations. An error gives such a component pairing oddly with one cycle and hence meeting all $W$ translates. Counting incidences gives $|D|\ge W/[n(t+3n/2)]=n^2/7$. Flipping this component in $u$ preserves admissibility. Minimality implies $|D\cap w|\ge |D|/2$, so some orientation has at least $|D|/12$ bad faces in $D$. Each costs at least $\beta$.
+
+For a specified subset of $j$ such faces the marked **unnormalized** bound of §1 gives at most $Z_0\exp((C_\theta-\theta\beta)j)$ for the first circle. Bound the other by $Z_0$, and the divisor $\sum_g Z_g^2$ below by $Z_0^2$. For size $l$, sum over $N$ shifts, at most $6W C^l$ connected sets by a doubled spanning-tree walk in a bounded-degree graph, six orientations and at most $2^l$ subsets. Summing over $l\ge n^2/7$ gives error $\le e^{-c\beta n^2}$. For the optimal decision $E(1-\max p_e)$ is no larger. Now $\sum\sqrt{p_e}\le1+\sqrt{7(1-\max p_e)}$ proves (4) with a smaller constant. The same error applies if further records are supplied. No such assertion was used for a single raw row.
+
+The untwisted spatial case already has a full-adjoint decoder in [H18 §4](heat18.md). Here the gluing can translate all three axes and the sampling weight is squared. Compare the bridge periods in [CP247 §§1–2](attack247.md), the three-dimensional sign correction in [M19](map19.md) and the repeated-sign comparison of [Hassani, Kudekar, Mondelli and Urbanke, Theorem 1 and §2.2, Lemma 2](https://arxiv.org/abs/2612.21208). Their relative entropy test uses even sums of independent draws from an affine binary coset. Here the syndrome permits a larger search over all closed corrections. We bound the actual correlated bad faces by the marked integral, without an independent channel assumption.
+
+### One history also identifies the spatial shift
+
+Keep the full adjoint history in fixed seam coordinates, **without** revealing $s$. A temporal seam link is indexed by its initial site $x$ and in the true identification lands at $x+s$ on the first row, with the convention of the skew sweep. Take any one spatial axis $i$. For each candidate shift $s'$ read the absolute half-traces on the $V$ seam faces in direction $i$, using the first-row edge from $x+s'$ in place of the true translated edge. These numbers need only the adjoints. Accept a candidate if fewer than $V/64$ readings are below $9/10$.
+
+The true shift fails with probability at most $e^{-c\beta V}$ in the selected law. Indeed each failing face costs at least $\beta/10$ independently of its electric sign. Use the unnormalized marked bound of §1 on each specified subset as above, the second trace at most $Z_0$ and at most $N 2^V$ choices.
+
+For a wrong $s'$, apply fresh independent Haar vertex gauges at the first row, preserving the true fixed-twist law. The four relevant vertices at a site $x$ are
+$$
+ x+s,\quad x+i+s,\quad x+s',\quad x+i+s',
+$$
+where $i$ denotes the unit step. At least one occurs just once, since the unordered translated edges differ for $n>2$. Its independent Haar matrix occurs once in the mistaken holonomy, possibly inverted. Thus conditionally on the original path the mistaken holonomy is Haar in this randomization. This argument uses the lower endpoint convention for indexing the seam links. They transform at their upper ends by the **true** shift. It is not an assertion that a wrong closed path is gauge invariant under the true action.
+
+Greedily keep a deterministic set of at least $V/16$ sites with disjoint sets of these vertices. Each vertex belongs to at most four sets. In the randomization the retained readings are independent. For a Haar unit quaternion the first coordinate has second moment $1/4$, so the chance to pass at one site is at most $25/81$. To pass overall requires at least three quarters of the retained sites to pass. A binomial tail gives $e^{-cV}$ uniformly, including after undoing the randomization by invariance. Sum over candidates and apply the electric decoder at the inferred shift.
+
+Consequently for the joint posterior $p$ of all $N$ labels, the error is at most $e^{-c\beta n^2}$ since $\beta\asymp\log m$ and $n\asymp m$. As in (4),
+$$
+ E\,\frac{(\sum_g\sqrt{p_g})^2}{N}
+      \ \le\ \frac1N+e^{-c'\beta n^2},
+ \qquad
+ \frac{(\sum_g\sqrt{\Pr(g)})^2}{N}=\frac{h_0^2}{S}.                  \tag{5}
+$$
+The concave function on the left is a sum of geometric means. Conditioning before estimating it can thus leave only the minimum up to an exponentially small error. This rules out attaining the necessary $9/10$ lower by averaging such conditional lower bounds. It does not upper-bound the marginal ratio. The complete history includes the temporal links on the seam in specified frames. An experiment using only gauge orbits of separated rows was not analyzed by this decoder.
+
+**Decision.** Avoid conditioning on a complete adjoint path. Test $z_c$ with the error in (2) on the same physical boxes. A strict limiting margin above $9/10$ for $k a^2=o(B_*^2)$ would suffice. The unobserved patches are sparse, and no such lower, interacting total match, unselected uniqueness or physical gap has been established.

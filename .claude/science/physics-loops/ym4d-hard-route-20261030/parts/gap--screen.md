@@ -283,3 +283,58 @@ correlation of a trace with a constant should be
 If R_r decreases, induction should dominate the price by its
 average with r binomial, k trials of probability 2/35. This would
 avoid dividing by a potentially tiny lower bound for E[f²].
+
+## 19:32 UTC · Relative estimate with an improved exponent
+
+KERNEL. [Curve](../lean/oblique/WilsonScreenCurve.lean),
+[Split](../lean/oblique/WilsonScreenSplit.lean),
+[Trace](../lean/oblique/WilsonScreenTrace.lean),
+[Quadratic](../lean/oblique/WilsonScreenQuadratic.lean),
+[Mixture](../lean/oblique/WilsonScreenMixture.lean),
+[Relative](../lean/oblique/WilsonScreenRelative.lean).
+Logs Curve.8y506aqo, Split.wu9fpdpv, Trace.klc9itt2,
+Quadratic.khb7vcfk, Mixture.yy83z2qe, Relative.mk2oucn9.
+Corrected the selected power in the induction, evaluation of
+continuous map squares, parsing of a negative sign and
+normalization of the integrals in the last step.
+
+If f is a continuous trace with k separated single visits and
+g is exterior to these sites, then for the actual Wilson law
+
+    E[f g]² ≤ curve β k 0 · E[f²] E[g²],
+    curve β k 0 ≤ 4 exp(−3 k/(70(1+640|β|))).
+
+The recursive bound starts at 1 and strictly decreases at each
+visit. The exponential estimate becomes useful when k is large.
+The singleVisit hypothesis uses one outgoing link, with the rest
+of the cyclic word ignoring **all** outgoing links at that site.
+Use this for a long trace. For signed combinations lacking the
+same moment identities use the earlier estimates. No area law.
+
+The proof retains the entire quadratic in the coefficient of f.
+With r successful averages the first moment becomes m^r f and
+the second becomes (1−x^(2r))/4+x^(2r) f². For any real test
+value b the lower bound after completing the square is −R_r b².
+The two positive pieces of the measure split off one site without
+changing the next visit or the exterior multiplier. Their masses
+against b² add to its original integral, with ≥2/35 going to
+r+1. The worst case uses exactly 2/35 because R decreases.
+
+Independent moment check, informal. Model the accumulated rotation
+as a walk on the unit quaternions starting at 1. Symmetry under
+signed coordinate permutations of the imaginary axes preserves
+isotropy of the vector part and its zero cross moment with the
+scalar part. If the scalar second moment is c, a step gives
+c/4+3x²c/4+(1−x²)(1−c)/4. Its fixed point is 1/4 and the
+multiplier is x². For a trace in an arbitrary original direction
+with scalar part z, the second moment is c z²+(1−c)(1−z²)/3.
+The ratio to maximize increases with z² and attains R_r at
+z²=1. This independently checks the constants in the scalar
+recursion. The split uses the same finite Wilson estimate.
+
+Next try the first differences themselves on the actual prediction.
+Test the sum of local reversible generators against the prediction.
+For separated sites the off-diagonal cost should be exactly the
+mixed second difference energy, with no site count in front of
+the diagonal. This could give a local lower bound for the loss
+when the symmetric differences cancel.

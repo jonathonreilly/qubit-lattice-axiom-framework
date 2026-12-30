@@ -214,3 +214,64 @@ linearly, whereas δ vanishes exponentially in N³. This estimate
 does not give a small error in the physical regime. Next use
 the original measure to price a variance on a selected subset of
 planes. No Wilson-independent-slice assumption in that test.
+
+## 07:59 UTC · Alternative to the uniform minorization estimate
+
+Try a two-sided estimate using averages in the original law. Retain
+[a,H+a] throughout. Start with M₀ and alternately resample the
+unretained even and odd time slices from their Wilson conditional
+distributions. For any iterate f after one such step use v obtained
+by averaging f over the complementary step with β reset to zero.
+This erases every input of f except the exterior. Candidate bracket
+
+    E[f²] − E[(f−v)²] ≤ C(2a) ≤ E[f²].
+
+Neither end contains a price for replacing all links on a plane.
+For convergence at fixed cutoff, compare the Haar error to the
+Wilson error under the complementary step. Compactness and strict
+positivity should suffice for this use only. Try to feed finite
+brackets, at unrelated iteration counts at each cutoff and scale,
+into the physical gap implication. An outstanding question is whether
+the two bracket ends at successive scales can be compared uniformly
+without putting in the desired decay.
+
+## 08:03 UTC · Finite bracketing without a density factor at either endpoint
+
+[WilsonTimeColour](../lean/oblique/WilsonTimeColour.lean) defines the
+two conditional updates. At n=0 retain the exterior and all even times.
+At odd n retain the exterior and all odd times. The two sets intersect
+in precisely the exterior, even across the periodic seam. This holds
+for outgoing links too. [WilsonTimeBracket](../lean/oblique/WilsonTimeBracket.lean)
+proves the 07:59 estimate. Every step preserves pairing against
+any exterior test, in particular against u and v. Thus with fₙ
+the output after n+1 updates, Uₙ=E[fₙ²], Dₙ=E[(fₙ−v)²],
+
+    Uₙ−C(2a) = E[(fₙ−u)²] ≤ Dₙ.
+
+[WilsonTimeCompare](../lean/oblique/WilsonTimeCompare.lean) and
+[WilsonTimeConverge](../lean/oblique/WilsonTimeConverge.lean) use
+d=min(weight)/max(weight)>0 on this compact field space.
+The zero-coupling update producing v is the best approximation
+under Haar on that set of retained links. Compare with the next
+Wilson iterate under Haar, then change densities to obtain
+
+    d Dₙ ≤ Uₙ−Uₙ₊₁
+         ≤ Uₙ−C(2a) ≤ (1−d)ⁿ (U₀−C(2a)).
+
+Thus Dₙ→0 at fixed cutoff. No order exchange with the physical
+limit. Although d is extremely costly the bracket itself needs
+no d. Lean logs CRx4ST, t6t2s8, IhQVS4 and SpiBPE. The 16 axiom
+reports used only the same standard axioms. Fixed an implicit
+finite measure requirement and a letI style warning. The base
+replay of all 221 original modules passed with 721 axiom reports
+and zero warnings. See log/base.log and out/ in the working directory
+under /tmp/ym4d-mirror.
+
+[oblique_mirror.py](../checks/oblique_mirror.py) independently
+computed the pair by transfer eigenvalues for a three-site source
+on sign rings and summed each update by conditional tables. All
+16 cases × 10 stages passed with rationals. See log/mirror.log.
+Priority adjustment denied again, memory check passed, lock released.
+These are separate checks of the algebra on a different model only.
+Next derive a scale test from these endpoints and assess possible
+obstructions to obtaining its uniform bound.

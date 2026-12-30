@@ -644,3 +644,29 @@ of the bare pairs, the positive-time signal identity and Rotation
 at D≥6. Interpreting this as the requested gap still requires the
 full physical energy set in the same constructed theory. This
 does not settle any of those physical inputs.
+
+## 02:56 UTC · The static cost and a last-failure bound
+
+The standalone driver now passed all six additional files for
+the static estimate. See jointfinal.log, in particular WilsonLast-1
+and WilsonStaticGap-1. If T≥64 is continuous and T(U)≥j+4 for
+each j<n with (j+4)(1−qᵢ(U)²)²<64 at any i≤2j+4, then
+
+    ∑_{j<n} (j+4)² dⱼ(U) ≤ 2 T(U)⁴,     Cₙ ≤ 4 E[T⁸].
+
+Indeed a summand vanishes past the indicated threshold and is
+at most 2(j+4)³ before it. The square of the projected sum
+cannot exceed the square of the unprojected sum in expectation.
+For Wave.gap_of_static, use the cutoff quantifiers from 02:55
+and replace the rate inequality by
+
+    F (1+C_{4^m}) ≤ (ε m |bare(G,u,1,index 0,i)|)².
+
+No bound on this moment under refinement is proved. The expression
+is static in the sense that the right side of joint_bound needs no
+sweep iterates. It still requires a Wilson integral.
+
+The first check of the separate path lower bound missed a zeroth
+power and a simplification under the time shift looped. The next
+run left j+0 under the summand. Reduced the shift separately
+and queued the correction. See logs/WilsonExposure-{1,2}.log.

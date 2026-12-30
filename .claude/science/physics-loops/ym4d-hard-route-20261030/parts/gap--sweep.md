@@ -469,3 +469,48 @@ Cₙ may still grow fast. Conditioning contracts the square, and
 pointwise weighted Cauchy as in weight_cs gives C_{4^m} at most
 (1+3m)∑(j+4)⁵ E[dⱼ²]. Check the static limit implication and
 the bound by a continuous majorant of the last failure separately.
+
+## 02:28 UTC · Using accumulated overlap over a whole block
+
+An alternative to prescribing a moving weight is to measure survival
+under an ordinary positive update. Let B=PQP, Aⱼ=aⱼ², Xⱼ=E[fⱼ²]=c₂ⱼ.
+For a block [j,n) define Dₙ=1 and
+
+    Dᵢ=(1−Aᵢ/256) B Dᵢ₊₁.
+
+Then 0≤Dᵢ≤1. Under the positive chain this is the expected
+product of the displayed factors. Test the following calculation.
+The lost mass ∫(B(fᵢ²)−fᵢ₊₁²) is Xᵢ−Xᵢ₊₁ and its integrand
+is nonnegative. Also E[Aᵢ fᵢ²]≤8(Xᵢ−Xᵢ₊₁). Consequently
+
+    E[Dᵢ₊₁ fᵢ₊₁²] ≤ E[Dᵢ fᵢ²] + (Xᵢ−Xᵢ₊₁)/32.
+
+Sum and bound fⱼ² by Bʲ(f²). This would yield
+X₂ⱼ ≤ Xⱼ/32 + E[f² Bʲ Dⱼ] for n=2j. The factor 1/32
+beats the factor 16 from doubling the fourth-power weights.
+Try to pay for W by a dyadic sum of these positive path
+expectations. Such a result would allow motion into and out
+of low-overlap regions, but the rate would remain unproved.
+
+## 02:33 UTC · Weighted transfer checked
+
+Time2 checked the six files from WilsonMove through WilsonFiniteDelay
+and WilsonClockGap together on the prior dependency objects. All 14
+axiom reports used only propext, Classical.choice and Quot.sound.
+Standalone checks are in the queue. The first check missed simplifying
+multiplication by one and a local name for the measure. The first
+compactness argument left the gauge model in two binders ambiguous
+and needed an explicit successor inequality and product by one.
+See logs/WilsonMove-1.log and logs/Time1.log. The earlier explanation
+of Joint2 concerned an applied lambda that needed reduction.
+
+With z on the even walls, g odd through the last exchange and z
+fixed by it, Orbit.drift gives the following upper bound for
+16 ‖z Bg‖². Use the first 2n+1 cuts for the exchange through
+2nb, writing A=P(a²) with a the smallest margin there.
+
+    E[g² (8(z²−4z Bz+4 B(z²)) + 8z² − A z²)].
+
+The term involving A comes from the actual projection loss
+on the product zg. This calculation keeps the square of the
+source as a weight in later applications.

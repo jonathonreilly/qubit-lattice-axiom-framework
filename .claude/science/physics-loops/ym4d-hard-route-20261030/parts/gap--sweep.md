@@ -268,3 +268,48 @@ lease and serial Lean lock in this dedicated sparse checkout.
 These are probes for Wave.gap_of_sweeps. No change to the gap
 or the continuum obligations. No framework axiom, units, kinetic
 or realized-state primitive supplies a Wilson estimate.
+
+## 01:57 UTC · A way to avoid the harmonic sum
+
+The draft bounds each term separately by Cauchy. Test the following
+joint bound for arbitrary continuous nonnegative prices rⱼ through
+J−1. Let fⱼ=(PQ)ʲ f with Pf=f. Set Bⱼ=P(QP)ʲ, z=t f², t≥0, and
+sⱼ=∑_{i≥j} rᵢ. The quadratic forms Bⱼ decrease and preserve positivity.
+Telescope ⟨z+sⱼ,Bⱼ(z+sⱼ)⟩. The drop should pay 2t E[rⱼ fⱼ²],
+since Bⱼ f² ≥ fⱼ². Optimizing t would give
+
+    (∑ E[rⱼ fⱼ²])² ≤ 4 E[f⁴] E[(∑ rⱼ)²].
+
+This would use the distribution of the whole cost under one
+Wilson draw. There is no loss growing with the number of scales.
+Check first on disjoint prices and small projections. A failure
+would require keeping the draft's separate Cauchy estimates.
+
+Started rebuilding the local Lean sources into an empty directory,
+with logs in /tmp/ym4d-tail. The wrapper is waiting for another
+Lean job on the machine. Keep the single-job limit.
+
+## 02:04 UTC · First checks and build method
+
+For a check with positive weights (1+sxy)/4 on two signs, |s|<1,
+let P keep x and Q keep y. Taking f=x gives fⱼ=s^{2j} x. Charge
+the event x=y at step zero and x≠y at step one. The sum charged
+is (1+s)/2 + (1−s)s⁴/2 ≤ 1. Both fourth moment and squared total
+cost are one. This tests the order of updates but is only a model.
+
+The first draft check failed in WilsonFourth at the quadratic
+form and at the integrand of a subtraction. The first compression
+check failed on continuous map evaluation, order of reflections
+and lambda reduction. Corrections in progress. No results from
+a failed build count. Verified Lean 4.33.1 at 819816b2e0a3bf405af45ae5c7af2491d8f5bee6,
+Mathlib manifest rev 0df444a360eaa60ab8c11dca51a86af692955474,
+WilsonDefinitions SHA-256 459555bb5c673a4d395d784b2e563dedcb99747299adee73d13fbe56b723c3f2.
+
+The individual clean driver checked 13 modules. I interrupted
+that driver during ObliqueTrace to switch to batches. Repeated
+imports and waiting for the machine lock were expensive. Keep
+those 13 builds. Check the remaining heat sources, oblique
+dependencies and new proofs in import order with the same wrapper.
+For development only, the local driver uses prior objects for
+the branch dependencies. It checked heat source digests, the
+60 oblique stamps and timestamps only for the 21 sweep objects.

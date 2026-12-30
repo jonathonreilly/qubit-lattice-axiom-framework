@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp295-lead
-lease_until: 2026-12-30T15:19:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp296-lead
+lease_until: 2026-12-30T16:12:32Z
 
 ## State of attack
+
+**30 December 2026 UTC, 296.** [HA296 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/haar296.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/haar296.py). A single conditional submeasure removes every transported non-singlet on the specified cut, including adjoint winding loops, in the same closed span as the old odd tests. **Decision.** A shared singlet survives repeated crossings, and an independent neutral massless field passes the test. Leave the tube classification here. For arbitrary late units try joining two low-action rows through a common intermediate configuration without a fixed global tree. Keep [GA30.5](../../../../../research/mass-gap/ym4d-20261215/followup/activation30.md#limits-and-discrimination) and [PM295 (5)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/pins295.md) separate. Total nontrivial matching, a simple vacuum and a physical edge are open.
 
 **30 December 2026 UTC, 295.** [MT295 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/mobile295.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/mobile295.py). On TW295 the same small norm holds for one closed span containing all translated tubes, all axis directions and all routes switching transverse position at most $s^{1-\epsilon}$ times, fixed $\epsilon>0$, subject to the stated odd-cut and lateral support conditions. A single separated selection and one paired set precede the linear combination. The coefficient cost vanishes from the estimate. **Decision.** Stop searching this span for a hidden late unit. The binary control shows why allowing every possible support without paying for the missed sets is unsafe. For dense bypasses estimate the missed sets with their actual signs. For unrestricted directions prioritize ordinary heat [GA30.5](../../../../../research/mass-gap/ym4d-20261215/followup/activation30.md#limits-and-discrimination) or the physical return [PP295 (6)](../../../../../research/mass-gap/ym4d-20261215/followup/pairs295.md) and in parallel the opposing moments [PM295 (5)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/pins295.md). No all-state bound, nontrivial total match, simple vacuum or physical edge, and no independent verification.
 

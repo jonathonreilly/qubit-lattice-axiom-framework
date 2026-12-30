@@ -75,6 +75,22 @@ def laws():
     print("Spectral survival, hidden level, and mod-three threshold checks passed")
 
 
+def parity():
+    # Sum disjoint even winding events in (2). The unresolved tail at
+    # 2H is exact for either one or two unit weights.
+    for m in (1, 2):
+        h = 500
+        val = sum(F(m, 2*j*(2*j+1)) if m == 1 else
+                  F(2*m, 2*j*(2*j+1)*(2*j+2)) for j in range(1, h+1))
+        tail = F(1, 2*h+1) if m == 1 else F(2, (2*h+1)*(2*h+2))
+        if m == 1:
+            assert val > F(3, 10)
+        else:
+            assert val + tail < F(3, 10)
+    print("One and two vacuum parity budgets straddle three tenths")
+
+
 if __name__ == "__main__":
     layered()
     laws()
+    parity()

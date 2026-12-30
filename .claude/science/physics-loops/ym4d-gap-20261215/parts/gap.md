@@ -5,6 +5,8 @@ lease_until: 2026-12-30T05:14:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 284.** [ES284 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/escape284.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/escape284.py). Exact Markov conditioning on every complete cutoff slice can coexist with a gapless limit, bounded second inverse moments on all fixed parts of the plane and the entire eventual one-unit loss curve of a massive field. All species are observed. The example pays with spatially nonlocal interactions and growing species count. **Decision for the next attempt.** Use the actual Wilson locality at the time plane to bound, for fixed buffered future readings, the squared norm missed by predicting on the tangential links inside physical radius $R$ instead of the entire plane, with $R\to\infty$ after the mesh limit. Without this step keep ST284 (1) for unselected readings. Main test remains [FW284 (12)](../../../../../research/mass-gap/ym4d-20261215/followup/winding284.md), or (9) for GA30.5. Compare the two parities of a path closed by the last edge conditional on no earlier closure. [CI284](../../../../../research/mass-gap/ym4d-20261215/followup/circuit284.md) forces use of long circuits or specific Wilson structure. No probability lower, interacting total match, vacuum uniqueness, SU(2) gap or general solution is established.
+
 **30 December 2026 UTC, 284.** [CI284 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/circuit284.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/circuit284.py). Two strictly positive transfers give identical joint scores on every forest and every graph of bounded total length around each simple circuit, even with an unlimited number of edges. One has a collapsing level in a component of exponentially small stationary mass. The first-closure test separates them. The collision of score laws persists conditional on all Wilson rows in the tensor controls. **Decision.** Retire an inference from these marginals on the extended class. Keep the full no-earlier-cycle condition and seek FW284 (12) for ordinary Wilson, where the extra factor is absent. The Wilson probability lower, interacting construction, vacuum uniqueness and physical gap remain open.
 
 **30 December 2026 UTC, 284.** [ST284 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/stride284.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/stride284.py). The scaled excess recovers the two edges at growing stride with no restriction on the number of overlaps, taking the mesh limit first. With full visibility on finite parts of a single slice, the cubic correction to the one-unit loss recovers the edge. Slice Markovity suffices in the stated Gaussian class. Without visibility, bounded cubic excess still bounds a second inverse moment for even readings of each fixed duration uniformly in spatial size. **Decision.** Test visibility (5) by comparing a future predictor on a bounded plane with the full stationary predictor before the mesh limit. Retain FW284 (12) as the physical finite-volume test. A mixture of unobserved masses can defeat visibility. No uniform Wilson predictor comparison, total interacting match, unselected simplicity or physical gap is established.
@@ -270,6 +272,9 @@ lease_until: 2026-12-30T05:14:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: ES284 on the Gaussian construction and CQ284 -> failure of automatic slice visibility even with Markov cutoff transfers
+- open: uniform localization of Wilson plane predictors on the matched family -> ST284 (5)
 
 - argued: CI284 from character bounds and FW284 -> hidden slow-sector obstruction for bounded-circuit score data
 
@@ -2041,6 +2046,8 @@ lease_until: 2026-12-30T05:14:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Rebuild ES284 against all degree and support choices before the limits. Separately test the locality of Wilson conditioning at the plane.
 
 - 30 December 2026 UTC. Check CI284 for arbitrary multigraphs under inclusion and exclusion, repeated displacement chords and global refresh. The propagation to the product tests uses FW284 separately.
 

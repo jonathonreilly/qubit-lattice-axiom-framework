@@ -189,3 +189,50 @@ The Wilson estimate itself stays open.
 The final individual run (log/WilsonStripRate-3.log) passed
 without warnings. Its two axiom reports and the three for the
 survival floor use only propext, Classical.choice and Quot.sound.
+
+## 03:48 UTC · Signed estimate and forward comparison proved
+
+Write Rₖ=2ᵏ. [WilsonSix](../lean/oblique/WilsonSix.lean) gives
+the trial calculation from 03:39. Its main term costs at most
+the sixth moment sum after multiplication by Rₖ¹². The squared
+norm of the remainder after averaging is at most 74 c_{2J}.
+By monotonicity the same moment sum covers J⁶ c_{2J}.
+[WilsonSixBound](../lean/oblique/WilsonSixBound.lean) proves
+the estimate at 03:39 with C=150. It applies at all radii
+at least (4+12Rₖ)b. With room at the requested offset it
+bounds the absolute pair at that offset.
+
+Define Lₖ=Rₖ⁸ c_{4^k} and Zₘ=(c₀+∑_{k<m} Rₖ Lₖ)/Rₘ.
+[WilsonScaleSum](../lean/oblique/WilsonScaleSum.lean) sums the
+sixth moments against Rₖ⁻³, at total cost ≤1024 Rₘ Zₘ.
+[WilsonSampleGap](../lean/oblique/WilsonSampleGap.lean) therefore
+bounds Bridge.raw by 300 R₇⁸ 1024 Rₘ Zₘ. In gap_of_samples,
+one needs for every ε>0 arbitrarily large m at each of which
+frequently in the cutoff filter there is room through m−1 and
+
+    Zₘ ≤ ε |bare pair at index 0|.
+
+This gives StressCharge.Gap for an Axis under Rotation (D≥6),
+the common curl and matchOne. None of these physical inputs,
+existence of the theory or this smallness is proved here.
+
+[WilsonSampleMean](../lean/oblique/WilsonSampleMean.lean) checks
+2 Z_{k+1}=Zₖ+Lₖ and ∑_{k≤m} Zₖ ≤ 4 W_{4^m} in the notation
+of §8. Indeed each new block in W pays at least (255/256)L_{k+1}.
+A good old window pays for a good new one in its second half.
+Take a frequently successful scale in a finite set, keeping
+exactly the cutoff filter and reference of gap_of_sweeps,
+even for zero reference. This proves samples_of_sweeps.
+
+All five files passed individually. See log/Wilson{Six,ScaleSum,
+SixBound,SampleMean}-1.log and log/WilsonSampleGap-2.log after
+a style warning in the first run. Only the three standard axioms.
+The 161 pre-existing modules passed the fresh grouped replay, with
+526 axiom reports and no warnings. See out/{Basics,HeatBatch,
+FoldBatch,MoreBatch}.log. Next try a spectrum supported on disjoint
+blocks of scales and a test at just one time under a critical upper
+bound.
+
+Tightened the two constants in the separate rotation calculation
+to 150 and 150·1024 after obtaining the final Lean bounds. All
+25 cases still passed (log/six2.log).

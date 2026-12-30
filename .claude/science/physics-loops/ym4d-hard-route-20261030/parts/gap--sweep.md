@@ -328,3 +328,17 @@ minimum uniformly at large radii. The next tests use the aggregate
 of the positive deficits and the last index for which aⱼ² < 64/(j+4).
 The estimate above has been checked against the previous local
 objects. Clean replay and the joint argument are pending.
+
+## 02:07 UTC · Fourth powers and order of the operators
+
+WilsonFourth-2.log and WilsonSandwich-2.log passed individually.
+The six axiom reports for cs, fourth_evolve, compress_sq, compress_adj,
+compress_anti and compress_nn list only propext, Classical.choice
+and Quot.sound. These checks use the prior objects.
+
+In particular Bⱼ=(PQ)ʲP preserves order and constants, so the
+supporting line for the square at Bⱼf gives (Bⱼf)² ≤ Bⱼ(f²).
+For the other order, Bⱼ on the right of an inner product agrees
+with the j-th lazy walk power between two copies of P. Hence
+⟨x,Bⱼx⟩ is nonnegative and decreases for each x. Pointwise
+order of Bⱼx as j increases is neither used nor proved.

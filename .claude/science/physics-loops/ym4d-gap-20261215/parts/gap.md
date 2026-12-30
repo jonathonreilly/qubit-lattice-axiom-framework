@@ -5,6 +5,8 @@ lease_until: 2026-12-30T08:12:34Z
 
 ## State of attack
 
+**30 December 2026 UTC, 287.** [OF287 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/critic287flag.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic287flag.py). At the full CE287 deletion budget the ordinary prediction error in norm differs from the square root of bad completion probability under the first squared reading by at most the restricted error. This removes the flag for units with subexponential moment growth. A rare partition bit defeats uniform removal from all the temporal mark estimates alone, at both positive and collapsing edges. **Decision.** Keep CE287 angular recovery, and require an opposite completion estimate under the first tilt before using unrestricted linear recovery for waited units.
+
 **30 December 2026 UTC, 287.** [SH287 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/signed287.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/signed287.py). Half translations with strip corrections make the Pfaffian signed difference a *positive projected trace* on each allowed screw, because the selected electric character annihilates magnetic commutators. This extends the ordinary drift comparison to that signed sum. With FM287, one positive ratio at the quarter period at least 657/841 suffices on the whole ordinary neutral complement for every larger spatial side and every wait. The even massless control and a hidden slow bit fail. **Decision.** Attack the two-circle crossing bound 657/6728 at fixed physical scale in a total local match. Keep PS287 on the unrestricted ordinary sector, since the signed projection can miss winding states.
 
 **30 December 2026 UTC, 287.** [CE287 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/critic287cube.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic287cube.py). The tilted face bound extends to odd periods by retaining the complete opposite crossing slab. One common row restriction preserves all interval levels to exponentially small error in the coupling after the stated fourth-power cube deletions. The angular classifier itself needs no flag. **Decision.** Such deletions still permit a hidden arbitrarily slow sector, as does exponential suppression of long paths with many large actions. Try a collective change beyond this budget or a proof that a surviving sign forces a specific path. No interacting loss, total match, uniqueness or gap follows.
@@ -298,6 +300,9 @@ lease_until: 2026-12-30T08:12:34Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: OF287 gives an ordinary bound at the full CE287 budget with a moment hypothesis, and a rare obstruction to dropping it from the available abstract estimates.
+- open: Bound bad completions conditional on the exterior under every first low unit squared, with no dependence on the inverse surviving norm.
 
 - argued: SH287 gives the signed screw identity and conditional uniform neutral contraction, including arbitrarily late waits.
 - open: Show the positive crossing bound uniformly on interacting running and prove a nontrivial total buffered match, or control the unrestricted survivor by PS287.
@@ -2111,6 +2116,8 @@ lease_until: 2026-12-30T08:12:34Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Test the OF287 opposite path upper at arbitrary placements using the actual Wilson conditional measure, beyond stationary temporal marks.
 
 - 30 December 2026 UTC. Check SH287 strip commutation and temporal cohomology on doubled periods, then attack the quarter-period assignment probability with independent roots.
 

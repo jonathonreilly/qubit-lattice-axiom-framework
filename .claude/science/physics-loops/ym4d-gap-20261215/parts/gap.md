@@ -5,6 +5,8 @@ lease_until: 2026-12-30T13:19:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 293.** [SI293 (1)–(12)](../../../../../research/mass-gap/ym4d-20261215/followup/spatial293.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/spatial293.py). A single angular projection on every connected set of size at least $L$ preserves ordinary normalized heat up to $O(k s^3 e^{-L})$ in log at even $k\ge4$ in (10). On a punctured plane, keeping a fixed positive fraction of a low-energy vector requires $(s^2-1)\log\beta/2+O(s^2)$ in the log count of representation lists. Even unrestricted dependence within a list does not remove this cost. On SH170i, words repeating a fixed positive fraction of the lists cost negligibly in absolute sum on one true circle. **Decision.** Abandon small separated interfaces at the stated accuracies. Keep the joint angular window at $L=\lceil12\log s\rceil$, including every matrix index, and estimate ordinary versus exchanged contractions *after* summing the labels. Neither projection nor rank prevents a second slow level. Physical heat, the total nontrivial match and simple vacuum are open.
+
 **30 December 2026 UTC, 293.** [FE293 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/finite293.md), [source steps](../../../../../research/mass-gap/ym4d-20261215/followup/finite293.md#5-source-steps) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/finite293.py). The four-bond cross-ratio exponent falls from $2.71$ to $37/15$ by moving just one midpoint. Entire separated columns, both end pins and the infinite exterior can be erased from a late prediction at conditional variance cost at most $8L(1-q)/(3M)$. For polynomially many columns on UV235, $L=m^{407/(90\pi^2)+o(1)}=o(\sqrt M)$, permitting square-root replication at vanishing relative cost. **Decision.** Test (4) by alternating finite displays that retain no common spatial links. Remove the volume logarithm for large sides if possible. The integrated whole-exterior estimates remain separately useful. A hidden sign defeats an inference from erasure alone. Ordinary heat, nontrivial total matching and simple vacuum remain open.
 
 **30 December 2026 UTC, 292.** [IP292 §6 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/pins292.md#6-the-same-independent-columns-for-every-relative-loss) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/pins292.py). The same independent thermal pins can also preserve relative losses after every wait and at every duration if filtered through two slightly longer slabs. At even $B\sim m^{4/5}$ and $h=3s^3m^{-0.17}$ given SH170i, $r=\lceil\exp((1+\epsilon)h)\rceil$ pins suffice for each fixed $0<\epsilon\le1$ with high probability. No determinant tilt. This still uses the Gram support and does not turn the unfiltered additive result into a relative one. **Decision.** Stop refining pin counts. At $s=2M$ use the ordinary heat test of §2 below $10/9$ with slack. Bound the nonleading eigenvalues by separating common spatial interfaces in the normalized columns, or disprove that separation using a slow sign. The Wilson upper, the total nontrivial match and simple vacuum are open.
@@ -360,6 +362,9 @@ lease_until: 2026-12-30T13:19:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: SI293 on TM138, with PP285 for the invariant residue and SH170i for the large list of thermal pins.
+- open: Estimate the full normalized projected heat in SI293 (10) below $10/9$ with slack at $s=2M$, even $M$ and fixed positive $M/m$ in the limit.
 
 - argued: FE293 on the stationary Wilson transfer and, for its square-root consequence, UV235.
 - open: Bound the real motion under the finite displays of FE293 (4) from below for every late prediction with at least half its mass left, uniformly in volume.
@@ -2236,6 +2241,8 @@ lease_until: 2026-12-30T13:19:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Recheck [SI293](../../../../../research/mass-gap/ym4d-20261215/followup/spatial293.md) on the missing closing ratio, Haar fibres, all connected edge sets, projected top normalization and the use of PP285 at fixed side with time tending to infinity.
 
 - 30 December 2026 UTC. Recheck [FE293](../../../../../research/mass-gap/ym4d-20261215/followup/finite293.md) at the choice of quaternion axis, both correlated end pins, the finite observation field and arbitrarily small surviving weights. Independent verification remains open.
 

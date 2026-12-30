@@ -5,6 +5,8 @@ lease_until: 2026-12-30T15:19:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 295.** [TW295 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/wind295.md), [source steps](../../../../../research/mass-gap/ym4d-20261215/followup/wind295.md#5-source-comparison-and-failure-tests) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/wind295.py). Conditional on ST227 (2), one normalized Wilson step has norm at most $C\exp[-s^{1-o(1)}]$ on **every** gauge-invariant odd reading of a winding tube of square side $o(\beta^{1/6})$, all its transverse links included, at $\beta\asymp\log m$, $8\mid s$, $s\ge c_0m$. Pairing actual conditional rotations simultaneously allows a closed span with $s^{1-\epsilon}$ different exceptional blocks per term. No rarity or coefficient bound. **Decision.** The charged detour mechanism on the discrete cube cannot persist on this support in SU(2). An independent neutral massless field still passes this test. Next treat charge moving between several tubes, and bound the ordinary heat or PP295 (6) on directions escaping the odd subspaces. Keep the two-field moment test [PM295](../../../../../research/mass-gap/ym4d-20261215/followup/pins295.md) independent. Nontrivial total matching, simple vacuum and physical lower edge on the full complement are open.
+
 **30 December 2026 UTC, 295.** [FR295 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/frame295.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/frame295.py). On the normalized SU(2) row the uniform parity schedule already loses at least $(1-\alpha^2)/18$ on the centered subspace of the stated overlapping path readings. Only sublists of size at most twice the interaction order need private links. Exponentially many winding paths can satisfy this with all longitudinal occurrences shared globally. **Decision.** Move beyond the sublist criterion to charge carried jointly by transverse links. A hidden sign can escape every individual path. The arbitrary survivor, physical heat, total match, simple vacuum and edge remain open.
 
 **30 December 2026 UTC, 295.** [CU295 (2)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/cubic295.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/cubic295.py). The gapped counterexample persists on a $2^3$ spatial $\mathbb Z_2$ cube with four distinct links per plaquette. All seven surviving charged characters have exterior predictors after each allowed erasure. Exact orthogonality removes their slow discrepancy. **Decision.** Test the same mechanism in SU(2) with predictions carrying a full nontrivial winding character, including transverse links. The changed group and collapsed physical volume remain essential limitations. The all-state Wilson lower, nontrivial total match, simple vacuum and edge are open.
@@ -388,6 +390,9 @@ lease_until: 2026-12-30T15:19:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- open: Control an arbitrary surviving direction outside the projected odd subspaces of TW295 (6), including center-neutral and spatially diffuse tests.
+- argued: TW295 given ST227 (2) -> small one-step norm on the full charged tube and simultaneous exception subspaces.
 
 - open: Test whether a direction avoiding the FR295 path subspaces still has a definite parity loss or a fixed physical heat cost.
 - argued: FR295 given LP292 (3) -> actual parity lower on a closed span with overlapping paths.

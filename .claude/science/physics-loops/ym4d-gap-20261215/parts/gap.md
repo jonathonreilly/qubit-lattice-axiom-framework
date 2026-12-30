@@ -5,6 +5,8 @@ lease_until: 2026-12-30T09:12:35Z
 
 ## State of attack
 
+**30 December 2026 UTC, 289.** [TC289 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/critic289.md) and [tests](../../../../../research/mass-gap/ym4d-20261215/followup/critic289.py). Single-cell and tail estimates survive every fixed translation and electric gluing. This permits sparse omissions in JS289 and overlapping projections of the initial amplitudes even at tiny affinity. On a positive transfer control diagonal scaling preserves every assignment ratio while changing the answer. The independent root cost of JS289 is sharp there. **Decision.** Use the projected ratio in (2a) before trying further removals. The interacting lower at physical duration and the nontrivial total match remain open.
+
 **30 December 2026 UTC, 289.** [BD289 (3)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/bond289.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/bond289.py). The Gaussian bridge Gram determinant gives a heat upper on a compact bond. Weighting the initial Gram with the actual circle marginal cancels the Perron factor. Dividing by the surviving excited weight gives the all-waits test from one positive periodic marginal, with no exterior selection. **Decision.** Bound the first invariant gradient level below by a constant times the coupling divided by the inverse spacing on every larger side at the long period in (6). At the shorter period test (5) for GA30. The free massless and rare slow controls still obstruct the interval lower. Neither gradient estimate nor an interacting total match is established.
 
 **30 December 2026 UTC, 289.** [JS289 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/joint289.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/joint289.py). One common shift measures the squared mass per joint label. Two fresh shifts and a swap control the remaining trivial character. This weakens OC288 §2, strictly on dispersing reset controls, and still fails on the even massless scalar and a hidden collapsing bit. **Decision.** Bound the actual shifted-trace variance together with the trivial-character purity deficit at one physical size. Retain the shared shift on the same ordinary roots. The interacting comparison, total nontrivial match, unconditional uniqueness and gap remain open.
@@ -320,6 +322,9 @@ lease_until: 2026-12-30T09:12:35Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: TC289 on DA33.1, CE287, LL247, DP266 and CQ266.
+- open: Bound the projected JS289 affinity at physical aspect after restoring the relative loss in TC289 (2a).
 
 - argued: BD289 on the ordinary Wilson transfer and the indicated classical gradient operators.
 - open: Prove the uniform first-level lower in BD289 (6) or the heat upper in (5) with the separate vacuum and matching inputs.
@@ -2166,6 +2171,8 @@ lease_until: 2026-12-30T09:12:35Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Check TC289 at a translated seam, the crossed circle of length twice the period, and the diagonal-rescaling control with arbitrary adaptive trials.
 
 - 30 December 2026 UTC. Check BD289 at the singular time endpoint, jointly invariant Gaussian trace, both unnormalized Gram endpoints and division by the excited mass without a lower bound.
 

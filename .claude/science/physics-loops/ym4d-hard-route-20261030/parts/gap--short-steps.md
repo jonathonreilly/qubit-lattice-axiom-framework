@@ -75,13 +75,56 @@ proofs and spelling out its clustering signature. Full1 submitted
 The unsigned route widens to aspect 512 for Stage4. The signed
 route supplies the Stage3 seed directly.
 
+03:45 UTC. Full1 accepted the ordinary implication but failed on a
+redundant dsimp in signed_cube. Discarded the three reports that
+depended on sorryAx. Removed that tactic, clarified the quantifiers
+and submitted Full2. New plan for the initial value at fixed β:
+on time 3 and spatial side 6, split the six orientations by
+the parity of the coordinate in the higher direction. A centre
+flip then reverses one trace and leaves the rest of the class
+unchanged. Bound each normalized exponential moment by one, then
+use convexity for the twelve classes. This targets a quadratic
+estimate in β. Also try exact doubling before the 800 cutoff.
+Even a successful small-β result would leave the unbounded
+calibration problem.
+
+03:46 UTC. Full2, job 1798602053-98383, exited 0. Verified that
+the current [bundle](../lean/ShortSteps/bundle.py) reproduces the
+queued input. SHA-256 input
+0dc74f648135172196cef6f5eaf1f50a828e90e60f28eb4bb101b15d9e1d688e,
+log 1a0b6d21d0dd79fd7f09bab5e92212e177163fe8be435ed6d880159c86a546c8.
+28 reports including su2 with only the three standard axioms.
+79 warnings in inherited code and none in ShortSteps. The
+[checker](../lean/ShortSteps/verify.py) rejected Full1, a truncated
+log, an extra axiom, a different version and trailing junk. It
+pins the upstream sources as a group and the output prefix. Full
+runner logs are in the local temporary folder ym-finite.5yKhhk.
+External compiled Mathlib and YM4 modules used as installed, no
+fresh build or independent validation of the release pins.
+
+[Width](../lean/ShortSteps/Width.lean) converts a small ordinary
+sum to the neutral-sector seed via an aspect 512 estimate and
+comparison of the two largest eigenvalues by a large-time limit.
+[Application](../lean/ShortSteps/Application.lean) extracts a single
+family of witnesses before the bounds. On arbitrarily large indices
+of that extraction suppose some n between 800 and A L^K passes
+the 23/22 test at the prescribed coupling, A a fixed positive integer.
+For the ordinary integral this gives a gap at rate gapRate(262144 A)
+and uniqueness of the vacuum. For the Pfaffian-weighted sum it
+gives gapRate(1024 A) and uniqueness. Both conclusions concern
+the centred scalar observable only. No inference yet about other
+fields or groups.
+
 ## Obligations
 
 - argued: ShortStepPropagation given TorusData -> CalibratedPropagation
-- open: CalibratedPropagation -> KappaSeedAlong
-- open: PhysicalWilsonBound -> ShortStepPropagation
+- argued: CalibratedPropagation given Occurs -> KappaSeedAlong
+- argued: KappaSeedAlong -> ScalarGapAndUniqueVacuum
+- open: PhysicalWilsonBound -> Occurs
+- open: CentreFlipMoment -> FixedCouplingSeed
 - open: FullTheoryAndGap -> Clay
 
 ## Requests
 
-None yet.
+Independent review of the finite crossing argument, the Stage0
+extraction and the physical quantifiers is outstanding.

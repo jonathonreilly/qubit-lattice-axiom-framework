@@ -97,3 +97,36 @@ Use this direction with the finite record law in the numerator of the density ra
 The scale in (5) cannot be removed in the general mixture calculation. A fair sign choosing independent bits with success probabilities $1/2\pm u$, $0<u\le1/4$, gives per-site log ratio $\log((1+2u)/(1-2u))\asymp u$. For their sum, the ratio of between-sign to mean within-sign variance is exactly $n u^2/(1/4-u^2)$. At $u=c/\sqrt n$ this tends to $4c^2$. This is a test of the finite-record argument, not a Wilson lower.
 
 **Decision.** Test the lower at $k=O(M^2)$ with this finite noisy record. For comparison, on the fixed-noise gapped Gaussian field of [CR294](critic294.md) with no flags the count is sufficient, while a collapsing energy defeats it. Full conditional support at each cutoff does not imply a uniform loss. A redundant signal in the exterior still survives the individual operation. Neither the uniform Wilson lower nor the nontrivial total match, simple vacuum or physical spectral edge follows here.
+
+## 5. Removing the coupling factor at a measured exceptional cost
+
+The lower in (2) can be sharpened on the original path. Let $F$ be a test on a finite segment, $L_j$ deterministic bounds on its oscillation on changing the one spacetime link $j$ of a selected column, zero outside the segment. For $\beta\ge1$ sufficiently large, with absolute $c>0$,
+$$
+ \boxed{\ \langle F,(I-C)F\rangle\ \ge\
+ c\left[\sum_{a=0,1}\langle F,(I-B_a)F\rangle
+ - \beta^{12}e^{-11(\beta-1)/2}\sum_j L_j^2\right].\ }               \tag{6}
+$$
+This also holds for the compressed finite operators in §4 since discarding observations only increases the loss. On [UV235](outside235.md), $\beta/\log m\to11/(3\pi^2)$, the coefficient of the error is $m^{-121/(6\pi^2)+o(1)}=o(m^{-2})$. Thus for $\sum L_j^2\le m^{o(1)}$ the error remains negligible even after multiplying by $O(m^2)$. For $F=g_h$ the sum is at most $1/h$ times the corresponding sum on $u$. This is a bound on forms on the same input. Products of operators are not ordered by (6).
+
+**Sharper one-spin inequality.** For the exponential tilt of §3 with parameter $r\ge1$,
+$$
+                    \operatorname{Var} g\le (K/r) E|\nabla g|^2
+$$
+with absolute $K$. Under the polar density $p$ split at $a=1/\sqrt r$. For $0<\theta\le a$, $\int_0^\theta p\le e^{1/2} a p(\theta)$ by monotonicity of sine and $r(1-\cos a)\le1/2$. For $a\le\theta<\pi$,
+$$
+ \frac{\int_\theta^\pi p(t)\,dt}{p(\theta)}
+ \le\int_0^\infty (1+\sqrt r\,u)^2 e^{-2r u^2/\pi^2}\,du=K_0/\sqrt r.
+$$
+Indeed $\sin t/\sin\theta\le t/\theta$ for $t\ge\theta$, and $\cos\theta-\cos t\ge 1-\cos(t-\theta)\ge2(t-\theta)^2/\pi^2$. Along a ray integrate the derivative of $(g(\theta)-g(a))^2$ from $a$ and use these two cumulative bounds after exchanging integrals. The result is at most $2\max(e^{1/2},K_0)E[|g-g(a)|\,|\partial_\theta g|]/\sqrt r$ in the radial expectation, giving the radial variance bound by Cauchy. For the variance in perpendicular direction of the radial mean use the uniform sphere bound of §3 and
+$$
+ |\nabla_\omega E_\theta g|^2\le
+ E_\theta\sin^2\theta\ E_\theta\frac{|\nabla_\omega g|^2}{\sin^2\theta},
+ \qquad E_\theta\sin^2\theta\le 3/r.
+$$
+Total variance proves the assertion. This proof uses the product of the polar law and uniform perpendicular direction.
+
+**Apply before summing over the released parity.** Condition as in §3. At each released site $j$ the conditional parameter has length $r=\beta |b_j|$ with $b_j$ the sum of all six staples in a common frame, known from the retained data. If $|b_j|\ge1/2$, the derivative estimate of §3 now bounds the squared centered channel norm by $54K/(1+54K)$ or less. On the conditional product expand in orthogonal centered components. Each component involving at least one such site loses a fixed fraction, since the observation channels tensorize. The sum of squared norms of the other nonconstant components is at most the sum of the single-site conditional variance costs over sites with $|b_j|<1/2$, by counting each component at least once. This is at most $\sum_{j:\,|b_j|<1/2}L_j^2$.
+
+At any such site the six incident positive faces have total action $\beta(6-b_j\cdot x_j)>11\beta/2$ regardless of its value. All contain one axis. [TM138 (1)](tails138.md) at $1-1/\beta$ gives the claimed six-face probability bound. Integrate and average over parities, absorbing the factor two in $c$. This proves (6). No extra support-volume bound or independence of these events is used.
+
+**Remaining test.** Estimate the actual losses on averaged surviving predictions under independent parity redraws. For (6) to help there, control the sensitivity cost on those inputs or bound the conditional variance on the small-resultant sites directly. A rare normalized direction can violate the stated small-error regime. The comparison gives no physical lower by itself.

@@ -110,3 +110,28 @@ if __name__ == "__main__":
         if n >= 9:
             assert ratio > (c-1)**2
     print('Square-root volume obstruction passed.')
+
+    # (6). Compare the two polar tail bounds and the UV threshold.
+    from math import pi, sqrt
+    assert 121/(6*pi*pi) > 2 > 5*11/(3*pi*pi)
+    for i in range(1, 80):
+        theta = pi*i/80
+        for j in range(i, 81):
+            t = pi*j/80
+            assert sin(t)*theta <= sin(theta)*t+1e-12
+            assert cos(theta)-cos(t) >= 2*((t-theta)/pi)**2-1e-12
+    # Exact product-channel witness: high influence can concentrate
+    # entirely in small-resultant coordinates.
+    rates = (F(1,3), F(1), F(1,2), F(1))
+    for mask in product((0,1), repeat=4):
+        if not sum(mask):
+            continue
+        keep = F(1)
+        for i, hit in enumerate(mask):
+            if hit:
+                keep *= rates[i]
+        bad = mask[1]+mask[3]
+        assert 1-keep >= F(1,2)*(1-bad)
+        if mask == (0,1,0,0):
+            assert not 1-keep >= F(1,2)
+    print('Polar, UV and exceptional-coordinate checks passed.')

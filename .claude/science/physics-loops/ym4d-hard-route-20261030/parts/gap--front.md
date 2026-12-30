@@ -845,3 +845,136 @@ the source vertices. The projection should already be gauge
 invariant. If this works, the optimal L² comparison between
 these odd sectors can be tested on invariant inputs alone,
 without projecting out the charged signal or changing constants.
+
+## 04:59 UTC · Projection and a closed-loop test
+
+WilsonGaugeLayers passes. Extend any gauge on endpoints incident
+to the receiving layer by the identity away from its one-step
+depth neighborhood. This keeps every link on the source layer
+fixed. The Haar change of variables in the conditional integral
+proves projected_invariant pointwise. Queued restrict_gauge.
+Use u = P_E g, v = P_O u. Both are invariant. The proposed
+restricted comparison at u,v bounds Q(v) by r Q(u), since
+their pairing is Q(v). Two applications of Cauchy–Schwarz
+should suffice to extend the same comparison to all odd inputs.
+
+For the opposite direction on local oscillations try a closed
+loop. Take two loops exchanged by turn, each with only one
+outgoing link at 0. Force the return transport on one loop
+to be −1 by a remote change. Vary the exterior just near 0 by
+a gauge which flips signs on links out of 0 while leaving the
+exterior of the loops fixed. A gauge on levels 1 and 2 changes
+no link originating at levels 1 or −1 for N≥5. Need the loop
+to cross level zero a second time outside nbr 0. Then the
+conditional law at 0 should flip the sign of the mean while
+only sites of zero initial oscillation and 0 change.
+
+## 05:02 UTC · Independent check with noncommuting links
+
+Use squares of side two based at −2e₂ along axes (2,0)
+and (2,1). Set all links to 1 except the direction 2 links
+at x₂=−2, x₀≠0, where the sign is −1. On the zone with sum
+of coordinates zero mod N and x₂≠−2 vary all links between
+two signs. This meets the loop origins only at 0. Near the
+star the two configurations are pure gauges. At N≥4 the
+other level-zero crossings are far enough.
+
+[Quaternion calculation](../checks/oblique_closed.py) evaluates
+all 4096 star proposals with all 18 incident plaquettes, no
+assumption on local signs. For periods 4 and 5 at exp(β)=2 the
+conditional means are ±3230055/3684103 with equal conditional
+partition sums on the incident faces. Log in
+/tmp/ym4d-front/log/oblique_closed.log. The SU(2) test in
+Lean uses a separate concentration inequality.
+
+## 05:06 UTC · Measuring a variable drop
+
+restrict_gauge passes Lean with only standard axioms. The first
+integration proof for the box timed out. Trying a general depth
+lemma before specialization. The closed-loop proof has passed
+gauge invariance, conditional locality and the exterior identity,
+after replacing a timing-out propositional tactic and correcting
+the direction of three modular equalities.
+
+Try variable ratios rₖ≥0 for P_{j+k+1} ≤ rₖ P_{j+k}. A large
+prediction somewhere in a list of length m should force
+
+    floorW(P) < factor(j+8) w² Pⱼ ∏_{k<m} max(1/4,256 rₖ).
+
+The truncation keeps the right side sensitive to older peaks
+after multiplication by 4ᵐ. The two-valued choice r=1/1024
+or 1 gives exactly 4^(5b−m) for b failures. The continuous
+choice r=(k+1)/(256(k+2)) would yield just 1/(m+1), even
+though none of its steps would pass the 1/1024 test.
+A product this small would pay a slowly increasing initial
+normalization too. No such field estimate has been established.
+
+## 05:10 UTC · Finite calibration
+
+The lower bound product_floor passes Lean. A possible way to
+remove the initial power would be to use reflection through
+the spatial plane at depth s and turn the L² norm into an
+axial pair at separation 2s. The periodic geometry leaves
+a problem. The reflecting surface also contains the opposite
+plane s+N/2. Moving the pair of planes to 3s,3s+N/2 leaves
+one plane on each side of the old surface. A nested conditional
+expectation identity cannot be assumed. No reduction of the
+box prediction to one axial pair follows.
+
+Try instead a finite certificate. On a single cutoff with room
+at j through j+m−1 ask for an upper error ε on
+
+    256ᵏ (Z_{j+k} − w² pair(location(j+k))),    0 ≤ k < m.
+
+Here Z_n is evaluated at 2^(n+8). Multiplying the error by
+4ᵏ ≤ 4ᵐ puts it on the same scale as the product. If the
+old part of the envelope is paid by 4ᵐ floorW and the new
+part with this error by floorW, test an exclusion of energies
+below 1/(4·2^(j+8+m)). Numerical error bars inferred from
+data would not suffice. The required error is a one-sided
+continuum estimate, as yet unproved.
+
+## 05:14 UTC · One-shell obstruction under test
+
+WilsonGaugeCriterion and both parts of the closed-loop geometry
+pass individually. The finite-mass proof first rewrote 2^10
+instead of 1024^(n+1) in the scalar initial bound. Selected the
+power explicitly. The numerical check of the envelope in
+/tmp/ym4d-front/ratios.py initially canceled a factor four
+incorrectly in the checking script (log/ratios.log). With the
+original coefficients 5·1024 for the new input and 20480 for
+the bound, all 19607 rational lists of lengths one through five
+passed. A last ratio of zero need not kill the previous peak
+(log/ratios2.log).
+
+Try moving the squares by r e₃, 2 ≤ r ≤ N/2. Their link
+origins should all be on the box face of depth r. The torus
+translation preserves Haar and action. Pulling back an alleged
+oscillation bound to the old patch should then rule it out for
+a turn-odd gauge-invariant function of just one box layer.
+This would test a proposed application of the local estimate
+to the precise domain of comparisonOn.
+
+## 05:16 UTC · Conditional quantitative theorem
+
+The standalone Lean runs passed for WilsonGaugeCriterion,
+WilsonGaugeRate and WilsonFiniteMass. The two-level test uses
+r as an upper bound for squared correlation of all continuous
+turn-odd gauge-invariant inputs supported on the two layers.
+The lossless comparison gives a drop in power by this same r.
+
+- With the existing transverse matching, charge, curl and room
+  hypotheses, gap_of_product needs arbitrarily long lists, each
+  on frequently late cutoffs, on which factor(j+8) times w²Pⱼ
+  times the product is ≤ floorW(P). The starting scale j is fixed.
+  The slowly improving example and its telescope both pass.
+- [finite_mass](../lean/oblique/WilsonFiniteMass.lean) instead
+  assumes one list on one cutoff, the one-sided error from
+  05:10, and a bound on the past using only P.B. It proves the
+  stated bound on each positive energy of A. Use ratio from
+  WilsonGaugeCriterion for its step hypothesis, or prove it
+  just for the actual prediction. This theorem neither supplies
+  a calibrated list nor constructs the assumed spectrum.
+
+The closed-loop mean identities now pass too. The quaternion
+check also passed at period 8 with the new face-position test.

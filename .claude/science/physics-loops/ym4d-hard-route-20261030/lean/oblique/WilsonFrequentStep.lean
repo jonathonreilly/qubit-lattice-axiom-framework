@@ -55,7 +55,7 @@ theorem frequent_step {r : ℕ → ℕ} (inc : StrictMono r) (start : 2 < r 0)
   · exact Or.inl low
   right
   have pp : 0 < p := lt_of_le_of_lt
-    (div_nonneg (power_nn d β G _) (by norm_num)) (not_le.mp low)
+    (div_nonneg (Fold.power_nn d β G _) (by norm_num)) (not_le.mp low)
   let t := Real.sqrt (p/(65536*δ))
   have tp : 0 < t := by unfold t; positivity
   have eq : 65536*δ*t^2 = p := by

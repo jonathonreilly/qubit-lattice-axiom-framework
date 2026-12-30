@@ -230,3 +230,31 @@ At β=0 one could do better since a single Haar link averages the
 word to zero. The iteration must keep the transformation law on f
 and the support condition on g separate. Lean caught a multiplication
 type mismatch and a power normalization problem on a first draft.
+
+## 14:02 UTC · Application to the signed test
+
+KERNEL. [Residual](../lean/oblique/WilsonResponseResidual.lean),
+[Annulus](../lean/oblique/WilsonResponseAnnulus.lean) and
+[Local](../lean/oblique/WilsonResponseLocal.lean) passed in
+Residual.IOZXYD, Annulus.LzAvC8 and Local.mXIusS. Corrected the
+summation and namespace issues and adjusted elaboration of the
+finite mesh identity after a heartbeat timeout.
+
+For C(y)=E[M₀ M_y], κ=1/(19200(1+640|β|)²),
+
+    R(x,y) = C(y−x) − κ ∑_p v_x(p) v_y(p)
+
+is positive semidefinite for every N≥2. In particular C(0)≥κ.
+Whenever D.r y>4, |C(y)|+κ≤C(0). The shell test Jₖ of
+[WilsonTimeGrid](../lean/oblique/WilsonTimeGrid.lean) is exactly
+unchanged with C(y) replaced by R(0,y) on every fitting grid. The
+strict pair bound applies at every nonzero term. This subtraction
+has no volume price. It also has no growth in separation, so the
+positive diagonal available for Cauchy–Schwarz is still C(0)−κ at
+every scale. The calculation leaves the sign of Jₖ−257 Jₖ₊₁ open.
+
+The direct string trick on M₀ at a distant site fails the required
+identity. Indeed M₀ is unchanged when the site's depth exceeds two.
+Then D M₀ pairs with M₀ as 2δ C(0)>0. This is the exact scope of
+no_remote. It does not address expansions with intermediate
+nonlocal observables or rule out a different rotation argument.

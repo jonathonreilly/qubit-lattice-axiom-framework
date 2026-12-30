@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp292-lead
-lease_until: 2026-12-30T12:20:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp293-lead
+lease_until: 2026-12-30T13:19:00Z
 
 ## State of attack
+
+**30 December 2026 UTC, 293.** [FE293 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/finite293.md), [source steps](../../../../../research/mass-gap/ym4d-20261215/followup/finite293.md#5-source-steps) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/finite293.py). The four-bond cross-ratio exponent falls from $2.71$ to $37/15$ by moving just one midpoint. Entire separated columns, both end pins and the infinite exterior can be erased from a late prediction at conditional variance cost at most $8L(1-q)/(3M)$. For polynomially many columns on UV235, $L=m^{407/(90\pi^2)+o(1)}=o(\sqrt M)$, permitting square-root replication at vanishing relative cost. **Decision.** Test (4) by alternating finite displays that retain no common spatial links. Remove the volume logarithm for large sides if possible. The integrated whole-exterior estimates remain separately useful. A hidden sign defeats an inference from erasure alone. Ordinary heat, nontrivial total matching and simple vacuum remain open.
 
 **30 December 2026 UTC, 292.** [IP292 §6 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/pins292.md#6-the-same-independent-columns-for-every-relative-loss) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/pins292.py). The same independent thermal pins can also preserve relative losses after every wait and at every duration if filtered through two slightly longer slabs. At even $B\sim m^{4/5}$ and $h=3s^3m^{-0.17}$ given SH170i, $r=\lceil\exp((1+\epsilon)h)\rceil$ pins suffice for each fixed $0<\epsilon\le1$ with high probability. No determinant tilt. This still uses the Gram support and does not turn the unfiltered additive result into a relative one. **Decision.** Stop refining pin counts. At $s=2M$ use the ordinary heat test of §2 below $10/9$ with slack. Bound the nonleading eigenvalues by separating common spatial interfaces in the normalized columns, or disprove that separation using a slow sign. The Wilson upper, the total nontrivial match and simple vacuum are open.
 
@@ -358,6 +360,9 @@ lease_until: 2026-12-30T12:20:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: FE293 on the stationary Wilson transfer and, for its square-root consequence, UV235.
+- open: Bound the real motion under the finite displays of FE293 (4) from below for every late prediction with at least half its mass left, uniformly in volume.
 
 - argued: GS290 given the stationary Perron equation and AR290, with UV235 for the sweep exponent.
 - open: Bound collective return on growing slabs of one common cut in RS290 (3), or the ordinary compact heat of CB290 (1a).
@@ -2231,6 +2236,8 @@ lease_until: 2026-12-30T12:20:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Recheck [FE293](../../../../../research/mass-gap/ym4d-20261215/followup/finite293.md) at the choice of quaternion axis, both correlated end pins, the finite observation field and arbitrarily small surviving weights. Independent verification remains open.
 
 - 30 December 2026 UTC. Independent review requested of [LP292](../../../../../research/mass-gap/ym4d-20261215/followup/paths292.md) at 665dcd48, especially the old curvature sign and mixture over exterior data. Check [KS292](../../../../../research/mass-gap/ym4d-20261215/followup/slabs292.md) and [VS292](../../../../../research/mass-gap/ym4d-20261215/followup/volume292.md) at 81ca85ed through the two spectral thresholds, the finite-cube input and the all-duration comparison. Recheck the clock endpoints and invariant density argument of [CR292](../../../../../research/mass-gap/ym4d-20261215/followup/critic292.md) at 52b91f0d. Test [IP292](../../../../../research/mass-gap/ym4d-20261215/followup/pins292.md) on rare columns, adaptive selection and increasing powers. Same-family readings and finite computations give no independent verification.
 

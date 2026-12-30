@@ -27,7 +27,7 @@ theorem flux_jump (f : Obs G N) :
 
 def localEnergy (f : Obs G N) := test (law G N β) (flux β p i f) (jump β p i f)
 
-theorem diagonal (f : Obs G N) :
+theorem force_diagonal (f : Obs G N) :
     let μ := law G N β
     let a := flux β p i f
     let b := flux β p (reverse i) f
@@ -49,5 +49,5 @@ theorem diagonal (f : Obs G N) :
 
 #print axioms complement
 #print axioms flux_jump
-#print axioms diagonal
+#print axioms force_diagonal
 end ObliqueWilson.Response.Screen

@@ -45,11 +45,11 @@ theorem moved_rel (hn : 2 ≤ N) (i : Move) (U : Field G N) :
     have h := unrot β p (reverse i) U
     simpa only [V,reverse,Bool.not_not,Prod.mk.eta] using h
   have h : weight β V * (weight β V / weight β (rot β p i V)) ≤
-      price β (choose β) * weight β (rot β p (reverse i) V) :=
+      Response.price β (choose β) * weight β (rot β p (reverse i) V) :=
     density β (choose β) p i.1.castSucc i.2 i.2 hn V
   rw [e] at h
-  have k : price β (choose β) ≤ 3 := by
-    have b : 400*(256*price β (choose β)) ≤ 307200 := (calibrated β).2
+  have k : Response.price β (choose β) ≤ 3 := by
+    have b : 400*(256*Response.price β (choose β)) ≤ 307200 := (calibrated β).2
     linarith
   have v : 0 < weight β V := Real.exp_pos _
   change weight β V / weight β U ≤ 3 * (weight β (rot β p (reverse i) V) / weight β V)

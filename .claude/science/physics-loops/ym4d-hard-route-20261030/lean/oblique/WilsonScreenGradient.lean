@@ -40,7 +40,7 @@ theorem expense_le : expense β D I f ≤ 2*firstEnergy β D I f := by
   rw [firstEnergy,mul_sum]
   apply sum_le_sum
   intro p _
-  rw [← diagonal]
+  rw [← force_diagonal]
   exact le_add_of_nonneg_right ((Wave.square _).pos _)
 
 theorem response {g : Obs G N} (out : ∀ p ∈ D, outside p g) :

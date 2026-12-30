@@ -383,3 +383,53 @@ the refining regime. A gapless limit with bounded initial power
 should require a positive logarithmic measure of individual weak
 layers, even if the choice of sites, moves and method is made
 after seeing the cutoff.
+
+## 19:41 UTC · One fifth by logarithmic length
+
+KERNEL. [Weak](../lean/oblique/WilsonScreenWeak.lean),
+[Density](../lean/oblique/WilsonScreenDensity.lean),
+[Fifth](../lean/oblique/WilsonScreenFifth.lean),
+[Criterion](../lean/oblique/WilsonScreenCriterion.lean). Logs
+Weak.do1vqmvv, Density.in49jmfb, Fifth.sny3ypjk, Criterion.n03ei2i_.
+Unfolded definitions under sums in Density and Fifth. Integration
+caught two collisions hidden by separate imports. Qualified
+Response.price in Overlap and renamed the local force identity
+force_diagonal. Logs Overlap.oa1sixk4, Diagonal.jgyvd02z,
+Gradient.mzist252, Power.8wu6mty1 supersede earlier logs.
+Grouped check through JumpBatch passes, 338 modules.
+
+A layer at integer radius t is weak if (t+1)^10 P_{t+1} > t^10 Pₜ.
+Then **every** choice of either finite test above has saving less
+than (1−(t/(t+1))^10) Pₜ. Call simultaneous failure of these
+tests a stall. Count layers from shell j inclusive to shell j+m
+exclusive with weight log((t+1)/t), total m log 2. Use the same
+hypotheses as [peaks](../lean/oblique/WilsonTransversePeak.lean).
+If the axis lacks a gap then for fixed j, every sufficiently
+large m, and all sufficiently late cutoffs for that m, any B>0
+bounding w² times power at j satisfies
+
+    length of stalls ≥ length of weak layers
+        > m log(2)/5 + log(floorW(P)/(factor(j+8) B))/10.
+
+In particular, for bounded normalization the asymptotic lower
+fraction is 1/5 in that order of limits. gap_of_layers proves the
+converse implication from sufficiently few stalls with the finite
+correction, allowing B to vary. This refines the annular count in
+[front](gap--front.md#0442-utc--alternating-two-layers) to individual
+sites in the radial index. No proof of the needed count.
+
+Proof check. On weak steps t^10 Pₜ can grow by at most the ratio
+of the tenth powers, by power monotonicity. Other steps cost
+nothing. Every peak is therefore bounded by the exponential of
+ten times the total weak length times the starting value. As
+another calculation, split any prefix into maximal strong runs
+and their complement. Each run [a,b) charges P by at most
+(a/b)^10 and the gaps by one. The product over those runs
+divided by (start/end)^10 is exactly the same exponential on
+the gaps. This uses the existing peak lower bound in both cases.
+
+Now test whether summing the long-trace estimate could by itself
+suffice at physical distances. If the matched endpoint is nonzero,
+one can use its sign and magnitude to test the minimum size of a
+remainder or of the sum of absolute contributions on the lattice.
+Try to obtain an obstruction even without any starting norm bound.

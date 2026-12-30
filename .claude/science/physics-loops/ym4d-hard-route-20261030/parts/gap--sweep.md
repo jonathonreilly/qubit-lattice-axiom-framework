@@ -407,3 +407,43 @@ kept and invariant as above and satisfies
 A constant w satisfies the second condition. Try the compact
 minimum of the margins for the first on a fixed torus. None
 of these estimates is uniform in the cutoff as yet.
+
+## 02:20 UTC · A check on dropping motion
+
+Consider a two-wall toy system with row (a,x), column (b,y).
+The types a,b are binary and the signs x,y are ±1. Use joint
+mass S_ab (1+t_b xy)/8 where S has diagonal 1−e, off-diagonal
+e, t₀=1/2, t₁=1−e, e=2⁻³². Each marginal is uniform. Given
+the types, E[x|y]=t_b y and E[y|x]=t_b x. Thus B on row signs
+has the matrix S diag(t₀²,t₁²) S. A flip of x gives response
+t_b xy, while flipping both has zero response.
+
+For f=x on row type 0 and zero on 1, the source sees only
+A₀=(1−e)·9/16 + e(1−t₁²)² ≥ 1/2. Choose w₀=320 and
+w₁=320/e. Then (w+j+1)A≥160 for both types. Yet B₁₀≥e/2
+and B₁₁≥1−4e. Up to n=2²⁹ steps at least half the transferred
+amplitude persists by Bernoulli's inequality. The return to 0
+therefore gives cⱼ≥e²/16 for 2≤j<n. This would contradict
+Wₙ ≤ 16 E[w⁴ f²] if the movement term were dropped. Check
+the finite obstruction algebraically in Lean. No implication
+against Yang–Mills itself. The issue is transporting a signal
+into a rare transition out of a slow sector and back.
+
+## 02:25 UTC · Clean replay of the first seven files
+
+The clean driver passed PriceBatch on the seven core files
+after 52 heat modules and 81 oblique modules. It checked 19
+axiom reports with no warnings. See pack.log and out/PriceBatch.log.
+The initial seven are WilsonFourth, WilsonWeakest, WilsonSandwich,
+WilsonLogSum, WilsonStatic, WilsonMaximal and WilsonAggregate.
+Individual verification of WilsonLogSum also passed, log
+logs/WilsonLogSum-2.log. Separate builds are still running.
+
+For aⱼ as above let dⱼ = max(0, 2j+4 − (j+4)² aⱼ²/32).
+Write Wₙ=∑_{j<n} ((j+1)⁴−j⁴) cⱼ and F=E[f⁴]. The two
+remaining inherited drafts give for m>0
+
+    W_{4^m}² ≤ 4096² m F (1+∑_{j<4^m} (j+4)⁵ E[dⱼ²]).
+
+This is the separate Cauchy estimate. The only source change
+to these two drafts was to specify the natural-number index.

@@ -275,3 +275,82 @@ Priority adjustment denied again, memory check passed, lock released.
 These are separate checks of the algebra on a different model only.
 Next derive a scale test from these endpoints and assess possible
 obstructions to obtaining its uniform bound.
+
+## 08:05 UTC · One signal on a common pair of planes
+
+Consider Jₐ(U) obtained from the predictor on a,H+a by translating
+the field by −a along e₂. Goal E[Jₐ J_b]=C(a+b). If so, even
+pairs are log-convex. Reflection in the period should then force
+them to decrease up to the midpoint. For aₖ=2ᵏa₀ even, try
+
+    Sₘ = ∑_{k<m} 256ᵏ C(2aₖ)
+    Tₘ = E[(∑_{k<m} 16ᵏ J_{aₖ})²]
+    Sₘ ≤ Tₘ ≤ (1+512/15) Sₘ.
+
+The point of the upper estimate is that a single collective test
+would have the same critical rate as the diagonal sum. Use the
+charge recursion to ask whether no gap forces linear growth of
+either sum in reference units. No mixed-distance matching input
+planned. The issue would become proving sublinear growth.
+
+## 08:11 UTC · Conditional dichotomy
+
+Lean verified the 08:05 identities and inequalities. For every 3≤a,b≤H−3
+translate Jₐ back to a,H+a and test against the shifted J_b,
+which reads only these same walls. Replace the first prediction
+by the original mark. Translate the second prediction back to
+b,H+b and reflect in b. This moves the other mark to b+a, proving
+the Gram formula. Cauchy–Schwarz gives C(a+b)² ≤ C(2a) C(2b).
+To bound C(2b) on [a,H−a], reflect a maximizer k to k≤H/2,
+then compare with a and 2k−a. This also works at zero. Thus all
+off-diagonal terms in Tₘ are nonnegative and the terms with higher
+index k+1 are bounded by the k-th diagonal times 512/15 including
+both orientations. See [gram](../lean/oblique/WilsonTimeGram.lean),
+[order](../lean/oblique/WilsonTimeOrder.lean),
+[dyadic](../lean/oblique/WilsonTimeDyadic.lean) and
+[sum](../lean/oblique/WilsonTimePacket.lean).
+Logs euv2XX, Hi2ddV, A8pj0N and 4PXh0g. Fixed shadowed parameters,
+a reflection rewrite, an ambiguous move and several rewrites on sums.
+
+Now specialize to aₖ=shell c k. Put Zₖ=(p.u (R (k+8))).Z.
+Assume the same Axis, Rotation with D≥6 and curl matching as in
+[TransversePeak](../lean/oblique/WilsonTransversePeak.lean),
+and a single normalization wᵢ² Cᵢ(2aₖ)→Zₖ at every fixed k.
+All are unconstructed physical inputs. Let Cref=C(2a₀).
+For no gap, the charge inequalities give
+
+    4 W(m+8) + 3m floorW ≤ 4 W(8) + factor(8) ∑_{k<m} 256ᵏ Zₖ.
+
+Indeed four times the next envelope is at most the preceding
+one plus the individual contribution. Each preceding envelope
+is above floorW. For some ε>0, for all sufficiently large m,
+eventually in cutoff εm Cref < Sₘ. No positive reference limit
+or uniformity in m needed. Sₘ≤Tₘ when room holds on the list.
+
+For the converse assume in addition that almost every heat energy
+of p is a positive member of the physical energy set, Z₀>0,
+room eventually at every k, and a nontrivial cutoff filter.
+Under a gap the dyadic sequence 256ᵏ V(R(k+7)) contracts by at
+least half eventually. By the tangent inequality for heat and
+5Z≤V+2H, H≤D in the shell table, this sequence dominates the
+summands in the last display. The diagonal cumulative signal is
+bounded. Therefore there exists B>0 such that for each m, eventually
+in cutoff Tₘ < B Cref. Under these hypotheses this bound, Gap A,
+and the following sublinear test are equivalent.
+
+    For every ε>0, for arbitrarily large m, frequently in cutoff
+    Tₘ ≤ εm Cref.
+
+See [growth](../lean/oblique/WilsonTimeGrowth.lean),
+[transfer](../lean/oblique/WilsonTimeGap.lean),
+[tail](../lean/oblique/WilsonTimeTail.lean) and
+[dichotomy](../lean/oblique/WilsonTimeDichotomy.lean).
+Logs zFjxca, GzvTr9, epUqzj and f1KKdY. Fixed a zero successor,
+an incorrect shell projection and the namespace of the tangent
+inequality. All 29 axiom reports for these eight files standard.
+
+No proof of the sublinear test, no construction of the matching
+or physical charge data. Next check whether finite alternating
+updates suffice on both sides, with no growth assumption on the
+required number of updates. Test the critical control with a
+periodic image term before using positivity for a decay rate.

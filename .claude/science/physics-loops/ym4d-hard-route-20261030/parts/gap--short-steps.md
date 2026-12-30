@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured ym-finite-1230
-lease_until: 2026-12-30T15:30Z
+lease_until: 2026-12-30T04:30Z
 
 ## State of attack
 
@@ -221,6 +221,85 @@ parity comparison, enumeration on 2 to 12 sites checks the
 probabilities, means and two-term expression for the partition
 function at four rational values of exp(−12β).
 
+04:12 UTC. Par4 and Smooth2 passed after correcting a power rewrite,
+a subtraction inequality, the growth argument and a derivative cast.
+The comparison model's excited contribution tends to zero for
+fixed β. For every fixed A and B it tends uniformly to one for
+all 3 ≤ n ≤ A L^(Kⱼ) and a ≥ max(0,βⱼ − B). The derivative
+of its log ratio stays in [0,24]. A stronger realization uses
+independent signs on links, multiplying all signs incident to
+each vertex. Every edge is counted at both endpoints. A proper
+nonempty vertex subset has a crossing edge, so the coefficient
+vanishes when summing over its link signs. Stars2 passed the
+expansion but failed a cardinality rewrite. Stars3 submitted
+with the local comparison and the corrected cardinality argument.
+
+04:15 UTC. Stars3 passed. [The local sign construction](../lean/ShortSteps/Comparison.lean)
+has the two-term partition sum for positive periods. The earlier
+parity law describes the resulting action distribution. The
+input links are independent. Enumerating the full link space
+in incidence.py gave the same counts on (2,2,1,1), (1,3,1,1)
+and (1,1,1,4), including loops and parallel edges. These are
+self-checks. Full6 submitted with all local modules, the comparison
+and a comment correction for the zero slope cap.
+
+04:18 UTC. Full6, job 1798604000-12194, exited 0 on Lean 4.33.1.
+All 27 ShortSteps modules and their pinned local dependencies
+were replayed together in 15949 lines. SHA-256 input
+bcf57ae148714234cbf12c69b44738db61d83ebfa2c57286b80f29d9bc46567a,
+log 510a7836f0031960ddeab696756b8718fe356294ffc3107fb5a91cc3cae90fdc.
+The [verifier](../lean/ShortSteps/verify.py) accepted all 117
+axiom reports, with only propext, Classical.choice and Quot.sound.
+All 79 warnings were inherited. No unfinished proofs from the
+roadmap entered the replay. This checks the assembled source,
+using the installed libraries. No fresh library build, separate
+module build or unrelated repository tests. Local log in
+ym-finite.5yKhhk/full6/Check.log.
+
+## Scope and route ranking
+
+The [comparison](../lean/ShortSteps/README.md#why-the-starting-box-needs-more-input)
+is about a universal implication for local lattice laws. All
+positive sizes n ≥ 3 through any fixed multiple of the physical
+length are tested, at the imposed asymptotic β and every fixed
+downward shift. The counterexample has a different local
+interaction. No part of it represents a continuum witness,
+a counterexample to confinement or evidence of gaplessness.
+I claim no priority. The frozen finite-group factor (29) in
+the earlier note already warns about a periodic contribution.
+Here a single explicit model has the common quantitative bounds
+and an exact spectrum, including the fixed-β and moving-β limits.
+
+1. The main unresolved step is PhysicalWilsonBound. A useful
+   estimate has to control the difference of the two free energies
+   after cancelling bulk terms. At β approaching the prescribed
+   coupling the Haar estimate loses order β²V. Even knowing a
+   bounded slope throughout the cold band and a positive lattice
+   gap at every fixed coupling would not supply the initial value
+   for the common hypotheses, by star_failure. The actual Wilson
+   plaquette constraint and the reference response are still
+   available to a different proof.
+2. The shifted route needs two inputs. On a physical sequence a
+   cold starting box must be found within bounded distance below
+   calibration. The one-sided mean action bound must hold in the
+   next r boxes. An upper bound of order volume on each mean
+   separately is insufficient. A sharper iteration would still
+   face the comparison. The signed sum is a separate way to
+   supply the seed. Positivity of its sectors and a lower
+   comparison with Z control the wrong direction for this step.
+3. The full target requires the remaining field construction and
+   identification for all groups in the contract. The available
+   scalar witness and these lattice estimates do not provide
+   those data. This is the hardest unattempted construction in
+   this part. No measured or assumed phase has been used to fill it.
+
+Next decision. Attack the Wilson-specific cancellation at the
+two volumes, or replace the ordinary test by a bound directly
+on the neutral projection that retains the Wilson plaquette
+constraint. The sign comparison blocks using only the common
+estimates for the first proposal. Repeating the scale or
+moment arithmetic alone cannot decide either one.
+
 ## Obligations
 
 - argued: ShortStepPropagation given TorusData -> CalibratedPropagation
@@ -234,5 +313,19 @@ function at four rational values of exp(−12β).
 
 ## Requests
 
-Independent review of the finite crossing argument, the Stage0
-extraction and the physical quantifiers is outstanding.
+- Independent check requested on c07db06e5c, theorem su2,
+  for the scalar continuum consumer. Check the first crossing
+  constant, the Stage0 extraction, the physical size bound on
+  the extracted sequence and which signals the reconstructed
+  Hilbert space admits.
+- Independent check requested on 297527a478, theorem fixed_gap.
+  Check the first-edge cancellation, the trace normalization and
+  the integer coverage in lattice units. Check the shifted
+  argument at c8584259ed for arbitrary nonmonotone pressure.
+- Independent check requested on the Full6 input pinned above,
+  theorems star_trace, star_response and star_failure. Check
+  the torus weights, the count with self-loops and the uniform
+  quantifier over the entire physical range.
+- No provider-independent check or PR was available on this
+  local-only mirror. This is working research. No promotion to
+  an audited result or release claim.

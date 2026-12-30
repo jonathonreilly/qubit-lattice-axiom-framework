@@ -105,10 +105,59 @@ The existence of such a sequence would not show that a gap fails.
 βⱼ. Suppose at arbitrarily large cutoffs some size nᵢ ≤ A L^(Kⱼ)
 has P ≤ H at a positive coupling a in [βⱼ − B, βⱼ]. At each
 of the next r sizes assume D ≤ C on (a,βⱼ) only where l < P < H.
-If C ≥ 0 and C B < 3r/1235, the scalar conclusion follows with
+If A is a fixed positive integer, C ≥ 0 and C B < 3r/1235,
+the scalar conclusion follows with
 rate gapRate(262144 × 2ʳ A). These hypotheses are open. In
 particular neither the bounded coupling shift nor its action
 bound follows from the fixed-coupling proof.
+
+## Why the starting box needs more input
+
+[Comparison](Comparison.lean) tests inference from these estimates
+on a different local model. Take independent fair signs on the
+oriented positive links of the same four-torus. At each vertex
+let s be the product of incident signs and use local action 6(1−s).
+A loop contributes twice. The [partition function](LinkModel.lean)
+on V sites is exactly
+
+    Z(V) = u^V + v^V,     u = (1 + exp(−12β))/2,   v = (1 − exp(−12β))/2.
+
+On expansion, summing over an edge sign kills the term of any
+vertex set that separates its endpoints. Connectivity leaves
+only the empty and full vertex sets. The equivalent finite
+[even-parity law](Parity.lean) gives weight
+(1 + (−1)ᵏ) binom(V,k)/2^V to action 12k. See also the earlier
+[parity example (21)](../../library/gap-solve10-astra62.md#what-the-complex-singularities-can-distinguish)
+for twist ratios.
+
+This model has the following properties.
+
+* At β ≥ 0 and V ≥ 2 its log Z lies between −6βV and
+  (−6β + 36β²)V. Its [log-ratio derivative](Smooth.lean)
+  lies in [0,24] for all positive β and all volumes.
+* [ParityTorus](ParityTorus.lean) supplies the same abstract
+  TorusData interface. The positive gap bound for fixed β is
+  uniform over all spatial cubes of side at least three.
+  At time n on side 2n the excited sum is q^(8n⁴), q = v/u.
+* [Freeze](Freeze.lean) treats any positive calibration with the
+  displayed asymptotic ratio and strictly increasing integer cutoffs.
+  At fixed β the excited sum tends to zero as n grows. For any
+  fixed A and B it tends uniformly to one for 3 ≤ n ≤ A L^(Kⱼ)
+  and nonnegative couplings a ≥ βⱼ − B. Indeed 1 − q(a)^V
+  is at most 2V exp(−12a), and eventually a ≥ 0.35 Kⱼ log L.
+  The ordinary 23/22 test then fails on the whole range.
+
+The universal implication this example refutes is the following.
+For every model with independent link variables, a fixed local
+translation-invariant action, TorusData, the displayed two bounds
+on log Z, a volume-independent fixed-β gap and a log-ratio derivative
+in [0,24], the calibrated ordinary test succeeds for some fixed
+A and B at arbitrarily large indices. The counterexample uses
+a vertex interaction on signs. Its calibration is an imposed
+sequence of real numbers. The SU(2) plaquette interaction, the
+reference-response equation and the physical scalar witnesses
+are outside this counterexample. It gives no evidence for or
+against an actual Yang–Mills mass gap.
 
 ## Replay
 

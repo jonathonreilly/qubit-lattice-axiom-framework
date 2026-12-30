@@ -22,6 +22,8 @@ MODULES = (
     "Double", "Signs", "Stripes", "Moment", "Small", "Fixed",
     "Response", "Band", "Passage", "Ladder", "Budget", "Calibration",
     "Local", "Physical",
+    "Parity", "ParityTorus", "Freeze", "Connected", "Stars",
+    "LinkModel", "Smooth", "Comparison",
 )
 
 

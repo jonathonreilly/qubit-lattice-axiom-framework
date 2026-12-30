@@ -4,8 +4,8 @@ namespace GapChain.ShortSteps
 noncomputable section
 
 /-- Couplings can cross either endpoint repeatedly. Work backwards
-from any high value. Each step costs at least (high-low)/M in
-coupling when the positive action excess is bounded by M. -/
+from any high value. The total rise required across r successive
+sizes is at most the response bound times the interval length. -/
 theorem time_cost {a b M : ℝ} (ha : 0 < a) (hab : a ≤ b) (hM : 0 ≤ M)
     {i : ℕ} (hi : pressure (size i) a ≤ high) (r : ℕ)
     (hend : high ≤ pressure (size (i+r)) b)

@@ -5,6 +5,8 @@ lease_until: 2026-12-30T07:16:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 286.** [SG286 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/graph286.md), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/graph286.py). One unweighted graph at polynomial degree in the period and log width preserves every normalized interval level to uniform additive error, for fixed physical time on any $s\ge2M$ or the logarithmic GA30 period. Its raw heat at this degree is exponentially too large. A split by a positive vector gives a sharp raw trace threshold $\log d\sim2\log(n)/k$ on the stated graph class. **Decision.** Retain the polynomial degree for all-wait loss. Test whether deleting repeated visits recovers the heat without this degree cost. A rare hidden bit survives the entire construction. No strict Wilson contraction, interacting match, vacuum uniqueness or physical gap is established.
+
 **30 December 2026 UTC, 286.** [PV286 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/parity286.md), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/parity286.py). At fixed ordinary heat the even-winding probability has a sharp upper over the spectral class, by a two-entry transfer after integration. A liminf strictly above the exact cutoff $0.28734242\ldots$ suffices for OR263 on the first geometry. At vanishing purity, the discrepancy with the two-winding comparison recovers doubled purity at the stated precision. **Decision.** Seek the strict lower in (1) directly. Arbitrarily many fixed divisibility and heat readings without a margin can agree exactly on gapped and collapsing comparison spectra. Test the entire slow list by a different method. No Wilson lower, nontrivial interacting construction, simple vacuum or physical gap has been obtained.
 
 **30 December 2026 UTC, 285.** [OP285 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/open285.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/open285.py). With full ordered endpoints, binary interior data recover the alternating square of the physical interval transfer to $e^{-cV}$ in Hilbert-Schmidt norm. No end entropy condition or selected overlap is used. **Decision.** Attack signed cancellation after averaging the interior, on arbitrary alternating unit end functions. This bypasses rare winding samples on these geometries. Hidden slow factors still force norm one in the limit. Extend to larger volumes separately. The strict contraction, interacting match, simple vacuum and gap are open.
@@ -282,6 +284,9 @@ lease_until: 2026-12-30T07:16:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: SG286 on PA283, EX283 and independent short rows, with exact short scores.
+- open: Uniform strict bound on the powered second graph singular ratio at fixed physical time, or ordinary heat below $10/9$ at $s=2M$.
 
 - argued: PV286 on FW284 and OR263 for the first geometry. The finite matching obstruction is for comparison transfers.
 - open: Prove the ordinary Wilson lower PV286 (1), with the absence of earlier cycles included.
@@ -2071,6 +2076,8 @@ lease_until: 2026-12-30T07:16:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Check the unobservable pilot deletion, the second grid conditioned on the first, the split and the trace cutoff in SG286. Test the raw heat lower with isolated vertices.
 
 - 30 December 2026 UTC. Challenge the integrated derivative in PV286 and the analytic minor argument at a double top level. Keep the Smith orders and the heat powers on one list.
 

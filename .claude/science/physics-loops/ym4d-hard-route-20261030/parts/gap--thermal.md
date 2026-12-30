@@ -130,3 +130,24 @@ somewhere in (c−R,c] at positive coupling and pressure ≤ 16^(−k).
 This is uniform in k for each such N. Contraposition gives the lattice
 gap bound in lattice_of_control. The required upper bound is open.
 A bound for every fixed B need not be uniform in physical units.
+
+04:58 UTC. Physical1.lean, baseline plus ten modules including
+[Scale](../lean/Thermal/Scale.lean) and [Physical](../lean/Thermal/Physical.lean),
+passed with 185 reports (48 new) and the 79 inherited warnings.
+For the actual extraction with Rich, there is an integer B > 0.
+At each sufficiently late index put S = L^K, and choose q so that
+n = 24·16^q satisfies B n ≤ S < 16 B n. For more than half the
+i in 0,...,q−1 and every order 4^(q+i) ≤ k ≤ 2·4^(q+i), the
+pressure derivative exceeds (k/512)^k at some coupling in (0,β]
+with pressure at most 16^(−k). The coupling can depend on k.
+Counting bands does not count individual orders by density.
+
+Potential negative result. SparseLater is formally sufficient for
+the scalar gap. But only pressure ≥ 16^(−4^q) is needed to force
+the majority. If pressure were smaller at any fixed multiple of
+physical length, transfer at the corresponding rate might force
+unbounded continuum gap rates, contrary to Rich. Do not pursue an
+upper bound by this route before testing this. Need a proof retaining
+the size of the small ordinary trace through the neutral sector.
+Trying a separate rate in the vacuum covariance, with the earlier
+slower Pfaffian rate confined to the disappearing volume error.

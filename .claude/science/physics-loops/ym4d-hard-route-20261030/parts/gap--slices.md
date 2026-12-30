@@ -436,3 +436,40 @@ Next take t=floor(H/4) with the first wall at time 3. Try one
 sublinear estimate for T times the squared normalization divided
 by the physical length parameter L^m. This may remove the bounded
 approximation hypothesis on a separate route.
+
+## 23:35 UTC · One scalar sequence suffices for the far cost
+
+KERNEL. [Length](../lean/oblique/WilsonSliceLength.lean),
+[Gap](../lean/oblique/WilsonSliceGap.lean) and
+[ThermalGap](../lean/oblique/WilsonSliceThermalGap.lean).
+Logs Length.e0nkkra9, Gap.cx12twzs and ThermalGap.o3ckeasv
+after sharing the limit argument across the criteria. Same
+standard axioms. The clean grouped build is in progress.
+
+Set L₀=L^m and H=L^(m+K) in the repository cutoff convention.
+Use time blocks [3,3+t] and [3+t,3+H] for t=⌊H/4⌋ in T.
+At fixed k let j=2^(k+7), a=j L^K, b=c=2a. With room at
+k+1 choose q=⌊L₀/(8j)⌋. Then q≥1, L₀≤16 j q and
+a+c+q(b−a)+2t≤H. This gives, on each such SU(2) cutoff,
+
+    w² F ≤ 1024 j w² T / L₀.
+
+There is no k in T. In gap_of_cost assume the same physical
+data and local savings as at 23:23. For every δ>0 require
+w² T ≤ δ L₀ eventually on the large enough tori. Then Gap A.
+No tail assumption here. In gap_of_cost_and_tails use the
+bounded approximations from 23:23 and only T ≤ δ L₀. In both,
+the tolerance is taken at fixed k before taking k large. These
+implications do not construct a field, choose w or give any of
+the required growth or local savings estimates.
+
+[oblique_actions.py](../checks/oblique_actions.py) tests the
+signs and normalizations on eight binary rings by direct sums.
+The two transfer eigenvalues give the quotient X=exp T. Even
+q F ≤ 4 (1−1/X) passed on these examples. This stronger inequality
+is only a diagnostic, with no general assertion. The site mark is
+±1. Five accepted-flip descent steps on each ring, some revisiting
+the first site, gave the exact loss and preserved the common
+pairing with rational arithmetic. Includes zero denominators.
+See log/actions.log. Memory guard passed, priority denied,
+numeric lock released. No SU(2) inference from this check.

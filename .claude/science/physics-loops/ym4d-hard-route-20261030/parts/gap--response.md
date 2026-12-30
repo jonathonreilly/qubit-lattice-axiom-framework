@@ -258,3 +258,36 @@ identity. Indeed M₀ is unchanged when the site's depth exceeds two.
 Then D M₀ pairs with M₀ as 2δ C(0)>0. This is the exact scope of
 no_remote. It does not address expansions with intermediate
 nonlocal observables or rule out a different rotation argument.
+
+## 14:06 UTC · Relative perimeter estimate
+
+KERNEL. [String](../lean/oblique/WilsonResponseString.lean),
+[Packing](../lean/oblique/WilsonResponsePacking.lean),
+[Path](../lean/oblique/WilsonResponsePath.lean). Logs String.xh1Uj4,
+Packing.oZAJT3 and Path.ZLuSX1. Repaired the SU(2) link types,
+a conflict-set argument, and proofs about lists and continuity.
+
+For any list of n distinct sites let f be the normalized real trace
+of the product of their direction-0 links in list order, followed
+by any continuous SU(2)-valued B ignoring all outgoing links at
+those sites. Let g be any continuous real function ignoring them
+as well. For every N≥2, β real,
+
+    |E[f g]|² ≤ (1−1/(3(1+640|β|)²))^⌊n/25⌋ E[f²] E[g²].
+
+In particular take n consecutive internal origins on a straight
+side of a rectangle. The closing path, including the unused part
+of that side, uses only other origins. For a simple segment the
+trace can be cycled to put any one selected factor first. The
+rotations give the required identity by SU(2) linearity. A maximal
+separated subcollection covers the origins by neighborhoods of size
+at most 25. For each of its elements replace g by the improved test
+while keeping f fixed, and at the end apply Cauchy–Schwarz. More
+generally decay applies to any joint solution of the averaged
+rotation identities. The proof does not use three-dimensional
+surface independence or any estimate of the partition function.
+
+This is relative suppression even if the word has small or large
+second moment. It is not an area law or a rate in the separation
+of fixed local observables. Next verify the predicted power and
+the precise refinement statement for the relative estimate.

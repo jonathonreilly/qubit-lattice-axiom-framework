@@ -181,3 +181,54 @@ squared norm is the same increasing event with retention probabilities
 ‖1−v‖²≤q. Bound by coupling to q, apply Cauchy–Schwarz and integrate.
 This uses the same one-site inputs and no coefficient calculation.
 No statement that the stress predictions admit such an expansion.
+
+## 19:23 UTC · All layers of the actual prediction
+
+KERNEL. [Bessel](../lean/oblique/WilsonScreenBessel.lean),
+[Layer](../lean/oblique/WilsonScreenLayer.lean),
+[Decay](../lean/oblique/WilsonScreenDecay.lean),
+[Gap](../lean/oblique/WilsonScreenGap.lean). Logs Bessel.m_i7rmcq,
+Layer.wjhr0a_g, Decay.8h5_xu_g, Gap.li_k6xgj. One failed draft
+of Bessel needed unfolding a local name for the measure.
+
+On one lattice write fₜ for the conditional mean of the mark at
+the origin given all depths ≥t, Pₜ=E[fₜ²]. Pick a separated set
+Dₜ of faces based at depth t. For A⊆Dₜ let h_A be the conditional
+mean of fₜ∏_{p∈A}σ_p given every layer **except** t. Put
+
+    Gₜ = ∑_{∅≠A⊆Dₜ} 2^(−|A|) E[h_A²].
+    P_{t+1} + Gₜ ≤ Pₜ.
+    P_z ≤ exp(−∑_{r≤t<z} Gₜ/Pₜ) P_r    for r≤z.
+
+The middle bound works for any z>t in place of t+1. Each
+multiplier may depend on both the inside and the outside, so
+optimizing it gives a separate h_A. Use the orthogonal sum of
+the tests with these multipliers and the displayed weights.
+The empty set accounts for at least P_{t+1} by nesting. Zero
+power forces all later powers zero and contributes zero in the
+exponent. No rotation law on fₜ is assumed.
+
+Separate check using the frozen exterior of layer t. After
+conditioning further on its untested sites, the σ variables are
+independent and centered. Applying ordinary finite Bessel there
+and then Jensen when discarding the extra conditioning gives the
+first inequality. For the second, multiply 1−Gₜ/Pₜ on a positive
+run and take logs. This check shares the same local moment bound.
+
+gap_of_responses uses the box depth. Starting at shell j take
+lower bounds s_k for the sums in successive dyadic annuli. The
+price per annulus is max(1/4,256 exp(−s_k)). The product times
+w²P at the starting shell and factor(j+8) must be ≤ floorW on
+arbitrarily long lists at frequently late cutoffs. This uses
+[product_floor](../lean/oblique/WilsonGaugeProduct.lean),
+with its charge, curl, matching and space hypotheses. It concludes
+Gap A for the assumed axis. For example a fixed surplus above
+log 256 per annulus and a uniform starting bound would suffice.
+No estimate establishing that surplus. The numerical constants
+in the squared norm bound and the use of symmetric differences
+may lose much of the available power.
+
+Next investigate what can be lost by averaging the rotations
+before measuring. Seek a version retaining first differences
+and variation over whole layers. Check for any obstruction to
+summing these quantities in the refining regime.

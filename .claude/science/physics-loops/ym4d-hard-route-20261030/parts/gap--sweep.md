@@ -779,3 +779,43 @@ index zero and pair₀ ≠ 0 it forces c₀>0. The t⁴ Y term alone
 would cost at least 3840 m c₀ if the error were small. This is
 a test of the sufficient inequality, leaving the signed pair and
 the mass gap undecided.
+
+## 03:22 UTC · The measure used to test a moving boundary
+
+WilsonTransported-1 and WilsonContact-3 passed. The first
+contact check used ambiguous names for flip_flip and cost,
+an implicit conversion under simp and an unsupported automation
+step for continuity of the weight. The second still used the
+wrong factor. The first joint run also needed positivity of
+2^m and a correction to an implicit argument. See logs/ and
+the archived out/ContactBatch.*.log under /tmp/ym4d-tail.
+The corrected ContactBatch passed with nine standard reports.
+
+For g≥0 kept by K and even at ib and x kept by K and odd there,
+Orbit.weighted_test gives E[g aⱼ²] ≤ E[g (1−x)²] if i≤2j+4.
+Indeed E[g x qᵢ]=E[g x] and (x−qᵢ)²≥0. The density gⱼ=Bⱼ(f²)
+is even at i=4+2j since its support is through r=ib and it is
+fixed by turning the entire field. Every update preserves global
+turn symmetry by change of auxiliary field. For a patch variation
+at r the rotated links lie outside the support. The gauge part can
+change incoming links, but also commutes with sewing and preserves
+both Haar measure and action. The initial prediction is unchanged
+by this gauge change. Thus gⱼ is unchanged through all updates.
+
+Take x to be the adjacent response on r,r+1. If K keeps r+1,
+x is available. For p=w(U), q=w(Tᵣ U), x=(p−q)/(p+q).
+Orbit.contact_bound pairs p(1−x)² and q(1+x)² and sums over
+the independent choices of patch variations from §7. This gives
+E[g (1−x)²] ≤ ρʳ E[g] if g has both symmetries.
+
+A separate check bypasses the test x. With both layers kept,
+every straddling face reads retained coordinates. Changing the
+integrated variables by Tᵣ gives m(TᵣU)/m(U)=q/p, even with
+additional retained coordinates. Thus aⱼ² ≤ 4pq/(p+q)².
+Averaging under Tᵣ against even g bounds the weighted integral
+by ∫g√(pq) divided by the partition integral. At fixed U the
+sum of √(pq) over patch choices is at most ρʳ times the geometric
+mean of the two sums by the tensor product calculation of §7.
+Use the arithmetic mean instead, then integrate and undo every
+change of variables. This gives ρʳ E[g]. This check shares the
+patch computation with the Lean proof.

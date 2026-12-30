@@ -310,3 +310,99 @@ log/WilsonSpectralHole-1.log, log/WilsonSeparation-1.log, all with
 standard axioms only. For the new layer test, WilsonBand passed
 and the first run of WilsonBandWitness missed a continuity
 hypothesis in the scope of the proof. Added it explicitly.
+
+## 03:58 UTC · Turning the witnesses into a static inequality
+
+Band.witness passed (log/WilsonBandWitness-2.log), as did
+Band.backward_mean. Now strengthen the conclusion to odd g,h
+for symmetric trace. Try a test involving just original
+expectations and only these pairs. At an annulus from a to z
+ask for E[M₀ g]² ≤ B E[g²] whenever the odd observables on
+the alternating lists satisfy n² E[(g−h)²] < 1024 E[g²].
+If the witnesses meet this threshold, then P(z)≤B. Otherwise
+Cauchy against the prediction at a should give 1024 P(z)≤P(a).
+This gain beats the 512 factor per radius in Bridge.raw. Seek
+a two-way cost comparison with the static prediction test
+and a bound using only absolute first moments in the annulus.
+
+## 04:01 UTC · Independent enumeration
+
+[checks/oblique_band.py](../checks/oblique_band.py) enumerated six
+sign chains (16, 128 or 2048 paths each) including irregular lists.
+The projection tables are conditional averages computed from the
+full joint mass, with nonuniform signed couplings. The correlations,
+norms, odd parity and disagreement met the proposed bounds exactly
+in rational arithmetic. After one extra backward step the endpoint
+identity for the projected iterate failed in every case. That is a
+control for using the finite range, not a proof of sharpness.
+See log/band1.log. This law is only a diagnostic.
+
+## 04:05 UTC · Probability formulation to test
+
+The third witness build covered both oddness and the original
+estimates, with a redundant probability hypothesis for one lemma.
+[WilsonBandPrice](../lean/oblique/WilsonBandPrice.lean) passed
+individually, including the proposed alternative at 03:58.
+In the special case B=0 try the following local assumption,
+n=2^j≥32. For all open events A and B on the two lists, each
+disjoint from its own image under the axis swap, ask that
+
+    96 Pr(A) ≤ n Pr(A Δ B).
+
+Positive and negative level sets of odd u,v would give
+96 E|u| ≤ n E|u−v|. Apply this to g|g| and h|h|. Pointwise,
+
+    n |g|g| − h|h|| ≤ 32 g² + (n²/16)(g−h)²
+
+where the outer bars denote absolute value. This excludes the
+near-agreement threshold in the 03:58 test. The dynamic variables
+no longer occur in the proposed condition. Need to check the set
+and integral steps and the limit quantifiers, including the cost
+at the first radius.
+
+## 04:07 UTC · Limit quantifiers under test
+
+Start from a fixed bound P₀≤C times the absolute reference
+pair, on sufficiently late cutoffs, and room eventually for
+each fixed k. If every sufficiently late annulus admits lists
+satisfying the probability bound eventually in the filter,
+iterate the proposed contraction. For the finite prefix before
+that, prediction power can only decrease with radius. No
+volume-independent small coefficient required at those early
+scales. With Rotation, matchOne, the curl identification and
+a nontrivial filter, test the contrapositive too. No gap would
+force arbitrarily late annuli on which frequently every
+choice of lists fails. The lists and violating events may
+depend on the cutoff. Still need the uniform Wilson estimate.
+
+Current commits 503c46cd4 (product floor), 6945b3e58 (signed
+test), 4fb635528 (separation), each pushed to the local origin
+on astra/mass-gap-mini. The new band calculations are uncommitted
+pending the remaining checks. No continuum claim.
+
+## 04:08 UTC · Local inequality checked
+
+[WilsonBand](../lean/oblique/WilsonBand.lean) and
+[WilsonBandWitness](../lean/oblique/WilsonBandWitness.lean)
+give the estimates at 03:54 for r(0)=a and r(2n)≤z.
+There are 2n sites on the radial list, with the next unused
+radius also bounded by z. For a symmetric trace the two functions
+are odd under turn. With P,Q the conditional projections and
+S=(2Q−1)(2P−1), w the n-term average of powers of S applied
+to the outer probe, set g=Pw and h=Qw. Reflection by 2Q−1
+sends (1−S)w to −2(g−h). Telescoping the average proves
+the squared disagreement estimate. The adjoint identity and
+forward motion from r(0) give the exact readout.
+
+[WilsonBandPrice](../lean/oblique/WilsonBandPrice.lean) proves
+the 03:58 alternative. [WilsonBandL1](../lean/oblique/WilsonBandL1.lean)
+gives zero price from the absolute moment inequality of 04:05.
+[WilsonThresholdSets](../lean/oblique/WilsonThresholdSets.lean)
+gives the positive-part integral comparison. The first L¹ proof
+had a parsing error, a commuted product and a missing measure
+annotation. The threshold proof needed explicit indicators
+and a finite-interval bound. Passing logs WilsonBand-1,
+WilsonBandWitness-4, WilsonBandPrice-2, WilsonBandL1-2 and
+WilsonThresholdSets-2 under log/ have only standard axioms.
+The first cost run still needed to unfold the shell radius
+in the proof of the initial estimate.

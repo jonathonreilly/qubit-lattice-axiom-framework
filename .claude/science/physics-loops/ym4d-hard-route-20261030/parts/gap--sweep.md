@@ -447,3 +447,25 @@ remaining inherited drafts give for m>0
 
 This is the separate Cauchy estimate. The only source change
 to these two drafts was to specify the natural-number index.
+
+## 02:25 UTC · One estimate for all update times
+
+The same clean run checked Orbit.maximal and Orbit.joint_bound.
+For arbitrary nonnegative continuous rⱼ the telescope proposed at
+01:57 works with the stronger right side 4 F E[(P ∑ rⱼ)²].
+To see the optimization, use z=2t f² with t≥0. Dropping the
+last nonnegative quadratic form gives
+
+    4t ∑ E[rⱼ fⱼ²] ≤ ‖P(2t f²+∑ rⱼ)‖² ≤ 8t² F + 2 ‖P ∑ rⱼ‖².
+
+The resulting quadratic is nonnegative also for t<0 since
+the costs are nonnegative. Apply the discriminant bound.
+Take rⱼ=(j+4)² dⱼ. With Cₙ=E[(P ∑_{j<n} rⱼ)²], obtain
+
+    Wₙ² ≤ 2048² F (1+Cₙ).
+
+There is no explicit factor m or assumption of independence.
+Cₙ may still grow fast. Conditioning contracts the square, and
+pointwise weighted Cauchy as in weight_cs gives C_{4^m} at most
+(1+3m)∑(j+4)⁵ E[dⱼ²]. Check the static limit implication and
+the bound by a continuous majorant of the last failure separately.

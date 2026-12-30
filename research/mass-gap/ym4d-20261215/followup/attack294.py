@@ -4,12 +4,13 @@ No Wilson samples or physical calibration. The conditional kernel quadrature
 and finite Gaussian comparisons are floating-point checks only.
 """
 from fractions import Fraction as F
-from math import cos, exp, pi, sin, sqrt
+from math import cos, exp, log, pi, sin, sqrt
 
 import numpy as np
 from scipy.integrate import quad
 from scipy.linalg import eigh_tridiagonal
 from scipy.optimize import brentq
+from scipy.special import i1e
 
 
 def fixed_pin_constants():
@@ -57,6 +58,27 @@ def polar_checks():
             # Omitting the derivative of the conditional partition reverses sign.
             assert d(q(p), False) > 0 > numeric
     print("SU(2) polar derivative finite differences pass")
+
+
+def mixed_derivative_check():
+    # The two-bond Wilson conditional integral with all staples equal and
+    # independently rotated pins has a closed Haar integral 2 I_1(a) / a.
+    for beta in (1.5, 3., 8.):
+        def log_kernel(t, s):
+            r = sqrt((4 + cos(t) + cos(s))**2 + (sin(t) + sin(s))**2)
+            a = beta*r
+            return a + log(2*i1e(a)/a)
+
+        step = 2e-4
+        mixed = sum(i*j*log_kernel(i*step, j*step)
+                    for i in (-1, 1) for j in (-1, 1)) / (4*step**2)
+        def moment(n):
+            return quad(lambda t: exp(6*beta*(cos(t) - 1))*sin(t)**n,
+                        0., pi, epsabs=1e-14)[0]
+        variance = moment(4) / (3*moment(2))
+        assert abs(mixed - beta**2 * variance) < 5e-7
+        assert abs(mixed - beta * variance) > 1e-2
+    print("two-bond mixed log derivative passes")
 
 
 def pin_monotonicity_control():
@@ -120,5 +142,6 @@ def controls():
 if __name__ == "__main__":
     fixed_pin_constants()
     polar_checks()
+    mixed_derivative_check()
     pin_monotonicity_control()
     controls()

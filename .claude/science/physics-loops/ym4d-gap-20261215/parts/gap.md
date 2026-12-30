@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp297-lead
-lease_until: 2026-12-30T17:20:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp298-lead
+lease_until: 2026-12-30T18:17:00Z
 
 ## State of attack
+
+**30 December 2026 UTC, 298.** [CH298 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/common298.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/common298.py) and [source tests](../../../../../research/mass-gap/ym4d-20261215/followup/sources298.md). For $N=2ts^3$ and $N(5/8)^{4q}\to b<\infty$, the random Wilson partitions have a common lognormal multiplier of second moment $e^{24b}$. It cancels in the ordinary heat ratio in probability. Independent estimates fail at $b>0$. Below the separate seam threshold even the masked displays are distinguishable. **Decision.** Keep one common array and all Boolean degrees. Bound the signed change on joining the seams, aiming at [OR263 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.md) or [GA30.5](../../../../../research/mass-gap/ym4d-20261215/followup/activation30.md#limits-and-discrimination). The exponential sums still contain the full interacting problem. No absolute heat estimate, total interacting construction, simple limiting vacuum, physical edge or independent verification.
 
 **30 December 2026 UTC, 297.** [VR297 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/rare297.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/rare297.py). On AP233's all-family inputs two weighted unselected pairs and one common bit detect even a vanishing-prior invariant. No growing degree is needed. **Decision.** Seek a strict deficit for the actual two-trial supremum, with the normalization before the depth limit. The static test admits a simple massless law. The main advances are the short-distance [TA297 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/annulus297.md), the loss obstruction [DS297](../../../../../research/mass-gap/ym4d-20261215/followup/decode297.md) and the all-state relative comparison [PS297](../../../../../research/mass-gap/ym4d-20261215/followup/shuffle297.md) with [source tests](../../../../../research/mass-gap/ym4d-20261215/followup/sources297.md). Next attack the volume cost of separate endpoint lists and the absolute loss or [GA30.5](../../../../../research/mass-gap/ym4d-20261215/followup/activation30.md#limits-and-discrimination), also on arbitrarily rare survivors. The all-family space must itself be justified as a physical match. No interacting total construction, simple vacuum, physical edge or independent verification.
 
@@ -410,6 +412,9 @@ lease_until: 2026-12-30T17:20:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- open: Bound the true common-array purity at one physical size or the growing-period heat, and retain a uniform loss on arbitrary normalized late survivors.
+- argued: CH298 on the ordinary Wilson law and Haar multipliers -> common approximation in probability at the stated scaling.
 
 - open: Verify a uniform lower after removing raw frame and whole-row label information, or prove the GA30.5 heat upper on a nontrivial total match and exclude an extra vacuum.
 - argued: DS297 (1)–(5) given the supplied dynamics, (6)–(7) given NR288 (4), for testing the exchange loss.
@@ -2319,6 +2324,8 @@ lease_until: 2026-12-30T17:20:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Independently check CH298 §3 projected marginal cost, §4 disjoint-component tail and the positive random denominator, including the two separate seams.
 
 - 30 December 2026 UTC. Test VR297 at small prior, the order of the local supremum and depth limit, and the scope of AP233 relative to the countable HM273 experiments.
 

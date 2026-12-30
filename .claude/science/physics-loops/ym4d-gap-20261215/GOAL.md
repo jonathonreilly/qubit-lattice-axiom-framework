@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp297-lead
-lease_until: 2026-12-30T17:20:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp298-lead
+lease_until: 2026-12-30T18:17:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**30 December 2026 UTC, 298.** From 291d2660 and [prior work](prior/round298.md), split a raw Wilson link inside a single path, track both thermal gluings on a common array and challenge the observation at a genuine seam. Preserve the separate PS297 list and rare vacuum questions in [the active part](parts/gap.md).
 
 **30 December 2026 UTC, 297.** From 9c76c427 and the [comparison](prior/round297.md), test whether a sparse exchange can see even a Wilson window known to lose its signal. Challenge recovery under arbitrary squared late states and test rare vacuum directions in parallel. See [the active part](parts/gap.md).
 

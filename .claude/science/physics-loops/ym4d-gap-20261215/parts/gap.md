@@ -5,6 +5,8 @@ lease_until: 2026-12-30T22:17:15Z
 
 ## State of attack
 
+**30 December 2026 UTC, 303.** [OL303 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/overlap303.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/overlap303.py). For two ordinary Wilson rows use their common conditional mass $H=1-\mathrm{TV}$. Integrating inverse $H$ against the centered squared source costs $C_H(w)$ and bounds $\sum\lambda/(1-\lambda^2)$ at that period. A sixteen-label control keeps this cost bounded while direct and two-step product costs diverge even after optimizing the weight. **Decision.** At $s=2M$ and $b=M/q$ test $C_H(w)\le9^{-1/q}/(1-9^{-2/q})$ for one $q\ge2$ on the true stationary law. This would suffice for OR263 and excludes a hidden level approaching one at fixed $q$. The three-label counterexample forbids the one-leg resolvent substitution.
+
 **30 December 2026 UTC, 303.** [HF303 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/feature303.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/feature303.py). Split one Wilson kinetic factor into independent Gaussian references conditional on both ends. Subtract the known end before evaluating the solid harmonic. The full conjugated norm costs $O(\sum d_\alpha a_\alpha^2)$ for overlapping marks with bounded allocated degree costs. This gives a uniform squared-state displacement tail and, on PC301, pin persistence at scale (4). On PR176i, for normalized plaquette characters of degrees comparable to $\sqrt\beta$ the one-step Dirichlet form is uniformly comparable to squared coefficient norm, even with overlapping faces. **Decision.** Attack persistence through a positive physical buffer on the same divisor. The estimate allows hidden slower directions and no total match or physical gap follows.
 
 **30 December 2026 UTC, 303.** [PT303 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum303.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum303.py). On stationary periodic Wilson limits a separated invariant label forces every intermediate scalar pin to persist over $B=o(V/\log(C/g_1))$ under a subvolume log reciprocal scalar loss. Small directed return to enlarged cells at width $h$ instead forces splitting on scale $V^{-1}e^{-cVh^2}$. The heat trace alone cannot replace the enlarged return. **Decision.** Test response under a single soft pin on the same law and seek a Wilson exclusion of identity response on every intervening interval. This concerns uniqueness only. Keep the all-sector physical loss and total interacting construction separate.
@@ -468,6 +470,7 @@ lease_until: 2026-12-30T22:17:15Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+- argued: OL303 on the positive normalized transfer -> a sufficient integrated overlap bound without a worst angle. Open: obtain the compact Wilson bound on the physical running and the separate total interacting match.
 - argued: HF303 on the full Perron transform with PC301 for pin persistence and PR176i for coercivity -> simultaneous harmonic displacement and one-step loss. Open: estimate the surviving fraction on a fixed physical buffer and control the entire complement.
 - argued: PT303 from SA219p, VL220x and the fixed-cutoff periodic atom inputs -> conditional unselected simplicity by scalar pin response. Open: adequate crossing and an incompatible intermediate response at logarithmic running.
 - argued: MP303 on abstract positive kernels and directional spins -> a limit on shorter scalar moment recovery. Open: physical Wilson control of the off-diagonal kernel or the full heat, unselected vacuum and total matching.
@@ -2436,6 +2439,7 @@ lease_until: 2026-12-30T22:17:15Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+- 30 December 2026 UTC. Check OL303 by reconstructing the layer Dirichlet form, the rare-pair example, the compact target and the necessity of two legs.
 - 30 December 2026 UTC. Reconstruct HF303 at both Gaussian endpoints, including degree-dependent replication, opposite-link variance, and arbitrary waits under the squared starting law.
 - 30 December 2026 UTC. Reconstruct PT303 with tiny extreme masses, a possibly empty histogram cell, the integrated ramp weight and the precise fixed-cutoff periodic limit.
 - 30 December 2026 UTC. Test MP303 at the last shorter power, including multiplicities, the product of persistent coordinates and the translation loss in the diluted control.

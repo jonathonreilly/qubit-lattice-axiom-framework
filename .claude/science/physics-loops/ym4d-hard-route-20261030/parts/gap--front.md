@@ -109,3 +109,83 @@ Try to improve the additive lower bound in Orbit.exposure_lower.
 For a mean loss u one expects an exponential lower bound on the
 product by Jensen's inequality. This would require a logarithmic
 sum of the static errors for the positive product criterion.
+
+## 03:39 UTC · Test at one sequence of update times
+
+The logarithmic test is queued behind another Lean job. Start a
+positive estimate for [the signed samples](../lean/oblique/WilsonScale.lean).
+The critical example at the end of oblique-fold §8 has sweep moments
+of order j⁻⁴. Target a gap when those moments dip below this order
+at selected scales, even if the mean cost per scale stays positive.
+No new Wilson law assumption in the finite comparison. Searched the
+branch for six averages, higher sweep moments and dyadic sweep tests.
+The closest estimate found was WilsonGreen's bound on the whole
+fourth-power sum. The following is a probe.
+
+Use n=2ᵏ, J=n², S=1+A+…+A^(J−1), A=(2+T+T⁻¹)/4, T the product of
+reflections in §8. Six averages of (1−T)⁶ give a factor n⁻⁶.
+Split the source as (1−A^J)³f and its remainder. Try to prove
+
+    n¹² P(128nb) ≤ C ∑_{j<J} ((j+1)⁶−j⁶)cⱼ.
+
+The extra four powers of n allow a geometric weight toward the
+final scale. The hoped-for sufficient test involves only the moments
+at j=0 and j=4ᵏ, with a sum weighted by 2ᵏ. Test the inequality
+first at T=1, T=−1 and on rotations, then compare the quantifiers
+with gap_of_sweeps. Establish strictness on a named class before
+claiming any weakening. Smallness on the refining theory stays open.
+
+## 03:45 UTC · A floor for the product and a finite rotation check
+
+Lean accepted [WilsonSurvivalFloor](../lean/oblique/WilsonSurvivalFloor.lean).
+Put c₀=E[f²], Xⱼ equal to the squared minimum loss and use the
+path law in [the sweep notes](gap--sweep.md). Write Y(j,n) for
+the product integral with factors 1−Xᵢ/256 in the interval
+j≤i<j+n. The proof keeps the conditional averages, including on
+non-independent paths. For any real t,
+
+    Y(j,n) ≥ exp(−t) ((1+t)c₀ − ∑ᵢ exposure(i)/128).
+
+For a separate derivation when c₀>0, normalize the initial f²
+weight and use the conditional laws as a path measure. Integrate
+the derivative of log(1−x/256) on [0,x] for x≤1 to bound this log
+below by −x/255. Jensen gives the stronger exponential with the
+sum of the marginal means divided by 255. The Lean argument
+instead propagates the supporting line backward. See
+log/WilsonSurvivalFloor-3.log after two failed rewrite attempts.
+
+[checks/oblique_six.py](../checks/oblique_six.py) checked the
+operator estimate on rotations by exact arithmetic (log/six1.log).
+All five rotations passed on all five scales. Lean accepted
+WilsonSix and WilsonScaleSum individually. The common toolchain
+is Lean 4.33.1, fixture sa-ym4-lean-3932084a, WilsonDefinitions
+SHA-256 459555bb5c673a4d395d784b2e563dedcb99747299adee73d13fbe56b723c3f2,
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474 from the fixture
+manifest. Started a grouped replay from sources in an empty local
+output folder. The shared lock has delayed the individual checks.
+
+## 03:46 UTC · A necessary static inequality for the product test
+
+[WilsonStripRate](../lean/oblique/WilsonStripRate.lean) uses the
+previous floor at t=2 log n. Suppose n=2ᵏ, k<2m, m≤n², c₀>0,
+blockCost≤m c₀. Then on every such block,
+
+    256 (log n) c₀ < ∑_{n≤j<2n} E[f² (1−Hⱼ)²].
+
+Here each continuous Hⱼ avoids the open strip from (4+2j)b to
+(5+2j)b and is odd under the flip at (4+2j)b. Otherwise the
+survival integral is at least c₀/n² while a single term of
+blockCost requires 7680 n⁴ Y(n,n) ≤ n² c₀. This is a restriction
+on a proposed sufficient method. A violation would give no
+disproof of a spectral gap. The first Lean run expanded the wrong
+power under a logarithm. The second passed with one unused grid
+assumption on required_exposure. Removed it for the third run.
+
+Next check the new signed estimate against the old one. Seek a
+single nonnegative spectral measure for which the old normalized
+sum stays positive but the new one has arbitrarily deep drops.
+The Wilson estimate itself stays open.
+
+The final individual run (log/WilsonStripRate-3.log) passed
+without warnings. Its two axiom reports and the three for the
+survival floor use only propext, Classical.choice and Quot.sound.

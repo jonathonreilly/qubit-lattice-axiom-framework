@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp299-lead
-lease_until: 2026-12-30T18:35:33Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp300-lead
+lease_until: 2026-12-30T19:16:00Z
 
 ## State of attack
+
+**30 December 2026 UTC, 300.** [HS300 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/switch300.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/switch300.py). Given the power-eight upper of PR176i as used in SG296, on even $s\ge128L$ with $L$ the dyadic ceiling of $\sqrt\beta$, $1-\rho_1\ge\exp(-Cs^3\beta^{-1/12})$. One common harmonic extension on two independent open paths cancels all interior quadratic terms. The signed mean costs the displayed exponent under the squared start difference, including for the rarest band state. **Decision.** This removes the coupling-independent coefficient of $s^3$ in SG296 in the large-$\beta$ limit. It still admits a collapsing sign and massless heat. Improve (6) by separating longitudinal modes and estimate only the change in the nonabelian remainder. For actual physical loss avoid exchanging all spectator directions, which already costs volume on independent gapped signs. Retain [OR263 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.md) and [GA30.5](../../../../../research/mass-gap/ym4d-20261215/followup/activation30.md#limits-and-discrimination). No interacting total match, unique limiting vacuum, physical lower or independent verification.
 
 **30 December 2026 UTC, 299.** [QA299 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/slab299.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/slab299.py) and [source tests](../../../../../research/mass-gap/ym4d-20261215/followup/sources299.md). On ST227 and ED299 a fixed interior slab of $W$ selected sites has absolute integrated kernel error in operator norm $O(\sqrt W(5/8)^{2q}/\beta+W^{-2})$ against an explicit proposal, even with a retained reference and at one interior row. On PS221b this vanishes also at a fast Wilson clock admitting centered eigenratios $\lambda^M\to1$ along a volume diagonal. **Decision.** Retire the inference from display insensitivity to a physical edge. On $\beta_m\asymp\log m$ at $M/m\to A>0$, seek a positive lower on [FE299 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/fixed299.md)'s posterior variance on the full centered $P^M\ge1/2$ band, or bound ordinary [OR263 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.md) purity above $41/50$ with fixed slack. For the latter integrate the interiors first and estimate the actual signed end overlap. Preserve [GA30.5](../../../../../research/mass-gap/ym4d-20261215/followup/activation30.md#limits-and-discrimination), which by itself leaves zero energy. For matching use the unmasked interactions given the bounded-lift obstruction of ED299. No total nontrivial interacting match, simple limiting vacuum, physical edge or independent verification.
 
@@ -430,6 +432,8 @@ lease_until: 2026-12-30T18:35:33Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+- open: Bound a signal-selective exchange cost uniformly on the full slow band, or establish the absolute physical heat seed.
+- argued: HS300 given PR176i and SG296 -> improved finite-volume lower on the full complement.
 
 - open: Prove absolute Wilson spread for every centered band unit on the intended tuning and nontrivial total matching on the same limits.
 - argued: QA299 given ED299 and ST227, with PS221b for the adverse fast-scaling control -> deterministic operator bound including arbitrary references.
@@ -2369,6 +2373,7 @@ lease_until: 2026-12-30T18:35:33Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+- 30 December 2026 UTC. Rebuild HS300 on PR176i including the random starting gauge, unprojected moment estimate, harmonic extension on gradient modes, exact endpoint normalization and the weighted loss inequality.
 
 - 30 December 2026 UTC. Check QA299 at the repeated thermal integral, freedom of all observed vertex gauges, reference norm, and cutoff-by-cutoff spatial subsequence in the negative comparison.
 

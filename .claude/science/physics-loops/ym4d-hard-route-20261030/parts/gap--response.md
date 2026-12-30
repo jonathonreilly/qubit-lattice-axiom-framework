@@ -93,3 +93,48 @@ the move. The central second difference of the *total action* is
 at most 640(1−x) in absolute value, using at most 80 affected faces.
 This estimate is pointwise. Next pass to probability and estimate
 the response of each local signed change of density.
+
+## Dual observable
+
+[Law](../lean/oblique/WilsonResponseLaw.lean) passed, log Law.qamIuu.
+For a move T with inverse S, pull the coordinate through the inverse
+and multiply by w(SU)/w(U), w=exp(−β action). This part integrates
+against f as the original coordinate against f(TU), by product Haar
+invariance. Its second moment is bounded by exp(640|β|(1−x)), since
+
+    w(U)² / w(TU) ≤ exp(640|β|(1−x)) w(SU).
+
+This holds also at β=0. No expansion in powers of β. In
+[Probe](../lean/oblique/WilsonResponseProbe.lean) the negative
+mixed difference of the parts summed over the four coordinates
+gives Q_p. Probe.vZQZmE verifies E[Q_p energy_q]=4 y² δ_pq
+and E[Q_p²] ≤ 256 exp(640|β|(1−x)). E[Q_p f]=0 when f ignores
+the outgoing links at the base of p. Corrected a measurability
+instance mismatch in the first drafts by typing the change of
+variables on the fixture field. Cleaning an unused instance warning.
+Next combine the Q_p without spending a factor of the volume.
+
+## 13:37 UTC · Uniform lower bound
+
+KERNEL, original finite lemma. [Support](../lean/oblique/WilsonResponseSupport.lean)
+uses the action ratio on affected faces. Q_p sees at most the
+union of the forward stars of z and z−e_i. Thus Q_p is orthogonal to
+every Q_q except for at most 400 q, counting p. By symmetry use the
+intersection of the two incidence tests. [Gram](../lean/oblique/WilsonResponseGram.lean)
+sums 2〈f_p,f_q〉 ≤ ‖f_p‖²+‖f_q‖² on these pairs and proves the dual bound
+by completing the square. [Variance](../lean/oblique/WilsonResponseVariance.lean)
+sets x=1−1/(1+640|β|). With any real coefficients a, any continuous b
+and any set D of faces such that b ignores the outgoing links at
+every base of D,
+
+    ∑_{p∈D} a_p² ≤ 19200 (1+640|β|)² E[(∑_p a_p energy_p − b)²].
+
+Here N ≥ 2, β real. The sum on the right is over *all* faces. This
+includes the entire covariance matrix by taking D full and b the
+mean. No translation or permutation invariance of the coefficients.
+Logs Probe.epgGBl, Support.gw1QEn, Gram.Uij3km, Variance.X264Uo.
+Only propext, Classical.choice, Quot.sound. First drafts had
+coercions between two presentations of a field and a constant map.
+No cross-provider review. Next test this on the stress mark, including
+its corner averaging, and separate the exact contact contribution
+from the signed pair before trying a scale estimate.

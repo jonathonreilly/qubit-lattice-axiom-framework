@@ -5,6 +5,8 @@ lease_until: 2026-12-30T15:19:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 295.** [CL295 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/collapsed295.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/collapsed295.py). A normalized gapped $\mathbb Z_2$ Wilson control on a $1\times2\times2$ spatial torus defeats **every** quadratic separated-column list, even with full erasure. The sign survives any prior wait. The true SU(2) test (1) measures the finite transfer Gram of a discrepancy against a retained predictor. **Decision.** Reject the inference from failure of this schedule to absence of physical mass. Test $M b_M$ on actual late Wilson predictions, keeping the ordinary heat comparison separate. This control changes group and spatial geometry. No SU(2) counterexample, uniform loss, nontrivial total match, simple vacuum or edge follows.
+
 **30 December 2026 UTC, 295.** [PP295 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/pairs295.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/pairs295.py). Integrating a private neighboring link removes the six-face exception in the parity comparison for all square-integrable path tests. The real losses remain comparable over arbitrarily long prescribed lists. No input-specific choice among parity lists gains more than a fixed factor over uniform random colors and parities. **Decision.** Retire the exceptional sensitivity condition here. Test (6) at $k=\lceil K M^2\rceil$ for a collective gapped obstruction before seeking a uniform positive lower on all late Wilson predictions. The lower, nontrivial total matching, simple vacuum and physical edge remain open.
 
 **30 December 2026 UTC, 294.** [NR294 §5 (6)](../../../../../research/mass-gap/ym4d-20261215/followup/noisy294.md#5-removing-the-coupling-factor-at-a-measured-exceptional-cost) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/noisy294.py). On the same segment test the noisy loss dominates the two parity losses up to an absolute factor and a six-face error of at most $\beta^{12}e^{-11(\beta-1)/2}$ times the sum of squared link oscillation bounds. On UV235 that coefficient is $o(m^{-2})$. **Decision.** At $M/m\to A>0$ first test the actual parity losses on $g_M$ for late survivors and control the conditional variance on sites of six-staple magnitude below $1/2$. Preserve the full $O(M^2)$ return lower of CT294 as the decisive obligation. The form comparison alone cannot order powers or handle an arbitrarily concentrated rare state at small relative error. No uniform Wilson lower, nontrivial total match, vacuum uniqueness or physical edge has been obtained.
@@ -380,6 +382,9 @@ lease_until: 2026-12-30T15:19:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- open: Test whether some actual SU(2) late prediction admits the small retained discrepancies in CL295 (1), or rule out this particular obstruction.
+- argued: CL295 on the exact spin and gauge blocks -> failure of a converse to the quadratic update test in the stated small-volume family.
 
 - open: Bound PP295 (6) below on every normalized survivor with $q\ge1/2$ on all sufficiently large sides or obtain the physical heat upper in GA30.5 with separate zero-sector control.
 - argued: PP295 given HR195 (2), VC239 score calculation and NR294 (2) -> all-input noisy and parity return comparison, including arbitrary waits.

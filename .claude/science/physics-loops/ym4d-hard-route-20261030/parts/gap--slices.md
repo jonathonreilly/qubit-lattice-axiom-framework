@@ -473,3 +473,95 @@ the first site, gave the exact loss and preserved the common
 pairing with rational arithmetic. Includes zero denominators.
 See log/actions.log. Memory guard passed, priority denied,
 numeric lock released. No SU(2) inference from this check.
+
+## 23:40 UTC · Check the first results and test the depth cost
+
+At a22e4262de75a24236957aad6055edf6053c1854 clean grouped Lean
+through SlicesBatch passed all 373 heat and oblique files. There
+were 1252 distinct axiom reports. The 104 new ones match the
+individual builds of the 29 new modules. LeanChecker replayFromImports
+passed for SlicesBatch. The Python import harness rejected three
+names with printed universe parameters. All nine signatures are in
+the output and the corrected name comparison passed. The harness did
+not save the import exit code. Logs suite.log, audit.log, replay.log,
+all.log, import-all.log, checks.log, regression.log. All 15 earlier
+oblique Python scripts and both new checks passed.
+[Chatterjee, Theorem 2.1](https://arxiv.org/pdf/1602.01222#page=4)
+on leading free energy for U(N) does not give the needed subleading
+control of T. No theorem imported from there.
+
+Next check the actual price of reaching the savings threshold.
+Count a step only when it touches the current plane, beginning at a
+and advancing one plane per counted step. If m steps count, test
+
+    savings ≤ C_a − C_(a+m) + F(a,a+m).
+
+In particular the number of rotations in an individual sweep
+should not compensate for too few advances. Use the original mark,
+the locality of the acceptance ratios and the exclusion of the
+common slab. Try to bound the right side linearly in m/a using
+time convexity and a fresh packing for the smaller displacement.
+The question is whether the threshold requires many successive
+planes even if the scalar cost is under control.
+
+## 23:45 UTC · Savings per plane
+
+KERNEL. [Reach](../lean/oblique/WilsonSliceReach.lean),
+[Propagation](../lean/oblique/WilsonSlicePropagation.lean),
+[Stop](../lean/oblique/WilsonSliceStop.lean),
+[Fraction](../lean/oblique/WilsonSliceFraction.lean),
+[Speed](../lean/oblique/WilsonSliceSpeed.lean) and
+[Depth](../lean/oblique/WilsonSliceDepth.lean). Individual logs
+Reach.t671ivew, Propagation.7anhyf_y, Stop.sz5bqop1,
+Fraction.prfvpbuf, Speed.g8pyybud and Depth.y_qbfr32. Fixed a
+face inequality, decidability on the time coordinates, an initial
+iterate rewrite and the scale arithmetic. Qualified Screen.jump
+after a name collision in the grouped build. Standard axioms only.
+
+Start m=0. When a sweep has at least one base at time a+m,
+increase m by one. Otherwise do nothing to m. Always m≤b−a and
+m≤n after n sweeps. For a base at x the ratio only reads origins
+in nbr(x). All these have first-slab depth at most depth(x)+1 by
+the face inequality. The initial prediction needs only depth 3.
+Before a sweep all sites of depth greater than 3+m are invisible
+to the observable, so a force at any such site vanishes. All
+other allowed bases either precede the newly counted plane a+m'
+or follow H+a. Thus the depth bound persists with m', and
+pairings on [a+m',H+a] are unchanged. The same calculation as at
+23:23 gives the exact remainder identity for the shorter shift.
+
+Write S for total savings. If a=2d, b=2a with d≥3 and q fits as
+at 23:31, the finite bound at these dyadic cutoffs is
+
+    d S ≤ m (C_d − C_a + 64 T/q).
+
+Indeed S ≤ C_a − C_(a+m) + F(a,a+m). Bound the first difference
+by m times the slope taken over [d,a] by convexity. To bound
+the far term when m>0 use floor(qa/m) copies. They still fit
+and their number is at least qa/(2m). When m=0 the far term
+is zero. These estimates apply to all the separated sets and
+move choices, including repetitions and vanishing prices.
+
+Now impose only matching and the stronger sublinear cost from
+23:35. Use d=shell(c,k), a=shell(c,k+1), b=shell(c,k+2).
+For any fixed k and η>0 with
+
+    257 η (Z(k) − Z(k+1)) < 128 Z(k+1),
+
+eventually every fitting cutoff and every sequence saving
+at least (256/257) C_a has m>ηa. For a positive Z(k+1) some
+such η exists. For zero signal the strict test supplies no
+positive fraction when Z(k)≥0. Neither success of the sequence
+nor the cost bound is assumed in the finite estimate.
+
+[oblique_depth.py](../checks/oblique_depth.py) uses a different
+calculation on 12 binary rings with 64 to 128 sites. The two-spin
+conditional mean is linear by spin flip, with coefficients from
+the transfer covariance matrix. Replacing a spin by its conditional
+mean is linear too. Updated coefficient vectors with rational
+arithmetic for eight prescribed sweeps per ring. Checked every
+intermediate plane pairing, the stopped bound and the speed bound,
+including skipped planes, negative nearest-neighbor correlation and
+the independent case. See log/depth.log. Memory guard passed, nice
+denied, lock released. This is a diagnostic for the calculations,
+with no assertion about SU(2) inferred from two-state spins.

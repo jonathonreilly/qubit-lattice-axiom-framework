@@ -539,3 +539,50 @@ compared with m times the absolute reference pair. Neither
 compactness nor the verified conditional implication supplies
 such weights. The charge, matching and continuum obligations
 are unchanged.
+
+## 02:35 UTC · Where compactness stops
+
+The fixed-period proof and the desired estimate have different
+quantifiers. Even at a fixed m, the rate test requires frequently
+late cutoffs. The compact minimum in fixed_period is taken after
+choosing the cutoff. There is no step interchanging these choices.
+A comparison with the reference pair would also have to control
+c₀=E[X_{4b}²] in physical normalization. The positive initial term
+in every proposed bound makes this visible.
+
+A diagnostic for the proposed block estimate is to unroll the product.
+For fixed j define Bₖ=(PQ)ᵏP and Yⱼ=E[f² Bⱼ Dⱼ] with D₂ⱼ=1.
+The identity Bₖ B=Bₖ₊₁ follows from P²=P. Since each factor lies
+in [0,1], expansion of 1−Dᵢ gives
+
+    Yⱼ ≥ c₀ − (1/256) ∑_{i=j}^{2j−1} E[f² Bᵢ(aᵢ²)].
+
+Thus a window with negligible accumulated overlap even under the
+positive evolution cannot prove decay by this estimate. This is
+a hand check on the proposed sufficient condition. The adjacent
+layer obstruction in §7 concerns a different choice of spacing.
+I have no estimate for this sum in the physical regime.
+
+The first toy check verified the numerical lower bound and final
+strict inequality but missed case splits for the sign in the
+conditional law. The proof with those splits is queued. No result
+from a failing invocation counts. The path enumeration is waiting
+for the memory preflight.
+
+## 02:36 UTC · A verified failure of the shortcut on two walls
+
+WilsonLeak-2.log passed all 11 queries with standard axioms.
+The joint law at 02:20 has 16 positive masses. In the namespace
+Leak theorems marginals, response and margin check the quantities
+from that law. Theorems on_signs and iterate compute the alternating
+conditional means, and persists bounds the correlation below by
+e²/16 for every j<2²⁹. Theorem obstruction verifies the strict
+reverse of the suggested sum bound, with the specified w satisfying
+lower. The large power is handled by induction and telescoping.
+This rules out the argument in that broader class without control
+of the weight change. It gives no counterexample to a statement
+restricted to Wilson gauge fields.
+
+Block1 had three errors involving the scalar action, the recursion
+for D and one expansion of count. Corrections queued. The complete
+source replay also includes these files, through ExtraBatch.

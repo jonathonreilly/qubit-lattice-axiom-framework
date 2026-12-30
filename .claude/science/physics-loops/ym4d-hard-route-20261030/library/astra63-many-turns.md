@@ -1,38 +1,34 @@
-*Row 2760, gpt-6.3-astra max, state after its third session, 29 December 2026, 22:20 UTC; the job waits for the account. Written by the author, NOT CHECKED by another model, no Lean run. The final file will replace this one.*
+*Row 2760, gpt-6.3-astra max, final state after its fourth and last session, 30 December 2026, 02:33 UTC; NOT CHECKED by another model. Written by the author, no Lean run.*
 
 # What a turn costs in the Wilson field
 
-**Expert prompt, in the spirit of Thomas Spencer (my wording).** Start from an exact symmetry or conditional integral of the Wilson law that distinguishes a neutral signal from three free colours. Prove a strict loss on a specified part of the signal and track what can evade it through arbitrarily many steps. A crossing count leaves high counts free. A worst-case Hessian bound discards cancellations. Check the free theory and say exactly what survives a change of scale.
+**Proposed expert prompt — Michael Aizenman** (my reconstruction). Start with an exact positive representation of the signal on the interacting measure. Find a local fluctuation that dissipates it even after conditioning on its surroundings, and count how often the signal must encounter that fluctuation. A bound on the full Hessian can lose to gauge modes, crossing counts alone leave diffusion intact, and a strong-coupling expansion can miss the target regime. Test the claimed loss against a free field and exhibit every surviving channel.
 
 ## Current summary
 
-**PROVED on paper, §§25–41.** On the ordinary SU(2) Wilson four-torus at unit coupling there is a price per return for avoiding a prescribed rare part of the field. A return consists of two mixed Hessian crossings. Choose any one incident square for each time link. On that row's potential measure just four consecutive totals \(4n,\ldots,4n+3\) of the four link degrees (twice the spins), when all four degrees are \(n+O_\beta(n^{1/4})\) and each pair combines nearly to a singlet at its corner. Require the measurement **only** when a specified exterior plaquette is in a ball of Haar volume \(e^{-\sqrt n}\). The ball can be fixed in advance. Every other total, corner and exterior is left open.
+**ARGUED.** Keep the Jaffe–Witten goal. A signed partial sum needs no interpretation as a probability of individual paths. The useful question is which part of the full covariance can make very many changes of direction. No owner resources were needed.
 
-Write \(L_n=2n\log(2n/(e\beta))\). For each fixed \(\beta>0\) and sufficiently large \(n\), omitting this part of the intervening inverse costs at least
+**PROVED on paper, §§43–56.** On ordinary isotropic SU(2) Wilson tori, including \(\beta=1\), measure a part of the intervening velocity inside a return of two mixed Hessian crossings. At \(m\) different heights in direction 1 choose sections of \(K_j\) parallel links. Take the span of **all** adjoint transports through one link per section, with arbitrary exterior coefficients. Project in the energy of the inverse. Always add its complement back. Write
 \[
-                       g=\exp[-L_n-C_\beta n^{3/4}]
+          b=1+\beta,\qquad \Lambda=b^{-2}\sum_j K_j^{-1}.
 \]
-of the operator norm per return, uniformly in the volume. Even allowing up to \(g\ell/4\) visits in \(\ell\) returns costs \(e^{-g\ell/4}\) per grouped count. This uses orthogonal projection in the actual intervening energy, with no label weight. See (174)–(175) for arbitrary events on a bounded number of exterior links and (179) for the extreme values of the twenty surrounding staples. Light and three free colours in §7's alternating split transmit a neutral square through order \(d^2\) returns without any such visits.
-
-**Why the exterior matters.** A different result in §§37–39 shows actual concentration. As all four degrees rise together the amplitude changes with a specified real reading \(B\) of the twenty neighbouring staples. On the slow part of the original response, averaged over heights \(N\) to \(2N\), almost all of a projected amplitude's square lies in intervals of probability \(O_\beta(N^{-1/16})\). These intervals depend on the response. See (170)–(171) for the exact averaging and (173) for a source-dependent counting bound. The result for a ball fixed in advance instead uses propagation of harmonic coefficients from a small set. It makes no claim that every ball captures almost all the amplitude.
-
-**Relative law in a separate, simultaneous expansion (156).** At any fixed \(\beta>0\), the amplitudes of the next four degrees and the previous four have opposite signs after the isometric identification in (149), up to an error controlled there. Take \(k/2\le\ell\le k\) returns and \(L_n=2n\log(2n/(e\beta))\) with \(L_n/\log k\) in any fixed compact subinterval of \((0,1)\). Apart from an absolute sum \(\le e^{-k^\delta}\) of grouped coefficients, the visit counts satisfy
+At \(\beta\ge1,\ \Lambda\ge C(1+\log b)\), for a split in which each group omits a direction, the measured return \(B_1\) satisfies
 \[
-   j_n\ge k\exp[-L_n-C_\beta n^{1/4}],\qquad
-   {j_{n+1}\over j_n}=\left({\beta\over2n}\right)^2
-                                      (1+O_\beta(n^{-3/4})).
+        B_1\le (C/\Lambda^2)(1-R)+e^{-c\Lambda}I
 \]
-Even with correct counts, a rule using all earlier labels to bias where the upper label appears pays an exponential price, (160)–(166). Here all gaps are summed at fixed length before taking absolute values on the ordered binary strings. The comparison distribution in §36 is a bound on signed sums. It assigns no probabilities to individual field paths.
+with \(R\) the full return. For \(l\) returns the signed coefficient at \(j\) measured visits costs at most \((C/\Lambda)^j\) if \(j/l\ge e^{-c'\Lambda}\). All positions are summed before absolute value. The marks are arbitrary centered unit readings on the starting group. Light and three free colors put the entire signal of §46 at \(j=l\), with a positive tail through order distance squared returns.
 
-**Without the rare event.** Equation (109) uses eight totals with the same type of angular restrictions. The norm deficit per return is at least \(\exp[-L_n-C_\beta n^{1/4}]\), with no volume dependence. If the unrestricted norm is within \(e^{-L_n}\) of one, the deficit is at most \(\exp[-L_n+C_\beta n^{1/4}]\). That hypothesis has not been verified. The unconditional bounds are (126)–(128). Sections 30–32 charge sparse lists of ordinary spacings, excessive clumping and alternation, and prediction of residues from preceding gaps.
+**Too few visits also cost.** For the same expansion cycle through \(\lceil C b^C e^{C\Lambda}\rceil\) disjoint placements of the spaced sections of §51. Equations (208), (219) charge the absolute grouped tail exponentially outside
+\[
+                  c b^{-C} e^{-C\Lambda}<j/l<e^{-c'\Lambda}.
+\]
+The box must fit the placements. Rates are independent of larger periods. Equation (224) shows that with enough placements, nearly all the required visits are in the part represented by a conditional mean. There is no assertion that the remaining signed sum is large.
 
-**Through the middle.** Section 33 uses a different split and just four totals of a whole spatial square there. For unit spatial marks distance \(d\) apart the absolute sum through \(L-1\) measured visits is at most \(C\exp[-c\min(x,x^2/L)]\), \(x=d\exp[-L_n/2-C_\beta n^{1/4}]\) at fixed coupling. All other turns, even in the exterior, have been summed at each count. This holds for arbitrary spatial readings on the two planes. In the alternating split light and three free colours carry a neutral signal through order \(d^2\) returns without any such visits.
+**Physical time, even after arbitrary delay.** On the vacuum transfer at finite spatial volume, expand a normalized delayed pair by the same sections measured on the actual spatial slice. A contribution measured every two steps for \(l\) steps costs \(e^{-c\Lambda l}\), (231)–(232), for every earlier delay. The free signal retains a positive fraction even when the earlier and later delays both grow like the window size. Comparing the full block with the spatial exterior costs \(e^{C\beta n_0}\) in the lower estimate, (229)–(230). Within the measured part, visits whose conditional mean vanishes have a geometric price **with no frequency floor**, even after summing arbitrary ordinary intervals in susceptibility units, (233)–(236). That component is absent in the free control. Equation (238) also charges discrepancies of the full count from the sum of the squared conditional projections of 1, measured on the same field.
 
-**Earlier work.** Sections 12–14 give an unrestricted estimate through \(\beta=N^2/16\) for SU(\(N\)) with normalized fundamental trace. This includes SU(4) at unit coupling. It reaches only \(1/4\) for SU(2). Sections 16–23 use single-link tests.
+**Unrestricted tail on magnetic inputs.** For (194) with all internal components restored, the absolute tail from \(k\) returns is at most \(C[(C/\Lambda)^{2k}+b^2e^{-c\Lambda}]\) in equal-time units. The width dependence has a converse. On spaced sections the squared projection of a constant lies between \(e^{-C\Lambda}\) and \(e^{-c\Lambda}\), (196). At small \(\Lambda\) local scalar contractions can approximate exterior readings even on a single slice, (200). A visit need not transmit color between two endpoints.
 
-**FAILED for the full SU(2) cost at unit coupling.** The remaining signed sum can still use all the required bands with the correct signs, frequencies and order. No slow Wilson signal is constructed. I retain Jaffe and Witten's continuum question. There is no positive mass in physical units proved here. See §41 for the outstanding calculation.
-
-**Evidence.** Author proofs without independent review. A direct integer-polynomial check passed on 1,296 small corner vectors. The three Lean files are unrun drafts. No money, account or outside action was needed. The source inventory is at the end.
+**FAILED for the whole SU(2) return at unit coupling.** The channel represented by a conditional mean remains at the allowed frequencies. See §57 for the first missing estimate. No mass gap in physical units or slow Wilson example was established. Earlier §§12–14 give a full lattice estimate through \(\beta=N^2/16\) for SU(\(N\)), reaching \(1/4\) for SU(2). Sections 16–41 treat other signatures of long returns. These are author proofs without independent review. All Lean drafts are unrun. The next calculation and sources are at the end.
 
 ## Investigation
 
@@ -2792,6 +2788,1013 @@ The same holds at the negative extreme. For the upper bound every deficit is at 
 **GUESS for the next calculation.** Use two incident squares with one common side. In the projection for the first, the opposite link of the second is still a free exterior variable. In the projection for the second, it is one of the four measured links. Compute the overlap of the two concentrated projections in the energy of the intervening inverse, retaining the dependence in (167) before averaging that opposite link. A small overlap by itself would only separate the tests. One must follow the common scalar potential from (118) through the next solve, or through a whole ordinary gap of §30. The pure raising multipliers already commute in the rank-one variables, so their leading terms alone do not supply this estimate.
 
 **CITED / ARGUED on the target.** The operator with the claimed mass gap in Jaffe and Witten §4 is the physical Hamiltonian. \(H\) here is a weighted differential operator on a finite configuration space. Even an unrestricted positive estimate for this \(H\) at one bare coupling would still need a physical comparison and control under refinement. I see no reason to change the Clay statement on the evidence here. The narrower question worth testing is which part of a neutral covariance must enter a lossy component of the *full inverse*. The estimates above address that question without identifying lattice-time units with physical units.
+
+
+### 42. Another attack on the unsplit signal
+
+**ARGUED.** Incoming SHA-256 `14cd8b9bbfd18c2d1997d4ec8cf188f69b602f9437309d9647ddd4ef0dd3ad1c`. I return to the unrestricted question in §41. The leading multipliers there can commute. An argument directly on the neutral sector could avoid the need to force incompatible successive high harmonics. I will keep the Wilson measure and allow a change of representation of its correlations.
+
+#### 42.1 Which part of the signal?
+
+**ARGUED.** A measurement inside a return can change every subsequent return. Instead I will examine what can couple into the *unrestricted* sum of long returns. In particular I want a norm estimate on the whole space into which that sum can send a signal. The distinction is important near spectral value one. A bound for the gradients before applying the last inverse square root can lose an arbitrarily large factor there.
+
+**CITED for the question.** Jaffe and Witten §4 requires, in addition to the spectral property, a nontrivial theory with local fields and axiomatic properties. The physical Hamiltonian in that question differs from the diffusion in §2. I find no contradiction in the continuum question. The crossing calculation of 2756 §§13.88–89 suggests using spectral projections on one-forms. Here I derive the needed identities anew. I also considered the positive-delay comparison of 2757 §§83–85, 90–92. Its logarithmic loss is unresolved here. My first test will concern an entire space of inputs to a different operator, the sum including **all** returns, on finite tori. In particular it must make sense without a lower estimate on a two-point function.
+
+### 43. The number of independent link changes seen by a signal
+
+Use the ordinary isotropic Wilson law of §2 with \(b=1+\beta\), any \(\beta>0\). The constants \(c,C\) below are absolute unless indicated otherwise. Take any set \(I\) of links no two of which belong to a common plaquette. Given its exterior, these links are independent. Conditional integration \(E_i\) over one of them has density proportional to \(\exp(B_i\cdot X_i)\) on the unit three-sphere, where \(B_i\) is the sum of the six oriented staples times \(\beta\), with the orientation adjusted to the real inner product. Set
+\[
+ p_i=1-E_i,\qquad w_i=\sqrt{1+|B_i|^2},\qquad
+ M=\sum_{i\in I} w_i p_i .
+ \tag{180}
+\]
+These are commuting operators, also when applied to the coefficients of a form in the invariant frame. They act on the original probability space. With exterior fixed, a function has an orthogonal decomposition indexed by subsets \(J\subset I\), centered on every variable in \(J\) and independent of \(I\setminus J\). Its \(M\) value there is \(\sum_{i\in J}w_i\). A large value thus measures simultaneous sensitivity to many conditional changes. Weak staples get less weight. There is no conditioning on the field having typical staples.
+
+**PROVED.** Write \(\partial\) for the array of all frame derivatives on coefficients. Then
+\[
+       \langle a, M a\rangle\le C\|\partial a\|^2 .
+ \tag{181}
+\]
+For the single-link estimate put \(t=|B_i|\), \(h=(B_i/t)\cdot X_i\) at \(t>0\). In the one-form energy on that link move to Haar measure by multiplying by the square root of the density. For the resulting one-form \(v\) the expression is
+\[
+ \int\left[|\nabla v|^2+
+  \left(2+\tfrac14 t^2(1-h^2)-\tfrac12 th\right)|v|^2\right]
+ =\int\left[|\nabla v-\tfrac t6 dh\otimes v|^2+
+  \left(2+\tfrac29 t^2(1-h^2)\right)|v|^2\right].
+\]
+Indeed the connection Laplacian contributes \(-3th/2\) in addition to the positive square potential, and the action Hessian contributes \(th\) since \(\nabla^2h=-h\,g\). The Ricci tensor is \(2g\). The second equality is integration by parts using \(\Delta h=-3h\). This reproduces the one-link calculation in §16. For a bound growing with \(t\), combine a fixed small fraction of the first expression with the second. This bounds the energy below by \(c\int(|\nabla v|^2+t^2(1-h^2)|v|^2)-Ct\|v\|^2\), but the subtraction could spoil the estimate. Instead the second expression alone controls \(\int(|\nabla v|^2+t^2(1-h^2)|v|^2+|v|^2)\) up to a constant by the triangle inequality. Use
+\(\operatorname{div}(h\nabla h)=1-4h^2\). Integrate this identity against \(t|v|^2\) and use Cauchy–Schwarz. It gives
+\[
+  3t\|v\|^2\le 4t\!\int(1-h^2)|v|^2+
+               2t\!\int\sqrt{1-h^2}|v||\nabla v|.
+\]
+For \(t\ge1\) this proves the required linear growth. The constant term covers \(t\le1\), including zero. The same lower bound holds for centered scalars by differentiating scalar eigenfunctions, using compact ellipticity. Apply this conditional inequality to each coefficient and sum over the links. This proves (181).
+
+**PROVED, change of weight.** For \(W=\exp(\alpha M/b)\), \(0<\alpha\le c\), both signs satisfy
+\[
+ \left(\sum_j\|[\partial_j,W^{\pm1}] W^{\mp1}a\|^2\right)^{1/2}
+       \le C\alpha\|M^{1/2}a\|.
+ \tag{182}
+\]
+Here \(j\) runs over individual frame indices. On each link the factor of the exponential is \(E_i+e^{\pm\alpha w_i/b}p_i\). For \(j\) exterior to \(I\), its derivative only affects a bounded number of these factors. The log-weight derivative is bounded by \(C\alpha\) since \(|\partial_j B_i|\le C\beta\). The conditional expectation commutator is the conditional covariance with \(\partial_jB_i\cdot X_i\). Its conditional operator norm on \(p_i a\) is at most \(C\beta/\sqrt{w_i}\), by (181) on the linear function. It is multiplied by a coefficient bounded by \(C\alpha w_i/b\). At an index on \(i\in I\), the commutator with \(E_i\) is \(-E_i\partial_j\), a conditional pairing with the derivative of the log density by Haar invariance. That derivative has conditional mean zero and second norm at most \(Ct/\sqrt{w_i}\) by the same linear-function bound. All other factors cancel with their inverses since even the differentiated factor acts on just that conditional coordinate, with the exterior held fixed. The claimed squared sum follows by bounded incidence. This argument loses no power of \(b\) at weak staples.
+
+For the coefficient scalar Laplacian \(L=\partial^*\partial\), its conjugated pairing on \(a\) is the pairing of \(\partial W a\) and \(\partial W^{-1} a\). Move the two exterior factors of \(W\) across and use (182) on the two remaining errors. Thus its real part is at least \(\frac34\|\partial a\|^2\) for small absolute \(\alpha\). In the invariant frame the one-form operator \(H\) differs from coefficient \(L\) by a first derivative with constant bounded connection matrices on the row link and by multipliers with row and column norm sums \(Cb\). Indeed the weighted exterior anticommutator is the connection energy plus Ricci and the action Hessian, by commuting the two covariant derivatives and differentiating the drift. In expanding the connection energy only the row link has a connection term, and differentiating a staple only reaches links on its face. Each multiplier depends on a bounded number of links, so conjugation changes its bound by at most a constant factor. To see this, cancel the conditional factors for all links in \(I\) on which the multiplier does not depend, then bound each remaining factor and its inverse by \(e^{C\alpha}\). The same reasoning gives the corresponding bound for the mixed Hessian \(K\) of any deterministic two-group split. Consequently
+\[
+ \operatorname{Re}\langle a,WHW^{-1}a\rangle
+     \ge \tfrac12\|\partial a\|^2-Cb\|a\|^2,\qquad
+ \|W K W^{-1}\|\le C\beta .
+ \tag{183}
+\]
+Smooth functions suffice to prove these inequalities. At fixed volume the operators \(W^{\pm1}\) are bounded on the first Sobolev space by (182) and preserve smoothness. The pairing inequalities extend by closure.
+
+
+### 44. An exponential moment on the entire sum of long returns
+
+**PROVED.** Let \(D\) be the two diagonal compressions together and \(K=H-D\). Set
+\[
+ S_*=-D^{-1/2} K D^{-1/2},\quad
+ V=(1-S_*)^{-1/2}D^{-1/2}d,\quad
+ P_\tau=1_{\{|S_*|\ge\tau\}},\qquad 0<\tau<1.
+\]
+Use any split in which each group omits at least one coordinate direction. For \(\beta\ge1\) the following estimate holds for the *same* \(M\) as (180), on the scalar output space, with no upper bound on \(|I|\):
+\[
+             \boxed{\quad \|e^{c M/b} V^* P_\tau\|
+                       \le C b\,e^{C/\tau} .\quad}
+ \tag{184}
+\]
+For smaller positive couplings the prefactor \(C b\) can be replaced by \(C b(1+\beta^{-1})^C\). A more general version with \(C(1+\sqrt{b/\lambda_D})\) as prefactor applies to any deterministic split with \(D\ge\lambda_D>0\). The singular end \(S_*=1\) has **no distance cutoff** in (184).
+
+**Normalization derived here.** The smooth finite-volume identity \(Hd=dL\) follows by \(d^2=0\). The scalar kernel consists of constants and a harmonic one-form is closed, hence exact on the simply connected product, then zero by adjunction. The compact elliptic operators have positive bottoms off the kernels at fixed volume. Since \(D-K\) is \(D+K\) with one group negated on both sides, both dominate a positive multiple of \(D\) there by boundedness of \(K\). Thus \(\|S_*\|<1\) in that box and \(V^*V\) is the projection off constants:
+\[
+ \langle dF,H^{-1}dG\rangle
+   =\langle F,L L^{-1}G\rangle=\operatorname{Cov}(F,G),
+ \qquad H^{-1}=D^{-1/2}(1-S_*)^{-1}D^{-1/2}.
+\]
+All inverses of \(L\) here omit constants. The bounded \(V\) extends by density. In expanding the middle inverse, the coefficient at \(j\) crossings is
+\(\langle VF,(1-S_*)S_*^j VG\rangle\). Each fixed count includes both signs and the full block inverses. Thus after \(2k\) crossings the remaining sum, including that count, is exactly \(\langle VF,S_*^{2k}VG\rangle\). For two readings in the same group all odd terms vanish. This derives the crossing identities without a distance estimate from another row.
+
+**Proof of (184).** Work on the range of \(P_\tau\). This is finite dimensional at fixed volume by compactness of \(D^{-1/2}\), with smooth representatives after applying \(D^{-1/2}\) by the elliptic block equations. Define the maps out of this space by
+\[
+ U=D^{-1/2}(1-S_*)^{-1/2},\quad
+ J=D^{-1/2}(1-S_*)^{1/2},\quad f=\delta U=V^* .
+\]
+Here \(f\) is a map too. The important estimates and equations are
+\[
+ \|f\|\le1,\qquad \|J\|\le\sqrt{2/\lambda_D},\qquad
+ HJ=-KJ(S_*^{-1}-1),\qquad
+ L f=\delta H U=-\delta K J S_*^{-1}.
+ \tag{185}
+\]
+Indeed \(K D^{-1/2}=-D^{1/2} S_*\), and \(\delta H=L\delta\). In the last equation the dangerous negative half power of \(1-S_*\) has changed to a **positive** half power. Directly estimating \(\|U\|\) would lose the result.
+
+Let \(Y=\|WJ\|\), \(W=e^{\alpha M/b}\), for the small absolute constant in (182). Test the weighted \(HJ\) equation on each unit input by its weighted output. By (181) and (183)
+\[
+       \|M^{1/2} W J\|^2\le (Cb/\tau)Y^2 .
+\]
+Here and below the double bars on maps are operator norms. The high part \(M>A b/\tau\) of \(WJ\) therefore has norm at most \(Y/2\) for \(A\) large. On the other part bound \(W\) by \(e^{\alpha A/\tau}\). Hence \(Y\le C e^{C/\tau}/\sqrt{\lambda_D}\).
+
+Next use the second equation in (185). On any unit input \(z\), with \(a=W fz\), the weighted divergence on its right pairs against \(W^{-1}\partial W a\). By (181)–(182) this has norm at most \(C\|\partial a\|\). The real lower bound for the conjugated \(L\) then yields
+\[
+           \|M^{1/2} W f\|\le C\beta Y/\tau .
+\]
+Split at \(M=b\), using \(\|f\|\le1\) on the lower part. This proves the version with \(\lambda_D\). For the indicated direction splits use (4)–(5), derived here in §§2–4. More explicitly, for a normalized form supported on one group and \(Q\le1\), the scalar projection of its coefficients below \(C b\) has squared norm at least \(1/2\) by (1). Each active row has the two opposite missing witnesses in its plane with the omitted direction. In (4) use this projection as test. Its first three derivative arrays cost \(C b^{j/2}\) at order \(j\) by commuting the scalar drift as in §3. For \(\beta\ge1\) this gives \(1\le C\sqrt b\sqrt Q\). For smaller \(\beta\) use \(B\) of §2 in place of \(b\). This finishes (184).
+
+**PROVED, consequence for a whole sector.** No smoothness of the reading is needed. At \(\beta\ge1\), put
+\(q_m(F)=\|1_{\{M<m\}}F\|\). Use the original uncentered function for this test, since \(V\) kills constants. For any integer \(k\ge1\),
+\[
+ \begin{split}
+ \|P_\tau VF\| &\le q_m(F)+C b e^{C/\tau-cm/b}\|F\|,\\
+ \|S_*^k VF\| &\le q_m(F)+
+       \left[\tau^k+C b e^{C/\tau-cm/b}\right]\|F\| .
+ \end{split}                                                     \tag{186}
+\]
+This follows by adjunction and spectral calculus. In particular, for an absolute \(A\) large enough and \(m>A b\) take \(\tau=A b/m\), leaving an error \(C b e^{-c' m/b}\). For two inputs \(F,G\) the **sum of absolute values** of the grouped coefficients at \(2l,2l+1\), over \(l\ge k\), is at most
+\[
+                    \|S_*^k VF\|\,\|S_*^k VG\| .                 \tag{187}
+\]
+Indeed the pair uses the positive multiplier \((1-S_*^2)S_*^{2l}\), and the sum on a diagonal is \(\|S_*^k VF\|^2\). Cauchy–Schwarz twice gives the assertion. For marks in one group this is the absolute sum by actual return count. The exponent \(k\) in (186) can be made arbitrarily large. For fixed \(m\) a nonzero residual remains. This estimate alone is insufficient for a fixed local plaquette.
+
+
+### 45. Charging the full sum on broad classes of neutral readings
+
+**PROVED.** In a spatial slice take disjoint nonempty lists \(C_j\) of links, \(1\le j\le m\). Require that no face contains links from two different lists. There can be any interactions within one list. The motivating geometry has all links in direction 1, with a different base coordinate \(x_1\) for each list. Write \(K_j=|C_j|\), and
+\[
+                   \Lambda=\frac1{b^2}\sum_{j=1}^m\frac1{K_j}.
+ \tag{188}
+\]
+In the following theorem \(F\) can be **any** second-integrable function in the indicated space. Given the complement of the lists, let \(\mathcal A_j\) be the linear span of all matrix entries of \({\rm Ad}(X_i)\), \(i\in C_j\). Require
+\[
+               F\in \mathcal A_1\otimes\cdots\otimes\mathcal A_m
+           \quad\text{on almost every exterior.}               \tag{189}
+\]
+In particular no scalar term can replace a whole list. Coefficients depending on the exterior are arbitrary. Center \(F\) **after** using (189). An example is the color dot product of two magnetic readings after parallel transport from one to the other, using paths that cross each prescribed section on one of its links exactly once. Take arbitrary superpositions. The sections can be wide, the paths can turn between them and the number of paths is immaterial. Inversion transposes the real adjoint matrix. All links between sections can still carry the full Wilson field. The estimate includes gauge-invariant dressings formed on the remaining links.
+
+Take \(\beta\ge1\) and any direction split as in §44. For absolute \(A,C,c>0\), when \(\Lambda>A\) we have
+\[
+ \begin{split}
+ |\mathbb EF|&\le e^{-c\Lambda}\|F\|,\\
+ \|1_{\{|S_*|\ge A/\Lambda\}} VF\|
+     &\le C b\,e^{-c\Lambda}\|F\|,\\
+ \boxed{\quad\|S_*^k VF\|
+     &\le \big[(A/\Lambda)^k+C b\,e^{-c\Lambda}\big]\|F\|,
+                      \qquad k\ge1 .\quad}
+ \end{split}                                                      \tag{190}
+\]
+The first estimate holds also for \(\Lambda\le A\). All these statements hold with the link coordinate functions in place of the adjoint entries on any designated list, choosing one type for the whole list. At \(0<\beta<1\) use the prefactor in §44. By (187) the two factors in (190) for two readings multiply to bound the complete absolute tail by return count when both are in one group. For unit centered norms divide the bounds on the corresponding uncentered inputs by at most the loss factor \((1-e^{-2c\Lambda})^{1/2}\) in their norms, i.e. multiply by its reciprocal. In particular at fixed coupling and large \(\Lambda\) there is a geometric price through order \(\Lambda/\log\Lambda\) returns and an exponential bound in \(\Lambda\) for **the entire remainder**. This does not assert an exponential rate as \(k\to\infty\) at fixed \(\Lambda\).
+
+#### 45.1 The one-link fluctuation
+
+**PROVED.** For any traceless symmetric real \(4\)-by-\(4\) matrix \(Q\), the conditional link satisfies
+\[
+  \operatorname{Var}_i(X_i^t Q X_i)\ge
+                      c w_i^{-2} \|Q\|_F^2 .                     \tag{191}
+\]
+All adjoint entries have that form by the quaternion formula for \(X a\bar X\) on imaginary \(a\). The quadratic has zero Haar mean by isotropy of the rotated vector, so its symmetric coefficient has zero trace. The same variance bound holds for linear functions with the Euclidean coefficient norm. Complex coefficients follow by adding the bounds on real and imaginary parts.
+
+Here is a proof including near the preferred pole. Write \(X=(h,\sqrt{1-h^2}\,u)\) along the staple, with \(u\) uniform on the unit two-sphere and independent of \(h\). Use any axis at zero staple. For \(t\ge1\), \(s=t(1-h)\) has density proportional to
+\(s^{1/2}(2-s/t)^{1/2}e^{-s}\) on \([0,2t]\). Its normalizing integral is bounded above absolutely and it has an absolute positive density lower bound on \([1/8,1/2]\). In particular \(\operatorname{Var}(h^2)\ge c/t^2\) by taking two separated subintervals and using \(h\ge1/2\) there. On this interval \(1-h^2\ge c/t\). For a trace-free block diagonal part write the top left entry as \(a\) and the lower block as \(Q_0-aI/3\), \(\operatorname{tr}Q_0=0\). If the off-diagonal vector is \(v\), the expression becomes
+\[
+       a(4h^2-1)/3+2h\sqrt{1-h^2}\,v\cdot u+
+                                      (1-h^2)u^t Q_0 u .
+\]
+After centering, the three parts are orthogonal by the angular mean and sign. The angular second norms of the last two angular functions bound their squared coefficient norms below up to constants by injectivity on fixed finite-dimensional spaces. This proves (191). For a linear function use \(\operatorname{Var}(h)\ge c/t^2\) and the same angular mean. At \(t\le1\) the density is bounded below relative to Haar, so taking the minimum over centering constants proves the claim.
+
+#### 45.2 Tensorizing without counting paths
+
+**PROVED.** Color each \(C_j\) with 19 colors so that links of one color have no common face. Greedy coloring works because each link has at most 18 neighbors. Independently in each list pick one uniform color, allowing empty colors. Their union is an admissible \(I\) for §43. Fix the exterior of **all** lists. The conditional law on the different lists is a product because the action has no face in two lists. For a single list, let \(M_j\) denote its selected part of \(M\) and let \(P\) belong to its span. Thus \(P=\sum_{i\in C_j}X_i^t Q_i X_i\) in the adjoint case. Conditional on the nonselected links of this list, the decomposition of \(P\) has only the constant and centered single-link terms. Therefore the exact squared norm loss for \(e^{-\alpha M_j/b}\) in this conditional space is
+\[
+             \sum_{i\ {\rm selected}}
+                (1-e^{-2\alpha w_i/b})\operatorname{Var}_i(X_i^t Q_i X_i).
+\]
+This is at least \(c b^{-2}\sum_{i\ {\rm selected}}\|Q_i\|_F^2\) by (191), \(1\le w_i\le C b\), and \(1-e^{-2\alpha w_i/b}\ge c w_i/b\). Average over the other links and the color. Since \(|P|^2\le K_j\sum_i\|Q_i\|_F^2\), the compression of the average of \(e^{-2\alpha M_j/b}\) to the span is between zero and \((1-c/(b^2 K_j))I\). The same proof applies to the linear type.
+
+Conditional on the exterior, \(M_j\) acts on just this list, since each selected staple is independent of every other list as a function of the variables. Independence of the color choices makes the compression of the average of the product the tensor product of these compressions. Its norm is at most \(e^{-c\Lambda}\). Integrating the exterior gives
+\[
+       \mathbb E_{\rm colors}\|e^{-\alpha M/b}F\|^2
+                       \le e^{-c\Lambda}\|F\|^2 .                \tag{192}
+\]
+The argument holds for every vector of the tensor product, including sums with cancellations and many choices of path. There is no bound by a sum of absolute coefficients.
+
+The constant function is fixed by the exponential. This gives the mean estimate, even conditionally on the exterior. Choose a color realization attaining at most the average in (192) and pair with (184). This gives \(C b e^{C/\tau-c\Lambda}\) for the norm ratio on \(P_\tau\) after changing absolute constants. Choose \(\tau=A/\Lambda\) with \(A\) sufficiently large and use the norm bound on \(V\) elsewhere. This proves (190).
+
+**An additional check on the interpretation.** At arbitrary separation the ordinary conditional mean outside all the lists already costs \(e^{-c\Lambda}\). Alone that observation gives a covariance estimate for exterior marks but says nothing about its expansion. For instance the total covariance with an independent mark can vanish by cancellations. The diagonal sum of all returns after \(2k\) on the **same** mark is nonnegative and (190) bounds it. Its proof required the weighted one-form and scalar equations. No exterior-measurability condition at all is imposed on the second mark in (187).
+
+
+### 46. A spatial wave for which the return count matters
+
+**PROVED.** There is a family of centered unit neutral readings at times \(0\) and \(N\) on a periodic box of side \(8N\), \(N\) even and increasing. In the Wilson law with equal spacings, choose lists of any common width \(K\) that fit between the endpoints as below. If
+\(L=N/(K b^2)\) exceeds a sufficiently large absolute constant, the absolute sum of **all** return coefficients from \(k\) onwards is at most
+\[
+            C\left[(C/L)^{2k}+ b^2 e^{-c L}\right],\quad k\ge1 .
+ \tag{193}
+\]
+This applies also to the diagonal of either mark. At \(1\le\beta\le A_0\log N\) and \(K\le N^{1-\epsilon}\), the entire tail from \(k=\lceil L\rceil\) is exponentially small in \(L\) for large \(N\). In the one- and three-color free laws, using the same geometry, curl components, normalized averages over paths and smearing, the signed sum at separation \(N\) from \(k=\lfloor c_0 N^2\rfloor\) onwards is bounded **below** by a positive constant. Here \(c_0>0\) is fixed and small. The comparison uses the linear free curvature with trivial parallel transport in the color space. It tests an untruncated expansion on both sides.
+
+**Choice.** Take real nonnegative smooth nonzero functions \(f,g\) supported in small open boxes of the spatial continuum torus of side 8, with first coordinate in \((-3,-2)\) and \((2,3)\) respectively. Use the unit positive \(23\) plaquette at \(x\) and write \(B(x)\) for the imaginary quaternion part of its ordered product based there. For the two windows take
+\[
+      F_N=\sum_{x,y} f(x/N)g(y/N)\,
+             B(x)\cdot
+         \left[\sum_{P:x\to y} a_P {\rm Ad}(U_P)\right] B(y),
+       \qquad a_P\ge0,\quad\sum_{P:x\to y}a_P=1 .
+ \tag{194}
+\]
+The convention for \(U_P\) takes color at \(y\) to \(x\). Choose \(N\) successive sections of direction-1 links at heights starting at \(x_1=0\), each with \(K\) choices. Use only paths moving forwards in 1 between the two windows, with arbitrary transverse legs on the intervening planes, crossing on one listed link at each height. For example average uniformly over all \(K^N\) choices, joining successive sites by deterministic coordinate paths. No face contains selected links from different heights. Endpoints require no thinning. Conjugation at the two ends proves gauge invariance. The reading is nonconstant for large \(N\). With fields in a common circle subgroup, every transport preserves its axis. One can make the two smeared magnetic sums independently nonzero along that axis by varying a single direction-3 link in each window where the neighboring direction-2 weights differ. Such a difference exists by the support and nonvanishing, and the two adjacent faces give opposite sine contributions. The identity configuration gives zero. Continuity and the positive density give positive variance.
+
+Use the following split. In \(X\) put all spatial links on even slices and all direction-1 links on odd slices. Put the rest in \(Y\). Thus \(X\) misses time and \(Y\) misses direction 1. The time-0 and time-\(N\) readings lie wholly in \(X\). Apply (189)–(190), then (187), to get (193). No extra power of the volume enters. In particular a widely smeared sum with exponentially many terms is covered. Its normalization is by its own standard deviation.
+
+**Free comparison.** On the same torus let the action be \(\beta/2\) times the sum of squared curls and squared divergence of a real link field. Give the harmonic constants any positive precision. Take one such field or three independent copies and use the same color dot product. Divergence completion and the constant mode do not affect the curls. Expanding and commuting differences gives scalar lattice Laplacian precision times \(\beta\) on each polarization at nonzero frequency. Replace \(B\) by the forward curl \(23\) and each color rotation by identity. Now (194) is the product of two smeared curls, summed over colors. Denote the single-color smeared linear variables by \(Z_f,Z_g\). The free reading for three colors is invariant under constant orthogonal color rotations.
+
+Here are normalization and long-delay details. Write \(s=8N\), let \(p=2\pi r/s\) with centered spatial representatives \(r\in\mathbb Z^3\), and put
+\[
+ a(p)=4\sum_{j=1}^3\sin^2(p_j/2),\qquad
+ d(p)=4\sum_{j=2}^3\sin^2(p_j/2),\qquad
+ \cosh u=1+a(p)/2 .
+\]
+For \(p\ne0\) the time column at separation \(j\in[0,s]\) is
+\[
+         D_j(p)=\frac{e^{-uj}+e^{-u(s-j)}}{2\beta\sinh u\,(1-e^{-us})}.
+\]
+Indeed it solves the homogeneous difference equation off zero and its jump at zero gives the unit source. If \(\widehat f_N(p)=s^{-3/2}\sum_x f(x/N)e^{-ipx}\), the two-by-two cross-covariance matrix \(C_j\) of the linear variables has \(f,g\) entry
+\(\sum_{p\ne0}\overline{\widehat f_N(p)}\widehat g_N(p)d(p)D_j(p)\), with the corresponding diagonal formulas. It is real positive semidefinite. At \(j=0,N\), both diagonal entries lie between \(c N^4/\beta\) and \(C N^4/\beta\) with constants depending on the windows. Indeed for every fixed integer \(M_0\) one has
+\[
+ |\widehat f_N(p)|+|\widehat g_N(p)|
+                 \le C_{M_0}N^{3/2}(1+|r|)^{-M_0}.
+\]
+Use repeated summation by parts along a largest component of \(r\) and bounded derivatives of the windows. Also \(d(p)D_j(p)\le C|r|/(\beta N)\) since \(su\ge c\), \(u\asymp |r|/N\). For each window there is a fixed \(r\) with \((r_2,r_3)\ne(0,0)\) and nonzero continuum Fourier coefficient, or it would be constant in the transverse variables. The Riemann sum there supplies the lower bound since \(d(p)D_j(p)\ge c_r/(\beta N)\). Gaussian pairing gives centered product covariance
+\((C_j)_{ff}(C_j)_{gg}+(C_j)_{fg}^2\) per color, with independent colors adding. Hence the normalized time-\(N\) correlation is at least \(d_0>0\) uniformly. The same estimates using \(d(p)\) alone give \(\|d Z_f\|^2+\|d Z_g\|^2\le C N\), since these are deterministic derivative norms. The centered normalized product \(F\) has
+\[
+                           \|dF\|^2\le C\beta/N .               \tag{195}
+\]
+
+For completeness, on the relevant Gaussian one-forms the crossing expansion is finite dimensional before summing the powers. On rows in polarizations 2 and 3 at nonzero spatial frequency, with coefficients linear in the free variables of nonzero spatial frequency, \(H\) is the scalar Gaussian generator on coefficients plus the precision on rows, by differentiating the linear drift. The same algebra as §44 applies on this space since the scalar generator on centered quadratics has positive eigenvalues and differentiation stays inside the indicated space for our marks. Diagonalize the linear coefficient generator, with eigenvalue \(\beta q\ge0\). On a spatial row frequency \(p\) the two diagonal blocks equal \(\beta(2+a(p)+q)\), and the mixed blocks are minus \(\beta\) times the two time shifts. On even layers \(S_*^2\) is thus
+\[
+       (2+\mathrm{shift}_2+\mathrm{shift}_{-2})/(2+a(p)+q)^2 .
+\]
+For \(l\le N^2\) each entry of its \(l\)-th power has modulus at most \(C/\sqrt{l+1}\). The time Fourier average is bounded by the average of \(|\cos(2\pi j/s)|^{2l}\) on the \(s/2\) modes. Bound the summands by Gaussians in the distance to \(\pi\mathbb Z\), then compare the decreasing sums to the integral and an endpoint term \(C/s\). Both gradients are supported on their single time layers. By (195) and Cauchy–Schwarz over the other frequencies, the actual coefficient at \(2l\) crossings is at most \(C/(N\sqrt{l+1})\) in modulus. Thus the part through \(l< c_0 N^2\) costs \(C\sqrt{c_0}+C/N\), less than \(d_0/2\) for small fixed \(c_0\) and large \(N\). This proves the free lower bound.
+
+**Scope.** The paths in (194) constrain the *reading*. They impose no restriction on any interior part of the Wilson covariance. The price (193) acts even on trajectories that could follow all of §§25–41's rules for harmonic visits. The free result is insensitive to the chosen normalized path averaging since its comparison connection on the color indices is trivial. There is no identification here between (194) and a renormalized local field. In particular a small norm after one physical step could affect a comparison normalized instead by a pair at positive delay.
+
+
+### 47. A sharp limitation from the same Wilson law
+
+**PROVED.** The reciprocal widths and the two powers of \(b\) in (188) have a converse for (189) as an angle with exterior scalar functions. Use direction-1 links in a spatial slice at distinct heights as in §46, now choosing the transverse positions within each section spaced by at least six in the periodic max distance. Take periods at least eight. Write \(\mathcal A\) for the space (189) with real adjoint entries and arbitrary exterior coefficients. At every \(\beta\ge1\) its orthogonal projection \(\Pi\) in the Wilson law satisfies
+\[
+             e^{-C\Lambda}\le \|\Pi 1\|^2
+                            \le e^{-c\Lambda} .
+ \tag{196}
+\]
+The projected function is gauge invariant. Moreover any bounded gauge-invariant exterior reading \(G\), in particular one on another time slice, can be made into \(F=\Pi G\in\mathcal A\) with
+\[
+             \|F-G\|^2\le (1-e^{-C\Lambda})\|G\|_\infty^2 .
+ \tag{197}
+\]
+One can take \(G\) on the same slice away from the lists as well. Here the exterior coefficients in (189) and the projection can use adjacent times. A small-\(\Lambda\) conclusion about a purely spatial preparation would require respecting that distinction. Below I also give a version confined to one slice.
+
+The closest approximation to a constant is useful here because arbitrary \(G\) then travels with it. In particular, for any deterministic split and **all** counts \(k\) at once, \(\|S_*^k V F-S_*^k V G\|\le\sqrt{C\Lambda}\,\|G\|_\infty\). Thus allowing wide sections can preserve a putative slow exterior component. This constructs actual Wilson approximations. It does not construct the slow component.
+
+#### 47.1 Two estimates on staples
+
+**PROVED.** Put \(t_i=|B_i|\). Uniformly for the chosen links,
+\[
+ \Pr(t_i<\beta)\le C e^{-c\beta},\qquad
+ \Pr(t_i<z,\ t_l<y)\le C z^3 y^3,\quad 0<z,y\le1 ,
+ \tag{198}
+\]
+where the pair in the second estimate is distinct in the same list. Its one-link version is \(Cz^3\).
+
+Here is the probability input for the first bound. For any face \(p\), \(h_p=\operatorname{Re}U_p\), write \(z_0=\int e^{\beta h}\,dX\) on one sphere. Then
+\(\mathbb E e^{-\beta h_p}\le1/z_0\). For proof use the direction of one edge of \(p\) as transfer time. The one-step kernel on the remaining links is the product convolution with factors \(e^{\beta W_e\cdot V_e}\), averaged over gauge transformations of the upper slice and sandwiched by the two positive multiplication operators carrying the spatial half-weights. This follows by integrating the links in the transfer direction. Its trace power at the period gives the Wilson partition function by joining the half-weights. Each convolution factor is positive semidefinite by the tensor expansion of the exponential of a dot product. On constants it acts by \(z_0\). Therefore removing a single face, which replaces its factor by the projection onto constants, gives a step operator dominated by \(1/z_0\) times the original in positive operator order. Indeed the product convolution commutes with the common gauge projection even with a removed factor, by left and right invariance on each link, and the sandwich preserves the order. Pairing with the positive power of the remaining identical steps in the trace proves the claim. The kernels are bounded on compact spaces and products of at least two steps are trace class. Since \(z_0\ge c e^\beta b^{-3/2}\) by integrating a cap of radius \(b^{-1/2}\), the probability that \(h_p\le1/2\) is \(\le C e^{-c\beta}\). If \(t_i<\beta\), the sum of the six incident readings is \(B_i\cdot X_i/\beta<1\), so at least one of them is \(\le1/2\). This proves the first estimate.
+
+For the second, leave free just the opposite parallel link in one incident face per tested link. Each occurs in exactly one of that link's six staples, by the periods. The spacing keeps the two private links independent conditionally and out of the other staple sum. The map of each to its oriented unit staple is an isometry. Its conditional density relative to Haar is at most \(C b^{3/2}\) by the same cap lower bound at conditional parameter \(\le6\beta\). A Euclidean ball of radius \(z/\beta\) intersects the unit three-sphere in a set of Haar mass \(\le C(z/\beta)^3\), by the chord metric and the cap area formula. This gives both small-ball bounds, including the uniformity in \(\beta\).
+
+#### 47.2 The optimal single-section approximation
+
+**PROVED.** Given the exterior the selected links are all independent for these lists. Let \(\widehat B_i=B_i/t_i\). The null case has probability zero by (198). Within the span on link \(i\) consider
+\[
+ Y_i=\tfrac13\operatorname{tr}({\rm Ad}(\widehat B_i)^t{\rm Ad}(X_i))
+           =(4(\widehat B_i\cdot X_i)^2-1)/3 .
+\]
+The equality follows by quaternion multiplication. The space of real linear combinations of adjoint entries is the entire space of trace-free quadratics: the three diagonal entries span the three independent trace-free combinations of coordinate squares, while sums and differences of opposite off-diagonal entries give the six mixed monomials. Averaging over the rotations fixing \(\widehat B_i\) projects that span to the line of \(Y_i\). This averaging preserves the law and the target constant. Consequently the best approximation to one in the list span is a combination of these \(Y_i\). Write \(\mu(t),v(t)\) for the conditional mean and variance of \(Y_i\) at \(t_i=t\). Define \(I(t)=\mu(t)^2/v(t)\) and
+\[
+          D_j'=\sum_{i\in C_j} I(t_i),\qquad
+          a_j=\frac{D_j'}{1+D_j'} .
+\]
+The projection of 1 on the list is
+\(\sum_{i\in C_j}(\mu(t_i)/v(t_i))Y_i/(1+D_j')\). Indeed its pairing with each \(Y_i\) is \(\mu(t_i)\) by conditional independence. Its conditional mean and squared norm are both \(a_j\).
+
+The bounds needed are
+\[
+             I(t)\ge c\begin{cases}t^4&0<t\le1,\\ t^2&t\ge1.\end{cases}
+ \tag{199}
+\]
+At zero Haar mean of \(Y\) vanishes. In the expansion of its weighted mean numerator, odd powers of \(h=\widehat B\cdot X\) integrate to zero. Every positive even power gives a positive multiple of \(\operatorname{Cov}_{\rm Haar}(h^2,h^{2l})>0\) by comparing two independent heights. The term of degree two suffices up to one. Above one the mean is bounded below by its value at one, since in the \(|h|\) law the log derivative of the weight \(\cosh(t|h|)\) is increasing in \(|h|\). The variance is bounded by a constant and for \(t\ge1\) by \(C/t^2\), since \(s=t(1-h)\) has bounded second moment by its density in §45. This proves (199).
+
+For \(K_j=1\), (198)–(199) give \(\mathbb E\log(1+1/D_j')\le C/b^2\). Indeed on \(t\ge\beta\) use the direct bound, and elsewhere the log is at most \(C(1+|\log\min(t,1)|)\), with bounded second moment by the small-ball bound. Use Cauchy–Schwarz with the exponential probability. For \(K_j\ge2\), distinct \(i,l\) in one list satisfy
+\[
+                 \mathbb E\,(I(t_i)+I(t_l))^{-1}\le C/b^2 .
+\]
+When either parameter is at least \(\beta\) this follows directly. On the remaining event use Hölder with exponent \(5/4\). The \(5/4\) moment of the inverse is bounded because at \(\max(t_i,t_l)<1\) the inverse is at most \(C\max(t_i,t_l)^{-4}\), and the joint probability below \(z\le1\) is \(O(z^6)\). This leaves an exponential gain from (198). Average over all unordered pairs and use convexity of the reciprocal, since their mean sum is \(2D_j'/K_j\). We obtain
+\[
+                   \mathbb E[-\log a_j]\le C/(K_j b^2).
+\]
+No independence of the different staple magnitudes was assumed.
+
+By the conditional tensor product, \(\Pi 1\) is the product of the list projections, its squared norm is \(\mathbb E\prod_j a_j\), and \(\Pi G=G\,\Pi 1\) for exterior \(G\). These projections are measurable by the formulas and conditional minimization proves optimality in the full space. Gauge invariance follows from the common end rotations of the staple and the link, or by uniqueness of projection. Jensen on the sum of logarithms proves the lower half of (196), and (192) applied to \(\Pi1\) proves the upper half. Conditional squared error is \(1-\prod_j a_j\) for 1. This proves (197).
+
+**What this tests.** The lower bound is for the projection of a scalar. It gives no lower bound on a massless Wilson two-point function. The products of local scalar contractions used here are admissible in (189) but need not carry a single unscreened color from one end of a path to the other. A width gain for more restricted color tensors remains possible.
+
+
+### 48. The approximation can be made inside one spatial slice
+
+**PROVED.** For each of \(m\) distinct heights in direction 1 of one slice, lay out \(2K_j\) candidate links in direction 1, at transverse periodic max distances at least six within that height. Pair them arbitrarily at each height. For some choice of one member of each pair to form the actual lists, there is a real neutral function \(Z\) on **just that spatial slice** in (189) such that, for \(\beta\ge1\),
+\[
+           \boxed{\quad
+           \|Z-1\|^2\le C\Lambda,\qquad
+           \|(Z-1)G\|^2\le C\Lambda\|G\|_\infty^2 .
+           \quad}                                                 \tag{200}
+\]
+The same \(Z\) works for every bounded \(G\). For \(G\) exterior to the chosen links, \(ZG\) still obeys (189). All constants are volume independent. The useful direction is \(\Lambda\) small. For large \(\Lambda\) the first inequality alone would be trivial. The choice of lists can depend on the law but does not depend on the realization or \(G\). The proof uses cancellation between a measurement on the list and a normalization measured on the other members of the pairs. It requires neither a mixing assumption nor a replacement of the time neighbors by independent variables.
+
+#### 48.1 A simultaneous energy estimate
+
+**PROVED.** For any set \(\mathcal P\) of distinct plaquettes containing direction 1 and every fixed positive integer \(q\),
+\[
+   \mathbb E\prod_{p\in\mathcal P}(1-h_p)^q
+                       \le (C_q/b^q)^{|\mathcal P|} .             \tag{201}
+\]
+In §47.1 remove all faces of the set, using direction 1 as transfer. At each step \(l\) the resulting positive operator \(T_l\) satisfies \(0\le T_l\le z_0^{-n_l} T\), where \(n_l\) is the number removed there and \(T\) is the unmodified step. For tensor factors this follows by successively replacing one convolution by the constant projection. The order implies the corresponding inequality on each ordered eigenvalue by the variational principle. For period \(s\) the absolute trace of the product is bounded by \(\prod_l(\operatorname{tr} T_l^s)^{1/s}\). To recall the trace inequality, in finite dimension the products of the top \(r\) singular values of a product are bounded by the products of the individual top-\(r\) products by taking the \(r\)-th exterior power. Taking logs gives decreasing sequences with ordered initial sums. Their sums of \((x-a)_+\) have the same order by maximizing over initial segments. Integrate against \(e^a da\) to compare sums of exponentials and then use scalar Hölder, with zeros by continuity. Approximation by finite rank operators works here by Hilbert–Schmidt convergence, using two such factors for trace norm and operator norm for the rest. This proves
+\(\mathbb E\prod_{p\in\mathcal P} e^{\beta(1-h_p)}
+ \le (C b^{3/2})^{|\mathcal P|}\).
+That crude bound alone would lose a power of \(b\). Instead reduce each selected coupling to **\(\beta/2\)**. We verify the necessary comparison explicitly next.
+
+For a quaternion convolution \(K_t\) with kernel \(e^{t X\cdot Y}\) on the unit sphere, \(K_t/z(t)\) is increasing in positive operator order for \(t\ge0\), where \(z(t)=\int e^{th}dX\). To see this, take the integral against a homogeneous harmonic polynomial \(P_d(Y)\) of degree \(d\). Under a standard four-dimensional Gaussian, completing the square gives
+\(\mathbb E[e^{v\cdot Y}P_d(Y)]=e^{|v|^2/2}P_d(v)\), since Gaussian averaging contracts pairs of derivatives and the Laplacian of \(P_d\) vanishes. Here \(Y\) in this Gaussian identity is the full Gaussian vector. Separate its uniform direction and radius. Comparing terms of degree \(d+2k\) in \(v\) and using the radial moment \(2^{d+k}(d+k+1)!\), by the radial integral, gives eigenvalue
+\[
+       L_d(t)=\sum_{k\ge0}
+              \frac{(t/2)^{d+2k}}{k!(d+k+1)!}.
+\]
+All other powers give zero. The harmonics are complete since ordinary polynomials are dense and decompose into harmonics times powers of squared radius, by subtracting traces. In particular \(L_0=z(t)\). For \(\nu\) a positive integer put \(J_\nu(t)=\sum_{k\ge0}(t/2)^{\nu+2k}/[k!(\nu+k)!]\). The ratio \(J_{\nu+1}/J_\nu\) is increasing. Indeed the integral of \(e^{th}\) against the probability on \([-1,1]\) proportional to \((1-h^2)^{\nu-1/2}\) equals \(\nu!(2/t)^\nu J_\nu(t)\) by termwise integration. For example the even moments follow from the recursion \(m_{2k}/m_{2k-2}=(2k-1)/(2k+2\nu)\) by parts. Its logarithmic derivative is the ratio by the series, and its second logarithmic derivative is a variance. Thus \(L_d/L_0=J_{d+1}/J_1\) is increasing by multiplying the consecutive ratios. Continuity handles zero.
+
+Repeat the trace argument with factor \(z(\beta/2)/z(\beta)\) for each changed face. The height density, or the substitution of §45.1, bounds \(z(t)\) above and below by absolute multiples of \(e^t(1+t)^{-3/2}\). It follows that
+\[
+   \mathbb E\prod_{p\in\mathcal P} e^{(\beta/2)(1-h_p)}
+                                     \le C^{|\mathcal P|}.
+\]
+Use \(x^q\le C_q e^{x/2}\) for \(x\ge0\) to prove (201). This proof only needs a common axis on the selected plaquettes.
+
+#### 48.2 A spatial observation of the staple
+
+At each candidate \(i\), let \(S_i\) be the sum of its **four spatial** unit staples without the \(\beta\) factor. Use the observable
+\[
+     X_i'=\mathbf1_{\{|S_i|\ge3\}}
+                    \frac{4(\widehat S_i\cdot X_i)^2-1}{3} ,
+ \tag{202}
+\]
+with zero understood when the indicator vanishes. Only this paragraph and the following proof use \(X_i'\). It is a scalar in the adjoint span with coefficients on spatial noncandidate links. Indeed the other parallel edges of these four faces are at the same height and one transverse step away. Denote the event \(|S_i|\ge3\) by \(A_i\).
+
+**PROVED.** Given the complement \(\mathcal E\) of **all candidates** in the four-dimensional field, the \(X_i'\) are independent, bounded by one in modulus, and
+\[
+        \mathbb E[X_i'\mid\mathcal E]\ge c\,1_{A_i}.
+\]
+On \(A_i\) the other two staples have sum of norm at most 2. Consequently \(t_i\ge\beta\) and the angle between \(S_i\) and \(B_i\) has sine at most \(2/3\), by the distance to the line along \(B_i\). The axial average of a trace-free quadratic at parameter \(t_i\) is its value on \(\widehat B_i\) times \(\mu(t_i)\). This follows by averaging the orthogonal coordinates at fixed height as in (191). Apply (199)'s mean proof and \(4(1-4/9)-1>0\). This proves the lower bound.
+
+Also, pointwise,
+\[
+               0\le1-X_i'\le C\sum_{p\text{ spatial at }i}(1-h_p).
+ \tag{203}
+\]
+The sum on the right without \(C\) is \(4-S_i\cdot X_i\), at least one outside \(A_i\). On \(A_i\) use \(1-u^2\le2(1-u)\) and \(|S_i|\le4\). Different candidates use disjoint lists of faces. Thus (201) gives for any distinct candidates
+\[
+       \mathbb E\prod_{i\in J}(1-X_i')^q
+                            \le (C_q/b^q)^{|J|} .                \tag{204}
+\]
+Indeed bound each power of the four-term sum by \(4^{q-1}\) times the sum of powers.
+
+There is an absolute \(\eta>0\) such that the probability of fewer than \(2\eta K_j\) good indicators \(A_i\) in a list of candidates is at most \(C/(K_j b^2)\). For sufficiently large \(\beta\), failure entails at least \(K_j\) bad indicators. Apply (204) with \(q=2\) to those failures and count subsets by \(4^{K_j}\), giving \((4C_2/b^2)^{K_j}\), adequate after fixing a large threshold. In the remaining compact coupling interval, condition on all links except the four opposite parallel links of the four spatial staples for each candidate at this height. The spacing gives no shared face between any two of these free links, including within a four-tuple: their distinct displacements are signed unit axes with pairwise distance two in lattice steps. The other sides of each staple are fixed. Conditional densities are uniformly bounded below relative to Haar on the compact interval. Each four-tuple has a fixed positive chance \(p\) that all its staples lie in one prescribed small cap and hence that \(A_i\) holds. The trials are conditionally independent. The probability of fewer than \(2\eta K_j\) successes is at most \(e^{2\eta K_j}(1-p(1-e^{-1}))^{2K_j}\) by applying Markov's inequality to the exponential of minus the count. Choose \(\eta\) sufficiently small for exponential decay. This proves the probability estimate over the full range.
+
+#### 48.3 Choosing the spatial ratio
+
+Choose exactly one of each pair by independent fair coins. Let \(a,d\) be the averages of \(X_i'\) over the chosen and unchosen members, respectively, at one height. If the good indicator count there is too small as just defined put \(Z_j=0\). Otherwise put
+\[
+                  Z_j=\frac{a}{\max(d,\delta)},\qquad
+                  Z=\prod_j Z_j ,
+\]
+where \(\delta>0\) is an absolute constant so small that
+\(\mathbb E[(a+d)/2\mid\mathcal E]\ge 3\delta\) whenever the count passes. The flag and the denominator are independent of the chosen variables **as functions**. Thus for each fixed coin choice \(Z\) is gauge invariant and lies in (189). Only spatial links enter it.
+
+For a passing height set \(u=(a+d)/2,\ v=(a-d)/2\). With the field fixed \(u\) is fixed and \(v\) is symmetric in the coins, with second moment at most \(C K_j^{-2}\sum_i(1-X_i')^2\), by expanding independent pair differences. On \(u\ge2\delta\) and \(|v|\le\delta\),
+\[
+                 Z_j=1+2v/u+O_\delta(v^2),\qquad
+                 Z_j^2=1+4v/u+O_\delta(v^2).
+\]
+The complementary \(|v|>\delta\) costs at most \(C_\delta\) times the second moment since the ratios are bounded. By symmetry the linear contributions vanish on the truncated event. Conditional on \(\mathcal E\), the probability of \(u<2\delta\) is at most \(C_\delta K_j^{-2}\sum_i\mathbb E[(1-X_i')^2\mid\mathcal E]\), by the conditional mean, independence and the variance estimate about 1. Thus for \(r=1,2\) the conditional moments over candidates and coins obey
+\[
+      |\mathbb E[Z_j^r\mid\mathcal E]-1|\le D_j,\qquad
+      D_j=C K_j^{-2}\sum_{i\text{ at }j}
+                           \mathbb E[(1-X_i')^2\mid\mathcal E] .
+\]
+On the event of all heights passing, conditional products therefore differ from one by at most \(\prod_j(1+D_j)-1\). The expectation of this last expression is at most \(e^{C\Lambda}-1\) by expanding over distinct heights, using conditional independence to join the factors back before applying (204). When any height fails, \(Z=0\), at squared error one with probability at most \(C\Lambda\) by the union bound. Hence the joint mean squared error is \(\le C\Lambda+3(e^{C\Lambda}-1)\). For \(\Lambda\le1\), select a coin choice of at most average squared error. For \(\Lambda>1\) one may use \(Z=0\). This proves (200).
+
+**Implication for (190).** The loss in (190) is uniform over very general dressings. The approximation just proved works with those dressings in the physical slice itself. For example for fixed \(\beta\), \(m=N,\ K_j\asymp N^2\) one can use lists in that slice with squared error \(O(1/N)\) for any bounded exterior scalar of unit supremum. For any bounded family of such scalars with variances bounded away from zero, centering and normalizing changes their vectors by \(O(N^{-1/2})\), uniformly for all subsequent contractions, including every return tail and every positive time transfer power in a vacuum limit if the same norm estimate holds there. For the periodic finite-box covariance no vacuum limit is needed. This is an evasion by scalar factors, not a demonstration of cheap color transport along a single path.
+
+
+### 49. A loss inside each return, with the input left entirely free
+
+**PROVED.** Now impose **no list condition on the marks**. Here (189) is measured on the solution at an intermediate visit. Its norm cost for a single full return is at most \(C/\Lambda^2\). Even if many ordinary returns intervene, there is an exponential cost per measured visit down to a density exponentially small in \(\Lambda\), in the precise signed expansion below. For the control in §46 **every** return can make the measured visit. This result does not require a thin path in either input.
+
+Use \(\beta\ge1\) and the splits of §44. Denote the two diagonal blocks of \(D\) by \(D_X,D_Y\) and the off-diagonal block of \(S_*\) from \(X\) to \(Y\) by \(T\). Set \(R=T^*T\). For a family of lists as in §45, let \(\mathcal C\) consist of one-forms supported in \(Y\), all of whose frame coefficients obey (189), in the form domain of \(D_Y\). Define
+\[
+   P=\operatorname{proj}_{D_Y^{1/2}\mathcal C},\qquad
+             B_1=T^*P T,\quad B_0=T^*(1-P)T .
+ \tag{205}
+\]
+The space is closed in the form norm, since (189) is a closed conditional subspace in the second norm and the form norm controls that norm. The conditional projection exists measurably by finite Gram matrices, using a fixed independent polynomial basis and the positive density. \(D_Y^{-1/2}P D_Y^{-1/2}\) is exactly the variational inverse on the specified space, since testing against every admissible row is ordinary orthogonal projection after applying \(D_Y^{1/2}\). Thus adding the two parts back gives the original intervening inverse. Both terms are positive; their sum \(R\) includes the original signed mixed Hessians. There is no replacement of a coupling.
+
+There are absolute \(A,C,c>0\) such that for
+\(\Lambda\ge A(1+\log b)\),
+\[
+ \boxed{\quad
+       0\le B_1\le {C\over\Lambda^2}(1-R)+e^{-c\Lambda} I,
+       \qquad B_0+B_1=R\le I .
+       \quad}                                                    \tag{206}
+\]
+The term \(1-R\) matters. A single-return norm bound alone would only control a polynomially small visit density.
+
+#### 49.1 The angle in the energy of the inverse
+
+Extend \(P\) by zero on \(X\). With \(P_\tau\) as in §44,
+\[
+                \|P P_\tau\|\le C b^2 e^{C/\tau-c\Lambda}.
+ \tag{207}
+\]
+To prove this use \(J_0=D^{-1/2}\) restricted to \(P_\tau\), with \(\|J_0\|\le C\sqrt b\). The same equations as (185) give
+\(H J_0=-K J_0(S_*^{-1}-1)\) and \(D J_0=-K J_0 S_*^{-1}\). As in the first weighted estimate there, (183) bounds \(\|M^{1/2}W J_0\|^2\) by \(Cb/\tau\) times \(\|WJ_0\|^2\). Absorb above \(A' b/\tau\) to get \(\|W J_0\|\le C\sqrt b e^{C/\tau}\) for **every** color choice. It follows that \(\|W D J_0\|\le C b^{3/2} e^{C/\tau}\). For \(a\in\mathcal C\), \(\|D^{1/2}a\|=1\), the vector-valued (192) gives a single choice of colors with
+\(\|W^{-1}a\|\le C\sqrt b\,e^{-c\Lambda}\). Indeed apply the averaged bound to every coefficient, then sum before choosing colors. For a unit \(z\in P_\tau\), pair
+\[
+       \langle D^{1/2}a,z\rangle
+           =\langle W^{-1}a, W D J_0 z\rangle .
+\]
+This proves (207) in the required norm, even for arbitrarily rapid dependence of the exterior coefficients. A second-norm angle between unweighted functions would not imply it.
+
+Put \(\tau=A_1/\Lambda\) with a sufficiently large absolute \(A_1\), increasing \(A\) as necessary so \(\tau\le1/2\). Then (207) costs \(e^{-c'\Lambda}\). The spectral split at \(\tau\) gives \(\|PT\|\le \tau+e^{-c'\Lambda}\). On \(1_{\{R\ge1/4\}}\) the stronger bound \(e^{-c'\Lambda}\) holds because \(S_*^2\) has \(X\) block \(R\), and \(S_*\) preserves the spectral projection of its square. On the rest \(1-R\ge3/4\). Split an arbitrary input into these two orthogonal pieces before applying \(PT\), and use the squared sum bound twice the sum of squares. This proves (206).
+
+#### 49.2 An exponential price per visit after ordinary turns
+
+For centered unit readings on \(X\) set \(s_F=D_X^{-1/2}dF\), extending by density. Eliminating \(Y\) from the two block equations gives
+\[
+       \operatorname{Cov}(F,G)
+             =\langle s_F,(1-R)^{-1}s_G\rangle,\qquad
+               \|s_F\|,\|s_G\|\le1 .
+\]
+The norm bound follows by taking \(F=G\). The power \(R^l\) uses exactly \(2l\) crossings by the off-diagonal rule. At each of the \(l\) visits one may use different deterministic lists with (188) at least \(\Lambda\), with no restriction on overlaps between visits. Let \(a_{l,j}\) be the coefficient of \(z^j\) in
+\[
+       \left\langle s_F,\prod_{r=1}^l
+         (B_{0,r}+z B_{1,r})\,s_G\right\rangle .
+\]
+An empty product gives the zero-return term. Each coefficient sums all positions of exactly \(j\) measured visits, with signs before absolute value. Evaluating at one restores the entire count.
+
+Take \(z_0=c_1\Lambda^2\ge2\) for a small absolute \(c_1\), again increasing the threshold on \(\Lambda\). By (206),
+\[
+       B_{0,r}+z_0 B_{1,r}
+         \le R+\tfrac12(1-R)+z_0 e^{-c\Lambda}I .
+\]
+For complex \(|z|=z_0\), the norm is bounded by the real-radius norm, by pairing the two stacked square roots with the phase on one summand. Hence
+\[
+ |a_{l,j}|\le z_0^{-j}\exp(l z_0 e^{-c\Lambda}).
+\]
+For \(\rho=e^{-c\Lambda/2}\), by increasing the threshold, \(z_0 e^{-c\Lambda}\le\tfrac12\rho\log z_0\). In particular
+\[
+ \boxed{\quad
+   j\ge \rho l\quad\Longrightarrow\quad
+     |a_{l,j}|\le (C/\Lambda)^j,\qquad
+   \sum_{l\ge k}\ \sum_{j\ge \gamma l}|a_{l,j}|
+       \le {2\,z_0^{-\gamma k/2}\over 1-z_0^{-\gamma/2}}
+                 \quad(\rho\le\gamma\le1,\ k\ge1).
+   \quad}                                                       \tag{208}
+\]
+Use \(z_0\ge4\) for the geometric factor two. At each fixed \(\beta\), including one, one can choose fixed finite lists fitting all sufficiently large boxes. The loss in (208) is uniform in the box and the time separation. It holds in the presence of arbitrarily many other turns subject to the stated density. For one prescribed set of \(j\) positions with all other returns unrestricted, the bound is even \((C/\Lambda^2)^j\) by the single norm in (206). The estimate for exponentially small density uses (207) as well. There is no assertion of a probability distribution on ordered visits.
+
+**PROVED, free control on the same internal measurement.** Use the split of §46 and lists consisting of direction-1 links. The measurement on each intervening velocity is membership in the span of the color transport entries on one crossing of each section with arbitrary exterior coefficients. In the one- and three-color Gaussian models these entries are those of the identity, so this is the space of coefficients independent of the listed potentials. The entire free linear sector in §46 consists of coefficients on polarizations 2 and 3 only. It is invariant under the block solves and mixed steps, and every \(Y\) solve belongs to the measured subspace. Consequently \(B_0\) kills the contributing inputs and \(a_{l,j}=0\) for \(j\ne l\) on these marks. With fixed lists, all of §46's positive long-distance tail is in the part charged by (208). The free test can use any normalized smooth two-window path average in (194), including windows that have no relation to the chosen intermediate sections. The Wilson bound applies to *all* inputs of the specified supporting group. This comparison uses the transport operation of the respective theories. The two conditional polynomial subspaces on the two different probability spaces have not been identified with each other.
+
+
+### 50. Two parallel links restore the same price with arbitrary surroundings
+
+**PROVED.** The cost \(1/b^2\) per isolated adjoint crossing can also be attained **conditionally**, using just one extra link. This will give a lower visit frequency in the same expansion as (208), without a hypothesis about the unrestricted norm. Conditioning on all but one link alone could leave a vanishing staple. The second link is important.
+
+Leave free two opposite parallel links of a face, rotating or inverting coordinates so their conditional density is proportional to
+\[
+       \exp\{\beta(X\cdot V_0 + u\cdot X + v\cdot V_0)\},
+       \qquad |u|,|v|\le5.                                    \tag{209}
+\]
+The two links occur together in just that face. For fixed exterior the top and bottom changes of frame giving the displayed dot product are isometries. Let \(E_{\rm pair}\) be conditional integration of this pair. For the original \(X\) link write \(B_i/\beta\) for the full staple, which in these coordinates is \(V_0+u\).
+
+**Uniform probability of a substantial staple.** With \(\varepsilon=1/100\),
+\[
+            \Pr(|V_0+u|\le\varepsilon\mid{\rm exterior})
+                            \le C b^3 e^{-c\beta}.                \tag{210}
+\]
+The optimal exponent divided by \(\beta\) for fixed \(V_0\) is
+\(f(V_0)=|V_0+u|+v\cdot V_0\). Choose a unit vector \(w\) perpendicular to \(V_0,u,v\) in four dimensions. For \(r=1/10\), replacing \(V_0\) by \(\sqrt{1-r^2}V_0+rw\) increases \(f\) by at least \(r-\varepsilon-5r^2=1/25\) on the bad event. The norm term is at least \(r\) by its component along \(w\). The exponent before multiplying by \(\beta\) is uniformly Lipschitz on the product. Two caps of radius \(c/b\) about any maximizing pair provide mass \(\ge c b^{-6}\) with exponent loss bounded by a constant. This first gives \(C b^6 e^{-\beta/25}\), implying (210) by reducing \(c\). This argument is uniform over all the other faces, which need no probability estimate. In particular \(t_i\ge c\beta\) except on this exponentially small event.
+
+**A normalized insertion.** Take a smooth cutoff \(\chi\in[0,1]\) zero below \(\varepsilon/2\) and one above \(\varepsilon\), and set
+\[
+         U_i=\chi(|B_i|/\beta)Y_i,\qquad
+         Z_i=\frac{U_i}{E_{\rm pair}U_i}
+ \quad (Y_i\text{ from §47.2}).
+\]
+Then \(Z_i\) belongs to the adjoint span on the selected link \(i\), with coefficients on the other links, and is a gauge-invariant scalar. In particular the denominator is independent of *both* free links. Uniformly at \(\beta\ge1\),
+\[
+       E_{\rm pair} Z_i=1,\qquad
+       E_{\rm pair} |Z_i-1|^2\le C/b^2,\qquad
+            |Z_i|+|\partial Z_i|\le C .                          \tag{211}
+\]
+Indeed \(E_i U_i=\chi\mu(t_i)\ge0\) and on the good event at large \(\beta\) this is bounded below by a positive constant by §47.2. On the remaining compact interval uniform lower density of the pair on the two spheres gives a uniform chance that \(|V_0+u|\ge1/2\): use the hemisphere having nonnegative dot product with \(u\). The positive continuous mean on that interval of heights is bounded below. Thus \(E_{\rm pair}U_i\ge c\). On the good event \(E_i|1-Y_i|^2\le C/b^2\) by the height estimate of (199), with a larger constant for \(\varepsilon\beta<1\). On the bad event use (210). These two inequalities give the variance bound before and after normalization. Derivatives of \(U_i\) are bounded by the cutoff. Differentiating its pair mean in the exterior gives a derivative of the integrand and a covariance with a bounded-incidence score of modulus \(C\beta\). The conditional standard deviation just proved is \(C/b\), so the covariance costs a constant. Each derivative is in a fixed neighborhood. This proves the last bound including the normalization.
+
+**A polynomial conditional Poincaré bound.** For later use the law (209) has
+\[
+    E_{\rm pair}|h-E_{\rm pair}h|^2
+           \le C b^C E_{\rm pair}(|\partial_X h|^2+
+                                      |\partial_{V_0}h|^2).
+ \tag{212}
+\]
+Here is an elementary proof to avoid an exponential price in \(\beta\). The marginal density of \(V_0\) is, up to normalization, within factors \(C b^{3/2}\) in either direction of \(e^{\beta f}\) by the bounds on \(z(t)\) of §48.1. All upper level sets of \(f\) are path connected. In fact on projection onto a two-plane containing \(u,v\), the function becomes
+\(\sqrt{1+|u|^2+2u\cdot z}+v\cdot z\) on the closed disk. It is concave. A line segment in its upper level set lifts to the three-sphere by filling the remaining two coordinates with \(\sqrt{1-|z|^2}\) times a fixed unit vector. At each endpoint the fiber is a circle or a singleton, so the prescribed endpoints can be joined to this lift within their fibers. Also \(f\) is 6-Lipschitz on the sphere by its original expression.
+
+For detail, take a maximal separated net with spacing \(r_0=c_0/b\) on the sphere and include a maximizer as the first point. It has at most \(C r_0^{-3}\) points by disjoint caps. Use balls of radius \(2r_0\) and their Haar means. Within radius \(10r_0\) of a center the density relative to Haar is comparable to its center value within \(C b^C\). On such balls the Haar variance integral is bounded by \(C r_0^2\) times the gradient square integral: use normal coordinates with bounded metric and Jacobian, integrate the squared difference on line segments in the Euclidean ball, and for the segment parameter up to \(1/2\) change the first endpoint to the interpolated point with inverse Jacobian at most 8, exchanging endpoints for the other half. This proves the needed local inequality including the factor of ball volume for normalized means.
+
+From each net center follow a path in its upper level set to the maximizer. Sampling the path in increments at most \(r_0\) and rounding to the net gives a chain with steps at most \(3r_0\); erase loops so its length is at most the net size. Every chain density is bounded below by the starting center density divided by \(C b^C\). The squared difference of successive ball means is at most \(C r_0^{-3}r_0^2\) times the Haar gradient integral on a ball of radius \(10r_0\) containing both, by the local inequality about the larger ball mean. Multiply by the original ball probability, which is at most \(C b^C r_0^3\) times the original center density. Thus the cost of each difference is bounded by \(C b^C\) times the full marginal gradient energy. Telescoping with Cauchy–Schwarz and summing over all starting balls adds only powers of \(b\). The within-ball differences have the same bound. This proves the marginal Poincaré estimate by comparison to the one common mean at the maximizer's ball.
+
+Finally condition first on \(V_0\). The conditional variance on \(X\) is bounded by (181); the derivative of the \(X\) mean in \(V_0\) is the average of the derivative plus a covariance of cost at most \(C\beta\) times the conditional standard deviation. Apply the marginal estimate and variance decomposition. This proves (212).
+
+
+### 51. What the full sum has to pay if it avoids those same visits
+
+For each list choose the separated positions of §47 and as companion to each link choose its parallel neighbor displaced one step in direction 2. Call a collection of all these pairs for the \(m\) lists a placement. They have disjoint links and no face in common between distinct pairs. Each placement can use a different time slice. Let
+\(L_0=\sum_j 1/K_j=b^2\Lambda\). Take \(J\) deterministic placements with pair-link sets disjoint across placements. They can share exterior links, and arbitrary interactions between placements are allowed. In (205) take the same split, varying only these placements. Write \(B_{1,r}\) for the measured return at placement \(r\).
+
+**PROVED.** There is an absolute \(C_*>1\) such that, with
+\[
+              H_0=C_* b^{C_*}e^{C_*\Lambda},\qquad
+                     J=\lceil H_0\rceil ,
+\]
+one has
+\[
+ \boxed{\qquad {1\over J}\sum_{r=1}^J B_{1,r}\ \ge\
+                     H_0^{-1}I-(1-R).
+                   \qquad}                                      \tag{213}
+\]
+One may increase \(C_*\). The assertion holds for larger numbers of disjoint placements too. It does not say that any one placement achieves the lower bound on every input. The box must fit the indicated placements. At fixed finite lists and fixed coupling the size requirement is fixed, independent of the length of the return expansion. The upper estimate (206) and lower estimate (213) concern the **same energy projection**. The exponent in \(\Lambda\) is bounded above and below in order, without identifying either exponential constant.
+
+#### 51.1 Making admissible tests
+
+For placement \(r\) let \(E_r\) condition on its exterior, integrating the selected links and their companions. Conditional on that exterior, pairs have the independent laws (209). Define
+\[
+                 Z_r=\prod_j\left({1\over K_j}
+                           \sum_{i\in C_j} Z_i\right)
+\]
+using the pair insertions of (211). Thus \(Z_r\) satisfies (189) since even the coefficients of each \(Z_i\) involve no other selected link. The following are **pointwise conditional** bounds:
+\[
+ E_r Z_r=1,\qquad E_r Z_r^2\le e^{C\Lambda},\qquad
+              E_r |\partial Z_r|^2\le C L_0 e^{C\Lambda}.
+ \tag{214}
+\]
+Indeed each independent list average has variance \(\le C/(b^2 K_j)\). For a derivative hitting the \(i\)-term in its list, the factor is \(1/K_j\) times a bounded derivative, times the product of the other list averages. Only boundedly many \(i\)'s can occur at one derivative index. Square using that incidence bound before using the conditional second moments on the remaining lists. Summing costs \(\sum_i K_{j(i)}^{-2}=L_0\). In particular the same construction gives \(E_r|Z_r-1|^2\le e^{C\Lambda}-1\) without an exceptional exterior. These tests may use links on adjacent slices, as is permitted inside the inverse.
+
+For an array \(y\) of coefficients in the frame, the product laws and (212) give
+\[
+ \begin{split}
+ \|y-E_r y\|^2
+   &\le C b^C\sum_{i\text{ in pairs of }r}\|\partial_i y\|^2,\\
+ \|\partial E_r y\|^2 &\le C b^C\|\partial y\|^2 .
+ \end{split}                                                     \tag{215}
+\]
+For the first bound decompose into the orthogonal subsets of centered pair coordinates. Summing their individual missed squared norms counts each nonempty subset at least once. For the second, derivatives on integrated links vanish. An exterior derivative gives its conditional average on \(y\) plus covariances with scores from a bounded number of pairs. For each such pair subtract from \(y\) its mean in that pair, use conditional Cauchy–Schwarz with the \(C\beta\) bound on the score, then use (212). Each pair is touched by only a bounded number of exterior variables. This proves (215) without multiplying by the number of pairs.
+
+#### 51.2 Testing the actual right side
+
+Take any unit input \(w\) in the \(X\) space. Put
+\[
+       x=D_X^{-1/2}w,\quad y=D_Y^{-1/2}T w,\qquad
+       g=D_Y y=-K_{YX}x .
+\]
+Then \(\langle g,y\rangle=\|Tw\|^2\), and
+\[
+          \|x\|+\|y\|+\|g\|+
+             \|\partial x\|+\|\partial y\|+\|\partial g\|
+                                                  \le C b^C .
+ \tag{216}
+\]
+The diagonal energies of \(x,y\) are at most one, so (1) and (5) give the bounds on them. Differentiate the bounded-incidence mixed matrix for \(g\); both its multiplier and the derivative array on its local arguments have norms at most \(C\beta\) by bounded incidence. This proves (216). There is no regularity hypothesis on the input. All estimates can first be taken on smooth data and extended in the indicated norms.
+
+Use \(a_r=Z_r E_r y\). It is a valid \(Y\)-test in the measured subspace. By (214)–(216), the product rule, and the upper form bound from (1),
+\[
+        \|a_r\|+\|D_Y^{1/2}a_r\|\le H_1,\qquad
+                         H_1=C b^C e^{C\Lambda}.                \tag{217}
+\]
+For example \(\|Z_r\,\partial E_r y\|^2\le e^{C\Lambda}\|\partial E_r y\|^2\), since the differentiated conditional mean is an exterior function. The factor \(1+L_0\) in the squared bound is absorbed by \(C b^C e^{C\Lambda}\). No derivative of \(w\) is taken here.
+
+Since \(E_r a_r=E_r y\),
+\[
+     |\langle g,a_r-y\rangle|
+        =|\langle g-E_r g,a_r-y\rangle|
+        \le C H_1 \|g-E_r g\| ,
+\]
+enlarging \(H_1\) as needed. By the **disjointness across placements** and (215)–(216), the average of the right side is at most \(H_2/\sqrt J\) with \(H_2=C b^C e^{C\Lambda}\). On the other hand
+\[
+        |\langle g,a_r\rangle|
+        =|\langle P_r T w,D_Y^{1/2}a_r\rangle|
+        \le H_1\sqrt{\langle w,B_{1,r} w\rangle}.
+\]
+Thus
+\[
+      \langle w,Rw\rangle
+        \le H_2/\sqrt J+
+               H_1\sqrt{J^{-1}\sum_r\langle w,B_{1,r}w\rangle}.
+ \tag{218}
+\]
+Take \(H_0\ge\max(16H_2^2,16H_1^2,2)\) by the absolute choice in (213). When \(\langle w,Rw\rangle\ge1/2\) the average is at least \(1/(16H_1^2)\); otherwise the right side of (213) is nonpositive on \(w\). This proves (213). In particular this does not extract a lower bound on a long correlation from a variational upper estimate.
+
+### 52. A two-sided frequency bound on one signed expansion
+
+**PROVED.** Cycle through the \(J\) placements of (213) in fixed order, starting afresh after each cycle. Use exactly the coefficients \(a_{l,j}\) of §49.2. No choices need be redrawn or averaged in this expansion. For some absolute \(C_2\) take
+\[
+                p=(C_2 b^{C_2})^{-1} e^{-C_2\Lambda}.
+\]
+Then
+\[
+  |a_{l,j}|\le C e^{-p l}\quad (0\le j\le p l),\qquad
+  \sum_{l\ge k}\ \sum_{j\le p l}|a_{l,j}|
+                         \le C p^{-2} e^{-p k/2}.
+ \tag{219}
+\]
+Use also (208) when \(\Lambda\ge A(1+\log b)\). Consequently for \(k\) large the part of the **full covariance** at \(l\ge k\) outside
+\[
+                    p l < j < e^{-c\Lambda/2} l                 \tag{220}
+\]
+has exponentially small absolute grouped sum in \(k\), for fixed parameters. The two constants in the exponents need not agree. For fixed \(\beta\) this determines the order of the log of the necessary fraction as \(-\Theta_\beta(\Lambda)\) when \(\Lambda\) increases and the placements fit. This is a statement of necessity for a surviving signed amplitude. We do not assert that such an amplitude is nonzero. At unit coupling one can use widths and heights growing with the box, for instance width one and \(m\) a sufficiently small constant times the log of the time period. Using different time slices supplies the required \(J\) placements. The powers of \(b\) in the lower bound are explicit in type, not optimized.
+
+**Proof.** For \(|z|=1/2\), write \(C_r=B_{0,r}+z B_{1,r}\). For any input \(v\),
+\[
+ \begin{split}
+ d_r(v)&=\|v\|^2-\|C_r v\|^2
+       \ge\langle v,(1-R+\tfrac34 B_{1,r})v\rangle,\\
+                 \|v-C_r v\|^2&\le 8 d_r(v) .
+ \end{split}                                                     \tag{221}
+\]
+Indeed stack the two square roots into a contraction, multiply the second component by \(z\), then apply the adjoint contraction. For the second bound use \(v-C_r v=(1-R)v+(1-z)B_{1,r}v\), the squared norms of positive contractions bounded by their forms, and \(|1-z|\le3/2\).
+
+Track a unit \(v_0\) through one cycle in order of application, writing \(v_r=C_r v_{r-1}\) after numbering in that order. Put \(D_*=\sum_r d_r(v_{r-1})=1-\|v_J\|^2\). Then \(\|v_{r-1}-v_0\|^2\le8J D_*\) by Cauchy–Schwarz. For \(A_r=1-R+\tfrac34 B_{1,r}\), we have \(0\le A_r\le1\). By (213) its sum is at least \(3J/(4H_0)\) times the identity. Compare the norms of \(A_r^{1/2}\) on the two inputs. This gives
+\[
+        {3J\over4 H_0}\le\sum_r\langle v_0,A_r v_0\rangle
+                          \le 2D_*+16J^2D_* .
+\]
+In particular the operator norm for one cycle is at most \(e^{-c/(H_0 J)}\). This proof permits reverse order and any cyclic shift, including where the product is read from the right. In \(l\) positions there are \(\lfloor l/J\rfloor\) full blocks and the rest are contractions. The bound on the circle is \(C e^{-c l/(H_0 J^2)}\). Cauchy's formula costs \(2^j\); take \(C_2\) large enough to absorb it for \(j\le p l\), using \(J=\lceil H_0\rceil\). Sum over at most \(l+1\) counts per length, keeping half the rate for the tail. This proves (219).
+
+**A second check on the time ordering.** If instead one averages the placements independently at every position, the one-step operator on the half-radius circle is bounded by the norm at \(1/2\), at most \(1-1/(2H_0)\) by (213). This gives a better exponent in that different expansion. It cannot justify (219) for a prescribed cycle. The drift estimate in (221) is what allows the deterministic schedule.
+
+**Meaning for the neutral signal.** No truncation acts on ordinary solves other than the complementary projection paired with the measured one, and both are always added back. The upper price forces repeated transmission to avoid excessive use of adjoint transport through the sections. The lower price forces some such use despite the freedom of the remaining rows. The same measured spaces also contain local products that approximate scalars as in (214). A visit to the space need not transmit color between the ends of a path. The construction therefore gives no reason that the frequency interval (220) itself should cost anything.
+
+
+### 53. Separating what vanishes on averaging from what can leave a scalar
+
+**PROVED.** One can say more about the unpaid interval (220). Almost all of the necessary visits, in the counted sense below, can be forced into the part on which conditional integration is injective. Visits to the kernel of that integration can be made an arbitrarily small fraction, still charging exceptional counts exponentially in return length, for a deterministic cycle of sufficiently many placements. The two counts are kept simultaneously. This separates two different contributions of the *same* velocity on the same section.
+
+For placement \(r\), let \(E_r^0\) average the **selected links alone**, with their companions and all other variables fixed. Set
+\[
+ \mathcal C_r^0=\{a\in\mathcal C_r:E_r^0 a=0\},\qquad
+ P_r^0=\operatorname{proj}_{D_Y^{1/2}\mathcal C_r^0},\qquad
+ Q_r=T^*P_r^0 T,\qquad A_r=T^*(P_r-P_r^0)T .
+ \tag{222}
+\]
+Here the letter \(A_r\) is local to §§53–54. These are positive operators and \(B_{0,r}+A_r+Q_r=R\). In the form domain the kernel is closed. The orthogonal complement inside \(\mathcal C_r\), in the \(D_Y\) metric, consists exactly of the least-energy representatives of attainable conditional means. Indeed every other representative differs by a vector in the kernel and orthogonality minimizes the squared energy. Thus (222) is a split of the variational inverse according to the *actual conditional mean in the field*. It does not identify the least-energy representative with a constant.
+
+The following estimate holds over any number of placements with disjoint selected links:
+\[
+                            \sum_r Q_r\le C b^C I .              \tag{223}
+\]
+To prove it, use \(g=D_Y y\) from (216) on a common unit input \(w\). The squared norm of \(P_r^0 T w\) is the supremum of \(|\langle g,a\rangle|^2\) over \(a\in\mathcal C_r^0\) of energy at most one. This is at most \(C b\|g-E_r^0 g\|^2\) by (5). The selected links are conditionally independent by the spacing in §51. The latter squared norm is bounded by \(C\sum_{i\text{ selected at }r}\|\partial_i g\|^2\) by (181) and the product decomposition. Sum **after taking the individual suprema** and use (216). This proof gives (223) for an entire common input, but repeated factors act on changing inputs; a separate argument for this issue is needed.
+
+**Joint statement.** Fix parameters as in (206), increasing the threshold by an absolute factor so \(\|A_r+Q_r\|\le1/2\). There is an integer
+\[
+                 M_0=\lceil C b^C e^{C\Lambda}\rceil
+\]
+and \(p_0=c b^{-C} e^{-C\Lambda}\) independent of the number of placements \(J\). For every \(J\ge M_0\) that fits, cycle through \(J\) disjoint placements. For
+\[
+ d_{l,a,q}=[z^a u^q]\left\langle s_F,
+      \prod_{r=1}^l(B_{0,r}+z A_r+u Q_r)s_G\right\rangle ,
+\]
+there are positive constants \(C',c'\) depending only on \(b,\Lambda,J\) such that
+\[
+ \boxed{\quad
+ \sum_{l\ge k}\;\sum_{\substack{a,q\ge0,\ a+q\le l\\
+            a\le p_0 l\ \mathrm{or}\ a+q\ge e^{-c\Lambda/2}l\
+                         \mathrm{or}\ q\ge C b^C l/J}}
+      |d_{l,a,q}|\le C'e^{-c' k}.
+ \quad}                                                         \tag{224}
+\]
+The constant in the upper frequency can be adjusted by reducing \(c\). The lower constant \(p_0\) and \(M_0\) are chosen below. No projection is made on the source or receiving mark besides the group support already used in §49. In particular take \(J\) so large that \(C b^C/J\le\epsilon p_0\) for any prescribed \(\epsilon>0\). Outside the exceptional sum, \(q/a\le\epsilon\) at all positive lengths. The cost for enforcing this small ratio deteriorates as \(\epsilon\) decreases. The statement concerns grouped amplitudes, not positive frequencies of individual paths.
+
+#### 53.1 Controlling phases and changes of input
+
+On one step write \(B=B_{0,r},\,A=A_r,\,Q=Q_r\), \(V_0 v=(B^{1/2}v,A^{1/2}v,Q^{1/2}v)\). This is a contraction. For \(F_0=\operatorname{diag}(1,z,u)V_0 v\) let \(v'=V_0^*F_0\) and
+\[
+ L_*=\langle v,(1-R)v\rangle+\|(1-V_0V_0^*)^{1/2}F_0\|^2 .
+\]
+The following relations are exact or uniform for arbitrary complex \(z,u\):
+\[
+ \begin{split}
+ \|v'\|^2&=\|v\|^2-L_*+(|z|^2-1)\langle v,Av\rangle
+                              +(|u|^2-1)\langle v,Qv\rangle ,\\
+                     \|v'-v\|^2&\le C_0 L_* .
+ \end{split}                                                     \tag{225}
+\]
+For the second, \(e=F_0-V_0 v\) has zero first component. Thus \(\|V_0^*e\|^2\le\|A+Q\|\|e\|^2\le\|e\|^2/2\). Also \(\|(1-V_0V_0^*)^{1/2} V_0 v\|^2=\langle v,(R-R^2)v\rangle\le\langle v,(1-R)v\rangle\). Apply the triangle inequality to \((1-V_0V_0^*)^{1/2}e\) and use \(v'-v=V_0^*e-(1-R)v\). For example \(C_0=12\) suffices. In particular the summation over the second label does not have to be performed before estimating the first.
+
+#### 53.2 The three tails
+
+For \(a+q\) large, use \(|z|=|u|=z_0\) and the three stacked square roots in the proof of (208). The same cost holds for each coefficient at fixed \(a,q\) since the majorant at the common radius depends only on \(A+Q=B_1\).
+
+For \(a\) small use \(|z|=1/2,\ |u|=1\). Every block of \(M_0\) consecutive placements is disjoint, in either application order. By (218) and (223), taking \(M_0\) large enough of the indicated form,
+\[
+       M_0^{-1}\sum_{\rm block} (1-R+\tfrac34 A_r)
+                                      \ \ge\ c H_0^{-1} I .
+\]
+Indeed (213) applies to the block, and the norm of the subtracted average is at most \(Cb^C/M_0\), made less than \(1/(2H_0)\). Now the squared loss in (225) dominates the step form on this line and controls the motion by (225). The argument of (221) with \(M_0\) steps bounds the norm by \(e^{-c/(H_0 M_0)}\) per block, irrespective of \(J\ge M_0\). Cauchy's formula eats \(2^a\), so choose \(p_0\le c'/(H_0 M_0^2)\) of the stated form. This gives an exponential upper bound in \(l\) for the stated small counts.
+
+For \(q\) large use \(|z|=1,\ |u|=1+\epsilon_0\), with \(\epsilon_0=c_0/J^2\) and \(c_0>0\) a small absolute constant. Track a whole block of \(J\) steps on a unit input \(v_0\), writing \(L_{\rm tot}\) for the sum of the nonnegative \(L_*\)'s. Since \(\|Q_r\|\le1\), (223) and the motion bound in (225) imply
+\[
+       \sum_{r=1}^J\langle v_{r-1},Q_r v_{r-1}\rangle
+             \le 2 C b^C+2 C_0 J^2 L_{\rm tot}.
+\]
+Indeed replace \(v_{r-1}\) by \(v_0+(v_{r-1}-v_0)\) and bound the squared displacement by \(C_0 J L_{\rm tot}\). Summing the exact norm identity in (225) now gives
+\[
+              \|v_J\|^2\le1-\tfrac12 L_{\rm tot}
+                                        + C\epsilon_0 b^C
+\]
+by \(6C_0 J^2\epsilon_0\le1/2\). Hence the product norm for \(l\) steps is at most
+\(C\exp(C\epsilon_0 b^C l/J)\), since a remaining partial block costs at most \((1+\epsilon_0)^J\). Cauchy's formula costs a factor \((1+\epsilon_0)^{-q}\), yielding exponential decay in \(l\) for \(q\ge C' b^C l/J\) with \(C'\) sufficiently large. Finally there are at most \((l+1)^2\) coefficient pairs. Summing the three bounds proves (224).
+
+**Scope.** This works by controlling genuine variations of the response across the placements. If instead one simply required a leg on each section syntactically, (200) would permit an exterior scalar in arbitrarily good disguise. The distinction in (224) is defined by conditional integration on the given law. A representative with nonzero conditional mean may still encode spatial transport in that mean. A small fraction \(q/a\) gives no bound on the lifetime of such transport.
+
+
+### 54. Charging the actual time evolution after an arbitrary delay
+
+**PROVED.** There is a version on the physical transfer itself. In particular its cost on the measured part survives normalization by an arbitrarily delayed pair of the **original** reading. It uses one fixed spatial region. There is no scan across different time placements within a single field-space inverse. A step in this statement is two lattice time units. It is a different expansion from §§49–53.
+
+Take an arbitrary finite periodic spatial box with periods at least eight, and infinite time in the vacuum state of the ordinary isotropic SU(2) Wilson transfer at \(\beta\ge1\). Work on gauge-invariant functions of a slice with its vacuum probability, and write \(T_0\) for the corresponding positive Markov time step. Place the paired candidates of §48 once in this spatial geometry. For each choice \(\xi\) of one in each pair, let \(\Pi_\xi\) be projection onto the entire scalar space (189) on this **slice** in its own probability. Exterior coefficients use only the rest of the slice. The conditional Gram matrices exist by the continuous strictly positive vacuum density and fixed finite-dimensional polynomial bases. The projection commutes with gauge transformations by invariance of the space and law. Set
+\[
+     \overline\Pi=\mathbb E_\xi\Pi_\xi,\quad
+      R_0=T_0^2,\qquad D_1=T_0\overline\Pi T_0,\qquad D_0=R_0-D_1 .
+\]
+The average is over the finite list of choices with independent fair coins. It defines a fixed positive operator. No change is made to the vacuum state or to the dynamics. For \(L_0=\sum_j1/K_j\), \(\Lambda=L_0/b^2\), and \(n_0=10\sum_j K_j\), the estimate with the conditional comparison cost included is
+\[
+ \boxed{\qquad
+     c e^{-C_\beta L_0} I-C e^{C\beta n_0}(1-R_0)
+             \ \le\ D_1\ \le\ e^{-c\Lambda} I,\qquad
+                  0\le D_1\le R_0 .
+       \qquad}                                                  \tag{226}
+\]
+The lower exponential constant here is only asserted at fixed coupling. The upper bound holds separately for each choice of candidates. In contrast with (213), even if there is room for only one set of candidates, this bounds the action on every near-unit physical mode.
+
+#### 54.1 Transfer and conditioning
+
+Here are the required transfer facts. With normalized spatial Haar reference, put
+\(a(W)=\exp((\beta/2)\sum_{p\ {\rm spatial}} h_p(W))\).
+The symmetric kernel
+\[
+    \mathcal T(W,V)=a(W)a(V)\int
+                  \exp\Big(\beta\sum_e W_e\cdot(gV)_e\Big)\,dg
+\]
+uses one group variable at each site, with \((gV)_{xy}=g_x V_{xy}g_y^{-1}\). The ordered plaquette product gives precisely this dot product by taking the real part. Integration of the time links gives the displayed kernel, so its cyclic product gives the periodic integral. The middle operation is the product convolution followed by the commuting gauge projection. Its strict positivity as a quadratic form on the invariant subspace follows from the strictly positive coefficients of the tensor powers of each dot product: a null vector would be orthogonal to every polynomial in all matrix coordinates, which are dense. The full operator is compact with strictly positive continuous kernel. A top real eigenvector can be taken nonnegative by the absolute-value inequality in its Rayleigh quotient. It must be strictly positive everywhere by the kernel equation. A second orthogonal top eigenvector would change sign, contradicting strict improvement under absolute value. Write \(\psi\) for the positive unit eigenvector and \(\lambda\) for its eigenvalue. The slice law is \(\psi^2 dW\), and \(T_0 F=\mathcal T(\psi F)/(\lambda\psi)\). It is a positive self-adjoint Markov contraction and injective on the invariant subspace. The joint law is the stationary Markov chain on slices with the intervening time links restored conditionally by the same group integral. It is the infinite-time periodic limit since \((\mathcal T/\lambda)^n\) tends to the ground projection in trace norm by the square summability of eigenvalues. In particular the full local Wilson conditionals hold, by canceling all factors outside the touching faces or passing the continuous conditional integral identity to the limit.
+
+For any \(f\) in a chosen spatial subspace (189), (192) bounds the squared norm of its conditional expectation given the full complement of its sections by \(e^{-c\Lambda}\|f\|^2\). One can also see this directly from the list angle bound preceding (192), with all exterior links held fixed. That complement includes the next time slice. Thus \(\|T_0 f\|^2\le e^{-c\Lambda}\|f\|^2\), proving the upper bound on \(D_1\) by adjunction.
+
+#### 54.2 A uniform lower test, including unknown time neighbors
+
+For each candidate link use a spatial block containing that link and its four opposite parallel neighbors in its spatial plaquettes. Let \(\mathcal E_0\) be the full exterior of the union of these blocks, including all off-slice variables. Distinct blocks have no common face by spacing and the heights. Given \(\mathcal E_0\) they are independent. Use \(X_i'\) in (202). At fixed \(\beta\) its conditional mean given \(\mathcal E_0\) is at least some \(d_\beta>0\) for **every** exterior. Indeed the full conditional on a block is bounded below by \(e^{-C\beta}\) relative to Haar on its five links, since only boundedly many faces touch the block. Thus the four spatial staples have probability at least \(c e^{-C\beta}\) of pointing into the same small cap, by varying the four parallel neighbors. Given those neighbors the mean of \(X_i'\) is nonnegative and is at least an absolute constant on this event by §48.2. This proves the assertion without any alignment assumption on temporal staples.
+
+For one height let \(a,d\) again denote the averages of \(X_i'\) over selected and unselected members. If \(K_j\) is above a fixed threshold depending on \(\beta\), use \(Z_j=a/\max(d,d_\beta/4)\), with **no flag**. Under the joint law of the coins and the conditional field, given \(\mathcal E_0\),
+\[
+       \mathbb E Z_j\ge1-C_\beta/K_j,\qquad
+       \mathbb E Z_j^2\le1+C_\beta/K_j .
+\]
+To verify these estimates, the mean of \(u=(a+d)/2\) is at least \(d_\beta\), and its variance is at most \(1/(2K_j)\) by the independent blocks. Hence \(u<d_\beta/2\) costs \(C_\beta/K_j\). At fixed field the symmetric \(v=(a-d)/2\) has second moment at most \(1/K_j\). On the remaining event the expansions and truncated symmetry in §48.3 give the two bounds, including the cost when \(|v|>d_\beta/4\). Choose the threshold so the first lower bound is at least \(1/2\). For smaller \(K_j\) take simply \(Z_j=a\), which has conditional mean at least \(d_\beta\) and modulus at most one. With enlarged constants this yields for the product \(Z_\xi=\prod_j Z_j\),
+\[
+ \mathbb E_{\xi,\mathrm{field}}[Z_\xi\mid\mathcal E_0]
+           \ge e^{-C_\beta L_0},\qquad
+ \mathbb E_{\xi,\mathrm{field}}[Z_\xi^2\mid\mathcal E_0]
+           \le e^{C_\beta L_0}.
+ \tag{227}
+\]
+Here the conditional products use blocks from different heights and different coins. For each choice separately, \(Z_\xi\) is a function only of spatial links and belongs to the selected span. Its coefficients involve the unselected members and transverse links. They do not depend on the selected variables.
+
+Let \(P_0\) condition on the **spatial** exterior of all these blocks in the slice law. For any \(G=P_0 G\), the test \(G Z_\xi\) is admissible in \(\Pi_\xi\). From (227),
+\[
+ e^{-C_\beta L_0}\|G\|^2
+ \le\mathbb E_\xi\langle G,G Z_\xi\rangle
+ \le\langle G,\overline\Pi G\rangle^{1/2}
+                                 e^{C_\beta L_0/2}\|G\|.
+ \tag{228}
+\]
+There is no supremum norm of \(G\). For a general invariant slice input \(F\), the distance to \(P_0\) is not controlled by taking a conditioned expectation on a *larger* exterior in the wrong direction. The following argument handles that issue.
+
+**FAILED shortcut.** A small \(\|F(\text{slice }0)-F(\text{slice }1)\|\) controls the error on the full spacetime exterior, but does not immediately control \(\|F-P_0 F\|\). The coefficients of (189) cannot use the off-slice variables. A comparison between the two conditional problems is required.
+
+
+#### 54.3 Paying the finite comparison and changing the observation spacing
+
+**PROVED.** The cost in the corrected (226) can be paid in the coefficient of \(1-R_0\) or in the physical time between measurements. Given \(\mathcal E_0\), the joint law of the \(n_0\) spatial block links has density between \(e^{-C\beta n_0}\) and \(e^{C\beta n_0}\) relative to their Haar product, by bounded oscillation of the touching faces. The same holds given only their spatial exterior by mixing. Thus taking the minimum over centering constants in each conditional space, for any spatial \(h\),
+\[
+ \|(1-P_0)h\|^2
+   \le e^{C\beta n_0}\mathbb E\operatorname{Var}(h\mid\mathcal E_0)
+   \le e^{C\beta n_0}\langle h,(1-T_0^2)h\rangle .                \tag{229}
+\]
+For the first inequality compare both conditional variances to the same Haar variance at fixed spatial exterior, then integrate. The second uses the presence of the entire next slice in \(\mathcal E_0\). This is where a comparison uniform over arbitrary list sizes was lost. In particular bounded oscillation of one link does not justify replacing the exponential by a universal constant.
+
+Let \(s\ge1\) be integral, \(R_s=T_0^{2s}\), and \(D_{1,s}=T_0^s\overline\Pi T_0^s\), \(D_{0,s}=R_s-D_{1,s}\). Here \(R_s\) at \(s=1\) denotes the \(R_0\) of (226). From (228) on \(G=P_0h\), the triangle inequality for \(\overline\Pi^{1/2}\) and \((x+y)^2\le2x^2+2y^2\), one has
+\[
+    \langle h,\overline\Pi h\rangle
+        \ge \tfrac12 e^{-C_\beta L_0}\|h\|^2-2\|(1-P_0)h\|^2 .
+\]
+Use \(h=T_0^s F\) and \(x^s(1-x)\le(1-x^s)/s\) for \(0\le x\le1\) by summing the geometric progression. With \(M=e^{C\beta n_0}\) this proves
+\[
+    p_* I-(p_*+2M/s)(1-R_s)\le D_{1,s}\le e^{-c\Lambda}I,
+             \qquad p_*=\tfrac12 e^{-C_\beta L_0}.
+ \tag{230}
+\]
+This gives (226) with its stated cost. For \(s\ge M\) the coefficient on the deficit is at most three. The spacing can be very large but is fixed independently of the box for fixed \(\beta\) and sections. No estimate on the physical scaling of this spacing is intended.
+
+#### 54.4 Counts with the original delayed normalization
+
+**PROVED.** For any nonzero real centered invariant slice reading \(F\) and integer \(d\ge0\) put \(F_d=T_0^d F/\|T_0^d F\|\). Strict positivity of the transfer on the invariant space makes this well defined. At every \(l\),
+\[
+ \begin{split}
+   h_{l,j}&=[z^j]\langle F_d,(D_{0,s}+zD_{1,s})^l F_d\rangle,\\
+   \sum_j h_{l,j}
+     &=\frac{\langle F,T_0^{2d+2sl}F\rangle}
+              {\langle F,T_0^{2d}F\rangle}.
+ \end{split}                                                     \tag{231}
+\]
+This identity uses the full physical pair, including the original exterior intervals of length \(d\) before and after the observations. The expansion may run through the vacuum internally since the individual pieces need not fix centered functions. Their sum restores the centered correlation. No positivity of the individual coefficients is assumed.
+
+Write \(\delta=e^{-c\Lambda}\), \(\eta=\min(1/2,1/(2p_*+4M/s))\). At radius \(1-\eta\) the real operator is \(R_s-\eta D_{1,s}\), positive and bounded by \(1-\eta p_*\) from (230). At radius 2 it is bounded by \(1+\delta\). The stacked square roots give the same norm bounds on the respective circles. Thus
+\[
+ \begin{array}{ll}
+ |h_{l,j}|\le e^{-\eta p_* l/2} & (j\le p_*l/4),\\
+ |h_{l,j}|\le e^{\delta l}\,2^{-j} & (\text{every }j),\\
+ |h_{l,l}|\le \delta^l.&
+ \end{array}                                                     \tag{232}
+\]
+Use \(-\log(1-\eta)\le2\eta\). For \(j\ge4\delta l\) the second bound costs at most \(e^{-c'j}\). The high-count bound works for fixed individual coin choices even if they vary between visits. It applies in particular at **unit time on either side of each observation** (\(s=1\)), with no exponential block cost. These are losses on the same subparts of the delayed physical pair for all \(d\), even if its denominator is very small. There is no upper estimate below one here on the entire ratio (231) for large \(l\) uniformly in \(d\).
+
+**PROVED, free check after delay.** In the free law of §46 take the time period to infinity at fixed spatial box and keep the nonzero spatial frequencies. They form a stationary Gaussian Markov process: the time column is \(e^{-u|j|}/(2\beta\sinh u)\) by the same difference equation and has the Gaussian one-step regression \(e^{-u}\). Zero spatial modes can be omitted because the readings are curls and these modes decouple. The free measured space contains every function of the two transverse polarizations 2 and 3 alone for direction-1 lists. The entire evolution of (194) stays in that space. Hence only \(j=l\) contributes in (231). For \(2d+2sl\le C_3 N\) its value stays above a positive constant depending only on \(C_3\) and the windows. Indeed use the fixed nonzero Fourier modes for the two diagonal entries in §46 at the later delay, and its upper bounds at the earlier one, with the new infinite-time column. This works for one and three colors with precisely the same arbitrary choice of lists. For example \(s=1,\ d=l=N\) gives a fixed positive delayed fraction on the free laws and a Wilson bound \(e^{-c\Lambda N}\) on that part. Keeping the part in which **all** observations register has a price per physical step, even with fixed sections as \(N\) grows. Neither the width of a smearing window nor the earlier normalization enters this last upper bound.
+
+
+### 55. A price per visit even with unrestricted gaps in physical time
+
+**PROVED.** On the physical transfer the part with zero conditional mean has a stronger bound than (224). The geometric price holds down to **one visit in an arbitrarily long interval**. There is also a summable bound with reciprocal time weight. The same pointwise result holds if the measurement settings are changed deterministically from one observation to the next. Constants in this estimate depend on the number of links erased. They do not depend on the delay or the box.
+
+For one choice \(\xi\), in the *spatial slice law* let \(\Pi_\xi^0\) be projection onto (189) intersected with the kernel of expectation given the rest of the slice outside the selected links. It is a closed subspace. The difference \(\Pi_\xi-\Pi_\xi^0\) is projection onto the span with exterior coefficients of the single scalar \(Z_\xi^*=\Pi_\xi1\). Indeed on each exterior fiber the mean functional on the finite span is represented by that projection of 1. The complement of its kernel is precisely its line, taken to be zero where the functional vanishes. Take the closed span for possibly unbounded coefficients. This is a conditional mean with **all time neighbors integrated out**.
+
+Work on the centered invariant space and compress all intermediate multipliers there by \(P_c=1-1\otimes1\). This can also be done in (231)–(232) without changing the inequalities or the sum at \(z=1\): compression preserves the operator bounds and \(T_0\) preserves centered functions. It removes any need for a vacuum contribution in the measured processes. With a common spacing \(s\), define
+\[
+ \begin{split}
+ B &=P_c T_0^s\,\mathbb E_\xi\Pi_\xi^0\,T_0^s P_c ,\\
+ A &=P_c T_0^s\,\mathbb E_\xi(\Pi_\xi-\Pi_\xi^0)\,T_0^s P_c ,\\
+ O &=R_s-A-B,\qquad U=O+A .
+ \end{split}
+\]
+One may also take a fixed choice throughout in place of the average. The three summands are positive. For \(n=\sum_j K_j\) and an absolute \(C\) put \(H_*=e^{C\beta n}/s\). We have
+\[
+                    \boxed{ B\le H_* (1-R_s) . }                \tag{233}
+\]
+To see this, the squared projection onto the kernel is at most the mean conditional variance on the \(n\) selected links alone. Apply the comparison of (229) on just these links, with \(h=T_0^s F\), and the geometric progression bound after (229). This proves (233) without the factor ten in the number of links used in the lower test. More generally the proof works if one requires zero conditional mean on just \(n'\) designated links, with \(n'\) in the exponential. The case of one local subtraction has a constant independent of the size of the section.
+
+Let \(r=1+1/(2H_*)\). For any centered unit inputs \(h,g\), including the normalized delayed vectors of §54.4,
+\[
+ \begin{split}
+ \left|[z^a u^q]\langle h,(O+zA+u B)^l g\rangle\right|&\le r^{-q},\\
+ \left|[u^q]\langle h,(U+u B)^l g\rangle\right|&\le r^{-q}.
+ \end{split}                                                     \tag{234}
+\]
+Indeed \(R_s+(r-1)B\le1-\tfrac12(1-R_s)\le1\). Apply the stacked square roots on the two circles of radii \(1,r\). The same proof allows a different choice at every visit with the same bound on \(n\). The second line sums the other counts first. In contrast with (208), no frequency floor occurs. For \(s\ge e^{C\beta n}\) the base in the bound is at most \(2/3\). At \(s=1\) the price is still strict at fixed coupling and fixed sections.
+
+**Sum on every time scale.** With fixed operators in (234), for each \(q\ge1\)
+\[
+   \boxed{\quad
+       \sum_{l\ge1}\frac1l
+           \left|[u^q]\langle h,(U+u B)^l g\rangle\right|
+                 \le C r\sqrt{H_*}\ r^{-q} .
+       \quad}                                                    \tag{235}
+\]
+In particular the sum of absolute amplitudes per dyadic time interval divided by its length is summable over all such intervals. To prove this put \(V_u=U+uB\), \(|u|=r\). Stacking the square roots of \(U,rB\), whose sum of operators \(U+rB\) is at most one, gives \(V_u^*V_u\le U+rB\). Thus
+\[
+ \sum_{j\ge0}\|B^{1/2} V_u^j g\|^2\le2H_*,
+       \qquad
+ \sum_{i\ge0}\|B^{1/2}U^i h\|^2\le1.
+\]
+For the first telescope the squared norm drop, using \(1-U-rB\ge(1-R_s)/2\ge B/(2H_*)\). For the second use \(1-U^2\ge1-U\ge B\). In
+\(V_u^l-U^l=\sum_{i+j=l-1} U^i uB V_u^j\)
+pair these two arrays and divide by \(l\). The matrix \(1/(i+j+1)\), \(i,j\ge0\), is bounded on square-summable sequences. Indeed with weights \(w_i=(i+1)^{-1/2}\), summing against \(w_j\) over \(j\le i\) and \(j>i\) gives at most \(C w_i\) by comparison with the integrals of \(x^{-1/2}\) and \(x^{-3/2}\), respectively. Weighted Cauchy–Schwarz in the double sum gives the assertion by symmetry. The resulting bound is \(C r\sqrt{H_*}\) uniformly on the circle. Apply the coefficient integral there and sum, first with any finite cutoff, to obtain (235). The reciprocal weight is part of the assertion.
+
+**Summing ordinary intervals before counting.** There is also an unweighted statement in susceptibility units. At fixed spatial volume, \(R_s\) has norm below one on centered functions by compactness and simplicity of the top eigenvalue. From (233)
+\[
+   (1-U)^{-1/2} B (1-U)^{-1/2}
+                         \le \frac{H_*}{1+H_*} I .               \tag{236}
+\]
+Indeed \(1-U=1-R_s+B\). Summing the ordinary intervals on both sides of every \(B\) gives the coefficient of \(u^q\) in \((1-U-uB)^{-1}\). For any centered \(h\) its diagonal pairing is nonnegative and at most
+\[
+       \left(\frac{H_*}{1+H_*}\right)^q
+                    \langle h,(1-R_s)^{-1}h\rangle .
+\]
+This follows by expanding with the two outside factors \((1-U)^{-1/2}\), and \(1-U\ge1-R_s\). It gives a price independent of the size of the susceptibility. It does not bound that size.
+
+**Where the comparison is strict.** The free measurements in §54.4 register at every step, in the scalar part of this last decomposition. The zero-mean part by itself is absent there. The distinction from light and three colors comes from the bound on **all** measured visits in (208), (232), including the scalar part. The gain in (233)–(236) is of another kind: the frequency floor is removed for a defined component of the interacting law. Applying (233) to the whole measured space would ignore the representative of its mean.
+
+
+### 56. Inside the frequency interval the physical counts must follow the exterior field
+
+**PROVED.** There is a quantitative constraint on the surviving part itself. On a given slice and placement \(\xi\), let \(E_\xi\) condition on the spatial complement of the selected links. Define the spatial scalar
+\[
+      \alpha_\xi=E_\xi(\Pi_\xi1)
+                =E_\xi|\Pi_\xi1|^2,\qquad
+               0\le\alpha_\xi\le\delta=e^{-c\Lambda}.
+ \tag{237}
+\]
+This is the squared norm of the projection of the unit constant on the conditional span. It can vary with the exterior. The upper bound holds almost surely: for an element of that span first condition on the full spacetime exterior and use (192), then condition back on the spatial exterior with Cauchy–Schwarz. Equivalently test the resulting inequality on \(\Pi_\xi1\). The equality follows by conditional orthogonality. Since the projection acts on fibers, it commutes with multiplication by any bounded function of this exterior.
+
+In the full delayed transfer expansion, in addition to counting measured visits, record the sum of the \(\alpha_\xi\)'s at *all* observations. The following makes this a discrete measurement with an error at most one in the sum. For a total of \(l\ge1\) observations, let \(m_\xi=\lfloor l\alpha_\xi\rfloor\). Define the polynomial step
+\[
+  \mathcal W(z,u)=P_c T_0^s\,\mathbb E_\xi
+       \left[u^{m_\xi}\big(I-\Pi_\xi+z\Pi_\xi\big)\right]T_0^s P_c .
+\]
+The exponent is a multiplication operator, i.e. sum the powers of \(u\) times the projections on the level sets of \(m_\xi\), including power zero. One may omit both \(P_c\)'s throughout. Take
+\[
+        b_{l,j,v}=[z^j u^v]\langle h,\mathcal W(z,u)^l g\rangle
+\]
+on any two centered unit vectors, in particular those of (231). With or without averaging, one may change the placements at every step. Setting \(u=1\) restores the actual measured expansion, and setting both variables to one restores the original delayed pair. No conditional mean has been substituted for any propagation step. The quantity \(v/l\) measures the sum of the local squared projection norms with the stated rounding convention. Absolute values are taken after grouping by both integers.
+
+With \(H_*=e^{C\beta n}/s\) as in §55, set \(D=|j-v/l|\). Then
+\[
+  \boxed{\qquad
+     |b_{l,j,v}|\le C\exp\!\left[-{c\over1+H_*}
+                   \min\!\left(D,\frac{D^2}{\delta l}\right)\right].
+        \qquad}                                                 \tag{238}
+\]
+There are at most \((l+1)(l^2+1)\) pairs of integers. Thus any fixed nonzero discrepancy in *fraction* costs exponentially in the number of observations. For example at fixed parameters and any \(0<\epsilon<1/2\) the sum over \(D\ge l^{1/2+\epsilon}\) is at most \(C_\epsilon l^3\exp(-c' l^{2\epsilon})\). The reference in this result is on the same field and under the same product of transfers. It is not a constant probability obtained by averaging the disorder once. This distinction matters when a spectral response can select its own exterior.
+
+**Proof.** Use radii \(|z|=e^t,\ |u|=e^{-t/l}\) for real \(|t|\le c/(1+H_*)\). The coefficients of a single step are positive operators because of the commutation in (237), followed by averaging and congruences. Hence the bound at positive real radii controls the whole two-torus of phases by the stacked square-root argument. We prove a norm bound
+\[
+        \|\mathcal W(e^t,e^{-t/l})\|
+                  \le\exp\{|t|/l+C(1+H_*)\delta t^2\}.
+ \tag{239}
+\]
+Fix one placement and a unit input \(f\), put \(h_0=T_0^s P_c f\) (or \(T_0^s f\) without compression), and \(d=1-\|h_0\|^2\). Decompose \(h_0=a+w\), \(a=E_\xi h_0\). Then \(\|w\|^2\le H_* d\) by the comparison on the \(n\) links used for (233). On the real radii the rounding costs at most \(e^{|t|/l}\) in operator order by commutation. Suppress the subscript \(\xi\) and use
+\[
+           K=e^{-t\alpha}\big(I+(e^t-1)\Pi\big).
+\]
+For the \(a,a\) entry the multiplier after conditioning is
+\(e^{-t\alpha}(1+(e^t-1)\alpha)\le 1+C\delta t^2\).
+Indeed it equals one with zero derivative at zero and its second derivative is bounded by \(C\alpha\) for \(|t|\le1\), by writing it as \((1-\alpha)e^{-t\alpha}+\alpha e^{t(1-\alpha)}\). The \(w,w\) entry costs at most \((1+C|t|)\|w\|^2\). In the cross entry the identity term is exactly zero since \(a\) and the weight are exterior. Also \(\|\Pi a\|^2=\mathbb E[\alpha|a|^2]\le\delta\|a\|^2\). Consequently
+\[
+ \langle h_0,K h_0\rangle\le
+       1-d+C\delta t^2+C |t|H_* d+
+                                  C |t|\sqrt{\delta H_*d}.
+\]
+Absorb the third error by using at most \(d/2\) and a multiple of \(\delta H_* t^2\); the bound on \(|t|\) absorbs the preceding term. Restoring rounding proves (239), including the average over choices.
+
+Cauchy's coefficient inequality for the product now has exponent at most
+\[
+       |t|+C(1+H_*)\delta l\,t^2-t(j-v/l).
+\]
+Choose the sign of \(j-v/l\), and magnitude a small absolute multiple of
+\((1+H_*)^{-1}\min(1,D/(\delta l))\). This proves (238). One can add the kernel label of §55 with unit complex modulus in this calculation: its projection and the representative projection both commute with \(m_\xi\), so the same real-radius bound holds. Conversely in (234) one can mark \(m_\xi\) on a unit circle. Thus the exceptional counts of the two results can be charged in a single expansion, at a polynomial cost in \(l\) when one sums over labels.
+
+**The unpaid case.** At \(j\) within the indicated width about \(v/l\), and with no kernel visits, the norm estimate on the centered multiplier has zero linear term. At the zero tilt the operator is the whole \(R_s\). The two-sided frequency bound and (238) allow precisely that return to persist. The computation supplies no strict contraction there. This also explains why subtracting the scalar projection as if it were lost would misread the physical measurement.
+
+
+### 57. Current decision and a calculation left open
+
+**PROVED, scope of the gain.** The full return on a fixed neutral SU(2) mark is not being charged uniformly here. A price is proved on a specified internal component at every sufficiently large volume and, at fixed sections, at arbitrarily large return counts. It includes a full free long-range signal for either number of free colors. For (194), even without measuring that internal component, the full tail is suppressed as the number of sufficiently narrow sections increases. A separate loss holds on a delimited part of the physical time transfer after arbitrary delay. The two expansions are different. No identification of their clocks or of their label counts is used.
+
+**FAILED.** The first unproved bound for an unrestricted charge in §56 is on the sum in which the measured channel uses the line of \(\Pi_\xi1\), the count follows the realized \(\alpha_\xi\), and the remaining observations go through the full complementary space. The square-root estimate in (239) makes this concrete. When the conditional changes are small, the error \(C|t|\sqrt{\delta H_* d}\) can be absorbed, but the diagonal term on the conditional mean starts at one. At the allowed count the optimization uses \(t=0\). Equation (200) gives actual scalar approximations on wide sections. It is not legitimate to charge their mean as a fresh independent fluctuation. Conversely the examples approximating a constant have no evidence of a small positive physical energy. This is a limitation of these calculations, not an exclusion of other approaches.
+
+**GUESS for the next calculation.** On the slice put \(Z_\xi^*=\Pi_\xi1\) as in §55. Separate the scalar **fluctuation** \(Z_\xi^*-\alpha_\xi\) from the exterior part \(\alpha_\xi\). Its conditional squared norm is exactly \(\alpha_\xi(1-\alpha_\xi)\) by (237). For two adjacent parallel sections, expose their common transverse links in the middle, holding the other spatial links fixed. Compute the conditional Gram matrix of the two fluctuations in the spatial marginal, including the two half-space weights of §54.1. In particular one can test how much the second exterior mean changes when the first section is redrawn at fixed scalar response. A step that would improve the present result is a bound on the part of the second prediction carried by the first fluctuation after that redraw, in units of the two conditional standard deviations, with a strict factor at \(\beta=1\) independent of the box. This would test dependence inside (238). Conditional independence given **all** off-slice links does not imply it. Neither this estimate nor its sufficiency for a gap is claimed. This gives a concrete next calculation, so I leave the checkpoint open.
+
+### Sources for §§42–57 and verification status
+
+**Evidence.** Written proofs by the author. No independent review, Lean execution, simulation, numerical optimization, or computer-assisted enumeration for these sections. [Sections.lean](work/Sections.lean) is an **unrun draft**, covering scalar algebra for the square completion, inverse normalization, conditional projection and paired ratios, the two-link maximum, the motion and cycle bounds, spacing, ordinary-interval absorption and the last quadratic bound. It does not prove analytic inequalities on fields or operators in Lean. No kernel receipt is claimed. The previous three drafts and their earlier checks are described below. The only new files or edits of this continuation are this note and that draft.
+
+**CITED, direct reading outside the supplied job.** Arthur Jaffe and Edward Witten, [Quantum Yang–Mills Theory](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6), p. 6, §4 in full and the opening of §5 through the comment on the finite-volume gap. Used for the continuum objective and its distinction from clustering and lattice estimates. No mathematical result about the Wilson law was imported. The opening prompt imagines Michael Aizenman. It is my wording, with no claim of quotation or endorsement.
+
+**Local sources read for this continuation.** The incoming note has the digest in §42. I used its §§2–4, 7 and 7.2, 12.4, 16.1 and the open questions in §§15, 24 and 41. I read the relevant ranges, including the normalization and the missing-direction proof. I did not review the entire preceding manuscript. In particular no estimate from its high-harmonic analysis is required here. The new proof uses (1), (4)–(5) as proved in the earlier part of this file. The other local sources have the authorship given in the supplied snapshot.
+
+* Research session 2756, [Chains of tools on the Wilson field](drafts/push/2756.md), §§13.88–89, (279)–(286), on signed counting and the two spectral ends. The identities used here are rederived in §44. I also consulted the [full note](drafts/push/2756-full.md), the construction around (164) and §13.63, (205)–(207), on separated derivative slots. These bounds are not premises. The digests agree with the earlier inventory below.
+* Research session 2753, [What survives integration over the links?](drafts/push/2753.md), §8 step 1, (21), and §12, the trace inequality paragraph, for the single-face transfer comparison and product bound. I derived the needed operator comparisons, normalized spherical multipliers and trace estimates in §§47–48. I also consulted §29, (136)–(137), and §29.5 on angular restrictions for orientation. Digest prefix `d988ef98e825c008`.
+* Research session 2757, [Estimates of one day, joined on one signal](drafts/push/2757.md), opening summary, §§83–85 around (197)–(202), §§90–92 around (212a)–(215) on a delayed normalization, path averaging and the remaining signed measure. The new two-window comparison and price calculations do not import its bounds. Digest prefix `01df671948072c7e`.
+* Research session 2754, [Slow neutral signals on the Wilson field](drafts/push/2754.md), opening summary on positive delays. Local contributors, [parallel-session index](drafts/push/README.md), items 82, 86, 95, 99–101, 107 and 109, and local lead, [research record](record/FINISH.md#L73), first strong-coupling entry and the trial notes following it, for orientation only. Claims of other sessions and the accounts of outside strong-coupling work are known through the record only. I used no outside result via those summaries.
+* Standard tools used include spectral calculus, the variational principle, Haar invariance, conditional orthogonal projections, compact elliptic regularity, Gaussian moments and Cauchy's coefficient formula. The specific transfer, conditional-law and weighted inequalities used in the new work are given in the text. The following source notes belong to the preceding sessions.
+
 
 
 ### Evidence and sources

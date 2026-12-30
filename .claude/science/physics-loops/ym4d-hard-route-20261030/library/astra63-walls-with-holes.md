@@ -1,31 +1,32 @@
-*Row 2761, gpt-6.3-astra max, state after its third session, 29 December 2026, 22:20 UTC; the job waits for the account. Written by the author, NOT CHECKED by another model, no Lean run. The final file will replace this one.*
+*Row 2761, gpt-6.3-astra max, state after its fourth and last session, 30 December 2026, 02:20 UTC. Written by the author, NOT CHECKED by another model except section 27 (row 2763), no Lean run.*
 
 # 2761 | What survives a change of wall?
 
-**Expert prompt for Tom Spencer, my formulation for this continuation.** Start with the transfer operator on physical slabs. Find a contraction on the part of the boundary law that actually propagates, and compose it across a doubled slab. Column estimates can leave the signal on the sides, independent erasure can preserve redundant information, and weak-coupling expansions lose control at the target scale. Test every proposed loss against a massless field and the actual Wilson law. Prove the scale dependence and identify every hypothesis that survives composition.
+**Expert prompt in the style of Michael Aizenman, written for this task.** Win by tracking how much of a physical signal survives two successive walls, including every route around a hole. Test the proposed loss against a massless field and a gauge-invariant Wilson observable. A single column can export its signal to its sides, and field-dependent holes can select easy cases. Start from the exact conditional law, find the strongest loss that survives composition, and prove it or exhibit the Wilson configurations that defeat it.
 
 ## Current summary
 
-**ARGUED.** Keep the [Jaffe–Witten goal](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6). Ask which signal survives after paying for the sides. No owner resources needed.
+**ARGUED.** Keep the [Jaffe–Witten goal](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6). Ask what survives a second wall with the side readings still charged. No owner resources needed.
 
-**PROVED on paper, conditional on the 2615 inputs below.** For the actual SU(2) Wilson law I get a strict doubling step for electric centre flux. Fix transverse periods of product \(A_\perp\). On an xt square times that transverse torus pin every tangential boundary link arbitrarily. Let \(d_m\) be the worst absolute difference of the ordinary and one-centre-sheet partition functions divided by their sum, at side \(2^m b\) with b fixed in physical units. In §27,
+**PROVED on paper subject to the 2615 hypotheses. Exact, independent, positive-volume holes, with an input that doubles (§§38–43).** On the actual SU(2) Wilson law use disjoint spatial cubes of fixed physical half-side r. In a slab about the old wall take n fixed time pitches on either side plus a fixed central interval. Independently of the whole field and of each other, erase columns of half-side \(r/3\) through the entire slab. Give the remaining links and mask. A single randomized map produces the **exact** old wall law jointly with every exterior variable, averaging the mask. This works for any number of columns and every prior on their exterior. Consequently every exterior decision, including quadratic prediction of an arbitrarily rare neutral signal, can be made at least as well on the new report.
+
+The old observation can include together
+
+* the raw thin section except for a spatial margin \(g=n^{-\alpha+o(1)}\) next to each cube boundary, any \(0<\alpha<1/2\),
+* **every** spatial link of the actual stochastic block field of (R4) at spacing \(n^{-\alpha+o(1)}\) in physical units, with no missing margin,
+* all straight bare Wilson transports of an aligned spatial grid with spacing of order \((1+\log a_0)^2\) fine links, vanishing in physical units. These bare products can be close to Haar.
+
+All sufficiently large physical n and then all sufficiently fine meshes qualify. One can fix those physical dimensions before refinement. The required probability of an intact column is at most \(e^{-kn/2}\), k fixed and positive. The true multiplier \(c_n\) in (96) for a source entering paired intervals with the observed history satisfies
 \[
-  d_0\le q={1-e^{-C A_\perp}\over1+e^{-C A_\perp}}<1,\qquad
-  d_{m+1}\le d_m^4 .
+ c_1\le1-k,\qquad c_{2n}\le c_n^2,\qquad
+ z_{2n}\le e^{-C(2-2^\lambda)n^\lambda}z_n^2,
+ \quad z_n=e^{C n^\lambda}c_n,\quad 2\alpha<\lambda<1.
 \]
-Clearing a moving seam gives the initial loss. Four conditional sign means multiply and the bound survives integration of the joining walls. No smallness assumption on a measured observable. On a spatial torus of x period L the **ordinary** odd sector has physical energy at least \(c L e^{-C A_\perp}\) above the vacuum. Equation (64) gives a relative area bound for rectangles. Section 29 gives exact independent erasure of one orientation in each of many annuli.
+Use a positive propagated upper bound in place of \(c_n\). Odds \(z_n\) of keeping a site suffice. The proof predicts each possible output density from the sides, fits the rules separately, normalizes, and pays the remainder exactly at intact sites. Equation (100) also controls reweighting by arbitrarily rare end and output events. Free real light fails (87) even for an even central flux and one independent hole. Section 44 gives the tangential surfaces needed and an all-\(L^2\) posterior estimate at one independently chosen straight side. Sections 36–37 give further bounds for stopped observations. I did not assume (128) of row 2755. Section 2 explains a defect in the argument for it.
 
-**PROVED, counterexample and independent holes on Wilson (§33).** Retaining adjoints on even one transverse plane *before* taking the absolute difference destroys that loss. Two disjoint strips can almost perfectly recover the same winding sign from common end data and their own links. With independent holes of probability p at matched physical squares in the two arms, its ordinary squared prediction is at most
-\[
-                  (1-p+p r^2)^{4^m},\qquad r=2q/(1+q^2)<1,
-\]
-even with every adjoint outside the holes supplied. See (75)–(76) for the precise observer.
+**FAILED for the full fine wall at fixed depth and for the gap.** If even the raw links of the margin have to be kept on the old wall, (86) still pays \(O_\epsilon(a_0^{2+\epsilon})\) in the exponent, \(a_0\) the number of lattice lengths per physical unit. The sides may carry the whole neutral prediction. No value of a measured running coupling, continuum passage of the estimates or volume-uniform neutral gap is established. The earlier electric-flux result (63) holds with fixed transverse periods. The Wilson counterexample in §33 shows what can go wrong at a transverse join.
 
-**PROVED, full field.** One deterministic straight tube radius selected in an ordinary periodic law works at every available large time separation. For a central physical box U and the whole remote field Y beyond n pitches, \(I(U;Y\mid S)\le C_\nu(\log n)^{-\nu}\) for \(0<\nu<1/2\), with just the tangential side S, no additional strips (§31). The real Maxwell controls are in §30. For prescribed lateral pins there is an edge cost (§§25,32). Exact independent deletion of whole raw columns in (71) still loses in refinement.
-
-**FAILED for the gap.** No bound forces loss of the neutral signal on S itself. The flux coefficient deteriorates with transverse area. No measured order-one running coupling or isotropic continuum gap is established.
-
-**Checkpoint, session 3.** The [input hashes](work/sources.sha256) matched. Section 9 reconstructs the comparisons from the calendar, (I0)–(I6) with F.1 and extra outputs, and (I7) for period changes. No (I8) needed here. Earlier work is in §§1–22. No independent validation of the premises, release or proofs. The [Affinity](work/Affinity.lean), [Grid](work/Grid.lean) and [Seam](work/Seam.lean) drafts are unrun. Section 34 records the next decision. This job is not exhausted.
+**Checkpoint, session 4.** New work in §§35–45 and [Wall.lean](work/Wall.lean). Calendar, (I0)–(I6) with F.1 and extra outputs, (I7) for period changes. Use (R1),(R4) additionally for the entire block wall. No (I8). The [input hashes](work/sources.sha256) still match except the push index, unused this session. The one-step premises are conditional, and all Lean drafts are unrun. See §46 for the next decision and reading boundaries.
 
 ## Work
 
@@ -1510,4 +1511,477 @@ If every square of **each arm separately** must use an independent coin, take \(
 * Claude Opus 5.6 and the contributors credited there, [Unwinding, (K-unif) and the mass gap](record/ym4d-opus56-free/snapshots/unwind-20261224.md#L433). §4.4 calendar and (I0)–(I6), interlacing, §4.5 S′ and (I7), Appendix F.1–F.2 including the remark, (F.1)–(F.6) and the domains of the projected tests. These are the specified conditional inputs and the comparison arguments reconstructed in §9 and specialized in §§25,27,31. Also consulted C.4–C.5, D.1 including (R4), F.3 on removing pieces, §§5.1–5.4 and Appendix G Lemma J2 for related methods and limitations. No result on the gap of a short slab or on critical matter is an input. I did not independently establish the chain, one-step hypotheses, underlying notebook or Lean release.
 * Astra, [The tools that came after the sweeps, tried on the field](drafts/push/2755.md#L148), §§26.1–26.2 for projected replacement, [§33.1](drafts/push/2755.md#L307) for the standard-deviation method, §§34.1–34.2 for the sign and middle-affinity calculations, §§35–38 for the source weight, calibrated decisions and the posterior obstruction, §39 for multiple signs. In particular I used the ideas of (120)–(122) and (125), rederived here. I did not assume (128), (130) or a good-edge count. Astra, [What to try next: a fresh look](drafts/push/2752.md), §§37–38 including (140) and the Bernoulli derivative, for the question.
 * The [push index](drafts/push/README.md) items on winding, flux and the two short directions and the search excerpts in related draft rows were orientation only. For §33 I read directly Astra, [A changed measurement for the centre sheet](drafts/push/2703.md#L87), §28.1 proof of (121) and [§31.1](drafts/push/2703.md#L280) including the pinned decoder (133). These arguments were adapted to the ordinary untwisted law and the random unknown upper orientation. No other row or library entry supplied a premise. See §12 on the earlier direct reading of OpenAI, [Wilson Yang–Mills comparators](_releases/OpenAI-YM-20261104/README.md), “What the comparators verify,” for scope. No assertion about novelty or certification by the release.
+
+### 35. Which uncertainty has to contract?
+
+**ARGUED.** A question about the ordinary neutral transfer still earns priority. A comparison of electric sectors does not estimate the propagation of a contractible plaquette. I keep the Clay statement. I take the freedom over observers seriously, but track every additional observation through the calculation.
+
+**PROVED.** At a local replacement write Y for the intact data, O for the middle and H for the surviving links through the slab. Take Y to include all other unchanged data and the boundary screening the reports from a source G. For each level t let \(U=E[G\mid Y]-t\). Write \(P_+\) and \(P_-\) for the two measures with densities \((U)_+\) and \((-U)_+\) against the original probability, without normalizing. For a report F let \(e(F)\) be the integral of the minimum of the two projected densities. The loss in the expectation of the positive part of the posterior excess, going from Y to F, is exactly \(e(F)\). Indeed at F one subtracts the two conditional masses and clips below zero. This uses the screening for \(E[G\mid F]\). An independent hole at probability p and Y on the complement therefore costs precisely \(p e(H)\) from Y. At an extreme threshold either mass can be arbitrarily small. Unconditional rarity of a bad proposal says little about its share of their minimum.
+
+
+### 36. A bound for every square-integrable source with the true posterior
+
+**PROVED on paper, conditional on §9.** Here is a different resolution of the source-weight problem for a bulk observation. Take a tube with arbitrary fixed sides S. Let G be any square-integrable real function of the far cut or exterior. Take n intervals of fixed physical pitch, numbered **from the source inwards**, x-coordinate widths fixed. At each interval there is a prescribed list V of links near the side only, a band of fixed positive physical width. The whole central spatial column through these lists can stay unobserved. Choose a length L uniformly in \(0,\ldots,n-1\). Among the first L intervals, independently read V with probability \(1/2\). Announce L, choices and readings as J. Every choice is independent of the field. A paired tube approaching a middle section from opposite times uses the two V lists together, with a single length and one coin per pair. U is a fixed closed box about the middle, a positive physical distance from all the cuts and sides. With the precise geometry below,
+\[
+ \boxed{\quad E|E[G\mid S,J,U]-E[G\mid S,J]|^2
+             \le {C\over n}\, E|G-E[G\mid S]|^2 .\quad}            \tag{77}
+\]
+Here \(C\) is independent of S, n, the law of the end pins and the mesh. The cut beyond which G is allowed need not have any clearance from the first interval. The stopping applies only to the additional bands. S runs the entire length. The posterior in (77) is for the *actual read links and marks*. The estimate includes arbitrarily strong concentration on rare pins. It will be important that on the left U is separated from the lateral pins. For now (77) makes no claim on a whole section touching those pins.
+
+#### 36.1. Geometry and inputs
+
+Use a spatial cube of half-side r, two arms going from the time ends to the centre, each with n intervals of length s and some remaining length at least s, all in physical units rounded to allow middle sections. The positive r and s are fixed. The time ends may have any joint law. Pin all tangential lateral links, including time links. Each \(X_i\) consists of the two spatial sections after i intervals, \(0\le i\le n\). Use all free spatial links in a section. O in step i consists of the middle sections of interval i to \(i+1\). V there can be the links of the two intervals in a band of spatial depth w from the side, with both endpoints strictly between their respective times, where \(0<w<r/2\). Reduce w if needed. The unobserved part has positive physical width. U fits strictly inside an ordinary four-cube with a fixed free margin inside the final two sections and the sides. A single arm uses just one interval at a time, and an ordinary continuation around U with an end pin or exterior law on its far side. In that version require that the source affects the continuation only through the current section. In the paired version this is automatic for exterior sources by plaquette separation. For all versions additional common data outside the whole construction may be fixed, as long as the specification inside given the ends and sides is ordinary.
+
+I record how to get the two local facts used here. Throughout use the fixed reference coupling and calendar in §§3,9. I used the source statements of (I0)–(I6) with F.1(a),(b) and its extra outputs. (I7) is needed for using other matched couplings on the reference period. There is no assumption on the running coupling read out from a physical experiment. The derivations of the projected event estimate and the unconditioned shell estimate are in §9. In particular the inverse power cost of the common-list comparison is allowed to grow. No conditional estimate on the whole tower is used.
+
+* Given any \(X_i,X_{i+1}\) and S, there is a proposal for O generated only from V and S. It has a private acceptance test for which the accepted sublaw is bounded by T times the true law of O and the chance of rejection is at most \(\eta=1/256\). T is fixed and finite, uniformly in all the pins. To see this directly with fixed w, cover the part of each middle section at depth \(\ge w/2\) by a separated net of four-cube centres on the section at spacing h, with \(h\ll w,s\) fixed. The net covers up to distance h, and the count D is bounded in terms of \(r,s,w,h\). Delete current list bases in turn out to \(2h\) from each centre. Retain current bases within \(2d\) of the deleted subset as the common list. The only additions needed are within \(d/5\) of this common list. Take \(d\ll h/(D+1)\) fixed, rounded down in links. This is the tower locality at distance d, since the other retained bases and the tangential test boundary at \(5h\) are separated. The padded cube at \(7h\) fits freely. Ancestors of a final base moved less than \(h/4\) in total, including rounding, since only new bases require moving to a retained ancestor. A final base of depth at least \(w/2\) would have had its ancestor inside the removed \(2h\) at the turn of the nearest centre. Thus the last list is available from V and S. Empty replacements can be skipped.
+* More explicitly at each deletion, the new list produces the proposal for the preceding one by generating the local tower and drawing the deleted links from the reference conditional law given the tower. On the test consisting of the old list in the cube and the unchanged test boundary, the reference proposal assigns the region of density above \(e^\Lambda\) relative to truth mass at most \(C\exp(C_0-c\Lambda^{1-\xi})\). Indeed truth there is at most \(e^{-\Lambda}\), including any singular part. Apply (17) and its fine-step continuation as in §9.2. For fixed small d, the coarse count is bounded, \(b_m=O_d(1)\), \(b_{m'}=O_d(1+\log\Lambda)\) and \(l_m^{m'-m}\le C_d b_{m'}^{93}\Lambda\) by failure of the next collar to fit. Taking d small and using \(l_m\to\infty\) makes \(1/\theta\le C_d\Lambda^\xi\) for some \(\xi<1\). For fixed padded geometry the unconditioned shell comparison of §9.3 changes this error by at most a fixed factor, uniformly over the padded exterior. The accepted domination extends to unchanged data by disintegrating on the test boundary, where the same conditional Wilson filling occurs. Thus at operation j one has \(P_jK_j f\le T_j P_{j-1}f+\eta_j\) for \(0\le f\le1\), where \(P_j\) is the true list law after deletion j and \(K_j\) generates the preceding list. Choose prices in **reverse deletion order** so that \(\eta_j\prod_{k>j}T_k\le\eta/D\). The composition then has price \(T=\prod_j T_j\) and error at most \(\eta\). Take the minimum of its law and T times truth to get the acceptance test by taking a density against their sum. The test can depend on pins and the proposed O. It is never disclosed. This derivation applies to both sections at once, counting all centres in D. Later, for varying w, §§25 and 31.1 give the quantitative choice \(T=\exp[C_\epsilon(2+r^3+(r/w)^2)^{1+\epsilon}]\).
+* In U, the density of the conditional law given the whole exterior of the free enclosing cube relative to one fixed reference marginal is in \([H^{-1},H]\) for some physical H. Indeed factor on two concentric tangential shells with fixed free separation inside that cube. The shell log cross ratio is bounded by §9.3. Integrating the cross-product inequalities over a second pair of endpoints bounds the likelihood ratio on the inner surface. Integrating the ordinary inside filling gives the bound for U. A smaller fixed free spacing suffices if needed to meet the late-level hypothesis. The same bounds persist on averaging over any exterior information.
+
+In particular the proposal rejection is small given the two *cuts*, even if the true law of V under these pins is exceptional when viewed under a different pair of pins. Its mean given V need not be small. This distinction is used next.
+
+#### 36.2. The quantity that pays for an exceptional posterior
+
+**PROVED.** Work at fixed S and subtract the mean of G. For the analysis generate all n coins. Let \(C_i\) be the history of coins and selected readings before i, with S implicit. Put
+\[
+ F_i=E[G\mid C_i,X_i],\qquad
+ M_i=\inf_a E[|F_i-a|\mid C_i],\qquad
+ L_i=E[|G|\mid C_i].
+\]
+The infimum is pointwise over real centres. It is achieved by a conditional median, for instance the lower half quantile, by integrating the one-sided slopes of absolute value. The original field, not a proposal measure, is used here. We have \(0\le M_i\le L_i\). Given \(C_i,X_i\), everything used subsequently is independent of G by the product of the plaquette factors and free link measures. In particular \(F_{i+1}=E[F_i\mid C_{i+1},X_{i+1}]\). Conditional Jensen using the old centre gives \(E[M_{i+1}\mid C_i]\le M_i\). Thus M is a nonnegative supermartingale, dominated by the martingale L.
+
+Write \(E_i\) for expectation given \(C_i\). Let
+\[
+ u_i=E_i[(F_i-E[F_i\mid C_i,O])^2],\qquad
+ v_i=E_i[(M_{i+1}-M_i)^2].
+\]
+On tails O screens \(F_i\) from \(X_{i+1}\). On heads the new prediction is still a projection of \(F_i\). It follows that
+\[
+                 \sum_{i<n} E u_i\le2 E G^2 .                      \tag{78}
+\]
+Indeed the expected squared norm drops by at least \(E u_i/2\) at that step. There is no fourth moment.
+
+Here is the complementary estimate, which does not involve a source weight on a posterior rejection probability:
+\[
+                   M_i\le 4\sqrt{T u_i}+3\sqrt{v_i}.                 \tag{79}
+\]
+Fix \(C_i\). Let \(f=F_i\), c a median, \(a(O)=E[f\mid C_i,O]\). Take two independent copies given V and use the same proposal on them and their respective acceptance tests. Denote the rejection probability given V by b. It is the same for each copy. Put \(B=\{b\le1/16\}\). Then \(P_i(B^c)\le16\eta\). On heads let \(M^+\) be \(M_{i+1}\) as a function of V. At every V it is at most \(E[|f-\tilde f|\mid C_i,V]\), by using an independent draw \(\tilde f\) of f as centre and projecting on the next cut. On joint acceptance charge this last absolute difference to the two discrepancies from \(a(O')\) at the common proposal. Their total mean restricted to acceptance is at most \(2\sqrt{T u_i}\) by Cauchy and the accepted sublaw given the cuts. On a failure bound the difference by \(|f-c|+|\tilde f-c|\). The two terms charged to their **own** rejection cost at most \(2\eta M_i\) in expectation, because f is given by the entering cut and history. On B each crossed term costs at most \(M_i/16\), by independence of the other original given V from the test and coins on the first. Thus
+\[
+ E_i[1_B M^+]\le2\sqrt{T u_i}+(2\eta+1/8)M_i .
+\]
+The left side is at least \((1-16\eta)M_i-\sqrt{2v_i}\), since the actual heads branch has probability \(1/2\). This proves (79). In particular an exceptional V can carry essentially all the conditional second moment. If it carries the absolute deviation, the change from \(M_i\) on the complement is charged to \(v_i\). The proof never equates the expectation of two conditional moments multiplied together to the expectation of their product before conditioning.
+
+For completeness,
+\[
+                        \sum_{i<n}E v_i\le17 E G^2.                 \tag{80}
+\]
+Write \(d_i=M_i-E_iM_{i+1}\), \(A=\sum_{i<n}d_i\), \(L^*=\max_{i\le n} L_i\). We have \(\|L^*\|_2\le2\|G\|_2\). Indeed stopping at the first crossing of z gives \(zP(L^*\ge z)\le E[L_n1_{\{L^*\ge z\}}]\), by conditioning at each possible first crossing. Integrate twice this inequality over positive z and use Cauchy. Next
+\[
+ E A^2\le 2\sum_i E[d_i E_i\textstyle\sum_{j\ge i}d_j]
+        =2\sum_i E[d_i(M_i-E_i M_n)]\le2 E[A L^*].
+\]
+So \(\|A\|_2\le4\|G\|_2\). Expanding the squared increments gives
+\(\sum_i E v_i= E M_n^2-E M_0^2+2\sum_i E M_i d_i
+\le E G^2+2E[L^* A]\).
+This proves (80). Squaring (79) and summing gives the reusable estimate
+\[
+ \boxed{\qquad\sum_{i<n} E M_i^2\le (64T+306) E G^2 .\qquad}         \tag{81}
+\]
+All conditional calculations can start again at any history. No summation over possible sizes of the source or exceptional sets is required.
+
+#### 36.3. Ending the observation
+
+**PROVED.** Stop before trial i, keeping just \(C_i\). By screening at \(X_i\) and the density bounds for U, the change of the forecast of G on seeing U is bounded pointwise by \((1+H^2)M_i\). Indeed the posterior on \(X_i\) is reweighted by a likelihood at most \(H^2\). In both expectations subtract the **same** median of \(F_i\). Average its squared bound over a uniform i independent of the whole process. This gives (77) with \(C=(1+H^2)^2(64T+306)\). Equivalently, summing the actual squared gains at every possible stopping place costs at most this constant times the original variance. The uniform prefix is part of the observer. An observer that adds the unused bands and then takes the difference of the two forecasts need not satisfy (77) by monotonicity.
+
+**PROVED size rule.** With fixed r, w, s and U, a prefix chosen uniformly in the second of two blocks of n contributes at most the same numerator divided by n, starting the calculation at \(C_n\) with source \(F_n\). In fact the sum of the costs in both blocks is bounded by the *one* numerator in (81), since (78) and (80) use just the initial norm. A uniform prefix in the doubled block therefore halves the certified bound for a given entering variance. The proof works as well after conditioning on any prior history which preserves the ordinary filling of the unspent intervals. This step controls the conditional gain from U. It does not bound \(\|E[G\mid S,J]\|_2\).
+
+
+### 37. Paying a logarithm for the final observation
+
+**PROVED, same physical hypotheses.** The dependence on H in (77) can be reduced to a logarithm. This allows the output U to grow to a section with a **power-law shrinking** missing margin. It also allows a complete section at a price specified in §38. First, the following version is independent of the shape of U. Let
+\[
+       B_i(G)= E[G\mid C_i,U]-E[G\mid C_i].
+\]
+Require screening through \(C_i,X_i\) and, for almost every \(C_i\), that the law of U at each remaining value of \(X_i\) have density at most D relative to its mixture at \(C_i\), \(D\ge1\). It suffices to use \(D=H^2\) in §36. Allow a different U at each prefix subject to the same conditions and separation. Then
+\[
+ \boxed{\quad \sum_{i<n} E B_i(G)^2
+       \le C_1 T(1+\log D+\log(2n))\, E G^2 .\quad}                \tag{82}
+\]
+Here and in this section numerical constants are absolute. Use the minimum with (81) times \((1+D)^2\) for fixed D. For an independent uniform prefix divide (82) by n. All G are allowed simultaneously. In particular choosing G using a rule fitted separately to the realized prefix is **not** allowed. The shift by any initially known conditional mean is free.
+
+#### 37.1. Bounded inputs in a block
+
+The needed elementary contraction is rederived here. It is the unweighted mechanism of §26. For a source W fixed at entry, with its posterior \(F_i^W=E[W\mid C_i,X_i]\), put \(s_i^W={\rm sd}(F_i^W\mid C_i)\). One has
+\[
+                    E_i s_{i+1}^W\le(1-k)s_i^W,\qquad
+                           k=1/(16T),\quad T\ge3.                  \tag{83}
+\]
+The same proof works after starting at any history, with a source selected at this start. At fixed \(C_i\) centre and normalize \(F_i^W\) to a variable f of variance one, omitting the trivial constant case. Set \(u=E_i[(f-E[f\mid C_i,O])^2]\), \(d=E_i{\rm sd}(f\mid C_i,V)\). Tails gives at most \(\sqrt{1-u}\) and heads at most d by the two screening statements of §36. Take copies independent given V with one common proposal and write b for the probability of rejection given the original field and history. Put \(q=E[f^2\mid C_i,V]\), \(b_V=E[b\mid C_i,V]\). The mean square of the difference of the copies divided by two is \(1-E_i(E[f\mid C_i,V]^2)\). By joint acceptance and the sum-of-squares inequality it is at most
+\[
+               2T u+2E_i[b f^2]+2E_i[b_V q].
+\]
+The first rejection term without its factor two is at most \(\eta\), since f is on the entering cut. Also \(E_i(\sqrt q-1)^2\le2(1-d)\), so \(E_i[b_V q]\le2\eta+4(1-d)\). The left side is at least \(d^2\). Hence \(2Tu+10(1-d)\ge1-6\eta\ge 3/4\). The deficit from one of the average on the two branches is at least \(u/4+(1-d)/2\), which is at least \(1/(16T)\) (use \( (3/4)\min(1/(8T),1/20)\) for large T, and increase T to at least 3 throughout). This proves (83) with the convention \(T\ge3\).
+
+For \(j\le i\), if \(|W|\le R\) with R known at \(C_j\), the posterior on the entering cut at i has standard deviation at most R. Its conditional mean squared fluctuation bounds that of the U forecast by Jensen. Thus
+\[
+                   E_j B_i(W)^2\le R^2 e^{-k(i-j)}.                 \tag{84}
+\]
+This bound does not spend D. The step from a conditional standard deviation to its square used the bound on W. Applying it directly to G is the error the next argument avoids.
+
+#### 37.2. When a rare part can matter
+
+**PROVED.** Suppose \(E G^2=1\), and put \(q_i=E[G^2\mid C_i]\). Under the probability \(Q\) of density \(G^2\) relative to the actual law (coins included), \(q_i>0\) almost surely. For \(s<t\) and \(0<c<1\),
+\[
+                    Q(q_t<c q_s)\le c.
+\]
+Indeed one integrates \(q_t\) on the specified event and bounds it by \(c q_s\). This is a calculation only. All forecasts are under the actual law. Outside a set of Q-probability at most \(n^2 c\), no such fall occurs at any pair of indices \(0,\ldots,n-1\).
+
+Set \(A=4D n^5\), \(B=2Dn\) and \(m=\lceil k^{-1}\log(A^2(2n)^2)\rceil\). For \(i\ge m\) split G into three disjoint parts, with \(j=i-m\):
+\[
+ \begin{array}{ll}
+ W_1&\text{on } |G|\le A\sqrt{q_j},\\
+ W_2&\text{on } |G|>A\sqrt{q_j},\quad |G|>B\sqrt{q_i},\\
+ W_3&\text{on } |G|>A\sqrt{q_j},\quad |G|\le B\sqrt{q_i}.
+ \end{array}
+\]
+These parts can change with i. By (84) the mean squared effect of the first is at most \(A^2e^{-km}\le(2n)^{-2}\). For the second,
+\[
+   E[|W_2|\mid C_i]\le\sqrt{q_i}/B,\qquad
+   |B_i(W_2)|\le(1+D)\sqrt{q_i}/B .
+\]
+This uses the conditional likelihood bound and screening since the selection uses just G and history up to i. At \(q_i=0\) take zero. Thus the squared effect costs at most \(1/n^2\). For the third, by nested orthogonal projections \(E B_i(W_3)^2\le E W_3^2\), exactly the Q-probability of its support.
+
+For any realized path put \(g=|G|\). Two visits to the third condition at i and \(i'\ge i+m\) entail
+\[
+               q_{i'-m}<g^2/A^2\le(B/A)^2 q_i .
+\]
+If \(i'-m=i\) this is impossible. Otherwise it is a fall of the type just estimated. Take \(c=(B/A)^2=1/(4n^8)\). Outside the exceptional paths there are at most m visits. Thus the total of the third costs is at most \(m+n^3c\). The first m indices have total cost at most m even with no split. Add the squares with factor three and rescale G, giving (82) including \(m\ge n\). The key is that a large value of the source is compared to the actual changing second moment **twice**, at entry and exit. A single history cannot keep changing a formerly negligible part to an appreciable one at remote blocks without a large reverse change. No assumption of bounded entropy of \(G^2\) is required.
+
+
+### 38. An output section missing only a thin spatial margin
+
+**PROVED conditionally.** Use the two-ended tube of §36, with fixed positive r and s. Let \(U_g\) contain *every* spatial link on the middle section at spatial depth at least g at both endpoints, \(0<g\le g_0\) small, and use \(U_0\) for the whole free section. Distances are physical. With \(\ell=\max(g,1/a_0)\), the D needed in (82) obeys, for any \(\epsilon>0\),
+\[
+                    \log D\le C_\epsilon(1+\ell^{-2-\epsilon}).    \tag{85}
+\]
+Here \(g_0\) denotes just a margin cap, unrelated to the calendar coefficient. The conditioning may include every tangential lateral pin, both time pins at the current cut, and any past history as in §36. The constant can depend on the fixed pitches and is uniform in their number. The estimate is a likelihood comparison for the *joint* law of these links. It is distinct from a separate bound at every one of their points.
+
+#### 38.1. A separating surface with a narrow outer edge
+
+Fix the lateral data. Take the two current spatial sections as one input x and the proposed U values as u. Let Z be the positive partition function with these data. For two input pairs \((x,u),(x',u')\), a separating list z between the inputs and U splits Z as an integral of \(l(x,z)r(z,u)\), with factors that depend only on one pin set allowed. Indeed faces and links on the separator can be assigned once, with conditional independence of the two open regions. The affinity of the two z laws is at most
+\[
+                \sqrt{Z(x,u')Z(x',u)/(Z(x,u)Z(x',u'))},
+\]
+by applying Cauchy to the two crossed products. If a *single* probability Q on z has for each pair a submass at least \(1-\eta\) dominated by \(\mathcal T\) times the z law, the affinity is at least \((1-2\eta)/\mathcal T\), by intersecting the submasses against Q and bounding below by the smaller density. This bounds both directions of all cross ratios. Integrate first in \(u'\) to compare the two normalized laws at u, then average in \(x'\) to compare with any mixture. The Markov property for the two current sections removes past observations. Thus one may take \(D=(\mathcal T/(1-2\eta))^2\).
+
+For \(g a_0\) larger than a sufficiently large fixed constant, construct a closed surface around \(U_g\). Work first in lattice units. Write d for spatial depth, and choose \(d_0\) a small fixed physical length in links, well below s and r. Take as footprint all spatial unit cells with minimum vertex depth \(d_c\ge \lfloor g a_0/2\rfloor\). Over each such cell include the closed stack from \(-h_c\) to \(h_c\) about the middle time, where \(h_c=\min(d_c,d_0)\) rounded in links. Use all boundary links of this union of four-cells as z, including any lower dimensional joins between the inside and outside complexes. A face using an interior link cannot use an exterior link except through this list. Every link of \(U_g\) lies strictly inside. Include cells on either side of the middle time. At the upper and lower plates the height is comparable to the capped depth, and adjacent stacks differ in height by at most one link. At the outside of the footprint the vertical wall has height \(O(g a_0)\) and distance at least \(g a_0/3\) in the spatial directions from U. Thus at every z base a four-cube of radius a sufficiently small constant times its capped depth is free of **all** pins and U, with room for the test and the padding. This is why a flat box of fixed height with vertical walls at depth g is unnecessarily expensive.
+
+Here is the count in physical units. For each dyadic range of capped depths \([d,2d)\) choose a maximal separated net on z at spacing \(l=c d\), with c fixed small. At small d the spatial layer has volume \(O(d)\), and all its bases have time coordinate of size \(O(d)\). Disjoint four-cubes of radius \(l/3\) therefore give \(O(d^{-2})\) centres, including the vertical edge. At the fixed cap the count is bounded. There are at most \(C(1+g^{-2})\) centres in total. The \(10l\) cubes can be coloured with a fixed number J of colours so those of one colour are disjoint, since intersecting centres have comparable capped depths by the Lipschitz bound and their number is bounded by packing. Rounding is harmless by the assumed lower bound on \(ga_0\).
+
+#### 38.2. A single proposal with no pins read
+
+For clarity I spell out the use of the many-cell estimates, since the spatial edge in this calculation is different from that in (54). Put \(M=\max(M_0,1/g)\) for fixed large \(M_0\). Process the colours in order. Around a centre delete the current list inside \(2l\), taking a comparison distance \(h=\lfloor c' l a_0\rfloor\) links, test and padding radii \(5l,7l\). Retain as common bases those within \(2h\) of a deleted base, adding only the possible tower reads within \(h/5\) of them. At most J changes lead backwards from any hypothetical survivor to an original base. At each change the distance moved is at most \(2c'l\) and the scale there is comparable to the capped depth times c. For small enough \(c'\), depths stay within a factor two along such a chain, so the total movement is less than one quarter of the net spacing at its original base. Just after processing its covering centre, this ancestor would have been inside \(2l-2c'l\), a contradiction. Hence the final list is empty. The reverse draws therefore define a proposal Q with no input whatsoever from x or u.
+
+The cost estimates can be obtained on the same fixed reference torus. To recall the small-cell calculation, take \(\Lambda=M^4\), \(l\ge c''/M\), and any small \(\xi>0\). Failing the extra steps in §9 gives \(h/a_m\le C b_m^{2001}\) and \(h/a_{m'}\le C M^4 b_{m'}^{93}\), so both b's are \(O(1+\log M)\). Count just the cube of side \(O(l a_0)\) to bound \(C_0\) by \(C(1+\log M)^{8005}\). Using \(l_m^{m'-m}\le C M^4 b_{m'}^{93}\) and taking the maximum cell width sufficiently small gives \(1/\theta\le M^\xi\) after increasing \(M_0\). The local shell price in logs is at most \(M^\xi\) by §25.1: in §9.3 cap the radius at \(\varrho\asymp l a_0\), put \(\lambda=M^{\xi/12}\varrho/t\), and count only that cap in the interlaced comparison. Then \(\log(2+a_0/t)\le C_\xi\log\lambda\), the one-layer bound is \(O_\xi((1+\log\lambda)\lambda^{33/10})\) in the short case and \(C_0\le\lambda^5,\ 1/\theta\le\lambda^{1/20}\) in the inductive case. The interlaced likelihood is capped in logs by \(\lambda^8\), so (18) gives the \(\lambda^6\) bound as before, at most \(C M^{\xi/2}\) at the required spacing. No projection test is made on the extra lists read by the tower.
+
+At each colour condition on the exterior of all its padded cubes. Inside them the proposal outcomes with unchanged test boundaries are independent. The tail of one positive log density under its own proposal is at most \(C\exp(2M^\xi-M^{-\xi}z)\) for \(0\le z\le M^4\), by applying the event comparison to the region of truth probability at most \(e^{-z}\) and paying for the free padding. The actual outside reweights both laws through the unchanged boundary only. Thus unaltered data between the two boundaries cause no further density factors. Truncate each positive log at \(M^4\). Its exponential moment at rate \(M^{-\xi}/2\) is at most \(C e^{2M^\xi}\) by integration. With \(O(M^2)\) summands this gives an error at price \(e^{Z_i}\) of at most
+\[
+      C M^2 e^{2M^\xi-M^{4-\xi}}
+                   +\exp(C M^{2+\xi}-M^{-\xi}Z_i/2).
+\]
+The first term accounts for truncation. The calculation is conditional on arbitrary x and u because no padded cube meets them. Use \(Z_i=M^{2+3(J+1-i)\xi}\), choosing \(3(J+1)\xi<\min(\epsilon,1)\). Every error, even multiplied by \(\exp(\sum_{j>i} Z_j)\) in the reverse generation, tends to zero by the strict power differences. Thus for all large \(M_0\) the proposal has \(\eta\le1/256\) and \(\log\mathcal T\le C_\epsilon M^{2+\epsilon}\). The accepted sublaw here is obtained by taking the minimum against \(\mathcal T\) times truth, as in §36.1. This proves (85) in the stated range.
+
+If \(g a_0\) is below the threshold, simply bound the entire free middle section. To recall the cutoff calculation, separate it from each current section by one intervening spatial section. At a fixed time distance from both its bulk can be cleared by the same capped-depth nets down to a fixed large number of links. The last layer contains \(O(1+a_0^2)\) bases including all additions, since ancestry over the bounded colours limits their time drift to \(O(1)\) links at that depth. Fill the layer by independent Haar, at log price \(O((1+\log a_0)(1+a_0^2))\) from incident plaquettes. This extra outer multiplier is absorbed by the strict powers \(2+2\xi\) or larger in the negative errors just calculated with \(M\asymp a_0\). The same affinity argument on the two intervening sections bounds the log density for the whole middle, hence also its marginal, by \(C_\epsilon(1+a_0^{2+\epsilon})\). The remaining bounded meshes use the direct face count. This supplies (85) including \(g=0\). No bound for touching pins uniform in the cutoff has been inserted at this last step.
+
+
+### 39. Exact independent holes, for every exterior decision, with a shrinking gap in the old wall
+
+**PROVED conditionally.** There is a stronger application of (85) than (82). One can get *exact simulation* rather than a quadratic error estimate. The proof uses the two directions of time differently. It removes the number of sites altogether. No mask or decision is fitted to the field.
+
+Fix r,s as in §36. Tile part of a time wall by disjoint spatial cubes of half-side r with enough slack for the boundaries. Draw the tubes up to times \(\pm(n+1)s\) forming a slab. On the old thin section A, include all usual spatial links except the following omissions inside the cubes. In each cube keep \(U_g\) of §38. Omit the **free** links in the outer margin that this leaves out. Keep tangential side links. All of the old wall outside the cubes can be kept. For \(g=0\) there is no omission.
+
+The new experiment reads the slab. At each candidate it makes an independent hole leaving **every link meeting a spatial cube of half-side \(r/3\) unobserved, throughout the slab including its ends**. At an intact site it may use the full slab there. It reports the mask. One may omit far more links than this prescription by keeping on a hole just the tangential sides and the available bands in the proof. Rounding can reduce the indicated hole by a link for slack. No data off the slab are needed. Take as exterior the common exterior of the open tubes including the tangential sides and time caps. Its law may be arbitrary, with the ordinary conditional fillings of the tubes. All conclusions are joint with that whole exterior.
+
+There is a constant \(k>0\) fixed under refinement, and one may take
+\[
+ \boxed{\quad p_n(g)=\frac1{1+E_n(g)},\qquad
+ E_n(g)=8D^4 e^{-kn},\qquad
+ D=\exp[C_\epsilon(1+\max(g,a_0^{-1})^{-2-\epsilon})].\quad}       \tag{86}
+\]
+Here p is the probability of a hole. Any smaller independent probabilities work as well. A single randomized map from the new experiment generates the exact old A law for **every** choice of the external field, averaging over the independent mask. In particular for every exterior reading G and convex function with integrable scores,
+\[
+                 E\Phi(E[G\mid\text{new}])
+                           \ge E\Phi(E[G\mid A]).                   \tag{87}
+\]
+G may also be a vector. An exterior experiment already supplied in common may be kept. There is no loss at very small prediction norm. This also works conditionally on extra exterior information. The map does not identify missing actual links or necessarily copy links on the input and output lists inside the patch. Exactness is for the output jointly with the exterior, including a whole remote source, after integrating the mask.
+
+**Physical size step.** Fix \(0<\alpha<1/2\), choose \(\epsilon>0\) with \((2+\epsilon)\alpha<1\), and take a margin \(g_n=c n^{-\alpha}\) rounded out, or use the exact depth threshold before rounding. At all sufficiently large n, uniformly through refinement,
+\[
+                         E_n(g_n)\le e^{-kn/2},\qquad
+                         1-p_n(g_n)\le e^{-kn/2}.                   \tag{88}
+\]
+There can be any number of columns and their joint inputs may be arbitrarily correlated. The certified upper bound on the required intact fraction squares upon doubling n, while the missing margin in the old wall decreases by \(2^{-\alpha}\). More precisely the actual quantity propagated inside the proof is a conditional standard deviation, with no reset of the law at the join. Its multiplier for another n steps is \(e^{-kn}\). The new end cost in (86) is allowed to rise as \(\exp(O(n^{(2+\epsilon)\alpha}))\). The same terminal tube can be extended and the same tests used in each block. The time pitch, transverse sizes of the holes and lattice coupling do not change. This is an ordinary-field result for a neutral as well as a charged input. The estimate does not bound the remaining signal on the sides.
+
+For the **complete old wall**, the conclusion applies as written at \(g=0\), with \(E_n(0)\le 8\exp[C'_\epsilon(1+a_0^{2+\epsilon})-kn]\). Thus depth proportional to \(1+a_0^{2+\epsilon}\) suffices even with a vanishing intact fraction on taking a large constant. For fixed physical depth this part still has a cutoff price. The shrinking margin in (88) belongs to the **initial** experiment. The order of taking this margin to zero and taking the continuum limit is significant.
+
+#### 39.1. The one-site likelihood calculation
+
+Fix the side data, call the pair of arm ends y and the pair of sections at times \(\pm s\) x. Write P for the ordinary filling. Given x, the distribution of \(u=U_g\) is independent of the rest of the arms. Use as reference measure \(\rho\) the law at one fixed x with the given sides. By (85) its density
+\[
+                    h_u(x)=dP(U_g\mid x)/d\rho(u)
+\]
+is between \(1/D\) and D pointwise. The proof uses only the two adjacent lengths s to obtain this statement. In this section the list J consists of independent half-probability choices at **all n** pairs of intervals and their chosen V bands, no random stopping. It is available at any hole. Write \(P_y\) for the law given y, with the sides always fixed, and
+\[
+       b_y(j,u)=E_y[h_u(x)\mid J=j],\qquad
+       b_y(u)=E_y h_u(x).
+\]
+These are normalized densities relative to \(\rho\) and obey the same bounds.
+
+Now run (83) **from x towards y**, for an arbitrary prior \(\pi\) on y, with source \(h_u(x)\) for each fixed u. The source is on the first cut. The initial distribution of x is whatever this prior and the true Wilson bridge give. At an intermediate cut the inner and outer intervals are independent given the cut pair, since the arbitrary weight only reweights the final pair y. The same remains true with earlier chosen lists on the inner side. With an atomic prior one can first condition on the cut inside y and then integrate against the posterior on y. All the acceptance bounds used at a step hold for each pair of its endpoints. Thus (83) gives
+\[
+       \int \pi(dy) E_y |b_y(J,u)-b_\pi(J,u)|\le D e^{-kn},
+      \qquad b_\pi(j,u)=E_\pi[h_u(x)\mid J=j].                     \tag{89}
+\]
+Indeed the final prediction given \(J,y\) is \(b_y\), and the conditional mean absolute deviation is at most the conditional standard deviation. The bound is for each u, with no factor counting possible u's. This is a prediction of the *likelihood of the desired output*. It avoids squaring an arbitrary source under the wrong posterior.
+
+#### 39.2. Changing the order of choosing the pin and the output value
+
+**PROVED.** We need one function \(b(j,u)\in[1/D,D]\) satisfying
+\[
+                 \sup_{y,u} E_y|b(J,u)-b_y(J,u)|\le 2D e^{-kn}.   \tag{90}
+\]
+The order of the supremum and the expectation matters. In general (89) for an average prior provides no single posterior from that prior valid uniformly for all y and u.
+
+First fix u and a finite set of pins. For every Borel function a of j in the indicated interval form the finite vector of risks \(E_y|a(J)-b_y(J,u)|\). The upward closure of the vectors is convex by convexity of absolute value and pointwise convex combination of rules. Its closure contains the constant vector \(D e^{-kn}\). Otherwise taking the nearest point of that closed convex set to the vector gives a strictly separating linear functional by expanding the distance along each line segment. The coefficients are nonnegative by upward closure, and normalizing them to sum to one gives a prior contradicting (89). Thus a single a works at the finite pins to any positive extra tolerance. This is done **separately at each u**.
+
+Here are details for a measurable version and for all side data as well. At a fixed finite lattice, for each coin pattern use product Haar on the distinct read links, omitting everything already fixed. All free-section, J and U densities and their conditional ratios are continuous and strictly positive on the corresponding compact products of links and pins. They are integrals or ratios of integrals of the continuous strictly positive Wilson weights. Use separate coordinates for y and the common sides at their intersections. The bands stay strictly between the endpoints. Thus risks for *all* a bounded by D are equicontinuous in y, sides and u: bound differences by D times the integrated change of the observation density with a fixed numerical factor, plus the uniform change of \(b_y(j,u)\). This continuity need not be uniform in the mesh. Take finite nets of sides, u and y fine enough to spend at most \(D e^{-kn}/2\), use the preceding finite rule at each pair of side and u net points to the other half of this tolerance, and extend by nearest points with ordered ties. This gives (90) with Borel choices. If \(U_g\) is empty one simply copies the common data.
+
+Now normalize. Let \(s(j)=\int b(j,u)\rho(du)\) and \(K(j,u)=b(j,u)/s(j)\), always with the actual sides used in \(\rho\). Since each \(b_y(j,\cdot)\) has mass one,
+\[
+   E_y|s(J)-1|\le 2D e^{-kn},\qquad
+   |K(j,u)-b(j,u)|\le D^2|s(j)-1|.
+\]
+The second bound uses \(K\le D^2\). Consequently, simultaneously for all y,u,
+\[
+  |E_y K(J,u)-b_y(u)|\le 2D(1+D^2)e^{-kn}
+                     \le 4D^4 e^{-kn} b_y(u).                      \tag{91}
+\]
+This passage from a separately fitted predictor to a normalized probability kernel costs only powers of D. In particular no net cardinality enters the physical estimate. Taking the supremum *inside* the integral over j in (90) was unnecessary.
+
+#### 39.3. Independent decisions on the field
+
+On a hole make the independent auxiliary readings J and draw from \(K(J,u)\rho(du)\). With y known at an intact site use the density
+\[
+                     \frac{b_y(u)-p E_y K(J,u)}{1-p}
+\]
+against \(\rho\). It is nonnegative by (86),(91) and has mass one. The expectation in this formula is a Wilson integral computable from the pins, with no need for the actual unreported field. The mixture over the independent coin gives exactly \(b_y(u)\rho(du)\). At disjoint positions condition on the entire exterior, use independent coins and private draws, and multiply the laws: every face using a free interior link lies within its own closed tube. Copy the exterior portion of the old wall. Integrating the exterior proves exactness at every number of positions. Conditional Jensen on the privately generated output gives (87). Thus the scheme works also for the ordinary posterior at the observed mask. The intact site does not merely copy its actual old patch. It supplies the small positive remainder, which is essential for exactness.
+
+**PROVED, uniformity beyond scalar scores.** The same new report can perform any randomized decision on the old data with the same joint law with all the exterior variables, by feeding this synthetic old list to the rule. The proof is existential and makes no computational efficiency claim. It requires no decisions made on rejected field configurations and no hypothesis that the exterior signals are independent. The test of §35 is included by choosing a positive-part score, with no term proportional to the number of candidates.
+
+
+### 40. A connected observation across the margin, made of the field itself
+
+**PROVED.** At fixed physical size there need not be any open physical region on the old wall without readings. One can keep **all** the straight parallel transports of a three-dimensional grid crossing the margin of §39, with no added noise, in addition to every reported fine link of that theorem. A grid spacing between \(m_0\) and \(2m_0\) **lattice** links suffices, with
+\[
+                  m_0=\lceil C(1+\log a_0)^2\rceil.                \tag{92}
+\]
+Physical spacing tends to zero. All functions joint in these variables, including all closed Wilson lines of the grid and combinations with fine readings, are then allowed. The independent hole probabilities (86)–(88) hold with a fixed increase of D. The growth in (92) is a sufficient condition. It is not a claim of sharp resolution.
+
+Take spatial and temporal pitches with integral link counts, allowing bounded rounding. Choose a grid aligned with the spatial faces of the cubes and of their smaller concentric cubes at depth g. For instance use a regular cubical array, subdivide the intervals of each coordinate between successive designated planes into integer lengths between \(m_0\) and \(2m_0\), and take products. This subdivision exists for each length \(l\ge m_0\) by using \(\lfloor l/m_0\rfloor\) nearly equal lengths. Assume sufficient mesh for a fixed n. The statement also holds for simultaneous limits if the rounded margin and spacings permit these subdivisions. One can round the margin further out to \(m_0\) links if needed. All links of the grid not already prescribed by the fine observations are straight products along edges in the margin. This includes edges with endpoints on a boundary. Each needed edge has its middle half disjoint from the given fine links and from every other path. Edges running on an already read face are computed directly. The powers of n in (88) are unchanged when the margin increases slightly.
+
+#### 40.1. Spreading a change in a product
+
+**PROVED directly on the ordinary SU(2) Wilson law.** On each needed edge select every other link in its middle half, omitting end links of that half if needed. At least \(m_0/6\) can be used for large \(m_0\). No plaquette contains two selected links. Indeed even distinct collinear links of the same line do not belong to a common unit square. Parallel lines supporting different edges are either the same line or separated by the grid pitch in some transverse direction. For edges in distinct directions, a point in the middle half of one has its running coordinate at distance at least \(m_0/4-1\) from the corresponding grid plane of the other. Periods are taken large enough to avoid degenerate faces. The assertion holds equally inside each pinned spatial region at the middle time.
+
+Condition on every field link except the selected links. The selected links are then independent. Each log density along a unit-speed great circle in the quaternion sphere has second derivative bounded in absolute value by \(6\beta\). Every incident plaquette contributes a constant times a real linear functional of a unit quaternion or its conjugate, of norm at most \(\beta\). There are at most six. Multiplication by fixed intervening factors and inversion preserve the estimate. After absorbing the fixed links we have independent factors \(Z_1,\ldots,Z_l\) with that property.
+
+Let f be the density of their product relative to normalized Haar. Write \(P_j=Z_1\cdots Z_j\), \(P_0=1\). Product Haar becomes product Haar on these prefixes by successive invariance. To change \(P_l=z\) to \(\exp(t A)z\), for a unit imaginary quaternion A, change
+\[
+                 P_j\ \mapsto\ \exp(jt A/l)P_j .
+\]
+On every fibre the change preserves the integrating measure, and the new j-th factor is \(P_{j-1}^{-1}\exp(t A/l)P_j\). The second difference of its log density at \(t,-t\) relative to zero is at least \(-6\beta t^2/l^2\), by integrating the second derivative. Sum, exponentiate half and integrate over the common prefixes. Cauchy gives
+\[
+           f(e^{tA}z) f(e^{-tA}z)\ge f(z)^2 e^{-6\beta t^2/l}.
+\]
+At a maximum of the continuous density f bound the second factor by that maximum. Since every unit quaternion is within angular distance \(\pi\),
+\[
+                    {\max f\over\min f}\le e^{6\pi^2\beta/l}.       \tag{93}
+\]
+The proof did not require the individual densities to be close to Haar.
+
+Split a long product into blocks of length at least \(l_*=\lceil 12\pi^2(1+\beta)\rceil\) and at most \(2l_*\). Each block has density between \(e^{-1/2}\) and \(e^{1/2}\) because the integral is one. In particular each dominates half of Haar. If the current density differs from one in supremum by b, convolution with the next block leaves an error at most \(b/2\): the Haar part gives exactly one after normalization, and averaging against a probability contracts the supremum. Thus l factors give a supremum error at most \(2^{1-\lfloor l/l_*\rfloor}\) when there is at least one block. Since \(\beta=O(1+\log a_0)\) by the calendar, C in (92) can make this at most \(a_0^{-8}\). This last numerical power can be increased arbitrarily by increasing C.
+
+#### 40.2. The joint, conditional experiment
+
+At most \(C_r a_0^3\) products per tube are needed. Given all unselected links, the density of the whole needed list relative to product Haar is in \([e^{-1},e]\) on sufficiently fine meshes, by multiplying \(1\pm a_0^{-8}\) and using \(|\log(1+t)|\le2|t|\) for \(|t|\le1/2\). Average over the hidden remaining links with the raw \(U_g\), the two cuts x and the lateral pins fixed. This preserves the two bounds. Use the reference of §39 times product Haar. The new \(h_u(x)\) for the **joint** output is between \((eD)^{-1}\) and \(eD\). Continuity also follows by eliminating one link per product with Haar, with the rest integrated over a compact set. The output is still separated from the arms by x. Repeat (89)–(91), using this larger D. Disjoint tubes still use independent kernels and grid edges wholly supplied by the exterior are copied. This proves the assertion. No (I2)–(I7) are needed for (93) or this Haar estimate itself.
+
+**Limitation.** This control of bare transports is partly a consequence of their approaching product Haar in the region without fine data. It is a real connected, gauge-covariant report, but the fine spacing alone does not give convergence of its long loops to nondegenerate continuum observables. For that reason I next keep the actual random variables made by the blocking rule of 2615 instead.
+
+
+### 41. An entire wall of the actual block variables, at increasing resolution
+
+**PROVED conditionally.** One can keep the **whole** spatial section of \(U_j\) made from the Wilson field \(U_N\) by the stochastic kernels in 2615, at the same time as the raw readings of §39, including the fine links of \(U_g\). Here j is an RG level, unrelated to a value of the observation J. The old experiment includes the outputs, not the noise seeds. Take a torus of the calendar with the actual kernels, and a middle section at time zero on the coarse lattice. No postulate about the limiting distribution of these outputs is made. An exact old law with the same kernel outputs on other lattices is covered if those kernels with the stated locality and final noise are available there. It suffices to use the matched calendar tori. A claim for every possible lattice using a release kernel on it is not needed.
+
+The additional premise is the explicit kernel (R4) of [2615 Appendix D.1](record/ym4d-opus56-free/snapshots/unwind-20261224.md#L1246), including the bound on its reading range from (R1). For this application, independent local seeds and final independent link noises with the displayed density bounds suffice. This is stronger information about a reading than using (I0) alone. The ordinary Wilson comparison still uses exactly the hypotheses specified in §36. No inference from bare lattice strings to a blocked string is involved.
+
+Choose \(0<\alpha<1/2\), and let j be the first sufficiently late index with \(d_j\ge n^\alpha\). Require \(N\ge j+1\). For large n,
+\[
+       d_j=n^{\alpha+o(1)},\qquad
+       g=C_*\frac{\log^2(2+d_j)}{d_j}=n^{-\alpha+o(1)}
+                                                                  \tag{94}
+\]
+in physical units. Indeed \(d_{j-1}<n^\alpha\) eventually and \(l_{j-1}\le\log\log b_{j-1}\) late. Up to rounding, the old raw margin here is g. At fixed n all sufficiently fine meshes qualify. At simultaneous limits one needs the displayed level available, and room for the tubes. Then the independent-hole theorem (87) holds for this **joint** old experiment at probability at least \(1-e^{-kn/2}\) for all large n. All implicit constants are uniform in N and the number of tubes under these conditions. The new holes still remove actual raw field columns of fixed positive width. The old blocked section has no strip lacking data. This is a comparison for the true marginal of the specified coarse output, not for an effective Wilson action put in by hand at level j.
+
+#### 41.1. What is local about these variables
+
+By (R4) an output link for step \(i\to i-1\) is made by drawing the finite site tags independently given the input, drawing the finite bond tags independently given those tags and the input, computing a prediction, and multiplying it on the left by independent noise. The latter has density
+\[
+           Z_i^{-1}\exp[-\beta_i c_p(1-\tfrac12{\rm tr}\,v)]
+\]
+against Haar. Hence that density lies between \(e^{-2\beta_i c_p}\) and \(e^{2\beta_i c_p}\), using \(e^{-2\beta_i c_p}\le Z_i\le1\). Generate finite tags by independent uniform numbers and cumulative sums in fixed order. Use independent noise variables themselves for noise seeds. The prediction and tags read only within \(C(J(i)+5)/d_{i-1}\) physical units of the base, allowing both endpoints. These statements are just the factorization of the kernel, so sharing a site tag between adjacent predictions causes no additional independence assumption.
+
+The full set of required fine links for each old coarse link, when all seeds are given, is contained in a ball about its base of physical radius
+\[
+        R_j\le C\sum_{i=j+1}^N (J(i)+5)/d_{i-1}
+                         \le C'\log(2+d_j)/d_j .
+\]
+Indeed \(J(i+1)\le J(i)+1,\ J(0)\) is fixed, \(j=O(\log d_j)\), and \(d_{i-1}\ge3^{i-j-1}d_j\). Take \(C_*\) in (94) large so that \(R_j<g/100\), with room for lattice rounding. Also \(\beta_{j+1}\le2b_{j+1}=O(1+\log d_j)\). These are the only numerical estimates on the block construction used below.
+
+Enlarge the old raw core to a central box of spatial depth at least g and \(|t|\le g/10\), retaining all links with both endpoints there. This is legitimate in (85): on the folded plates the height is at least \(g/2-O(1/a_0)\) up to the fixed cap, so all clearance estimates just decrease by fixed factors. We may also supply all exterior links needed at times \(|t|\le g/10\) that are outside the tubes and on the lateral boundaries. They are available on the new slab even on a hole. After simulating the enlarged experiment one can always project to the requested old section.
+
+Declare a coarse link special if its fine read ball is not contained in the union of the supplied raw regions. Equivalently for the estimate one can mark every base within a sufficiently thick \(O(g)\) neighbourhood of the spatial boundary of a cube. The other coarse links are computable from the enlarged old data and seeds. All the fine links for a special prediction are inside that one tube or in the available slab exterior near it. Leave slack between tubes, for instance a fixed positive spacing. The number of special links at one tube is at most
+\[
+                  M_j\le C_r(g+d_j^{-1})d_j^3 .
+\]
+To see this count coarse bases between concentric cubes differing in radius by \(O(g+1/d_j)\), after including one coarse cell of rounding for volume comparison. There are three spatial directions. There is no factor for the total physical area of the wall elsewhere.
+
+#### 41.2. Screening and the only price of the additional outputs
+
+Generate independently of the field the seeds of **all steps**, except the last independent noise for each special link. The generated seeds may be given to the simulator privately, with the same law as in the old experiment. Fix them throughout the one-site proof. Also fix the needed raw exterior portion, which is available. A special prediction is now a Borel function of the central raw filling at that site and the available parameters. Conditional on this filling, all special outputs there have a joint density between \(\exp(\pm2\beta_{j+1}c_p M_j)\) against product Haar, meaning the two reciprocal bounds. The seeds fixed above do not include those last noises. Average over the free central links given the enlarged raw core and the pair x. The same bounds hold. As a result the joint density of enlarged raw core and special outputs against the reference for that core times Haar satisfies the bounds used in (89) with
+\[
+                 D_{\rm block}= D\exp(2\beta_{j+1}c_p M_j).         \tag{95}
+\]
+The exterior parameter does not include any hidden end link. No recorded V or other past observation enters the definition of the central output. Given x the output is separated from both arms. Fixing the seeds changes none of their Wilson laws.
+
+There is a measurability issue, since the predictions need not be continuous in the fine fields. Here is a version of (90) that covers it. All densities are Borel by finite integration, normalizing at positive denominators. Take a countable list of step functions of J with values in \([1/D_{\rm block},D_{\rm block}]\), using rational cuts and rational values clipped to this interval in coordinate charts on each of the finitely many coin patterns. Their list is dense in bounded functions of this range for the \(L^1\) norm of product Haar on the reports. Indeed sets approximable in measure by the finite rectangle algebra contain it and are closed under complements and countable unions, by truncation to a finite union first. Approximate finitely many level sets of any bounded function. For fixed parameters and output u, the risk for any such function is continuous in y. The observation density and the numerator of \(b_y(j,u)\) are obtained by integrating continuous Wilson factors depending on y against bounded measurable functions independent of y. At fixed parameters on a finite compact lattice the variation in y is uniformly small by continuity of the Wilson factors and positivity of the integrated denominators. Densities of J are bounded uniformly over y at that mesh. Therefore the finite minimax proof of (89)–(90) first gives a single Borel rule with risk strictly below \(2D_{\rm block}e^{-kn}\) for all y, by taking the y net with smaller tolerance. Approximation by this countable family preserves the strict bound. Select the first member whose risk supremum over a fixed countable dense set of y is strictly below that bound. The selection is Borel jointly in u, the seeds and the other parameters. Continuity in y gives the claimed uniform risk. This argument also works for continuous predictions. It does not require any net in the space of arbitrary Borel functions of the pins.
+
+Apply the normalization and the independent remainder construction. The nonspecial coarse links can now be computed from the raw outputs and the fixed seeds. The special links are among the generated outputs. Multiplication across different sites is legitimate conditional on the seeds and exterior: after fixing the shared seeds the sole unrevealed random factors besides the disjoint Wilson fillings are the independent final noises in the special lists. Average over the seeds to obtain precisely the original joint distribution. This proves (87) at the price (95). Since \(\log D_{\rm block}\le C_\epsilon n^{(2+\epsilon)\alpha+o(1)}+n^{2\alpha+o(1)}=o(n)\) for an allowed \(\epsilon\), (88) follows. One may include the deterministic transports of §40 as well by first taking their conditional density bounds and then the final noise bounds if the spacing conditions hold.
+
+**Scope.** This step is at the original bare coupling throughout. The blocked variables are produced by the same conditional law as in the input, including the noise, with no fitting to the source. It does not show that the coarse section is a Markov separator for the fine field. Nor does exact recovery of its law prove that every continuum observable can be recovered to small *relative* prediction error. The gain is an increasing resolution with no gaps in the blocked report, coexisting with the fine observations and exact independent raw erasures at physical size.
+
+
+### 42. An input which doubles without a new hypothesis
+
+**PROVED.** Here is a precise recursion including the case of changing resolution. For a pair of n-step arms fix arbitrary tangential sides and take the **positive kernel before normalization**, with any nonzero finite positive measures on the entering and departing pairs of spatial pins, multiplied separately. Thus dependence within either pair is unrestricted. The product of the two measures is reweighted by the arm partition functions and normalized. This includes the start used in (89): the central filling weights the first pair and division by the fixed-y normalizer can be included in the last measure. Let \(c_n\) be the least uniform constant in
+\[
+ E\,{\rm sd}\big(E[f(X_0)\mid J,X_n]\mid J\big)
+                          \le c_n\,{\rm sd}(f(X_0))                  \tag{96}
+\]
+for the arms oriented in the running direction, with the random bands of §39 and every square-integrable entering signal. The sides are parameters. Take the supremum also over admitted meshes with the same physical cell constants. The cuts here are numbered in running order, which in (89) is the reverse of (77). Then
+\[
+               c_1\le 1-k,\qquad c_{n+l}\le c_n c_l.               \tag{97}
+\]
+Indeed (83) gives the first assertion, starting without any previous reports. Integrating the last l intervals gives a positive weight just on the join, so (96) applies to the first n. Given their J, integrate the first n with their actual readings. This gives another finite entering measure on the pair at the join, while the departing measure is unaffected. Under it the input to the remaining block is exactly the first output forecast as a function on the pair. This is because the join pins separate the blocks and future coins are independent. Use (96) on that conditional law and average. These disintegrations work up to null sets and the resulting mixtures are integrable by conditional Jensen. The identification of the output with the new input proves the multiplication. A bound just on the raw information between fixed initial and final labels would not imply this statement.
+
+To quantify one dyadic budget, fix any \(2\alpha<\lambda<1\) in (94), taking \((2+\epsilon)\alpha<\lambda\). For all sufficiently large n, \(8 D_{\rm block}(n)^4\le e^{C n^\lambda}\), also allowing the constant of §40. Let \(z_n=e^{C n^\lambda}c_n\). The proof of (89)–(91) works with \(c_n\) in place of \(e^{-kn}\), using a positive extra tolerance if \(c_n=0\). Alternatively use a propagated upper bound for \(c_n\), initialized by \(1-k>0\). We obtain
+\[
+ \boxed{\qquad
+      z_{2n}\le e^{-C(2-2^\lambda)n^\lambda}z_n^2,\qquad
+      \Pr(\text{intact})={z_n\over1+z_n}\ \text{suffices}.
+       \qquad}                                                      \tag{98}
+\]
+Use the positive propagated upper bounds for a literal probability at every n. Thus one starts below one by going to a fixed large physical n, without assuming any input observable has a small expectation. The inequality is for the required *odds* of keeping a column. All the exact exterior comparisons persist under composition since they are implemented by kernels. If the number of available cells grows polynomially, even replacing the independent experiment by deterministic holes everywhere permits simulation in variation with error at most the count times the displayed intact probability. Indeed ignore the branch on which any site was intact and compare the mixture with its all-hole law. Exactness itself has no restriction on the count.
+
+**PROVED, independent local test on the actual Wilson field.** For example take a time pair of full spatial sections as exterior and choose a gauge-invariant target such as any square-integrable function of all their traced plaquettes. Give them their ordinary marginal. The raw slab plus mask dominates the old experiment with the entire block section and the indicated raw links for its quadratic prediction, by (87). One can instead take the prediction of a far reading on those sections. There is no conditional independence between the two sections asserted here. If the source can be predicted mainly from the through-going lateral links, (98) imposes no large loss on its prediction. The price measured here is the extra access to the arms needed for exact reproduction. Its decrease should not be identified with a neutral energy eigenvalue.
+
+### 43. Free light fails the new independent comparison
+
+**PROVED.** I test precisely (87) with its old raw core still present and a *single* hole. An unbounded exterior tilt is allowed on both sides of this test. Fix any of the large n and small g above and the physical tube. The old observer can read every face of a small spatial ball in the middle. The new observer on a hole receives at most all links of the slab outside radius \(r/3\). Let the surrounding free real Maxwell box extend strictly beyond the whole slab and its spatial projection of interest, with exterior sources allowed beyond the time ends and on the outer boundary. One can take the slab as wide spatially as this box. Use the energy \(\frac12\|dA\|^2\) on real link potentials modulo gradients. The kernel of d on a contractible rectangular cell complex consists of gradients, by integration along paths, commuting coordinate steps across faces and cancelling opposite steps. Fix a tree gauge, first spanning the connected surviving slab. Thus reporting the raw survivor links in this gauge uses no hidden path. A gauge-invariant central reading uses only curls. The comparison below gives the intact branch even the entire field.
+
+Here is a direct construction for this geometry. Choose a central closed four-ball wholly inside the channel with its equator in the old core, and a disjoint thick closed set comprising the spatial exterior of a slightly smaller channel for the slab duration with small time slack. Extend its spatial limits beyond the outer box. On their union prescribe the two-jets of \(P=(x_1^2-x_3^2)/2\) on the ball and zero elsewhere. The complementary open set in four-space is connected since the central channel opens beyond the time ends and the ball does not block it.
+
+The harmonic polynomial approximation in §7.1 uses only these properties. To recall the proof, a continuous functional separating the desired jet from the closed span of harmonic polynomial jets in the sup norm exists in case of failure, by the extension argument there. Apply it in x to the jets of \(|x-y|^{-2}\). This gives a real analytic function off the closed union, by the uniformly convergent expansion of the inverse quadratic near each such y. For distant y its expansion in homogeneous x degrees converges with the two derivatives, and each homogeneous term is harmonic by equating degrees after applying the Laplacian. Thus the function vanishes first near infinity and then everywhere in the complement by connectedness. Cut off P smoothly in the channel, equal to P near the ball. Its negative Laplacian is supported in the complement. Convolution with \(|x|^{-2}/(2|S^3|)\) returns the cutoff function by two integrations by parts, as the small-sphere inward flux is one and the remaining boundary term is \(O(\text{radius})\). Integrating the annihilated jets now contradicts separation. This proves approximation to any tolerance \(\delta\).
+
+On a lattice of mesh h adjust the chosen harmonic polynomial to an exactly discrete harmonic one converging coefficientwise at fixed degree. The scaled centred lattice Laplacian is \(\Delta+E_h\), with \(E_h=O(h^2)\) on polynomials, lowering degree by at least four. With J double integration in coordinate 1 with zero constants, \(R=J\sum_{k\ge0}(-\Delta_\perp J)^k\) is a right inverse of \(\Delta\), the sum terminating by transverse degree. Subtract \(R(1+E_hR)^{-1}E_h\) applied to the polynomial. The inverse is a finite series by degree. Call the result L. Use unscaled backward differences and take \(B=(\nabla_2^-L,-\nabla_1^-L,0,0)\). Its backward divergence is zero and \(d^*dB=0\) on interior links by expanding the plaquette sums. Hence the Gaussian shifted by \(vB\) has likelihood \(\exp(v\langle dB,dA\rangle-v^2\|dB\|^2/2)\) depending only on allowed exterior links and invariant under gradients. Its symmetric mixture with the negative shift gives an even likelihood. Both have ordinary conditional fillings in the tube.
+
+For fine enough mesh the shift B on the surviving slab agrees there with a displacement of curl norm at most \(C\delta\): multiply by a smooth cutoff supported in the small-jet region, equal to one on the report. Link and curl magnitudes before cutoff are \(O(h\delta),O(h^2\delta)\) there, so the cutoff curl has the same second bound and there are \(O(h^{-4})\) faces. The gauge adjustment matches on the entire surviving slab by the choice of tree. Completing the square in energy-orthonormal coordinates gives affinity at least \(\exp[-C^2v^2\delta^2/8]\) for the observed shift versus zero, since only the projection off the observation kernel matters. Cauchy applied to the sum and difference of square roots bounds variation by the square root of one minus squared affinity. The symmetric mixture therefore has vanishing variation from zero there when \(v\delta\to0\).
+
+On the thin old core take the absolute value of \(h\sum_x w(x)(dA)_{12}(x,0)\) with nonnegative smooth w of positive integral supported strictly inside the equator. The linear statistic has a shift under B bounded away from zero by the jet estimate and a Riemann sum. Its variance is bounded: first average over a small fixed time interval to obtain face coefficients \(O(h^2)\). Write the difference from that average by telescoping in time. The 124 cube identities express each increment by spatial differences of 14 and 24 curls. Moving the differences onto w gives again \(O(h^2)\) coefficients, since each time step has weight at most one. The squared coefficient sum is bounded, and the curls are standard Gaussian projected on their linear range. Thus with \(\delta\le v^{-2}\), \(v\to\infty\) and sufficiently fine meshes, the absolute statistic distinguishes the two laws with error tending to zero by the variance bound.
+
+With a fair sign label for the unshifted versus the symmetric mixture law, its squared prediction tends to one on the old reading and to zero on the hole. Indeed the mean absolute posterior sign is the total variation distance. If a literal exterior function is required take the sign's posterior mean given the exterior, which has identical forecasts by ordinary conditional filling. Under an independent mask of fixed probability p the upper limit on the new prediction square is at most \(1-p\). This contradicts (87) for every \(p>0\). The shift amplitudes can be very large, and the mesh can depend on n and the shift. This is a failure of the stated uniform experiment for a neutral even reading of noncompact light. It uses no assumption about a Maxwell version of the blocking map, since the old **raw** core alone suffices. The test does not exclude a separate critical compact component.
+
+
+### 44. What is left on the sides?
+
+#### 44.1. Exact holes with just tangential surfaces and the unpunctured parts of the ends
+
+**PROVED for §§39–40.** On a hole one may replace the whole observation inside the outer tube by the following short list of types of links:
+
+* the outer tangential sides S and the tangential sides \(S'\) at spatial radius \(r/2\), throughout the slab,
+* the tangential links of the two time caps in the closed spatial annulus between them.
+
+Choose \(w<r/4\) throughout. These lists determine the boundary of the four-dimensional annulus over the slab. Conditional on this boundary its free field has the ordinary Wilson law independently of the remaining field, including the unknown central parts of the end pins y. Assign each annular face to the annulus and each boundary face just once to check this by factorization. Thus one may privately draw the annular field, use it for all V bands, and carry out the algorithm of §39. This produces exactly the same output law given the exterior. It does not require any access to the actual free annulus on that site. The time caps outside the inner tube are important. The blocked version additionally needs the small set of already specified **exterior** links for special predictions. No disclosure of a stopping depth is necessary in these exact comparisons. Nothing here claims that the generated central section has been coupled to match the actual \(S'\) after omitting \(S'\) from the old report.
+
+#### 44.2. True posterior for an arbitrary square-integrable reading, with only one straight side
+
+**PROVED under §9.** There is also a result for the actual joint law, with no generated readings and no two extra time caps. In one ordinary periodic Wilson law take the closed tubes of §31, a fixed central U with free margin, and \(Y_n\) the *whole* field at all times beyond \(\pm ns\), including both spatial cuts and all spatial positions. Let G be any square-integrable real function of \(Y_n\). Choose a radius uniformly in the integer link radii in \([R,2R]\), independently of the field. Use only the tangential side \(S_r\) around the time circle. Fix
+\[
+           0<\alpha<1/3,\qquad \alpha<\nu<1/2,\qquad
+           R_{\min}\le R\le(\log n)^\alpha .
+\]
+Use embedded tubes, time cuts before wraparound, s sufficiently large to leave a buffer at U. Then
+\[
+ \boxed{\quad {\rm avg}_r E|E[G\mid S_r,U]-E[G\mid S_r]|^2
+               \le C_\nu(\log n)^{-\nu}\operatorname{Var}(G). \quad} \tag{99}
+\]
+This includes sources of unbounded fourth norm without an entropy bound on \(G^2\). One common random observer works for all G. The supremum over G is **outside** the average over r. The simultaneous deterministic radius for mutual information in (67) is a different conclusion.
+
+**Proof.** Write \(C_r^{\rm out}\) for the closed exterior of the tube including the tangential side. At fixed r the conditional inside and outside fields are independent given \(S_r\). In particular the change from adding U when starting at \(S_r\) is the conditional average given \(S_r,U\) of the change when starting at \(C_r^{\rm out}\). To see this, \(E[E(G\mid C_r^{\rm out})\mid S_r,U]=E(G\mid S_r)\) by that independence. Squaring and averaging costs at most the latter change. This reasoning also covers a G that uses both inside and outside data jointly.
+
+Given the exterior, run (77) on the two arms to a free neighbourhood of U, using \(n-1\) intervals, with \(w=R/(\log n)^\nu\) and \(w<r/4\) for large n. The arbitrary end prior and the dependence of G on exterior information are allowed. The free buffer at U gives fixed H. The proposal price in §31.1 uses \(P=2+r^3+(r/w)^2\) if \(a_0 w\) is sufficiently large. To see the scaling, cap the Whitney depths of §38.1 at a small fixed physical length. The flat section needs \(O(1+r^3)\) cells at the cap and \(O((r/w)^2)\) below it by the depth-layer count. At smaller \(a_0w\) use no band and the Haar last layer with \(P=2+r^3+(ra_0)^2\). The proof of §38.2 uses only bounded reference cubes and \(O(P)\) cells, with \(M\) replaced by \(\sqrt P\) up to a fixed minimum. In both cases \(T\le\exp(C_\epsilon P^{1+\epsilon})\) for every small fixed \(\epsilon>0\). Since \(P\le C(1+(\log n)^{3\alpha}+(\log n)^{2\nu})\), take \(\max(3\alpha,2\nu)(1+\epsilon)<1\). Thus the right side of (77) averaged over exterior is at most \(C n^{-1/2}\operatorname{Var}G\) eventually. The conditional variance on the right was averaged just once.
+
+For the remaining term let \(F(r)=\operatorname{Var}E[G\mid C_r^{\rm out}]\). It decreases with r, between zero and \(\operatorname{Var}G\). On the band branch all prefix observations use links in \(C_{r-h}^{\rm out}\) for \(h=\lceil a_0 w\rceil/a_0\le2w\), and independent coins. On the other branch take \(h=0\). Inserting the prefix before revealing U, the gain from U alone over the closed exterior is at most the sum of the gain from the prefix and the gain from U after the prefix, by nesting projections. The former is at most \(F(r-h)-F(r)\). Summing over r cancels all but at most \(h a_0\) terms at each end, giving at most \(C(w/R)\operatorname{Var}G\) after averaging. This proves (99). In particular one has a bound on the true conditional posterior even though conditioning on *more* unused fields in the squared difference would have been unjustified.
+
+**FAILED for the unconditioned neutral transfer.** Both the exact experiment and (99) still allow a large common prediction from the side. This is a genuine limitation of the quantity bounded, independent of how accurately one simulates the rest.
+
+
+### 45. A relative error that survives end reweighting
+
+**PROVED.** A useful output of the same step applies even to end weights which are far from products. It concerns the actual bands J in §39 before passing to the smaller public lists of §44.1. For the exact old variable u of one tube, let \(P_y\) denote the true joint law of J and u at fixed pins and write
+\[
+                    R_y(dj,du)=P_y(dj) K(j,u)\rho(du).
+\]
+Use any of the three prices D of §§39–41. Then for **every** nonnegative measurable function W of the pins and the central output,
+\[
+ \boxed{\quad \int W(y,u)\,|dP_y-dR_y|
+                     \le 4D^4 c_n\int W(y,u)\,dP_y .\quad}         \tag{100}
+\]
+Here use a positive propagated bound on \(c_n\) as in (98). The modulus on the left is taken **before** integrating the observed j. The constants are uniform also in all external parameters fixed before generating J, including any independent seeds treated as in §41.
+
+Indeed (90) and the mass normalization calculation give
+\[
+   E_y|b_y(J,u)-K(J,u)|\le 2D(1+D^2)c_n
+                               \le4D^4 c_n b_y(u).
+\]
+Integrate against \(W(y,u)\rho(du)\). This proves (100). For an arbitrary measure on y and such a W with true weighted mass Z finite and positive, the two weighted laws after separate normalization are at total variation distance at most \(4D^4c_n\). To check this, put \(\delta=4D^4 c_n\). Their original masses differ by at most \(\delta Z\). Dividing both by Z costs at most \(\delta\) in integrated absolute difference, and changing the second normalization costs at most another \(\delta\). Both densities are positive wherever the same weight is positive. For literal point pins u the pointwise calculation gives the same bound on the law of J with the pin, compared to \(P_y(dj)\) tilted by \(K(j,u)\) and normalized. At Borel coordinates this refers to the specified density versions. Thus one may also glue new positive exterior weights at the two ends and the middle without a reciprocal probability price for the selected event. A weight which tests *the observed bands j as well* is not justified by (100).
+
+For many tubes, fix their exterior and the seeds as before and allow a single nonnegative weight depending simultaneously on the vector of outputs. The integral in j at each such vector of the product difference is bounded by \(\prod_i(1+\delta_i)-1\) times the true density at that vector. Expand each simulated density as the true one plus a difference. Integrate absolute values of all nonempty subset terms over the independent j's and use the pointwise bound just proved. The weighted variation statement follows by the same normalization. This is an **approximation** joint with J. In contrast the exact mixture of §39.3 has no count factor but only reproduces the old outputs with the exterior. In (100) the product formula charges each tube once and is small for polynomially many tubes at (98).
+
+
+### 46. Next decision and sources
+
+**FAILED for one remaining inference.** Even the estimate with the absolute value in (100) is integrated against the band law, and the numerator W is not allowed to depend on that law's realized band links. In trying to apply it recursively across a transverse join, the next opening can expose exactly the bands of the previous one. That use would change (100). Section 33 is a concrete warning. The dyadic rule (97) instead propagates along the arms with the existing history already included.
+
+**GUESS for continuation.** There is a more specific way to try for complete fine walls than making the margin in (85) smaller. At one tube and fixed sides, keep a time-zero collar v which the hole can actually read, extending inward from the side but well short of the removed column. Let u be the remaining raw middle. Given the pair x one pitch from the middle, write the positive joint density \(p_x(v)p_x(u\mid v)\). The law of x under this conditioning on v is an allowed entering weight in (96), by separation. The useful new calculation would replace a worst-case bound on \(p_x(u\mid v)\) by an *integrated* one-sided domination for the simulation, retaining v. A difficulty is that rare v can occur precisely where the simulation has to supply an extremely unlikely u. The average in (90) cannot simply be taken over v if the output must copy v. Try allowing v to change too, first with two alternative locations for the interface between copied and simulated links. For the gap itself, I would give greater priority to controlling a signal in the remaining side observations, for example by analyzing the transfer between two nonintersecting copies of the annular report of §44.1 with both of their time caps accounted for. There is no proof that either step can be made.
+
+**ARGUED, checks and limits.** This continuation wrote §§35–46, the current summary and [work/Wall.lean](work/Wall.lean). The Lean file is an **unrun draft** of finite inequalities for the median, accumulated variation, block crossing, product bound, normalization, independent mixtures and doubling. No kernel verification of any new theorem. No numerical or Monte Carlo evidence was used. No new review of the earlier authors' RG derivations, release compilation or independent verification of the previous sessions. The one-step hypotheses are used conditionally. The original digest list is single-space delimited, which the local checksum command did not accept. A direct script reading that list found agreement except for the push index, which was not an input in this continuation. No changes to the record. The hypothetical prompt is my own, with no endorsement or quotation implied.
+
+### Sources and reading boundaries through session 4
+
+**CITED, outside source.** Arthur Jaffe and Edward Witten, [Quantum Yang–Mills Theory](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6), §4 p. 6, last two paragraphs before §5 defining the spectral condition, finiteness and the existence-and-gap problem. Read directly for the goal. No other outside paper supplied a statement or idea by direct or secondhand reading. The probability, separation-of-convex-sets, elementary group, harmonic approximation and Gaussian arguments used here are given in the text. No claim on developments outside the supplied record is needed.
+
+**CITED, supplied record.** The bibliographic and reading boundaries in §§12,22 and the source list after §34 remain part of this list for the earlier work. The present continuation used the following.
+
+* Claude Opus 5.6 and the contributors identified there, [Unwinding, (K-unif) and the mass gap](record/ym4d-opus56-free/snapshots/unwind-20261224.md#L433), directly read §4.4 calendar and (I0)–(I6), interlacing in Step 1, [§4.5](record/ym4d-opus56-free/snapshots/unwind-20261224.md#L668) definition and S′ with (I7), [Appendix F.1 and F.2](record/ym4d-opus56-free/snapshots/unwind-20261224.md#L1895) including the extra-output remark and (F.1)–(F.6), [D.1 (R1)](record/ym4d-opus56-free/snapshots/unwind-20261224.md#L1216) and [(R4)](record/ym4d-opus56-free/snapshots/unwind-20261224.md#L1246). Used for the one-step premises, the projected comparison and the actual block outputs. For the existence and properties of that chain my knowledge here is through this record. In particular the source behind (R4), OpenAI, [November Yang–Mills release](_releases/OpenAI-YM-20261104/README.md), RG/Block lines 31–74,118,141 and History lines 79–82,214–218 as identified at D.1, was not independently compiled or checked by me. I do not use a purported result of that release about a mass gap.
+* Astra, [The tools that came after the sweeps, tried on the field](drafts/push/2755.md#L148), §§26.1–26.2 on the tested lists, [§33.1](drafts/push/2755.md#L307) for the deviation calculation, [§§35–38](drafts/push/2755.md#L454) for the source weight, (140) and the obstruction at (143). These passages and the geometry at §29 were consulted directly. I used the unweighted mechanism behind (120)–(121), rederived in §37.1. The approximation argument for light is that of §§7,16,21,30 of this file. The earlier use of Astra, [What to try next: a fresh look](drafts/push/2752.md), §§37–38, was for the problem setting, with no equation imported into the new proofs. No library result is used as a premise.
 

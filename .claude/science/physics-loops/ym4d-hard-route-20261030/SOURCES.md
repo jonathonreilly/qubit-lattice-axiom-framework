@@ -115,7 +115,7 @@ Our endpoint is proved in the record. Cite beside it: Osterwalder and Seiler (se
 - Also for library/astra63-tools-on-field.md, section 13.5, through our library entry only: Alexander Ross Cohen, [A spectral gap for the Langevin dynamics of anisotropic SU(2) lattice Yang–Mills theory in three and four dimensions](https://doi.org/10.5281/zenodo.25644014).
 - Also for library/astra63-slow-neutral.md (row 2754), read for comparison or for the geometry of two reflections; no result is imported:
   - J. Greensite, Š. Olejník, M. I. Polikarpov, S. N. Syritsyn, V. I. Zakharov, [Localized eigenmodes of covariant Laplacians in the Yang-Mills vacuum](https://arxiv.org/abs/hep-lat/0504008).
-  - M. Biskup, [Reflection Positivity and Phase Transitions in Lattice Spin Models](https://www.math.ucla.edu/~biskup/PDFs/papers/Biskup-Prague-notes.pdf), lecture notes.
+  - M. Biskup, [Reflection Positivity and Phase Transitions in Lattice Spin Models](https://www.math.ucla.edu/~biskup/PDFs/papers/Biskup-Prague-notes.pdf), lecture notes, [arXiv:math-ph/0610025](https://arxiv.org/abs/math-ph/0610025)..
   - R. Fernández, J. Fröhlich, A. D. Sokal, [Random Walks, Critical Phenomena, and Triviality in Quantum Field Theory](https://webspace.science.uu.nl/~ferna107/papers/root.pdf), section 13.4.
   - J. Fröhlich, R. Israel, E. H. Lieb, B. Simon, [Phase transitions and reflection positivity. I. General theory and long range lattice models](https://doi.org/10.1007/BF01940327), Communications in Mathematical Physics 62 (1978), 1-34.
 - Also for library/astra63-toolkit-new.md (row 2755), ideas of moving sections and of a common part of two laws:

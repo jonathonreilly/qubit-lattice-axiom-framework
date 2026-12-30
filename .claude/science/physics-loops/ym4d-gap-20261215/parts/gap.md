@@ -5,6 +5,8 @@ lease_until: 2026-12-30T18:17:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 298.** [EL298 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/lists298.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/lists298.py). On PS297's original separate raw endpoint lists, the sufficient replication count at fixed coupling drops from linear in volume to its fourth root. A gauge-invariant gapped comparison with identifying tags loses the signal test below this order. **Decision.** Any volume-free improvement needs more of Wilson than bounded single-link densities and symmetries. For the slowest surviving signal retain [BR298 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/bridge298.md) and test the actual signed seam change of [CH298 (2)](../../../../../research/mass-gap/ym4d-20261215/followup/common298.md). The former preserves relative loss, the latter estimates a ratio without controlling its size. No physical gap, simple vacuum, interacting total match or independent verification.
+
 **30 December 2026 UTC, 298.** [BR298 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/bridge298.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/bridge298.py). Uniformly in **every start**, $M\ge\lceil\beta\rceil+2$, $\beta\to\infty$ with $\beta=O(\log s)$ and $s^3(5/8)^{4q}=o(\log\beta)$, the final unordered sublink pairs of one trajectory preserve $1-o(1)$ of the true variance loss on every invariant reading after every wait. This changes the PS297 record. A stopping row controls the mean plaquette deficit and the joint two-mask law controls small denominators even on planted endpoints. **Decision.** A gapped comparison can fail throughout the growing range if the Wilson deficit is omitted. Keep that input. Seek a uniform absolute posterior spread or the [CH298 (2)](../../../../../research/mass-gap/ym4d-20261215/followup/common298.md) heat bound at one fixed physical aspect. No absolute Wilson lower, nontrivial total match, simple limiting vacuum or independent verification.
 
 **30 December 2026 UTC, 298.** [CH298 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/common298.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/common298.py) and [source tests](../../../../../research/mass-gap/ym4d-20261215/followup/sources298.md). For $N=2ts^3$ and $N(5/8)^{4q}\to b<\infty$, the random Wilson partitions have a common lognormal multiplier of second moment $e^{24b}$. It cancels in the ordinary heat ratio in probability. Independent estimates fail at $b>0$. Below the separate seam threshold even the masked displays are distinguishable. **Decision.** Keep one common array and all Boolean degrees. Bound the signed change on joining the seams, aiming at [OR263 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.md) or [GA30.5](../../../../../research/mass-gap/ym4d-20261215/followup/activation30.md#limits-and-discrimination). The exponential sums still contain the full interacting problem. No absolute heat estimate, total interacting construction, simple limiting vacuum, physical edge or independent verification.
@@ -414,6 +416,9 @@ lease_until: 2026-12-30T18:17:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- open: Absolute Wilson spread at physical distance and the ordinary heat upper, with matching and vacuum selection on the same sequence.
+- argued: EL298 -> fourth-root volume cost at fixed coupling for endpoint lists. The tagged lower is a nonlocal comparison.
 
 - open: Lower the actual conditional spread on all late normalized Wilson units, including small prior weight. Bound the signed seam cost before taking the physical limit.
 - argued: BR298 given DS297 (4) and CH298 multipliers -> relative variance comparison uniformly over starting rows.
@@ -2329,6 +2334,8 @@ lease_until: 2026-12-30T18:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Review EL298 on the conditioning of the orbit, exact hidden Haar component in (2), intersection rank cost in (3) and the tags in (4).
 
 - 30 December 2026 UTC. Check BR298 at the stopping row, high-frequency total variation after two mask types, disconnected components under planting and uniformity on rare endpoints.
 

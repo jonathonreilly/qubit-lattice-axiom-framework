@@ -370,3 +370,69 @@ Since 256<257 the charge threshold gives Gap A. With inputs
 2 and 3 and no gap, at arbitrarily late scales all finite
 sweeps fail 1 on every sufficiently late fitting cutoff.
 No proof of the three estimates or the physical inputs.
+
+## 23:25 UTC · Test a bound by unmarked squared path weights
+
+Take N=2H. Let B_t=∫ S_t² dν with ν the original Haar law and
+S_t the path integral of just the upper piece on an interval
+of width t, with no balancing scalar. Try
+
+    q I ≤ log (B_t B_{H−t} / Z),
+
+when H−2t is large enough to fit the displaced intervals, where
+Z is the original partition function. No change of torus needed.
+Try to prove this just by convexity of J and Jensen applied to
+the quotient of the two path weights. Choose the two intervals
+contiguous, summing to a half period, to cancel the expected bulk
+actions exactly. Goal an estimate by three scalar integrals.
+
+## 23:31 UTC · Scalar bound proved
+
+KERNEL. [Jensen](../lean/oblique/WilsonSliceJensen.lean),
+[Seam](../lean/oblique/WilsonSliceSeam.lean),
+[Bulk](../lean/oblique/WilsonSliceBulk.lean),
+[Endpoints](../lean/oblique/WilsonSliceEndpoints.lean),
+[Price](../lean/oblique/WilsonSlicePrice.lean),
+[Thermal](../lean/oblique/WilsonSliceThermal.lean) and
+[Scale](../lean/oblique/WilsonSliceScale.lean). Logs Jensen.7v_0d6no,
+Seam.yg5255sp, Bulk.m9ebv6pj, Endpoints.hgytmj2f, Price.fttabjeg,
+Thermal.uvuelusr, Scale.b5ad3saa. Fixed dependent rewriting,
+Bool negation, name disambiguation and explicit arguments to
+expectation lemmas. Standard axioms only. Process listing denied
+during a compile, the job itself completed.
+
+For any two adjacent blocks A,B making up an opposed interval L
+of width H write their widths as t and H−t. Use S_A and S_B
+from Split with no scalar. Write B(A)=∫S_A² dν. The letters A,B
+here only denote pieces of L. Define
+
+    T = log B(A) + log B(B) − log Z.
+
+Suppose q≥1 and a+c+q s+2t≤H. Then
+
+    q I ≤ J(N−2t+1)+J(2t+1)−2J(H+1) ≤ T,     q F ≤ 64 T
+
+where the last estimate uses |trace|≤1. To check the constants
+write W=J(N), W_A the mean log of the upper piece before
+integrating, S and L' the two path integrals for A. Then
+
+    J(N−t+1) − J(t+1) − W + 2 W_A
+        = E log(S/L') ≤ log B(A) − log Z.
+
+Indeed the marginal on each closed arc is its piece times the
+integrated piece from the other side. E[S/L']=B(A)/Z by the
+wall marginal. The tangent bound for log gives the inequality.
+Convexity bounds J(N−2t+1)−J(1) by J(N−t+1)−J(t+1).
+For B the corresponding left side is J(2t+1)−J(1).
+The expected actions satisfy 2(W_A+W_B)=W by additivity and
+half-period translation. Finally 2J(H+1)≥2J(1)+W−log Z by
+nonnegative information of the antipodal pair and the separation
+identity. This cancels W. Convexity extends the q displacements
+on both sides to the displayed symmetric difference. The three
+integrals still use only unmarked finite Wilson data. No bound
+on T as a function of the cutoff is proved.
+
+Next take t=floor(H/4) with the first wall at time 3. Try one
+sublinear estimate for T times the squared normalization divided
+by the physical length parameter L^m. This may remove the bounded
+approximation hypothesis on a separate route.

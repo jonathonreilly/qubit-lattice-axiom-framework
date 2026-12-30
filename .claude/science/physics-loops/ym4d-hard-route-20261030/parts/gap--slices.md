@@ -167,3 +167,81 @@ Next show the amplitudes Sv and Lu are integrations of the
 corresponding marked half, each depending only on spatial links.
 Investigate whether controlling the mismatch really requires fourth
 moments. Then bring the one-layer Wilson estimates into D.
+
+## 23:09 UTC · Change of approach to the far cost
+
+A tighter route to an unmarked bound avoids identifying squared path
+weights with a shorter torus. Let E=[b,H+a], D=[b,H+b] and
+A=[−c,b) across the seam, c≥3, disjoint from D. Include all
+outgoing links of each time in these sets. Write K(J) for the
+expectation of the log of the unnormalized marginal on J.
+Test the following directly on the Wilson law.
+
+    F ≤ 64 (K(D∪A) − K(D) − K(E∪A) + K(E)).
+
+The quantity in parentheses is conditional mutual information.
+For either exterior divide the marginal with A included by the
+marginal without A. On the same Haar field these are two densities
+on A. Try a pointwise Hellinger inequality with the difference of
+predictions as test. The bound should hold for any bounded function
+of E∪A. This could permit clipping the prediction with an intermediate
+wall in place of using the raw mark, whose physical normalization
+can diverge. The pressure difference is itself unproved small.
+The planned identification of the doubled marked paths is deferred.
+
+
+## 23:11 UTC · The unmarked comparison
+
+KERNEL. [Pinsker](../lean/oblique/WilsonSlicePinsker.lean),
+[Region](../lean/oblique/WilsonSliceRegion.lean),
+[Conditional](../lean/oblique/WilsonSliceConditional.lean) and
+[Information](../lean/oblique/WilsonSliceInformation.lean).
+Logs Pinsker.ak_7t0c6, Region.jbl0e3e9, Conditional.x30ugiiw
+and Information.yx_q9_no. Fixed integral rewrites and an unused
+simp argument. The same three standard axioms.
+
+For E=D∩A, B containing D∪A, let m_J be the unnormalized Haar
+marginal on J and K(J)=E_μ log m_J. Use the law μ at β and
+the projection P_J onto all link origins in J. For |f|≤M reading
+only A the result is
+
+    E_μ[(P_D f − P_E f)²] ≤ 4 M² I,
+    I = K(B) − K(D) − K(A) + K(E).
+
+For a fixed field on D fill the other links from a fresh Haar
+field. The densities p=m_B/m_D and q=m_A/m_E, evaluated on
+this extension, have integral one. This follows from exchange
+of the off-region links in two copies of the field. The extension
+with just E fixed gives the same q and f, since A∩D=E. At each
+Haar field use (√p−√q)² ≤ p log(p/q)−p+q. Bound the product
+d(p−q)f, with d the difference of predictions, by
+d²(p+q)/4 + 2 M² (p log(p/q)−p+q). Its integral on the left is d².
+The remaining integration in the original law gives the display.
+For B=D∪A the arbitrary normalization cancels. The nonnegative
+quantity is the information about A given by D beyond E.
+
+
+## 23:13 UTC · Physical scaling at each fixed cutoff
+
+KERNEL. [Blocks](../lean/oblique/WilsonSliceBlocks.lean) log
+Blocks._zdhhgux and [Smooth](../lean/oblique/WilsonSliceSmooth.lean)
+log Smooth.zlag8r6b. Removed an unused instance and specified
+the subtractions. Standard axioms only.
+
+Take 3≤c, b+c+2≤H. Use E=[b,H+a], D=[b,H+b], A=[−c,H+a]
+and B=[−c,H+b] in the 23:11 result. If |trace|≤1 the raw
+mark gives F≤64 I. For arbitrary normalization t take h the
+prediction of the mark given [b,N−c]. It reads only b,N−c
+and therefore belongs to A. For every continuous g on A with
+|g|≤M the following requires no trace bound.
+
+    t² F ≤ 2 E[(t h−g)²] + 8 M² I.
+
+Indeed f=P_D M₀ − P_E M₀ has squared norm F. Pair t f with
+t h−g + P_D g−P_E g to get t² F. Apply the inequality on the
+sum of two squares. This permits clipping t h if its square
+is uniformly integrable. It avoids multiplying the whole
+information term by t². Neither uniform integrability nor
+smallness of I is proved. Next reduce I to a difference in
+block entropy increments. This may allow a volume-dependent
+estimate of the required precision.

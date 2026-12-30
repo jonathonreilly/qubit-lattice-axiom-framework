@@ -612,3 +612,35 @@ ExtraBatch found an additional error in the last-cut file after
 the previous simplification. The strict successor inequality is
 now explicit. A clean replay including the lower bound from
 02:35 is in the queue.
+
+## 02:55 UTC · Summing the block estimate and passing to the conditional gap
+
+WilsonDoubling-1 and WilsonBlockGap-1 pass individually with
+standard axioms. At t=2ᵏ set Yₜ=Y(t,t). Theorem Orbit.doubling
+gives the following bound on the actual finite Wilson law
+
+    W_{4^m} ≤ 496 c₀ + 7680 ∑_{k<2m} (2ᵏ)⁴ Y_{2ᵏ}.
+
+For a direct check, increasing the summation endpoint from
+2t to 4t adds at most 240 t⁴ Xₜ by monotonicity. Carry a term
+480 t⁴ Xₜ in addition to the sum. On doubling, this carried
+term is at most 7680 t⁴ Yₜ + 240 t⁴ Xₜ by the block bound.
+The two contributions of 240 then fit. At t=1 the first two
+terms of W cost at most 16 c₀ and the carried term at most
+480 c₀. The Lean proof uses this argument in window_sum.
+
+The right side evaluated at cutoff uᵢ and grid K is pathCost.
+Wave.gap_of_blocks assumes that for each ε>0, for arbitrarily
+large m, frequently in the cutoff filter there is room at every
+k<m and there exists a grid K with
+
+    pathCost(uᵢ,K,m) ≤ ε m |bare(G,u,1,index 0,i)|.
+
+The same cutoff must work for the entire sum. Grid K b retains
+all multiples of b=L^K at that cutoff, using the exponent K of
+the cutoff in this last formula. The grid can depend on m and i.
+The conclusion Gap A also needs the FaceRay data, common matching
+of the bare pairs, the positive-time signal identity and Rotation
+at D≥6. Interpreting this as the requested gap still requires the
+full physical energy set in the same constructed theory. This
+does not settle any of those physical inputs.

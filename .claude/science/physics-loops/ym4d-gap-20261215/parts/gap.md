@@ -5,6 +5,8 @@ lease_until: 2026-12-30T21:14:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 302.** [PC302 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/calibrate302.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/calibrate302.py). Remove $I_B$ from RS302 §6 at the same $O(H)$ independent pins and $O(B\sqrt{k})$ width for integer $M=kB$ and fixed tolerances. Large residual forces captured training trace by stopped drift, so calibrate on the whole space. Skip the residual on low trace. Exact short-circle sampling, pinned kernels and arithmetic remain inputs. **Decision.** Stop normalization work here. Seek an actual Wilson upper on this sum at $s=2M$ or the full centered ratio over fixed physical lag on growing sides. A massless slowest level still fails the latter and high multiplicity survives the estimator.
+
 **30 December 2026 UTC, 302.** [BP302 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/extension302.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/extension302.py), [SM302 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/scalar302.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/scalar302.py). For $b$ readings, pressure defect $d$, scalar loss $g_{b-1}$, duration $w$, side $s$ and minimum invariant Gram eigenvalue $\gamma$, obtain $\sqrt\gamma[1-2(1-e^{-d})/g_{b-1}-18wd]_+\le C_b w/s$. The odd map gives two mixtures with no small-prior or heat assumption. Reflected double failures and retained energy replace the square-root duration penalty by a linear one. SM302 restricts the alternative RM302 ordered test to the same scalar sector. **Decision.** Keep either for vacuum multiplicity. In particular seek $md+m/s=o(1-2(1-e^{-d})/g_1)$ with positive margin on auxiliary cubes. A massless comparison passes both vacuum tests. Use the full centered loss separately at fixed physical lag.
 
 **30 December 2026 UTC, 302.** [RS302 (1)–(5) and §6](../../../../../research/mass-gap/ym4d-20261215/followup/residual302.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/residual302.py). For integer $k=M/B$ large, exact $I_B$, iid short-circle pins, exact kernels and arithmetic, the full ordinary heat and slowest level together admit $O(H)$ independent pins at width $O(B\sqrt k)$ for fixed confidence and tolerance, $H\ge Z_B$. A balanced tensor contraction and signed residual cycles on fresh lists bypass the rank obstruction for a single compressed trace. **Decision.** Retain the common divisor and attack the upper on the sum. Many individually tiny levels can still carry the entire excited heat. Neither integration nor the Wilson upper is solved.
@@ -458,6 +460,7 @@ lease_until: 2026-12-30T21:14:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+- argued: PC302 (1)–(2) with RS302 §6 -> simultaneous heat and slowest level without a short integral. Open: exceed the failure budget in probability for the OR263 seed or uniform physical loss on actual Wilson lists, plus interacting matching and uniqueness.
 - argued: BP302 (1) and SM302 (1) on the ordinary Wilson scalar sector -> conditional bounds on invariant dimension in the SH229 completion. Open: establish one ratio margin at logarithmic running, nontrivial interacting total matching and the independent all-sector fixed-lag bound.
 - argued: RS302 (1)–(5), §6 on the fixed ordinary Wilson transfer -> linear dependent-on-heat pin count with exact short integral. Open: control the signed residual plus the trained sum at the OR263 threshold and the full centered ratio at fixed physical lag as cutoffs and sides grow.
 - argued: RM302 on the stationary Gibbs geometry and AV255 -> ordered bulk-level test for invariant multiplicity under a growing heat allowance.
@@ -2421,6 +2424,7 @@ lease_until: 2026-12-30T21:14:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+- 30 December 2026 UTC. Test PC302 with nearly dependent columns, tiny eigenvalues of large multiplicity and calibration sharing validation pins.
 - 30 December 2026 UTC. Check BP302 extension entropy for mixtures and both adjoints of asymmetric marked kernels, the odd zero in the scalar space, and SM302 seam counts and bulk normalization.
 - 30 December 2026 UTC. Check RS302 (4) in the infinite coordinate limit, common scale under training, and grouped validation with shared positions.
 - 30 December 2026 UTC. Reconstruct RM302 on conditioned stationary Gibbs laws, the growing-heat angular taper, the even rectangular cell counts and both half-circle gaps. Check each zero-energy limit separately.

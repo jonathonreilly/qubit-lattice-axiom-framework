@@ -9,7 +9,11 @@ import sys
 
 sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
-ORDER = ("Square", "Rows", "Products", "Window", "Wilson")
+ORDER = (
+    "Square", "Rows", "Products", "Window", "Wilson",
+    "Cubes", "Convolve", "Translate", "UniformGrid", "Least", "Criterion", "Smooth",
+    "Ray", "Stride", "Heat", "Quadratic", "Cone", "Mixture", "Application",
+)
 BASE = "0deceb9eab3a0b9d452722f995658b4adf65b00cbc11af94ac415af8337956a2"
 
 
@@ -22,7 +26,7 @@ def assemble():
         raise ValueError("review changes in SpatialRank")
     if set(ORDER) != {p.stem for p in HERE.glob("*.lean")}:
         raise ValueError("unexpected module list")
-    loaded = {"Limit", "Persistence"}
+    loaded = {"Limit", "Persistence", "Threshold"}
     for name in ORDER:
         text = (HERE / (name + ".lean")).read_text(encoding="utf-8")
         header = re.match(r"(?:import \w+\n)+", text)

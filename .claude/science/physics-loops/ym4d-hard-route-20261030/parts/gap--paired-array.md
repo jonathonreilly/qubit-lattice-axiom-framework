@@ -31,7 +31,8 @@ decay rate, unique-phase assumption or pressure input.
 
 ## Obligations
 
-- Lean verified the full coefficient bound for paired tests. Seek it for one copy at the original rate.
+- Lean verified the full coefficient bound for paired tests at r² and for one copy at r. The latter allows the starting age to depend on the grid.
+- Lean verified the uniform spatial-difference bound exp(−2)/b² for squared norms at integer b > 0. This power is sharp on the full cone.
 - gap: Control transmission by the Wilson action in physical units.
 - gap: Full fields, short-distance identification, reconstruction and positive finite mass in the same vacuum for each required group.
 
@@ -152,6 +153,210 @@ Check.log SHA-256
 array bound for finite separated products with factor r². Imported
 libraries supplied by the lab runner. Research status unchecked.
 The single-copy trial and the dynamical upper bound remain open.
+
+02:18 UTC. Paired theorem pushed at 838e6ab46e. The current draft
+replaces the arbitrarily small tolerance at each k by one allowance
+r^k for the finite defect, r = exp(−m)². For unbounded k take cutoff
+error ≤ r^k uniformly over coefficients. Extract a convergent
+subsequence of unit vectors. For any s > r and fixed earlier i,
+the averaged defect at s divided by s^i is bounded above along the
+subsequence by 2 (r/s)^k. Use nonnegative observations and
+monotonicity in age of the scaled defect. After passing to the
+limit in the vector, let s decrease to r. No extraction depending
+on s or i is needed. Grid size and spacing are fixed before k.
+
+02:22 UTC. To try fixing the starting age independently of grid size
+for one copy, consider a signed coordinate swap of Euclidean time
+and the largest component of the spatial displacement. In that
+transfer direction each old time difference becomes a spatial
+difference at a fixed shift. Momentum.spatial_cost together with
+telescoping should bound such a difference after evolution for
+time u by a constant times u^(-1/2) in operator norm. Eight
+differences should suffice for a summable row bound. Need the
+signed swaps on components and a representation by two fixed
+positive-time tests after moving the separating plane. Inspecting
+the imported declarations. A permutation of entries in a tuple
+alone would not give that symmetry. No rotation claim yet.
+
+02:31 UTC. The scratch declaration probe names returned errors for
+unused candidate identifiers. It confirmed the lexicographic ordered
+group and the dimension lemmas. Grid1 proved the volume and embedding
+lemmas but failed on a missing equality decision in Convolve and on
+the choice of lower bound in UniformGrid, which exhausted the default
+elaboration budget. Added classical decidability locally, supplied
+the full starting defect explicitly instead of zero, and raised
+the budget on common_lag. Submitted full2, with the one-copy files,
+the stronger tolerance and Smooth.lean. The latter tries to obtain
+an eighth-difference bound directly on vectors, independent of the
+rotation question.
+
+02:38 UTC. axes confirmed comp_permInvariant only reorders tuple
+entries. ComponentProperties has a separate symmetries field, so
+inspect that declaration before using any coordinate change.
+
+New route to a quantitative upper bound on the Wilson readings.
+Set B = I−U for translation by one fixed physical unit, and let
+E_b(n) = ‖T(bn) B^n v‖² where v is the time-difference vector.
+This is the squared iterate of a normal operator. Its scaled slopes
+at any positive factor should increase. A single good ratio anywhere
+on this sequence thus controls the first ratio. The cone estimate
+and a finite telescope suggest an upper factor 4·8/(8+4b) per step
+at any b, strictly below 4 for b > 0. The normalized operator B/2
+would contract exponentially per step. To bound the mass we need
+4 exp(−2mb) at unbounded b for a common m > 0. Examine the converse
+using the phasewise threshold theorem. No fixed b should suffice.
+
+02:44 UTC. Full2 failed on the minimum over phase-vector pairs
+and a beta-redex in the integral. The individual reports for
+stencil_iff, freeze, smooth_power and fourth_decay contained only
+the allowed axioms. Split compact_margin off and generalized the
+integral step to a rare upper bound. Submitted full3 with Ray and
+Stride. Normality gives a nondecreasing scaled slope on every
+sequence E_b. Thus one ratio crossing at any order on an unbounded
+set of strides gives a rare bound for B X. Use disintegration on
+each tail and unchanged. Conversely the claimed gap would bound
+the first ratio on every stride. No gap asserted.
+
+Refinement to try. For |p| ≤ E one has 2(1−cos p) ≤
+9(1−exp(−E))². This should compare the squared norm after a unit
+spatial difference to the squared norm after I−T(1), using the
+same joint law for times 1/2 and 1. At age b the multiplier
+exp(−bE)(1−exp(−E)) is at most 1/(b+1), suggesting an inverse-square
+upper bound for the ratio. Verify the identification of the
+measures before using it.
+
+02:48 UTC. swaps returned the field types for
+SystemsWithFiveBounds.ComponentSymmetries. Both hyperoctahedral_inv
+and rotation_inv hold at the component level. A rotated proof
+would still have to transform supports and move the reflection
+plane. No such conclusion in this build. In parallel with that
+question, drafted Heat and Quadratic for the unit difference
+in the original coordinates. An independent sharpness test for the
+order of the bound uses the scalar multiplier
+2(1−cos p) exp(−2bE) on |p| ≤ E. At E = p = π/b it is bounded
+below by 4 exp(−2π)/b². This is a test of the cone estimate,
+without any assertion that the Wilson spectrum contains these modes.
+
+02:54 UTC. In Heat the new joint_times uses the given joint
+projection measure at axial index zero and identifies each
+coordinate calculus. This allows reuse of the measure at arbitrary
+times with a different measure allowed for each input vector.
+Quadratic uses that identity on x and then on T(b)x, avoiding an
+assumption about a joint density. Cone treats the scalar bound by
+direct multiplication. For a time-only analogue, taking the
+multiplier T(2)(I−T(2)) and improving its peak uniformly would
+exclude a neighbourhood of 1/2 in the spectrum. That route is
+already covered by [Interior](../lean/Phase/Interior.lean).
+Euclidean rotations alone have yet to be related here to a
+spectral statement on real momentum. The comparison for the
+original coordinates uses no Lorentz boosts.
+
+02:55 UTC. Full3 (1798598580-77122) verified the individual reports
+for criterion, su2_grid, step_curve and averaged. It failed because
+Nat.add_comm rewrote n+1 in the order instead of b*n+b in the
+age, and ring did not unfold the zeroth iterate. Corrected both
+and submitted full4 including Heat, Quadratic, Cone and the
+combined su2_stride. Input SHA-256
+2d7f06bdac863b707c15456cfac2ba0bf5b18c0dbc9730b5685aadcae45c4056.
+
+03:01 UTC. The scratch fields log confirms component forwardCone,
+spatialRotations, the Euclidean isometry action on supports and
+the field insertion bounds. Its optional name search failed at
+type inference for a counter. There is no conclusion from the
+search about the presence or absence of a boost theorem.
+
+A sharper version takes two samples at offsets t/2 and t for
+arbitrary t > 0. On the cone, t min(E,2) ≤ (1+2t)(1−exp(−tE)).
+Bound b exp(−bE)(1−exp(−tE)) by t exp(−1) using
+u ≤ exp(u−1) at u=bE. The squared-norm bound after cancelling
+t² is then (1+2t)² exp(−2)/b². Take t down to zero in this
+inequality of real numbers. The time samples are in a phase and
+the final comparison uses only integer observations on the tori.
+For the lower check take u=E=1/b and use sin(y)/y → 1. This
+would give the best asymptotic constant allowed by the full cone,
+independent of what the Wilson model attains. Drafted separately.
+
+03:05 UTC. Full4 (1798599288-81700) accepted individual axiom
+reports for ray_upper, first_step, strides_iff, and the cone bounds
+including no_exponential for the first constants. It failed at the
+last sign in heat_time and at two measurability goals. Prove the
+sign explicitly and use continuity to get measurability. Full5
+(1798599879-84988) now checks the sharp version from source. Input
+SHA-256 083ca470daf2d14855b16fdfab7f7d53c325c068bb123611ab96deeffcf2cf07.
+
+03:08 UTC. The example at 1/b varies with b. To check the fixed-test
+quantifier, draft Mixture.lean on x in [0,1] at E=p=x with any
+finite measure positive on neighbourhoods. Set w=x(1−exp(−2x))².
+Integrate w times the nth power of the multiplier at stride b.
+The cone bound passes to that integral. If the exponential
+comparison held at any order for unbounded b, monotonicity of
+the scaled slopes would give it at order zero. At order one,
+separate at the variable x would bound exp(−2x) by r wherever
+w(1−cos x)>0, which fails close to zero. This checks a scalar
+mixture on the cone alone. It makes no use of the Wilson action.
+
+03:11 UTC. Full5 returned Lean exit zero, with only the three
+allowed axioms for sharp_step, wilson_quadratic, cone_limit,
+no_exponential and su2_stride. Phase.check rejected the log for
+unused tactics in Quadratic and Cone. The local and queued input
+hashes matched. Check.log SHA-256
+3f907e1c1a2c349a4e9f1314545ba305e2c69616efebc06119311c98798983e3.
+Removed the two redundant tactics. Full6 (1798600253-86738)
+also includes Mixture. Input SHA-256
+58b2be34b64bcd11e33824b96991630a6441ce23356bf2d3414d1c458defcbc4.
+
+03:12 UTC. Separate checks by hand. If the joint generators are
+written as multipliers, the squared norm after one step integrates
+2(1−cos p) exp(−2bE). It is at most E² exp(−2bE), whose maximum
+for E ≥ 0 is exp(−2)/b² by differentiation. The Lean route avoids
+the product of unbounded calculi. It identifies the two marginals
+then uses time differences.
+
+For the fixed mixture, choose 0 < a < d < min(1,−log(r)/2).
+The positive minimum of w(x)·2(1−cos x) on [a,d] times its
+positive measure gives a constant c > 0. Then G(b,1) is at least
+c exp(−2bd), exceeding 4r^b G(b,0) for all sufficiently large b.
+For each fixed b all G(b,n) are positive, and Cauchy–Schwarz
+on half-integer powers gives G(b,n+1)² ≤ G(b,n) G(b,n+2).
+This gives failure at every n directly, without disintegration.
+No inference from this example to actual Wilson spectral support.
+
+03:15 UTC. Full6 removed the warnings. It failed in line_slow
+and line_failure. Supplied x as the existential witness before
+rewriting, and reduced the function application before applying
+line_exp. Submitted full7 (1798600515-87755), input SHA-256
+3dc67d922da09973628cc19a9e9fa9dd36f12994d58ed8c3cb680dac046e467d.
+
+03:20 UTC. Full7 passed. Lean 4.33.1 accepted the assembled
+source and Phase.check accepted all 683 axiom reports, including
+91 from Paired. Only propext, Classical.choice and Quot.sound
+allowed. The queued source, local Check.lean and reassembled
+737398 bytes have the same SHA-256 above. Full7 Check.log SHA-256
+171a1e0512329e9288c66042cd958fbcd560d0acf077d4080dc9431c6d809e62.
+Reproduce via [verify.py](../lean/Paired/verify.py) with the lab's
+compiled Mathlib and YM4. No rebuild or independent review of
+those libraries. The [results](../lean/Paired/README.md) remain
+unchecked under the research review procedure.
+
+## Next decision
+
+[su2_stride](../lean/Paired/Application.lean) gives the uniform
+upper bound exp(−2)/b² and the equivalence for the stronger
+factor 4 exp(−2mb). For some common m > 0 the latter is needed
+for each test on an unbounded set of b, at just one order per b,
+to get a common scalar gap by this route. [line_failure](../lean/Paired/Mixture.lean)
+rules out obtaining this from the cone and curvature alone. The
+rate (1+log(2b))/b for the normalized difference tends to zero.
+Increasing the order at fixed b changes the probe.
+
+The missing step is an estimate from the Wilson action excluding
+arbitrarily low nonvacuum energy in the neutral observables.
+For a possible approach apply [OneDirection](../lean/Paired/Criterion.lean)
+to the least direction of the four-time Wilson matrix, using
+conditional integration over a time slab. The geometry must be
+fixed before the growing ages. No estimate of the required
+strength has been obtained from that integration. The component
+existence question q < 1 is also open. No gate change.
 
 ## Requests
 

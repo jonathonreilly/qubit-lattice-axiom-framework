@@ -546,3 +546,36 @@ as j→∞ by dominated convergence for positive heat energies. See
 [vanishing](../lean/oblique/WilsonTimeVanishing.lean), log 3QgQH8.
 The unweighted A sum alone gives no such bound on 256ⁿ Aₙ.
 Next check the precise quantifier order for a local gap criterion.
+
+## 08:38 UTC · Conditional fixed threshold
+
+[Threshold](../lean/oblique/WilsonTimeThreshold.lean) and
+[Local](../lean/oblique/WilsonTimeLocal.lean) establish the
+following under the continuum, matching, support and positivity
+hypotheses of the 08:11 dichotomy. Fix any ε>0 with
+factor(8)·256·ε Z₀ ≤ floorW P. Then
+
+    Gap A ↔ for every sufficiently large k, eventually in cutoff
+            256ᵏ Aₖ ≤ ε C₀.
+
+The cutoff threshold can depend on k. No convergence of Aₖ assumed.
+On a fixed interval [k,j] intersect finitely many eventual sets,
+apply recovery and pass to the limit on C₀,Cₖ,Cⱼ. Send j to infinity
+with k held fixed. Thus factor(8)·256ᵏ Zₖ ≤ floorW P eventually.
+If there were no gap then W would stay above floorW P while
+decreasing at least floorW P/2 at every late step. Conversely a
+gap makes the series in Z summable. Apply the drop bound at k−1
+and strict comparison using Z₀>0. Logs KYMpTK and jpOLg7 after
+resolving the ambiguity on diagonal and simplifying cancellation.
+
+No estimate proving the right side in the Wilson refinement regime.
+Checked [upper chain §4](upper-chain.md#4-no-constant-coupling-implication)
+on the limitations of pressure at spatially constant couplings.
+Test a bounded one-dimensional variation with a different exact
+calculation. Take a transfer matrix with eigenvalues 1 and r, and
+a label in {−1,0,1} on each site. Try a nonconstant conjugation
+of the tilted transfer preserving every trace of a power, while
+varying the separated correlations. Check coefficient positivity,
+site reflection positivity and the local eighth difference.
+This test is about information lost by a reduction, not a Wilson
+model or an application of a bound on another branch.

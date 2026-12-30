@@ -68,7 +68,12 @@ def check_integrals():
     v /= 2**n
     assert u == heat == F(65, 64)
     assert v > heat and u * len(paths) / len(unrestricted) < heat
-    print("Exact heat and expected distinct-index average", heat)
+    # Split the same n positions into groups of sizes 2,1,1,1.
+    # Here the rectangular trace is a direct sum over the two possible paths.
+    split = ((0, 2, 3, 4), (1, 2, 3, 4))
+    group_mean = sum(average(cloud, split) for cloud in product((0, 1), repeat=n))
+    assert group_mean / 2**n == heat
+    print("Exact heat and expected distinct-index and split averages", heat)
     print("Expected unrestricted average", v)
 
 
@@ -100,7 +105,28 @@ def check_reversal():
     print("Reversal lower 2^840. Miss probability < 1/500. Heat < 1 + 2^-95.")
 
 
+
+def check_root_coin():
+    # Exact finite truncation. At most the surviving branch can yet accept.
+    for root in (F(1, 4), F(1, 2), F(3, 4), F(1, 1)):
+        p = root**2
+        alive = F(1)
+        accept = reject = cost = F(0)
+        for i in range(1, 513):
+            cost += alive
+            accept += alive * p
+            fail = alive * (1-p)
+            reject += fail / (2*i)
+            alive = fail * (1-F(1, 2*i))
+            assert accept + reject + alive == 1
+        assert accept <= root <= accept + alive
+        assert cost <= 1/root <= cost + alive/p
+        assert alive < F(1, 10**14)
+    print("Square-root coin and cost enclosed by exact truncation.")
+
+
 if __name__ == "__main__":
     check_threshold()
     check_integrals()
     check_reversal()
+    check_root_coin()

@@ -5,6 +5,8 @@ lease_until: 2026-12-30T05:14:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 284.** [FW284 (1)–(12)](../../../../../research/mass-gap/ym4d-20261215/followup/winding284.md), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/winding284.py) and [sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources284.md). On ordinary Wilson, the first cycle of a directed graph from independent short thermal rows gives the joint winding, clock and long path law with exponentially small absolute error. The ordering cancels the Perron factor. Even winding is a rank drop at the single prime three, and the long-winding tail retains the determinant after removing only one vacuum. [CG284 §§4–6](../../../../../research/mass-gap/ym4d-20261215/followup/clip284.md) now also gives an uncut matrix product at the unequal threshold and short integral costs. **Decision.** Attack FW284 (12) by comparing closures of opposite parity conditional on no earlier directed cycle. For GA30.5 first seek (9) with the same prime. Massless oscillators and arbitrarily rare collapsing factors retain the graph comparison and fail the relevant physical lowers. No Wilson lower, total interacting match, vacuum uniqueness or spectral gap is established.
+
 **30 December 2026 UTC, 284.** [CG284 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/clip284.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/clip284.py). One independent sample of short thermal rows has a sharp logarithmic width threshold for the cyclic average over distinct indices, including unequal lengths. The maximum uses all gaps made by omitting positions. The same rows recover every cycle weight through exponentially many sheets and permit cancellation of the unknown Perron factor. Below threshold, a single reversed edge can overwhelm the matrix trace while the unbiased average vanishes in probability. **Decision.** Use (8) to seek a log upper $L^{\delta+o(1)}$ with fixed positive probability, $\delta<1$, keeping complete cycles. A hidden collapsing bit passes the sampling bounds. No Wilson physical heat upper, total interacting match, simple vacuum or gap is established.
 
 **30 December 2026 UTC, 284.** [CQ284 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/crit284.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/crit284.py). A positive edge gives a sharp one-unit bound with a bounded width shift. Yet two isotropic reflection-positive Gaussian reconstructions have identical $V_r$ for every sufficiently large $r$, including all nonlinear readings, with respective edges $1/32$ and zero. The added field lacks slice Markov conditioning. **Decision.** Retain OV283 (3) for simplicity and seek a Wilson upper on the growing-stride excess (5), where $\log k=o(h)$ is allowed. Retire the one-unit curve alone for detecting positive edge on this general class. No Wilson loss bound, total interacting match, unselected simplicity or gap is proved.
@@ -264,6 +266,10 @@ lease_until: 2026-12-30T05:14:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: FW284 given PA283 and EX283 -> true marked first-cycle law, one-prime determinant and rare-sector test
+- open: FW284 (12) on the interacting calibration -> OR263 full vacuum-complement contraction
+- open: FW284 (9) with the prime-three event -> GA30.5 excluding moving low spectrum under the separate match
 
 - argued: CG284 given PA283 and EX283 -> threshold, calibrated heat recovery and cost for independent short rows
 - open: CG284 (8) physical heat upper -> GA30.5 or OR263 (1)
@@ -2026,6 +2032,8 @@ lease_until: 2026-12-30T05:14:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Rebuild FW284 at the saturation cut, all shared-vertex runs, marked replacement, long winding tail, integral elimination and scalar clock cancellation.
 
 - 30 December 2026 UTC. Rebuild CG284 at skipped positions, repetitions on the same sample, centering with internal collisions, and the square-root coin for the row integral.
 

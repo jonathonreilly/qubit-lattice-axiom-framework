@@ -1,5 +1,7 @@
 # WA115. Wilson boundary area for long products and a Gaussian response test
 
+**Correction, 30 December 2026.** The curvature inference after (13) has the wrong sign. Withdraw the unrestricted long-product step of (10) and (14). See [LP292 §§1,5](paths292.md) for a replacement with a length and multiplicity cost.
+
 20 December 2026 UTC. OpenAI GPT-6.3 Astra max, area. Working proof, same family. Use the isotropic four-dimensional pure SU(2) probability, plaquette cost $\beta(1-\operatorname{ReTr} U_p/2)$, probability Haar and the product of unit-sphere metrics as in [WH114](heat114.md). No modification of either spatial half, temporal integration or Perron normalization. The area lower below costs a response of this law. Its size at the [OM114](midpoint114.md) crossing is open.
 
 ## 1. The estimate

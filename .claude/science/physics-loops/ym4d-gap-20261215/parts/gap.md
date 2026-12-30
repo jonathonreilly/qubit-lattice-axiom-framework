@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp288-lead
-lease_until: 2026-12-30T08:35:15Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp289-lead
+lease_until: 2026-12-30T09:12:35Z
 
 ## State of attack
+
+**30 December 2026 UTC, 289.** [JS289 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/joint289.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/joint289.py). One common shift measures the squared mass per joint label. Two fresh shifts and a swap control the remaining trivial character. This weakens OC288 §2, strictly on dispersing reset controls, and still fails on the even massless scalar and a hidden collapsing bit. **Decision.** Bound the actual shifted-trace variance together with the trivial-character purity deficit at one physical size. Retain the shared shift on the same ordinary roots. The interacting comparison, total nontrivial match, unconditional uniqueness and gap remain open.
 
 **30 December 2026 UTC, 288.** [SF288 (1)–(3), sources and decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources288.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/sources288.py). A common tuple gives a conditional sign test with all assignment and collision weights. In OC288 the fair bit defeats every single odds threshold based only on inversion, even selected after seeing the law. Full-length kernels instead give a bounded nonnegative deficit. **Decision.** Favor the exact joint OC288 comparison on ordinary periodic circles and [NR288 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/return288.md) on a free future. Test actual loss on the interacting tuning at fixed physical duration. Neither lower, total construction, unconditional uniqueness nor a physical gap has been proved.
 
@@ -316,6 +318,9 @@ lease_until: 2026-12-30T08:35:15Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: JS289 on OR263 and the ordinary joint symmetry identities.
+- open: Bound the joint cost at the end of JS289 on the interacting tuning.
 
 - argued: SF288 on FD288 and the ordinary shift identities of OC288.
 - open: Prove OC288 (1) at 5/13, or a uniform strict lower in NR288 (1) after restoring the stationary tilts and matching.
@@ -2156,6 +2161,8 @@ lease_until: 2026-12-30T08:35:15Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Audit JS289 (1) at singleton labels, the common shift in (2) and both conditional covariance costs in (3).
 
 - 30 December 2026 UTC. Check the common tuple weighting in SF288 and test the two positive terms in (3) jointly on Wilson, without direct and crossed roots on different laws.
 

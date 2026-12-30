@@ -177,3 +177,27 @@ colors. This yields 9600 (1+9t)² as an alternative penalty. This
 also checks predictors b, which need no derivatives. I use only the
 larger Lean constant below. The check does not depend on expansions
 of the density ratio or a sum of dual observables.
+
+## 13:51 UTC · Two different readings of the rotation
+
+[Mark](../lean/oblique/WilsonResponseMark.lean) passed in Mark.7EfecZ
+and was pushed with the differential check in 0a7488c49. For the
+actual mark M_x let v_x(p) be its signed coefficient on a face.
+It uses four corners in each of the planes 02,03,12,13, with the
+last two negative. Its paired response is 4 y² v_x(p). The goal is
+to subtract the Gram matrix of the v_x divided by the penalty.
+A first verification attempt on its diagonal failed on Fin 4
+arithmetic and a simplification of a square.
+
+Try a different use of the rotations for long strings. For T with
+inverse S and a test g ignoring the base, define Rg = w(SU)g(U)/w(U).
+Its pairing with f is the pairing of g with f∘T. Seek a strict
+contraction preserving the pairing with f whenever f∘T+f∘S=2x f,
+and iterate on separated sites. In particular a fundamental trace
+word visiting an outgoing link only once at each selected site
+has this property. Compare the conditional *mean* estimate cited in
+[the earlier calculation](../library/gap-ld-adapted-astra62.md#L73)
+and the concern about bare observables in upper-chain §10. The
+target here is relative to the actual L² norms on both sides.
+A local mark does not meet this transformation law at a distant
+site. Test what this leaves uncontrolled before using the estimate.

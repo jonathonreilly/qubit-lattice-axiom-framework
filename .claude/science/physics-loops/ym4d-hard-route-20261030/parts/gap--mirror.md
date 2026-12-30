@@ -665,3 +665,101 @@ common Wilson action, or a counterexample to Yang-Mills. In
 particular the measures priced by the earlier large-β bound
 are specific gauge measures. Their inhomogeneous responses
 contain information absent from this test.
+
+## 08:51 UTC · Avoiding point evaluation
+
+TimeBatch passed together with the earlier batches. Through
+bf127417b, 278 matched sources and 923 unique reports.
+See log/final_audit.log and log/leanchecker4.log.
+
+The axial match is a hypothesis about values at individual
+separations. Convergence of Schwinger distributions by itself
+need not give that. Try to remove it on a separate route.
+For x in a fixed annulus, S=∑ x_i², take coordinate pairs
+01,21,03. Write p=(x_i²−x_j²)² and d=S(S−x_i²−x_j²).
+The FaceRay pair table gives exactly
+
+    S² F_{ij} = p(P+V) + d(Z+V) − S² V.
+
+Take c to be the vector cross product of the p and d columns,
+D=∑ c_i. Then −D∑ c_i F_i should equal D² V independent of
+P and Z. At x=(0,1/2,1/2,0) the determinant is nonzero.
+Use a fixed smooth bump near that point times polynomial
+weights. The three directions are coordinate permutations
+of the same mark. Try to compare the resulting one annular
+integral with V at its two endpoints and get a conditional
+test using only smeared matching. No assumption that angular
+matching follows from the earlier axial match or conversely.
+
+## 08:56 UTC · One smooth annular test
+
+[Angular](../lean/oblique/WilsonTimeAngular.lean) proves the
+polynomial identity at every x with S>0. The nonnegative smooth
+bump φ can be one at the stated center with compact support and
+1/4<S<1 wherever it is nonzero. Put B=∫φ D² dx>0. Applying the
+inverse permutations to the tests −φ D c_i and summing yields
+one compactly supported smooth test ψ on the original 01 component.
+There is no lattice rotation hypothesis. The permutations in this
+argument preserve Lebesgue measure on the continuum displacement
+space. For r=R(k+7)=2^(k+7), let F be the continuum shell table in
+direction x with radial argument r√S. When the three integrands
+are integrable,
+
+    Iₖ = ∫ ψ(x) F_01(x) dx = ∫ φ(x) D(x)² V(r√S) dx,
+    B Zₖ ≤ B V(r) ≤ Iₖ ≤ B V(r/2).
+
+This uses heat monotonicity and the earlier bound on the transverse
+value Zₖ. See [bump](../lean/oblique/WilsonTimeBump.lean),
+[annulus](../lean/oblique/WilsonTimeAnnulus.lean) and
+[change of variables](../lean/oblique/WilsonTimeSmear.lean).
+Lean logs xdOp1N, y70m9X, PITkxE and t7nwm4 after fixing
+finite vectors, an exponent rewrite and a support identity.
+
+[Grid](../lean/oblique/WilsonTimeGrid.lean) takes a=shell c k
+and defines the actual finite Wilson statistic
+
+    Jₖ = a⁻⁴ ∑_{z∈[−a,a]⁴∩ℤ⁴} ψ(z/a) E[M₀ M_{z mod N}].
+
+On grids satisfying room c k the periodic box distance of every
+nonzero term is strictly above a/4. [Contract](../lean/oblique/WilsonTimeContract.lean)
+proves 257 I_{k+1}<Iₖ eventually under a gap with nonzero
+physical heat law, by pointwise exponential comparison on the
+support of φ. Logs 1gjdJ1 and Y8m9dG.
+
+## 08:58 UTC · A contraction criterion with smeared matching
+
+[The sufficient direction](../lean/oblique/WilsonTimeSmoothGap.lean)
+uses Rotation P, d≥6, the curl identity, FaceRay.Data, and Matches
+for the single test ψ. Matches requires the three continuum
+integrands to be integrable and wᵢ² Jₖ(i)→Iₖ at each fixed k, for
+a common normalization. There is no assumption about the limit at
+any individual displacement. If for every sufficiently large k,
+frequently in cutoff
+
+    257 J_{k+1}(i) ≤ Jₖ(i),
+
+then Gap A. Indeed this gives 257 I_{k+1}≤Iₖ, so 256ᵏ Iₖ is
+eventually below every positive threshold. Apply the charge
+estimate to Zₖ using B Zₖ≤Iₖ. The choice of 257 gives a
+strict geometric gain over 2⁸.
+
+[The equivalence](../lean/oblique/WilsonTimeSmoothEquiv.lean)
+adds a nontrivial cutoff filter, a nonzero heat measure and
+its support on positive physical energies. With a gap the strict
+inequality holds eventually in cutoff for every sufficiently
+large k. [The critical calculation](../lean/oblique/WilsonTimeSmoothControl.lean)
+gives Iₖ>0 and 256 I_{k+1}=Iₖ for every such test on the gapless
+continuum table from WilsonControl, with integrability checked.
+This last statement is about the limiting numbers only. Logs
+nhGFTt, bPisLe and f0xu4x after including the rotation explicitly
+and correcting density expansion.
+
+[oblique_angular.py](../checks/oblique_angular.py) computes the
+normal, vector and transverse traceless projections by matrix
+products with S I−xxᵀ. With a deliberately asymmetric discrete
+weight on 1168 displacements the integrated three coefficients
+were exactly (0,371320986624,0), the middle equal to the
+independently summed D² weight. This checks coordinates, signs and
+the change of variables on a finite set. See log/angle.log.
+Priority request denied, numeric preflight and memory check passed,
+lock released. No physical matching or contraction is inferred.

@@ -5,6 +5,8 @@ lease_until: 2026-12-30T15:19:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 295.** [PM295 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/pins295.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/pins295.py). On SH229, a single finite mixture of normalized Wilson boundary conditions dominates **every** pinned interior pointwise, at log cost $O(\beta r^{48/17})$. This uses arbitrary weights at both ends of a collar. It changes the reference law. A simple massless Gaussian vacuum can saturate the two-field test. **Decision.** Seek a fixed deficit in (5) on the all-family construction or the sharper threshold $1/4$ in (6) on the HM273 space. Neither a comparison with a prescribed periodic reference nor the moment upper, total interacting match, simple vacuum or edge follows.
+
 **30 December 2026 UTC, 295.** [CL295 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/collapsed295.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/collapsed295.py). A normalized gapped $\mathbb Z_2$ Wilson control on a $1\times2\times2$ spatial torus defeats **every** quadratic separated-column list, even with full erasure. The sign survives any prior wait. The true SU(2) test (1) measures the finite transfer Gram of a discrepancy against a retained predictor. **Decision.** Reject the inference from failure of this schedule to absence of physical mass. Test $M b_M$ on actual late Wilson predictions, keeping the ordinary heat comparison separate. This control changes group and spatial geometry. No SU(2) counterexample, uniform loss, nontrivial total match, simple vacuum or edge follows.
 
 **30 December 2026 UTC, 295.** [PP295 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/pairs295.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/pairs295.py). Integrating a private neighboring link removes the six-face exception in the parity comparison for all square-integrable path tests. The real losses remain comparable over arbitrarily long prescribed lists. No input-specific choice among parity lists gains more than a fixed factor over uniform random colors and parities. **Decision.** Retire the exceptional sensitivity condition here. Test (6) at $k=\lceil K M^2\rceil$ for a collective gapped obstruction before seeking a uniform positive lower on all late Wilson predictions. The lower, nontrivial total matching, simple vacuum and physical edge remain open.
@@ -382,6 +384,9 @@ lease_until: 2026-12-30T15:19:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- open: Estimate the opposing moments in PM295 (5) for unbounded fixed physical radii or (6) along the chosen HM273 subsequence.
+- argued: PM295 given SH229 (3b), and VP232/HM273 inputs where indicated -> pointwise domination by an actual finite mixture and two-field vacuum tests.
 
 - open: Test whether some actual SU(2) late prediction admits the small retained discrepancies in CL295 (1), or rule out this particular obstruction.
 - argued: CL295 on the exact spin and gauge blocks -> failure of a converse to the quadratic update test in the stated small-volume family.

@@ -31,7 +31,7 @@ decay rate, unique-phase assumption or pressure input.
 
 ## Obligations
 
-- gap: Obtain a common slow subspace including every coefficient on each finite spatial array if every component is gapless.
+- Lean verified the full coefficient bound for paired tests. Seek it for one copy at the original rate.
 - gap: Control transmission by the Wilson action in physical units.
 - gap: Full fields, short-distance identification, reconstruction and positive finite mass in the same vacuum for each required group.
 
@@ -117,6 +117,41 @@ then recover X by the stencil theorem. For the converse use any unit
 singleton. Critical points are D fixed before k, j tending to infinity
 at each fixed k, and every phase as conclusion. Drafted Least.lean.
 Jobs pending for full1 and the trial of the single-copy argument.
+
+02:13 UTC. Independent analytic check under the same Hilbert-space
+assumptions, outside Lean. Set v = (1−T(2))[X] and H = T(1)². For
+0 < r ≤ 1, a positive slope of the scaled moments of H somewhere is
+equivalent to a nonzero projection of v on (r,1]. A nonzero projection
+gives mass on [r+ε,1] for some ε > 0 and thus unbounded scaled
+moments. Conversely support in [0,r] gives a nonpositive defect.
+For each D > 0 the discrete translation spectral measure of v has
+square summable Fourier coefficients by the moved entry estimate at
+k = 0. Plancherel and uniqueness of Fourier coefficients of finite
+measures give an L² density. The measure of the projection is
+dominated by this measure since H commutes with the spatial shifts.
+A nonzero trigonometric polynomial on the three-torus vanishes only
+on a null set by one-variable root counting and Fubini. Multiplying
+by its squared modulus cannot remove the projection. This checks
+the threshold conclusion without the finite-box rank count.
+
+For the product check use the law of λμ for two independent draws
+from the normalized spectral measure of H on v. Its mean exceeds r²
+if d(1) > r d(0). Weighting by (1−λμ)² retains nonzero mass above r²
+since v is orthogonal to the fixed space. The positive slope argument
+then applies. On the matrix side Cauchy–Schwarz on pairs i,j with
+weight |aᵢⱼ|² gives the same bound from the maximum row and column
+sums. These checks do not replace kernel verification or review.
+
+02:13 UTC. Full1 passed job 1798596256-59973, with 614 axiom
+reports including 22 new ones checked by Phase.check. Only propext,
+Classical.choice and Quot.sound allowed. Queued and local Check.lean
+SHA-256 fbfda1ad3b1b203a8fc271ecd116ac965e0990ea6e17552ac56345afc96618e3.
+Check.log SHA-256
+95dd7366bb59cfe3e79176976ecef6c9d19e944f9f5d2eae9d8ef2a2cd93170f.
+[Paired.su2](../lean/Paired/Wilson.lean) proves the common full
+array bound for finite separated products with factor r². Imported
+libraries supplied by the lab runner. Research status unchecked.
+The single-copy trial and the dynamical upper bound remain open.
 
 ## Requests
 

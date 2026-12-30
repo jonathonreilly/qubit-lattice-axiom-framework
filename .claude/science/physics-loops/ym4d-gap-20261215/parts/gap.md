@@ -5,6 +5,8 @@ lease_until: 2026-12-30T18:17:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 298.** [VM298 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/vac298.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/vac298.py). The squared prediction norm through a single randomized sublink display costs at most $\beta^{-1+o(1)}$ for arbitrary pins and $\beta^{-2+o(1)}$ for translation-invariant Gibbs labels, uniformly over priors. Two factorizations of the **same field** recover it exactly. **Decision.** Do not infer totality of masked readings on [HM273](../../../../../research/mass-gap/ym4d-20261215/followup/match273.md). Test bounded-norm lifting of a nonstatic physical reading first. The main open step is the signed ratio in [CH298 (2)](../../../../../research/mass-gap/ym4d-20261215/followup/common298.md) after integrating both arc interiors. [SA298 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/seam298.md) rules out direct reweighting. Try simultaneous changes on the resulting pair of rows, keeping the normalization and charging their actual covariance. Demand [OR263 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.md) with fixed margin or [GA30.5](../../../../../research/mass-gap/ym4d-20261215/followup/activation30.md#limits-and-discrimination), and test every rare survivor as in [BR298](../../../../../research/mass-gap/ym4d-20261215/followup/bridge298.md). No total interacting construction, simple vacuum, physical edge or independent verification.
+
 **30 December 2026 UTC, 298.** [SA298 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/seam298.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/seam298.py). On ST227, UF264's collision and CH298, although the two common-array laws approach one another, direct conditional reweighting has log relative second moment $12\beta V-\tfrac32 V\log\beta+O_P(V+\log\beta)$. Adaptive changes of at most $(3-\epsilon)V$ order bits also fail at $q=O(\beta)$. **Decision.** Retire both procedures. Integrate interiors or test intermediate seam tilts, retaining the signed change at [OR263 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.md) with fixed margin, or [GA30.5](../../../../../research/mass-gap/ym4d-20261215/followup/activation30.md#limits-and-discrimination). A near-static factor or massless heat remains possible. The physical lower, vacuum simplicity and interacting totality remain open.
 
 **30 December 2026 UTC, 298.** [EL298 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/lists298.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/lists298.py). On PS297's original separate raw endpoint lists, the sufficient replication count at fixed coupling drops from linear in volume to its fourth root. A gauge-invariant gapped comparison with identifying tags loses the signal test below this order. **Decision.** Any volume-free improvement needs more of Wilson than bounded single-link densities and symmetries. For the slowest surviving signal retain [BR298 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/bridge298.md) and test the actual signed seam change of [CH298 (2)](../../../../../research/mass-gap/ym4d-20261215/followup/common298.md). The former preserves relative loss, the latter estimates a ratio without controlling its size. No physical gap, simple vacuum, interacting total match or independent verification.
@@ -418,6 +420,9 @@ lease_until: 2026-12-30T18:17:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- open: The signed integrated change in the ordinary heat ratio, and stable representation of matched observables under the masked observation.
+- argued: VM298 on the Gibbs specification and CH298–BR298 estimates -> uniform contraction for one display and conditional replication cost.
 
 - open: Bound the signed change after integrating the interiors rather than pricing the overlap of raw Boolean assignments.
 - argued: SA298 on CH298, ST227 and UF264 §4 -> importance-weight and sparse-reassignment obstructions on the ordinary thermal ratio.
@@ -2339,6 +2344,8 @@ lease_until: 2026-12-30T18:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Check VM298's uniformity for arbitrary pinned boundary laws, the two different orders of the deficit, inverse display norm and failure of same-field repetition.
 
 - 30 December 2026 UTC. Check the two different gauge actions, the partial masking in SA298 (4), and the split forest in §5.
 

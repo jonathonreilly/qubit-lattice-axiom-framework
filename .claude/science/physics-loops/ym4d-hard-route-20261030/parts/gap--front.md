@@ -555,3 +555,69 @@ moment error afresh at each step. The first new threshold
 calculation missed a rewrite for an empty event and had a
 nested absolute value parse error. Checking the corrected version,
 the single-annulus alternative and the abstract gap implication.
+
+## 04:25 UTC · Tail control matters for the witness argument
+
+[Four states](../checks/oblique_frequent.py) give a control with
+full support. Rare signs have combined mass δ/4, ordinary signs
+are refreshed independently. Add independent noise at rate
+1/(4·512²). Use the rare sign (zero otherwise) as mark, its
+projection on the second observation as h and the projection
+of h back on the first as g. For k=0,1,7 the test enumerates
+all 81 eligible event pairs. At each k exactly two fail and
+both have first mass below δ. The readout, norms and agreement
+bounds hold for n=512. With p=E[h²], v and F the second and fourth
+mark moments,
+
+    p>v/1024,      2¹⁹δ v² < p² ≤ 2¹⁹δ F.
+
+Thus the two-observable estimate alone cannot give the proposed
+bound with v² substituted for F. This checks a simplification
+outside Wilson theory and says nothing against the Wilson estimate.
+The exact arithmetic log is /tmp/ym4d-front/log/oblique_frequent.log.
+
+## 04:27 UTC · Trying the annulus inequality on Wilson fields
+
+One can try to prove the unthresholded absoluteGap on the actual
+Wilson law in the small |β| interval of WilsonDecay. Generalize
+the local comparison from a single mark to an arbitrary integrable
+continuous odd f kept on E. For |v|≤1 kept on O, aim for
+
+    E[f v] ≤ 2 card(O sites) 2^(−separation) E|f|.
+
+Assign each site the price 2^(−distance to E) in depth, and
+improve v by Wilson updates everywhere the price is below one.
+Then take v=g/(|g|+ε). Separation of order the logarithm of the
+number of O sites should suffice. I want a bound independent of
+the period at fixed radius. This would test a conditional gap
+input at strong bare coupling, a regime that does not cover
+the contract's continuum scaling.
+
+## 04:30 UTC · Frequent events proved conditionally
+
+[WilsonFrequentSets](../lean/oblique/WilsonFrequentSets.lean),
+[WilsonFrequentStep](../lean/oblique/WilsonFrequentStep.lean) and
+[WilsonFrequentGap](../lean/oblique/WilsonFrequentGap.lean) pass
+individually with only propext, Classical.choice and Quot.sound
+in the reports. Removed an unnecessary unfold and two letI warnings.
+
+At fixed k take δₖ=2^(−19−20(k+1)). Under the earlier mask geometry,
+n=2ʲ≥128, test 384 Pr(A)≤n Pr(A Δ B) only for Pr(A)≥δₖ. The
+comparison pays for both signs. It implies
+
+    P_{k+1} ≤ Pₖ/1024   or   P_{k+1}² ≤ 2¹⁹ δₖ F.
+
+Here F is the fourth moment of the prediction on the very first
+shell of the same cutoff. No normalization occurs in the finite
+inequality. If eventually F≤(C |reference|)², even zero reference
+is allowed. Under the room, trace, charge, signal and matching
+hypotheses, gap_of_frequent proves Gap A for the same count condition
+as test_of_counts with covered replacing expanded. No estimate of
+F in reference units or of that count has been proved at physical
+coupling.
+
+First Wilson check of the other route succeeds. relative_mix
+compares E[g f] for a bounded g to E|f| times the weighted
+oscillation cost. This uses oddness of f, a vanishing mean
+obtained by projection on the empty mask, and the small-|β|
+update theorem. The first run needed a tactic indentation fix.

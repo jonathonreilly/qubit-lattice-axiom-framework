@@ -5,6 +5,8 @@ lease_until: 2026-12-30T09:12:35Z
 
 ## State of attack
 
+**30 December 2026 UTC, 289.** [SQ289 (1), derivation and separate primary readings](../../../../../research/mass-gap/ym4d-20261215/followup/sources289.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/sources289.py). Even a two-stage observation of order side squared adjoint links, with the seam frames specified there, identifies the common shift and electric bits up to any fixed inverse power. This rules out the average posterior lower with that conditioning. It leaves the unobserved marginal free. **Decision.** Prioritize [BD289 (9)](../../../../../research/mass-gap/ym4d-20261215/followup/bond289.md) on the UV235 tuning with side twice an even physical period $M$, $M/m$ tending to a fixed positive constant. Seek $W_h(aM/\beta)<10/9$ with fixed slack for some $0<a<\pi/4$. Attack the low invariant modes of the compact pair with both fields rotated together. A bound on angular differences alone can leave those modes intact. In parallel use BD289 (6) for arbitrarily late survivors on every larger side, retaining the long preparing period. Keep [JS289 (2)](../../../../../research/mass-gap/ym4d-20261215/followup/joint289.md) on marginalized row orbits without the seam. No interacting upper, total matched construction, unconditional vacuum uniqueness or physical edge is established.
+
 **30 December 2026 UTC, 289.** [BD289 §§6–7](../../../../../research/mass-gap/ym4d-20261215/followup/bond289.md) and [additional checks](../../../../../research/mass-gap/ym4d-20261215/followup/bond289.py). Conditional Wilson angles pay the Gaussian heat remainder at all sizes. With HD210b the comparison keeps every fixed coefficient below π/4 even without a volume ceiling. A crowded Gaussian crossing hides a collapsing level at short period from the modified pair Markov ratio. **Decision.** Use (9) on side twice the period and target an invariant bond heat strictly below 10/9. Keep (6) separately on every larger side with its long endpoint period. The new estimates do not bound the required low gradient levels. The total match, vacuum and physical edge are open.
 
 **30 December 2026 UTC, 289.** [TC289 (4)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/critic289.md) and [skew-torus checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic289.py). In the common-shift experiment a single complete adjoint history in fixed seam coordinates identifies the spatial shift and three electric bits with error exponentially small in coupling times side squared. Conditional affinity to uniform falls to its minimum even though the unconditioned ratio could be large. **Decision.** Retire full-history conditioning for that lower. Keep the marginalized comparison (2a) or the compact bond in BD289. No physical lower or interacting match is proved.
@@ -326,6 +328,9 @@ lease_until: 2026-12-30T09:12:35Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: SQ289 on TC289 (1), the skew periods and the stated logarithmic running.
+- open: Estimate the low invariant spectrum of the periodic-endpoint pair in BD289 (6) and (9), preserving the full ordinary physical space on a nontrivial total match.
 
 - argued: BD289 (7)–(8) on the ordinary angle law, (9) additionally on HD210b.
 - open: Bound the invariant compact bond heat in BD289 (9) on one matched physical cube.
@@ -2181,6 +2186,8 @@ lease_until: 2026-12-30T09:12:35Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Challenge SQ289 at the smallest allowed gaps of the two symbol sets and at a component touching the boundary of the observed faces. Check whether the decoder still applies when only gauge orbits of separated rows are observed.
 
 - 30 December 2026 UTC. Audit the angular conditional entropy in BD289 §7, the odd-period inference from HD210b and the short-period counterexample in §6.
 

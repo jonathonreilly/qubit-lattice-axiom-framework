@@ -5,6 +5,8 @@ lease_until: 2026-12-30T10:13:15Z
 
 ## State of attack
 
+**30 December 2026 UTC, 290.** [CB290 (1)–(2a)](../../../../../research/mass-gap/ym4d-20261215/followup/compact290.md), [MC290 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/critic290.md) and [both](../../../../../research/mass-gap/ym4d-20261215/followup/compact290.py) [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic290.py). At side twice the even period $M$, a compact heat with limsup at most $7/6$ at coefficient $\pi/4-M^{-1/4}$ suffices, improving the $10/9$ requirement at a smaller fixed coefficient. The reflected predictions charge low levels with coefficient approaching one. For a separate test the noisy arithmetic mean alone suffices and a defective loss inequality gives a simple vacuum on total uniformly integrable matches. **Decision.** Test the larger budget and the stationary mean separately. The compact examples with changed spatial weights distinguish these tests and show a rare collective mode even behind a uniform single-link Hessian bound. Retain the actual spatial action in testing AR290 (2). Neither upper, the nontrivial total match nor a physical edge is established.
+
 **30 December 2026 UTC, 290.** [AR290 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/angular290.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/angular290.py). A compact intermediate row suffices for the whole heat. On the UV235 tuning and every spatial side, predictions of an arbitrary survivor after a physical interval have summed one-link conditional variances at most $m^{-1+22/(3\pi^2)+o(1)}$ times the squared norm loss, integrated over the indicated radii. The estimate needs neither a visible packet nor a volume ceiling. **Decision.** Seek a lower of order $1/m$ in (7) integrated for the surviving norm at least $1/\sqrt2$ subject to (2). The common bit permits vanishing total conditional loss with no physical edge. Keep the full heat (4) at side twice the period for a different test. No interacting lower, nontrivial total match or simple physical vacuum is proved.
 
 **30 December 2026 UTC, 289.** [SQ289 (1), derivation and separate primary readings](../../../../../research/mass-gap/ym4d-20261215/followup/sources289.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/sources289.py). Even a two-stage observation of order side squared adjoint links, with the seam frames specified there, identifies the common shift and electric bits up to any fixed inverse power. This rules out the average posterior lower with that conditioning. It leaves the unobserved marginal free. **Decision.** Prioritize [BD289 (9)](../../../../../research/mass-gap/ym4d-20261215/followup/bond289.md) on the UV235 tuning with side twice an even physical period $M$, $M/m$ tending to a fixed positive constant. Seek $W_h(aM/\beta)<10/9$ with fixed slack for some $0<a<\pi/4$. Attack the low invariant modes of the compact pair with both fields rotated together. A bound on angular differences alone can leave those modes intact. In parallel use BD289 (6) for arbitrarily late survivors on every larger side, retaining the long preparing period. Keep [JS289 (2)](../../../../../research/mass-gap/ym4d-20261215/followup/joint289.md) on marginalized row orbits without the seam. No interacting upper, total matched construction, unconditional vacuum uniqueness or physical edge is established.
@@ -330,6 +332,9 @@ lease_until: 2026-12-30T10:13:15Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: CB290 on BD289, MC290 and OR263 for propagation. MC290 on the ordinary transfer and for vacuum selection the stated matched family.
+- open: Establish (1a) of CB290 on the interacting tuning, or the conditional variance lower (6) of MC290 for the vacuum on a total match.
 
 - argued: AR290 given the finite isotropic transfer and for (2) the UV235 running.
 - open: Exclude a collective invariant with the small conditional losses of AR290 (2) on every larger side.
@@ -2191,6 +2196,8 @@ lease_until: 2026-12-30T10:13:15Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Rebuild the choice of prediction in each orthogonal direction in CB290 (3) and the rare-branch periodic diagonal in §6. In MC290 check compactness at the boundary of the mean support and the clipping order in (7).
 
 - 30 December 2026 UTC. Rebuild the radial factor in AR290 (6), the factor two in (7) and the simultaneous deletion of spatial neighbors in §5. Check the exponent against a coherent pair of opposing fields.
 

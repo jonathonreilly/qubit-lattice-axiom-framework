@@ -12,6 +12,22 @@ requires E, F, S and G in one phase for each compact connected
 group with simple Lie algebra. [Port map F1](../library/port-map.md)
 places the gap beyond CA-I Theorem 0.
 
+As of 2026-12-30 the continuum gap is open. The main results
+of the run from 542b0b45c are below.
+
+- [Orbit.fixed_period](../lean/oblique/WilsonFiniteDelay.lean)
+  bounds the fourth-power sum for every update count at a
+  fixed cutoff. The constant depends on the lattice and law.
+- [Wave.gap_of_blocks](../lean/oblique/WilsonBlockGap.lean)
+  proves an implication from a bound on positive products
+  and the matching, signal and charge hypotheses. See 02:55.
+- [Wave.contact_late](../lean/oblique/WilsonContactRate.lean)
+  shows why keeping adjacent layers can defeat that bound for
+  SU(2). See 03:23 for the quantifiers. With only physical
+  walls retained the next test uses
+  [Orbit.strip_odd](../lean/oblique/WilsonStrip.lean) and
+  [Orbit.weighted_test](../lean/oblique/WilsonContact.lean).
+
 ## Obligations
 
 - gap: bound the Wilson moments in [§8](../library/oblique-fold.md#8-alternating-conditional-expectations-at-fixed-physical-spacing)
@@ -857,3 +873,79 @@ The result bounds the cost of a particular upper estimate
 from below. It supplies no lower bound on W, on the actual
 mass spectrum, or on the cost with just the required grid
 when b>1. Other tests, including gap_of_sweeps, stay open.
+
+## 03:25 UTC · Verification and next test on the minimal grid
+
+Source range 542b0b45c07cc41db5717546dd3dad7e938f41b3 through
+31c4cc3e1150a5d1a292bd1292ffba1b95124ea8. All changes pushed to
+astra/mass-gap-mini on the local origin. This is work in the part.
+No change to the target or credit for a continuum obligation.
+
+The toolchain and fixture identities are in the 02:04 entry.
+From empty local output, Lean checked all 52 heat and 109
+oblique sources. Thirteen heat files ran separately. The other
+39 heat files and the oblique groups of 81, 7, 13, 4 and 4
+ran in import order in six batches. The batch driver puts imports
+at the top, appends the local source bodies in dependency order
+and closes each noncomputable section. The 28 additions relative
+to the starting commit including the four initial drafts also
+compiled as individual modules against the local dependency
+objects as described at 02:04. The audit checked source hashes
+against manifests and compared the names in the axiom reports.
+All 526 reports from the clean run, including the 79 repeated
+in the individual checks of the additions, listed only propext,
+Classical.choice and Quot.sound. No warnings in the passing
+Lean logs. Neither an unchecked proof nor a generated numerical
+certificate was used. For individual replay follow
+[§9](../library/oblique-fold.md#9-verification-instructions-and-scope)
+with all local heat and oblique modules in dependency order.
+
+Local logs under /tmp/ym4d-tail include audit.log, logs/ and
+out/. The six checks/oblique_*.py scripts passed as diagnostics.
+See suite.log, table.log, survival.log and stripcheck2.log.
+The operating system declined the nice priority adjustment.
+The scripts still ran. No separate provider review, full
+monorepo run or milestone gate was performed. The checks apply
+to these two Lean directories and these diagnostics.
+
+For the next test take r=(4+2j)b and s=r+b. The earlier
+adjacent proof breaks here because the density ratio on the
+two retained layers integrates out r+1 when b>1. There is no
+justification for carrying the patch tensor product through
+that integration. In fact a change of integration variables
+can erase a gauge variation on an omitted layer.
+
+Try a continuous Hⱼ using the two closed sides, odd through r.
+With gⱼ as at 03:22, the test to evaluate on the actual law is
+
+    ∑_{t≤j<2t} E[gⱼ (1−Hⱼ)²] ≤ 128 c₀.
+
+To see the direction of this test on paper, project Hⱼ onto
+any admissible grid. The result is odd by strip_odd. The weight
+gⱼ itself is retained. Orthogonality against gⱼ times the
+projected residual shows that this projection can only reduce
+the weighted error. Use weighted_test at the last cut and sum
+exposure_lower. The displayed inequality would force Y(t,t)
+at least c₀/2 for **all** grids, so it tests failure of the
+product bound. This combination is a proposed probe. No
+estimate of its left side has been verified.
+
+One candidate is a sum of patch products across the strip
+divided by its mean under density gⱼ/c₀ for c₀>0 and nonzero
+mean. Use the difference of an inner probe and its mirror
+times an exterior probe in each product. Its error under
+that density is the variance of the sum divided by the square
+of its mean. This explicitly needs cross-patch correlations
+in the transported law. The matched signed pair alone supplies
+no such bound in this argument. The next decision is whether
+those correlations can be controlled at fixed physical spacing.
+If they force failure of the product bound, the main remaining
+route here is direct control of the signed source under the
+alternating projections. Replacing the constants in fixed_period
+or summing more adjacent cuts would not resolve either issue.
+
+The hard positive input remains the rate of gap_of_sweeps or
+an adequate signed stress estimate under refinement. Even a
+proof of that estimate would leave construction, common
+normalization, physical charge and spectrum identification in
+one full theory to be established.

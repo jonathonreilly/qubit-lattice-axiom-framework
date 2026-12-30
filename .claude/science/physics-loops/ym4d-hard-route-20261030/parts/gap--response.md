@@ -291,3 +291,52 @@ This is relative suppression even if the word has small or large
 second moment. It is not an area law or a rate in the separation
 of fixed local observables. Next verify the predicted power and
 the precise refinement statement for the relative estimate.
+
+## 14:09 UTC · Single-link check of the relative estimate
+
+Another hand check, restricted to the word case of b3d8a1378.
+Select separated origins, fix all variables except the selected
+direction-0 links, and disintegrate the Wilson law. No face has
+two selected links so these links are independent conditionally.
+On each such link with the others fixed, X²f=−f for the generator
+of any one unit quaternion axis. With conditional mean m, density
+exp L and t=|β| the integration by parts identities above give
+
+    −m = E[(f−m) ((XL)² + X²L)],
+    m² ≤ (√108+6)² t² E[(f−m)²] ≤ 289 t² E[(f−m)²].
+
+Thus m² ≤ [289t²/(1+289t²)] E[f²]. This includes t=0.
+Averaging on one selected link preserves X²f=−f on every other
+selected link because the conditional measures factor. Apply
+successively and integrate the last conditional squared norm
+against the law of the fixed variables. Exterior g is unchanged,
+so Cauchy–Schwarz gives the relative estimate with this factor
+per chosen link. It is no larger than the Lean factor since
+1+289t² ≤ 3(1+640t)². This check uses the continuous axis identity
+for a trace word. Only the finite rotation proof covers the more
+general eigencondition used in String.
+
+## 14:16 UTC · Predictions and varying cutoffs
+
+[Predict](../lean/oblique/WilsonResponsePredict.lean), Predict.A5u7Zl.
+KERNEL. For the actual optimal mark predictor from all sites at depth
+at least r, 2<r, every admissible D, N≥2 and any β,
+
+    powerAt D β G r + κ ≤ C(0).
+
+Indeed apply regression to M₀ with the predictor as b, and take
+all faces with base at depth ≤2. Their squared coefficient sum
+is one. Orthogonality identifies the squared error with
+C(0)−powerAt. More generally, for f satisfying the averaged
+rotation law on m distinct bases, any projection hiding all those
+bases has squared norm at most (1−δ²/3)^⌊m/25⌋ ‖f‖². This last
+claim is projection_decay. The first bound does not repeat at
+the next cut without a new estimate on the intervening predictor.
+
+[Limit](../lean/oblique/WilsonResponseLimit.lean), Limit.GjNGlm.
+KERNEL. For the strings above along any filter of periods, couplings
+and test functions, the squared uncentered correlation divided by
+the two second moments (zero for zero denominator) tends to zero
+if ⌊n/25⌋/(3(1+640|β|)²) tends to infinity. The exponential estimate
+is pointwise in the cutoff. Corrected a filter lemma name and two
+variable warnings. No physical scaling law for β is presumed.

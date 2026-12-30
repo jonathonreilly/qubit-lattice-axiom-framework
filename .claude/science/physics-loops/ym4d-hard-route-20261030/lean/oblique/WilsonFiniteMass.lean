@@ -18,7 +18,7 @@ theorem early_bound (n : ℕ) : W P n ≤ 1024^n * P.B := by
   | succ n ih =>
     have b : R n ^ 10 * A.Q (R n) ≤ W P n := by
       simpa only [div_self (R_pos n).ne',max_self,one_pow,mul_one] using
-        majorant P n (R n) (R_pos n)
+        StressCharge.majorant P n (R n) (R_pos n)
     have c : 1 ≤ R (2*D) := one_le_pow₀ (by norm_num)
     have d : 0 ≤ W P n := W_nonnegative _ _
     rw [W,pow_succ' (1024:ℝ) n]

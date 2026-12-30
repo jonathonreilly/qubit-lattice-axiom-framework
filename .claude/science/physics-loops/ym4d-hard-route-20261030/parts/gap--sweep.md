@@ -342,3 +342,68 @@ For the other order, Bⱼ on the right of an inner product agrees
 with the j-th lazy walk power between two copies of P. Hence
 ⟨x,Bⱼx⟩ is nonnegative and decreases for each x. Pointwise
 order of Bⱼx as j increases is neither used nor proved.
+
+## 02:13 UTC · Joint test and a second route
+
+The first joint check found a real binder where the index must
+be natural, a rewrite expanding the wrong sum, and a simplification
+with no matching expression. See logs/Joint1.log in /tmp/ym4d-tail.
+Joint2 is queued, including a last-failure estimate and the
+conditional implication for the existing continuum interface.
+The first replay of HeatBatch passed with 157 axiom reports on 39
+sources after the 13 individual builds. No warnings in that batch.
+
+checks/oblique_maximal.py enumerated four finite probability tables
+after normalizing their masses implicitly on both sides. For each of
+25, 25, 125 and 625 input vectors it compared the fourth power of
+the rowwise maximum over nine times directly with four times the
+initial fourth power, integrated over rows. Passed, table.log.
+This is a diagnostic only. The OS refused the priority adjustment.
+The three earlier diagnostics are waiting for memory preflight.
+
+An issue with multiplying E[f⁴] by a moment of a cost is that the
+cost may be large precisely on fields with very small source.
+Try a positive function w on even walls instead. Write T=PQP
+and D(z)=T(z²)−2zTz+z². For z=(w+j+1)² and g=fⱼ, try to pay for
+the change in z by the loss on zg. In particular test whether
+
+    E[z²(Tg)²] ≤ E[g²(T(z²)+D(z))] − (‖zg‖²−‖T(zg)‖²)/2.
+
+If the right side is at most E[g²((w+j)⁴−((j+1)⁴−j⁴))]
+the desired sum is bounded by 16 E[w⁴ f²]. Check whether it is
+possible to do this with an explicit fieldwise inequality using
+the existing exchange estimate. A constant w obtained on one
+compact field space need not survive refinement.
+
+## 02:18 UTC · Test of transfer and variance
+
+HeatBatch and FoldBatch now pass, logs under out/. FoldBatch
+has 225 axiom reports on the 81 starting oblique modules with
+no warnings. The arithmetic diagnostics in oblique_fold.py,
+oblique_wave.py and oblique_sweep.py passed when memory reached
+50% free. See suite.log. No change to their status as diagnostics.
+Joint2 reported standard dependencies for the harmonic estimate,
+the maximal bound, the aggregate and the implication for Gap A.
+The file for the last failure had a minimum under an unapplied
+lambda. Corrected this and queued standalone module checks.
+One earlier LogSum run was discarded due to a source change in
+the queue. An initial scratch filename collided with WilsonTransport.
+Verified the blob from HEAD against the original FoldBatch input
+hash, restored it byte for byte and switched the new file to WilsonMove.
+
+A calculation for the weighted test uses B=PQP. At a field U
+apply Jensen to zg−2z(U)g and add 2(B(zg)−z(U)Bg)². Then use
+self-adjointness to get
+
+    2 ‖z Bg‖² ≤ E[(z²−4z Bz+4 B(z²)) g²] + ‖B(zg)‖².
+
+For g=fⱼ, if z uses even walls and is fixed by the last flip
+through (2j+4)b, the loss on zg should pay E[Aⱼ z² g²]/8
+where Aⱼ = P(aⱼ²). For z=(w+j+1)² it suffices that w≥0 is
+kept and invariant as above and satisfies
+
+    (w+j+1) Aⱼ ≥ 160,     B(z²)−z Bz ≤ (w+j+1)³.
+
+A constant w satisfies the second condition. Try the compact
+minimum of the margins for the first on a fixed torus. None
+of these estimates is uniform in the cutoff as yet.

@@ -196,3 +196,55 @@ of the partition ratio over one becomes (84/1765) exp(−m a_j(n+4)).
 Testing the consequent improvement in the rate from the earlier
 23/22 test. An improvement in a conditional constant alone cannot
 supply an instance of that test.
+
+## No-Go Discipline Gate
+
+Author scope check only. Methodology checked against cached origin/main
+8b11ae2bb9, procedures/check.md lines 96–113 and the corresponding
+no-go-discipline prompts. Fetch of a current main remained unavailable.
+That snapshot treats the prompts as aids. The installed copy and the
+older procedure on the science branch differ on packet requirements.
+No PR, promotion or independent audit is claimed.
+
+- N1 and N5. ATTEMPTED. The only family at issue is SparseLater in
+  [Physical](../lean/Thermal/Physical.lean), for every fixed B > 0
+  and fixed natural r under the hypotheses of no_sparse. This concerns
+  the whole lattice ratio at the specified sizes, with an existential
+  coupling for each order in a band. There is no conclusion about
+  individual sites, insertions, modes or the signs of all derivatives
+  at one common point.
+- N2 and N3. One precise antecedent is tested. No independence
+  assertion. The proof uses admissibility, Inputs and Rich. The lower
+  bound uses the rank clause of Rich, with no assumption of a positive
+  mass. Scanned the Lean files for implicit-premise language and the
+  usual proof bypasses. The kernel reports are the check on the proofs.
+- N4 and N8. No prior negative verdict is used as evidence. Searched
+  the science notes, repo ledgers and docs for inverse purity, pressure
+  derivatives, unbounded physical rates and related obstructions.
+  The earlier covariance-rate argument concerns a different residual.
+  Here the contradiction comes from lower_at_scale and many_of_level
+  on exactly the same Wilson boxes.
+- N6. The result does not require any new axiom. An attempted change
+  from the log ratio to the ratio itself leaves the level comparisons
+  invariant under the increasing logarithm.
+- N7. The strongest objection is to let the size multiplier grow.
+  The lower bound exp(−D·16^r)/10082 then need not exceed the shrinking
+  target 16^(−4^(q+r)). Such shifts are outside the family. A proof
+  at growing sizes must control the exponent relative to physical time.
+  The separate Tail and Test implications address that possibility.
+  Neither implication proves its own hypothesis.
+
+05:12 UTC. Second replay confirmed persistent, no_sparse and su2_bounds.
+This closes the test of fixed shifts. SparseLater cannot be used as
+a physical input on this extraction. No obstruction to the actual
+scalar gap has been proved. The polynomial absorption, fractional-step
+rate and numerical rate comparison also passed, but exact_tail_gap
+used the limit lemma for the opposite order. This affected downstream
+conclusions. Changed to ge_of_tendsto and launched the next replay.
+
+New test of shifts growing with the cutoff. Write n = 24·4^(p+q),
+so the lowest tested order is k = 4^p. The relevant quantity in the
+argument is now a_j n / k = 24 a_j·4^q. This stays bounded for suitable
+growing q even with arbitrary p. Trying a bound uniform in p and a
+criterion at this scale that captures a missing majority without
+assuming a fixed shift.

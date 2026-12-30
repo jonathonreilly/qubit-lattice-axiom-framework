@@ -32,27 +32,32 @@ theorem length_lower {p q : ℕ} (hp : 1 ≤ p) (hq : 2 ≤ q) : 800 ≤ lengthA
   have h := Nat.pow_le_pow_right (by decide : 0 < 4) (show 3 ≤ p+q by omega)
   omega
 
-theorem many {p q : ℕ} (hp : 1 ≤ p) {B : ℝ} (hB : 0 < B)
-    (hbad : ¬ ordinary B (lengthAt p q)) :
+theorem many_of_level {p q : ℕ} {B : ℝ} (hB : 0 < B)
+    (hbad : level (4^p) ≤ pressure (lengthAt p q) B) :
     4 * (missing (pressure (lengthAt p q)) B p q : ℝ) < B + 112 := by
   have hn : 3 ≤ lengthAt p q := by
     unfold lengthAt
     exact Nat.le_mul_of_pos_left _ (by positivity)
   have hits (i : ℕ) (hi : i ≤ q) :
       ∃ a, Hit (pressure (lengthAt p q)) (4^(p+i)) a ∧ a ≤ B := by
-    have hk : 2 ≤ (4:ℕ)^(p+i) := by
-      have h := Nat.pow_le_pow_right (by decide : 0 < 4) (show 1 ≤ p+i by omega)
-      omega
+    have hk := Nat.pow_le_pow_right (by decide : 0 < 4) (show p ≤ p+i by omega)
     have hl : 8 * 4^(p+i) ≤ (2:ℕ)^(2*(p+q)+3) := by
       rw [pow_add 2, pow_mul, mul_comm 8]
       exact Nat.mul_le_mul_right 8 (Nat.pow_le_pow_right (by decide : 0 < 4) (show p+i ≤ p+q by omega))
     have hs (y : ℝ) (hy : 0 < y) (hy' : y ≤ 1/2000) :=
       level_of_seed hy (by decide : 3 ≤ 3) (fixed_seed hy hy') hl
     obtain ⟨a,ha,_,ha'⟩ := contact le_rfl hB hs
-      ((level_anti.antitone hk).trans (failure_level hbad).le)
+      ((level_anti.antitone hk).trans hbad)
     exact ⟨a,ha,ha'⟩
   choose! t ht using hits
   exact count_missing (pressure_smooth _) (fun _ hy => (pressure_bounds hy hn).1) (t := t) ht
+
+theorem many {p q : ℕ} (hp : 1 ≤ p) {B : ℝ} (hB : 0 < B)
+    (hbad : ¬ ordinary B (lengthAt p q)) :
+    4 * (missing (pressure (lengthAt p q)) B p q : ℝ) < B + 112 := by
+  have h := Nat.pow_le_pow_right (by decide : 0 < 4) hp
+  exact many_of_level hB ((level_anti.antitone (by omega : 2 ≤ 4^p)).trans
+    (failure_level hbad).le)
 
 theorem majority {q : ℕ} (hq : 448 ≤ q) {B : ℝ} (hB : 0 < B) (hu : B ≤ 3/2 * (q : ℝ))
     (hbad : ¬ ordinary B (lengthAt q q)) :
@@ -64,6 +69,7 @@ theorem majority {q : ℕ} (hq : 448 ≤ q) {B : ℝ} (hB : 0 < B) (hu : B ≤ 3
 #print axioms contact
 #print axioms length_eq
 #print axioms length_lower
+#print axioms many_of_level
 #print axioms many
 #print axioms majority
 end

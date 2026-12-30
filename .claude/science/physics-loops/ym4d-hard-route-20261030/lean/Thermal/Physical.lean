@@ -64,8 +64,8 @@ def Calibrated (L M : ℕ) (g₀ : ℝ) : Prop :=
     Excitation.Rich S ∧ ∃ B : ℕ, 0 < B ∧ AtScale L M g₀ K B ∧
       ∀ r, SparseLater L M g₀ K B r → Gapped S (262144*16^r)
 
-/-- The occurrence of dense bands is unconditional. Loss of density
-at a bounded multiple of this size is an open sufficient condition. -/
+/-- Loss of density would suffice. See Exclusion.lean for why this
+implication cannot prove a gap on these witnesses. -/
 theorem su2_calibrated : FixedObservableLimit Calibrated := by
   obtain ⟨L₀,h⟩ := su2_located
   refine ⟨max L₀ 13, fun L hodd hL => ?_⟩

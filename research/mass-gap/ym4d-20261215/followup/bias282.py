@@ -8,6 +8,7 @@ def sign(z):
 
 a = F(1,13)
 for labels in product(range(4), repeat=4):
+    moments = []
     words = [z for z in range(16) if all(
         sum(((z>>j)&1)*((labels[j]>>k)&1) for j in range(4)) % 2 == 0
         for k in range(2))]
@@ -18,11 +19,20 @@ for labels in product(range(4), repeat=4):
               for p in range(5)]
         assert co[0] == 1 and co[1] == s[0]
         assert 2*co[2]-co[1]**2 == sum(x*x for x in s[1:])-4
+        moments.append(a*s[0] + 3*a**2*F(sum(x*x for x in s[1:])-4, 2))
         direct = sum(c*a**p for p,c in enumerate(co))
         other = sum(prod(1+a*sign(b & (1<<j))*sign(t & v)
                          for j,v in enumerate(labels)) for t in range(4))/4
         assert direct == other > 0
 
+    count = [labels.count(i) for i in range(4)]
+    mu = -F(3,2)*a*a*count[0]
+    assert sum(moments)/16 == mu
+    assert sum((x-mu)**2 for x in moments)/16 == (
+        a*a*count[0]+9*a**4*sum(comb(i,2) for i in count[1:]))
+for length in range(1, 64):
+    sixth = sum(comb(length,j)*(2*j-length)**6 for j in range(length+1))
+    assert sixth <= 15*length**3*2**length
 # A finite example of the bias in both directions, with even checks.
 def even_weight(x, k, n):
     return ((1+x)**k*(1-x)**(n-k)+(1-x)**k*(1+x)**(n-k))/2

@@ -45,4 +45,30 @@ Choose the largest group, $N_l\ge N/2^d$, and condition only on the signs in the
 
 Returning to $R$ changes the scaled compression by at most $6\cdot2^{-2N}$ in operator norm. The two unpowered weights tend to one and any third weight is exponentially small, so (1) follows by min–max. If both overlaps are $a$, the random factor cancels exactly for $R_*$ and the normalized read tends to $1/2$ also for $R$. A separately retained collapsing bit likewise remains visible, as in RC282. The difference is that a projected variable here knows something about the slow block. This counterexample spends the single-flip scale of the packed Wilson lower but neither asserts such a coupling in Wilson nor tests QP282's angular hypothesis.
 
+## 3. A threshold from the collisions of the checks
+
+The failure (1) extends to $2^d=o(m^{8-21.48c_0})$. Conversely, for $2^d\gg m^{8-21.48c_0}$ in the sense of a diverging ratio, **balanced nonzero** syndrome columns recover the limiting inverse heat $1/2$ in this control. Here take $d\le N$ and choose columns using each nonzero label either $\lfloor N/(2^d-1)\rfloor$ or $\lceil N/(2^d-1)\rceil$ times with rank $d$. When there are more labels than coordinates, include a basis.
+
+For any $d$ the expansion (2) holds. Indeed the terms of $F_\chi(x)$ through degree two are
+$$
+ 1+x S_0+\tfrac{x^2}2 \sum_l(S_l^2-N_l).
+$$
+Distinct remaining words are orthogonal under the character law, so the squared error in mean is at most $(Nx^2)^3 e^{Nx^2}$ by summing the binomial weights. The linear and quadratic terms have second norms at most $\sqrt N x$ and $N x^2$, respectively. Taylor expansion of the logarithm thus costs $O_P((\sqrt N x)^3)=o_P(1/m)$, removing the $S_0^2$ term.
+
+Let $P_2=\sum_{l\ne0}\binom{N_l}{2}$. The variance of $n$ times the main log difference at $2a$ and $a$ is
+$$
+                     W=n^2a^2 N_0+9n^2a^4 P_2 .                    \tag{3}
+$$
+The mean is $-3na^2 N_0/2$. Indeed each nonzero group contributes a centered sum of products of pairs of distinct signs with coefficient $3na^2$, orthogonal across pairs. If $N_0\ge N/2$ the first term diverges. Otherwise, for $2^d=o(N)$, Cauchy gives $P_2\gtrsim N^2/2^d$. Thus $W\to\infty$ in the claimed failure range.
+
+The probability of any interval of bounded length then tends to zero, uniformly over centers. Along any subsequence pass further so the largest share of $W$ converges. If positive, a single group's variance diverges and the conditional atom argument of §2 applies. Otherwise the independent centered group terms divided by $\sqrt W$ satisfy the central limit theorem. Indeed the third absolute moment of each term is bounded by a constant times its variance to power $3/2$. Use $E S_l^6\le15N_l^3$ by pairing equal indices for $N_l\ge2$ in the squared terms, and fourth moments for the linear term. Thus the sum of the normalized third moments is bounded by a constant times the square root of the largest share. The normal limit has continuous distribution function, so convergence of distribution functions is uniform by monotonicity and a finite grid, proving the interval assertion. This gives (1). For balanced nonzero labels $N_0=0$ and $P_2\le N^2/[2(2^d-1)]$, so $W=o(1)$ in the converse range. Both powered weights then have log ratio tending to zero.
+
+### Keeping an exponential cost on every word
+
+If desired take the strictly positive perturbation of size $e^{-N^2}$ instead of $2^{-3N}$. This preserves all preceding conclusions and also controls arbitrarily dense words. For a sequence of flips with $b$ total bit occurrences, $1\le b\le MN$, the trace of the product of the $R_*^3 U_{z_i}$ divided by $\operatorname{Tr}R_*^M$ is exactly
+$$
+                 a^b\frac{1+2^b\lambda_1^M}{1+\lambda_1^M}.
+$$
+The perturbed trace and denominator each change by at most $2^{N+1}\,2M e^{-N^2}=o(a^{MN})$ by telescoping contractions. The ratio therefore lies between $a^b$ and $(3a)^b$ uniformly at large $m$. The larger perturbation in §1 was used only for the spectral claim. Even the full two-sided word envelope here is consistent with losing the second level. This is an abstract product model with no assertion of Wilson plaquette relations.
+
 **Decision.** Retire separate norm division as a general remedy for the repeated fixed-check average. Control the relative response of competing levels, or retain RC282's rank cost or QP282's phase estimate. A small number of checks on actual Wilson after separate normalization remains unresolved. The nontrivial interacting match, simple vacuum and physical lower edge are open.

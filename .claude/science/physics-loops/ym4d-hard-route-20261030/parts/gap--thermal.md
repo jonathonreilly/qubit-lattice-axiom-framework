@@ -151,3 +151,48 @@ upper bound by this route before testing this. Need a proof retaining
 the size of the small ordinary trace through the neutral sector.
 Trying a separate rate in the vacuum covariance, with the earlier
 slower Pfaffian rate confined to the disappearing volume error.
+
+05:01 UTC. Trying the following precise rate bound in Lean. For
+infinitely many j, require just one n ≥ 800, of unrestricted size,
+with 10082 P_n(β_j) ≤ exp(−m a_j n), a_j the mesh. The seed then
+satisfies 5041 s ≤ exp(−m a_j n). At large volume V take t = 2^k n
+with 2t ≤ V ≤ 4t. The ordinary excited trace is at most
+(5041 s)^(2^k) / 71 by S3′. The vacuum and one other neutral
+eigenvalue give a lower bound on this same trace after removing
+the vacuum, by comparison of the top eigenvalues. Taking the t-th
+root keeps m a_j. The proof uses Stage3b time averaging with the
+auxiliary signed rate only to compare the three periodic means to
+their vacuum expectations. For the vacuum covariance itself it
+uses the sharper neutral rate. Reuse the infinite-volume limit at
+each fixed cutoff and Stage2 on the odd grid.
+
+Prior context. [The earlier calibrated obstruction](../library/gap-seed-direction-fable.md#13-row-1511-gpt-62-astra-unchecked-check-1514-running)
+concerns a covariance rate and a divergent bound at fixed physical
+length. The proposed rate criterion could absorb a cutoff-dependent
+prefactor at the cost of taking much larger tori. No uniform
+covariance rate or upper pressure estimate has been obtained.
+
+05:07 UTC. Rates1.lean failed on a spectrum name ambiguity and
+indentation after removing the gap antecedents on two definitions.
+Fixed both. In the first Check.lean job the proofs from slot_power
+through lower_at_scale all pass with only the three baseline axioms.
+Two later proofs failed on simplification in the limit of levels
+and reassociation of a product. Removed an unused premise. Full
+source is being tested again. At this stage no audit or promotion.
+
+Mixed rates are now explicit in [Neutral](../lean/Thermal/Neutral.lean),
+[Separate](../lean/Thermal/Separate.lean), [Mixed](../lean/Thermal/Mixed.lean)
+and [Rates](../lean/Thermal/Rates.lean). [Envelope](../lean/Thermal/Envelope.lean)
+uses Rich to give a D > 0 and, for all sufficiently late j and **every**
+n ≥ 800, exp(−D a_j n) < 10082 P_n(β_j). Thus on each bounded
+range of physical lengths the pressure has a strictly positive lower
+bound. The n quantifier is inside the eventual j quantifier.
+
+Sharp test in development. Replace the constant-exponent dyadic
+bound by the existing 6/5 step, at the cost of adding four lattice
+time steps in the exponent. The integer update t = ceil(6n/5) gives
+5(t+4) ≤ 6(n+4). The conjectured sufficient threshold on the excess
+of the partition ratio over one becomes (84/1765) exp(−m a_j(n+4)).
+Testing the consequent improvement in the rate from the earlier
+23/22 test. An improvement in a conditional constant alone cannot
+supply an instance of that test.

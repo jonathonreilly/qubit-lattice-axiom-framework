@@ -313,3 +313,18 @@ dependencies and new proofs in import order with the same wrapper.
 For development only, the local driver uses prior objects for
 the branch dependencies. It checked heat source digests, the
 60 oblique stamps and timestamps only for the 21 sweep objects.
+
+## 02:06 UTC · First orbit application
+
+WilsonWeakest-1.log passed all three axiom queries. This file
+was already on disk, unchanged. Orbit.step applies the earlier
+separation estimate on the even support of the j-th sweep. With
+aⱼ the smallest margin 1−qᵢ² for 0≤i≤2j+4, it gives
+
+    E[aⱼ² fⱼ²] ≤ 8(c₂ⱼ − c₂ⱼ₊₂).
+
+This uses an upper bound on the support. It does not control that
+minimum uniformly at large radii. The next tests use the aggregate
+of the positive deficits and the last index for which aⱼ² < 64/(j+4).
+The estimate above has been checked against the previous local
+objects. Clean replay and the joint argument are pending.

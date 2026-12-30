@@ -120,9 +120,74 @@ at $r_t=e^{-(T-t)/4}$. This charges **projected** covariance, including a possib
 * **Massive and massless controls.** Take independent stationary Gaussian modes as in [BD289 §6](bond289.md), correlations $q_i=e^{-E_i/m}$ and $v_i=\operatorname{Var}D_i=q_i/[2\beta(1-q_i)]$. The conditional variances of $D_i$ are $v_i/(1+t v_i)$. The corresponding pair gradient levels are $(1+t v_i)/(2v_i)$, by diagonalizing in the orthonormal sum and difference. Thus $K_t$ takes the maximum of those variances whose levels are at most $r_t$, or zero. At $E_i\ge h>0$, choose $v=[2\beta(e^{h/m}-1)]^{-1}$, $k_t=(1+1/T)v/(1+tv)$, $\eta_t=1/T$, $r_t=T^2$. Then the excess vanishes, $e^{H_T}=(1+Tv)^{1+1/T}=O_h(m)$ and the bracket is bounded by $1+(1+T)(1/T+1/(4T^2))$. This tests the variable budget, while the constant in (5) misses the Gaussian initial peak. With one $E_i=1/m$, the centered clipped variable $u=\max(-1,\min(1,D_i/\sqrt{v_i}))$ has fixed positive variance, yet $\delta\le1/(Tv_i)=O(m^{-2})$ by applying the same clipping to the noisy observation. This defeats any of the stated weak budgets with arbitrarily small defects. Both estimates also follow directly for the Gaussian channel, where the same proof of (4) uses Gaussian integrals. The first Hermite survives after normalization at every finite wait with the same one-step ratio.
 * **Persistent hidden sign.** In [CB290 §6](compact290.md) change the sign weight from $e^{-\sqrt N}$ to one, keeping the stationary pair and its altered spatial action, at $s=2M$ and the same running. The two equal-sign sectors have equal mass, the total probability of opposite signs is exponentially small in $N$ since $J/A$ is bounded below one, and the plaquette sums have the indicated signs except with exponentially small probability by the independent plaquette bound there. Hence $f(X)$ equal to the sign of that sum is centered by symmetry, has variance one and $\langle f,Pf\rangle\ge1-e^{-cN}$. With $u$ as in (7), $\delta\le e^{-cN}$ and $\operatorname{Var}u\to1$. This satisfies the local upper (1), including the star sweeps, and fails the weak covariance test even with variable budgets. By the eigenvalue principle an invariant eigenfunction retains its ratio at every finite wait. The small minority in the original CB290 example alone would not force failure of a bounded defect test. No replacement of the spatial Wilson weight is made in (1), (4) or (7).
 
+## 5. Why the global operator test (5) itself fails in the volume-first order
+
+[Additional finite controls](altern291extra.py).
+
+The obstruction in (7) can be strengthened using spatially rare observation events. On spatial sides tending to infinity through powers of two, for the actual stationary Wilson pair, uniformly in $T-1\le t\le T$, one has
+$
+   \liminf_{\beta\to\infty}\liminf_{s\to\infty}
+          \inf_{T-1\le t\le T}\Pr\{K_t\ge 1\}=1,\qquad r_t=e^{-(T-t)/4}.  \tag{8}
+$
+Thus (5) fails by integration over the last unit along these sides. This rules out a global posterior norm bound with that threshold in this order. It does not produce a persistent physical state.
+
+### Fixed local costs
+
+For every fixed $\epsilon>0$, any elementary plaquette has probability at most $C_\epsilon e^{-c_\epsilon\beta}$ of chordal distance above $\epsilon$ from identity on these stationary cylinders at large $\beta$. First take time circumference also a power of two at least four, and write $V$ for the number of spacetime sites. In reflection through two opposite vertex planes, the reflected open halves are conditionally independent copies given the tangential plane links, by assigning each plaquette to a half or to the plane. Cauchy bounds the probability of an event in the closed first half by the square root of the probability of the event together with its reflection.
+
+Starting with the plaquette event, double along an axis containing an edge of the plaquette by reflecting the occupied interval about its terminal vertex plane, repeating until the circle is covered. Each step fits the current closed interval into a closed half and doubles its number of unit intervals. Likewise for the other edge direction. In either remaining direction put the single occupied plane at the midpoint of a length-two interval, and double that interval by the same procedure. Occupied planes stay at odd offsets from its ends. Thus $V/4$ distinct plaquettes are marked, each having the same bad threshold, and the original probability is at most the probability of all the marks to power $4/V$. The cost of these marks is at least $\beta\epsilon^2 V/8$. The partition function is at least $\exp[-C V\log(1+\beta)]$ by putting every link within $\beta^{-1/2}$ of identity. Take time to infinity at each spatial side using the stationary Perron limit. The result includes time plaquettes, of chord distance $|X_e-Y_e|$ in the transported frame. Consequently any fixed off-cut observation $Y_t^*/t$ is within fixed tolerance of the true $X_e$ except with exponentially small probability, by the Gaussian tail and $D=(X+Y)/2$.
+
+### Erasing a finite cut costs polynomial comparison after averaging
+
+Let $A$ consist of every spatial link crossing the boundary of a fixed $4\times4\times4$ vertex cube, $n=|A|=96$. Let $F_A$ be $|Y^*_{t,A}|\le h$ with fixed small $h>0$. Given the entire pair its probability is bounded below by
+$
+ p_0=\Pr\{|B_{t,A}|\le h\}\exp[-tn/2-h\sqrt n]>0
+$
+since $|D_A|\le\sqrt n$. For events $B$ involving only $X$ and observations off $A$ we claim
+$
+                 \Pr(F_A\cap B)\le C(1+\beta)^C p_0\sqrt{\Pr(B)} .    \tag{9}
+$
+One cannot just compare the two densities pointwise on the pair.
+
+Condition only on $Y^*_{t,-A}$. The conditional crossing coefficients are $\beta$ on $A$ and $\beta-t/4\ge0$ off $A$, besides identical one-row factors. Remove the crossing on $A$, writing its weight before removal as
+$W=\exp[-\beta |X_A-Y_A|^2/2]$.
+The normalized removed law $Q$ is a mixture of iid pairs. Indeed the remaining nonnegative crossing is a positive mixture of identical product factors by the Gaussian exponential identity, with one-row normalizations absorbed into the mixture. Partition the compact $A$ coordinates into at most $C(1+\beta)^C$ sets of diameter at most $\beta^{-1/2}$ by a net. In every iid component put both endpoints in the same cell and both in $B$ (read $B$ on either row with the same observation). Cauchy over cells, then Jensen over components, give with $\ell=c(1+\beta)^{-C}$
+$
+ Q[W]\ge\ell,\qquad Q[W1_{B(X)}]\ge\ell\, Q[B(X)]^2 .
+$
+Given $X,Y$, the erasure probability is at most
+$C p_0\exp[t |X_A-Y_A|^2/8]$, by $|D_A|^2=n-|X_A-Y_A|^2/4$ and the bound on the observation radius. Multiplication by $W$ cancels this growth since $t\le4\beta$. Thus the conditional joint probability costs at most
+$C p_0 Q[B(X)]/Q[W]\le C p_0\ell^{-1}\Pr(B\mid Y^*_{t,-A})^{1/2}$.
+Average and use Jensen. This proves (9). The event used for the comparison cannot use the true second row as well.
+
+### Finding and using a good face
+
+Take the sixteen parallel links on the positive first-coordinate face, oriented outwards. Neighboring face links $X_i,X_j$ bound a spatial plaquette whose other two edges are off the cut. Choose a spanning tree of this face grid. Using the observed off-cut edges $Y_t^*/t$ normalized to unit quaternions, transport each of the sixteen links along the tree to the frame of one root link. Each transport $U_i$ is a real orthogonal map given by left and right multiplications. On a square take $a$ the transverse link from the inner endpoint of $i$ to that of $j$, and $b$ from the outer endpoint of $i$ to that of $j$, inverting if necessary. Then $|X_i-a X_j b^{-1}|=|X_i b X_j^{-1}a^{-1}-1|$. Use the observation substitutes for $a,b$ in the transports. For a fixed tree the triangle inequality along its edges and the preceding local estimates give
+$
+ \Pr(B_A)\le C e^{-c\beta},\qquad
+ B_A=\left\{\left|4^{-1}\sum_{i=1}^{16} U_i X_i\right|^2<15\right\}.
+$
+Indeed each transported value differs from the root by at most the path length times the maximum sum of a plaquette and two normalized edge errors per step. These may be taken smaller than any fixed positive tolerance at the stated cost. The event itself involves only the first row and the off-cut observations. Normalize zero observations arbitrarily.
+
+Pack $N\to\infty$ disjoint such cuts. Given the pair the erasures are independent, each with probability at least $p_0$, so with probability tending to one at fixed $\beta$ at least $N p_0/2$ occur. This holds uniformly over the last unit of times since the infimum of $p_0$ there is positive at fixed $\beta$. The expectation of the sum of $1_{F_A}\mu_t(B_A)$ is at most $C N p_0 e^{-c'\beta}$ by (9) and conditional expectation. Thus except with probability $O(e^{-c'\beta})+o_s(1)$ some erased cut has posterior bad probability at most $1/100$, by Markov. The choice uses only the observations.
+
+At such a cut set $H(X)=4^{-1}\sum U_iX_i$, with $|H|\le4$. We have $E_t|H(X)|^2\ge 15(99/100)$. The full posterior is also a mixture of iid pairs by the nonnegative residual crossing, so $E_t H(X)\cdot H(Y)\ge0$. Simultaneous center flips in both rows at every cube vertex change signs only on the cut. This preserves the prior and the quadratic tilt, negates $H$ and changes the linear exponent by at most $2h\sqrt n$. Hence $|E_t H(D)|\le2(e^{2h\sqrt n}-1)$, which can be made less than $1/4$ once and for all. Thus
+$
+ \|J_t^*J_t\|\ge\frac14\operatorname{Tr}\operatorname{Cov}_t H(D)
+ \ge \tfrac14\left[\tfrac{15}{2}\tfrac{99}{100}-\tfrac1{16}\right].
+$
+Here the four rows of the linear map $H$ are orthonormal. The part discarded in $K_t$ has norm at most $1/(2r_t)\le e^{1/4}/2$ by the same gradient bound as in §3. The difference exceeds one. This proves (8). No assertion follows at a fixed aspect before the spatial limit, where the very rare erasures need not occur.
+
+### Arbitrarily large projected covariance
+
+In fact for every fixed $L<\infty$, (8) holds with $K_t\ge L$. Repeat the proof with any fixed integer side $d\ge4$ for the inner cube, $6d^2$ cut links and $d^2$ on the chosen face. Normalize its sum by $1/d$ and set the bad threshold for the squared norm to $15d^2/16$. The tree has fixed finite length, so all angular tolerances and $h$ can be chosen after $d$. All costs in (9) are polynomial in $1+\beta$ for this fixed $d$. The four rows of the sum still have unit norm and are orthogonal. The projected lower becomes
+$
+                 \tfrac14\left[(15d^2/32)(99/100)-1/16\right]-e^{1/4}/2 .
+$
+Choose $d$ before either limit. This argument gives no rate for $d$ growing at a prescribed side. It also explains the role of the unrestricted directions. The near sign symmetry used in the lower is a simultaneous vertex gauge of the original fields. A gauge-invariant physical signal cannot distinguish the two signs by itself.
+
 ## Sources and decision
 
 Brice Huang, Sidhanth Mohanty, Amit Rajaraman and David X. Wu, [§6, Lemmas 6.4, 6.6 and 6.10, especially proof of 6.10](https://arxiv.org/pdf/2411.09075v2#page=29), use the covariance norm along stochastic localization. With identity driving matrix and stopping on exceeding $K$ before $T$ with probability at most $p$, the posterior resampling form is the expected posterior variance. Their proof bounds this below by $e^{-TK}$ times original variance minus $p$ times squared oscillation, by comparison with the stopped variance. The spin glass application needs additional model-specific hypotheses. We use no such estimate here. Equation (4) controls the discarded eigenspaces by smoothing with the remaining observation and integrates the expected positive part. Formula (3) uses the output decomposition within an orbit and the Gaussian overlap on two caps directly. Searches of main and open PRs for Wilson vertex star, Wilson Gaussian mixture overlap, Yang Mills conditional gauge orbit and Wilson posterior covariance Gaussian returned no matches. Compare [GS290](gauge290.md) for the different single-link estimate. The finite diagnostics check the angle cost, the posterior split, budget constants and adverse controls. No Wilson sampling.
 
-**Decision.** Test the critical budget of (5) or the variable version of (4) on the stationary laws. A fixed slack below the threshold in (5) fails on the UV235 column even before testing the vacuum. Keep (1) as an all-waits constraint when seeking collective decorrelation. Neither the interacting upper, a nontrivial total identification, unselected vacuum simplicity nor a physical edge has been established.
-
+**Decision.** Retire the global criterion (5) for the stationary volume-first order. Test the actual covariance against each bounded matched reading in (6), retaining the same projected decomposition and charging the prevalence of erased surfaces instead of selecting the worst surface anywhere on a large side. The obstruction is to a sufficient estimate only.

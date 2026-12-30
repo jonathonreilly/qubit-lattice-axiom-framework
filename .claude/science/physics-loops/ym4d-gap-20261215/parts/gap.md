@@ -5,6 +5,8 @@ lease_until: 2026-12-30T08:12:34Z
 
 ## State of attack
 
+**30 December 2026 UTC, 287.** [SH287 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/signed287.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/signed287.py). Half translations with strip corrections make the Pfaffian signed difference a *positive projected trace* on each allowed screw, because the selected electric character annihilates magnetic commutators. This extends the ordinary drift comparison to that signed sum. With FM287, one positive ratio at the quarter period at least 657/841 suffices on the whole ordinary neutral complement for every larger spatial side and every wait. The even massless control and a hidden slow bit fail. **Decision.** Attack the two-circle crossing bound 657/6728 at fixed physical scale in a total local match. Keep PS287 on the unrestricted ordinary sector, since the signed projection can miss winding states.
+
 **30 December 2026 UTC, 287.** [CE287 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/critic287cube.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic287cube.py). The tilted face bound extends to odd periods by retaining the complete opposite crossing slab. One common row restriction preserves all interval levels to exponentially small error in the coupling after the stated fourth-power cube deletions. The angular classifier itself needs no flag. **Decision.** Such deletions still permit a hidden arbitrarily slow sector, as does exponential suppression of long paths with many large actions. Try a collective change beyond this budget or a proof that a surviving sign forces a specific path. No interacting loss, total match, uniqueness or gap follows.
 
 **30 December 2026 UTC, 287.** [FM287 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum287.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum287.py). The six equal sums form a fractional matching, with every level counted on its two incident vertices. The normalized second power now has excess at most twice the squared first excess through $5/16$. On LV286's inputs the auxiliary test below two reaches a quarter of the side. A stronger one-orientation test at fixed physical size gives the neutral complement via DP256. **Decision.** Check if the OR263 threshold can be used for the signed choice as well. Retain the fixed-size estimate separately from the growing test since the latter permits massless spectra. No interacting upper, total match or unconditional vacuum or gap.
@@ -296,6 +298,9 @@ lease_until: 2026-12-30T08:12:34Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: SH287 gives the signed screw identity and conditional uniform neutral contraction, including arbitrarily late waits.
+- open: Show the positive crossing bound uniformly on interacting running and prove a nontrivial total buffered match, or control the unrestricted survivor by PS287.
 
 - argued: CE287 on PL220x, the stated cubical filling and fixed-disk comparisons in DM254, AH286 and PS287.
 - open: Control the cost of a collective sign change beyond the restricted variance estimate.
@@ -2106,6 +2111,8 @@ lease_until: 2026-12-30T08:12:34Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Check SH287 strip commutation and temporal cohomology on doubled periods, then attack the quarter-period assignment probability with independent roots.
 
 - 30 December 2026 UTC. Test the odd-slab reflection with transverse masks and the common restriction of CE287. In particular check what information its classifier may use.
 

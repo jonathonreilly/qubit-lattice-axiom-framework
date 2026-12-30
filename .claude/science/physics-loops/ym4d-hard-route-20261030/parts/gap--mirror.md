@@ -125,3 +125,92 @@ only treats one at a time. Try to charge any loss to the excess
 prediction from bringing the far wall closer, without the raw
 variance of M₀. Physical decay, normalization and identification
 remain open.
+
+## 07:46 UTC · The longer exterior
+
+Work with N=2H and 3≤a, 3a+3≤H. Keep the near wall at a.
+Extend the exterior [a,H+a] through H+3a, giving a new prediction
+F on a,H+3a. Denote the old prediction by u and reflection about
+2a by θ. Put C(t)=E[M₀ Mₜ]. Check these identities in Lean.
+
+    E[F θF] = E[u θF] = E[F θu] = C(4a)
+    E[u θu] − C(4a) = E[(F−u) θ(F−u)]
+    |E[u θu] − C(4a)| ≤ E[F²] − C(2a).
+
+The RHS of the last line would only charge sensitivity to moving the
+far plane by 2a, with no cost for predicting the near plane. Another
+test is to control the excess by successive contractions on single
+far walls with the near plane fixed. This might allow a volume-first
+limit if the contractions persist uniformly as the period grows.
+
+## 07:49 UTC · Correction proved and a replacement estimate to test
+
+Lean accepted [WilsonTimeTest](../lean/oblique/WilsonTimeTest.lean)
+and [WilsonTimeCross](../lean/oblique/WilsonTimeCross.lean), all eight
+axiom queries standard. See logs xBpJ4h and CAq7co after removing
+unused variables and a simp argument. The three statements at 07:46
+hold. The reflected long prediction reads times 3a,H+a and the
+reflected short one reads 3a,H+3a. Both are in the longer exterior.
+This proves the mixed pairings, even if one pair or both vanish.
+
+For any b from H+3a to N−4 write f and g for the predictions on
+[a,b] and [a,b+1], respectively. The new target on the actual field is
+
+    E[(f−u)²] ≤ (1−δ) E[(g−u)²].
+
+Try replacing only time b by a fixed Haar sample. It leaves g and u
+fixed, turns f into a function of a and the sample, and so kills the
+integrated cross term with g−u. If the density pays a fraction δ for
+that replacement, the innovation E[(g−f)²] pays at least δ E[(g−u)²].
+First prove an explicit all-β bound for δ with the cost of one plane.
+A cost exponential in area will deteriorate on cubic tori. Seek a
+version charging only actual mean squared errors under replacement.
+Test by summing a finite ring before relying on the derivation.
+
+## 07:50 UTC · Independent sum
+
+The check in /tmp/ym4d-mirror/check.py enumerated the full sign ring
+for four choices of (H,a) and four bond weights, including zero
+coupling and an antiferromagnetic example. On all 16 the exact
+defect held and was bounded by the excess. Wherever b+1<N the
+replacement inequality held with δ the squared ratio of smaller
+to larger bond weight. See log/check1.log. This is a Markov-chain
+control with site marks. No Wilson, continuum or proof input.
+The priority adjustment again reported denial. Lock released.
+
+## 07:54 UTC · A finite Wilson estimate at every real coupling
+
+Lean checked [WilsonTimePrice](../lean/oblique/WilsonTimePrice.lean),
+[WilsonTimeReplace](../lean/oblique/WilsonTimeReplace.lean),
+[WilsonTimeDrop](../lean/oblique/WilsonTimeDrop.lean) and
+[WilsonTimeError](../lean/oblique/WilsonTimeError.lean).
+The nine axiom queries returned only the same three standard axioms.
+Logs gzwIIO, xxs77V, mWwBQa, qJfNic. Earlier attempts needed a
+space after an absolute value, an explicit continuity hypothesis and
+an explicit integral for the square.
+
+In addition to the 07:46 hypotheses take |normalized real trace|≤1.
+With δ=exp(−64 |β| N³), Window.error gives
+
+    |E[u θu] − C(4a)| ≤ (1−δ)^(H−3a−3) (16−C(2a)).
+
+Only times b and b−1 can anchor faces affected by replacing all
+outgoing links at b. There are at most 32 N³ such faces, allowing
+all 16 ordered direction pairs at both times. Heat bath averaging
+is unnecessary. Swap this slice with its independent Haar copy.
+At each field the ratio of the new to old weight is at least δ.
+The squared innovation after replacement, averaged over the old
+law for each fixed substitute, is at least the squared error of g
+against its optimal earlier predictor u. Indeed the modified f now
+reads only a, g is unchanged, and u is its projection onto the
+short exterior. Integrating in the substitute proves far_drop.
+Iterate up to N−3, paying E[M₀²]≤16 at that end. The proof also
+works for one arbitrarily large jump per step. At zero steps the
+coefficient is one, even at β=0.
+
+This answers the finite error question with a volume-dependent
+price. At fixed nonzero β, the exponent H−3a−3 grows at most
+linearly, whereas δ vanishes exponentially in N³. This estimate
+does not give a small error in the physical regime. Next use
+the original measure to price a variance on a selected subset of
+planes. No Wilson-independent-slice assumption in that test.

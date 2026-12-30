@@ -5,7 +5,7 @@ cross-checked at two resolutions, not an interval certificate.
 """
 from fractions import Fraction as Q
 from itertools import product
-from math import comb, exp, isqrt, pi, sqrt
+from math import comb, erfc, isqrt, pi, sqrt
 
 import numpy as np
 
@@ -122,9 +122,52 @@ def finite_channel(order, periodic):
     return np.r_[heat/B**j, sum(sigma**j), H, eta]
 
 
+
+def refresh():
+    # Three correlated pairs of signs, Gaussian response to their means.
+    # The Walsh monomials in independent noises below are orthogonal.
+    # Check both conditional refresh forms with all monomial coefficients
+    # at once. Each matrix is a quadratic form on output coefficients.
+    xy = np.array(list(product((-1., 1.), repeat=6)))
+    x, y = xy[:, :3], xy[:, 3:]
+    d = (x+y)/2
+    masks = np.array(list(product((False, True), repeat=3)))
+    v = np.prod(np.where(masks[None, :, :], d[:, None, :], 1), axis=2)
+    for beta in (.1, .9, 2.):
+        tau = 1/(4*beta)
+        prob = np.exp(beta*(x*y).sum(1)+.6*(x.prod(1)+y.prod(1)))
+        prob /= prob.sum()
+        delta, first = np.zeros((8, 8)), np.zeros((8, 8))
+        for s_mask in masks[1:]:
+            coeff = np.prod(np.where((masks & ~s_mask)[None, :, :],
+                                     d[:, None, :], 1), axis=2)
+            coeff[:, np.any(s_mask & ~masks, axis=1)] = 0
+            term = tau**sum(s_mask)*(coeff.T*prob)@coeff
+            delta += term
+            if sum(s_mask) == 1:
+                first += term
+        def assert_psd(h):
+            assert np.linalg.eigvalsh(h).min() > -2e-12
+        assert_psd(delta-first)
+        assert (delta-first)[-1, -1] > 0
+        for base, extra, diameter in [(x, y, 1), (d, d[:, :0], 2)]:
+            conditional = np.zeros_like(delta)
+            for i in range(3):
+                ext = np.c_[np.delete(base, i, axis=1), extra]
+                for row in np.unique(ext, axis=0):
+                    same = np.all(ext == row, axis=1)
+                    weight = prob[same]
+                    centered = v[same]-weight@v[same]/weight.sum()
+                    conditional += (centered.T*weight)@centered
+            a = erfc(diameter*sqrt(beta/2))
+            assert_psd((1-a)*first-a*conditional)
+    print("summed conditional refresh forms verified on multilinear tests")
+
+
 def main():
     shells()
     scalar()
+    refresh()
     for periodic in (False, True):
         a, b = (finite_channel(order, periodic) for order in (192, 288))
         assert max(abs(a-b)) < 2e-11

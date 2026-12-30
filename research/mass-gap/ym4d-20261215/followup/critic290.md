@@ -38,12 +38,12 @@ Then $\mathcal H_j=E_L\operatorname{Tr}_{\rm inv} K^{j+L}$ by the nonnegative po
 
 ## 2. Proof at all multiplicities
 
-Let $\sigma_i$ be the ordered positive invariant eigenvalues of the conditional chain $P_h$ of the modified pair in its own row marginal $hRh/B$. This chain is compact, self-adjoint and positive by the transfer kernel and the common frame. For ordinary real Haar eigenfunctions $\phi_i$ use the first $k$ functions $\phi_i/h$. Their Gram is $G/B$, $G_{il}=\int\phi_i\phi_l (Rh/h)$, and their $P_h$ matrix of inner products is $\operatorname{diag}(\rho_i)/B$. Thus by compression and Hadamard,
+Let $\sigma_i$ be the ordered positive invariant eigenvalues of the conditional chain $P_h$ of the modified pair in its own row marginal $hRh/B$. This chain is compact, self-adjoint and positive by the transfer kernel and the common frame. In particular the action on invariants is $P_hf=R(hf)/(Rh)$. For ordinary real Haar eigenfunctions $\phi_i$ use the first $k$ functions $\phi_i/h$. Their Gram is $G/B$, $G_{il}=\int\phi_i\phi_l (Rh/h)$, and their $P_h$ matrix of inner products is $\operatorname{diag}(\rho_i)/B$. Thus by compression and Hadamard,
 $$
   \prod_{i<k}\rho_i\le\det G\,\prod_{i<k}\sigma_i
                   \le\prod_{i<k}G_{ii}\sigma_i .
 $$
-Weight the log partial sums by consecutive differences of $w_i=\rho_i^j/Z_j$ as in BD289 (4). The finite-cutoff multiplier $Rh/h$ is bounded above and away from zero. The ordinary mean energy is finite by trace class, and the nonnegative energy sums pass by monotone convergence. Jensen gives $\sum w_i\log G_{ii}\le\log B$ by the periodic diagonal. Hence
+Weight the log partial sums by consecutive differences of $w_i=\rho_i^j/Z_j$ as in BD289 (4), first cutting the weights off at finite index. The finite-cutoff multiplier $Rh/h$ is bounded above and away from zero. The ordinary mean energy is finite by trace class, and the nonnegative energy sums pass by monotone convergence. Jensen gives $\sum w_i\log G_{ii}\le\log B$ by the periodic diagonal. Hence
 $$
  \sum_i w_i(-\log\rho_i)\ \ge\ -\log B+\sum_i w_i(-\log\sigma_i).       \tag{3}
 $$
@@ -91,7 +91,7 @@ $$
  m\,E\operatorname{Var}(u(D)\mid Z)
    \ \ge\ \kappa_\epsilon\big(\operatorname{Var}u(D)-\epsilon\|u\|_\infty^2\big)       \tag{6}
 $$
-for every bounded real invariant $u$. Take stationary time then the spatial limit at each cutoff and then refinement on the *same* matched family. Assume constants and a total family of finite combinations with centered real row representatives $f$, uniformly integrable squares in these limits, and convergence of their translated Grams to the strongly continuous physical semigroup at fixed physical times, including zero. Bounded buffered readings with bounded row predictions qualify for the integrability condition. The conclusion is a simple vacuum. If one common $\kappa>0$ works for every $\epsilon$, the physical edge is at least $2\kappa$ there.
+for every bounded real invariant $u$. Take stationary time then the spatial limit at each cutoff and then refinement on the *same* matched family. Assume constants and a total family of finite combinations with centered real invariant row representatives $f$, uniformly integrable squares in these limits, and convergence of their translated Grams to the strongly continuous physical semigroup at fixed physical times, including zero. Bounded buffered readings with bounded row predictions qualify for the integrability condition. The conclusion is a simple vacuum. If one common $\kappa>0$ works for every $\epsilon$, the physical edge is at least $2\kappa$ there.
 
 Indeed write $P=P_\Omega$, $q_l=\langle f,P^l f\rangle$, $g=P^n f$ and
 $$
@@ -108,19 +108,70 @@ $$
 $$
 First send $T\to\infty$ with $S,C,\epsilon$ fixed. Then send $\epsilon\downarrow0$ and $C\to\infty$. This excludes an invariant component on the centered total family. With a common $\kappa$, send $\epsilon\downarrow0$ and $C\to\infty$ first. Iterating (7) on equal subdivisions, extending to time zero by continuity, gives $q(T)\le e^{-2\kappa T}q(0)$. Density and the spectral theorem finish. No uniform conclusion for every cutoff unit follows from defects as in (6).
 
-## 5. Discrimination and a strict separation
+## 5. Simultaneous conditional refresh bounds for actual Wilson predictions
+
+The additive noise yields a volume-independent estimate for the *sum* of conditional losses. For $g(Z)\in L^2$ put $v(d)=E_Ng(d+N/(2\sqrt\beta))$ and $\delta=E\operatorname{Var}(g(Z)\mid D)$. Write $a_l=2\Phi(-l\sqrt\beta)$ with $\Phi$ the standard normal distribution function. Let $\mathcal A$ be any disjoint collection of blocks of at most $k$ spatial edges, and let $-A$ indicate the complementary edges. Then
+$$
+ \boxed{\quad
+ \sum_{A\in\mathcal A}E\operatorname{Var}(v(D)\mid X_{-A},Y)
+     \le\frac{\delta}{a_{\sqrt k}},\qquad
+ \sum_{A\in\mathcal A}E\operatorname{Var}(v(D)\mid D_{-A})
+     \le\frac{\delta}{a_{2\sqrt k}} .\quad}                         \tag{8}
+$$
+The first bound also holds after exchange. The second also holds on conditioning on $X_{-A},Y_{-A}$.
+
+Indeed, at fixed $D=d$ let $h_A(d)$ be the variance over $Z_A$ of the conditional mean obtained by first averaging $g(Z)$ over the noise on $-A$. These centered block projections are orthogonal in the conditional Gaussian product. Hence $\sum_A h_A(d)\le\operatorname{Var}(g(Z)\mid D=d)$. If $d,e$ agree outside $A$, the averaged function of $Z_A$ is identical in both experiments. The two normal densities in $A$ overlap in mass $2\Phi(-\sqrt\beta|d-e|)$ by cutting at the perpendicular bisector. For two independent conditional redraws, $|d-e|\le\sqrt k$ when only $X_A$ changes and $|d-e|\le2\sqrt k$ for the other conditionings. At fixed exterior, center the averaged function by its mean over the conditional input $d$. Let $\mu_d$ denote the conditional Gaussian output kernel there. Put $l=\sqrt k$ or $2\sqrt k$ accordingly. For any two input laws supported on that conditional range, the output total variation distance is at most $(1-a_l)$ times the input total variation by decomposing their signed difference into positive and negative parts and averaging the pairwise bound. Thus the input to output to posterior-input kernel has the same contraction bound on centered signed measures, since the posterior is another probability kernel. It is positive self-adjoint on the conditional input law. Its nonconstant eigenvalues are at most $1-a_l$ by applying this bound to each eigenfunction times the input law. Compactness follows from §1's likelihood estimate on the bounded block. By adjunction the variance of the averaged function predicted from the input is at most $(1-a_l)$ times its output variance. Thus the conditional variance of $v$ is at most $(1-a_l)/a_l$ times the conditional mean of $h_A$, which proves (8).
+
+For a centered unit $f$ in the span of $P_h$ levels at least $\sigma>0$, use $g(Z)=E[f(X)\mid Z]$, $Q=E g^2=\langle f,P_hf\rangle$. The inner product of $v(D)$ with $(f(X)+f(Y))/2$ is $Q$ by conditional independence of the noise given the pair. Consequently
+$$
+ \|v\|^2\ge 2Q^2/(1+Q),\qquad
+ \frac{\delta}{\|v\|^2}\le\frac{1-Q}{2Q}\le\frac{1-\sigma}{2\sigma}. \tag{9}
+$$
+These are simultaneous Rayleigh estimates on a subspace of the same dimension. In particular for stationary physical levels $-\log\sigma=O(1/m)$, if $\beta/\log m\to b$, the first relative sum is $O(m^{-1+kb/2+o(1)})$, the second $O(m^{-1+2kb+o(1)})$ by the Gaussian tail bounds. At $b<2/5$ every disjoint collection of five-link blocks in either row separately has vanishing total loss, as do all individual mean links together. This includes $b=11/(3\pi^2)$ on the history hypothesis of [UV235 §1](outside235.md). These are the smoothed mean predictions. For the variational infimum $L$ of the sum of all singleton $X$ and $Y$ refresh forms on centered invariant functions of $D$, (8)–(9) give $-\log\sigma_1\ge\log(1+a_1 L)$. For integer $j=pM$ and the periodic law, applying the same excited-weight division directly to (3) thus gives
+$$
+ -\log(\rho_1^M)\ge\frac{p-1}{p}M\log(1+a_1L)-\frac{\log Z_M}{p}.
+$$
+No global Gaussian field needs to be retained in $L$. For $p$ as in BD289 §5 and $M/m\to A>0$, a bound $L\ge c/(m a_1)$ on every side at least $2M$ would ensure a limiting lower of $Ac$ for the left side. This lower for the refresh form is open.
+
+
+## 6. Discrimination and a strict separation
 
 * **Gaussian field.** For the stationary BD289 Gaussian oscillator with $q=e^{-E/m}$ one has $\operatorname{Var}D=q/[2\beta(1-q)]$, hence squared singulars $(2q/(1+q))^k$ on Hermite degrees $k$. This follows by taking conditional means of the normalized Gaussian exponential generating functions. The first level attains (4) and the gradient factor in (2). Take independent modes with $E=\sqrt{h_*^2+4\pi^2|k|^2/A_{\rm box}^2}$, $A_{\rm box}=2M/m$, $M/m\to A>0$, with a growing finite grid in $\mathbb Z^3$. At $h_*>0$, $2q/(1+q)\le\sqrt q$ shows $\mathcal H_M$ bounded by the unprojected ordinary heat at $M/2$. This tends uniformly to one as $A$ increases after the cutoff limit, since $ME/(2m)\ge ((M/m)h_*+\pi |k|)/(2\sqrt2)$. Even total occupation only reduces this upper.
 * **Zero-deleted massless even field.** Already unordered two-particle states give ordinary heat excess above $1/9$. Use the six shells $|k|^2=1,\ldots,6$, counts $(6,12,8,6,24,24)$, and lower bounds $1/d_i$ for $e^{-\pi\sqrt i}$ with $d=(24,88,240,540,1140,2250)$. Their sum with these counts is $S=435007/940500$. The contribution exceeds $(S^2+6/24^2)/2>1/9$. The runner certifies the exponential bounds by rational upper series. Thus (1)'s static upper cannot pass $10/9$, also when projecting to even functions on both sides of the channel.
 * **Rare bit.** Take a stationary two-state reset chain $P=rI+(1-r)\Pi$ with $\Pi$ averaging masses $(1-a,a)$, $a\downarrow0$, $r=e^{-1/m^2}$. Its symmetric transfer in counting measure is $rI+(1-r)vv^\top$ with $v=(\sqrt{1-a},\sqrt a)$. On signs it has the Gaussian crossing by taking $e^{-2\beta}=T_{12}/\sqrt{T_{11}T_{22}}$. By (4) the stationary $\mathcal H_M\ge 1+r^M$, whose lower bound tends to two. Yet (6) holds eventually for any fixed common $\kappa$, since $D$ differs from its majority value with probability at most $2a$ and the variance is at most $8a\|u\|_\infty^2$. The centered bit unit has non-uniformly integrable square. A fixed nonzero minority mass fails (6) by the bounded sign test and its conditional variance estimate in §4.
-* **A compact non-Wilson spatial weight.** Keep the Wilson temporal crossing, SU(2) rows, vertex symmetry and ordinary cubes $s=2M$, $M/m\to A>0$. Change the spatial half multiplier to $\exp(m F^2)$ with $F$ the half trace of one elementary plaquette, and take $\beta=c_*\log m$ with $0<c_*<1/8$. Use stationary endpoints. The unprojected temporal-gauge transfer factors over the four-link plaquette block and singleton links. The product Perron vector is gauge invariant by uniqueness. Thus the stationary mean law is a product of blocks before projection. For each block $|D|\le2$ in dimension at most 16. The observation density conditional on $D=d$ dominates the common subdensity $\gamma(z)\exp[-4\beta(2+2|z|)]$ of mass at least $a_m=\exp[-8\beta-16\sqrt\beta]$ by Jensen. Revealing whether this common part was used bounds every nonconstant squared singular by $1-a_m$ by conditional Jensen, since that part carries no input information. The unrestricted block trace is at most $e^{64\beta}$ by §1. Consequently
+
+### A compact control on the same logarithmic coefficient
+
+Keep the Wilson temporal crossing, SU(2) rows, vertex symmetry and ordinary cubes $s=2M$, $M/m\to A>0$. Change the spatial half multiplier to $\exp(m F^2)$ with $F$ the half trace of one elementary plaquette, and take $\beta/\log m\to c_*\in(0,1/2)$. Use stationary endpoints. The unprojected temporal-gauge transfer factors over the four-link plaquette block and singleton links. The product Perron vector is gauge invariant by uniqueness. Thus the stationary mean law is a product of blocks before projection.
+
+The full pair gradient has exponentially small gap. The stationary plaquette-block row density is proportional to $e^{2mF^2}$ times a factor of ratio at most $e^{16\beta}$ by the Perron equation and the four crossings. The law is symmetric under a selected link center flip by uniqueness. A smooth odd clipped sign of $F(X)$ equal to the sign outside $|F|<1/2$ has variance tending to one and energy $O(e^{16\beta-5m/8})$ by comparison with $|F|>3/4$, a set of fixed positive Haar mass.
+
+We show that even the unrestricted channel on any single block satisfies
 $$
- 0\le\log{\cal H}_M\le3s^3 e^{64\beta}(1-a_m)^{M-1}=o(1)
+                       1-\eta_1\ge m^{-2c_*-o(1)}.                \tag{10}
 $$
-by dropping the projection, bounding $\eta/(2-\eta)\le\eta$ and multiplying the block power traces. In contrast the full pair gradient has exponentially small gap. The stationary plaquette-block row density is proportional to $e^{2mF^2}$ times a factor of ratio at most $e^{16\beta}$ by the Perron equation and the four crossings. The law is symmetric under a selected link center flip by uniqueness. A smooth odd clipped sign of $F(X)$ constant outside $|F|<1/2$ has variance tending to one and energy $O(e^{16\beta-5m/8})$ by comparison with $|F|>3/4$, a set of fixed positive Haar mass. Thus the noisy criterion can pass while the full compact gradient heat fails. This is a separation on changed spatial weights only.
+For singleton links this follows immediately from the diameter two and the total variation argument in §5. For the four-link block let $C$ be the compact set of unit-link configurations with product $+1$ or $-1$ around the plaquette, using its orientations. It is two copies of $\mathrm{SU}(2)^3$, each connected, interchanged by a single link flip of Euclidean displacement two. Every possible mean $d$ lies within distance two of $C$. Indeed normalize each coordinate, choosing freely at zero, then change the coordinate of smallest original radius $r$ to force the product to a nearer choice of sign. The sign can ensure nonnegative inner product with the normalized coordinate. This costs at most $4(1-r)^2+2r\le4$ in total squared distance.
+
+For fixed small $\epsilon>0$ every ball of radius $\epsilon$ centered on $C$ has $\nu$-mass at least $c_\epsilon e^{-2\beta\epsilon^2}$ uniformly for large $m$. To see this, first normalize the one-end measure proportional to $e^{mF^2}\Omega$. It concentrates in any fixed neighborhood of $C$ by the same crossing ratio estimate as above. Gauge changes and the center flip act transitively on $C$ by isometries and preserve this measure. A finite cover therefore gives a common positive lower for those balls. Drawing both endpoints there puts the mean there, and the crossing factor is at least $e^{-2\beta\epsilon^2}$ with normalizer at most one.
+
+Use a finite $\epsilon$-net of centers in $C$ connected by steps at most two, adding a flipped pair of centers for the bridge. Such a net exists by connectedness in each sign component. For bounded $u$, write $g(Z)=E[u(D)\mid Z]$ and $H(d)=E_N[(u(d)-g(d+N/(2\sqrt\beta)))^2]$. Integrating against the common part of the two normal laws gives
+$$
+ a_l|u(d)-u(e)|^2\le2H(d)+2H(e)\qquad (|d-e|\le l).
+$$
+Join two mean draws via their nearest net centers and a simple path in the fixed net, replacing each center along the path with an independent draw conditioned on its $\epsilon$-ball. Every step is at most $l=2+2\epsilon$. Cauchy along this bounded path and the ball-mass lower bound give
+$$
+ \operatorname{Var}u\le C_\epsilon e^{2\beta\epsilon^2} a_l^{-1} E H(D).
+$$
+Truncation extends this to all square-integrable $u$. Taking logarithmic exponents then $\epsilon\downarrow0$ proves (10).
+
+The unrestricted block trace is at most $e^{64\beta}$ by §1. Thus
+$$
+ 0\le\log{\cal H}_M\le3s^3 e^{64\beta}(1-m^{-2c_*-o(1)})^{M-1}=o(1)
+$$
+by dropping the projection, bounding $\eta/(2-\eta)\le\eta$ and multiplying the block power traces. The noisy criterion passes while the full compact gradient heat fails. This is a separation on changed spatial weights only.
 
 ## Sources and decision
 
-Compare Bo’az Klartag and Or Ordentlich, [Theorem 1.1 (19), (60) and the upper proof (65), §3](https://arxiv.org/pdf/2406.03427#page=15). Their statement bounds maximal correlation squared by $1/(1+s/C_P)$ for Gaussian noise of variance $s$. The proof differentiates the variance of the quotient prediction and uses subadditivity of the Poincaré constant. Here the first-level argument is by adjoint projection and the volume argument differentiates the entire Gram, with no log-concavity assumption. [GD119 §3](singular119.md) projects a stationary prediction onto endpoint sums. [TN51](tensor51.md) uses weak separation tests and a separate heat input. Main code and open PR searches for Wilson midpoint gradient, Wilson proximal sampler and Wilson Gaussian singular values returned no matches.
+Compare Bo’az Klartag and Or Ordentlich, [Theorem 1.1 (19), (60) and the upper proof (65), §3](https://arxiv.org/pdf/2406.03427#page=15). Their statement bounds maximal correlation squared by $1/(1+s/C_P)$ for Gaussian noise of variance $s$. The proof differentiates the variance of the quotient prediction and uses subadditivity of the Poincaré constant. Here the first-level argument is by adjoint projection and the volume argument differentiates the entire Gram, with no log-concavity assumption. [GD119 §3](singular119.md) projects a stationary prediction onto endpoint sums. [TN51](tensor51.md) uses weak separation tests and a separate heat input. For the single-channel contraction in §5 compare Yury Polyanskiy and Yihong Wu, [§2.1 (7)–(9)](https://arxiv.org/pdf/1508.06025#page=5), crediting Dobrushin and their Theorem 1 source [CKZ98]. We prove the required special case above and apply it inside orthogonal noise projections. Main code and open PR searches for Wilson midpoint gradient, Wilson proximal sampler and Wilson Gaussian singular values returned no matches.
 
-**Decision.** Test (6) on the actual stationary midpoint before imposing a full compact gradient estimate if only matched vacuum selection is needed. For all cutoff units seek $\mathcal H_M<10/9$ with slack on side $2M$ at fixed physical duration, using [OR263 (1)](orbit263.md) as the conditional propagation input. The alternative (2) keeps BD289's long preparation on every larger cube. None of those interacting estimates, a total nontrivial match or a physical edge is established here.
+**Decision.** Test the sum of both one-row refresh forms in (8) for a lower of order $1/(m a_1)$ on all centered invariant functions of the mean with the long periodic endpoints of (2). Test (6) on the actual stationary midpoint before imposing a full compact gradient estimate if only matched vacuum selection is needed. For all cutoff units seek $\mathcal H_M<10/9$ with slack on side $2M$ at fixed physical duration, using [OR263 (1)](orbit263.md) as the conditional propagation input. The alternative (2) keeps BD289's long preparation on every larger cube. None of those interacting estimates, a total nontrivial match or a physical edge is established here.

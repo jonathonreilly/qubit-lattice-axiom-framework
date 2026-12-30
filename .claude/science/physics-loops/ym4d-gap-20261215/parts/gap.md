@@ -5,6 +5,8 @@ lease_until: 2026-12-30T10:13:15Z
 
 ## State of attack
 
+**30 December 2026 UTC, 290.** [MC290 (8)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/critic290.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/critic290.py). On the same UV235 coefficient, summed conditional variances of the smoothed prediction vanish for every disjoint collection of five-link blocks in either row with the opposite row retained. All individual mean links together also cost a vanishing amount. An altered compact spatial weight separates the noisy criterion from the full gradient bound even at this coefficient. **Decision.** Test the combined two-row singleton refresh lower in (9) on functions of the mean. Preserve the large-period cost for all waits. This remains open along with the total matched interacting construction.
+
 **30 December 2026 UTC, 290.** [CB290 (1)–(2a)](../../../../../research/mass-gap/ym4d-20261215/followup/compact290.md), [MC290 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/critic290.md) and [both](../../../../../research/mass-gap/ym4d-20261215/followup/compact290.py) [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic290.py). At side twice the even period $M$, a compact heat with limsup at most $7/6$ at coefficient $\pi/4-M^{-1/4}$ suffices, improving the $10/9$ requirement at a smaller fixed coefficient. The reflected predictions charge low levels with coefficient approaching one. For a separate test the noisy arithmetic mean alone suffices and a defective loss inequality gives a simple vacuum on total uniformly integrable matches. **Decision.** Test the larger budget and the stationary mean separately. The compact examples with changed spatial weights distinguish these tests and show a rare collective mode even behind a uniform single-link Hessian bound. Retain the actual spatial action in testing AR290 (2). Neither upper, the nontrivial total match nor a physical edge is established.
 
 **30 December 2026 UTC, 290.** [AR290 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/angular290.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/angular290.py). A compact intermediate row suffices for the whole heat. On the UV235 tuning and every spatial side, predictions of an arbitrary survivor after a physical interval have summed one-link conditional variances at most $m^{-1+22/(3\pi^2)+o(1)}$ times the squared norm loss, integrated over the indicated radii. The estimate needs neither a visible packet nor a volume ceiling. **Decision.** Seek a lower of order $1/m$ in (7) integrated for the surviving norm at least $1/\sqrt2$ subject to (2). The common bit permits vanishing total conditional loss with no physical edge. Keep the full heat (4) at side twice the period for a different test. No interacting lower, nontrivial total match or simple physical vacuum is proved.
@@ -332,6 +334,9 @@ lease_until: 2026-12-30T10:13:15Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: MC290 (8)–(10) on the noise, compact transfer and specified running.
+- open: Obtain the lower for the combined conditional refresh forms on the long-period endpoints of MC290 (9).
 
 - argued: CB290 on BD289, MC290 and OR263 for propagation. MC290 on the ordinary transfer and for vacuum selection the stated matched family.
 - open: Establish (1a) of CB290 on the interacting tuning, or the conditional variance lower (6) of MC290 for the vacuum on a total match.
@@ -2196,6 +2201,8 @@ lease_until: 2026-12-30T10:13:15Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Test the common noise projections for disjoint blocks in MC290 (8) and the nearest signed plaquette construction in (10).
 
 - 30 December 2026 UTC. Rebuild the choice of prediction in each orthogonal direction in CB290 (3) and the rare-branch periodic diagonal in §6. In MC290 check compactness at the boundary of the mean support and the clipping order in (7).
 

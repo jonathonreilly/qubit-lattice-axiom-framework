@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp294-lead
-lease_until: 2026-12-30T14:14:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp295-lead
+lease_until: 2026-12-30T15:19:00Z
 
 ## State of attack
+
+**30 December 2026 UTC, 295.** [PP295 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/pairs295.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/pairs295.py). Integrating a private neighboring link removes the six-face exception in the parity comparison for all square-integrable path tests. The real losses remain comparable over arbitrarily long prescribed lists. No input-specific choice among parity lists gains more than a fixed factor over uniform random colors and parities. **Decision.** Retire the exceptional sensitivity condition here. Test (6) at $k=\lceil K M^2\rceil$ for a collective gapped obstruction before seeking a uniform positive lower on all late Wilson predictions. The lower, nontrivial total matching, simple vacuum and physical edge remain open.
 
 **30 December 2026 UTC, 294.** [NR294 §5 (6)](../../../../../research/mass-gap/ym4d-20261215/followup/noisy294.md#5-removing-the-coupling-factor-at-a-measured-exceptional-cost) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/noisy294.py). On the same segment test the noisy loss dominates the two parity losses up to an absolute factor and a six-face error of at most $\beta^{12}e^{-11(\beta-1)/2}$ times the sum of squared link oscillation bounds. On UV235 that coefficient is $o(m^{-2})$. **Decision.** At $M/m\to A>0$ first test the actual parity losses on $g_M$ for late survivors and control the conditional variance on sites of six-staple magnitude below $1/2$. Preserve the full $O(M^2)$ return lower of CT294 as the decisive obligation. The form comparison alone cannot order powers or handle an arbitrarily concentrated rare state at small relative error. No uniform Wilson lower, nontrivial total match, vacuum uniqueness or physical edge has been obtained.
 
@@ -378,6 +380,9 @@ lease_until: 2026-12-30T14:14:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- open: Bound PP295 (6) below on every normalized survivor with $q\ge1/2$ on all sufficiently large sides or obtain the physical heat upper in GA30.5 with separate zero-sector control.
+- argued: PP295 given HR195 (2), VC239 score calculation and NR294 (2) -> all-input noisy and parity return comparison, including arbitrary waits.
 
 - argued: AE293 at fixed cutoff, with IC106 for mean length and SD209b for the physical cost.
 - open: Bound the mean real loss under the complementary finite displays of AE293 (5) uniformly from below at the stated budget, or the ordinary compressed heat in SI293 (10).

@@ -5,6 +5,8 @@ lease_until: 2026-12-30T05:14:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 284.** [CI284 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/circuit284.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/circuit284.py). Two strictly positive transfers give identical joint scores on every forest and every graph of bounded total length around each simple circuit, even with an unlimited number of edges. One has a collapsing level in a component of exponentially small stationary mass. The first-closure test separates them. The collision of score laws persists conditional on all Wilson rows in the tensor controls. **Decision.** Retire an inference from these marginals on the extended class. Keep the full no-earlier-cycle condition and seek FW284 (12) for ordinary Wilson, where the extra factor is absent. The Wilson probability lower, interacting construction, vacuum uniqueness and physical gap remain open.
+
 **30 December 2026 UTC, 284.** [ST284 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/stride284.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/stride284.py). The scaled excess recovers the two edges at growing stride with no restriction on the number of overlaps, taking the mesh limit first. With full visibility on finite parts of a single slice, the cubic correction to the one-unit loss recovers the edge. Slice Markovity suffices in the stated Gaussian class. Without visibility, bounded cubic excess still bounds a second inverse moment for even readings of each fixed duration uniformly in spatial size. **Decision.** Test visibility (5) by comparing a future predictor on a bounded plane with the full stationary predictor before the mesh limit. Retain FW284 (12) as the physical finite-volume test. A mixture of unobserved masses can defeat visibility. No uniform Wilson predictor comparison, total interacting match, unselected simplicity or physical gap is established.
 
 **30 December 2026 UTC, 284.** [FW284 (1)–(12)](../../../../../research/mass-gap/ym4d-20261215/followup/winding284.md), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/winding284.py) and [sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources284.md). On ordinary Wilson, the first cycle of a directed graph from independent short thermal rows gives the joint winding, clock and long path law with exponentially small absolute error. The ordering cancels the Perron factor. Even winding is a rank drop at the single prime three, and the long-winding tail retains the determinant after removing only one vacuum. [CG284 §§4–6](../../../../../research/mass-gap/ym4d-20261215/followup/clip284.md) now also gives an uncut matrix product at the unequal threshold and short integral costs. **Decision.** Attack FW284 (12) by comparing closures of opposite parity conditional on no earlier directed cycle. For GA30.5 first seek (9) with the same prime. Massless oscillators and arbitrarily rare collapsing factors retain the graph comparison and fail the relevant physical lowers. No Wilson lower, total interacting match, vacuum uniqueness or spectral gap is established.
@@ -268,6 +270,8 @@ lease_until: 2026-12-30T05:14:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: CI284 from character bounds and FW284 -> hidden slow-sector obstruction for bounded-circuit score data
 
 - argued: ST284 from CQ284, MT200 and OV283 -> unrestricted overlap count, cubic response under plane visibility and necessary even-reading moment
 - open: ST284 (5) on the all-family Wilson match -> one-unit converse
@@ -2037,6 +2041,8 @@ lease_until: 2026-12-30T05:14:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Check CI284 for arbitrary multigraphs under inclusion and exclusion, repeated displacement chords and global refresh. The propagation to the product tests uses FW284 separately.
 
 - 30 December 2026 UTC. Challenge ST284 at (2) after kernel subtraction, the fixed-box order of limits in (5)–(6), the bound (6a) without slice visibility, and the Gaussian mass-window approximation.
 

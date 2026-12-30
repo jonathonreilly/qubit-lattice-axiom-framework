@@ -60,3 +60,52 @@ matching lock module passed the machine and push checks. No model
 floor check, no ulimit cap. Use this part lease, the serial Lean
 wrapper and /tmp/ym4d-front for local builds and logs. The vocabulary
 YAML is missing. Work here remains research on this branch.
+
+## 03:34 UTC · First check and the cross term
+
+[checks/oblique_front.py](../checks/oblique_front.py) summed all
+1024 paths of a five-site chain with an odd sign and a second sign
+per site. The second sign sets the next bond. After one sweep from
+site zero the weighted error for q agreed exactly at r=2 for both
+choices of s>2 and both couplings. At r=1 the error changed in all
+six comparisons. Direct summation also gave a positive excess
+E[f²(H−q)²] for the chosen H and exact equality with the difference
+of errors in all ten cases. See log/front1.log. This check uses
+another law and does not supply the Wilson estimate.
+
+For the algebra, take Y=g(H−q) with g nonnegative, even and supported
+off the open strip. Its projection to the endpoints is odd. Exchange
+at r and test against 1 and q to get E[Y]=E[Yq]. Hence the difference
+of weighted errors is exactly E[g(H−q)²], even for continuous weights with zeros.
+Lean checks in progress. For development I checked 161 heat and
+oblique source digests against the previous run's grouped manifests
+and used the prior individual module cache.
+
+## 03:36 UTC · Static estimate proved at every cutoff
+
+Lean 4.33.1 accepted [WilsonFront](../lean/oblique/WilsonFront.lean)
+and [WilsonStripError](../lean/oblique/WilsonStripError.lean).
+See log/WilsonFront-2.log and log/WilsonStripError-1.log. The first
+front build and Joint1 needed explicit coercions, qualification of
+Fold.shift and a rewrite at the initial projection.
+
+Orbit.front proves exact equality of the two weighted pairings
+for any continuous test supported from (4+2j)b out. For each half
+sweep, add the exterior temporarily to the conditioning mask.
+The last preserved layer shields the interior, so the projection
+stays the same. Its pairing with the exterior test also stays the
+same. Iterate this identity. In Orbit.strip_bound use the test
+(1−q)² at r=(4+2j)b and any grid layer s≥r. Orbit.strip_optimal
+proves the exact identity at 03:34 for s>r. Taking g=f² gives
+Orbit.strip_error and the proposed bound at 03:30 for every grid.
+
+The source fourth moment and time evolution have both disappeared
+from this test. Cross correlations under the original Wilson law
+remain. No bound on the size of the optimum as b grows follows here.
+The five axiom reports in the individual passing logs use only
+propext, Classical.choice and Quot.sound. No separate provider review.
+
+Try to improve the additive lower bound in Orbit.exposure_lower.
+For a mean loss u one expects an exponential lower bound on the
+product by Jensen's inequality. This would require a logarithmic
+sum of the static errors for the positive product criterion.

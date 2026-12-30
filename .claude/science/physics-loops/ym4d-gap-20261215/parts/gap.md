@@ -5,6 +5,8 @@ lease_until: 2026-12-30T04:17:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 283.** [AS283 (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/assign283.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/assign283.py) and [sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources283.md). With up to $\exp(cV/b_*^3)$ replicas at $b_*\le\beta^u$, $u<1/44$, short Wilson assignments are recoverable with exponentially small error even on joined cycles. Taking moduli block by block gives at least $1/2-o(1)$ on the two-sheet test needing $9/100$. The probability of no fixed labels approaches $\exp(-Z_M)$ additively. Even repeated stationary redraws preserving a short mesh of rows cannot sample the closing cycle type on the stated time range. **Decision.** Retire that absolute bound. Attack (9) on a full physical circle via changes without a surviving mesh of anchors, retaining (8) to test another vacuum. The collapsing and massless controls fail the corresponding decisive tests. Neither bound, a total interacting match nor a physical gap follows.
+
 **30 December 2026 UTC, 283.** [OV283 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/overlap283.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/overlap283.py). On the same unselected inputs, the two signs of a raw correlation on overlapping cubes recover the edge off the constant and that off the full kernel from their excesses over $1/2$. No selection by a separate reflected norm is needed. The infimum $V_r$ of one-unit raw losses is $O(r^{-4})$ with another invariant and at least $c/r^2$ for a simple vacuum. A positive gap forces $r^2V_r\to\pi^2/8$, which fails for the ordinary massless scalar. **Decision.** Seek unbounded $r^4 V_r$ for simplicity and an exponential upper on the positive-sign excess for full loss. No converse to the sharp constant, Wilson lower on $V_r$ or total interacting match is known here.
 
 **30 December 2026 UTC, 283.** [OS283 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/surface283.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/surface283.py). On the SH229 and MT200 all-family inputs, the mean raw half squared displacement of the same near-optimizing boundary reading over one physical unit tends to $1-e^{-g}$. A second invariant costs $O(n^{-3})$, a simple vacuum at least $c n^{-2}$ eventually. Bounded-susceptibility linear readings on sparse plaquette sets cannot approximate the optimizers. A gapped line with a rare maximizing hit defeats necessity of the two-ended redraw lower. **Decision.** Try to show unbounded $n^3 A_n$, then a fixed positive lower on $A_n$ itself, allowing nonlinear and arbitrarily rare readings. The second-invariant alternative, interacting total identification and physical loss remain open.
@@ -2012,6 +2014,8 @@ lease_until: 2026-12-30T04:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Rebuild AS283 at arbitrary open ends, the ordinary score on the selected experiment, same-cycle cross pairs, normalization before conditioning, uniform factorial moments and the adaptive choice of common rows in (10).
 
 - 30 December 2026 UTC. Rebuild OV283 with the all-family limit first. Check the two parity choices, raw invariant projection, support of edge residuals, truncation and sign of the endpoint term.
 

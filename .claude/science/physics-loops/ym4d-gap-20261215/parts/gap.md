@@ -5,6 +5,8 @@ lease_until: 2026-12-30T02:16:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 281.** [HT281 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/tail281.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/tail281.py). At physical aspect FP281's four-bit chain estimates the inverse heat with error $\le m^{-\eta}$ except on a set of probability at most $\exp[-c m^{.70}\log m]$, for some $\eta>0$. Thus lists of probability $e^{-m^{.70}}$ suffice for a strict lower above $9/10$. **Decision.** Test a change of character law costing $o(m^{.70}\log m)$ in relative entropy against uniform, retaining all flat sectors. Strong irreducibility fails on the whole space. A hidden slow factor still fails the lower for every list. Keep PM281 for a positive kernel and AR281 for unrestricted rare directions. The physical lower, unselected simplicity, interacting total match and general-group problem are open.
+
 **30 December 2026 UTC, 281.** [PM281 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/mask281.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/mask281.py). A fixed angular test on a vanishing fraction of adjoint chords permits a single positive one-step kernel with three flat sign bits. The whole near-unit band is preserved to $O(M^{-3})$ at fixed band edge and the relative heat error vanishes. The mask is rare, with a necessary growing number of global checks before normalization. **Decision.** Test the normalized positive kernel in (2) for a strict heat upper below $10/9$. Keep FP281 for fixed sign subspaces. The discrete alphabet alone fails to exclude a hidden slow factor. No physical upper, interacting total match, simple vacuum or edge follows.
 
 **30 December 2026 UTC, 281.** [LP281 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/lines281.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/lines281.py). Under ordinary Wilson conditionals, even a complete aligned partition of every tangential line into products of length at least $(3/2+\epsilon)\beta\log m$ has vanishing maximal correlation with the entire inner surface. Adaptive words with $(6+\epsilon)\beta\log m$ fresh separated letters per answer do too. The loss remains uniform on rare AR281 threshold decisions. **Decision.** Attack the remaining short or overlapping readings. Long prefixes can still recover the whole surface with only one new letter per answer. No unrestricted-shell bound, interacting total match, vacuum uniqueness or physical edge follows.
@@ -236,6 +238,9 @@ lease_until: 2026-12-30T02:16:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: HT281 on FP281 and CS281 -> rare-list test for the entire ordinary inverse heat
+- open: HT281 §3 lower under an affordable change of law -> OR263 fixed-increment loss
 
 - argued: PM281 on SC280 and OB281 -> positive masked compression and necessary global checks
 - open: PM281 (2) physical heat strictly below 10/9 -> OR263 full complement
@@ -1974,6 +1979,8 @@ lease_until: 2026-12-30T02:16:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Recheck HT281 at component mask compensation, conditional independent signs, use of nonnegative even moments, the six-mark price and the change of list law.
 
 - 30 December 2026 UTC. Recheck PM281 at the random dual weights, conditional angular mass, signs commuting with the mask, Perron lower, rare normalization and hidden information cost.
 

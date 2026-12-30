@@ -25,7 +25,7 @@ Here $\rho_1$ is the full centered invariant norm of one step. For the first ass
 
 It suffices to prove (1) at $j=d$. For later times factor the positive kernel and integrate the same pointwise comparison at two intermediate rows with the two outgoing factors. At fixed pins the factors $\lambda^{-d}$ and endpoint factors cancel. Work with two independent normalized Wilson fillings on $[0,d]$ with the four spatial rows prescribed in the original pairing. In every unit four-cell retain the quarter fractions of [PA160i §1](pinned160i.md), which give precisely the spatial halves on this slab.
 
-Take $0<\epsilon<1/10$ and $\gamma=\epsilon/40$. Fixed powers of $J=1+\log(2\beta)$ are allowed in $\lesssim_*$. If $d<C_0\beta^\gamma$ with $C_0$ a large fixed number, use the direct $C\beta V$ upper by varying only one endpoint in the two path integrals. Otherwise choose frames on a band containing times $[d/3,2d/3]$ for both samples. For the sum $F$ of fourth powers of shortest link logs in those frames one can arrange
+By monotonicity it suffices to take $0<\epsilon<1/100$. Put $\gamma=\epsilon/40$. Fixed powers of $J=1+\log(2\beta)$ are allowed in $\lesssim_*$. If $d<C_0\beta^\gamma$ with $C_0$ a large fixed number, use the direct $C\beta V$ upper by varying only one endpoint in the two path integrals. Otherwise choose frames on a band containing times $[d/3,2d/3]$ for both samples. For the sum $F$ of fourth powers of shortest link logs in those frames one can arrange
 $$
                    E F\lesssim_* (V/d^3)\beta^{4\gamma}.             \tag{3}
 $$

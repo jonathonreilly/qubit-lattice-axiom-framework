@@ -20,6 +20,7 @@ PIN = "3216f947b63c4c93f2b49c5eaf1f5cc86e6703e4e6dda77f802b6f5132b23d18"
 MODULES = (
     "Crossing", "Grow", "Iterate", "Width", "Application",
     "Double", "Signs", "Stripes", "Moment", "Small", "Fixed",
+    "Response", "Band", "Passage", "Ladder", "Budget", "Calibration",
 )
 
 
@@ -49,7 +50,7 @@ def assemble():
         raise ValueError("review changes to the GapChain files before splicing")
     if {p.stem for p in HERE.glob("*.lean")} != set(MODULES):
         raise ValueError("review the module list")
-    imports = {"GapChain." + n for n in COURSE}
+    imports = {"Mathlib"} | {"GapChain." + n for n in COURSE}
     expected = []
     for name in MODULES:
         body = (HERE / (name + ".lean")).read_text(encoding="utf-8")

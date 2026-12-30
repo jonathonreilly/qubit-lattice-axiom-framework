@@ -162,6 +162,35 @@ combines twelve classes by convexity, giving log Z ≤
 The quadratic error still grows with volume. Improving only
 the numerical coefficient cannot bridge the calibration limit.
 
+03:58 UTC. Response and Passage give the action derivative and
+the mean value argument between the two levels. Mid2 passed after
+fixing the derivative equality, integer recursion and the power
+comparison. At n₀=1536, n_{k+1}=⌈6n_k/5⌉, log inverse purity
+at most H=log(65/64) implies value at most l=log(77/76) at
+the next size. H-l ≥ 3/1235. At τ_k the first time size n_k
+hits H, the next size is below H. At some σ_k strictly between
+τ_k and τ_{k+1}, the total action difference D_k is positive and
+(H-l)/D_k ≤ τ_{k+1}-τ_k. The sequence is simultaneous for all
+cutoffs. Full4 submitted with the majority claim. A bound on the
+first ⌈14β⌉ steps alone would leave slack at the physical scale,
+so also pursue the consequence on arbitrary fixed multiples of
+the physical length. No exclusion of these crossings so far.
+
+04:02 UTC. Full4 passed on Lean 4.33.1, job 1798603034-5094.
+SHA-256 input
+70e94c864dd8a2355e531eb7bb984df8c884cc9eaae55b7e3be874e5f495dbf6,
+log 972a32de7321a10e89a65418263e394c4b3b0224a0c6e5b6e759fb483024efe3.
+73 standard axiom reports and no new warnings.
+[su2_alternative](../lean/ShortSteps/Calibration.lean) retains
+the extracted witnesses. If the scalar conclusion at rate
+gapRate(262144 × 1920) fails, the first N = ⌈14 βⱼ⌉ crossings
+described above have ∑ (H-l)/D_k < βⱼ for all sufficiently
+late j. More than half have D_k > 1/60. Here D_k is the mean
+action on double time minus twice the mean action on single time,
+each at the same σ_k. No division by the number of plaquettes.
+The disjunction is inclusive. A rapid crossing sequence alone
+cannot establish failure of a gap.
+
 ## Obligations
 
 - argued: ShortStepPropagation given TorusData -> CalibratedPropagation
@@ -169,7 +198,8 @@ the numerical coefficient cannot bridge the calibration limit.
 - argued: KappaSeedAlong -> ScalarGapAndUniqueVacuum
 - open: PhysicalWilsonBound -> Occurs
 - argued: CentreFlipMoment -> FixedCouplingSeed -> FixedLatticeGap
-- open: OrderedActionExcess -> PhysicalWilsonBound
+- argued: FailureOfScalarConclusion -> OrderedActionExcess
+- open: ControlOfActionDifference -> PhysicalWilsonBound
 - open: FullTheoryAndGap -> Clay
 
 ## Requests

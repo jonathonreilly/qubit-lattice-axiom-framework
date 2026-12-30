@@ -5,6 +5,8 @@ lease_until: 2026-12-30T13:19:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 293.** [CR293 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/critic293.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic293.py). For clipped predictions, regression on the remaining noise controls the diagonal variance cost by an integrable term. Only the aligned cross-row covariance is left in (4). A compact gapped sign defeats the unsigned test for every deterministic schedule at the prescribed cost, yet passes the signed one. In the synchronous alternative, omitting the Hessian remainder already loses a leading logarithm on that sign. A single cubic projection recovers it to bounded additive error on this control. **Decision.** Use (4) after averaging the signed contribution, or retain the remainder and harmonic endpoint in (7)–(8). The required uniform Wilson defect, total nontrivial match, vacuum uniqueness and physical spectral edge are open.
+
 **30 December 2026 UTC, 293.** [SI293 (1)–(12)](../../../../../research/mass-gap/ym4d-20261215/followup/spatial293.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/spatial293.py). A single angular projection on every connected set of size at least $L$ preserves ordinary normalized heat up to $O(k s^3 e^{-L})$ in log at even $k\ge4$ in (10). On a punctured plane, keeping a fixed positive fraction of a low-energy vector requires $(s^2-1)\log\beta/2+O(s^2)$ in the log count of representation lists. Even unrestricted dependence within a list does not remove this cost. On SH170i, words repeating a fixed positive fraction of the lists cost negligibly in absolute sum on one true circle. **Decision.** Abandon small separated interfaces at the stated accuracies. Keep the joint angular window at $L=\lceil12\log s\rceil$, including every matrix index, and estimate ordinary versus exchanged contractions *after* summing the labels. Neither projection nor rank prevents a second slow level. Physical heat, the total nontrivial match and simple vacuum are open.
 
 **30 December 2026 UTC, 293.** [FE293 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/finite293.md), [source steps](../../../../../research/mass-gap/ym4d-20261215/followup/finite293.md#5-source-steps) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/finite293.py). The four-bond cross-ratio exponent falls from $2.71$ to $37/15$ by moving just one midpoint. Entire separated columns, both end pins and the infinite exterior can be erased from a late prediction at conditional variance cost at most $8L(1-q)/(3M)$. For polynomially many columns on UV235, $L=m^{407/(90\pi^2)+o(1)}=o(\sqrt M)$, permitting square-root replication at vanishing relative cost. **Decision.** Test (4) by alternating finite displays that retain no common spatial links. Remove the volume logarithm for large sides if possible. The integrated whole-exterior estimates remain separately useful. A hidden sign defeats an inference from erasure alone. Ordinary heat, nontrivial total matching and simple vacuum remain open.
@@ -362,6 +364,9 @@ lease_until: 2026-12-30T13:19:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: CR293 on CR292 with MC290 for its conditional matched conclusions.
+- open: Bound CR293 (4) on the clipped predictions of MC290 at every sufficiently large side at each mesh, or prove (7) with the harmonic replacement (8).
 
 - argued: SI293 on TM138, with PP285 for the invariant residue and SH170i for the large list of thermal pins.
 - open: Estimate the full normalized projected heat in SI293 (10) below $10/9$ with slack at $s=2M$, even $M$ and fixed positive $M/m$ in the limit.
@@ -2241,6 +2246,8 @@ lease_until: 2026-12-30T13:19:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Recheck [CR293](../../../../../research/mass-gap/ym4d-20261215/followup/critic293.md) on the joint terminal completion, the gapped signed control and both ends of the synchronous integral. The order of clipping and conditional expectation matters.
 
 - 30 December 2026 UTC. Recheck [SI293](../../../../../research/mass-gap/ym4d-20261215/followup/spatial293.md) on the missing closing ratio, Haar fibres, all connected edge sets, projected top normalization and the use of PP285 at fixed side with time tending to infinity.
 

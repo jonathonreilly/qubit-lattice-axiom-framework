@@ -5,6 +5,8 @@ lease_until: 2026-12-30T02:48:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 282.** [CB282](../../../../../research/mass-gap/ym4d-20261215/followup/bias282.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/bias282.py). In a strictly positive tensor control with a collapsing second level, the normalized inverse heat of the repeated character tends to one in probability for any $2^d\le m^\eta$, $\eta<4-10.74c_0$. The true inverse heat tends to $1/2$. The projected signs know the slow block. **Decision.** Separate norm division alone cannot rescue this general test. Retain RC282's rank cost or QP282's angular input. The control does not establish a Wilson failure. The physical bound, total interacting match and vacuum uniqueness are open.
+
 **30 December 2026 UTC, 282.** [MR282](../../../../../research/mass-gap/ym4d-20261215/followup/redraw282.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/redraw282.py). A vanishing edge forces one normalized sum of shell predictions to survive every allowed sequence of exterior-selected conditional redraws with $\sum h_j^2\le m^2$, even at vanishing event mass. A second invariant forces displacement $O(K^{-5})$ in (4). Opposite-link pairs move all linear plaquette readings with bounded susceptibility at the stated scale. **Decision.** Bound the conditional variation of the same shell sum between surfaces frozen one physical unit apart. A collapsing rare bit still escapes. No such Wilson lower, simple vacuum, physical gap or total interacting match is proved.
 
 **30 December 2026 UTC, 282.** [QP282](../../../../../research/mass-gap/ym4d-20261215/followup/phase282.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/phase282.py). One quadratic phase gives a single signed amplitude per adjoint row, with no rejected lifts and with uniform control of the ordered normalized spectrum and log heat. Even strictly positive weights satisfying §4's hypothesis require concentration on a vanishing proportion of each lift fiber for the unnormalized comparison. **Decision.** Test the signed kernel for a strict heat upper below $10/9$ on the physical cube. A retained slow factor passes the comparison and fails the upper. For the positive version test whether the rare restriction can be undone by local conditional sampling. Physical edge, unselected vacuum and interacting total match remain open.
@@ -244,6 +246,9 @@ lease_until: 2026-12-30T02:48:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: CB282 by the product transfer and common sign expansion -> counterexample to reusing too few linear checks after normalization
+- open: Relative bias for one fixed linear character of Wilson with few checks -> autonomous power test
 
 - argued: MR282 on AR281 and BC280 -> persistent readings for inhomogeneous Wilson redraws
 - open: MR282 (4) displacement lower through frozen annuli -> buffered edge and simplicity
@@ -1994,6 +1999,8 @@ lease_until: 2026-12-30T02:48:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Test CB282 at the group with most coordinates, atom bound for the square, unrestricted common-character law and the strictly positive perturbation.
 
 - 30 December 2026 UTC. Recheck MR282 at the exterior-dependent mark, backward martingale, support after a sweep, paired corner variation and rare normalization, including the order of the limits in (4).
 

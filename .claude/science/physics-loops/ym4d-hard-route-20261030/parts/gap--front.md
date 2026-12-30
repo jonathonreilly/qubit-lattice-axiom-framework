@@ -759,3 +759,89 @@ A link trace should be predicted nearly perfectly in either
 case as β grows. If so, the total oscillation paid at those sites
 alone is too large for the small-coupling argument, even if the
 conditional update is exact. Uniformity in volume matters.
+
+## 04:46 UTC · Lower partition mass independent of volume
+
+WilsonStarMass passes Lean. For any chosen site define good
+proposals on its four outgoing links by testing the finite list
+of all plaquette patterns against the identity exterior. Require
+energy <1/640 for each pattern. Continuity and trace(1)=1 imply
+positive probability p under four-link product Haar. Evaluation
+at the chosen site preserves this probability in every volume.
+At most 80 affected faces imply action ≤1/8. The first proof
+needed the probability instance for Haar and rewriting the
+location of the active slot inside each conditional.
+
+For the real trace of link 1 an incoming 01 face gives A≥1−f,
+A the action after replacing the outgoing links. With β≥192/p
+try the pointwise lower bound
+
+    exp(β/4−β A) (f−3/4) ≥ (β/64) 1_good −2.
+
+If it integrates, the conditional mean exceeds 3/4. Under either
+of the two endpoint changes it should drop below −3/4 in SU(2).
+For disjointness try the sum of all four coordinates mod N.
+Incoming origins of the first endpoint have sum −1. At the second
+endpoint the corresponding sums are 0 and 1.
+
+## 04:49 UTC · Odd observable under test
+
+Replace a single link trace by F=(τ₁−τ₀)/2, odd under the
+same axis exchange used in the annulus test. At flat exterior
+first switch the sign at the endpoint of link 0. The transformed
+F is the mean (τ₁+τ₀)/2. Switching the source sign as well,
+or moving the endpoint sign to the end of link 1, gives its
+negative. Each term in the mean can be controlled by an
+incoming plaquette, using trace inversion on the other one.
+Outside the origin the two further changes have disjoint
+supports. The observable is gauge dependent, which will
+limit the scope of any obstruction.
+
+## 04:54 UTC · Large β obstruction on SU(2)
+
+WilsonStarPin, WilsonStarGauge, WilsonStarOsc, WilsonStarMove and
+WilsonStarLimit pass individually with only standard axioms.
+Resolved face projection elaboration, Haar product indicator and
+trace rewrites, the name gauge, a continuity elaboration timeout
+and the induced topology for SU(2).
+
+Let p>0 be good_pos. For N≥3 and β≥192/p, su_two gives a
+continuous odd input F of initial total oscillation bound two.
+Every coordinate bound on its exact conditional average after
+integrating the outgoing links at the origin has total >3.
+Indeed the average at one exterior is >3/4. The two other
+exteriors give values <−3/4, and after erasing the origin
+the changes use disjoint sets of sites. For any continuous
+replacement preserving this average on each exterior the
+total must exceed 3/2. The update in WilsonUpdate preserves it
+pointwise by a two-proposal swap, so the raised estimate (total
+≤1/4 here) is false in this regime. This rules out extending
+the existing all-input spread lemma, including its turn-odd
+version, to arbitrary positive β. The test has open links. It
+does not rule out contraction on gauge-invariant functions or
+at positive physical separation.
+
+[Direct enumeration](../checks/oblique_star.py) of all sixteen
+proposals in a two-element gauge group checks the signs and
+conditional partition functions by summing the full action.
+At exp(β)=2 the positive mean was 16785405/16793701 for periods
+2,3,4. The two support sets intersect at two sites for N=2 and
+none for 3,4. At β=0 the mean vanishes. This is a distinct
+finite check, no SU(2) integration. Log in
+/tmp/ym4d-front/log/oblique_star.log.
+
+## 04:55 UTC · Rechecking the comparison on invariant data
+
+Grouped replay reported a collision between Fold.power_nn and
+Band.power_nn through different combined import scope in
+WilsonFrequentStep. Qualified the former and queued the module
+and its two dependents. The individual files had passed.
+
+The counterexample uses a gauge dependent input. For masks whose
+link origins are separated by at least three units of depth, try
+projecting a function of one mask onto the other. Every gauge
+on the receiving vertices can be extended by the identity on
+the source vertices. The projection should already be gauge
+invariant. If this works, the optimal L² comparison between
+these odd sectors can be tested on invariant inputs alone,
+without projecting out the charged signal or changing constants.

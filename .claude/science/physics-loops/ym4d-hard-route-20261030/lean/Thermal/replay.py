@@ -18,6 +18,7 @@ ORDER = (
     "Frontier", "Sublinear", "Scale", "Physical", "Neutral", "Separate",
     "Mixed", "Rates", "Envelope", "Exclusion", "Tail",
     "Sharp", "Comparison", "OrderScale", "SignCheck",
+    "Propagation", "Extremum", "RatioLimit", "PressureLimit", "Sparse", "Extraction",
 )
 
 
@@ -30,6 +31,7 @@ def build():
     imports = {"Mathlib"} | {
         "ShortSteps." + p.stem for p in (HERE.parent / "ShortSteps").glob("*.lean")
     }
+    declared = set()
     for name in ORDER:
         text = (HERE / (name + ".lean")).read_text(encoding="utf-8")
         header = re.match(r"(?:import [\w.]+\n)+", text)
@@ -37,6 +39,10 @@ def build():
             raise ValueError(f"review imports of {name}")
         imports.add("Thermal." + name)
         body = text[header.end():]
+        for symbol in re.findall(r"^(?:theorem|def|abbrev|structure) ([\w']+)", body, re.M):
+            if symbol in declared:
+                raise ValueError(f"duplicate declaration {symbol} in {name}")
+            declared.add(symbol)
         proofs = re.findall(r"^theorem (\w+)", body, re.M)
         reports = re.findall(r"^#print axioms (\w+)$", body, re.M)
         if not proofs or sorted(proofs) != sorted(reports):

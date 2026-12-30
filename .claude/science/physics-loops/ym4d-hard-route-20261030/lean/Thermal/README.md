@@ -5,9 +5,9 @@ SU(2) action density on the fixed-observable extraction. They do not construct
 the fields in the [full contract](../../library/cmtev-contract-r8.md).
 The [work log](../../parts/gap--thermal.md) records attempts and diagnostics.
 
-## What would suffice
+## The large-volume limit
 
-Use the witnesses of [su2_comparison](Comparison.lean), with mesh
+Use the witnesses of [su2_limit](Extraction.lean), with mesh
 $a_j=L^{-K_j}$ and their calibrated $\beta_j$. Write $Z_\beta(t;2n)$
 for the ordinary periodic Wilson partition function on time period $t$
 and spatial cube of side $2n$. Put
@@ -16,6 +16,71 @@ $$
 R_n(\beta)=\frac{Z_\beta(n;2n)^2}{Z_\beta(2n;2n)},\qquad
 P_n=\log R_n.
 $$
+
+On the spatial cube of side $2n$, let $s_n$ be the sum of the $n$th
+powers of all excited eigenvalue ratios to the largest ordinary
+transfer eigenvalue, counting multiplicities. Define the lattice rate
+
+$$
+d_j=\sup\big(\{0\}\cup
+ \{r>0:\ \exists n\ge800,\ 20164\,s_n(\beta_j)\le e^{-rn}\}\big).
+$$
+
+[Theorem calibrated_limit](Extraction.lean) gives a finite $D>0$
+such that for all sufficiently late $j$,
+
+$$
+0\le d_j\le D a_j,\qquad
+d_j=\lim_{n\to\infty}\frac{-\log P_n(\beta_j)}{n}.
+$$
+
+Here $P_n$ is itself a logarithm. It is strictly positive for
+$n\ge800$ at these cutoffs. The limit holds even if $d_j=0$.
+When $d_j>0$, the supremum of the excited eigenvalue ratios on
+the same even cubes converges to $e^{-d_j}$. These are two limits
+at fixed $j$. No uniform convergence in $j$ is asserted.
+
+[Theorem best_gap](Extraction.lean) gives a gap at any positive $m$
+with $\limsup_j d_j/a_j\ge m$, including equality. In quantified
+form, each $0<r<m$ must have infinitely many $j$ with $d_j>r a_j$.
+**Positivity of this limsup is open.** There is no claim that this
+rate equals the mass in the reconstructed theory.
+
+### Why the limits hold
+
+* [Propagation](Propagation.lean) passes from one finite trace estimate
+  to every large even cube. On side $2n$ take a dyadic multiple $t$ of
+  the starting time with $t\le n<2t$. The intermediate trace bound
+  gives $71s(t;2n)\le e^{-rt}$, where $s(t;L)$ denotes the excited
+  sum at time $t$ on side $L$. Each ratio is then at most $e^{-r}$.
+  Extending the trace to time $n$ preserves the rate.
+* [PressureLimit](PressureLimit.lean) converts this to a bound on
+  $P_n$. If $d_j=0$, Jensen's inequality and $Z\le1$ give the
+  polynomial bound $P_n\le96\beta_j n^4$. Conversely, exponential
+  decay faster than $d_j$ along any subsequence would give a finite
+  estimate above the supremum.
+* [Extremum](Extremum.lean) rules out a subsequence with gaps $g>d_j$
+  when $d_j>0$. Start just below $d_j$ at $r>0$. Set $t=\lceil n/2\rceil$.
+  Crossing from side $2t$ to $2n$ gives $s(t;2n)\le e^{-rt}$.
+  A larger gap on that cube now gives $s_n\le e^{-rt-g(n-t)}$.
+  This attains $(3r+g)/4$ on a sufficiently large cube, contradicting
+  the supremum for $r$ close enough to $d_j$. See
+  [ratio_limit](RatioLimit.lean).
+
+### An alternative spectral test
+
+[Theorem sparse_gap](Extraction.lean) requires just the following
+at infinitely many $j$, for a fixed $m>0$. Put $g=m a_j$. At
+arbitrarily large integers $t$ on the cube of side $4t$, require
+every excited ratio to be at most $e^{-g}$ and $s(t;4t)\le e^{gt/2}$.
+These two bounds are simultaneous. The second permits an exponentially
+growing number of effective states. [Sparse](Sparse.lean) extends
+to time $2t$ to get a positive starting rate $g/8$. The spectral
+limit then gives $d_j\ge g$. Conversely every $0<g<d_j$ passes
+this test. There is no proof that either bound holds in the required
+regime.
+
+## What would suffice using partition functions
 
 For one **fixed** $m>0$, it suffices that infinitely many $j$ admit
 one integer $n\ge800$, with no upper bound on $a_j n$, such that
@@ -67,10 +132,7 @@ the rate. This example concerns sign variables only.
 
 ## Why the rate survives
 
-For a fixed coupling, $s_n$ denotes the sum of the $n$th powers of
-the ratios of all excited eigenvalues to the largest one on the
-spatial cube of side $2n$, counting multiplicity. Here $r=m a_j$ is
-the requested rate in lattice units.
+Here $r=m a_j$ is the requested rate in lattice units.
 
 * [Neutral](Neutral.lean) bounds every excited neutral eigenvalue using
   the ordinary periodic trace. The vacuum and any one additional slot

@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured ym-physical-gap
-lease_until: 2026-12-30T16:38Z
+lease_until: 2026-12-30T05:35Z
 
 ## Repo search
 
@@ -275,3 +275,122 @@ The checked source hash is
 Log hash
 215ad9c0dc8ae37bbe867f927780611c2fe9d5206e72436da68098f01583fa90.
 The spectral limit work is separate and still in progress.
+
+05:25 UTC. Reduced replay Large3 proved propagation at all sufficiently
+large sizes, the rate improvement and ratio_limit for the abstract
+torus spectrum. Large1 had an undetermined exponent in the power
+comparison, and Large2 hit a recursion limit deriving an index bound.
+Explicit parameters and a separate size bound resolved these. Large4
+also proved pressure_limit (fixed a reversed division lemma) and both
+start_sparse and best_of_sparse. A line break in the forward
+sparse_below proof failed to parse. Replaced the line with a bound
+on the exponential. Full integration in Replay5 now includes the
+continuum extraction.
+
+For each sufficiently late fixed cutoff, let d be the supremum of
+0 and all r > 0 with 20164 s_n ≤ exp(−r n) at some n ≥ 800.
+The lower pressure estimate bounds d above by D times the mesh.
+The proof of pressure_limit identifies d with the limit of
+−log(P_n)/n, including at d = 0. In the zero case the volume bound
+P_n ≤ 96 β n^4 controls one side. The other side uses the definition
+of d and the inverse estimate for a small pressure. No interchange
+of the infinite-volume limit and the cutoff limit.
+
+If d > 0 the largest ordinary excited eigenvalue divided by the
+vacuum eigenvalue on cubes of side 2n tends to exp(−d). The key
+improvement in boost takes any attained r > 0 and an arbitrarily
+sparse sequence of larger gaps g > r to an attained (3r+g)/4.
+The starting rate may depend on the cutoff. Independently, high
+gaps g > 0 on cubes of side 4t with excited trace at time t at most
+exp(g t/2) give a starting rate g/8 by taking the same trace to 2t.
+The bound permits exponentially many effective states. Bare spectral
+information without this or another entropy estimate has not been
+shown to imply the positive starting rate.
+
+05:26 UTC. Independent paper check of the spectral conclusion, using
+the established pressure limit and one cube crossing without the
+rate-improvement argument. Work at fixed β with d > 0. Since
+log(1+s_n) ≤ P_n ≤ 2s_n, eventually P_n/2 ≤ s_n ≤ 2P_n.
+Thus −log(s_n)/n tends to d. Put t = ceil(n/2), and let z_n be the
+supremum of the excited ratios on side 2n. The sum at time t on
+that cube is at most (1+s_t)^64 − 1 ≤ 71 s_t for large n. Hence
+
+    z_n^n ≤ s_n ≤ z_n^(n−t) 71 s_t.
+
+All three quantities are positive by the pressure floor. The first
+inequality gives liminf(−log z_n) ≥ d. The other gives limsup at
+most d because t/n tends to 1/2. At d = 0 the comparison s_n ≤ 2P_n
+could fail. A sublinear bound P_t = o(t) would still control the
+crossed trace by exp(64 P_t), but only a polynomial majorant is
+established here. No unconditional limit for z_n at d = 0 is claimed.
+
+Independent arithmetic check. For x > 1 let u = (x−1)/(x+1). Integrate
+2/(1−v²) from 0 to u, retaining the first k terms of the geometric
+sum with remainder at most 2u^(2k+1)/((2k+1)(1−u²)). Using fractions,
+k = 10 for 1848/1765 and k = 220 for 2^18/5041 bounds the improvement
+factor in (1516.776,1516.777). The same script checks the five
+rounding classes modulo 5. This is a check on the conditional rate
+comparison, not independent verification of a Yang–Mills gap.
+
+05:28 UTC. Tried to obtain positivity from the existence of d and
+the calibration alone. Even d > 0 at each j leaves d/a_j free to go
+to zero. See the [line-chain example](../library/gap-kernel-solve-astra62.md#why-e-is-a-stronger-input)
+for a related warning in the earlier notes. Its two-spin decay
+rate in lattice units is a², hence a in physical units, even though
+its disjoint action tests factor. This is a reading of the earlier
+example, outside the Lean bundle. Neither a counterexample for Wilson
+nor a source of a positive Wilson lower bound follows from it.
+
+An attempt to count states only from the one largest excited ratio
+also stalled. An upper bound z on each ratio gives s(n;L) ≤
+z^(n−t) s(t;L). On L=4t, n=2t, the term s(t;L) is unbounded by
+this information alone. The finite-volume trace estimate in
+BoxSpectrum.atThree supplies summability for each volume separately. The
+bulk volume bound on the logarithm is quartic in t and cannot
+pay for linear decay in t. Sparse uses an explicit joint estimate
+on this factor and the largest ratio at the very same volumes.
+
+05:31 UTC. Replay5 rejected two reused names from the scale and band
+proofs, Fits and Calibrated. The smaller trial bundles did not expose
+those clashes. Changed the new definitions to HasSeedRate and
+ThermalAtCutoff, started Replay6 and added a check before invoking
+Lean. Reintroduced each collision separately in memory. Both tests
+were rejected and the normal assembled source still matched the
+running job byte for byte.
+
+## Verified result and remaining question
+
+05:35 UTC. [Proof guide](../lean/Thermal/README.md) and
+[extraction theorem](../lean/Thermal/Extraction.lean). The source
+through 3bc16b9202 is an unchanged prefix of the final run.
+On top of the original a9c9fd6d5d, Replay6 on Lean 4.33.1 checked all
+27 Thermal modules together with their bundled dependencies. Exit 0,
+250 theorem reports including 113 new ones. Only propext,
+Classical.choice and Quot.sound were used. The 79 inherited warnings
+matched the pinned prefix and no new diagnostics occurred. No proof
+bypasses found. The literal source and the full unmodified log were
+saved on the author machine as Replay6/Check.lean and Replay6/Check.log
+in the proof folder. Reproduce with the [runner](../lean/Thermal/replay.py).
+
+- Source SHA256 bb0649e4dbb597094c2363c955e2df52eef2268d6af262ca5a896f1529dc2c06
+- Log SHA256 760d9638163b1b19a8e658553d82a32d1b54b41f531090fa3afb18d1b7dbc674
+
+A separate parser compared the whole list of reports with the sources,
+including the last su2_limit. Negative trials of the checker rejected
+a missing report, an extra report, a wrong version, a new warning and
+an unapproved axiom. Compiled Mathlib and YM4 imports are trusted as
+in the [upstream receipt](../lean/gapchain/RECEIPT-final.md).
+No external rebuild, independent audit, unrelated repo tests or
+promotion performed.
+
+**Open.** For the selected Wilson sequence, prove that some c > 0
+has d_j ≥ c a_j infinitely often. A positive result gives the scalar
+gap. The limit theorem permits d_j = 0 or d_j = o(a_j). It supplies
+no lower bound excluding those cases. The finite two-volume test and
+the joint spectral and trace test each suffice. Neither has been
+proved on the required sequence. The next analytic question is whether
+one can control the low-energy multiplicity in the same boxes where
+a physical spectral estimate is available, with both bounds still
+needed. Improving a constant in a conditional implication will not
+settle this. The full field, all-group and physical identification
+obligations remain open.

@@ -313,3 +313,60 @@ including the independent and zero-shift controls. These rings use
 site marks and allow smaller buffers. No Wilson conclusion from
 the diagnostics. See log/info.log. Numeric preflight and memory
 guard passed, priority adjustment denied, lock released.
+
+## 23:20 UTC · Near loss without a new prediction on every layer
+
+Use the calibrated SU(2) jumps from Screen. Start only with f
+on the first opposite walls. Allow successive sets of moves
+anywhere off the common slab. For one separated set write V
+for the force sum acting on f. Replace f by f−αV, optimizing α.
+This should preserve every pairing with a function of the common
+slab. Iterate on the updated f, with no separation required
+between different steps. Try a bound by the sum of the optimized
+savings. Compare with the original prediction power, now exactly
+C_a. No a priori control of a box prediction needed.
+
+## 23:23 UTC · An SU(2) criterion
+
+KERNEL. [Jump](../lean/oblique/WilsonSliceJump.lean),
+[Descent](../lean/oblique/WilsonSliceDescent.lean),
+[Tails](../lean/oblique/WilsonSliceTails.lean),
+[Gap](../lean/oblique/WilsonSliceGap.lean). Logs Jump.r0l4356e,
+Descent.lmy44nak, Tails.kc1tacrw and Gap.iaifqimo. Qualified
+the topology instance, made the initial iterate explicit and
+included the rotation hypothesis. Same standard axioms.
+
+At step i take the separated moves defined in
+[Screen](../lean/oblique/WilsonScreenGradient.lean) with bases
+strictly off [b,H+a]. Apply the force sum V to the current
+observable fᵢ, starting with f₀ = f. Write Lᵢ for the first
+energy and Qᵢ for the diagonal expense plus mixed second energy.
+These equal the pairing with V fᵢ and the squared norm of V fᵢ,
+respectively. Set fᵢ₊₁=fᵢ−(Lᵢ/Qᵢ)V fᵢ, with 0 for division by
+zero. All pairings with the common slab are unchanged. Thus
+
+    ∑_{i<n} Lᵢ²/Qᵢ + E[(fₙ−u)²] = D,
+    C_b + ∑_{i<n} Lᵢ²/Qᵢ ≤ C_a + F.
+
+For the conditional result gap_of_sweeps, a=shell c k, b=2a
+on each cutoff c with room at k+1. Use the earlier physical
+inputs of Rotation with dimension parameter ≥6, FaceRay.Data,
+curl identity and the axial match with a common normalization w.
+For every sufficiently large k suppose all three hold.
+
+1. Frequently in cutoff with room, some finite sequence saves
+   at least (256/257) C_a. The number of sweeps is unrestricted.
+2. For each positive tolerance and eventually on cutoffs with
+   room, w times the prediction from [b,N−b] has a bounded
+   continuous approximation on [−b,H+a] within the given mean
+   squared error. The bound can depend on k and tolerance.
+3. For each positive δ and eventually on cutoffs with room,
+   some fitting q≥1 with c=b in the 23:19 formula has
+   P(N−b−(q−1)a,H+b) ≤ qδ.
+
+Then w² F is eventually below any positive tolerance when there
+is room. Hence 257 Z(k+1)≤Z(k) for the matched limiting pairs.
+Since 256<257 the charge threshold gives Gap A. With inputs
+2 and 3 and no gap, at arbitrarily late scales all finite
+sweeps fail 1 on every sufficiently late fitting cutoff.
+No proof of the three estimates or the physical inputs.

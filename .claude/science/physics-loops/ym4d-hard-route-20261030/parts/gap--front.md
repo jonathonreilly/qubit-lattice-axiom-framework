@@ -978,3 +978,45 @@ The lossless comparison gives a drop in power by this same r.
 
 The closed-loop mean identities now pass too. The quaternion
 check also passed at period 8 with the new face-position test.
+
+## 05:18 UTC · Why two opposed planes require care
+
+The 218-file replay found an ambiguous majorant in the finite
+proof after combining the imports. Qualified StressCharge.majorant.
+The single-file result had passed. Rechecking with all changes.
+The translated face lemma initially failed to simplify zero
+multiples and the mask decision.
+
+I tested the projection shortcut from 05:10 on a periodic
+nearest-neighbor sign chain. Take N=8 with bond weight 3 for
+equal signs and 1 otherwise. Write C(d)=E[X₀ X_d], and set
+u=E[X₀ | X₁,X₅], v=E[X₄ | X₃,X₇]. Enumeration gives
+
+    E[u²]=E[v²]=C(2)=68/257,
+    E[u X₄]=E[X₀ v]=C(4)=32/257,
+    E[uv]=400/4369 < 32/257.
+
+Thus even when the two normalization identities hold and either
+projection alone preserves the pair, applying both can lose it.
+This check concerns the proposed generic argument. It makes
+no claim about the magnitude of the deficit in a refining
+Wilson law. /tmp/ym4d-front/planes.py and log/planes.log contain
+the calculation including controls. No Lean theorem asserted
+for this diagnostic.
+
+## 05:22 UTC · Invariant obstruction verified at the origin
+
+[Closed.su_two](../lean/oblique/WilsonClosedLimit.lean)
+passes for N≥4, β≥192/p with the same strictly positive
+four-link probability as at 04:54. On the selected patch the
+initial coordinate bounds vanish except for 2 at the origin.
+Outside the patch the input can have nonzero oscillation. The
+two conditional means are >3/4 and <−3/4. Changing the patch
+preserves all the other loop links. Therefore every coordinate
+bound on the exact conditional average has patch sum >3/2.
+The same is true of any continuous replacement preserving the
+conditional mean at each exterior. The proposed raised bound
+sums to ≤1/4 there. This obstruction applies to a gauge-invariant
+turn-odd input. It does not prove an increase in total oscillation
+over the entire torus. The stress majorant qualification and the
+translated geometric support also passed individually.

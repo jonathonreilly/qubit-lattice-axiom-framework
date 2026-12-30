@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp281-lead
-lease_until: 2026-12-30T02:16:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp282-lead
+lease_until: 2026-12-30T02:48:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**30 December 2026 UTC, 282.** From eb6c3d5b and [prior work](prior/round282.md), test one shared character across all times. Charge each independent condition once for the rank it actually sees. Challenge the resulting comparison with rare coherent words, and separately test the persistent shell readings of [the active part](parts/gap.md) against conditional redraws at physical scale.
 
 **30 December 2026 UTC, 281.** From c9a27d7b and [prior work](prior/round281.md), test a common center character after a genuine Wilson half period. Square before summing over signs and charge the two adjacent crossings. Keep the rare-event test for the completion. See [the active part](parts/gap.md).
 

@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp296-lead
-lease_until: 2026-12-30T16:12:32Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp297-lead
+lease_until: 2026-12-30T17:20:00Z
 
 ## State of attack
+
+**30 December 2026 UTC, 297.** [DS297 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/decode297.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/decode297.py). On NR288 (4), with $R=\lfloor\min(s/16,\beta^{5/36})\rfloor$, every sufficiently large $j\le c_0 R^{1/5}$ has at least $c j^{-8}$ plaquette weight on $2^{-24}\le x^j\le1/2$. This removes the logarithm in NR288 (5). Yet $O(\log(\beta Mr)/\log\beta)$ raw links per list recover the end permutation across $r$ independent stationary paths even on rare normalized band states. The recovery proof uses elementary bounds only. **Decision.** Retire (2) as a lower with these lists. Eliminate shared temporal frames and avoid grouping the entire endpoint. Demand fixed loss on (6), independent gapped signs and all slow units, while a hidden near-static sign and the massless mode must fail. Preserve [GA30.5](../../../../../research/mass-gap/ym4d-20261215/followup/activation30.md#limits-and-discrimination) and the separate vacuum and matching tasks. No physical gap or independent verification.
 
 **30 December 2026 UTC, 296.** [CC296 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/coins296.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/coins296.py). A countable record releases all links, paying at least half one conditional color variance and at most the two-neighbor spectral bound. One shared endpoint choice from $r$ conditionally independent paths keeps every physical-interval loss to relative error $1/r$. **Decision.** No path cost was removed by that replication. Keep the main advance [SG296 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/shift296.md) and its [sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources296.md). To go beyond the exponential volume cost, compare partial joins that retain microscopic correlations on the same normalized late signal. First require fixed loss for the gapped product signs of SG296 §4, vanishing loss for a hidden near-static sign and the massless control. Bound [GA30.5](../../../../../research/mass-gap/ym4d-20261215/followup/activation30.md#limits-and-discrimination) on the actual physical period or the return in [PP295 (6)](../../../../../research/mass-gap/ym4d-20261215/followup/pairs295.md). Independently challenge [ZE296](../../../../../research/mass-gap/ym4d-20261215/followup/zeros296.md) on unselected fields. No uniform physical loss, total interacting match, simple limiting vacuum or independent verification.
 
@@ -402,6 +404,9 @@ lease_until: 2026-12-30T16:12:32Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- open: Verify a uniform lower after removing raw frame and whole-row label information, or prove the GA30.5 heat upper on a nontrivial total match and exclude an extra vacuum.
+- argued: DS297 (1)–(5) given the supplied dynamics, (6)–(7) given NR288 (4), for testing the exchange loss.
 
 - open: On the true normalized law bound the signed integral on the paired masks missing the active sets in MT295 for dense bypasses, or control the physical trace directly without a tube support condition.
 - argued: MT295 given TW295 -> simultaneous norm bound for the span of all translated and sparsely switching charged routes.
@@ -2308,6 +2313,8 @@ lease_until: 2026-12-30T16:12:32Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Independently challenge DS297 under squared endpoint tilts, the shared radius subtraction in (7) and the one-step permutation lower with disjoint spatial links.
 
 - 30 December 2026 UTC. Independent review requested of CR294's finite-segment rate at d9ab583a, RP294's two-stage speed and sparse clusters at f4000bd6, NR294's posterior comparison at cb182bcb and CT294's weighted component estimate. Check especially adaptive sensing, full conditional support and the persistence of selection bias across independent paths. Only same-lineage arguments and finite checks so far.
 

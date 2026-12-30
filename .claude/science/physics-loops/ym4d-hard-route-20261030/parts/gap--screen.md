@@ -338,3 +338,48 @@ For separated sites the off-diagonal cost should be exactly the
 mixed second difference energy, with no site count in front of
 the diagonal. This could give a local lower bound for the loss
 when the symmetric differences cancel.
+
+## 19:37 UTC · First and mixed second differences
+
+KERNEL. [Jump](../lean/oblique/WilsonScreenJump.lean),
+[Cross](../lean/oblique/WilsonScreenCross.lean),
+[Diagonal](../lean/oblique/WilsonScreenDiagonal.lean),
+[Gradient](../lean/oblique/WilsonScreenGradient.lean),
+[Power](../lean/oblique/WilsonScreenPower.lean). Logs
+Jump.amg40lhb, Cross.x3sn9n41, Diagonal.8wnb1lrt,
+Gradient.xxpmyrqr, Power.f4zapw01. Earlier failures concerned
+a commuted sum, explicit coercion of links between carrier types,
+unfolding flux and the order of the parallelogram identity.
+
+Choose one of the six moves T_p at each separated site and
+write Δ_p f=f−f∘T_p, a_p=w∘T_p/(w+w∘T_p). Write F_p for the
+sum of a_p Δ_p f and its counterpart using the inverse move. Put
+
+    D = ∑_p E[a_p (Δ_p f)²],
+    C = ∑_p E[F_p²] ≤ 2 D,
+    H = ∑_{p≠q} E[a_p a_q (Δ_q Δ_p f)²].
+
+Then D² ≤ (C+H) E[(f−g)²] for any exterior g. For f=fₜ,
+Pₜ−P_{t+1} ≥ D²/(C+H) with value zero at a zero denominator.
+One or two changes of variables give D=E[f∑ F_p] and
+C+H=E[(∑ F_p)²]. The cross term uses commutation and locality
+of the acceptance probability. This works without any rotation
+hypothesis on the mark, its conditional mean or its expansion.
+Each occurrence of f on the right of the loss bound can be
+computed on layer t alone for t>2 by predict_layer.
+
+Hand check using the two end weights u,v of each edge. Its
+conductance with respect to unnormalized Haar integration is
+uv/(u+v). Summing both endpoint contributions to the squared
+flux gives (uv/(u+v))²(1/u+1/v)=uv/(u+v). For two separated
+moves the four field weights factor into a two by two product,
+so the same bilinear form on the square gives the squared mixed
+difference with product conductances. This checks the factors of
+two and the order of the double sum independently of the Lean
+adjoint calculation.
+
+Test a consequence of the peak theorem on a **whole list** in
+the refining regime. A gapless limit with bounded initial power
+should require a positive logarithmic measure of individual weak
+layers, even if the choice of sites, moves and method is made
+after seeing the cutoff.

@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured ym-finite-1230
-lease_until: 2026-12-30T04:30Z
+lease_until: 2026-12-30T04:40Z
 
 ## State of attack
 
@@ -256,6 +256,73 @@ using the installed libraries. No fresh library build, separate
 module build or unrelated repository tests. Local log in
 ym-finite.5yKhhk/full6/Check.log.
 
+04:21 UTC. New direction using actual Wilson information. Try
+the [passage extraction](../lean/Excitation/Passage.lean) and
+[rank bound](../lean/Excitation/Rich.lean) to pin the minimum
+physical length needed by the test. Passing on boxes shrinking
+to zero physical length would force every finite decay rate, if
+the integer-size propagation is rescaled in the slab estimate.
+Strong continuity would then force rank one, contradicting the
+rank bound. This would turn the conditional ordered crossings
+into an unconditional statement for the selected cutoffs.
+
+04:23 UTC. Ceiling1, job 1798604492-15303, passed in isolation
+with Excitation.select and Excitation.rich. If all rates D c
+held at positive integers D and fixed c > 0, evaluate each
+bound at time 1/D for one vector orthogonal to the vacuum.
+The factor exp(−c) stays strictly below one. By strong continuity
+the vector is zero. Every vector is then a multiple of the vacuum.
+This conflicts with rank at least two, available on the passage
+extraction. No claim that every extraction has this rank proof.
+
+04:27 UTC. Full7 running on the cutoff step at a variable physical
+length. The trial aspect for both tests is N = 131072 max(n,2^52)
+at spatial side 2N. Try to force a rate D log(2^18/5041)
+whenever D N ≤ L^K along an unbounded set of indices. In parallel,
+test whether the first ⌈14 βⱼ⌉ sizes are within every fixed
+fraction of L^K and isolate the sum of the next r crossing costs.
+This would separate the necessary early crossings from the unknown
+late response. The proposed upper test has to pay only the
+difference βⱼ − τᵢ at the last size below the certified fraction.
+
+04:29 UTC. Full7 rejected. Missing TupleForm scope in slab and
+a cutoff inequality left in filter notation. None of the three
+reports with sorryAx used. Fit1 failed (an extra open in the
+scratch harness and a filter witness) and Brace1 failed on
+addition order and rewriting the count inside the upper limit.
+Fit2 and Brace2 passed separately after repairs, the latter on
+arbitrary functions for pressure and excess. Local rescale.py
+checked 126 boundary cases of the integer rate comparison with
+exact fractions and 350 rounding steps. Full8 submitted,
+SHA-256
+3e96f09664125eb94b7a2f91f14405b8f317281394ee5d17e8478d654a5f8b9d.
+This run includes the actual derivatives, the passage extraction
+and the comparison on a fixed number of additional boxes.
+
+04:34 UTC. Full8, job 1798604991-18528, exited 0 on Lean 4.33.1.
+The 33 staged modules reproduced the submitted input above,
+858847 bytes and 16590 lines including dependencies. SHA-256 log
+a89616bc22ea5154a1c1780a232c1828bef8cdc8ab05bf8eeb1783327359525c.
+All 137 new theorem reports passed with only propext,
+Classical.choice and Quot.sound, 79 warnings in the inherited
+prefix and no new warnings. Full log in the local temporary folder
+ym-finite.5yKhhk/full8/Check.log. The assembled proof includes the
+same selected parts of PurIo as Excitation, and the sources of
+Excitation.Passage and Excitation.Rich. All three now pinned in
+the bundle. Same external library and review limitations as Full6.
+
+[su2_located](../lean/ShortSteps/Location.lean) combines both
+conditional upper tests with a **lower** bound on the physical
+size of any passing box. On one passage extraction there is
+B ≥ 1 such that at all sufficiently late cutoffs and every
+800 ≤ n ≤ L^K/B both 23/22 tests fail. In particular the
+ordinary Wilson ratio exceeds 23/22 there. B is existential.
+The [ordered responses](../lean/ShortSteps/Onset.lean) from
+Full4 hold on this sequence whether or not the scalar gap holds.
+Trying to exclude that entire early sequence would contradict
+nontriviality. The later finite sum test Covers remains open.
+No change to the status of the Clay problem.
+
 ## Scope and route ranking
 
 The [comparison](../lean/ShortSteps/README.md#why-the-starting-box-needs-more-input)
@@ -279,7 +346,18 @@ and an exact spectrum, including the fixed-β and moving-β limits.
    for the common hypotheses, by star_failure. The actual Wilson
    plaquette constraint and the reference response are still
    available to a different proof.
-2. The shifted route needs two inputs. On a physical sequence a
+2. The [crossing comparison](../lean/ShortSteps/Location.lean)
+   uses the last ladder size nᵢ with B nᵢ ≤ L^K. It asks for
+   a bound on βⱼ − τᵢ by the sum of r subsequent crossing costs
+   for some fixed r. A sufficient estimate would be an upper
+   bound C > 0 on the r selected action differences together with
+   C(βⱼ − τᵢ) ≤ 3r/1235 along arbitrarily late cutoffs.
+   The leading asymptotic for βⱼ gives no additive comparison
+   with τᵢ. Even a matching leading coefficient would allow an
+   unbounded difference. The mean value argument gives a lower
+   bound on crossing durations. It cannot determine the missing
+   distance from the last of the small sizes to calibration.
+3. The shifted route needs two inputs. On a physical sequence a
    cold starting box must be found within bounded distance below
    calibration. The one-sided mean action bound must hold in the
    next r boxes. An upper bound of order volume on each mean
@@ -287,18 +365,19 @@ and an exact spectrum, including the fixed-β and moving-β limits.
    face the comparison. The signed sum is a separate way to
    supply the seed. Positivity of its sectors and a lower
    comparison with Z control the wrong direction for this step.
-3. The full target requires the remaining field construction and
+4. The full target requires the remaining field construction and
    identification for all groups in the contract. The available
    scalar witness and these lattice estimates do not provide
    those data. This is the hardest unattempted construction in
    this part. No measured or assumed phase has been used to fill it.
 
-Next decision. Attack the Wilson-specific cancellation at the
-two volumes, or replace the ordinary test by a bound directly
-on the neutral projection that retains the Wilson plaquette
-constraint. The sign comparison blocks using only the common
-estimates for the first proposal. Repeating the scale or
-moment arithmetic alone cannot decide either one.
+Next decision. Compare the actual reference response to the
+coupling at first passage of the two-volume pressure on the
+last small box. Establishing only a bound on the early slopes
+would not control the remaining distance. The alternative is
+to bound the neutral projection directly using Wilson plaquette
+constraints. The sign model and the lower bound on the length
+help distinguish these tasks from stronger moment estimates.
 
 ## Obligations
 
@@ -309,6 +388,10 @@ moment arithmetic alone cannot decide either one.
 - argued: CentreFlipMoment -> FixedCouplingSeed -> FixedLatticeGap
 - argued: FailureOfScalarConclusion -> OrderedActionExcess
 - open: ControlOfActionDifference -> PhysicalWilsonBound
+- argued: PassageRankAndRescaling -> LowerPhysicalSize
+- argued: LowerPhysicalSize -> OrderedActionExcess
+- argued: Covers -> ScalarGapAndUniqueVacuum
+- open: FirstPassageDistanceAndResponse -> Covers
 - open: FullTheoryAndGap -> Clay
 
 ## Requests
@@ -326,6 +409,10 @@ moment arithmetic alone cannot decide either one.
   theorems star_trace, star_response and star_failure. Check
   the torus weights, the count with self-loops and the uniform
   quantifier over the entire physical range.
+- Independent check requested on the Full8 input pinned above.
+  Check the selection of one fixed continuum state, rank in
+  ceiling, order of limits in slab, simultaneous choice of B
+  in lower_size and physical units in su2_located.
 - No provider-independent check or PR was available on this
   local-only mirror. This is working research. No promotion to
   an audited result or release claim.

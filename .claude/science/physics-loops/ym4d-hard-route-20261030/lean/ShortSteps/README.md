@@ -27,6 +27,10 @@ energy has to be subtracted.
   gapRate(262144 A). The same test with the Pfaffian-weighted sum
   in place of Z gives gapRate(1024 A). The size n may vary with j.
   The bare coupling βⱼ is the one prescribed at that index.
+* [su2_located](Location.lean) supplies a sequence with a positive
+  lower bound on the physical size of any passing box at late
+  cutoffs. This also proves a family of inequalities between the
+  mean actions on the two tori. See [the size bound](#how-small-a-physical-length-is-possible).
 * The fixed interval does not supply the hypothesis of su2.
   In the imported construction βⱼ/(Kⱼ log L) tends to 11/(3π²).
   A scalar result by itself would also leave the full field
@@ -111,6 +115,59 @@ rate gapRate(262144 × 2ʳ A). These hypotheses are open. In
 particular neither the bounded coupling shift nor its action
 bound follows from the fixed-coupling proof.
 
+## How small a physical length is possible?
+
+[su2_located](Location.lean) uses the [passage extraction](../Excitation/Passage.lean)
+for the same prescribed reference level. Write Sⱼ = L^(Kⱼ),
+the number of lattice steps per physical unit. On this extraction
+there is a fixed positive integer B such that, for every sufficiently
+late j and **every** integer n with 800 ≤ n and Bn ≤ Sⱼ,
+both the ordinary and the Pfaffian-weighted 23/22 tests fail at βⱼ.
+In particular the ordinary ratio is strictly greater than 23/22
+throughout that range. The statement is existential in B.
+It uses the actual continuum construction.
+
+Here is why. Put c = log(2^18/5041). For a positive integer D, suppose
+either test passes with 131072 D n ≤ Sⱼ at arbitrarily late cutoffs.
+Set b = max(n, 2^52) and N = 131072 b. The signed seed on side 2N
+follows in both cases, using the wide box in the ordinary case.
+The floor on b guarantees the 2^70 side requirement. Eventually
+D N ≤ Sⱼ, so the lattice rate c/N is at least the mesh times D c.
+[Rescale](Rescale.lean) applies the slab estimate in Stage3 at this
+smaller or equal rate. The infinite-volume limit is taken separately
+at each selected cutoff, before passing to the scalar continuum.
+[Threshold](Threshold.lean) obtains the physical contraction rate D c.
+
+If this succeeded for every D, use time 1/D. On the orthogonal
+complement of the vacuum the contraction factor would be at most
+exp(−c). Continuity at zero forces that whole complement to vanish,
+contradicting [rank at least two](../Excitation/Rich.lean). Thus
+[Ceiling](Ceiling.lean) supplies some D for which it fails. Take
+B = 131072 D. The proof uses no lower bound on a nonzero mass.
+
+[Onset](Onset.lean) shows that the ordered action responses above
+now hold **unconditionally on this extraction**. The calibration
+ratio is strictly below 3/8. For fixed B choose d with 1920 B ≤ L^d.
+For K ≥ 76d we have (3/8)K ≤ 0.38(K−d). Thus even the last size
+at index ⌈14 βⱼ⌉ fits below Sⱼ/B eventually. Rapid crossing of these
+smaller sizes is compatible with a positive scalar gap.
+
+At each sufficiently late cutoff take the index i with
+B nᵢ ≤ Sⱼ < B nᵢ₊₁. Then τᵢ < βⱼ. Write dₖ for the derivative
+of P at size nₖ₊₁ and coupling σₖ. For a fixed nonnegative
+integer r define
+
+    delay(i,r) = ∑_{i ≤ k < i+r} (H − l)/dₖ.
+
+The [sum](Bracket.lean) is at most τᵢ₊ᵣ − τᵢ. If at arbitrarily
+late cutoffs βⱼ − τᵢ ≤ delay(i,r), the ordinary test passes at
+size nᵢ₊ᵣ ≤ 2ʳ Sⱼ and the scalar gap follows at rate
+gapRate(262144 × 2ʳ). This is the open condition [Covers](Location.lean).
+For example, an upper bound C > 0 on just those r selected dₖ
+would give delay(i,r) ≥ 3r/(1235 C). We have no matching bound
+on the remaining coupling distance βⱼ − τᵢ. The lower bound
+on the required length supplies no upper bound on that length.
+
 ## Why the starting box needs more input
 
 [Comparison](Comparison.lean) tests inference from these estimates
@@ -172,13 +229,16 @@ python3 -B verify.py "$(mktemp -d)/run"
 The verifier creates Check.lean and Check.log under the requested
 new directory. The runner checks one assembled source file. The
 source hash covers that file. [bundle.py](bundle.py) pins the
-thirteen local dependency files before taking the definitions and
+thirteen original local dependency files before taking the definitions and
 witness API from Stage0. It removes unfinished roadmap proofs and
 signature-check examples and spells out the clustering signature
-in Stage3 and Stage3b. None of the missing proofs is declared as
-an axiom. The executable checks every new theorem's axiom report
-against propext, Classical.choice and Quot.sound. It checks the
-exact inherited warnings and version as a single prefix and
+in Stage3 and Stage3b. It also pins PurIo and the two Excitation files for
+the selected sequence. As in [Excitation](../Excitation/bundle.py)
+it keeps just the two required results from PurIo.
+None of the missing proofs is declared as an axiom. The executable
+checks every new theorem's axiom report against propext,
+Classical.choice and Quot.sound. It checks the exact inherited
+warnings and version as a single prefix and
 rejects extra output. The installed external libraries were used
 as compiled. This replay does not rebuild those libraries or
 validate their provenance.

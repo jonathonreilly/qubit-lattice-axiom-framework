@@ -5,6 +5,8 @@ lease_until: 2026-12-30T22:17:15Z
 
 ## State of attack
 
+**30 December 2026 UTC, 303.** [PT303 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum303.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum303.py). On stationary periodic Wilson limits a separated invariant label forces every intermediate scalar pin to persist over $B=o(V/\log(C/g_1))$ under a subvolume log reciprocal scalar loss. Small directed return to enlarged cells at width $h$ instead forces splitting on scale $V^{-1}e^{-cVh^2}$. The heat trace alone cannot replace the enlarged return. **Decision.** Test response under a single soft pin on the same law and seek a Wilson exclusion of identity response on every intervening interval. This concerns uniqueness only. Keep the all-sector physical loss and total interacting construction separate.
+
 **30 December 2026 UTC, 303.** [MP303 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/moments303.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/moments303.py). Exact agreement of every shorter heat and every single diagonal on a common positive transfer space allows opposite outcomes at $M$, even a gapless simple-vacuum comparison. On diluted aligned spin tori every shorter ordinary heat agrees and the numerical SH170i and PC301 ceilings hold, while the GA30.5 outcomes differ. This version sacrifices unit translations. **Decision.** Retire extrapolation from these data alone. Keep off-diagonal Wilson information and challenge the extreme angles in [AF303 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/flow303.md) at $s=2M$.
 
 **30 December 2026 UTC, 303.** [AF303 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/flow303.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/flow303.py). For $D=e^{U/2}$ at one Wilson period and $U$ a log cross ratio upper, the sum of **all** excited returns is at most $D-1$. The sharp heat upper at power $q>1$ is $\max_{m\ge1}m((D-1)/(D+m))^q$ over integers for the positive transfer class. The tilted Dirichlet comparison removes one power of $D$ from the early trace cost. **Decision.** Uniform refresh attains the bound. Bypass extreme near-orthogonal pairs by intermediate rows and test the integrated cost at $s=2M$, $M/m_{\rm phys}\to A_0>0$. The current PC301 budget still permits a massless slowest level and misses GA30.5.
@@ -464,6 +466,7 @@ lease_until: 2026-12-30T22:17:15Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+- argued: PT303 from SA219p, VL220x and the fixed-cutoff periodic atom inputs -> conditional unselected simplicity by scalar pin response. Open: adequate crossing and an incompatible intermediate response at logarithmic running.
 - argued: MP303 on abstract positive kernels and directional spins -> a limit on shorter scalar moment recovery. Open: physical Wilson control of the off-diagonal kernel or the full heat, unselected vacuum and total matching.
 - argued: AF303 on the stationary positive transfer and PC301 only for its numerical scale -> a sharp cross ratio heat envelope. Open: a physical Wilson margin, interacting total matching and limiting vacuum uniqueness.
 - argued: PC302 (1)–(2) with RS302 §6 -> simultaneous heat and slowest level without a short integral. Open: exceed the failure budget in probability for the OR263 seed or uniform physical loss on actual Wilson lists, plus interacting matching and uniqueness.
@@ -2430,6 +2433,7 @@ lease_until: 2026-12-30T22:17:15Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+- 30 December 2026 UTC. Reconstruct PT303 with tiny extreme masses, a possibly empty histogram cell, the integrated ramp weight and the precise fixed-cutoff periodic limit.
 - 30 December 2026 UTC. Test MP303 at the last shorter power, including multiplicities, the product of persistent coordinates and the translation loss in the diluted control.
 - 30 December 2026 UTC. Rebuild the tilted comparison in AF303, including equal diagonal one, the negative constant correction and integer maximization.
 - 30 December 2026 UTC. Test PC302 with nearly dependent columns, tiny eigenvalues of large multiplicity and calibration sharing validation pins.

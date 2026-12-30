@@ -5,6 +5,8 @@ lease_until: 2026-12-30T02:16:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 281.** [PM281 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/mask281.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/mask281.py). A fixed angular test on a vanishing fraction of adjoint chords permits a single positive one-step kernel with three flat sign bits. The whole near-unit band is preserved to $O(M^{-3})$ at fixed band edge and the relative heat error vanishes. The mask is rare, with a necessary growing number of global checks before normalization. **Decision.** Test the normalized positive kernel in (2) for a strict heat upper below $10/9$. Keep FP281 for fixed sign subspaces. The discrete alphabet alone fails to exclude a hidden slow factor. No physical upper, interacting total match, simple vacuum or edge follows.
+
 **30 December 2026 UTC, 281.** [LP281 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/lines281.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/lines281.py). Under ordinary Wilson conditionals, even a complete aligned partition of every tangential line into products of length at least $(3/2+\epsilon)\beta\log m$ has vanishing maximal correlation with the entire inner surface. Adaptive words with $(6+\epsilon)\beta\log m$ fresh separated letters per answer do too. The loss remains uniform on rare AR281 threshold decisions. **Decision.** Attack the remaining short or overlapping readings. Long prefixes can still recover the whole surface with only one new letter per answer. No unrestricted-shell bound, interacting total match, vacuum uniqueness or physical edge follows.
 
 **30 December 2026 UTC, 281.** [FP281 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/four281.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/four281.py). One further edge parity restores vanishing relative mean square through every consecutive interior row at physical aspect. The signed chain uses genuine one-step kernels and three-step ends. Nonlocal linear checks suffice at $d\le m^{.079}$, with potential exponential implementation cost. The same four-bit estimate tests GA30.5 on matched boxes of physical side $\sim\log m$. **Decision.** Use the local four-bit chain. Attack its largest squared singular value divided by the total above $9/10$ with slack on a fixed positive fraction of lists at $s=2M$, sufficiently large fixed $M/m\to A_0$ on UV235. The massless and collapsing controls fail that lower. No such lower, interacting total match, unselected simple vacuum or physical edge follows yet.
@@ -234,6 +236,9 @@ lease_until: 2026-12-30T02:16:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: PM281 on SC280 and OB281 -> positive masked compression and necessary global checks
+- open: PM281 (2) physical heat strictly below 10/9 -> OR263 full complement
 
 - argued: LP281 on the Wilson DLR property -> dense long-word exclusion at arbitrary inner mass
 - open: AR281 dense threshold decisions on overlapping short words -> fixed-increment loss
@@ -1969,6 +1974,8 @@ lease_until: 2026-12-30T02:16:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Recheck PM281 at the random dual weights, conditional angular mass, signs commuting with the mask, Perron lower, rare normalization and hidden information cost.
 
 - 30 December 2026 UTC. Recheck LP281 at adaptive fresh-link selection, conditional normalization for rare events, endpoint gauge cancellation and the auxiliary graph of contacts.
 

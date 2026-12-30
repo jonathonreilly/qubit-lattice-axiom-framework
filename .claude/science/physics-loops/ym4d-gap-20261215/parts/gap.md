@@ -5,6 +5,8 @@ lease_until: 2026-12-30T08:12:34Z
 
 ## State of attack
 
+**30 December 2026 UTC, 287.** [FM287 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum287.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum287.py). The six equal sums form a fractional matching, with every level counted on its two incident vertices. The normalized second power now has excess at most twice the squared first excess through $5/16$. On LV286's inputs the auxiliary test below two reaches a quarter of the side. A stronger one-orientation test at fixed physical size gives the neutral complement via DP256. **Decision.** Check if the OR263 threshold can be used for the signed choice as well. Retain the fixed-size estimate separately from the growing test since the latter permits massless spectra. No interacting upper, total match or unconditional vacuum or gap.
+
 **30 December 2026 UTC, 287.** [PS287 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/critic287.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/critic287.py). A collapsing interval edge forces the same exterior sign at every intermediate row for both retained probes with probability tending to one. The bound has no factor counting observations. After conditioning on all but separated rows, the sum of conditional probabilities of an opposite fill tends to zero in probability. **Decision.** Test a fixed lower on the probability that this sum exceeds a fixed positive constant, retaining the total return as well. A gapped rare bit defeats necessity of the conditional test. The zero-deleted massless shell fails the desired lower. No interacting lower, total match, simple vacuum or physical gap is established.
 
 **30 December 2026 UTC, 286.** [AH286 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/signal286.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/signal286.py), [sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources286.md). The squared two-minor tensor and one common Gaussian direction give two disjoint nonnegative probes with retention at least $1/5$, even at arbitrarily small stationary overlap. A collapsing interval edge makes both return almost entirely. The clipped one-row loss has a uniform two-sided estimate. This works directly on normalized Wilson and separately on one side of the pruned graph, with the stated long power cost. **Decision.** Seek a fixed lower on $\Pr(Y\le1-\eta\mid\text{retained})$ over a fixed physical interval on every $s\ge2M$. Discard the route through atypical short information on either side by (3). A hidden collapsing bit and a massless shell pass the short estimate but fail the required lower. Keep the corrected CY286 count and LV286 test separate. The actual lower, the interacting total match, vacuum uniqueness without extra assumptions and the physical gap are open.
@@ -292,6 +294,9 @@ lease_until: 2026-12-30T08:12:34Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: FM287 on CP142, CR141–142, DP256 and the listed LV286 inputs for the growing-size conclusion.
+- open: The one-orientation Wilson ratio on the same running at fixed physical size, or its growing-size version with an early heat test.
 
 - argued: PS287 on AH286, using EX283 for the chosen long weight.
 - open: A fixed positive loss for the killed return in PS287 (1) on the interacting tuning, uniformly over all larger sides.
@@ -2096,6 +2101,8 @@ lease_until: 2026-12-30T08:12:34Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Check the parallel-edge case of FM287 (3), selection of a single charge list through the volume increase and both weighted secants.
 
 - 30 December 2026 UTC. Check the path maximum under stationary sampling before restoring the two end weights, and the conditioning on every pin in PS287 (5).
 

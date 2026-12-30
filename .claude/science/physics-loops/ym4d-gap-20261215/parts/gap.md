@@ -5,6 +5,8 @@ lease_until: 2026-12-30T18:35:33Z
 
 ## State of attack
 
+**30 December 2026 UTC, 299.** [QA299 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/slab299.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/slab299.py) and [source tests](../../../../../research/mass-gap/ym4d-20261215/followup/sources299.md). On ST227 and ED299 a fixed interior slab of $W$ selected sites has absolute integrated kernel error in operator norm $O(\sqrt W(5/8)^{2q}/\beta+W^{-2})$ against an explicit proposal, even with a retained reference and at one interior row. On PS221b this vanishes also at a fast Wilson clock admitting centered eigenratios $\lambda^M\to1$ along a volume diagonal. **Decision.** Retire the inference from display insensitivity to a physical edge. On $\beta_m\asymp\log m$ at $M/m\to A>0$, seek a positive lower on [FE299 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/fixed299.md)'s posterior variance on the full centered $P^M\ge1/2$ band, or bound ordinary [OR263 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.md) purity above $41/50$ with fixed slack. For the latter integrate the interiors first and estimate the actual signed end overlap. Preserve [GA30.5](../../../../../research/mass-gap/ym4d-20261215/followup/activation30.md#limits-and-discrimination), which by itself leaves zero energy. For matching use the unmasked interactions given the bounded-lift obstruction of ED299. No total nontrivial interacting match, simple limiting vacuum, physical edge or independent verification.
+
 **30 December 2026 UTC, 299.** [FE299 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/fixed299.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/fixed299.py). On ST227, LS299 and IR299, $8\mid s$, $\beta=O(\log s)$ diverging, $s^3(5/8)^{4q}=o(\beta^2)$ and $\beta^2\ll\ell\ll M$, the display returns to the fixed final row. Add the initial loss through $\ell$ to the posterior spread of the filtered signal. This recovers loss at $M$ to additive $o(1)$ uniformly on all stationary unit inputs after every wait. On $P^M\ge b>0$ no filtering is needed. **Decision.** Preserve the tiny good-prior exception and seek an absolute posterior lower on this whole centered band or the signed [OR263](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.md) threshold. The comparison itself tolerates a static factor. No unique limiting vacuum, total interacting match, physical edge or independent verification.
 
 **30 December 2026 UTC, 299.** [IR299 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/interior299.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/interior299.py). At $8\mid s$, $M/\beta^2\to\infty$, $\beta=O(\log s)$ diverging, $s^3(5/8)^{4q}=o(\beta^2)$, the display on a uniform middle-third row preserves $1-o(1)$ of the true variance loss at the original endpoint. Every pair of pinned endpoints is covered. A gapped positive nonlocal transfer with the same total squared-deficit order fails at the threshold. **Decision.** Use localization of large deficits to go further. Test deterministic rows without a pointwise bridge lower. Require absolute spread at a common physical horizon or [OR263 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.md) on the ordinary heat. No nontrivial total match, simple limiting vacuum, physical lower or independent verification.
@@ -428,6 +430,9 @@ lease_until: 2026-12-30T18:35:33Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- open: Prove absolute Wilson spread for every centered band unit on the intended tuning and nontrivial total matching on the same limits.
+- argued: QA299 given ED299 and ST227, with PS221b for the adverse fast-scaling control -> deterministic operator bound including arbitrary references.
 
 - open: Bound the absolute fixed-end posterior spread of every surviving band unit on logarithmic running.
 - argued: FE299 given ST227, LS299 and IR299 -> fixed endpoint at increased observation cost, uniform additive loss test.
@@ -2364,6 +2369,8 @@ lease_until: 2026-12-30T18:35:33Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Check QA299 at the repeated thermal integral, freedom of all observed vertex gauges, reference norm, and cutoff-by-cutoff spatial subsequence in the negative comparison.
 
 - 30 December 2026 UTC. Review FE299 on the stationary start, the use of time averaging with a fixed endpoint and the exceptional starts whose good-center prior is small.
 

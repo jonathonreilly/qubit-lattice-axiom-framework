@@ -354,3 +354,43 @@ or physical charge data. Next check whether finite alternating
 updates suffice on both sides, with no growth assumption on the
 required number of updates. Test the critical control with a
 periodic image term before using positivity for a decay rate.
+
+## 08:14 UTC · A finite test and a gapless control
+
+[WilsonTimeStage](../lean/oblique/WilsonTimeStage.lean) and
+[WilsonTimeFinite](../lean/oblique/WilsonTimeFinite.lean) show
+that under the same physical hypotheses the following is equivalent
+to Gap A. For some B>0, for every m, eventually in cutoff there is
+a finite n such that
+
+    ∑_{k<m} 256ᵏ Uₙ(k) < B (Uₙ(0)−Dₙ(0)).
+
+The functions Uₙ,Dₙ are the two quantities from 08:03 on the
+slab for each k. One n suffices for the list because the inequality
+is strict. The test uses conditional integrations over sets of
+links and ordinary Wilson expectations. It is not an exact arithmetic
+algorithm for those integrals. Sufficiency does not use the positive
+reference limit or spectral support. Logs 2bCuJP and YwcwUt.
+
+[WilsonTimeCritical](../lean/oblique/WilsonTimeCritical.lean) and
+[WilsonTimeBoundary](../lean/oblique/WilsonTimeBoundary.lean) check
+a limit to this method. With the gapless numerical model of
+[WilsonControl](../lean/oblique/WilsonControl.lean), define for
+0<t<2H
+
+    F(t)=1/(3t⁸),   K_H(t)=F(t)+F(2H−t).
+
+There is no choice of value at coincidence intended here. For
+arbitrary real coefficients and times in (0,H), K_H(tᵢ+tⱼ)
+has a nonnegative quadratic form. Both parts are integrals of
+squares, one at tᵢ and one at H−tᵢ. It is symmetric in the period
+and has the same fixed-distance transverse limit as that control.
+The heat law obeys the positive energy support condition and
+the reference is positive. In the limit ∑_{k<m} 256ᵏ Zₖ=m Z₀.
+Already at finite H≥R(8) the sum is at least half m times the
+reference on lists that fit. These abstract properties allow
+the critical rate. This check provides no Wilson matching,
+no local field construction, and no counterexample to a Wilson
+estimate. Logs SvYYnK and xAQhPi after correcting the treatment
+of a local definition and a sum over a range. Fourteen standard
+axiom reports across these four files.

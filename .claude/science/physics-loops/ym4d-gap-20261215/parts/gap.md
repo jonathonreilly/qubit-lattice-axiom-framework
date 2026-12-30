@@ -5,6 +5,8 @@ lease_until: 2026-12-30T08:35:15Z
 
 ## State of attack
 
+**30 December 2026 UTC, 288.** [FD288 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/fifth288.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/fifth288.py). A squared fifth minor on five independent circles needs no subtraction for magnetic coincidences. The six Wilson sums raise its sufficient upper by a factor 41/25 over the individual cap, to 9609375/164089192. Stopped estimates at a prescribed small scale replace the quadratic trial power in RC287 by a linear power up to logs, with the displayed exponential Haar costs. **Decision.** Test cancellation on the full half arc, with the two-row variant for AH288. The physical upper and total match are still open.
+
 **30 December 2026 UTC, 288.** [PQ288 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/critic288.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/critic288.py). Under the squared initial exterior weight and the ordinary free future, a clipped sum of squared adjacent changes detects every interval edge, including an arbitrarily rare gapped bit missed by the two pinned returns. A comparison in both directions uses actual conditional fills on alternate rows. **Decision.** Keep the initial tilt, drop the terminal pin. Seek a positive probability of a fixed sum of the conditional pair costs on all larger sides. The interacting lower, total match, simple vacuum and physical edge are open.
 
 **30 December 2026 UTC, 288.** [AH288 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/heat288.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/heat288.py). Independent positive translations and electric flips on the two half arcs give one ordinary crossed probability. A lower of 5/16 controls the full ordinary complement through OR263 after every wait, even with the stated reductions on moving levels. The six-element orbit and a charge comparison pay for those reductions. A full momentum projection misses a collapsing walk. **Decision.** Test this ordinary lower at a fixed physical size. Keep SH287 separately when only a local neutral match is needed. Neither interacting lower nor the nontrivial total match is established.
@@ -306,6 +308,9 @@ lease_until: 2026-12-30T08:35:15Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: FD288 on the Wilson cube inequalities and SH287 for the ordinary neutral conclusion.
+- open: Show that the full-arc conditional permutation sign has squared mean with its stated weight below the FD288 threshold at one fixed physical size.
 
 - argued: PQ288 on AH286, PS287 and the stated spectral weights for a full-complement comparison.
 - open: Lower-bound PQ288 (5) under the free future with actual Wilson pins, uniformly in volume and cutoff on the matched sequence.
@@ -2131,6 +2136,8 @@ lease_until: 2026-12-30T08:35:15Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Check FD288 on charged lists with very uneven magnetic masses and the clipping rules in (4). A shared tuple is essential within each squared sign.
 
 - 30 December 2026 UTC. Check both stopped directions in PQ288 (4), especially the untruncated conditional means. Determine how much of (5) can come from a visible change of neighbors when the remaining conditional variance is small.
 

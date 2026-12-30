@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp293-lead
-lease_until: 2026-12-30T13:19:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp294-lead
+lease_until: 2026-12-30T14:14:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**30 December 2026 UTC, 294.** From 5dca9ffd and [the latest comparison](prior/round294.md), test whether the shorter redraw budget even sees a fixed physical mass. Isolate the column histories which could supply that much change, retaining the same late input and testing the effect of conditioning. See [the active part](parts/gap.md).
 
 **30 December 2026 UTC, 293.** From 893ccc3e and [prior work](prior/round293.md), erase complete separated columns on a finite display and compare the slowest surviving prediction. Challenge a common spatial cut on the actual thermal list and test the covariance seen by clipped matched predictions. See [the active part](parts/gap.md).
 

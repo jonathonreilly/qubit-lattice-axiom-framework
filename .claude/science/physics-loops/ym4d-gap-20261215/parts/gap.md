@@ -5,6 +5,8 @@ lease_until: 2026-12-30T07:16:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 286.** [AH286 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/signal286.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/signal286.py), [sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources286.md). The squared two-minor tensor and one common Gaussian direction give two disjoint nonnegative probes with retention at least $1/5$, even at arbitrarily small stationary overlap. A collapsing interval edge makes both return almost entirely. The clipped one-row loss has a uniform two-sided estimate. This works directly on normalized Wilson and separately on one side of the pruned graph, with the stated long power cost. **Decision.** Seek a fixed lower on $\Pr(Y\le1-\eta\mid\text{retained})$ over a fixed physical interval on every $s\ge2M$. Discard the route through atypical short information on either side by (3). A hidden collapsing bit and a massless shell pass the short estimate but fail the required lower. Keep the corrected CY286 count and LV286 test separate. The actual lower, the interacting total match, vacuum uniqueness without extra assumptions and the physical gap are open.
+
 **30 December 2026 UTC, 286.** [CY286 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/cycle286.md), [tests](../../../../../research/mass-gap/ym4d-20261215/followup/cycle286.py), [CP286 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/common286.md), [tests](../../../../../research/mass-gap/ym4d-20261215/followup/common286.py). At polynomial degree one common deletion below the short-period cutoff and proper-divisor subtraction recover all the indicated heat counts on the same graph that preserves every interval level. At appropriate fixed divisors even forbidding immediate reversals alone gives exponentially inflated return on Wilson. **Decision.** Use the pruned graph. Try to bound its physical simple cycles after all shorter repetitions are subtracted. The comparison has removed the degree cost of the unfiltered heat, while the width remains exponential. Deleting too many cycles preserves uniform level accuracy and can erase all the counts. The actual Wilson upper, interacting match, simple vacuum and gap are open.
 
 **30 December 2026 UTC, 286.** [SV286 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum286.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum286.py), [LV286 §§1–4](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum286long.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum286long.py). On VG264's geometric inputs a single signed test at $9n/32$ below two with fixed margin suffices to control the invariant part of all local raw units. Separately one positive long-axis neutral rectangle at $29n/128$ below two with fixed margin suffices, using the cubic ordinary Perron divisor. **Decision.** Try the positive rectangle on a growing auxiliary side without assuming an ordinary charged-sector gap. These tests can leave arbitrarily small positive energies. Retain the independent early heat test and the full SG286 interval estimate. Neither compact upper, an interacting total construction, unselected simplicity without the inputs nor a physical gap has been established.
@@ -288,6 +290,9 @@ lease_until: 2026-12-30T07:16:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: AH286 on the normalized transfer, with EX283 for short information and SG286 or CP286 for the finite graph version.
+- open: Prove a fixed positive probability of loss under both stages of AH286 selection, or the corrected ordinary heat upper in CY286.
 
 - argued: CY286 and CP286 on SG286 and the short-period inputs for the unpruned failure in CY286 (8).
 - open: Bound the corrected ordinary count by the OR263 threshold on the first geometry, or at GA30.5 precision on the second. Keep rare slow directions in the full norm test.
@@ -2086,6 +2091,8 @@ lease_until: 2026-12-30T07:16:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Audit the common sign retention and clipped conditional mean of AH286. Test whether the exterior weighting can be localized while keeping both side masses, without an assumed heat or overlap bound.
 
 - 30 December 2026 UTC. Test the conditional plant estimate in CY286 for intersecting cycles with many shared edges and the CP286 uniform deleted-degree estimate. Check the fixed divisor obstruction under changes of the period.
 

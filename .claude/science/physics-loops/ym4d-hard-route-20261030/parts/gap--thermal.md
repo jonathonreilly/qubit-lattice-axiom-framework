@@ -85,3 +85,48 @@ so the proposed upper bound would give at most (1/32)^k additional
 value. Even the sum is strictly less than 16^(-k). This check uses
 a different argument and is outside Lean. Next prove smoothness and
 the required starting interval for actual periodic Wilson weights.
+
+04:51 UTC. The baseline built as Base.lean with 137 reports and the
+same 79 warnings (helper checks warning bytes including the filename,
+so compared with just that name normalized for this diagnostic).
+The returned object file was outside the worker's import path on
+the next job. Switched to source concatenation. Counts.lean exposed
+a reversed case split and a missing type. Fixed both. Torus.lean
+passed the finite difference, band counting and pressure bound proofs
+but failed on reduction of the Wilson moment derivative, identification
+at order zero and an ambiguous power rewrite. Testing fixes. All
+development logs retained on the author machine in the temporary
+proof folder. The final replay will build directly with Check.lean.
+
+Next question about finite bare coupling. Can a single size-dependent
+order, controlled only at exponentially small pressure, exclude a
+finite first obstruction to the dyadic estimate? For this purpose
+try a supremum of intervals with a common testing time. A local in
+coupling estimate can be merged into the interval by raising both
+sizes to a common dyadic multiple using ShortSteps.powers. A positive
+answer alone gives no control of the growth of the time with coupling.
+
+04:54 UTC. Torus3.lean closed the derivative proof after exposing
+pointwise negation. Torus4.lean resolves the last multiplication
+bound in deep_cold. No extra axioms on the first eight modules through
+Sublinear.lean. The further scale calculation in that job had a
+reversed inequality in fit_large. Retrying with the strict upper
+bracket. No claim of an integrated replay yet.
+
+[Wilson regularity](../lean/Thermal/Regularity.lean) comes from
+differentiating all signed action moments under compact Haar integrals.
+[Decay](../lean/Thermal/Decay.lean) makes the sign of pressure and
+the starting mesh quantitative. [Bands](../lean/Thermal/Bands.lean)
+counts failed bands by charging length and, near zero, the log of
+the ratio of endpoints. [Contacts](../lean/Thermal/Contacts.lean)
+applies this at a single pair of Wilson volumes, without monotonicity
+in coupling. [Frontier](../lean/Thermal/Frontier.lean) and
+[Sublinear](../lean/Thermal/Sublinear.lean) prove the finite-coupling
+test. If an interval up to B has no common dyadic seed, there is
+c ≤ B with pressure at least 1/256 at c at every dyadic time
+3·2^N. For any R > 0 there is D ≥ 1 such that for every N and
+every 2 ≤ k ≤ 2^N/D, the kth pressure derivative exceeds (k/(128R))^k
+somewhere in (c−R,c] at positive coupling and pressure ≤ 16^(−k).
+This is uniform in k for each such N. Contraposition gives the lattice
+gap bound in lattice_of_control. The required upper bound is open.
+A bound for every fixed B need not be uniform in physical units.

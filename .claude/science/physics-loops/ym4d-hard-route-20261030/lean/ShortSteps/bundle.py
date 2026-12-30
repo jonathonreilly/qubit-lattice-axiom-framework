@@ -17,7 +17,10 @@ SIGNATURE = """(∀ {L M : ℕ} {g₀ : ℝ} {K : ℕ → ℕ+} {ν : GapChain.C
 
 
 PIN = "3216f947b63c4c93f2b49c5eaf1f5cc86e6703e4e6dda77f802b6f5132b23d18"
-MODULES = ("Crossing", "Grow", "Iterate", "Width", "Application")
+MODULES = (
+    "Crossing", "Grow", "Iterate", "Width", "Application",
+    "Double", "Signs", "Stripes", "Moment", "Small", "Fixed",
+)
 
 
 def assemble():

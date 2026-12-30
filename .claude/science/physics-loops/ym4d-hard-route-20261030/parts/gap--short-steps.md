@@ -115,13 +115,61 @@ gives gapRate(1024 A) and uniqueness. Both conclusions concern
 the centred scalar observable only. No inference yet about other
 fields or groups.
 
+03:50 UTC. Short independent components now pass in the Lean
+runner. Sign4 proves the quadratic partition upper bound for
+all real β, any time period and even spatial periods at least two.
+Together with Jensen this gives Z(3)²/Z(6) ≤ 1+1/80 at
+0 ≤ β ≤ 1/2000 on side six. Twice3 proves a transfer gap
+≥ log(5/3)/n on every cube of side ≥ 2n from T.seed n ≤ 1/150.
+Earlier development runs failed on syntax, parity, sum normalization
+and the exponent rewrite. Full3 submitted to connect them at n=3.
+Next question is how a scalar gap could fail. Look for a single
+ordered sequence of disjoint coupling intervals carrying large
+differences between the two mean actions. Avoid assuming monotonicity
+in β or moving the calibrated coupling.
+
+03:54 UTC. Full3 passed, Lean 4.33.1 job 1798602607-2280,
+50 axiom reports, no new warnings, only propext, Classical.choice
+and Quot.sound. Source SHA-256
+47e4edf917b25f0cf6f7b55e2810cc4d2551b5999fe7a8b7215eb5213ea266f2,
+log 48926755a2e9aeed36b1d44f95aed4779299a104478d8e31e7a616ab5fc1a1da.
+[fixed_gap](../lean/ShortSteps/Fixed.lean) proves that for
+every 0 < β ≤ 1/2000, on all integer spatial cubes L ≥ 6 the
+ordinary Wilson transfer gap is at least log(5/3)/3 in lattice
+units. [Double](../lean/ShortSteps/Double.lean) uses a factor 2.11
+per side and 90 y(2n) ≤ (90 y(n))² when y(n) ≤ 1/150. This
+improves the initial-value threshold of the certified doubling
+argument at short times. The interval is much smaller than the one whose
+endpoint arithmetic appears in [CubeTestChecks](../lean/r2473/CubeTestChecks.lean#L122).
+
+Correction to the initial description of the sign pairing. Plaquettes
+in a class do share edges. A direct enumeration in checkfaces.py
+failed the stronger disjointness test with 3888 repeated incidences
+across classes counted separately. [flip_colour](../lean/ShortSteps/Stripes.lean)
+only uses the first edge in direction i < j at x. It affects no
+other plaquette in the class (i,j,parity of x_j). A second script
+checkdesignated.py counted no conflicts on 3 × 6³, 324 with the
+last side reduced to 5. It also checked the rational endpoints and
+that the 1/81 bound used at 1/2000 fails at 1/1900. These checks
+are in the local temporary folder. They say nothing about failure
+of a gap at larger β.
+
+[Signs](../lean/ShortSteps/Signs.lean) uses Haar invariance and
+cosh x ≤ exp(x²/2). [Moment](../lean/ShortSteps/Moment.lean)
+combines twelve classes by convexity, giving log Z ≤
+(-6β + 36β²)V. With Jensen on double time,
+[Small](../lean/ShortSteps/Small.lean) uses 46656 β² ≤ 1/81.
+The quadratic error still grows with volume. Improving only
+the numerical coefficient cannot bridge the calibration limit.
+
 ## Obligations
 
 - argued: ShortStepPropagation given TorusData -> CalibratedPropagation
 - argued: CalibratedPropagation given Occurs -> KappaSeedAlong
 - argued: KappaSeedAlong -> ScalarGapAndUniqueVacuum
 - open: PhysicalWilsonBound -> Occurs
-- open: CentreFlipMoment -> FixedCouplingSeed
+- argued: CentreFlipMoment -> FixedCouplingSeed -> FixedLatticeGap
+- open: OrderedActionExcess -> PhysicalWilsonBound
 - open: FullTheoryAndGap -> Clay
 
 ## Requests

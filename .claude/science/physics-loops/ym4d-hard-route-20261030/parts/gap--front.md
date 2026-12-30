@@ -1020,3 +1020,23 @@ sums to ≤1/4 there. This obstruction applies to a gauge-invariant
 turn-odd input. It does not prove an increase in total oscillation
 over the entire torus. The stress majorant qualification and the
 translated geometric support also passed individually.
+
+## 05:23 UTC · Gauge-invariant obstruction on a single layer
+
+[WilsonClosedFace](../lean/oblique/WilsonClosedFace.lean)
+locates every link origin of the translated squares at depth r.
+[WilsonClosedShift](../lean/oblique/WilsonClosedShift.lean)
+transports the conditional integral and bounds the assigned
+cost at the translated patch. In the last module, making the
+shifted bound explicit and rewriting with a function equality
+resolved the two remaining simplification failures.
+
+[Closed.layer_obstruction](../lean/oblique/WilsonClosedLayer.lean)
+now passes in both builds. For SU(2), β≥192/p and 2≤r≤N/2,
+there exists a continuous gauge-invariant odd function on that
+one box layer with the stated coordinate bounds. Neither its
+exact conditional average nor the update from WilsonUpdate at
+r e₃ satisfies the proposed raised bound. This blocks the
+small-β proof's coordinate estimate even on the restricted
+input class. The two-layer L² comparison remains open in the
+large-β regime under refinement.

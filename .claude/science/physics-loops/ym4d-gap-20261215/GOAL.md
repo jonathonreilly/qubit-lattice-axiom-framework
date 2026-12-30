@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp301-lead
-lease_until: 2026-12-30T20:16:04Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp302-lead
+lease_until: 2026-12-30T21:14:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**30 December 2026 UTC, 302.** From f25ca5ab and [the comparison](prior/round302.md), retain the full ordinary heat and slowest loss on the same sample. Test angular contractions on actual Wilson rectangles and isolate rare invariant directions without assuming a vacuum prior. See [the active part](parts/gap.md).
 
 **30 December 2026 UTC, 301.** From 0b9dde93 and [prior work](prior/round301.md), take a full transverse cut at short lag and test which terminal information must actually be kept. Retain the all-wait ordinary heat, unselected vacuum and separate construction questions of [the active part](parts/gap.md).
 

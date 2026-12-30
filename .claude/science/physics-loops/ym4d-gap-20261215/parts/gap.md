@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp301-lead
-lease_until: 2026-12-30T20:16:04Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp302-lead
+lease_until: 2026-12-30T21:14:00Z
 
 ## State of attack
+
+**30 December 2026 UTC, 302.** [TH302 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor302.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/tensor302.py). For $q=M/B\ge2$, $H\ge Z_B$, one list of $O(H^{q/(q-1)})$ independent short circles recovers both the ordinary heat to fixed relative accuracy and the slowest interval ratio to fixed additive accuracy, at fixed confidence. A family of equal weak levels saturates this cost for the compressed trace. **Decision.** Avoid paying for their individual dimensions by estimating the cyclic integral separately on the same sample. At logarithmic running, $M/m\to A>0$, first seek $Y\le(1-\delta)^2\,10/9$ with probability greater than $\eta$ at side $2M$ for [OR263 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.md), or a second ratio bounded below one uniformly at all larger sides. Preserve [GA30.5](../../../../../research/mass-gap/ym4d-20261215/followup/activation30.md#limits-and-discrimination) and the separate unselected vacuum and interacting construction obligations. No Wilson margin, nontrivial total match, limiting uniqueness or independent verification.
 
 **30 December 2026 UTC, 301.** [BK301 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/krylov301.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/krylov301.py), [QR301 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/count301critic.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/count301critic.py). One common list of order $H\ge Z_B$ independent period-$B$ pins at fixed confidence recovers a clipped margin for the slowest interval loss to additive $o(1)$ with maximal slab width $o(M)$ at $B\sim M/\log M$. A missed pair of heavy labels defeats a sublinear list for this span. Under the Seed estimates, plaquette products amplify even an invisible near-unit subspace, but a static sign doubles both counts. **Decision.** Do not use count growth alone to infer uniqueness. At $\beta\asymp\log m$, $M/m\to A>0$, seek a fixed upper below one for the $M$th power of the second-to-first generalized eigenvalue ratio on probability greater than the failure tolerance, uniformly for all $s\ge2M$. Most directly, in [VE301 §1](../../../../../research/mass-gap/ym4d-20261215/followup/edge301.md), lower bound the product $K_x(B)J(B,H)$ relative to $K_x(H)J(B,B)$ just for the extremal band cuts, avoiding uniform control of unrelated readings, or prove the [RB301 §4](../../../../../research/mass-gap/ym4d-20261215/followup/bit301.md) amplitude lower. [SE301](../../../../../research/mass-gap/ym4d-20261215/followup/separate301.md) rules out a full-row exchange floor. Preserve [GA30.5](../../../../../research/mass-gap/ym4d-20261215/followup/activation30.md#limits-and-discrimination) and the separate unselected matching and vacuum questions. No physically uniform loss, interacting total matching, simple limiting vacuum or independent verification.
 
@@ -448,6 +450,7 @@ lease_until: 2026-12-30T20:16:04Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+- argued: TH302 on independent ordinary thermal rows and exact slab integrals -> simultaneous heat and interval accuracy before the physical upper.
 - open: Obtain a fixed physical margin on the actual Wilson interval, including every arbitrarily late normalized survivor, plus a nontrivial interacting total match and uniqueness on the same limit.
 - argued: BK301 given the ordinary thermal columns -> linear pin count for a fixed clipped gap margin at subinterval width.
 - argued: QR301 on the Seed inputs -> multiplicative finite spectrum comparison, insufficient at physical time alone.
@@ -2406,6 +2409,7 @@ lease_until: 2026-12-30T20:16:04Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+- 30 December 2026 UTC. Rebuild TH302 at the common span, integrating all positive spectral thresholds before normalization. Test clustered small levels as well as a rare second direction.
 - 30 December 2026 UTC. Review the two Ritz levels in BK301, the polynomial degree and clip, then the signed inverse cost, conditional products and two arms in QR301. Check the VE301 integrated crossing route before using count amplification.
 - 30 December 2026 UTC. Rebuild VE301 at the maximizing evaluation vector, the one-row versus stationary crossing factors, and the rare two-state upper constant. Check RB301 against the earlier unconditional score VR297 and the more restrictive margin in PC301 §2.
 - 30 December 2026 UTC. Rebuild RB301 at atoms, erasures and extremely rare states. Check CP301 at intermediate spectral norm, simultaneous calibration, fresh pairs, singleton multiplicity and confidence costs.

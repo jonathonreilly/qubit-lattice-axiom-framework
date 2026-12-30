@@ -406,3 +406,93 @@ WilsonBandWitness-4, WilsonBandPrice-2, WilsonBandL1-2 and
 WilsonThresholdSets-2 under log/ have only standard axioms.
 The first cost run still needed to unfold the shell radius
 in the proof of the initial estimate.
+
+## 04:11 UTC · Gap sufficient condition with open event probabilities
+
+The individual Lean files now check. See log/WilsonBandCost-2.log,
+log/WilsonBandGap-1.log, log/WilsonBandEvents-3.log and
+log/WilsonBandLimit-2.log. Only standard axioms. The first combined
+run used the old shell calculation. It also exposed an integral
+rewrite failure. Supplied the pointwise integrability type, removed
+redundant grind arguments, and generalized monotonicity to all
+pairs of radii.
+
+[WilsonBandCost](../lean/oblique/WilsonBandCost.lean) and
+[WilsonBandGap](../lean/oblique/WilsonBandGap.lean) establish the
+following quantitative comparison. Put wₖ=R_{k+1} R_{k+7}⁸. For
+a list of m nonnegative bounds Bₖ as in the 03:58 test, use the
+full odd shell test at k=0, then the two lists between successive
+shells. Write Pₖ for the power at radius 128 Rₖ b.
+
+    ∑_{k<m} wₖ Pₖ ≤ 2 ∑_{k<m} wₖ Bₖ.
+
+Conversely there is a list with ∑ wₖ Bₖ ≤ 513 ∑ wₖ Pₖ.
+Use P₀ then P_{k−1} and apply Cauchy. The two smallness tests
+are equivalent with the exact cutoff quantifiers. Room and
+the separation theorem give the bound on the signed pair.
+This comparison concerns sufficient tests. No necessity for
+a physical gap has been shown.
+
+[WilsonBandEvents](../lean/oblique/WilsonBandEvents.lean) proves
+the implication from the probability bound by integration over
+open level sets at positive and negative thresholds.
+[WilsonBandLimit](../lean/oblique/WilsonBandLimit.lean) proves
+the 04:07 claim. The event bound for one choice of lists gives
+P_{k+1}≤Pₖ/1024. The remaining early terms cost only a fixed
+multiple of P₀. No rate is proved for the actual cutoff family.
+
+Try counting exceptions. With the sum through m−1, keep also
+2wₘPₘ. Success costs no increase and failure costs a factor of
+at most 513. This should give a lower bound on the number of
+exceptions in every long enough prefix if there are soft states.
+
+## 04:12 UTC · Conditional lower bound on simultaneous failures
+
+[WilsonBandDensity](../lean/oblique/WilsonBandDensity.lean) passed.
+Let bₘ be the number of intervals k<m without any increasing
+choice of radii satisfying expanded. Define
+
+    Tₘ = ∑_{k<m} wₖ Pₖ + 2 wₘ Pₘ.
+
+When the interval at m satisfies expanded, T_{m+1}≤Tₘ.
+Otherwise monotonicity of prediction gives T_{m+1}≤513 Tₘ.
+Hence Tₘ≤2^(10 bₘ) 2w₀ P₀. With room for each fixed radius
+eventually and the fixed P₀ bound from 04:07, it suffices
+that for every L, arbitrarily large m have m≥10 bₘ+L frequently
+in the cutoff filter. This applies at fixed m before passing to
+the limit. There is no uniformity requirement in m on those
+cutoffs. For the contrapositive keep these room and P₀
+assumptions as well as the charge and matching hypotheses.
+
+If the resulting Axis has no gap, then for some fixed L,
+for every sufficiently large m, eventually in the cutoff
+filter one must have m<10 bₘ+L. The failures counted at each
+prefix occur on the same lattice. They concern every admissible
+design in each failing interval. The test includes events of
+arbitrarily small positive probability. No uniform lower bound
+on a violating event’s probability was derived. This is a constraint on possible soft spectra subject
+to the physical hypotheses. It does not show this constraint is
+violated by a physical Wilson family. See log/WilsonBandDensity-1.log.
+
+## 04:14 UTC · Verification
+
+The clean grouped build of 184 heat and oblique source files
+passed with no warnings. The five groups are Basics, HeatBatch,
+FoldBatch, MoreBatch and FrontBatch. The initial FrontBatch failed
+on the older shell proof and the integral pattern noted above.
+The corrected group of 23 files passed (log/replay-front2.log).
+All 602 axiom reports use only propext, Classical.choice and
+Quot.sound. Rechecked all SHA-256 digests against the source files
+and all 76 new reports against standalone module builds
+(log/audit.log). Ran leanchecker -v FrontBatch on its compiled
+declarations against the imported environment. It exited 0
+(log/leanchecker.log). This uses the same Lean kernel. The
+help probe had no help mode. After the shell could not signal
+it, interrupted that probe from its own session and supplied
+the explicit module. No separate-provider check or fresh kernel
+replay of Mathlib or the construction fixture.
+
+All nine checks/oblique_*.py passed (log/suite.log). These are
+the full local diagnostics for the line. Logs and grouped sources
+are in /tmp/ym4d-front. No whole monorepo run, PR, milestone gate,
+external submission, or change to endpoint status.

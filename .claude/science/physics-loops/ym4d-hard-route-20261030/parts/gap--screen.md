@@ -232,3 +232,54 @@ Next investigate what can be lost by averaging the rotations
 before measuring. Seek a version retaining first differences
 and variation over whole layers. Check for any obstruction to
 summing these quantities in the refining regime.
+
+## 19:25 UTC · Try the first power of δ
+
+A different test for single visits. Use all six rotations of the
+first outgoing link in the three quaternion directions with both
+signs, with their paired moves on the other outgoing link. Let A
+be their average, r_T=w∘T/w, a=1/(1+∑ r_T). Conditional on a
+function ignoring that site we have E[a]≥1/7. At a moved field
+r_T a∘T≤3 by the bound on the second difference of the action.
+For an eigenfunction A f=λ f use
+
+    u = 1 + (λ a − A* a)/4
+
+as a nonnegative multiplier with mean at most 1−(1−λ)/28.
+This should keep the pairing, trading L² control for positivity.
+Apply it both to a trace and to 1−4 times its square. The latter
+should give the missing lower bound for the L² norm without a
+factor growing with β.
+
+## 19:28 UTC · Positive test passes, change of plan for the square
+
+KERNEL. [Six](../lean/oblique/WilsonScreenSix.lean),
+[Overlap](../lean/oblique/WilsonScreenOverlap.lean),
+[Tilt](../lean/oblique/WilsonScreenTilt.lean),
+[Range](../lean/oblique/WilsonScreenRange.lean),
+[Envelope](../lean/oblique/WilsonScreenEnvelope.lean). Logs
+Six.j32fi3_p, Overlap.xt2fpr43, Tilt.ncchpvjc, Range.j9y7ez7i,
+Envelope.1dycc2xv. Corrected one simplification under a local
+definition in moved_rel. The clean batch rebuild passed through
+ScreenBatch, 317 modules.
+
+For f with |f|≤1 satisfying the same eigencondition at k separated
+sites, and any exterior g, the squared pairing is now at most
+
+    (1−(1−λ)/28)^(2k) E[g²].
+
+The induction even works with any nonnegative exterior upper bound
+on g f. To sharpen it for a trace, handle the first two moments
+together. Try L=(I+3A)/4, so the one-visit first moment multiplier
+is m=(1+3x)/4 and the centered square multiplier is x², x=1−δ.
+Both are nonnegative. Split the measure into a positive residual
+and the adjoint image under L of 2a/5 times the measure. The
+latter takes at least 2/35 of the mass against each nonnegative
+exterior multiplier. After r applications of L the worst squared
+correlation of a trace with a constant should be
+
+    R_r = 4 m^(2r)/(1+3x^(2r)).
+
+If R_r decreases, induction should dominate the price by its
+average with r binomial, k trials of probability 2/35. This would
+avoid dividing by a potentially tiny lower bound for E[f²].

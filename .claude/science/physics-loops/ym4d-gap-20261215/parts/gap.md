@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp300-lead
-lease_until: 2026-12-30T19:16:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp301-lead
+lease_until: 2026-12-30T20:16:04Z
 
 ## State of attack
+
+**30 December 2026 UTC, 301.** [PC301 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/slab301.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/slab301.py). Under AD164i and the stated tile inputs, for all $s\ge8\lceil\sqrt\beta\rceil$, $d=\min(j,\lceil\sqrt\beta\rceil)$ and any fixed $\epsilon>0$, the full log cross ratio of $P^j$ is at most $C_\epsilon s^3\beta^{1+\epsilon}/d^3$. Thus the full one-step loss is at least $\exp(-C_\epsilon s^3\beta^{-1/2+\epsilon})$. RE216 already implies this power on larger sides by a longer wait. The new cut removes its remaining-link charge and reaches the same power at square-root lag. **Decision.** This excludes a hidden sign losing $\exp(-s^3\beta^{-9/20})$ but still permits $\exp(-s^3/\sqrt\beta)$ and passes the lowest massless level. Keep the upper for rare-state cost. Attack signal-only exchange at fixed physical $M/m$ and [GA30.5](../../../../../research/mass-gap/ym4d-20261215/followup/activation30.md#limits-and-discrimination) on the same tuning. The volume-uniform physical lower, interacting total matching, simple limiting vacuum and independent verification remain open.
 
 **30 December 2026 UTC, 300.** [WT300 §§1–5, especially (7) and (9)](../../../../../research/mass-gap/ym4d-20261215/followup/ward300.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/ward300.py), [tensor and source tests](../../../../../research/mass-gap/ym4d-20261215/followup/sources300.md) and [replica controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources300.py). On PR176i at orders eight and sixteen and the HS300–CF300 arguments, $k=\lfloor\beta^{1/5}\rfloor$, $L$ the dyadic ceiling of $\sqrt{\beta k}$, even $s\ge128L$, the entire centered gap obeys $1-\rho_1\ge\exp(-Cs^3\beta^{-2/5})$. Moving a vertex rotation through a later curvature test costs its derivative. The heat decomposition of the remaining curl and the order $8/3$ interpolation remove the logarithmic loss. **Decision.** This rules out a sign losing $e^{-s^3\beta^{-3/8}}$ per step, still permits $e^{-s^3/\sqrt\beta}$ and passes massless heat. Product replication cannot improve the single-copy overlap lower. At $\beta\asymp\log m$, $M/m\to A>0$, integrate out all but the two terminal values of each normalized slow reading. Bound their exchange affinity averaged with the squared start difference uniformly away from zero, or prove [DT300 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/det300.md) above $H_{10/9}$ with slack. Keep the exact covariant difference in WT300 (7) and test whether the extensive spectator cost can be avoided. Preserve [GA30.5](../../../../../research/mass-gap/ym4d-20261215/followup/activation30.md#limits-and-discrimination) and the separate unselected matching and vacuum questions. No interacting total construction, simple limiting vacuum, physical edge or independent verification.
 
@@ -438,6 +440,7 @@ lease_until: 2026-12-30T19:16:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+- argued: PC301 on AD164i, SX161i, MG160i and the stated tile estimates -> arbitrary-pin comparison on a full periodic Wilson slab at short lag.
 - open: Prove a volume-uniform physical loss after any wait on the full complement, and construct the nontrivial total match with its vacuum.
 - argued: WT300 given HS300, SH300, CF300 and PR176i -> full finite-volume lower with a smaller coefficient in the exponential.
 - argued: Round 300 source tests on HS300 -> product replication cannot improve its single-copy affinity lower.
@@ -2387,6 +2390,7 @@ lease_until: 2026-12-30T19:16:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+- 30 December 2026 UTC. Rebuild PC301 especially the local comparisons with the dyadic reference, rectangular tiles, old good-set restriction and level averaging before the change of variables.
 - 30 December 2026 UTC. Rebuild WT300 including the derivative of the future-dependent gauge test, spatial word differences, the dyadic interpolation in §5 and the terminal error before splitting the multiplier. Recheck the product rather than product-weight comparison on every centered input.
 - 30 December 2026 UTC. Check CF300 on the larger patch, the six-run induction, the exact relative vertex exponential, scalar multiplier lower only on the chosen ball and logarithms in the nonlinear table.
 - 30 December 2026 UTC. Check SH300 at the repeated marked torus, conditional vertex derivative and first temporal crossing. Test DT300 at the two distinct time ratios, the stopping rule, known-purity pair of controls and normalization of the Gram oracle.

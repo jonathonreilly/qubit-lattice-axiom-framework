@@ -5,6 +5,8 @@ lease_until: 2026-12-30T15:19:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 295.** [CU295 (2)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/cubic295.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/cubic295.py). The gapped counterexample persists on a $2^3$ spatial $\mathbb Z_2$ cube with four distinct links per plaquette. All seven surviving charged characters have exterior predictors after each allowed erasure. Exact orthogonality removes their slow discrepancy. **Decision.** Test the same mechanism in SU(2) with predictions carrying a full nontrivial winding character, including transverse links. The changed group and collapsed physical volume remain essential limitations. The all-state Wilson lower, nontrivial total match, simple vacuum and edge are open.
+
 **30 December 2026 UTC, 295.** [PM295 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/pins295.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/pins295.py). On SH229, a single finite mixture of normalized Wilson boundary conditions dominates **every** pinned interior pointwise, at log cost $O(\beta r^{48/17})$. This uses arbitrary weights at both ends of a collar. It changes the reference law. A simple massless Gaussian vacuum can saturate the two-field test. **Decision.** Seek a fixed deficit in (5) on the all-family construction or the sharper threshold $1/4$ in (6) on the HM273 space. Neither a comparison with a prescribed periodic reference nor the moment upper, total interacting match, simple vacuum or edge follows.
 
 **30 December 2026 UTC, 295.** [CL295 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/collapsed295.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/collapsed295.py). A normalized gapped $\mathbb Z_2$ Wilson control on a $1\times2\times2$ spatial torus defeats **every** quadratic separated-column list, even with full erasure. The sign survives any prior wait. The true SU(2) test (1) measures the finite transfer Gram of a discrepancy against a retained predictor. **Decision.** Reject the inference from failure of this schedule to absence of physical mass. Test $M b_M$ on actual late Wilson predictions, keeping the ordinary heat comparison separate. This control changes group and spatial geometry. No SU(2) counterexample, uniform loss, nontrivial total match, simple vacuum or edge follows.
@@ -384,6 +386,9 @@ lease_until: 2026-12-30T15:19:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- open: Bound the overlap of the charged predictors of CU295 with the full slow SU(2) band on growing tubes, or exhibit the same erasure obstruction there.
+- argued: CU295 on the exact gauge quotient -> the failure of a converse persists on a cubic geometry with a nontrivial finite-energy multiplet.
 
 - open: Estimate the opposing moments in PM295 (5) for unbounded fixed physical radii or (6) along the chosen HM273 subsequence.
 - argued: PM295 given SH229 (3b), and VP232/HM273 inputs where indicated -> pointwise domination by an actual finite mixture and two-field vacuum tests.

@@ -5,6 +5,8 @@ lease_until: 2026-12-30T08:12:34Z
 
 ## State of attack
 
+**30 December 2026 UTC, 287.** [CE287 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/critic287cube.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic287cube.py). The tilted face bound extends to odd periods by retaining the complete opposite crossing slab. One common row restriction preserves all interval levels to exponentially small error in the coupling after the stated fourth-power cube deletions. The angular classifier itself needs no flag. **Decision.** Such deletions still permit a hidden arbitrarily slow sector, as does exponential suppression of long paths with many large actions. Try a collective change beyond this budget or a proof that a surviving sign forces a specific path. No interacting loss, total match, uniqueness or gap follows.
+
 **30 December 2026 UTC, 287.** [FM287 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum287.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum287.py). The six equal sums form a fractional matching, with every level counted on its two incident vertices. The normalized second power now has excess at most twice the squared first excess through $5/16$. On LV286's inputs the auxiliary test below two reaches a quarter of the side. A stronger one-orientation test at fixed physical size gives the neutral complement via DP256. **Decision.** Check if the OR263 threshold can be used for the signed choice as well. Retain the fixed-size estimate separately from the growing test since the latter permits massless spectra. No interacting upper, total match or unconditional vacuum or gap.
 
 **30 December 2026 UTC, 287.** [PS287 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/critic287.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/critic287.py). A collapsing interval edge forces the same exterior sign at every intermediate row for both retained probes with probability tending to one. The bound has no factor counting observations. After conditioning on all but separated rows, the sum of conditional probabilities of an opposite fill tends to zero in probability. **Decision.** Test a fixed lower on the probability that this sum exceeds a fixed positive constant, retaining the total return as well. A gapped rare bit defeats necessity of the conditional test. The zero-deleted massless shell fails the desired lower. No interacting lower, total match, simple vacuum or physical gap is established.
@@ -294,6 +296,9 @@ lease_until: 2026-12-30T08:12:34Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: CE287 on PL220x, the stated cubical filling and fixed-disk comparisons in DM254, AH286 and PS287.
+- open: Control the cost of a collective sign change beyond the restricted variance estimate.
 
 - argued: FM287 on CP142, CR141–142, DP256 and the listed LV286 inputs for the growing-size conclusion.
 - open: The one-orientation Wilson ratio on the same running at fixed physical size, or its growing-size version with an early heat test.
@@ -2101,6 +2106,8 @@ lease_until: 2026-12-30T08:12:34Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Test the odd-slab reflection with transverse masks and the common restriction of CE287. In particular check what information its classifier may use.
 
 - 30 December 2026 UTC. Check the parallel-edge case of FM287 (3), selection of a single charge list through the volume increase and both weighted secants.
 

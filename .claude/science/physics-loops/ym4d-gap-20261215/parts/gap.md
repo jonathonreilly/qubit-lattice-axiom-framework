@@ -5,6 +5,8 @@ lease_until: 2026-12-30T04:17:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 283.** [OS283 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/surface283.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/surface283.py). On the SH229 and MT200 all-family inputs, the mean raw half squared displacement of the same near-optimizing boundary reading over one physical unit tends to $1-e^{-g}$. A second invariant costs $O(n^{-3})$, a simple vacuum at least $c n^{-2}$ eventually. Bounded-susceptibility linear readings on sparse plaquette sets cannot approximate the optimizers. A gapped line with a rare maximizing hit defeats necessity of the two-ended redraw lower. **Decision.** Try to show unbounded $n^3 A_n$, then a fixed positive lower on $A_n$ itself, allowing nonlinear and arbitrarily rare readings. The second-invariant alternative, interacting total identification and physical loss remain open.
+
 **30 December 2026 UTC, 283.** [PA283 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/pair283.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/pair283.py). At separation $b\le\beta^u$, $u<1/44$, the actual ordinary Wilson pair likelihood has exponentially small tails at fixed tolerance on scale $V/b^3$. Open paths of low end cost retain the lower even against arbitrary product reference densities. A single crossed block has exponentially small overlap on the ordinary and UR282 circles. **Decision.** Test the full product of signed minors against its termwise absolute bound, retaining the closing permutation of all sheets. The small overlap survives both an extra invariant and a collapsing level. No physical heat upper, interacting total match or simple vacuum follows.
 
 **30 December 2026 UTC, 282.** [UR282](../../../../../research/mass-gap/ym4d-20261215/followup/unmask282.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/unmask282.py). One spatial action minimizer per adjoint row, among lifts with the prescribed parity output, suffices in a positive kernel. There is no lift sum in (2). Both the relative log heat and ordered ordinary levels are controlled. Two parallel redraws invert the rare masks exactly on the expanded experiment, and with additive error after selection. Equation (5) keeps the mass of rare endpoint hits. **Decision.** Test the squared minors of $K^{M/2}$ from (2) for a normalized purity above $41/50$ with slack at fixed physical aspect. Retain MR282's conditional test because minimization may be nonlocal. A collapsing factor still passes the comparison. No heat upper, simple vacuum, physical edge or total interacting match is established.
@@ -2008,6 +2010,8 @@ lease_until: 2026-12-30T04:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Rebuild OS283 at the simultaneous-radius supremum, buffered Cauchy estimate, spatial cone, uniform raw displacements and the permutation lift with growing degree.
 
 - 30 December 2026 UTC. Rebuild PA283 at the tree incidence estimate, Gaussian replacement, recovery of Haar gauges, and low-cost open ends. Check the exponent after UR282 selection.
 

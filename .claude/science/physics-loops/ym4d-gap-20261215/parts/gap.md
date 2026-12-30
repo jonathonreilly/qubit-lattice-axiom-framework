@@ -5,6 +5,8 @@ lease_until: 2026-12-30T02:16:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 281.** [FP281 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/four281.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/four281.py). One further edge parity restores vanishing relative mean square through every consecutive interior row at physical aspect. The signed chain uses genuine one-step kernels and three-step ends. Nonlocal linear checks suffice at $d\le m^{.079}$, with potential exponential implementation cost. The same four-bit estimate tests GA30.5 on matched boxes of physical side $\sim\log m$. **Decision.** Use the local four-bit chain. Attack its largest squared singular value divided by the total above $9/10$ with slack on a fixed positive fraction of lists at $s=2M$, sufficiently large fixed $M/m\to A_0$ on UV235. The massless and collapsing controls fail that lower. No such lower, interacting total match, unselected simple vacuum or physical edge follows yet.
+
 **30 December 2026 UTC, 281.** [AR281 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/annuli281.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/annuli281.py). On BC280, a zero lower edge forces near-errorless threshold decisions on most concentric annuli for the same maximizing event. They remain reliable on hits after further adaptive reveals. On AD164i rare hits require growing geometric cost even for a stopped reader. **Decision.** Test the explicit rule in §1 against the remaining dense reads. A positive average relative error would imply fixed-increment loss on the full buffered completion, but the rare-reader obstruction leaves that average open. No nontrivial total interacting match, uniqueness or edge follows.
 
 **30 December 2026 UTC, 281.** [OB281 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/obstruction281.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/obstruction281.py). At linear depth, independent character projections retaining only three flat bits have divergent relative mean square before normalization. An explicit compact Abelian trial in the actual Haar integral bounds the paired price below by $\exp[-2(4+1.37)\beta]$. A growing number of extra linear checks is necessary even across times in §4. **Decision.** Test one further edge parity on each projected row to reject a single four-face word. The obstruction permits sample-dependent normalization and leaves CS281's one-character comparison intact. The physical inverse heat lower, total interacting match and simple vacuum remain open.
@@ -230,6 +232,9 @@ lease_until: 2026-12-30T02:16:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: FP281 on M19.3 and CS281 -> signed one-step chain excluding all but four sign bits
+- open: FP281 (1) strict lower in §5 -> OR263 full complement or GA30 positive band
 
 - argued: AR281 on BC280, SH229 and AD164i -> cost of rare adaptive annulus reads
 - open: AR281 (4) positive average error on a subsequence -> fixed physical loss
@@ -1959,6 +1964,8 @@ lease_until: 2026-12-30T02:16:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Recheck FP281 on the reflected endpoint gap, consecutive twists, isolated square incidence, component count, four-bit and block constraints and the separate cost of averaging globally.
 
 - 30 December 2026 UTC. Recheck AR281 at the threshold selection, adaptive filtration, grouped likelihood comparison and order of limits for moving events.
 

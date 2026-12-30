@@ -586,3 +586,29 @@ restricted to Wilson gauge fields.
 Block1 had three errors involving the scalar action, the recursion
 for D and one expansion of count. Corrections queued. The complete
 source replay also includes these files, through ExtraBatch.
+
+## 02:43 UTC · Single block verified
+
+WilsonSurvival-1.log passed its five axiom checks. With
+D_{j+n}=1 and Dᵢ=(1−aᵢ²/256) B Dᵢ₊₁ through [j,j+n), write
+Y(j,n)=E[f² Bⱼ Dⱼ]. Orbit.block_loss and Orbit.block_bound give
+
+    X_{j+n} ≤ E[fⱼ² Dⱼ] + (Xⱼ−X_{j+n})/32 ≤ Y(j,n) + Xⱼ/32.
+
+The first inequality is a telescope using the square inequality
+for B and the bound on E[aᵢ² fᵢ²]. The second uses the square
+inequality for Bⱼ and self-adjointness. The earlier use of Aⱼ
+at 02:18 meant P(aⱼ²). The block formula uses aⱼ² itself.
+
+checks/oblique_survival.py passed all nine windows by summing
+positive paths explicitly on three finite tables. It integrated
+out the last column draw at each gate, used the row transition
+kernel for the paths and computed the signed iterates separately
+by the two direct conditional means. This includes the e=2⁻³²
+case. See survival.log. The OS refused the priority adjustment.
+This check is separate from the Lean proof and concerns toy laws.
+
+ExtraBatch found an additional error in the last-cut file after
+the previous simplification. The strict successor inequality is
+now explicit. A clean replay including the lower bound from
+02:35 is in the queue.

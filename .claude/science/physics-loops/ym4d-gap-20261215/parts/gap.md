@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp302-lead
-lease_until: 2026-12-30T21:14:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp303-lead
+lease_until: 2026-12-30T22:17:15Z
 
 ## State of attack
+
+**30 December 2026 UTC, 303.** [AF303 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/flow303.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/flow303.py). For $D=e^{U/2}$ at one Wilson period and $U$ a log cross ratio upper, the sum of **all** excited returns is at most $D-1$. The sharp heat upper at power $q>1$ is $\max_{m\ge1}m((D-1)/(D+m))^q$ over integers for the positive transfer class. The tilted Dirichlet comparison removes one power of $D$ from the early trace cost. **Decision.** Uniform refresh attains the bound. Bypass extreme near-orthogonal pairs by intermediate rows and test the integrated cost at $s=2M$, $M/m_{\rm phys}\to A_0>0$. The current PC301 budget still permits a massless slowest level and misses GA30.5.
 
 **30 December 2026 UTC, 302.** [PC302 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/calibrate302.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/calibrate302.py). Remove $I_B$ from RS302 §6 at the same $O(H)$ independent pins and $O(B\sqrt{k})$ width for integer $M=kB$ and fixed tolerances. Large residual forces captured training trace by stopped drift, so calibrate on the whole space. Skip the residual on low trace. Exact short-circle sampling, pinned kernels and arithmetic remain inputs. **Decision.** Stop normalization work here. Seek an actual Wilson upper on this sum at $s=2M$ or the full centered ratio over fixed physical lag on growing sides. A massless slowest level still fails the latter and high multiplicity survives the estimator.
 
@@ -460,6 +462,7 @@ lease_until: 2026-12-30T21:14:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+- argued: AF303 on the stationary positive transfer and PC301 only for its numerical scale -> a sharp cross ratio heat envelope. Open: a physical Wilson margin, interacting total matching and limiting vacuum uniqueness.
 - argued: PC302 (1)–(2) with RS302 §6 -> simultaneous heat and slowest level without a short integral. Open: exceed the failure budget in probability for the OR263 seed or uniform physical loss on actual Wilson lists, plus interacting matching and uniqueness.
 - argued: BP302 (1) and SM302 (1) on the ordinary Wilson scalar sector -> conditional bounds on invariant dimension in the SH229 completion. Open: establish one ratio margin at logarithmic running, nontrivial interacting total matching and the independent all-sector fixed-lag bound.
 - argued: RS302 (1)–(5), §6 on the fixed ordinary Wilson transfer -> linear dependent-on-heat pin count with exact short integral. Open: control the signed residual plus the trained sum at the OR263 threshold and the full centered ratio at fixed physical lag as cutoffs and sides grow.
@@ -2424,6 +2427,7 @@ lease_until: 2026-12-30T21:14:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+- 30 December 2026 UTC. Rebuild the tilted comparison in AF303, including equal diagonal one, the negative constant correction and integer maximization.
 - 30 December 2026 UTC. Test PC302 with nearly dependent columns, tiny eigenvalues of large multiplicity and calibration sharing validation pins.
 - 30 December 2026 UTC. Check BP302 extension entropy for mixtures and both adjoints of asymmetric marked kernels, the odd zero in the scalar space, and SM302 seam counts and bulk normalization.
 - 30 December 2026 UTC. Check RS302 (4) in the infinite coordinate limit, common scale under training, and grouped validation with shared positions.

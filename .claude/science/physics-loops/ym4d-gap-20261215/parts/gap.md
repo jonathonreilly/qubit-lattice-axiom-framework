@@ -5,6 +5,8 @@ lease_until: 2026-12-30T06:19:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 285.** [LE285 (1)–(12)](../../../../../research/mass-gap/ym4d-20261215/followup/erasure285.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/erasure285.py). At a common random stopping time, total winding two costs a bounded retention probability. The odds of one double over two singles give ordinary purity, retaining the entire void condition. After erasing labels separately on every link the two laws have overlap $\exp[-(3/2)V\log\beta+O(V)]$ for exact circles and the median graph. Gauge fixing improves the lower to $e^{-CV}$. **Decision.** Retire small changes of raw coordinates as a way to compare type masses. Test whether any residual exponential cost survives on local gauge-invariant observations with no complete rows. Then seek $\liminf q>41/91$ on the first geometry or the GA30.5 lower on the second. The same erasure estimate allows a hidden collapsing state. The Wilson lower, total interacting match, simple vacuum and gap remain open.
+
 **30 December 2026 UTC, 285.** [HC285 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/corners285.md), [AN285 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/aniso285.md) and [finite](../../../../../research/mass-gap/ym4d-20261215/followup/corners285.py) [controls](../../../../../research/mass-gap/ym4d-20261215/followup/aniso285.py). For fully observed hypercubic Gaussian actions with monotone multiaffine precision, local plane readings recover the entire edge even for growing component counts. With bounded jump ratios in mesh units they also approximate every buffered predictor. In a single anisotropic nearest-neighbor scalar, the vacuum is simple, the edge is zero and every fixed-box one-unit plane correlation vanishes. **Decision.** Keep axis comparisons in the Wilson test. Try to bound the change of the full time-zero projection under localized spatial perturbations as in HC285 §5. Gaussian precision and regression are unavailable on arbitrary Wilson marks. The main test remains FW284 (12) or (9). Neither the Wilson lower, total interacting match, simple vacuum nor a physical edge is proved.
 
 **30 December 2026 UTC, 284.** [ES284 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/escape284.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/escape284.py). Exact Markov conditioning on every complete cutoff slice can coexist with a gapless limit, bounded second inverse moments on all fixed parts of the plane and the entire eventual one-unit loss curve of a massive field. All species are observed. The example pays with spatially nonlocal interactions and growing species count. **Decision for the next attempt.** Use the actual Wilson locality at the time plane to bound, for fixed buffered future readings, the squared norm missed by predicting on the tangential links inside physical radius $R$ instead of the entire plane, with $R\to\infty$ after the mesh limit. Without this step keep ST284 (1) for unselected readings. Main test remains [FW284 (12)](../../../../../research/mass-gap/ym4d-20261215/followup/winding284.md), or (9) for GA30.5. Compare the two parities of a path closed by the last edge conditional on no earlier closure. [CI284](../../../../../research/mass-gap/ym4d-20261215/followup/circuit284.md) forces use of long circuits or specific Wilson structure. No probability lower, interacting total match, vacuum uniqueness, SU(2) gap or general solution is established.
@@ -274,6 +276,9 @@ lease_until: 2026-12-30T06:19:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: LE285 on FW284 and Wilson gauge integration -> conditional purity and raw erasure cost
+- open: LE285 (1) double-winding frequency lower -> OR263 or GA30.5
 
 - argued: HC285 and AN285 by Gaussian regression and Fourier estimates -> scope of ST284 (5) with finite-range interactions
 - open: simultaneous projection estimates for nonlinear Wilson readings -> plane visibility after refinement
@@ -2051,6 +2056,8 @@ lease_until: 2026-12-30T06:19:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Check LE285 on arbitrary exceptional link sets, changes of gauge at the seam, the conditioning on a collision of codes and the competing-cycle estimate on (12).
 
 - 30 December 2026 UTC. Challenge HC285 at the last divergent rank and the all-degree projection. Test AN285 against arbitrary cutoff-dependent plane arrays and the low-mode bound used for simplicity.
 

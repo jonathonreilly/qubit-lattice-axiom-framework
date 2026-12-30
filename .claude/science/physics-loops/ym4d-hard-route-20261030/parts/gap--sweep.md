@@ -753,3 +753,29 @@ The control now tests both outcomes. All eight cases passed,
 including the conditional fourth moment comparison. Initial
 failure and corrected run are in /tmp/ym4d-tail/stripcheck.log
 and stripcheck2.log. These are finite toy laws.
+
+## 03:15 UTC · Test the weight actually transported to the outermost cut
+
+For r=(4+2j)b suppose the grid also keeps r+1. Apply the
+SU(2) patch comparison of oblique-fold §7 with density
+gⱼ=Bⱼ(f²) relative to the Wilson law. This square travels
+under the unmodified projections. Its support should be inside
+r, and global exchange and the exterior gauges should fix it.
+The proposed estimate is exposure(j) ≤ ρʳ c₀ independently of F
+and of the normalization, with ρ=1−exp(−6)/3200. Sum it in
+the lower bound at 02:35. This tests the full lattice mask and
+some sparser masks on the actual law. When b>1 the minimal grid
+omits r+1 and the patch comparison need not apply.
+
+## 03:20 UTC · Error threshold confirmed
+
+WilsonDetect-1.log and WilsonStripTest-1.log passed separately,
+and out/ProbeBatch.log records the clean replay. They verify
+Orbit.strip_test and Wave.required_error as proposed at 03:07.
+The first lower bound there with the square root follows from
+detected_block. For the necessary error test the exact assumption
+is pathCost ≤ m |pair₀| at that cutoff. Together with room at
+index zero and pair₀ ≠ 0 it forces c₀>0. The t⁴ Y term alone
+would cost at least 3840 m c₀ if the error were small. This is
+a test of the sufficient inequality, leaving the signed pair and
+the mass gap undecided.

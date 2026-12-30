@@ -133,3 +133,51 @@ can discard useful information. Try pairing against a sum over
 independent binary choices, one per site. A choice should kill a
 term when it deletes any required site. Seek a bound even when
 a term depends arbitrarily on sites outside its required set.
+
+## 19:16 UTC · A deletion test
+
+After 28cc48471, try a probability q=2/(2+δ²) of retaining each
+tested site independently. For a retained site set x=δ/2. For a
+deleted site set x=−1/δ. The coefficient vector of the product
+∏(1+xσ) has squared cost ∏(1+2x²), the reciprocal of the
+probability of that pattern. Two patterns differing at a site
+are orthogonal in the **cost** inner product since 1+2xy=0
+there. This need not be true in the Wilson inner product.
+
+[Delete](../lean/oblique/WilsonScreenDelete.lean) kills a summand
+as soon as any one required site is deleted. Group together the
+subsets with and without that site. [Subtract](../lean/oblique/WilsonScreenSubtract.lean)
+removes the patterns that hit every summand. If their probability
+is P, the remaining test costs just 1−P. Logs Delete.7kjj21p6
+and Subtract.3fb4al2b. Repaired the latter to state a linear
+identity for arbitrary data. The next test will use it on the
+actual projected stress without an expansion.
+
+## 19:20 UTC · Variable support
+
+KERNEL. [Lottery](../lean/oblique/WilsonScreenLottery.lean),
+[Survival](../lean/oblique/WilsonScreenSurvival.lean).
+Logs Lottery.uvj_52jw and Survival.etl7dwfs. Corrected the
+complement filter in Lottery and removed a redundant tactic.
+For the same D, g and F, let each fᵢ obey the rotation law on
+Sᵢ⊆D. No condition on D∖Sᵢ, no fixed length. Then
+
+    E[g F]² ≤ Pr(∃ i, Sᵢ⊆B) E[g²] E[F²],
+
+where B is the set of retained sites in the independent experiment.
+The probability can be nearly one for many alternatives. An empty
+required set gives one. The theorem remainder also covers arbitrary
+continuous F by keeping the measured pairings with the removed tests.
+
+A separate informal check uses orthogonal projections on each
+conditional one-site L² space. Freeze the exterior as above. Project
+1 onto the orthogonal complement of all functions satisfying the
+one-site rotation law, obtaining v. Since 1−σ/δ lies in that
+complement, pairs to one with 1 and has squared norm at most
+1+2/δ², ‖v‖²≥1−q. Expand the tensor of constants as a product
+of v+(1−v). Terms are mutually orthogonal. Any factor v at a
+required site kills the pairing with that summand. The surviving
+squared norm is the same increasing event with retention probabilities
+‖1−v‖²≤q. Bound by coupling to q, apply Cauchy–Schwarz and integrate.
+This uses the same one-site inputs and no coefficient calculation.
+No statement that the stress predictions admit such an expansion.

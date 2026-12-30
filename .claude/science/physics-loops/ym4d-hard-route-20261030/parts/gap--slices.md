@@ -565,3 +565,145 @@ including skipped planes, negative nearest-neighbor correlation and
 the independent case. See log/depth.log. Memory guard passed, nice
 denied, lock released. This is a diagnostic for the calculations,
 with no assertion about SU(2) inferred from two-state spins.
+
+## 23:47 UTC · A possible shortcut through convexity of marked power
+
+Fix b. For a path length l between the retained planes, with
+the marked point on that path at distance b from its first end,
+write Y(l) for the prediction power when the other path has
+length 2H−l. Then Y(H)=C_b and F=Y(H)−Y(H+s). Does one have
+
+    r (Y(H)−Y(H+s)) ≤ s (Y(H−r)−Y(H))
+
+for r=H−2b? A positive result would reduce the error to the
+power at two near planes with a factor of order b/H. The
+entropy argument gives such factors with unmarked data. Check
+this stronger marked comparison first for reversible transfer
+matrices, including choices with a spectral separation and
+strong persistence. Check local convexity at H as well.
+
+## 23:51 UTC · Fixed endpoint comparison fails in a bridge model
+
+Diagnostic only. For a positive symmetric transfer P let Q=P^(2b),
+r=H−2b and K=P^b diag(mark) P^b. In units of the partition function
+the averaged comparison from 23:47 with s=1 is
+
+    r (C − Y₊) ≤ Y₀ − C,
+    Y₀ = sum Kᵢⱼ² (P^(2r) Q)ᵢⱼ / Qᵢⱼ,
+    C = sum ((K P^r)ᵢⱼ)²,
+    Y₊ = sum ((K P^(r+1))ᵢⱼ)² (P^(H−1))ᵢⱼ / (P^(H+1))ᵢⱼ.
+
+Y₀ means Y(2b), Y₊ means Y(H+1). For r=1 this is just
+the nonnegative mismatch at 23:02. In scratch conv.py, log/conv.log,
+no violation detected in a floating-point scan of 12000 positive
+semidefinite transfers, s=floor(b/2), for site marks. Also tested
+the summed quadratic form with s=1 for arbitrary symmetric K
+and for site marks in matrix.py, log/matrix.log. Another 12000
+examples with no detected violation at the script tolerances.
+Both scans use related transfer computations. Neither is a proof.
+
+For one fixed row relax the common-power and symmetry constraints
+between rows. Write x for a vector of endpoint weights and y
+for those weights times a mark. Then
+
+    V(t) = sum (P^t y)ⱼ² (P^(2r−t) x)ⱼ / (P^t x)ⱼ
+
+with zero terms at zero mass. Comparing each row this way
+would need r (V(r)−V(r+1)) ≤ V(0)−V(r). Scratch row.py gave
+a tentative violation. To check independently use states 0 to
+2r and the matrix of all ones plus M^(4r) times the tridiagonal
+matrix with M on the diagonal and 1 on both adjacent diagonals.
+This P has all entries positive and is positive definite by
+diagonal dominance of the tridiagonal part. Take x=e₀+e₂ᵣ
+and y=e₀−e₂ᵣ. Propagate each column by the three-term recurrence
+plus its sum. Exact rational checks in corridor.py for M=10,1000
+and r=2,3,4,6,10,12,20 give
+
+    0 < V(0)−V(r) < r (V(r)−V(r+1)).
+
+For M=1000 the single-step loss exceeds 99% of V(0)−V(r).
+See log/row.log and log/corridor.log in /tmp/ym4d-slices.
+Memory guards passed, priority changes denied, numeric locks
+released. This tests the relaxed endpoint version only. These
+x,y need not be rows of Q,K and the comparison after summing
+over initial states remains open. No Wilson or continuum claim.
+
+## 23:54 UTC · Test a product bound on exceptional path weights
+
+New target. Remove the loss of a large normalization in the
+fourth-moment estimate at 23:03. Use positive transfer kernels
+for the moment. Write L for the longer unmarked kernel and S
+for the shorter, in the same bulk normalization per unit time.
+Write v for the prediction on the short side. Bound
+
+    ∫ S L v² ≤ (1+ε) ∫ S² v² + 16 ∫ S (L−(1+ε)S)₊.
+
+Try to make the second term smaller than any chosen inverse
+power of the length ratio. Factor L into many chunks. Replacing
+any one by a slightly shorter kernel gives S. If at a pair of
+endpoints S/L is unusually small, a path with many simultaneous
+decreases must have appreciable weight. A product of operators
+then offers a power of the single-chunk change. There is no need
+to control the reciprocal of a small matrix entry. For the first
+term try log convexity of the squared norm of the marked kernel
+when extending its unmarked end. Keep the transfer identities,
+bulk normalization, thermal bounds and any link to the actual
+Wilson paths explicit. None of those links is assumed proved.
+
+## 23:59 UTC · An arbitrary power from a product of positive operators
+
+KERNEL. [Count](../lean/oblique/WilsonSliceCount.lean),
+[Dominate](../lean/oblique/WilsonSliceDominate.lean),
+[Ladder](../lean/oblique/WilsonSliceLadder.lean),
+[Amplified](../lean/oblique/WilsonSliceAmplified.lean). Logs
+Count.q7ini9np, Dominate.p4am7e39, Ladder.6gc36q1j,
+Amplified.39ftkyh9, suite-count.log. Fixed the choice of argument
+for a product rewrite, a strict inequality and a dependent rewrite.
+Standard axioms only.
+
+Use a shared positive operator A and an extra positive operator D.
+Let Lᵢ and Sᵢ be nonnegative functions with
+
+    Lᵢ₊₁ = (A+D)Lᵢ,
+    Sᵢ₊₁ ≥ A Lᵢ,    Sᵢ₊₁ ≥ (A+D) Sᵢ.
+
+Take z≥1, Rₙ=(A+zD)^n L₀. For any positive linear functional f
+
+    z^d ((n−d+1) f(Lₙ) − n f(Sₙ)) ≤ (n+1) f(Rₙ).
+
+When a product uses D fewer than d times, it has at least
+n−d+1 opportunities to shorten via A. The other products gain
+a factor of at least z^d in Rₙ. The Lean induction uses f∘A and
+f∘D without a commutation hypothesis.
+
+Suppose Sₙ=S and Lₙ=L from 23:03. Take f(X)=⟨S v²,X⟩ with
+v from 23:02. The absolute mark bound gives |v|≤4. To compare
+⟨Sv,Sv⟩ with C_b, use functions Kᵢ with Kᵣ=Sv, Kᵣ₊₂=Lu,
+|K₀|≤4U and ⟨Kᵢ,Kᵢ₊₂⟩=‖Kᵢ₊₁‖² for 0≤i≤r. For example one
+self-adjoint map extending the unmarked end suffices. Then
+‖Kᵣ₊₁‖²=C_b by the actual mixed pairing. If ‖Kᵣ‖²>t C_b
+the norms squared increase by at least a factor t per step
+going back to 0, by Cauchy. So for t≥1, d≤n, n≤(n−d+1)t and
+z^d≤t^r, on the Wilson law one obtains
+
+    (n−d+1) z^d (F − (t²−1) C_b)
+        ≤ 16 ((n+1) ⟨S,Rₙ⟩ + n ‖U‖²).
+
+The norms and pairing use the reference from 23:03. This
+estimate is conditional on the two representations. It would
+allow d large at fixed t>1, then the cutoff limit before t↓1,
+given suitable growth bounds for the two terms at right.
+
+[oblique_products.py](../checks/oblique_products.py) tested the
+inequalities on six transfer models. Expanded 128 ordered products
+per model with rational entries. In four models AD≠DA. The mark
+bound is one, and the corresponding coefficient one sufficed.
+See log/products.log. Memory guard passed, priority denied,
+lock released. No inference to Wilson theory from these models.
+
+Next try to construct the representations. Use the lower path
+with a moving endpoint and all plaquettes weighted as in Split.
+One step appends a time interval at the moving end. Check that
+the two-wall kernels read only spatial links before using
+reflection at a seam. Try to derive the integral recursion first,
+keeping all gauge transformations and field exchanges explicit.

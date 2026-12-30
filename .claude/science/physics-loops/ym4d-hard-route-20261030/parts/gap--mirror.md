@@ -1,9 +1,18 @@
 lead: OpenAI/GPT-6/configured mirror-20261230
-lease_until: 2026-12-30T19:36Z
+lease_until: 2026-12-30T08:59Z
 
 # Periodic cuts for the Wilson stress pair
 
 ## State of attack
+
+**Open.** The strongest conditional reduction here is the
+[single smooth test](#0858-utc--a-contraction-criterion-with-smeared-matching).
+It compares two ordinary finite Wilson sums on adjacent scales.
+No proof of their contraction or the physical matching. The
+[reflection identity](#0745-utc--exact-power-of-an-antipodal-cut),
+[time estimates](#0835-utc--discrete-recovery-and-the-missing-weight)
+and [large-β estimate](#0825-utc--volume-independent-large-coupling-estimate)
+are finite results. None establishes the continuum mass gap.
 
 2026-12-30 07:37 UTC. Starting at 1307a1b53709ba448c4ab89c0bc7720bbf19cba8
 on astra/mass-gap-mini. No user deadline. Research only. The target is
@@ -763,3 +772,68 @@ independently summed D² weight. This checks coordinates, signs and
 the change of variables on a finite set. See log/angle.log.
 Priority request denied, numeric preflight and memory check passed,
 lock released. No physical matching or contraction is inferred.
+
+## 08:59 UTC · Verification and open work
+
+Science through a0ef9fe8667b31b7cb7ff58e3f939a52ba3c69e5 from the
+starting revision above, pushed to the local origin. The 66 new
+WilsonTime modules built individually. I also replayed the 287
+Lean sources in lean/heat and lean/oblique in nine groups, checking
+the source hashes against the replay manifests. No warnings in
+the passing groups. All 954 distinct axiom reports list only
+propext, Classical.choice and Quot.sound. All 233 reports for the
+new modules agree with their individual builds. No placeholders.
+leanchecker replayed MirrorBatch, PressureBatch, TimeBatch and
+AngularBatch, each with exit 0. This uses the same Lean kernel.
+
+Lean 4.33.1 at 819816b2e0a3bf405af45ae5c7af2491d8f5bee6,
+fixture sa-ym4-lean-3932084a, mathlib at
+0df444a360eaa60ab8c11dca51a86af692955474. WilsonDefinitions.lean
+SHA-256 459555bb5c673a4d395d784b2e563dedcb99747299adee73d13fbe56b723c3f2.
+For direct reproduction use a fresh output directory first in
+LEAN_PATH with that fixture, follow the local imports in topological
+order, and run `lean -R "$(dirname "$f")" -o "$out/$m.olean" "$f"`
+with m the basename without extension. The combined replay preserves
+external imports and closes file-local noncomputable sections.
+
+Local artifacts in /tmp/ym4d-mirror include out/*.json manifests,
+out/*.log build logs, log/angle_audit.log with hashes and individual
+log names, and log/leanchecker2.log through log/leanchecker5.log.
+All 15 oblique Python checks passed, the original twelve in
+log/regress.log and the new three in log/mirror.log, log/ink.log
+and log/angle.log. The separate calculations are diagnostics only.
+No independent provider review. External Lean imports were reused.
+No monorepo-wide suite or vocabulary lint in this partial checkout.
+This is branch-local research, with no change to audited status.
+
+**Remaining obligations, in order of direct relevance**
+
+1. Prove the 257 comparison for the signed Jₖ on the physical
+   refinement, even for SU(2). This is the highest-value missing
+   estimate here. The two-scale source is ψ at radius a minus
+   257/16 times ψ at radius 2a when written with common denominator
+   a⁴. The immediate test for a new mechanism is the sign of this
+   mixed response with the mark at the origin. The available
+   estimates on the absolute pair lose its cancellation. In the
+   periodic argument the density comparison loses volume, the
+   difference sum lacks eight powers and the constant-source
+   calculation cannot distinguish the two bounded controls.
+2. Construct one renormalized limit realizing Matches, the heat
+   table, the curl identity and the rotation estimates on a common
+   physical space. The smooth projection removes point evaluation.
+   It does not supply the stress field or justify any normalization.
+3. Establish E, F, S and full-space G for every group in the
+   contract. A conditional result for G does not close those
+   obligations. The support of one probe alone would leave unseen
+   sectors uncontrolled.
+
+Rechecked the [route registry](gap.md#route-registry-copied-from-row-998-librarygap-crux-exercise3-maxmd-75-l668-682)
+and the [earlier open estimates](gap--front.md#0525-utc--verification-and-handoff).
+I have no derivation of the required typical-field contraction,
+even-sector estimate or scale improvement from the gauge action.
+Further changes of threshold, additional angular labels, or a
+better estimate of the homogeneous pressure using the same data
+would leave the missing sign unproved. A genuinely new input on
+the spatially varying Wilson response or its field construction
+is needed to advance this line. The results here do not preclude
+such an input.

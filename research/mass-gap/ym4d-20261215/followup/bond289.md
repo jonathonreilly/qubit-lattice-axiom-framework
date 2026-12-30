@@ -130,4 +130,88 @@ $$
 It is no larger than the stationary one. Thus the massless and hidden slow obstructions persist for (5) and (6). For a fixed mass $h>0$ and $j/m\to\infty$ the last factor is $1-o(1)$ uniformly, and the larger frequency is at least $2\beta$. This preserves the gapped pass with strict slack. These are Gaussian controls only.
 * Compare Bo’az Klartag and Eli Putterman, [§2, (13)–(15), proof of Proposition 2.3 and Theorem 2.4](https://arxiv.org/pdf/2107.09496#page=5). Their proof differentiates a quotient of heat solutions and integrates by parts for a single forward density. Log concavity controls the Hessian in their Rayleigh monotonicity argument. Here the base measure is supported on a product of spheres, there is a second backward factor and no such monotonicity is used. Main and open PR searches for Wilson logarithmic majorization, Wilson Brownian bridge Poincare and Yang Mills exterior Ky Fan returned no matches.
 
+### Period cost control
+
+The period price cannot be dismissed using only normalized spectra or even the Markov ratio of the modified pair. Take one central point $A$, $N=m^8$ leaves, $m\ge3$ integer, $b=1/(2m^2)$, $d=1-b$, $q=1-1/m$. Set
+$$
+ T_{AA}=d,\qquad T_{Ai}=T_{iA}=b/\sqrt N,\qquad
+ T_{il}=q1_{i=l}+(d-q)/N .
+$$
+On the center and the unit uniform leaf vector the block has diagonal $d$ and off-diagonal $b$. The remaining levels equal $q$. Thus the physical interval $M=m$ has $(d-b)^m\to1$. This even has the form $\sqrt{T_{xx}T_{yy}}\exp(-\beta|x-y|^2/2)$: choose orthogonal coordinate vectors $A=r e_0$, $i=R e_i$ with
+$$
+ e^{-\beta R^2}=(d-q)/(Nq+d-q),\qquad e^{-\beta r^2}=b^2/[d(d-q)].
+$$
+
+For $h_j^2=\operatorname{diag}(T^j)/\operatorname{Tr}T^j$ put
+$$
+ u=\sqrt N\,h_j(i)/h_j(A)
+   =\sqrt{1+2(N-1)q^j/(1+(d-b)^j)}.
+$$
+The conditional chain of the pair $h_j(x)T_{xy}h_j(y)$ has nonconstant ratios
+$$
+ 1-\frac{bu}{d+bu}-\frac{b/u}{d+b/u},\qquad
+ \frac q{d+b/u}
+$$
+by summing the two off-diagonal transition probabilities on the first block and using the zero-sum leaf space on the second. For all $2\le j\le3m\log m$, $q^j\ge(1-o(1))m^{-3}$, so $bu\to\infty$ uniformly. The first ratio tends to zero and the second raised to $m$ tends to $e^{-1}$. The conditional excited average of $-m\log\rho_i$ with weights $\rho_i^j$ also tends to one because $(N-1)q^j\to\infty$. At $j\gg m\log N$ one has $u\to1$ and the slow ratio returns. Here $\log Z_m\sim\log N$. This tests the entropy comparison and the change of endpoint law. The discrete example carries no Wilson gradient form.
+
+## 7. The compact heat pays for all the Gaussian coordinates
+
+For the ordinary periodic $h$ of (5), or $h=\Omega$, there is an actual lower at all $\beta\ge1$, all $s\ge4$, all $\tau>0$,
+$$
+       \log W_h(\tau)\ge 3s^3\exp(-2-2304\beta\tau).                 \tag{7}
+$$
+Consequently for $j\ge2$, with $c=2$ in (1) or (5),
+$$
+      \log Z_j\le (1+8e^2e^{-j/2})\log W_h\big(j/(4608\beta)\big).
+                                                                         \tag{8}
+$$
+One may keep the additional nonnegative correction in (5). Indeed the Gaussian log cost is at most $24s^3e^{-j}$ and the compact heat decreases with time. This removes a volume-dependent additive remainder at a cost in the comparison time. For polynomial sides at physical periods the longer time in (5) can be preferable.
+
+To prove (7), condition on everything in the compact pair except one link $X_e=x$. The spherical log density $l$ satisfies $\operatorname{Hess} l\succeq -6\beta I$. The explicit spatial half and the crossing cost at most $2\beta$ and $\beta$ respectively. The diagonal circle density as a function of that link is a positive mixture of $\exp(v\cdot x)$ with $|v|\le6\beta$, by keeping all temporal links and the full six incidences before marginalizing. Its square root contributes another $3\beta$. The log Hessian of the mixture adds a nonnegative covariance to the mean spherical Hessian. For $\Omega$ use its Perron equation with one spatial half and one crossing. Integration by parts gives $E|\nabla l|^2\le18\beta$ conditionally.
+
+Write $\theta=\arccos(x\cdot Y_e)$. The divergence of $\cos\theta\nabla\theta$ on the unit three-sphere is $2/\sin\theta-3\sin\theta$. Thus $2E(1/\sin\theta)\le 3+\sqrt{18\beta}$. The divergence of $e^{ik\theta}\nabla\theta$ gives
+$$
+     k |E e^{ik\theta}|\le 2E|\cot\theta|+\sqrt{18\beta}
+                   \le 3+2\sqrt{18\beta}.
+$$
+Both calculations can omit caps around the two poles and then shrink them, since the vector fields are bounded and the conditional density is smooth. Take $k=24\sqrt\beta$ so this conditional modulus is at most $1/2$.
+
+Use the invariant unit vector of functions
+$$
+      \Psi=\bigotimes_e (\sqrt{1-u},\sqrt u\,e^{ik\theta_e}),
+      \qquad 0<u\le1/3 .
+$$
+The sum of its gradient costs is $3s^3\cdot 2k^2u$, by the two unit angular gradients at each link. These Lipschitz functions are in the form domain. The density matrix $D=E|\Psi\rangle\langle\Psi|$ has entropy at least $3s^3(u/2)\log(1/u)$. In fact telescope the entropies of its successive initial tensor factors. Each increment is a conditional entropy. By concavity it is bounded below by its average after conditioning on everything except the new $X_e$. In every such law the previous tensor is pure, and the new two-dimensional matrix has determinant at least $3u(1-u)/4\ge u/2$. Its smaller eigenvalue is at least the determinant. Binary entropy on $[0,1/2]$ then gives the bound.
+
+For completeness the concavity used here follows from joint convexity of $\operatorname{Tr}A(\log A-\log B)$, with $A$ the joint matrix and $B$ its earlier marginal tensored with the identity. For positive definite inputs the latter trace is
+$$
+ \int_0^\infty\left[
+ \langle A,(L_B+tR_A)^{-1}A\rangle_{\rm HS}
+       -\operatorname{Tr}A/(1+t)\right]dt ,
+$$
+as seen in left and right eigenbases, where $L_B,R_A$ denote left and right multiplication. The quadratic term is the supremum over matrices $V$ of $2\operatorname{Re}\langle A,V\rangle-\langle V,(L_B+tR_A)V\rangle$, affine in the two inputs. Hence joint convexity. The negative trace is the conditional entropy for this $B$, extending by continuity of finite-dimensional entropies.
+
+The component functions of $\Psi$ give a positive trace-one operator on the invariant function space by summing their outer products. Its nonzero spectrum equals that of $D$ up to complex conjugation. The Gibbs bound on its entropy minus $\tau$ times its gradient cost yields
+$$
+ \log W_h(\tau)\ge 3s^3 u\,[\tfrac12\log(1/u)-1152\beta\tau].
+$$
+Equivalently, take diagonal weights in the gradient eigenbasis, where concavity of $-x\log x$ can only increase entropy, then apply the scalar Gibbs bound. Set $u=\exp(-2-2304\beta\tau)$ to conclude (7).
+
+
+### Long periods without a smaller asymptotic coefficient
+
+Alternatively use [HD210b (1)](density210b.md), including its earlier Wilson inputs. For $r=\lfloor\beta^{1/6}\rfloor$, $s\ge10r$, $j/\log\beta\to\infty$ and $\beta\to\infty$, use the next even period if needed to get $\log Z_j\ge c_0(s/r)^3 e^{-C(j+1)/r}$. Choose
+$$
+ c=r^{-1/2}+\sqrt{\log(2r)/j}.
+$$
+Then $a_c\to\pi/4$ and the additive term in (5) divided by $\log Z_j$ is at most
+$$
+ O\big(r^3\exp[-cj/2+C(j+1)/r]\big)=o(1)
+$$
+uniformly with no upper bound on $s$. The first summand of $c$ pays for the $j/r$ term, the second for $3\log r$. Thus for every fixed $a<\pi/4$, $a>0$, eventually
+$$
+ (1-o(1))\log Z_j-j\log B \ \le\ \log W_h(aj/\beta).                \tag{9}
+$$
+In particular the polynomial relation between the physical box and cutoff used for convenience in §6 is unnecessary in the heat comparison itself. At $j/m\sim A\log L$ in a matched large cube, (9) reduces the GA30 heat requirement to $\log W_h(aj/\beta)\le L^{\delta+o(1)}$ with $\delta<1$. [GA30](activation30.md) still needs the stated matching, symmetry and separate vacuum control. For the stronger fixed aspect test take $s=2M$, $j=M$, $M/m\to A_0>0$. A strict upper $\limsup W_h(aM/\beta)<10/9$ would imply [OR263 (1)](orbit263.md) and its full all-waits conclusion on every larger cube under the same coupling. No such upper follows from (7).
+
 **Decision.** Seek the first invariant gradient level on the compact pair with the single long periodic marginal of (6). In parallel use (5) with the shorter period where control of multiplicities is needed. No uniform classical estimate, total nontrivial interacting match, unselected vacuum uniqueness or physical edge is proved.

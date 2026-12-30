@@ -5,6 +5,8 @@ lease_until: 2026-12-30T09:12:35Z
 
 ## State of attack
 
+**30 December 2026 UTC, 289.** [BD289 §§6–7](../../../../../research/mass-gap/ym4d-20261215/followup/bond289.md) and [additional checks](../../../../../research/mass-gap/ym4d-20261215/followup/bond289.py). Conditional Wilson angles pay the Gaussian heat remainder at all sizes. With HD210b the comparison keeps every fixed coefficient below π/4 even without a volume ceiling. A crowded Gaussian crossing hides a collapsing level at short period from the modified pair Markov ratio. **Decision.** Use (9) on side twice the period and target an invariant bond heat strictly below 10/9. Keep (6) separately on every larger side with its long endpoint period. The new estimates do not bound the required low gradient levels. The total match, vacuum and physical edge are open.
+
 **30 December 2026 UTC, 289.** [TC289 (4)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/critic289.md) and [skew-torus checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic289.py). In the common-shift experiment a single complete adjoint history in fixed seam coordinates identifies the spatial shift and three electric bits with error exponentially small in coupling times side squared. Conditional affinity to uniform falls to its minimum even though the unconditioned ratio could be large. **Decision.** Retire full-history conditioning for that lower. Keep the marginalized comparison (2a) or the compact bond in BD289. No physical lower or interacting match is proved.
 
 **30 December 2026 UTC, 289.** [TC289 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/critic289.md) and [tests](../../../../../research/mass-gap/ym4d-20261215/followup/critic289.py). Single-cell and tail estimates survive every fixed translation and electric gluing. This permits sparse omissions in JS289 and overlapping projections of the initial amplitudes even at tiny affinity. On a positive transfer control diagonal scaling preserves every assignment ratio while changing the answer. The independent root cost of JS289 is sharp there. **Decision.** Use the projected ratio in (2a) before trying further removals. The interacting lower at physical duration and the nontrivial total match remain open.
@@ -324,6 +326,9 @@ lease_until: 2026-12-30T09:12:35Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: BD289 (7)–(8) on the ordinary angle law, (9) additionally on HD210b.
+- open: Bound the invariant compact bond heat in BD289 (9) on one matched physical cube.
 
 - argued: TC289 (4)–(5) on the marked Wilson estimate, for one full adjoint path including seam links.
 - open: Control the unconditioned shift variation in JS289 without a complete adjoint history.
@@ -2176,6 +2181,8 @@ lease_until: 2026-12-30T09:12:35Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Audit the angular conditional entropy in BD289 §7, the odd-period inference from HD210b and the short-period counterexample in §6.
 
 - 30 December 2026 UTC. Check the skew sweep, its period under all translates, and the independent vertex gauges at unmatched endpoints of a false gluing.
 

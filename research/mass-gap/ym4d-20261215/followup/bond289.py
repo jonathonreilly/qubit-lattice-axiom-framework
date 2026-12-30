@@ -112,10 +112,58 @@ def periodic_frequencies():
         assert J >= q**j
         assert J/(1+J) < 1
 
+def crowded_period():
+    # Literal finite matrix powers at N=4 leaves, plus exact inequalities
+    # for the growing N=m**8 controls. Squared ratios avoid radicals.
+    m, n = 4, 4
+    b = F(1, 2*m*m)
+    d, q = 1-b, 1-F(1, m)
+    a = q + (d-q)/n
+    rows = [[d]+[b/2]*n]
+    for i in range(n):
+        rows.append([b/2]+[q*(i == k)+(d-q)/n for k in range(n)])
+    z = (d-q)/(n*q+d-q)
+    y = b*b/(d*(d-q))
+    assert a*z == rows[1][2]
+    assert a*d*y*z == rows[0][1]**2
+    power = rows
+    for j in range(1, 10):
+        diag = [power[i][i] for i in range(n+1)]
+        assert sum(diag) == 1+(d-b)**j+(n-1)*q**j
+        assert n*diag[1]/diag[0] == 1+2*(n-1)*q**j/(1+(d-b)**j)
+        assert n*diag[1]/diag[0] != 1
+        power = [[sum(x*y for x, y in zip(row, col)) for col in rows]
+                 for row in power]
+    for m in [4, 8, 16, 32, 64]:
+        n, j = m**8, 2*m
+        b = F(1, 2*m*m)
+        d, q = 1-b, 1-F(1, m)
+        u2 = 1+2*(n-1)*q**j/(1+(d-b)**j)
+        assert b*b*u2 > d*d
+        assert (d-b)**m > (q/d)**m
+        assert q/d < 1-F(1, 2*m)
+
+
+def angular_constants():
+    # Worst conditional modulus and the two-by-two trace/determinant bound.
+    assert 18 < F(9, 2)**2
+    assert (3+2*F(9, 2))/24 <= F(1, 2)
+    for u in [F(1, 3), F(1, 8), F(1, 101)]:
+        for modulus_squared in [F(0), F(1, 16), F(1, 4)]:
+            determinant = u*(1-u)*(1-modulus_squared)
+            assert determinant >= u/2
+        assert u*(1-u)*(1-F(9, 10)) < u/2
+    assert 2 * 24**2 == 1152 and F(2304, 4608) == F(1, 2)
+
+
+
+
 if __name__ == "__main__":
     gauss_predictions()
     partial_sums()
     joint_invariants()
     changed_endpoints()
     periodic_frequencies()
+    crowded_period()
+    angular_constants()
     print("BD289 rational prediction, ordering, gauge and thermal endpoint controls passed")

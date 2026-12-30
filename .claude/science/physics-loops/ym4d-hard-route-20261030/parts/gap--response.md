@@ -201,3 +201,32 @@ and the concern about bare observables in upper-chain §10. The
 target here is relative to the actual L² norms on both sides.
 A local mark does not meet this transformation law at a distant
 site. Test what this leaves uncontrolled before using the estimate.
+
+## 14:00 UTC · One step
+
+[Contact](../lean/oblique/WilsonResponseContact.lean) passed in
+Contact.mU6rAO, with ∑ v_x(p)² = 1 exactly including period two.
+Their Gram entries vanish beyond a depth difference of four for
+every admissible Depth. Applied to the angular sum this needs a
+matrix expansion. The initial draft used the wrong order of
+summation and a different bare in scope.
+
+KERNEL, original finite lemma. [Move](../lean/oblique/WilsonResponseMove.lean)
+and [Step](../lean/oblique/WilsonResponseStep.lean) passed individually
+in Move.MGg3gv and Step.5OUAoo. Let δ=1/(1+640|β|), x=1−δ. For the
+two inverse rotations T,S along the first quaternion axis, write
+R₊g=w(SU)g(U)/w(U) and R₋g=w(TU)g(U)/w(U). For exterior g, each
+has squared norm at most 3‖g‖². This follows from the pointwise
+density inequality by changing variables under Haar. Each can
+introduce dependence only in the neighborhood of the base.
+For Dg=R₊g+R₋g−2xg,
+
+    〈Dg,g〉 = 2δ ‖g‖²,   ‖Dg‖² ≤ 12 ‖g‖²,
+    ‖g−δ Dg/6‖² ≤ (1−δ²/3) ‖g‖².
+
+For f∘T+f∘S=2x f, 〈Dg,f〉=0. This can be tested against a string
+along a long straight segment closed by a disjoint return path.
+At β=0 one could do better since a single Haar link averages the
+word to zero. The iteration must keep the transformation law on f
+and the support condition on g separate. Lean caught a multiplication
+type mismatch and a power normalization problem on a first draft.

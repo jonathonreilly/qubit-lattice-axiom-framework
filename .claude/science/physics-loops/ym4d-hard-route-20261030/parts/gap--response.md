@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured response-20261230
-lease_until: 2026-12-31T01:23Z
+lease_until: 2026-12-30T14:17Z
 
 # Spatially varying Wilson response
 
@@ -340,3 +340,64 @@ the two second moments (zero for zero denominator) tends to zero
 if ⌊n/25⌋/(3(1+640|β|)²) tends to infinity. The exponential estimate
 is pointwise in the cutoff. Corrected a filter lemma name and two
 variable warnings. No physical scaling law for β is presumed.
+
+## 14:17 UTC · Verification and open problem
+
+Research through 89d7aa9160dd2d1b6ed9d807fa0116de20544ce9, pushed
+to the local astra/mass-gap-mini branch. The 20 new WilsonResponse
+sources built individually. Clean grouped rebuild of all 307 files
+in lean/heat and lean/oblique, 11 groups. Matched source hashes to
+the rebuild manifests, including the committed bytes for all 20.
+All 1029 distinct #print axioms reports used only propext,
+Classical.choice and Quot.sound. All 75 new reports matched their
+individual builds. No warnings in the passing builds. The two new
+groups also passed LeanChecker's replayFromImports, using the same
+kernel. The two integration by parts checks above remain informal.
+
+Lean 4.33.1, 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, fixture
+sa-ym4-lean-3932084a, mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+WilsonDefinitions.lean SHA-256
+459555bb5c673a4d395d784b2e563dedcb99747299adee73d13fbe56b723c3f2.
+To reproduce individual builds, use the fixture and put a fresh
+output directory first in LEAN_PATH. Follow local imports in
+topological order in the two directories. For each source f with
+basename m excluding the extension use
+`lean -R "$(dirname "$f")" -o "$out/$m.olean" "$f"`.
+The grouped build collects external imports and closes file-local
+noncomputable sections. It reuses the external dependencies.
+
+Logs under /tmp/ym4d-response. The out directory has source manifests
+and per-group logs. See log/suite.ASHDOH and log/suite.O0XrL2, with
+log/reports.log for individual identities. Stopped leanchecker --help
+when it selected a default scan, and stopped a slow command-line scan
+for ResponseBatch. A sandbox-denied signal on the first was followed
+by a successful session interrupt. Called replayFromImports directly
+on each named module. Both passed, log/direct-ResponseBatch.nvfZgV
+and log/direct-StressBatch.zITlS3. The first numerical preflight
+refused at 35% free memory. The second passed at 59%. All 15
+checks/oblique_*.py regressions passed serially under the numeric
+lock and RSS guard in log/checks.B3KAV4. OS priority adjustment was
+denied despite the preflight. Lock released. No monorepo-wide build
+or vocabulary lint in this sparse tree. No separate provider review,
+ledger advance or public posting.
+
+### What is missing
+
+1. Even for SU(2), the sign of Jₖ−257 Jₖ₊₁ at arbitrarily fine
+   cutoffs for each sufficiently large k is unresolved. The fixed
+   loss κ comes from local variation, disappears from separated
+   terms and goes to zero as |β| grows. Iterating the first cut
+   would require control of a new observable at each layer.
+   No estimate here puts that predictor in the joint rotation
+   subspace on many sites. A sum over many strings would also
+   require control of the sum of the coefficients times the norms,
+   including cancellations. A bound for a single trace word
+   supplies neither fact.
+2. The continuum identification of the same normalized stress
+   test at every scale, the heat representation, curl identity
+   and rotation bounds of the [conditional theorem](../lean/oblique/WilsonTimeSmoothGap.lean)
+   are still missing on a common physical theory.
+3. The construction of the continuum theory with the required
+   fields, short-distance properties and positive full-space gap
+   for each group remains open. These finite estimates prove no
+   positive physical mass. No route is closed by this note.

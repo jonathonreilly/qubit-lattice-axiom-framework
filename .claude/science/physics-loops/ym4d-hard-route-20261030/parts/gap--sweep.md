@@ -734,3 +734,22 @@ factor odd under the axis exchange and its other factor beyond
 the strip. Correlations across different patches are a genuine
 input to controlling this fourth moment. Neither independence
 nor an estimate on those higher correlations is assumed.
+
+## 03:12 UTC · Parity across a strip
+
+Orbit.strip_odd passes the standalone check in
+/tmp/ym4d-tail/logs/WilsonStrip-2.log. The two exchanges of
+auxiliary fields from 03:01 work for arbitrary retained r<s
+and any continuous observable supported off the open strip.
+Additional retained layers are allowed, including interior layers.
+
+I independently enumerated all 256 configurations of a chain of
+eight signs for four masks at each of two sets of couplings in
+checks/oblique_strip.py. The first control predicted loss of
+parity for a product using layer 5 inside (3,6). The mask
+retaining 4 as well as 3 and 6 refuted that prediction. Given
+layer 4, the conditional law at 5 no longer depends on 3.
+The control now tests both outcomes. All eight cases passed,
+including the conditional fourth moment comparison. Initial
+failure and corrected run are in /tmp/ym4d-tail/stripcheck.log
+and stripcheck2.log. These are finite toy laws.

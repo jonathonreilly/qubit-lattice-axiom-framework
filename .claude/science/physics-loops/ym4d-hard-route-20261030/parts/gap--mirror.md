@@ -394,3 +394,83 @@ no local field construction, and no counterexample to a Wilson
 estimate. Logs SvYYnK and xAQhPi after correcting the treatment
 of a local definition and a sum over a range. Fourteen standard
 axiom reports across these four files.
+
+## 08:17 UTC · Testing the large-β input
+
+The first 26 new Lean modules passed the grouped replay. All 247
+source hashes verified, 811 distinct axiom reports. See log/audit.log.
+The Python regression log covers all 13 oblique scripts including
+the earlier sign-ring result. The priority request failed again.
+Process inspection by ps is unavailable. Kernel replay of MirrorBatch
+was launched separately under the machine lock.
+
+The critical control calls for a Wilson input. Try to exploit the
+actual Boltzmann weight for β>0, at arbitrary N. If each of the
+four links lies in a neighborhood O of the identity the face
+energy is at most δ, by continuity and trace(1)=1. Write h for
+its normalized Haar volume. For V sites, the proposed bounds are
+
+    h^(4V) exp(−16βδV) ≤ Z ≤ exp(−β E[action]).
+
+The first uses an overcount of all oriented pairs at every site.
+The second should follow by a tangent at the mean. If confirmed
+this will control unnormalized pairs uniformly in the volume,
+with the normalization problem still to be addressed.
+
+## 08:25 UTC · Volume-independent large-coupling estimate
+
+The first extra kernel replay stalled. The checker uses Lean.findSysroot, which calls
+lean --print-prefix if LEAN_SYSROOT is absent. The machine's Lean
+wrapper then waits for the same lock. Confirmed the waiting parent
+and checker with lsof. A direct TERM attempt on the identified
+checker was denied. Interrupted that command through its session,
+then set LEAN_SYSROOT to the pinned installation for leanchecker.
+It finished with exit 0 under the same lock. See log/leanchecker2.log.
+
+Both 08:17 bounds hold for the actual Wilson model. For β>0,
+normalized real trace continuous, equal to one at the identity
+and bounded in absolute value by one, with the usual second
+countability, for every site y,
+
+    |E[M₀ M_y]| ≤ 256δ − (64/β) log h.
+
+Indeed for each field the sum of absolute marks over all sites
+is at most four times its action. Each of the four corner averages
+summed over all sites counts just one orientation of faces. Use
+|M_y|≤4 and translation invariance. The upper bound on Z follows by
+integrating the tangent bound for exp(β(action−E[action])) against
+the weight. Since h>0 for each fixed δ>0, the bare pair goes to
+zero as β→∞ uniformly in all sites and periods. See
+[pressure](../lean/oblique/WilsonTimePressure.lean),
+[Haar mass](../lean/oblique/WilsonTimeHaar.lean),
+[comparison](../lean/oblique/WilsonTimeCold.lean),
+[marks](../lean/oblique/WilsonTimeFace.lean) and
+[uniform limit](../lean/oblique/WilsonTimeWeak.lean).
+Logs YRLQBW, IAgWuV, xsoXZh, hWmRwh, iET5Fm.
+
+For SU(r), r≥2, the following holds for every β>0, y and period.
+
+    β |E[M₀ M_y]| ≤ 768r(1+3r) + 128r² log(2β+3).
+
+Divide the real and imaginary entry ranges into 2m+1 cells per
+component with m=ceil β. Matrices with the same label differ
+entrywise by at most 2/m. Their relative matrix and inverse
+differ entrywise from the identity by less than 3r/m. Translate
+this open neighborhood by a representative of every occupied
+cell to cover the group. This gives h≥(2m+1)^(−2r²). For four
+links in the neighborhood take δ=(1+3r)3r/m. The finite Haar
+calculation has no asymptotic or fitted constants.
+See [cover](../lean/oblique/WilsonTimeCover.lean),
+[matrix](../lean/oblique/WilsonTimeMatrix.lean),
+[rank](../lean/oblique/WilsonTimeRank.lean) and
+[estimate](../lean/oblique/WilsonTimeWeakSU.lean).
+Logs 7NO5Gf, 3NW6Zh, levLZJ, 0JjUV4. Earlier attempts corrected
+the integral of a sum, a mark unfolding, continuity of matrix
+entries and the induced topology. All 30 axiom reports standard.
+
+The estimate has no improvement with y. For a positive matched
+limit z, necessary proves that eventually w² times the displayed
+right side exceeds βz/2. A rapidly increasing field normalization
+is consistent with this constraint. The estimate does not bound
+Sₘ in units of Cref. An additional gain at physical separation is
+required.

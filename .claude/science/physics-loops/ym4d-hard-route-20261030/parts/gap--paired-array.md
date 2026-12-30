@@ -50,6 +50,74 @@ and with bounding the transmission through the exterior of Wilson
 boxes. A criterion equivalent to a positive gap would leave the
 dynamical question open.
 
+01:54 UTC. First push 5ab73bc760. Started the combined SpatialRank
+dependency build, input SHA-256
+0deceb9eab3a0b9d452722f995658b4adf65b00cbc11af94ac415af8337956a2.
+In Square.lean put d(k) = ‖T(k)(I−T(2))[X]‖². If d(1) > r d(0)
+throughout the phase space then f(k) = d(k+1)² − r² d(k)² stays
+positive. It becomes arbitrarily small. Its second difference must
+be positive somewhere, as otherwise −f is convex and bounded above.
+The scaled slope of the second difference of d² is monotone by
+taking the separated product limit in each phase. Compactness should
+give one age and positive margin across phases. This incurs r² in
+place of r, sufficient for testing whether the optimal factor is 1.
+
+01:56 UTC. Rows.lean and Products.lean written for the spatial estimate.
+I use the second factor's time difference on the right to obtain a
+bound B times inverse-square distance for the full complex entry.
+In the product limit each complex entry is squared, not multiplied
+by its complex conjugate. Taking its modulus gives the same summable
+majorant. Plan to pass an error bound at four fixed ages first,
+then use monotonicity in time. Dependency job 1798595591-55977 pending.
+
+01:59 UTC. The base completed with 592 axiom reports accepted by
+Phase.check. base.log SHA-256
+bcdd42cad0f110fd13397a7e73c301827a1d71b4659d08e055f95d06f2d61684.
+The wrapper rejected --setup=Config.lean as a filename. Submitted
+the five proof files with a separate setup argument in joint1.
+Window.lean budgets b/16 per raw age. Wilson.lean keeps b/4 after
+passing from the phases to finite readings, at each fixed later lag.
+
+02:05 UTC. joint1 returned 22 reports and three proof errors. Replaced
+a division lemma and made the four natural indices explicit. Submitted
+a fresh replay from the source bundle as full1. Separate approach for
+one copy at any positive spacing below the same threshold r. The
+pack's Threshold.lean proves invariance under repeated differences on
+one axis. Searched for polynomial annihilators, convolution and
+independence of translates, also in cached main's lg1 and ro1. I found
+no analogue for a general finite stencil. If a nonzero combination
+were fast, every finite convolution with it would be fast. Leading
+terms make the convolution map injective. In a cube of side mN, the
+additional boundary costs O((mN)²) sites for a fixed stencil. A slow
+space of dimension at least N³/2 on a coarse subgrid of stride m must
+then meet that image. This suggests a full-sphere estimate without
+losing the rate. The common starting age might depend on the grid.
+
+02:08 UTC. Drafted Cubes, Convolve and Translate separately during the
+replay. The proposed implication is phasewise for every probe and
+threshold r > 0 under reconstruction with unique vacuum and inverse
+square clustering. A positive defect at any age k gives a positive
+subspace at that same age on a sufficiently coarse subgrid by
+phase_bound. To use it, write Qv = Pw, with v in this subspace, Q the
+coarse embedding and P the finite convolution map. The fast assumption
+on the stencil yields the bound (∑ |wⱼ|)² B r^t, and bound_iff would
+contradict strict positivity at k, regardless of that prefactor.
+The small box side N = 16 m² a works for thickness a and stride m.
+
+02:11 UTC. Strengthen the proposed finite criterion to every phase.
+Let the input X choose a fixed nonempty finite grid at spacing D > 0.
+For unbounded ages k and each ε > 0 let a unit coefficient vector,
+chosen after the cutoff j, have Wilson defect reading at most ε at
+arbitrarily large j. At each fixed k, all_coefficients and compactness
+give a minimum at most zero in the mixture. Backward propagation of
+the nonpositive sign gives nested closed subsets of the unit sphere.
+A common coefficient obeys the bound at all ages. Apply the existing
+Excitation.separate to the tail starting at each k, using full support,
+then recover X by the stencil theorem. For the converse use any unit
+singleton. Critical points are D fixed before k, j tending to infinity
+at each fixed k, and every phase as conclusion. Drafted Least.lean.
+Jobs pending for full1 and the trial of the single-copy argument.
+
 ## Requests
 
 None.

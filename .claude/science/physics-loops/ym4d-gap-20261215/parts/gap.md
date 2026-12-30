@@ -5,6 +5,8 @@ lease_until: 2026-12-30T08:12:34Z
 
 ## State of attack
 
+**30 December 2026 UTC, 287.** [RC287 (1)–(3) and source checks](../../../../../research/mass-gap/ym4d-20261215/followup/sources287.md) and [rational tests](../../../../../research/mass-gap/ym4d-20261215/followup/sources287.py). Shared-root crossed odds have covariance exactly the third normalized trace minus squared purity. On FM287's Wilson cube this is between .18x and 2x for 0<x≤4/25. Deterministic linear averages with fresh geometric assignments need order at least 1/x independent roots and 1/x² pair trials for fixed relative RMS error on the small heat deficit, with both orders attained on a complete graph. A hidden slow bit also gives vanishing covariance. **Decision.** Retire free independent amplification at a common root. Target the independent bounded SH287 mean directly. Keep PS287 and the tilted opposite completion in OF287 on the unrestricted complement.
+
 **30 December 2026 UTC, 287.** [OF287 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/critic287flag.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic287flag.py). At the full CE287 deletion budget the ordinary prediction error in norm differs from the square root of bad completion probability under the first squared reading by at most the restricted error. This removes the flag for units with subexponential moment growth. A rare partition bit defeats uniform removal from all the temporal mark estimates alone, at both positive and collapsing edges. **Decision.** Keep CE287 angular recovery, and require an opposite completion estimate under the first tilt before using unrestricted linear recovery for waited units.
 
 **30 December 2026 UTC, 287.** [SH287 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/signed287.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/signed287.py). Half translations with strip corrections make the Pfaffian signed difference a *positive projected trace* on each allowed screw, because the selected electric character annihilates magnetic commutators. This extends the ordinary drift comparison to that signed sum. With FM287, one positive ratio at the quarter period at least 657/841 suffices on the whole ordinary neutral complement for every larger spatial side and every wait. The even massless control and a hidden slow bit fail. **Decision.** Attack the two-circle crossing bound 657/6728 at fixed physical scale in a total local match. Keep PS287 on the unrestricted ordinary sector, since the signed projection can miss winding states.
@@ -300,6 +302,9 @@ lease_until: 2026-12-30T08:12:34Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: RC287 computes the exact cost of conditioning and replication for the crossed odds protocol, with a Wilson lower in the passing range.
+- open: Prove crossed probability at least 657/6728 along interacting running at one fixed physical scale with total matching, or directly rule out PS287 survivors.
 
 - argued: OF287 gives an ordinary bound at the full CE287 budget with a moment hypothesis, and a rare obstruction to dropping it from the available abstract estimates.
 - open: Bound bad completions conditional on the exterior under every first low unit squared, with no dependence on the inverse surviving norm.
@@ -2116,6 +2121,8 @@ lease_until: 2026-12-30T08:12:34Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Seek an analytic lower for the bounded independent assignment law, controlling unequal backgrounds and conditional odds together. RC287 excludes substituting shared-root concentration alone.
 
 - 30 December 2026 UTC. Test the OF287 opposite path upper at arbitrary placements using the actual Wilson conditional measure, beyond stationary temporal marks.
 

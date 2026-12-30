@@ -1,0 +1,7 @@
+# Round 286. The slowest signal on a single graph
+
+30 December 2026 UTC. [Start](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/0c8b77645a46fe3aa35b1b3ad1ac575060b17e9f), main de138ed5e845d9bce916d6c91d4e20b413fc55f6. [Previous](round285.md). CR59, MA59 and the thin-annulus failure in CR60 are present. No interrupted result identified.
+
+* [OP285 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/open285.md) asks for the full signed norm. Compare [EX283 §4](../../../../../research/mass-gap/ym4d-20261215/followup/exterior283.md) on clipping and [CG284 §§3–4](../../../../../research/mass-gap/ym4d-20261215/followup/clip284.md) on calibrated weighted clouds. Test one reusable unweighted graph for both the ordered levels and the heat. Challenge it with a diffuse thermal tail and a rare invariant state.
+* [FW284 (12)](../../../../../research/mass-gap/ym4d-20261215/followup/winding284.md) suffices at three tenths. Optimize before discarding the competitors, then test whether higher Smith orders on the same matrix remove the hidden-state problem without a sufficient margin. Keep the single-cube vacuum test separate.
+* Default-branch code and open PR searches for Wilson graph transfer singular values, empirical Wilson spectra, Nyström and winding parity returned no matching statement in the results. Prior searches as in rounds 284–285. The sample covariance proof and source comparisons accompany the work. Same-family explorations only.

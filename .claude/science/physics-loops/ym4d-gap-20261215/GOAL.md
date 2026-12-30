@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp285-lead
-lease_until: 2026-12-30T06:19:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp286-lead
+lease_until: 2026-12-30T07:16:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**30 December 2026 UTC, 286.** From 0c8b7764 and [prior work](prior/round286.md), test what a single integral graph can retain of the normalized interval, including all ordered levels. Separate its return count from its norm. Attack the first winding after retaining the other competitors and test if fixed divisibility readings can miss a rare level. In parallel test vacuum selection with projected heat. See [the active part](parts/gap.md).
 
 **30 December 2026 UTC, 285.** From e30cbb98 and [prior work](prior/round285.md), compare two complete windings at a shared clock. Test how much of their distinction survives removing local labels and gauge choices. Separately ask whether locality and axis symmetry force a slow state to appear in one plane, including when its weight is arbitrarily small. See [the active part](parts/gap.md).
 

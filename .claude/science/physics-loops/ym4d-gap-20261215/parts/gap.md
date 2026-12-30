@@ -5,6 +5,8 @@ lease_until: 2026-12-30T18:35:33Z
 
 ## State of attack
 
+**30 December 2026 UTC, 299.** [IR299 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/interior299.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/interior299.py). At $8\mid s$, $M/\beta^2\to\infty$, $\beta=O(\log s)$ diverging, $s^3(5/8)^{4q}=o(\beta^2)$, the display on a uniform middle-third row preserves $1-o(1)$ of the true variance loss at the original endpoint. Every pair of pinned endpoints is covered. A gapped positive nonlocal transfer with the same total squared-deficit order fails at the threshold. **Decision.** Use localization of large deficits to go further. Test deterministic rows without a pointwise bridge lower. Require absolute spread at a common physical horizon or [OR263 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.md) on the ordinary heat. No nontrivial total match, simple limiting vacuum, physical lower or independent verification.
+
 **30 December 2026 UTC, 299.** [ED299 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/disclose299.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/disclose299.py). On ST227, when $B=N(5/8)^{4q}=o(\beta^2)$ even **one** centered gauge-invariant nonstatic reading of nonvanishing reflected norm cannot lift with bounded variance from a single display on the interior. Explicit sequential sampling retains first-mean relative accuracy for each partition after correcting the proposal density, including with separate proposals. The original common-array quotient works at $B=o(\beta)$ with $s^3(5/8)^{4q}=o(1)$. **Decision.** Retire bounded lifts here. Return to the ordinary unmasked signals for totality. The Boolean sum still contains the signed [OR263](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.md) purity. Prove an absolute lower with fixed slack or [GA30.5](../../../../../research/mass-gap/ym4d-20261215/followup/activation30.md#limits-and-discrimination) for the actual normalized heat. Neither follows from estimation accuracy. No simple limiting vacuum, nontrivial total construction, physical gap or independent verification.
 
 **30 December 2026 UTC, 299.** [LS299 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/latent299.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/latent299.py). At any start, $M\ge\lceil\beta\rceil+2$, $\beta\to\infty$, $\beta=O(\log s)$, BR298's masked posterior preserves $1-o(1)$ of the actual loss for every invariant late state at $s^3(5/8)^{4q}=o((\beta/\log\beta)^{1/3})$. A positive Laplacian splitting and two posterior steps remove the reference second moment cost. **Decision.** Keep the rare-direction bound. A gapped comparison with no action control fails it. The issue is an absolute lower on this spread at $M/m\to A>0$ or the signed ordinary purity [OR263 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.md) with fixed margin. No interacting total match, unique vacuum, physical lower or independent verification.
@@ -424,6 +426,9 @@ lease_until: 2026-12-30T18:35:33Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- open: Test the same comparison at fixed time and recover absolute spread on the weakest surviving state.
+- argued: IR299 on LS299, ED299, ST227 and BR298 -> two-pin comparison at a uniformly random interior time.
 
 - open: Bound the value of the signed estimator with both normalizations and realize physical observables in the unselected match.
 - argued: ED299 given ST227, CH298 and BR298 -> single-record obstruction and weighted ordinary thermal comparison.
@@ -2354,6 +2359,8 @@ lease_until: 2026-12-30T18:35:33Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Check IR299's two pinned rows and singular normalization, the singlet and triplet multipliers, and the comparison with a planted set of bad locations.
 
 - 30 December 2026 UTC. Review ED299 at the random choice of next edge, conditional squared action, mixed two-mask remainder and distinction between proposal, reference and planted laws.
 

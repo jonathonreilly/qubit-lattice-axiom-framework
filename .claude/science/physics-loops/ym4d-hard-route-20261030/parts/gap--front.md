@@ -236,3 +236,77 @@ bound.
 Tightened the two constants in the separate rotation calculation
 to 150 and 150·1024 after obtaining the final Lean bounds. All
 25 cases still passed (log/six2.log).
+
+## 03:50 UTC · Isolating one update time
+
+Lean checked [WilsonDip](../lean/oblique/WilsonDip.lean) with
+standard axioms (log/WilsonDip-1.log). For m,d≥0,
+
+    Z_{m+d} ≤ Zₘ / R_d + R_d⁸ Lₘ.
+
+The proof uses only nonnegativity and monotonicity. If Zₘ has
+a fixed bound B in reference units and Lₘ is arbitrarily small
+at arbitrarily late m on the same cutoffs, first choose d to
+suppress B, then the required smallness of Lₘ. Room at every
+fixed radius must hold eventually. A bound B on c₀ and all
+preceding Lₖ controls Zₘ by the same B. Under this additional
+bound the remaining Wilson target is smallness at one time
+4^m. These are still joint conditions on the refining family.
+
+For a test outside the Wilson system take spectral masses 2^(-8i)
+at exp(−4^(-i)) for i in [a,2a), a=4^s, all s≥0. On these
+scales the normalized moment is at least exp(−1). Near 3a
+the contribution of all occupied scales should be exponentially
+small in a. Check convergence and the quantifiers in Lean.
+
+## 03:54 UTC · A direct test with two disjoint sets of layers
+
+Search for disjoint masks and nearly agreeing wall functions in
+the branch found the whole-field density comparison and estimates
+on individual conditional projections and strip patches. Try a
+different test on the original law with no conditional dynamics
+in the hypothesis. Pick 2n strictly increasing radii between a>2
+and z, n=2ᵏ. Use even and odd positions on this list for masks
+E and O. Target continuous observables g,h retained respectively
+by E and O with
+
+    E[M₀ g] = P(z),   max(E[g²], E[h²], n² E[(g−h)²]) ≤ P(z).
+
+Take the prediction at z and average n backward powers of the
+product of the two reflections. The two projections of this
+average are the proposed witnesses. Their difference should
+telescope to a boundary term divided by n. Pairing the first
+with M₀ amounts to forward propagation of the prediction at a.
+If P(z) is comparable to P(a) the witnesses must agree to
+relative error of order 1/n in the L² norm. Such a comparison
+is expected at persistently critical scales. Check the finite
+result and its consequence for the signed test. The spectral
+model checks are waiting on a separate Lean job.
+
+## 03:56 UTC · Strict separation on one positive spectrum
+
+Lean accepted the example at 03:50, including summability,
+[geometric mode decomposition](../lean/oblique/WilsonSpectrum.lean),
+[hole estimate](../lean/oblique/WilsonSpectralHole.lean) and
+[strict comparison](../lean/oblique/WilsonSeparation.lean).
+For an occupied scale i its own atom gives Lᵢ≥exp(−1).
+For each m≥2 choose the largest a=4^s with 2a≤m. Then m<8a
+and [a,2a) lies in the prefix. Summing the lower bounds gives
+
+    m exp(−1) ≤ 32 W_{4^m}.
+
+If no occupied i is less than d steps from k, Lₖ≤3127/2ᵈ.
+On the low side use exp(−x)≤5⁵/x⁵, on the high side just
+exp(−x)≤1, then sum two geometric series. This bounds all Lₖ
+by 3127 and yields arbitrarily deep drops at k=3a. WilsonDip
+gives arbitrarily small Z at arbitrarily large scales. Both
+tests here have reference one. No atom at one, no selection
+of a different measure for different m. This proves strictness
+on a class of scalar positive moment sequences. It establishes
+no strictness for Wilson action families.
+
+See log/WilsonSpectrum-2.log after fixing a geometric sum,
+log/WilsonSpectralHole-1.log, log/WilsonSeparation-1.log, all with
+standard axioms only. For the new layer test, WilsonBand passed
+and the first run of WilsonBandWitness missed a continuity
+hypothesis in the scope of the proof. Added it explicitly.

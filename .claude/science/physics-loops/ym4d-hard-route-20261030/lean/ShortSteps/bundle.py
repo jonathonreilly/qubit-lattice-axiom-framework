@@ -21,6 +21,7 @@ MODULES = (
     "Crossing", "Grow", "Iterate", "Width", "Application",
     "Double", "Signs", "Stripes", "Moment", "Small", "Fixed",
     "Response", "Band", "Passage", "Ladder", "Budget", "Calibration",
+    "Local", "Physical",
 )
 
 

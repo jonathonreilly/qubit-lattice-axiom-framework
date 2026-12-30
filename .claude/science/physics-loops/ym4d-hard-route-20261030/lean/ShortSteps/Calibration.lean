@@ -11,10 +11,10 @@ noncomputable section
 scale eventually above the upper endpoint, at the calibrated β. -/
 theorem escape {L M : ℕ} {g₀ : ℝ} {K : ℕ → ℕ+} {ν : CutoffStates L K} {S : CumulantFamily}
     (hL : Conventions.IsAdmissibleBlockingFactor L)
-    (h : Inputs L M g₀ K ν S) (hbad : ¬ Gapped S (262144*1920)) :
-    ∀ᶠ j in atTop, ∀ k, size k ≤ 1920*L^(K j : ℕ) → reaches k (betaAt L M (K j) g₀) := by
-  have hn : ¬ Occurs ordinary L M g₀ K 1920 :=
-    fun ho => hbad (conclude hL h (from_ordinary hL h (by decide) ho))
+    (h : Inputs L M g₀ K ν S) {A : ℕ} (hA : 0 < A) (hbad : ¬ Gapped S (262144*A)) :
+    ∀ᶠ j in atTop, ∀ k, size k ≤ A*L^(K j : ℕ) → reaches k (betaAt L M (K j) g₀) := by
+  have hn : ¬ Occurs ordinary L M g₀ K A :=
+    fun ho => hbad (conclude hL h (from_ordinary hL h hA ho))
   unfold Occurs at hn
   filter_upwards [not_frequently.mp hn] with j hj
   intro k hk
@@ -59,7 +59,7 @@ theorem necessary {L M : ℕ} {g₀ : ℝ} {K v : ℕ → ℕ+} {ν : CutoffStat
   have h := hw.inputs
   have hmono : StrictMono fun j => (K j : ℕ) := fun _ _ hij => h.strictMono hij
   have hp : 2 ≤ L := by have := hL.2; omega
-  have hr := escape hL h hbad
+  have hr := escape hL h (by decide : 0 < 1920) hbad
   obtain ⟨τ,ht⟩ := first_all (all_reached hp hmono hr)
   obtain ⟨σ,hs⟩ := ordered ht
   refine ⟨τ,σ,ht,hs,?_⟩

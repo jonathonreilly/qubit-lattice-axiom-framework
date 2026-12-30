@@ -191,6 +191,36 @@ each at the same σ_k. No division by the number of plaquettes.
 The disjunction is inclusive. A rapid crossing sequence alone
 cannot establish failure of a gap.
 
+04:04 UTC. Local1 passed for arbitrary intervals. Full5 is
+checking the shifted criterion and the general physical-size
+constant. Test whether a finite positive Laplace law with the
+same elementary features could still miss the ordinary seed at
+every physical size. Compare [the parity construction (21)
+and the separate frozen gauge comparison (29)](../library/gap-solve10-astra62.md#what-the-complex-singularities-can-distinguish).
+Try signs conditioned to have even parity over all V sites, cost
+12 per minus. This keeps the same linear term and permits the
+same quadratic upper bound on log Z. Its second eigenvalue ratio
+should be tanh(6β) to the spatial volume, so the comparison may
+freeze within the physical window. It lacks the Wilson action.
+The purpose is to isolate the missing input, never to infer
+gaplessness of the Wilson theory.
+
+04:07 UTC. Full5 passed on Lean 4.33.1, job 1798603367-7119.
+SHA-256 input
+962dea2afe62800f6984c92030b426d5f29be87cd1bbb029892b9b2c36c1ef1a,
+log 88c985cf69d4fffe150c43a4b6ba404e7fb4c6db7b4af342302a1178d1298e3b.
+78 standard axiom reports. See the [proof guide](../lean/ShortSteps/README.md)
+and [shifted_gap](../lean/ShortSteps/Physical.lean). It suffices
+to find a low box at a bounded shift B below the endpoint and
+bound the positive action difference by D within the band on
+the next r boxes, where DB < 3r/1235. The shift may depend on
+the cutoff. The quantifier on A, r, B, D is outside the frequency
+claim. Neither a cold starting value in that interval nor a
+uniform slope bound there has been derived. For the separate
+parity comparison, enumeration on 2 to 12 sites checks the
+probabilities, means and two-term expression for the partition
+function at four rational values of exp(−12β).
+
 ## Obligations
 
 - argued: ShortStepPropagation given TorusData -> CalibratedPropagation

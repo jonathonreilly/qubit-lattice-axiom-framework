@@ -138,3 +138,42 @@ coercions between two presentations of a field and a constant map.
 No cross-provider review. Next test this on the stress mark, including
 its corner averaging, and separate the exact contact contribution
 from the signed pair before trying a scale estimate.
+
+## 13:44 UTC · Independent differential check
+
+Hand calculation only, distinct from the finite rotation and sparse
+Gram proof at c732c782e. Condition on all but the four outgoing links
+at a site z. For p based there, let X,Y generate left multiplication
+by unit imaginary quaternions A,B on the two links of p, respectively.
+Let H be the sum of energies with coefficients a, centered under this
+conditional law. L is the log density of the conditional Wilson law,
+t=|β|. For N≥2 each link occurs just once on each of six faces.
+The two links occur jointly only on p. Therefore X and Y commute,
+
+    |X²L|, |Y²L| ≤ 6t,   |XYL| ≤ t,
+    W = XYH = a_p τ(BA P),
+
+where P is the holonomy of p. W, XW, YW, YXW are all bounded by
+|a_p|. Haar invariance and integration by parts on the compact
+group give E[(XL)²] = −E[X²L] ≤ 6t and
+E[(XL)⁴] = −3 E[(XL)² X²L] ≤ 108t², likewise for Y.
+The conditional adjoints are X* = −X−XL and Y* = −Y−YL. Thus
+
+    E W² = E[H Y*X*W],
+    Y*X*W = YXW + (YXL)W + (XL)YW + (YL)XW + (YL)(XL)W,
+    ‖Y*X*W‖₂ ≤ |a_p| (1+2√(6t)+(1+√108)t) ≤ |a_p| (2+18t).
+
+Sum over (A,B) = (i,i),(j,k),(k,i),(i,j). The left sides sum to a_p²
+by the unit quaternion identity. Hence |a_p| ≤ 4(2+18t) ‖H‖₂.
+
+Color the sites appearing as bases in D such that sites in one
+color share no face as outgoing-link sites. At most 25 colors suffice
+by greedy coloring, since all conflicts including self are in nbr.
+Given the complement of a color its conditional law is a product,
+its terms in F add with no joint dependence, and b is constant.
+The conditional variance of F−b is the sum of the one-site variances.
+Sum the squared bound over at most six faces per site and then the
+colors. This yields 9600 (1+9t)² as an alternative penalty. This
+also checks predictors b, which need no derivatives. I use only the
+larger Lean constant below. The check does not depend on expansions
+of the density ratio or a sum of dual observables.

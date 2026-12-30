@@ -5,6 +5,8 @@ lease_until: 2026-12-30T05:14:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 284.** [CG284 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/clip284.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/clip284.py). One independent sample of short thermal rows has a sharp logarithmic width threshold for the cyclic average over distinct indices, including unequal lengths. The maximum uses all gaps made by omitting positions. The same rows recover every cycle weight through exponentially many sheets and permit cancellation of the unknown Perron factor. Below threshold, a single reversed edge can overwhelm the matrix trace while the unbiased average vanishes in probability. **Decision.** Use (8) to seek a log upper $L^{\delta+o(1)}$ with fixed positive probability, $\delta<1$, keeping complete cycles. A hidden collapsing bit passes the sampling bounds. No Wilson physical heat upper, total interacting match, simple vacuum or gap is established.
+
 **30 December 2026 UTC, 284.** [CQ284 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/crit284.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/crit284.py). A positive edge gives a sharp one-unit bound with a bounded width shift. Yet two isotropic reflection-positive Gaussian reconstructions have identical $V_r$ for every sufficiently large $r$, including all nonlinear readings, with respective edges $1/32$ and zero. The added field lacks slice Markov conditioning. **Decision.** Retain OV283 (3) for simplicity and seek a Wilson upper on the growing-stride excess (5), where $\log k=o(h)$ is allowed. Retire the one-unit curve alone for detecting positive edge on this general class. No Wilson loss bound, total interacting match, unselected simplicity or gap is proved.
 
 **30 December 2026 UTC, 283.** [EX283 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/exterior283.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/exterior283.py). On the ordinary Wilson transfer, removing entries outside the two-row information window discards all but an exponentially small fraction of the short squared mass for small fixed tolerance. Yet every ordered level is stable at the stated precision, and the physical trace and operator change by at most $\exp(-cV/b_*^3)$ even for unequal blocks. Reproducing a pair by independent candidates costs $\exp(VD_b+o(V/b^3))$ at the logarithmic threshold. **Decision.** Attack the unnormalized trace of the clipped product in (5) with the original Perron divisions on GA30.5 boxes. Retain AS283 (8) and the one-unit OV283 test for hidden invariant sectors. A collapsing level passes the ultraviolet comparison. No physical heat bound, interacting total match, simple vacuum or gap is established.
@@ -262,6 +264,9 @@ lease_until: 2026-12-30T05:14:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: CG284 given PA283 and EX283 -> threshold, calibrated heat recovery and cost for independent short rows
+- open: CG284 (8) physical heat upper -> GA30.5 or OR263 (1)
 
 - argued: CQ284 from OV283 on its stated inputs for (1),(5), Gaussian constructions for (3) -> scope of one-unit loss
 - open: CQ284 (5) positive-sign exponential upper on the interacting all-family match -> full-complement loss
@@ -2021,6 +2026,8 @@ lease_until: 2026-12-30T05:14:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Rebuild CG284 at skipped positions, repetitions on the same sample, centering with internal collisions, and the square-root coin for the row integral.
 
 - 30 December 2026 UTC. Rebuild the Clark sign in CQ284, the phase correction through nonlinear readings, and the shift residual at growing stride. Check the distinction between the Gaussian comparison and Wilson slice conditioning.
 

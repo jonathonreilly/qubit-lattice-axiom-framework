@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp287-lead
-lease_until: 2026-12-30T08:12:34Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp288-lead
+lease_until: 2026-12-30T08:35:15Z
 
 ## State of attack
+
+**30 December 2026 UTC, 288.** [AH288 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/heat288.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/heat288.py). Independent positive translations and electric flips on the two half arcs give one ordinary crossed probability. A lower of 5/16 controls the full ordinary complement through OR263 after every wait, even with the stated reductions on moving levels. The six-element orbit and a charge comparison pay for those reductions. A full momentum projection misses a collapsing walk. **Decision.** Test this ordinary lower at a fixed physical size. Keep SH287 separately when only a local neutral match is needed. Neither interacting lower nor the nontrivial total match is established.
 
 **30 December 2026 UTC, 287.** [RC287 (1)–(3) and source checks](../../../../../research/mass-gap/ym4d-20261215/followup/sources287.md) and [rational tests](../../../../../research/mass-gap/ym4d-20261215/followup/sources287.py). Shared-root crossed odds have covariance exactly the third normalized trace minus squared purity. On FM287's Wilson cube this is between .18x and 2x for 0<x≤4/25. Deterministic linear averages with fresh geometric assignments need order at least 1/x independent roots and 1/x² pair trials for fixed relative RMS error on the small heat deficit, with both orders attained on a complete graph. A hidden slow bit also gives vanishing covariance. **Decision.** Retire free independent amplification at a common root. Target the independent bounded SH287 mean directly. Keep PS287 and the tilted opposite completion in OF287 on the unrestricted complement.
 
@@ -302,6 +304,9 @@ lease_until: 2026-12-30T08:12:34Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: AH288 on the unfiltered charge comparison and OR263, with totality for the continuum inference.
+- open: Prove AH288 (5) on the interacting running, including full physical matching.
 
 - argued: RC287 computes the exact cost of conditioning and replication for the crossed odds protocol, with a Wilson lower in the passing range.
 - open: Prove crossed probability at least 657/6728 along interacting running at one fixed physical scale with total matching, or directly rule out PS287 survivors.
@@ -2121,6 +2126,8 @@ lease_until: 2026-12-30T08:12:34Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Review the six-element endpoint, the whole-charge comparison paying for the two exceptional momenta and independent transformations on all arcs.
 
 - 30 December 2026 UTC. Seek an analytic lower for the bounded independent assignment law, controlling unequal backgrounds and conditional odds together. RC287 excludes substituting shared-root concentration alone.
 

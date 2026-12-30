@@ -708,3 +708,29 @@ the weights with boundary data U and TᵣU the first step is
 neutral by the common layer at s. The second step interchanges
 the boundary data. Outside the open strip the first observable
 now sees exactly Tᵣ. This is being checked in WilsonStrip.
+
+## 03:07 UTC · A necessary error bound to test at physical spacing
+
+WilsonEstimator-2.log passed both axiom checks. The first
+strip build had ambiguous references to flip, repaired by
+qualifying Fold.flip. A joint run also needed an explicit
+nonnegative real power in a finite sum. These checks are pending.
+
+If i≤2t+4 and H avoids the open strip between ib and (i+1)b,
+try to use the same H for all j in [t,2t). Write R=E[(1−H)⁴]
+and assume H odd under the exchange through ib. The proposed
+test implies Y(t,t)≥c₀−t √(F R)/256. Thus t² F R ≤ (128 c₀)²
+would give Y(t,t)≥c₀/2. When t=2ᵏ, k<2m and t⁴≥m,
+this one term would already be too large for pathCost to
+pass at ε=1 with a nonzero reference. The box pair at the
+reference displacement is bounded in absolute value by c₀
+using the prediction at radius 128b and then at 4b. The test
+would apply regardless of any extra layers retained by K.
+
+One question on the actual Wilson law is whether a sum of many
+paired observables spread tangentially along the two sides can
+give such a small fourth error. The pair should have its inner
+factor odd under the axis exchange and its other factor beyond
+the strip. Correlations across different patches are a genuine
+input to controlling this fourth moment. Neither independence
+nor an estimate on those higher correlations is assumed.

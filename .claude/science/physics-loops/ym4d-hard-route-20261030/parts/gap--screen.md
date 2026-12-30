@@ -1,7 +1,14 @@
 lead: OpenAI/GPT-6/configured screen-20261230
-lease_until: 2026-12-30T23:00Z
+lease_until: 2026-12-30T19:46Z
 
 # Conditional prediction across Wilson layers
+
+The mass gap remains open. The main finite SU(2) results are
+[relative trace decay](../lean/oblique/WilsonScreenRelative.lean),
+[jump_loss for the actual prediction](../lean/oblique/WilsonScreenPower.lean)
+and [a cost for expansions](../lean/oblique/WilsonScreenTariff.lean).
+[gap_of_layers](../lean/oblique/WilsonScreenCriterion.lean) is
+conditional. See [verification and remaining problem](#verification-and-remaining-problem).
 
 ## State of attack
 
@@ -483,3 +490,63 @@ matched endpoint it cannot give vanishing normalized power there.
 This obstruction applies even with a gap if the pair is positive.
 It leaves open a finite drop from one physical scale to the next,
 or an argument using cancellations.
+
+## Verification and remaining problem
+
+Lean sources through 2d5258511c613dd59766eb6a3c67bfef23e5c252,
+pushed to the local astra/mass-gap-mini branch. The 37 new
+modules under lean/oblique passed individually and imported
+together. A separate grouped build of lean/heat and lean/oblique
+used fresh output for local code and the installed external
+dependencies. Its 344 source hashes match the manifests.
+All 1148 distinct axiom reports use only propext,
+Classical.choice and Quot.sound. The 119 new reports agree with
+the individual reports and the new sources match committed bytes.
+No warnings in the passing Lean logs. LeanChecker replayFromImports
+passed for ScreenBatch, LayerBatch, SixBatch, JumpBatch, ExtraBatch.
+This is the same kernel. The independent derivations above are
+informal. No separate provider review or monorepo-wide build.
+
+Lean 4.33.1 at 819816b2e0a3bf405af45ae5c7af2491d8f5bee6.
+Fixture sa-ym4-lean-3932084a, mathlib manifest revision
+0df444a360eaa60ab8c11dca51a86af692955474. WilsonDefinitions.lean
+SHA-256 459555bb5c673a4d395d784b2e563dedcb99747299adee73d13fbe56b723c3f2.
+To reproduce in that environment, put a fresh output directory
+first in LEAN_PATH. In import order across those two source
+directories compile each file f with basename m excluding .lean
+using `lean -R "$(dirname "$f")" -o "$out/$m.olean" "$f"`.
+The grouped build closes each file's noncomputable section and
+collects the external imports for each group.
+
+Local files under /tmp/ym4d-screen include build.py, suite.py,
+audit.py, replay.py and all.py. Logs under log include suite1.log
+through suite5.log, audit.log, replay-*.log, import-all.log,
+numeric-pre.log, numeric.log and the individual logs above. The
+out directory has the full grouped build logs and manifests.
+suite2 and suite3 record the name collisions. An initial inventory
+glob included the prior WilsonScreening module. The import check
+used the new module receipts to select exactly the 37.
+
+### What is missing
+
+- gap: On the actual refining family I have no lower bound of the
+  required size on the squared response Gₜ or the quotient D²/(C+H).
+  In particular the one-visit calculation does not place fₜ in
+  that class. The first and second difference identities include
+  no comparison of those differences to the power of this specific
+  signal. The layer count is an implication with an unproved input.
+- gap: There is no construction here of a continuum stress pair
+  with the normalization, matching, axis, curl and rotation data,
+  nor a proof that the test controls the full physical spectrum.
+  The requested four-dimensional theory with all required fields,
+  short-distance properties and a positive mass gap for every
+  group remains open.
+
+The immediate decision is whether a positive physical thickness
+is necessary to estimate those differences. A concrete sufficient
+local target for t>0 is (t+1)D² ≥ 10(2D+H)Pₜ with C+H>0, by
+1−(t/(t+1))^10 ≤ 10/(t+1). It suffices away from a set of the
+weight allowed in gap_of_layers. The coefficient obstruction above
+cautions against trying to force an arbitrarily small answer at
+a fixed physical distance. No physical gap or numerical mass
+is claimed.

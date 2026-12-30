@@ -5,6 +5,8 @@ lease_until: 2026-12-30T02:16:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 281.** [OB281 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/obstruction281.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/obstruction281.py). At linear depth, independent character projections retaining only three flat bits have divergent relative mean square before normalization. An explicit compact Abelian trial in the actual Haar integral bounds the paired price below by $\exp[-2(4+1.37)\beta]$. A growing number of extra linear checks is necessary even across times in §4. **Decision.** Test one further edge parity on each projected row to reject a single four-face word. The obstruction permits sample-dependent normalization and leaves CS281's one-character comparison intact. The physical inverse heat lower, total interacting match and simple vacuum remain open.
+
 **30 December 2026 UTC, 281.** [CS281 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/character281.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/character281.py) and [sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources281.md). On M19.3, one uniform center character on any complement of the flats estimates the full inverse heat with mean-square error $o(m^{-0.33})$ at $s=2M$, $M/m\to A_0>0$ on UV235. The two-step prisms supply the missing power after squaring. Only three sign bits remain as state variables beside the adjoint data. The coefficients are signed. **Decision.** Seek $q_\chi>9/10$ with uniform slack on a fixed positive fraction of characters at some sufficiently large fixed $A_0$. Test a trial vector from positive path data. A hidden collapsing bit passes the comparison but fails the desired lower. No ordinary heat upper, total interacting match, unselected simplicity or physical gap is established.
 
 **29 December 2026 UTC, 280.** [SC280 §6](../../../../../research/mass-gap/ym4d-20261215/followup/signs280.md) and [extended checks](../../../../../research/mass-gap/ym4d-20261215/followup/signs280.py). The same initial compression permits forgetting the signs on **any** further $k=o(e^{4\beta}/M)$ spatial links, chosen after the subgroup, including $k=\lfloor m^{0.48}\rfloor$ at the stated logarithmic running. The relative heat error still vanishes uniformly at physical aspect. **Decision.** This handles a single additional edge and a growing set. Disjoint four-face words stop the absolute power estimate at the indicated scale. Seek signed cancellation beyond it, or an upper for the actual BC280 fixed-increment ratio. No physical heat seed, interacting total match or simple vacuum is proved.
@@ -226,6 +228,9 @@ lease_until: 2026-12-30T02:16:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: OB281 on M19.3 and SC280 -> cost of dense independent three-bit projections
+- open: CS281 lower or a many-step normalized alternative -> ordinary heat
 
 - argued: CS281 on M19.3 and SC280 sign geometry -> typical signed inverse heat at fixed aspect
 - open: CS281 strict lower above 9/10 on a positive fraction -> OR263 full complement loss
@@ -1949,6 +1954,8 @@ lease_until: 2026-12-30T02:16:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Recheck OB281 at the localized trial, tree gauge at box boundaries, Jensen for packed copies and distinction between scalar and normalized errors.
 
 - 30 December 2026 UTC. Recheck CS281 on both temporal crossings, counting of marks, common character, operator normalization and distinction between an adaptive survivor and one fixed before sampling.
 

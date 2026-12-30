@@ -514,3 +514,28 @@ fixed by it, Orbit.drift gives the following upper bound for
 The term involving A comes from the actual projection loss
 on the product zg. This calculation keeps the square of the
 source as a weight in later applications.
+
+## 02:33 UTC · Bound for every number of updates on a fixed torus
+
+Time2 verified Orbit.clock_bound. An array zⱼ suffices if each
+zⱼ₊₁ is kept on the even walls, fixed under the last exchange
+for fⱼ, and the fieldwise expression from Orbit.drift for zⱼ₊₁
+plus 16((j+1)⁴−j⁴) is bounded by 16 zⱼ². Then
+
+    Wₙ ≤ 16 E[z₀² f²].
+
+For zⱼ=(w+j)² the conditions at 02:18 suffice and the right
+side is 16 E[w⁴ f²]. Orbit.fixed_period proves for every fixed
+finite Wilson law in scope and every Grid K b that a constant
+s>0 gives Wₙ ≤ 16 s⁴ c₀ for all n. Here δ is the positive
+minimum of the margins through index max d.r over the compact
+field space. Every deeper exchange agrees with the last one
+since b≥1. Take s=160/δ². The bound can deteriorate as δ⁻⁸.
+
+Wave.gap_of_clock needs affordable zᵢ,ₘ along the common physical
+sequence with the exact quantifiers of Wave.gap_of_sweeps.
+This requires the initial weighted norm squared to be small
+compared with m times the absolute reference pair. Neither
+compactness nor the verified conditional implication supplies
+such weights. The charge, matching and continuum obligations
+are unchanged.

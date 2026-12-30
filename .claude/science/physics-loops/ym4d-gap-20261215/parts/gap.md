@@ -5,6 +5,8 @@ lease_until: 2026-12-30T07:16:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 286.** [SV286 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum286.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum286.py), [LV286 §§1–4](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum286long.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum286long.py). On VG264's geometric inputs a single signed test at $9n/32$ below two with fixed margin suffices to control the invariant part of all local raw units. Separately one positive long-axis neutral rectangle at $29n/128$ below two with fixed margin suffices, using the cubic ordinary Perron divisor. **Decision.** Try the positive rectangle on a growing auxiliary side without assuming an ordinary charged-sector gap. These tests can leave arbitrarily small positive energies. Retain the independent early heat test and the full SG286 interval estimate. Neither compact upper, an interacting total construction, unselected simplicity without the inputs nor a physical gap has been established.
+
 **30 December 2026 UTC, 286.** [SG286 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/graph286.md), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/graph286.py). One unweighted graph at polynomial degree in the period and log width preserves every normalized interval level to uniform additive error, for fixed physical time on any $s\ge2M$ or the logarithmic GA30 period. Its raw heat at this degree is exponentially too large. A split by a positive vector gives a sharp raw trace threshold $\log d\sim2\log(n)/k$ on the stated graph class. **Decision.** Retain the polynomial degree for all-wait loss. Test whether deleting repeated visits recovers the heat without this degree cost. A rare hidden bit survives the entire construction. No strict Wilson contraction, interacting match, vacuum uniqueness or physical gap is established.
 
 **30 December 2026 UTC, 286.** [PV286 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/parity286.md), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/parity286.py). At fixed ordinary heat the even-winding probability has a sharp upper over the spectral class, by a two-entry transfer after integration. A liminf strictly above the exact cutoff $0.28734242\ldots$ suffices for OR263 on the first geometry. At vanishing purity, the discrepancy with the two-winding comparison recovers doubled purity at the stated precision. **Decision.** Seek the strict lower in (1) directly. Arbitrarily many fixed divisibility and heat readings without a margin can agree exactly on gapped and collapsing comparison spectra. Test the entire slow list by a different method. No Wilson lower, nontrivial interacting construction, simple vacuum or physical gap has been obtained.
@@ -284,6 +286,9 @@ lease_until: 2026-12-30T07:16:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: SV286 and LV286 on the stated geometry and ordinary pressure inputs, for every stationary Gibbs law.
+- open: Bound the signed or long-axis neutral trace with the stated ordinary normalization at one auxiliary side with $n/m\to\infty$ on the same running as the physical tests.
 
 - argued: SG286 on PA283, EX283 and independent short rows, with exact short scores.
 - open: Uniform strict bound on the powered second graph singular ratio at fixed physical time, or ordinary heat below $10/9$ at $s=2M$.
@@ -2076,6 +2081,8 @@ lease_until: 2026-12-30T07:16:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Check the transfer of agreement through every twisted rectangle in SV286 and that all three remaining secants in LV286 concern ordinary infinite-time pressures. Challenge both with a static neutral copy and charge the change of shape.
 
 - 30 December 2026 UTC. Check the unobservable pilot deletion, the second grid conditioned on the first, the split and the trace cutoff in SG286. Test the raw heat lower with isolated vertices.
 

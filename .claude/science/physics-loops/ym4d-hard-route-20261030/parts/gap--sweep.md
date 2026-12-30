@@ -670,3 +670,41 @@ The first check of the separate path lower bound missed a zeroth
 power and a simplification under the time shift looped. The next
 run left j+0 under the summand. Reduced the shift separately
 and queued the correction. See logs/WilsonExposure-{1,2}.log.
+
+## 02:57 UTC · Test whether a good odd estimator obstructs the path rate
+
+Try the reverse use of exchange. Suppose a continuous real
+observable H on retained layers is odd at a cut i≤2j+4 in
+grid units. Set Z=2H/(1+H²). It is odd and 1−Z=(1−H)²/(1+H²).
+By the single-cut identity E[Z qᵢ]=E[Z]. The square of Z−qᵢ
+then shows
+
+    E[aⱼ⁴] ≤ E[1−qᵢ²] ≤ E[(1−Z)²] ≤ E[(1−H)⁴].
+
+Consequently the square of E[f² Bⱼ(aⱼ²)] should be bounded
+by F E[(1−H)⁴]. This would test the method by ordinary Wilson
+moments of estimators. It also applies to predicting an observable
+on the grid if the prediction has the required parity, by fourth
+moment contraction. No such small error estimate has been shown
+on the physical sequence.
+
+## 03:01 UTC · Path lower bound verified
+
+WilsonExposure-3.log and the replay in extra4.log passed. The
+lower bound at 02:35 is now Orbit.exposure_lower, for all j,n
+with the sum over i=j,…,j+n−1. The 52 heat and first 101
+oblique source files have passed the grouped replay. ExtraBatch
+records 41 further standard axiom reports. This precedes the
+estimator test, for which the first check expanded the wrong
+square in a pointwise comparison.
+
+A way to use the proposed estimator test on a strip is to take
+H defined on the two closed sides of the strip. H need not be
+retained, but its conditional expectation on K must be odd.
+To check this for retained r<s, take two auxiliary Haar fields,
+exchange their open exteriors from s, then turn both interiors
+through r and exchange the exteriors from r. In the product of
+the weights with boundary data U and TᵣU the first step is
+neutral by the common layer at s. The second step interchanges
+the boundary data. Outside the open strip the first observable
+now sees exactly Tᵣ. This is being checked in WilsonStrip.

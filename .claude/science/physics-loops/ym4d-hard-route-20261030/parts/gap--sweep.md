@@ -1,5 +1,5 @@
-lead: OpenAI/GPT-6/configured sweep-20261229
-lease_until: 2026-12-29T22:00Z
+lead: OpenAI/GPT-6/configured tail-20261230
+lease_until: 2026-12-30T13:00Z
 
 # Wilson moments and exchange across a sequence of walls
 
@@ -237,3 +237,34 @@ Next take a to be the smallest of the displayed upper bounds
 through 2j+4 for fⱼ. Use fourth-power contraction under conditioning
 and test for an estimate in terms of the distribution of a and the
 original prediction alone. No estimate on that distribution yet.
+
+## 01:52 UTC · 2026-12-30 · Resuming the rate problem
+
+Starting from 542b0b45c07cc41db5717546dd3dad7e938f41b3 on the only
+branch advertised by the local origin, astra/mass-gap-mini. The
+previous lease expired. No user deadline. Work in this part, with
+Lean sources under lean/oblique. Four draft files were present
+locally, WilsonFourth, WilsonLogSum, WilsonStatic and WilsonWeakest.
+Saved their original bytes to /tmp/ym4d-tail/orig. Check those first.
+
+Repo search for weakest cut, alternating conditioning and sweep
+moments found §8 and WilsonGreen, plus unrelated uses of sweep.
+The CA index lists decay *from* a gap in III 10.7. The target
+remains beyond Theorem 0, as in F1 above. No claim of novelty.
+Main, the planning ref, PR inventory and vocab lint inputs are
+unavailable here. Verified cached workflow, skill, lab scripts
+and premise registry against the branch blob IDs. Machine and
+push preflight passed without a model floor check. Using the part
+lease and serial Lean lock in this dedicated sparse checkout.
+
+1. Verify the static comparison and test its scaling against the
+   identity of the exchange ratios. The target is the weighted sum
+   in §8 after physical normalization, including the order of limits.
+2. Try to replace estimates of the worst cut by estimates on the
+   component of the observable that the cut actually changes.
+3. Compare with direct propagation of signed correlations through
+   separated slabs. Check any improvement on a critical chain.
+
+These are probes for Wave.gap_of_sweeps. No change to the gap
+or the continuum obligations. No framework axiom, units, kinetic
+or realized-state primitive supplies a Wilson estimate.

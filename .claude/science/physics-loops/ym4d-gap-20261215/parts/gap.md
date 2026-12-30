@@ -5,6 +5,8 @@ lease_until: 2026-12-30T21:14:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 302.** [RS302 (1)–(5) and §6](../../../../../research/mass-gap/ym4d-20261215/followup/residual302.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/residual302.py). For integer $k=M/B$ large, exact $I_B$, iid short-circle pins, exact kernels and arithmetic, the full ordinary heat and slowest level together admit $O(H)$ independent pins at width $O(B\sqrt k)$ for fixed confidence and tolerance, $H\ge Z_B$. A balanced tensor contraction and signed residual cycles on fresh lists bypass the rank obstruction for a single compressed trace. **Decision.** Retain the common divisor and attack the upper on the sum. Many individually tiny levels can still carry the entire excited heat. Neither integration nor the Wilson upper is solved.
+
 **30 December 2026 UTC, 302.** [RM302 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/critic302.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic302.py). Two marked half circles at different separations test the $b$th ordinary or neutral level, allowing unbounded half-period heat. With $B^2=e^{C_n}Z_n$, $D=1+\log Z_{n/2}$ and $W=B+D\log(eB)$ the least invariant Gram eigenvalue of $b$ local raw units has square root at most $C_bW\ell/n$ divided by the positive deficit $1-e^{C_n}r_{b-1}^n$. No lower on label probabilities enters. **Decision.** Seek this bulk deficit at $b=2$ with $mW=o(n)$ on logarithmic running. The fast massless signs pass, so keep the separate physical loss or [GA30.5](../../../../../research/mass-gap/ym4d-20261215/followup/activation30.md#limits-and-discrimination) test. Also challenge the pressure comparison without any cost in heat. Neither deficit, physical edge, interacting total match nor independent verification is established.
 
 **30 December 2026 UTC, 302.** [CY302 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/cycle302.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/cycle302.py). A separate training span and validation on $k$ groups of fresh period-$B$ Wilson rows recover the ordinary heat and the slowest interval at cost $O(k^2H)$ independent rows at fixed confidence and tolerance, $H\ge Z_B$, $2\le k\le\lfloor M/B\rfloor$. No Perron or partition input enters the read. Equal weak levels cease to force their dimension as the list size. Even calibrated reads can collapse on positive controls below this order. **Decision.** Keep the grouped version for the [OR263](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.md) test of TH302. Estimate the cyclic sum divided by the empirical overlap to the $k$th power on the actual Wilson measure. This can still require exponentially many pins. The heat upper, uniform physical interval loss, interacting total match and simple limiting vacuum are open.
@@ -454,6 +456,7 @@ lease_until: 2026-12-30T21:14:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+- argued: RS302 (1)–(5), §6 on the fixed ordinary Wilson transfer -> linear dependent-on-heat pin count with exact short integral. Open: control the signed residual plus the trained sum at the OR263 threshold and the full centered ratio at fixed physical lag as cutoffs and sides grow.
 - argued: RM302 on the stationary Gibbs geometry and AV255 -> ordered bulk-level test for invariant multiplicity under a growing heat allowance.
 - argued: CY302 on exact sampled circles and integrated slabs -> calibrated ordinary heat and interval accuracy at linear cost in the heat ceiling for fixed cycle length.
 - argued: TH302 on independent ordinary thermal rows and exact slab integrals -> simultaneous heat and interval accuracy before the physical upper.
@@ -2415,6 +2418,7 @@ lease_until: 2026-12-30T21:14:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+- 30 December 2026 UTC. Check RS302 (4) in the infinite coordinate limit, common scale under training, and grouped validation with shared positions.
 - 30 December 2026 UTC. Reconstruct RM302 on conditioned stationary Gibbs laws, the growing-heat angular taper, the even rectangular cell counts and both half-circle gaps. Check each zero-energy limit separately.
 - 30 December 2026 UTC. Check CY302 on shared labels in different cyclic orders, the independence of calibration from training, its dependence on validation, and the perturbation with changing Gram rank.
 - 30 December 2026 UTC. Rebuild TH302 at the common span, integrating all positive spectral thresholds before normalization. Test clustered small levels as well as a rare second direction.

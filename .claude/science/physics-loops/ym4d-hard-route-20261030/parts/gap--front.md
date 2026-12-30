@@ -12,6 +12,29 @@ Need E, F, S and G in the same vacuum for every compact connected
 group with simple Lie algebra. [Port map F1](../library/port-map.md)
 places G beyond CA-I Theorem 0. No endpoint or queue change here.
 
+## Verified findings and open inputs
+
+The mass-gap problem is open in this work. The strongest conclusions here concern finite periodic Wilson fields and a conditional implication for the energy set of [StressCharge.Axis](../lean/heat/StressCharge.lean). All continuum data would have to be realized in one theory.
+
+Write $h=L^K$ and $t_k=h\,2^{k+7}$ in lattice units. Pₖ is the mean square, under the original Wilson law, of the conditional expectation of the central difference of plaquette sums given the exterior at depth tₖ. That prediction depends only on the box layer. Here w is a hypothetical common field normalization, so the normalized square is w²Pₖ. In the field estimates below the gauge group is second countable and the normalized real trace is continuous and invariant under inversion. Odd means that swapping axes 0 and 1 negates the observable.
+
+- For $|\beta|\le 1/64000$ and trace bounded in absolute value by one, the actual field satisfies $2^{t_{k+1}}P_{k+2}\le P_{k+1}$ at every k. See [exponential](../lean/oblique/WilsonRelativeDecay.lean). With h tending to infinity and a persistent matched signal at arbitrarily large fixed scales, w²Pⱼ would have to grow faster than every fixed $2^{bh}$ along such cutoffs. See [prediction_escape](../lean/oblique/WilsonPredictionEscape.lean).
+- [restrict_gauge](../lean/oblique/WilsonGaugeCorrelation.lean) proves for cyclic trace that the best squared L² correlation bound between turn-odd functions on layers at least three depth units apart can be tested on gauge-invariant functions alone. This holds at every real β. The [projection proof](../lean/oblique/WilsonGaugeLayers.lean) works pointwise.
+- [comparison_drop](../lean/oblique/WilsonGaugeCriterion.lean) turns that bound rₖ on successive dyadic surfaces into $P_{j+k+1}\le r_k P_{j+k}$. See the entries below for signed sweep estimates, event tests, and the separation example on an abstract spectrum.
+- [finite_mass](../lean/oblique/WilsonFiniteMass.lean) gives a conditional lower bound $2^{-(j+m+10)}$ for every positive energy. This requires the charge data, a common stress signal, and a calibrated list satisfying the two numerical inequalities below. [gap_of_product](../lean/oblique/WilsonGaugeRate.lean) gives a limiting version. Neither produces the required physical estimates.
+- The [SU(2) counterexample](../lean/oblique/WilsonClosedLayer.lean) applies at $\beta\ge192/p$, where $p>0$ is a four-link [Haar probability](../lean/oblique/WilsonStarMass.lean) independent of the period N. It rules out the particular local oscillation bound even for gauge-invariant odd tests on any box layer $2\le r\le N/2$. It leaves the two-layer correlation test open.
+
+For the finite test take $P$ a rotation witness for the same axis, with $D\ge6$. Fix j and a list of length m with room on the torus. Let $Z_n$ be the transverse stress coefficient at $2^{n+8}$, with the charge signal identified with H as in the theorem. For each $k<m$ require the ratio bound above and
+$256^k (Z_{j+k}-w^2 C_{j+k})\le\varepsilon$
+where $C_n$ is the lattice mark pair separated by $2t_n$ along axis 2 and $\varepsilon\ge0$. With $B=P.B$ and $b=\mathrm{floorW}(P)$ the two inequalities are
+
+$$
+1024^{j+8}B\le 4^m b,\qquad
+20480\,(2^{j+8})^8\left(w^2P_j\prod_{k<m}\max(1/4,256 r_k)+\varepsilon\right)\le b.
+$$
+
+All of these must hold together. The required error estimate is a continuum statement. A numerical lattice calculation alone cannot certify it.
+
 ## Obligations
 
 - gap: the physical Wilson estimate in [§8](../library/oblique-fold.md#8-alternating-conditional-expectations-at-fixed-physical-spacing),
@@ -1040,3 +1063,67 @@ r e₃ satisfies the proposed raised bound. This blocks the
 small-β proof's coordinate estimate even on the restricted
 input class. The two-layer L² comparison remains open in the
 large-β regime under refinement.
+
+## 05:25 UTC · Verification and handoff
+
+Proof sources through c27fe36ebdf5279dc4502ac8cf38eabf117a92df,
+base f2b4d4de45b75a1e0817e2a9ec7654f03672f4fa, on
+astra/mass-gap-mini in the local origin. All 60 new Lean files
+built individually with Lean 4.33.1 and the fixture pinned at
+03:45. In /tmp/ym4d-front, log/replay-front6.log records the
+successful combined replay after fixing the proof of the last
+translation. The four earlier groups are unchanged. The hashes
+in the five manifests match all 221 current heat and oblique
+sources. log/audit2.log reports 721 distinct axiom queries, no
+warnings, and only propext, Classical.choice and Quot.sound.
+All 195 queries for the 60 new files match the individual builds.
+The combined sources and full build logs are in out/. The additional
+leanchecker -v FrontBatch replay of the new declarations exited
+zero (log/leanchecker2.log). It uses the same kernel. No independent
+provider review, rebuild of external imports or monorepo test.
+
+All twelve checks/oblique_*.py passed. Nine were run at 04:14,
+then the three new diagnostics frequent, star and closed passed
+as added. log/suite.log covers the first nine, log/oblique_*.log
+covers the individual runs. The Python examples give separate
+finite checks. They supply no inputs to the Lean proofs.
+
+For direct module builds with the same fixture, put a fresh
+output directory first in LEAN_PATH and use the machine's
+Lean wrapper. Take the files in lean/heat and lean/oblique
+in topological order of their local imports. For source f
+and basename m without extension use
+`lean -R "$(dirname "$f")" -o "$out/$m.olean" "$f"`.
+The grouped replay separately assembles sources in dependency
+order, retains external imports, drops internal import lines,
+and closes file-local noncomputable sections. The staged
+sources have no generated dependencies on the groups.
+
+**Open work, ranked by what it would settle**
+
+1. Prove an averaged bound on the actual Wilson predictions in
+   physical units in the refining regime. The highest-value test
+   I could not establish is the weighted product bound at 05:16
+   even for SU(2). Pointwise control via the existing one-site
+   update fails by the two-square example. Positive strip
+   products have the cost at 03:46. The event method needs
+   fourth-moment and boundary probability estimates. The
+   small-β bound cannot supply this result in the presence of
+   a live signal and controlled initial power.
+2. Obtain one common normalization and rigorous control of the
+   transverse matching error. The opposing-plane test at 05:18
+   shows why substituting two independently reflected predictions
+   can fail. A direct estimate of the signed correlation or of
+   the missing conditional covariance would avoid that substitution.
+3. Construct the nontrivial common continuum vacuum and prove
+   the field, ultraviolet, stress, rotation and spectral
+   identifications required by the contract. Even a certified
+   number for the lattice ratio would leave these steps.
+
+Changing dyadic thresholds or applying the same bounds to
+further layer labels supplies none of these inputs. The next
+decision is whether the contribution from the outer path around
+the periodic time direction can be controlled by measured
+long-distance pairs, uniformly in the mesh, before comparing
+the inner predictions. This remains open. No claim that the
+mass gap or its negation follows from the current results.

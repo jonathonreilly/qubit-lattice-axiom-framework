@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp298-lead
-lease_until: 2026-12-30T18:17:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp299-lead
+lease_until: 2026-12-30T18:35:33Z
 
 ## State of attack
+
+**30 December 2026 UTC, 299.** [LS299 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/latent299.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/latent299.py). At any start, $M\ge\lceil\beta\rceil+2$, $\beta\to\infty$, $\beta=O(\log s)$, BR298's masked posterior preserves $1-o(1)$ of the actual loss for every invariant late state at $s^3(5/8)^{4q}=o((\beta/\log\beta)^{1/3})$. A positive Laplacian splitting and two posterior steps remove the reference second moment cost. **Decision.** Keep the rare-direction bound. A gapped comparison with no action control fails it. The issue is an absolute lower on this spread at $M/m\to A>0$ or the signed ordinary purity [OR263 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.md) with fixed margin. No interacting total match, unique vacuum, physical lower or independent verification.
 
 **30 December 2026 UTC, 298.** [VM298 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/vac298.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/vac298.py). The squared prediction norm through a single randomized sublink display costs at most $\beta^{-1+o(1)}$ for arbitrary pins and $\beta^{-2+o(1)}$ for translation-invariant Gibbs labels, uniformly over priors. Two factorizations of the **same field** recover it exactly. **Decision.** Do not infer totality of masked readings on [HM273](../../../../../research/mass-gap/ym4d-20261215/followup/match273.md). Test bounded-norm lifting of a nonstatic physical reading first. The main open step is the signed ratio in [CH298 (2)](../../../../../research/mass-gap/ym4d-20261215/followup/common298.md) after integrating both arc interiors. [SA298 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/seam298.md) rules out direct reweighting. Try simultaneous changes on the resulting pair of rows, keeping the normalization and charging their actual covariance. Demand [OR263 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.md) with fixed margin or [GA30.5](../../../../../research/mass-gap/ym4d-20261215/followup/activation30.md#limits-and-discrimination), and test every rare survivor as in [BR298](../../../../../research/mass-gap/ym4d-20261215/followup/bridge298.md). No total interacting construction, simple vacuum, physical edge or independent verification.
 
@@ -420,6 +422,9 @@ lease_until: 2026-12-30T18:17:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- open: Prove a uniform positive absolute spread for every survivor or bound the full ordinary heat on the same physical scale.
+- argued: LS299 given BR298 §2 and CH298 §2 -> relative loss at diverging reference second moment.
 
 - open: The signed integrated change in the ordinary heat ratio, and stable representation of matched observables under the masked observation.
 - argued: VM298 on the Gibbs specification and CH298–BR298 estimates -> uniform contraction for one display and conditional replication cost.
@@ -2344,6 +2349,8 @@ lease_until: 2026-12-30T18:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Review LS299 at the inverse Laplacian factors, the planted log series and the return from a rare high-action label.
 
 - 30 December 2026 UTC. Check VM298's uniformity for arbitrary pinned boundary laws, the two different orders of the deficit, inverse display norm and failure of same-field repetition.
 

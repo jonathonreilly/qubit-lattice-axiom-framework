@@ -474,3 +474,75 @@ right side exceeds βz/2. A rapidly increasing field normalization
 is consistent with this constraint. The estimate does not bound
 Sₘ in units of Cref. An additional gain at physical separation is
 required.
+
+## 08:30 UTC · Time differences
+
+PressureBatch and leanchecker passed. Through the large-β estimate
+there are 256 sources and 841 distinct axiom reports. See
+log/extra_audit.log and log/leanchecker3.log.
+
+Let f(a)=C(2a), Δf(a)=f(a)−f(a+1). On a period 2H the official
+Wilson pair satisfies Δᵖf(a)≥0 for a≥3 and 2a+p≤H. For even p=2q
+the value is the squared norm of the order q difference of the
+common-plane predictors Jₐ, increment two. For odd p take
+b=H−p−a. Reversing a difference gives the sign (−1)ᵖ. On [a,b)
+the next even difference is nonnegative, so the starting value
+is at least its negative. Lean logs BJ1ELH and pIx9zn after
+fixing recursion rewrites.
+
+Try to measure the required gain using a local difference of
+order eight. For step t write Dₜ=1−shift(t). The proposed
+comparison is between t⁸ Δ⁸f(t) and f(t) on dyadic shells.
+The forward estimate can use the same difference with step t/16.
+For recovery try Q(t)=∑_{j<8} Dₜʲ f(t). Formally Q(t) is
+(1−Dₜ⁸)f evaluated at zero, with the contact term cancelled.
+Then Q(t)−Q(2t) is a sum of 255 shifted eighth differences.
+This would allow an endpoint limit with just Zₖ→0, avoiding
+any rate assumption at large time. This is a proposed reduction.
+A bound making the resulting critical quantity small is open.
+
+## 08:35 UTC · Discrete recovery and the missing weight
+
+Take tₖ=shell c k, Cₖ=f(tₖ)=entry c G k k and
+
+    Aₖ = tₖ⁸ Δ⁸f(tₖ) = tₖ⁸ E[(∑_{d=0}⁴ (−1)ᵈ choose(4,d) J_{tₖ+2d})²].
+
+The second form denotes the fourth recursive vector difference
+of [product](../lean/oblique/WilsonTimeDifference.lean). This
+form and the scalar difference do not require derivatives of a
+continuum field. For k≤m assume room c (k+5) on the same lattice.
+Then the following estimates hold for continuous cyclic symmetric
+trace and arbitrary β.
+
+    0 ≤ A_{k+1} ≤ 16⁸ (Cₖ − C_{k+1})        (k<m)
+    ∑_{k<m} A_{k+1} ≤ 16⁸ C₀.
+
+Indeed take h=tₖ/8. The coarse difference Dₕ⁸ f(tₖ) is a sum
+of h⁸ fine differences, all at least Δ⁸f(2tₖ) by monotonicity.
+It is bounded above by Dₕ f(tₖ)≤Cₖ−C_{k+1}. See
+[sign](../lean/oblique/WilsonTimeSign.lean),
+[coarsening](../lean/oblique/WilsonTimeStep.lean),
+[local range](../lean/oblique/WilsonTimeShape.lean) and
+[estimate](../lean/oblique/WilsonTimeGain.lean). Logs wHEnwD,
+eG1u5T and SBE3JC. Fixed the simplification order for iterated
+differences and an order index in the coarse drop.
+
+The proposed Q calculation works. Lean defines Q(t)=f(0)−Dₜ⁸ f(0).
+No estimate involving f(0) survives. Splitting each of the eight
+steps at 2t into two at t gives
+
+    Cₖ ≤ Q(tₖ) ≤ 8 Cₖ
+    Q(tₖ)−Q(t_{k+1}) ≤ 255 Aₖ.
+
+Consequently if B≥0 and 256ⁿ Aₙ≤B for k≤n<j then
+
+    256ᵏ Cₖ ≤ 256 B + 8·256ᵏ Cⱼ.
+
+See [doubling](../lean/oblique/WilsonTimeDouble.lean) and
+[recovery](../lean/oblique/WilsonTimeRecover.lean). Logs hydT2k
+and mB1Ymn after correcting an implicit induction index. At fixed
+k and j first take a matched limit. The last term then disappears
+as j→∞ by dominated convergence for positive heat energies. See
+[vanishing](../lean/oblique/WilsonTimeVanishing.lean), log 3QgQH8.
+The unweighted A sum alone gives no such bound on 256ⁿ Aₙ.
+Next check the precise quantifier order for a local gap criterion.

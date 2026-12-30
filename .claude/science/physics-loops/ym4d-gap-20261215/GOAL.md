@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp283-lead
-lease_until: 2026-12-30T04:17:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-sp284-lead
+lease_until: 2026-12-30T05:14:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**30 December 2026 UTC, 284.** From 6bd54969 and [prior work](prior/round284.md), test the first closing cycle on fresh short rows against both physical heat tests, retaining every winding. Charge any repeated sample indices. Separately challenge the whole curve of one-unit losses of [the active part](parts/gap.md) with arbitrarily small weights at low masses.
 
 **30 December 2026 UTC, 283.** From 7c829c87 and [prior work](prior/round283.md), test the absolute expansion of the selected squared minors after integrating blocks of growing length. Keep the composition of their permutations through a physical period. Separately test one-sided motion against the frozen-shell argument of [the active part](parts/gap.md).
 

@@ -579,3 +579,89 @@ varying the separated correlations. Check coefficient positivity,
 site reflection positivity and the local eighth difference.
 This test is about information lost by a reduction, not a Wilson
 model or an application of a bound on another branch.
+
+## 08:44 UTC · Bounded transfer test
+
+For 1/2≤r≤1, let T(r) have diagonal a=(1+r)/2 and off-diagonal
+b=(1−r)/2. The symmetric matrices M_i for i=0,1,2 have entries
+
+    16 M_0 = [[5a−4b,3b],[3b,5a+4b]]
+    16 M_1 = [[6a,10b],[10b,6a]]
+    16 M_2 = [[5a+4b,3b],[3b,5a−4b]].
+
+On an N-ring the probability of a word is the trace of the
+ordered product divided by 1+rᴺ. For a split ring fix the opposite
+labels a₀,b₀, sum the interior words weighted by a real test to
+a matrix X. The reflected test yields tr(M_{a₀} X M_{b₀} Xᵀ).
+This is nonnegative by diagonal dominance, for every real X.
+Lean [entries](../lean/oblique/WilsonTimeInk.lean) and
+[reflection](../lean/oblique/WilsonTimeInkForm.lean) logs MqJLDH
+and TPbW5v.
+
+Put u=(1+z)/2, v=(1−z)/4 and U=[[u,−v],[v,u]]. Then
+
+    ∑ zⁱ M_i = U T(r) Uᵀ,    Uᵀ U = s(z) I,
+    s(z) = (5+6z+5z²)/16.
+
+The probability generating function of the total label is s(z)ᴺ
+for every real z, every N and every r. At z=1 this gives the
+normalization. The centered label is i−1. In a split with m and
+n intervening sites, m+n+2=N, its pair is exactly
+
+    ((1−r)/4)² (rᵐ + rⁿ) / (1+rᴺ).
+
+See [conjugation](../lean/oblique/WilsonTimeInkTilt.lean),
+[word sum](../lean/oblique/WilsonTimeInkWord.lean),
+[split sum](../lean/oblique/WilsonTimeInkSplit.lean),
+[pair](../lean/oblique/WilsonTimeInkPair.lean) and
+[differences](../lean/oblique/WilsonTimeInkDifference.lean).
+Logs laNUvB, WEr9ya, RqDtyf, 6ET7SO and kitDnw. Corrected
+matrix expansion order, an implicit finite-index test and the
+returning power in the recursion. A separate integer sum over
+closed binary paths in [oblique_ink.py](../checks/oblique_ink.py)
+checked every coefficient, every separated pair and all fitting
+forward eighth differences with unit increment for N=4,6,8,10,12
+and four r values. See log/ink.log. The priority adjustment failed,
+memory and preflight passed and the numeric lock was released.
+
+Next test a mixture over r approaching 1. The target is one
+mixing law, independent of N, with a lower bound for the local
+observable in reference units at every fitting dyadic distance.
+
+## 08:48 UTC · Same constant source at opposite sides of the local test
+
+Let b≥1 be the reference, tₖ=b·2ᵏ and r(t)=1−1/(4t).
+Use the previous ring with r=r(b) for the first law. For the
+second, draw j≥0 with probability (63/64)·64⁻ʲ and then use
+r=r(tⱼ). The mixing distribution is independent of N. Both
+are positive normalized laws of bounded labels. The mixture
+preserves the closed-half reflection inequality and the entire
+generating function. For either law let f(t) be the centered pair
+at separation 2t. For 4(tₖ+8)≤N the results are
+
+    single     256ᵏ tₖ⁸ Δ⁸f(tₖ) ≤ 4(2ᵏ)¹⁶ exp(−2ᵏ/4) f(b)
+    mixture    256ᵏ tₖ⁸ Δ⁸f(tₖ) > f(b) / (32·4⁸).
+
+The first factor goes to zero uniformly in b. The second law
+has f(b)>0. For the component matched to t=tₖ,
+r(t)^(2t−1)≥1/2 and t(1−r(t)²)≥1/4. Thus t⁸ Δ⁸f(t) is at
+least 1/(1024·4⁸ t²) for that component. All others contribute
+nonnegatively. The factor 64⁻ᵏ pays precisely the remaining
+six powers. The proof commutes the absolutely convergent sums
+with each fixed finite difference.
+
+See [rate](../lean/oblique/WilsonTimeInkRate.lean),
+[mixture](../lean/oblique/WilsonTimeInkMix.lean),
+[reference](../lean/oblique/WilsonTimeInkTail.lean),
+[lower](../lean/oblique/WilsonTimeInkCritical.lean) and
+[upper](../lean/oblique/WilsonTimeInkSingle.lean). Logs 9SCgvV,
+x2gM9H, 4sfOws, NhSZO4 and r4F596 after fixing the exponent
+argument, a nested division and reduction of a function limit.
+
+This proves an exact obstruction for these one-dimensional
+constant-source and positivity data. The mixture uses a hidden
+common parameter. No claim of four-dimensional locality, a
+common Wilson action, or a counterexample to Yang-Mills. In
+particular the measures priced by the earlier large-β bound
+are specific gauge measures. Their inhomogeneous responses
+contain information absent from this test.

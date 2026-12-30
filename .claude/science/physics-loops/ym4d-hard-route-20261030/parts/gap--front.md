@@ -621,3 +621,141 @@ compares E[g f] for a bounded g to E|f| times the weighted
 oscillation cost. This uses oddness of f, a vanishing mean
 obtained by projection on the empty mask, and the small-|β|
 update theorem. The first run needed a tactic indentation fix.
+
+## 04:34 UTC · Transverse test and the decay exponent
+
+For small |β| try rᵢ=(1024+i)t, t≥128, n=512. The price
+2^(a−t) uses the smallest a≥0 for which a+dist(x,E)≥t. Thus
+it is one on E, 2^(−t) on O and at most quadruples between
+neighbors. The number of O sites is at most (4096t+1)^4
+by injection into a signed coordinate box. The target is
+P(2048t)≤P(1024t)/1024 with no dependence on period. This is
+a test of the mechanism. WilsonRefine.escape already forces w²
+above any fixed exponential in the mesh factor under the stated
+small coupling and nonzero oblique matching hypotheses.
+
+A different physical input could improve the fraction 1/10.
+Assume matching directly along the spectator axis e₂, at distance
+2 shell(k). The mark swaps sign in axes 0 and 1, both transverse
+to this displacement. In the FaceRay tensor the corresponding
+pair(0,0)=Z is nonnegative, and H≤5Z by the six coefficients.
+This matching is a new open assumption. The previous oblique
+matching alone does not give it. It uses one straight axial pair
+and no reflection argument or tilted period.
+
+In the recurrence for StressCharge.W at D≥6 the old value pays
+at most 1/4. At step k multiply by 4ᵏ. The new contribution is
+bounded by a constant times 1024ᵏ w² Pₖ, since 4·2⁸=1024.
+The recurrence uses max, so no summation loss. Each exception
+in a decreasing majorant can cost at most another 1024. Thus a
+necessary condition for no gap should be
+
+    m < 5 bₘ + L
+
+eventually, assuming one bounded renormalized prediction, even
+at a later fixed radius. Check this route under the exact
+physical assumptions. It asks for no division by a bare reference.
+
+## 04:36 UTC · Finite Wilson contraction verified
+
+Under continuous normalized trace of absolute value at most one,
+trace inversion symmetry and the topological hypotheses in
+[WilsonBandMix](../lean/oblique/WilsonBandMix.lean), if |β|≤1/64000,
+the proposed comparison holds in the original lattice units.
+[WilsonBandDistance](../lean/oblique/WilsonBandDistance.lean)
+proves the volume and separation bounds.
+[WilsonBandSmall](../lean/oblique/WilsonBandSmall.lean) gives
+
+    E|f| ≤ 4 E|f−g|
+
+for arbitrary continuous f on E odd under turn and continuous g
+on O when 4 card(O sites)≤2^b and separation in depth is at
+least b. [WilsonBandRadius](../lean/oblique/WilsonBandRadius.lean)
+takes b=t and proves grid_drop for every t≥128. Thus small_drop
+gives P_{k+1}≤Pₖ/1024 for every cutoff in this region and k≥10.
+Resolved two shadowed names in the neighborhood proof, missing
+namespace for R and natural number normalizations. The individual
+Lean files pass without warnings. No extrapolation to large β.
+
+Transverse.charge_le, lattice and peaks also pass individually.
+If Gap A fails under the transverse hypotheses then for each fixed
+starting index j, for all sufficiently large m there is some k<m
+such that eventually in the cutoff
+
+    4ᵐ floorW(P) < 20480 R(j+8)^8 · 1024ᵏ · w² P_{j+k}.
+
+The index k is fixed before taking this limit. No volume factor.
+Next test the count consequence and what is forced if strong
+coupling meets a bounded prediction in physical units.
+
+## 04:38 UTC · One fifth, conditional on axial matching
+
+WilsonTransverseCount passes individually after enabling classical
+decisions for the finite count. For every bound C and starting
+index j, failure of Gap A forces m<5 bₘ+L on all sufficiently
+large m and sufficiently late cutoffs for each such m, simultaneously
+for all designs passing control with that C. Control asks for
+a decreasing majorant of w² P_{j+k} starting below C and dropping
+by 1024 on the successful annuli. In particular count_max compares
+1024ᵏ times that majorant with 1024^bₘ times its first value.
+Testing actual drops, clipped event tests, and small |β|.
+
+Next question. Does a live transverse pair force the prediction
+in physical units to diverge at strong coupling even if the
+theory is gapped? Try to prove exponential *relative* decay of
+P₂ᵣ/Pᵣ, without dividing by Pᵣ, using relative_mix in both
+directions. A bare absolute mixing estimate would still cost w².
+
+## 04:42 UTC · Alternating two layers
+
+The concrete transverse lists pass in WilsonTransverseGap,
+including gap_of_coverage with the first fourth moment in
+renormalized units and escape under failure of Gap A.
+
+WilsonMomentRate and WilsonTwoMasks pass individually.
+Suppose |E[fv]|≤r E|f| for odd f on one layer and |v|≤1
+on the other, both directions. Approximate the sign of the
+projection with v to get an L¹ contraction with factor r.
+On f living on E, the symmetric T=P_E P_O P_E therefore has
+moments ≤r^(2n) ‖f‖∞ E|f|. A first moment greater than
+r² E[f²] would contradict Cauchy–Schwarz along n=2^k. This
+proves the squared norm bound with no uniformity required
+in ‖f‖∞ / ‖f‖₂. Fixed an implicit natural index, projection
+typeclass inference and sign simplification.
+
+Applying this to just two dyadic shells should give relative
+decay exponential in the smaller radius. First application
+needed the trace continuity hypothesis explicitly included,
+then simplification on both sides of the square comparison.
+
+## 04:44 UTC · Relative obstruction verified
+
+The individual Lean files WilsonRelativeDecay and
+WilsonPredictionEscape pass. For every cutoff with |β|≤1/64000
+and k≥0,
+
+    2^shell(k+1) P_{k+2} ≤ P_{k+1}.
+
+The proof uses the two-layer comparison with factor 2^(−t)
+from 2t to 4t, where t=shell(k)≥128. No division by P.
+For a fine family with mesh factor h=Lᴷ tending to infinity,
+assume that at arbitrarily late fixed k some εₖ>0 eventually
+satisfies εₖ≤w² Pₖ. Then for each fixed j,b, eventually
+
+    |β|≤1/64000  ⇒  2^(b h) < w² Pⱼ.
+
+A matched live oblique Offset signal gives this assumption, as
+does a matched transverse pair positive at arbitrarily late indices.
+This strengthens the normalization-only obstruction for this method.
+It does not exclude a normalization or construct any continuum fields.
+
+Reopening the large β problem. The current update has acceptance
+exp(β Δ/2−80 |β|), so its own loss of speed can reflect the
+choice of clock. To separate this from a real local obstruction,
+test the exact outgoing-star conditional expectation, with the
+outside field flat and then gauge transformed. The two endpoint
+gauge changes of a single link use disjoint sets of other sites.
+A link trace should be predicted nearly perfectly in either
+case as β grows. If so, the total oscillation paid at those sites
+alone is too large for the small-coupling argument, even if the
+conditional update is exact. Uniformity in volume matters.

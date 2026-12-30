@@ -46,9 +46,39 @@ cutoff. If this works, the remaining test must be proved from the
 action. A better recursion by itself supplies no small initial
 value. The spatial method [also needs dynamics](gap--paired-array.md#next-decision).
 
+03:35 UTC. [Crossing](../lean/ShortSteps/Crossing.lean) uses
+normalized trace monotonicity in the growing side and the top
+term alone for the long time. In [Grow](../lean/ShortSteps/Grow.lean),
+let y = T.seed n. For n ≥ 800 choose m = ⌈6n/5⌉. This gives
+1000m ≤ 1201n. Starting at y ≤ 1/42, lengthen each side separately
+from 2n to 2m at time n. The costs on the excited sum are at most
+1.224, 1.230 and 1.237 in order. Their product to the sixth
+power is below 42. Time m gives (42 T.seed m)⁵ ≤ (42y)⁶.
+No assumption on gaps, multiplicities or degree of isotropy
+beyond TorusData. [Iterate](../lean/ShortSteps/Iterate.lean)
+turns Z(n)² ≤ (23/22) Z(2n) on (2n)³ into
+T.seed b < 1/(3·512³) for every integer b ≥ 512n.
+The new time is allowed to round up at each of 34 steps.
+
+Mini2 failed at a power rewrite. Switched from explicit Real.rpow
+to exponent notation and strengthened the final threshold for the
+wide cube. Mini3 passed on Lean 4.33.1 with Mathlib and the local
+TheoremS source. 16 reports, only propext, Classical.choice and
+Quot.sound. Mini.lean SHA-256
+3046e0ded24e8c2f750261eb05bd86f92c0a4f7399c9f9f46dc242841beb58b0,
+Mini.log 7f237eb8f32c23063966e480ec9f4b97445af0c3a4f6aa3d045601636dd9fe42.
+The runner could not find Chain.olean as a local import. Replay
+the full dependency tree together, leaving out Stage0's unfinished
+proofs and spelling out its clustering signature. Full1 submitted
+03:36 UTC, SHA-256
+4136f76b308bdcbbc4a244892b3783d8406089328aa27b32f45f9d47b2609d35.
+The unsigned route widens to aspect 512 for Stage4. The signed
+route supplies the Stage3 seed directly.
+
 ## Obligations
 
-- open: ShortStepPropagation -> KappaSeedAlong
+- argued: ShortStepPropagation given TorusData -> CalibratedPropagation
+- open: CalibratedPropagation -> KappaSeedAlong
 - open: PhysicalWilsonBound -> ShortStepPropagation
 - open: FullTheoryAndGap -> Clay
 

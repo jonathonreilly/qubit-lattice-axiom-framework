@@ -44,3 +44,23 @@ assert (Q(25,48))**2 < (Q(25,12)+Q(1,2))/8
 # The uncharged profile x^q alone is an invalid lower for the filtered trace.
 assert Q(25,48)<1
 print("IP292 pin normalization, diagonal inflation and quartic checks passed")
+
+# Check the two thresholds of (4) on a span tilted into a discarded level.
+# At true short levels (1,x,y), column span = (e0,e1+t e2).
+for B in (2,6,10):
+    x0,y0 = Q(3,4),Q(1,8)
+    x,y = x0**B,y0**B
+    t = y/x
+    # Largest squared sine of the angle on the first two levels.
+    angle2 = t*t/(1+t*t)
+    assert angle2*x*x <= y*y
+    for b in (1,3,17):
+        tilt = t*(y0/x0)**b
+        assert tilt**2/(1+tilt**2) <= angle2*4*(y/x)**(2*b//B)
+        ritz = (x0+y0*tilt**2)/(1+tilt**2)
+        assert y0<ritz<x0
+        assert x0-ritz <= tilt**2
+        for k in (1,5,41):
+            err = (x0**(2*k)-ritz**(2*k)/(1+tilt**2))/(1-x0**(2*k))
+            assert 0<=err<=12*tilt**2/(1-x0)**2
+print("IP292 independent-column filtering checks passed")

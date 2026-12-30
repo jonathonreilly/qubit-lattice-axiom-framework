@@ -124,3 +124,34 @@ Separately Levent Alpöge's [original outline](https://alpo.ge/remark.pdf#page=4
 Continued [the Alpöge reading](reading-alpoge.md) with the December Alpöge–Anonymous–Claude [distribution](https://math.mit.edu/~drew/alpoge-anon-claude/source/index.html) and [project-zeros report](https://math.mit.edu/~drew/alpoge-anon-claude/project-zeros/index.html). On the unofficial Deicyde mirror, [M40988](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/src/P/M40988.lean#L1-L55) defines the integrated quartic used in §4. [M29208](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/src/P/M29208.lean#L1-L81) distinguishes tests over arbitrary finite sets of primes from the truncated displaced test and defines the Frobenius shares. [M62381](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/src/P/M62381.lean#L1-L100) chooses the ceiling of the square root under imported hypotheses with $0<\delta<1/2$, absorbing the displacement between $4/m$ and $6/m$. [M98999](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/src/P/M98999.lean#L82-L157) uses the unit bound on shares, separately controlling displacement and discarded tail. In (2) top normalization and the uncounted spectrum likewise require separate bounds. No comparison of mirror with tarballs or Lean replay. No number-theory assertion is an input to (1)–(3).
 
 **Decision.** The largest remaining obstacle is a bound on the relative weight of the nonleading eigenvalues of the normalized list at the physical power. The sampling estimate removes a determinant tilt and a matrix inverse for this purpose, but a single rare slow sign can pass every approximation estimate. For $s=2M$ try to prove a strict bound below $10/9$ on (1) at $q=M/B$ on a set of probability greater than the certificate failure budget. A proof must use spatial dynamics beyond the unit column law. Keep [VS292](volume292.md) for arbitrarily small relative losses and [CR292](critic292.md) for the separate matching and vacuum question. Physical contraction, a total interacting match and a simple physical vacuum remain open.
+
+## 6. The same independent columns for every relative loss
+
+Return to the physically shorter $B$ of order $m^{4/5}$ from [VS292 §3](volume292.md), not the longer $M/\log m$ in §2. We can remove determinant sampling for the **relative** loss statement too, retaining a generalized eigenproblem. Assume
+$$
+ \log Z_B\le h\le n=3s^3,\qquad h/B\to\infty,\qquad
+ 0<\epsilon\le1\text{ fixed},\qquad c=\epsilon/4 .
+$$
+Use the independent short rows of §1 with $r=\lceil e^{(1+\epsilon)h}\rceil$. Put
+$$
+ b=\lceil80\beta n B/(ch)\rceil,\qquad a_*=B/2+b.
+$$
+Build the normalized [VS292 §1](volume292.md) matrix from the pinned kernels of periods $2a_*,2a_*+1$, restricting to Gram support as in KS292. With probability at least $1-e^{-\epsilon h/8}$ eventually it has the following **simultaneous** errors:
+$$
+ \begin{array}{ll}
+ \text{relative error in every ordered excited loss and every same-input loss}
+ &\le e^{-ch/(8B)}\quad(k\ge1),\\
+ \text{absolute error in ordinary heat}
+ &\le e^{-h}\quad(k\ge(1+12/c)B).
+ \end{array}                                                       \tag{4}
+$$
+The same-input test uses the ambient compressed operator on true centered vectors as in KS292. It includes arbitrarily long waits. In particular $h=n m^{-0.17}$ and even $B\sim m^{4/5}$ satisfy the assumptions on the even cubes of VS292 given SH170i. The new slab widths remain $O_\epsilon(m^{0.97}\log m)=o(m)$. This uses the short heat at $B$ itself and replaces the factor $16$ in the log number of VS292 pins by $1+\epsilon$ on that choice of $h$. It gives a high-probability simultaneous result without assuming an efficient independent sampler or deterministic certification of each realized span.
+
+Indeed the event of §1 gives $\|A_r-R^B\|\le e^{-ch}$. Let $Q$ project onto the span of the sampled columns $v_x$, $G_0=1_{[e^{-ch/2},1]}(R^B)$ and $H_0=1_{[e^{-ch/4},1]}(R^B)$. Since $(I-Q)A_r=0$, inversion on $G_0$ yields $\|(I-Q)G_0\|\le e^{-ch/2}$. Now use the construction of [KS292 (4)](slabs292.md) on these thresholds. If $\Pi$ projects onto $R^b\operatorname{ran} Q$, then
+$$
+ \|(I-\Pi)H_0\|\le 2e^{-chb/(4B)}=\zeta\le 2e^{-20\beta n},
+ \qquad \|R(I-H_0)\|\le\eta=e^{-ch/(4B)}.
+$$
+The columns of this span are precisely the pinned columns at $a_*$ up to positive scalars. With $g_*=e^{-\beta n}$, KS292 §§3–4 bound the relative errors by $12\zeta/g_*^2+12\eta/(1-\eta^2)$ or $3\eta/(1-\eta)$, giving (4) eventually. There are at most $e^{(1+c/4)h}$ levels in $H_0$, costing at most $8 e^{(1+c/4)h}\zeta/g_*$ in heat. At the first integer $k\ge(1+12/c)B$ the true omitted tail costs $\eta^{k-B}e^h\le e^{-2h}$ and the normalized compressed tail costs at most $(1-2\zeta)^{-k}e^{-2h}\le2e^{-2h}$ by min-max. Both tails subsequently decrease. This proves (4).
+
+**Decision.** Prefer the shorter independent pin construction when testing a vanishingly small loss. Keep the inverse-free read for a strict heat test. No sampling or projection bound here controls the remaining near-unit spectrum.

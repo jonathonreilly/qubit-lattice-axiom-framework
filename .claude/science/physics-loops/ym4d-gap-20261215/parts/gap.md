@@ -5,6 +5,8 @@ lease_until: 2026-12-30T10:13:15Z
 
 ## State of attack
 
+**30 December 2026 UTC, 290.** [GS290 (1)–§4](../../../../../research/mass-gap/ym4d-20261215/followup/gauge290.md), [checks](../../../../../research/mass-gap/ym4d-20261215/followup/gauge290.py). Two vertex rotations and the intervening link reduce the one-link barrier from $2\beta$ to $13\beta/8$ in [AR290 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/angular290.md) for the true stationary Wilson row. Thus even $m^{0.39}$ full conditional sweeps have vanishing integrated cost relative to interval loss on the UV235 running, with no volume ceiling. **Decision.** Prioritize [RS290 (3)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/sources290.md) with $M/m\to A>0$ on every side $s\ge2M$. Partition the spatial links by the first coordinate of the base into consecutive slabs of width $\lfloor\sqrt M\rfloor$ with the last remainder joined to its neighbor. Keep one mixed record through $M$ forward passes. Seek a fixed positive mean loss on the actual predictions at $q\ge1/2$. Test first whether slower directions of a typical cut lie outside those predictions. The two-leg returns have no exponential block cost and fail the gapless product test. The common-mode control of [CB290 §6](../../../../../research/mass-gap/ym4d-20261215/followup/compact290.md) still allows rare collective memory under local estimates. In parallel test its (1a) at $7/6$ on side twice the period, and [MC290 (6)](../../../../../research/mass-gap/ym4d-20261215/followup/critic290.md) on total uniformly integrable matches. No interacting lower, total nontrivial match, unconditional vacuum uniqueness or physical edge is established.
+
 **30 December 2026 UTC, 290.** [RS290 (1)–(5) and separate source steps](../../../../../research/mass-gap/ym4d-20261215/followup/sources290.md), [enumeration](../../../../../research/mass-gap/ym4d-20261215/followup/sources290.py). On a common random cut of a genuine Wilson pair the sum of the losses from opposite-side conditional returns is at most the original one-step squared loss, with arbitrary block sizes. After any wait the comparison allows $M$ whole sweeps at cost at most twice the fixed-interval squared norm loss. **Decision.** Use many parallel slabs and prove a fixed loss after those passes on a positive fraction of masks, retaining each mask through the experiment. Full conditional redraw can erase a massless product for free if the crossing cost is discarded. The return test fails there. No interacting lower, total match, simple vacuum or physical edge has been established.
 
 **30 December 2026 UTC, 290.** [MC290 (8)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/critic290.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/critic290.py). On the same UV235 coefficient, summed conditional variances of the smoothed prediction vanish for every disjoint collection of five-link blocks in either row with the opposite row retained. All individual mean links together also cost a vanishing amount. An altered compact spatial weight separates the noisy criterion from the full gradient bound even at this coefficient. **Decision.** Test the combined two-row singleton refresh lower in (9) on functions of the mean. Preserve the large-period cost for all waits. This remains open along with the total matched interacting construction.
@@ -336,6 +338,9 @@ lease_until: 2026-12-30T10:13:15Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: GS290 given the stationary Perron equation and AR290, with UV235 for the sweep exponent.
+- open: Bound collective return on growing slabs of one common cut in RS290 (3), or the ordinary compact heat of CB290 (1a).
 
 - argued: RS290 given the normalized pair and the specified independent label law.
 - open: Prove a uniform lower on (3) on late predictions with at least half their squared norm left, or on a positive fraction of cuts as in (5).
@@ -2206,6 +2211,8 @@ lease_until: 2026-12-30T10:13:15Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Check all three simultaneous rotations, the lift to a common superlevel and the polynomial Poincaré step of GS290. Do not transfer the Perron factorization to the periodic square root without proof.
 
 - 30 December 2026 UTC. Check conditional independence in RS290 (1) with transported time links. Test the two directions of a block switch and the failure after introducing a crossed interaction in the finite control.
 

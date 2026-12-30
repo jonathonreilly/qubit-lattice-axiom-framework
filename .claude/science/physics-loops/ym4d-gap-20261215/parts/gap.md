@@ -5,6 +5,8 @@ lease_until: 2026-12-30T18:17:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 298.** [SA298 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/seam298.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/seam298.py). On ST227, UF264's collision and CH298, although the two common-array laws approach one another, direct conditional reweighting has log relative second moment $12\beta V-\tfrac32 V\log\beta+O_P(V+\log\beta)$. Adaptive changes of at most $(3-\epsilon)V$ order bits also fail at $q=O(\beta)$. **Decision.** Retire both procedures. Integrate interiors or test intermediate seam tilts, retaining the signed change at [OR263 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/orbit263.md) with fixed margin, or [GA30.5](../../../../../research/mass-gap/ym4d-20261215/followup/activation30.md#limits-and-discrimination). A near-static factor or massless heat remains possible. The physical lower, vacuum simplicity and interacting totality remain open.
+
 **30 December 2026 UTC, 298.** [EL298 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/lists298.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/lists298.py). On PS297's original separate raw endpoint lists, the sufficient replication count at fixed coupling drops from linear in volume to its fourth root. A gauge-invariant gapped comparison with identifying tags loses the signal test below this order. **Decision.** Any volume-free improvement needs more of Wilson than bounded single-link densities and symmetries. For the slowest surviving signal retain [BR298 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/bridge298.md) and test the actual signed seam change of [CH298 (2)](../../../../../research/mass-gap/ym4d-20261215/followup/common298.md). The former preserves relative loss, the latter estimates a ratio without controlling its size. No physical gap, simple vacuum, interacting total match or independent verification.
 
 **30 December 2026 UTC, 298.** [BR298 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/bridge298.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/bridge298.py). Uniformly in **every start**, $M\ge\lceil\beta\rceil+2$, $\beta\to\infty$ with $\beta=O(\log s)$ and $s^3(5/8)^{4q}=o(\log\beta)$, the final unordered sublink pairs of one trajectory preserve $1-o(1)$ of the true variance loss on every invariant reading after every wait. This changes the PS297 record. A stopping row controls the mean plaquette deficit and the joint two-mask law controls small denominators even on planted endpoints. **Decision.** A gapped comparison can fail throughout the growing range if the Wilson deficit is omitted. Keep that input. Seek a uniform absolute posterior spread or the [CH298 (2)](../../../../../research/mass-gap/ym4d-20261215/followup/common298.md) heat bound at one fixed physical aspect. No absolute Wilson lower, nontrivial total match, simple limiting vacuum or independent verification.
@@ -416,6 +418,9 @@ lease_until: 2026-12-30T18:17:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- open: Bound the signed change after integrating the interiors rather than pricing the overlap of raw Boolean assignments.
+- argued: SA298 on CH298, ST227 and UF264 §4 -> importance-weight and sparse-reassignment obstructions on the ordinary thermal ratio.
 
 - open: Absolute Wilson spread at physical distance and the ordinary heat upper, with matching and vacuum selection on the same sequence.
 - argued: EL298 -> fourth-root volume cost at fixed coupling for endpoint lists. The tagged lower is a nonlocal comparison.
@@ -2334,6 +2339,8 @@ lease_until: 2026-12-30T18:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 30 December 2026 UTC. Check the two different gauge actions, the partial masking in SA298 (4), and the split forest in §5.
 
 - 30 December 2026 UTC. Review EL298 on the conditioning of the orbit, exact hidden Haar component in (2), intersection rank cost in (3) and the tags in (4).
 

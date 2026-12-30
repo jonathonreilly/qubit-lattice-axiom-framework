@@ -5,6 +5,8 @@ lease_until: 2026-12-30T15:19:00Z
 
 ## State of attack
 
+**30 December 2026 UTC, 295.** [FR295 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/frame295.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/frame295.py). On the normalized SU(2) row the uniform parity schedule already loses at least $(1-\alpha^2)/18$ on the centered subspace of the stated overlapping path readings. Only sublists of size at most twice the interaction order need private links. Exponentially many winding paths can satisfy this with all longitudinal occurrences shared globally. **Decision.** Move beyond the sublist criterion to charge carried jointly by transverse links. A hidden sign can escape every individual path. The arbitrary survivor, physical heat, total match, simple vacuum and edge remain open.
+
 **30 December 2026 UTC, 295.** [CU295 (2)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/cubic295.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/cubic295.py). The gapped counterexample persists on a $2^3$ spatial $\mathbb Z_2$ cube with four distinct links per plaquette. All seven surviving charged characters have exterior predictors after each allowed erasure. Exact orthogonality removes their slow discrepancy. **Decision.** Test the same mechanism in SU(2) with predictions carrying a full nontrivial winding character, including transverse links. The changed group and collapsed physical volume remain essential limitations. The all-state Wilson lower, nontrivial total match, simple vacuum and edge are open.
 
 **30 December 2026 UTC, 295.** [PM295 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/pins295.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/pins295.py). On SH229, a single finite mixture of normalized Wilson boundary conditions dominates **every** pinned interior pointwise, at log cost $O(\beta r^{48/17})$. This uses arbitrary weights at both ends of a collar. It changes the reference law. A simple massless Gaussian vacuum can saturate the two-field test. **Decision.** Seek a fixed deficit in (5) on the all-family construction or the sharper threshold $1/4$ in (6) on the HM273 space. Neither a comparison with a prescribed periodic reference nor the moment upper, total interacting match, simple vacuum or edge follows.
@@ -386,6 +388,9 @@ lease_until: 2026-12-30T15:19:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- open: Test whether a direction avoiding the FR295 path subspaces still has a definite parity loss or a fixed physical heat cost.
+- argued: FR295 given LP292 (3) -> actual parity lower on a closed span with overlapping paths.
 
 - open: Bound the overlap of the charged predictors of CU295 with the full slow SU(2) band on growing tubes, or exhibit the same erasure obstruction there.
 - argued: CU295 on the exact gauge quotient -> the failure of a converse persists on a cubic geometry with a nontrivial finite-energy multiplet.

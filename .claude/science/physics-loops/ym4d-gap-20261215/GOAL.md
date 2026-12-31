@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**31 December 2026 UTC, 320.** [SB320](../../../../research/mass-gap/ym4d-20261215/followup/bridges320.md) removes the long marked input at fixed physical width. Keep its midpoint reflection and test the full normalized pin. [IS320](../../../../research/mass-gap/ym4d-20261215/followup/selection320.md) limits local selection, even with some extra information. Prefer a whole-row estimate or the signed conditional cost. A microscopic accuracy improvement alone would leave the massless and collapse controls undecided.
+
 **31 December 2026 UTC, 320.** From 2dd5308d and [the comparison](prior/round320.md), [DT320](../../../../research/mass-gap/ym4d-20261215/followup/diagonal320.md) removes the need for a near-unit retained set. Compare complete pins with adaptive selection and test the last conditional response. A terminal parity defeats bounds from partial rows. Separately keep the same physical marking across arbitrarily separated windows and demand a total nonzero match.
 
 **31 December 2026 UTC, 319.** [SL319](../../../../research/mass-gap/ym4d-20261215/followup/labels319.md) preserves every later power with one short ordinary law on its stated inputs. Sparse deletion of entries fails even for accurate lists. Attack the diagonal test (13) at the compact aspect. Separately use [MC319](../../../../research/mass-gap/ym4d-20261215/followup/marks319.md) for a common marked comparison across cutoffs. A collapsing sign can survive accurate representation alone. Reverse course if a comparison would admit that sign at the compact threshold.

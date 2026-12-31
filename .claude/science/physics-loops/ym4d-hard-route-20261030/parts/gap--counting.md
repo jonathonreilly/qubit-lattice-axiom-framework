@@ -183,3 +183,39 @@ criterion with the finite grid at each smaller rate. The missing
 direction is an upper bound on a s for fits, or a direct proof
 of the grid estimates. All these implications refer to the
 same given extraction. No interchange of its limits.
+
+03:07 UTC. Pushed eec5b40259. The first test of the operator proof
+had a bundle script syntax error. Top2 failed on a reserved binder,
+Row1 on MemLp.congr, Gauge1 on local continuity registrations. Fixed
+these and the unused section variables. Top3, Row2 and Gap1 passed.
+Gap1 includes all 15 new results on actual Wilson boxes. Replay5
+requested. If V is spatial volume, m = exp(−3βV) and c = 2m/(1+m).
+On every valid spatial rectangle and β > 0 each excited ratio is
+at most 1−c < 1. Orthogonality is to the explicit half spatial
+weight. The two-dimensional combination with a top eigenvector makes
+this sufficient for every other slot. It also rules out a second
+top eigenvector. On a cube of side L a slope s ≥ 3 with
+c(s−3) ≥ 18βL³+log 2 suffices by the short trace. This estimate
+costs exponential time in V.
+
+Try narrowing the range of the temporal gauge integral on the
+six-cube. The three directions and two parities give six matchings.
+The sign moment method should bound the ratio of upper to lower
+comparisons by exp(1944 β²). If this is ≤ 7/5, the relative error
+after rank-one subtraction is ≤ 1/6. Try bounding the square sum of
+the excited ratios using the same relative error and thus the trace
+at 3. Test β ≤ 1/80, which would extend the interval checked here.
+
+03:10 UTC. Replay5 passed. 303 axiom reports, same warning prefix.
+SHA256
+
+- Check.lean 5bf64bd6b7c8721c2fc6350ba6f42d99de8708200cd009dcd84d5920292c7967
+- Check.log 21ac95e976b595665899df1ddef85e86a2f0a4c7772c6e195aa90358b312c4db
+
+[WilsonGap](../lean/Thermal/WilsonGap.lean) uses the actual gauge
+average for every positive β. For V sites there are 3V edges.
+The guarantee on c goes to zero at fixed β as V grows. On side
+2n even the loose requirement 18β(2n)³ < s ≤ n/36 would force
+β n² < 1/5184. Thus this particular sufficient estimate for s
+cannot certify RankFits at calibrated cutoffs. The loss comes from
+taking the worst endpoints across an entire spatial slice.

@@ -492,3 +492,43 @@ local_bound
 No bounded partition ratio, gap, continuum input or small β is
 assumed. The bound is poor for simultaneous growth of β and q.
 Next identify what this controls under the true law.
+
+## 09:28 UTC · Exact loss for a moved endpoint
+
+[HalfRatio](../lean/oblique/WilsonPlaneHalfRatio.lean),
+[PathRatio](../lean/oblique/WilsonPlanePathRatio.lean),
+[Deficit](../lean/oblique/WilsonPlaneDeficit.lean) and
+[Short](../lean/oblique/WilsonPlaneShort.lean) passed with eleven
+reports. Cleaned up the retained-field arguments and the explicit
+positive factors in cancellation. All 49 modules up through Short
+built together with 144 reports.
+
+Take the near plane at 5 and the far plane at 5+H, N=8q, q≥2.
+Write S(X,Y) for the integrated path between them. If T changes
+the outgoing links at one near site and R± are the half weight
+ratios, predict_half and wall_unit prove
+
+    E[R± | X,Y] = g(X,Y) = S(TX,Y)/S(X,Y),   E[g²] = 1.
+
+Indeed, at fixed boundaries each side integrates to the same
+positive path under reflection. The two boundary densities are
+related by g². The ratio of weights for the entire torus is R−R+.
+By splitting the long path at time 7, R+ only needs [5,7].
+The product ratio uses [3,7] and splitting there shows R− only
+needs [3,5]. The independent trial gives their product expectation
+as E[E[g|X]²]. Hence identify proves
+
+    d = E[(g−E[g|X])²]  for t=2.
+
+Second calculation of the normalization. Write S(X,Y)=a(X)u_X(Y)
+with u_X of unit Haar norm in Y. Integration over Y leaves
+a(TX)² for the true squared ratio and a(TX)² times the squared
+inner product of u_X and u_TX for the predicted square. Haar
+invariance in X gives the unit normalization. Thus d prices the
+change of the conditional law of the far wall when one near site
+is rotated. This statement concerns normalized positive paths.
+
+Next extend to products of moves without a separation condition
+or a new packing argument. The compensated action on wall functions
+f is g times f after the change. It preserves the norm. Approximate
+each g by its conditional mean. Check growth in the number of moves.

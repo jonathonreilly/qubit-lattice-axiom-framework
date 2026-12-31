@@ -960,3 +960,47 @@ every sufficiently large m passes eventually in both parameters.
 The inner volume uses the odd half-period family when L is odd.
 This is an exact conditional result. All conditions on the continuum
 data and the required finite-list estimate are open.
+
+## 10:24 UTC · Verify and test the fixture's centered moments
+
+At db99592d4 the scoped check regenerated the 491 prior sources in
+their groups and verified the 119 new modules with 311 matching axiom
+reports individually and grouped, 1900 reports overall. Kernel replay
+and combined imports passed. Log /tmp/ym4d-plane/log/suite-even.log.
+The conditional equivalence by itself earns no closure. The proved
+input is one-plane recovery. Try it directly on the periodic smears
+and centered products of the fixture, for compactly supported tests
+on opposite sides of coordinate 2. Target a vanishing absolute error
+at fixed spacing for replacing the joint expectation by the product
+of the two conditional expectations integrated over a single slice.
+The two independent limits of scalar moments in ContinuumLimitFor do
+not assert stress matching. Never identify the two.
+
+Test wrapping first. At a temporal barycenter one half-step before
+zero the base is −1 and the latest possible link origin is 0. At
+a spatial barycenter exactly at zero the whole plaquette lies on
+the wall. Use the integer lifts of all face bases and a compact
+support bound to include periodic images exactly once. Stop this
+argument if the count or any coefficient bound depends on volume.
+
+## 10:28 UTC · Integer cover of the periodic smear
+
+[Lifts](../lean/oblique/WilsonPlaneLifts.lean),
+[Bary](../lean/oblique/WilsonPlaneBary.lean) and
+[Periodize](../lean/oblique/WilsonPlanePeriodize.lean) passed.
+The inverse of the lift uses Euclidean division, also at negative
+coordinates. A compact support bound on each barycenter gives a
+finite box of integer bases at fixed K. Reindexing the periodic
+sum exactly gives the finite sum of plaquette energies times test
+values, with all face directions kept. Fixed product extensionality,
+real casts and an implicit summation filter. Removed an unused simp.
+
+[Signed](../lean/oblique/WilsonPlaneSigned.lean),
+[Windows](../lean/oblique/WilsonPlaneWindows.lean) and
+[LiftRead](../lean/oblique/WilsonPlaneLiftRead.lean) passed. With
+all bases in [−n,n], tests on x₂≥0 use only link origins at times
+0 through n+1, tests on x₂<0 use −n through 0 modulo the period.
+Translate the layout by 5 to use the existing slab convention.
+Each energy in the lift is read by the same four slots even when
+some sites coincide. Added the nonzero period and decidability
+instances and qualified the energy and field move.

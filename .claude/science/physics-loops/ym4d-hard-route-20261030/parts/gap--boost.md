@@ -56,3 +56,36 @@ main or ai/execution in the mirror. The methodology blobs were missing
 here. Used the local methodology snapshot at 72bfea1c6181f50f7460b160146fe87e6921645e
 for research procedure and the existing part format. No lab scripts
 available in this checkout. No change to shared registries or standing.
+
+## 23:48 UTC · The energy projection
+
+[ChargeBoost](../lean/oblique/ChargeBoost.lean),
+[ChargeProject](../lean/oblique/ChargeProject.lean) and
+[ChargeInterval](../lean/oblique/ChargeInterval.lean) passed Lean 4.33.1,
+with the sa-ym4-lean-3932084a fixture and Mathlib. The 12 axiom
+reports used only propext, Classical.choice and Quot.sound. Logs
+in /tmp/ym4d-charge.WBFPRX/log with final suffixes nma2_0qq,
+umulbkyz and i5coyjra. Initial drafts failed on a missing explicit
+translation, filter syntax and conversions of indicator functions
+and the identity operator. Fixed before commit.
+
+For any of the fixture's HermitianScalarTheory representations, let
+S and T denote translations along the first space axis and in time.
+If S(x)ψ = ψ for all x, then the boost B(b)ψ is fixed by
+T(t) S(cosh(b)x) with x = t/sinh(b) and b positive. Hence
+
+    ‖T(t)ψ − ψ‖ ≤ 2 ‖B(b)ψ − ψ‖.
+
+The right side tends to zero. This uses neither an invariant band under
+boosts nor continuity at a varying vector. With any energy-momentum
+measure satisfying the fixture's IsEnergyMomentumMeasure, take t = 1/u.
+The time phase differs from one throughout 0 < p₀ < u. Thus the only
+spatially invariant vector in that projection is zero. If there is time
+motion, the cone and the countable union of finite positive bands give
+a nonzero finite band. No use of stress dynamics so far.
+
+Next test the derivative of a time-smeared charge on low energy inputs.
+A direct derivative of the translation orbit may be unbounded. Instead
+truncate the norm of its spectral multiplier before taking a limit.
+The plan is to use this to estimate the off-diagonal charge from
+a higher time derivative and the separation between two energy sets.

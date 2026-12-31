@@ -1342,3 +1342,54 @@ Junction.relative at both occurrences in
 the ratio and the estimates unchanged. The corrected individual
 module passed with three reports and no warnings. Failure log in
 /tmp/ym4d-plane/log/suite-shrinking.log.
+
+## 11:10 UTC · From coordinates to a gauge invariant
+
+Take two forward plaquettes Aᵢ=(i,2) and Bᵢ=(i,3) with the same
+origin, i=0 or 1. Try the single mixed observable
+
+    J = Σᵢ [τ(Aᵢ⁻¹ Bᵢ) − τ(Aᵢ) τ(Bᵢ)].
+
+It tests the contraction of the two nonscalar parts with time
+index 2 and spatial index 3. The Bᵢ lie wholly in the patch.
+First check the trace expression, exact gauge invariance and
+the support of the spatial coefficients. Then pass the bound
+to J and check whether the predictor can also be chosen gauge
+invariant. A local lattice representative does not identify a
+continuum momentum density or the four-plane mark.
+
+## 11:12 UTC · A gauge-invariant predictor on the shrinking patch
+
+[Contract](../lean/oblique/WilsonPlaneContract.lean) checks that
+the displayed expression is the sum over three paired nonscalar
+coordinates for each i. Both loops transform by the same
+conjugation. Cyclicity gives exact invariance at every field.
+[SpatialLeg](../lean/oblique/WilsonPlaneSpatialLeg.lean) checks
+that each B coordinate is bounded by one, is read by the patch
+at every radius ≥1 and factors through R. If the six scaled A
+coordinate errors each have squared norm at most D, then
+[MixedBound](../lean/oblique/WilsonPlaneMixedBound.lean) gives
+
+    E[(R(w J))²] ≤ 36 D.
+
+Use Cauchy for the three terms of each i and then the squared
+triangle bound for the two i. [Nested](../lean/oblique/WilsonPlaneNested.lean)
+proves the pointwise tower formula for nested Wilson projections
+and preservation of gauge invariance. Thus the predictor is
+exactly E[w J | patch]. [Current](../lean/oblique/WilsonPlaneCurrent.lean)
+gives Tangent.shrinking_current. With the scaling and radius
+above, for every fixed k and w=K^k, uniformly in m≥0,
+
+    E[(E[w J | X,Y] − E[w J | patch])²] → 0.
+
+All five modules passed individually. Fixed group types, spatial
+support rewrites and the identifier of a projection axiom report.
+This is an estimate for a gauge-invariant single-site insertion.
+The error is relative to the prediction from two full planes,
+an absolute mean square. No lower bound on the signal follows.
+Physical normalization by a power of the inverse spacing and the
+identification with a continuum stress insertion remain open.
+
+Before this extension the corrected combined build at 4d18f48e1
+passed kernel replay and joint imports for all 178 new files with
+425 reports. See /tmp/ym4d-plane/log/suite-qualified.log.

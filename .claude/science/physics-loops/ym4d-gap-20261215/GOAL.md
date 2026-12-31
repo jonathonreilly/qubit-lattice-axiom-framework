@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**31 December 2026 UTC, 321.** [PL321](../../../../research/mass-gap/ym4d-20261215/followup/matching321.md) gives a positive local list for every phase mixture on its annulus inputs. Use a common reflected matrix to test for missed vectors. Keep the unselected vacuum and the nonstatic test separate, since levels approaching zero can disappear from the latter.
+
 **31 December 2026 UTC, 321.** From d2446335 and the [prior comparison](prior/round321.md), [OP321](../../../../research/mass-gap/ym4d-20261215/followup/pin321.md) removes a growing fixed set of terminal links from the thermal test. Use its capped log to avoid a large diffuse tail. A hidden sector retained by the earlier row can still defeat the test, so target the ordinary law of the remaining log ratio, keeping the common normalization.
 
 **31 December 2026 UTC, 320.** [OP320](../../../../research/mass-gap/ym4d-20261215/followup/prefix320.md) limits the cancellation available to DT320 (3). Change to the signed one-sided average or a complete prescribed pin. [AS320](../../../../research/mass-gap/ym4d-20261215/followup/score320.md) removes trial densities from both tests. Target the joint conditional response through the final links. A bound on a restricted patch, a fitted mark or exact reconstruction alone permits a global slow state. Preserve the nontrivial total matching and unselected vacuum questions separately.

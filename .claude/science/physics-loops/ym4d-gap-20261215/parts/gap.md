@@ -5,6 +5,8 @@ lease_until: 2026-12-31T05:17:00Z
 
 ## State of attack
 
+**31 December 2026 UTC, 311.** [UD311 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/unique311.md), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/unique311.py) and [SD311](../../../../../research/mass-gap/ym4d-20261215/followup/drift311.md). Conditional on the ordinary .79 seed at sufficiently large even $M$ and its working inputs, $\log Z(t;l)\le C(l/t)^3 e^{-ct/M}$ for $l\ge2t,\ t\ge C_0 M$. This gives GA30.5 with $\delta=0$ at large fixed logarithmic coefficient when $M/m\to A_0>0$. A reflected mark bounds the local total variation of the reflection average. Time mixing removes the average and gives uniqueness among stationary Gibbs laws at every qualifying cutoff. **Decision.** Keep the ordinary test as one sufficient input for these conclusions, without assuming all Gibbs laws are symmetric. Seek $Z(M;(2M)^3)\le10/\sqrt{79}$ via the integrated spectrum [JK311 (8)](../../../../../research/mass-gap/ym4d-20261215/followup/jump311.md) or a strict weighted purity margin in [MP311](../../../../../research/mass-gap/ym4d-20261215/followup/metric311.md). Test [FM311](../../../../../research/mass-gap/ym4d-20261215/followup/match311.md)'s native mixed Gram at its actual amplification cost separately. The physical Wilson margin, total interacting construction, unconditional vacuum simplicity and gap remain open.
+
 **31 December 2026 UTC, 311.** [FM311 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/match311.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/match311.py). On UV235, SF309 and TC310 with enlarged delays, scalar pairs separated from each other and the reflection plane by at least fixed physical $a>0$ recover the signed six-face column with $O(j^{-2})$ error. There are common physical tuples with nonzero differenced fourth cumulant and mixed third moment at every sufficiently large stage. **Decision.** Test the native mixed Gram including the exponential coefficient cost. Neither qualitative approximation nor nonzero cumulants select interaction. Massless Wick squares pass, and a hidden static sign survives. Nontrivial interacting totality, a simple vacuum and a physical edge remain open.
 
 **31 December 2026 UTC, 311.** [SD311 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/drift311.md), [interval proof](../../../../../research/mass-gap/ym4d-20261215/followup/drift311.cpp), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/drift311.py) and [primary readings](../../../../../research/mass-gap/ym4d-20261215/followup/sources311.md). An ordinary purity of $79/100$ at sufficiently large even $M$ on side $2M$ now suffices for uniform contraction at every later side and arbitrary wait. The changed shift weights and four separate entropy costs go beyond the SG267 obstruction. The even massless grid fails the new purity but passes the one-orientation signed surrogate. **Decision.** Keep the ordinary test. Seek $Z(M)\le10/\sqrt{79}$ via JK311 (8) or strict purity above .79 with the metric in MP311 (1) at fixed positive $M/m$. No interacting Wilson margin, nontrivial total match, unselected simple vacuum or physical edge is established.
@@ -572,6 +574,9 @@ lease_until: 2026-12-31T05:17:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: UD311 given SD311, DP256 and CR141 -> GA30.5, fixed-cutoff stationary Gibbs uniqueness and local comparison without prior Gibbs reflection symmetry
+- open: Prove the compact ordinary test on one interacting matching path, or the weaker early and vacuum estimates separately, and construct the total matched space.
 
 - argued: FM311 given enlarged UV235, SF309 and TC310 -> conditional fixed-distance signed column and extrapolation cost
 - open: Bound the native mixed Gram at the accuracy needed after coefficient amplification, and identify a total interacting completion.
@@ -2615,6 +2620,8 @@ lease_until: 2026-12-31T05:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check UD311 on the change of aspect, pressure accounting, arbitrary link marks under doubling, large-volume DLR entropy before any cutoff change and time mixing before removing the reflection average.
 
 - Check FM311 on simultaneous delays, support margins, connected subtractions, the order of analytic continuation and depth limits, and the common physical tuple.
 

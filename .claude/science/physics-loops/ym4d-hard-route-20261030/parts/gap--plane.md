@@ -1332,3 +1332,13 @@ frame one layer from a plane. The scalar trace, the physical
 stress normalization and prediction over a fixed physical time
 remain open. Fixed simplification, an extra tactic and a
 reciprocal inequality in the small-angle and scaling proofs.
+
+## 11:09 UTC · Combined elaboration
+
+At 5e887e003 the 178-file batch failed to elaborate one simp
+argument. The import set also exposes Response.relative. Qualified
+Junction.relative at both occurrences in
+[Quadratic](../lean/oblique/WilsonPlaneQuadratic.lean). This leaves
+the ratio and the estimates unchanged. The corrected individual
+module passed with three reports and no warnings. Failure log in
+/tmp/ym4d-plane/log/suite-shrinking.log.

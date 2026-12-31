@@ -14,8 +14,8 @@ variable (d : Step) (j : Fin 3) (dy : 0 < d.y)
 variable (β : ℝ) (bp : 1 ≤ β) (small : 160 * (β*d.y) ≤ 1)
 
 theorem weight_ratio (i : Fin 4) (x : Site N) (U : Field G N) (b : Bool) :
-    relative ct β (moveLeg d j i b) x U = Real.exp (β * change d j i x U b) := by
-  simp only [relative,ContinuousMap.coe_mk,weight,← Real.exp_sub,change]
+    Junction.relative ct β (moveLeg d j i b) x U = Real.exp (β * change d j i x U b) := by
+  simp only [Junction.relative,ContinuousMap.coe_mk,weight,← Real.exp_sub,change]
   congr 1
   ring
 

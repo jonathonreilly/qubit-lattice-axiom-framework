@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**31 December 2026 UTC, 317.** [PS317](followup/score317.md) and [checks](followup/score317.py) bound physical purity through a single bounded score class or an unrestricted odd polynomial Gram on two Wilson circles. The proposed upper fails on the growing early-lag and compact-coordinate massless controls. The physical-lag upper is open.
+
 **31 December 2026 UTC, 317.** [LC317](followup/critic317.md), [PC317](followup/positive317.md) and [checks](followup/positive317.py) retain exterior pairings on a positive fixed-width collar of logarithmic degree per link at logarithmic running. The identification with a total interacting field remains open.
 
 **31 December 2026 UTC, 317.** [TM317](followup/transfer317.md) and [checks](followup/transfer317.py) allow unresolved clusters in two positive mixtures. The Wilson cost on the initial disk depends on the order of the size limits. The physical tail estimate is open.

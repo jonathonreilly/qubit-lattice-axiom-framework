@@ -792,3 +792,87 @@ a limit of increasingly many lattice samples at once.
 Removed an unused premise, an excess tactic and an unfolding
 error. Next check actual lattice heights, finite positivity
 and the precise passage through refinement.
+
+## 19:40 UTC · Finite Wilson realization and the sparse question
+
+[LocalGrid](../lean/oblique/WilsonShearLocalGrid.lean) and
+[LocalSquare](../lean/oblique/WilsonShearLocalSquare.lean)
+passed individually. Use lag 2s(n) + i L.t(n,h) with the
+same integer tick for every term of a fixed grid. The pulse
+fits on common walls eventually. Its form is exactly Q(Y)
+for the signed sum Y of conditional predictions. In
+particular it is nonnegative despite cancellation.
+
+Try to weaken the required number of successful orders.
+At a chosen dyadic charge radius S compare the majorant
+directly at heat times u below one, between one and 16t
+and beyond 16t. In the middle use u⁸Q(u) bounded from
+the sixth power law, so the cost is at most a constant
+times t⁴/S² when D≥6. In the last range expect a cost
+of order S² t⁶ V(8t). Try S=2^m t², m fixed from the
+early cost. Thus a single sufficiently small t¹⁰ Y_j
+could give an explicit exclusion interval. This would
+give a sparse relative test without using a long lattice
+time or an exponential threshold.
+
+## 19:44 UTC · An explicit lower energy bound and sparse local test
+
+[LocalCharge](../lean/oblique/WilsonShearLocalCharge.lean),
+[LocalEdge](../lean/oblique/WilsonShearLocalEdge.lean),
+[LocalSparse](../lean/oblique/WilsonShearLocalSparse.lean),
+[LocalTest](../lean/oblique/WilsonShearLocalTest.lean) and
+[LocalConverse](../lean/oblique/WilsonShearLocalConverse.lean)
+passed individually. Use Rotation J for the energy axis A
+with exponent D≥6 and the same curl and cone data as before.
+Choose m with
+
+    max(J.B,2 V(1/2) 16⁴) ≤ floorW(J) 2^(2m).
+
+By single_edge, if t¹⁰ V(8t) ≤ floorW(J)/(128·8⁶·2^(2m))
+at t=2^j, then every positive energy is at least
+1/(4·2^m t²). For u<1 the majorant proof needs the full
+power 2D. The attempt to replace it by 12 used the wrong
+inequality direction there. For 1≤u≤16t one can use power
+12, and for 16t≤u power 8. The last two estimates use
+u⁸Q(u) ≤ 128 x⁶ V(x) at 2x≤u, by the support line and
+the sixth power bound. By filtered_edge the same exclusion
+holds with V(8t) replaced by 16 Y_j + 17 ε_j.
+
+Let G(n,j,i) be the reflected pair on the above grid. Let
+Y(n,j) be the same form as Y_j applied to G(n,j,·).
+For all sufficiently large fixed j, assume a nonnegative
+common multiple w(n,j) of these pairs tends as n→∞ to the
+corresponding continuum probe values for i=0,…,2t⁴.
+The condition Wins asks for arbitrarily large j, each
+admitting arbitrarily fine n, with
+
+    t¹¹ Y(n,j) ≤ G(n,j,0).
+
+No division or matching at late separations. The successful
+refinements can be different at every j. This condition
+implies Gap A. Conversely, given spectral support and
+D(1)>0, Gap A implies eventual success in j and then n.
+Fixed a missing include, a variable power simplification
+and beta reduction in the sum limit. This is a conditional
+reduction. Both matching and the finite inequality remain
+open. Test next the sensitivity to small growing modes.
+
+## 19:46 UTC · Why the order of limits matters
+
+[LocalGrowth](../lean/oblique/WilsonShearLocalGrowth.lean),
+[LocalWrap](../lean/oblique/WilsonShearLocalWrap.lean) and
+[LocalOrder](../lean/oblique/WilsonShearLocalOrder.lean) passed
+after limit, rewrite and positivity proof fixes. For comparison,
+put L_n=1+2^n log 2 and g_n(r)=exp(−r)+exp(r−L_n). On the
+interval from zero to L_n this is symmetric under reflection
+about L_n/2. Its Hankel form is a sum of two nonnegative
+squares. It tends to exp(−r) at every fixed r. At all large
+fixed j it eventually passes the test as n→∞. On n=j≥1
+it always fails. Indeed the exponentially small return mode
+in the short grid has response at least exp(t log 2), by
+the tangent inequality at one and Bernoulli's inequality.
+The filtered value is then at least one. This is a moment
+example only. It has no Wilson or stress realization here.
+An exact finite inequality for one growing order at each
+refinement would need an additional argument before using
+gap_iff_wins.

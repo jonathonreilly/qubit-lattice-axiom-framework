@@ -5,6 +5,8 @@ lease_until: 2026-12-31T03:13:28Z
 
 ## State of attack
 
+**31 December 2026 UTC, 309.** [GP309 (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/gaussian309.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/gaussian309.py). The ordinary log heat is comparable to the negative log Laplace transform of a cumulative squared prediction change on one true history. The raw experiment discards a spanning tree exactly and costs at most $576(2s^3+1)\beta^2/U$ in additive upper error at precision $U$. For the separate two-crossing experiment, the initial graph estimate includes long cycle closures. **Decision.** Test one simultaneous small event on all remaining chords. The early GA30 bound needs only logarithmic probability cost of the indicated size. A strict one-cube estimate via OR263 would reach all late units. A massless gas fails the early test and a hidden sign still passes it. No suitable full Wilson upper, physical loss, interacting totality or vacuum simplicity has been proved.
+
 **31 December 2026 UTC, 309.** [SF309 §§1–4](../../../../../research/mass-gap/ym4d-20261215/followup/six309.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/six309.py). Given the enlarged finite lists and the UV235 construction, the equal six-face and magnetic columns have the same limiting energy profile yet different mean squared momentum divided by energy squared, $1/3$ versus $5/9$, uniformly in the indicated shrinking relative bands. **Decision.** The magnetic readings alone cannot give this rotational scalar identification. Test the equal combination by common reflected Grams with the native trace at fixed separations. Fixed-stage nonzero energy in this conditional subspace leaves interacting totality, the unselected vacuum and the full physical lower edge open.
 
 **31 December 2026 UTC, 309.** [AT309 (1)–(5), common choices and readings](../../../../../research/mass-gap/ym4d-20261215/followup/turn309.md) and [rational checks](../../../../../research/mass-gap/ym4d-20261215/followup/turn309.py). Moving a layer inside the true normalized Wilson pair controls eighteen final non-cofacial links when each has a private endpoint or together they have twenty. The prediction cost vanishes at UV235 and physical separation for every normalized unit including arbitrarily late survivors, for pools with $\log(1+N)=o(\beta)$. **Decision.** This rules out the arbitrary unary obstruction on these sets. Shared drives can still cancel and the three-link price fails at nineteen. Keep the true arm variation while testing the whole-row heat, since a prior-history mode remains invisible. Nontrivial total matching, vacuum simplicity and full physical loss remain open.
@@ -542,6 +544,9 @@ lease_until: 2026-12-31T03:13:28Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: GP309 on N8 and the normalized finite Wilson law -> two-sided full heat and pressure costs
+- open: Bound the joint low-prediction event on all chord histories strongly enough for OR263 or GA30 plus a separate vacuum argument.
 
 - argued: SF309 given the UV235, RB143i, GL143i, MS143i and MT200 inputs and simultaneous finite lists -> discrimination of scalar candidates
 - open: Prove joint identification on fixed physical boxes, totality and the physical edge.
@@ -2539,6 +2544,8 @@ lease_until: 2026-12-31T03:13:28Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check GP309 at the half-kernel gauge projection, innovation likelihood signs, two independent alternative predictions and uniform multiplicative noise comparison.
 
 - Check SF309 on temporal faces, mixed curl symbols, energy windows and passage to the same unselected construction.
 

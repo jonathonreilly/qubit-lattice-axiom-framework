@@ -876,3 +876,114 @@ example only. It has no Wilson or stress realization here.
 An exact finite inequality for one growing order at each
 refinement would need an additional argument before using
 gap_iff_wins.
+
+## 19:48 UTC · Verification at 82b435203bc807253fa0c932b4dd10fe056d5d17
+
+The scoped suite passed for 52 heat and 741 oblique files.
+Same baseline groups and receipts as at debff4ca. All 94
+new modules passed individually and imported together.
+Fresh combined compilation and LeanChecker replay passed.
+The 259 new axiom reports agree with the individual runs.
+2341 reports overall, same standard three axioms. Paths
+under /tmp/ym4d-ward.RVuf7z with SHA-256 follow. The
+previous replay log, joint import log and batch source at
+89607870 have copies under probe/.
+
+    1659fea77cca07205b0add3a644963c0bf2bfcc51a0a612ede0bb491b8dbfad4  log/suite-local.log
+    89cf26aad830dc858c1d40c3a59037114ee4e5d5f5b34bbd1997b9cb38e8ab7e  log/replay-ShearBatch.log
+    89fd4968a10c1791e5938434ca6ace540425ea6e6a6ae8ccd8804296f43e43fb  log/import-all.log
+    c49246a05c5f3bbf0abbfbdffadf236a07a48368915d29d51b0ffbe4c6b31996  out/ShearBatch.lean
+
+Separately short.py formed the bend coefficients by binomial
+expansion of the real part of (√x+i√(1−x))^(2t²), then
+rescaled and raised to t². On orders zero through two, exact
+arithmetic checked 219 identities, 195 comparisons in the
+low band and 24 growing modes. See log/short.log. The sum
+of the absolute values of the pulse coefficients takes 620
+bits already at order two. Try to control the complete form
+directly in the Wilson law with no charge for the individual
+coefficient sizes. An upper bound at long lattice separations
+might then suffice under the short grid matching premise.
+
+## 19:50 UTC · Transfer polynomial inequalities through common walls
+
+For a grid with even lattice spacing write x for translation
+through half a tick. Try the polynomial, nonnegative for
+every real x if the E<0 case is also controlled,
+
+    exp(−t/2) + x^(2(b+M)) − x^(2b) p(x²)²,
+
+where b=t⁵ and M=2t⁶. Against a positive Hankel form
+starting b ticks before distance one, the middle term is
+the pair at distance 1+t. This would replace the whole
+signed form by two ordinary readings even before taking
+limits. Need all real x, a degree budget and common walls.
+[Minimum](../lean/oblique/WilsonShearMinimum.lean) passed.
+Peel off the minimum of a nonnegative real polynomial and
+divide out a double root. This permits induction using only
+positivity of the moment functional on squares. Fixed syntax
+of a typed existential.
+
+## 19:53 UTC · An unconditional long to short Wilson bound
+
+[Positivity](../lean/oblique/WilsonShearPositivity.lean) and
+[Moment](../lean/oblique/WilsonShearMoment.lean) passed.
+The polynomial functional is specified on monomials by
+g(i). Its nonnegativity on squares of degree ≤d in the
+base polynomial suffices on every nonnegative polynomial
+of degree ≤2d. The minimum argument carries a polynomial
+square factor through the induction. No finite-volume
+transfer diagonalization is used.
+
+[Spectral](../lean/oblique/WilsonShearSpectral.lean),
+[Envelope](../lean/oblique/WilsonShearEnvelope.lean) and
+[Hankel](../lean/oblique/WilsonShearHankel.lean) passed.
+For y=x²>0 split by t⁴ log y ≥ −1/2. There p(y)²≤y^M,
+including y>1. Below that threshold y^b≤exp(−t/2)
+and p(y)²≤1. Zero is direct. The proposed polynomial
+has degree at most 2(b+M). For lattice half tick l and
+g(i) at lag 2a+i l with a≥4, the common walls need
+a+(b+M)l+depth+4≤B+1. The weighted sum on the grid of
+g(2b+2i) is then at most g(2(b+M))+exp(−t/2)g(0).
+Fixed degree, logarithm and monomial lemma uses.
+
+Next try grids with s=2b l and tick 2l, so ordinary lags
+are exactly 1/2 and 1+t in units of 2s. With a bound on
+the earlier pair, a single relative late drop might now
+suffice under just short matching. The absolute bound
+on the actual Wilson late pair is still the hard step.
+
+## 19:55 UTC · Signed coefficients eliminated from the Wilson upper bound
+
+[Aligned](../lean/oblique/WilsonShearAligned.lean),
+[Late](../lean/oblique/WilsonShearLate.lean) and
+[Near](../lean/oblique/WilsonShearNear.lean) passed after
+qualifying Moments.row and repairing an integer inequality.
+Let G(r) be the ordinary reflected block pair at lag 2rs.
+For s≥8, s=2t⁵ l and lattice tick 2l, if the block fits at
+(1+t)s with four spare sites, ordinary gives
+
+    0 ≤ Y(n,j) ≤ G(1+t) + exp(−t/2) G(1/2).
+
+Here the upper inequality is ordinary. The lower one uses
+the same common walls as as_square, which states eventual
+positivity for each fixed order. The spacing is automatic
+eventually on clocks reading 2^(n−k) at each 2^(−k).
+No continuum data entered the finite upper inequality.
+
+With these clocks, [gap_of_late](../lean/oblique/WilsonShearNear.lean)
+uses the short matching Grids and the continuum charge,
+curl, spectral and cone data for sufficiency. Seek constants
+0<κ<1 and C, independent of the mesh. At arbitrarily fine
+n seek a single arbitrarily late m with room on the torus,
+
+    G(1/2) ≤ C G(1), and
+    G(m+1) ≤ κ G(m)  or  G(m+1) ≤ κ^m G(1).
+
+The half comparison is required with either alternative.
+No normalization or absolute bound on G(1) is needed.
+The backward recursion applies to this same block. For
+fixed j it supplies G(1+t) ≤ κ^t G(1) when m≥1+t.
+The moment argument now supplies Wins without matching
+G(1/2), G(m) or G(m+1). This leaves the actual uniform
+relative drop and the half comparison open.

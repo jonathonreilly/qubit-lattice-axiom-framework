@@ -700,3 +700,95 @@ the exponential alternative with strict slack. Fixed induction
 dependence and positivity arguments. All individual checks
 passed. No lower bound on the observed Wilson contraction
 uniformly in the refinement has been obtained.
+
+## 19:32 UTC · Verification at 896078703427172d6edfa62b508f4806b7a96903
+
+Full scoped suite passed. Matched all 52 heat and 726 oblique
+sources to git, reused the unchanged 35 groups as described at
+debff4ca and rebuilt the combined ShearBatch. All 79 new modules
+passed individually and imported together. The 220 new axiom
+reports agree in both builds. All 2302 reports use at most
+propext, Classical.choice and Quot.sound. Fresh combined
+LeanChecker replay and joint signature check passed. This
+covers heat and oblique only. Scratch paths under
+/tmp/ym4d-ward.RVuf7z with SHA-256 follow.
+
+    fc77105dab2b25c25c1ac885b3e7cf1a2cfc56540d63546c92c89051054c121f  log/suite-probe.log
+    89cf26aad830dc858c1d40c3a59037114ee4e5d5f5b34bbd1997b9cb38e8ab7e  log/replay-ShearBatch.log
+    62a98cd2f61fce494ceb8c75818cb16375070b2430137b9f0c4e7930ac8c08fc  log/import-all.log
+    a2ff2907f6604e53cf70aeee3d2a482bf0d81480b51f46ff10a792415d51a200  out/ShearBatch.lean
+
+In lag.py a separate implementation expanded the two by two
+moment minors by a Vandermonde formula, including zero and
+growing modes. Checked 10206 identities by exact arithmetic.
+Of 87480 choices of weights, constant, ratio and last lag,
+77403 failed both tests, 4497 passed only the absolute one,
+none passed only the fractional one and 5580 passed both.
+All passing examples obeyed the full early envelope. See
+log/lag.log. These are diagnostics on moment sequences.
+They do not establish any decay property of the Wilson measure.
+
+## 19:34 UTC · Test a fixed range of physical separations
+
+The diagonal test still needs information from arbitrarily
+large Wilson boxes in physical time. Try a calculation using
+only translates at separations in [1,3]. A naive replacement
+of x by 1−c(1−x) has large absolute value at x=0 for c>2.
+Use F(x)=(2x−1)² instead. Its j-fold iterate has degree 2^j,
+maps [0,1] into itself, fixes 1 and has derivative 4^j there.
+With N=n·2^j, seek to prove
+
+    (F^[j](exp(−E/(2N))))^(2n) → exp(−2^j E).
+
+Then the squared norm of a signed combination of translates
+within one half unit could recover arbitrary late readings.
+Compare its norms at separations one and two for a fixed
+fractional drop. Take the refinement limit first at each
+fixed polynomial. No stability in polynomial order is expected.
+Decisive test for this route is whether both the matching and
+the proposed finite inequality can use the fixed interval,
+without assuming anything about an unknown late Wilson pair.
+
+## 19:35 UTC · Sharper plan, no second limit
+
+Use t=2^j, h=1/(2t⁵), f=F^[2j], c(x)=f(x)^(2t²).
+Then c has degree at most 2t⁴. All evaluations of the
+ordinary pair use times 1+i h in [1,1+1/t], with only
+one accumulation point over the sequence of tests.
+At E≤t expect
+
+    exp(−2tE) ≤ c(exp(−h E)) ≤ exp(−tE).
+
+Use F(x)≤x⁴ for x≥1/2. The loss 1−F(x)≤4(1−x)
+should keep every iterate in that range and give the
+lower estimate. At E>t pay exp(−t/2) V(1/2) instead.
+This would make it sufficient to match short pairs,
+at fixed j before passing to growing j. Seek a criterion
+using ratios within each grid so a common normalization
+can cancel when the limiting probe is nonzero.
+
+## 19:38 UTC · Extrapolation from a shrinking neighborhood
+
+[LocalTime](../lean/oblique/WilsonShearLocalTime.lean),
+[LocalBand](../lean/oblique/WilsonShearLocalBand.lean),
+[LocalSignal](../lean/oblique/WilsonShearLocalSignal.lean),
+[LocalError](../lean/oblique/WilsonShearLocalError.lean)
+and [LocalDecay](../lean/oblique/WilsonShearLocalDecay.lean)
+passed individually. Write p(x)=f(x)^(t²), c=p² and
+b_i=[x^i]p. The form
+
+    Y_j = Σ_{0≤i,k≤t⁴} b_i b_k D(1+(i+k)/(2t⁵))
+
+equals the integral of exp(−E) A² c(exp(−hE)) for the one
+fixed probe of amplitude A. At low energy the planned
+bounds hold. At all energies 0≤c≤1. With
+ε_j=exp(−t/2) V(1/2), Lean verifies
+
+    D(4t) − ε_j ≤ Y_j ≤ D(t) + ε_j.
+
+In particular t⁸Y_j→0 iff t⁸D(t)→0 along t=2^j. This
+calculation uses neither an analytic extension premise nor
+a limit of increasingly many lattice samples at once.
+Removed an unused premise, an excess tactic and an unfolding
+error. Next check actual lattice heights, finite positivity
+and the precise passage through refinement.

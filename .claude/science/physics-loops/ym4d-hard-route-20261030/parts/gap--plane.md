@@ -704,3 +704,34 @@ positive β and a>0, universal proves
 
 simultaneously for all p,y. The cᵢ are continuous and the finitely
 many rotations rᵢ are independent of p. No size estimate here.
+
+## 09:56 UTC · Eliminating the latest time link
+
+[Reader](../lean/oblique/WilsonPlaneReader.lean),
+[Bundle](../lean/oblique/WilsonPlaneBundle.lean),
+[Replace](../lean/oblique/WilsonPlaneReplace.lean),
+[Expose](../lean/oblique/WilsonPlaneExpose.lean),
+[Gauge](../lean/oblique/WilsonPlaneGauge.lean),
+[Integrate](../lean/oblique/WilsonPlaneIntegrate.lean),
+[Average](../lean/oblique/WilsonPlaneAverage.lean) and
+[Predict](../lean/oblique/WilsonPlanePredict.lean) passed with
+nineteen reports. Fixed a local instance collision, type aliases
+in the slot and integral proofs, the continuity of a Boolean
+choice and pointwise identification inside Fubini.
+
+A Reader is one continuous expression on a compact Hausdorff
+parameter space and a fixed finite collection of SU(2) slots.
+The parameters, the link supplied to each slot and any constant
+slots may vary with the box. The support can always be reduced to
+at most the number of slots. Exposing a link as a free argument
+removes all occurrences from that support.
+
+Suppose all observed origins are at times ≤t, t>5, t+1 before Y.
+A gauge change at the tip of a time link at t fixes all other
+observed links and both walls. Average this transformation over
+the group. Invariance of the Wilson weight and of Haar, followed
+by Fubini, replaces that argument by a fresh Haar variable inside
+the observable without changing the two-wall prediction. The
+one-wall prediction factors through this projection. Thus last_time
+eliminates the link with exact equality of the two losses, including
+for observations without gauge invariance.

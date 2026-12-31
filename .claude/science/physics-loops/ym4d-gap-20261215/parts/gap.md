@@ -5,6 +5,8 @@ lease_until: 2026-12-31T03:13:28Z
 
 ## State of attack
 
+**31 December 2026 UTC, 309.** [IG309 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/independent309.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/independent309.py). At every opposite-record pair up to null sets, independent Wilson crossings pay an exponential volume penalty after optimal gauge alignment. A coupling delivering the latent Gaussian certificate of GP309 (8) for GA30.5 or bounded pressure needs conditional log rank at least of order $s^3\log s$, even when the favorable contribution is rare. On logarithmic running, if a sufficient bounded-cost coupling exists, a label of this log size also represents it to fixed slack. **Decision.** Retire independent latent alignment and lower-rank compression for this certificate. This is no lower bound on heat. Prioritize GP309 (10) on $s=2t$, $t/m\to A>0$, with $U/(\beta^2s^3)\to\infty$. Prove $2F_{\times,U}+2\eta\le\log(50/41)$ uniformly for OR263 or seek the joint low-cost event at GA30.5. Keep CV309 and the SF309 fixed-distance cross-Grams on the same tuning. Full physical loss, the interacting total construction and the simple unselected vacuum remain open.
+
 **31 December 2026 UTC, 309.** [GP309 (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/gaussian309.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/gaussian309.py). The ordinary log heat is comparable to the negative log Laplace transform of a cumulative squared prediction change on one true history. The raw experiment discards a spanning tree exactly and costs at most $576(2s^3+1)\beta^2/U$ in additive upper error at precision $U$. For the separate two-crossing experiment, the initial graph estimate includes long cycle closures. **Decision.** Test one simultaneous small event on all remaining chords. The early GA30 bound needs only logarithmic probability cost of the indicated size. A strict one-cube estimate via OR263 would reach all late units. A massless gas fails the early test and a hidden sign still passes it. No suitable full Wilson upper, physical loss, interacting totality or vacuum simplicity has been proved.
 
 **31 December 2026 UTC, 309.** [SF309 §§1–4](../../../../../research/mass-gap/ym4d-20261215/followup/six309.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/six309.py). Given the enlarged finite lists and the UV235 construction, the equal six-face and magnetic columns have the same limiting energy profile yet different mean squared momentum divided by energy squared, $1/3$ versus $5/9$, uniformly in the indicated shrinking relative bands. **Decision.** The magnetic readings alone cannot give this rotational scalar identification. Test the equal combination by common reflected Grams with the native trace at fixed separations. Fixed-stage nonzero energy in this conditional subspace leaves interacting totality, the unselected vacuum and the full physical lower edge open.
@@ -544,6 +546,9 @@ lease_until: 2026-12-31T03:13:28Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: IG309 on finite Wilson single-link conditional laws -> cost of low-rank coupled latent signals for GP309 (8)
+- open: Bound the actual path statistic in GP309 (10) after all cycle closures or reach the GA30 pressure upper with separate vacuum and matching inputs.
 
 - argued: GP309 on N8 and the normalized finite Wilson law -> two-sided full heat and pressure costs
 - open: Bound the joint low-prediction event on all chord histories strongly enough for OR263 or GA30 plus a separate vacuum argument.
@@ -2544,6 +2549,8 @@ lease_until: 2026-12-31T03:13:28Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check IG309 at the selected link, uniform shell bound, conditional orbit density, tilted rare-event measure and representation upper.
 
 - Check GP309 at the half-kernel gauge projection, innovation likelihood signs, two independent alternative predictions and uniform multiplicative noise comparison.
 

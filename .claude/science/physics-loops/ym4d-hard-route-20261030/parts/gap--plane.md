@@ -461,3 +461,34 @@ entropy with W. This needs no thermal convergence. Next implement
 the actual moves. Since their trial mean ratios should be below one,
 the multiplier must be 1+δ(1−ratio), with the sign opposite to an
 ordinary mixture of changes of variables.
+
+## 09:26 UTC · The local Wilson estimate
+
+[Rotate](../lean/oblique/WilsonPlaneRotate.lean),
+[Insert](../lean/oblique/WilsonPlaneInsert.lean),
+[Uniform](../lean/oblique/WilsonPlaneUniform.lean),
+[Stake](../lean/oblique/WilsonPlaneStake.lean) and
+[Local](../lean/oblique/WilsonPlaneLocal.lean) passed with 14 reports.
+Qualified gauge and send, fixed extensionality, instance scope,
+a tokenization of absolute value, a cast and a cancellation.
+
+At each site x of the seam, multiply its four outgoing links on
+the left by an arbitrary fixed tuple r. Write R_x for the ratio of
+new to old Wilson weights. For the trial on strips of width t let
+
+    d = 1 − trial(R_x),     C = exp(160 |β|).
+
+By translation d is independent of the site and seam. Each R_x has
+true mean one and |1−R_x|≤C by the 80-face bound. On a set of at
+least N³/25 origins, no plaquette meets two changed origins.
+The multiplier ∏(1+δ(1−R_x)) is admissible by integration at one
+origin at a time. Take δ=d/(4 C²), so every factor is positive.
+The log estimate log(1+u) ≥ u−2u² for |u|≤1/2 gives expected log
+gain at least d²/(8C²) per site. For N=4qt≥12 and β>0 this proves
+local_bound
+
+    q d² ≤ 12800 β C².
+
+No bounded partition ratio, gap, continuum input or small β is
+assumed. The bound is poor for simultaneous growth of β and q.
+Next identify what this controls under the true law.

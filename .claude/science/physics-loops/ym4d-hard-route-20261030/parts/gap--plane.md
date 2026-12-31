@@ -1527,3 +1527,47 @@ that spatial radius 3 suffices for the translated four-plane
 mark difference with lags 3 to t, using time range [5,t+6].
 Fixed a constant in the finite sum, unfolded the window at
 the base case and supplied the predicate decision for filtering.
+
+## 11:29 UTC · Actual curvature grid, finite spatial extent
+
+[ZeroPatch](../lean/oblique/WilsonPlaneZeroPatch.lean),
+[PatchScore](../lean/oblique/WilsonPlanePatchScore.lean) and
+[LocalLags](../lean/oblique/WilsonPlaneLocalLags.lean) pass.
+Take the conditional mean g of M(−a)−M(−b) given the patch
+of radius 3q+3 at time zero. This is a continuous gauge-invariant
+trial. Its evidence equals E[g²], including at zero. Translate
+the endpoints to 5 and 5+H and reflect to positive lags. The
+score loss equals the error in patch_cylinder. For every positive
+β and fixed w and t, uniformly in 3≤a,b≤t and H≥4q+2 on N=2H,
+
+    w² [ C(2a)−2 C(a+b)+C(2b) − evidence(g) ] → 0 as q→∞.
+
+[LocalGrid](../lean/oblique/WilsonPlaneLocalGrid.lean) and
+[GridPrice](../lean/oblique/WilsonPlaneGridPrice.lean) pass.
+For every fixed cutoff with L>1 and β>0, grid length m and
+scale w, let P_q be the U-weighted evidence sum using these
+trials and D_q=9! C₄+72 S−P_q. Given ε>0, for all sufficiently
+large q, for all sufficiently large volume exponents j,
+
+    0 ≤ w² (D_q − D_m) < ε,
+
+where D_m is the previous full-plane shortfall at the same m.
+Here q denotes the patch parameter and m the grid exponent.
+The support radius can be fixed before increasing the volume.
+The conditional mean itself still uses the finite-volume law.
+
+[LocalCriterion](../lean/oblique/WilsonPlaneLocalCriterion.lean)
+then checks the precise quantifiers under the same open continuum
+hypotheses. One m≥3, frequently a cutoff i, some q depending on i,
+then frequently a volume j passing the list with D_q suffices
+for the threshold 1/(4 R(8+m+r)). Given a gap and support,
+eventual passage holds in m, i, q, j in that order. The conditional
+equivalence gets no credit toward proving passage. The estimates
+on the finite Wilson law precede it and need no spectral input.
+Qualified the Dyadic namespace and the transverse factor.
+
+The precommit diff caught reuse of the existing Score filename.
+Restored the counterexample module byte for byte from f5da3d36d
+and named the new module PatchScore. Recompiled both and the
+affected imports through LocalCriterion. No overwritten version
+was committed.

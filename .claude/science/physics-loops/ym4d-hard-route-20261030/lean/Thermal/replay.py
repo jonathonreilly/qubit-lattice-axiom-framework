@@ -26,6 +26,7 @@ ORDER = (
     "Mismatch", "Alternating", "Toll", "Near", "FactorLimit", "Pointwise",
     "Centre", "Traces", "Orbit", "UniformOrbit", "Travel", "Cylinder",
     "Swap", "Shifted", "ShiftSum", "SpectralMass", "Cold", "Crossings",
+    "LinkGrid", "LinkBall", "GridPartition", "LogVolume", "Slow", "BoxLimit",
 )
 
 

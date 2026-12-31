@@ -1,7 +1,11 @@
 lead: OpenAI/GPT-6/configured ym-thermal-1230
-lease_until: 2026-12-31T06:30Z
+lease_until: 2026-12-31T03:48Z
 
 ## State of attack
+
+**Open.** The [handoff](#handoff) gives the unresolved estimate.
+[Proof guide](../lean/Thermal/README.md#counting-excited-states).
+Latest complete verification below under [One excitation at fixed spatial size](#one-excitation-at-fixed-spatial-size).
 
 2026-12-31 02:46 UTC. Starting from astra/mass-gap-laptop
 6a02f9ad002fb6dec6045c5f455d04211c335daa in a separate sparse worktree.
@@ -456,3 +460,115 @@ the antisymmetrized tensor product of T^t with itself, using I−swap,
 is 4 times the sum over i < j of (λᵢ λⱼ)^(2t), which equals
 2(Z(2t)² − Z(4t)). The direct term has squared norm Z(2t)².
 This also checks the factor 96 = 6 × 8 × 2. Same author, no review.
+
+## One excitation at fixed spatial size
+
+03:44 UTC. Pushed e05caebd74. Grid1 failed on the integrability
+transport and an inferred indicator. Grid2 checked the Haar mass
+and partition argument. Partition the eight real components of the
+SU(2) matrix using bins of width 1/β. Two entries of the same cell
+give β times link loss at most 2. Left translates of this loss ball
+cover the group. There are at most (2 ceil β + 1)^8 translates, so
+each has Haar mass ≥ exp(−40 log β) for log β ≥ 1. On their common
+product around the identity each face has β times cost ≤ 32.
+With four links and six plaquettes per spacetime site this gives
+log Z(t) ≥ −352 V t log β, V the spatial volume. Taking the
+long-time limit bounds 1 + S(3) by exp(1056 V log β).
+
+For each r>0 try t≥3 with
+(1056 V+64) log β ≤ r t and (1056 V+64) t² log β ≤ δ β.
+The time window was checked in Grid2. The first inequality makes
+S(2t) small if all ratios are at most exp(−r). The second should
+keep S(2t) above 1/42. Testing the combined argument.
+
+03:46 UTC. Grid3 checked the positive lower bound, but failed to
+rewrite the logarithm in error_budget since Z was folded. Provided
+its type explicitly. Replay9 in progress.
+
+**Relation to earlier work.** git grep for fixed boxes, volume,
+side, weak coupling, gap collapse, centre shifts and their variants
+in library, parts and lean at 6a02f9ad00 and in the cached
+origin/main 8b11ae2bb95e research/mass-gap and lean. An initial broad
+regex search was killed, replaced by single-threaded git grep and
+a Python filter. In particular
+
+- [SMALL-BOX](../library/gap-avgcurv-max.md) at lines
+  224–227 uses decay of the fixed-box gap as a premise.
+- [The fixed cube analysis](../library/gap-solve25-astra62.md#the-thermal-traces-of-the-complete-fixed-cube)
+  at lines 174–190 gives a much more detailed hand argument for
+  a cluster of eight near-vacuum levels. This work uses the dimension
+  of the matrix space and the integrated determinant to address
+  just the first excited level, including rectangular boxes. It
+  neither imports nor verifies the proposed eight-level asymptotics.
+- [The hand comparison](../library/gap-strong-edge-astra62.md)
+  at lines 13–27 reaches larger β with different bounds. The factor
+  of 25 compares only the endpoint of strong_gap with fixed_gap in
+  Lean. No best known range or priority claim.
+
+The source search is a comparison of scopes. The proofs for the
+ordinary lattice box depend on the explicit Wilson definitions and
+Mathlib. No previous physics estimate is treated as an axiom.
+
+03:48 UTC. Replay9 passed on the assembled local source with
+Lean 4.33.1, 411 distinct theorem reports, only propext,
+Classical.choice and Quot.sound. All 79 warnings inherited as
+checked by the replay guard. No external library rebuild or
+independent scientific audit. SHA256
+
+- Check.lean a6453180bed3a9e3d586fa29df058de845753628442f75c8fa02f6cbec482337
+- Check.log c0d18d2c3e9f98cfda9e1e9a531037c6d8619e25a925ffb8705e826826e780f0
+
+A separate source comparison found all 43 added proof module bodies
+in the checked file, each exactly once. They contain 161 theorem
+declarations. Corrected the comparison script's tree selection
+after the first inventory counted existing modules too.
+Checked the local Markdown targets and the numerical margins of
+the matching, shift and Haar estimates with rational arithmetic.
+
+[BoxLimit](../lean/Thermal/BoxLimit.lean) proves the following.
+On each valid fixed periodic spatial rectangle R, every positive
+finite β has a strictly positive ordinary Wilson lattice gap.
+For every ε > 0, at all sufficiently large β the gap on R is
+less than ε. The key step is
+[slow_ratio](../lean/Thermal/Slow.lean), which shows the presence of
+an actual positive excited ratio above exp(−ε) by increasing the
+time while keeping the volume fixed. No neutral-sector conclusion.
+
+## Handoff
+
+**Hardest unresolved estimate here.** On one calibrated extraction
+show dⱼ/aⱼ ≥ m > 0 infinitely often, or use the slightly weaker
+quantifiers in best_gap. The rate concerns the ordinary Wilson
+spectrum. The field conclusions would apply only to the scalar
+extraction. The common-field and all-group obligations in the
+[contract](../library/cmtev-contract-r8.md#01-done-the-clay-contract)
+also remain open.
+
+**Assessment of the available steps.**
+
+- The finite-count test still needs bounds on the low-energy levels.
+  The new polynomial short trace pays an exponential in V log β.
+  At side 2n, even its log grows cubically in n. The allowed slope
+  in RankFits is at most n/36. Improving the tail alone leaves the
+  first levels uncontrolled.
+- The six-cube estimate uses small β. The single-product estimate
+  at large β loses powers of the spacing even on side six.
+- Shifting the two ends yields a lower bound on the integrated
+  squared determinant. The physical trace test needs an upper
+  bound. The shift proof also absorbs the error using a time window
+  with a box-dependent constant. It gives no simultaneous estimate
+  at side proportional to inverse mesh.
+- Existence of the pressure crossings does not bound their increments.
+  [Location](../lean/ShortSteps/Location.lean) identifies the missing
+  delay. Taking further algebraic consequences of the thresholds or
+  changing the small fixed coupling endpoint leaves this unresolved.
+
+**Next decision.** The most direct new input would be control of the
+crossed term at growing size. For t comparable to inverse mesh on side
+4t, bound the integral of the squared determinant divided by Z(2t)²
+from above. The physical problem is to show that the two ways of
+pairing the ends are close for the weighted cylinders, with all
+electric sectors present. The identity alone supplies no such
+concentration. Before reusing fixed-box arguments test the dependence
+of every constant on the side. In particular the fixed-cube hand
+estimate (14) cited above has side-dependent constants.

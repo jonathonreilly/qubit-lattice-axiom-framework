@@ -268,11 +268,59 @@ No such upper bound has been proved here.
   with $3k\le n^3$. The proof compares the identity slice with
   alternating centre signs. It gives no upper bound on the gap.
 
+## Weak coupling on a fixed box
+
+Fix a periodic spatial box $R$ with each side at least three. Write
+$V$ for its number of vertices, $Z(t)$ for the ordinary partition
+function with time period $t$ and $S(t)$ for the sum of the $t$th
+powers of its excited eigenvalue ratios. Then
+[fixed_box_limit](BoxLimit.lean) gives, for each $\varepsilon>0$,
+
+$$
+0 < \operatorname{gap}_{\mathrm{lattice}}(\beta,R) < \varepsilon
+\qquad\text{for all sufficiently large }\beta .
+$$
+
+The threshold depends on $R$. Holding $R$ fixed in lattice units
+while shrinking the mesh makes its physical size shrink. The result
+leaves the gap in the physical large-volume limit open.
+
+1. For any two slices, [Orbit](Orbit.lean) proves at least one of the
+   eight spatial centre translates of the first is outside the gauge
+   orbit of the second. Otherwise the relative gauges have trace zero
+   at the origin for each distinct pair, yielding eight independent
+   $2\times2$ matrices over $\mathbb C$. Compactness gives a positive
+   minimum cost $\delta_R$ for at least one choice of translate.
+2. For the kernel $K_t$ of $T^t$, set $A=K_t(u,v)K_t(x,y)$ and
+   $B=K_t(u,y)K_t(x,v)$. A simultaneous shift of $u,v$ preserves $A$.
+   [Shifted](Shifted.lean) shows that some such shift makes
+   $B\le e^{-\beta\delta_R/t}$. The squared determinant integrates
+   to $2(Z(2t)^2-Z(4t))$ by [Swap](Swap.lean) and
+   [SpectralMass](SpectralMass.lean). Thus [Cold](Cold.lean) gives
+
+   $$
+   96 Z(4t) \le 91 Z(2t)^2 + 30 e^{-2\beta\delta_R/t}.
+   $$
+
+   For each fixed $n\ge3$, [Crossings](Crossings.lean) gives
+   $P_n>\log(1+1/22)$ at sufficiently large $\beta$ and proves
+   existence of all the [first crossings](../ShortSteps/Ladder.lean).
+3. For $\log\beta\ge1$, [LogVolume](LogVolume.lean) gives
+   $\log Z(t)\ge-352 V t\log\beta$ and
+   $1+S(3)\le e^{1056 V\log\beta}$. With $C=1056V+64$,
+   [Slow](Slow.lean) gives $S(2t)>1/42$ for integer $t\ge3$
+   satisfying $C t^2\log\beta \le \delta_R\beta$.
+   Taking $t$ large enough also to have $C\log\beta\le\varepsilon t$
+   forces an individual ratio above $e^{-\varepsilon}$ by the bound
+   on $S(3)$. Both conditions hold for a suitable $t$ at late $\beta$
+   on each fixed box.
+
 ## Replay
 
 Run `python3 -B replay.py --memory 10240 /path/to/new-directory` from here
 with the lab Lean wrapper. The optional limit is in MiB and selects one
-thread. The default ran out of memory on this build. The directory receives the entire generated source
+thread. The default ran out of memory on this build. The directory
+receives the entire generated source
 `Check.lean` and the unmodified `Check.log`. The script appends all local
 proofs in order to the pinned [ShortSteps bundle](../ShortSteps/bundle.py),
 which omits unfinished Stage0 roadmap declarations. Its

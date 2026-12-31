@@ -5,6 +5,8 @@ lease_until: 2026-12-31T03:13:28Z
 
 ## State of attack
 
+**31 December 2026 UTC, 309.** [AT309 (1)–(5), common choices and readings](../../../../../research/mass-gap/ym4d-20261215/followup/turn309.md) and [rational checks](../../../../../research/mass-gap/ym4d-20261215/followup/turn309.py). Moving a layer inside the true normalized Wilson pair controls eighteen final non-cofacial links when each has a private endpoint or together they have twenty. The prediction cost vanishes at UV235 and physical separation for every normalized unit including arbitrarily late survivors, for pools with $\log(1+N)=o(\beta)$. **Decision.** This rules out the arbitrary unary obstruction on these sets. Shared drives can still cancel and the three-link price fails at nineteen. Keep the true arm variation while testing the whole-row heat, since a prior-history mode remains invisible. Nontrivial total matching, vacuum simplicity and full physical loss remain open.
+
 **31 December 2026 UTC, 309.** [CV309 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/collision309.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/collision309.py). With the angular, reflection, DLR and pressure inputs of VG264, $Z_{15n/32}^2/Z_{15n/16}\le K<2$ gives $\operatorname{Var}(\Pi f)\le C_K(\ell/n)^2\operatorname{Var}(f)$ even for singular local readings and every stationary Gibbs law. This gives a simple unselected vacuum with the indicated total buffered match. **Decision.** Test the same two-circle mean as BR308 above one half by a fixed margin at this aspect ratio. A collapsing level can still pass. Seek the complementary early negative log upper per physical volume, and challenge SC308 with actual arm variations. Neither Wilson upper, the interacting total match, vacuum simplicity itself nor full physical loss is established.
 
 **31 December 2026 UTC, 308.** [RV308 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/renyi308.md) and [integer certificate](../../../../../research/mass-gap/ym4d-20261215/followup/renyi308.py). Given the indicated angular, pressure and total bounded matching inputs, a one-cube ratio $Z_{n/2}^3/Z_{3n/4}^2$ strictly below two with a fixed margin suffices for the unselected simple vacuum. **Decision.** Test this ordinary partition ratio on the same tuning as BR308. A frozen sign reaches equality and the scalar comparison fails at collision order. In parallel use the actual Wilson unary factors to attack SC308 beyond seventeen. Neither pressure upper, full loss, the matched interacting construction nor vacuum simplicity itself is established.
@@ -538,6 +540,9 @@ lease_until: 2026-12-31T03:13:28Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: AT309 on LE308 and SC308 rotated deletion and UV235 tuning -> last conditional disclosures
+- open: Control the entire preceding history on every normalized survivor, or bound the ordinary heat at the physical scale.
 
 - argued: CV309 given VG264 geometry, VM263 concentration and VP263 pressure inputs -> invariant component and unselected match
 - open: Establish the compact and low-temperature pressure bounds on the same physical tuning, plus nontrivial total matching and whole-complement loss.
@@ -2529,6 +2534,8 @@ lease_until: 2026-12-31T03:13:28Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check AT309 at incident-face overlaps, rotated deletion, Haar partitioning and the exponent for private ends.
 
 - Check CV309 at the moving thresholds, shortening of the disagreement trace, pressure exponent and passage to rare unbounded readings.
 - 31 December 2026 UTC. Challenge the reconditioning on earlier path links by gauge fibers in LB306, including the last link in the middle, closed paths and adapted orders.

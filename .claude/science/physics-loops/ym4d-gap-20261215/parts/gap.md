@@ -5,6 +5,8 @@ lease_until: 2026-12-31T04:17:00Z
 
 ## State of attack
 
+**31 December 2026 UTC, 310.** [PC310 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/count310.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/count310.py). A single randomized integer record at each queried Wilson crossing gives a relative comparison of the full stationary Dirichlet forms and an absolute log swap error at most $-4\log(1-e^{-6\beta N})$, $N=3s^3$. The separate matrix (5) uses only polynomial arithmetic, no unknown Perron function. Every nonzero normalized loss is reproduced to relative error at most $6e^{-10\beta N}$. **Decision.** Use the finite matrix to attack an actual weighted heat inequality on $s=2t,\ t/m\to A_0>0$ or all-side first loss $\ge c/m$. The size is exponential and the normalized weights could still hide a sign. Full loss, a nontrivial interacting total match and a simple vacuum remain open.
+
 **31 December 2026 UTC, 310.** [TC310 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/twocut310.md) and [integer certificates](../../../../../research/mass-gap/ym4d-20261215/followup/twocut310.py). Under the stated imported geometry and pressure assumptions, the two ordinary collision means $\alpha,\rho$ from the same $n/2,n,n,n$ pair suffice for the quadratic invariant bound if $(12\alpha-\rho)/11\ge1/2+\epsilon$ uniformly. The short cut alone suffices at $\alpha\ge21/40$. The leading norm now needs only agreement on each fixed string of cells. **Decision.** Test the linear combination on the interacting tuning with $m=o(n)$. Keep the earlier GA30 estimate and a total positive-buffer match separate. A collapsing positive level still passes the vacuum test. Neither a Wilson margin, an interacting total construction, unconditional vacuum simplicity nor full loss is proved.
 
 **31 December 2026 UTC, 310.** [EC310 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/code310.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/code310.py), with [RB310 (1) sharpened at the returning row](../../../../../research/mass-gap/ym4d-20261215/followup/reflect310.md) and [updated enclosures](../../../../../research/mass-gap/ym4d-20261215/followup/reflect310.py). On logarithmic running and $s\ge cm$, a deterministic record of log alphabet $O(s^3\log s)$ costs $O((\log s)/M+e^{-3s^3 b})$ times the interval loss for any centered late unit, and $O(s^{-2})$ additive upper error on log heat via the two-band swap. The earlier-heat error for the reverse bound now uses only $G_{2j}-G_{2t}$. **Decision.** Retire rare large temporal displacements as the sole hiding place on the compact cube. Bound the retained table including rare small-displacement cells. Known estimates still allow a nearly frozen sign there. No interacting totality, vacuum simplicity or positive physical lower edge follows.
@@ -556,6 +558,9 @@ lease_until: 2026-12-31T04:17:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: PC310 on the ordinary projected Wilson transfer -> relative spectral loss and heat comparison at a single step
+- open: Control the weighted matrix (5) uniformly by excluding a near-invariant nonconstant direction, or establish the full heat threshold at physical scale.
 
 - argued: TC310 given CV309, VP263, VI263, VM263 and VG264 -> half-period sufficient tests for the quadratic invariant bound
 - open: Prove a TC310 margin on the same tuning as the nontrivial positive-time identification and exclusion of arbitrarily small positive energies.
@@ -2574,6 +2579,8 @@ lease_until: 2026-12-31T04:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check PC310 on the conditional count normalization, endpoint gauge projection, exchange symmetry, polynomial cutoff, top division and the smallest possible physical loss.
 
 - Check TC310 on two conditional laws of possibly vanishing mass, the limiting forbidden-slab norm, the common pressure normalization and the unit cap on every ordinary weight.
 

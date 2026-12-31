@@ -5,6 +5,8 @@ lease_until: 2026-12-31T11:18:18Z
 
 ## State of attack
 
+**31 December 2026 UTC, 318.** [SH318 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/outside318.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/outside318.py). On the named rectangle and frame inputs, the one-step gap on the entire centered invariant space is at least $\exp(-C s^3\beta^{-.42})$ on even $s\ge128L$, $L$ the dyadic ceiling of $\sqrt{\beta\lfloor\beta^{.21}\rfloor}$. Both the future vertex variation and an interior Haar derivative require the signed color contraction. **Decision.** A hidden sign of loss $\exp(-s^3\beta^{-.41})$ no longer fits, but $\exp(-s^3/\sqrt\beta)$ still fits. Give priority to an integrated comparison retaining the actual signal and eliminating spectator cost. More powers of $\beta$ alone will not settle physical contraction.
+
 **31 December 2026 UTC, 318.** [CW318 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/window318.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/window318.py). For fixed window radius $w$, integer $r\to\infty$ with $r=o(b)$, the log loss of the four-window affinity at period $b$ lies between the central log purity cost at $b$ and $1+8w/r$ times that cost at $b-6w-2r$. Uniform in side and coupling. **Decision.** Keep the windows even for GA30 at tiny purity. Test the entire simultaneous Gram with the true Wilson measure, without a cap on the change of density. The comparison alone passes with hidden slow states. The absolute .79 lower, total interacting match and unselected vacuum remain open.
 
 **31 December 2026 UTC, 317.** [PS317 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/score317.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/score317.py). At $s=2b$, $b/m\to B$, $\beta\asymp\log m$, test $E H\ge .85$ for every admissible bounded polynomial in the four fixed-width windows at $d=b/2$, $K=20$, $M=1$. It suffices for the ordinary .79 seed. A passing seed implies the polynomial test at a sufficiently large fixed multiple of its size on UD311. The upper fails at growing early lags on ES314 and in the compact-coordinate massless test. **Decision.** First test $G-5uu^\top\succeq0$ for the entire odd polynomial span in (5) on two independent Wilson circles. This drops the pointwise constraint. Keep all mixed terms on the true law, including poorly conditioned directions. A proof insensitive to the lag is excluded. Compare TM317 on the remaining complex tail. Unselected vacuum simplicity, nontrivial total identification and the physical upper remain open.
@@ -642,6 +644,9 @@ lease_until: 2026-12-31T11:18:18Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: SH318 on the HS300, SH300, CF300, WT300 and PR176i inputs -> smaller extensive exponent on the entire centered invariant space
+- open: control the loss of the actual surviving signal uniformly in spatial volume
 
 - argued: CW318 on the ordinary normalized Wilson transfer -> relative window cost even at exponentially small central affinity
 - open: prove the absolute compact purity lower on an interacting matched trajectory
@@ -2733,6 +2738,8 @@ lease_until: 2026-12-31T11:18:18Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check SH318 at the longer prefix, two projections, type I vertex rotation, type II interior derivative and all imported order-sixteen estimates.
 
 - Reconstruct CW318 at both four-cycle placements, the direction of the relative entropy, and the change of physical time at fixed side.
 

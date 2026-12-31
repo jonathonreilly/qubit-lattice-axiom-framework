@@ -61,12 +61,23 @@ For any certified $A\ge L$, put $\tau=1/A$ (here $L\ge1$). Then $(1-c/\tau)_+\le
 
 Take even $b$ with $b/m\to B>0$ for inverse spacing $m$. Fix $j,\epsilon$ and $q$ **before** testing at spatial side $2qb$ and a common coupling for all sides at this cutoff. Require $(2j-1)(1-g)^{q-1}<10/\sqrt{79}-1$ for the sharp threshold route, or use AH313 (5) with its own thermal prefactor for the second rate. The angular and ordinary heat estimates then imply the full all-wait bound and the ordered-limit consequences of AH313 §4 on its stated inputs. The even massless Bose grid there has excess $>.126$ at $M=qb$, excluding either sufficient premise at the required aspect. The [CG313](contrast313.md) sign at the wrong aspect and the false redraw experiment in [the source tests](sources313.md) exclude two shortcuts.
 
-Here is an explicit price for the $16$-trial test. Assume $P_{16}\le7/20$, so AH313 applies at $\tau=100/261$ and slack $\delta=1/20$. Write $d=1-\rho_1^b$. If $d<1/100$, then $a(2-d)=a+z\le1$ gives $a\le100/199$. In the first case of AH313 (3) one has $d\ge\delta\tau$. In the second case keep the factor $a^{-2}$ in the last line of AH313 §2. Either way, also if $d\ge1/100$,
-$
- d\ge d_*=(199/100)^2\,\delta^2 \tau(1+\tau)/16,\qquad
- Z_{10000b}-1\le\left[\frac{261/100}{13/20}-1\right]e^{-9999d_*}
-               <1/8<10/\sqrt{79}-1 .
-$
-Thus one explicit sufficient aspect here is $s/b=20000$. The runner verifies the exponential comparison by a lower Taylor sum for the reciprocal. This large aspect is an obstacle to proving the sufficient input in a theory with many surviving excitations. A shorter aspect cannot be substituted without changing the estimate.
+### Reducing the spatial price with the two sign weights
 
-**Decision.** The explicit threshold for fixed replication cannot be improved from positivity alone. The aspect cost of (1) near its sharp threshold is large. Prefer the second rate when its slack allows, or attack the ordinary purity directly. One particular open Wilson target is $P_{16}\le7/20$ at fixed $b/m$ and $s/b=20000$ with $A=261/100$ and $\delta=1/20$. Prove this on the interacting path or show a surviving family defeats it. Neither the bound, a nontrivial interacting total match nor the physical gap is established. No number-theory claim enters. Main and open PR searches for Wilson repeated midpoint affinity and Wilson rejection moments threshold returned no matches.
+Assume $P_{16}\le7/20$, so AH313 applies at $\tau=100/261$ and slack $\delta=1/20$. Write $d=1-\rho_1^b$. We can use
+$$
+ \boxed{\quad d\ge1/800,\qquad
+ Z_{2560b}-1\le\left[\frac{261/100}{13/20}-1\right]e^{-2559/800}
+               <1/8<10/\sqrt{79}-1 .\quad}                            \tag{5}
+$$
+Suppose $d<1/800$. In AH313 (3) one has $d\ge\delta\tau$, impossible. In the second case keep the factor $a^{-2}$ in the last line of AH313 §2. If $a\le1/4$ this gives $d\ge\delta^2\tau(1+\tau)>1/800$.
+
+Thus $a>1/4$ and $799/3200< z\le 1/2$, using $z\le a$ and $z+a\le1$. Repeat AH313 (4) with weights $zf_\pm/\ell_\pm$, where $\ell_\pm=\nu f_\pm$. These have mass $z$, lie in $[0,1]$ by (2) of AH313 and are at most $\sqrt z f_\pm$. The joint residual bound there gives
+$$
+ H_\tau\ge 2z(1-z)-2\sqrt{za\Delta}/\tau
+ =2z(1-z)-\frac{2\sqrt d}{\tau(1-d)}z^{3/2}.
+$$
+At $d=1/800$ this last expression is concave in $z$ and exceeds $7/20$ at both endpoints by direct squaring. It is still larger at smaller $d$. This contradicts $H_\tau\le P_{16}$ and proves the loss in (5). Use $a\ge\tau(1-H_\tau)$ to sum the remaining powers. The runner verifies the exponential comparison by a lower Taylor sum for the reciprocal.
+
+Thus a sufficient aspect is $s/b=5120$. Keeping just $a\le100/199$ when $d<.01$ in the AH313 second case gave $s/b=20000$. Even the reduced aspect is a serious obstacle when many excitations survive.
+
+**Decision.** The explicit threshold for fixed replication cannot be improved from positivity alone. The aspect cost of (1) near its sharp threshold is large. Prefer the second rate when its slack allows, or attack the ordinary purity directly. One particular open Wilson target is $P_{16}\le7/20$ at fixed positive $b/m$ and $s/b=5120$. Prove this on the interacting path or show a surviving family defeats it. Neither the bound, a nontrivial interacting total match nor the physical gap is established. No number-theory claim enters. Main and open PR searches for Wilson repeated midpoint affinity and Wilson rejection moments threshold returned no matches.

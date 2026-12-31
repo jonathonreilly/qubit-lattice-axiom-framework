@@ -41,13 +41,17 @@ print('RA313 sharp blocks and adverse redraw controls passed')
 
 tau = F(100,261)
 delta = F(1,20)
-dstar = F(199,100)**2 * delta**2 * tau * (1+tau)/16
-assert dstar < min(F(1,100), delta*tau)
+dstar = F(1,800)
+assert dstar < min(delta*tau, delta**2 * tau * (1+tau))
+for z in [F(799,3200),F(1,2)]:
+    margin = 2*z*(1-z)-F(7,20)
+    assert margin > 0
+    assert margin**2 * tau**2 * (1-dstar)**2 > 4*dstar*z**3
 term = F(1)
 lower = term
 for i in range(1, 13):
-    term *= 9999*dstar/i
+    term *= 2559*dstar/i
     lower += term
 assert (F(261,100)/F(13,20)-1)/lower < F(1,8)
 assert 79*F(9,8)**2 < 100
-print('RA313 explicit aspect passed')
+print('RA313 sign weights and reduced aspect passed')

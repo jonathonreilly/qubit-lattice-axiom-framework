@@ -5,6 +5,8 @@ lease_until: 2026-12-31T07:19:00Z
 
 ## State of attack
 
+**31 December 2026 UTC, 313.** [RA313 §3 (5)](../../../../../research/mass-gap/ym4d-20261215/followup/repeat313.md) and [exact comparisons](../../../../../research/mass-gap/ym4d-20261215/followup/repeat313.py). With $P_{16}\le7/20$, the sign weights $zf_\pm/\ell_\pm$ and the small-top alternative give $1-\rho_1^b\ge1/800$ and $Z_{2560b}-1<1/8$. **Decision.** Reduce the preceding sufficient aspect from $20000$ to $5120$. The next estimate is an upper $7/20$ on all sixteen rejections at the same two pins on the true Wilson geometry $s=5120b$, even $b$ with $b/m$ fixed positive. Keep the direct SD311 test because this aspect remains large. No such Wilson upper, total interacting match, limiting vacuum simplicity or physical gap has been established.
+
 **31 December 2026 UTC, 313.** [RA313 (1)–(4), §3](../../../../../research/mass-gap/ym4d-20261215/followup/repeat313.md) and [exact enclosures](../../../../../research/mass-gap/ym4d-20261215/followup/repeat313.py). At fixed $j$ the sharp limiting obstruction to collapse is $\min_{0\le x\le1}(2x+(1-x^2)^j)/(1+x)^2$ for the probability $P_j$ of every assignment failing at shared pins. At $j=16$ this lies in $(.4387,.4389)$. A stronger margin $P_{16}\le7/20$ gives an explicit sufficient heat estimate at $M=10000b$. **Decision.** Try the common-pin probability at $s/b=20000$ and fixed positive $b/m$ only with that aspect paid. Estimate the conditional overlap on the interacting paths before any further tuning. Prefer direct SD311 purity on side $2M$ if the long aspect overwhelms the gain. A static sign defeats the proper repeated test and passes a redraw. The actual Wilson upper, total interacting identification, simple vacuum and physical gap remain open.
 
 **31 December 2026 UTC, 313.** [CG313 §§1–3](../../../../../research/mass-gap/ym4d-20261215/followup/contrast313.md) and [finite controls](../../../../../research/mass-gap/ym4d-20261215/followup/contrast313.py). An isotropic nearest-neighbor comparison has bounded half heat and late purity above $24/25$, yet a stationary Gibbs law carries an order-one invariant sign. At $s/b=1/100$ it also passes the AH313 single-box test. **Decision.** Retain the determinant or another constraint on the crossed spectra for ER313. Do not infer propagation from a good angular test on the wrong aspect. This is outside Wilson SU(2). For that model attack the AH313 shared-pin upper at $s/b=2q$, or the ordinary SD311 test directly. No matched interacting construction, vacuum simplicity or physical edge follows.
@@ -594,6 +596,9 @@ lease_until: 2026-12-31T07:19:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: RA313 (5) on AH313 and fixed pins -> loss at least 1/800 on the full centered space given the stated rejection margin
+- open: Establish P_16 at most 7/20 on the interacting tuning at s=5120b or the direct ordinary margin of SD311.
 
 - argued: RA313 on AH313 and the two-circle law -> sharp failure probability threshold and explicit sufficient aspect
 - open: Bound the actual Wilson probability P_16 at side 20000b for fixed physical b, or obtain the direct compact ordinary purity and a nontrivial total interacting match.
@@ -2670,6 +2675,8 @@ lease_until: 2026-12-31T07:19:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Test the second RA313 weights, the split at top one quarter, both concavity endpoints and restoration of the true thermal prefactor.
 
 - Reconstruct RA313 at the convex minorant, the low-amplitude layer, the larger-square average, sharp Markov roots and the price of the aspect before invoking SD311.
 

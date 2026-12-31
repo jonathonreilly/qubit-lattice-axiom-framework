@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured plane-20261231
-lease_until: 2026-12-31T20:25Z
+lease_until: 2026-12-31T11:33Z
 
 # Nonlinear tests on a time plane
 
@@ -9,6 +9,25 @@ Started 2026-12-31 at 08:24 UTC, no user deadline. The source is
 b101e2014041079c1993984b07e0528bab7e311e on astra/mass-gap-mini.
 Target [G with E, F and S](../library/cmtev-contract-r8.md#01-done-the-clay-contract)
 for each group. Research in progress. No claim of a gap.
+
+**Main estimate.** At fixed positive β in the SU(2) Wilson law,
+one spatial patch at time zero recovers the transverse correlation
+difference for every pair of lags in a fixed finite range. The error
+can be made arbitrarily small uniformly on sufficiently large even
+tori. See [the trial](../lean/oblique/WilsonPlaneZeroPatch.lean),
+[the error identity](../lean/oblique/WilsonPlanePatchScore.lean),
+[the estimate](../lean/oblique/WilsonPlaneLocalLags.lean) and
+[the weighted grid](../lean/oblique/WilsonPlaneLocalGrid.lean).
+The patch can grow with the cutoff. The
+[conditional criterion](../lean/oblique/WilsonPlaneLocalCriterion.lean)
+still requires control of the size of the correlations themselves.
+
+Other results include a [shrinking patch for one mixed observable](../lean/oblique/WilsonPlaneSubquarter.lean),
+[the endpoint limitation of that bound](../lean/oblique/WilsonPlaneEndpoint.lean),
+[a transfer counterexample](../lean/oblique/WilsonPlaneInvisible.lean)
+and [a diagonal selection for the fixture](../lean/oblique/WilsonPlaneFixture.lean).
+See [verification and open work](#verification-and-open-work) for
+the tested revision and the remaining proof obligations.
 
 ## Repo search
 
@@ -1571,3 +1590,75 @@ Restored the counterexample module byte for byte from f5da3d36d
 and named the new module PatchScore. Recompiled both and the
 affected imports through LocalCriterion. No overwritten version
 was committed.
+
+## Verification and open work
+
+2026-12-31, suite complete at 11:31 UTC. Science revision
+171ee79c6a40eb07086da3908425985ac4d9f798 on astra/mass-gap-mini.
+Lean 4.33.1 at 819816b2e0a3bf405af45ae5c7af2491d8f5bee6,
+fixture sa-ym4-lean-3932084a, mathlib
+0df444a360eaa60ab8c11dca51a86af692955474.
+Formulation/WilsonDefinitions.lean SHA-256
+459555bb5c673a4d395d784b2e563dedcb99747299adee73d13fbe56b723c3f2.
+
+The scoped suite covered all 52 files in lean/heat and 647 in
+lean/oblique. Regenerated the previous 34 groups from 491 sources,
+checked the hashes and exact group text, reused their builds and
+checked their logs. Replayed those groups with
+`LeanChecker.replayFromImports`. Built the 208 new WilsonPlane
+modules individually during the work and together in PlaneBatch.
+The final check matched their sources to committed bytes and their
+objects to the individual receipts. The 493 new `#print axioms`
+reports agreed individually and grouped. The 2082 distinct reports
+across both directories used only propext, Classical.choice and
+Quot.sound. PlaneBatch replay passed. A joint import of the 208
+individual modules checked all 493 selected signatures. These are
+checks with the same Lean kernel. No separate provider review.
+
+To rebuild individually, put a fresh output directory first in
+LEAN_PATH with Mathlib and Formulation.WilsonDefinitions from
+the pinned build available. Order the files from both directories
+by local import dependencies. For each file f with basename m
+without the extension, run
+`lean -R "$(dirname "$f")" -o "$out/$m.olean" "$f"`.
+A separate clean individual rebuild of all 699 files was not run.
+No monorepo build, Python physics diagnostics, vocabulary lint,
+PR or external publication. Pushed to the local origin only.
+
+Local scratch in /tmp/ym4d-plane includes compile.py, suite.py,
+out/PlaneBatch.{lean,json,log}, the individual logs under log/,
+and log/{suite-local-grid,replay-base,replay-PlaneBatch,import-all}.log.
+SHA-256 of suite-local-grid.log
+460a63cc23ecdf3ed825e6b06db7e10794b5a16a6528c796f2d2f4656af257ea.
+
+### Remaining decisions in order
+
+1. Bound the actual late-time transverse Wilson pairing through
+   refinement. The most useful unproved step would be an estimate
+   on the signed response of the four-plane mark under successive
+   changes of scale, strong enough to control 256^k w² C_{2^k}.
+   [Two sides](../lean/oblique/WilsonPlaneShortfall.lean) and
+   [the secant estimate](../lean/oblique/WilsonPlaneLastPair.lean)
+   bound the full-plane shortfall from below by the current
+   weighted pair divided by 128 and from above by 2359296 times
+   the preceding weighted pair plus the projection loss, in the
+   same units. [The patch price](../lean/oblique/WilsonPlaneGridPrice.lean)
+   makes the additional loss small. To pass the list one still
+   needs the absolute bound on w² D_q and the earlier readings
+   at the same m and r. I could not derive these inequalities.
+2. Optimizing the projection again, approximating its finite
+   reader by polynomials, or enlarging the patch only attacks
+   the error term. Even zero error would leave the pair above.
+   No cutoff-independent physical radius is required in the
+   volume-first test. The four-state example concerns general
+   transfers with a simultaneous limit. It gives no obstruction
+   for the Wilson law. The exponent 1/4 concerns the one-layer
+   estimate alone. None of these is a general impossibility result.
+3. Realize the continuum stress axis, Rotation with d≥6, the
+   curl identity and spectral support, and match the dyadic
+   moments of that same theory. Diagonal selection assumes the
+   iterated limits. It constructs neither the required limiting
+   fields nor the stress normalization. The common Wightman
+   theory, Yang–Mills field identification, short-distance laws
+   to every finite order and full-spectrum gap with an excitation
+   remain open for the target groups.

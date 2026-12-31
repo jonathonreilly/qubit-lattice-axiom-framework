@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-t315-lead
-lease_until: 2026-12-31T08:15:49Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-t316-lead
+lease_until: 2026-12-31T09:15:49Z
 
 ## State of attack
+
+**31 December 2026 UTC, 316.** [SW316 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/switch316.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/switch316.py). On the actual Wilson seed, replacing complex weights by their moduli in the positive mixture costs at least a constant times $(1-q)bs^3\log\beta$ near the critical width. Direct independent phase sampling already has exponential relative cost in $bs^3/\beta^2$ on a boundary arc of positive harmonic measure. **Decision.** Retire the absolute majorant by itself. For even $b$ with $b/m\to B>0$, $s=2b$, test the net weighted zero cost (2) after matching common zeros against the extra exterior zeros. This would supply SD311 and the all-wait estimate including rare states. The bound, the nontrivial total match and simple physical vacuum remain open. Keep CT315 (6) separate.
 
 **31 December 2026 UTC, 315.** [ZF315 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/zeros315.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/zeros315.py). At fixed side the raw complex traces over an arbitrary unbounded sequence of paired periods control the entire centered norm through their zero locations. No complex lower modulus is needed. **Decision.** Test the mapped disk at critical width, or seek persistent Wilson zeros there. A broader uniform strip can force triviality. Keep CT315 and matching independent.
 

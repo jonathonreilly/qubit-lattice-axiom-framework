@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**31 December 2026 UTC, 321.** [GP321](../../../../research/mass-gap/ym4d-20261215/followup/tensor321.md) tests a common Gaussian field on both ends of the ordinary circle. The strictly positive quartic term at fixed Wilson cutoff rules out a concave response in precision. Target the intervening precisions, testing the full pin or the [OP321](../../../../research/mass-gap/ym4d-20261215/followup/pin321.md) partial pin, since a parity can evade every fixed precision.
+
 **31 December 2026 UTC, 321.** [PL321](../../../../research/mass-gap/ym4d-20261215/followup/matching321.md) gives a positive local list for every phase mixture on its annulus inputs. Use a common reflected matrix to test for missed vectors. Keep the unselected vacuum and the nonstatic test separate, since levels approaching zero can disappear from the latter.
 
 **31 December 2026 UTC, 321.** From d2446335 and the [prior comparison](prior/round321.md), [OP321](../../../../research/mass-gap/ym4d-20261215/followup/pin321.md) removes a growing fixed set of terminal links from the thermal test. Use its capped log to avoid a large diffuse tail. A hidden sector retained by the earlier row can still defeat the test, so target the ordinary law of the remaining log ratio, keeping the common normalization.

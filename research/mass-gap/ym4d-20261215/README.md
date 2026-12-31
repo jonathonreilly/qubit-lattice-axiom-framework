@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**31 December 2026 UTC, 321.** [SP321](followup/soft321.md) and [controls](followup/soft321.py) preserve the full Wilson purity test with Gaussian observation precision of order the number of spatial links at the compact logarithmic tuning. The absolute bound on the capped log is open.
+
 **31 December 2026 UTC, 321.** [GP321](followup/tensor321.md) and [controls](followup/tensor321.py) evaluate a Wilson pin by one common Gaussian field. The strictly positive fourth-order start at fixed cutoff rules out first-order concavity. The middle of the precision integral is open.
 
 **31 December 2026 UTC, 321.** [PL321](followup/matching321.md) and [controls](followup/matching321.py) give a common positive list of local Wilson pins for the proposed match and its entire missed subspace on the stated inputs. The spectral bound and interacting identification remain open.

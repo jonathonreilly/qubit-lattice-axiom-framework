@@ -5,6 +5,8 @@ lease_until: 2026-12-31T13:34:00Z
 
 ## State of attack
 
+**31 December 2026 UTC, 321.** [SP321 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/soft321.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/soft321.py). One noisy observation of every spatial link at precision $q=O(s^3)$ suffices for the full purity comparison at $\beta/\log m\to c>0$, $s=2t$, $4\mid t$, $t/m\to B_*>0$. This avoids a hard pin and saves two logarithmic powers over absolute tail control by GP321 (6). **Decision.** Seek $\limsup E_\mu\min(\Phi(h),4)<H_2((1+\sqrt{.58})/2)$ at the single precision (2), keeping the conditional covariance of GP321. Test the variance on the kept arms in place of the worst ratio (5) to lower that precision. A growing parity defeats every fixed precision and a collapsing sign can still survive. Use PL321 separately on the same physical words. No absolute Wilson margin, nonzero total match or simple limiting vacuum has been shown.
+
 **31 December 2026 UTC, 321.** [GP321 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor321.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/tensor321.py). An ordinary pin log is the integral of a signed response at one common Gaussian field. Its start costs $O(Nr^4)$ uniformly, with strictly positive quartic coefficient at fixed cutoff whenever a four-cycle is observed. A high field admits a finite truncation. **Decision.** Retire concavity in Gaussian precision. For $s=2t$, $4\mid t$, $t/m\to B_*>0$ bound the intervening signed integral under the actual outer law, retaining the conditional covariance and the common tilt. A parity can concentrate everything above every fixed precision. Exact tilted draws may be exponentially expensive. The absolute Wilson margin, nonzero total match and limiting vacuum remain open.
 
 **31 December 2026 UTC, 321.** [PL321 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/matching321.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/matching321.py). On SH229 and PS237, a positive list of genuine local pins gives exponentially small log error for every exterior law. The log count is $o(m^3)$ at fixed physical width and logarithmic running. On the MC239 construction the projected matrix tests the whole missed subspace. **Decision.** At fixed $K$ compare the same marked Grams across cutoffs and test the residual after finite projection. Keep the spatial mixture and test the second eigenvalue along unbounded $K$ for another invariant. A positive-sector edge needs the separate rate. A collapsing rare sign can be absent from every fixed bounded mark. The absolute Wilson bound, nonstatic interacting match and totality are open.
@@ -678,6 +680,8 @@ lease_until: 2026-12-31T13:34:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: SP321 on OP321, GP321 and OM308 -> finite precision full thermal comparison
 
 - argued: GP321 on DT320 and OP320 -> simultaneous signed response on the Wilson circle
 
@@ -2805,6 +2809,8 @@ lease_until: 2026-12-31T13:34:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Challenge SP321 (3)–(5), the two distinct likelihood insertions, conditional contraction and the temporal tilt under normalized signals.
 
 - Challenge GP321 (1)–(7) on the actual pinned law, the free vertex gauge in the tree computation, the four-cycle coefficient and the common field in both products.
 

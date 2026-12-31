@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**31 December 2026 UTC, 321.** Combine [SP321](../../../../research/mass-gap/ym4d-20261215/followup/soft321.md) with the OP321 line and GP321 common field. No exact link values need be pinned at precision of order the spatial volume on the compact logarithmic tuning. Keep (1) as the target. Lower precision needs a better estimate than the worst conditional cross ratio. The separate PL321 unselected construction remains necessary for matching.
+
 **31 December 2026 UTC, 321.** [GP321](../../../../research/mass-gap/ym4d-20261215/followup/tensor321.md) tests a common Gaussian field on both ends of the ordinary circle. The strictly positive quartic term at fixed Wilson cutoff rules out a concave response in precision. Target the intervening precisions, testing the full pin or the [OP321](../../../../research/mass-gap/ym4d-20261215/followup/pin321.md) partial pin, since a parity can evade every fixed precision.
 
 **31 December 2026 UTC, 321.** [PL321](../../../../research/mass-gap/ym4d-20261215/followup/matching321.md) gives a positive local list for every phase mixture on its annulus inputs. Use a common reflected matrix to test for missed vectors. Keep the unselected vacuum and the nonstatic test separate, since levels approaching zero can disappear from the latter.

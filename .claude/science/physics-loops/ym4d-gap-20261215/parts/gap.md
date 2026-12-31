@@ -5,6 +5,8 @@ lease_until: 2026-12-31T04:17:00Z
 
 ## State of attack
 
+**31 December 2026 UTC, 310.** [IC310 (1)–(3), source tests and decision](../../../../../research/mass-gap/ym4d-20261215/followup/integer310.md) and [integer controls](../../../../../research/mass-gap/ym4d-20261215/followup/integer310.py). At $s=2t,\ t/m\to A_0>0$ rounding the coupling upward on denominator $\lceil 3s^3 t^2\rceil$ and taking one common positive integer matrix costs at most $8/t-12t\log(1-e^{-22bN})$ in log purity. A fixed unimodular congruence preserves exact blocked comparison in both directions yet separates a collapsing mode from a strongly gapped one. **Decision.** Retire any inference from the integral class without the contraction metric. Attack the weighted trace sign $q\operatorname{Tr} A^{2t}-p(\operatorname{Tr} A^t)^2\ge0$ at one fixed $p/q>41/50$, by controlling the Perron-normalized matrix on rare directions. Compare UC310 §7 at subextensive log size. Keep the independent TC310 two-cut test at $m=o(n)$ and the fixed-distance identification separate. No actual Wilson margin, total interacting match, unselected vacuum simplicity or physical gap has been established.
+
 **31 December 2026 UTC, 310.** [UC310 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/short310.md), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/short310.py) and [TC310 §6](../../../../../research/mass-gap/ym4d-20261215/followup/twocut310.md) with [pairing checks](../../../../../research/mass-gap/ym4d-20261215/followup/twocut310.py). One list works for every exterior. Under PC301, short bridges at $\lceil\sqrt\beta\rceil$ on $s=2t$ give a matrix whose log entry count is $o(s^3)$ at precision $t^{-2}$. Separately, under enlarged SF309 and UV235 lists a centered product of scalar readings recovers the signed six-face column to norm error $O(j^{-2})$ after the stated scaling. **Decision.** Use the smaller list to test the physical loss, keeping PC310 for the relative error on much smaller levels. Test the product against a native fixed-distance stress reading. Free curvature squares pass the product test, and a small alphabet alone does not rule out a collapsing sign. Physical loss, simple unselected vacuum and interacting totality remain open.
 
 **31 December 2026 UTC, 310.** [PC310 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/count310.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/count310.py). A single randomized integer record at each queried Wilson crossing gives a relative comparison of the full stationary Dirichlet forms and an absolute log swap error at most $-4\log(1-e^{-6\beta N})$, $N=3s^3$. The separate matrix (5) uses only polynomial arithmetic, no unknown Perron function. Every nonzero normalized loss is reproduced to relative error at most $6e^{-10\beta N}$. **Decision.** Use the finite matrix to attack an actual weighted heat inequality on $s=2t,\ t/m\to A_0>0$ or all-side first loss $\ge c/m$. The size is exponential and the normalized weights could still hide a sign. Full loss, a nontrivial interacting total match and a simple vacuum remain open.
@@ -560,6 +562,9 @@ lease_until: 2026-12-31T04:17:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: IC310 on PC310 (5)–(6) -> common integral comparison of both heat powers, failure of the integral class alone
+- open: Establish IC310 (3) uniformly on the interacting tuning or GA30.5 plus separate vacuum control, and construct a nontrivial matched total space.
 
 - argued: UC310 unconditionally at one-step distance, or given PC301 for the smaller bridge list -> uniform short-matrix comparison
 - argued: TC310 (6) given SF309 and enlarged UV235 lists -> signed direction from a scalar product in the specified matched subspace
@@ -2585,6 +2590,8 @@ lease_until: 2026-12-31T04:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check IC310 on the total sphere degree, common denominator, fixed-coupling pressure derivative, congruence and tensor-power cost.
 
 - Check UC310 on the midpoint Hessian, uniform endpoint net, envelope cost and power normalization. Check TC310 (6) on signs, omitted disconnected term and restriction to shrinking bands.
 

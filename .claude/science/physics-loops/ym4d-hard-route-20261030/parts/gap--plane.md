@@ -766,3 +766,25 @@ is τ(ry)−τ(y) in the exponent before multiplying by β. All other
 forward contributions of the move depend only on links whose
 origins occur no later than the moved link. corrected gives the
 exact factor that cancels these other contributions.
+
+## 10:07 UTC · Eliminating the latest spatial link
+
+[FaceRead](../lean/oblique/WilsonPlaneFaceRead.lean),
+[Pad](../lean/oblique/WilsonPlanePad.lean),
+[Solve](../lean/oblique/WilsonPlaneSolve.lean),
+[Expand](../lean/oblique/WilsonPlaneExpand.lean) and
+[Eliminate](../lean/oblique/WilsonPlaneEliminate.lean) passed.
+After timeouts, separated evaluation from slot assembly. Supplied
+the topology for inversion from the selected gauge model, avoided
+mixing carrier aliases in group expressions and fixed an index scope.
+
+Let the latest spatial link be c, with y=a b c⁻¹ d⁻¹ the temporal
+loop. Then c=d⁻¹ y⁻¹ a b. Substitute into the free link argument and
+apply universal. Each term has a continuous coefficient depending
+on earlier links and the remaining observations. Multiply by the
+correction and precompose with T⁻¹. This gives an observable w
+without c, and R+ (w∘T) is the desired term exactly. The correction
+uses at most 80 weighted differences padded with zeros. Thus the
+readers for w are fixed before the period, even with arbitrary
+coincidences of the slots. The support can increase at earlier
+times but it strictly decreases at the latest one.

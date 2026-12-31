@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-t321-lead
-lease_until: 2026-12-31T13:34:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-t322-lead
+lease_until: 2026-12-31T14:13:13Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**31 December 2026 UTC, 322.** From beecdd79 and [the prior comparison](prior/round322.md), [PB322](../../../../research/mass-gap/ym4d-20261215/followup/physical322.md) allows a fixed physical propagation as the observation, including a channel with both marginals thermal. Keep $l=t/8$ and the centered comparison. The longer observation can miss multiplicity and fast states can also make the test overly stringent. Keep independent local and matching routes.
 
 **31 December 2026 UTC, 321.** Combine [SP321](../../../../research/mass-gap/ym4d-20261215/followup/soft321.md) with the OP321 line and GP321 common field. No exact link values need be pinned at precision of order the spatial volume on the compact logarithmic tuning. Keep (1) as the target. Lower precision needs a better estimate than the worst conditional cross ratio. The separate PL321 unselected construction remains necessary for matching.
 

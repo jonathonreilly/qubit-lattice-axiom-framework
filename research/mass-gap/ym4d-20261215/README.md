@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**31 December 2026 UTC, 314.** [ES314](followup/short314.md) and [finite controls](followup/short314.py) bound an early-row assignment affinity exponentially on the actual long circle, uniformly even over stationary survivor tilts. The marginalized midpoint remains open.
+
 **31 December 2026 UTC, 313.** [RA313](followup/repeat313.md) and [rational enclosures](followup/repeat313.py) give the sharp common-pin rejection threshold. The explicit 16-trial sufficient condition has a large aspect cost. No interacting Wilson margin is established.
 
 **31 December 2026 UTC, 313.** [CG313](followup/contrast313.md) and [exact checks](followup/contrast313.py) give an isotropic comparison outside Wilson theory with a surviving invariant sign despite high late purity. The determinant and aspect restrictions matter.

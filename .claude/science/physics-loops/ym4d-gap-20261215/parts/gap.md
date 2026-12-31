@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-hp313-lead
-lease_until: 2026-12-31T07:19:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-es314-lead
+lease_until: 2026-12-31T07:52:00Z
 
 ## State of attack
+
+**31 December 2026 UTC, 314.** [ES314 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/short314.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/short314.py). At large coupling, $d\le a\sqrt\beta$, $\min(s,b)\ge Cd$, retaining and exchanging an entire row at distance $d$ on two period-$b$ paths has affinity $\le C\exp[-c(s/d)^3]$. The stationary version includes every survivor tilt after any wait. **Decision.** Exclude this implementation of the repeated test, even after exact interior integration. Condition on the long-period pins, integrate out the early rows, and bound the common-pin midpoint rejection in RA313 or the ordinary purity directly at $s=2b$, $b/m$ fixed positive. The near-end obstruction holds in controls on both sides of the gap question. No interacting Wilson midpoint margin, total match, simple limiting vacuum or physical edge follows.
 
 **31 December 2026 UTC, 313.** [RA313 §3 (5)](../../../../../research/mass-gap/ym4d-20261215/followup/repeat313.md) and [exact comparisons](../../../../../research/mass-gap/ym4d-20261215/followup/repeat313.py). With $P_{16}\le7/20$, the sign weights $zf_\pm/\ell_\pm$ and the small-top alternative give $1-\rho_1^b\ge1/800$ and $Z_{2560b}-1<1/8$. **Decision.** Reduce the preceding sufficient aspect from $20000$ to $5120$. The next estimate is an upper $7/20$ on all sixteen rejections at the same two pins on the true Wilson geometry $s=5120b$, even $b$ with $b/m$ fixed positive. Keep the direct SD311 test because this aspect remains large. No such Wilson upper, total interacting match, limiting vacuum simplicity or physical gap has been established.
 

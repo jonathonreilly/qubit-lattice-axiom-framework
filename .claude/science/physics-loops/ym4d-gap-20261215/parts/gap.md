@@ -5,6 +5,8 @@ lease_until: 2026-12-31T07:19:00Z
 
 ## State of attack
 
+**31 December 2026 UTC, 313.** [LF313 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/frames313.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/frames313.py). One extra layer permits an exact common frame factor on the whole updated Wilson collar, at degree $m^\epsilon$ per bounded-length trace and $m^{3+\epsilon}$ in total. The coefficient one-norm costs at most $\exp(m^{3+\epsilon})$ for every raw unit, including rare families. **Decision.** For an outside field comparison, test individual bounded monomial Gram entries to $o(e^{-2m^{3+\epsilon}})$ at fixed physical buffers, or directly bound their errors on those actual coefficients. An entry error tending to zero alone is inadequate. Keep the complete centered return and independent vacuum question. No interacting identification or positive physical edge follows.
+
 **31 December 2026 UTC, 313.** [ER313 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/rank313.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/rank313.py). With bounded half-period heat, finite limiting rank on one cube forces the larger rectangular limits to depend only on the volume product. A fixed positive determinant tolerance suffices for a specified error by the terminating search in §3. **Decision.** At $n/m\to\infty$ test the small determinant along with ordinary purity above one half at a later fixed multiple. A level at energy $(\log2)/\sqrt{n/m}$ passes this vacuum test. Do not require finite rank on a compact physical match. The actual Wilson margins, interacting identification, simple vacuum and physical gap remain open.
 
 **31 December 2026 UTC, 312.** [LS312 §§1–4](../../../../../research/mass-gap/ym4d-20261215/followup/eight312.md), [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/eight312.py) and [NT312](../../../../../research/mass-gap/ym4d-20261215/followup/native312.md). Single and pair traces of incident squares and two six-link triangles per vertex suffice on the cubical three-sphere. Every walk has length at most eight. The shared squares determine edge rotations using the second singular value, with uniform conditional inverse moments. At each fixed physical box and delay all polynomial orders through the growing degree cap give the NT312 centered compression, including rare bounded-raw-norm sequences. **Decision.** Test its largest centered return at the SH229 lag after the depth limit against $C e^{-cK^2}$, $c>0$ independent of $K$. Keep [PC312 (7)](../../../../../research/mass-gap/ym4d-20261215/followup/positive312.md) for the full cutoff test and [KT312 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/kin312.md) on projected gradients. The ordinary margin, native interacting identification, simple limiting vacuum and physical edge remain open.
@@ -586,6 +588,9 @@ lease_until: 2026-12-31T07:19:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: LF313 on PS237, NT312 and SH229 -> buffered generation with bounded local walks and an explicit coefficient cap
+- open: Control the represented Gram on the interacting construction and exclude slow modes on the whole buffered span.
 
 - argued: ER313 on PW312 and ordinary rectangular pressure -> finite thermal rank propagation and a late vacuum test
 - open: Bound the common determinant and the late ordinary purity at growing physical sides. Prove a separate uniform physical loss.
@@ -2650,6 +2655,8 @@ lease_until: 2026-12-31T07:19:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Rebuild LF313 at the filling of odd link cycles, the outer-shell conditional tail, Haar rotation averages and the simultaneous coefficient cost.
 
 - Rebuild ER313 at the analytic extension through one, change of reading, rank drops, common subtraction and finite search before taking the volume limit.
 

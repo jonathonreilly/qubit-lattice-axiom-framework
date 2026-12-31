@@ -5,6 +5,8 @@ lease_until: 2026-12-31T04:17:00Z
 
 ## State of attack
 
+**31 December 2026 UTC, 310.** [TC310 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/twocut310.md) and [integer certificates](../../../../../research/mass-gap/ym4d-20261215/followup/twocut310.py). Under the stated imported geometry and pressure assumptions, the two ordinary collision means $\alpha,\rho$ from the same $n/2,n,n,n$ pair suffice for the quadratic invariant bound if $(12\alpha-\rho)/11\ge1/2+\epsilon$ uniformly. The short cut alone suffices at $\alpha\ge21/40$. The leading norm now needs only agreement on each fixed string of cells. **Decision.** Test the linear combination on the interacting tuning with $m=o(n)$. Keep the earlier GA30 estimate and a total positive-buffer match separate. A collapsing positive level still passes the vacuum test. Neither a Wilson margin, an interacting total construction, unconditional vacuum simplicity nor full loss is proved.
+
 **31 December 2026 UTC, 310.** [EC310 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/code310.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/code310.py), with [RB310 (1) sharpened at the returning row](../../../../../research/mass-gap/ym4d-20261215/followup/reflect310.md) and [updated enclosures](../../../../../research/mass-gap/ym4d-20261215/followup/reflect310.py). On logarithmic running and $s\ge cm$, a deterministic record of log alphabet $O(s^3\log s)$ costs $O((\log s)/M+e^{-3s^3 b})$ times the interval loss for any centered late unit, and $O(s^{-2})$ additive upper error on log heat via the two-band swap. The earlier-heat error for the reverse bound now uses only $G_{2j}-G_{2t}$. **Decision.** Retire rare large temporal displacements as the sole hiding place on the compact cube. Bound the retained table including rare small-displacement cells. Known estimates still allow a nearly frozen sign there. No interacting totality, vacuum simplicity or positive physical lower edge follows.
 
 **31 December 2026 UTC, 310.** [RB310 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/reflect310.md) and [rational enclosures](../../../../../research/mass-gap/ym4d-20261215/followup/reflect310.py). The two finite-band log costs differ from $D_t$ by at most the explicit cell and earlier-heat errors, even for exponentially small affinities. A rare two-state example breaks a shorter lag estimate. The extra term is retained. **Decision.** Keep one common pair of bands and attack its full log cost. At compact aspect a bounded earlier log heat already makes the exact-band excess vanish, but it is unproved. A collapsing level still costs $\log 2$ in the normalized two-state control. The interacting identification, full loss and simple vacuum remain open.
@@ -554,6 +556,9 @@ lease_until: 2026-12-31T04:17:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: TC310 given CV309, VP263, VI263, VM263 and VG264 -> half-period sufficient tests for the quadratic invariant bound
+- open: Prove a TC310 margin on the same tuning as the nontrivial positive-time identification and exclusion of arbitrarily small positive energies.
 
 - argued: EC310 given FB310 and the OM308 one-link comparison -> deterministic cost truncation uniform over normalized waits
 - open: Establish a uniform upper on the retained array cost giving OR263, or GA30.5 with separate vacuum control.
@@ -2569,6 +2574,8 @@ lease_until: 2026-12-31T04:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check TC310 on two conditional laws of possibly vanishing mass, the limiting forbidden-slab norm, the common pressure normalization and the unit cap on every ordinary weight.
 
 - Check EC310 erasure on the tilted path with two endpoint amplitudes and a rare normalized sign. Check RB310 convexity through time T with coincident exterior rows.
 

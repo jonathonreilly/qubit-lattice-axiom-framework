@@ -5,6 +5,8 @@ lease_until: 2026-12-31T12:16:00Z
 
 ## State of attack
 
+**31 December 2026 UTC, 319.** [SL319 (1)–(13)](../../../../../research/mass-gap/ym4d-20261215/followup/labels319.md), [source applications](../../../../../research/mass-gap/ym4d-20261215/followup/labels319.md#7-source-comparisons) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/labels319.py). One common list of independent short-circle pins and two conditionally independent labels on another ordinary circle give the full spectrum comparison (2), RMS at most $4Z_l/\sqrt r$. At $b=4l+4$ one table reaches all later multiples. On SH170i its stated log counts are $o(s^3)$ at logarithmic running. With SH318b this retains even the relative loss of every true survivor after arbitrary waits. Deleting to $r^{2-\xi}$ entries fails for fixed $\xi>0$ at these scales. **Decision.** At $s=2t$, $t/m\to B_*>0$, $k=2\lfloor t/(2b)\rfloor$, attack (13) using diagonals of both complete powers. Seek a coordinate set with $m_0^4-(a_0^2-m_0^2)^2/2\ge(.79^{1/4}+2d_k)^4$. Drop only labels expensive at $k$ and negligible at $2k$, keeping the full denominator. A collapsing sign fails the required purity and can still pass the GA30 log budget. The physical margin, interacting total match and simple limiting vacuum remain open.
+
 **31 December 2026 UTC, 319.** [HR319 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/recover319.md) and [finite controls](../../../../../research/mass-gap/ym4d-20261215/followup/recover319.py) recover heat and purity at the original period by projecting the central density from the full population Gram. For any fixed inverse power at logarithmic running the degree can stay $O(\beta)$ per link. The same matrix data synthesize the long reference in TR319. Raw empirical projection takes negative values for every list below (5). On RC270 a different estimator uses $e^{O_D(V)}$ independent central pairs at fixed confidence. **Decision.** Retire uncorrected empirical Haar projection. Test the full fourth trace at (2) or the pressure trial at (3) and confront rare slow signs. The absolute lower, interacting match and unique limiting vacuum are open.
 
 **31 December 2026 UTC, 319.** [LS319 (1a)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/signed319.md) with [finite controls](../../../../../research/mass-gap/ym4d-20261215/followup/signed319.py). On PR176i and the specified inputs a detector on $N$ links loses at least $e^{-CN}$ in squared optimal one-step prediction on the whole centered input space, uniformly in ambient volume on the given range. For thick rectangles (2) improves the exponent on the stronger signed inputs. **Decision.** Localize a slow sign only with decoder error below (3). The fixed-start slab path pays volume by ES314. For (5) estimate the lower tail of the maximum reverse likelihood after both starts are forgotten, initially at area times a polynomial in the coupling. A forward information bound can miss the cost even on a reset chain. This does not exclude delocalized slow states or prove the physical margin.
@@ -658,6 +660,9 @@ lease_until: 2026-12-31T12:16:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: SL319 on the ordinary normalized Wilson transfer, with SH170i for the stated log counts and SH318b for relative losses -> short-circle label bounds, adaptive deletion limits and diagonal purity test
+- open: the absolute diagonal estimate SL319 (13) or the complete ordinary fourth-to-second comparison at physical lag
 
 - argued: HR319 on the ordinary positive Wilson crossing, with RC270 for its separate empirical estimate -> unshifted heat and purity from population moments and deterministic raw sign failure
 - open: lower bound HR319 (2) or (3) at physical scale
@@ -2773,6 +2778,8 @@ lease_until: 2026-12-31T12:16:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Challenge SL319 at the common denominators, the two conditional label coins, the variance in (5), polar embedding, time-uniform normalization, adaptive deletion and diagonal trial. Check single-list dependence and sparse empirical failure.
 
 - Challenge HR319 at the many-link Taylor tail, cyclic norm comparison, independent product synthesis, negative region and volume cancellation for empirical variances.
 

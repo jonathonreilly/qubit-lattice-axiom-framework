@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**31 December 2026 UTC, 313.** [AH313](followup/holes313.md), [controls](followup/holes313.py) and [source tests](followup/sources313.md) replace an inverse angle by a bounded average with sharp threshold for general positive transfers. The actual Wilson upper at the required aspect remains open.
+
 **31 December 2026 UTC, 313.** [LF313](followup/frames313.md) and [finite controls](followup/frames313.py) give a common coefficient cap and degree $m^\epsilon$ per bounded-length trace after a Wilson collar update. The prescribed interacting field comparison is open.
 
 **31 December 2026 UTC, 313.** [ER313](followup/rank313.md) and [exact controls](followup/rank313.py) propagate a finite limiting thermal list across larger rectangles. The resulting delayed test concerns vacuum simplicity. A collapsing energy can pass it.

@@ -5,6 +5,8 @@ lease_until: 2026-12-31T07:19:00Z
 
 ## State of attack
 
+**31 December 2026 UTC, 313.** [AH313 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/holes313.md), [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/holes313.py) and [replication calculation](../../../../../research/mass-gap/ym4d-20261215/followup/sources313.md). For $c$ the normalized half-period column overlap on independent period-$b$ circles, $E(1-c/\tau)_+\le2\tau/(1+\tau)^2-\epsilon$ gives $1-\rho_1^b\ge\epsilon^2\tau(1+\tau)/16$ on the whole vacuum complement. The threshold is sharp in the positive transfer class. No earlier heat or inverse angle is assumed. **Decision.** Bound the probability of $j$ rejected conditional midpoint assignments at common pins below $2\sqrt j/(1+\sqrt j)^2$ with fixed slack, $b/m$ fixed positive and $s/b=2q$ paying (5). Refreshing the pins every trial can accept a collapsing bit. Keep the direct ordinary ratio because the required aspect can be large. The Wilson margin, total interacting matching, limiting vacuum simplicity and physical edge are open.
+
 **31 December 2026 UTC, 313.** [LF313 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/frames313.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/frames313.py). One extra layer permits an exact common frame factor on the whole updated Wilson collar, at degree $m^\epsilon$ per bounded-length trace and $m^{3+\epsilon}$ in total. The coefficient one-norm costs at most $\exp(m^{3+\epsilon})$ for every raw unit, including rare families. **Decision.** For an outside field comparison, test individual bounded monomial Gram entries to $o(e^{-2m^{3+\epsilon}})$ at fixed physical buffers, or directly bound their errors on those actual coefficients. An entry error tending to zero alone is inadequate. Keep the complete centered return and independent vacuum question. No interacting identification or positive physical edge follows.
 
 **31 December 2026 UTC, 313.** [ER313 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/rank313.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/rank313.py). With bounded half-period heat, finite limiting rank on one cube forces the larger rectangular limits to depend only on the volume product. A fixed positive determinant tolerance suffices for a specified error by the terminating search in §3. **Decision.** At $n/m\to\infty$ test the small determinant along with ordinary purity above one half at a later fixed multiple. A level at energy $(\log2)/\sqrt{n/m}$ passes this vacuum test. Do not require finite rank on a compact physical match. The actual Wilson margins, interacting identification, simple vacuum and physical gap remain open.
@@ -588,6 +590,9 @@ lease_until: 2026-12-31T07:19:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: AH313 on positivity, then SD311 and UD311 for larger sides -> sharp soft overlap threshold with a uniform all-wait loss
+- open: Bound the shared-pin rejection probability on the interacting Wilson scaling at the actual aspect in AH313 (5), or obtain the direct ordinary compact margin.
 
 - argued: LF313 on PS237, NT312 and SH229 -> buffered generation with bounded local walks and an explicit coefficient cap
 - open: Control the represented Gram on the interacting construction and exclude slow modes on the whole buffered span.
@@ -2655,6 +2660,8 @@ lease_until: 2026-12-31T07:19:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Rebuild AH313 at both sign-part cases, the joint residual, thermal diagonal rather than stationary pins, sharp positive roots and fixed-aspect cost.
 
 - Rebuild LF313 at the filling of odd link cycles, the outer-shell conditional tail, Haar rotation averages and the simultaneous coefficient cost.
 

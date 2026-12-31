@@ -707,3 +707,56 @@ One step appends a time interval at the moving end. Check that
 the two-wall kernels read only spatial links before using
 reflection at a seam. Try to derive the integral recursion first,
 keeping all gauge transformations and field exchanges explicit.
+
+## 2026-12-31 00:07 UTC · Actual Wilson transfer, one step
+
+KERNEL. The representation now has an operator on the original
+field space. For [x,y] start with a path from y round the seam
+through zero to x. Move y by even steps. Hold all the different
+right boundary data on one reference plane. Only even widths
+of at least two sites are needed below.
+
+[Insert](../lean/oblique/WilsonSliceInsert.lean) and
+[Attach](../lean/oblique/WilsonSliceAttach.lean). An insertion in
+the lower path equals the unmarked path times the prediction.
+The upper action factor is fixed on the retained arc and cancels
+in the ratio. For x<y<z attach [y,z] to the lower path for [x,z].
+The seam rule for the action gives the product before integration.
+Keep x,y,z fixed, use two independent Haar fields, and exchange
+the outside of [y,z]. The integral is the product of the upper
+kernel on [y,z] and the lower kernel for [x,z]. Integrating y
+last gives the lower path for [x,y], also with the mark present.
+
+[Spatial](../lean/oblique/WilsonSliceSpatial.lean) and
+[Reverse](../lean/oblique/WilsonSliceReverse.lean). A gauge
+transformation at the next time after each boundary changes
+the outgoing temporal links as desired while fixing boundary
+spatial links. Use Haar invariance of the marginal to integrate
+those temporal links. Reflection now acts on just the spatial
+boundary data. For a temporal face it reverses the order of
+the two time origins and changes orientation.
+
+[Position](../lean/oblique/WilsonSlicePosition.lean),
+[Crossing](../lean/oblique/WilsonSliceCrossing.lean) and
+[Equal](../lean/oblique/WilsonSliceEqual.lean). Reflection
+through b identifies the lower path for the outer cut with the
+upper path for the inner cut, with the same two arguments.
+With insertion it gives the upper kernel times v. Reflections
+also identify equal even widths starting at the same parity
+and give symmetry under exchange of the two boundary arguments.
+
+[Operate](../lean/oblique/WilsonSliceOperate.lean),
+[Adjoint](../lean/oblique/WilsonSliceAdjoint.lean) and
+[Append](../lean/oblique/WilsonSliceAppend.lean). Refresh just
+the reference plane with a Haar field weighted by the kernel.
+Exchange that plane in two fields to prove self-adjointness in
+the product Haar pairing. Translate the integration variable of
+the seam formula to see that the operator appends one interval.
+
+Logs Insert.ceq6aalq, Attach.xclcw11u, Spatial.syppgkyq,
+Reverse.ilevv3a3, Position.fabv_t4y, Crossing.j8hjcc79,
+Equal.36itv1g8, Operate.nqpdalbg, Adjoint.d1c8y1t3,
+Append.7wea17mw. Corrected the side argument of locality,
+rewriting under the product integral, a modular cast, ambiguous
+names and unused instances. Standard axioms only. Next combine
+the operations with one positive normalization per two sites.

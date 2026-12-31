@@ -63,6 +63,8 @@ One may first truncate nonnegative spectral log costs. Thus for all three choice
 
 As in [OP321 (7)](pin321.md), the capped spectral mean with $7/2$ in place of four is at least $H_*$ under $P\le .79$. Put $z=\max p_i$, $x_*=(1+\sqrt{.58})/2$. For $z\le1/2$ use $\log 2$, and for $1/2<z\le x_*$ use $H_2(z)$ since every other atom is $\le1-z$ and $-\log(1-x_*)<7/2$. Above $x_*$ every other atom is $\le w=\sqrt{.79-z^2}\le1-z$. For $w<e^{-7/2}$ their cost is at least $(7/2)(1-\sqrt{.79})>H_*$. Otherwise $-z\log z-(1-z)\log w$ is nondecreasing there, with derivative at least $z/w-1-\log(z/w)$. This proves (1).
 
+**Smaller cap.** One can replace $7/2$ by $c=2.35$ throughout this proof, including in $C_\lambda$. As in [GN322 §5](noise322.md), $-\log(1-x_*)<c$. When $w<e^{-c}$ retain the largest atom too. The lower $-z\log z+c(1-z)$ decreases to at least $-\sqrt{.79}\log\sqrt{.79}+c(1-\sqrt{.79})>.366>H_*$. No other branch changes. At $l=t/8$ this reduces the sufficient outer cap to $2+(2.35+L_*)/2<3.234$ without lowering the required margin. For a cap of four the shorter propagation $l=t/24$ ($24\mid t$) also works, raising the threshold to $(5H_*+L_*)/6$. These are different observations, with no assertion of monotonicity in $l$.
+
 ## 3. A genuine self-coupling and a bound on the excess
 
 On the compact row the kernel of $R^l$ is continuous and strictly positive. On nonnegative continuous densities of integral one apply $v\mapsto\mu/(R^lv)$ and renormalize to integral one. This map is continuous with relatively compact image by uniform upper and positive lower kernel bounds and uniform continuity. Schauder and a scalar rescaling give $v(R^lv)=\mu$. Uniqueness follows by pairing $v-w$ against $R^l(v-w)=\mu(1/v-1/w)$ for two solutions. The channel $Q(x,dh)=v(h)k_h(x)dh$ now has symmetric joint density $v(x)R^l(x,h)v(h)$ under $\mu$. With densities relative to $\mu$, let $C(x,y)=W(x,y)^2/(\mu(x)\mu(y))$. Then
@@ -96,7 +98,14 @@ $$
 $$
 The comparison cannot extend to a longer fixed fraction in this class. Replacing $Q$ by the thermal opposite-row kernel $C$ also fails, with $D=(1+(2\sqrt z/(1+z))^3)^n$. These are obstructions to the estimates for abstract positive transfers, with no Wilson counterexample inferred.
 
-For a single reset sign, $\rho=e^{-1/m}$ passes the upper at sufficiently large fixed $B_*$, whereas $\rho=e^{-1/m^2}$ gives $D\to2$. A rare collapsing asymmetric reset still has $P\to1/2$ regardless of its stationary mass. Six real massless oscillators at energy $2\pi/s$ give $P=\tanh^6(\pi/2)<.61$ at $s=2t$ and fail (1)'s strict upper. For the diagonal realization use finite truncations on their supported rows, where each displayed comparison holds directly with $D=1/p_i$, then take geometric sums. On growing boxes the massless Bose heat violates (3)'s required upper as in GA30. One collapsing sign can satisfy a growing log budget.
+For a single reset sign, $\rho=e^{-1/m}$ passes the upper at sufficiently large fixed $B_*$, whereas $\rho=e^{-1/m^2}$ gives $D\to2$. A rare collapsing asymmetric reset still has $P\to1/2$ regardless of its stationary mass. Six real massless oscillators at energy $2\pi/s$ give $P=\tanh^6(\pi/2)<.61$ at $s=2t$. A diagonal matrix realization on occupation numbers gives $D=1/p_i$ for positive $f$ but **does not have a strictly positive Perron vector** on those rows. It cannot justify the $f=\Omega$ comparison.
+
+Here is a direct test for all three observations. For each oscillator of lattice energy $E>0$ take $J$ independent symmetric reset signs with ratios $e^{-2^j E}$, $0\le j<J$. The strictly positive transfer has eigenratios $e^{-kE}$ for $0\le k<2^J$ by binary expansion, once each. This is a spectral comparison with a specified row basis. It makes no claim to reproduce oscillator position matrix elements. The top and row weights are uniform, so all three choices agree. For six independent copies and $z=e^{-tE}$,
+$$
+ \log D=6\sum_{j=0}^{J-1}
+ \log\left(1+\frac{2z^{2^j(1+\lambda)/2}}{1+z^{2^j}}\right).
+$$
+At $E=2\pi/s$, $s=2t$, the **first bit alone** gives at least $6\log(1+2e^{-\pi}/(1+e^{-\pi}))>.47$ for $0<\lambda\le1$, exceeding even $H_*$. The smaller cap is above two. Hence the massless upper fails without passage to an infinite tensor product. The purities converge to the asserted geometric value as $J\to\infty$. At $E=E_0/m$, $E_0>0$, the log is at most $12\sqrt z/(1-\sqrt z)$ uniformly in $J$, so the gapped family passes for sufficiently large fixed $B_*$. On growing boxes the massless Bose heat violates (3)'s required upper as in GA30. One collapsing sign can satisfy a growing log budget.
 
 ## 5. Costs and decision
 

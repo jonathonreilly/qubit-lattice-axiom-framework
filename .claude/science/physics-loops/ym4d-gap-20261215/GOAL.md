@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**31 December 2026 UTC, 322.** [PB322 §§2,4](../../../../research/mass-gap/ym4d-20261215/followup/physical322.md) preserves the fixed cap four even with a shorter $t/24$ observation, at a different threshold. The positive reset realization validates the massless control for all three normalizations. Keep the comparison with GN322 and the separate graded matching test HP322.
+
 **31 December 2026 UTC, 322.** [GN322](../../../../research/mass-gap/ym4d-20261215/followup/noise322.md) retains one adjacent thermal row in a signed identity and lowers the sufficient Gaussian precision to just above $\beta t^{7/4}$ with cap $11.05$. Test the absolute upper and retain [PB322](../../../../research/mass-gap/ym4d-20261215/followup/physical322.md) separately since it observes by physical evolution.
 
 **31 December 2026 UTC, 322.** [HP322](../../../../research/mass-gap/ym4d-20261215/followup/half322.md) passes the FM322 exponent to full-past predictions by summing scale differences after smoothing the input. Use it for joint absolute errors of matching probabilities. The adaptive-label example precludes unpriced selection.

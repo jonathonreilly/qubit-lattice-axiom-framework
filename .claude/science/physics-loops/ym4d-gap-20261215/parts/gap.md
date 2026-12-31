@@ -5,6 +5,8 @@ lease_until: 2026-12-31T14:13:13Z
 
 ## State of attack
 
+**31 December 2026 UTC, 322.** [PB322 §§2,4](../../../../../research/mass-gap/ym4d-20261215/followup/physical322.md) and [positive oscillator controls](../../../../../research/mass-gap/ym4d-20261215/followup/physical322.py) now allow cap $3.234$ at $l=t/8$ or four at $l=t/24$. The diagonal occupation basis lacks a positive Perron function. A binary spectral realization has positive kernels for all three channels and its six lowest massless bits already fail the decisive upper. **Decision.** At $s=2t$, $24\mid t$, $t/m\to B_*>0$, logarithmic running, test $E_\mu\min(\log D_f,4)<(5H_*+L_*)/6$ with fixed slack for $l=t/24$ or use the longer observation at its own threshold. Keep the signed GN322 route alive since fast multiplicity can still force a false negative here. Separately test the quadratic overlap scale for FM322 and the large subsets in HP322. No absolute Wilson margin, unique limiting vacuum or nontrivial total interacting construction has been shown.
+
 **31 December 2026 UTC, 322.** [GN322 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/noise322.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/noise322.py). At $s=2t$, $t/m\to B_*>0$ and logarithmic running the complete purity test now works for $q/(\beta t^{7/4})\to\infty$ with cap $11.05$. This uses a signed conditional estimate on the whole ordinary thermal list without a spectral split. **Decision.** Seek an absolute upper below $H_*$ for this capped score or the GP321 signed integral up to that precision. The one-neighbor log moment (5) is the only remaining source of $B/t$ in the precision cost. Keep PB322 at positive duration and HP322 for matching. No Wilson margin, nonzero total interacting match or unconditional simple limiting vacuum has been obtained.
 
 **31 December 2026 UTC, 322.** [HP322 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/half322.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/half322.py). The same exponent $p>2$ in FM322 holds for sixth moments of conditional predictions from the entire past, including arbitrary separable Hilbert-valued local marks. On the PL321 geometry even a past-selected subset of $o(K^{p/3})$ probabilities is controlled in absolute error. **Decision.** Test larger adaptive subsets and the phase term separately. A signed-label family defeats extending this scalar control to all subsets. The polynomial decay permits a massless spectrum, and no nonzero total match has been shown.
@@ -688,6 +690,8 @@ lease_until: 2026-12-31T14:13:13Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: PB322 §§2,4 with GN322's scalar cap refinement -> shorter physical channel and strictly positive spectral controls
 
 - argued: GN322 using GP321 and OP321 -> subvolume external Gaussian comparison on the entire thermal list
 - open: the signed GP321 integral through the GN322 precision below the sharp spectral threshold
@@ -2829,6 +2833,8 @@ lease_until: 2026-12-31T14:13:13Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check the shorter duration in PB322 §2 and the positive reset realization, including which claims are spectral only.
 
 - Challenge GN322 §§2–5 at the gamma tail, composed conditional moments, sign before removing neighbors, one-sided tying bound and larger outer cap.
 

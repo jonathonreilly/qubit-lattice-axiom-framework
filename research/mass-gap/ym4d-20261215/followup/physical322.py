@@ -42,7 +42,7 @@ for n in (2, 4, 11):
                 assert mu@np.log(D)+1e-10 >= -(1-lam)*p@np.log(p)+lam*math.log(Z)
                 if P <= .79:
                     below += 1
-                    cap = 2+(1-lam)*3.5+lam*L
+                    cap = 2+(1-lam)*2.35+lam*L
                     assert mu@np.minimum(np.log(D),cap) > (1-lam)*H+lam*L-1e-10
                 if f is g:
                     assert mu@np.minimum(np.log(D),4) < sum(r**(2*l))-1/Z+4*(1-1/Z)+1e-10
@@ -58,4 +58,20 @@ z = 1/n
 assert n*(math.log1p(z*z)-2*math.log1p(z)) < -1.99
 assert n*math.log1p(2*math.sqrt(z)*z**.75/(1+z)) < .001
 assert math.tanh(math.pi/2)**6 < .61
+assert 2+(5*2.35+L)/6 < 4 and 2+(2.35+L)/2 < 3.234
+z = math.exp(-math.pi)
+assert 6*math.log1p(2*z/(1+z)) > .47 > H
+for J in range(1, 9):
+    # Compare the binary spectrum with the truncated geometric spectrum.
+    for value in (.7, z, math.exp(-20)):
+        k = np.arange(2**J)
+        weights = value**k
+        pure = (weights@weights)/weights.sum()**2
+        bits = [value**(2**j) for j in range(J)]
+        assert abs(pure-math.prod((1+b*b)/(1+b)**2 for b in bits)) < 1e-12
+        for lam in (1/6, .5, 1):
+            phi = 6*sum(math.log1p(2*b**((1+lam)/2)/(1+b)) for b in bits)
+            if value == z:
+                assert phi > .47
+            assert phi <= 12*math.sqrt(value)/(1-math.sqrt(value))
 print("PB322 finite tests passed;", below, "low-purity comparisons")

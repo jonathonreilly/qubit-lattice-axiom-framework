@@ -760,3 +760,52 @@ Append.7wea17mw. Corrected the side argument of locality,
 rewriting under the product integral, a modular cast, ambiguous
 names and unused instances. Standard axioms only. Next combine
 the operations with one positive normalization per two sites.
+
+## 00:13 UTC · Unmarked error with arbitrary integer power
+
+KERNEL. [Power](../lean/oblique/WilsonSlicePower.lean), Transfer.power.
+The two representation hypotheses in Shift.amplified have been
+discharged for even displacements in the finite Wilson law.
+Write b=a+2j, j>0. Normalize every pair of extra time steps by
+ρ>0. Use the path Pᵢ on the lower side for [b,H+a+2i], multiplied
+by ρ^(j−i), with its right argument always taken from H+a.
+Then P₀=L and P₂ⱼ=S. Let X be the scaled unmarked transfer for
+2k steps, Y for 2(k−2j) steps. Split the *kernels* at their
+pointwise minimum A and put D=X−A. Denote their operators by
+the same letters. Take
+
+    R = ⟨P₂ⱼ, (A+zD)ⁿ Pₙₖ⟩,   U = P_{(r+2)j}.
+
+As before the pairing uses Haar divided by the actual partition
+function Z. Then
+
+    (n−d+1) z^d (F − (t²−1) C_b) ≤ 16 ((n+1) R + n ⟨U,U⟩).
+
+Here k>2j, H+a+2 max(nk+2j,(r+2)j)+3≤2H, z,t≥1, z^d≤t^r,
+d≤n and n≤(n−d+1)t. This uses symmetric cyclic continuous trace
+bounded in modulus by one, second countability and the normalized
+finite probability law. No decay of R or size bound for U is
+established here. The left side is independent of ρ. The right
+side depends on its choice, including through the minimum A.
+
+[Even](../lean/oblique/WilsonSliceEven.lean),
+[Scaled](../lean/oblique/WilsonSliceScaled.lean),
+[Realize](../lean/oblique/WilsonSliceRealize.lean).
+The transfer for 2k steps takes P_{i+k} to Pᵢ. This holds also
+for the inserted paths. Iterate with k=j starting at (r+2)j
+to supply the marked ladder. [Product](../lean/oblique/WilsonSliceProduct.lean)
+uses Lᵢ=P_{(n−i)k} and Sᵢ=P_{(n−i)k+2j}. Then X advances both
+sequences and Y takes Lᵢ to S_{i+1}. [Finite](../lean/oblique/WilsonSliceFinite.lean)
+extends the abstract inequalities beyond n without any geometry
+there. The estimate through n is unchanged.
+
+Logs Even.dqzu8fmh, Scaled.6ssridt8, Realize.uhirdeqi, Finite.77m0h9sc,
+Product.g0_qto2a, Power.zh3926nd, suite-power.log. Resolved a
+unification timeout by specifying all three intervals, removed
+an unused order instance and unfolded operators for rewriting.
+PowerBatch verified, 16 reports, standard axioms only.
+
+Next bound the loaded product R. Control D in Hilbert–Schmidt
+norm by the distance between the two unmarked kernels. Test
+whether convolution and convexity bound that distance at a
+power rate in j/k using only unmarked norms at nearby times.

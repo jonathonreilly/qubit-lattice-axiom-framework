@@ -196,3 +196,40 @@ a single insertion need not work on a difference. In the four-state
 example in the slice notes at 01:05 the commuting contribution cancels.
 Examine a direct bound for differences before claiming any relative
 control.
+
+## 08:43 UTC · A test of relative recovery
+
+There is a four-state candidate with both physical length and steps
+per unit length tending to infinity. Use a common and a rare sector,
+each with two signs. In the sign-even space let the transfer act as
+the stochastic projection of weights 1,r², normalized, plus u times
+its complement. In the odd space take (1−r²) times the projection
+on (1,r) with these same weights. The mark is sign on the rare
+sector and zero on the common sector. Put H=k², r=1/(4H), u^k=1/2.
+The coupling of the surviving odd mode to the fast even mode should
+give a correlation of order r⁴. A single plane sees a further small
+factor from the small value of the odd mode on the rare sector.
+Try to show this with a bounded trace at every time, nonzero limiting
+correlations in units k^8, and vanishing scaled one-plane power
+even on translated differences. This tests only general transfer
+arguments. The four states have no Wilson action or spatial locality.
+
+## 08:46 UTC · Positive kernels and the ring trace
+
+[Transfer](../lean/oblique/WilsonPlaneRare.lean),
+[parameters](../lean/oblique/WilsonPlaneParameter.lean),
+[positivity](../lean/oblique/WilsonPlanePositive.lean) and
+[ring](../lean/oblique/WilsonPlaneRing.lean) passed with 17 reports.
+Used the sign basis, the intermediate value theorem and Bernoulli's
+inequality. Fixed sign simplification, the order of addition in the
+power bound, an unused hypothesis and the scalar inverse lemma.
+For k≥1 all positive powers have strictly positive entries. The
+transfer is reversible, stochastic and positive semidefinite in
+its invariant metric. At any positive n its trace is between one
+and three. With v=1−r², Z=1+u^n+v^n, and 0<i<n, the normalized
+correlation at separation i is
+
+    r⁴ ((r²+u^i) v^(n−i) + v^i (r²+u^(n−i))) / ((1+r²)(1+r⁴) Z).
+
+Now test the recovery loss on n=2k², first for a single difference
+and then for the physical mesh.

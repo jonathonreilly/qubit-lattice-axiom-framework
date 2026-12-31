@@ -5,6 +5,8 @@ lease_until: 2026-12-31T14:13:13Z
 
 ## State of attack
 
+**31 December 2026 UTC, 322.** [HP322 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/half322.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/half322.py). The same exponent $p>2$ in FM322 holds for sixth moments of conditional predictions from the entire past, including arbitrary separable Hilbert-valued local marks. On the PL321 geometry even a past-selected subset of $o(K^{p/3})$ probabilities is controlled in absolute error. **Decision.** Test larger adaptive subsets and the phase term separately. A signed-label family defeats extending this scalar control to all subsets. The polynomial decay permits a massless spectrum, and no nonzero total match has been shown.
+
 **31 December 2026 UTC, 322.** [FM322 (1)–(11)](../../../../../research/mass-gap/ym4d-20261215/followup/fourth322.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/fourth322.py). On the VG264 reflection and cone inputs the sixth moment of a centered translation average after removing the invariant part costs at most $C(b/R)^p$ times the original sixth moment, with an absolute non-effective $p>2$. This strengthens the unselected vacuum comparison on raw units. **Decision.** Seek stationary overlap at least of order $(m/r)^2$ on some $r/m\to\infty$ or the weaker source discrepancy test in §6. The massless free field is consistent with the sixth-moment gain. The overlap lower, total interacting match and separate physical gap seed are open.
 
 **31 December 2026 UTC, 322.** [PB322 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/physical322.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/physical322.py). Both ends can be propagated a fixed physical duration by one thermally reversible observation. The comparison covers every level without splitting the list or paying a precision error. A fixed fraction beyond $t/4$ fails in the product control. Even within that range many fast states can defeat the desired upper with $Z_t\to1$. **Decision.** For $s=2t$, $8\mid t$, $t/m\to B_*>0$, $l=t/8$, bound the ordinary expectation of $\min(\log D_f,4)$ from (4) below $(H_*+L_*)/2$ with a strict margin, keeping the diagonal conditioning. A bound through the full earlier heat may lose too much. The upper, nonzero total match and simple limiting vacuum are open.
@@ -684,6 +686,9 @@ lease_until: 2026-12-31T14:13:13Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: HP322 given FM322 and MA53 -> conditional prediction on local Hilbert-valued marks
+- open: joint phase control and large adaptive subsets for a nontrivial matching family
 
 - argued: FM322 given VG264, MT200 and MA53 -> sixth moment and stronger stationary discrimination
 - open: stationary phase overlap lower at quadratic scale or source control in FM322 §6 on an interacting total family
@@ -2819,6 +2824,8 @@ lease_until: 2026-12-31T14:13:13Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Challenge HP322 (2)–(4) on the time support of the telescoping terms, complex interpolation, ergodic disintegration and adaptive selection.
 
 - Challenge FM322 §§2–6 on changing inputs and vanishing variances, the contact term, sharp cone, analytic continuation, sixth-moment iteration and the unselected buffered limit.
 

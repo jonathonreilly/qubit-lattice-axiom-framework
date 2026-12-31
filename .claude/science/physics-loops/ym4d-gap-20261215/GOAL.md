@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**31 December 2026 UTC, 322.** [HP322](../../../../research/mass-gap/ym4d-20261215/followup/half322.md) passes the FM322 exponent to full-past predictions by summing scale differences after smoothing the input. Use it for joint absolute errors of matching probabilities. The adaptive-label example precludes unpriced selection.
+
 **31 December 2026 UTC, 322.** [FM322](../../../../research/mass-gap/ym4d-20261215/followup/fourth322.md) improves the exponent for phase discrimination past two on the reflection inputs. Keep the overlap route for the unselected vacuum. Its new higher-moment estimate holds also in a massless control so cannot replace the physical test.
 
 **31 December 2026 UTC, 322.** From beecdd79 and [the prior comparison](prior/round322.md), [PB322](../../../../research/mass-gap/ym4d-20261215/followup/physical322.md) allows a fixed physical propagation as the observation, including a channel with both marginals thermal. Keep $l=t/8$ and the centered comparison. The longer observation can miss multiplicity and fast states can also make the test overly stringent. Keep independent local and matching routes.

@@ -1042,3 +1042,28 @@ them. At varying cutoff try controlling all products up to order j
 with tests bounded by j and supported in a cube of radius j. This
 must pay for the number of lifted terms as K grows. Failure to
 control it would preclude the simultaneous diagonal claim.
+
+## 10:34 UTC · Simultaneous inner limits
+
+[CellTable](../lean/oblique/WilsonPlaneCellTable.lean),
+[Compact](../lean/oblique/WilsonPlaneCompact.lean),
+[Evaluation](../lean/oblique/WilsonPlaneEvaluation.lean),
+[Polynomial](../lean/oblique/WilsonPlanePolynomial.lean) and
+[Thermodynamic](../lean/oblique/WilsonPlaneThermodynamic.lean)
+passed. Fixed a missing namespace, an unused instance and a local
+abbreviation blocking substitution in the product.
+
+For every second-countable gauge model with continuous trace, any
+β, L>0 and K, and any sequence of volume exponents, there is a
+single strictly increasing subsequence of indices on which every
+centeredMoment for compactly supported tests converges. Its index
+set of tests includes coincident supports. This proves existence
+of the inner volume limits along subsequences. It does not give
+uniqueness or any outer convergence as K grows.
+
+Use the countable table of expectations of products of centered
+plaquette energies at tuples of integer lifts. Each entry at order
+k is bounded by (2(1+‖trace‖∞))^k. A compact product of intervals
+therefore gives a subsequence for all entries. The finite expansion
+on the cover applies also to the means. For each test family all its
+volume dependence lies in a finite set of those table entries.

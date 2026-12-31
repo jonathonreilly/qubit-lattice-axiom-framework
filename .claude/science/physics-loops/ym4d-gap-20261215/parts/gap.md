@@ -5,6 +5,8 @@ lease_until: 2026-12-31T00:18:30Z
 
 ## State of attack
 
+**31 December 2026 UTC, 305.** [DB305 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/dense305.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/dense305.py). Given joint PR176i and TA305, every centered raw unit on all links of $K$ separated cubes of side $\ell\le\beta^{1/10}$ has squared prediction at lag $32\lfloor\beta^{1/6}\rfloor$ at most $CK(\ell^5\beta^{-1/2}+\ell^9/\beta)$. This includes all adjacent orientations. A single cube after two complete tree prefixes has the corresponding small angle for its joint chord reveal. **Decision.** Retire isolated traces as a restriction. Next condition on neighboring cycles with the same squared survivor, explicitly accounting for any pinned paths joining roots. The parity control precludes iteration from the first window alone. Full physical loss, compact heat, nontrivial interacting matching and unselected vacuum remain open.
+
 **31 December 2026 UTC, 305.** [TA305 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/arms305.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/arms305.py). Under joint PR176i, replace the long dilution in UL304 by two opposite arms at lag $O(\beta^{1/5})$. Every centered raw unit on $K$ separated plaquette traces costs $O(K\beta^{-6/5})$ in squared prediction. The same local record decouples in squared Hellinger distance from the remote exterior under any squared survivor, with an additional cost of its actual loss. **Decision.** Retain the opposite-arm weights. The unweighted rare bit fails. Next put the relative orientations of every internal link of one growing cube into this test, then test joint prefixes of RC304. No full physical margin or total matching follows.
 
 **30 December 2026 UTC, 304.** [CA304 (1)–(4), separate source readings and tests](../../../../../research/mass-gap/ym4d-20261215/followup/channels304.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/channels304.py). On every RC304 prefix the geometric mean of the two reciprocal Wilson conditionals has squared Hilbert–Schmidt norm $O((1+\beta)^{3/2})$. At $s\asymp m$ on logarithmic running, one common Haar rule with $O(\log^6 m)$ points per link resolves the whole singular list to $s^{-4}$. Independent pinned draws have the cost (4). **Decision.** Keep the common two-sided matrix. Repeating a profile can lose even a collapsing sign. At $M/m\to A>0$, $b=\lceil M/2\rceil$, first estimate the centered second singular value at simultaneous prefixes where the first cycles close. Use [UL304](../../../../../research/mass-gap/ym4d-20261215/followup/uniform304.md) for separated trace data, then test relative orientations and dense cycles. Seek the RC304 (2) margin uniformly at all $s\ge2M$. The all-history estimate, compact heat, nontrivial total interacting match, unselected simple vacuum and physical gap remain open.
@@ -486,6 +488,7 @@ lease_until: 2026-12-31T00:18:30Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+- argued: DB305 on PR176i, TA305 and free lattice Green estimates -> dense first-cycle comparison including all colors. Open: pinned neighboring cycles and collective survival.
 - argued: TA305 on joint PR176i and WH304 -> short-lag loss for rare raw trace signals. Open: dense orientations and conditional histories.
 - argued: CA304 on the actual conditional Wilson operators -> uniform angular quadrature and conditional sampling cost. Open: control the centered matrices and exceptional histories in RC304 (2).
 - argued: UL304 on WH304 with joint PR176i -> uniform loss on separated trace records including all rare events. Open: dense records, residual normalized loss, unselected uniqueness and total matching.
@@ -2463,6 +2466,7 @@ lease_until: 2026-12-31T00:18:30Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+- 31 December 2026 UTC. Check DB305 at the common-root force, all-chord inverse derivative, orthogonality before cutoff, Gaussian variance and conditioning on a spanning tree.
 - 31 December 2026 UTC. Challenge TA305 at the two different exterior weights, square-root tail, repeated reflected slab and physical-cutoff passage.
 - 30 December 2026 UTC. Challenge RC303 at the shared Gaussian correction, true kinetic allocation, arbitrary time conditioning and the distinction between one auxiliary draw and one Wilson path.
 - 30 December 2026 UTC. Check OL303 by reconstructing the layer Dirichlet form, the rare-pair example, the compact target and the necessity of two legs.

@@ -56,3 +56,60 @@ cached methodology, registry and lab tools after matching their
 git blobs. Machine preflight and dry push passed, model floor
 untested and ulimit unavailable. Branch lock and one Lean job
 at a time with 7000 MB. Scratch in /tmp/ym4d-ward.RVuf7z.
+
+## 18:06 UTC · Sign, absolute sum and arbitrary rows
+
+[Odd](../lean/oblique/WilsonShearOdd.lean) and
+[Rows](../lean/oblique/WilsonShearRows.lean) passed individually.
+The first build exposed an incorrect rewrite under a minus sign.
+Explicit ZMod casts fixed errors in both files.
+
+Let N=2B>0 and β be real. Work on the actual SU(2) Wilson law.
+Q(f)=E[f²]. A real continuous f uses links based in three
+successive slices and is odd across the middle site plane.
+For C(d)=E[f τ_{2d}f], C(d)≤0 for 4≤d≤B−4. Moreover
+
+    Σ_{0≤d<B} |C(d)| + χ(f) ≤ 16 Q(f),
+    χ(f) = Σ_{0≤d<B} C(d) = Q(Σ_{0≤d<B} τ_{2d}f) / B ≥ 0.
+
+For different such f_t on each row t one has
+
+    Q(Σ_t τ_t f_t) + 2 Σ_t χ(f_t) ≤ 32 Σ_t Q(f_t).
+
+Reflect f against −g for long separations. Both diagonal
+terms enter with minus signs. Summing over even displacements
+keeps those signs on χ. Pay at most eight short displacements
+by the ordinary second moments and combine the two parities.
+Next construct the odd clover and check simultaneous use in
+two directions. No separated comparison yet.
+
+## 18:10 UTC · A clover on the active plane
+
+[Square](../lean/oblique/WilsonShearSquare.lean),
+[Clover](../lean/oblique/WilsonShearClover.lean),
+[Axes](../lean/oblique/WilsonShearAxes.lean),
+[Plane](../lean/oblique/WilsonShearPlane.lean) and
+[Contact](../lean/oblique/WilsonShearContact.lean) passed.
+The first elaborations needed a consistent carrier for multiplication,
+the rotated site identity, namespace qualifiers and a power reduction.
+
+For b=1,3 let A_ab be the signed quarter sum of the three imaginary
+coordinates of the four oriented squares starting at the origin
+in directions ±a and ±b. The sign is the product of the two
+orientation signs. Take F=Σ_b A_2b · A_0b. The dot product is
+[Tangent.contraction](../lean/oblique/WilsonPlaneContract.lean).
+This is the convention of (29) with axes permuted, omitting β.
+The results include gauge invariance, signs in both axes,
+|F|≤2 and the following bounds for any real β and N=2B>0.
+
+* For c on the 0,2 coordinate plane,
+  E[(Σ c_x F_x)²] ≤ 1024 E[F²] Σ c_x² ≤ 4096 Σ c_x².
+* For c on the 0 axis and f=Σ c_x F_x,
+  Σ_{0≤d<B} |E[f τ_{2d}f]| ≤ 512 E[F²] Σ c_x²,
+  where the displacement is along axis 2.
+
+These are finite estimates without a field identification.
+The proof uses both odd reflections and no unknown susceptibility.
+The seven individual Lean builds reported only propext,
+Classical.choice and Quot.sound. No independent provider check.
+Next bound each late pair by averaging over reflection planes.

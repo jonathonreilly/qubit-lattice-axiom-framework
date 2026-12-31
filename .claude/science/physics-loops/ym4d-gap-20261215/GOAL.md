@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**31 December 2026 UTC, 322.** [GN322](../../../../research/mass-gap/ym4d-20261215/followup/noise322.md) retains one adjacent thermal row in a signed identity and lowers the sufficient Gaussian precision to just above $\beta t^{7/4}$ with cap $11.05$. Test the absolute upper and retain [PB322](../../../../research/mass-gap/ym4d-20261215/followup/physical322.md) separately since it observes by physical evolution.
+
 **31 December 2026 UTC, 322.** [HP322](../../../../research/mass-gap/ym4d-20261215/followup/half322.md) passes the FM322 exponent to full-past predictions by summing scale differences after smoothing the input. Use it for joint absolute errors of matching probabilities. The adaptive-label example precludes unpriced selection.
 
 **31 December 2026 UTC, 322.** [FM322](../../../../research/mass-gap/ym4d-20261215/followup/fourth322.md) improves the exponent for phase discrimination past two on the reflection inputs. Keep the overlap route for the unselected vacuum. Its new higher-moment estimate holds also in a massless control so cannot replace the physical test.

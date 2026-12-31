@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**31 December 2026 UTC, 318.** [EP318](followup/sample318.md) and [checks](followup/sample318.py) show that direct empirical substitution in the two-window test fails almost surely for two through exponentially many independent samples. The population estimate is unaffected.
+
 **31 December 2026 UTC, 318.** [PR318](followup/product318.md) and [finite controls](followup/product318.py) estimate the log heat directly using the full Gram on two windows of one ordinary circle. A single shared label has a different cost from independent labels. A rank-one shortcut fails even in a two-state control. The physical margin remains open.
 
 **31 December 2026 UTC, 318.** [SH318b](followup/outside318b.md) and [exact checks](followup/outside318b.py) reach the inverse square root of the coupling up to logarithms in the finite-side exponent, with a larger minimum side and the order-32 rectangle input. This remains compatible with arbitrarily slow states in the spatial limit.

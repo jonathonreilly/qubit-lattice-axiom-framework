@@ -562,3 +562,36 @@ factor on X times a ratio of exponentials of the trace. Seek
 uniform approximation of the trace by those ratios, with coefficients
 independent of N. This would directly cover a physical insertion,
 still at one lattice step.
+
+## 09:41 UTC · Approximating the trace
+
+[Taylor](../lean/oblique/WilsonPlaneTaylor.lean),
+[Gram](../lean/oblique/WilsonPlaneGram.lean),
+[Exponential](../lean/oblique/WilsonPlaneExponential.lean) and
+[Approximation](../lean/oblique/WilsonPlaneApproximation.lean) passed
+with eleven reports. Used the normed space series for exp, made
+reduction under sums explicit and targeted the denominator rewrite.
+
+Write τ for the real part of the upper left entry in SU(2), and use
+the four real coordinates of the first column. At positive β,
+
+    K(x,y) = exp(β τ(x⁻¹y)) = exp(β ⟨x,y⟩).
+
+For every finite family of points xᵢ and real coefficients cᵢ,
+nonnegative shows that the following expression D is nonnegative
+
+    exp(β)(1+1/β) − 2 ∑ cᵢ τ(xᵢ) exp(β τ(xᵢ)) + ∑ cᵢ cⱼ K(xᵢ,xⱼ).
+
+Indeed the degree n Gram matrix dominates the rank-one contribution
+of the first coordinate raised to n. This leaves a square with
+center n/β in the exponential series. Its first and second moments
+are given by shifting that series. Near the infimum of D we can
+append an arbitrary y with coefficient equal to the residual there
+divided by exp(β). D falls by the squared residual divided by exp(β),
+hence this residual is uniformly small. Divide by exp(β τ(y)) and
+put rᵢ=xᵢ⁻¹. For every a>0 approximate_trace gives
+
+    |τ(y) − ∑ cᵢ exp(β (τ(rᵢ y) − τ(y)))| ≤ a    for all y.
+
+The family is independent of the volume. This argument leaves
+its coefficient cost unspecified.

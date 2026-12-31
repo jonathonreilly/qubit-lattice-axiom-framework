@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**31 December 2026 UTC, 314.** [GR314](followup/gram314.md) and [rational controls](followup/gram314.py) reduce the sufficient aspect for the same sixteen-trial test from $5120$ to $120$ by charging both sign squares of a single eigenfunction. The interacting margin is open.
+
 **31 December 2026 UTC, 314.** [ES314](followup/short314.md) and [finite controls](followup/short314.py) bound an early-row assignment affinity exponentially on the actual long circle, uniformly even over stationary survivor tilts. The marginalized midpoint remains open.
 
 **31 December 2026 UTC, 313.** [RA313](followup/repeat313.md) and [rational enclosures](followup/repeat313.py) give the sharp common-pin rejection threshold. The explicit 16-trial sufficient condition has a large aspect cost. No interacting Wilson margin is established.

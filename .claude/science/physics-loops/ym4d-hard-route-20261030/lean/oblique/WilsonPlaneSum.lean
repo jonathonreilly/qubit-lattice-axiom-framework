@@ -30,7 +30,7 @@ theorem error_budget (ι : Type) [Fintype ι] {ε a : ℝ} (ep : 0 < ε)
 include bp in
 theorem sum_step (h : control β t k) (A : ι → Reader ℝ)
     {ε a : ℝ} (ep : 0 < ε) (small : 8*a^2 ≤ ε/2) :
-    ∀ᶠ q : ℕ in atTop, ∀ {N : ℕ} [NeZero N], N = 8*q →
+    ∀ᶠ q : ℕ in atTop, ∀ {N : ℕ} [NeZero N], (∃ H, N = 2*H ∧ 4*q+2 ≤ H) →
       ∀ L : Slab N, L.a = 5 → L.opposed → t+1 < L.b →
       ∀ S, Level t k S → ∀ w : ι → Obs G N, (∀ j, (A j).uses S (w j)) →
       ∀ x : Site N, (x 2).val < L.b → ∀ r : ι → Fin 4 → G.Carrier,

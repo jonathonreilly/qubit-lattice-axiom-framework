@@ -34,20 +34,21 @@ theorem read_source {a t : ℕ} (p : 3 ≤ a) (q : a ≤ t) (fit : t+6 < N) :
     ((h 1 2 (by decide) (by decide)).pair (h 1 3 (by decide) (by decide))))
 
 theorem lags (bp : 0 < β) (w : ℝ) (t : ℕ) {ε : ℝ} (ep : 0 < ε) :
-    ∀ᶠ q : ℕ in atTop, ∀ {N : ℕ} [NeZero N], N = 8*q →
+    ∀ᶠ q : ℕ in atTop, ∀ {N : ℕ} [NeZero N], (∃ H, N = 2*H ∧ 4*q+2 ≤ H) →
       ∀ a b : ℕ, 3 ≤ a → a ≤ t → 3 ≤ b → b ≤ t →
       w^2 * (corr G N β (2*a) - 2*corr G N β (a+b) + corr G N β (2*b) -
         evidence β (best ct β N a b) a b) < ε := by
   filter_upwards [eventually_ge_atTop (t+10),
     recover β bp (show 5 ≤ t+6 by omega) twiceSource w ep] with q k d
   intro N _ per a b u v s z
-  let L : Slab N := ⟨5,5+4*q,by decide,by omega,by omega⟩
+  obtain ⟨H,e,j⟩ := per
+  let L : Slab N := ⟨5,5+H,by decide,by omega,by omega⟩
   have l : L.a = 5 := rfl
   have op : L.opposed := by simp only [L,Slab.opposed]; omega
-  have pa : Ready (4*q) a := ⟨u,by omega⟩
-  have pb : Ready (4*q) b := ⟨s,by omega⟩
-  rw [match_loss L β (by omega : N = 2*(4*q)) pa pb l rfl op]
-  refine d per L l op (stripLinks N (t+6)) (fun _ h => (mem_filter.mp h).2) _ ?_
+  have pa : Ready H a := ⟨u,by omega⟩
+  have pb : Ready H b := ⟨s,by omega⟩
+  rw [match_loss L β e pa pb l rfl op]
+  refine d ⟨H,e,j⟩ L l op (stripLinks N (t+6)) (fun _ h => (mem_filter.mp h).2) _ ?_
   have fit : t+6 < N := by omega
   exact Reader.uses.post (⟨fun z => z.1-z.2,by fun_prop⟩ : C(ℝ × ℝ,ℝ))
     ((read_source u v fit).pair (read_source s z fit))

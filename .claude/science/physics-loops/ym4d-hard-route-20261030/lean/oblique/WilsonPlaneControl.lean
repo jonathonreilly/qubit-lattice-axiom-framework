@@ -1,4 +1,5 @@
 import WilsonPlaneLevel
+import WilsonPlaneEven
 
 /-! State convergence uniformly in locations and reader parameters.
 At each fixed layer count it persists under any one forward move. -/
@@ -15,12 +16,12 @@ open Filter
 variable (β : ℝ) (bp : 0 < β) {t k : ℕ}
 
 def control (t k : ℕ) := ∀ (R : Reader ℝ) {ε : ℝ}, 0 < ε →
-  ∀ᶠ q : ℕ in atTop, ∀ {N : ℕ} [NeZero N], N = 8*q →
+  ∀ᶠ q : ℕ in atTop, ∀ {N : ℕ} [NeZero N], (∃ H, N = 2*H ∧ 4*q+2 ≤ H) →
     ∀ L : Slab N, L.a = 5 → L.opposed → t+1 < L.b →
     ∀ (S : Finset (Link N)), Level t k S → ∀ f : Obs G N, R.uses S f → extra L β f ≤ ε
 
 def clear (t : ℕ) := ∀ (R : Reader ℝ) {ε : ℝ}, 0 < ε →
-  ∀ᶠ q : ℕ in atTop, ∀ {N : ℕ} [NeZero N], N = 8*q →
+  ∀ᶠ q : ℕ in atTop, ∀ {N : ℕ} [NeZero N], (∃ H, N = 2*H ∧ 4*q+2 ≤ H) →
     ∀ L : Slab N, L.a = 5 → L.opposed → t+1 < L.b →
     ∀ (S : Finset (Link N)), inRange t S → ∀ f : Obs G N, R.uses S f → extra L β f ≤ ε
 
@@ -49,7 +50,7 @@ theorem supported {N : ℕ} [NeZero N] (L : Slab N) (l : L.a = 5) (fit : t+1 < L
 
 include bp in
 theorem one_more (h : control β t k) (R : Reader ℝ) {ε : ℝ} (ep : 0 < ε) :
-    ∀ᶠ q : ℕ in atTop, ∀ {N : ℕ} [NeZero N], N = 8*q →
+    ∀ᶠ q : ℕ in atTop, ∀ {N : ℕ} [NeZero N], (∃ H, N = 2*H ∧ 4*q+2 ≤ H) →
       ∀ L : Slab N, L.a = 5 → L.opposed → t+1 < L.b →
       ∀ S, Level t k S → ∀ f : Obs G N, R.uses S f →
       ∀ x : Site N, (x 2).val < L.b → ∀ r : Fin 4 → G.Carrier,
@@ -58,7 +59,7 @@ theorem one_more (h : control β t k) (R : Reader ℝ) {ε : ℝ} (ep : 0 < ε) 
   let D := ε / (4*(M^2+1))
   have dp : 0 < D := by unfold D; positivity
   have e : D * (4*(M^2+1)) = ε := div_mul_cancel₀ _ (by positivity)
-  filter_upwards [h R (show 0 < ε/4 by positivity),Temporal.sites β bp dp] with q a u
+  filter_upwards [h R (show 0 < ε/4 by positivity),Temporal.even_sites β bp dp] with q a u
   intro N _ per L l op fit S b f k x hx r
   refine (propagation L β r x f (supported L l fit b.ok f k) l op hx dp.le (u per r)
     (R.bound k)).trans ?_

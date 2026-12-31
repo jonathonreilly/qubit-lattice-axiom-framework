@@ -49,16 +49,17 @@ theorem fixed_lag (ht : 5 ≤ t) : clear β t := by
     | succ n a => exact remove_one β bp (by omega) a
 
 theorem recover (ht : 5 ≤ t) (R : Reader ℝ) (w : ℝ) {ε : ℝ} (ep : 0 < ε) :
-    ∀ᶠ q : ℕ in atTop, ∀ {N : ℕ} [NeZero N], N = 8*q →
+    ∀ᶠ q : ℕ in atTop, ∀ {N : ℕ} [NeZero N], (∃ H, N = 2*H ∧ 4*q+2 ≤ H) →
       ∀ L : Slab N, L.a = 5 → L.opposed →
       ∀ (S : Finset (Link N)), inRange t S → ∀ f : Obs G N, R.uses S f →
         w^2 * energyOf β ((both L).given ct β f - (Strip.one N 5).given ct β f) < ε := by
   have p : 0 < 2*(w^2+1) := by positivity
   filter_upwards [eventually_ge_atTop (t+1),fixed_lag β bp ht R (div_pos ep p)] with q k a
   intro N _ per L l op S h f u
+  obtain ⟨H,e,v⟩ := per
   have m := op
   unfold Slab.opposed at m
-  have b := (le_div_iff₀ p).mp (a per L l op (by omega) S h f u)
+  have b := (le_div_iff₀ p).mp (a ⟨H,e,v⟩ L l op (by omega) S h f u)
   have z : 0 ≤ extra L β f := (Wave.square (law G N β)).pos _
   change w^2 * extra L β f < ε
   linarith only [b,z,ep]

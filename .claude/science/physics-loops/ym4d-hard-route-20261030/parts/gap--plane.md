@@ -849,3 +849,27 @@ The divisibility condition misses the contract boxes, whose half-period
 is odd. Next handle the remainder in the entropy comparison, then take
 the volume limit on a fixed physical grid. No estimate uniform as the
 grid or β grows has been inferred here.
+
+## 10:16 UTC · Remainders and the cutoff periods
+
+[Remainder](../lean/oblique/WilsonPlaneRemainder.lean) applies a
+different comparison at the last cut. For H ≥ 4q+2 concatenate q
+double strips of width four and a last strip of width j=H−4q.
+The fee for the last strip is at most J(j+1)−J(1). The other 2q
+width-two increments, each priced by J(3)−J(1), fit into
+J(H+1)−J(j+1) by block convexity. As a result qz ≤ G(H) for the
+same trial gain z per junction. [Even](../lean/oblique/WilsonPlaneEven.lean)
+recovers the identical one-site constant 12800 for every such H.
+A first attempt at cancellation needed explicit positivity of N³.
+The dependent observations through Transverse passed again for the
+new theorem statements. This covers all sufficiently large even N.
+
+[Boxes](../lean/oblique/WilsonPlaneBoxes.lean) passed. For each cutoff
+c with base L>1, β>0, any fixed scale w and any m,
+
+    lim_{j→∞} w² missed({c with volume exponent j},ct,m) = 0.
+
+The sum ranges from 5 through 2^m. Use uniform lags to 4 shell(c,m)
+and tolerance ε/(1+Σ U_i). This removes the thermal assumption in
+the order where volume goes first. No convergence of the individual
+pairings or estimate of the surplus has been used.

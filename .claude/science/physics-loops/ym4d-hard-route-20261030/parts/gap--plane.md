@@ -49,3 +49,101 @@ from cancellations between the two predictions. Third, seek a direct
 estimate on the scale dependence of the mark using the local action.
 The target is a lower estimate that survives refinement. Optimizing
 a trial or repackaging the same open estimate alone cannot settle G.
+
+## 08:28 UTC · Lower bound on the first entropy increments
+
+For a block of n consecutive time planes let J(n) be the Wilson
+expectation of the log of its unnormalized marginal. Put W=J(N)
+and Z=exp J(0), N=2H. For every t≥4 up to H, try to prove
+
+    H (J(t+1)−J(1)) ≥ t (W−log Z)/2.
+
+Convexity alone gives the opposite comparison with the slope
+to the midpoint. The new ingredient is a variational comparison
+with a path formed from successive Wilson block conditionals.
+Partition a half-period into widths h_j between 2 and t. Multiply
+the upper Wilson weights across that path. Put the square roots
+of the original plane densities at its two ends. The Haar integral
+is at most Z√Z by Cauchy on the opposed path. From below use the
+log inequality with one Wilson block conditional at a time, working
+backwards. The endpoint logs cancel after expectation. This should
+give ∑(J(h_j+1)−J(1)) ≥ (W−log Z)/2. Convexity bounds each term by
+h_j/t times the desired increment. A remainder of one requires
+a split into t−1 and 2. No uniform spectral estimate is used.
+
+For t much smaller than H the price of keeping [0,H] instead of
+{0}, for a bounded mark on [−t,0], involves
+
+    I = J(H+1+t)−J(H+1)−J(1+t)+J(1).
+
+Try to bound qI by the same thermal cost as in
+[Partition.curvature](../lean/oblique/WilsonSliceThermal.lean) for
+q t ≤ H−2s and partition widths s,H−s. Earlier estimates there
+control displacement near the midpoint. Here one of the intervals
+starts at a single plane. Pass to normalized observations if the
+error survives the scale factors. First test the finite estimate.
+
+## 08:31 UTC · Conditional inequality and joining
+
+Lean checked [Region.variational](../lean/oblique/WilsonPlaneVariation.lean)
+and [Strip.chain](../lean/oblique/WilsonPlaneChain.lean). For retained
+sets A⊆B, positive continuous f on B and Haar averaging P on A,
+the Wilson expectation of log(f/Pf) is at most K(B)−K(A).
+The ratio f m_A / ((P f) m_B) has mean one by integrating first
+off B and then off A. Here m denotes unnormalized marginal density
+and K its expected log. Take f to be the weight of a slab times
+a function of its right plane. Averaging on the left composes
+across adjacent intervals. The shared faces receive two halves.
+Initial rewrites of integrals needed explicit functions. The second
+file needed an unused instance removed. The next estimate concerns
+the full half-period and both endpoints.
+
+## 08:33 UTC · From one plane to any block
+
+[Endpoints](../lean/oblique/WilsonPlaneEndpoints.lean),
+[Slope](../lean/oblique/WilsonPlaneSlope.lean) and
+[Floor](../lean/oblique/WilsonPlaneFloor.lean) passed. Fourteen
+axiom reports through Floor. Fixed a cast in Cauchy, the reflection
+orientation, a missing left margin in the split, an implicit period
+and unused instances. Only propext, Classical.choice and Quot.sound.
+
+Write v=(W−log Z)/N and G(t)=J(t+1)−J(1)−t v. Strip.floor
+proves G(t)≥0 already for 3≤t and t+1<N. It assumes the partition
+of one half-period, trace continuity, cyclicity, inversion symmetry
+and the countability and probability instances. No sign of β is
+required. The split takes min(t,n−2) when n>t, leaving at least
+two sites of width. At the far end take g=√m_b. If S denotes the
+integrated upper weight between opposite planes, reflection and
+gauge invariance give S²=m_{a,b}. On the starting plane the square
+of the integral of S g is bounded by m_a Z by Cauchy. Translation
+makes the two mean endpoint logs agree.
+
+Independent check of the slope, on a finite symmetric positive
+transfer matrix. For a positive Perron vector u and eigenvalue λ,
+use the Markov transition T(x,y)u(y)/(λu(x)). The relative entropy
+of the periodic t-step conditional against these transitions is
+J(t+1)−J(1)−t W/N+t log λ. The log u terms cancel by stationarity.
+The even trace satisfies Z≥λ^N. This uses a different derivation
+on finite states only. It supplies no premise to the Wilson proof.
+Next price the loss on the whole second plane.
+
+## 08:34 UTC · The cost of the opposite block
+
+[Budget](../lean/oblique/WilsonPlaneBudget.lean) passed with three
+reports. Strip.cost restores the two discarded lower terms in the
+derivation of Partition.curvature. For the partition p of widths
+s,H−s with cost T=log B(s)+log B(H−s)−log Z,
+
+    G(N−2s)+G(2s) ≤ T.
+
+B is the Haar integral of the squared path in the designated strip.
+For d,t≥3, q≥1 and d+qt+2s≤N, Strip.bound proves
+
+    q (J(d+1+t)−J(d+1)−J(t+1)+J(1)) ≤ T.
+
+Indeed convexity bounds the left side by G(d+qt)−G(d)−qG(t).
+The slope result bounds this by G(d+qt). Convexity and G(0)=0
+give G(d+qt)≤G(N−2s). This controls all increments from just one
+plane without a factor proportional to its area. T still depends on
+the lattice. Next attach the mark to the plane and pass to the
+weighted curvature sum.

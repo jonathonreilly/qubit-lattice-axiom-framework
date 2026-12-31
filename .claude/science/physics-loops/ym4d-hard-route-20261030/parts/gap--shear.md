@@ -586,3 +586,117 @@ endpoint from just these hypotheses. No adjacent Wilson
 matching, field theory or full Lorentz symmetry is asserted
 for the example. Fixed a redundant tactic and an unfolding
 error in the bisection argument. Next combined verification.
+
+## 19:18 UTC · Verification at dc84c8c4af17d23935ee37fbefd8213189738260
+
+The complete scoped heat and oblique check passed, now 767
+sources. Combined ShearBatch, fresh kernel replay and all
+68 individual imports together agree on 185 new declarations,
+2267 total axiom reports, standard three axioms only. Same
+reuse of earlier groups as at debff4ca. Log/suite-shell.log
+in scratch (lower-case log), SHA-256
+4be16091f0aa03f138a8eb694a84044590ca140111e57f1f7a1ada82ca9ea5b5.
+A separate exact-rational implementation in rect.py checked
+502 rectangles using the rank-two vectors directly and 36
+pairs of geometric weights via direct covariance sums.
+See log/rect.log.
+
+Remaining difficulty with Adjacent. The above weights have
+infinite tails and depend on distance. Distributional
+convergence on smooth compact supports alone does not
+directly give this matching. Try one fixed compact probe
+instead. At low energy a fixed positive probe sees the
+stress if the forward cone holds. The omitted energies
+could cost exponentially little. The earlier smooth tests
+in WilsonTimeSmear and WilsonTimeGrid use scale-dependent
+separated grid sums. Seek a fixed translated mark, including
+time smearing, with its own exact finite Wilson estimate.
+
+## 19:22 UTC · A single compact spacetime probe
+
+[Probe](../lean/oblique/WilsonShearProbe.lean) uses any probability
+shape on depth [0,1/2] and spatial ℓ¹ ball of radius 1, taking
+the spatially even part. In particular it allows a smooth
+nonnegative compact test. Write A(z) for the shape average of
+exp(−sE) cos(x·k). Then |A| ≤ 1, and A ≥ 1/4 at E ≤ 1. No
+extra measurability premise on the energy. With D(r) the heat
+integral of A², [Detection](../lean/oblique/WilsonShearDetection.lean)
+gives D(r) ≤ V(r) and V(2r) ≤ 16 D(r) + exp(−r)V(r).
+This time even Fourier zeros are allowed outside the low cone.
+
+[ProbeDecay](../lean/oblique/WilsonShearProbeDecay.lean)
+and [ProbeGap](../lean/oblique/WilsonShearProbeGap.lean)
+show that R^8 D(R) tending to zero on the dyadic tail is
+equivalent to Gap under Rotation, exponent at least 6, curl
+identification and spectral support. Support is used only for
+necessity. Even the zero measure is covered. Individual checks
+passed after an almost-everywhere equality proof and removal
+of an unused simp argument. Next try to use convergence of
+mixed matrix elements in place of norm convergence on Wilson
+blocks. Do not assume a given clover implements the stress.
+
+## 19:24 UTC · Weak matching with arbitrary comparison states
+
+[ProbeGram](../lean/oblique/WilsonShearProbeGram.lean)
+establishes the mixed Wilson formula on common walls for
+arbitrary odd sources at each time and different block
+depths. The sum of mixed pairs at times a+b+i+j with minus
+sign is the inner product of the two predicted blocks.
+[ProbeLattice](../lean/oblique/WilsonShearProbeLattice.lean)
+uses the same block at each separation on a given refinement,
+with an explicit constructor for the normalized clover.
+[ProbeWeak](../lean/oblique/WilsonShearProbeWeak.lean) needs
+a vector of squared norm D(R j) approximable by vectors w
+for which the mixed pair and the w self pair have the right
+limits. The lower estimate follows from 2⟨ξ,w⟩−‖w‖² and
+closure. No convergence of the unknown self pair is needed.
+A separate upper estimate Small still has to be proved.
+Individual builds passed after a cast repair.
+
+New test. For the same finite source at all times use the
+Gram inequality to push a fixed-lag contraction backward.
+This could replace the entire late list by arbitrarily late
+individual drops, provided the anchor and drop hold at the
+same refinements. Retain the zero and finite-period cases.
+
+## 19:28 UTC · One late measurement on each of selected lattices
+
+Changed the sampling heights for Probe to multiples of
+s(n)=floor(t(n,1)/2), with 2a(n)s(n)→1. Thus lag k has
+separation 2ks in lattice units. Checked the rounding limit
+and rebuilt ProbeLattice and ProbeWeak. For a block X fixed
+on that refinement at every lag, let G(k) be its reflected
+pair. [ProbeLag](../lean/oblique/WilsonShearProbeLag.lean)
+uses positivity on the difference of predictions at lag
+indices i+2 and i with coefficients 1,−κ. This gives
+
+    G(i+2) − 2κG(i+1) + κ²G(i) ≥ 0.
+
+[ProbeChain](../lean/oblique/WilsonShearProbeChain.lean)
+shows that if G(1) ≤ C, 0 < κ < 1 and at a single late m
+
+    G(m+1) ≤ κ G(m)  or  G(m+1) ≤ C κ^m,
+
+then G(k) ≤ C κ^(k−1) at every 1 ≤ k ≤ m provided
+s(n) ≥ 4 and (m+1)s(n) + depth + 4 ≤ B(n)+1.
+In fact if the second alternative holds and G(m) exceeds
+its exponential allowance, the first alternative follows.
+Thus a backward step never needs division by a small value.
+The initial proof with only the first alternative was
+strengthened to allow both. A loose absolute tolerance
+tending to zero would be the wrong test for a massless tail.
+
+[ProbeCriterion](../lean/oblique/WilsonShearProbeCriterion.lean)
+proves sufficiency conditional on Weak, Rotation with
+exponent ≥ 6, and curl identification. For each lower
+cutoff on m require arbitrarily fine n admitting one such
+m, with the same κ,C throughout. The late m can depend
+on n. The argument passes only fixed early distances to
+the limit. [ProbeConverse](../lean/oblique/WilsonShearProbeConverse.lean)
+proves necessity under full matching at the positive integer
+translates of the one probe and spectral support. In that
+case take κ=exp(−δ/2) for any lower energy edge δ and use
+the exponential alternative with strict slack. Fixed induction
+dependence and positivity arguments. All individual checks
+passed. No lower bound on the observed Wilson contraction
+uniformly in the refinement has been obtained.

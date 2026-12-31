@@ -5,6 +5,8 @@ lease_until: 2026-12-31T06:17:00Z
 
 ## State of attack
 
+**31 December 2026 UTC, 312.** [KT312 (2)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/kin312.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/kin312.py). With either JK311 preparation and $r/\beta\to\infty$, the local raw derivative bound exceeds $1.01$ in limiting $L^r$, and even the smaller patch with the global Lipschitz norm exceeds $1.001$. The reciprocal estimate (5) rules out certifying the heat through absolute moments of raw derivative transports in the original metric, including bounded fractional compositions. **Decision.** Retire that input. Keep the projected signed product (4) and the actual integrated spectrum JK311 (8). Neither obstruction rules out physical contraction. The physical Wilson margin, interacting totality and simple limiting vacuum are open.
+
 **31 December 2026 UTC, 312.** [PW312 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/crit312.md) and [rational controls](../../../../../research/mass-gap/ym4d-20261215/followup/crit312.py). At fixed coupling the harmonic lower average $b$ of the negative log ordinary purities bounds the number of stationary ergodic Gibbs laws by $\lfloor e^b\rfloor$, via PV109 (3a) alone for the phase argument. Below $\log2$ this gives uniqueness without a mixing premise. A separate finite window allows individual failures and gives the invariant variance bound (5) near the threshold on VG264's geometry. **Decision.** Test $D(S,K)<\log2$ with the shrinking margin in §3 on the unselected tuning. The even massless control passes this vacuum test. Keep the stronger full positive-edge test of SD311 separate. Neither Wilson bound nor interacting totality is established.
 
 **31 December 2026 UTC, 312.** [PC312 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/positive312.md), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/positive312.py) and [source tests](../../../../../research/mass-gap/ym4d-20261215/followup/sources312.md). A common positive rational rule with at most $\lceil e^{4h}\rceil+1$ rows keeps every Wilson kernel pair at all blocked powers and the relative loss on every true survivor. With separate arbitrary boundary laws even at atoms, after the interior label the sum of centered squared singular values is at most $\exp(8e^{-12x})-1$. On SH170i and UV235 take $h=3s^3m^{-.17}$ with slab width $o(m)$, without PC301. **Decision.** Bound the across-label term (7) below $10/\sqrt{79}-1$ with fixed slack at lag $M/2$, side $2M$, fixed $M/m>0$, or attack the ordinary ratio (3) directly above .79. An arbitrarily rare sign survives exact conditional independence. The physical Wilson margin, total interacting match and limiting simple vacuum remain open.
@@ -578,6 +580,9 @@ lease_until: 2026-12-31T06:17:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: KT312 on JK311 preparations -> obstruction to raw derivative expansion bounds and a separate physical signed trace inequality
+- open: Bound the projected signed product at the physical interval or the integrated invariant spectrum.
 
 - argued: PW312 given LF43 and PV109, with VG264 for the physical limit -> stationary phase count, phase weights and finite-window vacuum comparison
 - open: Bound the weighted Wilson losses on the same tuning, with the margin required by PW312 (7).
@@ -2630,6 +2635,8 @@ lease_until: 2026-12-31T06:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check KT312 on the path law after a rare flip, star velocities at both endpoints, branch separation, gauge projection and reciprocal loop, including the auxiliary periodic preparation.
 
 - Check PW312 especially the moving endpoint in the logarithmic average, stationarity after conditioning on a rare invariant event, and limits in the shrinking-margin estimate.
 

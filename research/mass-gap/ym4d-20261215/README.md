@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**31 December 2026 UTC, 312.** [KT312](followup/kin312.md) with [controls](followup/kin312.py) rules out using a high absolute derivative moment before projection on the true Wilson crossing. The signed physical estimate remains open.
+
 **31 December 2026 UTC, 312.** [PW312](followup/crit312.md) and [rational controls](followup/crit312.py) bound stationary phase counts by a logarithmic average of ordinary purity losses and give a finite window for the simple-vacuum test. The massless comparison passes that window.
 
 **31 December 2026 UTC, 312.** [PC312](followup/positive312.md) with [exact controls](followup/positive312.py) and [sources](followup/sources312.md) preserves every pair of exterior rows at arbitrarily long durations beyond a short slab. A conditional estimate leaves the across-label contribution (7) open, including a possible rare slow sign. No continuum solution.

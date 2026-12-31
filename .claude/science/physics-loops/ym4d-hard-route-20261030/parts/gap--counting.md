@@ -385,3 +385,74 @@ of slices preserve its direct weight. If at least one shift forces
 a positive action on the crossed pair, can this bound the ordinary
 partition ratio below at fixed size as β grows? Need the true
 ordinary transfer integral and a uniform cost over endpoint choices.
+
+## Averaged test at fixed size
+
+03:32 UTC. Pushed c114ff414b. For fixed endpoints u and v consider
+the eight centre shifts of u on spatial cuts. If v could be carried
+to all of them by gauges, their values at the origin would give
+eight linearly independent matrices in dimension four. Trace of the
+relative gauge is constant between cuts but changes sign exactly once
+around a direction with a differing bit, hence vanishes at the origin.
+The trace pairing thus separates the eight matrices. No flatness
+assumed. Cent1 and Cent2 needed the correct sum permutation theorem,
+group association and simplification. Cent3 has checked this dimension
+argument. The compactness estimate still needs continuity registration.
+
+Plan for the true thermal sum at time 2t. Let A = Kₜ(u,v) Kₜ(x,y)
+and B = Kₜ(u,y) Kₜ(x,v), using the kernel of T^t. Shifting both u and v
+leaves A unchanged. At least one shift should make B exponentially small
+as β grows for each fixed t and box. Then integrate the square of A−B.
+The expected integral is twice Z(2t)²−2 Z(4t), with coefficient two
+on both terms. This would lower bound the pressure itself on fixed
+boxes. Simultaneous growth of t, spatial side and β remains separate.
+
+03:38 UTC. Cent4 checked the compactness estimate and the weighted
+triangle inequality for matrix losses. Cent5 verified that for any
+endpoints there is a gauge g such that the actual t-step kernel is
+at most exp(−β A(u,g v)/t) where A is the temporal action. Cent6 and
+Cent7 exposed rewrite mismatches in the determinant integral and
+a local definition. Cent8 checked the determinant identity, with
+errors in the product Haar translation and the Hilbert space trace.
+Cent9 checked the translation via product measurable equivalences.
+The spectral identification still needed a real part map and the
+correct orientation of the sum over an injective image.
+
+For the shift with 0 ≤ B ≤ ε, one has 5A² ≤ 6(A−B)² + 30ε².
+Sum the nonnegative squares over all eight choices and integrate.
+The target estimate is 96 Z(4t) ≤ 91 Z(2t)² + 30 exp(−2βδ/t)
+for a box-dependent δ > 0. At fixed size a Haar neighborhood of the
+trivial configuration has action below δ/(2t), so the error can
+be absorbed. [Onset](../lean/ShortSteps/Onset.lean) already supplies
+crossings along calibrated sequences. Seeking an estimate for every
+sufficiently large β without using the continuum construction.
+
+Further question. Does the largest excited ratio on a fixed box
+tend to one? A constant lower bound on the thermal trace for each
+fixed t is insufficient since multiplicities could grow. Try a
+polynomial Haar lower bound using a finite grid of matrix entries.
+This would allow t to grow and control the third trace at the same β.
+
+03:42 UTC. Cent10 passed the spectral identification. Replaced
+the attempted omega reductions on projections of a cube by the
+explicit common side bound. Replay8 passed, 393 axiom reports.
+SHA256
+
+- Check.lean c09f6fb0782cd552d3dd92afa577463896d8822021d0767a4cf90f6eb81cae67
+- Check.log 0db14efea2fb13d45dd81d88c4b3d9b6901cd2d2dd3236706616908f7d498197
+
+[Cold](../lean/Thermal/Cold.lean) proves the 96, 91, 30 estimate.
+At every fixed positive t and fixed valid R, eventually
+Z(2t)² > (21/20) Z(4t). [Crossings](../lean/Thermal/Crossings.lean)
+gives S(n) > 1/42 for every fixed n ≥ 3 on each such box at large β.
+Consequently each fixed n ≥ 3 eventually has
+Pₙ > log(1 + 1/22) for the ordinary Wilson measure. All first
+crossings and ordered derivative windows exist unconditionally.
+No bound on their growth with n follows here.
+
+Hand check of the determinant normalization by spectral expansion.
+With λᵢ the full eigenvalues, the squared Hilbert–Schmidt norm of
+the antisymmetrized tensor product of T^t with itself, using I−swap,
+is 4 times the sum over i < j of (λᵢ λⱼ)^(2t), which equals
+2(Z(2t)² − Z(4t)). The direct term has squared norm Z(2t)².
+This also checks the factor 96 = 6 × 8 × 2. Same author, no review.

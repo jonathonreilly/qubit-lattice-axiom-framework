@@ -24,6 +24,8 @@ ORDER = (
     "SeparateTop", "Minorant", "GaugeMean", "WilsonGap",
     "Square", "CubeMoment", "GaugeMatch", "GaugeUpper", "Strong", "FixedRank",
     "Mismatch", "Alternating", "Toll", "Near", "FactorLimit", "Pointwise",
+    "Centre", "Traces", "Orbit", "UniformOrbit", "Travel", "Cylinder",
+    "Swap", "Shifted", "ShiftSum", "SpectralMass", "Cold", "Crossings",
 )
 
 

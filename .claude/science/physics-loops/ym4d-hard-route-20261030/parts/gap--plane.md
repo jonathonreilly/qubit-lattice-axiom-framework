@@ -873,3 +873,54 @@ The sum ranges from 5 through 2^m. Use uniform lags to 4 shell(c,m)
 and tolerance ε/(1+Σ U_i). This removes the thermal assumption in
 the order where volume goes first. No convergence of the individual
 pairings or estimate of the surplus has been used.
+
+## 10:17 UTC · Can one finite list suffice?
+
+At n=2^m let D_m = 9! C_4 + 72 S_m − P_m, with P the best
+one-plane sum. By telescoping D_m is the edge term plus missed.
+Seek D_m ≥ n^8 C_n / 128 on every fitting box. For the upper bound
+try D_m ≤ (2n)^9 C_n + missed. Test n=4 first. Here S=P=0,
+U_4=0, U_5=9!, so the signs agree. The bounds are homogeneous and
+both hold at this first index even at C_4=0. If edge cannot be
+controlled on both sides, keep the fixed-volume result and locate
+the missing endpoint term before applying any continuum argument.
+
+For Rotation P with exponent at least 6, use the actual previous
+dyadic data to control W(8+m) in units of floorW. Aim for a waiting
+time r with W(8+m) ≤ 4^r floorW. If 1024^r times the current reading
+is ≤ floorW, monotonicity of Q should bound all r subsequent inputs
+to the envelope. This gives a threshold at 8+m+r. The reverse test
+is whether gapped support already implies passage at r=0 for every
+large m on the volume-first family. No assumption of positive Z_2.
+Neither the continuum identification nor a passing list is known.
+
+## 10:20 UTC · A quantitative test with a fixed list length
+
+[Envelope](../lean/oblique/WilsonPlaneEnvelope.lean),
+[EdgeBounds](../lean/oblique/WilsonPlaneEdgeBounds.lean),
+[Shortfall](../lean/oblique/WilsonPlaneShortfall.lean),
+[Earlier](../lean/oblique/WilsonPlaneEarlier.lean) and
+[Threshold](../lean/oblique/WilsonPlaneThreshold.lean) passed
+individually. Fixed multiplication grouping in two comparisons and
+qualified the diagonal and reading. At n=2^m, m≥3, with room,
+
+    n^8 C_n ≤ 128 D_m,
+    D_m ≤ (2n)^9 C_n + missed.
+
+For A, P, d≥6, p and curl as in Dyadic.growth, write F=floorW(P),
+K=factor(8), z_k=w² C_{2^k}. The following test on fixed integers
+m≥3 and r≥0 is sufficient if it holds frequently along the cutoff
+with room, and only the first m+1 dyadic pairs converge as specified.
+
+    W(P,8) ≤ 4^(m+r) F,
+    K 1024^k z_k ≤ 4^(m+r) F for k<m,
+    K 1024^r w² D_m ≤ F.
+
+Then every positive energy of A is ≥ 1/(4 R(8+m+r)). This is
+conditional, with no instance of a passing list or construction of
+the physical energy set. The proof uses scale_hit before and after
+8+m. After that scale the reading can grow by at most 1024 per
+step, by decay of Q. The geometric factor pays even for a last hit
+at r−1. The lower bound on D_m transfers the current reading without
+dividing by a possibly vanishing pairing. At r=0 the earlier readings
+alone suffice, so the stronger converse should give any fixed r.

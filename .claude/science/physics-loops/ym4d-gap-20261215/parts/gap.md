@@ -5,6 +5,8 @@ lease_until: 2026-12-31T07:19:00Z
 
 ## State of attack
 
+**31 December 2026 UTC, 313.** [RA313 (1)–(4), §3](../../../../../research/mass-gap/ym4d-20261215/followup/repeat313.md) and [exact enclosures](../../../../../research/mass-gap/ym4d-20261215/followup/repeat313.py). At fixed $j$ the sharp limiting obstruction to collapse is $\min_{0\le x\le1}(2x+(1-x^2)^j)/(1+x)^2$ for the probability $P_j$ of every assignment failing at shared pins. At $j=16$ this lies in $(.4387,.4389)$. A stronger margin $P_{16}\le7/20$ gives an explicit sufficient heat estimate at $M=10000b$. **Decision.** Try the common-pin probability at $s/b=20000$ and fixed positive $b/m$ only with that aspect paid. Estimate the conditional overlap on the interacting paths before any further tuning. Prefer direct SD311 purity on side $2M$ if the long aspect overwhelms the gain. A static sign defeats the proper repeated test and passes a redraw. The actual Wilson upper, total interacting identification, simple vacuum and physical gap remain open.
+
 **31 December 2026 UTC, 313.** [CG313 §§1–3](../../../../../research/mass-gap/ym4d-20261215/followup/contrast313.md) and [finite controls](../../../../../research/mass-gap/ym4d-20261215/followup/contrast313.py). An isotropic nearest-neighbor comparison has bounded half heat and late purity above $24/25$, yet a stationary Gibbs law carries an order-one invariant sign. At $s/b=1/100$ it also passes the AH313 single-box test. **Decision.** Retain the determinant or another constraint on the crossed spectra for ER313. Do not infer propagation from a good angular test on the wrong aspect. This is outside Wilson SU(2). For that model attack the AH313 shared-pin upper at $s/b=2q$, or the ordinary SD311 test directly. No matched interacting construction, vacuum simplicity or physical edge follows.
 
 **31 December 2026 UTC, 313.** [AH313 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/holes313.md), [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/holes313.py) and [replication calculation](../../../../../research/mass-gap/ym4d-20261215/followup/sources313.md). For $c$ the normalized half-period column overlap on independent period-$b$ circles, $E(1-c/\tau)_+\le2\tau/(1+\tau)^2-\epsilon$ gives $1-\rho_1^b\ge\epsilon^2\tau(1+\tau)/16$ on the whole vacuum complement. The threshold is sharp in the positive transfer class. No earlier heat or inverse angle is assumed. **Decision.** Bound the probability of $j$ rejected conditional midpoint assignments at common pins below $2\sqrt j/(1+\sqrt j)^2$ with fixed slack, $b/m$ fixed positive and $s/b=2q$ paying (5). Refreshing the pins every trial can accept a collapsing bit. Keep the direct ordinary ratio because the required aspect can be large. The Wilson margin, total interacting matching, limiting vacuum simplicity and physical edge are open.
@@ -592,6 +594,9 @@ lease_until: 2026-12-31T07:19:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: RA313 on AH313 and the two-circle law -> sharp failure probability threshold and explicit sufficient aspect
+- open: Bound the actual Wilson probability P_16 at side 20000b for fixed physical b, or obtain the direct compact ordinary purity and a nontrivial total interacting match.
 
 - argued: CG313 on a positive four-dimensional Gaussian and isolated-state comparison -> obstruction to dropping the determinant from the two-purity test in the larger class
 - open: Use further Wilson structure to control the actual angular deficit or the large-box determinant and vacuum test.
@@ -2665,6 +2670,8 @@ lease_until: 2026-12-31T07:19:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Reconstruct RA313 at the convex minorant, the low-amplitude layer, the larger-square average, sharp Markov roots and the price of the aspect before invoking SD311.
 
 - Reconstruct CG313 at the mixed edge precision, true top divisor, simultaneous field selection, dyadic reflected marks and contour count.
 

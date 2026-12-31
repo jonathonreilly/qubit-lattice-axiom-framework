@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-hp307-lead
-lease_until: 2026-12-31T02:17:12Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-hp308-lead
+lease_until: 2026-12-31T02:35:21Z
 
 ## State of attack
+
+**31 December 2026 UTC, 308.** [EQ308 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/tube308.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/tube308.py). For every normalized earlier Wilson unit at lag $M\ge64\lfloor\beta^{2/7}\rfloor$ the whole open product of $n$ edges with any connected $p$-site transverse graph costs at most $C n(p^5\beta^{-6/7}+p^{11}/\beta)$ in summed prediction energy. This includes a second strip after disclosing the first, in stationary mean. **Decision.** Keep the common three-dimensional equilibrium measure. It cancels every driven prefix tail, whereas a separate midpoint need not. Test the last longitudinal seam or compare exterior scores directly to avoid a per-face Gaussian price. An invisible invariant still survives. GA30.5, complete physical loss, nontrivial total interacting matching and simple unselected vacuum remain open.
 
 **31 December 2026 UTC, 307.** [PA307 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/paired307.md), [conditional obstruction](../../../../../research/mass-gap/ym4d-20261215/followup/axis307.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/paired307.py). With every central ladder link hidden but the other spacetime links available, the true midpoint transport across $g$ faces has mean conditional variance comparable to $\min(1,g/\beta)$. The lower holds for every exterior and the squared survivor upper adds $4D_{2t}(v)$ for any lag $t\ge4$. **Decision.** A fixed angular loss on $g=o(\beta)$ fails even in this averaged Wilson comparison because a one-step temporal copy predicts the midpoint. Remove the copy. Estimate the additional cost of the second strip sharing a rail with the first using just the disclosed target history and the distant source. In parallel test the scalar pressure margin of HV307. The invisible sign still defeats a local-to-global inference. GA30.5, full loss, nontrivial matched construction and vacuum simplicity remain open.
 

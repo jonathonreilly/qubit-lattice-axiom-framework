@@ -1393,3 +1393,47 @@ identification with a continuum stress insertion remain open.
 Before this extension the corrected combined build at 4d18f48e1
 passed kernel replay and joint imports for all 178 new files with
 425 reports. See /tmp/ym4d-plane/log/suite-qualified.log.
+
+## 11:13 UTC · Test the full range of amplitudes
+
+The mean-square bound has a stronger consequence. With M=L^K,
+let w be arbitrary with β w⁴ / M → 0 and β≥1 eventually.
+Take x=√(β w⁴/M), q=3+⌈Mx⌉ and s=2q+3. Then
+
+    s/M ≤ 2x + 11/M,      β w⁴/q ≤ x.
+
+Try to prove the same gauge-invariant conclusion with this one
+choice of radius for every tolerance. Under linear growth of β
+this would allow any fixed power of M strictly below 1/4, even
+times any fixed power of K. This still falls short of a pointwise
+stress normalization of order M⁴.
+
+## 11:15 UTC · Powers of inverse spacing
+
+The prior suite passed at 1f2641bc0 with 183 new sources, 440
+new reports and joint imports. See /tmp/ym4d-plane/log/suite-current.log.
+
+[Adaptive](../lean/oblique/WilsonPlaneAdaptive.lean) and
+[Allowance](../lean/oblique/WilsonPlaneAllowance.lean) give the
+two inequalities above and the following bound on fitting tori
+
+    E[(R (w J))²] ≤ 36 · 18 · 51360 √(110592 x).
+
+[Amplified](../lean/oblique/WilsonPlaneAmplified.lean) gives a single
+patch schedule tending to zero in physical units whenever
+β w⁴/M→0, β≥1 eventually and K→∞. All outer volumes fit eventually.
+The predictor is still the conditional mean on that patch.
+
+[PowerLaw](../lean/oblique/WilsonPlanePowerLaw.lean) and
+[Subquarter](../lean/oblique/WilsonPlaneSubquarter.lean) pass. Fix
+k natural and r real with r<1/4. For w=K^k M^r, an eventual bound
+β≤bK gives
+
+    β w⁴ / M ≤ b K^(4k+1) / (L / L^(4r))^K → 0.
+
+Tangent.subquarter uses the original positive scaling limit for g.
+It therefore covers positive powers of the inverse spacing as well
+as the earlier K powers. Fixed a reciprocal limit by using the
+zero-degree power lemma, two simplification issues and the choice
+of power for a rewrite. No estimate of optimality for the true
+prediction error follows from this exponent.

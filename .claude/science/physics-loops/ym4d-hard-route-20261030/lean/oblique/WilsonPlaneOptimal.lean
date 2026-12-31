@@ -15,7 +15,7 @@ variable {G : GaugeModel} {N : ℕ} [NeZero N] [SecondCountableTopology G.Carrie
 
 variable {a b H' : ℕ}
 
-def best (N : ℕ) [NeZero N] (a b : ℕ) := view ct β (difference ct N a b)
+def best (N : ℕ) [NeZero N] (a b : ℕ) := planeMean ct β (difference ct N a b)
 
 omit [SecondCountableTopology G.Carrier] in
 theorem wall_reads {g : Obs G N} (k : wall g) : (Strip.one N 0).reads g := by
@@ -30,7 +30,7 @@ variable [IsProbabilityMeasure (law G N β)]
 
 theorem pair_best {g : Obs G N} (k : wall g) :
     test (law G N β) g (best ct β N a b) = read β g a - read β g b := by
-  rw [best,view,Region.given,project_test _ _ ct β _ _ (wall_reads k),difference,map_sub]
+  rw [best,planeMean,Region.given,project_test _ _ ct β _ _ (wall_reads k),difference,map_sub]
   rfl
 
 theorem attain (a b : ℕ) :
@@ -51,16 +51,16 @@ theorem optimal {g : Obs G N} (k : wall g) :
   exact (div_le_iff₀' h).mpr (Orbit.cs β _ _)
 
 theorem lost (d : ℕ) (f : Obs G N) :
-    energyOf β (ahead ct β d f - view ct β f) =
-      energyOf β (ahead ct β d f) - energyOf β (view ct β f) := by
+    energyOf β (ahead ct β d f - planeMean ct β f) =
+      energyOf β (ahead ct β d f) - energyOf β (planeMean ct β f) := by
   apply split_norm
   have k : (Strip.one N 0).sub (future N d) := by
     intro x hx
     rw [Strip.has] at hx
     rw [in_future,hx]
     omega
-  have j : (Strip.one N 0).reads (view ct β f) := project_kept _ _ _ _ _
-  change _ = test (law G N β) (view ct β f) (view ct β f)
+  have j : (Strip.one N 0).reads (planeMean ct β f) := project_kept _ _ _ _ _
+  change _ = test (law G N β) (planeMean ct β f) (planeMean ct β f)
   exact (project_test _ _ ct β f _ ((Strip.one N 0).reads_mono _ k j)).trans
     (project_test _ _ ct β f _ j).symm
 end

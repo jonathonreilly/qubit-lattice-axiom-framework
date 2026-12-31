@@ -15,7 +15,7 @@ variable {N : ℕ} [NeZero N] {G : GaugeModel} [SecondCountableTopology G.Carrie
   (ct : Continuous G.normalizedRealTrace) (β : ℝ)
 open Curvature
 
-def residual (d : ℕ) (f : Obs G N) := ahead ct β d f - view ct β f
+def residual (d : ℕ) (f : Obs G N) := ahead ct β d f - planeMean ct β f
 
 include ct
 theorem triangle (f g : Obs G N) :
@@ -32,7 +32,7 @@ theorem split (d : ℕ) (a b : ℕ) :
   let u := residual ct β d (pastMark ct N a)
   let v := residual ct β d (pastMark ct N b)
   have e : residual ct β d (difference ct N a b) = u + -v := by
-    simp only [u,v,residual,difference,ahead,view,map_sub]
+    simp only [u,v,residual,difference,ahead,planeMean,map_sub]
     abel
   have m : energyOf β (-v) = energyOf β v := by
     change test (law G N β) (-v) (-v) = test (law G N β) v v
@@ -49,7 +49,7 @@ theorem compare (d : ℕ) (a b : ℕ) :
   let f := residual ct β d (pastMark ct N b)
   let g := residual ct β d (difference ct N a b)
   have e : residual ct β d (pastMark ct N a) = f+g := by
-    simp only [f,g,residual,difference,ahead,view,map_sub]
+    simp only [f,g,residual,difference,ahead,planeMean,map_sub]
     abel
   have t := triangle ct β f g
   rw [← e] at t

@@ -36,13 +36,13 @@ theorem info {d t : ℕ} (fit : d+t < N) :
   by_cases z : t = 0
   · subst t
     have e : (halves fit).B.entropy ct β = J ct β N (d+1) := by
-      apply linear ct β 0 (d+1) (by omega) (by omega)
+      apply Information.linear ct β 0 (d+1) (by omega) (by omega)
       intro x
       simp only [halves,at_time]
       have := (x 2).val_lt
       omega
     have a : (halves fit).A.entropy ct β = J ct β N 1 := by
-      apply linear ct β 0 1 (by omega) (by omega)
+      apply Information.linear ct β 0 1 (by omega) (by omega)
       intro x
       simp only [halves,before,at_time]
       have := (x 2).val_lt
@@ -57,10 +57,10 @@ theorem info {d t : ℕ} (fit : d+t < N) :
   rw [Diagram.info,e,a,show N-(N-t)+d+1=d+1+t by omega,show N-(N-t)+0+1=t+1 by omega]
   rfl
 
-def view (f : Obs G N) := (Strip.one N 0).given ct β f
+def planeMean (f : Obs G N) := (Strip.one N 0).given ct β f
 def ahead (d : ℕ) (f : Obs G N) := (future N d).given ct β f
 
-theorem on_plane (f : Obs G N) : wall (view ct β f) := by
+theorem on_plane (f : Obs G N) : wall (planeMean ct β f) := by
   intro U V e
   apply Band.same_kept _ (project_kept _ _ _ _ f)
   intro x hx
@@ -71,7 +71,7 @@ theorem loss_bound (s : SymmTrace G) (cy : Cyclic G)
     (p : Partition N) {q d t : ℕ} (lo : 3 ≤ t) (hd : 3 ≤ d)
     (hq : 1 ≤ q) (fit : d+q*t+2*p.t ≤ N)
     {f : Obs G N} (hf : (before N t).reads f) {M : ℝ} (bd : ∀ U, |f U| ≤ M) :
-    q * energyOf β (ahead ct β d f - view ct β f) ≤ 4*M^2 * p.cost ct β := by
+    q * energyOf β (ahead ct β d f - planeMean ct β f) ≤ 4*M^2 * p.cost ct β := by
   let := probability (N:=N) G ct β
   have := p.lengths
   have h := Nat.mul_le_mul_right t hq

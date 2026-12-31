@@ -401,3 +401,13 @@ in the regime of large β and fine spacing. It does not prove that
 rate. A surviving loss with bounded first signal now requires
 unbounded rescaled cost per length. Next check consistency across
 all Lean modules and examine the separate long-distance condition.
+
+## 09:10 UTC · Combined imports
+
+At 949e20afe, individual checks passed. Grouping the new modules
+above the existing 491 exposed a name collision with the spatial test
+and two ambiguous references. Renamed the projection to planeMean and
+qualified Information.linear and Information.shifted. The combined
+35 passed with 107 axiom reports. The 21 affected individual objects
+also rebuilt cleanly. Prior groups regenerated in manifest order.
+Kernel replay and comparison of grouped and individual results pending.

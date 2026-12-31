@@ -54,7 +54,7 @@ theorem shift_future {g : Obs G N} (h : (future N H').reads g) :
   have u := (in_future _ _).mp hz
   unfold Ready at x
   have e : 3 ≤ (cut per x).depth.r (point a + z) := by
-    rw [Slab.exterior,shifted z (by omega : a < N),if_pos (by omega)]
+    rw [Slab.exterior,Information.shifted z (by omega : a < N),if_pos (by omega)]
     simp only [cut]
     omega
   simp [Fold.move,sew,tailMask,e]

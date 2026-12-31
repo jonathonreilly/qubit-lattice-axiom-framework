@@ -15,10 +15,10 @@ open Curvature
 def localMark (x : Site N) : Obs G N := ⟨mark G x,mark_cont ct _⟩
 
 def lostAt (d : ℕ) (x : Site N) :=
-  energyOf β (ahead ct β d (localMark ct x) - view ct β (localMark ct x))
+  energyOf β (ahead ct β d (localMark ct x) - planeMean ct β (localMark ct x))
 
 def singleLoss (N : ℕ) [NeZero N] (d a : ℕ) :=
-  energyOf β (ahead ct β d (pastMark ct N a) - view ct β (pastMark ct N a))
+  energyOf β (ahead ct β d (pastMark ct N a) - planeMean ct β (pastMark ct N a))
 
 omit [NeZero N] [SecondCountableTopology G.Carrier] in
 theorem commute (R : Region N) (z : Spatial N)
@@ -47,7 +47,7 @@ theorem spatial (d : ℕ) (x : Site N) :
     simp only [in_future,Pi.add_apply,z.property,zero_add]
   have b (y : Site N) : (Strip.one N 0).has y ↔ (Strip.one N 0).has (z.val+y) := by
     simp only [Strip.has,Pi.add_apply,z.property,zero_add]
-  unfold singleLoss lostAt energyOf ahead view
+  unfold singleLoss lostAt energyOf ahead planeMean
   conv_rhs => rw [← translate_int z.val ct β]
   simp only [ContinuousMap.sub_apply,predict_move ct β _ z a,predict_move ct β _ z b,e]
 

@@ -5,6 +5,8 @@ lease_until: 2026-12-31T08:15:49Z
 
 ## State of attack
 
+**31 December 2026 UTC, 315.** [VA315 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/critic315.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/critic315.py). A static violation forces a cut of the ordinary thermal row law with two positive limiting masses, even when the second forced weight stays below one. At $b=n/2$ the angular test through $32/289$, or limiting mean edge density at least $1/2$ and connectivity probability at least $7/8$ for the twelve-circle graph, suffice for the stated unselected vacuum conclusion. **Decision.** Attack the fixed-size graph on the same dyadic $n/m\to\infty$ tuning. Never redraw vertices between edges. A collapsing energy can pass, so keep [TT315](../../../../../research/mass-gap/ym4d-20261215/followup/tensor315.md) or SD311 at fixed physical period for the edge.
+
 **31 December 2026 UTC, 315.** [TT315 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor315.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/tensor315.py). On side $4b$ a clipped triangle on three independent period-$b$ circles bounds purity at $2b$ below by $t^2/p^3$ using only $b/2$ kernels. It can succeed as the single-swap mean $p$ vanishes. At fixed scaled error and confidence the table needs order $p^{-1/2}$ independent draws in the stated model. **Decision.** Attack $t^2\ge .79p^3$ on one interacting path with $b/m\to B>0$ or recover lost weight at bounded cost. The $11,9$ matrix has purity above $.999$ and misses the test. Keep direct SD311 at $s=2b$ and the growing-box unselected vacuum question separate. The construction, vacuum and physical edge remain open.
 
 **31 December 2026 UTC, 314.** [VE314 §§1–5](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum314.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum314.py). For the vacuum on the stated unselected total match, bounded full $D_n=Z_{n/2}$ and $\limsup\max_{j=1,2}z_j(D_n-z_j)^7<1$ suffice, with $z_j$ the first two excited half-period weights in the scalar space on §4's inputs. The leading score alone can miss the second. **Decision.** Attack these two scores and bounded full heat on dyadic $n/m\to\infty$ for simplicity. A level of weight $4/5$ can still collapse. For the edge prioritize the true two-cycle $Z_{2b}/Z_b^2\ge .79$ at $s=2b$, even $b$ with $b/m\to B>0$, or [GR314](../../../../../research/mass-gap/ym4d-20261215/followup/gram314.md) at $s=120b$. [ES314](../../../../../research/mass-gap/ym4d-20261215/followup/short314.md) and [CP314](../../../../../research/mass-gap/ym4d-20261215/followup/sources314.md) rule out retaining and exchanging the early records at the stated cost. Keep [AK314](../../../../../research/mass-gap/ym4d-20261215/followup/angular314.md) secondary since a massless law can lose that coefficient. Interacting matching, vacuum simplicity and the physical edge remain open.
@@ -610,6 +612,9 @@ lease_until: 2026-12-31T08:15:49Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: VA315 on TC310, VE314 and VG264 -> conditional simple vacuum from the ordinary row cut tests
+- open: prove either actual vacuum test and the interacting total matching
 
 - argued: TT315 with SD311 -> all-wait loss given the ordinary triangle bound
 - open: the relative triangle lower on a nontrivial matched tuning
@@ -2692,6 +2697,8 @@ lease_until: 2026-12-31T08:15:49Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Challenge VA315 at the layer selection, endpoint rigidity, first pressure secant, shifted marks and common-pair dependence of all graph coins.
 
 - Reconstruct TT315 at the shared vertex, overlapping triples, stopping rule, raw table lower example and massless transfer.
 

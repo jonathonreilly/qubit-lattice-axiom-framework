@@ -219,3 +219,53 @@ The guarantee on c goes to zero at fixed β as V grows. On side
 β n² < 1/5184. Thus this particular sufficient estimate for s
 cannot certify RankFits at calibrated cutoffs. The loss comes from
 taking the worst endpoints across an entire spatial slice.
+
+03:13 UTC. Pushed f8f5e2e6f8. Adapted ShortSteps.Signs and Moment
+to the three spatial directions and the parity of the source
+coordinate. Match1 omitted the Signs prerequisite. The square
+estimate needed explicit scalar and product-integral arguments
+(Square1, Square2). Strong1 exposed a simplifier that had already
+closed its goals and a dependent rewrite of the top norm. Strong2
+checked all operator and gauge estimates, then failed because the
+base of a power needed a weak inequality. Fixed. Replay6 pending.
+
+Separate arithmetic check with rational operations. For x = 1944/80²
+sum exp(x) through order 8, and bound the rest by x⁹/9! divided by
+1−x/10. Rounding this upper bound up to millionths gives 1.354931,
+below 7/5. The residual ratio at the exact rational upper bound is
+less than 0.150718. Its cube divided by one minus its square is
+less than 0.003504. The Lean proof uses a split exponent and
+coarser constants. Independent check on the constants only.
+
+Now try to exclude just this pointwise argument at weak coupling.
+On an even torus compare the identity slice with a slice whose
+vertical central signs alternate in a horizontal coordinate. The
+mixed kernel pays positive cost on every horizontal-vertical square.
+Try comparing that cost with the Haar weight of a neighborhood of
+identity gauges on both diagonal kernels, uniformly in the side.
+
+03:15 UTC. Replay6 passed in Lean 4.33.1 with 324 axiom reports
+and the inherited warning prefix. SHA256
+
+- Check.lean 97a5e8f560717b8dd78cc52cb890c395225745b6abf5ec78c39eb203c5795cc0
+- Check.log bb4d33faed7eed1fac91ab0b6e15f8789c01fc4690b79a9d99d6e5e1992d4d55
+
+**Fixed lattice result.** [Strong](../lean/Thermal/Strong.lean)
+proves a gap ≥ log(5/3)/3 on every periodic spatial cube of side
+at least six, for 0 < β ≤ 1/80. The previous
+[fixed_gap](../lean/ShortSteps/Fixed.lean) had 1/2000 as its upper
+endpoint. This comparison is specific to those Lean results.
+No claim of priority in the literature.
+
+Each sign translation changes one edge trace in a matching.
+Convexity combines the six matching estimates. After removing
+the spatial factors, on side six the ratio between upper and
+lower bounds is at most exp(1944β²) ≤ 7/5. Subtracting 7/6
+of the lower rank-one kernel gives pointwise error ≤ K/6
+for the original kernel K. Write T for the operator, H² for the
+integral of K². Expanding the squared error and using the Rayleigh
+bound gives 35 H² ≤ 36 ‖T‖². The top accounts for ‖T‖²,
+so the square sum of the other ratios is ≤ 1/35. Each ratio
+is ≤ 1/6 by the hyperplane argument, giving S(3) ≤ 1/210.
+ShortSteps.Double.lattice propagates this. The logarithmic counting
+result now also holds up to 1/80. All rates here are in lattice units.

@@ -20,8 +20,9 @@ ORDER = (
     "Sharp", "Comparison", "OrderScale", "SignCheck",
     "Propagation", "Extremum", "RatioLimit", "PressureLimit", "Sparse", "Extraction",
     "Counting", "Aspect", "WilsonCount", "OneBox", "CountRate",
-    "RankBound", "RankRate", "LogRank", "FixedRank", "CountPhysical",
+    "RankBound", "RankRate", "LogRank", "CountPhysical",
     "SeparateTop", "Minorant", "GaugeMean", "WilsonGap",
+    "Square", "CubeMoment", "GaugeMatch", "GaugeUpper", "Strong", "FixedRank",
 )
 
 

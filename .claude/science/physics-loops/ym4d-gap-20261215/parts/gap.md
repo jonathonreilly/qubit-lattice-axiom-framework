@@ -5,6 +5,8 @@ lease_until: 2026-12-31T04:17:00Z
 
 ## State of attack
 
+**31 December 2026 UTC, 310.** [RB310 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/reflect310.md) and [rational enclosures](../../../../../research/mass-gap/ym4d-20261215/followup/reflect310.py). The two finite-band log costs differ from $D_t$ by at most the explicit cell and earlier-heat errors, even for exponentially small affinities. A rare two-state example breaks a shorter lag estimate. The extra term is retained. **Decision.** Keep one common pair of bands and attack its full log cost. At compact aspect a bounded earlier log heat already makes the exact-band excess vanish, but it is unproved. A collapsing level still costs $\log 2$ in the normalized two-state control. The interacting identification, full loss and simple vacuum remain open.
+
 **31 December 2026 UTC, 310.** [FB310 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/band310.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/band310.py). Cells of diameter $1/(4\sqrt\beta)$ in each of two bands of $O(\log s)$ rows suffice for the heat lower test on swap affinity with $O(s^{-2})$ additive log cost. In stationary time the lost variance for **any** normalized survivor at lag $M$ is bounded by $O((\log s)/M)$ times its interval loss. **Decision.** Stop seeking a hidden mode confined entirely to finer residues at compact aspect. Seek the full band affinity above $41/50$ with fixed slack on $s=2t,\ t/m\to A_0>0$, or GA30.5 plus vacuum control. A sign visible in the labels can still collapse, even with arbitrarily small packet overlaps. The Wilson upper, interacting total match and simple unselected vacuum are open.
 
 **31 December 2026 UTC, 309.** [DW309 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/double309.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/double309.py). On the actual doubled Wilson torus the full target-row rounding error in the swap log affinity is $O(s^3\beta/U)$ for $U\ge816\beta$. The spatial halves cancel at every joint rotation. **Decision.** Replace the preceding precision requirement by $U/(\beta s^3)\to\infty$. Keep $s=2t$, $t/m\to A>0$ and test $2F_{\times,U}\le\log(50/41)-\epsilon$ with a common $\epsilon>0$ for OR263. Bound all short-cycle innovations on the same pair or the joint lower tail of their total. A hidden collapsing sign still defeats promotion from a subset. The discharge of this cost, nontrivial interacting total identification and unselected vacuum simplicity are open.
@@ -550,6 +552,9 @@ lease_until: 2026-12-31T04:17:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: RB310 on FB310 and the positive normalized row kernels -> two-sided cost of observing bands
+- open: Prove the ordinary band cost threshold, or the early sublinear bound with separate control of the zero space.
 
 - argued: FB310 for the ordinary normalized Wilson law -> finite readings of log heat and uniform late prediction
 - open: Bound the complete cell-table cost at the OR263 or GA30.5 scale, retaining rare labels.
@@ -2559,6 +2564,8 @@ lease_until: 2026-12-31T04:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check RB310 on asymmetric widths, the two reflections, the entropy signs in the lag bound and a mode of small stationary mass.
 
 - Check FB310 at the temporal gauge change, interior conditionals, switching all four repeated labels and the endpoint variance after arbitrary waits.
 

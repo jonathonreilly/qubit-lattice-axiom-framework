@@ -68,11 +68,9 @@ theorem dense {ε : ℝ} (ep : 0 < ε) :
 
 def shifted (r t : SU) := Real.exp (β*(τ (r*t)-τ t))
 
-theorem approximate_trace {ε : ℝ} (ep : 0 < ε) :
-    ∃ (ι : Type) (_ : Fintype ι) (r : ι → SU) (c : ι → ℝ),
-      ∀ t, |τ t - ∑ i, c i * shifted β (r i) t| ≤ ε := by
-  obtain ⟨ι,a,v,c,h⟩ := dense β bp (mul_pos ep (Real.exp_pos (-β)))
-  refine ⟨ι,a,(fun i => (v i)⁻¹),c,fun t => ?_⟩
+theorem divide {ε : ℝ} (ep : 0 < ε) (v : ι → SU) (c : ι → ℝ)
+    (h : ∀ t, |target β t - reading β v c t| ≤ ε * Real.exp (-β)) (t : SU) :
+    |τ t - ∑ i, c i * shifted β (v i)⁻¹ t| ≤ ε := by
   have b : Real.exp (-β) ≤ Real.exp (β*τ t) := by
     apply Real.exp_monotone
     have d : -1 ≤ τ t := (abs_le.mp (su_bound 2 (by decide) t)).1
@@ -85,7 +83,14 @@ theorem approximate_trace {ε : ℝ} (ep : 0 < ε) :
     abs_of_pos (Real.exp_pos _),div_le_iff₀ (Real.exp_pos _)]
   exact (h t).trans (mul_le_mul_of_nonneg_left b ep.le)
 
+theorem approximate_trace {ε : ℝ} (ep : 0 < ε) :
+    ∃ (ι : Type) (_ : Fintype ι) (r : ι → SU) (c : ι → ℝ),
+      ∀ t, |τ t - ∑ i, c i * shifted β (r i) t| ≤ ε := by
+  obtain ⟨ι,a,v,c,h⟩ := dense β bp (mul_pos ep (Real.exp_pos (-β)))
+  exact ⟨ι,a,(fun i => (v i)⁻¹),c,divide β bp ep v c h⟩
+
 #print axioms increment
+#print axioms divide
 #print axioms dense
 #print axioms approximate_trace
 end ObliqueWilson.Time.TraceApprox

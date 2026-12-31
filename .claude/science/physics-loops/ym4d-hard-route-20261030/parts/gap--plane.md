@@ -630,3 +630,33 @@ does not estimate correlations at long physical distances.
 Next bound the coefficient cost. If a uniform approximation
 fails at a point, try a fixed step in the direction of the
 residual. The decrease of D should pay for the step count.
+
+## 09:44 UTC · Rate uniform over the first layer
+
+[Greedy](../lean/oblique/WilsonPlaneGreedy.lean),
+[Charge](../lean/oblique/WilsonPlaneCharge.lean),
+[Trade](../lean/oblique/WilsonPlaneTrade.lean) and
+[Rate](../lean/oblique/WilsonPlaneRate.lean) passed. Factored
+divide out of the first approximation proof. Fixed reduction of
+the loss inside the arithmetic step. All 69 modules compiled
+together, 195 axiom reports.
+
+Let u=a exp(−β). If the weighted trace still has uniform error
+greater than u, insert a point with coefficient ±u/exp(β) in
+the direction of its residual. D drops by at least u²/exp(β).
+Even with repeated points the n terms accumulated satisfy
+n u²/exp(β) ≤ exp(β)(1+1/β). Thus the process must reach uniform
+accuracy u in finitely many steps. Put B=exp(2β)(1+1/β). Then
+
+    a² n ∑ cᵢ² ≤ B².
+
+Use this in face_le with a²=ℓ/16 when ℓ is positive. It gives
+ℓ² ≤ 64 B² C² D′. Take D′²=12800 β C²/q by local_bound. For all
+q≥2, N=8q, the theorem rate gives
+
+    q ℓ⁴ ≤ 64² · 12800 β B⁴ C⁶.
+
+In particular sufficient allows w, β and q to vary simultaneously
+if q ε⁴ exceeds w⁸ times this right side. The large exponential
+price is a sufficient condition. It gives no lower bound on the
+necessary volume. The separation from X is still microscopic.

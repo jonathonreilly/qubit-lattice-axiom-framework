@@ -788,3 +788,38 @@ uses at most 80 weighted differences padded with zeros. Thus the
 readers for w are fixed before the period, even with arbitrary
 coincidences of the slots. The support can increase at earlier
 times but it strictly decreases at the latest one.
+
+## 10:07 UTC · Every fixed lattice depth
+
+[Level](../lean/oblique/WilsonPlaneLevel.lean),
+[Control](../lean/oblique/WilsonPlaneControl.lean),
+[Sum](../lean/oblique/WilsonPlaneSum.lean),
+[Induction](../lean/oblique/WilsonPlaneInduction.lean) and
+[Cylinder](../lean/oblique/WilsonPlaneCylinder.lean) passed.
+Fixed the nonzero period instance, a plane index and a definitional
+equality at the base case. The joint check of all 98 modules passed
+with 263 reports.
+
+At a fixed latest time t, induct on the number of available links
+there, allowing all earlier links from 5 onward. The time case uses
+last_time. For a spatial link choose a uniform approximation of
+accuracy √ε/4, making the cost of its projected residual at most
+ε/2 after the triangle inequality. Each of the finitely many new
+observables uses fewer latest links. The induction and propagation
+make their combined cost arbitrarily small using a single volume
+threshold. At zero latest links lower t. Thin the actual support
+to at most the number of slots before starting the next induction.
+At 5 both predictions agree.
+
+Consequently for every fixed β>0, t≥5, reader R and real w, on
+periods N=8q tending to infinity, recover proves
+
+    w² E[(E[f | X,Y]−E[f | X])²] → 0
+
+uniformly over all placements of the finitely many slots of R at
+times in [5,t] and its compact parameter set. The sites can even
+diverge from one another spatially. This requires no estimate on
+unmarked thermal partition functions. It has no rate uniform as
+t or β diverge. Next connect to the actual mark at negative lags
+and the curvature sum, paying attention to time reversal of the
+outgoing links on the wall.

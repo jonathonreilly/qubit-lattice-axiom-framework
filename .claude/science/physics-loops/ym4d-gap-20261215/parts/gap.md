@@ -5,6 +5,8 @@ lease_until: 2026-12-31T05:17:00Z
 
 ## State of attack
 
+**31 December 2026 UTC, 311.** [RJ311 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/radial311.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/radial311.py). The optimal uniform Haar part of the kinetic jump measure has order $\beta^{3/2}e^{-2\beta}$. Disjoint first-exit windows recover the matching lower even at antipodal points. Thus the cost in JK311 (5) falls to $C e^{2\beta}\delta/k$ on the same true centered unit. **Decision.** Retire improvement of the uniform Haar order alone. Try a collective bound in (6) or control the integrated heat (8). A slow majority can survive a small conditional sum. A physical margin, interacting total match and unselected simple vacuum remain open.
+
 **31 December 2026 UTC, 311.** [JK311 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/jump311.md) and [rational controls](../../../../../research/mass-gap/ym4d-20261215/followup/jump311.py). The exact Wilson kinetic logarithm dominates local moves of radius $a/\beta$ at rate $c\beta$ and full Haar moves at rate $ce^{-2\beta}$. At every wait the integrated squared error of $p$ ordered sweeps is bounded by $Cp/(k\beta)$ times the loss over $k$ more steps, without a volume factor. The whole integrated spectrum bounds ordinary heat even with a periodic row density. **Decision.** Seek mixing in $O(m\beta)$ such sweeps on a set of splits of fixed positive measure or the upper in (8) at compact aspect. A rare majority in a different measure survives polynomially many single-coordinate sweeps. The Wilson collective estimate, nontrivial total match and simple unselected vacuum are open.
 
 **31 December 2026 UTC, 311.** [MP311 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/metric311.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/metric311.py). On SH170i and UV235, a finite rational moment condition permits a positive metric with log storage $o(3s^3)$ for the pair of matrices, using only slabs of vanishing physical thickness. Both ordered deficits and the loss on the same centered survivor are preserved to vanishing relative error for every wait. **Decision.** Keep the metric and test the weighted powers, including the worst passing lists, at $s=2t$, $t/m$ fixed positive. Dropping the metric changes even the two-point ratio. The matrix can still carry a collapsing sign, and neither a physical margin, a nontrivial total interacting match nor unselected vacuum simplicity follows.
@@ -566,6 +568,9 @@ lease_until: 2026-12-31T05:17:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: RJ311 on JK311 -> sharp order of uniform Haar domination and improved relative prediction cost
+- open: Control the collective centered deficit beyond uniform single-link domination.
 
 - argued: JK311 on RT54 and MC290 -> conditional update estimate for every survivor and integrated spectral upper
 - open: Prove uniform contraction of the ordered sweeps on centered invariants or the thermal upper at the physical period.
@@ -2600,6 +2605,8 @@ lease_until: 2026-12-31T05:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check RJ311 on the four-dimensional Brownian generator, off-center normal derivative, projection upper, killed two-bridge lower and disjoint exit window sum.
 
 - Check JK311 on the two Brownian restrictions, far-jump mass, form domain, orientation of both messages, noncommuting sweeps and transfer of the periodic determinant bound.
 

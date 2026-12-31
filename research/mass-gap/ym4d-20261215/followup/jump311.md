@@ -55,7 +55,7 @@ Halving the constants combines both lower estimates. This proves (1) before any 
 
 ## 2. A full conditional sum on one row
 
-Choose either stationary $h=\Omega$, or $h^2=R^j(x,x)/Z_j$ at an integer $j\ge2$, $Z_j=\operatorname{Tr} R^j$ on physical states. The latter is one ordinary periodic row density. Set
+Choose either stationary $h=\Omega$, or the positive root $h$ of $h^2=R^j(x,x)/Z_j$ at an integer $j\ge2$, $Z_j=\operatorname{Tr} R^j$ on physical states. Here the diagonal is that of $\Gamma(MKM)^j\Gamma/\rho^j$ with $\Gamma$ the vertex-gauge projection. This gives one ordinary periodic row density. Set
 $$
  q=Mh,\quad c_0=\langle q,Kq\rangle,\quad B=c_0/\rho,\quad
  u_s=K^s q,\quad w_s=u_su_{1-s}/c_0,\quad
@@ -83,7 +83,7 @@ $$
 $$
 Indeed the symmetric average of the product divided by $c_0$ is at least $\sqrt{w_s(x)w_s(y)}$, hence dominates the Metropolis flux. At fixed other links let $p$ be the single-link conditional density against Haar. Then $\sqrt{p(x_e)p(y_e)}\ge p(x_e)p(y_e)/\sup p$. We claim $\sup p\le C\beta^{3/2}$ uniformly even for rare exteriors.
 
-Along a unit-speed single-link geodesic $(\log M)''\ge-2\beta$ by the four spatial half plaquettes. For periodic $h^2$ the marked row has four full spatial and two temporal plaquettes containing this link, also for period two with two distinct bonds. Each half trace is a linear function of the unit quaternion with coefficient norm one, so its geodesic second derivative has absolute value at most one. Integration of positive weights preserves the lower log-Hessian bound by adding a variance. Hence $(\log h)''\ge-3\beta$. For stationary $h$ the same bound follows directly from $\rho\Omega=MK(M\Omega)$, with four spatial halves and one crossing. Thus $(\log q)''\ge-5\beta$. Translation by the convolution increments is isometric, so every $u_s$ inherits this last bound. Consequently $(\log p)''\ge-10\beta$. Integrate on a ball of radius $\beta^{-1/2}$ about a maximum to prove the claim. This accounts for the power in (4). The conditional variance there retains neither of the neighboring rows.
+Along a unit-speed single-link geodesic $(\log M)''\ge-2\beta$ by the four spatial half plaquettes. For periodic $h^2$ the marked row has four full spatial and two temporal plaquettes containing this link, also for period two with two distinct bonds. Each half trace is a linear function of the unit quaternion with coefficient norm one, so its geodesic second derivative has absolute value at most one. Integration of positive weights preserves the lower log-Hessian bound by adding a variance. Hence $(\log h)''\ge-3\beta$. For stationary $h$ the same bound follows directly from $\rho\Omega=MK(M\Omega)$, with four spatial halves and one crossing. Thus $(\log q)''\ge-5\beta$. Translation by the convolution increments is isometric, so every $u_s$ inherits this last bound. Consequently $(\log p)''\ge-10\beta$. Integrate on a ball of radius $\beta^{-1/2}$ about a maximum to prove the claim. This accounts for the power in (4). The sharper [RJ311 (1)–(2)](radial311.md) removes this polynomial loss. The conditional variance there retains neither of the neighboring rows.
 
 ## 3. Through every wait and every complete sweep
 

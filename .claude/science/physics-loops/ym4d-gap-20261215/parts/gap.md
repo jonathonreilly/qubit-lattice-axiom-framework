@@ -5,6 +5,8 @@ lease_until: 2026-12-31T05:17:00Z
 
 ## State of attack
 
+**31 December 2026 UTC, 311.** [FM311 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/match311.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/match311.py). On UV235, SF309 and TC310 with enlarged delays, scalar pairs separated from each other and the reflection plane by at least fixed physical $a>0$ recover the signed six-face column with $O(j^{-2})$ error. There are common physical tuples with nonzero differenced fourth cumulant and mixed third moment at every sufficiently large stage. **Decision.** Test the native mixed Gram including the exponential coefficient cost. Neither qualitative approximation nor nonzero cumulants select interaction. Massless Wick squares pass, and a hidden static sign survives. Nontrivial interacting totality, a simple vacuum and a physical edge remain open.
+
 **31 December 2026 UTC, 311.** [SD311 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/drift311.md), [interval proof](../../../../../research/mass-gap/ym4d-20261215/followup/drift311.cpp), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/drift311.py) and [primary readings](../../../../../research/mass-gap/ym4d-20261215/followup/sources311.md). An ordinary purity of $79/100$ at sufficiently large even $M$ on side $2M$ now suffices for uniform contraction at every later side and arbitrary wait. The changed shift weights and four separate entropy costs go beyond the SG267 obstruction. The even massless grid fails the new purity but passes the one-orientation signed surrogate. **Decision.** Keep the ordinary test. Seek $Z(M)\le10/\sqrt{79}$ via JK311 (8) or strict purity above .79 with the metric in MP311 (1) at fixed positive $M/m$. No interacting Wilson margin, nontrivial total match, unselected simple vacuum or physical edge is established.
 
 **31 December 2026 UTC, 311.** [RJ311 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/radial311.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/radial311.py). The optimal uniform Haar part of the kinetic jump measure has order $\beta^{3/2}e^{-2\beta}$. Disjoint first-exit windows recover the matching lower even at antipodal points. Thus the cost in JK311 (5) falls to $C e^{2\beta}\delta/k$ on the same true centered unit. **Decision.** Retire improvement of the uniform Haar order alone. Try a collective bound in (6) or control the integrated heat (8). A slow majority can survive a small conditional sum. A physical margin, interacting total match and unselected simple vacuum remain open.
@@ -570,6 +572,9 @@ lease_until: 2026-12-31T05:17:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: FM311 given enlarged UV235, SF309 and TC310 -> conditional fixed-distance signed column and extrapolation cost
+- open: Bound the native mixed Gram at the accuracy needed after coefficient amplification, and identify a total interacting completion.
 
 - argued: SD311 on HS263, JP262, OR263, DP256, CR141 and rational enclosure (4) -> all-side full relative loss after every wait
 - open: Establish the ordinary 79/100 purity or an adequate heat upper on the matched Wilson tuning.
@@ -2610,6 +2615,8 @@ lease_until: 2026-12-31T05:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check FM311 on simultaneous delays, support margins, connected subtractions, the order of analytic continuation and depth limits, and the common physical tuple.
 
 - Check SD311 on the signed always-active shift, cubic multiplicities on changing boxes, the entropy integral before replacing labels, integer enclosure and both tests of the even Gaussian comparison.
 

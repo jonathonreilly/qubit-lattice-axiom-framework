@@ -5,6 +5,8 @@ lease_until: 2026-12-31T14:13:13Z
 
 ## State of attack
 
+**31 December 2026 UTC, 322.** [FM322 (1)–(11)](../../../../../research/mass-gap/ym4d-20261215/followup/fourth322.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/fourth322.py). On the VG264 reflection and cone inputs the sixth moment of a centered translation average after removing the invariant part costs at most $C(b/R)^p$ times the original sixth moment, with an absolute non-effective $p>2$. This strengthens the unselected vacuum comparison on raw units. **Decision.** Seek stationary overlap at least of order $(m/r)^2$ on some $r/m\to\infty$ or the weaker source discrepancy test in §6. The massless free field is consistent with the sixth-moment gain. The overlap lower, total interacting match and separate physical gap seed are open.
+
 **31 December 2026 UTC, 322.** [PB322 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/physical322.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/physical322.py). Both ends can be propagated a fixed physical duration by one thermally reversible observation. The comparison covers every level without splitting the list or paying a precision error. A fixed fraction beyond $t/4$ fails in the product control. Even within that range many fast states can defeat the desired upper with $Z_t\to1$. **Decision.** For $s=2t$, $8\mid t$, $t/m\to B_*>0$, $l=t/8$, bound the ordinary expectation of $\min(\log D_f,4)$ from (4) below $(H_*+L_*)/2$ with a strict margin, keeping the diagonal conditioning. A bound through the full earlier heat may lose too much. The upper, nonzero total match and simple limiting vacuum are open.
 
 **31 December 2026 UTC, 321.** [SP321 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/soft321.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/soft321.py). One noisy observation of every spatial link at precision $q=O(s^3)$ suffices for the full purity comparison at $\beta/\log m\to c>0$, $s=2t$, $4\mid t$, $t/m\to B_*>0$. This avoids a hard pin and saves two logarithmic powers over absolute tail control by GP321 (6). **Decision.** Seek $\limsup E_\mu\min(\Phi(h),4)<H_2((1+\sqrt{.58})/2)$ at the single precision (2), keeping the conditional covariance of GP321. Test the variance on the kept arms in place of the worst ratio (5) to lower that precision. A growing parity defeats every fixed precision and a collapsing sign can still survive. Use PL321 separately on the same physical words. No absolute Wilson margin, nonzero total match or simple limiting vacuum has been shown.
@@ -682,6 +684,9 @@ lease_until: 2026-12-31T14:13:13Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: FM322 given VG264, MT200 and MA53 -> sixth moment and stronger stationary discrimination
+- open: stationary phase overlap lower at quadratic scale or source control in FM322 §6 on an interacting total family
 
 - argued: PB322 on OP321's scalar comparison -> physical observation for SD311
 - open: strict absolute upper in PB322 (1) at one fixed physical aspect
@@ -2814,6 +2819,8 @@ lease_until: 2026-12-31T14:13:13Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Challenge FM322 §§2–6 on changing inputs and vanishing variances, the contact term, sharp cone, analytic continuation, sixth-moment iteration and the unselected buffered limit.
 
 - Challenge PB322 (2), the common conditional vector, both reference laws, symmetric scaling and the two opposite fast-state counterexamples.
 

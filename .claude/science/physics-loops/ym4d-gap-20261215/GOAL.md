@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**31 December 2026 UTC, 322.** [FM322](../../../../research/mass-gap/ym4d-20261215/followup/fourth322.md) improves the exponent for phase discrimination past two on the reflection inputs. Keep the overlap route for the unselected vacuum. Its new higher-moment estimate holds also in a massless control so cannot replace the physical test.
+
 **31 December 2026 UTC, 322.** From beecdd79 and [the prior comparison](prior/round322.md), [PB322](../../../../research/mass-gap/ym4d-20261215/followup/physical322.md) allows a fixed physical propagation as the observation, including a channel with both marginals thermal. Keep $l=t/8$ and the centered comparison. The longer observation can miss multiplicity and fast states can also make the test overly stringent. Keep independent local and matching routes.
 
 **31 December 2026 UTC, 321.** Combine [SP321](../../../../research/mass-gap/ym4d-20261215/followup/soft321.md) with the OP321 line and GP321 common field. No exact link values need be pinned at precision of order the spatial volume on the compact logarithmic tuning. Keep (1) as the target. Lower precision needs a better estimate than the worst conditional cross ratio. The separate PL321 unselected construction remains necessary for matching.

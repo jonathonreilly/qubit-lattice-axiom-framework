@@ -853,3 +853,53 @@ A reflected Pᵢ has site width H+2j−2i. For odd H, split a kernel
 of even width q just before the end. Its squared norm should
 equal the pairing at widths q−3 and q+3 by reflecting the
 three-site piece through the seam.
+
+## 00:25 UTC · Single unmarked cost for odd or even H
+
+KERNEL. [Suppression](../lean/oblique/WilsonSliceSuppression.lean),
+Transfer.suppress. Fix ρ by ρ^H=1/Z. Write z=2^m, R=zj,
+L=⌊H/2⌋+j+2−R and B≥max(1,⟨P_L,P_L⟩). The lower path at L
+has width 2R−4 if H is even and 2R−3 if H is odd. For j>0,
+b=a+2j, n≥1, b+7≤R, (6n+6)R≤H, take t≥1, d≤n such that
+z^d≤t^z and n≤(n−d+1)t. Then
+
+    z^d (F − (t²−1) C_b) ≤ 16 (2n+1) (6B)^n B.
+
+No assumption about the size of the normalization of the local
+operator appears in this finite inequality.
+
+[Complement](../lean/oblique/WilsonSliceComplement.lean) and
+[Back](../lean/oblique/WilsonSliceBack.lean). Pair two lower paths
+with the same left plane and right reference plane. Exchange the
+left plane for fresh Haar data, translate, then reflect each path
+into a separate upper interval. When i+u+2k=H+2j the scalar from
+the profile pairing is precisely ρ^(2k).
+
+[Between](../lean/oblique/WilsonSliceBetween.lean) and
+[Parity](../lean/oblique/WilsonSliceParity.lean). Start with a
+kernel of width 2k. Move its left end by ±δ, where δ=2 for even
+H and 3 for odd H. The resulting intervals have the required
+reflections. Their kernel pairing equals the original squared
+norm by reflecting the removed piece, using convolution twice
+and interchanging integrals. Thus |Kₖ|²=⟨Pᵢ,Pᵤ⟩ with
+2k+2i=H+2j+δ and 2k+2u=H+2j−δ. This avoids a half-site
+reflection rule and handles the odd L of the original challenge.
+
+[Cap](../lean/oblique/WilsonSliceCap.lean) proves ⟨Pⱼ,Pⱼ⟩=1
+and convexity of i↦⟨Pᵢ,Pᵢ⟩. Therefore all squared norms from j
+to L are at most B. [Radius](../lean/oblique/WilsonSliceRadius.lean)
+and [Single](../lean/oblique/WilsonSliceSingle.lean) check all
+widths. For R≤k≤3R the two profiles both lie in that range.
+Use c=2R, r=z. The inflated product has squared operator bound
+(6B)^n and the unmarked test pairing is at most (6B)^n B.
+
+Logs Complement.5c010_oj, Back.0si6pgib, Between.gg8xq6oy,
+Parity.27wam3kg, Cap.4swnq7af, Radius.i533t314, Single.ggdftbpp,
+Suppression.__1dyggw, suite-suppression.log. Corrected integral
+rewriting, pairing order, transparency of a local definition,
+unused typeclasses and an unnecessary unfold. SuppressionBatch
+verified, 19 reports, standard axioms only.
+
+Next pass to the cutoff limit with polynomial normalization and
+a subpower bound on the unmarked integral at each fixed fraction
+of H needed by the product. Neither input is established.

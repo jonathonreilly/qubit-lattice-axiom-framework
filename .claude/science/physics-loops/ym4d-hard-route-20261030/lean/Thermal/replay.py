@@ -27,6 +27,7 @@ ORDER = (
     "Centre", "Traces", "Orbit", "UniformOrbit", "Travel", "Cylinder",
     "Swap", "Shifted", "ShiftSum", "SpectralMass", "Cold", "Crossings",
     "LinkGrid", "LinkBall", "GridPartition", "LogVolume", "Slow", "BoxLimit",
+    "Winding", "LineCost", "Holonomy", "SideCost", "Growing", "FirstBound",
 )
 
 

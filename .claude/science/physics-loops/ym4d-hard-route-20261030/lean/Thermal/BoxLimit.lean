@@ -19,13 +19,11 @@ theorem positive_box_gap {β : ℝ} (hb : 0 < β) {R : Box} (hR : R.Valid) :
     Nat.cast_one,div_one] at hh
   exact lt_of_lt_of_le (by exact_mod_cast hr : (0:EReal) < (r:EReal)) hh
 
-theorem fixed_box_limit {R : Box} (hR : R.Valid) {ε : ℝ} (hε : 0 < ε) :
-    ∀ᶠ β : ℝ in atTop, ∀ hb : 0 < β,
-      0 < ((torusData β hb).spectrum R).gap ∧
-        ((torusData β hb).spectrum R).gap < (ε : EReal) := by
-  filter_upwards [slow_ratio hR hε] with β hh
-  intro hb
-  obtain ⟨i,hi⟩ := hh hb
+theorem gap_of_ratio {R : Box} (hR : R.Valid) {β : ℝ} (hb : 0 < β) {ε : ℝ}
+    (h : ∃ i, Real.exp (-ε) < ((torusData β hb).spectrum R).ratio i) :
+    0 < ((torusData β hb).spectrum R).gap ∧
+      ((torusData β hb).spectrum R).gap < (ε : EReal) := by
+  obtain ⟨i,hi⟩ := h
   let B := (torusData β hb).spectrum R
   have hp : 0 < B.ratio i := (Real.exp_pos _).trans hi
   refine ⟨positive_box_gap hb hR,?_⟩
@@ -35,6 +33,14 @@ theorem fixed_box_limit {R : Box} (hR : R.Valid) {ε : ℝ} (hε : 0 < ε) :
   rw [if_pos hp,EReal.coe_lt_coe_iff,one_div,Real.log_inv]
   exact neg_lt.mp ((Real.lt_log_iff_exp_lt hp).mpr hi)
 
+theorem fixed_box_limit {R : Box} (hR : R.Valid) {ε : ℝ} (hε : 0 < ε) :
+    ∀ᶠ β : ℝ in atTop, ∀ hb : 0 < β,
+      0 < ((torusData β hb).spectrum R).gap ∧
+        ((torusData β hb).spectrum R).gap < (ε : EReal) := by
+  filter_upwards [slow_ratio hR hε] with β hh
+  exact fun hb => gap_of_ratio hR hb (hh hb)
+
+#print axioms gap_of_ratio
 #print axioms positive_box_gap
 #print axioms fixed_box_limit
 end

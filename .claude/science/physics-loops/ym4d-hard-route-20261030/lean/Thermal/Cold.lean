@@ -39,17 +39,22 @@ theorem subexp_partition (N : Sides) {c : ℝ} (hc : 0 < c) :
     · rw [indicator_of_notMem hu]
       exact (Real.exp_pos _).le
 
-theorem swap_pressure {R : Box} (hR : R.Valid) :
-    ∃ δ : ℝ, 0 < δ ∧ ∀ β : ℝ, 0 ≤ β → ∀ m : ℕ, 0 < m →
+theorem pressure_of_cost {R : Box} {δ : ℝ} (ho : OrbitCost R δ) :
+    ∀ β : ℝ, 0 ≤ β → ∀ m : ℕ, 0 < m →
       96 * Z β (2*(2*m)) R ≤ 91 * Z β (2*m) R ^ 2 + 30 * Real.exp (-β * δ / m) ^ 2 := by
-  obtain ⟨δ,hd,hs⟩ := cylinder_small hR
-  refine ⟨δ,hd,?_⟩
+  have hs := cylinder_of_cost ho
   intro β hβ m hm
   obtain ⟨t,rfl⟩ := Nat.exists_eq_succ_of_ne_zero hm.ne'
   have hh := shift_sum_bound (hs β hβ t)
   rw [power_mass hβ hm (cylinder_lp β R t) (cylinder_operator β R t),overlap_operator hβ] at hh
   rw [Nat.cast_succ]
   linarith only [hh]
+
+theorem swap_pressure {R : Box} (hR : R.Valid) :
+    ∃ δ : ℝ, 0 < δ ∧ ∀ β : ℝ, 0 ≤ β → ∀ m : ℕ, 0 < m →
+      96 * Z β (2*(2*m)) R ≤ 91 * Z β (2*m) R ^ 2 + 30 * Real.exp (-β * δ / m) ^ 2 := by
+  obtain ⟨δ,hd,ho⟩ := orbit_floor hR
+  exact ⟨δ,hd,pressure_of_cost ho⟩
 
 theorem cold_even {R : Box} (hR : R.Valid) {m : ℕ} (hm : 0 < m) :
     ∀ᶠ β : ℝ in atTop, 21/20 * Z β (2*(2*m)) R < Z β (2*m) R ^ 2 := by
@@ -62,6 +67,7 @@ theorem cold_even {R : Box} (hR : R.Valid) {m : ℕ} (hm : 0 < m) :
   linarith only [pow_le_pow_left₀ (by positivity) hx 2,hs β hβ m hm,pow_pos hp 2]
 
 #print axioms subexp_partition
+#print axioms pressure_of_cost
 #print axioms swap_pressure
 #print axioms cold_even
 end

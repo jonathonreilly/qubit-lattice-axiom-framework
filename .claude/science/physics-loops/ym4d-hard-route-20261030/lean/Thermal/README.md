@@ -315,6 +315,48 @@ leaves the gap in the physical large-volume limit open.
    on $S(3)$. Both conditions hold for a suitable $t$ at late $\beta$
    on each fixed box.
 
+## Growing cubes
+
+Here $L$ is the spatial side in lattice units. The constants below
+are independent of $L,t,\beta$ and $r$. The argument gives existence
+of the constants without computing them.
+
+- [SideCost](SideCost.lean) gives $\delta=cL$ on every cube for one
+  $c>0$. At a vertex take the three holonomies of straight spatial
+  loops winding once. Each of the eight translates acts by the
+  corresponding three signs, and a gauge transformation acts by
+  simultaneous conjugation [at the basepoint](Winding.lean).
+  [Holonomy](Holonomy.lean) uses compactness on this fixed space of
+  triples to bound the sum of the eight costs below by $d>0$.
+  Summing over basepoints gives $dL^3$. In the other direction
+  [LineCost](LineCost.lean) bounds the sum by $L^2$ times the sum of
+  the eight link actions. This gives $c=d/8$.
+- [Growing](Growing.lean) takes $L\ge3$, $\beta>0$ and
+  $\log\beta\ge1$. For $t\ge3$, it proves
+  $S(2t)>1/42$ whenever $A L^2 t^2\log\beta\le\beta$.
+  For $0<r\le1$, it gives the stronger spectral conclusion
+
+  $$
+  K L^8(\log\beta)^3 \le \beta r^2
+  \quad\Longrightarrow\quad
+  0<\operatorname{gap}_{\mathrm{lattice}}(\beta,L)<r .
+  $$
+
+  Indeed $t=\lceil1120 L^3\log\beta/r\rceil$ is long enough to
+  suppress the bound on $S(3)$ and still meets the trace condition
+  for $K=1121^2 A$.
+- [FirstBound](FirstBound.lean) takes $L=2n$ and $t=n$ in the trace
+  estimate. At $\beta=C n^4\log n$ the pressure exceeds the upper
+  threshold for every size $n$ in the ladder. The first crossing
+  thus obeys $\tau_k\le C n_k^4\log n_k$, regardless of later
+  recrossings.
+
+The spectral estimate gives collapse in lattice units along growing
+cubes with $L^8(\log\beta)^3/\beta\to0$ as $\beta\to\infty$.
+It does not reach boxes whose side is of order the inverse mesh in
+the calibrated extraction. The pressure argument needs a lower
+bound on the delay between crossings for the physical application.
+
 ## Replay
 
 Run `python3 -B replay.py --memory 10240 /path/to/new-directory` from here

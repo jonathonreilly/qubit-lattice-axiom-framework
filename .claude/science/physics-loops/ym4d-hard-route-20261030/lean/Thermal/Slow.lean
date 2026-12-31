@@ -29,12 +29,11 @@ theorem error_budget {R : Box} {β δ : ℝ} (hβ : 1 ≤ β) (hl : 1 ≤ Real.l
   linarith only [hh,hz,hx,mul_le_mul hl hn (by norm_num) (by linarith),
     Real.log_le_sub_one_of_pos (by norm_num : (0:ℝ) < 10)]
 
-theorem time_thermal {R : Box} (hR : R.Valid) :
-    ∃ δ : ℝ, 0 < δ ∧ ∀ β : ℝ, ∀ hb : 0 < β, 1 ≤ β → 1 ≤ Real.log β →
+theorem trace_of_cost {R : Box} (hR : R.Valid) {δ : ℝ} (ho : OrbitCost R δ) :
+    ∀ β : ℝ, ∀ hb : 0 < β, 1 ≤ β → 1 ≤ Real.log β →
       ∀ t : ℕ, 3 ≤ t → scaleCost R * Real.log β * (t:ℝ)^2 ≤ β * δ →
       1/42 < ((torusData β hb).spectrum R).thermal (2*t) := by
-  obtain ⟨δ,hd,h⟩ := swap_pressure hR
-  refine ⟨δ,hd,?_⟩
+  have h := pressure_of_cost ho
   intro β hb hβ hl t ht hs
   have he := error_budget hβ hl ht hs
   have hp : 0 < Z β (2*t) R := partition_pos _ _
@@ -51,19 +50,20 @@ theorem time_thermal {R : Box} (hR : R.Valid) :
   rw [torusData_weight _ _ _ hR (by omega),torusData_weight _ _ _ hR (by omega)] at hm
   linarith only [hh,hm]
 
-theorem slow_ratio {R : Box} (hR : R.Valid) {r : ℝ} (hr : 0 < r) :
-    ∀ᶠ β : ℝ in atTop, ∀ hb : 0 < β, ∃ i,
-      Real.exp (-r) < ((torusData β hb).spectrum R).ratio i := by
-  obtain ⟨δ,hd,hs⟩ := time_thermal hR
-  have hc : 0 < scaleCost R := by unfold scaleCost; positivity
-  filter_upwards [eventually_ge_atTop 1,eventually_ge_atTop (Real.exp 1),
-    time_window hr hd hc] with β hβ h₁ hw
-  intro hb
-  have hl := (Real.le_log_iff_exp_le hb).mpr h₁
-  obtain ⟨t,ht,hf,he⟩ := hw
+theorem time_thermal {R : Box} (hR : R.Valid) :
+    ∃ δ : ℝ, 0 < δ ∧ ∀ β : ℝ, ∀ hb : 0 < β, 1 ≤ β → 1 ≤ Real.log β →
+      ∀ t : ℕ, 3 ≤ t → scaleCost R * Real.log β * (t:ℝ)^2 ≤ β * δ →
+      1/42 < ((torusData β hb).spectrum R).thermal (2*t) := by
+  obtain ⟨δ,hd,ho⟩ := orbit_floor hR
+  exact ⟨δ,hd,trace_of_cost hR ho⟩
+
+theorem ratio_of_trace {R : Box} (hR : R.Valid) {r : ℝ} (hr : 0 < r)
+    {β : ℝ} (hb : 0 < β) (hβ : 1 ≤ β) (hl : 1 ≤ Real.log β)
+    {t : ℕ} (ht : 3 ≤ t) (hf : scaleCost R * Real.log β ≤ r * t)
+    (hlow : 1/42 < ((torusData β hb).spectrum R).thermal (2*t)) :
+    ∃ i, Real.exp (-r) < ((torusData β hb).spectrum R).ratio i := by
   let B := (torusData β hb).spectrum R
   by_contra! h
-  have hlow : 1/42 < B.thermal (2*t) := hs β hb hβ hl t ht he
   have htop : 1 + B.thermal 3 ≤ _ := short_volume hb hβ hl hR
   have hu := extend_trace (B := B) le_rfl (by omega : 3 ≤ 2*t) (r := r) h
   have hx := hu.trans (mul_le_mul_of_nonneg_right
@@ -79,6 +79,20 @@ theorem slow_ratio {R : Box} (hR : R.Valid) {r : ℝ} (hr : 0 < r) :
   exact hlow.not_ge (htiny.trans (one_div_le_one_div_of_le (by norm_num)
     (by linarith [Real.add_one_le_exp 64])))
 
+theorem slow_ratio {R : Box} (hR : R.Valid) {r : ℝ} (hr : 0 < r) :
+    ∀ᶠ β : ℝ in atTop, ∀ hb : 0 < β, ∃ i,
+      Real.exp (-r) < ((torusData β hb).spectrum R).ratio i := by
+  obtain ⟨δ,hd,hs⟩ := time_thermal hR
+  have hc : 0 < scaleCost R := by unfold scaleCost; positivity
+  filter_upwards [eventually_ge_atTop 1,eventually_ge_atTop (Real.exp 1),
+    time_window hr hd hc] with β hβ h₁ hw
+  intro hb
+  have hl := (Real.le_log_iff_exp_le hb).mpr h₁
+  obtain ⟨t,ht,hf,he⟩ := hw
+  exact ratio_of_trace hR hr hb hβ hl ht hf (hs β hb hβ hl t ht he)
+
+#print axioms trace_of_cost
+#print axioms ratio_of_trace
 #print axioms error_budget
 #print axioms time_thermal
 #print axioms slow_ratio

@@ -1,11 +1,11 @@
 lead: OpenAI/GPT-6/configured ym-thermal-1230
-lease_until: 2026-12-31T03:48Z
+lease_until: 2026-12-31T04:02Z
 
 ## State of attack
 
 **Open.** The [handoff](#handoff) gives the unresolved estimate.
 [Proof guide](../lean/Thermal/README.md#counting-excited-states).
-Latest complete verification below under [One excitation at fixed spatial size](#one-excitation-at-fixed-spatial-size).
+Latest complete verification below under [Tracking the side length](#tracking-the-side-length).
 
 2026-12-31 02:46 UTC. Starting from astra/mass-gap-laptop
 6a02f9ad002fb6dec6045c5f455d04211c335daa in a separate sparse worktree.
@@ -534,6 +534,76 @@ less than ε. The key step is
 an actual positive excited ratio above exp(−ε) by increasing the
 time while keeping the volume fixed. No neutral-sector conclusion.
 
+## Tracking the side length
+
+03:51 UTC. Continuing from b8dc78e7c8. A way to quantify the
+box-dependent constant is to use the three winding loops at each
+vertex. Their holonomies reduce to a one-vertex problem with three
+link variables. Its compactness constant is independent of side.
+The cost of each comparison is bounded by the length times the sum
+of link costs around the loop. Summing over starting vertices should
+then cost a second factor of the side. Target on cubes of side L is
+δ ≥ c V/L² with c universal and positive. Test whether the resulting
+bound gives a quantitative upper bound on the first crossings and
+individual gap bounds on growing cubes. The direction needed for a
+physical lower bound on the gap is still open.
+
+03:55 UTC. Wind1 exposed natural-number coercion and rewriting
+errors. Wind2 verified the quadratic directional cost by translating
+the vertex sum. Wind3 still failed on the cast in the return to
+the starting vertex and on dependent rewriting at side one. Using
+values modulo the side for the former. The three matrices in the
+one-vertex argument use only gauge multiplication and trace.
+No positive-volume or spectral result is being used at side one.
+
+03:56 UTC. Wind4 checked cube_floor with a single unused simp
+argument, removed. At each vertex, the eight comparisons of three
+holonomies have total cost ≥ d > 0. Every term uses the same
+basepoint for the three directions. The sum over vertices is
+≥ d L³ and ≤ L² times the sum of eight temporal actions. At least
+one action is ≥ d L/8. Testing this substitution into the pressure
+and spectral arguments with the cost δ exposed as a parameter.
+
+03:58 UTC. Wind5 passed growing_trace, but failed at the ceiling
+bound in growing_gap. Wind6 passed growing_gap and failed when
+log_mul rewrote the outer product a second time in crossing_scale.
+Specified the two inner factors. Replay10 in progress.
+
+04:00 UTC. A separate implementation using Q8 in SU(2) checked
+103680 directed loop comparisons on sides 1, 2, 3, 4, 5, 7, 8.
+Python Random(43032), lexicographic edge order, 4 trials per
+side. The first uses equal slices and identity gauges, the other
+three use random slices and gauges. All eight shifts each time.
+Checked multiplication associativity, the sign and conjugation of
+loops, the summed L² bound and positivity at each basepoint. Local
+loops.py and loops.log alongside the replay directories. This
+checks these finite examples only. A git grep for winding loops,
+first crossings and volume powers at b8dc78e7c8 returned varied
+contexts. One regex failed, reran without lazy quantifiers. No
+assertion of novelty or sharpness.
+
+04:02 UTC. Replay10 passed with Lean 4.33.1 and 432 distinct
+axiom reports. Same 79 inherited warnings, no new warnings.
+Dependencies only propext, Classical.choice and Quot.sound.
+Same trust boundary as Replay9. SHA256
+
+- Check.lean 98a62a658f04f1950ee45fa1101bf7e194cc0c38afff7158022d7c77218fa955
+- Check.log 6e85866fb1d843e2e0e68ebc1621a682b98a7f970a868e8c705012766536a4ae
+
+[Growing](../lean/Thermal/Growing.lean) proves the two bounds
+below with universal constants A ≥ 1 and K > 0 for L ≥ 3, β > 0,
+log β ≥ 1.
+
+- A L² t² log β ≤ β and t ≥ 3 imply S(2t) > 1/42.
+- K L⁸ (log β)³ ≤ β r² and 0 < r ≤ 1 imply
+  0 < gap(β,L) < r in lattice units.
+
+[FirstBound](../lean/Thermal/FirstBound.lean) proves τₖ ≤ C nₖ⁴ log nₖ
+at every ladder size. Here C = (32 A)² works. The earlier existence
+theorem ensures that this statement about first times applies.
+Compactness in [Holonomy](../lean/Thermal/Holonomy.lean) still
+leaves the numerical constants unevaluated.
+
 ## Handoff
 
 **Hardest unresolved estimate here.** On one calibrated extraction
@@ -555,10 +625,11 @@ also remain open.
   at large β loses powers of the spacing even on side six.
 - Shifting the two ends yields a lower bound on the integrated
   squared determinant. The physical trace test needs an upper
-  bound. The shift proof also absorbs the error using a time window
-  with a box-dependent constant. It gives no simultaneous estimate
-  at side proportional to inverse mesh.
-- Existence of the pressure crossings does not bound their increments.
+  bound. On cubes the shift proof now has a universal constant,
+  but the error estimate requires β at least A L² t² log β.
+  This misses the inverse-mesh scale.
+- The upper bound on crossing locations gives no lower bound
+  on the increments.
   [Location](../lean/ShortSteps/Location.lean) identifies the missing
   delay. Taking further algebraic consequences of the thresholds or
   changing the small fixed coupling endpoint leaves this unresolved.

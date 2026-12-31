@@ -1498,3 +1498,32 @@ support count at the latest time before and after restriction.
 Qualified the two meanings of act and isometry. Replaced costly
 implicit unifications by explicit arguments after two timeouts.
 Fixed reduction under applications and removed an unused instance.
+
+## 11:25 UTC · Arbitrary fixed depth with a finite spatial patch
+
+[Peel](../lean/oblique/WilsonPlanePeel.lean) removes a spatial
+link after temporarily filling all earlier levels. Restricting
+the expansion to the original radius plus one preserves the
+approximation and lowers the count by at least one. For a
+temporal link the two-wall conditional mean is unchanged.
+[LocalSum](../lean/oblique/WilsonPlaneLocalSum.lean),
+[UniformStep](../lean/oblique/WilsonPlaneUniformStep.lean),
+[Recurse](../lean/oblique/WilsonPlaneRecurse.lean) and
+[PatchCylinder](../lean/oblique/WilsonPlanePatchCylinder.lean)
+give the induction. Each expansion has fixed finitely many
+readers before increasing q. At zero latest links, thin to
+the slot count and lower t. Start at t=5 where the patch
+eventually contains everything read by the expression.
+
+For fixed β>0, t≥5, d, reader R, real w and tolerance ε>0, all
+large q work for all periods fitting 2q+3<N with opposed planes
+at 5 and beyond t+1. For any expression f read by R with link
+origins in [5,t] of spatial radius at most d, patch_cylinder gives
+
+    w² E[(E[f | X,Y] − E[f | patch of radius 3q+3])²] < ε.
+
+[MarkRange](../lean/oblique/WilsonPlaneMarkRange.lean) verifies
+that spatial radius 3 suffices for the translated four-plane
+mark difference with lags 3 to t, using time range [5,t+6].
+Fixed a constant in the finite sum, unfolded the window at
+the base case and supplied the predicate decision for filtering.

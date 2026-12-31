@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**31 December 2026 UTC, 315.** [ZF315](followup/zeros315.md) and [checks](followup/zeros315.py) use complex trace zeros to test the slowest level. Critical-width exclusion is open.
+
 **31 December 2026 UTC, 315.** [WT315](followup/wilson315.md) and [exact checks](followup/wilson315.py) transfer the clipping and replication obstructions to a single connected strong-coupling Wilson torus. Its all-wait norm ratio vanishes. The required matched regime is open.
 
 **31 December 2026 UTC, 315.** [RT315](followup/refine315.md) and [rational controls](followup/refine315.py) keep more weight on ordinary opposite pairs. A gapped product defeats every fixed cap tested there.

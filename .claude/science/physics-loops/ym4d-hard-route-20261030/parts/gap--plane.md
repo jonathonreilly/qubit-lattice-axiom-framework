@@ -1004,3 +1004,41 @@ Translate the layout by 5 to use the existing slab convention.
 Each energy in the lift is read by the same four slots even when
 some sites coincide. Added the nonzero period and decidability
 instances and qualified the energy and field move.
+
+## 10:31 UTC · One-plane recovery of centered scalar moments
+
+[SliceSum](../lean/oblique/WilsonPlaneSliceSum.lean),
+[Centered](../lean/oblique/WilsonPlaneCentered.lean),
+[Products](../lean/oblique/WilsonPlaneProducts.lean),
+[Past](../lean/oblique/WilsonPlanePast.lean),
+[ConditionPair](../lean/oblique/WilsonPlaneConditionPair.lean),
+[Proximity](../lean/oblique/WilsonPlaneProximity.lean) and
+[Moments](../lean/oblique/WilsonPlaneMoments.lean) passed.
+Avoided a timeout with explicit congruence, closed a definitional
+equality and fixed absolute value and nonzero-base syntax.
+
+For any finite family of compactly supported real tests partitioned
+into functions on x₂≥0 and functions on x₂<0, form F and G as the
+respective products of centered smears. Translate everything by five
+lattice steps. The mean in each factor is a compact parameter of
+a fixed continuous reader. Translation invariance identifies E[FG]
+with centeredMoment in the fixture. Write P for projection on the
+common near plane and A for projection on both opposite walls.
+In the finite Wilson law, conditioning F on the whole past gives
+AF exactly, by factoring out the past weight. Thus
+
+    |E[FG] − E[(PF)(PG)]|² ≤ E[G²] E[(AF−PF)²].
+
+The first factor is bounded by the squared reader norm. Hence
+Smeared.centered_loss gives a vanishing error as the physical side
+diverges, with fixed K, L and positive β, along every such volume
+sequence. No differentiability, stress matching, spectral gap or
+limit of the separate predictions is needed.
+
+Next use the integer cover to attack the scalar volume limits in
+the fixture. At fixed cutoff the centered products have countably
+many lifted cell coefficients. Extract one subsequence for all of
+them. At varying cutoff try controlling all products up to order j
+with tests bounded by j and supported in a cube of radius j. This
+must pay for the number of lifted terms as K grows. Failure to
+control it would preclude the simultaneous diagonal claim.

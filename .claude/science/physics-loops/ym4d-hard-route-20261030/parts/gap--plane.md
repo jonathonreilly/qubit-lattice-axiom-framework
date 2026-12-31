@@ -411,3 +411,53 @@ qualified Information.linear and Information.shifted. The combined
 35 passed with 107 axiom reports. The 21 affected individual objects
 also rebuilt cleanly. Prior groups regenerated in manifest order.
 Kernel replay and comparison of grouped and individual results pending.
+
+## 09:14 UTC · Local perturbation of the shared plane
+
+At 94336a8f1 all 35 groups replayed. The 107 new signatures imported
+together and all 1696 axiom reports were confined to the three
+standard axioms. See log/suite-final.log and log/replay-base.log.
+
+Next test a different approach to removing the far wall. The sum of
+the conditional variances of many marks can scale with the spatial
+volume. A local change of variables has an extra identity. If a
+spatial link at the shared plane is moved by a Haar symmetry, the
+ratio of Wilson weights has mean one. Write it as a product of two
+mirrored half ratios. Under the trial with independent halves given
+the near plane, the mean drops by exactly the loss of the single
+ratio's prediction. For many disjoint moves, average over random
+subsets of changes of variables. The true integral is unchanged.
+Apply the variational inequality along the trial path to test all
+moves together. Each loss enters at first order and the penalty
+should be quadratic in the activation probability. The needed
+entropy direction is trial relative to true. Ordinary conditional
+mutual information has the opposite direction. This would be a
+bound for local weight changes. Transfer to separated marks would
+still require a separate proof.
+
+## 09:18 UTC · Paying once per plane
+
+[Trial](../lean/oblique/WilsonPlaneTrial.lean),
+[Reverse](../lean/oblique/WilsonPlaneReverse.lean),
+[Join](../lean/oblique/WilsonPlaneJoin.lean),
+[Repeat](../lean/oblique/WilsonPlaneRepeat.lean) and
+[Area](../lean/oblique/WilsonPlaneArea.lean) passed with 12 reports.
+Fixed the law instance, projection simplifications, the implicit
+period of earns and a successor cast. Write the trial expectation
+with density m_D m_A/(Z m_E) for two consecutive strips D,A of width
+t, with common plane E. Let v be a positive multiplier preserving
+the integral of the strip weight times any positive terminal test
+at every initial plane field. Suppose the trial mean of log v is
+at least z at each such junction. The multiplier may vary by position.
+For N=4qt, t≥2, q≥1, Lean proves
+
+    q z ≤ 2 q G(t) ≤ G(H) ≤ 2 (W−log Z)/N ≤ 64 β N³
+
+for positive β and the trace hypotheses. The proof uses the density
+of the normalized perturbed strip against the trial, integrated
+before taking logs. The two marginals are preserved. Iterate along
+a half-period, then use convexity up to N−2 and compare the last
+entropy with W. This needs no thermal convergence. Next implement
+the actual moves. Since their trial mean ratios should be below one,
+the multiplier must be 1+δ(1−ratio), with the sign opposite to an
+ordinary mixture of changes of variables.

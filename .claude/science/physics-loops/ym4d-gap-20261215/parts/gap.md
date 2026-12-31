@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-t319-lead
-lease_until: 2026-12-31T12:14:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-t320-lead
+lease_until: 2026-12-31T13:17:00Z
 
 ## State of attack
+
+**31 December 2026 UTC, 320.** [DT320 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal320.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal320.py). Two breakpoints suffice for the sharp linear diagonal envelope on general positive semidefinite operators. The second allows a single complete row, with all bulk factors retained. **Decision.** At $s=2t$, $4\mid t$, $t/m\to B_*>0$, bound the signed sum in (3) below $-\frac12\log(.79)$ on one minimizing path, or exhibit a fixed row passing (2). The tree is free but the present estimate on the remaining links still costs the volume. A persistent parity can hide the entire cost in the last link. Check the global selection at the first breakpoint in parallel. The uniform physical lower, interacting match and limiting uniqueness are open.
 
 **31 December 2026 UTC, 319.** [MC319 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/marks319.md) and [finite checks](../../../../../research/mass-gap/ym4d-20261215/followup/marks319.py). Keeping a mark on one ordinary connector supplies stationary readings through a common positive normalization. The population error is uniform for bounded marks on this connector. Empirical bounds require a prescribed family and independent validation paths. A physical connector can require a long period. **Decision.** At [SL319 (13)](../../../../../research/mass-gap/ym4d-20261215/followup/labels319.md), keep all paths in both powers and seek a set of diagonal indices carrying nearly all of the second moment with small first moment. A bound on the selected diagonals alone must still include the full denominator. In parallel test convergence and a nonzero connected Gram across two cutoffs with the same MC319 marks. An invisible sign survives every restricted-family comparison. No absolute physical loss, total nontrivial interacting match or simple unselected limiting vacuum has been proved.
 

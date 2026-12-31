@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-t319-lead
-lease_until: 2026-12-31T12:14:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-t320-lead
+lease_until: 2026-12-31T13:17:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**31 December 2026 UTC, 320.** From 2dd5308d and [the comparison](prior/round320.md), [DT320](../../../../research/mass-gap/ym4d-20261215/followup/diagonal320.md) removes the need for a near-unit retained set. Compare complete pins with adaptive selection and test the last conditional response. A terminal parity defeats bounds from partial rows. Separately keep the same physical marking across arbitrarily separated windows and demand a total nonzero match.
 
 **31 December 2026 UTC, 319.** [SL319](../../../../research/mass-gap/ym4d-20261215/followup/labels319.md) preserves every later power with one short ordinary law on its stated inputs. Sparse deletion of entries fails even for accurate lists. Attack the diagonal test (13) at the compact aspect. Separately use [MC319](../../../../research/mass-gap/ym4d-20261215/followup/marks319.md) for a common marked comparison across cutoffs. A collapsing sign can survive accurate representation alone. Reverse course if a comparison would admit that sign at the compact threshold.
 

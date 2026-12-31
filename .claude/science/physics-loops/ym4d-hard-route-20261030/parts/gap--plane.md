@@ -1199,3 +1199,44 @@ Fixed an axis involution name, explicit casts at periodic wrap,
 namespace clashes and integrability of a composition. Next show
 the left and right ratios really are local and compare the varying
 patch positions to one common radius.
+
+## 10:54 UTC · A fixed spatial radius independent of the volume
+
+[Vicinity](../lean/oblique/WilsonPlaneVicinity.lean),
+[Positions](../lean/oblique/WilsonPlanePositions.lean),
+[Placed](../lean/oblique/WilsonPlanePlaced.lean),
+[Backdrop](../lean/oblique/WilsonPlaneBackdrop.lean),
+[Radius](../lean/oblique/WilsonPlaneRadius.lean),
+[Captured](../lean/oblique/WilsonPlaneCaptured.lean),
+[EveryOther](../lean/oblique/WilsonPlaneEveryOther.lean) and
+[FiniteRadius](../lean/oblique/WilsonPlaneFiniteRadius.lean)
+pass. Fixed a shadowed name, explicit types at site sums and
+field arguments on a placement proof that hit the default timeout.
+
+For any second-countable model with continuous cyclic inversion
+symmetric normalized real trace of absolute value at most one, any
+real β and tuple r at the origin of plane 5, let g be the two-wall
+ratio S(TX,Y)/S(X,Y) above, with L starting at 5 and opposed.
+Let P_s project on the outgoing links based at plane 5 and spatial
+coordinates with representatives in [−s,s]. Put d_s=E[(g−P_s g)²].
+For every q≥3, s=2q+3<N, Patch.finite_radius proves
+
+    q d_s² ≤ 110592 |β| exp(320 |β|).
+
+Only faces containing a changed link survive the log ratio on
+each half. Their origins and the other links in the face are
+within one unit per coordinate, with the shared plane charged
+according to the split. Translate the two half ratios into the
+trial at equally spaced even sites from 4 through 2q+2 on
+all four axes. For such a site x pull its cube seam prediction
+back to the original coordinates, say h. The trial expectation
+of R_x is E[h²]=E[h g] by the two half projection identities.
+The translated seam is contained in the patch. Hence
+E[h²]≤E[(P_s g)²], so every trial deficit is at least d_s.
+
+There are q⁴ such sites, already separated. The previous estimate
+gives q⁴ d_s² ≤ 4096 |β| C² (2q+3)³. Use 2q+3≤3q and cancel q³.
+At fixed β the radius now depends just on accuracy, independently
+of N subject to fit. At varying β the exponential price remains.
+This proves spatial localization of the source prediction. It
+does not bound the physical decay of the transverse stress pair.

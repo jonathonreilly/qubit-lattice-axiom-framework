@@ -401,3 +401,45 @@ The continuum cone inequality also held for 64000 test vectors
 at its energy boundary. Numerical checks only. See filter.py
 and log/filter-check.log in scratch. The retry still holds
 the compiler lock. Moved its bad object out of the import path.
+
+## 18:59 UTC · Continuum consequences conditional on matching
+
+Interrupted the pending retry via the session. Original
+Multiplier and [ModeLimit](../lean/oblique/WilsonShearModeLimit.lean)
+passed individually with no warnings. The new calculation
+covers roots of unity with complex exponents z tending to
+zero and t z tending to i r k in each spatial direction,
+including the zero mode. The squared response tends to
+1/∏ᵢ(1+(r kᵢ)²). It does not pass an interacting measure
+through the limit.
+
+[Cone](../lean/oblique/WilsonShearCone.lean) adds measurable
+three-momenta with |k| ≤ E to FaceRay.Data. Let M(r) be its
+heat integral divided inside by that product. The cubic
+Taylor lower bound gives 1+x² ≤ exp |x|. By the cone and
+Cauchy–Schwarz the product is at most exp(2rE), improving the
+proposed time 7r to 3r. Lean checked V(3r) ≤ M(r) ≤ V(r),
+and [Reading](../lean/oblique/WilsonShearReading.lean) gives
+H(4r) ≤ 4 M(r). No estimate at a zero of a Fourier mode is
+required. The limiting variance still needs identification.
+
+[Ultraviolet](../lean/oblique/WilsonShearUltraviolet.lean)
+uses D ≥ 6V from shell positivity. The first moment and a
+supporting line at 3 give V(r/2) ≥ 20 V(r). Thus if V is
+positive anywhere, r⁴ M(r) is unbounded near zero.
+[Refinement](../lean/oblique/WilsonShearRefinement.lean)
+turns the lattice bound into a necessary condition for that
+match at all positive distances. With mesh a and field ZβF
+one MUST have Z²a⁴ → ∞. In particular the bound supplied
+by the contact estimate necessarily diverges. This does not
+exclude Z of order a⁻⁴. Fixed the measurable division and
+power rewrites. All these files passed individually.
+
+[Criterion](../lean/oblique/WilsonShearCriterion.lean)
+passed. With Rotation, D ≥ 6, curl identification, the
+initial W bound and the stated finite list of matching and
+price tests, every positive energy is ≥ 1/(4 R(j+2+m)).
+This uses the whole energy set of Axis. No such match,
+price bound or physical Rotation has been proved. Next
+eliminate the field calibration from the test by comparing
+consecutive spatially averaged lattice readings.

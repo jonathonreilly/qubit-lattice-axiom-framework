@@ -903,3 +903,40 @@ verified, 19 reports, standard axioms only.
 Next pass to the cutoff limit with polynomial normalization and
 a subpower bound on the unmarked integral at each fixed fraction
 of H needed by the product. Neither input is established.
+
+## 00:28 UTC · Passing the single cost to physical units
+
+KERNEL. [Rates](../lean/oblique/WilsonSliceRates.lean) and
+[PowerGap](../lean/oblique/WilsonSlicePowerGap.lean).
+In Dyadic.control at a fixed physical scale k require some p
+working for arbitrarily large n. For each such n and each M,
+eventually at all fitting cutoffs require some m≥M with
+
+    b=a+2j,   z=2^m,   R=zj,   b+7≤R,   (6n+6)R≤H,
+    B≥max(1,⟨P_L,P_L⟩),   w² B^(n+1) ≤ z^p.
+
+Thus polynomial growth of w² in z with degree independent of n
+and subpower growth of B would suffice on suitable radii.
+The condition concerns one unmarked path plus the normalization.
+It is open. There is no bound on a marked fourth moment in it.
+
+Assuming matching, the scaled correlation w² C_b is eventually
+below Z(k+1)+1. Given ε>0, first pick t>1 to make (t²−1) times
+this upper bound at most ε/2. Choose d=p+1, then a large n
+for the fit at t. Eventually z^d≤t^z since every fixed multiple
+of m is eventually bounded by 2^m. Apply Transfer.suppress.
+The scaled additive part is at most 16(2n+1)6^n/z. This proves
+w² F≤ε eventually under control, see vanishing_cost.
+
+Dyadic.gap_of_control is a conditional implication for SU(2).
+It still assumes matching, rotation, the field and curl data,
+control and enough local savings. In particular it does not
+prove control from the continuum physics. Logs Rates.2rfg_mgk,
+PowerGap.2anpqz35 and suite-rate.log. Seven reports, standard
+axioms only.
+
+Next address the local savings. Large savings require reaching
+many successive planes. Try a different test using the prediction
+on [t,H+a] for each t. Removing the next plane is an orthogonal
+increment. A single force there might witness a fixed fraction
+of that increment without comparing the previous updates.

@@ -269,3 +269,38 @@ at physical distance R=t a, multiplying by a⁻⁸ still costs a⁻⁴.
 A scale invariant upper bound would itself leave the problem of
 strict improvement at large R. Test next whether the power four
 comes from a loose last step or from missing Wilson information.
+
+## 18:41 UTC · What the power bound cannot decide
+
+[Profile](../lean/oblique/WilsonShearProfile.lean),
+[Tensor](../lean/oblique/WilsonShearTensor.lean),
+[ExampleGram](../lean/oblique/WilsonShearExampleGram.lean),
+[Sharp](../lean/oblique/WilsonShearSharp.lean) and
+[Barrier](../lean/oblique/WilsonShearBarrier.lean) passed.
+The example is a family of comparison covariances. It does
+not come from Wilson fields. Pick any t>0 and N=2B>t,
+q=1−1/(2t), and for the residue n of y−x use
+
+    K(x,y)=δ_xy − (qⁿ + q^(N−n))/(4t).
+
+Take K in both active axes and independent copies at the
+transverse sites. The covariance is positive and bounded
+above by 4 times the identity as a quadratic form. In the
+interior of a half period, −K(−x,y) is the sum of two
+rank-one positive kernels. The absolute sum over all time
+separations for a spatial test is at most twice its squared
+norm in the spatial form. Yet the normalized t³ cube pair
+at separation t has magnitude at least 1/(16 t⁴).
+
+Comparison.no_uniform_eight chooses t as large as needed
+and B/t arbitrarily large. The decay parameter varies with t.
+There is no eighth-power estimate from just the listed matrix
+conditions. Nothing here excludes stronger Wilson estimates,
+tests with other subtraction or a continuum spectral constraint.
+First builds needed the symmetry of equality under a conditional,
+finite-set support reductions and explicit index types.
+
+Next check the link calculation by a different implementation
+and test the full Lean source set. The physical residual is
+to use Wilson information beyond these matrix inequalities,
+such as the gauge dynamics of the two factors at separation.

@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-hp308-lead
-lease_until: 2026-12-31T02:35:21Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-hp309-lead
+lease_until: 2026-12-31T03:13:28Z
 
 ## State of attack
+
+**31 December 2026 UTC, 309.** [CV309 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/collision309.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/collision309.py). With the angular, reflection, DLR and pressure inputs of VG264, $Z_{15n/32}^2/Z_{15n/16}\le K<2$ gives $\operatorname{Var}(\Pi f)\le C_K(\ell/n)^2\operatorname{Var}(f)$ even for singular local readings and every stationary Gibbs law. This gives a simple unselected vacuum with the indicated total buffered match. **Decision.** Test the same two-circle mean as BR308 above one half by a fixed margin at this aspect ratio. A collapsing level can still pass. Seek the complementary early negative log upper per physical volume, and challenge SC308 with actual arm variations. Neither Wilson upper, the interacting total match, vacuum simplicity itself nor full physical loss is established.
 
 **31 December 2026 UTC, 308.** [RV308 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/renyi308.md) and [integer certificate](../../../../../research/mass-gap/ym4d-20261215/followup/renyi308.py). Given the indicated angular, pressure and total bounded matching inputs, a one-cube ratio $Z_{n/2}^3/Z_{3n/4}^2$ strictly below two with a fixed margin suffices for the unselected simple vacuum. **Decision.** Test this ordinary partition ratio on the same tuning as BR308. A frozen sign reaches equality and the scalar comparison fails at collision order. In parallel use the actual Wilson unary factors to attack SC308 beyond seventeen. Neither pressure upper, full loss, the matched interacting construction nor vacuum simplicity itself is established.
 
@@ -536,6 +538,9 @@ lease_until: 2026-12-31T02:35:21Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: CV309 given VG264 geometry, VM263 concentration and VP263 pressure inputs -> invariant component and unselected match
+- open: Establish the compact and low-temperature pressure bounds on the same physical tuning, plus nontrivial total matching and whole-complement loss.
 - argued: LB306 on LP292 and finite-row gauge invariance -> long nonbranching connections under adaptive raw interrogation. Open: adjacent cycles and the dense remainder.
 - argued: IR306 on SV306 and FH306 -> double information sum and actual interleaved prediction cost. Open: conditional cost of later linking observations.
 - argued: GE306 for an auxiliary positive transfer -> failure of an unrestricted survivor inference on stationary history and target arm inputs alone. Open: actual Wilson control.
@@ -2524,6 +2529,8 @@ lease_until: 2026-12-31T02:35:21Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check CV309 at the moving thresholds, shortening of the disagreement trace, pressure exponent and passage to rare unbounded readings.
 - 31 December 2026 UTC. Challenge the reconditioning on earlier path links by gauge fibers in LB306, including the last link in the middle, closed paths and adapted orders.
 - 31 December 2026 UTC. Test the product transcript law under adaptive questions, conditional cost of joining boxes and the normalized rare-square term of IR306 (5).
 - 31 December 2026 UTC. Check GE306 at the record posterior, the restricted interval walk, the top centered eigenprojection and the gapped comparison.

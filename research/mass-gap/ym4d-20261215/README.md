@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**31 December 2026 UTC, 314.** [CP314](followup/sources314.md) and [rational controls](followup/sources314.py) extend the early obstruction to all reassignments of conditionally replicated groups, including an arbitrary single pin. The source comparison supplies corrected ranges for four mirror modules. No physical gap follows.
+
 **31 December 2026 UTC, 314.** [AK314](followup/angular314.md) and [finite controls](followup/angular314.py) deduce a necessary fourth-moment split from a positive leading heat coefficient. Concentration of independent powers and a variance bound at one point both miss this split.
 
 **31 December 2026 UTC, 314.** [GR314](followup/gram314.md) and [rational controls](followup/gram314.py) reduce the sufficient aspect for the same sixteen-trial test from $5120$ to $120$ by charging both sign squares of a single eigenfunction. The interacting margin is open.

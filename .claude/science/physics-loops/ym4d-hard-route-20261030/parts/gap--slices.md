@@ -809,3 +809,47 @@ Next bound the loaded product R. Control D in Hilbert–Schmidt
 norm by the distance between the two unmarked kernels. Test
 whether convolution and convexity bound that distance at a
 power rate in j/k using only unmarked norms at nearby times.
+
+## 00:19 UTC · Quadratic bound at two wider times
+
+KERNEL. Write Kᵢ for the unmarked kernel at 2i sites multiplied
+by ρⁱ. Write |K|² for its integral square under two independent
+Haar fields, with no factor of Z. [Convolve](../lean/oblique/WilsonSliceConvolve.lean),
+[Column](../lean/oblique/WilsonSliceColumn.lean) and
+[Bracket](../lean/oblique/WilsonSliceBracket.lean) prove convolution,
+action on columns and the identity (Kᵤ,Kᵥ)=|K_{(u+v)/2}|² when
+u+v is even. The interval endpoints stay on lattice planes.
+
+[Dilation](../lean/oblique/WilsonSliceDilation.lean) proves
+
+    4 |K_{c−j} − K_{c+j}|² ≤ |K_{c−2j} − K_{c+2j}|².
+
+Subtract the left from the right. The result is exactly
+|K_{c−2j} − 2 K_c + K_{c+2j}|². Iterate m times with z=2^m.
+For c>zj and space through c+zj, the squared norm of z times
+the original difference is at most |K_{c−zj}|² + |K_{c+zj}|².
+
+[Hilbert](../lean/oblique/WilsonSliceHilbert.lean) and
+[Inflate](../lean/oblique/WilsonSliceInflate.lean). Apply Cauchy
+on the fresh plane and exchange it in two fields to factor the
+integral of the bound. With X=K_{c+j} and Y=K_{c−j}, the square
+of the operator norm of A+zD can be bounded by
+
+    2 ( |K_{c+j}|² + |K_{c−zj}|² + |K_{c+zj}|² ).
+
+This is used in product_mass and budget, without constructing a
+completed Hilbert space. A linear scale ratio z is available
+instead of its square root. Ordinary unmarked integrals suffice.
+
+Logs Convolve.cof8y7po, Column.gl_8uzuq, Bracket.94d_ek1v,
+Dilation.ukwjx6ax, Hilbert.1v42zjg_, Inflate.0hu9n0g9,
+suite-dilation.log. Corrected rewrite order, an implicit scalar,
+the side of an inequality to expand, and unused arguments.
+DilationBatch verified, 17 reports, standard axioms only.
+
+Next try to use a single earlier unmarked integral for all three
+terms and for the Pᵢ. Need to handle odd H, see WilsonRead.period.
+A reflected Pᵢ has site width H+2j−2i. For odd H, split a kernel
+of even width q just before the end. Its squared norm should
+equal the pairing at widths q−3 and q+3 by reflecting the
+three-site piece through the seam.

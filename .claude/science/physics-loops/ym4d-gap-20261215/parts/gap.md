@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-hp310-lead
-lease_until: 2026-12-31T04:17:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-hp311-lead
+lease_until: 2026-12-31T05:17:00Z
 
 ## State of attack
+
+**31 December 2026 UTC, 311.** [MP311 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/metric311.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/metric311.py). On SH170i and UV235, a finite rational moment condition permits a positive metric with log storage $o(3s^3)$ for the pair of matrices, using only slabs of vanishing physical thickness. Both ordered deficits and the loss on the same centered survivor are preserved to vanishing relative error for every wait. **Decision.** Keep the metric and test the weighted powers, including the worst passing lists, at $s=2t$, $t/m$ fixed positive. Dropping the metric changes even the two-point ratio. The matrix can still carry a collapsing sign, and neither a physical margin, a nontrivial total interacting match nor unselected vacuum simplicity follows.
 
 **31 December 2026 UTC, 310.** [IC310 (1)–(3), source tests and decision](../../../../../research/mass-gap/ym4d-20261215/followup/integer310.md) and [integer controls](../../../../../research/mass-gap/ym4d-20261215/followup/integer310.py). At $s=2t,\ t/m\to A_0>0$ rounding the coupling upward on denominator $\lceil 3s^3 t^2\rceil$ and taking one common positive integer matrix costs at most $8/t-12t\log(1-e^{-22bN})$ in log purity. A fixed unimodular congruence preserves exact blocked comparison in both directions yet separates a collapsing mode from a strongly gapped one. **Decision.** Retire any inference from the integral class without the contraction metric. Attack the weighted trace sign $q\operatorname{Tr} A^{2t}-p(\operatorname{Tr} A^t)^2\ge0$ at one fixed $p/q>41/50$, by controlling the Perron-normalized matrix on rare directions. Compare UC310 §7 at subextensive log size. Keep the independent TC310 two-cut test at $m=o(n)$ and the fixed-distance identification separate. No actual Wilson margin, total interacting match, unselected vacuum simplicity or physical gap has been established.
 
@@ -562,6 +564,9 @@ lease_until: 2026-12-31T04:17:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: MP311 given IP292 and FT291, with SH170i and UV235 for subextensive log storage -> relative all-wait loss and absolute heat approximation
+- open: Obtain the ordinary purity margin from the weighted powers with (5) retained on the matching path.
 
 - argued: IC310 on PC310 (5)–(6) -> common integral comparison of both heat powers, failure of the integral class alone
 - open: Establish IC310 (3) uniformly on the interacting tuning or GA30.5 plus separate vacuum control, and construct a nontrivial matched total space.
@@ -2590,6 +2595,8 @@ lease_until: 2026-12-31T04:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check MP311 on polynomial extension at dyadic pins, the normalized moment criterion, regularization of a singular Gram, ordering and relative error even on arbitrarily small late signals.
 
 - Check IC310 on the total sphere degree, common denominator, fixed-coupling pressure derivative, congruence and tensor-power cost.
 

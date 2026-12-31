@@ -161,3 +161,47 @@ Wall.algebra. This avoids approximating a derivative or comparing
 two fourth moments by their second moments. Initial builds needed
 product projections, the nonzero period and function coercions.
 Next choose X as the signed change of one half of the action.
+
+## 18:24 UTC · Bare coupling removed from the constants
+
+[Force](../lean/oblique/WilsonShearForce.lean),
+[Incident](../lean/oblique/WilsonShearIncident.lean),
+[Impulse](../lean/oblique/WilsonShearImpulse.lean),
+[Components](../lean/oblique/WilsonShearComponents.lean),
+[Energy](../lean/oblique/WilsonShearEnergy.lean) and
+[Uniform](../lean/oblique/WilsonShearUniform.lean) passed individually.
+For β≥1 rotate a spatial link by two opposite SU(2) rotations
+with imaginary coordinate ±y and 80β y²=1. Write Δ₊ and Δ₋
+for the decreases in the action multiplied by β. The two
+exponentials have expectation one by Haar invariance. Their
+logarithms sum to at least −2 by
+[Tangent.bounds](../lean/oblique/WilsonPlaneSignedChange.lean).
+Thus E[((Δ₊−Δ₋)/2)⁴] ≤ 144.
+
+Use just the upper arm's contribution X to (Δ₊−Δ₋)/2.
+Adding its reflection gives the full quantity. Subtracting
+its reflection cancels every spatial face exactly. The
+remainder is β y times a difference D of imaginary coordinates
+of the outgoing and incoming squares in a common frame. Hence
+
+    β² E[D⁴] ≤ 288 · 80²,
+    β² E[A_ab,j⁴] ≤ 115200,
+    β² E[F²] ≤ 4147200.
+
+For β in [0,1] the last line follows from |F|≤2. The constants
+in the plane, absolute sum and distance bounds can thus be made
+uniform for β F on every even torus and all β≥0. In particular
+
+    (t−7) β² |V_clover(t)| ≤ 33177600,     8 ≤ t ≤ B.
+
+The constants were chosen for easy estimates. This removes the
+cost of the bare coefficient. No identification of a renormalized
+stress tensor is used or obtained. First builds needed explicit
+equalities in place of a rewrite that timed out and a conversion
+between SU and the Wilson carrier. The single-link argument uses
+both spatial orientations and all time faces including at period two.
+
+Next test the loss from having only two active directions. A wall
+multiplier can enter the reflection comparison. Across distinct
+spatial links the score products might cancel under a single
+rotation if both multipliers are independent of that link.

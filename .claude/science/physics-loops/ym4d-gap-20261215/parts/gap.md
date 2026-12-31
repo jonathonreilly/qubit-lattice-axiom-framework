@@ -5,6 +5,8 @@ lease_until: 2026-12-31T11:18:18Z
 
 ## State of attack
 
+**31 December 2026 UTC, 318.** [PR318 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/product318.md), [source comparisons](../../../../../research/mass-gap/ym4d-20261215/followup/product318.md#6-source-transfer-and-cost) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/product318.py). Two opposite windows from **one** ordinary Wilson law give a direct log heat comparison. At the same side and coupling, $\frac12\log Z_b\le-\log C_b\le(\frac32+3w/r)\log Z_{b-6w-2r}-2\log(1-\epsilon)$. The best independent product reduces the coefficient to $1/2+2w/r$. Common labels must be charged. **Decision.** At logarithmic running, $s=2b$, $b/m\to B>0$, first take the tensor square of the measured one-window Gram for the comparison. Construct a symmetric block on the full two-window span with $c_h^\top X c_h\ge .79^{1/4}$. Equivalently for that fixed comparison bound the scalar quadratic minimum integrated in UB318 (5) from below. Try keeping a disjoint block for each resolution of the time interior. Pooling their product moments admits the true correlated law and falsely passes early Wilson lags. A rank-one witness can fail where the full test succeeds. For GA30 also test $-\log C_b\le L^{\delta+o(1)}$, $\delta<1$, $b/m\sim C_*\log L$. This weaker target admits a hidden sign. The absolute lower, interacting total match and unselected vacuum are still open.
+
 **31 December 2026 UTC, 318.** [SH318b (8)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/outside318b.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/outside318b.py). With PR176i through order 32 and the listed earlier inputs, $1-\rho_1\ge\exp[-Cs^3(1+\log\beta)^D/\sqrt\beta]$ on even $s\ge128L$ with $k=\lfloor\beta^{1/4}\rfloor$ and $L$ the dyadic ceiling of $\sqrt{\beta k}$. This excludes every sign of loss $\exp(-s^3\beta^{-a})$ with fixed $a<1/2$. **Decision.** Stop increasing the exponent on this whole-row change of variables for now. A sign with $a=1/2$ still passes and can survive a physical wait. Test the comparison after marginalizing all unused terminal readings, and retain a separate absolute heat test.
 
 **31 December 2026 UTC, 318.** [UB318 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/unital318.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/unital318.py). A common unital polynomial map can keep every conditional column sum at most $1+m^{-2M}$, while exact preservation in all exteriors would contradict injectivity of the true transfer. The geometric mean of the two full Wilson Gram matrices yields a relative purity test even at exponentially small values. **Decision.** Seek a symmetric block in (6) with $c_h^\top X c_h\ge .79$ at side $2b$, $b/m\to B>0$ and logarithmic coupling. Test product references on one pair of windows to reduce the data and target GA30 directly. Check the whole growing span, since omitting odd directions can give a false one. Total interacting identification, unselected vacuum and physical loss remain open.
@@ -648,6 +650,9 @@ lease_until: 2026-12-31T11:18:18Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: PR318 given PC317, UB318 and ordinary transfer positivity -> a relative two-window test for GA30 and the compact heat seed
+- open: establish the PR318 compact lower, or the log-period upper with a separate exclusion of zero-energy sectors, on a total matched construction
 
 - argued: SH318b on the higher rectangle moments and SH318 proof inputs -> inverse square-root coupling up to logarithms in the volume exponent
 - open: remove the extensive spectator cost in the all-wait test
@@ -2748,6 +2753,8 @@ lease_until: 2026-12-31T11:18:18Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check PR318 at the singular reference, shared-label tensor powers, interlaced open path, extra ordinary connector and compact oscillator comparison. Challenge the rank-one sign example and needed full Gram.
 
 - Rebuild SH318b with the order-32 repeated trace, field-dependent frame selection, moving time radius and discrete commutator on all torus sizes.
 

@@ -1067,3 +1067,29 @@ k is bounded by (2(1+‖trace‖∞))^k. A compact product of intervals
 therefore gives a subsequence for all entries. The finite expansion
 on the cover applies also to the means. For each test family all its
 volume dependence lies in a finite set of those table entries.
+
+## 10:38 UTC · One volume choice for all cutoffs and tests
+
+[Exhaust](../lean/oblique/WilsonPlaneExhaust.lean),
+[Accuracy](../lean/oblique/WilsonPlaneAccuracy.lean),
+[UniformMoment](../lean/oblique/WilsonPlaneUniformMoment.lean),
+[Rows](../lean/oblique/WilsonPlaneRows.lean) and
+[Diagonal](../lean/oblique/WilsonPlaneDiagonal.lean)
+passed individually. Smeared.simultaneous takes arbitrary sequences
+K(j), β(j), a fixed L>0 and rows of volumes v(j,t) with physical side
+tending to infinity in t. There are increasing subsequences in each
+row and one choice m(j) on them of physical side ≥ j. For every
+continuous compactly supported test family of any finite order there
+are inner limits z(j) along those subsequences. The difference of
+the moment on m(j) from z(j) tends to zero in j, even if z diverges.
+
+At row j exhaust tests by order k ≤ j, amplitude ≤ j and radius ≤ j.
+For each such k sum the absolute errors of the table over all tuples
+of integer lifts in the cube of radius j L^K + 1 and multiply by j^k.
+This finite sum tends to zero at fixed j. Pick a single volume with
+all these bounds below 1/(j+1). A continuous compactly supported
+family eventually enters the test class. No estimate uniform in j on
+the required volume was used.
+
+Next check that this supplies exactly the simultaneous diagonal
+clause of ContinuumLimitFor when the iterated limits are given.

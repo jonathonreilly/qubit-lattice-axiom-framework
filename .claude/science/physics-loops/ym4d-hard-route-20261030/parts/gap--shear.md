@@ -337,3 +337,67 @@ kernel checks or supplies an independent provider review.
 The first combined build saw more names in scope than the
 individual modules. It failed on slide and sym. Qualified the
 references in Axes, Gram and Range. No change of statement.
+
+## 18:46 UTC · Verification at debff4ca48af9d5ea6b447f1779b052fbcb02920
+
+All 52 heat and 684 oblique sources were checked against git.
+Rebuilt the exact source text of the previous 35 groups and
+checked the build and replay logs, reusing the unchanged objects.
+Built the 37 shear sources both individually and as ShearBatch.
+All 98 selected axiom reports agreed. There were 2180 reports
+in all, using only propext, Classical.choice and Quot.sound.
+Fresh LeanChecker replay of ShearBatch and joint import and
+signature checks passed. Scratch in /tmp/ym4d-ward.RVuf7z.
+See verify.py, log/suite-first.log for the earlier failure,
+log/suite-qualified.log (SHA-256
+10c656be02c7d44cac91cc28f01c2ca2b70b3d399ba2c6619082b13f100b3130),
+log/replay-ShearBatch.log and log/import-all.log.
+
+Next bridge to FaceRay. A flat cube has zeros in Fourier space.
+A periodized product of geometric weights has no zeros. Try to
+use a cone bound on its limiting Fourier multiplier to pass from
+the averaged reading at r to the point reading at 7r. Check
+whether the dimension-two normalization suggested by the power
+four could have any nonzero covariant stress limit.
+
+## 18:49 UTC · A spatial average without Fourier zeros
+
+[Geometric](../lean/oblique/WilsonShearGeometric.lean) and
+[Product](../lean/oblique/WilsonShearProduct.lean) passed.
+Use q = t/(1+t) and reduce the geometric distribution modulo N.
+For N ≥ 2t > 0, q^N ≤ 1/3. The exact square sum is
+(1+q^N)/((1+2t)(1−q^N)), at most 1/t. The product on the time
+slice therefore has the same 5374781568/t⁴ bound as the cube.
+Every character u has response 1/(1+t(1−u)). Fixed cast and
+sum proof errors and removed two unused arguments. Next test
+the three-dimensional Fourier limit, including zero frequency.
+
+
+## 18:55 UTC · Local build failure and recovery
+
+In the working tree I inadvertently used the existing name
+WilsonShearMultiplier for a new calculation. Its first build
+warned about an unused binder and wrote an object that imported
+itself indirectly. The next Lean run hit severe memory pressure
+and returned 70 without a Lean diagnostic, see
+log/WilsonShearMultiplier.uoufiqva. Retry showed the same
+pressure while importing the same series of objects. Checked
+our own job by its log. Stopping it with TERM was denied.
+Compared individual objects to the recorded hashes. Restored
+the original Multiplier source byte for byte from HEAD after
+checking its recorded hash. Moved the new proof to ModeLimit.
+Checked the directed source graph, 43 modules, acyclic. Added
+a no-overwrite test to the file helper. Rebuilding the two
+objects under the single-job lock. No collision was committed.
+
+## 18:57 UTC · Finite Fourier checks
+
+[Fourier](../lean/oblique/WilsonShearFourier.lean) passed.
+The product response has no zeros. Independent autocorrelation
+calculation from the weights compared to the sine formula
+1/(1+4t(t+1)sin²(πm/N)) over every 2 ≤ N ≤ 64, 1 ≤ 2t ≤ N,
+0 ≤ m < N. Maximum absolute error below 4e-15 in 44208 cases.
+The continuum cone inequality also held for 64000 test vectors
+at its energy boundary. Numerical checks only. See filter.py
+and log/filter-check.log in scratch. The retry still holds
+the compiler lock. Moved its bad object out of the import path.

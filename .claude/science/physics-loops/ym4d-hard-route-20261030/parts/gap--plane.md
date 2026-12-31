@@ -170,3 +170,29 @@ Here |X|≤8. The plane trial attains the maximum over continuous wall
 tests, even at zero energy. This does not show the maximum is positive.
 Next sum over the grid and identify a sufficient scale condition for
 the error to vanish.
+
+## 08:42 UTC · Recovering the full curvature at fixed grid size
+
+[Grid](../lean/oblique/WilsonPlaneGrid.lean) and
+[Limit](../lean/oblique/WilsonPlaneLimit.lean) passed with six reports.
+Resolved the half-period name and the order of a dependent rewrite.
+For q=multiples(c,m), t=4 shell(c,m) and s=⌊H/4⌋ every mark on the
+grid fits. With S the weighted signal, T the unmarked thermal cost,
+D the full measured curvature and P the best plane measurement,
+
+    0 ≤ q (D−P) ≤ 256 T ∑ U_i.
+
+For SU(2), if w² T=o(length) in the sense of Dyadic.sublinear_cost
+and the grid eventually fits, recover proves w² (D−P) tends to zero
+for every fixed m. The full surplus D−72 S equals 362880 C_4 minus
+the right endpoint by Curvature.telescope. The estimate does not
+bound S or the endpoint, or prove the cost hypothesis. No uniformity
+in m is asserted.
+
+Next try to avoid using the total entropy of a thermal partition.
+The loss equals a conditional covariance of reflected differences
+given just the near plane. A general obstruction for the loss of
+a single insertion need not work on a difference. In the four-state
+example in the slice notes at 01:05 the commuting contribution cancels.
+Examine a direct bound for differences before claiming any relative
+control.

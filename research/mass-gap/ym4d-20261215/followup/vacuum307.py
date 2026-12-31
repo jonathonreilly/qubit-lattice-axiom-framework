@@ -105,7 +105,38 @@ def scalar_test():
     return table
 
 
+def sheet_test():
+    # Conditional identity with cosine c, before and after the subtraction.
+    for x, c in product((Q(0), Q(3, 5), Q(127, 128)),
+                        (Q(-1), Q(0), Q(7, 9), Q(1))):
+        den = 1 - 2*x*c + x*x
+        diff = 2*(c-x)/den + 2/(1+x)
+        assert diff == 2*(1-x)*(1+c)/((1+x)*den)
+        assert diff >= 0
+    # Dyadic envelope in (9)-(10), with logs in base two.
+    for j, k, n in product((0, 3, 8, 24), (0, 7, 32), (4, 10, 20, 56)):
+        D, B, delta = 2**j, 2**(j+k), 2.0**(-n)
+        through = delta**2 * min(1, D*delta) * min(1, B*delta)
+        annulus = delta
+        for i in range(3, 128):
+            v = 2.0**(-i)
+            z = min(delta, v)
+            octave = (z/v)*min(1, D*z)*min(1, B*z)/(1+min(i, j))
+            through += min(1, delta/v)*octave
+            annulus += min(1, delta/v)*min(1, (v/delta)**2)/(1+i)
+        scale = min(1, B*delta)*min(1, D*delta)*(1+max(0, j-n))/(1+j)
+        assert through <= 32*scale
+        assert annulus <= 32/(1+n)
+    # Without the time difference even a normalized block of small octaves
+    # can carry order-one mass, each individual octave below its logarithmic cap.
+    n = 128
+    weights = [Q(1, 1+i) for i in range(n, 2*n)]
+    assert Q(1, 2) <= sum(weights) < 1
+    assert sum(w*Q(1, 4**i) for i, w in enumerate(weights)) < Q(2, n)
+
+
 if __name__ == "__main__":
     odd_test()
+    sheet_test()
     print("Exact vote probabilities, displayed as floats", vote_test())
     print("m times a shell lower bound at m = 8, 32, 128", scalar_test())

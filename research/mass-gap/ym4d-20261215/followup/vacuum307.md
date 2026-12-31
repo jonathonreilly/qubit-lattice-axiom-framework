@@ -95,3 +95,49 @@ On $1/m\le |p|\le2/m$, $m\omega$ stays between positive constants. The density i
 **Method comparison.** Marcelo Hilário, Marcos Sá, Remy Sanchis and Augusto Teixeira, [Percolation on stretched lattices, §3, (3.7), Lemma 3.2 proof, (3.17) and (3.20)–(3.22)](https://link.springer.com/article/10.1007/s00440-026-01470-4#Sec3) (2026), separate a single inherited defect from several bad subintervals and use independence in (3.21) for their independent stretching variables. Here a single defective child cannot defeat a vote. A pair costs the extra term in (5), since the product in their (3.21) need not hold. Their probability estimates are not inputs. Default-branch and open PR searches for “vacuum phase testing Wilson overlap” and “Wilson majority pressure Hellinger” returned no matches.
 
 **Decision.** Use (7) on the same logarithmic tuning. Next bound $2(1-e^{-d})/(1-r_1)$ on actual auxiliary Wilson cubes with a positive margin large enough for (7), or exhibit a scalar obstruction on that tuning. A second comparison for $M_*$ of order $md$ would need to avoid paying for the full deterministic duration in (6). No such pressure estimate, total interacting identification, unselected simple vacuum or positive physical edge is established.
+
+## 5. The positive band of an arbitrarily long sheet
+
+The following extension addresses matching on large physical widths. Use [TS228 §§1–2](thin228.md) on the same infinite law as §1. Let $h$ be a gauge-invariant future reading of unit raw second norm with link endpoints in a box of widths $w,w,L,N$ in **any order**, $2\le w\le L\le N$, with even widths. Write $\mu(I)=\|1_I(e_0)Vh\|^2$. Then for $u>0$,
+$$
+ \mu((0,u])\le C\min(1,Nu)\frac{\log(1+Lu)}{\log(1+L/w)},\qquad
+ \mu([u,2u])\le\frac C{1+\log^+(1/(wu))}.                            \tag{8}
+$$
+The first permits $N=\infty$ and the second permits **both** $L=N=\infty$, by approximating in raw norm. The first recovers (2) for $L=w$ without fixing the orientation. The second concerns a positive annulus and does not include arbitrarily low energies.
+
+Choose the first thin coordinate $a$ spatial, call the others $b,c,d$ in width order, and put $r=(w,w,L,N)$, $\delta=wu$, $D=L/w$, $B=N/w$. It suffices to treat $\delta$ sufficiently small. Write $q,p_b,p_c,p_d$ for the stride-$r_i$ raw angles and $\rho$ for their measure. Define
+$$
+ W=\prod_{i=b,c,d} \min(1,(r_i u/|p_i|)^2).
+$$
+Each factor at zero angle is one. The time cone forces each spatial angle into $|p_i|\le C r_i u$ on the band. In time average the future reading over $\lceil1/(r_i u)\rceil$ successive stride translates starting with itself. Its reflected multiplier is at least $e^{-1}$ on the band and its raw squared multiplier is bounded by the time factor of $C W$. Use raw contraction after the spatial projections. The exact $q=0$ contributes only a time invariant by TS228 §2. Thus
+$$
+                     \mu((0,u])\le C\int_{0<|q|\le C\delta} W\,d\rho. \tag{9}
+$$
+Only on the raw side split into the sixteen parity pieces about the box midplanes, paying a constant by spectral Cauchy. Normalize each nonzero piece separately.
+
+For an $a$-even piece, let $\eta(dx,dp)$ be its reflected joint measure in direction $a$, $x=-\log(R_a^w)$, retaining the three tangential angles. Set $A_v^W=\int_{v/2<x\le v} W\,d\eta$ at dyadic $v\le1/8$. Put $z=\min(v,\delta)$. The weighted version of TS228 (3) is
+$$
+ A_v^W\le C\frac{(z/v)\min(1,Dz)\min(1,Bz)}{1+\log\min(D,1/v)} .         \tag{10}
+$$
+Indeed the cone on this octave gives $J=\{|p_i|\le C r_i v/w,\ i=b,c,d\}$. For $\max(v,1/D)\le q\le3/2$, TS228 (2) after subtracting its nonnegative value at $\pi$ gives
+$$
+ c A_v^W\,v\,dq/q^2
+ \le\int 1_J W\,\rho(dq,dp)
+ \le C(z/q)\min(1,Dz)\min(1,Bz)\,\rho_a(dq).
+$$
+In the second inequality keep $q$ and successively remove the other angles. Their conditional densities are at most $C(1+w/(r_i q))$ by the reverse cone, including all stride aliases. The integral of each factor restricted to $J$ against Haar is at most $C\min(1,r_i z/w)$. Multiplying by $q/v$ and integrating proves (10).
+
+Each such octave costs at most $C\min(1,\delta/v) A_v^W$ in (9), by integrating the positive remainder of TS228 (2). The background costs at most $C\delta^2\min(1,D\delta)\min(1,B\delta)$. Indeed for the even piece the term at $\pi$ and the remainder at $x>1/8$ are uniformly bounded by a constant times the conditional mass on $1\le |q|\le 3/2$, by the explicit positive numerator there. At $x=0$ the remainder vanishes off zero. For an odd piece the whole conditional density is at most three with no atom, so the strip $|q|\ge1/3$ carries at least half the mass. In both cases use the preceding reverse bounds on the strip with $W$ alone and pay $C\delta$ for the small $q$ interval.
+
+For $D\delta\le1$, the sum at $v\le\delta$ is bounded by $C D\delta\min(1,B\delta)/(1+\log D)$ by geometric summation. Above $\delta$ keep the factor $(\delta/v)^2$ from (10) and (9). Up to $v=D^{-1/2}$ the denominator is comparable to $1+\log D$, and the remaining geometric weights sum to $O(D^{-1})$. For $D\delta\ge1$ the result is trivial when $\delta\ge D^{-1/2}$. Otherwise $v\le1/D$ costs $C/(1+\log D)$, there are $O(1+\log(D\delta))$ intermediate octaves through $\delta$, and the upper tail uses the same squared factor, splitting at $D^{-1/4}$ instead. This proves the first bound.
+
+For the second take $n=w\lfloor1/\delta\rfloor$ and replace $h$ by $h-\tau_{n e_{\rm time}} h$ **before raw contraction**. Its reflected multiplier is bounded below on $[u,2u]$. Thus in (9) one may replace $W$ by $|1-e^{in\theta}|^2$ with $\theta$ the unit time angle, and use the raw measure retaining that angle. Use the original parity pieces of $h$. The conditional identity in $a$ works with the unit time angle since it is tangential. In the octave bound omit the $c,d$ restrictions entirely and use only the two thin strides as in TS228 immediately after (3). That gives $A_v^1\le C/(1+\log(1/v))$. On this reflected octave the cone gives $|\theta|\le Cv/w$, so the new multiplier costs at most $C\min(1,(v/\delta)^2)$. The background costs $C\delta$ by the bounded multiplier. Therefore
+$$
+ \mu([u,2u])\le C\delta+
+ C\sum_v\frac{\min(1,\delta/v)\min(1,(v/\delta)^2)}{1+\log(1/v)} .
+$$
+Split at $\delta$ and $\sqrt\delta$ to obtain (8).
+
+At $w=o(m)$ even a joint reading of two entire longitudinal directions loses every fixed compact physical band strictly above zero if its raw norm is $o(\sqrt{\log(m/w)})$. This includes nonlinear readings with no restrictions on the number or correlation of the observed paths. One unrestricted length and $L=O(m)$ suffice for the first bound through arbitrarily low positive energies. The gapped and massless square sums of TS228 §3 attain the inverse logarithm on a physical annulus. Its massless square of side $m^2$ retains a collapsed component, showing why the second statement cannot reach all the way to zero. Thus any putative nonstatic matching by such sheets must pay for the growing normalization, or use support leaving this class. An arbitrary nonlinear function of records in incompatible orientations need not be covered.
+
+Main and open PR searches for “Wilson thin sheet positive spectral annulus” returned no matches. The inputs and free-field controls here come from TS228. The time difference in the second bound is essential to exclude the accumulated very low octaves.

@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured ward-20261231
-lease_until: 2026-12-31T22:00Z
+lease_until: 2026-12-31T20:02Z
 
 # Shear correlations in the Wilson measure
 
@@ -10,11 +10,58 @@ Started 2026-12-31 at 17:59 UTC on astra/mass-gap-mini at
 This is a research log. The [target](../library/cmtev-contract-r8.md#01-done-the-clay-contract)
 requires E, F, S and G in one vacuum theory for each group.
 
+**Open.** The Lean results at
+701136ace1c12215823b8a82ad58e5e3853ac2a6 cover a finite
+SU(2) Wilson law and conditional implications for an energy
+set. No physical mass gap or numerical mass has been obtained.
+The final verification record and remaining decisions are at
+the end of this file.
+
+### Where to start
+
+1. [Torus](../lean/oblique/WilsonShearTorus.lean) gives a bound
+   for the variance of an arbitrary linear combination of clover
+   shear fields on an even torus, uniform in β≥0 after multiplying
+   by β². For a normalized spatial cube the separated pair has
+   [fourth power decay](../lean/oblique/WilsonShearCube.lean) in
+   lattice units. This leaves a divergent bound at the candidate
+   dimension-four continuum normalization.
+2. [Single](../lean/oblique/WilsonShearSingle.lean) contains the
+   most direct remaining test. Fix a block on each refinement
+   and let Gₙ(r) denote its reflected pair at lattice lag 2rsₙ
+   where 2sₙ lattice units tend to one physical unit. Prove
+
+       t¹¹ Gₙ(1+t) ≤ Gₙ(1)
+
+   for arbitrarily large dyadic t, each at arbitrarily fine n.
+   This is Thin. A separate sufficient condition Single uses
+   only a relative decrease at one late lag on each chosen box.
+   See the 20:00 entry for the quantifiers.
+3. The implication to Gap A needs [Grids](../lean/oblique/WilsonShearLocalTest.lean),
+   [clock alignment](../lean/oblique/WilsonShearNear.lean),
+   [spectral shell data](../lean/heat/FaceRay.lean), the
+   [momentum cone](../lean/oblique/WilsonShearCone.lean), a
+   compact [probe](../lean/oblique/WilsonShearProbe.lean),
+   the curl identity and [Rotation](../lean/heat/StressCharge.lean)
+   with D≥6. The grid separations approach points in [1,1+1/t].
+   Only this short table requires matching as n grows at fixed t.
+   The proof uses a [finite Wilson inequality](../lean/oblique/WilsonShearInternal.lean)
+   and a [twelfth difference](../lean/oblique/WilsonShearBudget.lean).
+   The [single-scale exclusion](../lean/oblique/WilsonShearLocalSparse.lean)
+   states an explicit bound in terms of the continuum input constants.
+
 ## Obligations
 
-- gap: bound the late physical stress response through mesh refinement.
-- gap: construct and identify the common theory, match the stress and
-  prove the spectral transfer for the whole space and each group.
+- gap: Thin or Single in the physical Wilson sequence → gap_of_thin
+  or gap_of_single. Neither inequality is proved in that regime.
+- gap: identify a renormalized block and prove Grids for it → the same
+  theorem. [from_clover](../lean/oblique/WilsonShearProbeLattice.lean)
+  supplies the lattice block alone.
+- gap: construct the physical Axis and stress data including Rotation
+  and its threshold on the full spectrum → G. The Axis structure
+  assumes a positive excitation and the threshold implication.
+- gap: construct and identify the common vacuum theory and prove E, F,
+  S and G for every target group. No transfer to other groups here.
 
 ## 18:03 UTC · First test
 
@@ -593,8 +640,8 @@ The complete scoped heat and oblique check passed, now 767
 sources. Combined ShearBatch, fresh kernel replay and all
 68 individual imports together agree on 185 new declarations,
 2267 total axiom reports, standard three axioms only. Same
-reuse of earlier groups as at debff4ca. Log/suite-shell.log
-in scratch (lower-case log), SHA-256
+reuse of earlier groups as at debff4ca. Scratch log/suite-shell.log,
+SHA-256
 4be16091f0aa03f138a8eb694a84044590ca140111e57f1f7a1ada82ca9ea5b5.
 A separate exact-rational implementation in rect.py checked
 502 rectangles using the rank-two vectors directly and 36
@@ -738,7 +785,7 @@ Use F(x)=(2x−1)² instead. Its j-fold iterate has degree 2^j,
 maps [0,1] into itself, fixes 1 and has derivative 4^j there.
 With N=n·2^j, seek to prove
 
-    (F^[j](exp(−E/(2N))))^(2n) → exp(−2^j E).
+    (iterate(F,j,exp(−E/(2N))))^(2n) → exp(−2^j E).
 
 Then the squared norm of a signed combination of translates
 within one half unit could recover arbitrary late readings.
@@ -1063,3 +1110,76 @@ interchanges the order and refinement limits. Corrected
 an inverse lemma, positivity, an algebraic simplification
 and an extra tactic. Renamed the intermediate polynomial
 file Correction before any imports or commit.
+
+## 20:02 UTC · Verification at 701136ace1c12215823b8a82ad58e5e3853ac2a6
+
+Full heat and oblique suite passed. Checked 52 heat and
+756 oblique sources against git. The 699 unchanged files
+in the previous 35 groups used their matching grouped text,
+builds and replay logs. All 109 new modules passed individually
+and together. A fresh LeanChecker replay of the combined source
+passed. A joint import checked all 296 selected new signatures.
+The individual and combined axiom reports agree. All 2378
+reports use only propext, Classical.choice and Quot.sound.
+This was a check with the same Lean kernel, with no external
+provider review. No monorepo build, PR or external publication.
+
+Scratch logs and scripts are local to /tmp/ym4d-ward.RVuf7z.
+The previous replay, import and source copies are in near/.
+SHA-256 for this run follows.
+
+    44427ed3e1bc6ec754fc0e8166646944a64514fea6fd2ded6177657884645928  log/suite-single.log
+    89cf26aad830dc858c1d40c3a59037114ee4e5d5f5b34bbd1997b9cb38e8ab7e  log/replay-ShearBatch.log
+    6c95391c94b22c1aa8877b70f3528ab78f9ec8738704bdcc4f76bdbdac99f944  log/import-all.log
+    6137a857831d32fd703c38511f6ba1b6acf19d3fd7f289faf9033cdb4b8c24dc  out/ShearBatch.lean
+    9fe7f727c5bb365fd7a25ad066f3a4fc1e5efc2bfbbef845a0ac418b09f89583  log/twelfth.log
+
+In twelfth.py an independent direct differencing calculation
+checked 158 rational examples against the polynomial and
+the long pair. In 59 of those the long pair alone was too
+small. Checked 132 heat bounds in the decaying range. These
+are diagnostics. The proof of the inequalities is in Lean.
+
+For an individual rebuild use Lean 4.33.1 with Mathlib
+and the sa-ym4-lean-3932084a fixture as in the
+[plane verification](gap--plane.md#verification-and-open-work).
+Prepend a fresh output directory to LEAN_PATH. In local import
+order over lean/heat and lean/oblique, compile each source f
+with basename m without extension using
+
+    lean -R "$(dirname "$f")" -o "$out/$m.olean" "$f"
+
+The local launcher supplies -j1 and -M 7000. The final theorem
+is ObliqueWilson.Time.Shear.Probe.LocalTime.gap_of_thin.
+Read the signature with its named hypotheses. An axiom report
+tests proof dependencies and does not discharge hypotheses.
+
+## Remaining decisions
+
+1. Seek a bound on the ratio of the two ordinary, reflected
+   Wilson readings in Thin for a common, physically matched
+   block. The candidate is the spatially even compact smear of
+   the clover. One possible attack is to estimate the norm of
+   its conditional prediction at (1+t)s directly against the
+   norm at s. The [common-wall identity](../lean/oblique/WilsonShearProbeGram.lean)
+   fixes the squared norm and the sign. A gain of t^(−11/2)
+   in norm would suffice on the specified subsequences. It
+   must come from the dynamics. No such estimate is known here.
+2. The link integration by parts made the auxiliary variable Z
+   orthogonal outside a finite neighborhood. The stress contains
+   an additional term. Transferring the variance bound by
+   reflection leaves the fourth power estimate. Even exact
+   positivity and finite Gram identities permit slow moment
+   tails. For example the [control](../lean/oblique/WilsonControl.lean)
+   has V(r)=1/(3r⁸), for which t¹¹V(1+t)/V(1) grows without
+   bound. The [return example](../lean/oblique/WilsonShearLocalOrder.lean)
+   separately shows the danger of growing the grid and volume
+   together. Neither comparison is a Wilson counterexample.
+   Further changes of polynomial weights alone give no proof
+   of the needed Wilson decay.
+3. Even a proof of Thin needs actual short-scale matching and
+   the charge hypotheses in the same theory. No construction in
+   this work establishes those inputs, the Wightman axioms, the
+   full curvature field correspondence or the required
+   short-distance laws. This is a checkpoint on the shear
+   route. The full Yang–Mills problem remains open here.

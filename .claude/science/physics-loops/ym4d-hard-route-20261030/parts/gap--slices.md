@@ -1235,3 +1235,81 @@ The committed [enumerator](../checks/oblique_contrast.py) uses
 integer step weights and also tests a=2, b=4 at H=5 and strict
 loss on every ring. All ten checks passed. Log arc-count.log,
 same priority denial and numeric safeguards.
+
+## 01:15 UTC · Proposed two-sided local test at 0896621b7
+
+A force at an interior plane sees exactly one member of the nested family
+of predictions. Pair against an alternating sum of consecutive differences.
+The two coefficients adjacent to that plane should add. Check cross terms
+between local moves at different times using spatial separation and derive
+a weighted estimate for the logarithm of the surviving power. The open step
+will still be a lower bound on the resulting Wilson responses.
+
+## 01:17 UTC · Locality and overlap
+
+[Walls](../lean/oblique/WilsonSliceWalls.lean) passed Lean after
+importing Reach for the depth estimate and expanding both sums before
+using symmetry. It proves exact detection at the force's own time and
+zero pairing for two forces at distance at least two. Consequently
+the Gram matrix is tridiagonal. With positive powers P_i and
+c_i=1/√P_i, set v_i to the force for prediction i+1 multiplied by
+c_i slope_i/price_i, R=Σ‖v_i‖² and B=‖Σv_i‖². Plan to prove
+
+    4 R² ≤ (2 R − B) log(P_0/P_end).
+
+The factor 2R−B is the squared norm of the alternating sum and the
+same proof should work for arbitrary nonnegative increasing weights
+with the log replaced by Σ c_i²(P_i−P_{i+1}).
+
+[Independent enumeration](../checks/oblique_alternate.py) formed
+predictions by suffix counts and local residuals by resampling one
+coordinate on binary Markov paths, with c_i=r^(−i), r the correlation
+per step. All 12 cases passed in alternate.log. Preflight and lock
+passed, priority change denied. In a single chain with r=15/16 and
+four interior updates R=6975/30784, weighted loss 155/256 < 4R.
+On two independent chains using alternating coordinates B=R. A blind
+factor four would be false for the overlapping binary update. These
+models test the algebra and do not give a Wilson rate.
+
+## 01:21 UTC · Alternating bound proved
+
+[Signs](../lean/oblique/WilsonSliceSigns.lean) through
+[Alternate](../lean/oblique/WilsonSliceAlternate.lean) give
+a finite test on the SU(2) Wilson law. Write A_i for the force
+at the (i+1)st moving plane, s_i for its pairing with f_{i+1},
+p_i for its squared norm. The predictions f_i and powers P_i
+are those of [Peel](../lean/oblique/WilsonSlicePeel.lean).
+For n interior planes and any real amplitudes t_i and weights c_i,
+
+    (Σ t_i (c_i+c_{i+1}) s_i)²
+        ≤ (2 Σ t_i² p_i − ‖Σ t_i A_i‖²) Σ c_j²(P_j−P_{j+1}).
+
+The rightmost sum has n+1 terms. The proof uses an alternating
+sum of the consecutive prediction differences. For positive terminal
+power set c_i=1/√P_i. Then that last sum is at most log(P_0/P_{n+1}).
+With t_i=c_i s_i/p_i the left side is at least 4R² as proposed.
+Lean's Interior.estimate allows all t. For the explicit corollaries
+we used t_i=(c_i+c_{i+1})s_i/p_i. With R=Σ s_i²/(p_i P_i),
+Interior.log_test gives 2R ≤ log(P_0/P_{n+1}) unconditionally on
+these moves. Interior.spaced_test gives 4R in place of 2R when the
+sites on different planes are separated. Each sweep still requires
+separation on its own plane. Zero prices contribute zero.
+
+Shift.alternate_signal gives 257(C_b−F) ≤ C_a if either lower
+bound reaches log 257, or if the measured quadratic test reaches
+that threshold for some amplitudes of positive cost. Terminal
+power zero is included. The unproved physical inputs are a lower
+bound of this size and negligible rescaled F on common cutoffs,
+plus the continuum data above. No dependence of the proof on the
+binary checks. Individual Lean checks and AlternateBatch passed,
+23 reports, suite-alternate.log. Fixed a dependent rewrite under
+an if and normalized reciprocals explicitly.
+
+Next try the initial fixed-plane alternative. The squared norm of
+the difference of aligned predictions at distances i−1 and i+1
+is C_{i−1}−2 C_i+C_{i+1}. Sum with U_i=∏_{j=−4}^4 (i+j).
+The second difference of U should be 72 H_i where
+H_i=∏_{j=−3}^3 (i+j). A strict weighted surplus over 72 times
+the signal should bound its dyadic sum by the entry at the start.
+Try to use a local test on the aligned difference and avoid any
+estimate on F. Check the critical power and the cutoff endpoints.

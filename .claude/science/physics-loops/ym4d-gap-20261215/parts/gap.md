@@ -5,6 +5,8 @@ lease_until: 2026-12-31T00:18:30Z
 
 ## State of attack
 
+**31 December 2026 UTC, 305.** [RW305 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/reflected305.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/reflected305.py). Square roots of the two section Grams retain their boundary data at every fraction of one period. A positive SH170i limiting coefficient would force distinct excited levels in shrinking windows of a single doubled circumference transfer at each large width. **Decision.** Seek a fixed fractional lower on the heat deficit or a missing reflected window at matched aspects. The estimate alone neither improves the power nor excludes hidden slow states. Keep the all-history physical test of PP305.
+
 **31 December 2026 UTC, 305.** [PP305 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/pins305.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/pins305.py). At $M/m\to A>0$, $s\ge2M$, $\beta\asymp\log m$, DB305's local squared Hellinger cost survives **any** pin on up to $m^{1/2-\alpha}$ opposite links at the fixed time, $0<\alpha<1/2$. After $j$ neighboring cycles at the observing end, (2)–(4) bound the conditional correlation and price exceptions on the same squared input. For fixed $j$ in a bounded whitened chart, (6) retains the full exponent. Separate tree entrances give (5) for many simultaneous first boxes. **Decision.** Keep the two-sided test, with its explicit dimension loss. A last-bit parity mode defeats iteration. Next attack the integrated conditional errors for long histories, preserving the same survivor through the entire reveal. Neither compact heat, nontrivial total interacting matching, unselected vacuum uniqueness nor a physical edge follows.
 
 **31 December 2026 UTC, 305.** [DB305 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/dense305.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/dense305.py). Given joint PR176i and TA305, every centered raw unit on all links of $K$ separated cubes of side $\ell\le\beta^{1/10}$ has squared prediction at lag $32\lfloor\beta^{1/6}\rfloor$ at most $CK(\ell^5\beta^{-1/2}+\ell^9/\beta)$. This includes all adjacent orientations. A single cube after two complete tree prefixes has the corresponding small angle for its joint chord reveal. **Decision.** Retire isolated traces as a restriction. Next condition on neighboring cycles with the same squared survivor, explicitly accounting for any pinned paths joining roots. The parity control precludes iteration from the first window alone. Full physical loss, compact heat, nontrivial interacting matching and unselected vacuum remain open.
@@ -490,6 +492,7 @@ lease_until: 2026-12-31T00:18:30Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+- argued: RW305 on US169i, MT169i and RE180i, with SH170i and SC170i for the limiting test -> an aspect-dependent spectral constraint. Open: improve actual heat decay.
 - argued: PP305 on DB305, TA305 and joint PR176i -> fixed-time local prediction under adverse pins, simultaneous early histories and tree-connected first cubes. Open: collective history sum and relative physical loss.
 - argued: DB305 on PR176i, TA305 and free lattice Green estimates -> dense first-cycle comparison including all colors. Open: pinned neighboring cycles and collective survival.
 - argued: TA305 on joint PR176i and WH304 -> short-lag loss for rare raw trace signals. Open: dense orientations and conditional histories.
@@ -2469,6 +2472,7 @@ lease_until: 2026-12-31T00:18:30Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+- 31 December 2026 UTC. Check RW305 at the two junction pin measures, singular band norms, positivity on copies and the common spectator and width quantifiers.
 - 31 December 2026 UTC. Check PP305 at discrete-to-continuous interpolation, movement of the pin chart, measure-valued derivatives, the square-root fiber bound and the entrance to each rooted cube.
 - 31 December 2026 UTC. Check DB305 at the common-root force, all-chord inverse derivative, orthogonality before cutoff, Gaussian variance and conditioning on a spanning tree.
 - 31 December 2026 UTC. Challenge TA305 at the two different exterior weights, square-root tail, repeated reflected slab and physical-cutoff passage.

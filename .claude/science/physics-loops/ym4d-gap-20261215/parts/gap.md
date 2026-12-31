@@ -5,6 +5,8 @@ lease_until: 2026-12-31T01:18:50Z
 
 ## State of attack
 
+**31 December 2026 UTC, 306.** [GE306 §§1–5](../../../../../research/mass-gap/ym4d-20261215/followup/gate306.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/gate306.py). A positive reversible comparison with two smooth SU(2) records and a discrete coordinate passes the designated target’s weighted root tests and stationary history test, even with bounded full heat. An exact slowest eigenvector concentrates on an exceptional source history, where the last link has correlation tending to one. Resampling gives a gapped control. **Decision.** Do not drop FH306 (5)'s exceptional term for general squared survivors. This comparison lacks the Wilson spatial specification. Test the martingale differences of the actual surviving state instead of the worst local singular direction. The full physical estimate, matched construction and vacuum remain open.
+
 **31 December 2026 UTC, 306.** [TV306 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/votes306.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/votes306.py). In BP302's scalar pressure test, using entire histories of each safe spatial box allows $md=o(M_*^2)$ and $s/m\to\infty$ with positive margin $M_*$ even when $m/s$ exceeds that margin. No heat hypothesis is needed for this implication. **Decision.** Keep both tests, since BP302 can win for larger $md$. At $md=o(M_*^{3/2})$ bound the strongly unequal row densities in (6), or construct a Wilson obstruction. A slowly refreshed bit alone lacks the required spatial reflection estimates. A massless scalar can pass this vacuum comparison. The pressure input, unselected simple vacuum, nontrivial total interacting construction and physical edge remain open.
 
 **31 December 2026 UTC, 306.** [SV306 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/smooth306.md), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/smooth306.py), [FH306 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/history306.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/history306.py). Under QS306's inputs a common translated force and a Dirichlet extension give $\delta=\ell^4\beta^{-3/5}$ up to $\ell\le\beta^{3/20-\gamma}$. Allow an arbitrarily long stationary source prefix, including all other links. Outside source probability $e^{-m^{1/2-\alpha}}$, conditional moment bounds for the whole opposite-box singular sum hold uniformly over all priors and even when read at a new hard pin. **Decision.** Use long prefixes. The source exception vanishes at every fixed positive surviving norm for bounded matches. For arbitrary normalized states retain FH306 (5)'s concentration cost. Next bound simultaneous accumulation across both reveal directions against that same square. The final parity bit still passes all local tests on proper subsets. Full physical loss, GA30.5, interacting matching and the vacuum remain open.
@@ -502,6 +504,7 @@ lease_until: 2026-12-31T01:18:50Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+- argued: GE306 for an auxiliary positive transfer -> failure of an unrestricted survivor inference on stationary history and target arm inputs alone. Open: actual Wilson control.
 - argued: TV306 on BP302, NS110a, VG264 and the stated matching premises -> scalar vacuum exclusion in a different pressure regime. Open: the Wilson pressure ratio and the full energy edge.
 - argued: SV306 and FH306 on QS306's inputs -> longer stationary prefixes and smaller cost for growing boxes. Open: unbounded survivors on exceptional histories and both whole rows.
 - argued: QS306 and HP306 given PR176i and the named local chart inputs -> simultaneous control on one strip. Open: whole-row fixed physical loss and unselected vacuum.
@@ -2487,6 +2490,7 @@ lease_until: 2026-12-31T01:18:50Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+- 31 December 2026 UTC. Check GE306 at the record posterior, the restricted interval walk, the top centered eigenprojection and the gapped comparison.
 - 31 December 2026 UTC. Check the unlimited safe history, reflected single-mark estimate on each conditioned law, and TV306 (6) at the selected order of limits.
 - 31 December 2026 UTC. Challenge SV306's common translated fields and finite energy extension, FH306's adaptive exact pin and change of prior under the stationary source law.
 - 31 December 2026 UTC. Independently test the displaced force, colored correction, arbitrary prior envelope and first overshoot in HP306, including weighted exceptions.

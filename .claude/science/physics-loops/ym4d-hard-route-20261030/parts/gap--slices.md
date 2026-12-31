@@ -1436,3 +1436,77 @@ independent local noise. No inference to Wilson. The six individual
 Lean files and AffineBatch passed with 16 reports. Corrected the
 direction of a gauge transformation in the first draft, disambiguated
 identifiers and made the test summand explicit. See suite-affine.log.
+
+## 01:36 UTC · Can positivity lower the critical coefficient?
+
+The audit at 8183b5bcf found agreement on 363 new reports, 1511
+overall across 465 sources. All 15 new batches replayed, 121 modules
+imported together and 52 signatures checked. Inspected the matching,
+rotation and test hypotheses of Curvature.gap in import-affine.log.
+
+Before trying a smaller coefficient than 72, test whether it could
+possibly control the critical dyadic sum by positivity and reversibility
+alone. Use a finite chain of K+1 rates and two signs, geometric
+stationary weights proportional to 256^(−j) and stay rates
+r_j=exp(−1/2^j). On a reset take the stationary weights times
+1−r_j, renormalized, and a fair sign. This should give a strictly
+positive reversible transition, positive semidefinite, preserving
+constants. The sign has exact prediction r_j^a times the current
+sign. Try to prove in Lean, uniformly for K≥m, that the dyadic
+sum grows at least linearly through m and the optimal one-plane
+ratio approaches 72. Scope is the estimate for stationary chains.
+These are neither Wilson fields nor finite periodic boundary
+conditions. Prior Ink treats a different stencil on ring mixtures.
+
+## 01:38 UTC · Finite transfer check
+
+For cleaner exact constants use r_j=exp(−log(32)/2^j).
+[Reset](../lean/oblique/WilsonSliceReset.lean) and
+[ResetStep](../lean/oblique/WilsonSliceResetStep.lean)
+verify unitality, strict positivity of all entries, stationarity,
+detailed balance, the positive quadratic form, the mean-zero sign
+and a nonzero centered eigenmode with eigenvalue at least
+1−log(32)/2^K. [ResetReading](../lean/oblique/WilsonSliceResetReading.lean)
+identifies C_i=⟨mark,P^{2i} mark⟩ and a current-state test with
+Q_i equal to the full curvature for i≥1. Still need the estimates
+uniform in K≥m.
+
+[Check](../checks/oblique_reset.py) propagated by dense matrices
+directly in 70-digit decimal arithmetic. K=5,8,10 passed at the
+stated tolerances. At K=m=10, T/S about 70.03072. Preflight,
+lock and memory guard passed, priority denied. Log reset.log.
+This is a diagnostic, not evidence of a limit.
+
+## 01:42 UTC · Critical coefficient for stationary transfers
+
+[ResetScale](../lean/oblique/WilsonSliceResetScale.lean) through
+[ResetSharp](../lean/oblique/WilsonSliceResetSharp.lean) passed
+individually and with ResetBatch. All seven files in the construction
+gave 30 reports, suite-reset.log. Fixed the denominator cancellation
+at zero, used Nat.lt_succ_of_le in the lower bound and explicitly
+instantiated the sum in the last identity.
+
+For every 0≤j≤m≤K,
+
+    1/2048 ≤ 256^j C_{2^j} ≤ 4.
+
+The mode at level j gives the lower bound. Squaring the stay
+probability at level j+1 gives the probability at j. This makes
+the upper estimate a geometric recursion plus the first term.
+Convexity bounds n(C_{2n}−C_{2n+1}) by C_n. This controls the
+endpoint, so |T−72S|≤13·4^8·4 for m≥2. For m≥2^32 the coarse
+constants give m≤2^27 S. Thus the ratio approaches 72 uniformly
+for K≥m. No limiting inference depends on decimal arithmetic.
+
+Reset.sharp proves that for any c<72 and any L, eventually in m,
+for every K≥m these finite stationary examples have
+
+    m(T−cS) > L S,     Σ_{j=0}^m 256^j C_{2^j} ≥ (m+1)/2048.
+
+Reset.no_uniform_gap gives a centered eigenvalue arbitrarily close
+to one. This prevents a lower coefficient in an argument inferring
+sublinear sums from these trial measurements using only the general
+stationary transfer properties verified here. It says nothing against
+a bound using the particular plaquette action, spatial locality, or
+other continuum input. Each individual chain has strictly positive
+transitions. The comparison does not construct a continuum field.

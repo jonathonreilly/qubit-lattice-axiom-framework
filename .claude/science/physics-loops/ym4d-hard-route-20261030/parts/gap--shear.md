@@ -113,3 +113,26 @@ The proof uses both odd reflections and no unknown susceptibility.
 The seven individual Lean builds reported only propext,
 Classical.choice and Quot.sound. No independent provider check.
 Next bound each late pair by averaging over reflection planes.
+
+## 18:15 UTC · Separated pairs, both parities
+
+[Support](../lean/oblique/WilsonShearSupport.lean),
+[Gram](../lean/oblique/WilsonShearGram.lean) and
+[Decay](../lean/oblique/WilsonShearDecay.lean) passed.
+V(t)=−E[f τ_t f] for the same time-odd f. On the common two
+walls the predictions at depths a,b≥4 have inner product V(a+b).
+Twice its absolute value is at most V(2a)+V(2b). Sum over all
+splits of t, using Σ V(2a)+χ ≤ 8 Q for any subset of [4,B−4].
+
+    (t−7) |V(t)| + χ ≤ 8 Q,       8 ≤ t ≤ B.
+    (t−7) |V_clover(t)| ≤ 32.
+
+No sign assumed at odd separations. This is a power in lattice
+units. Even for a bounded coefficient β the estimate alone
+grows like mesh⁻⁷ at fixed distance for a dimension-four field
+at each end. The physical gap test remains open.
+
+Next try to remove the β² cost of the two clover coefficients
+using a rotation of a single link. Its force sums both incident
+time faces, whereas the clover takes a difference. Test if site
+reflection and an exponential moment can bridge that discrepancy.

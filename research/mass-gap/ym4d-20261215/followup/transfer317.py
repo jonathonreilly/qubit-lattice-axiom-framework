@@ -71,6 +71,29 @@ def split_cluster():
     assert 2*theta*G_hi/D < F(1, 10**5)
 
 
+def leading_product():
+    # Independent plaquette modes form a control, without Wilson interactions.
+    # xi=(w/4)**n. Per unit spatial volume the log is
+    # g=3*log(1+xi^2)-6*log(1+xi), leading term -6*xi.
+    n, side = 16, 2**128
+    for k in (6, 9, 12, 15):
+        r = F(1, 2**k)
+        xi = (r / 4)**n
+        # On |w|=r or smaller both ordinary traces are nonzero.
+        assert xi < 1
+        error = 3*xi**2/(1-xi**2) + 6*xi**2/(1-xi)
+        assert error < 6*xi/4
+        target_scale = side**3 * 6 * xi
+        # [M/3,2M/3] contains an odd multiple of pi since its length > 2*pi.
+        assert target_scale/3 > 8
+        # Rouché gives marks. None of these roots can lie inside r/2.
+        assert 2*target_scale/3 + side**3 * error < target_scale
+        assert side**3*(6*xi/2**n + error) < target_scale/3
+        assert 6*xi + error < 3  # the unit-volume comparison misses all marks
+    # A cover center in the admissible range cannot account for both shells.
+    assert F(2, 8) < F(1, 3)
+
+
 def physical():
     # NC316 at the endpoint. This uses exact powers, no spectral fitting.
     m, b = 256, 512
@@ -94,5 +117,6 @@ if __name__ == "__main__":
     strip_kernel()
     comparison()
     split_cluster()
+    leading_product()
     physical()
     print("TM317 rational controls passed")

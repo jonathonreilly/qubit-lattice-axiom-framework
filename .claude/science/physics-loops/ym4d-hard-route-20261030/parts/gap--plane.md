@@ -233,3 +233,45 @@ correlation at separation i is
 
 Now test the recovery loss on n=2k², first for a single difference
 and then for the physical mesh.
+
+## 08:49 UTC · The full difference can be missed
+
+[Pin](../lean/oblique/WilsonPlanePin.lean),
+[Score](../lean/oblique/WilsonPlaneScore.lean),
+[Modes](../lean/oblique/WilsonPlaneModes.lean) and
+[Invisible](../lean/oblique/WilsonPlaneInvisible.lean) passed with
+14 reports. Fixed positivity goals, a tactic indentation, unused
+simplifications, division in the scale limit and a closed goal.
+For any g on the four states let Q be its squared pairing with the
+difference of two marks divided by its second moment, zero at zero
+denominator. The unnormalized pin mass at x is (T^n)_{xx}.
+Every common state has mass ≥1/4, every rare state ≥r²/4.
+The corresponding first moments for a single insertion are at most
+2r³ and 2r⁴ in absolute value. Rare.uniform proves
+
+    0 ≤ Q ≤ 256 r⁶
+
+for all pairs of insertion times strictly between zero and n. Take
+n=2k². In units of 512 k^8 the correlation at any fixed positive
+integer m times k tends to 2^(−m). At a=k and b=2k the scaled
+C(2a)−2C(a+b)+C(2b) thus tends to 1/16. The scaled Q tends to zero
+even when the test changes with k. Rare.retained_loss checks the
+limit of the deficit directly.
+
+Independent calculation of the surviving term. In the sector inner
+product of weights 1,r² use the even eigenvector (−r,1/r) divided by
+√(1+r²) and the odd vector (1,r) divided by √(1+r⁴). Their squared
+matrix element of the rare sign is r⁴/((1+r²)(1+r⁴)). The squared
+element from the constant even vector is smaller by r². The fourth
+mode has eigenvalue zero. Only the first element in the direction
+with u on the short arc survives. The remaining denominator is
+asymptotically two. This eigenvector check uses the same example,
+independently of multiplying the marked diagonal entries.
+
+So bounded unscaled thermal traces, strict positivity and
+reversibility cannot by themselves eliminate the loss even on a
+nonzero scaled exponential signal. This does not disprove the
+Wilson estimate, and the example itself has decaying limiting
+correlations. A successful relative argument must use more input.
+Next look for a bound that uses the spatial distribution of the
+Wilson mark or suppresses rare events in the scaled prediction.

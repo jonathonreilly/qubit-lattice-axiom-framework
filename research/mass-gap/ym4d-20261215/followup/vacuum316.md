@@ -157,9 +157,9 @@ On the [UV235 §§1–3](outside235.md) run, **given** its construction and unif
 ### Optional change of reference at a smaller boundary price
 
 On the additional [PM295 (1)](pins295.md) collar and heat inputs, take odd $N$ and choose its pin radius parameter $R=(N+3)/2$ so that $B_{R-2}$ has side $N$. Use two independent draws from its one common finite mixture of **normalized** pinned Wilson laws on this inner box in place of the two free boxes. Compute exactly the same $F$ and form the new $M$ and $\eta$. The diameter comparison now holds with
-$
+$$
              b'= C\beta/(N^{20/17}t)+\log(2)/h
-$
+$$
 for sufficiently large $N$, $\beta\ge2$. Indeed each competitor is dominated pointwise by this reference at log cost at most $C\beta R^{48/17}$, to be paid twice and divided by $h\ge N^4t/16$. The competitor still has the same conditional predictions. Thus (1), (2), (4)–(8) apply with this replacement wherever the boundary term is used. This does **not** give the smaller price for the original free sampling law. The fixed-coupling identity (3) above was stated for the free experiment.
 
 [ZE296 §3](zeros296.md) used the pin mixture and a count polynomial with a shared observable index, measuring an average across scales near one. Here the test uses the distance of two entire averaged conditional distributions and counts at just one annulus of their signed Laplace transform. The conditional laws are inputs. One pair of boxes supplies one value of $F$, not $V$ independent draws. For example at purely imaginary argument independent averaging of $k$ such pairs has absolute mean square error at most $1/k$ by boundedness of the cosine. This gives no uniform relative error near zeros and no root count from a finite sample.

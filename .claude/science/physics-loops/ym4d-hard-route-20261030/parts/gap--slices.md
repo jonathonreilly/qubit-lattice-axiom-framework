@@ -1590,3 +1590,47 @@ bound Response.coercive. Its constants are crude. No volume growth
 estimate for K has been established. Next test whether the reflected
 time autocorrelation at distance 2d is bounded by a multiple of
 K/d times ∑ b_p², then compare with the minimum variance.
+
+## 02:04 UTC · What a successful affine trial would force
+
+[SusConvex](../lean/oblique/WilsonSliceSusConvex.lean),
+[SusDecay](../lean/oblique/WilsonSliceSusDecay.lean),
+[SusResponse](../lean/oblique/WilsonSliceSusResponse.lean),
+[SusGrid](../lean/oblique/WilsonSliceSusGrid.lean) and
+[SusLimit](../lean/oblique/WilsonSliceSusLimit.lean).
+The five modules passed individually and in SusLimitBatch, 12
+reports and a successful LeanChecker replay. The grouped run needed
+a qualified name for Response.penalty. See suite-sus-limit-qualified.log
+and replay-sus-limit.log.
+
+At 50389a9ad the price K was proved for all sources. Now take
+f centered with b on the *spatial* plaquettes at time zero.
+With A_f the autocorrelation, 2d≤B,
+
+    2d A_f(2d) ≤ K Σ b_p².
+
+Indeed, reflect the difference of f shifted by +1 and −1.
+Its nonnegative square gives convexity of A_f on the even grid
+away from contact. The periodic reverse identity then gives
+monotonicity to the midpoint. Charge the missing terms in the
+first d positions and possible negative terms in the whole sum
+to the eight short displacements. This proves the estimate with
+the time-zero price above. In the mixed reading the constant
+offset drops out. Response.regression bounds the sum of squares
+of the coefficients by the second moment times 19200(1+640|β|)².
+
+For each g_i affine in spatial plaquettes at time zero the
+curvature measurements therefore satisfy, for a=shell c 0,
+
+    R = 38400(1+640|β|)² K/a,
+    Q_i ≤ R C_1,     T ≤ R C_1 Σ_{i=5}^n U_i.
+
+There is no restriction on the size of the supports. At any
+fixed m≥3 with dyadic matching and Z(p,3)>0, if the affine
+trials frequently reach T≥72 S with room along the cutoff,
+there is some ε>0 with R≥ε frequently. In particular if R→0,
+all the trials eventually miss at that m. The order of quantifiers
+does not allow m to be selected after inspecting a single cutoff.
+The required bound on K is unproved. Even control of total energy
+fluctuations would concern a particular direction in the matrix.
+The argument uses separate fixed orientations and sublattices.

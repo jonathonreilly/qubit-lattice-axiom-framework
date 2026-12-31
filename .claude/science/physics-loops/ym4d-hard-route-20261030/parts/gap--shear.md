@@ -478,3 +478,56 @@ Next bound the ratio from finite Wilson positivity alone.
 Can even separated readings be proved nonincreasing when
 the spatial geometric law is widened as well? What is the
 cost of changing that law without advancing time?
+
+## 19:07 UTC · Exact spatial part of a doubling on Wilson lattices
+
+[Resolvent](../lean/oblique/WilsonShearResolvent.lean) proves
+(1+s)w_s(x) − s w_s(x−1) = δ₀(x), including the wrap.
+[Widen](../lean/oblique/WilsonShearWiden.lean) translates
+the source. If X and Y are averages at lengths s and t in
+one coordinate and the same lengths elsewhere, then
+U(tY−sX) = (t+1)Y−(s+1)X for the corresponding shift U.
+Writing V for the signed reflected quadratic form at fixed
+separation, translation invariance gives exactly
+
+    (t−s)(V(X)−V(Y)) = (s+t+1)V(Y−X).
+
+For s<t at even separation 2a with 4 ≤ a ≤ B−4, positivity
+on both Y−X and tY−sX gives V(Y) ≤ V(X) and
+s(s+1)V(X) ≤ t(t+1)V(Y). Thus for s ≤ t ≤ 2s each
+direction costs at most 4. [Balance](../lean/oblique/WilsonShearBalance.lean)
+and [Factor](../lean/oblique/WilsonShearFactor.lean)
+prove the factor 64 on all three axes together. Actual
+finite Wilson result, all β. All four individual builds
+passed after correcting wrap arithmetic, shift reindexing
+and qualification of names. Next compute the time loss as
+a sum of squares on one common pair of reflecting walls.
+
+## 19:10 UTC · A sum of squares at fixed spatial width
+
+[Rectangle](../lean/oblique/WilsonShearRectangle.lean) and
+[TimeLoss](../lean/oblique/WilsonShearTimeLoss.lean) sum
+the discrete second differences over a (b−a) by (B−a−b)
+rectangle for 4 ≤ a ≤ b ≤ B/2. Each entry is Q of the
+difference between two predictions two steps apart.
+On the closing wall the time argument reverses. The exact
+sum L equals 2(V(2a)−V(2b)) for the same odd observable.
+[Squeeze](../lean/oblique/WilsonShearSqueeze.lean)
+gives 2Y ≤ 2X−β²L ≤ 128Y and Y ≤ X, using the width
+2a for L and letting X,Y be the bare samples at 2a,2b
+with their respective widths. Requires b ≤ 2a. Thus even
+256Y ≤ X requires a loss of at least 3/4 of the initial
+pair at fixed width.
+
+[LossTest](../lean/oblique/WilsonShearLossTest.lean) and
+[LossConverse](../lean/oblique/WilsonShearLossConverse.lean)
+passed. Losing at least 511/512 of the initial pair at
+arbitrarily fine n for each late j suffices conditionally.
+It is necessary with nonzero law, energy support and even
+mesh alignment as specified. Extended strict_drop in
+Equivalence to any fixed real factor and reused it. All
+these checks passed individually after fixing a missing
+period argument. Next test the geometric ratio itself on
+the earlier comparison matrices. A limit of the argument
+at a single doubling must be distinguished from the
+behavior of the actual refining Wilson sequence.

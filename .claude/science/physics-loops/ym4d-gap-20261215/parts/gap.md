@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-sp304-lead
-lease_until: 2026-12-30T23:17:45Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-sp305-lead
+lease_until: 2026-12-31T00:18:30Z
 
 ## State of attack
+
+**31 December 2026 UTC, 305.** [TA305 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/arms305.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/arms305.py). Under joint PR176i, replace the long dilution in UL304 by two opposite arms at lag $O(\beta^{1/5})$. Every centered raw unit on $K$ separated plaquette traces costs $O(K\beta^{-6/5})$ in squared prediction. The same local record decouples in squared Hellinger distance from the remote exterior under any squared survivor, with an additional cost of its actual loss. **Decision.** Retain the opposite-arm weights. The unweighted rare bit fails. Next put the relative orientations of every internal link of one growing cube into this test, then test joint prefixes of RC304. No full physical margin or total matching follows.
 
 **30 December 2026 UTC, 304.** [CA304 (1)–(4), separate source readings and tests](../../../../../research/mass-gap/ym4d-20261215/followup/channels304.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/channels304.py). On every RC304 prefix the geometric mean of the two reciprocal Wilson conditionals has squared Hilbert–Schmidt norm $O((1+\beta)^{3/2})$. At $s\asymp m$ on logarithmic running, one common Haar rule with $O(\log^6 m)$ points per link resolves the whole singular list to $s^{-4}$. Independent pinned draws have the cost (4). **Decision.** Keep the common two-sided matrix. Repeating a profile can lose even a collapsing sign. At $M/m\to A>0$, $b=\lceil M/2\rceil$, first estimate the centered second singular value at simultaneous prefixes where the first cycles close. Use [UL304](../../../../../research/mass-gap/ym4d-20261215/followup/uniform304.md) for separated trace data, then test relative orientations and dense cycles. Seek the RC304 (2) margin uniformly at all $s\ge2M$. The all-history estimate, compact heat, nontrivial total interacting match, unselected simple vacuum and physical gap remain open.
 
@@ -484,6 +486,7 @@ lease_until: 2026-12-30T23:17:45Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+- argued: TA305 on joint PR176i and WH304 -> short-lag loss for rare raw trace signals. Open: dense orientations and conditional histories.
 - argued: CA304 on the actual conditional Wilson operators -> uniform angular quadrature and conditional sampling cost. Open: control the centered matrices and exceptional histories in RC304 (2).
 - argued: UL304 on WH304 with joint PR176i -> uniform loss on separated trace records including all rare events. Open: dense records, residual normalized loss, unselected uniqueness and total matching.
 - argued: PD304 on Poisson endpoint laws -> a limit of triple and bounded-family tests without Wilson or compact heat hypotheses. Open: use the actual Wilson law to exclude the missing sector.
@@ -2460,6 +2463,7 @@ lease_until: 2026-12-30T23:17:45Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+- 31 December 2026 UTC. Challenge TA305 at the two different exterior weights, square-root tail, repeated reflected slab and physical-cutoff passage.
 - 30 December 2026 UTC. Challenge RC303 at the shared Gaussian correction, true kinetic allocation, arbitrary time conditioning and the distinction between one auxiliary draw and one Wilson path.
 - 30 December 2026 UTC. Check OL303 by reconstructing the layer Dirichlet form, the rare-pair example, the compact target and the necessity of two legs.
 - 30 December 2026 UTC. Reconstruct HF303 at both Gaussian endpoints, including degree-dependent replication, opposite-link variance, and arbitrary waits under the squared starting law.

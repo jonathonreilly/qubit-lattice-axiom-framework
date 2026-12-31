@@ -554,3 +554,35 @@ matched continuum law. Individual builds passed after sum
 simplification, power arguments and unused binder fixes.
 Next isolate how much more decay is already forced by the
 continuum shell slope and relative matching.
+
+## 19:16 UTC · What shell positivity buys and where the target is sharp
+
+[Bisection](../lean/oblique/WilsonShearBisection.lean) and
+[Sixth](../lean/oblique/WilsonShearSixth.lean) passed. For
+positive V, a supporting line with exponent 6(v−u)/v and
+the lower slope 6 bound the increase of log(r^6 V(r)) on
+[u,v] ⊂ [x,y] by 6(v−u)^2/x². Repeated bisection kills
+that error. The zero case follows separately. This gives
+
+    y⁶ V(y) ≤ x⁶ V(x) for y ≥ x > 0,
+    y⁶ M(y) ≤ (3x)⁶ M(x) for y ≥ 3x > 0.
+
+[Ten](../lean/oblique/WilsonShearTen.lean) passed. With a
+nonzero spectral law and Adjacent, every late block of ten
+doublings contains one step with 32 X(n,j+1) < X(n,j)
+for all sufficiently fine n. Indeed 3^6 < 2^10. The choice
+of step precedes the refinement limit. This result needs
+neither a physical Rotation nor a gap. It is much too weak
+for the factor above 256 on every late step.
+
+[Endpoint](../lean/oblique/WilsonShearEndpoint.lean) passed.
+For any fixed v in the closed spatial unit ball set k = vE in
+[Control](../lean/oblique/WilsonControl.lean). Changing
+variable x ↦ r x against its x⁷ dx law gives r⁸ M(r)=M(1)>0.
+Thus 256 M(2r)=M(r) exactly in a gapless example with all
+the listed numerical shell and charge hypotheses, even on
+nonzero rays. There is no signal of a strict saving at the
+endpoint from just these hypotheses. No adjacent Wilson
+matching, field theory or full Lorentz symmetry is asserted
+for the example. Fixed a redundant tactic and an unfolding
+error in the bisection argument. Next combined verification.

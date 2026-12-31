@@ -5,6 +5,8 @@ lease_until: 2026-12-31T08:15:49Z
 
 ## State of attack
 
+**31 December 2026 UTC, 315.** [CT315 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/cycle315.md), [overlap checks](../../../../../research/mass-gap/ym4d-20261215/followup/cycle315.py), [OT315](../../../../../research/mass-gap/ym4d-20261215/followup/one315.md) and [tilt checks](../../../../../research/mass-gap/ym4d-20261215/followup/one315.py). Two orientations on four pins recover the full ordinary purity at $2b$ from half-period kernels. At fixed normalized accuracy $O(p^{-1/2})$ independent circles and $O(p^{-3/4})$ conditional opposite rows suffice. Even as the target purity tends to one, a single reused draw per pin can have divergent normalized variance. **Decision.** Remove the TT315 clipping assumption if conditional samples are available. Test the actual lower $E H\ge .79p^2$ at $s=4b$, $b/m\to B>0$. The tilted example defeats small replication for the stated experiment. Optimizing the number of draws alone cannot settle the edge. Keep VA315 for the vacuum and UV235 §3 for the nonstatic matched subspace.
+
 **31 December 2026 UTC, 315.** [VA315 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/critic315.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/critic315.py). A static violation forces a cut of the ordinary thermal row law with two positive limiting masses, even when the second forced weight stays below one. At $b=n/2$ the angular test through $32/289$, or limiting mean edge density at least $1/2$ and connectivity probability at least $7/8$ for the twelve-circle graph, suffice for the stated unselected vacuum conclusion. **Decision.** Attack the fixed-size graph on the same dyadic $n/m\to\infty$ tuning. Never redraw vertices between edges. A collapsing energy can pass, so keep [TT315](../../../../../research/mass-gap/ym4d-20261215/followup/tensor315.md) or SD311 at fixed physical period for the edge.
 
 **31 December 2026 UTC, 315.** [TT315 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor315.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/tensor315.py). On side $4b$ a clipped triangle on three independent period-$b$ circles bounds purity at $2b$ below by $t^2/p^3$ using only $b/2$ kernels. It can succeed as the single-swap mean $p$ vanishes. At fixed scaled error and confidence the table needs order $p^{-1/2}$ independent draws in the stated model. **Decision.** Attack $t^2\ge .79p^3$ on one interacting path with $b/m\to B>0$ or recover lost weight at bounded cost. The $11,9$ matrix has purity above $.999$ and misses the test. Keep direct SD311 at $s=2b$ and the growing-box unselected vacuum question separate. The construction, vacuum and physical edge remain open.
@@ -612,6 +614,9 @@ lease_until: 2026-12-31T08:15:49Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: CT315 and OT315 given exact conditional samples -> full two-cycle comparison with paid replication and a restricted lower on that cost
+- open: estimate CT315 (6) on the matched Wilson trajectory after integrating all intermediate rows
 
 - argued: VA315 on TC310, VE314 and VG264 -> conditional simple vacuum from the ordinary row cut tests
 - open: prove either actual vacuum test and the interacting total matching
@@ -2697,6 +2702,8 @@ lease_until: 2026-12-31T08:15:49Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Audit CT315 at both orientations, normalization, tensor contraction after deleting loops and the pilot tail. Test OT315 under the tilted pair law and arbitrary prespecified assignments.
 
 - Challenge VA315 at the layer selection, endpoint rigidity, first pressure secant, shifted marks and common-pair dependence of all graph coins.
 

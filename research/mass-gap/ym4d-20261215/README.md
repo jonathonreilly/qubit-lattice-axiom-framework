@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**31 December 2026 UTC, 315.** [CT315](followup/cycle315.md) and [checks](followup/cycle315.py) recover the full two-cycle using two orientations and a shared table. [OT315](followup/one315.md) and [checks](followup/one315.py) show why conditional replication matters even for gapped controls. The physical Wilson lower bound is open.
+
 **31 December 2026 UTC, 315.** [VA315](followup/critic315.md) and [exact controls](followup/critic315.py) give sufficient angular and twelve-circle connectivity tests for vacuum simplicity on the stated unselected match. They can pass despite a collapsing energy.
 
 **31 December 2026 UTC, 315.** [TT315](followup/tensor315.md) and [rational controls](followup/tensor315.py) bound ordinary purity at twice the observed period using three opposite-row pairs and half-period kernels. The relative lower on the interacting triangle remains open.

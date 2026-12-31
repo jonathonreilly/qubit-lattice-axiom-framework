@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**31 December 2026 UTC, 316.** [PH316](followup/phase316.md) and [controls](followup/phase316.py) show that exact integration of a link class exponentially reduces the optimal second moment while leaving an exponential cost even for a shared comparison of the two Wilson sewings.
+
 **31 December 2026 UTC, 316.** [OZ316](followup/ordinary316.md) and [controls](followup/ordinary316.py) bound the full centered norm by a weighted zero sum of a single ordinary periodic integral. Positive zero density can pass. The required upper on the interacting path is open.
 
 **31 December 2026 UTC, 316.** [VA316](followup/vacuum316.md) and [controls](followup/vacuum316.py) give a quantitative one-annulus test of vacuum simplicity and fixed-stage Gram agreement across stationary laws on the named geometric inputs. Its discrepancy is open. A gapless control passes.

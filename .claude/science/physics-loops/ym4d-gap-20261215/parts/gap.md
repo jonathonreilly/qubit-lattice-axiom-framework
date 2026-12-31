@@ -5,6 +5,8 @@ lease_until: 2026-12-31T12:16:00Z
 
 ## State of attack
 
+**31 December 2026 UTC, 319.** [LS319 (1a)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/signed319.md) with [finite controls](../../../../../research/mass-gap/ym4d-20261215/followup/signed319.py). On PR176i and the specified inputs a detector on $N$ links loses at least $e^{-CN}$ in squared optimal one-step prediction on the whole centered input space, uniformly in ambient volume on the given range. For thick rectangles (2) improves the exponent on the stronger signed inputs. **Decision.** Localize a slow sign only with decoder error below (3). The fixed-start slab path pays volume by ES314. For (5) estimate the lower tail of the maximum reverse likelihood after both starts are forgotten, initially at area times a polynomial in the coupling. A forward information bound can miss the cost even on a reset chain. This does not exclude delocalized slow states or prove the physical margin.
+
 **31 December 2026 UTC, 319.** [TR319 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/triangle319.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/triangle319.py). A common third row on a single enlarged circle removes the extra leading marginal cost uniformly at $p\asymp b^{3/2}$. At $p/b\to c\ge1$ finite, the sharp general coefficient on the shifted log heat is $1/2+1/(2c-1)$. Rare states with growing multiplicity attain it, without Wilson structure. **Decision.** Stop trying to improve the same-period coefficient by positivity alone. Attack the absolute population lower on one true crossing via a common positive decomposition, with the full thermal and stationary normalizations and explicit erasure cost. A compact physical margin, total interacting match and simple limiting vacuum are still open.
 
 **31 December 2026 UTC, 318.** [EP318 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/sample318.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/sample318.py). Raw substitution of $q$ independent sampled pairs in [PR318 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/product318.md) gives a value at most $q^{-1/2}$ almost surely through $q=2^{s\lfloor s/2\rfloor^2}$. It necessarily rejects for $q\ge2$ in this range, even on a reset control. One sampled pair instead falsely passes on the early Wilson control with high probability. **Decision.** Retire this empirical implementation. Construct the full population block in PR318 §4 analytically, starting with the tensor square of the measured one-window Gram. Any regularization needs a one-sided bound covering omitted directions. Keep the signed SH318b comparison after marginalizing terminal data as a separate route. No physical margin, total interacting identification or simple limiting vacuum is established.
@@ -654,6 +656,9 @@ lease_until: 2026-12-31T12:16:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: LS319 on the stated rectangle and harmonic switch inputs -> support-dependent loss and a sweep inequality
+- open: lower bound the weighted probability in LS319 (5) for every potential slow input without assuming a sector
 
 - argued: TR319 on PR318, CW318 and UB318 -> prescribed finite period for a product comparison, sharp general leading coefficient
 - open: the actual absolute lower on the Wilson product block at physical lag
@@ -2763,6 +2768,8 @@ lease_until: 2026-12-31T12:16:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Rebuild LS319 on the wider band in (1a), the two midpoint frames and seams in (2), and the reverse likelihood and tilt in (5).
 
 - Challenge TR319 at the common third pin, the shifted reverse arc, the entropy slope and the order of the rare-state limits.
 

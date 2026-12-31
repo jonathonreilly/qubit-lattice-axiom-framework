@@ -5,6 +5,8 @@ lease_until: 2026-12-31T06:17:00Z
 
 ## State of attack
 
+**31 December 2026 UTC, 312.** [PW312 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/crit312.md) and [rational controls](../../../../../research/mass-gap/ym4d-20261215/followup/crit312.py). At fixed coupling the harmonic lower average $b$ of the negative log ordinary purities bounds the number of stationary ergodic Gibbs laws by $\lfloor e^b\rfloor$, via PV109 (3a) alone for the phase argument. Below $\log2$ this gives uniqueness without a mixing premise. A separate finite window allows individual failures and gives the invariant variance bound (5) near the threshold on VG264's geometry. **Decision.** Test $D(S,K)<\log2$ with the shrinking margin in §3 on the unselected tuning. The even massless control passes this vacuum test. Keep the stronger full positive-edge test of SD311 separate. Neither Wilson bound nor interacting totality is established.
+
 **31 December 2026 UTC, 312.** [PC312 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/positive312.md), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/positive312.py) and [source tests](../../../../../research/mass-gap/ym4d-20261215/followup/sources312.md). A common positive rational rule with at most $\lceil e^{4h}\rceil+1$ rows keeps every Wilson kernel pair at all blocked powers and the relative loss on every true survivor. With separate arbitrary boundary laws even at atoms, after the interior label the sum of centered squared singular values is at most $\exp(8e^{-12x})-1$. On SH170i and UV235 take $h=3s^3m^{-.17}$ with slab width $o(m)$, without PC301. **Decision.** Bound the across-label term (7) below $10/\sqrt{79}-1$ with fixed slack at lag $M/2$, side $2M$, fixed $M/m>0$, or attack the ordinary ratio (3) directly above .79. An arbitrarily rare sign survives exact conditional independence. The physical Wilson margin, total interacting match and limiting simple vacuum remain open.
 
 **31 December 2026 UTC, 311.** [UD311 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/unique311.md), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/unique311.py) and [SD311](../../../../../research/mass-gap/ym4d-20261215/followup/drift311.md). Conditional on the ordinary .79 seed at sufficiently large even $M$ and its working inputs, $\log Z(t;l)\le C(l/t)^3 e^{-ct/M}$ for $l\ge2t,\ t\ge C_0 M$. This gives GA30.5 with $\delta=0$ at large fixed logarithmic coefficient when $M/m\to A_0>0$. A reflected mark bounds the local total variation of the reflection average. Time mixing removes the average and gives uniqueness among stationary Gibbs laws at every qualifying cutoff. **Decision.** Keep the ordinary test as one sufficient input for these conclusions, without assuming all Gibbs laws are symmetric. Seek $Z(M;(2M)^3)\le10/\sqrt{79}$ via the integrated spectrum [JK311 (8)](../../../../../research/mass-gap/ym4d-20261215/followup/jump311.md) or a strict weighted purity margin in [MP311](../../../../../research/mass-gap/ym4d-20261215/followup/metric311.md). Test [FM311](../../../../../research/mass-gap/ym4d-20261215/followup/match311.md)'s native mixed Gram at its actual amplification cost separately. The physical Wilson margin, total interacting construction, unconditional vacuum simplicity and gap remain open.
@@ -576,6 +578,9 @@ lease_until: 2026-12-31T06:17:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: PW312 given LF43 and PV109, with VG264 for the physical limit -> stationary phase count, phase weights and finite-window vacuum comparison
+- open: Bound the weighted Wilson losses on the same tuning, with the margin required by PW312 (7).
 
 - argued: PC312 given FT291 and MP311 §2, with SH170i and UV235 for physical storage -> positive conditioned Wilson kernel and all-wait relative comparison
 - open: Control (7) across the labels, including rare ones, or establish the SD311 ordinary margin directly.
@@ -2625,6 +2630,8 @@ lease_until: 2026-12-31T06:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check PW312 especially the moving endpoint in the logarithmic average, stationarity after conditioning on a rare invariant event, and limits in the shrinking-margin estimate.
 
 - Check PC312 on two-leg moment selection, dyadic exterior columns, positivity after conditioning and the top projection at unbounded waits.
 

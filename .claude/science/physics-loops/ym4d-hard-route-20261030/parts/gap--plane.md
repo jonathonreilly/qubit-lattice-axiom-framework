@@ -1113,3 +1113,55 @@ YangMills/ContinuumLimit/ReferenceRoots.lean already use this
 route for SU(2), with the latter also addressing a common window.
 Source inspection only here. Repeating that argument would not
 supply an infrared estimate.
+
+## 10:42 UTC · Can one use only a finite part of the plane?
+
+The prediction proved above can read N³ sites. Try to prove a
+stronger statement uniform in N. On a spatial cube of width s and
+a time interval of length s make cuts at separated times. Keep all
+links outside the cube fixed in the sampling step. At a cut keep
+the past D and redraw the future A inside that cube from its true
+conditional law given just its first plane E. Each step preserves the
+future marginal. It also preserves adjacent layer marginals strictly
+inside the cube. Hence the total change in expected Wilson action
+costs at most a boundary of order s³. Test order s⁴ separated local
+changes of variables. Their log gains should bound the squared
+prediction deficit at a single site using only a patch of radius s.
+
+Test the key entropy step first. P is the true Wilson probability,
+W its Haar weight. Q is the current trial. Maintain for every
+continuous positive f the inequality
+
+    Q(log f) ≤ P(log W) + (∫ f / Z − 1).
+
+Let k be the conditional density of A given E. The new expectation
+Q' acts by Q(D.avg(k f)). Conditional Jensen gives
+Q'(log f) ≤ Q(log(D.avg f)) + Q'(log k). Both Q and Q' have the
+true marginal on A. Use the old inequality for k (D.avg f),
+whose Haar integral equals that of f. This avoids a Markov chain
+construction and the need to bound the entropy of a marginal at
+the spatial edge. Check the gain first at one cut and ensure that
+every later cut preserves the earlier gains. The desired radius
+must be independent of the period.
+
+## 10:44 UTC · Repeated sampling without an entropy surcharge
+
+[Refresh](../lean/oblique/WilsonPlaneRefresh.lean),
+[Jensen](../lean/oblique/WilsonPlaneJensen.lean),
+[Plan](../lean/oblique/WilsonPlanePlan.lean) and
+[Resample](../lean/oblique/WilsonPlaneResample.lean) pass.
+The invariant above is needed only for ∫ f = Z. Plan stores
+a positive normalized linear expectation with this bound.
+Patch.original constructs the true expectation. Patch.redraw
+proves the bound for one update, preserving correctness on A
+and keeping every D-local observation. The kernel is k=m_A/m_E.
+For the pointwise log estimate compare f/(k D.avg f) with 1
+and integrate conditionally against k. For the entropy step the two
+expectations of log k cancel by correctness on A. Fixed rewriting
+of a marginal and the exact subtraction in the Jensen estimate.
+
+Next iterate inside one cube. At the jth cut, any term wholly
+in the cube on two adjacent layers lies either in D or in A.
+Exterior terms stay in D. For a compensated ratio at an interior
+site the product joins two local terms from opposite sides of
+its cut. Track all such expectations through the iteration.

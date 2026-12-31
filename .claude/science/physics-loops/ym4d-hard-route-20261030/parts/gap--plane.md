@@ -1437,3 +1437,20 @@ as the earlier K powers. Fixed a reciprocal limit by using the
 zero-degree power lemma, two simplification issues and the choice
 of power for a rewrite. No estimate of optimality for the true
 prediction error follows from this exponent.
+
+## 11:17 UTC · Endpoint obstruction for this estimate
+
+[Barrier](../lean/oblique/WilsonPlaneBarrier.lean) and
+[Endpoint](../lean/oblique/WilsonPlaneEndpoint.lean) pass. Write
+B for the upper bound before choosing the radius. On a fitting
+box, with q≥3 and β≥1,
+
+    E[(R (w J))²] ≤ B = 36 · 18 · 51360 w² √(110592 β/q).
+    B² (q/M) = (36 · 18 · 51360)² · 110592 · β w⁴/M.
+
+If q/M→0 and eventually M,β≥1 and w≥M^(1/4), then B→∞.
+For each real c, eventually c² q/M<1, so the identity and
+nonnegativity force B>c. This rules out reaching the endpoint
+by changing the patch width in this bound. It is silent on
+the actual error. Fixed the ordering of product expansions
+and a redundant tactic in the identity.

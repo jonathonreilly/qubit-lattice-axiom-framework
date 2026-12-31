@@ -5,6 +5,8 @@ lease_until: 2026-12-31T06:17:00Z
 
 ## State of attack
 
+**31 December 2026 UTC, 312.** [NT312 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/native312.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/native312.py). A common map from the Wilson interior to polynomials in shell traces of at most 18 links preserves the whole buffered generating class and both centered cycle roots under SH229. On FM311 the mixed Gram error vanishes at fixed stage before increasing the stage, with the exponential coefficient cost retained. **Decision.** Keep all cutoff-dependent products and the actual shell marginal metric. Test the largest centered return at the physical separation, including rare families. This does not identify a prescribed continuum algebra or establish interaction, vacuum simplicity or a physical gap.
+
 **31 December 2026 UTC, 312.** [KT312 (2)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/kin312.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/kin312.py). With either JK311 preparation and $r/\beta\to\infty$, the local raw derivative bound exceeds $1.01$ in limiting $L^r$, and even the smaller patch with the global Lipschitz norm exceeds $1.001$. The reciprocal estimate (5) rules out certifying the heat through absolute moments of raw derivative transports in the original metric, including bounded fractional compositions. **Decision.** Retire that input. Keep the projected signed product (4) and the actual integrated spectrum JK311 (8). Neither obstruction rules out physical contraction. The physical Wilson margin, interacting totality and simple limiting vacuum are open.
 
 **31 December 2026 UTC, 312.** [PW312 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/crit312.md) and [rational controls](../../../../../research/mass-gap/ym4d-20261215/followup/crit312.py). At fixed coupling the harmonic lower average $b$ of the negative log ordinary purities bounds the number of stationary ergodic Gibbs laws by $\lfloor e^b\rfloor$, via PV109 (3a) alone for the phase argument. Below $\log2$ this gives uniqueness without a mixing premise. A separate finite window allows individual failures and gives the invariant variance bound (5) near the threshold on VG264's geometry. **Decision.** Test $D(S,K)<\log2$ with the shrinking margin in §3 on the unselected tuning. The even massless control passes this vacuum test. Keep the stronger full positive-edge test of SD311 separate. Neither Wilson bound nor interacting totality is established.
@@ -580,6 +582,9 @@ lease_until: 2026-12-31T06:17:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: NT312 on the Wilson specification, SH229 for buffered spans and replicated roots and FM311 for the signed column -> generation by polynomials of bounded-length shell traces
+- open: Prove uniform loss across the polynomial spaces, and identify the total space with an interacting continuum construction.
 
 - argued: KT312 on JK311 preparations -> obstruction to raw derivative expansion bounds and a separate physical signed trace inequality
 - open: Bound the projected signed product at the physical interval or the integrated invariant spectrum.
@@ -2635,6 +2640,8 @@ lease_until: 2026-12-31T06:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check NT312 on the role of frame determinants, the center cocycle, uniform conditional tails, the exterior-shell posterior, and polynomial compression before the replica limit.
 
 - Check KT312 on the path law after a rare flip, star velocities at both endpoints, branch separation, gauge projection and reciprocal loop, including the auxiliary periodic preparation.
 

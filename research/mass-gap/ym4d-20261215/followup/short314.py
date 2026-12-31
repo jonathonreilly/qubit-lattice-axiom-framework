@@ -2,7 +2,7 @@
 from fractions import Fraction as Q
 from collections import Counter
 from itertools import product
-from math import ceil, sqrt
+from math import ceil, sqrt, prod
 
 
 def loads(r):
@@ -91,3 +91,16 @@ def checks():
 
 if __name__=='__main__':
     checks()
+
+# Separate product prices do not imply mixed prices.
+for n in (5, 16, 65):
+    rows = [(Q(1,n), (n,0), (0,n)), (1-Q(1,n), (0,0), (0,0))]
+    for j in (1, 2):
+        for indices in ((0,), (1,), (0,1)):
+            assert sum(row[0]*prod(row[j][i] for i in indices)
+                       for row in rows) <= 1
+    assert sum(p*(a[0]+b[0])*(a[1]+b[1]) for p,a,b in rows)==n>4
+    for d in (Q(0), Q(1,3), Q(2)):
+        lam=Q(1,n)
+        assert d <= (lam+d*d/lam)/2
+print("ES314 mixed-product control passed")

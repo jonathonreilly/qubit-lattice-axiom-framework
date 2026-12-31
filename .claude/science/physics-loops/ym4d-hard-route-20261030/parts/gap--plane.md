@@ -1093,3 +1093,23 @@ the required volume was used.
 
 Next check that this supplies exactly the simultaneous diagonal
 clause of ContinuumLimitFor when the iterated limits are given.
+
+## 10:39 UTC · Check against the unmodified fixture
+
+[Witness](../lean/oblique/WilsonPlaneWitness.lean) and
+[Fixture](../lean/oblique/WilsonPlaneFixture.lean) passed.
+Uniqueness of complex limits on the selected subsequences
+identifies each inner value. Adding the vanishing complexified
+error proves agreement of the diagonal with the specified S.
+Smeared.of_iterated concludes the original ContinuumLimitFor G
+conditional on its remaining requirements, with the same v, K,
+couplings, S and test class. This discharges the choice of the
+diagonal m once the iterated statement holds.
+
+Checked the idea of deriving the least positive coupling on a fixed
+torus from continuity and the cold limit. In the local release,
+Formulation/GibbsCalibration.lean and
+YangMills/ContinuumLimit/ReferenceRoots.lean already use this
+route for SU(2), with the latter also addressing a common window.
+Source inspection only here. Repeating that argument would not
+supply an infrared estimate.

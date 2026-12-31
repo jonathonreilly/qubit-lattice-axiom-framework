@@ -5,6 +5,8 @@ lease_until: 2026-12-31T11:18:18Z
 
 ## State of attack
 
+**31 December 2026 UTC, 318.** [SH318b (8)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/outside318b.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/outside318b.py). With PR176i through order 32 and the listed earlier inputs, $1-\rho_1\ge\exp[-Cs^3(1+\log\beta)^D/\sqrt\beta]$ on even $s\ge128L$ with $k=\lfloor\beta^{1/4}\rfloor$ and $L$ the dyadic ceiling of $\sqrt{\beta k}$. This excludes every sign of loss $\exp(-s^3\beta^{-a})$ with fixed $a<1/2$. **Decision.** Stop increasing the exponent on this whole-row change of variables for now. A sign with $a=1/2$ still passes and can survive a physical wait. Test the comparison after marginalizing all unused terminal readings, and retain a separate absolute heat test.
+
 **31 December 2026 UTC, 318.** [UB318 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/unital318.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/unital318.py). A common unital polynomial map can keep every conditional column sum at most $1+m^{-2M}$, while exact preservation in all exteriors would contradict injectivity of the true transfer. The geometric mean of the two full Wilson Gram matrices yields a relative purity test even at exponentially small values. **Decision.** Seek a symmetric block in (6) with $c_h^\top X c_h\ge .79$ at side $2b$, $b/m\to B>0$ and logarithmic coupling. Test product references on one pair of windows to reduce the data and target GA30 directly. Check the whole growing span, since omitting odd directions can give a false one. Total interacting identification, unselected vacuum and physical loss remain open.
 
 **31 December 2026 UTC, 318.** [SH318 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/outside318.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/outside318.py). On the named rectangle and frame inputs, the one-step gap on the entire centered invariant space is at least $\exp(-C s^3\beta^{-.42})$ on even $s\ge128L$, $L$ the dyadic ceiling of $\sqrt{\beta\lfloor\beta^{.21}\rfloor}$. Both the future vertex variation and an interior Haar derivative require the signed color contraction. **Decision.** A hidden sign of loss $\exp(-s^3\beta^{-.41})$ no longer fits, but $\exp(-s^3/\sqrt\beta)$ still fits. Give priority to an integrated comparison retaining the actual signal and eliminating spectator cost. More powers of $\beta$ alone will not settle physical contraction.
@@ -646,6 +648,9 @@ lease_until: 2026-12-31T11:18:18Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: SH318b on the higher rectangle moments and SH318 proof inputs -> inverse square-root coupling up to logarithms in the volume exponent
+- open: remove the extensive spectator cost in the all-wait test
 
 - argued: UB318 on LC317, PC317 and CW318 -> one symmetric block test for the full ordinary heat ratio
 - open: construct a feasible block with the physical margin at logarithmic running
@@ -2743,6 +2748,8 @@ lease_until: 2026-12-31T11:18:18Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Rebuild SH318b with the order-32 repeated trace, field-dependent frame selection, moving time radius and discrete commutator on all torus sizes.
 
 - Test UB318 on the enlarged conditional specification, all exterior means, Bernstein weight, block symmetry and rare directions. Check that the cutoff and spatial quantifiers of CW318 and SD311 agree with each use.
 

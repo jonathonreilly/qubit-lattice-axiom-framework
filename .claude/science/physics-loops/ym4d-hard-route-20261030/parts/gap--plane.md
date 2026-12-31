@@ -1165,3 +1165,37 @@ in the cube on two adjacent layers lies either in D or in A.
 Exterior terms stay in D. For a compensated ratio at an interior
 site the product joins two local terms from opposite sides of
 its cut. Track all such expectations through the iteration.
+
+## 10:49 UTC · An explicit surface bound
+
+[Territory](../lean/oblique/WilsonPlaneTerritory.lean) and
+[Sweep](../lean/oblique/WilsonPlaneSweep.lean) pass. Use all four
+coordinates from 1 through s, s<N, and cuts at t(j)=2j+2 for
+1≤j≤q. D keeps the exterior and all times ≤t(j). A is the cube
+from t(j) onward. The intersection E is the cube on that plane.
+The previous A includes the new A. The next D includes the previous
+D. For a product of a left reader on [t(j)−2,t(j)] and a right
+reader on [t(j),t(j)+2] in the cube, the final expectation is
+trial at that cut. This holds for all products and cuts at once.
+
+[Shell](../lean/oblique/WilsonPlaneShell.lean),
+[Interior](../lean/oblique/WilsonPlaneInterior.lean) and
+[Surface](../lean/oblique/WilsonPlaneSurface.lean) pass. Every
+plaquette with base in [1,s−1]^4 lies inside two consecutive
+layers of the cube. Bases outside [0,s]^4 have one coordinate
+which stays above s or wraps to 0. These two classes of plaquettes
+keep their true expectations. Counting at most 16 orientations per
+remaining site gives at most 256 s³ terms, each of range 2. Thus
+P(log W)−Q(log W) ≤ 512 |β| s³ under the normalized trace bound.
+
+[Compensate](../lean/oblique/WilsonPlaneCompensate.lean) and
+[DebitBound](../lean/oblique/WilsonPlaneDebitBound.lean) pass.
+For a fixed r and D a spaced set of changes anywhere, suppose
+0≤d≤1 and 1−Q(R_x)≥d on D. The same change of variables at
+each site shows that multiplying W by the product of the factors
+1+δ(1−R_x) preserves Z. The entropy estimate at δ=d/(4C²)
+then gives |D| d² ≤ 4096 |β| C² s³, C=exp(160|β|).
+Fixed an axis involution name, explicit casts at periodic wrap,
+namespace clashes and integrability of a composition. Next show
+the left and right ratios really are local and compare the varying
+patch positions to one common radius.

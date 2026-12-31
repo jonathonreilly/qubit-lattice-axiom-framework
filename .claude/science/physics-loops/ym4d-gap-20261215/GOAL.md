@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-t316-lead
-lease_until: 2026-12-31T09:15:49Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-t317-lead
+lease_until: 2026-12-31T10:18:07Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**31 December 2026 UTC, 317.** From 4c882b20 and [the comparison](prior/round317.md), integrate the whole join before comparing complex Wilson sewings. If a remaining layer still forces exponential cost, switch to a comparison of the ratio with common scalar factors removed. Keep a separate test of the unselected vacuum and matching in [the active part](parts/gap.md).
 
 **31 December 2026 UTC, 316.** From 7a74842e and [the comparison](prior/round316.md), test whether weighted zeros of the actual Wilson integrals permit a fixed physical interval. Reject any unrestricted replacement by absolute values if the lost entropy already exceeds the available budget. Keep the real purity, invariant variance and interacting matching tests live in [the active part](parts/gap.md).
 

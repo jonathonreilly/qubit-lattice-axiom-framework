@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-t316-lead
-lease_until: 2026-12-31T09:15:49Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-t317-lead
+lease_until: 2026-12-31T10:18:07Z
 
 ## State of attack
+
+**31 December 2026 UTC, 317.** [TP317 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/pair317.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/pair317.py). Even after exact integration of the join, any remaining full temporal layer forces an exponential cost for nonzero linear importance comparisons on the specified arcs. The ratio first variation has separate exceptions. **Decision.** Retire this sampling route. Compare the sewings after removing common scalar factors, testing a small exceptional set for the meromorphic ratio on NC316's physical domains. For the real estimate use SD311 at $s=2b$, $b/m\to B>0$. A collapsing sign can share all the phase loss. The full physical estimate, unselected vacuum and nontrivial total match remain open.
 
 **31 December 2026 UTC, 316.** [NC316 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/narrow316.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/narrow316.py). At $\beta_m\asymp\log m$ the sufficient ordinary domain can be arbitrarily narrow over every **fixed** initial interval with a positive rate depending on those choices. A gapped scalar product with extensive zeros passes the narrowed test and fails the symmetric one. The hidden collapsing sign still fails. **Decision.** For one fixed $h,X,\Delta$ estimate OZ316 (4) on the actual NC316 map at every sufficiently large side, taking period first. Test for an extensive zero contribution inside either part of that map. If found, pursue SW316 (2) with the extra exterior zeros retained or the real CT315 (6) on the same tuning. Do not shrink $h$ with the cutoff without paying (2). In parallel test VA316 (5) for an unselected simple vacuum, and identify the fixed-stage UV235 columns in a total interacting field algebra. No full physical estimate, nontrivial total construction, unique vacuum or independent verification.
 

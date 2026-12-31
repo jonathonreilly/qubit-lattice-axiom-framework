@@ -205,3 +205,33 @@ Next test the loss from having only two active directions. A wall
 multiplier can enter the reflection comparison. Across distinct
 spatial links the score products might cancel under a single
 rotation if both multipliers are independent of that link.
+
+## 18:31 UTC · A local observable with finite covariance range
+
+[Difference](../lean/oblique/WilsonShearDifference.lean),
+[Integration](../lean/oblique/WilsonShearIntegration.lean),
+[Multiplier](../lean/oblique/WilsonShearMultiplier.lean),
+[Local](../lean/oblique/WilsonShearLocal.lean),
+[Cost](../lean/oblique/WilsonShearCost.lean) and
+[Range](../lean/oblique/WilsonShearRange.lean) passed.
+The spatial clover multiplier g=A_0i,j uses the rotated link, so
+a factorization ignoring its variation would be wrong.
+
+Let S be the full signed action change above divided by y.
+It is independent of y. Let J be the centered difference of g
+divided by 2y, also independent of y, with |J|≤1. Use the same
+orientation for both signed differences and set Z=S g + J.
+The integrated remainder after replacing the exponential ratios
+by their first order differences is bounded by a constant times
+y² for any fixed continuous test. Taking arbitrarily small y
+proves E[Z h]=0 whenever h ignores the link. All estimates are
+finite. A rewrite timed out and needed an explicit congruence.
+Other fixes concerned the SU carrier, integration of pointwise
+differences and a sum over a translated group.
+
+Z is local to at most 36 base sites. For all real weights c
+on the torus, E[(Σ c_x Z_x)²] ≤ 37324872 Σ c_x². This uses
+E[Z²] ≤ 1036802, by the fourth moments and the pointwise cost
+at small β. The finite range concerns Z only. It says nothing
+by itself about the range of physical correlations. Next use
+Z in the comparison across the reflecting wall.

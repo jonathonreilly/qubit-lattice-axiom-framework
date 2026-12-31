@@ -331,3 +331,41 @@ after integration. It persists if only a subset of the exterior is
 fixed. Thus any array whose sum of squares is bounded by L times
 the energy on I costs at most four times this display times L times
 the information. Next supply the geometry and count the mark terms.
+
+## 09:03 UTC · Moving the estimate back to one mark
+
+[Slab](../lean/oblique/WilsonPlaneSlab.lean),
+[Contrast](../lean/oblique/WilsonPlaneContrast.lean),
+[Cheap](../lean/oblique/WilsonPlaneCheap.lean),
+[Spatial](../lean/oblique/WilsonPlaneSpatial.lean),
+[Parity](../lean/oblique/WilsonPlaneParity.lean),
+[Select](../lean/oblique/WilsonPlaneSelect.lean) and
+[Move](../lean/oblique/WilsonPlaneMove.lean) passed with 18 reports.
+Resolved the translation of membership, cast order, a weight name,
+instance scope, an import and the explicit trace hypothesis.
+
+Resample L layers with lags a through a+L−1. Charge plaquette bases
+on L+1 layers with two seams. The sum of squared marks on the slab
+is at most 16 times this energy by separate injections at each
+orientation and corner. For any ε>0 one can fix the patch, L and
+a threshold on β to make the conditional energy at most ε per
+resampled site independently of the volume and the exterior.
+The time sets are invariant under spatial translations, so all losses
+at the same lag agree.
+
+A parity issue matters. The available monotonicity is for correlations
+at even separations. The first selection over the full slab would not
+suffice. Use every other layer starting at a. This preserves at least
+half the count. Let ℓ(a) denote the loss for just one mark, T the
+unmarked cost. For a fitting interval the selection gives
+
+    a ≤ j < a+L, j−a even, q ℓ(j) ≤ 128 ε T.
+
+For 3≤u, 2u≤a, 2j+3≤H, reflection and a secant estimate give
+
+    u ℓ(a) ≤ 2 u ℓ(j) + 2 L C(2u).
+
+Indeed the difference of predictions costs at most
+C(2a)−2C(a+j)+C(2j) ≤ C(2a)−C(2j), since a+j is even.
+Next take u equal to the first grid spacing and compare with the
+earlier bound on the whole grid.

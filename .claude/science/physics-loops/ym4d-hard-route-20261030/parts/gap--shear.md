@@ -136,3 +136,28 @@ Next try to remove the β² cost of the two clover coefficients
 using a rotation of a single link. Its force sums both incident
 time faces, whereas the clover takes a difference. Test if site
 reflection and an exponential moment can bridge that discrepancy.
+
+## 18:20 UTC · Reflection up to the wall
+
+[Paste](../lean/oblique/WilsonShearPaste.lean),
+[Haar](../lean/oblique/WilsonShearHaar.lean),
+[Split](../lean/oblique/WilsonShearSplit.lean) and
+[Fourth](../lean/oblique/WilsonShearFourth.lean) passed individually.
+The earlier projection proof uses a buffer. Here take the full
+arm up to both walls. Freeze spatial links at 0 and B, resample
+temporal links with bases 0 through B−1 and spatial links at
+1 through B−1. The exchange is an involutive Haar automorphism.
+The product Haar reflected pair equals the second moment of the
+average over the resampled links. Give spatial wall faces half
+weight and absorb the arm density into the test. This proves
+reflection positivity on the Wilson law even for B=1.
+
+For a real continuous arm function X and its reflection Y,
+
+    E[(X−Y)⁴] ≤ 2 E[(X+Y)⁴].
+
+Apply positivity to X |X| and use the pointwise inequality in
+Wall.algebra. This avoids approximating a derivative or comparing
+two fourth moments by their second moments. Initial builds needed
+product projections, the nonzero period and function coercions.
+Next choose X as the signed change of one half of the action.

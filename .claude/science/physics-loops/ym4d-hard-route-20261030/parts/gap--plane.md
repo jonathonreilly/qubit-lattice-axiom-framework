@@ -1454,3 +1454,47 @@ nonnegativity force B>c. This rules out reaching the endpoint
 by changing the patch width in this bound. It is silent on
 the actual error. Fixed the ordering of product expansions
 and a redundant tactic in the identity.
+
+## 11:19 UTC · Fixed physical separation with volume first
+
+The endpoint suite passed for b4ea0cb64 with 190 new modules
+and 453 reports, 681 and 2042 across the two directories.
+The mixed observable covered just one layer. The older transverse
+result at physical lags uses all N³ origins of the plane. Ask
+whether a radius independent of N suffices there, still at fixed
+cutoff. Take an arbitrary finite reader in a cylinder of bounded
+spatial extent d. In the elimination of a latest link, the cost
+of sending its rotation to a preceding plane is supported within
+one lattice step in every coordinate. Freeze links outside d+1
+in the resulting expansion. Try to induct while enlarging d
+only by one per elimination. When the moved link reaches the
+bottom, translate the local ratio bound inside a common centered
+patch of radius 3q+3 for d≤q. In the interior the change of
+variables is exact. The number of eliminations can depend on
+depth and reader. Such a result could give a local trial for the
+actual transverse difference without a volume-dependent radius.
+It would give no control on that radius under refinement.
+
+## 11:22 UTC · Translation and restriction of an expansion
+
+[SpatialShift](../lean/oblique/WilsonPlaneSpatialShift.lean) uses
+the identity g²=E[relative | X,Y] for the positive wall ratio
+g to translate it parallel to X. [Spread](../lean/oblique/WilsonPlaneSpread.lean)
+and [Common](../lean/oblique/WilsonPlaneCommon.lean) fit every
+translated radius 2q+3 centered at distance ≤q into radius 3q+3.
+Projecting there costs at most the original error by optimality.
+This bound is uniform over r. [LocalMove](../lean/oblique/WilsonPlaneLocalMove.lean)
+checks the propagation estimate with that common patch. In the
+interior the prediction is unchanged and on the wall transfer
+is isometric, with the local loss paid once.
+
+[Freeze](../lean/oblique/WilsonPlaneFreeze.lean) sends all links
+outside d+1 to the identity. For a move within d this commutes
+with the move and preserves its forward ratio because both
+weights cancel off the local neighborhood. Freezing just changes
+outside reader slots to constants.
+[Confined](../lean/oblique/WilsonPlaneConfined.lean) handles the
+support count at the latest time before and after restriction.
+Qualified the two meanings of act and isometry. Replaced costly
+implicit unifications by explicit arguments after two timeouts.
+Fixed reduction under applications and removed an unused instance.

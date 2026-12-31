@@ -735,3 +735,34 @@ the observable without changing the two-wall prediction. The
 one-wall prediction factors through this projection. Thus last_time
 eliminates the link with exact equality of the two losses, including
 for observations without gauge invariance.
+
+## 10:06 UTC · Carrying an observation through a link move
+
+[Carry](../lean/oblique/WilsonPlaneCarry.lean),
+[Act](../lean/oblique/WilsonPlaneAct.lean),
+[Propagation](../lean/oblique/WilsonPlanePropagation.lean),
+[Oriented](../lean/oblique/WilsonPlaneOriented.lean) and
+[Debit](../lean/oblique/WilsonPlaneDebit.lean) passed. Resolved the
+two meanings of both, the direction of identify, the third spatial
+orientation and the use of a prior link inside the slab. Replaced
+matrix reduction by multiplication in the gauge group.
+
+Let T act at a single site between X inclusive and Y exclusive,
+and R+ be its forward half ratio. Write A for prediction given
+(X,Y), and P for prediction given X. For forward f the projected
+observable A(R+ (f∘T)) is g (Af)∘T. Indeed the opposite half factors
+out of the numerator, leaving one path with the insertion divided
+by the path alone. Changing variables in both the retained and the
+averaged arguments proves the formula. In the interior this equals
+Af. On X use the isometric action and its one-plane estimate.
+Writing ℓ(f)=E[(Af−Pf)²], D′ an upper bound on d and |f|≤M,
+
+    ℓ(R+ (f∘T)) ≤ 2 ℓ(f) + 2 M² D′.
+
+For any spatial direction i, orient the temporal loop y with the
+spatial link first. This includes direction 3 by trace inversion.
+When that link is rotated by r, the effect on its temporal face
+is τ(ry)−τ(y) in the exponent before multiplying by β. All other
+forward contributions of the move depend only on links whose
+origins occur no later than the moved link. corrected gives the
+exact factor that cancels these other contributions.

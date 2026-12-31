@@ -1155,3 +1155,83 @@ again denied nice. For instance at dimension 1000, L=16384, n=32,
 damping 0.5, the two log squared kernel norms were about 576
 and 1.27·10⁻¹¹, the inflated norm about 1.00044. See flow-cubes.log.
 These numbers illustrate scale separation in those chains only.
+
+## 01:04 UTC · Can the marked difference pay for the far edge?
+
+At 3e9ca4e84 all 442 local sources agree with grouped manifests.
+The 294 new individual axiom reports across 98 modules agree with
+grouped reports. 1442 unique axiom reports in total. Verified new
+sources against the commit, replayed FlowBatch and JointBatch with
+LeanChecker and imported all 98 together with 36 signature checks.
+Logs audit-joint.log, replay-joint.log, all-joint.log and import-joint.log.
+
+Try to avoid assuming unmarked control. For b=2a and a symmetric
+positive-entry transfer T with site mark m, let C_a and C_b be
+the two correlations, F the loss on the remote wall. Test how
+large F/C_a and F/(C_a−C_b) can be as H/b increases. A uniform
+vanishing bound for the first ratio would suffice for the local
+test and a simpler limit argument. The counterexample at 23:51
+concerns a different inequality in a relaxed model.
+
+## 01:05 UTC · Counterexample candidate to a universal marked comparison
+
+A floating-point eigenvalue scan of 24000 small positive kernels
+suggests that F/(C_a−C_b) can be large. See scratch ratio.py,
+ratio.log. The generalized eigenproblem discarded small denominator
+eigenvalues. This is exploratory only. The OS denied nice. Numeric
+guard and lock passed. A simpler symbolic example suggests the
+stronger failure F/C_a→1, even with an odd mark.
+
+Use four states in two pairs, mark +1 on the first pair, −1 on
+the second. Write P for the projection on constants, Q for the
+projection on the two within-pair contrasts. Let T=P+λQ for
+0<λ<1/2, positive entries, symmetric and positive semidefinite.
+Then for 0<b<l the marked kernel T^b M T^(l−b) should equal
+λ^l Q M. Therefore C_a=C_b, and the common prediction should
+retain less than λ^(2s) of C_b, for s=b−a>0. Check by direct
+enumeration independently. If confirmed, this concerns general
+reversible transfers and exponentially small power. It is not a
+Wilson counterexample.
+
+## 01:09 UTC · The universal relative estimate fails
+
+[Contrast](../lean/oblique/WilsonSliceContrast.lean) through
+[ContrastLimit](../lean/oblique/WilsonSliceContrastLimit.lean)
+proved the following in Lean. The four-state example has positive
+entries, row sums one, a Gram factorization and a pair-swap
+symmetry reversing the bounded mark. Matrix multiplication gives
+T^l=P+λ^l Q and the marked formula proposed above. On a ring of
+length 2H the trace gives Z=1+2λ^(2H). For 0<a<b<H,
+
+    C_a=C_b=2λ^(2H)/Z,
+    (C_b−F)/C_b=λ^(2s)(1−4λ^(2H))/(1−4λ^(2H+2s)).
+
+Here s=b−a, the marked arc has length H+s and the opposite
+arc length H−s. Contrast.conditional identifies the ratio of
+marked and ordinary weights on the marked arc. Contrast.opposite
+checks the power at s=0. Contrast.obstruction gives, for every
+δ<1, all sufficiently large a and all H>2a, F>δ C_a for b=2a.
+Thus H/b can diverge. Contrast.vanishes also gives the limit
+zero for the unscaled signal. There is no dimension-free argument
+using just those transfer properties to bound the relative loss
+by a quantity vanishing with b/H. This leaves open estimates
+using a lower bound on the signal or growth control on the
+physical normalization. This example has a zero eigenvalue.
+
+Independently, four.py enumerated every assignment on eight
+rings with H=3,4,5, grouping by all states on the retained arc
+and evaluating conditional means from counts. Exact rational
+results in four.log, e.g. λ=1/4, a=1, b=2, H=5 gives
+C_a=1/524289 and F/C_a=1310720/1398101. Guard and lock passed,
+priority change denied. These short rings test the formulas,
+outside the geometry imposed on Wilson slabs. The four individual
+files and ContrastBatch passed, 14 reports, after fixing the
+Boolean cases, clearing denominators explicitly, and evaluating
+the pointwise quotient in the limit. See suite-contrast.log.
+Lean proves the matrix formulas and limits. It does not use the
+enumerator.
+
+The committed [enumerator](../checks/oblique_contrast.py) uses
+integer step weights and also tests a=2, b=4 at H=5 and strict
+loss on every ring. All ten checks passed. Log arc-count.log,
+same priority denial and numeric safeguards.

@@ -940,3 +940,63 @@ many successive planes. Try a different test using the prediction
 on [t,H+a] for each t. Removing the next plane is an orthogonal
 increment. A single force there might witness a fixed fraction
 of that increment without comparing the previous updates.
+
+## 00:36 UTC · A local conditional covariance test
+
+KERNEL. [Peel](../lean/oblique/WilsonSlicePeel.lean) proves that
+the energy loss from removing one plane is at least the saving of
+any single separated sweep at that plane on its exact prediction.
+It uses screen gradients and hence mixed differences. For a
+different test, remove one or two sites at a time.
+
+[Tilt](../lean/oblique/WilsonSliceTilt.lean) and
+[Benefit](../lean/oblique/WilsonSliceBenefit.lean). Use SU(2).
+For A a retained region and x a retained site remote from M, use
+a calibrated rotation T of two outgoing links at x. Let r be the
+Wilson weight at TU divided by that at U. It depends only on the
+local faces. Condition on A, writing
+
+    f = E[M|A],   m = E[r|A],   c = E[r M|A] − m f,
+    P = E[f²],    gain = E[c² / (m(1+m))] / 2.
+
+Exactly c=m(f∘T−f). Resampling outside A commutes with T. Haar
+invariance gives E[m(h∘T)]=E[h] for h reading A. If B⊂A omits
+x and g=E[M|B], then g∘T=g. Minimize (f−g)²+m(f∘T−g)²
+pointwise in g. Its expectation is twice the loss P−E[g²],
+so the loss is at least gain. [Average](../lean/oblique/WilsonSliceAverage.lean)
+proves gain ≥ half the accepted jump energy from the full weight
+ratio. The supporting line for r/(1+r) at m leaves a nonnegative
+remainder. The linear term integrates to zero.
+
+[Erase](../lean/oblique/WilsonSliceErase.lean) and
+[Order](../lean/oblique/WilsonSliceOrder.lean). Remove x and
+its spatial mirror (possibly the same site), preserving the
+Depth symmetry. Begin with [a,H+a] and visit any finite list
+of sites in [a,b). Sum gain/P on the current retained region
+using a fresh conditional prediction for each removal. Skip
+missing sites and count zero on zero power. For this sum S,
+
+    C_b − F ≤ exp(−S) C_a.
+
+[TiltGap](../lean/oblique/WilsonSliceTiltGap.lean). Thus frequently
+obtaining S≥log 257 at every sufficiently large physical dyadic
+scale suffices under the unmarked control and the same continuum
+hypotheses. Conversely under those hypotheses, absence of a gap
+forces every ordering to miss this threshold eventually at
+arbitrarily large such scales. No proof that the test succeeds.
+
+[oblique_tilts.py](../checks/oblique_tilts.py) enumerates binary and
+ternary six-spin laws by rational sums in 24 cases. The score
+agreed with the prediction change. Single binary deletions gave
+equality. There were 24 strict improvements over using the raw
+ratio among all the rotations tested. These are examples on
+other laws, without SU(2) inference. Log tilts.log, memory guard
+passed, priority denied and numeric lock released.
+
+Logs Peel.gx9fca0e, Tilt.3b0j0i2n, Benefit.8wcaa1ck,
+Erase.ue9ekbgt, Order.xbq9z5vp, Average.vqpzsouo,
+TiltGap.alxxajn6, suite-tilt.log. Fixed componentwise multiplication,
+a namespace, a commutativity lemma, locality for the original mark,
+nonzero denominators, and a declaration name collision. TiltBatch
+verified, 19 reports, standard axioms only. Next scrutinize the
+input of the local test and check the accumulated Lean results.

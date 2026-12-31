@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured slices-20261230
-lease_until: 2026-12-31T10:54Z
+lease_until: 2026-12-31T02:06Z
 
 # Loss on opposite time slices
 
@@ -9,7 +9,20 @@ Research on astra/mass-gap-mini from 650b42006da3a0112401814437180460ffb3b607,
 2026-12-30 22:54 UTC. No user deadline. Target [clause G](../library/cmtev-contract-r8.md#01-done-the-clay-contract)
 in the same theory as E, F and S for each group. All remain open.
 
-I will test the power lost when one moves two opposite planes by s.
+Current result, 2026-12-31. [Curvature.gap](../lean/oblique/WilsonSliceCurvatureGap.lean)
+proves a conditional implication from measurements on one time
+plane and continuum hypotheses. The critical coefficient 72 is
+sharp for the stated [comparison chains](../lean/oblique/WilsonSliceResetSharp.lean).
+The [SU(2) covariance bound](../lean/oblique/WilsonSliceSusOperator.lean)
+and [time estimate](../lean/oblique/WilsonSliceSusDecay.lean) hold on
+finite even tori at all real couplings. They control how large
+the readings of affine tests can be. I have no lower estimate
+of the required size in a refining Wilson family. See
+[verification and open work](#verification-and-open-work).
+
+### Initial plan
+
+Test the power lost when one moves two opposite planes by s.
 Use the finite periodic Wilson law on a cube of side 2H with mark M
 and correlation C from [TimeOrder](../lean/oblique/WilsonTimeOrder.lean).
 For 3 ≤ a < b = a+s ≤ H/2 compare the predictions of M at zero given
@@ -1539,7 +1552,6 @@ testing the marked response. Check normal plaquettes, signs, boundary
 and the alternating mode. Uniform estimates on the resulting
 susceptibilities would still be needed for a cutoff conclusion.
 
-
 ## 02:00 UTC · Upper bound for the whole covariance matrix
 
 [Susceptibility](../lean/oblique/WilsonSliceSusceptibility.lean)
@@ -1634,3 +1646,79 @@ does not allow m to be selected after inspecting a single cutoff.
 The required bound on K is unproved. Even control of total energy
 fluctuations would concern a particular direction in the matrix.
 The argument uses separate fixed orientations and sublattices.
+
+## Verification and open work
+
+Checked science commit 3c20fef4f4f1758f089434ffb7e40520e8ffcf6a
+on astra/mass-gap-mini. Lean 4.33.1 at
+819816b2e0a3bf405af45ae5c7af2491d8f5bee6, fixture
+sa-ym4-lean-3932084a with mathlib revision
+0df444a360eaa60ab8c11dca51a86af692955474.
+Formulation/WilsonDefinitions.lean SHA-256
+459555bb5c673a4d395d784b2e563dedcb99747299adee73d13fbe56b723c3f2.
+
+The local suite covers lean/heat and lean/oblique. The 491 source
+files matched the grouped build manifests. All 1589 distinct
+`#print axioms` reports were confined to propext, Classical.choice
+and Quot.sound. The 441 reports from the 147 new modules agreed
+with their individual builds. New sources matched committed bytes,
+and the individual object files matched their receipts. The 18
+new groups passed LeanChecker.replayFromImports. The 147 new
+modules imported together with 70 selected signatures checked.
+These checks use the same kernel. No separate provider review.
+The 15 existing and 12 new checks/oblique_*.py diagnostics passed
+during the run. They supply no premises to Lean.
+
+For individual builds, put a fresh output directory first in
+LEAN_PATH with the fixture available. Sort the files in the two
+directories by their local imports. For each file f, with m its
+basename without the extension, run
+`lean -R "$(dirname "$f")" -o "$out/$m.olean" "$f"`.
+The grouped checks use fresh local builds, collect imports and
+close sections per file, reusing installed external dependencies.
+No full monorepo build, vocabulary lint, PR or public post.
+Only the local origin branch was available.
+
+Local scratch under /tmp/ym4d-slices contains build.py, suite.py,
+audit.py, replay.py and all.py. Group manifests and full grouped
+logs are in out. The log directory contains the individual logs,
+suite-sus-limit-qualified.log, audit-sus-limit.log, all-sus-limit.log,
+import-sus-limit.log, replay-*Batch.log and regression.log.
+The audit log SHA-256 is
+eb5ed5d7b49433b3b180da2f939706eb0d57324a9b82d763520c7a3cd44660bc.
+
+### Remaining decisions in order
+
+1. Prove a lower bound in the Wilson law. For the one-plane route
+   take a=shell c 0 in lattice steps and C_i=corr(2ai). With
+   H_i the product from i−3 to i+3 and U_i=(i²−16)H_i, sum
+   S=Σ H_i C_i and T=Σ U_i Q_i over 5≤i≤2^m. The open condition
+   is L S ≤ m(T−72 S) with room, frequently in the cutoff for
+   arbitrarily large m at each of arbitrarily large L.
+   The most useful untried construction is a nonlinear spatial
+   trial on a region of fixed physical size. A benchmark is the
+   conditional mean of X_i given links based at time zero. In
+   ordinary L², pairing any plane trial with X_i pairs it with
+   this conditional mean, so Cauchy–Schwarz identifies the maximum
+   over square-integrable trials. This calculation alone gives no
+   lower bound. X_i itself reads links outside the plane. The
+   comparison chains preclude simply lowering 72 using positivity
+   and reversibility. The affine bounds are upper estimates,
+   and neither R→0 nor its failure is proved for the physical
+   refinement.
+2. For the moving-plane route the relative remote cost bound
+   fails for general periodic transfers. The counterexample
+   has vanishing unscaled signal. The Wilson local response and
+   the two thermal bounds of gap_of_joint are still unproved.
+   Neither is required by the one-plane criterion. Reweighting
+   the upper bounds or adding more predictors without estimates
+   would leave the same lower-bound problem.
+3. Construct a common continuum theory and verify the hypotheses
+   of Curvature.gap there. In particular identify the dyadic
+   stress normalization and the curl, realize FaceRay.Data and
+   prove Rotation with d≥6 and a threshold controlling the full
+   energy spectrum. [StressControl](../lean/heat/StressControl.lean)
+   already gives a gapless example for the numerical rotation
+   hypotheses alone. The field construction, short-distance laws
+   and full-space gap for every target group remain open. No
+   positive physical mass is proved here.

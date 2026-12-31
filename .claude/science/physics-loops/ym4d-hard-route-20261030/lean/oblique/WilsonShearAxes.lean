@@ -61,7 +61,7 @@ theorem tangent {f : Obs G N} (h : f ∈ oddSlab) {x : Site N} (p : x 2 = 0) :
       by_cases z : k = 2 <;> simp [rev,p,z]
     simp only [Fold.move,Time.reflect,invert,perm,t]
     by_cases z : i = 2 <;> simp [z,add_sub_assoc]
-  rw [a,h.2,map_neg,slide,← tr_add,← tr_add,add_comm x]
+  rw [a,h.2,map_neg,Columns.slide,← tr_add,← tr_add,add_comm x]
 
 omit [NeZero N] in
 theorem along_axis {j : Fin 4} {f : Obs G N} (h : rotate j f ∈ oddSlab)

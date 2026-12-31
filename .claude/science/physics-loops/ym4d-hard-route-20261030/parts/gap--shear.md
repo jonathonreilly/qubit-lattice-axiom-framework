@@ -214,7 +214,9 @@ rotation if both multipliers are independent of that link.
 [Local](../lean/oblique/WilsonShearLocal.lean),
 [Cost](../lean/oblique/WilsonShearCost.lean) and
 [Range](../lean/oblique/WilsonShearRange.lean) passed.
-The spatial clover multiplier g=A_0i,j uses the rotated link, so
+For the link calculation reverse both squares inside the dot
+product as in Shear.reverse_dot. The multiplier g=A_i0,j
+uses the rotated link, so
 a factorization ignoring its variation would be wrong.
 
 Let S be the full signed action change above divided by y.
@@ -304,3 +306,34 @@ Next check the link calculation by a different implementation
 and test the full Lean source set. The physical residual is
 to use Wilson information beyond these matrix inequalities,
 such as the gauge dynamics of the two factors at separation.
+
+## 18:43 UTC · Checks by a second implementation and in one namespace
+
+In /tmp/ym4d-ward.RVuf7z/independent.py a rational Hamilton
+quaternion implementation differentiates the six incident faces
+directly by the product rule. The first run used A_0i,j as g
+against the spatial-link-first derivative A_i0,j. It failed.
+The log above now specifies the reversed squares from expand_term.
+Corrected the test convention while leaving its direct measurement
+of F in the original orientation. The formal calculation already
+reversed both squares. With this correction the rational checks
+passed on nine fields at N=2,4,6 with 108 link rotation checks.
+They cover gauge transformations, both reflection signs, the
+tangent, the half-action relation, J and reconstruction of F.
+See log/independent-first.log and log/independent.log.
+
+The same script checks the comparison spectrum via the discrete
+Fourier transform at five (N,t) pairs through N=1020. This is
+a numerical diagnostic. The mathematical check uses geometric
+sums at Nth roots of unity. The subtracted kernel has eigenvalue
+
+    (1−q^N)(1−q²) / (4t(1−2q cos θ+q²)).
+
+It is positive and maximal at θ=0 where it equals
+(1−q^N)(1+q)/2 < 1. This corroborates positivity independently
+of the Lean absolute row proof. Neither diagnostic replaces the
+kernel checks or supplies an independent provider review.
+
+The first combined build saw more names in scope than the
+individual modules. It failed on slide and sym. Qualified the
+references in Axes, Gram and Range. No change of statement.

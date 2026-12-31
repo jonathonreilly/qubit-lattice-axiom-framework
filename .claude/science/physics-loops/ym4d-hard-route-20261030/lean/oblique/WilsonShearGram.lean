@@ -34,7 +34,7 @@ theorem gram {a b : ℕ} (ha : 4 ≤ a) (ad : a ≤ d) (hb : 4 ≤ b) (bd : b �
   have r : bil β H (theta (d:ZMod N) X) = bil β X (theta (d:ZMod N) H) :=
     adjoint ct (su_symm 2 (by decide)) (su_cyclic 2 (by decide)) β _ H X
   rw [fixed] at r
-  rw [px,sym β X,r,sym β X,py,sym]
+  rw [px,Columns.sym β X,r,Columns.sym β X,py,Columns.sym]
   unfold H F
   rw [reflected h,map_neg,front,slide_pair,
     show (d:ZMod N)+b-((d:ZMod N)-a) = ((a+b:ℕ):ZMod N) by push_cast; ring]

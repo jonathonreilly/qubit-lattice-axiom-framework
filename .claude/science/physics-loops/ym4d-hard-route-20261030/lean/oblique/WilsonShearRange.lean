@@ -45,7 +45,7 @@ theorem remote (hn : 2 ≤ N) (bp : 0 ≤ β) (a : i ≠ 0) (x y : Site N)
     bil β (tr x (corrected β j i N)) (tr y (corrected β j i N)) = 0 := by
   let Z := corrected β j i N
   rw [← show tr x (tr (y-x) Z) = tr y Z by rw [← tr_add,add_sub_cancel],
-      Columns.invariant,sym]
+      Columns.invariant,Columns.sym]
   apply orthogonal β j i hn bp a
   intro u s U
   change Z (Fold.move (y-x) (act u j i s U)) = Z (Fold.move (y-x) U)
@@ -65,9 +65,9 @@ theorem bulk (per : N = 2*B) (b : i = 1 ∨ i = 3) (bp : 0 ≤ β) (c : Site N �
   let Z := corrected β j i N
   let f (x : Site N) := c x • tr x Z
   have h (x y : Site N) (off : x-y ∉ hood i N) : bil β (f x) (f y) = 0 := by
-    rw [sym]
+    rw [Columns.sym]
     unfold f
-    rw [map_smul,sym,map_smul,remote β j i n bp a x y off,smul_zero,smul_zero]
+    rw [map_smul,Columns.sym,map_smul,remote β j i n bp a x y off,smul_zero,smul_zero]
   apply (finite_range β f (hood i N) h).trans
   have k (x : Site N) : Q β (f x) = c x ^ 2 * Q β Z := by
     rw [show f x = c x • tr x Z from rfl,scaleQ,Q,Columns.invariant]

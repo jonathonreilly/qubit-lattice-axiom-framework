@@ -369,3 +369,35 @@ Indeed the difference of predictions costs at most
 C(2a)−2C(a+j)+C(2j) ≤ C(2a)−C(2j), since a+j is even.
 Next take u equal to the first grid spacing and compare with the
 earlier bound on the whole grid.
+
+## 09:06 UTC · Bounded rescaled cost now suffices
+
+[Fine](../lean/oblique/WilsonPlaneFine.lean),
+[Refine](../lean/oblique/WilsonPlaneRefine.lean) and
+[Bounded](../lean/oblique/WilsonPlaneBounded.lean) passed with six
+reports. Targeted the rewrite at grid index one, renamed a theorem
+that would collide with the affine file and qualified the diagonal.
+
+The unconditional finite statement refine_grid is as follows. Use
+a continuous normalized trace equal to one at the identity, bounded
+by one in absolute value, cyclic and invariant under inversion.
+For every ε>0 there are B and J depending only on this gauge model
+and ε. Whenever β≥B and the first spacing u≥J in lattice steps,
+for **every** fitting m,
+
+    0 ≤ D−P ≤ ε (∑ U_i) (T/q + C(2u)).
+
+Indeed take the slab price per site at most ε/1024 and u large
+enough compared to its width divided by ε. Combining the two
+insertion losses costs another factor four. The sum of weights
+grows with m. This is a result about the finite Wilson integrals.
+
+In recovery take each m fixed, β and u tending to infinity with
+room, and w² C(2u) bounded. **Bounded** w² T / length suffices
+to get w² (D−P) → 0, since length ≤ 16 index(m) q. The SU(2)
+specialization recover_matched takes the first correlation bound
+from dyadic matching. This strengthens the thermal rate from 08:42
+in the regime of large β and fine spacing. It does not prove that
+rate. A surviving loss with bounded first signal now requires
+unbounded rescaled cost per length. Next check consistency across
+all Lean modules and examine the separate long-distance condition.

@@ -275,3 +275,59 @@ Wilson estimate, and the example itself has decaying limiting
 correlations. A successful relative argument must use more input.
 Next look for a bound that uses the spatial distribution of the
 Wilson mark or suppresses rare events in the scaled prediction.
+
+## 08:53 UTC · Use spatial translations before spending information
+
+A way to beat the bounded-mark estimate in the Wilson law. Sum the
+squared losses for all spatial translates and for L consecutive times
+in the past. They can share one conditional information estimate.
+For the two conditional laws P,Q, Hellinger and Cauchy give
+
+    ∑ (P f_j−Q f_j)² ≤ 2 (P∑ f_j² + Q∑ f_j²) KL(P|Q).
+
+For a whole slab of marks, control the conditional mean sum of squares
+uniformly by filling just that slab with links in a small Haar patch.
+The plaquettes at the two seams cost area. No estimate of the global
+partition function should enter the conditional energy bound. The
+cost per mark should tend to zero when β and L both diverge. Use
+translation invariance and time regularity from reflection to transfer
+this gain back to a fixed point. If successful it would allow bounded
+w² T / length in the previous sufficient condition. It would still
+leave the thermal estimate and the long-distance decay open.
+
+## 08:55 UTC · Conditional second moments
+
+[Variance](../lean/oblique/WilsonPlaneVariance.lean) and
+[Array](../lean/oblique/WilsonPlaneArray.lean) passed with five reports.
+Used a free scalar t in the Hellinger inequality, integrated first
+and took the discriminant afterwards. Corrected the pointwise form
+of the sums and differences inside the integrals. For the Wilson
+diagram it suffices to bound the sum of conditional second moments
+by C under either conditioning. Then the sum of all losses is at
+most 4 C times the information. No independence between marks.
+Next establish a bound that is uniform in the exterior field.
+
+## 08:58 UTC · Filling a region at fixed exterior
+
+[Fill](../lean/oblique/WilsonPlaneFill.lean),
+[Exterior](../lean/oblique/WilsonPlaneExterior.lean),
+[Frame](../lean/oblique/WilsonPlaneFrame.lean) and
+[Condition](../lean/oblique/WilsonPlaneCondition.lean) passed with
+eleven reports. Fixed integral types, evaluation of the patch set,
+period instances, projection through a subtype and the energy namespace.
+For positive β let S be the sites whose four outgoing links are
+resampled, I the set of bases including all affected plaquettes,
+E a set of bases covering the seams. Choose an open neighborhood O
+of the identity of Haar measure v, such that four links in O cost
+at most δ in plaquette energy. For any fixed exterior field, the
+expected sum of energies on I is at most
+
+    16 |I| δ + 32 |E| − 4 |S| log(v) / β.
+
+The proof compares every filling with all fillings in the patch of
+Haar probability v^(4|S|). The inequality log z ≤ z−1 with z the
+conditional partition function divided by the weight gives the bound
+after integration. It persists if only a subset of the exterior is
+fixed. Thus any array whose sum of squares is bounded by L times
+the energy on I costs at most four times this display times L times
+the information. Next supply the geometry and count the mark terms.

@@ -135,3 +135,51 @@ External compiled imports trusted, no fresh library build. The
 fixed-observable construction is due to Ethan Sussman and Levent
 Alpoge. The change gives a finite counting criterion at each cutoff.
 There is still no lower bound on d in physical units.
+
+03:02 UTC. Pushed b74cebbd24. Rank1 failed on an unfolded infinite
+sum and an inferred reciprocal. Rank2 passed. For positive integer s,
+[RankBound](../lean/Thermal/RankBound.lean) asks that
+(1+|I|) x^s ≤ 1 on each finite set of excited ratios ≥ x, for all
+x in [0,1]. At x = exp(−E) this is 1+N(E) ≤ exp(sE).
+Summing squares of the powers by removing the smallest from each
+finite set gives a sum ≤ |I|/(1+|I|). Singleton sets give x^s ≤ 1/2
+for each ratio. Thus S(18s) ≤ 2^−16. On side 2n with n ≥ max(800,36s)
+this gives a rate of at least log(2)/(2s), regardless of n/s.
+Conversely a positive seed rate r bounds the log trace at time s by
+(2n)^3 exp(−rs)/71 for 2n ≥ 2s and sufficiently large s. Hence
+s = ⌈3 log(2n)/r⌉ suffices at all sufficiently large n. With a bounded
+set of rates there is no intermediate growth regime.
+
+Fixed1 passed on the Wilson lattice bundle with β ≤ 1/2000 and
+r = log(5/3)/6. This does not cover the calibrated couplings.
+The replay source check found a name collision with Fits. Renamed
+the new condition RankFits. Replay4 pending with physical statements.
+
+Next test the genuine one-step kernel. Seek an orthogonal complement
+where the integral operator has norm strictly smaller than its full
+norm. Factoring out the two half spatial weights leaves an average
+over vertex gauges. Each temporal trace has Haar mean zero. Jensen
+then gives a pointwise lower comparison m = exp(−β number_of_edges),
+with upper comparison 1. The balanced rank-one subtraction would
+give an upper ratio (1−m)/(1+m), strictly below one but approaching
+one exponentially fast with volume. Check explicitly what this
+can and cannot imply for the count.
+
+03:04 UTC. Replay4 passed with the same command in a fresh directory.
+288 axiom reports checked, same warning prefix. SHA256
+
+- Check.lean 39d3448926291aebf51001a2ffeef0785e4a3017e6330c326da104224f422a4e
+- Check.log b0b06872831bdad567b647bdd4ac0b44e2273cfe85c91bf2993f7aab3f448329
+
+[CountPhysical](../lean/Thermal/CountPhysical.lean) applies on
+the Inputs with Rich supplied by su2_limit. Write a for the mesh.
+Call s a fit if s is a positive integer and the rank bound holds
+on some side 2n with n ≥ max(800,36s). At all sufficiently fine
+cutoffs, a s ≥ c > 0 for every fit, by the existing upper bound
+on d and the new lower bound. Conversely a fit with m a s ≤
+log(2)/2 for infinitely many cutoffs proves the scalar gap at
+m > 0 and uniqueness of that vacuum. Count_gap also proves the
+criterion with the finite grid at each smaller rate. The missing
+direction is an upper bound on a s for fits, or a direct proof
+of the grid estimates. All these implications refer to the
+same given extraction. No interchange of its limits.

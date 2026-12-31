@@ -20,6 +20,7 @@ ORDER = (
     "Sharp", "Comparison", "OrderScale", "SignCheck",
     "Propagation", "Extremum", "RatioLimit", "PressureLimit", "Sparse", "Extraction",
     "Counting", "Aspect", "WilsonCount", "OneBox", "CountRate",
+    "RankBound", "RankRate", "LogRank", "FixedRank", "CountPhysical",
 )
 
 

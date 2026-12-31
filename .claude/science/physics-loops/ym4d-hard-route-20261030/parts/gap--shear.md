@@ -987,3 +987,79 @@ fixed j it supplies G(1+t) ≤ κ^t G(1) when m≥1+t.
 The moment argument now supplies Wins without matching
 G(1/2), G(m) or G(m+1). This leaves the actual uniform
 relative drop and the half comparison open.
+
+## 19:57 UTC · Verification at 908caf01620ffe3fe279f21e6d75e634c283be76
+
+All 52 heat and 750 oblique files checked with the same
+reuse as at debff4ca. The 103 new modules passed separately,
+as one combined source with kernel replay, and imported together.
+All 280 new reports agreed, 2362 overall, standard axioms only.
+Independent offsets.py used a linear Chebyshev recurrence,
+tested 200 mesh offsets and 84 rational mode inequalities
+including negative and growing parameters. Checked 61 of
+these also by direct weighted sums. See log/offsets.log.
+Paths under /tmp/ym4d-ward.RVuf7z with SHA-256 follow.
+The previous replay, import and source copies are in local/.
+
+    7adc7f1b4891c021a397fe978c2730c9304c1c049a3ed05b012ff46f66439547  log/suite-near.log
+    89cf26aad830dc858c1d40c3a59037114ee4e5d5f5b34bbd1997b9cb38e8ab7e  log/replay-ShearBatch.log
+    1cbb4ee94f3b5aab1043047d0ce1ec5caeb7bd0e8dc83f5e6efe6186a757db95  log/import-all.log
+    2011b347929c67537cfd3fdf25e7b186657e06db7673d4f12a5641c10bb826ba  out/ShearBatch.lean
+
+New test to remove G(1/2) completely. The high energies
+below the transfer threshold y≤exp(−1/(2t⁴)) have
+1−y^(t⁴/16) bounded below. Instead of spending the earlier
+pair on them, try a multiple of (1−y^(t⁴/16))^12. Its
+expectation is a finite difference within the same short
+table. In the limit it should cost O(t⁻¹²) by the spectral
+law at time 1/2. This would leave a purely relative late test
+with no other Wilson bound.
+
+## 20:00 UTC · No half-distance hypothesis
+
+[Penalty](../lean/oblique/WilsonShearPenalty.lean),
+[Correction](../lean/oblique/WilsonShearCorrection.lean)
+and [Internal](../lean/oblique/WilsonShearInternal.lean)
+passed. At j=k+1 let t=2^j and d=t⁴/16. For x≥0,
+Lean bounds p(x)² by x^(2t⁶)+[64(1−x^d)]^12.
+For the second summand use 1−x^d≥1/64 when
+x≤exp(−1/(2t⁴)). Its degree 12d fits in 2t⁴.
+The Wilson bound becomes
+
+    Y(n,j) ≤ G(1+t) + Σ_i c_i G(n,j,i),
+
+where the c_i are the coefficients of that second
+summand. It uses the same grids as before.
+
+[Twelfth](../lean/oblique/WilsonShearTwelfth.lean),
+[Budget](../lean/oblique/WilsonShearBudget.lean) and
+[Single](../lean/oblique/WilsonShearSingle.lean) passed.
+For each fixed j match all the short pairs with the same
+weight. The matched correction is at most
+
+    4¹² · 12! · V(1/2) / t¹².
+
+Indeed 64(1−exp(−E/(32t)))≤2E/t. Use half of the heat
+weight exp(−E) to pay for E¹². This is continuum heat
+finiteness only. No assumption on the Wilson pair at
+half distance or on the normalization at one.
+
+Keep the aligned clock, short matching Grids, stress
+data, cone, curl, Rotation with D≥6 and physical Axis.
+Either of the following sufficient Wilson tests remains
+to be proved for an actual sequence.
+
+* Thin. For arbitrarily large j, for arbitrarily fine n,
+  t¹¹ G(1+t) ≤ G(1).
+* Single. There is 0<κ<1 such that for every lower
+  cutoff b on m there are arbitrarily fine n admitting
+  m≥b with room and either G(m+1)≤κ G(m) or
+  G(m+1)≤κ^m G(1). No half comparison. Single implies Thin.
+
+The two readings in Thin are ordinary reflected pairs
+at lags 2s and 2(1+t)s. The successful n can depend
+on j. Only the short table is matched. The proof never
+interchanges the order and refinement limits. Corrected
+an inverse lemma, positivity, an algebraic simplification
+and an extra tactic. Renamed the intermediate polynomial
+file Correction before any imports or commit.

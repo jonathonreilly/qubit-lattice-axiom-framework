@@ -5,6 +5,8 @@ lease_until: 2026-12-31T03:13:28Z
 
 ## State of attack
 
+**31 December 2026 UTC, 309.** [SF309 §§1–4](../../../../../research/mass-gap/ym4d-20261215/followup/six309.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/six309.py). Given the enlarged finite lists and the UV235 construction, the equal six-face and magnetic columns have the same limiting energy profile yet different mean squared momentum divided by energy squared, $1/3$ versus $5/9$, uniformly in the indicated shrinking relative bands. **Decision.** The magnetic readings alone cannot give this rotational scalar identification. Test the equal combination by common reflected Grams with the native trace at fixed separations. Fixed-stage nonzero energy in this conditional subspace leaves interacting totality, the unselected vacuum and the full physical lower edge open.
+
 **31 December 2026 UTC, 309.** [AT309 (1)–(5), common choices and readings](../../../../../research/mass-gap/ym4d-20261215/followup/turn309.md) and [rational checks](../../../../../research/mass-gap/ym4d-20261215/followup/turn309.py). Moving a layer inside the true normalized Wilson pair controls eighteen final non-cofacial links when each has a private endpoint or together they have twenty. The prediction cost vanishes at UV235 and physical separation for every normalized unit including arbitrarily late survivors, for pools with $\log(1+N)=o(\beta)$. **Decision.** This rules out the arbitrary unary obstruction on these sets. Shared drives can still cancel and the three-link price fails at nineteen. Keep the true arm variation while testing the whole-row heat, since a prior-history mode remains invisible. Nontrivial total matching, vacuum simplicity and full physical loss remain open.
 
 **31 December 2026 UTC, 309.** [CV309 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/collision309.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/collision309.py). With the angular, reflection, DLR and pressure inputs of VG264, $Z_{15n/32}^2/Z_{15n/16}\le K<2$ gives $\operatorname{Var}(\Pi f)\le C_K(\ell/n)^2\operatorname{Var}(f)$ even for singular local readings and every stationary Gibbs law. This gives a simple unselected vacuum with the indicated total buffered match. **Decision.** Test the same two-circle mean as BR308 above one half by a fixed margin at this aspect ratio. A collapsing level can still pass. Seek the complementary early negative log upper per physical volume, and challenge SC308 with actual arm variations. Neither Wilson upper, the interacting total match, vacuum simplicity itself nor full physical loss is established.
@@ -540,6 +542,9 @@ lease_until: 2026-12-31T03:13:28Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: SF309 given the UV235, RB143i, GL143i, MS143i and MT200 inputs and simultaneous finite lists -> discrimination of scalar candidates
+- open: Prove joint identification on fixed physical boxes, totality and the physical edge.
 
 - argued: AT309 on LE308 and SC308 rotated deletion and UV235 tuning -> last conditional disclosures
 - open: Control the entire preceding history on every normalized survivor, or bound the ordinary heat at the physical scale.
@@ -2534,6 +2539,8 @@ lease_until: 2026-12-31T03:13:28Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check SF309 on temporal faces, mixed curl symbols, energy windows and passage to the same unselected construction.
 
 - Check AT309 at incident-face overlaps, rotated deletion, Haar partitioning and the exponent for private ends.
 

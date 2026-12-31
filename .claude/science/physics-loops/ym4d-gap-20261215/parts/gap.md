@@ -5,6 +5,8 @@ lease_until: 2026-12-31T04:17:00Z
 
 ## State of attack
 
+**31 December 2026 UTC, 310.** [UC310 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/short310.md), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/short310.py) and [TC310 §6](../../../../../research/mass-gap/ym4d-20261215/followup/twocut310.md) with [pairing checks](../../../../../research/mass-gap/ym4d-20261215/followup/twocut310.py). One list works for every exterior. Under PC301, short bridges at $\lceil\sqrt\beta\rceil$ on $s=2t$ give a matrix whose log entry count is $o(s^3)$ at precision $t^{-2}$. Separately, under enlarged SF309 and UV235 lists a centered product of scalar readings recovers the signed six-face column to norm error $O(j^{-2})$ after the stated scaling. **Decision.** Use the smaller list to test the physical loss, keeping PC310 for the relative error on much smaller levels. Test the product against a native fixed-distance stress reading. Free curvature squares pass the product test, and a small alphabet alone does not rule out a collapsing sign. Physical loss, simple unselected vacuum and interacting totality remain open.
+
 **31 December 2026 UTC, 310.** [PC310 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/count310.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/count310.py). A single randomized integer record at each queried Wilson crossing gives a relative comparison of the full stationary Dirichlet forms and an absolute log swap error at most $-4\log(1-e^{-6\beta N})$, $N=3s^3$. The separate matrix (5) uses only polynomial arithmetic, no unknown Perron function. Every nonzero normalized loss is reproduced to relative error at most $6e^{-10\beta N}$. **Decision.** Use the finite matrix to attack an actual weighted heat inequality on $s=2t,\ t/m\to A_0>0$ or all-side first loss $\ge c/m$. The size is exponential and the normalized weights could still hide a sign. Full loss, a nontrivial interacting total match and a simple vacuum remain open.
 
 **31 December 2026 UTC, 310.** [TC310 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/twocut310.md) and [integer certificates](../../../../../research/mass-gap/ym4d-20261215/followup/twocut310.py). Under the stated imported geometry and pressure assumptions, the two ordinary collision means $\alpha,\rho$ from the same $n/2,n,n,n$ pair suffice for the quadratic invariant bound if $(12\alpha-\rho)/11\ge1/2+\epsilon$ uniformly. The short cut alone suffices at $\alpha\ge21/40$. The leading norm now needs only agreement on each fixed string of cells. **Decision.** Test the linear combination on the interacting tuning with $m=o(n)$. Keep the earlier GA30 estimate and a total positive-buffer match separate. A collapsing positive level still passes the vacuum test. Neither a Wilson margin, an interacting total construction, unconditional vacuum simplicity nor full loss is proved.
@@ -558,6 +560,10 @@ lease_until: 2026-12-31T04:17:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: UC310 unconditionally at one-step distance, or given PC301 for the smaller bridge list -> uniform short-matrix comparison
+- argued: TC310 (6) given SF309 and enlarged UV235 lists -> signed direction from a scalar product in the specified matched subspace
+- open: Bound the weighted matrix loss over the full complement and identify the product at fixed physical distances on a total interacting match.
 
 - argued: PC310 on the ordinary projected Wilson transfer -> relative spectral loss and heat comparison at a single step
 - open: Control the weighted matrix (5) uniformly by excluding a near-invariant nonconstant direction, or establish the full heat threshold at physical scale.
@@ -2579,6 +2585,8 @@ lease_until: 2026-12-31T04:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check UC310 on the midpoint Hessian, uniform endpoint net, envelope cost and power normalization. Check TC310 (6) on signs, omitted disconnected term and restriction to shrinking bands.
 
 - Check PC310 on the conditional count normalization, endpoint gauge projection, exchange symmetry, polynomial cutoff, top division and the smallest possible physical loss.
 

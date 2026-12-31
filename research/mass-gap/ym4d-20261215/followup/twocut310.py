@@ -61,7 +61,58 @@ def two_circles(b):
     assert wrong != actual
 
 
+
+
+def pairings(legs):
+    if not legs:
+        yield ()
+        return
+    for k in range(1, len(legs)):
+        if legs[0] == legs[k]:
+            continue
+        for rest in pairings(legs[1:k]+legs[k+1:]):
+            yield ((legs[0], legs[k]),)+rest
+
+
+def wick(times, signed=()):
+    # Sum all pairings of labelled legs without using the cycle counts.
+    n = len(times)
+    value = F(0)
+    for edges in pairings(tuple(i for i in range(n) for _ in range(2))):
+        components = [{i} for i in range(n)]
+        weight = F(1, 6**n)
+        for i, j in edges:
+            weight /= (times[i]-times[j])**4
+            block = set().union(*(s for s in components if i in s or j in s))
+            components = [s for s in components if not (s & block)]+[block]
+        for block in components:
+            degree = len(block)+len(block.intersection(signed))
+            weight *= sum(9*sign**degree for sign in (-1, 1))
+        value += weight
+    return value
+
+
+def product_check():
+    for j in (3, 4, 7, 20):
+        d = F(1, j)
+        a, b = (1-d)/2, (1+d)/2
+        x = F(1, 2)
+        l, m = (1-d*d)**-4, (1-d*d/4)**-4
+        v = wick((-x, x), (0, 1))
+        cross = d**4 * wick((-x, a, b), (0,))
+        norm = d**8 * (wick((-b, -a, a, b))-wick((a, b))**2)
+        assert v == 1 and cross == 2*m/3
+        assert d**4 * wick((-x, a, b)) == 0
+        disconnected = d**8*(1+l*l)
+        assert norm == F(2, 9)*(1+l)+disconnected+d**8*2*l/9
+        assert norm-disconnected > F(4, 9)
+        assert norm-4*cross/3+4*v/9 > F(5, 3)*d**4
+    assert F(2, 9)*10*(1-F(4, 16)) == F(5, 3)
+    print("Separated product controls passed.")
+
+
 def main():
+    product_check()
     for l, r in ((0, 1), (1, 3)):
         c = certificate(l, r)
         s = certificate(l, r, single=True)

@@ -98,3 +98,36 @@ VM263's bounded assertion follows, including arbitrarily rare violating phases. 
 **Sources.** The branch search through [round 309](../../../../.claude/science/physics-loops/ym4d-gap-20261215/prior/round309.md), [LV257 §§4–6](critic257.md) and CV309 found the one-cut obstruction and earlier two-volume comparisons. Main and open PR queries for Wilson vacuum collision entropy pressure, reflection positive pressure modular bootstrap, and Yang Mills torus moment positivity partition spectrum returned no match. For a related spectral boundary calculation see Li-Yuan Chiang, Tzu-Chen Huang, Yu-tin Huang, Wei Li, Laurentiu Rodina and He-Chen Weng, [§§5–5.1, (5.1)–(5.4), (5.10)–(5.11)](https://arxiv.org/pdf/2308.11692v3#page=26). They retain integral degeneracies before extremizing successive sums of character curves. The extra condition here is the upper bound of one on each entry of the ordinary list. For example $x=0$, $q=13/11$, $a=1$ violates (5) outside the square, while the ordinary integer-part bound rules out the violation. In the OpenAI [simultaneous adelic comparison, proof at lines 959–990](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L959-L990), alternative bounds at different endpoints reduce a mixed coefficient, and [the Dedekind argument, lines 6080–6118, 6132–6140](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex#L6080-L6140) compares shifted pressure envelopes using a common original sector. The transferable step here is to keep one base normalization and one event through both penalty signs, charging the second cut against the first through one linear score. No modular, arithmetic or tensor theorem is assumed.
 
 **Decision.** Test (1) on the same ordinary tuning as the positive-time construction. Keep a distinct early heat estimate for positive energies and test full loss after arbitrary waits. Neither a Wilson upper giving (1), a nontrivial interacting total identification, unconditional vacuum simplicity nor a physical lower edge follows here.
+
+## 6. A separate matching test by a product of scalar readings
+
+Assume [SF309 §§1–3](six309.md) and [UV235 §§1–3](outside235.md), on the unselected law with their construction and limits, independently of (1). Use the same six normalized marks $Y_A$ and the same positive-time completion. In units of $\ell_j$ put
+$$
+ S(t)=\frac1{\sqrt6}\sum_A Y_A(te_0),\quad
+ D(t)=\frac1{\sqrt6}\sum_A \sigma_A Y_A(te_0),\qquad
+ \sigma_A=(-1)^{1_{\{0\in A\}}}.
+$$
+Take $\delta=1/j$, $t_\pm=(1\pm\delta)/2$, and the reflected vectors
+$$
+ B=\delta^4[S(t_+)S(t_-)-\mathbb E(S(t_+)S(t_-))],\qquad V=[D(1/2)].
+$$
+After enlarging the finite lists **before** choosing the run, one has
+$$
+ \|B-\tfrac23 V\|^2=\tfrac53\delta^4+O(\delta^6),\qquad
+ \frac{\langle B_I,|p|^2 E^{-2}B_I\rangle}{\|B_I\|^2}
+       =\frac79+O(j^{-3/2}),\qquad B_I=1_I(E)B .                      \tag{6}
+$$
+Use $E=\ell_j H$, $p=\ell_j P$ and all intervals of length at least $1/j$ in $[1,2]$ as in SF309.
+
+At each $j$ include all mixed moments up to order four at the distinct sites of these reflected Grams, and their sublists, to absolute error at most $j^{-30}$ against the separated Wick formula. First take $k_j$ divisible by the denominators and sufficiently large for disjoint enlarged neighborhoods and the symbol and determinant errors. Then impose the GL143i thresholds via UV235, select the run, take the prescribed volumes at fixed cutoff and the common depth subsequence. All separations are fixed at each stage. Even the centering product of two moments of size $O(j^8)$ costs $O(j^{-22})$ in absolute error. This comparison uses the mixed orientation determinant expansion from SF309 §2 and UV235 (4). Along the time axis it amounts to eighteen centered squares with coefficient $1/6$ for $S$ and $\sigma_A/6$ for $D$, three colors per face. Pair legs at different sites with the same face and color only, each edge carrying $\sigma_A |t-u|^{-4}$.
+
+Write $L=(1-\delta^2)^{-4}$ and $M=(1-\delta^2/4)^{-4}$. Up to $O(j^{-22})$,
+$$
+ \|V\|^2=1,\qquad \langle B,V\rangle=2M/3,\qquad
+ \|B\|^2=\tfrac29(1+L)+\delta^8(1+L^2+\tfrac29 L).
+$$
+Indeed the eight triangle pairings with one $D$ give $8\cdot18/6^3$ since its sign cancels the three edge signs. The three unoriented four-cycles each have coefficient $16\cdot18/6^4$. Two include both short edges and the third includes only crossing edges. The two disconnected crossing pairs contribute $\delta^8(1+L^2)$ and centering cancels the third pairing. Hence the squared difference has leading expression $2(3+L-4M)/9$, giving (6) by Taylor expansion. The two-point cone bounds the band multiplier by three. SF309 (1) gives $\|1_I(E)V\|\ge c j^{-1/2}$ and the ratio $7/9+O(j^{-2})$ since $\sum_iD_i=4$. The projected error of norm $O(j^{-2})$ therefore costs $O(j^{-3/2})$ after normalization.
+
+For a further rescaled wait $0\le\tau\le j^2$ apply $e^{-\tau E}$ to both projected vectors. With $u=\inf I$ the error in norm is $O(e^{-\tau u}j^{-2})$, while SF309 §3 gives norm at least $c e^{-\tau u}/\sqrt{j+\tau}$ on the $V$ side. The ratio error in (6) is then $O(\sqrt{j+\tau}/j^2+(j+\tau)/j^3)$. This uses only the prescribed shrinking relative bands. The physical wait $\tau\ell_j$ may shrink.
+
+In particular a product in the scalar family recovers the signed six-face direction at this scale. A Gaussian scalar hierarchy with the same two-point limit would have only the disconnected crossing terms and lose the order-one return. Free curvature squares already realize the entire leading computation. This gives neither interaction nor an identification with a native stress tensor. It controls no arbitrary further wait. Main and open PR searches for Wilson trace point splitting and stress-tensor products found no matching proof in the returned results. Compare Markus B. Fröb and Jan Holland, [Theorem 1 (1.1.1)–(1.1.3) and Proposition 22 (5.24)–(5.25)](https://arxiv.org/pdf/1603.08012#page=45), who treat asymptotic operator products at fixed perturbative order. Their theorem is not used here.

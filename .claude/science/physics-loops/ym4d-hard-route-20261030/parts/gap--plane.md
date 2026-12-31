@@ -660,3 +660,47 @@ In particular sufficient allows w, β and q to vary simultaneously
 if q ε⁴ exceeds w⁸ times this right side. The large exponential
 price is a sufficient condition. It gives no lower bound on the
 necessary volume. The separation from X is still microscopic.
+
+## 09:48 UTC · Removing an interior link
+
+Plan for fixed finite separation at fixed β. Let Y be the opposite
+plane as above. Read an observable using a fixed finite number of
+links at bounded lags, allowing arbitrary spatial locations. Eliminate
+the latest links first. At the latest time a rotation at the next
+vertex can average an outgoing time link by gauge invariance. For
+a spatial link use the loop on the temporal face just behind it as
+the variable y. It determines the link given three earlier ones.
+Every other plaquette of the preceding spatial link is earlier.
+Approximate continuous functions of y and auxiliary parameters
+by sums of exp(β(τ(ry)−τ(y))) times continuous coefficients of the
+parameters. A change of variables at the preceding spatial link
+should then remove the latest one in each summand. When the
+preceding link is on X, use the isometric action on (X,Y) and
+the one-site estimate instead. The issue is to keep all auxiliary
+functions and support sizes independent of the period at each
+fixed elimination. First test the required density assertion.
+
+## 09:50 UTC · Density with continuous coefficients
+
+[Monomial](../lean/oblique/WilsonPlaneMonomial.lean),
+[WordDensity](../lean/oblique/WilsonPlaneWordDensity.lean),
+[Coordinates](../lean/oblique/WilsonPlaneCoordinates.lean),
+[Stone](../lean/oblique/WilsonPlaneStone.lean),
+[Coefficients](../lean/oblique/WilsonPlaneCoefficients.lean)
+and [Universal](../lean/oblique/WilsonPlaneUniversal.lean) passed
+with eleven reports. Corrected the side of multiplication, the
+determinant coercion, induction hypotheses and a compactness instance.
+
+A coordinate word of length n contributes its own square in the
+Gram sum at n, with weight β^n/n!. Replacing the initial cost by
+n!/β^n gives uniform approximation of the word by kernel translates.
+The four coordinates separate SU(2) points by the adjugate formula.
+Use Stone–Weierstrass on P × SU(2) for any compact Hausdorff P,
+with coefficients in C(P,ℝ). Divide the approximation of the
+weighted observable by the Wilson factor. For any continuous F,
+positive β and a>0, universal proves
+
+    |F(p,y) − ∑ cᵢ(p) exp(β (τ(rᵢ y)−τ(y)))| ≤ a
+
+simultaneously for all p,y. The cᵢ are continuous and the finitely
+many rotations rᵢ are independent of p. No size estimate here.

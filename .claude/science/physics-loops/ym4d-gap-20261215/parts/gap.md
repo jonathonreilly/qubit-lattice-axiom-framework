@@ -5,6 +5,8 @@ lease_until: 2026-12-31T05:17:00Z
 
 ## State of attack
 
+**31 December 2026 UTC, 311.** [SD311 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/drift311.md), [interval proof](../../../../../research/mass-gap/ym4d-20261215/followup/drift311.cpp), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/drift311.py) and [primary readings](../../../../../research/mass-gap/ym4d-20261215/followup/sources311.md). An ordinary purity of $79/100$ at sufficiently large even $M$ on side $2M$ now suffices for uniform contraction at every later side and arbitrary wait. The changed shift weights and four separate entropy costs go beyond the SG267 obstruction. The even massless grid fails the new purity but passes the one-orientation signed surrogate. **Decision.** Keep the ordinary test. Seek $Z(M)\le10/\sqrt{79}$ via JK311 (8) or strict purity above .79 with the metric in MP311 (1) at fixed positive $M/m$. No interacting Wilson margin, nontrivial total match, unselected simple vacuum or physical edge is established.
+
 **31 December 2026 UTC, 311.** [RJ311 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/radial311.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/radial311.py). The optimal uniform Haar part of the kinetic jump measure has order $\beta^{3/2}e^{-2\beta}$. Disjoint first-exit windows recover the matching lower even at antipodal points. Thus the cost in JK311 (5) falls to $C e^{2\beta}\delta/k$ on the same true centered unit. **Decision.** Retire improvement of the uniform Haar order alone. Try a collective bound in (6) or control the integrated heat (8). A slow majority can survive a small conditional sum. A physical margin, interacting total match and unselected simple vacuum remain open.
 
 **31 December 2026 UTC, 311.** [JK311 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/jump311.md) and [rational controls](../../../../../research/mass-gap/ym4d-20261215/followup/jump311.py). The exact Wilson kinetic logarithm dominates local moves of radius $a/\beta$ at rate $c\beta$ and full Haar moves at rate $ce^{-2\beta}$. At every wait the integrated squared error of $p$ ordered sweeps is bounded by $Cp/(k\beta)$ times the loss over $k$ more steps, without a volume factor. The whole integrated spectrum bounds ordinary heat even with a periodic row density. **Decision.** Seek mixing in $O(m\beta)$ such sweeps on a set of splits of fixed positive measure or the upper in (8) at compact aspect. A rare majority in a different measure survives polynomially many single-coordinate sweeps. The Wilson collective estimate, nontrivial total match and simple unselected vacuum are open.
@@ -568,6 +570,9 @@ lease_until: 2026-12-31T05:17:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: SD311 on HS263, JP262, OR263, DP256, CR141 and rational enclosure (4) -> all-side full relative loss after every wait
+- open: Establish the ordinary 79/100 purity or an adequate heat upper on the matched Wilson tuning.
 
 - argued: RJ311 on JK311 -> sharp order of uniform Haar domination and improved relative prediction cost
 - open: Control the collective centered deficit beyond uniform single-link domination.
@@ -2605,6 +2610,8 @@ lease_until: 2026-12-31T05:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check SD311 on the signed always-active shift, cubic multiplicities on changing boxes, the entropy integral before replacing labels, integer enclosure and both tests of the even Gaussian comparison.
 
 - Check RJ311 on the four-dimensional Brownian generator, off-center normal derivative, projection upper, killed two-bridge lower and disjoint exit window sum.
 

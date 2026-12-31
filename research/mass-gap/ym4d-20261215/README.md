@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**31 December 2026 UTC, 312.** [PC312](followup/positive312.md) with [exact controls](followup/positive312.py) and [sources](followup/sources312.md) preserves every pair of exterior rows at arbitrarily long durations beyond a short slab. A conditional estimate leaves the across-label contribution (7) open, including a possible rare slow sign. No continuum solution.
+
 **31 December 2026 UTC, 311.** [SD311](followup/drift311.md) with [interval proof](followup/drift311.cpp) and [controls](followup/drift311.py) weakens the sufficient ordinary purity to 79/100. [UD311](followup/unique311.md) with [controls](followup/unique311.py) derives a logarithmic-period heat bound and stationary Gibbs uniqueness from that unproved input. See [JK311](followup/jump311.md), [RJ311](followup/radial311.md) and [FM311](followup/match311.md) for the kinetic and fixed-distance estimates, with [source comparisons](followup/sources311.md). No continuum solution is claimed.
 
 **31 December 2026 UTC, 311.** [Current research handoff](../../../.claude/science/physics-loops/ym4d-gap-20261215/parts/gap.md) and [MP311](followup/metric311.md) with [finite controls](followup/metric311.py). A rational condition on the pins permits a regularized metric at every wait. The weighted physical heat bound is open. The dated entries below are earlier records.

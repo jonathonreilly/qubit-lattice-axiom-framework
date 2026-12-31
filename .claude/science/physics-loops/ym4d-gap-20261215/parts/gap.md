@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-hp311-lead
-lease_until: 2026-12-31T05:17:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-hp312-lead
+lease_until: 2026-12-31T06:17:00Z
 
 ## State of attack
+
+**31 December 2026 UTC, 312.** [PC312 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/positive312.md), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/positive312.py) and [source tests](../../../../../research/mass-gap/ym4d-20261215/followup/sources312.md). A common positive rational rule with at most $\lceil e^{4h}\rceil+1$ rows keeps every Wilson kernel pair at all blocked powers and the relative loss on every true survivor. With separate arbitrary boundary laws even at atoms, after the interior label the sum of centered squared singular values is at most $\exp(8e^{-12x})-1$. On SH170i and UV235 take $h=3s^3m^{-.17}$ with slab width $o(m)$, without PC301. **Decision.** Bound the across-label term (7) below $10/\sqrt{79}-1$ with fixed slack at lag $M/2$, side $2M$, fixed $M/m>0$, or attack the ordinary ratio (3) directly above .79. An arbitrarily rare sign survives exact conditional independence. The physical Wilson margin, total interacting match and limiting simple vacuum remain open.
 
 **31 December 2026 UTC, 311.** [UD311 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/unique311.md), [controls](../../../../../research/mass-gap/ym4d-20261215/followup/unique311.py) and [SD311](../../../../../research/mass-gap/ym4d-20261215/followup/drift311.md). Conditional on the ordinary .79 seed at sufficiently large even $M$ and its working inputs, $\log Z(t;l)\le C(l/t)^3 e^{-ct/M}$ for $l\ge2t,\ t\ge C_0 M$. This gives GA30.5 with $\delta=0$ at large fixed logarithmic coefficient when $M/m\to A_0>0$. A reflected mark bounds the local total variation of the reflection average. Time mixing removes the average and gives uniqueness among stationary Gibbs laws at every qualifying cutoff. **Decision.** Keep the ordinary test as one sufficient input for these conclusions, without assuming all Gibbs laws are symmetric. Seek $Z(M;(2M)^3)\le10/\sqrt{79}$ via the integrated spectrum [JK311 (8)](../../../../../research/mass-gap/ym4d-20261215/followup/jump311.md) or a strict weighted purity margin in [MP311](../../../../../research/mass-gap/ym4d-20261215/followup/metric311.md). Test [FM311](../../../../../research/mass-gap/ym4d-20261215/followup/match311.md)'s native mixed Gram at its actual amplification cost separately. The physical Wilson margin, total interacting construction, unconditional vacuum simplicity and gap remain open.
 
@@ -574,6 +576,9 @@ lease_until: 2026-12-31T05:17:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: PC312 given FT291 and MP311 §2, with SH170i and UV235 for physical storage -> positive conditioned Wilson kernel and all-wait relative comparison
+- open: Control (7) across the labels, including rare ones, or establish the SD311 ordinary margin directly.
 
 - argued: UD311 given SD311, DP256 and CR141 -> GA30.5, fixed-cutoff stationary Gibbs uniqueness and local comparison without prior Gibbs reflection symmetry
 - open: Prove the compact ordinary test on one interacting matching path, or the weaker early and vacuum estimates separately, and construct the total matched space.
@@ -2620,6 +2625,8 @@ lease_until: 2026-12-31T05:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check PC312 on two-leg moment selection, dyadic exterior columns, positivity after conditioning and the top projection at unbounded waits.
 
 - Check UD311 on the change of aspect, pressure accounting, arbitrary link marks under doubling, large-volume DLR entropy before any cutoff change and time mixing before removing the reflection average.
 

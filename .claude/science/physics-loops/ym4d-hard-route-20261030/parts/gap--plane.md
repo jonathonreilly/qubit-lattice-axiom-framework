@@ -924,3 +924,39 @@ step, by decay of Q. The geometric factor pays even for a last hit
 at r−1. The lower bound on D_m transfers the current reading without
 dividing by a possibly vanishing pairing. At r=0 the earlier readings
 alone suffice, so the stronger converse should give any fixed r.
+
+## 10:23 UTC · Converse on the actual SU(2) boxes
+
+[Secants](../lean/oblique/WilsonPlaneSecants.lean) and
+[LastPair](../lean/oblique/WilsonPlaneLastPair.lean) improve the upper
+bound. On a fitting grid put n=2a, a=2^k≥4. From nonnegativity
+of evidence and detected, the discrete second differences are
+nonnegative from a+1 through n. Thus
+a(C_n−C_{n+1}) ≤ C_a−C_n. Also
+(n+5)(U_{n+1}−U_n)=9 U_{n+1} and U_{n+1}≤(4a)^9.
+Consequently
+
+    edge ≤ 9 · 4^9 a^8 C_a,
+    D_{k+1} ≤ 2359296 · 256^k C_{2^k} + missed.
+
+This eliminates the extra power of n without assuming any rate
+of decay. Added an explicit inclusion of trace continuity in the
+midpoint proof after the first Lean check.
+
+[History](../lean/oblique/WilsonPlaneHistory.lean),
+[Converse](../lean/oblique/WilsonPlaneConverse.lean),
+[Iterated](../lean/oblique/WilsonPlaneIterated.lean) and
+[Criterion](../lean/oblique/WilsonPlaneCriterion.lean) passed.
+With positive-energy spectral support and a gap, the previous
+Regular.weighted gives 256^k Z_k → 0. Separate the finitely many
+early points from the tail discounted by 4^(k−m). The first two
+conditions at 10:20 hold eventually even without delay. The last
+one follows for any fixed delay from the improved upper bound
+and volume_loss. Therefore under the stated matching, Rotation,
+curl and support assumptions, for each fixed r, Gap A iff there
+exists a single m≥3 passing the test frequently in the outer
+cutoff and frequently in the inner volume. In the forward direction
+every sufficiently large m passes eventually in both parameters.
+The inner volume uses the odd half-period family when L is odd.
+This is an exact conditional result. All conditions on the continuum
+data and the required finite-list estimate are open.

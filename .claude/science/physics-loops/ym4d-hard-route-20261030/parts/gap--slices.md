@@ -1090,3 +1090,68 @@ Kᵢ−K_{i+2} in that row, so the correction might be avoided.
 Keep the verified estimate. Next bound u using longer powers,
 turn this quadratic test into an operator estimate and transfer
 it to the Wilson field with the off-plane links fixed.
+
+## 00:59 UTC · Operator bound and Wilson product
+
+Pushed the variation argument as 15e614a5b. Individual Lean checks
+now through FlowProduct. The n-th root M of a long-time bound E
+suffices as the moment cap. Apply discrete convexity to
+u(i k)/Mⁱ using the squared norm of T^((i+2)k)f−M T^(ik)f.
+On unit positive test functions, the inflated kernel has quadratic
+form ≤15M. Testing on a scaled sum gives norm ≤60M on positive
+inputs. Integrating this estimate on each fixed off-plane fiber
+works since the refreshed kernel reads only the plane on its left.
+For k=4L+2 one can bound the whole product by 60ⁿE² if E bounds
+the squared kernel at nk blocks and the two endpoint path masses.
+The short-time bound B appears only via z² log B ≤ L. This is
+useful when B is much larger than E. The cost in time is that
+the longer block must fit the period. Fixed an integral rewrite,
+the order of the kernel symmetry simplification and the exponent
+in a power rewrite. Next enforce both radii and the continuum rate.
+
+## 01:00 UTC · Two unmarked integrals
+
+Scales and suppress_flow passed individual checks. At radii
+R=L j and S=n(4L+2)j require Fits with one block at each radius
+and n≥1. For bounds B and E on the respective thermal integrals,
+z≥1, z²≤L, z² log B≤L, z^d≤t^L and the earlier count condition,
+
+    z^d (far−(t²−1)C_b) ≤ 16(2n+1)60ⁿ E².
+
+No uniform estimate on either integral has been used. To take the
+cutoff limit try n=q r, d=2r for q sufficiently large depending on
+t>1. Allow r to increase with the cutoff. With z=2^m, z r≤L and
+w²E²≤z^r, the extra power z^r should absorb the entire overhead
+for all r≥1 when m is large enough depending only on q and the
+error tolerance. Only need a common frequent set of good cutoffs
+for the two unmarked tests and the local response.
+
+## 01:03 UTC · Cutoff implication and checks
+
+[FlowGap](../lean/oblique/WilsonSliceFlowGap.lean) proves
+Time.Dyadic.gap_of_joint for the same SU(2) axis and charge
+hypotheses as gap_of_response. At every sufficiently large dyadic
+k require joint, meaning that for arbitrarily large q and every M
+one can frequently find a cutoff with the response sum at least
+log 257 and the two unmarked bounds above for n=q r, z=2^m,
+m≥M, r≥1, z r≤L and w²E²≤z^r. This includes fixed r for a
+polynomial allowance and permits unbounded r. The proof takes
+t>1 close to one, q large for that t, m large for q and the
+error tolerance. The factor 16(2qr+1)60^(qr) is at most
+(16(2q+1)60^q)^r. Neither joint nor the matching has been proved.
+An ambiguous off in the combined build was resolved to Transfer.off
+in the fiber integrals. All ten files passed individually and
+JointBatch passed with 30 reports, standard axioms only. See
+suite-joint-qualified.log and out/JointBatch.log.
+
+[oblique_flow.py](../checks/oblique_flow.py) checked the direct
+single-edge marginal in exact rational arithmetic over all
+i=L,…,3L−1 on the 18 matrices and used 60-digit arithmetic for
+the logarithms. On 12 binary product chains of 100 or 1000
+coordinates it also evaluated absolute kernel differences and
+the inflated operator norm by binomial sums over the Hamming
+distance. All passed with memory guard and numeric lock. The OS
+again denied nice. For instance at dimension 1000, L=16384, n=32,
+damping 0.5, the two log squared kernel norms were about 576
+and 1.27·10⁻¹¹, the inflated norm about 1.00044. See flow-cubes.log.
+These numbers illustrate scale separation in those chains only.

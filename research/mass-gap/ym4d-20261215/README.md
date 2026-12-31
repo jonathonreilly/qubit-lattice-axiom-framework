@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**31 December 2026 UTC, 320.** [AS320](followup/score320.md) and [tests](followup/score320.py) remove fitted conditional densities in both pin tests. The expected count of exact conditional draws does not depend on the prescribed row density. Cost per draw and the physical upper bound remain open.
+
 **31 December 2026 UTC, 320.** [OP320](followup/prefix320.md) and [tests](followup/prefix320.py) bound how much the signed pin product can save. An ordinary one-sided entropy test allows a different cancellation. Its physical upper remains open.
 
 **31 December 2026 UTC, 320.** [SB320](followup/bridges320.md) and [controls](followup/bridges320.py) reconstruct stationary marked windows from short bridges. A fixed origin gives reflection positivity. A different list enables relative control of rare conditioning and complete pins. The actual compact margin is open.

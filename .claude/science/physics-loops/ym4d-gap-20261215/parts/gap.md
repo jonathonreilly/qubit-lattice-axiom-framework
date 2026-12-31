@@ -5,6 +5,8 @@ lease_until: 2026-12-31T11:18:18Z
 
 ## State of attack
 
+**31 December 2026 UTC, 318.** [UB318 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/unital318.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/unital318.py). A common unital polynomial map can keep every conditional column sum at most $1+m^{-2M}$, while exact preservation in all exteriors would contradict injectivity of the true transfer. The geometric mean of the two full Wilson Gram matrices yields a relative purity test even at exponentially small values. **Decision.** Seek a symmetric block in (6) with $c_h^\top X c_h\ge .79$ at side $2b$, $b/m\to B>0$ and logarithmic coupling. Test product references on one pair of windows to reduce the data and target GA30 directly. Check the whole growing span, since omitting odd directions can give a false one. Total interacting identification, unselected vacuum and physical loss remain open.
+
 **31 December 2026 UTC, 318.** [SH318 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/outside318.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/outside318.py). On the named rectangle and frame inputs, the one-step gap on the entire centered invariant space is at least $\exp(-C s^3\beta^{-.42})$ on even $s\ge128L$, $L$ the dyadic ceiling of $\sqrt{\beta\lfloor\beta^{.21}\rfloor}$. Both the future vertex variation and an interior Haar derivative require the signed color contraction. **Decision.** A hidden sign of loss $\exp(-s^3\beta^{-.41})$ no longer fits, but $\exp(-s^3/\sqrt\beta)$ still fits. Give priority to an integrated comparison retaining the actual signal and eliminating spectator cost. More powers of $\beta$ alone will not settle physical contraction.
 
 **31 December 2026 UTC, 318.** [CW318 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/window318.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/window318.py). For fixed window radius $w$, integer $r\to\infty$ with $r=o(b)$, the log loss of the four-window affinity at period $b$ lies between the central log purity cost at $b$ and $1+8w/r$ times that cost at $b-6w-2r$. Uniform in side and coupling. **Decision.** Keep the windows even for GA30 at tiny purity. Test the entire simultaneous Gram with the true Wilson measure, without a cap on the change of density. The comparison alone passes with hidden slow states. The absolute .79 lower, total interacting match and unselected vacuum remain open.
@@ -644,6 +646,9 @@ lease_until: 2026-12-31T11:18:18Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: UB318 on LC317, PC317 and CW318 -> one symmetric block test for the full ordinary heat ratio
+- open: construct a feasible block with the physical margin at logarithmic running
 
 - argued: SH318 on the HS300, SH300, CF300, WT300 and PR176i inputs -> smaller extensive exponent on the entire centered invariant space
 - open: control the loss of the actual surviving signal uniformly in spatial volume
@@ -2738,6 +2743,8 @@ lease_until: 2026-12-31T11:18:18Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Test UB318 on the enlarged conditional specification, all exterior means, Bernstein weight, block symmetry and rare directions. Check that the cutoff and spatial quantifiers of CW318 and SD311 agree with each use.
 
 - Check SH318 at the longer prefix, two projections, type I vertex rotation, type II interior derivative and all imported order-sixteen estimates.
 

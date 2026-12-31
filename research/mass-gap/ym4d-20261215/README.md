@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**31 December 2026 UTC, 318.** [UB318](followup/unital318.md) and [exact controls](followup/unital318.py) give a common unital polynomial approximation and a relative purity bound by the matrix geometric mean. A common finite span cannot give exact means for every exterior filling. The physical lower remains open.
+
 **31 December 2026 UTC, 318.** [SH318](followup/outside318.md) and [exact checks](followup/outside318.py) improve the conditional finite-side lower on the full centered Wilson gap from $\exp(-Cs^3\beta^{-.40})$ to $\exp(-Cs^3\beta^{-.42})$ in the new side range. The exponent is still extensive.
 
 **31 December 2026 UTC, 318.** [CW318](followup/window318.md) and [checks](followup/window318.py) control the logarithmic cost of observing four whole Wilson windows at a sublinear time shift for every side and coupling. The physical purity lower remains open.

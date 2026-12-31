@@ -1000,3 +1000,93 @@ a namespace, a commutativity lemma, locality for the original mark,
 nonzero denominators, and a declaration name collision. TiltBatch
 verified, 19 reports, standard axioms only. Next scrutinize the
 input of the local test and check the accumulated Lean results.
+
+## 00:40 UTC · A possible improvement for polynomial thermal growth
+
+At ed043ad4e, individual builds and grouped builds cover 422
+heat and oblique sources, 1385 distinct axiom reports, 237 in 78
+new modules. The new reports agree, sources match the grouped
+manifests and new committed blobs. LeanChecker replayFromImports
+passed for the seven groups CountBatch through TiltBatch, following
+SlicesBatch and DepthBatch. Simultaneously imported the 78 individual
+objects, checked 26 signatures. See audit-tilt.log, replay-tilt.log,
+all-tilt.log, import-tilt.log. No independent provider review.
+
+Proposal. The factor B^n came from Hilbert–Schmidt control at
+the block length. Try to control the *entrywise* positive part
+of the time difference in operator norm with much less B loss.
+For a symmetric strictly positive transfer T, take f>0 of unit
+L² norm and set aᵢ=Tⁱf, Kᵢ the kernel of Tⁱ. Write Mₖ=⟨f,aₖ⟩.
+For 0<i<k define
+
+    Qᵢ(x,u)=f(x)Kᵢ(x,u),  vᵢ=a_{k−i},
+    Eᵢ=∫ Qᵢ(x,u)vᵢ(u) log(Kᵢ(x,u)/(f(x)vᵢ(u))) dx du.
+
+On x,u,v compare Qᵢ(x,u) v_{i+1}(v) with Q_{i+1}(x,v) vᵢ(u)
+under density T(u,v). Relative entropy including the two mass
+terms should equal Eᵢ−E_{i+1}+M_{k+2}−Mₖ. Use the backwards
+amplitude v in the reference so that Eᵢ can be bounded above
+using log of the unmarked squared kernel norm. Reverse the
+next edge and add the two absolute errors. This should dominate
+
+    ∫ f(x) |K_{k+2}(x,y)−Kₖ(x,y)| f(y) dx dy
+
+up to ⟨a_{i+2}, |vᵢ−v_{i+2}|⟩ by convolution. Average i
+over many steps. Bound remaining powers of T on f by interpolation
+to much longer times. Check the triangle inequality and both
+time indices independently first. No such bound assumed.
+
+## 00:45 UTC · Keep the correction
+
+Scratch flow.py, flow.log in the same temporary run directory.
+18 symmetric positive-entry matrices of sizes 2 through 5,
+L=1,2,3. Rational checks on both masses, the triangle inequality,
+Cauchy–Schwarz on the correction and the moment increment. Decimal
+precision 50 on the entropy identity and one-edge variation with
+absolute tolerance 10⁻⁴⁰. All passed. No sample needed a nonzero
+correction to meet the inequality. That observation supplies no
+proof that we can omit it. OS denied lowering priority as before.
+WilsonSliceFlow and Edge now pass individual Lean checks on the
+tensor integrals and one-edge entropy inequality. Initial integral
+rewrite failed until the tensor was kept explicit. A rearrangement
+of the negative difference was needed in the scalar inequality.
+
+## 00:51 UTC · Repair of an import cycle
+
+The first Reverse build of two_edges collided with the old module
+of that name. I also wrote two drafts to Balance and Endpoints.
+After a stalled import, three probe timeouts and an inspection of
+git status, I moved the drafts to FlowReverse, FlowBalance and
+FlowEndpoints, restored all three earlier sources from ed043ad4e
+and compared the hashes with the original individual build logs.
+Rebuilt the affected earlier object, Reverse.a5aw4h0h. The source
+graph of all 428 modules at this point is acyclic. File creation
+now refuses name collisions. The interrupted runs count for nothing.
+
+## 00:54 UTC · Absolute variation bound proved
+
+WilsonSliceFlowVariation.Powers.estimate (namespace Time.Flow).
+For a positive symmetric transfer with continuous kernels Kᵢ
+on the field, take f strictly positive of unit Haar L² norm,
+u(i)=‖Tⁱf‖² ≤ M through 4L+2, and B ≥ max(1,‖K_L‖²_HS).
+For every positive z with z² ≤ L and z² log B ≤ L, Lean proves
+
+    z ∫ f(x) |K_{4L+2}(x,y)−K_{4L}(x,y)| f(y) dx dy ≤ 14 M.
+
+The main estimates are FlowBalance.balance, FlowEndpoints.entropy_upper,
+FlowMoment.Powers.correction and FlowSum.sum_bound in their respective
+files. The sum uses i=L,L+2,…,3L−2. Twice the backward correction
+times d is at most d²u(i+2) plus the second difference of u at
+4L−i−2. Convexity sums the latter and bounds L(u(2L+1)−u(2L)).
+Final choice d=1/z. All ten individual files and FlowBatch pass,
+27 axiom reports, no warnings, 432 heat and oblique sources covered
+including prior groups. See suite-flow.log and out/FlowBatch.log.
+After the name repair, fixed the power rewrites and explicit
+continuous map applications. No Wilson cutoff conclusion yet.
+
+A shorter possible proof suggested by the checks. Marginalize each
+edge over v first. Its difference at u is already vᵢ(u) times
+Kᵢ−K_{i+2} in that row, so the correction might be avoided.
+Keep the verified estimate. Next bound u using longer powers,
+turn this quadratic test into an operator estimate and transfer
+it to the Wilson field with the off-plane links fixed.

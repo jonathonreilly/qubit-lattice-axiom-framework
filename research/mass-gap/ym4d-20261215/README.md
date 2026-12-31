@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**31 December 2026 UTC, 315.** [TT315](followup/tensor315.md) and [rational controls](followup/tensor315.py) bound ordinary purity at twice the observed period using three opposite-row pairs and half-period kernels. The relative lower on the interacting triangle remains open.
+
 **31 December 2026 UTC, 314.** [VE314](followup/vacuum314.md) and [controls](followup/vacuum314.py) charge the pressure after removing the forced level itself. A sufficient vacuum test uses full half-period heat and the first two scalar excited weights. A collapsing physical energy can pass.
 
 **31 December 2026 UTC, 314.** [ES314 §3](followup/short314.md) now uses one simultaneous second-power majorant, with a [failure example](followup/short314.py) for separate product bounds. CP314 uses this correction.

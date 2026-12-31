@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-es314-lead
-lease_until: 2026-12-31T07:52:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-t315-lead
+lease_until: 2026-12-31T08:15:49Z
 
 ## State of attack
+
+**31 December 2026 UTC, 315.** [TT315 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor315.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/tensor315.py). On side $4b$ a clipped triangle on three independent period-$b$ circles bounds purity at $2b$ below by $t^2/p^3$ using only $b/2$ kernels. It can succeed as the single-swap mean $p$ vanishes. At fixed scaled error and confidence the table needs order $p^{-1/2}$ independent draws in the stated model. **Decision.** Attack $t^2\ge .79p^3$ on one interacting path with $b/m\to B>0$ or recover lost weight at bounded cost. The $11,9$ matrix has purity above $.999$ and misses the test. Keep direct SD311 at $s=2b$ and the growing-box unselected vacuum question separate. The construction, vacuum and physical edge remain open.
 
 **31 December 2026 UTC, 314.** [VE314 §§1–5](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum314.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/vacuum314.py). For the vacuum on the stated unselected total match, bounded full $D_n=Z_{n/2}$ and $\limsup\max_{j=1,2}z_j(D_n-z_j)^7<1$ suffice, with $z_j$ the first two excited half-period weights in the scalar space on §4's inputs. The leading score alone can miss the second. **Decision.** Attack these two scores and bounded full heat on dyadic $n/m\to\infty$ for simplicity. A level of weight $4/5$ can still collapse. For the edge prioritize the true two-cycle $Z_{2b}/Z_b^2\ge .79$ at $s=2b$, even $b$ with $b/m\to B>0$, or [GR314](../../../../../research/mass-gap/ym4d-20261215/followup/gram314.md) at $s=120b$. [ES314](../../../../../research/mass-gap/ym4d-20261215/followup/short314.md) and [CP314](../../../../../research/mass-gap/ym4d-20261215/followup/sources314.md) rule out retaining and exchanging the early records at the stated cost. Keep [AK314](../../../../../research/mass-gap/ym4d-20261215/followup/angular314.md) secondary since a massless law can lose that coefficient. Interacting matching, vacuum simplicity and the physical edge remain open.
 
@@ -608,6 +610,9 @@ lease_until: 2026-12-31T07:52:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: TT315 with SD311 -> all-wait loss given the ordinary triangle bound
+- open: the relative triangle lower on a nontrivial matched tuning
 
 - argued: RA313 (5) on AH313 and fixed pins -> loss at least 1/800 on the full centered space given the stated rejection margin
 - open: Establish P_16 at most 7/20 on the interacting tuning at s=5120b or the direct ordinary margin of SD311.
@@ -2687,6 +2692,8 @@ lease_until: 2026-12-31T07:52:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Reconstruct TT315 at the shared vertex, overlapping triples, stopping rule, raw table lower example and massless transfer.
 
 - Test the second RA313 weights, the split at top one quarter, both concavity endpoints and restoration of the true thermal prefactor.
 

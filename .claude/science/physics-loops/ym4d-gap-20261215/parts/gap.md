@@ -5,6 +5,8 @@ lease_until: 2026-12-31T12:16:00Z
 
 ## State of attack
 
+**31 December 2026 UTC, 319.** [HR319 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/recover319.md) and [finite controls](../../../../../research/mass-gap/ym4d-20261215/followup/recover319.py) recover heat and purity at the original period by projecting the central density from the full population Gram. For any fixed inverse power at logarithmic running the degree can stay $O(\beta)$ per link. The same matrix data synthesize the long reference in TR319. Raw empirical projection takes negative values for every list below (5). On RC270 a different estimator uses $e^{O_D(V)}$ independent central pairs at fixed confidence. **Decision.** Retire uncorrected empirical Haar projection. Test the full fourth trace at (2) or the pressure trial at (3) and confront rare slow signs. The absolute lower, interacting match and unique limiting vacuum are open.
+
 **31 December 2026 UTC, 319.** [LS319 (1a)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/signed319.md) with [finite controls](../../../../../research/mass-gap/ym4d-20261215/followup/signed319.py). On PR176i and the specified inputs a detector on $N$ links loses at least $e^{-CN}$ in squared optimal one-step prediction on the whole centered input space, uniformly in ambient volume on the given range. For thick rectangles (2) improves the exponent on the stronger signed inputs. **Decision.** Localize a slow sign only with decoder error below (3). The fixed-start slab path pays volume by ES314. For (5) estimate the lower tail of the maximum reverse likelihood after both starts are forgotten, initially at area times a polynomial in the coupling. A forward information bound can miss the cost even on a reset chain. This does not exclude delocalized slow states or prove the physical margin.
 
 **31 December 2026 UTC, 319.** [TR319 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/triangle319.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/triangle319.py). A common third row on a single enlarged circle removes the extra leading marginal cost uniformly at $p\asymp b^{3/2}$. At $p/b\to c\ge1$ finite, the sharp general coefficient on the shifted log heat is $1/2+1/(2c-1)$. Rare states with growing multiplicity attain it, without Wilson structure. **Decision.** Stop trying to improve the same-period coefficient by positivity alone. Attack the absolute population lower on one true crossing via a common positive decomposition, with the full thermal and stationary normalizations and explicit erasure cost. A compact physical margin, total interacting match and simple limiting vacuum are still open.
@@ -656,6 +658,9 @@ lease_until: 2026-12-31T12:16:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: HR319 on the ordinary positive Wilson crossing, with RC270 for its separate empirical estimate -> unshifted heat and purity from population moments and deterministic raw sign failure
+- open: lower bound HR319 (2) or (3) at physical scale
 
 - argued: LS319 on the stated rectangle and harmonic switch inputs -> support-dependent loss and a sweep inequality
 - open: lower bound the weighted probability in LS319 (5) for every potential slow input without assuming a sector
@@ -2768,6 +2773,8 @@ lease_until: 2026-12-31T12:16:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Challenge HR319 at the many-link Taylor tail, cyclic norm comparison, independent product synthesis, negative region and volume cancellation for empirical variances.
 
 - Rebuild LS319 on the wider band in (1a), the two midpoint frames and seams in (2), and the reverse likelihood and tilt in (5).
 

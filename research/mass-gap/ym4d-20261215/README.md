@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**31 December 2026 UTC, 319.** [HR319](followup/recover319.md) and [controls](followup/recover319.py) recover the original-period heat and purity from central population moments. Raw empirical projection can force a negative density. The physical lower remains open.
+
 **31 December 2026 UTC, 319.** [LS319](followup/signed319.md) and [controls](followup/signed319.py) localize the conditional prediction loss to the observed links. A full sweep still needs a reverse likelihood estimate. The finite-support result permits globally encoded slow states.
 
 **31 December 2026 UTC, 319.** [TR319](followup/triangle319.md) and [exact checks](followup/triangle319.py) remove the leading extra product-reference cost at a prescribed longer period. A family of rare excited levels attains the general coefficient for any fixed period ratio. The physical lower is open.

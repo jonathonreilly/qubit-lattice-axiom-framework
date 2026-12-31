@@ -443,3 +443,38 @@ This uses the whole energy set of Axis. No such match,
 price bound or physical Rotation has been proved. Next
 eliminate the field calibration from the test by comparing
 consecutive spatially averaged lattice readings.
+
+## 19:03 UTC · Relative test and converse
+
+[Ratio](../lean/oblique/WilsonShearRatio.lean) and
+[Drop](../lean/oblique/WilsonShearDrop.lean) passed. Write X(n,j)
+for the bare β² times the absolute shear pair of Product on
+refinement n at time t(n,2^j). Ask whether for each sufficiently
+late j, at arbitrarily fine n,
+
+    256 (j+2) X(n,j+1) ≤ (j+1) X(n,j).
+
+Here n can depend on j and the comparison itself has no Z.
+Adjacent only needs a common nonnegative multiplier sequence
+for each pair of scales, allowed to change between pairs.
+With those limits, the test forces (j+1) R(j)^8 M(R(j)) to
+decrease on the tail. This suffices under Rotation with D ≥ 6
+and the curl identification. No division by a lattice value.
+
+[Atom](../lean/oblique/WilsonShearAtom.lean),
+[Edge](../lean/oblique/WilsonShearEdge.lean) and
+[Equivalence](../lean/oblique/WilsonShearEquivalence.lean)
+passed individually. If the law is nonzero and positive
+energies are ≥ δ almost everywhere, then
+M(2r) ≤ exp(−rδ) M(r). A possible term at zero costs at
+most V(t) for every late t, arbitrarily small by half.
+Thus a gap and support in the Axis energy set imply the
+comparison for every sufficiently fine n at each late j.
+Together these are an equivalence conditional on the stated
+inputs. Corrected exponent rewrites, theorem arguments and
+division monotonicity in the course of verification.
+
+Next bound the ratio from finite Wilson positivity alone.
+Can even separated readings be proved nonincreasing when
+the spatial geometric law is widened as well? What is the
+cost of changing that law without advancing time?

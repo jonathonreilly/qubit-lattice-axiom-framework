@@ -19,6 +19,7 @@ ORDER = (
     "Mixed", "Rates", "Envelope", "Exclusion", "Tail",
     "Sharp", "Comparison", "OrderScale", "SignCheck",
     "Propagation", "Extremum", "RatioLimit", "PressureLimit", "Sparse", "Extraction",
+    "Counting", "Aspect", "WilsonCount", "OneBox", "CountRate",
 )
 
 
@@ -60,14 +61,21 @@ def build():
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("work", type=Path, help="new directory for Check.lean and Check.log")
-    work = parser.parse_args().work.resolve()
+    parser.add_argument("--memory", type=int, help="optional Lean memory limit in MiB")
+    args = parser.parse_args()
+    command = ["lean"]
+    if args.memory is not None:
+        if args.memory <= 0:
+            parser.error("--memory requires a positive number of MiB")
+        command.extend(["-j1", f"-M{args.memory}"])
+    work = args.work.resolve()
     source, expected = build()
     work.mkdir(parents=True, exist_ok=False)
     (work / "Check.lean").write_bytes(source)
     print("source", sha256(source).hexdigest(), flush=True)
     log = work / "Check.log"
     with log.open("wb") as out:
-        result = run(["lean", "Check.lean"], cwd=work, stdout=out, stderr=out)
+        result = run([*command, "Check.lean"], cwd=work, stdout=out, stderr=out)
     data = log.read_bytes()
     print("log", sha256(data).hexdigest(), flush=True)
     result.check_returncode()

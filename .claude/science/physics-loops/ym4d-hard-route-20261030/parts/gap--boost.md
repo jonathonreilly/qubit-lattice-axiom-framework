@@ -140,3 +140,38 @@ axiom reports used the same three axioms. Final log suffixes in order
 4eudfui5, cb1hm14o, v_1wxzos, xxj4cusi, 2n9b0ryh and x4gsikpa.
 Fixed a namespace, real-to-complex coercions and a set-membership
 conversion in failed builds. No independent provider check.
+
+## 23:58 UTC · Derivative estimates from finite time windows
+
+In the previous step the last derivative still needed a bound. It can
+now be derived from growth of the original charge. Use one width r = n+1
+and an operator B on the Hilbert space, for example a fixed time smear
+with a bounded energy input projection. Write τ_t B = T(t) B T(−t).
+[Orbit](../lean/oblique/ChargeOrbit.lean) constructs the normalized
+average M on [0,r] via its integral on each vector. Strong continuity
+suffices. [Boundary](../lean/oblique/ChargeBoundary.lean) proves that
+the derivative at t=0 of T(t) M(B) − M(B) T(t) is
+
+    δB = (τ_r B − B) / r.
+
+The two endpoint intervals contribute a norm at most 2 |t| ‖B‖
+before division by r. This justifies the derivative on the moving
+input T(t)x. [Average](../lean/oblique/ChargeAverage.lean) proves
+that k averages have kth derivative δ^k B, bounded by
+(2/r)^k ‖B‖. [Preserve](../lean/oblique/ChargePreserve.lean) keeps
+any constant real-linear reading of two columns on [0,kr],
+including both orders in the commutator.
+
+[Window](../lean/oblique/ChargeWindow.lean) gives spectral exclusion
+from a charge B_n with norm o(r^k), a translation identity throughout
+[0,kr] for each fixed test and all sufficiently large n, and the
+vanishing low corner. A bound C r^4 permits k=5. This power is
+motivated by a first spatial moment in three dimensions. Establishing
+it for actual bounded-input representatives is still open.
+The window statement has an exact finite identity on an expanding
+interval. The earlier weak limit is another sufficient hypothesis.
+
+The five Lean runs passed, 20 reports with the same axiom set. Log
+suffixes 1dac4ame, n5xmonah, kjdf3xrv, ru8ywkjo, z5n1_cgp.
+Failed drafts exposed real versus complex scalar actions, an integral
+rewrite mismatch and a limit lemma name. Cleaned up a linter warning.

@@ -147,3 +147,26 @@ give G(d+qt)≤G(N−2s). This controls all increments from just one
 plane without a factor proportional to its area. T still depends on
 the lattice. Next attach the mark to the plane and pass to the
 weighted curvature sum.
+
+## 08:39 UTC · A nonlinear trial and its loss
+
+[Halves](../lean/oblique/WilsonPlaneHalves.lean),
+[Marks](../lean/oblique/WilsonPlaneMarks.lean) and
+[Optimal](../lean/oblique/WilsonPlaneOptimal.lean) passed with 13
+reports. Corrected the block namespace, a residue cast and implicit
+projection arguments. Let X=M(−a)−M(−b) for the transverse mark M.
+For trace bounded by one and times a,b≥5 satisfying Ready and
+max(a,b)+2≤t, take the conditional mean g of X on all links
+based at time zero. For H+qt+2s≤N and q≥1,
+
+    0 ≤ q (C(2a)−2C(a+b)+C(2b)−evidence(g)) ≤ 256 T.
+
+The lower and upper estimates concern actual finite periodic Wilson
+expectations. The full forward half prediction has the stated norm
+squared by reflection. Orthogonality identifies its loss on the plane
+with the squared difference of predictions. The conditional inequality
+for any observation of absolute value ≤M on [−t,0] gives 4 M² T/q.
+Here |X|≤8. The plane trial attains the maximum over continuous wall
+tests, even at zero energy. This does not show the maximum is positive.
+Next sum over the grid and identify a sufficient scale condition for
+the error to vanish.

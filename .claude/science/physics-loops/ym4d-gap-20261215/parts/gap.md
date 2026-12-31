@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-t317-lead
-lease_until: 2026-12-31T10:18:07Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-t318-lead
+lease_until: 2026-12-31T11:18:18Z
 
 ## State of attack
+
+**31 December 2026 UTC, 318.** [CW318 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/window318.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/window318.py). For fixed window radius $w$, integer $r\to\infty$ with $r=o(b)$, the log loss of the four-window affinity at period $b$ lies between the central log purity cost at $b$ and $1+8w/r$ times that cost at $b-6w-2r$. Uniform in side and coupling. **Decision.** Keep the windows even for GA30 at tiny purity. Test the entire simultaneous Gram with the true Wilson measure, without a cap on the change of density. The comparison alone passes with hidden slow states. The absolute .79 lower, total interacting match and unselected vacuum remain open.
 
 **31 December 2026 UTC, 317.** [PS317 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/score317.md) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/score317.py). At $s=2b$, $b/m\to B$, $\beta\asymp\log m$, test $E H\ge .85$ for every admissible bounded polynomial in the four fixed-width windows at $d=b/2$, $K=20$, $M=1$. It suffices for the ordinary .79 seed. A passing seed implies the polynomial test at a sufficiently large fixed multiple of its size on UD311. The upper fails at growing early lags on ES314 and in the compact-coordinate massless test. **Decision.** First test $G-5uu^\top\succeq0$ for the entire odd polynomial span in (5) on two independent Wilson circles. This drops the pointwise constraint. Keep all mixed terms on the true law, including poorly conditioned directions. A proof insensitive to the lag is excluded. Compare TM317 on the remaining complex tail. Unselected vacuum simplicity, nontrivial total identification and the physical upper remain open.
 
@@ -640,6 +642,9 @@ lease_until: 2026-12-31T10:18:07Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: CW318 on the ordinary normalized Wilson transfer -> relative window cost even at exponentially small central affinity
+- open: prove the absolute compact purity lower on an interacting matched trajectory
 
 - argued: CT315 and OT315 given exact conditional samples -> full two-cycle comparison with paid replication and a restricted lower on that cost
 - open: estimate CT315 (6) on the matched Wilson trajectory after integrating all intermediate rows
@@ -2728,6 +2733,8 @@ lease_until: 2026-12-31T10:18:07Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Reconstruct CW318 at both four-cycle placements, the direction of the relative entropy, and the change of physical time at fixed side.
 
 - Audit CT315 at both orientations, normalization, tensor contraction after deleting loops and the pilot tail. Test OT315 under the tilted pair law and arbitrary prespecified assignments.
 

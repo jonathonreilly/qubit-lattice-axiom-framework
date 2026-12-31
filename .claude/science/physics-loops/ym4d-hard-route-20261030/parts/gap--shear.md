@@ -531,3 +531,26 @@ period argument. Next test the geometric ratio itself on
 the earlier comparison matrices. A limit of the argument
 at a single doubling must be distinguished from the
 behavior of the actual refining Wilson sequence.
+
+## 19:13 UTC · Comparison result for the actual choice of weights
+
+[Density](../lean/oblique/WilsonShearDensity.lean) independently
+lower bounds the geometric square mass by 1/(2t+1) by summing
+the difference of squares of (t+1)w and its shifted t w.
+[Filtered](../lean/oblique/WilsonShearFiltered.lean) uses the
+previous tensor covariances, with parameter d and the three
+geometric weights of length t. Let X(t) be the negative pair
+at time t. Then [Slow](../lean/oblique/WilsonShearSlow.lean)
+and [Window](../lean/oblique/WilsonShearWindow.lean) give
+
+    2d t³ X(t) ≤ 1,     2d t³ X(2t) ≥ 1/216
+
+for t ≥ 2, d ≥ 32t and 2t < N. Hence X(t) < 256 X(2t).
+For arbitrary L and period ratio choose d=32L+1 and even N
+larger than both 4L and ratio times L. A single covariance
+fails every such test on 2 ≤ t ≤ L. This is a limitation of
+the matrix estimates. It is neither a Wilson example nor a
+matched continuum law. Individual builds passed after sum
+simplification, power arguments and unused binder fixes.
+Next isolate how much more decay is already forced by the
+continuum shell slope and relative matching.

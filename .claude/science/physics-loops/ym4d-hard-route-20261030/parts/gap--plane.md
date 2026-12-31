@@ -595,3 +595,38 @@ put rᵢ=xᵢ⁻¹. For every a>0 approximate_trace gives
 
 The family is independent of the volume. This argument leaves
 its coefficient cost unspecified.
+
+## 09:42 UTC · A temporal plaquette
+
+[Edge](../lean/oblique/WilsonPlaneEdge.lean),
+[SpatialCost](../lean/oblique/WilsonPlaneSpatialCost.lean),
+[Multiplier](../lean/oblique/WilsonPlaneMultiplier.lean),
+[Projection](../lean/oblique/WilsonPlaneProjection.lean),
+[Combination](../lean/oblique/WilsonPlaneCombination.lean),
+[Face](../lean/oblique/WilsonPlaneFace.lean) and
+[FaceLimit](../lean/oblique/WilsonPlaneFaceLimit.lean) passed with
+nineteen reports. Made the group and matrix types explicit after
+a reduction timeout, fixed lattice arithmetic, real coercions and
+the qualified bill. All 65 modules together passed with 187 reports.
+
+Use SU(2), N=8q, β>0. Take a face at any x on the near plane X
+at 5, oriented (i,2) with i=0 or 1 and 2 the time direction. The
+walls specify all outgoing links at their origins. Rotating the
+spatial link by r multiplies the loop y by r on the left. The
+other affected terms of the forward half are spatial faces on
+X. Thus exp(β(τ(ry)−τ(y))) is the forward half ratio times a
+correction measurable on X bounded by C. Projection commutes
+with this correction. For f the plaquette energy, face_le gives
+
+    ℓ = E[(E[f|X,Y]−E[f|X])²]
+      ≤ 8 a² + 2 (number of terms) (∑ cᵢ²) C² D′
+
+when D′ bounds the corresponding d for all the rotations.
+vanishing and scaled show that for every fixed β>0, w real
+and tolerance ε>0, eventually in q we have w² ℓ < ε uniformly
+in those sites and orientations. This controls one layer. It
+does not estimate correlations at long physical distances.
+
+Next bound the coefficient cost. If a uniform approximation
+fails at a point, try a fixed step in the direction of the
+residual. The decrease of D should pay for the step count.

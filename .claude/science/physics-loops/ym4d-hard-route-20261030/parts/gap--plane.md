@@ -1286,3 +1286,49 @@ i<2 is bounded by 3. It reads the patch for every radius ≥1.
 Fixed cast and subgroup elaboration issues, a partition function
 rewrite and a local abbreviation. A process status query was
 unavailable during the longer check. The Lean exit was successful.
+
+## 11:07 UTC · Polynomial radius at variable coupling
+
+[Residual](../lean/oblique/WilsonPlaneResidual.lean),
+[Secant](../lean/oblique/WilsonPlaneSecant.lean),
+[AngleBound](../lean/oblique/WilsonPlaneAngleBound.lean) and
+[Component](../lean/oblique/WilsonPlaneComponent.lean) pass individually.
+Take the plane at coordinate x₂=5 and the temporal face at its
+specified point in directions (i,2), i=0 or 1. Let v be any of
+the three nonscalar SU(2) coordinates in the chosen frame. Write
+
+    R = (I − P_s) P_{X,Y},   a = β t.
+
+P_s reads the outgoing links of the spatial patch on X. For
+β≥1 and 0<160a≤1, f is the positive half ratio multiplied by
+the spatial correction. It equals the exponential of β times
+the change of the single normalized temporal face trace. Then
+
+    |a v − (f−1)| ≤ 5 a²,    E[(R f)²] ≤ 9 d_s.
+
+Indeed the correction passes through both projections. Use R1=0,
+E[(R u)²]≤4 ‖u‖∞² and the quadratic bound of the preceding entry.
+For q≥3 and s=2q+3<N this gives
+
+    E[(R v)²] ≤ 200 a² + 18 · 51360 √(110592 β/q).
+
+For any ε>0 take a=min(1/160,√(ε/200)) and t=a/β with nonnegative
+cosine. Remove ε to get Tangent.component_bound. No scaling
+hypothesis enters this inequality.
+
+[ScaleChoice](../lean/oblique/WilsonPlaneScaleChoice.lean),
+[Schedule](../lean/oblique/WilsonPlaneSchedule.lean) and
+[Shrinking](../lean/oblique/WilsonPlaneShrinking.lean) pass individually.
+Given integer L>1, K→∞ and g² K log L → A>0, eventually
+1≤β=1/g²≤(2 log L/A) K. Fix any natural k. With q=K^(4k+2),
+
+    (2q+3) L^(−K) → 0,    E[(R (K^k v))²] → 0.
+
+The latter bound is O(1/√K). Tangent.shrinking_patch gives
+both ε bounds for every outer volume exponent m≥0 at once,
+with opposite planes in N=2 L^(m+K). This consequence assumes
+the scaling of g. It concerns a gauge-covariant plaquette in a
+frame one layer from a plane. The scalar trace, the physical
+stress normalization and prediction over a fixed physical time
+remain open. Fixed simplification, an extra tactic and a
+reciprocal inequality in the small-angle and scaling proofs.

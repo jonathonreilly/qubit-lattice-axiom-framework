@@ -532,3 +532,33 @@ Next extend to products of moves without a separation condition
 or a new packing argument. The compensated action on wall functions
 f is g times f after the change. It preserves the norm. Approximate
 each g by its conditional mean. Check growth in the number of moves.
+
+## 09:33 UTC · Words on the near plane
+
+[Isometry](../lean/oblique/WilsonPlaneIsometry.lean),
+[Clamp](../lean/oblique/WilsonPlaneClamp.lean),
+[Compose](../lean/oblique/WilsonPlaneCompose.lean),
+[Word](../lean/oblique/WilsonPlaneWord.lean) and
+[Volume](../lean/oblique/WilsonPlaneVolume.lean) passed with 13
+reports. Removed unused conditions on the site for preservation
+of support, corrected a division lemma and targeted a power rewrite.
+
+Consider a sequence of n changes at arbitrary sites of X. Let T be
+their composition. Each step maps f to g(f∘T_step) on the two walls.
+Its isometry follows from E[R|X,Y]=g² and the change of variables
+formula for true R. The near-plane approximation replaces g by
+E[g|X] at each step. Its supremum after n steps is at most (1+C)^n.
+Under the same conditions as above fixed_volume gives the following
+comparison for the resulting estimate f_n, even for overlapping sites
+
+    q ( E[(S(TX,Y)/S(X,Y) − f_n(X))²] )²
+        ≤ (4(1+C)²)^(2n) 12800 β C².
+
+uniform_limit proves convergence to zero for fixed n and β. No
+uniformity as n and β grow is asserted. Next try to remove the
+artificial source. For a temporal SU(2) plaquette in the first
+layer, rotating the spatial link multiplies the half weight by a
+factor on X times a ratio of exponentials of the trace. Seek
+uniform approximation of the trace by those ratios, with coefficients
+independent of N. This would directly cover a physical insertion,
+still at one lattice step.

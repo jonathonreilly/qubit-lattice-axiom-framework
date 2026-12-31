@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**31 December 2026 UTC, 320.** [IS320](followup/selection320.md) and [exact tests](followup/selection320.py) constrain local selection and its extra information cost. The global alternative ranks one longer-period row against independent shorter-period rows. A fixed physical advantage remains open.
+
 **31 December 2026 UTC, 320.** [DT320](followup/diagonal320.md) and [finite controls](followup/diagonal320.py) sharpen the two-power diagonal comparison. One complete row can suffice with the full partition retained. The conditional sum at physical separation is open.
 
 **31 December 2026 UTC, 319.** [MC319](followup/marks319.md) and [controls](followup/marks319.py) add a common normalized comparison for stationary connector readings. Matching across cutoffs and interacting totality remain open.

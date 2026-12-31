@@ -89,13 +89,15 @@ def trial(b0, b1, d, r, c, s):
     direct = sum(root(prod(raw[x, y] for x in (u, v) for y in (w, z)))
                  for u, v, w, z in product(pairs, repeat=4))
     assert direct <= hi and lo <= direct + 256*eps
-    for n in range(1, T-2):
+    for n in range(1, T-1):
         assert J(n, log_lower)+J(n+2, log_lower) > 2*J(n+1, log_upper)
     j = d//2
     assert J(d, log_lower) > J(t, log_upper)
-    assert J(t, log_lower) > J(T, log_upper)-log_lower(Z(T))/2
+    assert J(t, log_lower) > J(T, log_upper)
     assert J(j, log_upper)-J(T-j, log_lower) < log_lower(Z(2*j)/Z(T))
-    assert J(T-j, log_upper) < J(T, log_lower)+log_lower(Z(T-j)/Z(T))
+    assert J(T-j, log_upper) < (Q(j, d)*J(T-d, log_lower)
+                               + Q(d-j, d)*J(T, log_lower))
+    assert J(T-j, log_upper) < J(d, log_lower)
     assert p(j)[0, 0] > p(2*j)[0, 0]
     if (b0, b1) == (2, 4):
         assert J(j, log_lower) > J(T, log_upper)+log_upper(Z(2*j)/Z(T))
@@ -103,7 +105,7 @@ def trial(b0, b1, d, r, c, s):
     assert log_lower(mix_lo/Z(T)) > -2*gap
     assert log_upper(Z(T)/lo) < 4*gap-log_upper(Z(T)/Z(T+4*a))
     assert J(d, log_upper)-J(d+a, log_lower) < (
-        Q(a, d-j)*(log_lower(Z(2*j)*Z(T-j))-3*log_upper(Z(T))/2))
+        Q(a, d-j)*log_lower(Z(2*j)/Z(T)))
 
 
 def controls():

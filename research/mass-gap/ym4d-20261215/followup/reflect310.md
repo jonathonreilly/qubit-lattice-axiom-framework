@@ -12,7 +12,7 @@ $$
  D_t-\Delta_0-\Delta_1
  &\le -\log A\le-\log A_{\rm ex}\\
  &\le D_t+4(J_d-J_{d+a})-(G_T-G_{T+4a})\\
- &\le D_t+\frac{4a}{d-j}\left(G_{2j}+G_{T-j}-\tfrac32 G_T\right). \tag{1}
+ &\le D_t+\frac{4a}{d-j}\left(G_{2j}-G_T\right). \tag{1}
 \end{split}
 $$
 Also $-\log A_{\rm ex}\ge D_t$. Errors are additive on the **log** scale, including for exponentially small affinities. For $a=o(t)$ and $j=\lfloor d/2\rfloor$, $G_{2j}=o(t/(1+a))$ suffices for the exact excess to vanish. We have no such earlier Wilson heat bound at the interacting tuning.
@@ -58,17 +58,17 @@ Combining with (2), (3) and the upper on $B(g,g)$ proves the middle bound in (1)
 
 ## 3. Bounding the lag change
 
-For $1\le n\le T-3$,
+For $1\le n\le T-2$,
 $$
  J_n+J_{n+2}-2J_{n+1}
  = I_T(X_0;X_n\mid X_{-1},X_{n+1})\ge0 .
 $$
-With fixed exterior rows $w,z$ the bridge likelihood ratio to its conditional product is $p_n(x,y)p_{n+2}(w,z)/(p_{n+1}(x,z)p_{n+1}(w,y))$. Taking logs and integrating gives the identity. Thus $J_d+J_{T-d}\ge2J_t$ by convexity. Relative entropy of the two-row density $p_d p_{T-d}/Z_T$ against $p_{T-d}^2/Z_{2(T-d)}$ gives $J_d-J_{T-d}\ge G_T-G_{2(T-d)}\ge0$. Hence $J_d\ge J_t$.
+With fixed exterior rows $w,z$ the bridge likelihood ratio to its conditional product is $p_n(x,y)p_{n+2}(w,z)/(p_{n+1}(x,z)p_{n+1}(w,y))$. Taking logs and integrating gives the identity. At $n=T-2$ the two exterior rows coincide. Condition on that one row and use $p_T(w,w)$ for the denominator of the bridge law, giving the same formula. Thus $J_d+J_{T-d}\ge2J_t$ by convexity. Relative entropy of the two-row density $p_d p_{T-d}/Z_T$ against $p_{T-d}^2/Z_{2(T-d)}$ gives $J_d-J_{T-d}\ge G_T-G_{2(T-d)}\ge0$. Hence $J_d\ge J_t$.
 
-Relative entropy of $p_j p_{T-j}/Z_T$ against $p_j^2/Z_{2j}$ gives $J_j-J_{T-j}\le G_{2j}-G_T$. Positivity as an operator gives $p_{T-j}(x,y)\le\sqrt{p_{T-j}(x,x)p_{T-j}(y,y)}$. Both row marginals are $p_T(x,x)/Z_T$. Relative entropy of this marginal against $p_{T-j}(x,x)/Z_{T-j}$ yields $J_{T-j}\le J_T+G_{T-j}-G_T$. Mutual information of opposite rows is $2J_t-2J_T+G_T\ge0$. Therefore
+Relative entropy of $p_j p_{T-j}/Z_T$ against $p_j^2/Z_{2j}$ gives $J_j-J_{T-j}\le G_{2j}-G_T$. Convexity up to the diagonal endpoint gives $J_{T-j}\le (j/d)J_{T-d}+(1-j/d)J_T$. In fact $J_t\ge J_T$. Write $h(x)=\sqrt{p_T(x,x)/Z_T}$ for the unit square root of the row marginal. The affinity of the opposite-row law $p_t^2/Z_T$ with its product of marginals is $\langle h,R^t h\rangle/\sqrt{Z_T}\le 1/\sqrt{Z_T}$. Jensen on the log likelihood ratio, as in [GP309 §2](gaussian309.md), now gives $2J_t-2J_T+G_T\ge G_T$. Consequently $J_{T-j}\le J_d$, since both $J_{T-d}$ and $J_T$ are at most $J_d$. Therefore
 $$
  J_d-J_{d+a}\le \frac{a}{d-j}(J_j-J_d)
-             \le\frac{a}{d-j}(G_{2j}+G_{T-j}-3G_T/2),
+             \le\frac{a}{d-j}\left(G_{2j}-G_T\right),
 $$
 using convex slopes for the first inequality. The case $a=0$ is immediate. This proves (1).
 
@@ -78,6 +78,6 @@ For independent replicas the log bounds multiply by their count. At $s=2t$, $t/m
 
 A reversible two-state control of eigenratio $\rho$ has $Z_t=1+\rho^t$ even when one stationary mass tends to zero. For $\rho=e^{-1/m^2}$ at $t/m\to A_0>0$, (1) with $a=o(t)$ forces $-\log A_{\rm ex}\to\log2$. Erasing all records gives zero cost and violates the small cross ratio premise. For $\rho=e^{-c/m}$ and $c>0$ the exact cost tends to $\log((1+e^{-c A_0})^2/(1+e^{-2c A_0}))$, below threshold for sufficiently large $A_0$. The even massless oscillator control of OR263 §5 fails the purity condition by its heat excess above $1/9$. No Wilson cell comparison is assumed on that control. No interacting identification, unselected vacuum simplicity or physical gap follows here.
 
-The finite runner caught an erroneous shortcut in the first derivation. One cannot use $p_j(x,y)\le\sqrt{p_{2j}(x,x)p_{2j}(y,y)}$. On the diagonal a nonzero mode of ratio strictly between zero and one gives the opposite strict inequality wherever it is visible. The rare two-state example also violates $J_j\le J_T+G_{2j}-G_T$ before the additional term $G_{T-j}-G_T$ in §3.
+The finite runner caught an erroneous shortcut in the first derivation. One cannot use $p_j(x,y)\le\sqrt{p_{2j}(x,x)p_{2j}(y,y)}$. On the diagonal a nonzero mode of ratio strictly between zero and one gives the opposite strict inequality wherever it is visible. The rare two-state example also violates $J_j\le J_T+G_{2j}-G_T$ in the intermediate argument. Convexity through the returning row avoids this comparison completely.
 
 The reflection comparison is related to David Conlon and Joonkyung Lee, [Finite reflection groups and graph norms, §3, (8) and its fixed-edge calculation](https://arxiv.org/pdf/1611.05784#page=6). Their cut duplicates one coloring across a vertex separator. Our layers are coupled by positive operator kernels, so we verified (3) directly. Main code and open PR searches combining Wilson, Hellinger, reflection and band or Wilson, Dobrushin and cells returned no matches. No priority is claimed.

@@ -5,6 +5,8 @@ lease_until: 2026-12-31T04:17:00Z
 
 ## State of attack
 
+**31 December 2026 UTC, 310.** [EC310 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/code310.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/code310.py), with [RB310 (1) sharpened at the returning row](../../../../../research/mass-gap/ym4d-20261215/followup/reflect310.md) and [updated enclosures](../../../../../research/mass-gap/ym4d-20261215/followup/reflect310.py). On logarithmic running and $s\ge cm$, a deterministic record of log alphabet $O(s^3\log s)$ costs $O((\log s)/M+e^{-3s^3 b})$ times the interval loss for any centered late unit, and $O(s^{-2})$ additive upper error on log heat via the two-band swap. The earlier-heat error for the reverse bound now uses only $G_{2j}-G_{2t}$. **Decision.** Retire rare large temporal displacements as the sole hiding place on the compact cube. Bound the retained table including rare small-displacement cells. Known estimates still allow a nearly frozen sign there. No interacting totality, vacuum simplicity or positive physical lower edge follows.
+
 **31 December 2026 UTC, 310.** [RB310 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/reflect310.md) and [rational enclosures](../../../../../research/mass-gap/ym4d-20261215/followup/reflect310.py). The two finite-band log costs differ from $D_t$ by at most the explicit cell and earlier-heat errors, even for exponentially small affinities. A rare two-state example breaks a shorter lag estimate. The extra term is retained. **Decision.** Keep one common pair of bands and attack its full log cost. At compact aspect a bounded earlier log heat already makes the exact-band excess vanish, but it is unproved. A collapsing level still costs $\log 2$ in the normalized two-state control. The interacting identification, full loss and simple vacuum remain open.
 
 **31 December 2026 UTC, 310.** [FB310 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/band310.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/band310.py). Cells of diameter $1/(4\sqrt\beta)$ in each of two bands of $O(\log s)$ rows suffice for the heat lower test on swap affinity with $O(s^{-2})$ additive log cost. In stationary time the lost variance for **any** normalized survivor at lag $M$ is bounded by $O((\log s)/M)$ times its interval loss. **Decision.** Stop seeking a hidden mode confined entirely to finer residues at compact aspect. Seek the full band affinity above $41/50$ with fixed slack on $s=2t,\ t/m\to A_0>0$, or GA30.5 plus vacuum control. A sign visible in the labels can still collapse, even with arbitrarily small packet overlaps. The Wilson upper, interacting total match and simple unselected vacuum are open.
@@ -552,6 +554,9 @@ lease_until: 2026-12-31T04:17:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: EC310 given FB310 and the OM308 one-link comparison -> deterministic cost truncation uniform over normalized waits
+- open: Establish a uniform upper on the retained array cost giving OR263, or GA30.5 with separate vacuum control.
 
 - argued: RB310 on FB310 and the positive normalized row kernels -> two-sided cost of observing bands
 - open: Prove the ordinary band cost threshold, or the early sublinear bound with separate control of the zero space.
@@ -2564,6 +2569,8 @@ lease_until: 2026-12-31T04:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check EC310 erasure on the tilted path with two endpoint amplitudes and a rare normalized sign. Check RB310 convexity through time T with coincident exterior rows.
 
 - Check RB310 on asymmetric widths, the two reflections, the entropy signs in the lag bound and a mode of small stationary mass.
 

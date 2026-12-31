@@ -1240,3 +1240,49 @@ At fixed β the radius now depends just on accuracy, independently
 of N subject to fit. At varying β the exponential price remains.
 This proves spatial localization of the source prediction. It
 does not bound the physical decay of the transverse stress pair.
+
+## 10:56 UTC · Pair opposite small rotations
+
+A finite patch at a price exponential in β might be very large
+in physical units. Try to remove that price for the tangent
+coordinates of an SU(2) time plaquette at its first layer.
+Apply opposite rotations on one spatial leg with sine t and
+cosine √(1−t²). Each deficit is nonnegative. The combined test
+2−R₊−R₋ should have norm ≤ C β² t² for β≥1 and 160 β t≤1.
+The linear terms cancel. Charge the combined test directly using
+the entropy argument, then divide by (βt)² after correcting the
+two-wall ratio by its purely spatial factor. Seek a bound on
+q times the squared mean-square prediction error of coord_j
+(j=1,2,3) by a constant times β, keeping the finite patch. This
+targets individual frame coordinates. It would give neither the
+scalar coordinate nor a bound on correlations at physical depth.
+
+## 11:01 UTC · Quadratic cancellation without a β exponential
+
+[Symmetric](../lean/oblique/WilsonPlaneSymmetric.lean),
+[JointCost](../lean/oblique/WilsonPlaneJointCost.lean) and
+[TwoMoves](../lean/oblique/WilsonPlaneTwoMoves.lean) pass. The
+simultaneous changes now use 1+δ(2−R₊−R₋). Each of the two
+differences integrates to zero against the density times the
+other factors, by separation. The trial deficits are both
+nonnegative. Thus q d_s² ≤ 110592 |β| B² holds for the first
+change alone if |2−R₊−R₋| ≤ B everywhere. B must be positive.
+
+[Leg](../lean/oblique/WilsonPlaneLeg.lean),
+[Angle](../lean/oblique/WilsonPlaneAngle.lean),
+[SignedChange](../lean/oblique/WilsonPlaneSignedChange.lean),
+[Quadratic](../lean/oblique/WilsonPlaneQuadratic.lean) and
+[Localize](../lean/oblique/WilsonPlaneLocalize.lean) pass. For
+a rotation of a single outgoing SU(2) link write t>0 for the
+sine, and require a nonnegative cosine. The trace is cyclic and
+invariant under inversion. Each affected plaquette can be oriented
+starting with that link. Its trace changes by (cos−1) τ ± t v,
+v a coordinate. Each change is bounded by 2t. The sum of opposite
+changes is bounded by 2t². Summing over at most 80 faces gives
+160t and 160t². For β≥1, 160βt≤1, the two exponential remainders
+are bounded by (160βt)² each. Hence B=51360(βt)² works.
+The spatial correction for a temporal face with first direction
+i<2 is bounded by 3. It reads the patch for every radius ≥1.
+Fixed cast and subgroup elaboration issues, a partition function
+rewrite and a local abbreviation. A process status query was
+unavailable during the longer check. The Lean exit was successful.

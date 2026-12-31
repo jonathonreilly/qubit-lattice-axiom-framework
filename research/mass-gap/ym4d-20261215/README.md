@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**31 December 2026 UTC, 319.** [MC319](followup/marks319.md) and [controls](followup/marks319.py) add a common normalized comparison for stationary connector readings. Matching across cutoffs and interacting totality remain open.
+
 **31 December 2026 UTC, 319.** [SL319](followup/labels319.md) and [checks](followup/labels319.py) use two randomized labels on a single short Wilson circle to compare all later multiples. The stated inputs give relative control of every survivor. Severe entry deletion fails, and the absolute diagonal test is open.
 
 **31 December 2026 UTC, 319.** [HR319](followup/recover319.md) and [controls](followup/recover319.py) recover the original-period heat and purity from central population moments. Raw empirical projection can force a negative density. The physical lower remains open.

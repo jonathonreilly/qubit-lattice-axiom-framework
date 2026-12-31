@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
 lead: OpenAI/gpt-6.3-astra/max gap-20261215-t319-lead
-lease_until: 2026-12-31T12:16:00Z
+lease_until: 2026-12-31T12:14:00Z
 
 ## State of attack
+
+**31 December 2026 UTC, 319.** [MC319 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/marks319.md) and [finite checks](../../../../../research/mass-gap/ym4d-20261215/followup/marks319.py). Keeping a mark on one ordinary connector supplies stationary readings through a common positive normalization. The population error is uniform for bounded marks on this connector. Empirical bounds require a prescribed family and independent validation paths. A physical connector can require a long period. **Decision.** At [SL319 (13)](../../../../../research/mass-gap/ym4d-20261215/followup/labels319.md), keep all paths in both powers and seek a set of diagonal indices carrying nearly all of the second moment with small first moment. A bound on the selected diagonals alone must still include the full denominator. In parallel test convergence and a nonzero connected Gram across two cutoffs with the same MC319 marks. An invisible sign survives every restricted-family comparison. No absolute physical loss, total nontrivial interacting match or simple unselected limiting vacuum has been proved.
 
 **31 December 2026 UTC, 319.** [SL319 (1)–(13)](../../../../../research/mass-gap/ym4d-20261215/followup/labels319.md), [source applications](../../../../../research/mass-gap/ym4d-20261215/followup/labels319.md#7-source-comparisons) and [checks](../../../../../research/mass-gap/ym4d-20261215/followup/labels319.py). One common list of independent short-circle pins and two conditionally independent labels on another ordinary circle give the full spectrum comparison (2), RMS at most $4Z_l/\sqrt r$. At $b=4l+4$ one table reaches all later multiples. On SH170i its stated log counts are $o(s^3)$ at logarithmic running. With SH318b this retains even the relative loss of every true survivor after arbitrary waits. Deleting to $r^{2-\xi}$ entries fails for fixed $\xi>0$ at these scales. **Decision.** At $s=2t$, $t/m\to B_*>0$, $k=2\lfloor t/(2b)\rfloor$, attack (13) using diagonals of both complete powers. Seek a coordinate set with $m_0^4-(a_0^2-m_0^2)^2/2\ge(.79^{1/4}+2d_k)^4$. Drop only labels expensive at $k$ and negligible at $2k$, keeping the full denominator. A collapsing sign fails the required purity and can still pass the GA30 log budget. The physical margin, interacting total match and simple limiting vacuum remain open.
 
@@ -660,6 +662,9 @@ lease_until: 2026-12-31T12:16:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: MC319 on SL319 with the specified approximation and gap inputs -> common stationary comparison of bounded connector marks and delayed Grams
+- open: nonzero convergent total interacting family across cutoffs and the compact SL319 (13) lower
 
 - argued: SL319 on the ordinary normalized Wilson transfer, with SH170i for the stated log counts and SH318b for relative losses -> short-circle label bounds, adaptive deletion limits and diagonal purity test
 - open: the absolute diagonal estimate SL319 (13) or the complete ordinary fourth-to-second comparison at physical lag
@@ -2778,6 +2783,8 @@ lease_until: 2026-12-31T12:16:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Challenge MC319 at the conditional marked quotient, orientation, top-vector sign, dependence of the empirical marks and the required connector length for the physical Grams.
 
 - Challenge SL319 at the common denominators, the two conditional label coins, the variance in (5), polar embedding, time-uniform normalization, adaptive deletion and diagonal trial. Check single-list dependence and sparse empirical failure.
 

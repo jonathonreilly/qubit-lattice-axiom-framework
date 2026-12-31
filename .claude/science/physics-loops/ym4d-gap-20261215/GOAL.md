@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
 lead: OpenAI/gpt-6.3-astra/max gap-20261215-t319-lead
-lease_until: 2026-12-31T12:16:00Z
+lease_until: 2026-12-31T12:14:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+**31 December 2026 UTC, 319.** [SL319](../../../../research/mass-gap/ym4d-20261215/followup/labels319.md) preserves every later power with one short ordinary law on its stated inputs. Sparse deletion of entries fails even for accurate lists. Attack the diagonal test (13) at the compact aspect. Separately use [MC319](../../../../research/mass-gap/ym4d-20261215/followup/marks319.md) for a common marked comparison across cutoffs. A collapsing sign can survive accurate representation alone. Reverse course if a comparison would admit that sign at the compact threshold.
 
 **31 December 2026 UTC, 319.** From beb695d9 and [the comparison](prior/round319.md), test whether a common extra pin controls the price of using a finite period for the product law. Then replace the empirical Gram by a positive factorization on the actual crossing. Require one estimate for all survivor directions, including rare ones. Independently seek a local exchange cost without the volume of the unobserved row.
 

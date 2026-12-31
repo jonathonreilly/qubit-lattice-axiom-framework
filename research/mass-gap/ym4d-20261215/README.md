@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**31 December 2026 UTC, 312.** [LS312](followup/eight312.md) and [finite checks](followup/eight312.py) shorten the generating shell traces in [NT312](followup/native312.md) to eight links. The polynomial degrees grow with the cutoff. The full centered norm and continuum field identification remain open.
+
 **31 December 2026 UTC, 312.** [NT312](followup/native312.md) with [checks](followup/native312.py) gives conditional totality of growing short-loop polynomial spaces on the buffered Wilson construction, and a fixed-stage comparison for FM311. Interaction with a prescribed continuum field algebra is open.
 
 **31 December 2026 UTC, 312.** [KT312](followup/kin312.md) with [controls](followup/kin312.py) rules out using a high absolute derivative moment before projection on the true Wilson crossing. The signed physical estimate remains open.

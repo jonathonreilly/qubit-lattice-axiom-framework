@@ -5,6 +5,8 @@ lease_until: 2026-12-31T06:17:00Z
 
 ## State of attack
 
+**31 December 2026 UTC, 312.** [LS312 §§1–4](../../../../../research/mass-gap/ym4d-20261215/followup/eight312.md), [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/eight312.py) and [NT312](../../../../../research/mass-gap/ym4d-20261215/followup/native312.md). Single and pair traces of incident squares and two six-link triangles per vertex suffice on the cubical three-sphere. Every walk has length at most eight. The shared squares determine edge rotations using the second singular value, with uniform conditional inverse moments. At each fixed physical box and delay all polynomial orders through the growing degree cap give the NT312 centered compression, including rare bounded-raw-norm sequences. **Decision.** Test its largest centered return at the SH229 lag after the depth limit against $C e^{-cK^2}$, $c>0$ independent of $K$. Keep [PC312 (7)](../../../../../research/mass-gap/ym4d-20261215/followup/positive312.md) for the full cutoff test and [KT312 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/kin312.md) on projected gradients. The ordinary margin, native interacting identification, simple limiting vacuum and physical edge remain open.
+
 **31 December 2026 UTC, 312.** [NT312 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/native312.md) and [exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/native312.py). A common map from the Wilson interior to polynomials in shell traces of at most 18 links preserves the whole buffered generating class and both centered cycle roots under SH229. On FM311 the mixed Gram error vanishes at fixed stage before increasing the stage, with the exponential coefficient cost retained. **Decision.** Keep all cutoff-dependent products and the actual shell marginal metric. Test the largest centered return at the physical separation, including rare families. This does not identify a prescribed continuum algebra or establish interaction, vacuum simplicity or a physical gap.
 
 **31 December 2026 UTC, 312.** [KT312 (2)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/kin312.md) and [exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/kin312.py). With either JK311 preparation and $r/\beta\to\infty$, the local raw derivative bound exceeds $1.01$ in limiting $L^r$, and even the smaller patch with the global Lipschitz norm exceeds $1.001$. The reciprocal estimate (5) rules out certifying the heat through absolute moments of raw derivative transports in the original metric, including bounded fractional compositions. **Decision.** Retire that input. Keep the projected signed product (4) and the actual integrated spectrum JK311 (8). Neither obstruction rules out physical contraction. The physical Wilson margin, interacting totality and simple limiting vacuum are open.
@@ -582,6 +584,9 @@ lease_until: 2026-12-31T06:17:00Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: LS312 given NT312 and its reflected inputs -> eight-link trace generation and centered shell test
+- open: Establish exponential loss on the entire growing polynomial space, or the ordinary compact margin, on one total interacting match.
 
 - argued: NT312 on the Wilson specification, SH229 for buffered spans and replicated roots and FM311 for the signed column -> generation by polynomials of bounded-length shell traces
 - open: Prove uniform loss across the polynomial spaces, and identify the total space with an interacting continuum construction.
@@ -2640,6 +2645,8 @@ lease_until: 2026-12-31T06:17:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check LS312 on the two triangular determinants, the private edges conditional on all off-shell links, the maximum-volume basis and the second singular value under transport.
 
 - Check NT312 on the role of frame determinants, the center cocycle, uniform conditional tails, the exterior-shell posterior, and polynomial compression before the replica limit.
 

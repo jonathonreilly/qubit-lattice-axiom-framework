@@ -5,6 +5,8 @@ lease_until: 2026-12-31T00:18:30Z
 
 ## State of attack
 
+**31 December 2026 UTC, 305.** [SA305 (1), separate primary readings and replication tests](../../../../../research/mass-gap/ym4d-20261215/followup/simultaneous305.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/simultaneous305.py). Under PP305's uniform pinned cost $\epsilon$, a fixed $p$-dimensional source space pays at most $16(p+1)\epsilon$ in first bad probability and $32p\epsilon$ in expected sum of squared conditional correlations before that stop. The worst direction can change after every prefix, with no dependence on their number or dimension. **Decision.** At $M/m\to A>0$, $\beta\asymp\log m$, $s\ge2M$, test CA304's reciprocal matrices to remove the fixed source-space restriction for one current link against the full opposite box. Preserve the conditional singular tail and use the same squared survivor through all reveals. The last-bit example still permits hidden slow modes outside the box. The full interval loss, GA30.5, nontrivial total interacting construction and unselected simple vacuum remain open.
+
 **31 December 2026 UTC, 305.** [TR305 §§1–4](../../../../../research/mass-gap/ym4d-20261215/followup/thick305.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/thick305.py). An observed path with compact **comparator** heat, pointwise circle domination and vanishing two-ended Hellinger cost admits hidden normalized thick readings with a simple limiting vacuum and either a positive or zero lower edge. The full hidden heat diverges. A renewal control needs order $wd$ in BP302 at fixed leading coefficient using the entropy and decoding premises alone. **Decision.** Do not transfer the single-row inference to thick records with different facing rows. Attack the two arrivals at the same facing row, or use actual Wilson spatial information. The interacting match and unselected vacuum still require separate estimates.
 
 **31 December 2026 UTC, 305.** [RW305 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/reflected305.md) and [controls](../../../../../research/mass-gap/ym4d-20261215/followup/reflected305.py). Square roots of the two section Grams retain their boundary data at every fraction of one period. A positive SH170i limiting coefficient would force distinct excited levels in shrinking windows of a single doubled circumference transfer at each large width. **Decision.** Seek a fixed fractional lower on the heat deficit or a missing reflected window at matched aspects. The estimate alone neither improves the power nor excludes hidden slow states. Keep the all-history physical test of PP305.
@@ -494,6 +496,7 @@ lease_until: 2026-12-31T00:18:30Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+- argued: SA305 on PP305 -> simultaneous prediction and posterior normalization for a chosen source space. Open: remove the source dimension and cover all histories.
 - argued: TR305 for reversible chain comparisons -> limits of thick-record inference and sharp order of the BP302 duration cost on entropy premises. Open: Wilson same-facing-row bound and vacuum uniqueness.
 - argued: RW305 on US169i, MT169i and RE180i, with SH170i and SC170i for the limiting test -> an aspect-dependent spectral constraint. Open: improve actual heat decay.
 - argued: PP305 on DB305, TA305 and joint PR176i -> fixed-time local prediction under adverse pins, simultaneous early histories and tree-connected first cubes. Open: collective history sum and relative physical loss.
@@ -2475,6 +2478,7 @@ lease_until: 2026-12-31T00:18:30Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+- 31 December 2026 UTC. Independently challenge SA305 at arbitrary source priors, the square-root likelihood of each prefix, adaptive coefficient choices and the counterexamples to replication.
 - 31 December 2026 UTC. Reconstruct TR305 at the trace normalization, disjoint decoding, uniform collar control, inverse moment and centered zero projection. Distinguish comparator heat from full heat.
 - 31 December 2026 UTC. Check RW305 at the two junction pin measures, singular band norms, positivity on copies and the common spectator and width quantifiers.
 - 31 December 2026 UTC. Check PP305 at discrete-to-continuous interpolation, movement of the pin chart, measure-valued derivatives, the square-root fiber bound and the entrance to each rooted cube.

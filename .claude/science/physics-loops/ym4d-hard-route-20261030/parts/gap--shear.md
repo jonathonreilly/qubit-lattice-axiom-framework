@@ -235,3 +235,37 @@ E[Z²] ≤ 1036802, by the fourth moments and the pointwise cost
 at small β. The finite range concerns Z only. It says nothing
 by itself about the range of physical correlations. Next use
 Z in the comparison across the reflecting wall.
+
+## 18:35 UTC · Spatial and four-dimensional estimates
+
+[Restriction](../lean/oblique/WilsonShearRestriction.lean),
+[Spatial](../lean/oblique/WilsonShearSpatial.lean),
+[Reverse](../lean/oblique/WilsonShearReverse.lean),
+[Slice](../lean/oblique/WilsonShearSlice.lean),
+[Torus](../lean/oblique/WilsonShearTorus.lean) and
+[Cube](../lean/oblique/WilsonShearCube.lean) passed.
+First builds needed a reduction under a lambda, a qualified name
+and two unused-instance fixes.
+
+P=β D g is the forward contribution. Z+P is an upper arm
+function and reflects to Z−P. For all c on the spatial slice
+time zero, the same statement holds for sums of translates.
+Thus E[(Σ c_x P_x)²] ≤ E[(Σ c_x Z_x)²]. A coordinate reflection
+gives the other orientation with reversed sign on g. Reassembling
+all terms, for any even N=2B>0 and β≥0, write F(c)=Σ c_x F_x.
+
+* For spatial c, β² E[F(c)²] ≤ 335923848 Σ c_x².
+* For arbitrary spacetime c, β² E[F(c)²] ≤ 10749563136 Σ c_x².
+* For spatial c and 8≤t≤B,
+  (t−7) β² |E[F(c) τ_t F(c)]| ≤ 2687390784 Σ c_x².
+* Take equal weights summing to one on a t by t by t
+  spatial cube. Then for 14≤t≤B,
+
+      t⁴ β² |E[F(c) τ_t F(c)]| ≤ 5374781568.
+
+All hold for the full clover in (29) with the stated convention.
+Smearing changes the test. Even granting a match of this average
+at physical distance R=t a, multiplying by a⁻⁸ still costs a⁻⁴.
+A scale invariant upper bound would itself leave the problem of
+strict improvement at large R. Test next whether the power four
+comes from a loose last step or from missing Wilson information.

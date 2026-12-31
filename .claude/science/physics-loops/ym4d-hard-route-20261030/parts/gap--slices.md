@@ -1378,3 +1378,61 @@ d≥6. No uniformity in m of matching and no thermal estimate or
 relative far-wall bound is needed. The required one-plane
 surplus is open. It is a quantitative large-distance condition,
 not established by the three binary examples or the upper bounds.
+
+## 01:29 UTC · Which plane trials can work?
+
+At 939eeee9e try the affine span of spatial plaquette energies on
+time zero, with coefficients and offset depending on cutoff and i.
+Start with a gauge-invariant spatial function g. For distance 2d
+try to bound the square of its mixed reading by C(d) times the
+ordinary autocorrelation of g at separation 2d, by projecting both
+functions on the walls d and H+d. For an affine sum use the SU(2)
+coercivity bound from [ResponseVariance](../lean/oblique/WilsonResponseVariance.lean)
+in the denominator. Test whether even optimal linear weights with
+K active plaquettes lose all power if K times the individual
+centered autocorrelation times (1+640|β|)² vanishes. This is a
+hypothesis to investigate, not a proved cutoff rate.
+
+## 01:34 UTC · Price of affine tests
+
+[SpatialTest](../lean/oblique/WilsonSliceSpatialTest.lean) and
+[SpatialPair](../lean/oblique/WilsonSliceSpatialPair.lean)
+verify the reflection estimate for any continuous g reading only
+spatial links based at time zero. Even gauge-dependent g is allowed.
+Use the projection on [d,H+d], which is gauge invariant by depth
+separation. It depends on the two walls and is fixed under reflection.
+With A_g(t)=E[g(0)g(t)] and 3≤d≤H−3,
+
+    E[g(0) M_{−2d}]² ≤ A_g(2d) corr(2d).
+
+[Affine](../lean/oblique/WilsonSliceAffine.lean),
+[SpatialFaces](../lean/oblique/WilsonSliceSpatialFaces.lean),
+[AffineGrid](../lean/oblique/WilsonSliceAffineGrid.lean) and
+[AffineLimit](../lean/oblique/WilsonSliceAffineLimit.lean)
+specialize to SU(2). Take g_i affine in spatial plaquette energies
+on D_i at time zero. Let A_p be the autocorrelation of the
+centered energy of plaquette p. For the fixed-plane criterion,
+
+    V_i = 38400(1+640|β|)² Σ_{p∈D_i} [A_p((i−1)a)+A_p((i+1)a)],
+    T ≤ C_1 Σ U_i V_i.
+
+This holds uniformly in all coefficients and offsets. No cutoff
+hypothesis is needed for the finite bound. At fixed m≥3, assume
+dyadic stress matching with Z(p,3)>0. If each V_i tends to zero,
+then eventually every such trial in the available room gives
+T < 72 S. It suffices that the weighted sum converges to a number
+x with x Z(p,0) < 72 H_8 Z(p,3). This limits the linear approach
+under an explicit extra condition. I have not proved the decay
+of the individual autocorrelations at a sufficient rate.
+
+[Independent check](../checks/oblique_affine.py) enumerated a
+binary Markov chain observed through K noisy sensors with independent
+noise of variance one, sensor signal s. Six coefficient and offset
+choices for each of 16 cases. All exact checks passed in affine.log.
+Preflight and lock passed, priority change denied. Uniform centered
+weights capture fraction K s²/(1+K s²) of the squared predicted
+difference in this example. Terms can add coherently even with
+independent local noise. No inference to Wilson. The six individual
+Lean files and AffineBatch passed with 16 reports. Corrected the
+direction of a gauge transformation in the first draft, disambiguated
+identifiers and made the test summand explicit. See suite-affine.log.

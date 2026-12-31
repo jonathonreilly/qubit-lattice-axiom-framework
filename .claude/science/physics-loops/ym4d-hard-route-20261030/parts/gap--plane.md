@@ -823,3 +823,29 @@ unmarked thermal partition functions. It has no rate uniform as
 t or β diverge. Next connect to the actual mark at negative lags
 and the curvature sum, paying attention to time reversal of the
 outgoing links on the wall.
+
+## 10:13 UTC · The actual transverse mark
+
+At fixed depth the abstract cylinder proof now applies to the Wilson
+observable in the curvature test. A gauge change supported at the tips
+of the outgoing time links erases the dependence of the projected mark
+on those links (Invariant). Reflection therefore fixes the projection
+(Reflect). Same and Offset compare the two prediction norms under
+reflection and translation. In Match, the squared norm read on the two
+opposite planes is exactly C(2a) − 2C(a+b) + C(2b). The difference
+between this and the best single-plane evidence equals the extra
+prediction variance of the positive-lag difference based at 5+a and
+5+b. Corners implements the four orientations and their corner averages
+as a fixed continuous reader with all slots in [5,t+6] for 3 ≤ a,b ≤ t.
+
+Cylinder.lags (Transverse) bounds that difference times any fixed w²
+by any positive tolerance for all sufficiently large q with N = 8q,
+uniformly over these lags at fixed positive β and fixed t. Individual
+Lean checks passed on the seven modules (17 axiom reports). During
+development I fixed implicit casts in the modular arithmetic and
+removed an unused instance, an extra rewrite and a redundant abel.
+
+The divisibility condition misses the contract boxes, whose half-period
+is odd. Next handle the remainder in the entropy comparison, then take
+the volume limit on a fixed physical grid. No estimate uniform as the
+grid or β grows has been inferred here.

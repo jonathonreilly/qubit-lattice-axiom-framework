@@ -23,6 +23,7 @@ ORDER = (
     "RankBound", "RankRate", "LogRank", "CountPhysical",
     "SeparateTop", "Minorant", "GaugeMean", "WilsonGap",
     "Square", "CubeMoment", "GaugeMatch", "GaugeUpper", "Strong", "FixedRank",
+    "Mismatch", "Alternating", "Toll", "Near", "FactorLimit", "Pointwise",
 )
 
 

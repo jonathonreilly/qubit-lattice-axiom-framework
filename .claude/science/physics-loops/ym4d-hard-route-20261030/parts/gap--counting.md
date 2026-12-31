@@ -269,3 +269,119 @@ so the square sum of the other ratios is ≤ 1/35. Each ratio
 is ≤ 1/6 by the hyperplane argument, giving S(3) ≤ 1/210.
 ShortSteps.Double.lattice propagates this. The logarithmic counting
 result now also holds up to 1/80. All rates here are in lattice units.
+
+03:20 UTC. Pushed 7c8b68adb0. Minus1 and Minus2 exposed inference and
+timeout issues in the SU(2) compactness argument, and simplification
+of matrix products in the wrong order. Minus3 checked propagation of
+a square cost δ to total cost δV/2. Minus4 passed after separating
+the general compactness proof. The mixed gauge integral is at most
+exp(−βδV/2). A neighborhood of identity gauges has product mass p^V
+for fixed p>0 and costs at most δV/4 on both diagonals. Hence for
+large β the diagonal exceeds the mixed integral by a factor at least
+exp(βδV/8). The spatial weights cancel in a product of four entries.
+This controls every pointwise factorization by arbitrary p(u) q(v).
+
+Try a sharper proof. The sum of the squares (2a−b−c)² and
+(2d+b−c)² on each real and imaginary component of four unitary
+matrices should give δ=1. This also avoids a non-explicit minimum.
+
+03:24 UTC. Minus5 passed the explicit square cost with no diagnostics.
+The matrix identity uses the vanishing mixed terms at a signed square.
+A separate hand check is to view SU(2) as unit quaternions. Then
+halfTrace(x y⁻¹) is the Euclidean inner product and the signed sum of
+the four inner products is at most ‖b+c‖ + ‖c−b‖ ≤ 2√2. The four
+losses sum to at least 4−2√2 > 1. This checks the constant by a
+different inequality, outside Lean. Replay7 is testing the integrated
+proof including a mesh estimate. The prediction on cubes of side
+2n is r ≤ 2 a^k whenever 3k ≤ n³. Here r is the lower multiplier in
+r K(u,v) ≤ p(u) q(v) ≤ 2 K(u,v) and a is the lattice spacing.
+
+
+## No-Go Discipline Gate
+
+**N1.** ATTEMPTED. For every sufficiently large real β and every
+spatial box with even first side ≥ 2, seek real functions p and q
+on slices and a nonnegative r with r K ≤ p q ≤ 2 K everywhere for
+the ordinary SU(2) one-step Wilson kernel. The functions can depend on
+β and on the box. [compare_four and rank_one_limit](../lean/Thermal/FactorLimit.lean)
+bound r by 2 exp(−βV/8), V the vertex count. This single family
+includes normalization, distinct left and right factors, and the
+relative-error estimate |K−p q| ≤ θ K for 0 ≤ θ < 1 with r = 1−θ.
+
+**N2.** One inequality quantified over that family. No conjunction of
+independent failure conditions. The spacing estimate is downstream.
+
+**N3.** Source and premise scan. No assumption on the functions beyond
+the inequalities. The fixed neighborhood has positive mass by the
+open-set property of Haar measure in [Near](../lean/Thermal/Near.lean).
+The mention of registered primitives and the absence of a presumed
+converse above are scope notes. The mesh consequence separately uses
+the stated blocking and calibration hypotheses.
+
+**N4.** No previous negative witness is used. In particular
+[the older B2 estimate](../library/gap-crux-skeleton-max.md#42-lemma-b2-a-gap-bound-that-does-not-see-the-magnetic-term-proved-from-hopfs-theorem)
+at lines 202–205 bounds a cross-ratio *above* for a finite-volume
+spectral estimate. This argument bounds one *below*. The parity model
+in ShortSteps is a different kernel.
+
+**N5.** The estimates concern the entire pointwise kernel. The proof
+uses individual matrix entries, translated squares and the full
+vertex sum. No obstruction asserted for any single excitation, any
+local observable, or a product approximating a longer time interval.
+
+**N6.** The ratios are invariant under spatial reweighting of the two
+arguments by positive functions. A convention for those weights cannot
+affect the estimate. The proof makes no new physical postulate. It
+does not require classifying all other approaches or potential axioms.
+
+**N7.** The alternating slice can have tiny spatial weight. A critic
+could discard it and estimate an integrated square residual for a
+multiple-step transfer kernel against an optimized product, using
+the top eigenfunction. [Square](../lean/Thermal/Square.lean) illustrates
+the relevant squared-norm estimate. The objective is to make the
+normalized excited trace small at a time proportional to inverse mesh.
+No pointwise hypotheses on all slices would be available then.
+That objection defeats any inference to failure of the gap, while
+the four entries remain compulsory for the stated pointwise family.
+
+**N8.** Searched the research tip 7c8b68adb0. Among 314 no-go ledgers
+no hit for pointwise product or rank-one comparison, minorization or
+one-step kernel in the targeted search. Among the 39 docs matching
+the discipline's generic negative terms the five rank-one matches
+concern finite-dimensional measurements or projectors. The pack
+does discuss cancellation of spatial weights, including B2 above and
+[the multi-step proposal](../library/gap-agy-solve2-argon.md)
+at lines 126–155. The latter changes the integration and the time
+step. No previous impossibility or priority claim is inferred from
+this search. Review state remains author only.
+
+
+03:26 UTC. Replay7 passed with 350 axiom reports and the unchanged
+79 warnings. Lean 4.33.1. SHA256
+
+- Check.lean a21b10ee3079c6262558a1b0d59a8e2cc2d911765948d542833df4b3d4d05a1b
+- Check.log e219abc49af73a46b98ddba405418ac30fdf1e3206d19d28f337a6263d32197b
+
+[calibrated_factor](../lean/Thermal/Pointwise.lean) verified r ≤ 2 a^k
+for all positive n, cube side 2n, 3k ≤ n³ at late cutoffs. This uses
+β ≥ log(1/a)/3 and the vertex count 8n³. In particular r ≤ 2 a⁹
+on all even sides ≥ 6. Cached scope report from the Replay7 axiom
+log and the author assessment of the quantifiers, N5
+
+```
+per_element: entry_square bounds one real matrix component in the frustrated square
+per_site: square_toll checks one translated square at every vertex of the box
+per_mode: checked and not executed — no spectral mode estimate in this comparison theorem
+per_block: total_toll sums the signed square costs on a periodic spatial box
+lattice_wide: rank_one_limit bounds the pointwise product for the entire one-step kernel
+```
+
+The scoped result is an upper estimate. No PR, forensic validator or
+independent audit run. No campaign-wide impossibility asserted.
+
+Next test an averaged quantity. Look at a pair of periodic cylinders
+before and after exchanging their ends. Centre shifts of a whole pair
+of slices preserve its direct weight. If at least one shift forces
+a positive action on the crossed pair, can this bound the ordinary
+partition ratio below at fixed size as β grows? Need the true
+ordinary transfer integral and a uniform cost over endpoint choices.

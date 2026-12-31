@@ -3,7 +3,8 @@
 **The mass gap remains open.** The results here concern the centred
 SU(2) action density on the fixed-observable extraction. They do not construct
 the fields in the [full contract](../../library/cmtev-contract-r8.md).
-The [work log](../../parts/gap--thermal.md) records attempts and diagnostics.
+The [pressure log](../../parts/gap--thermal.md) and the
+[counting log](../../parts/gap--counting.md) record attempts and diagnostics.
 
 ## The large-volume limit
 
@@ -218,10 +219,60 @@ cutoffs would give the scalar gap at rate $m>0$. These assertions
 use different quantifiers on the rate. There is no proof that this
 loss ever occurs, or that a gap requires it.
 
+## Counting excited states
+
+On a cube of side $b$ let $N_b(E)$ count excited ratios at least
+$e^{-E}$ with multiplicity. For $\beta>0$ at which the rate set is
+bounded, [counting_iff](CountRate.lean) characterizes $d>r$ for any
+$r\ge0$. It suffices and is necessary to find one integer $t\ge800$
+with $2r\le t^2$ and, for $C=\lceil288\beta+2\rceil$,
+
+$$
+e^{-k} N_{t+1}((k+1)/t) \le \frac{e^{-rt}}{2^{21}Ct^6}
+\qquad (k=0,\ldots,Ct^3-1).
+$$
+
+The number of inequalities is finite. Proving them still requires
+bounds on the Wilson spectrum. [WilsonCount](WilsonCount.lean)
+controls the omitted tail by a short trace and [Aspect](Aspect.lean)
+changes the three spatial sides from $t+1$ to $2t$.
+
+Alternatively take a positive integer $s$ such that on some cube of
+side $2n$, $n\ge\max(800,36s)$, one has
+$1+N_{2n}(E)\le e^{sE}$ for all $E\ge0$.
+[CountPhysical](CountPhysical.lean) gives $d\ge\log(2)/(2s)$.
+Along the extraction with richness, $a_j s$ is bounded *below*
+by a positive constant for every such choice at late cutoffs.
+An **upper** bound $a_j s\le\log(2)/(2m)$ infinitely often would
+prove the scalar gap at $m>0$ and uniqueness of its vacuum.
+No such upper bound has been proved here.
+
+## Direct Wilson kernel estimates
+
+* At each $\beta>0$, [finite_ratio](WilsonGap.lean) bounds every
+  excited ratio on a valid spatial box of $V$ sites by
+  $(1-e^{-3\beta V})/(1+e^{-3\beta V})$. This tends to one as $V$ grows.
+* For $0<\beta\le 1/80$, [strong_gap](Strong.lean) gives a gap of at
+  least $\log(5/3)/3$ in lattice units on **every** periodic spatial
+  cube of side at least six. Six edge matchings and Haar symmetry
+  control the one-step kernel at side six. Its excited trace at time
+  three is at most $1/210$. The [doubling argument](../ShortSteps/Double.lean)
+  propagates the estimate. The calibrated $\beta_j$ diverge.
+* For sufficiently large $\beta$, [rank_one_limit](FactorLimit.lean)
+  bounds the quality of any pointwise product comparison on boxes
+  with even first side at least two. If
+  $rK(u,v)\le p(u)q(v)\le 2K(u,v)$ for the one-step kernel and all
+  slices, with $r\ge0$, then $r\le 2e^{-\beta V/8}$.
+  [calibrated_factor](Pointwise.lean) gives $r\le 2a_j^k$ at late
+  cutoffs on every cube of side $2n$ for integers $n>0$, $k\ge0$
+  with $3k\le n^3$. The proof compares the identity slice with
+  alternating centre signs. It gives no upper bound on the gap.
+
 ## Replay
 
-Run `python3 -B replay.py /path/to/new-directory` from here with the lab
-Lean wrapper. The directory receives the entire generated source
+Run `python3 -B replay.py --memory 10240 /path/to/new-directory` from here
+with the lab Lean wrapper. The optional limit is in MiB and selects one
+thread. The default ran out of memory on this build. The directory receives the entire generated source
 `Check.lean` and the unmodified `Check.log`. The script appends all local
 proofs in order to the pinned [ShortSteps bundle](../ShortSteps/bundle.py),
 which omits unfinished Stage0 roadmap declarations. Its

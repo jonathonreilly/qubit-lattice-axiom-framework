@@ -1313,3 +1313,68 @@ H_i=∏_{j=−3}^3 (i+j). A strict weighted surplus over 72 times
 the signal should bound its dyadic sum by the entry at the start.
 Try to use a local test on the aligned difference and avoid any
 estimate on F. Check the critical power and the cutoff endpoints.
+
+## 01:23 UTC · Fixed-plane controls at 4980b2b82
+
+Use unit a=shell c 0 and C_i=corr(2ai). Measure Q_i by
+the squared correlation with M_{−(i−1)a}−M_{−(i+1)a} of any
+continuous trial observable on time zero divided by its second
+moment. Then Q_i should be at most the curvature above. Write
+S=Σ H_i C_i and T=Σ U_i Q_i from 5 through 2^m. Test
+m(T−72S)≥L S for arbitrarily large L and m, frequently in the
+cutoff at each fixed m. The telescoping identity should give
+T−72S ≤ 9! C_4. Thus a fixed positive surplus ratio suffices
+and even a ratio falling slower than 1/m may work.
+
+[Exact controls](../checks/oblique_curvature.py) on periodic
+binary transfers with one spin as the test and the critical
+sequence i^(−8) with full curvature. The first expectation that
+the critical case would approach from above failed at m=3,
+52.56 instead of over 72. Checked the terms and corrected that
+sign in the diagnostic. All seven critical lists gave less than
+72. For rates 1/2, 2/3, 4/5 the final ratios at m=8 were about
+80.010, 72.659, 72.020. Identities, upper and lower bounds by
+exact fractions, printed ratios rounded. Logs curvature.log and
+curvature-control.log. Both preflights and locks passed, priority
+change denied. No Wilson premise inferred.
+
+## 01:27 UTC · One-plane criterion verified
+
+[Curvature](../lean/oblique/WilsonSliceCurvature.lean),
+[CurvatureSum](../lean/oblique/WilsonSliceCurvatureSum.lean),
+[CurvatureWall](../lean/oblique/WilsonSliceCurvatureWall.lean),
+[CurvatureGrid](../lean/oblique/WilsonSliceCurvatureGrid.lean),
+[CurvatureRate](../lean/oblique/WilsonSliceCurvatureRate.lean) and
+[CurvatureGap](../lean/oblique/WilsonSliceCurvatureGap.lean).
+Individual Lean checks and CurvatureBatch passed with 16 reports,
+suite-curvature.log. Fixed sum endpoints, a namespace ambiguity,
+a normalization of the first spacing and an explicit power bound.
+
+This works for any of the second countable gauge models with
+continuous cyclic inversion-symmetric normalized trace, any β.
+For each i take g_i continuous, reading only the links based at
+time zero. Define
+
+    X_i=M_{−(i−1)a}−M_{−(i+1)a}
+    Q_i=E[g_i X_i]²/E[g_i²]    (zero if the denominator vanishes).
+
+Translation and projection put the numerator on the common
+walls. The Hankel identity bounds Q_i by the centered second
+difference of C_i at stride a=shell c 0. No prediction appears
+in the inputs of the test. All correlations are bare. For
+n=2^m, m≥2, and room at m+1, the exact estimates are
+
+    T−72S ≤ 362880 C_4 − (U_{n+1} C_n − U_n C_{n+1}) ≤ 362880 C_4,
+    Σ_{k=0}^m 256^k C_{2^k} ≤ 65793 C_1 + 32768 S.
+
+The first uses the degree-nine polynomial, the second the
+blocks (2^k,2^{k+1}] and monotonicity. For L arbitrarily large,
+for arbitrarily large m at that L, require that frequently along
+the cutoff some g_i give L S ≤ m(T−72S) with room. This would
+contradict Dyadic.obstruction in a gapless theory. Curvature.gap
+checks that implication assuming the same dyadic matching,
+FaceRay data, curl identification and rotation estimate with
+d≥6. No uniformity in m of matching and no thermal estimate or
+relative far-wall bound is needed. The required one-plane
+surplus is open. It is a quantitative large-distance condition,
+not established by the three binary examples or the upper bounds.

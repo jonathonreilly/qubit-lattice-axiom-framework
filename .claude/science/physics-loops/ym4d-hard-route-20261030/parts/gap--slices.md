@@ -1510,3 +1510,83 @@ stationary transfer properties verified here. It says nothing against
 a bound using the particular plaquette action, spatial locality, or
 other continuum input. Each individual chain has strictly positive
 transitions. The comparison does not construct a continuum field.
+
+## 01:49 UTC · Test all affine sources at once
+
+At cb1c7d691 all 472 source hashes matched manifests, 1541 distinct
+axiom reports, 393 new in 128 modules. All new batches replayed,
+128 imported together with 60 signatures checked. See audit-reset.log,
+replay-reset.log, all-reset.log and import-reset.log.
+
+The 01:34 test loses one price per plaquette. A bound by the
+variance of a single plaquette averaged along a time line would
+retain that loss, prohibitive for sources covering a spatial box
+of fixed physical size. Try instead to bound the largest eigenvalue
+of the full Wilson plaquette covariance from above by a fixed number
+of zero-momentum susceptibilities on even sublattices. This would
+complement Response.regression. No bound on the susceptibilities is
+assumed for the finite estimate. For a source of one orientation,
+cut across coordinate j, and write it as a sum of translates of
+different functions g_t based in the slice x_j=0. For large even
+separations 2d try to dominate twice each cross term by the sum
+of two autocorrelations. Site reflection puts the autocorrelations
+at 2d for tangent faces but at 2d−1 and 2d+1 for normal faces.
+The odd sum should be bounded above by the even sum by positivity
+of the ordinary square. Pay for short separations by contact terms.
+Iterate along each axis, leaving only sums with constant coefficients
+on selected even sublattices. If successful, average in time before
+testing the marked response. Check normal plaquettes, signs, boundary
+and the alternating mode. Uniform estimates on the resulting
+susceptibilities would still be needed for a cutoff conclusion.
+
+
+## 02:00 UTC · Upper bound for the whole covariance matrix
+
+[Susceptibility](../lean/oblique/WilsonSliceSusceptibility.lean)
+through [SusOperator](../lean/oblique/WilsonSliceSusOperator.lean).
+All 14 new modules passed individually with 36 reports. The fresh
+grouped build and LeanChecker replay passed, 486 files through
+SusBatch. See suite-sus.log and replay-sus.log. Corrected a cast,
+a sum over the two parities and the orientation reversal. Explicit
+evaluation of translated functions resolved two elaboration timeouts.
+[The diagnostic](../checks/oblique_susceptibility.py) used direct
+integer transfer powers and absolute row sums in products of four
+independent rings. All 16 cases passed, including negative adjacent
+or next-nearest correlations and periods not divisible by four.
+See susceptibility.log. Machine checks and lock passed, nice denied.
+The diagnostic checks the algebra in other measures.
+
+For SU(2), any β and N=2B>0, write P_a for the centered energy
+at the origin with face directions a. Write Q(f)=E[f²] and
+Π_j f for the sum of the B translates by 0,2,…,N−2 in direction j.
+Define
+
+    K = 6 Σ_a Σ_{I ⊆ {0,1,2,3}} 32^(4−|I|) (2/B)^|I| Q(Π_I P_a).
+
+The six directions and sixteen subsets are fixed. Π_I composes
+the indicated operators. In Lean K is Columns.cost, using axis
+order 2,0,1,3. Thus K uses just contacts and susceptibilities
+on even sublattices, including lines and lower-dimensional planes.
+For arbitrary real coefficients b on all plaquettes let f be the
+corresponding centered source. Columns.operator proves
+
+    Q(f) ≤ K ∑ b_p².
+
+For b supported on origins in the time-zero plane the stronger
+Columns.plane_bound proves
+
+    32 Q(f) + (2/B) Q(Π_2 f) ≤ K ∑ b_p².
+
+Opposite site reflections bound the long cross terms at each
+step. There are at most eight short even displacements per axis.
+Each needs two contacts per side, one to pay the cross term and
+one in case the inserted autocorrelation is negative. Separating
+parities costs another factor two. The odd sum is at most the even
+sum by the translation identity for the square of Π_j f. This
+allows both signs of the coupling without link-plane positivity.
+
+This is a finite upper bound for the same covariance as the lower
+bound Response.coercive. Its constants are crude. No volume growth
+estimate for K has been established. Next test whether the reflected
+time autocorrelation at distance 2d is bounded by a multiple of
+K/d times ∑ b_p², then compare with the minimum variance.

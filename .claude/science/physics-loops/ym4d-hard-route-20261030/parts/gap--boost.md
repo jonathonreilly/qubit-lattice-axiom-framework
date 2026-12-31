@@ -89,3 +89,54 @@ A direct derivative of the translation orbit may be unbounded. Instead
 truncate the norm of its spectral multiplier before taking a limit.
 The plan is to use this to estimate the off-diagonal charge from
 a higher time derivative and the separation between two energy sets.
+
+## 23:53 UTC · Time smearing and the spatial generator
+
+[Speed](../lean/oblique/ChargeSpeed.lean) and [Fast](../lean/oblique/ChargeFast.lean)
+use the actual scalar measures of the fixture's projections. The coordinate
+p₀ is the energy. For t nonzero the square of the speed
+‖T(t)x−x‖/|t| integrates the squared rate |exp(itp₀)−1|/|t|.
+The rate is bounded by |p₀|. For x above a, clip the squared rate at
+a². Its integral tends to a²‖x‖² by dominated convergence. This
+gives a lower bound even when x has unbounded energy support.
+
+[Transfer](../lean/oblique/ChargeTransfer.lean) proves the estimate
+
+    (a−b) ‖Q‖ ≤ ‖D‖
+
+if Q acts from energies ≤b to energies >a, 0≤b<a, and
+D is the strong derivative at zero of T(t)Q−QT(t).
+Apply the preceding lower bound to Qx and the upper bound to x,
+then take the operator norm. [Filter](../lean/oblique/ChargeFilter.lean)
+proves for k successive such derivatives, without the input or output
+restriction on Q, with P_u projecting through u,
+
+    (a−b)^k ‖(1−P_a) Q P_b‖ ≤ 2 ‖D_k‖.
+
+[Tail](../lean/oblique/ChargeTail.lean) and [Action](../lean/oblique/ChargeAction.lean)
+apply it to Q = Q_n, a sequence of charges, each defined on bounded
+energy inputs via a bounded extension. At fixed a,b suppose
+P_a Q_n P_b = 0 and ‖D_{k,n}‖ tends to zero at some fixed finite order k.
+Then Q_n x tends to zero for every input through b including the vacuum.
+
+The new premise Action.ward is weak implementation of a spatial
+translation on a family of bounded observables with dense vacuum images.
+For x in the open positive band below b and every shifted observable A_s,
+the derivative of ⟨x,A_s Ω⟩ is the limit of
+
+    i (⟨Q_n x,A_s Ω⟩ − ⟨x,A_s Q_n Ω⟩).
+
+Both terms vanish. Constancy on all translates and density force spatial
+invariance and hence the projection of (0,b) is zero. This proves
+exclude_band under those conditions. Bounded observables with that
+identity are extra input. The unbounded fields of the fixture alone
+do not supply them in this argument. Translation charges would use
+a first spatial moment of a curl and increasingly long compact time
+smears within a causal radius. The terminal derivative and Ward
+identity still need proofs for the physical charges.
+
+All six modules compiled separately without warnings. The 21 selected
+axiom reports used the same three axioms. Final log suffixes in order
+4eudfui5, cb1hm14o, v_1wxzos, xxj4cusi, 2n9b0ryh and x4gsikpa.
+Fixed a namespace, real-to-complex coercions and a set-membership
+conversion in failed builds. No independent provider check.

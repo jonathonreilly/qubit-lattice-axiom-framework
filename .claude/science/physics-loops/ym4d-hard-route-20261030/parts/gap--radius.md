@@ -1637,3 +1637,173 @@ spins agreed with 420 values from the two eigenvalues.
 Strict increase with the second plane at N=32, t=8, q=10000.
 Memory check passed. The OS declined nice. This is a check
 of finite identities in a different model.
+
+## 19:19 UTC · A candidate local lower bound
+
+Pushed cbdbef686. Lean batch PowerReturn passed with kernel
+replay, 14 modules and 29 reports, 1332 and 3836 cumulative.
+142 modules imported together with 382 signatures. Log
+suite-PowerReturn-0ce9b84332f216366902df82549908666c293d98.txt
+SHA-256 cff103fc84368f35e4bcc8dff5780b7383ff2d5bb1d615b4379f2cd435eb7a82.
+
+Proposed route for excluding β→0. Take f at height one.
+Use the spatial 01 plaquette at height zero, denoting its
+trace by χ. Only its fourth link occurs in f. Suppress the
+seam couplings behind a fixed spatial neighborhood of χ
+by extracting terms from the positive reflection expansion.
+Seek control of pairings of f with boundary polynomials in
+the suppressed box at polynomial cost in 1/β. Use the cubic
+Taylor approximation to exp(β times the sum of spatial
+energies at the three unused links). The aim is to cancel
+those spatial interactions through order three. The three
+links then see just their temporal plaquettes to height one.
+Center flips require all three temporal factors. Their first
+powers give the candidate β³ pairing coefficient.
+
+Diagnostic cloverloop.py SHA-256
+e6764e244c291b5f455a542fa1775b05204eaa5fcae70858f4d82a28302b5e04,
+log cloverloop.log. Enumerated 8^5 assignments of quaternion
+units on the four bottom links and the upper 1-link at +0
+(direction zero displacement). Direct edge walks on an
+8-periodic lattice in three seeded backgrounds. Averaged fχ
+times the three temporal traces. Of 32 signed terms just
+b=1, s backward, t,u,v forward survived. Each background
+gave −96/524288 = −3/16384. Memory check passed and nice
+was denied. This finite calculation motivates a direct SU(2)
+proof by a signed frame average. It does not yet prove a
+lower bound for an interacting measure.
+
+## 19:25 UTC · Frame calculation in progress
+
+A separate job has the one-job Lean lock since about
+19:20 UTC. I interrupted four compile attempts before
+discovering that even the version check was queued. Logs
+RadiusFrameMean.ksj120h1, TrialFrameMean.pqsduvgx,
+TrialFrameMean.fm7qsx2c, ExtractFrameMean.f9vxbiuo.
+The sandbox denied ps. Used lsof on the lock. No action on
+the other job. Drafted FrameMean through FrameCoefficient.
+They still require checking.
+
+Use coordinates transported to the height-one frames. In
+cyclic order on the bottom face let U,V,Y,Z denote its four
+positive links after transport. Write P,Q,R,S for the links
+on the top face. Lower trace is τ(U V Y⁻¹ Z⁻¹). The three
+temporal traces are τ(U⁻¹P), τ(V⁻¹Q), τ(Y⁻¹R). The signed
+average over U,V,Y should give τ(P Q R⁻¹ Z⁻¹)/64. Set
+E=Z S⁻¹ and M=P Q R⁻¹ S⁻¹. The resulting trace is τ(E⁻¹ M).
+Contraction with E in the observable and averaging over Z
+should therefore give contraction with M divided by four.
+Only the s backward, b=1, t forward term of f depends on Z.
+Only the u,v forward choice in that term depends on Q.
+Average over Q to get 3/4 and zero for the unwanted terms.
+The coefficient sought is −(1/64)(1/16)(1/4)(3/4).
+
+## 19:26 UTC · How to turn the coefficient into a witness
+
+Proposed derivation below. The analytic steps are unverified.
+It targets sufficiently small positive β with a uniform threshold,
+which may be much smaller than 1/64000.
+
+Let f be the height-one clover. Gauge fix the two seams as
+in LinkPositive. Let S contain the boundary links of χ and
+of all bottom spatial plaquettes meeting its three unused
+links. Its cardinality is bounded independent of N. Select
+all four real coordinates for each such link. Write K for the
+sum of products of these coordinates with their reflected
+values. Set D to the fixed Wilson density with e^(βK) removed.
+Denote the partition integrals by Z and Z_D. Since |K|≤|S|
+for S counted in links, Z_D ≤ exp(β|S|) Z. Reflection positivity
+still holds for D by the same expansion over the remaining
+coordinates. Write I(g,h)=∫D g h∘J against product Haar.
+This form is symmetric and positive on the upper functions.
+For any word P in d selected coordinates,
+
+    Z C(3) ≥ (β^d/d!) I(fP,fP)
+           ≥ (β^d/d!) (∫D fP)² / Z_D.
+
+Indeed the Taylor series in K has nonnegative contributions
+term by term after integration. For a fixed d expand K^d and
+keep one word. This step needs no gauge invariance for P after
+fixing. Gauge invariance was needed to identify the original
+correlation C(3).
+
+Write Y for the sum of spatial energies meeting the three
+unused bottom links. Then D exp(βY) retains only one face
+per such link, namely its temporal plaquette up to layer one.
+With T₁,T₂,T₃ their normalized traces put
+
+    D₀ = D exp(βY−β(T₁+T₂+T₃)).
+
+D₀ is invariant under independent rotations of the three
+unused links. In ∫D exp(βY) fχ, substitute D₀ and replace
+each exp(βTᵢ) by exp(βTᵢ)−1. The subtracted terms integrate
+to zero by the center flip of an unused link. For 0<β≤1
+this gives
+
+    (1/Z) ∫D exp(βY) fχ = (β³/Z) ∫D₀ fχ T₁T₂T₃ + O(β⁴).
+
+Only finitely many factors change. Each exponent is bounded
+by a constant times β pointwise, so the remainder constant
+is uniform. Remove all faces hitting the five varied links
+in the last integral, changing it after division by Z by
+O(β). The remaining density does not depend on any of the five
+links. Left multiplication by each signed frame preserves Haar.
+The background-independent average should give −3/16384
+times the remaining integral of the density, whose ratio to
+Z is 1+O(β). Careful with the fifth link. Before integration
+over Z (the fourth link, unrelated to the partition function),
+the terms of f independent of the four lower links may still
+depend on the fifth one. Use an arbitrary function h(t) in
+FrameCoefficient. Its contribution disappears at the fourth
+average for every fixed fifth rotation t.
+
+Finally replace exp(βY) with its cubic Taylor polynomial for
+another uniform error O(β⁴). Multiplying by χ gives a polynomial
+in selected coordinates of degree at most 16 with uniformly
+bounded coefficient sum for β≤1. Each trace is multilinear in
+the four real coordinate vectors by the SU(2) matrix formula.
+At least one word must have |∫D fP|/Z ≥ c β³ for some fixed c>0
+at all sufficiently small β. The reflection inequality would
+then give C(3) ≥ c' β^22, enough by flat to keep β bounded away
+from zero. This would still leave the continuum trajectory
+at large β and its mass gap open.
+
+## 19:29 UTC · Signed frame result
+
+The shared queue cleared. The scratch trace attempt
+TrialFrameMean.7jizqzik used an unavailable helper.
+The uninstrumented sources passed individually after qualifying
+Tangent.contraction. Logs RadiusFrameMean.g05shaqx,
+RadiusSpinRules.rlrg849b, RadiusFrameContraction.i8d68bl_,
+RadiusFrameTransport.3yh07akf, RadiusFrameElectric.lhlqk2ol
+and RadiusFrameCoefficient.tnh68lyu. The identity
+[coefficient](../lean/oblique/RadiusFrameCoefficient.lean)
+holds for any h(t), with arbitrary fixed SU(2) matrices.
+Next verify the substitution into the periodic observable.
+FiveLinks passed individually in RadiusFiveLinks.dkkihw6a.
+
+## 19:35 UTC · Four Wilson traces and one clover
+
+Individual passes RadiusSteadyEdges.uiuibq2z,
+RadiusSharedEdges.5tdlndnz, RadiusSquarePaths.fgumuch1,
+RadiusOrientedClover.ry04pe5h, RadiusTemporalFaces.01nte_xv,
+RadiusFrameSubstitution.dlklb5ys, RadiusLatticeCoefficient.6zci619c,
+RadiusLeftFrame.h9bc0x0z, RadiusHaarCoefficient.4ytrojik,
+RadiusEraseOrigins.ohm1h843, RadiusReferenceDensity.uip4m712 and
+RadiusWilsonCoefficient.y6m225lc. The first temporal trace
+calculation tried a conjugation using the vertical link alone.
+The order failed. Include the upper spatial link as well.
+The resulting cyclic permutation has the required trace.
+
+For the actual Wilson observable fχ T₁T₂T₃, with conventions
+in [TemporalFaces](../lean/oblique/RadiusTemporalFaces.lean),
+Lean proved the five-link frame average for every configuration
+and N≥4. This implies the exact integral with any continuous
+density independent of the five links. Erasing the four origins
+of these links costs at most 640 in action. Consequently
+[local_error](../lean/oblique/RadiusWilsonCoefficient.lean)
+bounds the error from −3/16384 in the full Wilson expectation
+by 3840|β| for 640|β|≤1. This proves the uniform upper bound
+−1/8192 if |β|≤10⁻⁸. It is an expectation of a product with
+four auxiliary traces. The step from this to the unmodified
+two-clover correlation remains open.

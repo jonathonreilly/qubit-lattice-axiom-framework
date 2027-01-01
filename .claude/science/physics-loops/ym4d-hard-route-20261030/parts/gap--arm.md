@@ -424,3 +424,50 @@ exponent if the preparation estimates are available at D > 6.
 The coefficient multiplying the old envelope is 2^(10−2D).
 The proof so far used 1/4. Also test removing Radial by using
 the first spectral moment directly for this positive test.
+
+## 06:08 UTC · Use the full degree in the recurrence
+
+The signed test was pushed at 9b95c6aa4. The positive test now
+works without Radial. Fix a positive integer r with r+5 ≤ D for
+the given preparation and rotation comparison. Put t = 2^j. Lean
+verified [spectral_of_lag](../lean/oblique/ArmDegreeTest.lean).
+It suffices to have a finite C with
+
+    4^⌊j/r⌋ t^8 lag(n,t) ≤ C lag(n,1)
+
+for arbitrarily large j and then arbitrarily fine n. The power
+is 8+2/r up to a factor less than four. Thus r = 1 gives 10,
+r = 2 gives 9 and r = 4 gives 8.5. One cannot change D or the
+rotation identity without justifying the new data. The converse
+uses positive V(1) and support in the physical energies.
+
+The [first moment](../lean/oblique/ArmDegree.lean) gives
+reading(k+1) ≤ 512 · 4^k hₖ. Retain 4^(−r) in the recurrence.
+Absence of a gap forces [weighted](../lean/oblique/ArmWeighted.lean).
+For each fixed d and all large s there is d ≤ k < s with
+
+    4^((r+1)k) hₖ > price · 4^(rs).
+
+Set s = i + ⌊i/r⌋ − a. The first small sample can make h at d as
+small as needed. It controls k ≤ i with rounding loss at most
+4^(ra+r). For k ≥ i use hᵢ at a later good sample. This proves
+[growth](../lean/oblique/ArmGrowth.lean) in the absence of a gap.
+An arithmetic tactic needed the natural order of i and i+⌊i/r⌋
+explicitly. Logs ArmGrowth.i_5t_v65 and ArmLag.dkklb69a.
+
+For Circle.localBlock, [trials_iff](../lean/oblique/ArmTrial.lean)
+needs only an upper trial at j. Its price is the same multiplier
+times Q(Hⱼ−∑vₓ), with the original lag at 1 on the right. No wall
+trial g and no second distant lag. [range_required](../lean/oblique/ArmTrialRange.lean)
+forces the cut bound even without matching, for all sufficiently
+large j then sufficiently fine meshes at any fixed C. The bound
+has content for a positive reference. See [spectral_of_trials](../lean/oblique/ArmPhysical.lean).
+The proof of attainment still uses the exact wall prediction.
+
+[critical](../lean/oblique/ArmEighth.lean) tests the endpoint
+without the extra factor. The existing gapless control and its
+circle comparison pass the eighth-power bound with C = 2.
+The scaled payment for fixed r tends to 4^⌊j/r⌋ / 3 at each j.
+This example is at the level of the numerical assumptions.
+It is neither a Wilson realization nor a Wightman counterexample.
+Logs ArmPhysical.9mo8hsro and ArmEighth.b45g8oxv.

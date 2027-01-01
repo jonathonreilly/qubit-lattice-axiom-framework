@@ -603,3 +603,54 @@ Logs ArmWeightedNorm.wkt1mm4n, ArmOrthogonal.hpklypif,
 ArmWeightedPeel.jfb8s_7w, ArmSpeed.pqghkxhd, ArmSchedule.c0yj0r_u
 and ArmBathGap.6j6nutv_. Next check the assembled modules and
 test the finite formulas with direct enumeration.
+
+## 06:27 UTC · Existing derivative order may allow eleven more powers
+
+At b7a742f29e34c2e4f20df3867b65b9268b74563e the scoped suite
+passed with 1,087 sources and 3,219 axiom reports, including
+81 new modules and 235 joint signature checks. See
+log/suite-b7a742f29.txt. A finite binary analogue in enumerate.py
+tested 224 cases with 3 to 5 sites and all wall assignments,
+single sites or paired reflection. Exact stochastic matrices agreed
+with direct minimization on each retained assignment. Detailed
+balance, unchanged prediction, the raw density product and the
+norm bounds held throughout 3,584 steps. This is a check of the
+formulas, not a Yang–Mills estimate. See log/enumerate-1.txt.
+
+The [rotation input](../lean/oblique/PrepareTurning.lean)
+explicitly uses 2D+24 averages. Do not increase this order. But
+[factor](../lean/oblique/ChargeScales.lean) uses two independent
+bounds for the same order k. The physical iteration needs k ≥ 24.
+Summing intermediate energies only needs k ≥ 2P+1, with P the
+polynomial degree of the envelope. Try P = D+11. The original
+operators meet looser polynomial bounds at P. Obtain the averaged
+fields and local columns at P, keeping the original rotations.
+If valid this permits r ≤ D+6 at fixed data, including D ≤ 5.
+Check first that no change in time smearing enters the hypothesis.
+
+## 06:30 UTC · More room in the physical rotation estimate
+
+[separated](../lean/oblique/ArmJet.lean) uses k ≥ 24 and
+k ≥ 2P+1 separately. At k = 2D+24 the powers of 2^i from the
+iteration and 2^n from the intermediate energy occur in the
+same product. P = D+11 still leaves a summable factor 2^(−n).
+[summed](../lean/oblique/ArmShell.lean) and
+[propagate](../lean/oblique/ArmTorque.lean) preserve the original
+time averages. [enlarge](../lean/oblique/ArmReserve.lean) uses
+identical operators and localization radii, checking the weaker
+polynomial estimates at P. The weak translation and rotation
+tests on the resulting averaged fields are the original ones at D.
+
+Lean verified [spectral_of_sparse_lag](../lean/oblique/ArmImproved.lean)
+and its converse with the additional positive reference and support
+hypotheses. Now any 1 ≤ r ≤ D+6 works for the single-lag test.
+For D = 5 one may use r = 11. This says nothing about existence
+of the data at that degree. A draft needed Wightman.order fully
+qualified. Logs ArmJet.2clx4yl1, ArmShell.bediui1o,
+ArmTorque.v9p2jcoy, ArmReserve.mg33eaw5 and ArmImproved.yab3810b.
+
+Next check admissible D from the physics. At arbitrary high cutoff
+b, choose the rotation width 2/b. If all v ≥ b have N(v) ≤ c v⁵
+then the quadratic comparison may improve c to K c². A small c
+would force vanishing above b and hence at every cutoff. Can this
+obstruction be carried to the vacuum heat and the reference lag?

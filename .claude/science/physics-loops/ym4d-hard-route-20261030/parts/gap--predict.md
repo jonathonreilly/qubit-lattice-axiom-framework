@@ -748,3 +748,45 @@ convergence of matrix elements and no mixed term are required.
 The averages must be allowed to depend on the sequence. In
 particular this cannot give convergence of an oscillating family
 before averaging.
+
+## 03:13 UTC · A one-sided comparison
+
+[Shell](../lean/oblique/PrepareShell.lean),
+[Ceiling](../lean/oblique/PrepareCeiling.lean) and
+[Majorize](../lean/oblique/PrepareMajorize.lean) passed with nine
+clean reports, log suffixes bazj0kbj, u0fjnsf8 and h3haauvk.
+
+Write v for V, d for D and h for H of the numerical shell. The
+range of these three numbers is exactly
+
+    v ≥ 0,   d ≥ 6v,   0 ≤ h ≤ 3(d−2v)/4.
+
+For an independent check, d−6v = 4b+4c+20C/3 and the difference
+between the upper endpoint and h is 4a+7b+3c+8A/3 in the six
+nonnegative coefficients. The endpoint h = 0 is realized using
+only a,c, the upper endpoint using only B,C. Interpolate, including
+the degenerate case of zero upper endpoint. Thus given the existing
+law, one may replace all six numbers at each t by witnesses with
+the same v and d and any allowed h. Their physical realization is
+neither assumed nor inferred. Momentum, the grid data and the
+signal used there depend only on the law and spatial momenta.
+
+Consequently the exact curl equality used for the gap implication
+can be weakened to an upper bound. It suffices that for every t > 0
+and ε > 0 the diagonal estimate
+
+    t² heat(B₀ₙ Ω,t) ≤ 3(d(t)−2v(t))/4 + ε
+
+holds for all sufficiently large n. By convexity it passes to any
+of the selected averages. By nonnegativity of each omitted spectral
+tail, the cutoff reading is smaller. At fixed cutoff pass to the
+operator norm limit, take the supremum over cutoffs and let ε
+go to zero. ShortDistance.averaged constructs a limiting field
+with the bound, and spectral_of_upper uses it provided the charge
+and rotation identities hold. This still assumes a relation of
+the approximating operators to the law on the Wilson side.
+
+Next test the translation identity on the original observables
+before taking averages. A single nonzero spatial displacement is
+enough by period_time. The loss of a field under averaging is a
+real issue because the zero sequence meets all the upper bounds.

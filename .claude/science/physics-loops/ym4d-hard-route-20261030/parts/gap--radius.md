@@ -1253,3 +1253,139 @@ For (1,101) the odd reading at 11 is negative and the grouped
 reading at 5 divided by the raw one at 10 is about 0.00009624
 at N=192. This is a check on the algebra and a warning about
 negative modes on general transfers. It gives no Wilson bound.
+
+## 18:40 UTC · Seek link reflection for the Wilson action
+
+Pushed 64be71afe. Combined suite log
+suite-Averages-80be38c2d7932a90a6021d73dea65b215fe1d09b.txt
+SHA-256 cedb7eb604dfd9020317296105a034e42f7ac250ac022d3a456bf6147e5c11c7.
+1293 sources, 3728 cumulative reports. The eight new modules
+passed as a group, with 20 reports and kernel replay. Joint
+import passed for all 103 Radius modules with 274 signatures.
+
+The [site reflection](../lean/oblique/WilsonShearSplit.lean)
+does not control the sign at odd time separation by itself.
+See also [the earlier calculation](gap--shear.md#L177) and
+the negative example above. Aim for a proof at β≥0 for the
+actual periodic SU(2) law. Reflect t to N−1−t. For gauge
+invariant sources try setting only the two families of
+crossing links to the identity using a change of variables
+in product Haar. Each crossing face should then have energy
+1 minus a dot product of four coordinates of the meeting
+spatial links. An expansion with nonnegative coefficients
+would give a sum of squares. Test both orientations and
+both seams. The intended use is pointwise control from raw
+averages without filtering the clover. No decay rate follows
+from a sign alone.
+
+## 18:41 UTC · Gauge reduction on both cuts
+
+[Splicing](../lean/oblique/RadiusSplicing.lean) proves a
+Haar identity for every fixed set of links using a surjective
+homomorphism. [Seams](../lean/oblique/RadiusSeams.lean)
+implements the gauge argument for any continuous invariant
+integrand. At each target of a crossing link put the gauge
+equal to that link in an independent field. Its source has
+unit gauge. Fubini and vary_int then give the claimed identity
+with only the two crossing families fixed to 1. Logs
+RadiusSplicing.vorm97h6 after uncurry and integral_prod_symm
+in RadiusSplicing.89j1ggg7, RadiusSeams.ud6kgaiz.
+Failed #check probes are exploratory only, starting with
+Probe.k_xfr8he.
+
+## 18:42 UTC · Product Haar square between time slices
+
+[Between](../lean/oblique/RadiusBetween.lean) implements
+the cut reflection J as an existing reflection and a shift.
+[LinkSquare](../lean/oblique/RadiusLinkSquare.lean) shows
+∫F(U)F(JU)=(∫F)² for any continuous observable on links with
+both endpoints in 0,…,B−1, at zero coupling. Here the two
+families are disjoint. This differs from the site cut where
+both copies can read the same spatial links on the wall.
+Logs RadiusBetween.0egasyw2 and RadiusLinkSquare.6oa15kux.
+Fixed the name of a ZMod zero lemma and a lambda reduction
+in RadiusBetween.ottxtakc and RadiusLinkSquare.srca1qe3.
+
+## 18:43 UTC · Exponential of a Gram coupling
+
+[LinkPowers](../lean/oblique/RadiusLinkPowers.lean)
+and [LinkSeries](../lean/oblique/RadiusLinkSeries.lean),
+logs RadiusLinkPowers.bec9nrb5 and RadiusLinkSeries.lawgayf3.
+If K(U)=∑ Xᵢ(U)Xᵢ(JU) with continuous Xᵢ on the first half,
+every integral of K^n F(U)F(JU) is nonnegative by induction
+absorbing each coordinate into F. Taylor expansion at β≥0
+preserves this for exp(βK) by dominated convergence with
+majorant exp(β|K|)|F(U)F(JU)|. This uses positivity of the
+integrals, even though the integrands can change sign. Next
+verify the exact Wilson action decomposition, including both
+cuts in the periodic box.
+
+## 18:45 UTC · Faces on the periodic box
+
+[ReflectLinks](../lean/oblique/RadiusReflectLinks.lean)
+commutes J past the fixed links and proves the exchange of
+the two ends at both cuts. [ReflectFaces](../lean/oblique/RadiusReflectFaces.lean)
+reindexes the action by an involution. Every noncrossing
+plaquette and its image are based in complementary halves.
+[Interiors](../lean/oblique/RadiusInteriors.lean) assigns
+the internal plaquettes and half the constant 1 at each
+cut to one half. This is continuous and reads only internal
+links. Logs RadiusReflectLinks.ojs8sbzh, RadiusReflectFaces.ur6irffm,
+RadiusInteriors.3hwbb21o after changing the order of unfolding
+in RadiusReflectLinks.ubxv5dh7 and the proof of the involution
+in RadiusReflectFaces.10v9_cjk.
+
+## 18:46 UTC · Coordinates of the crossing plaquettes
+
+[Crossings](../lean/oblique/RadiusCrossings.lean) evaluates
+the energy at fixed links as 1 minus the SU(2) inner product
+of the spatial links at x and the reflected site. This holds
+whether time is the first or second direction in the ordered
+face. [SeamField](../lean/oblique/RadiusSeamField.lean)
+uses the four real coordinates of the link on the first side
+for each crossing face. At the wrap the choice switches to
+the reflected site. Continuity, support and the dot formula
+passed. Logs RadiusCrossings.zvu4o3vy and RadiusSeamField.401o12of
+after addressing transparency between the SU subtype and
+G.Carrier in RadiusCrossings.gr50ytp5 and RadiusSeamField.dkr_5u49.
+
+## 18:47 UTC · Finite periodic link reflection positivity
+
+[LinkAction](../lean/oblique/RadiusLinkAction.lean) and
+[LinkPositive](../lean/oblique/RadiusLinkPositive.lean).
+For N=2B, B≥2, with the seam links fixed, the Wilson action
+is half(U)+half(JU)−K(U). J intertwines a gauge change with
+the gauge at the reflected sites. Therefore for all β≥0 and
+every continuous gauge invariant F on links fully internal
+to times 0 through B−1,
+
+    0 ≤ ∫ F(U) F(JU) d law(G,N,β).
+
+This is a finite volume theorem in Lean for G=SU(2), without
+a continuum premise. Logs RadiusLinkAction.hy27ldg8 and
+RadiusLinkPositive.lghlpnnt after using congrArg on the
+exponential in RadiusLinkAction._f2fxvis and commuting J
+in the right direction in RadiusLinkPositive.f2pmhl61.
+Next check the two cuts numerically on a noncommutative
+subgroup and apply this result to odd time separation.
+
+## 18:48 UTC · Independent quaternion subgroup check
+
+Scratch quaternion.py SHA-256
+b4dd505f80a326b185c2414a40386b8be4f6186d78c789ab8cb36a35e5deece0.
+Log quaternion.log. Q₈ in SU(2), 4 times and one spatial site.
+Summed all 8⁸ configurations by doing the four temporal sums
+at fixed spatial links. Compared all 25×25 entries for pairs
+of conjugacy class indicators on the two time layers and
+their reflections, with and without fixing the two cuts.
+Exact equality at β=0, log 2, log 5, −log 2. Symmetric
+elimination over the rationals gave 1,25,25,17 positive
+pivots and 0,0,0,8 negative pivots respectively. This negative
+control detects the sign of the coupling. No extension of
+the theorem to negative β. Also tested 12 periodic 4⁴
+fields of Q₈ links with seed 27761. All 18432 plaquettes
+kept their action after the gauge change. Total action
+equaled the sum of both interiors plus the direct crossing
+terms in every case. Preflight allowed nice, OS denied it
+again. Memory monitor passed. These finite checks do not
+approximate the Wilson continuum limit.

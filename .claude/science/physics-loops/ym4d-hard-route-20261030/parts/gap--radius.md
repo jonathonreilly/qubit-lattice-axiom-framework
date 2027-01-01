@@ -2346,3 +2346,54 @@ A=[[2,4,1],[4,1,7],[1,7,3]], the split 0,1 would require
 failure. This is a diagnostic for general reflection,
 not a counterexample on the Wilson law. Lowering process
 priority was denied again, the diagnostic completed.
+
+## 20:44 UTC · Replay of pressure and local moments
+
+Pushed f6097706f. Log
+suite-CellMoment-d2a6664d50ece184722ad1b1c2e34d5361aeef94.txt
+SHA-256 261356be1a8815a5c89ee8950cd581a7aec30dd328f098c8d8f8bc2fcda240ed.
+35 modules, 127 reports including the pressure batch
+with the source description correction. Lean kernel
+replay passed, 1434 cumulative sources and 4184 reports.
+Joint import on 244 modules with 730 signatures passed.
+
+Try to control the change of the correlation at any
+separation after clipping both scaled insertions at
+2(3500+r). This can isolate a bounded-observable
+mixing question, but still needs a dynamical estimate.
+
+## 20:47 UTC · Weighted clipping loss
+
+[ClipMoment](../lean/oblique/RadiusClipMoment.lean)
+sets X=(β/128) Shear.clover, Y=Band.clip(3500+2r,X)
+with r≥0. The residual obeys Q(X−Y) ≤ 4 exp(−2r)
+and Y stays in oddSlab. The generic oddness proof
+avoids a timeout from expanding the concrete clover.
+Polarize V with (X+Y) ± z(X−Y) at z=16 exp(r).
+Both observables are odd, so their two diagonal costs
+can be controlled by the inverse distance estimate in
+WilsonShearDecay. The other term costs Q(X+Y)≤1016
+by WilsonShearEnergy. [clip_distance](../lean/oblique/RadiusClipDistance.lean)
+gives
+
+    D(t) |(β/128)² V(clover,t) − V(Y,t)| ≤ 510 exp(−r),
+
+where D(t)=t−7 on 8≤t≤B and 1 elsewhere. Same even
+torus, β≥0, β/2≤2^N. Logs RadiusClipMoment.2tqz17jy,
+RadiusClipIdentity.6j6dizkh, RadiusClipWeighted.tm13vlf7
+and RadiusClipDistance.engt8tnw. The bound is absolute.
+The clip is identically the identity if β/64≤3500+2r
+by WilsonShearContact.bounded. In particular a threshold
+chosen to pay for field normalization may be vacuous.
+
+## 20:48 UTC · Check of the clipping estimate
+
+Independent diagnostic clipcheck.py SHA-256
+dd8b3a7ece9340e1ce4be00ad923fdd570da41028f20ffb2f7011a5604fe96ab.
+Logs clipcheck-preflight.log, clipcheck-lock.log and
+clipcheck.log. Summed exact two-state Markov probabilities
+on a circle with a signed rare increment of size 3540.
+All 3402 comparisons passed, using 3 as an upper bound on
+e in the direction that strengthens the diagnostic. Both
+active and inactive clips. A check on the inequality in
+a toy model only. Lowering priority denied, job completed.

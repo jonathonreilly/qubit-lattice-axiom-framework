@@ -946,3 +946,27 @@ qₙ^(2m) as a square majorant for x^(m·4ⁿ). It may give
 a finite criterion using a positive Wilson packet with no
 second-difference correction. Check whether the same upper
 estimate from the current forecast proves completeness.
+
+## 07:05 UTC · Square majorant with the exact time and no additive correction
+
+Finite converse pushed at 757aaf221.
+[cover](../lean/oblique/ArmCover.lean) proves qₙ(x)² ≥ x^(4ⁿ)
+on the unit interval. The quartic inequality in the previous
+entry has denominator 16. Also qₙ²−bendₙ=(1−bendₙ)²/4,
+bounded above by 16ⁿ(1−x)². Hence for m=2k·2^j and n=2j,
+
+    x^(m 4ⁿ) ≤ (qₙ^m)² ≤ bendₙ^m + m 16ⁿ (1−x)².
+
+[Enclose](../lean/oblique/ArmBend.lean) proves this on [0,1].
+At 2k≤2^j the half polynomial has degree at most width j.
+[Bounds](../lean/oblique/ArmWindow.lean) integrates the
+inequality with the full positive heat law. The middle term
+becomes a single short quadratic form between V(1+k) and
+the previous forecast. The analytic bound concerns the
+continuum law. Applying it to arbitrary finite-volume spectral
+modes above one would be wrong.
+
+Logs ArmCover.5ecgjhd6, ArmBend.pn0rbmis,
+ArmShortSquare.p42di7jr, ArmFunctional.jtg2ggl_,
+ArmWindow.u28657i3. Drafts needed explicit exponent
+rewrites, a qualified count_cost and lambda reduction.

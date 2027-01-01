@@ -174,3 +174,59 @@ The expectation uses the original normalized two-boundary law.
 The two samples cost a factor of two, and passing from swaps to
 squares costs a further factor of two. **Neither this estimate
 nor the required bound on the local sum has been established.**
+
+## Calibrated physical times
+
+Here take the calibrated sequence of the fixed-observable
+construction, an admissible blocking factor $L$, and mesh
+$a_j=L^{-K_j}$. In particular the witnesses include
+
+$$
+ \frac{\beta_j}{K_j\log L}\longrightarrow \frac{11}{3\pi^2}.
+$$
+
+For every $A,\delta>0$ one eventually has
+$a_j A\beta_j\le\delta$ by [beta_fits](TurnFit.lean).
+The proof uses $\beta_j\le0.38\log(1/a_j)$ and
+$\log x\le 2(\sqrt x-1)$. For $a_j n\ge\delta$ this makes
+$108\beta_j/n$ uniformly small. It also supplies
+$n\ge55296\beta_j$ eventually, with no extra scale assumption.
+
+Thus [winding_negligible](TurnWindow.lean) gives, for every
+$\delta,\epsilon>0$, eventually for **all** even periods
+$a_j n\ge\delta$ on the spatial cube of side $2n$,
+
+$$
+ 0\le (S_{\rm all}-S_{\rm loc})/Z \le\epsilon .
+$$
+
+In particular, choose fixed $\delta,T>0$. We use even
+$n\ge800$ in the following window.
+
+$$
+ \delta\le a_j n,\qquad a_j(n+4)\le T .
+$$
+
+* [window_gap](TurnWindow.lean) gives the scalar gap
+  $\log(2)/T$ and a unique vacuum if, for infinitely many $j$,
+  one period in this window has $S_{\rm loc}/Z\le1/2800$.
+* [local_floor](LocalFloor.lean) assumes in addition the
+  existing `Excitation.Rich` hypotheses on the same witnesses.
+  There is $D>0$ independent of $\delta,T$ such that for each
+  fixed window, eventually at every such period,
+
+  $$
+    S_{\rm loc}/Z > \exp(-DT)/1400.
+  $$
+
+  Indeed the [full sum](SwapScale.lean) exceeds
+  $\exp(-DT)Z/700$ and the omitted terms eventually cost at
+  most half that amount.
+
+The second estimate is compatible with the first test for
+large $T$. It constrains the scale of any proposed proof.
+For example, a uniform $o(n^{-6})$ bound per normalized local
+pair would make the sum vanish on a sequence of such windows
+with fixed $\delta,T$. That would violate the lower bound on
+the rich extraction. The unresolved problem is to make the
+total sufficiently small by choosing a finite physical time.

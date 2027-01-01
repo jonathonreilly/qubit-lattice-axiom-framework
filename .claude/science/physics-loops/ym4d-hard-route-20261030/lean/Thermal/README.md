@@ -949,6 +949,11 @@ $64(108\beta/m)^2 Z$ for dyadic $m$ shorter than each side,
 provided $108\beta/m\le1/4$. On the standard cube, the remaining
 [sufficient test](LocalGap.lean) involves only pairs for which
 a unit plaquette is visible at both ends.
+On the [calibrated sequence](Turns.md#calibrated-physical-times)
+the omitted sum divided by $Z$ tends uniformly to zero for physical
+times bounded below by a positive constant. The local sum
+itself has a positive lower bound in a fixed physical window
+on the rich extraction.
 
 ### Information at two time separations
 

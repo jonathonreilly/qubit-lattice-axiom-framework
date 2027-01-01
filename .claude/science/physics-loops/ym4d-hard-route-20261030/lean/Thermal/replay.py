@@ -81,6 +81,7 @@ ORDER = (
     "TurnAxis", "TurnFrame", "TurnTop", "TurnPrefix", "TurnMove",
     "TurnPeak", "TurnRange", "SquareSwapEnds", "SpreadCost", "SpreadSum",
     "WindingSum", "LocalResponse", "LocalGap",
+    "TurnFit", "WindingTail", "TurnWindow", "LocalFloor",
 )
 
 

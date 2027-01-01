@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured ym-gap-0101
-lease_until: 2027-01-01T11:40Z
+lease_until: 2027-01-01T11:08Z
 
 ## State of attack
 
@@ -559,6 +559,50 @@ Check.log SHA-256
 `aca31f8b230c5e969036fd5fbcd81edbd7c421905ee929c009f3c2a66d66b8c3`.
 All16 tests the extension to fixed physical windows.
 
+11:04 UTC. Checked the calibration and Rich statements in
+the assembled source. They concern the centred separated
+action-density observables. FixedObservableWitnesses supplies
+βⱼ/(Kⱼ log L) → 11/(3π²), used only in passing from lattice
+lengths to a fixed window here. Rich enters the lower bound
+via the existing rate ceiling. The index matches the 318
+modules in the All16 source. Awaiting the Lean result.
+
+11:05 UTC. Separate arithmetic check in partial_pairs.py
+and partial_pairs.log. Took 12 symmetric positive tables with
+one to three binary local coordinates and three terminal
+coordinates on each side. Equal local coordinates receive
+a factor 10¹⁸. The terminal perturbation is M or M+1 with
+M in {2,200,2·10⁶,2·10²⁰}, so H = 1/(2M) bounds the log
+amplitude range after integrating the local positions. Directly
+summed only pairs touching a terminal coordinate. Integer
+square roots at 80 decimal places give outward bounds on the
+squared errors. All 60 order comparisons agreed on transposition
+and satisfied even the H² estimate from the independent entropy
+argument. These tables test the calculation outside the gauge
+model. They do not test the open physical estimate.
+
+11:08 UTC. All16 passed on Lean 4.33.1. All 318 Thermal
+modules in the index match the replay. The separate parser
+matched all 1,305 reports in sequence, including 358 additions
+since e5f934cd2b89. Only propext, Classical.choice and Quot.sound
+occurred. No errors, 79 inherited warnings. The replay imports
+compiled Mathlib, Formulation.FixedObservableContinuum and
+YangMills.Construction.TransferOperators.FactsOfTheOperatorsOfACubicTorus.
+These imports were not rebuilt. No external review or status change.
+Check.lean SHA-256
+`67dcd91a67d55e146457521625e7dcc4e1093253457751c5c099c47a785c916f`.
+Check.log SHA-256
+`5edd5e06c68b68829f6de50416aac10659bc370b797d4f20e2e49480754e1825`.
+To generate a fresh log from the loop directory with the same
+compiled imports, give a new directory as the last argument to
+`python3 -B lean/Thermal/replay.py --memory 10240`.
+
+The finite estimates remove the need to prove decay for the
+last three marked links in this test. They give no upper bound
+of the required size on the local sum at increasing β. I do
+not have a derivation of that large-distance estimate. The
+handoff records the open implication and its scale constraints.
+
 ## Handoff
 
 **The Yang–Mills mass gap is open here.** The calibrated limit
@@ -630,6 +674,22 @@ uses σ = β on all these positions and 1/11200 in place of
 1/5600. There is no independence assumption about the winding
 variables in the local terms. They are part of the conditioning
 data. Both local upper estimates are open.
+
+**Calibrated window.** With FixedObservableWitnesses fix δ,T > 0
+and require δ ≤ aⱼ n and aⱼ(n+4) ≤ T. The condition n ≥ 55296βⱼ
+then holds eventually. [TurnWindow](../lean/Thermal/TurnWindow.lean)
+shows that the omitted square sum divided by Z tends to zero
+uniformly for aⱼ n ≥ δ, and gives the local criterion in this
+window. With Excitation.Rich, [LocalFloor](../lean/Thermal/LocalFloor.lean)
+gives some D > 0 independent of δ,T such that eventually
+
+    exp(−DT)/1400 < S_local / Z
+
+for every even n ≥ 800 in the fixed window. The floor is
+compatible with passing the local test for large T. It prevents
+a proof based on vanishing total local dependence at a fixed
+physical time. The remaining target is small positive total
+dependence. See [the precise quantifiers](../lean/Thermal/Turns.md#calibrated-physical-times).
 
 **Scope.** A scalar result would still leave the common vacuum
 and joint fields, their short-distance identification including

@@ -3508,3 +3508,131 @@ for n from 1 to 100 always fails at the limiting rate
 and passes at ratio 51/100 starting at n=25. A finite
 model diagnostic only. Neither Local nor the required
 drop has been proved on a physical Wilson trajectory.
+
+## 22:43 UTC · Construct a law
+
+153e230b3 pushed. Cumulative checks on tree
+4381b18ba039716b6c51c374825629a2e4429699 passed, including
+12 new sources and 29 reports, batch replay and joint
+imports. Total 1,567 files, 4,566 reports. Log
+suite-MeetingSingle-4381b18ba039716b6c51c374825629a2e4429699.txt
+SHA256 7d988bc37e0719b65b2fa59d9a9f11dc5e81a7ba2a554a290e207bc88342f7ea.
+
+Next attack part of the construction problem without a
+continuum input. Can we construct a positive spectral
+measure representing *every* extracted Wilson clover
+profile? Work with bounded functions on the positive
+half line of nonnegative Hankel form, normalized at
+zero. If translating by h and subtracting that translate
+both preserve the cone, its extreme points should be
+multiplicative. Try compact convex separation in the
+product topology, then lift to measures via weak
+compactness. Account for a possible lost mass at
+time one. Aim at the exact edge for this constructed
+law and clarify which field identifications are missing.
+
+## 22:46 UTC · Extreme factors
+
+RadiusLawHankel.z6_fs4ss, Split.4twegt1o, Unit.wyruxxsy,
+Extreme.1cualhxj and Roots.0ogrf1oz passed. Earlier logs
+.03uivmaf (unused simp argument), .r1gcio5e (underconstrained
+reverse rewrite). For a bounded nonnegative Hankel kernel,
+doubling the signed list gives midpoint convexity of every
+shifted form, hence monotonicity by no_growth. Both T_h f
+and f−T_h f then have nonnegative forms. Normalize each
+by its value at zero, treating zero directly. At any
+extreme point f of the family with f(0)=1, this forces
+T_h f = f(h) f on the half-line. Compare f(1)^(nt) with
+f(nt) via ceil(nt). No regularity at zero is assumed.
+
+## 22:49 UTC · A path to full time matching
+
+RadiusLawCharacter.durhjchk passed by archimedean
+comparison including the base 0. RadiusLawCompact.r37uo8xl
+passed after replacing a deprecated lemma (.eqwncamd).
+Next steps drafted while the shared Lean worker is in use.
+Use the Krein–Milman theorem to reduce to powers and
+weak compactness of probabilities on [0,1]. Shift the
+profile by a>1, fill at delay zero, then take a↓1. The
+value at x=0 should disappear on every strict positive
+delay. Aim to realize a CurlRay.Spectrum for that shifted
+reading with E=−log x. Also check determinacy from integer
+delays by polynomial approximation on [0,1]. Together with
+Drift.recover this offers a way to prove full time matching,
+beyond the sparse edge implication, without postulating
+that all extractions agree.
+
+## 22:50 UTC · Independent finite controls
+
+Moment inversion in hankel.py recovered finite laws
+of ranks 2..7 by linear systems for annihilating
+polynomials followed by Vandermonde solves on the
+recovered bases. Extra check at half-integer powers.
+For d=4,12,40 split the binomial weights at k/d by
+parity. The resulting laws have identical integer moments
+at 0..d−1, while one has mass at base 1 and the other
+has largest base (d−1)/d. Even exact finite prefixes
+do not certify the gap. This tests the compact measure
+step on finite examples only. Script SHA256
+472918be56b8eb851df1f54ba90bae14bc0c90d7c1f505892f333d56bb42dc97,
+hankel{,-lock,-preflight}.log, nice denied. Drafted
+the transfer to finite energies and a direct integrated
+deficit estimate using the finite total measure.
+
+## 22:54 UTC · Positive representation
+
+Shared worker became available again. Lean accepted
+RadiusLawHull.n7tbh2rb, Mixture.x7f7bx03, Measure.bn62nohs.
+The compact normalized family lies in the closed convex
+set of probability mixtures of x^t by the character proof
+and Krein–Milman. A kernel with value ≤1 at zero can
+be completed to this normalization without changing any
+positive reading. All the additional mass goes to x=0.
+Verifying the limiting and uniqueness steps now.
+
+## 22:55 UTC · Compact Wilson measure and finite energies
+
+[Law.profile](../lean/oblique/RadiusLawProfile.lean)
+passed .m31rku3j (unused argument in .k09gqfws removed).
+RadiusLawSpectrum.49mft6ka passed after simplifying
+the indicator at base zero (.d6r2cpse), Edge.a4v7q9dg
+and Rate.jq112r9z passed. On t>0 the constructed measure
+gives u(1+t)=∫ exp(−tE), with E=−log x for x>0, dropping
+only the atom at x=0. The measure can be zero. When
+u(2)>0 a lower bound at any rate is equivalent to
+Channel.Decay for this *scalar channel*. The proof
+works without FaceRay or any continuum matching.
+
+## 22:57 UTC · Determinacy
+
+RadiusLawWilson.2qxj3wz_ passed after a haveI linter
+warning in .tec2ob2d. Two finite tests characterize
+existence of a nonzero extracted scalar law with a
+strictly positive edge. RadiusLawUnique.arr67oke
+passed after fixing a coercion in .5tuaiyrr. All positive
+integer moments determine the compact probability measure
+by uniform polynomial approximation and finite-measure
+extensionality. The zeroth moment is fixed by normalization.
+
+## 22:58 UTC · Full time matching
+
+RadiusLawIntegers.hshotjo4 (name correction from
+.2zm7kaml), Thermal.eska8tpo, Match.lyfj5ups and
+Whole.wqqqi5ys (qualified Averages.raw and removed
+unused simp argument from .oimpnv4u) passed.
+[Law.identify](../lean/oblique/RadiusLawMatch.lean)
+matches **every** extracted law with the same normalized
+physical heat. For the physical kernel, integrate a
+weighted square to verify Hankel positivity and represent
+it by a compact law. The input Local recovers the
+integer moments on the original clock via Drift.recover.
+Use uniqueness and extract again from any hypothetical
+bad subsequence.
+
+[Law.extend](../lean/oblique/RadiusLawWhole.lean) now
+gives wₙ Cₙ(aₙ) → V(t) at **every** t>c whenever the
+trapezoid match with one normalization w holds on
+(c,d), 0<c<1<d, V(1)>0 and mesh times of aₙ tend to t.
+There is no diagonal choice depending on t or on the clock.
+This is a continuation theorem. Matching even one such
+band for a physical trajectory remains open.

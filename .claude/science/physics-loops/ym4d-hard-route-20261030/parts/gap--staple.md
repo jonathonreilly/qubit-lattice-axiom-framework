@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured staple-ORFnwJ
-lease_until: 2027-01-01T17:08Z
+lease_until: 2027-01-01T12:03Z
 
 # Mixed Wilson correlations of the shear observable
 
@@ -11,6 +11,16 @@ No user deadline. Target [G](../library/cmtev-contract-r8.md#01-done-the-clay-co
 in the same four-dimensional continuum theory as E, F and S for
 each compact connected group with simple Lie algebra. This attempt
 concerns the finite periodic Wilson input. The full problem is open.
+
+**Result.** The strongest conditional result here is
+[Triple.spectral](../lean/oblique/StapleThreeGap.lean). It
+reduces the decay input on the SU(2) mesh to two comparisons
+of binary events on [three time planes](../lean/oblique/StapleOrigin.lean)
+and a polynomial reference lower bound. The finite Wilson
+estimates proved here are [insufficient](../lean/oblique/StapleNecessary.lean)
+to supply those comparisons. The continuum hypotheses in that
+theorem are also open. There is no solution of the Clay problem
+in this part.
 
 ## Obligations
 
@@ -563,7 +573,7 @@ would require.
 
 [visible_large](../lean/oblique/StapleNecessary.lean) combines
 the small-coefficient estimate with s^d ≤ 2^(d s) ≤ 2^(L.B)
-eventually. Under the Table, alignment and positive reference
+eventually. Under the Tables, alignment and positive reference
 hypotheses, 1 ≤ s^d u(s) forces |β| > 1/64000 at every
 sufficiently fine cutoff satisfying that lower bound.
 
@@ -586,3 +596,46 @@ and necessity of the sufficient criterion for a gap are unknown.
 Logs StapleDeficit.8u_0hmlh and StapleNecessary.2xh75ngv.
 An earlier draft in StapleNecessary.hb6tauk4 used a missing
 filter lemma.
+
+## 12:03 UTC · Cumulative verification
+
+Last scientific commit 6919876fc0b692d06f7997a60205b83c2938f57d
+on origin/astra/mass-gap-mini. The verified index tree
+49a880854aaf3f5819b3294f36f83b0e2bbc3713 equals the commit tree.
+The check covered 1138 oblique and 52 heat sources. Across
+the four new batches, compiled all 47 new modules individually
+and together in dependency order, compared their axiom reports,
+replayed each batch with LeanChecker and imported all 47 together
+with 107 signature checks. The 3454 reports including existing
+ones use only propext, Classical.choice and Quot.sound. No warnings
+or sorryAx in passing logs. The earlier 1143 sources matched prior
+batch sources with existing build and replay records. I did not
+rebuild those batches from scratch, run unrelated repository
+suites, or obtain external review. No claim of campaign closure.
+
+Local reproducibility records under /tmp/ym4d-staple.ORFnwJ
+include check_deficit.py, log/import-all-deficit.log and
+log/suite-tree-49a880854aaf3f5819b3294f36f83b0e2bbc3713.txt,
+the last with SHA-256
+bdef60d43606a44d74473205306a44795312fe8be1db3b681c5ea3d7881950de.
+The scratch scripts and machine logs are local. From the
+repository Lean environment the new entry points to import are
+StapleNecessary and StapleCycleLoss. The source files contain
+the axiom checks.
+
+## Next decision
+
+Can the first row be proved directly by bounding disagreement
+for every cut in the joint distribution of the two opposed
+time planes and the single intervening plane? With no shared
+plane, the optimal constant answer misses the less probable
+side of the cut. The required lower bound on the error of
+**every** intervening-plane answer is that smaller probability
+divided by one fixed k. A bound restricted to balanced cuts
+would leave rare events uncontrolled. The analogous conditional
+estimate given time zero is needed only on enough return offsets
+to meet the sum at 11:58 UTC. The periodic example at 11:39 UTC
+is a reason to retain this second estimate. A proof of either
+comparison would still need a positive visible match and the
+continuum inputs on the same theory. No generalization from
+the SU(2) test to all the required groups is established.

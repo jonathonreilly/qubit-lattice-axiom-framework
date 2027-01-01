@@ -19,7 +19,8 @@ at the couplings along the continuum trajectory.
 - argued: strip_two -> separate width dependence for disconnected strips
 - argued: strip_grid_two -> an explicit large family on even tori
 - argued: pin_info_grid -> loss in logarithmic variational tests across the two bands
-- open: Transfer -> compare these tests with the transfer criterion
+- argued: pin_gap -> scalar gap given a pin window with explicit error
+- open: Calibrated -> remove the additive error on the calibrated sequence
 - open: BackgroundCovariance -> decay for the remaining spatial links
 - open: LocalDependence -> positive physical rate in the scalar limit
 - open: CommonFieldsAndSpectrum -> Clay for all the groups in the contract
@@ -182,3 +183,28 @@ on a bound for those tests. Next compare with the spectral criterion.
 Try eliminating slices in cyclic order from one end to express a
 two-point Wilson integral using the squared cylinder. Then test its
 likelihood relative to the product of the marginals.
+
+20:01 UTC. Information estimate pushed at e7eee82e8e. Pins.olean
+from i6, job 1798833235-10836. Development runs a1 to a9.
+After a timeout on a change of variables, made the prepend
+substitution explicit. Restricted the product split to the wrap
+edge. a3 checked the opposite-slice identity with an unused
+simplification warning. Removed it. a5 checked the approximation
+with a style warning, corrected in a6. a7 and a8 needed arguments
+to cylinder_strict and to a continuity witness made explicit.
+a9 passed, 36 reports, 1845 total. Exact combined source SHA-256
+b4961f2981ce8e5de24966a3de7e7a2242f11a33f0d17470a4f6f141cb78b273,
+a9 log f64ccccd8db5644381b1d5c01c6034b7a530d4909198b4a04c705987c97d3c68.
+Full replay pending.
+
+pin_law obtains the opposite spatial slice law k²/M from the
+periodic Wilson integral, k the cylinder and M its squared mass.
+The test Mk²/(p²q²) with p²,q² the unnormalized marginals
+dominates boundaryInfo in expected log by terminal_lower. A
+finite partition on rows of its logarithm, with a positive
+correction, gives finite sums within multiplicative errors
+exp(−δ), exp(2δ). The product of marginals gives the correct
+normalization. Letting δ decrease gives pin_transfer. Thus
+pin_gap via fixed_info_gap is conditional on the new pinWindow.
+Next estimate pinError in the calibrated physical window and
+compare to the info_required obstruction.

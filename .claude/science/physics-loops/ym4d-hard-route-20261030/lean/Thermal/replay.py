@@ -111,6 +111,9 @@ ORDER = (
     "StripColumn", "StripParity", "StripGrid",
     "PinMean", "PinCalc", "PinTest", "PinRatio",
     "PinLog", "PinScore", "PinGrid",
+    "PinCycle", "PinLayer", "PinEnds", "PinCover", "PinApprox",
+    "PinLikelihood", "PinInformation", "PinProduct", "PinIndependent",
+    "PinWitness", "PinTransfer", "PinGap",
 )
 
 

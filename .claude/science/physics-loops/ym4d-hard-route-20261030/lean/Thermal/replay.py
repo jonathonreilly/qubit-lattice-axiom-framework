@@ -90,7 +90,8 @@ ORDER = (
     "PatchWalk", "WalkBudget", "WalkRegion", "WalkGap", "FaceWalk",
     "SignRegion", "SignBox",
     "FluxSweep", "FluxReduce", "FluxFill", "FluxGraph", "FluxCluster",
-    "LiftAction", "LiftPair",
+    "LiftAction", "LiftPair", "LiftSwitch", "LiftTail", "LiftCost",
+    "LiftMean", "LiftCorrelation", "LiftDistance", "LiftPhysical",
 )
 
 

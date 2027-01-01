@@ -258,3 +258,34 @@ Lift2 proved cancellation on small components and failed on
 unfolding the trace in a sum over a large one. Next try a tail
 budget depending on separation and extract an estimate on the
 actual two-point function.
+
+15:17 UTC. Pushed 050b66b12a. [LiftSwitch](../lean/Thermal/LiftSwitch.lean)
+cancels the pair integral of the product of two trace differences
+for each relative sign field whose cluster at p has size below k.
+Here every connected set joining p and q has at least k faces and
+k does not exceed any period. Fix the start of the walk at p. The
+volume factor in the earlier draft drops out. For β ≥ 64,
+use u = 1/2 and budget exp(−β k/4) 2^(−19m) for each connected
+m-set containing p. Any retained set of size ≥ k has positive
+total trace. The two copies have identical Wilson marginals and
+cannot both be retained in the presence of such a disagreement.
+
+[LiftCorrelation](../lean/Thermal/LiftCorrelation.lean) and
+[LiftDistance](../lean/Thermal/LiftDistance.lean). Writing M for
+Wilson averaging over signs with the raw adjoint links fixed,
+the difference Cov(w_p,w_q) − Cov(Mw_p,Mw_q) is bounded in
+absolute value by 8 exp(−β k/4), with k up to one plus the
+periodic distance along any one coordinate, subject to the period
+cap above. [LiftPhysical](../lean/Thermal/LiftPhysical.lean) makes
+this ≤ a^r eventually for any fixed natural r when a k ≥ δ > 0
+on the calibrated sequence. This does not localize M as a function
+of adjoints. No estimate on Cov(Mw_p,Mw_q) has been proved.
+
+Attempts/lift8.lean
+`60dbc762cfe36de00bec7ce234a0eefd9c3d9b1be8bcc6f9fa40d18641113bc7`
+passed, 178 matching standard-axiom reports. Earlier failures in
+lift3 to lift6 included indicator simplification, a timeout, a
+finite sum divided by a constant, a leftover volume factor and
+a name collision. Build through LiftPhysical has SHA-256
+`899bba2a0a1a948df159fdb2d5534dbe88c683e22ee40ad3d11fc802bff67308`.
+Full clean replay due after testing higher products.

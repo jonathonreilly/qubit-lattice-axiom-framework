@@ -34,9 +34,8 @@ theorem walk_splice (d : Moves X) (x y : X) (a b : Fin 512)
     obtain ⟨v,hv,he⟩ := ih (d z c) hx
     exact ⟨c :: v,by simp [hv],by rw [visitedBy,he,visitedBy,Finset.insert_comm]⟩
 
-theorem walk_cover {d : Moves X} {s : Finset X} (hs : linkedBy d s) :
-    ∃ z : X, ∃ w : List (Fin 512), w.length = 2*(s.card-1) ∧ visitedBy d z w = s := by
-  obtain ⟨z,hz⟩ := hs.1
+theorem walk_from {d : Moves X} {s : Finset X} (hs : linkedBy d s) {z : X} (hz : z ∈ s) :
+    ∃ w : List (Fin 512), w.length = 2*(s.card-1) ∧ visitedBy d z w = s := by
   have hc (k : ℕ) (hk : k+1 ≤ s.card) :
       ∃ w : List (Fin 512), w.length = 2*k ∧ visitedBy d z w ⊆ s ∧
         (visitedBy d z w).card = k+1 := by
@@ -52,7 +51,12 @@ theorem walk_cover {d : Moves X} {s : Finset X} (hs : linkedBy d s) :
       exact ⟨v,by omega,hu ▸ Finset.insert_subset hy ht,by rw [hu,Finset.card_insert_of_notMem hn,he]⟩
   have hpos := Finset.card_pos.mpr hs.1
   obtain ⟨w,hw,ht,he⟩ := hc (s.card-1) (by omega)
-  exact ⟨z,w,hw,Finset.eq_of_subset_of_card_le ht (by omega)⟩
+  exact ⟨w,hw,Finset.eq_of_subset_of_card_le ht (by omega)⟩
+
+theorem walk_cover {d : Moves X} {s : Finset X} (hs : linkedBy d s) :
+    ∃ z : X, ∃ w : List (Fin 512), w.length = 2*(s.card-1) ∧ visitedBy d z w = s := by
+  obtain ⟨z,hz⟩ := hs.1
+  exact ⟨z,walk_from hs hz⟩
 
 variable [Fintype X]
 
@@ -83,9 +87,31 @@ theorem walk_count (d : Moves X) (m : ℕ) :
   rw [Finset.card_univ,Fintype.card_prod,Fintype.card_fun,Fintype.card_fin,Fintype.card_fin]
   exact Nat.mul_le_mul_left _ (Nat.pow_le_pow_right (by decide) (by omega))
 
+def rootedSets (d : Moves X) (p : X) := (linkedSets d).filter (fun s => p ∈ s)
+
+theorem root_count (d : Moves X) (p : X) (m : ℕ) :
+    ((rootedSets d p).filter (fun s => s.card = m)).card ≤ 1 * 512^(2*m) := by
+  let f (v : Fin (2*(m-1)) → Fin 512) := visitedBy d p (List.ofFn v)
+  have h : (rootedSets d p).filter (fun s => s.card = m) ⊆ Finset.univ.image f := by
+    intro s hs
+    obtain ⟨hs,hm⟩ := Finset.mem_filter.mp hs
+    obtain ⟨hc,hp⟩ := Finset.mem_filter.mp hs
+    obtain ⟨w,hw,he⟩ := walk_from ((mem_linkedSets d s).mp hc) hp
+    rw [hm] at hw
+    suffices h : ∃ v : Fin (2*(m-1)) → Fin 512, List.ofFn v = w by
+      obtain ⟨v,hv⟩ := h
+      exact Finset.mem_image.mpr ⟨v,Finset.mem_univ _,by simp only [f,hv,he]⟩
+    rw [← hw]
+    exact ⟨w.get,List.ofFn_get w⟩
+  refine (Finset.card_le_card h).trans (Finset.card_image_le.trans ?_)
+  rw [Finset.card_univ,Fintype.card_fun,Fintype.card_fin,Fintype.card_fin,one_mul]
+  exact Nat.pow_le_pow_right (by decide) (by omega)
+
 #print axioms walk_splice
+#print axioms walk_from
 #print axioms walk_cover
 #print axioms mem_linkedSets
 #print axioms walk_count
+#print axioms root_count
 end
 end GapChain.Thermal

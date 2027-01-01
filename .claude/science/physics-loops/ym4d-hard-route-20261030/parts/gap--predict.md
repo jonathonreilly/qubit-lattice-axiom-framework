@@ -790,3 +790,54 @@ Next test the translation identity on the original observables
 before taking averages. A single nonzero spatial displacement is
 enough by period_time. The loss of a field under averaging is a
 real issue because the zero sequence meets all the upper bounds.
+
+## 03:17 UTC · Translation and rotation on the original sequence
+
+The following is the proposed test. Proofs in progress. The
+shared Lean launcher has pending builds starting at 03:13 UTC.
+
+At each v > 0 form the triples Aₙ = P_v Bₙ P_v. On a dense set
+of x, ask that finite linear sums of terms
+
+    c ⟨x, U(z) Aₙᵢ U(−z) U(space(s)) x⟩
+
+converge first as n tends to infinity and then, as the sums vary,
+to ‖(U(space(1))−1) P_v x‖². The same sums must work on the
+whole dense set. This is one candidate for integrating a spatial
+translation identity. If a limiting triple vanishes, all these
+limits must vanish, making the unit shift fix all of P_v. The
+boost result then precludes any strictly positive energy below v.
+
+For rotations, try a bounded linear map of triples that respects
+all further energy compressions and has norm at most C r⁵.
+Test the ordered bracket with two separate approximation indices,
+sending one to infinity and then the other before taking the
+intermediate energy to infinity. This order allows midpoint
+averages to pass through each limit. Each scalar expression in
+one approximation is affine over the reals with the other fixed.
+The proposed condition expressly includes the convergence of
+all compressed matrix entries. There is no proposed inference of
+the mixed products from diagonal two-point data.
+
+## 03:19 UTC · Translation exclusion
+
+[Linear](../lean/oblique/PrepareLinear.lean) and
+[Displacement](../lean/oblique/PrepareDisplacement.lean) passed,
+five clean reports, log suffixes nkaxyosu and 6ez0eza3.
+For a midpoint-preserving continuous scalar test, a closed error
+disc around its limit is stable under averaging. Apply this to
+every fixed sum in the preceding test. If F.N v = 0, each such
+limit is zero. Norm continuity extends the zero displacement from
+a dense set to the full space. Project onto the open band and use
+time invariance at 1/v to obtain E((0,v)) = 0. No bounded global
+momentum generator, interchange of limits, or assumption on the
+number or cost of the terms in a sum is used. Constructing sums
+with the stated common limit is still an input.
+
+Also ran an independent finite check on the shell bound by
+enumerating all nonsingular two-column bases of the V,D
+constraint with exact rational arithmetic and inspecting H at
+each feasible vertex. For integer v = 0,…,15 and d = 0,…,160,
+2,576 pairs, 1,856 feasible, no discrepancy in feasibility or
+the two extrema. Scratch faces.py, log/faces.txt. This checks
+only the numerical coefficients.

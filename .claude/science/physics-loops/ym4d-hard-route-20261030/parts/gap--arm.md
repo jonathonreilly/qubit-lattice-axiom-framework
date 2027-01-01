@@ -190,3 +190,41 @@ by choosing larger periods with a fixed clock, couplings and
 normalizations. This changes the finite measures. Every matching
 and decay statement would need to hold on the resulting sequence.
 No transfer of a hypothesis from the smaller volumes is assumed.
+
+## 05:40 UTC · Large volumes
+
+[exists_wide](../lean/oblique/ArmVolume.lean) supplies a choice
+of radii and periods for every Mesh. It preserves the time grid,
+bare couplings, spacings, normalizations and timing equations.
+At each fixed n choose q(n) ≥ 3 so Z(n)² cost(β(n),q(n)) < 1/(n+1).
+Increase B by 2q(n)+10. For β eventually at least 1,
+[limits](../lean/oblique/ArmLimit.lean) proves equivalence of any
+finite normalized limits for the clover and spatial score at even
+separations 2d with 4 ≤ d and 4d ≤ B+1 on this sequence.
+This holds for varying d. A nonexistent limit remains possible.
+The first volume draft used a missing limit lemma. The reciprocal
+sequence limit works directly. Logs ArmVolume.vksnqenb and
+ArmLimit.q34s2toi. Next apply the equivalence on the short tables.
+
+## 05:42 UTC · Spectral implication
+
+Lean verified [from_plane](../lean/oblique/ArmGrid.lean) and
+[spectral_of_spatial](../lean/oblique/ArmSpectral.lean).
+[PlaneTables](../lean/oblique/ArmGrid.lean) asks for convergence
+of the normalized spatial readings Z(n)² G at the short table
+positions. Timing makes the positions eventually even. For a
+positive limiting reference, the relative price now tends to
+zero. If the limiting reference vanishes, sixth-power monotonicity
+gives nonpositive total cost at every list length, contradicting
+the linear lower bound under absence of a gap. The remaining
+finite lattice condition is [SpatialMean](../lean/oblique/ArmSpatialMean.lean).
+This is a reduction. No matched theory or decay estimate has been
+produced. Qualified width and alignment in the grid proof. Logs
+ArmGrid.b53n59fq, ArmSpatialMean.b0q9fsm5 and ArmSpectral.zzn5631e.
+
+Next use a different consequence of integration by parts. The
+corrected score has zero prediction on distant walls. The
+autocorrelation of the spatial score should therefore be bounded
+by the increase of the score's squared prediction when those
+walls are revealed in addition to the patch. This would convert a
+decay question to one about conditional variances.

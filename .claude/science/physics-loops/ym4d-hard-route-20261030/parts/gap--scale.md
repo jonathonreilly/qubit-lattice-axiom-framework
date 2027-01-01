@@ -307,3 +307,30 @@ uses Radial and all fixed m. It does not need the column measures.
 Test the strength of the new inputs on the existing gapless
 control. In particular check whether even the two integral
 representations allow the critical power eight.
+
+## 04:54 UTC · The critical example survives both column tests
+
+Pushed the adjacent criterion as 516d1a59b.
+[Primitive](../lean/oblique/RecoveryPrimitive.lean),
+[Example](../lean/oblique/RecoveryExample.lean) and
+[Obstruction](../lean/oblique/RecoveryObstruction.lean) passed,
+logs pfd66gkw, 98kcbjls and 9lag4fy7. Qualified conflicting names
+for cube, volume, mixed and q. Unfolded the control projection.
+
+Use the [gapless continuum control](../lean/oblique/WilsonControl.lean).
+Take zero scalar measure. Push (21/32) ds on s > 0 forward by
+s ↦ (√s,1) for the tensor. Elementary primitives of the form
+(a+bs+cs²)(1−t²s)₊³ᐟ² give 3/(40 t⁴) and 1/(10 t⁶).
+These are exactly t⁴B and t²C. Lean proves both representations,
+Radial, Decays, all the stated rotation exponents and the common
+curl. Nevertheless F(j,1) = 1/4 for every j, Flat fails and the
+axis has no gap. If this model were matched on symmetric aligned
+Wilson blocks, every c < 3/4 would fail at all sufficiently fine
+refinements at each fixed j. There is no such matching here.
+This is a counterexample at the level of numerical spectral data
+only. The tensor measure need not come from a stress field.
+
+Next test for a linear lower bound on the sum of the signed drops
+under absence of a gap. The finite endpoint error in drop is
+small over the first quarter of a long list. The charge counting
+argument could then replace the uniform late bound in Adjacent.

@@ -63,3 +63,68 @@ object ID. Branch lock and machine preflight succeeded. Model floor
 untested, ulimit unavailable, vocabulary data absent. The Lean launcher
 serializes jobs at 7000 MB. Local scratch and logs in
 /tmp/ym4d-predict.KmYRLE. No external review or change to standing.
+
+## 01:58 UTC · Discrete estimate
+
+[Grid](../lean/oblique/PrepareGrid.lean) and
+[Cube](../lean/oblique/PrepareCube.lean) passed Lean 4.33.1
+with Mathlib. All seven axiom reports list only propext,
+Classical.choice and Quot.sound. Logs in the scratch directory,
+log/PrepareGrid.3a772gl1 and log/PrepareCube.9zbqtwlj. Earlier
+builds failed on subcube order, implicit arguments, a shadowed
+coordinate and an unused tactic.
+
+Let p be real on the nonnegative integer octant. Suppose the sum
+of squared forward increments on each translated cube, in each
+coordinate, is at most M. If p ≥ 3/4 on [n,2n) × [0,n)² and
+p ≤ 1/2 on all sufficiently large such cubes, then n < 4096 M
+for n positive. No summability or pointwise bound on p itself.
+
+Indeed, moving the cube by one step changes the sum by at most
+√(n³ M). To cover the next box, move eight copies of this cube
+by at most 4n steps each. The loss in the average is at most
+4 √(M/n). Start with an excess d/4 over 1/2, d = 1. Under
+4096 M ≤ n d² one retains an excess of 3d/16 at twice the side.
+The new control parameter n d² grows by 9/8. This contradicts
+the far bound. As a separate check one can sum all the losses.
+The sum is at most 4(2+√2) √(M/n), below 1/4 at n = 4096 M.
+
+Next derive the squared increment bound by comparing the imaginary
+part of a translation matrix element before and after local changes
+of state. The norm identity for one Cayley transform has passed.
+The sign of the energy gain still needs a Lean check.
+
+## 01:59 UTC · Energy bound on a grid
+
+[Cayley](../lean/oblique/PrepareCayley.lean),
+[Energy](../lean/oblique/PrepareEnergy.lean) and
+[Path](../lean/oblique/PreparePath.lean) passed separately. The 15
+reports used the same three axioms. Final logs have suffixes 9yupgz7g,
+ggki3nnm and foi81mnz. Fixed complex inner product syntax, limits
+and real casts. The probe for the signature of the prior endpoint
+included invalid names. The source of that endpoint is unchanged.
+
+Let U(t) be the operators for a segment, with
+r(t,x) = Im ⟨x,U(t)x⟩ / t. Require arbitrarily small t > 0
+with r(t,x) ≥ 0 for each x. Assume r(t,v) ≤ K near zero on the
+initial unit vector. At each site let A be Hermitian of norm
+at most one. Suppose the strong derivative of U(t)A − AU(t)
+at zero from the right is B of norm at most two.
+Each A must commute with every other site's B.
+
+For d = Re ⟨v,Bv⟩ and a = −d/8 solve v = y − iaAy.
+The vector w = y + iaAy is unit, and all other readings are unchanged.
+By polarization r(t,w) − r(t,v) tends to 2a Re ⟨y,By⟩.
+Since ‖y−v‖ ≤ |a| and ‖y‖ ≤ 1 this is at most −d²/8.
+Apply these moves successively to finitely many sites. Only the
+difference of the initial and final rates needs a limit. The sum
+of squared readings is at most 8K. No common sequence of positive
+times for different states is required.
+
+For L segments on each spatial edge this gives M = 8L²K by
+Cauchy–Schwarz, provided the readings are the signed increments.
+Thus [Network.limit](../lean/oblique/PreparePath.lean) forces
+readings above 1/2 arbitrarily far away if a side n ≥ 32768 L²K
+has readings at least 3/4. The hypotheses about the segments
+still need construction. Next integrate a bounded local operator
+along a segment and prove the rate sign by the spectral cone.

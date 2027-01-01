@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured predict-KmYRLE
-lease_until: 2027-01-01T04:00Z
+lease_until: 2027-01-01T03:32Z
 
 # A local estimate for the charge argument
 
@@ -12,7 +12,43 @@ also the only head in the local mirror. No user deadline.
 asks for a genuine open spectral interval and a nonzero excitation.
 The Clay problem remains open here.
 
-## Obligations
+## Current result
+
+**Partial, conditional. No Yang–Mills gap or construction is claimed.**
+The new Lean sources at b5276d07c4982f24c4a6e3a3c543516954a7b2de
+are in lean/oblique/Prepare*.lean. The proof has three main uses.
+
+- [uniform](../lean/oblique/PrepareUniform.lean) proves the local
+  norm comparison with one constant for all energies, from the
+  energy-momentum representation, unique vacuum, weak local pair
+  and translation speed bound. It supplies
+  [LocalEstimate](../lean/oblique/PrepareEndpoint.lean) for the
+  constructed corners. See the proof through 02:36 UTC.
+- [equivalence](../lean/oblique/PrepareEquivalence.lean) characterizes
+  norm convergence at every cutoff by a mixed two-point Cauchy
+  test at one positive time. [averaged](../lean/oblique/PrepareMajorize.lean)
+  selects finite averages under the net, short-distance and
+  symmetry hypotheses, without separability. See the entries from 02:44 to 03:13 UTC.
+- [spectral_of_samples](../lean/oblique/PrepareSamples.lean)
+  assembles the result in the namespace
+  ObliqueWilson.Time.Shear.Probe.LocalTime.Endpoint.
+  The [translation](../lean/oblique/PrepareDisplacement.lean) and
+  [rotation](../lean/oblique/PrepareTurning.lean) tests are on
+  the given approximants. It suffices to bound the diagonal heat
+  from above. One available decay hypothesis at D ≥ 6 is
+  [Dips](../lean/oblique/PrepareDips.lean). For a single fixed block
+  let G(r) denote its reflected reading. Require 2^(8j) G(1+2ʲ)
+  ≤ B G(1) at all sufficiently large j for some B > 0, and for
+  each ε > 0 require 2^(8j) G(1+2ʲ) ≤ ε G(1) at unbounded j. Each comparison must hold on
+  arbitrarily fine refinements for its fixed j. See 02:37–02:41 UTC
+  and the entries from 03:13 UTC onward.
+
+All three uses start with a representation. The vacuum net and
+the [approximants](../lean/oblique/PrepareHeat.lean) live in that
+representation. The finite Wilson lattice by itself supplies neither.
+The selection alone allows a zero field.
+
+## Initial obligations
 
 - gap: derive [LocalEstimate](../lean/oblique/ChargeCompare.lean) for the
   time averages, with one constant for all positive energies. The intended
@@ -896,3 +932,69 @@ the given joint projection-valued measure. This does not construct
 a representation from Wilson data, identify the pure theory, or
 prove the input estimates. In particular the two matrix tests
 are still substantive physical hypotheses.
+
+## 03:24 UTC · What is still missing
+
+- **Wilson decay.** For the desired block the exact
+  [Gram identity](../lean/oblique/WilsonShearProbeGram.lean)
+  writes G as a squared norm. Dips would follow from a 2^(−4j)
+  bound on the ratio of prediction norms, with an arbitrarily
+  small coefficient at arbitrarily late j and arbitrarily fine
+  refinements there. The known [cube bound](../lean/oblique/WilsonShearCube.lean)
+  changes the spatial support with the separation. Even granting
+  it on the same block, multiplying an inverse fourth power of
+  s(1+2ʲ) by 2^(8j) costs order 2^(4j)/s⁴ before comparison with
+  the reference, with s the unit separation in lattice sites.
+  No useful uniform relative estimate results. Conversely the
+  [gapless control](../lean/oblique/ChargeControl.lean) has
+  critical ratio (2ʲ/(1+2ʲ))⁸ ≥ 1/256. A new estimate must use
+  more than the numerical shell and the bounded critical ratio.
+- **Charge tests.** The finite sums in Translations and the
+  bounded maps and ordered limits in Turn have not been obtained
+  from gauge-field identities. The candidate to test first is the
+  spatial first moment of a curl smeared along the unit segment.
+  Boundary contributions in the large support limit and control
+  of the projected matrix elements must be proved.
+- **One theory.** A common continuum representation, vacuum net,
+  localized Hermitian approximants, growth, symmetry, diagonal
+  comparison and matching to one Wilson block are all needed.
+  No such construction, identification of the full pure curvature
+  field family, or all-order asymptotic freedom argument for each
+  compact simple group was found. The spectral theorem applies
+  only after the indicated data are supplied.
+
+The highest-value outstanding estimate on this route is the first
+one for a fixed, physically normalized block through refinement.
+Further adjustment of the powers in the numerical implication
+would leave the massless control and the physical comparison
+unresolved. No route is ruled out and no standing is changed.
+
+## 03:32 UTC · Final checks
+
+The scoped suite passed at b5276d07c4982f24c4a6e3a3c543516954a7b2de.
+Lean 4.33.1 at 819816b2e0a3bf405af45ae5c7af2491d8f5bee6,
+fixture sa-ym4-lean-3932084a with Mathlib. All 78 new modules
+built individually. A fresh combined build gave the same 230
+axiom reports. Only propext, Classical.choice and Quot.sound
+occur, including for uniform and spectral_of_samples. LeanChecker
+replayed PreparationBatch. A separate joint import of the 78
+individual modules resolved all 230 declarations. This uses the
+same kernel. Across lean/heat and lean/oblique the other 883
+sources matched the prior batch texts and saved builds, replay
+records and 2,632 reports. Those were reused without recompilation.
+
+Under /tmp/ym4d-predict.KmYRLE the manifest and run log are in
+log/suite-b5276d07c-032334.txt, SHA-256
+f342dbae6efd28d011fbd9a09eba3d91cad50d24e3783c0dc5f546b5870941a1.
+See out/PreparationBatch.log, log/replay-PreparationBatch.log
+and log/import-all-preparation.log. The digest of the 78 sorted
+lines `lean/oblique/Prepare….lean <lowercase SHA-256>\n`, one space,
+LF endings, is 6e2a503ea8b43800521559ebde08900b45172c0f5fd2277911adfa7c7b61fe92.
+
+For direct verification with the fixture put a fresh output
+directory first on LEAN_PATH. Build the files under lean/heat and
+lean/oblique in import order with the Lean launcher, using
+`lean -R "$(dirname "$f")" -o "$out/$m.olean" "$f"` with m the
+filename stem. Scratch files and build products are local only.
+No monorepo-wide build, vocabulary lint or independent provider
+review. Pushed to the local mirror only. No PR or registry edit.

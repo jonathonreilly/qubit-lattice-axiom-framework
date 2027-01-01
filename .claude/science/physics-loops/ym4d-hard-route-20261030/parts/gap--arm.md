@@ -280,3 +280,48 @@ gave 114 violations outside the proven range. In particular take
 B = 8, d = 4, precision diagonal 33/16 and neighbor entry −1,
 constant multiplier. See log/chain-2.txt. Keep the original
 separation restriction.
+
+## 05:49 UTC · Direct variational test on the original boxes
+
+At 820e31f10f4b8bc41b2b977f12bc18ae673e239a the scoped suite
+matched all 1006 previous sources and checked 29 new files with
+90 reports individually and in ArmBatch. Replay and joint imports
+passed. Read the conditional signature of spectral_of_gain from
+log/import-all-arm.log. See log/suite-820e31f10.txt.
+
+A second route could remove the large-volume condition altogether.
+Represent the difference of a function and its prediction on
+the two walls by a finite sum of terms centered under local Wilson
+resampling. Each resampling frees just the links out of one site
+and its transverse mirror away from the walls. Multiply by the
+density, telescope independent Haar averages, then divide by the
+density. Reweighting is important because Wilson conditional
+expectations on overlapping regions need not commute. If this
+works, keep the negative endpoint by using the dual variational
+principle there. The test would be exact. Its quantitative
+construction would still need proof.
+
+## 05:52 UTC · Exact finite duality
+
+Lean checked the Haar intersection, reweighting, telescoping and
+simultaneous attainment. For H at a fixed height and D the two walls,
+let vₓ have zero Wilson mean when the links out of x and its
+transverse mirror are freed outside D. Let g read D. Then
+
+    2⟨g,H⟩ − Q(g) ≤ Q(DH) ≤ Q(H − ∑ vₓ).
+
+The width is Q(H−∑vₓ−g). Equality at both ends is possible with
+continuous functions at finite volume. A term vₓ can depend on all
+links even though its centering is local. [resampling_iff](../lean/oblique/ArmEquivalence.lean)
+uses the upper bounds on the positive terms, the lower bounds on
+the subtractions and the lower reference. The resulting test is
+equivalent to Cheap on the original mesh. No cost estimate, change
+of period or matching assumption enters that equivalence. Drafts
+needed a nonzero-period instance on the density and an explicit
+argument to select which square to expand. Logs include
+ArmReweight.fve3vnxm, ArmPeel.hkqzzzfk and ArmEquivalence.j7egfj7g.
+
+Next test a necessary spatial extent for the trial. A nearer
+translated pair of walls missed by all the centering sites
+should give a lower bound by the reading at that shorter
+separation, even if the coefficient functions are nonlocal.

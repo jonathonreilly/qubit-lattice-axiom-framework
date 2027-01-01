@@ -2537,3 +2537,167 @@ its dependents passed individually. New log suffixes for
 RareShear through RarePhysical in dependency order
 2cng5165, 27z3sxbe, __ybn882, heoukjjf, 17iznymn,
 04bqvd_6, iie97fwu.
+
+## 21:06 UTC · Local fluctuation at weak coupling
+
+Pushed 71b162ea0. Log
+suite-HotPath-91a29fe49bbf668f170e13399b4ef5da14ad5ded.txt,
+SHA-256 9d65ca75e629e21b9bb54749af1c0b02aef118b29f89e3c23254cde9bb1108bc.
+19 modules, 63 reports, kernel replay and joint imports
+passed. 1457 cumulative sources with 4261 reports.
+
+A one-sided exponential tail on β clover permits a
+vanishing observable. Test whether there is a Wilson
+lower bound at this normalization for the actual
+off-diagonal clover, even conditional on the other
+links. Prior single-link variance in the search recorded
+in gap-mech-carry-astra62, and the operator upper bound
+of WilsonShearPlane, do not directly give this mixed
+response. Vary precisely the lower and upper links u,t
+of RadiusOrientedClover, each by a spin of sine of order
+β^(−1/2). A mixed difference kills every nuisance term
+depending on at most one of the two links. The nine
+possible remaining contractions should have squared
+sum at least one after removing the common sine factors.
+Transfer the resulting 36 alternatives to the original
+Wilson law using the log-density second difference on
+one link at a time. This would control short fluctuations
+only, without a long-distance conclusion.
+
+## 21:08 UTC · Independent check of the two spins
+
+Scratch dualcheck.py SHA-256
+d972fc61ab709923991a4d42fa20459da2ff795b904dabcfc4407f419cb463c5.
+Multiplied integer quaternions along the elementary
+loops of the actual clover. In common denominator D
+for the links, the unnormalized sum of dot products
+is 16 D⁸ times the observable. For N=4,5,7, sines
+2k/(k²+1) with k=3,20,50, 14 fields per case including
+the identity, computed the nine double differences.
+All 126 squared sums divided by sin⁴/16 were in [1,3].
+No equality at the lower endpoint in these samples.
+No sampling of the Wilson law. Preflight, memory guard
+and lock used. Priority request denied. Output
+log/dualcheck.log. The individual Lean checks are
+queued behind a shared-machine build.
+
+## 21:12 UTC · Consumer for the conditional floor
+
+Aim to turn the pointwise estimate into a lower bound
+on every signed combination along one temporal line at
+even spacing. For the mark at time four project onto
+the planes at three and five. [screen](../lean/oblique/StapleWalls.lean)
+would make its residual orthogonal to the entire
+complement of that open slab, including all other
+even translates and their plane forecasts. A prediction
+from those planes does not use the time-four link. The
+two-link floor should force a positive residual norm.
+Translate that one decomposition and use orthogonality
+to retain the sum of squared coefficients. In particular
+the even susceptibility chi should stay positive in
+these units. Finite local noise alone still permits a
+slow reflected component.
+
+## 21:13 UTC · Quaternion frames
+
+[resolve](../lean/oblique/RadiusNoiseFrame.lean) rewrites
+a trace pairing as a real four-coordinate dot product.
+Sum the squared contractions between two such frames
+to get three. Dropping one row and column costs at most
+two in total. [nine](../lean/oblique/RadiusNoiseRows.lean)
+and [mixed_signed](../lean/oblique/RadiusNoiseMixed.lean)
+therefore bound the response to nine mixed differences
+from below. Logs RadiusNoiseFrame.b5txc4_f, RadiusNoiseRows.ue4nymkd,
+RadiusNoiseTurn.da2htzsx and RadiusNoiseMixed.2tbiauno.
+Checking substitution in the full Wilson observable.
+
+## 21:18 UTC · Cost of changing the links
+
+[cover](../lean/oblique/RadiusNoiseCover.lean) passes.
+Take L=max(1,β) and sine y with 80 L y²=1. For any
+measurable prediction with vanishing mixed differences,
+each field is sent by at least one of the 36 moves to
+an error of magnitude ≥1/(3840 L). For the single-link
+rotations R, the product of forward and backward weight
+ratios is at least exp(−2) ≥ 1/9. For S contained in a
+measurable invariant K, [preimage](../lean/oblique/RadiusNoisePreimage.lean)
+bounds P(R⁻¹ S) by 9t P(S) + P(K)/t at any t>0. Logs
+RadiusNoiseSource.3n3ddoza, RadiusNoiseCover.mgqiyold,
+RadiusNoiseLikelihood.m53udbl_, RadiusNoisePreimage.e17dk8nr
+and RadiusNoiseMoves.10omuhb7.
+
+## 21:18 UTC · Conditional prediction error
+
+[conditional](../lean/oblique/RadiusNoiseFloor.lean) and
+[cost](../lean/oblique/RadiusNoiseSquare.lean) hold for
+every β≥0 and N≥4. For the clover based at e₂, fix the
+two links in direction one based at 0 and e₂+e₀. A
+prediction F with zero mixed differences in those two
+links may depend arbitrarily on every other link.
+On any measurable event invariant under the two link
+rotations, the fraction with
+
+    max(1,β) |clover(e₂) − F| ≥ 1/3840
+
+is at least 10⁻¹¹ if the conditioning event has positive
+probability. Use t=100 and 100000 in the two preimages.
+Their additive errors are 19/1000 together before
+multiplying by 36. Thus for continuous predictions the
+unconditional mean squared error in the same scaled
+units is at least c = 10⁻¹¹/3840². Taking F=0 gives
+a nonvanishing local second moment at weak coupling.
+Logs RadiusNoiseProbability.to2fk8v8, RadiusNoiseFloor.ice0qtyv
+and RadiusNoiseSquare.bnu1tngd.
+
+## 21:21 UTC · Orthogonal errors
+
+The combined check at tree 020a163c7df45f687bc1e4104a693e35e6e1db4e
+stopped before Lean. Three follow-up source files were
+on disk outside the index. Check the entire group together.
+The cell proof hit a reduction timeout. Separating the
+geometric membership statement from the generic three-slice
+support proof fixed it without a larger budget.
+[error_outer](../lean/oblique/RadiusNoiseCell.lean) gives
+orthogonality to every exterior function. On the even
+time line both the observable and the forecast error pair
+with the translated errors by the same diagonal matrix.
+Logs RadiusNoisePrivate.sna9_8xl, RadiusNoiseCell.590fmfgh,
+RadiusNoiseOutside.1j8nkv83, RadiusNoiseSpacing.ydih20_w
+and RadiusNoiseDiagonal.00us86y2.
+
+## 21:23 UTC · Two-sided bound on the even time line
+
+Let N=2B≥8, β≥0 and X_i = max(1,β) clover(2i).
+[centered and variance_bounds](../lean/oblique/RadiusNoiseLine.lean)
+give, for every real coefficient vector a of length B,
+
+    E Σ a_i X_i = 0,
+    (10⁻¹¹/3840²) Σ a_i² ≤ E (Σ a_i X_i)² ≤ 132710400 Σ a_i².
+
+Use the two-plane error as an orthogonal component
+at each site along this time line. Translate the whole
+sum back by four. For the upper bound extend by zero
+on the odd times then use the previously established
+row and coupling estimates. The normalized susceptibility
+[Noise.susceptibility](../lean/oblique/RadiusNoiseTime.lean)
+inherits the same positive lower bound. These are
+bounds for the ordinary covariance matrix. They
+do not supply a spectral gap of the transfer operator.
+Long noncontact correlations are those of the forecasts.
+Logs RadiusNoiseSum.6szqiqt6, RadiusNoiseTime.rt6lo1ld,
+RadiusNoiseCeiling.e773ymuo and RadiusNoiseLine.llglvxv2.
+
+Independent check in finite chains, scratch gridcheck.py
+SHA-256 563607540aad4275c349aec50fb812f0fc9b61f487fdb7aa17591fc431f65a0d,
+log/gridcheck.log. For three binary transfer matrices
+and periods 8,10,12, enumerated every configuration.
+Subtracted the exact conditional mean of the observable
+(right−left)(1+2·center) given its neighbors. In all
+nine cases the residual row paired with itself and
+with the original row gave the same strictly positive
+diagonal, zero off that diagonal at even spacing and a
+nonzero nearest residual product in expectation.
+The squared sum bound passed with alternating unequal
+coefficients. Preflight, memory guard and lock used.
+Lowering priority denied. A check on the projection
+mechanism only.

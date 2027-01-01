@@ -2788,3 +2788,131 @@ x > 1, 16 odd minorants were negative and increasing
 degree by one to even failed 15 times. Model checks
 only. Logs backClock-preflight.log, backClock-lock.log,
 backClock.log. nice denied the priority change.
+
+## 21:33 UTC · Projection onto neighboring slices
+
+Pushed 6791d31b0. Log
+suite-BackPrice-fea89952442bfbed2db1ce1439ba06755a028513.txt,
+SHA-256 b5f551a7cca2d0a0ca23fca2ebf39236fff64d29087ea39acbf5addbfc56ef6f.
+Kernel replay passed for nine new modules, 20 reports,
+1487 cumulative with 4342. Joint import of 297 modules
+passed with 888 signatures. Next test whether projecting
+out the diagonal noise leaves *every* separated reading
+unchanged and what the retained variance must satisfy.
+
+## 21:35 UTC · Consecutive time slices
+
+[kept](../lean/oblique/RadiusPredictOff.lean) proves
+the separated identity, including odd displacements.
+[drop](../lean/oblique/RadiusPredictDrop.lean) gives
+the exact variance difference for signed even trains,
+with a uniform lower bound after scaling. Lean logs
+RadiusPredictOff.brcq_7tb and RadiusPredictDrop.3gpkw2pd.
+
+A difficulty with using even residuals on consecutive
+times is a contact with each adjacent clover. A possible
+resolution is to split each adjacent clover at its base
+time. The half pointing inward reads just that plane and
+the central one. Its electric loop does not move along
+axis zero. Its magnetic loop never leaves the adjacent
+plane. Thus it misses the central private link at spatial
+offset e₀. Include those halves in the local variable
+before conditioning. This should allow arbitrary odd
+coefficients in the even lower estimate, and then the
+reverse by translation.
+
+## 21:38 UTC · Neighbor geometry
+
+[petals](../lean/oblique/RadiusConsecutiveSplit.lean)
+and [petal_agree](../lean/oblique/RadiusConsecutivePatch.lean)
+are verified, including the sign and factor of four.
+The exact support is bounded by the union of the base
+plane and the part of the neighboring plane with
+coordinate zero in direction 0.
+[inward_private](../lean/oblique/RadiusConsecutiveInside.lean)
+now confirms that the mixed rotation test vanishes
+for both inward halves. Logs RadiusConsecutiveSplit.drwqc4yl,
+RadiusConsecutivePatch.hucr1ued (edge name collision),
+.yzrxq0_y (qualified), RadiusConsecutiveInside.k4iu5oa8,
+.vg9y8ea2, .d6dognwz, .rscnyv4s (failed simplification
+with two definitionally equal types of link values),
+.5if4xtu2 (specialized the identity from G.Carrier,
+unused NeZero), .f300uaf7 (clean).
+
+## 21:40 UTC · Sum of cell residuals
+
+[bundle_cost](../lean/oblique/RadiusConsecutiveCell.lean)
+holds for all three coefficients and every predictor
+reading outside the center plane. Errors after
+conditioning each such bundle on the neighboring
+planes are orthogonal to all other even translates,
+including when they share a plane. The sum of the
+individual error variances is at most the variance
+of the full sum. Thus
+[packed_floor](../lean/oblique/RadiusConsecutiveLower.lean)
+controls the sum of the squares of the central
+coefficients with *no* restriction on the other
+two trains. Logs RadiusConsecutiveCell.gt1i24rx,
+RadiusConsecutiveResidual.dqa618wm, RadiusConsecutivePack.7yr8ianr,
+RadiusConsecutiveLower.jkpxemw9 (unused instance),
+._tv8ocxv (clean).
+
+## 21:43 UTC · Independent check and a four-dimensional candidate
+
+The seam permutations pass in RadiusConsecutiveCycle.skrn_5rs.
+The next compile waits behind a shared Lean job. Direct
+signed path enumeration in parity.py, SHA-256
+51e3f9e0223ac5a6f1da0fde1bf47a9a34a33e9137701d2eec906f132644dfb5,
+uses exact Hurwitz unit quaternions and all four plaquette
+orientations. On sides 8, 10, 12, both parity assemblies
+agree with the full sum. Each of 180 changes agrees
+with the change of its single cell, 147 nonzero. Logs
+parity-preflight.log, parity-lock.log, parity.log. nice
+denied lowering priority.
+
+A different link pair may isolate a clover even among
+all four-dimensional translates. Choose outgoing
+direction 2 at +e₁ and direction 0 at −e₁. Only a
+direction-1 term can contain both. That requires the
+base to have time and coordinate 0 both zero and
+transverse coordinate 1 within one step of both +1
+and −1. On side 4 there is another candidate at 2.
+All sites checked explicitly for sides 4 to 8, unique
+on the last four volumes only. Eighteen mixed frame
+tests passed at the origin. Next prove uniqueness and
+obtain a lower bound for the conditional variance from
+refreshing one of these sites given all the others.
+Summing the inequalities will require controlling the
+overlap of conditional residuals. Local.delta_local
+should make distinct ones orthogonal beyond finite range
+for a sum of local clovers, regardless of the background
+correlation length.
+
+## 21:46 UTC · Period seam
+
+[turn_twin](../lean/oblique/RadiusConsecutiveParity.lean)
+is verified, as is the grouping of all inward halves
+with their centers. The second parity estimate follows
+by translating one step and rotating one train through
+the seam. Lean log RadiusConsecutiveParity.fy6iwmry.
+During the wait I drafted the four-dimensional mixed
+difference calculation. For the selected pair the
+term at the origin has orientations (+,+,+,−),
+electric and magnetic plaquettes both traverse their
+selected edge backward. Predicted signed coefficient
+−1/16 to check by Lean.
+
+## 21:47 UTC · Entire temporal covariance
+
+[full_floor and full_ceiling](../lean/oblique/RadiusConsecutiveBounds.lean)
+are verified. On every periodic SU(2) Wilson lattice
+of side N = 2B ≥ 8, β ≥ 0, the linear combination
+with arbitrary real coefficients aᵢ at times 4+2i
+and dᵢ at times 3+2i, 0 ≤ i < B, of max(1,β) times
+the off-diagonal clover has zero mean. Its ordinary
+variance is between (floorCost/2) and 265420800
+times the sum of all squared coefficients. Here
+floorCost = 10⁻¹¹/3840². This is a uniform contact
+bound and does not estimate the separated spectrum.
+Logs RadiusConsecutiveBounds.k9hompt1 (unused instance),
+.ev979tjn (clean).

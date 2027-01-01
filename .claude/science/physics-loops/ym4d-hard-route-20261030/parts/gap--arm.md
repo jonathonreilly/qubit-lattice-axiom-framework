@@ -829,3 +829,34 @@ Drafts had an unused instance and an ambiguous Pi.single domain.
 This uses the existing WilsonInfluence constants. Larger β and
 relative estimates are outside this step. Next apply Raw.fixed
 at arbitrarily large fixed times.
+
+## 06:52 UTC · Normalization forced in the small coefficient region
+
+The finite time estimate was pushed at 4fa354ac6. On any
+aligned mesh with short tables and V(1)>0, [tiny](../lean/oblique/ArmSeparation.lean)
+proves for every fixed natural K and real C, eventually in n
+whenever the coefficient is small,
+
+    C 2^(K step) bare(n,0) < β(n)².
+
+Take j fixed with 2^j > K, apply Raw.fixed and absorb its
+possibly tiny positive constant as step increases. Thus
+[huge](../lean/oblique/ArmNormalization.lean) forces
+w Z² β² > C 2^(K step) under any normalization w giving a
+positive limit at unit time. With any fixed exponential ceiling
+for that product, [away](../lean/oblique/ArmNormalization.lean)
+excludes the entire interval and [unavoidable](../lean/oblique/ArmPenalty.lean)
+rules out the raw trial even without a lower coupling hypothesis.
+These implications allow the ceiling to fail. The tables permit
+an arbitrary normalization. Iterating projections on translated
+pairs of opposed walls would require nesting. The far wall moves
+in the wrong direction, so I did not infer relative decay that way.
+Logs ArmSeparation.6ex91f_2, ArmNormalization.oah49ccf and
+ArmPenalty.vj_h1nm5. Fixed an ambiguous step and a wrong namespace
+in drafts.
+
+Next use the charge recurrence at a finite scale. Test if one
+upper estimate at one dyadic lag can certify a specific energy
+band with explicit tolerances on finitely many short samples.
+This would remove the need for arbitrarily many infrared scales
+in a sufficient test with known comparison constants.

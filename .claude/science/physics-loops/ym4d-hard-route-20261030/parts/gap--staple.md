@@ -398,3 +398,16 @@ and locally scoped mesh notation (Criterion.lle3t0_6).
 Criterion.tp8ab8tz exited zero but the axiom gate rejected
 two declarations with sorryAx. Spelling out the mesh resolved
 the failure. Only the final, clean version is committed.
+
+## 11:51 UTC · Combined build found a name collision
+
+At f749125c1 the 9 new modules passed individually. In the
+cumulative check an earlier import introduced another Window
+taking a natural number. The batch failed, see
+log/suite-f749125c1.txt and log/rejected-BinaryBatch.log.
+Qualified Strip.Window at the use in StapleBinary. The chain
+now passes individually again with no warnings. Current logs
+StapleBinary.qoy0t0rl, StapleEvents.ao1xumlw,
+StaplePhysical.9qseb3jh, StapleCriterion.sl1wumsk.
+A further exact table diagnostic was deferred by numeric
+preflight due to machine load.

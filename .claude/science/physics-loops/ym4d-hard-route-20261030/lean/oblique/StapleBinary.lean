@@ -63,7 +63,7 @@ def Questions (N : ℕ) [NeZero N] (s : ℕ) (K : ℝ) : Prop :=
       Compare β (edges L R) (planes N (insert j R)) (planes N R) K
 
 theorem window {s : ℕ} (k : 1 ≤ K) (a : Questions β N s K) :
-    Window β N s (factor K) := by
+    Strip.Window β N s (factor K) := by
   intro L j l u R d e x b
   refine conditional β (a L j l u R d e) b k ?_ ?_
   · intro i h

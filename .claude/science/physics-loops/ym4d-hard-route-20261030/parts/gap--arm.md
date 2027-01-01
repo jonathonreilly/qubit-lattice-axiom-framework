@@ -86,3 +86,22 @@ Build logs in the scratch log directory, files named after each module.
 Next use the reflected one-sided support to test the error against
 a conditional prediction of the distant insertion. Its squared norm
 should be a correlation at twice the distance.
+
+## 05:25 UTC · Separated insertion
+
+The next four ingredients now have Lean proofs on disk. For 4 ≤ t
+and t+4 ≤ B on a period 2B lattice let H be the distant three-plane
+test and translate both observables by 5. The reflected arm Z−P
+belongs to the past. The prediction DH is even because the test
+is deep enough for the projected gauge symmetry. Hence
+
+    ⟨H,P⟩ = −⟨DH,Z⟩,    ‖DH‖² = ⟨H,θH⟩.
+
+Here P is one oriented signal. The first equality uses link
+integration by parts to remove ⟨H,Z⟩, conditional independence
+to move Z−P across the cut and reflection to cancel ⟨DH,P⟩.
+The second uses both time boundaries, including the one-link
+shift of the reflected temporal links. Proof drafts needed site
+types on sums, an explicit rewrite of the shifted zero site and
+removal of unused instance arguments. Next assemble the orientations
+and retain the reflected test norm throughout.

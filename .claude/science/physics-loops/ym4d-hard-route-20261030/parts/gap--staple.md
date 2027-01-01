@@ -525,3 +525,64 @@ larger import set. See log/rejected-TripleBatch.log. Qualified
 the opens. Current clean individual logs with prefix Staple,
 Budget.3vl5q4ti, ThreePlanes.4gaogxnu, ThreeLags._o67yddc,
 Shift.5w0lzkro, Origin.42wyma05 and ThreeGap.r08xi_ow.
+
+## 12:01 UTC · Combined check and independent calculation
+
+Commit 812da9f0017d29b117e1aa265766375858207ec7 has the
+verified tree 884ed2e1037720d4a4aec55b658c9e2aa6d39bc9.
+The combined check matched 1188 oblique and heat sources
+and 3449 axiom reports. Replay of the new batch and joint
+import of all 45 additions with 102 signatures passed.
+See log/suite-tree-884ed2e1037720d4a4aec55b658c9e2aa6d39bc9.txt,
+SHA-256 25f46742270409be65fbc0bcd7c7033478e6b60c0c008ba438bb641cfe630085.
+
+The independent calculation in triple.py uses two integer
+symmetric matrices on three states, one with unequal row sums,
+one with diagonal 40 and other entries 1. On the length 64
+cycle at widths 1 to 4, enumerate the endpoint events and
+minimize the error in each column by majority, including
+each fixed fiber for the second row. Compute squared
+predictions by sums and correlations by direct products.
+Passed 120 forward and 400 return comparisons, 1200 products
+over choices of offsets and 808 iterated bounds. These counts
+include repeated geometries with different tests. This checks
+the finite recurrences, with no assumption of matching or
+of the logarithmic lower bound. Numeric preflight and lock
+as before, peak RSS 16515072, nice unavailable, lock released.
+See log/triple-preflight.log and log/triple.log. Script SHA-256
+ead5f910d35b41771cce11e9f21a8f831a831b521e575e86152243f6068a581c.
+
+Now test the explicit certificates against this weaker
+criterion. On a visible matched sequence the small coefficient
+case should eventually be excluded. At other coefficients
+the total single-plane refresh loss should be at most 1/2,
+even over all s offsets. Count how many improvements this
+would require.
+
+## 12:02 UTC · Required improvements over plane refresh
+
+[visible_large](../lean/oblique/StapleNecessary.lean) combines
+the small-coefficient estimate with s^d ≤ 2^(d s) ≤ 2^(L.B)
+eventually. Under the Table, alignment and positive reference
+hypotheses, 1 ≤ s^d u(s) forces |β| > 1/64000 at every
+sufficiently fine cutoff satisfying that lower bound.
+
+There, [refresh_sum](../lean/oblique/StapleDeficit.lean)
+gives s c ≤ 1/2 for the fraction c from plane refresh.
+Let J consist of offsets where the event comparison gives
+a loss strictly greater than c. Every selected loss is at
+most 1/16, so their sum is at most |J|/16 + 1/2.
+[necessary](../lean/oblique/StapleNecessary.lean) proves that
+any successful Sequence requires, on arbitrarily fine cutoffs,
+
+    1−1/(16 k²) < 1−c,
+    |J| + 8 ≥ 16 (d+1) log s.
+
+Each offset in J must also give its actual event comparison.
+Thus the known two explicit estimates alone miss both targets
+even after weakening the five-plane condition. This limits
+the use of those estimates. The optimal conditional losses
+and necessity of the sufficient criterion for a gap are unknown.
+Logs StapleDeficit.8u_0hmlh and StapleNecessary.2xh75ngv.
+An earlier draft in StapleNecessary.hb6tauk4 used a missing
+filter lemma.

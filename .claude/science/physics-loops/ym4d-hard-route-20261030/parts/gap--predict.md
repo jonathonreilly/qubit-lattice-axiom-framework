@@ -128,3 +128,39 @@ readings above 1/2 arbitrarily far away if a side n ≥ 32768 L²K
 has readings at least 3/4. The hypotheses about the segments
 still need construction. Next integrate a bounded local operator
 along a segment and prove the rate sign by the spectral cone.
+
+## 02:07 UTC · Translation checks under way
+
+The spectral sign has an elementary test. Along a future ray let
+f(p) be the Minkowski pairing with momentum. At f > 0 the integral
+of sin(tf) from zero to a is (1−cos(af))/f. At f = 0 it is zero.
+Integrate against the finite spectral measure. Strict negativity
+for every sufficiently small positive t would contradict this.
+The time Lipschitz bound separately controls the initial rate by
+1 + K² for rays with 0 ≤ u f(p) ≤ 2p₀ and speed ≤ K u.
+
+Written the line integral, sign, velocity and spacing arguments.
+They still need Lean validation. The first two builds of the
+orbit file failed on the inner product under a translation.
+The process list is inaccessible, but the launcher and log files
+are readable. Keeping the shared Lean lock.
+
+## 02:09 UTC · Sign and boundary proofs
+
+[Orbit](../lean/oblique/PrepareOrbit.lean),
+[Derivative](../lean/oblique/PrepareDerivative.lean) and
+[Sign](../lean/oblique/PrepareSign.lean) passed, twelve reports
+with only the three standard axioms above. Logs end in si_0g2mk,
+im5o3ts2 and 0i1iuj74. The first sign and derivative runs used
+unavailable lemma names. For the derivative, write A for the
+integral over 0 ≤ s ≤ 1 of U(s) B U(−s). Translate the endpoints
+by −t, take the difference quotient on a fixed vector and then
+translate that quotient by t. This gives the required commutator
+derivative U(1) B U(−1) − B, even on vectors outside the domain
+of the generator. The integrated sign test only uses the forward
+cone and the spectral representation of translations.
+
+Next connect the initial speed and locality hypotheses to the grid.
+A first speed draft parsed the square outside the minimum. The
+clipped moment needs min(a², |p₀|²), with the second argument
+parenthesized.

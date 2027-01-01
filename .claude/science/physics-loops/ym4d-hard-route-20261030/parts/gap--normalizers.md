@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured ym-normalizers-0101
-lease_until: 2027-01-01T20:00Z
+lease_until: 2027-01-01T20:20Z
 
 ## State of attack
 
@@ -16,7 +16,9 @@ at the couplings along the continuum trajectory.
 - argued: collar_marginal -> mixed differences of the log marginal Wilson weight
 - argued: bulk_ratio -> conditional ratios with free bulk on both sides
 - argued: bulk_two -> error in reducing ordinary covariance to two disjoint sets of pins
-- open: ManyStrips -> separate width dependence for disconnected strips
+- argued: strip_two -> separate width dependence for disconnected strips
+- argued: strip_grid_two -> an explicit large family on even tori
+- open: Information -> loss in variational information across the two bands
 - open: BackgroundCovariance -> decay for the remaining spatial links
 - open: LocalDependence -> positive physical rate in the scalar limit
 - open: CommonFieldsAndSpectrum -> Clay for all the groups in the contract
@@ -124,3 +126,39 @@ links are integrated in the respective conditional means. The error
 is ≤ 4 times the sum of the Wilson means of the end ratio bounds.
 The projected covariance can still carry the entire slow signal.
 Testing how to remove many spatial groups in each band at once.
+
+19:47 UTC. Bulk reduction pushed at fd3cc95ae2dc6030c85a08dd6241a4852c6a0899.
+Runs o and p1 fixed direction arithmetic and a name conflict.
+After q1 had a redundant dsimp, q2 accepted the product rule.
+At a fixed background two groups A,B sharing no plaquettes have
+J_(A∪B)(f) density(U) = J_B(X ↦ J_A(Y ↦ f(Y with B from X))).
+Apply the relative estimate inside that integral, integrate it
+against B, then apply the second estimate to the two partial
+integrals. The errors add even for insertions that couple strips.
+Run q3 passed the induction on a finite family, 20 further reports.
+Source through strip_two SHA-256
+99224158290c58f0b576fd6bc313544ae141850e0a000d52fc88d6470633dc7d,
+q3 log 2719218d65f5fb068e9b8ee7650c17dd9edf15136fe23c1c8a2a6b007790f5a8.
+The development check now uses Caps.olean from the body of run n,
+job 1798832361-5557. The three source pieces matched the replay
+builder, and the combined logs passed its checker. The number of
+strips enters as a prefactor only. Testing the full columns with
+x₂+x₃ even, allowing all x₁.
+
+19:49 UTC. Runs q4 to q7 fixed cyclic distance reduction, parity
+and simplification at a periodic wrap. q8 passed, 32 reports
+after n, 1786 overall. Combined source SHA-256
+a1acbea585e9e75689985abdfcb5137c7c463bec79d7576c7f17aa9c279395ca,
+q8 log c74d59bc60c268f80a6e60304d3ad421b9119ee83425218bc4c4066d0b4dd8bd.
+On even transverse periods strip_grid_half counts half the sites
+and strip_grid_two applies with w=m=4. The error has an exponential
+factor exp(−d exp(−144)), so even on this grid the estimate needs
+extremely large d. A bound on the residual fields is missing.
+
+For the information criterion try a positive finite sum H of
+separated products, normalized under independent draws. Compare
+E log H before and after projecting its first argument. At fixed
+pins divide each far test by the full sum with near tests replaced
+by their conditional means. If the conditional log estimate
+bounds the ratio after summing, the information error need not
+depend on how many terms H has.

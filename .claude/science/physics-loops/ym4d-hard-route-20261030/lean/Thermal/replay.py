@@ -106,6 +106,9 @@ ORDER = (
     "CollarMajorant", "CollarDefect", "CollarLog", "CollarRatio", "CollarTilt", "CollarMarginal",
     "BulkFill", "BulkWeight", "BulkIntegral", "BulkRatio",
     "BulkPins", "BulkProject", "BulkCov", "BulkReduction",
+    "StripApart", "StripPartial", "StripFubini", "StripLog",
+    "StripRatio", "StripFamily", "StripCollection",
+    "StripColumn", "StripParity", "StripGrid",
 )
 
 

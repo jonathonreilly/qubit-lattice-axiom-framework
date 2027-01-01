@@ -28,6 +28,9 @@ ORDER = (
     "Swap", "Shifted", "ShiftSum", "SpectralMass", "Cold", "Crossings",
     "LinkGrid", "LinkBall", "GridPartition", "LogVolume", "Slow", "BoxLimit",
     "Winding", "LineCost", "Holonomy", "SideCost", "Growing", "FirstBound",
+    "Complement", "Vacuum", "RealPair", "VacuumForm", "Energy",
+    "KernelBudget", "FamilyBound", "OrbitDistance", "OddTests", "LineTests",
+    "WindingBound", "WindingScale", "CubicBound",
 )
 
 

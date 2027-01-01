@@ -203,3 +203,119 @@ the same reversal of magnetic cost as in the single-link proof.
 The two cylinders again absorb at most $8\beta$ in total from
 the mixed difference of $16\beta$. Telescope the five-link change
 one exterior block at a time.
+
+## Stopping the information sum before the last tree
+
+[TreeGap](TreeGap.lean) gives a reduction that holds at every coupling,
+volume and cylinder length on valid boxes. For $V$ sites, there is a
+list $s$ of $2V+1$ distinct links such that for **any** list $l$
+
+$$
+  \operatorname{boundaryInfo}(\beta,t,s\mathbin{+\!+}l)
+  =\operatorname{boundaryInfo}(\beta,t,s).
+$$
+
+Here $+\!+$ denotes list concatenation. Appending the remaining $V-1$
+links gives a full order, so the shorter list already gives the
+mutual information of the two boundaries. The estimate concerns the
+ordered sum after marginalization. The original cylinder still uses
+all $3V$ links per slice.
+
+* Keep one outgoing link from every site except the corner of largest
+  coordinates. At each site choose a direction whose coordinate can
+  increase without wrapping. Distance to the corner decreases along
+  every kept link, so they form a tree. [TreeOrder](TreeOrder.lean)
+  counts the complementary list and proves the decrease.
+* [LinkFrame](LinkFrame.lean) proves gauge invariance at the last end
+  of the cylinder. It persists after taking the square root of an
+  integral of the squared amplitude over any one link. The integration
+  variable is conjugated by the gauge at its starting point, preserving
+  Haar measure.
+* The links already integrated can be changed arbitrarily.
+  [GaugeForest](GaugeForest.lean) sets the others to the identity by
+  a vertex gauge, starting at the roots. The same argument works on
+  any visible forest with at most one outgoing link per site and a
+  strictly decreasing natural number along each visible link.
+* The remaining amplitude is constant in the final slice. This holds
+  for both the cylinder and its final marginal. Further integrations
+  leave them unchanged, so the [chain identity](EntropyChain.lean)
+  gives the same cost after every extension of the list.
+
+[forest_info_gap](TreeGap.lean) uses this shortened sum in
+[fixed_info_gap](InfoGap.lean). It still requires an upper bound of
+$\log(1807/1765)/2$ on the information on an even period $n\ge800$
+with $a_j(n+4)\le T$ for a fixed $T>0$ at infinitely many cutoffs.
+The tree argument supplies no such bound on the terms that remain.
+
+## Stopping at both ends
+
+[ForestPairs](ForestPairs.lean) applies the argument also at the first
+end. Its gauge invariance survives every integration at the last end.
+Let $s,l$ leave such forests at the first and last ends, respectively.
+For $n=2(t+1)$, $K$ the kernel at $t+1$ steps, and $Z=\int K^2$,
+
+$$
+  \sum_{f\in s,e\in l}D_{fe}
+    =\operatorname{mutualCost}(l,K)
+    =\frac{Z}{2} I_n.
+$$
+
+Sum over the ordered positions using the conditional charges in
+[the pair identity](README.md#summing-over-both-orders). With two
+complements of trees this uses $(2V+1)^2$ charges. Only the charges
+have the exact identity. The error of a particular fit can depend
+on the orders and fits.
+
+[ForestTest](ForestTest.lean) gives the sufficient test on the cube
+of side $2n$ for even $n\ge4$. Use the shortened lists and any allowed
+additive log fits with total squared error $\mathcal E$ as defined
+in [TotalError](TotalError.lean). It suffices to obtain
+$400\mathcal E\le e^{-m a_j n} Z$ at infinitely many cutoffs to
+deduce a gap $m>0$ and vacuum uniqueness on the scalar extraction.
+The period can depend on the cutoff. This estimate remains open.
+
+## A product approximation with a uniform reverse bound
+
+For each marked pair let $a$ be the current amplitude and choose
+$b=\exp(h)$ where $h$ is any allowed additive log fit. The fit can
+depend on the other visible links and needs no normalization. Use
+
+$$
+  D(a,b)=a^2\log(a/b)-(a^2-b^2)/2,\qquad
+  P(a,b)=\max\{3(a-b)^2/2,\ a^2(\log(a/b)-1/6)\}.
+$$
+
+[The scalar estimate](TailPenalty.lean) is $D\le P\le 3D$ for
+all positive $a,b$. In particular when $b$ is too large, the
+log term is absent from the maximum. For the lower comparison
+put $x=\sqrt{a/b}$. On $a/b\le5/4$, use $\log x\le x-1$.
+Subtracting the resulting upper bound on $D$ from the first
+term gives $b^2(x-1)^2(1+2x-2x^3)\ge0$. Otherwise the second
+term suffices. For the reverse comparison use
+$D\ge(a-b)^2/2$ and $(2a-3b)^2\ge0$.
+
+Write $p$ for the recoupled amplitude, the product of the two
+conditional marginal amplitudes with the exterior mass restored.
+[PairProjection](PairProjection.lean) proves
+
+$$
+  \int D(a,b)=D_{fe}+\int D(p,b).
+$$
+
+In fact $\int a^2=\int p^2$, and $\log p-\log b$ is additive,
+so its integrals against $a^2$ and $p^2$ agree. Thus
+[PenaltySum](PenaltySum.lean) gives for the two forest orders
+and the sum $\mathcal P$ of the integrals of $P$
+
+$$
+   Z I_n/2\le \mathcal P(H),\qquad
+   \mathcal P(H_0)\le 3 Z I_n/2,
+$$
+
+where $H_0$ uses $b=p$ at each position. This comparison uses a
+different error measure from the squared log test. The factor
+three is independent of the coupling, volume and number of pairs.
+For the scalar extraction it would suffice to find
+$4\mathcal P(H)\le Z\log(1807/1765)$ on one even period $n\ge800$
+with $a_j(n+4)\le T$ at infinitely many cutoffs. The upper
+estimate at those cutoffs remains open.

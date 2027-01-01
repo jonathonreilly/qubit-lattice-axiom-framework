@@ -905,6 +905,11 @@ At bounded physical time the normalized total error therefore
 has a positive lower bound. The second test asks for a small
 constant at one suitable physical scale.
 
+[Gauge invariance](Elimination.md#stopping-at-both-ends) allows
+both orders to stop with a tree of $V-1$ visible links. The exact
+sum of charges and the sufficient test with factor 400 then use
+only $(2V+1)^2$ positions for $V$ spatial sites, at all couplings.
+
 ### Information at two time separations
 
 Fix a spatial box $B$ with all sides at least three and $\beta>0$.

@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured ym-gap-0101
-lease_until: 2027-01-01T09:51Z
+lease_until: 2027-01-01T10:21Z
 
 ## State of attack
 
@@ -206,3 +206,81 @@ assignment should be gauge equivalent to the identity on the
 tree. Check that this symmetry survives taking square roots of
 marginals and that the conditional information sum then stops
 exactly, with no tail estimate.
+
+09:42 UTC. H1 failed on an omitted magnetic_half in the reduced
+assembly, extensionality on pairs and a rewrite in the forest proof.
+H2 also needed the point argument unfolded in the last gauge step.
+H3 checked the tree and count, with a missing binder q in the trial
+extract of last_pos. Full check All6 uses that file intact.
+[TreeOrder](../lean/Thermal/TreeOrder.lean) keeps V−1 oriented edges
+of a tree. [TreeGap](../lean/Thermal/TreeGap.lean) aims to drop all
+these edges from the ordered information sum. The next test is to
+shorten both lists in the pair energy criterion, using invariance at
+the first end through every marginalization at the last end.
+
+09:44 UTC. All6 passed with 1,072 reports, 79 inherited warnings
+and the three standard axioms. Source SHA256
+039f6ce6c663181abf549fe76c157c9bb00800fbb5cd91e31d3956fa3cb5a92c
+and log SHA256
+bb47a63a9af2535acf8a76086269655d4c684cf4d86a5cdc594e264ffaf2977f.
+All7 now checks both lists. Next approach to the open bound.
+For positive amplitudes a and b, write D for
+a² log(a/b) − (a²−b²)/2. Test whether the maximum of
+3(a−b)²/2 and a²(log(a/b)−1/6) lies between D and 3D.
+If the comparison holds it would remove the β² loss in the
+reverse estimate and allow product fits with no normalization.
+This changes the norm of the test. It would give no improvement
+in the existing mean squared log norm.
+
+09:48 UTC. A different comparison may suffice with no logarithms.
+For the two squared amplitudes a² and b² use triangular discrimination
+(a²−b²)²/(a²+b²). If u,v are their root mean squares over the
+current link, the excess over the tangent at (u²,v²) equals
+4(av−bu)²(av+bu)²/((a²+b²)(u²+v²)²) ≤ 4(a−bu/v)².
+Averaging the tangent should recover the coarse discrimination.
+Try telescoping over the final and then the initial list. The
+conditional quotient on the second pass should cancel to give
+exactly the product of the two conditional marginals. This would
+give a direct sufficient test by squared root-density differences.
+The earlier one-sided penalty still targets equivalence to mutual
+information at the same time.
+
+09:49 UTC. All7 checked the two-sided pair identity forest_pairs
+and forest_energy. It failed on membership in the appended list
+in forest_pass. A failed declaration and its dependent consequence
+reported sorryAx, so this run does not verify the test. Replaced
+simp by the explicit right injection into List.mem_append.
+I1 checked the near-diagonal scalar bound. Its loss_floor used
+mul_sub on the wrong side of the inequality. Restricted the rewrite.
+
+09:50 UTC. I2 had an extraneous SlabMoves dependency in the reduced
+test, an integrability expression that did not rewrite and an
+unavailable Continuous.exp field. I3 passed all 9 reports through
+[PairProjection](../lean/Thermal/PairProjection.lean). All8 checks
+the corrected list proof and the summed comparison. J1 checked
+the triangular discrimination excess. J2 had the same extraneous
+dependency, two unused proof arguments and the integral of a sum
+written as a sum of functions. J3 tests the corrected integration
+and the cancellation when passing to the other boundary.
+
+09:54 UTC. J3 passed all 14 reports on the discrimination step
+including square_front. J4 checks the two inductions. The target
+is 16 times a sum of squared errors bounding the squared distance
+to a product with the same total mass. A separate finite calculation
+in finite_joint.py and finite_joint.log formed marginals directly
+by summing probability tables for 1 to 4 bits at each end. It
+checked the chain identity, the two penalty bounds and the proposed
+square bounds over 19,127 ordered tests on 124 positive tables
+(including nearly singular and parity-dependent laws). Absolute
+tolerance 1e−11 for the inequalities. This is a numerical check
+of the order and normalization only. No Wilson estimate follows.
+
+09:56 UTC. All8 passed all 1,091 reports, with the same three
+standard axioms and 79 inherited warnings. All 246 staged Thermal
+module bodies match the replay. Source SHA256
+240241b85e58a832b6c8c053851385256032964888f00221117c991d2f427b08
+and log SHA256
+3d12923e3bec067046052807d890856e5d9fa8ebc5c67d8c658aae516a44b58f.
+The shortened pair identity and the factor-three comparison hold
+without a loss that grows in β. The two sufficient upper bounds
+in forest_energy_gap and penalty_gap are still open.

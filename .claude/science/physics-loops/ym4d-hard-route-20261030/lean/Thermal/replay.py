@@ -64,6 +64,9 @@ ORDER = (
     "FlatFlip", "FlipBands", "BandTrace", "CylinderFlip", "BridgeRows",
     "TiltCost", "CapMean", "PolarLink", "PolarRows", "LinkVariation",
     "StarCut", "BlockCut", "BlockExit", "BlockWeight",
+    "LinkFrame", "GaugeForest", "TreeOrder", "ForestCost", "TreeGap",
+    "ForestPairs", "ForestTest",
+    "TailPenalty", "PenaltyIntegral", "PairProjection", "PenaltySum",
 )
 
 

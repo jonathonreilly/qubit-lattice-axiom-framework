@@ -585,3 +585,55 @@ by ShortDistance.family. The estimates are for the putative
 continuum net. They have not been obtained by taking Wilson
 limits. In particular a lattice link field cannot be substituted
 for B here without a construction relating the two.
+
+## 03:00 UTC · Different localization radii
+
+[Split](../lean/oblique/PrepareSplit.lean),
+[Price](../lean/oblique/PreparePrice.lean),
+[Difference](../lean/oblique/PrepareDifference.lean) and
+[FixedHeat](../lean/oblique/PrepareFixedHeat.lean) passed with ten
+clean reports. Log suffixes p51cp2mc, bqt41es1, hiq9wx62 and bh1052iu.
+
+The full norm of a difference Bₙ−Bₘ may be too large at the
+coarser of its two scales. Use the already established compression
+estimate M(1+v)^D on each member. Fix s > 0 and V ≥ 0 with
+2M ≤ Vs. Suppose both members are localized in the ball of
+radius 1/(2s) and ‖P_s (Bₙ−Bₘ)Ω‖ ≤ V. Then, for all v > 0,
+
+    ‖P_v (Bₙ−Bₘ) P_v‖ ≤ C_(D+1) V (1+v)^(D+1).
+
+Indeed the selection at degree D+1 already satisfies the desired
+bound at u ≥ s by the separate estimates. Use the vacuum column
+below s. The difference of the two local operators commutes
+with the required external operators, so no closure property
+for differences is needed in the net.
+
+For any fixed heat time t > 0 and vector x one has
+
+    ‖P_s x‖² ≤ exp(ts) heat(x,t),
+    heat(x,t) ≤ heat(P_s x,t) + exp(−ts/2) heat(x,t/2).
+
+The second estimate keeps the shorter-time heat, since ‖x‖
+can diverge along the sequence. The vector heat is continuous
+by its representation as a squared norm.
+
+## 03:01 UTC · Vacuum and operator convergence
+
+[Cauchy](../lean/oblique/PrepareCauchy.lean) passed with three
+clean reports, log suffix nlw11dvq. Replaced an unavailable
+evaluation lemma with the continuous evaluation map.
+For a LocalFamily in the stated representation with a unique
+vacuum, the following are equivalent.
+
+1. P_v BₙΩ is Cauchy in the Hilbert space for each v > 0.
+2. P_v Bₙ P_v is Cauchy in operator norm for each v > 0.
+
+Apply the difference estimate after choosing V small as a function
+of the target error and v. Then choose s with Vs ≥ 2M. At that
+fixed energy the vacuum Cauchy property gives the estimate for
+all sufficiently large m,n. The other implication follows by
+testing on Ω. LocalFamily.full gives actual operator norm limits
+coherent in v with LocalColumns and the original degree D.
+This proof needs no separability hypothesis. Products also converge
+at any fixed common cutoff by continuity of multiplication. Removing
+that cutoff from a product is a separate issue.

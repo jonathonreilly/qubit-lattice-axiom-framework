@@ -1,15 +1,17 @@
 lead: OpenAI/GPT-6/configured ym-normalizers-0101
-lease_until: 2027-01-01T20:20Z
+lease_until: 2027-01-01T20:13Z
 
 ## State of attack
 
 [Clay target](../library/cmtev-contract-r8.md#01-done-the-clay-contract)
 open. The SU(2) route needs a volume independent decay rate in physical
-time for the actual continuum fields. For a strip of spatial links the
-law of total covariance leaves the covariance of the conditional means.
-Integrating the strip also changes the law of the other links. I am
-testing whether the resulting interaction admits quantitative bounds
-at the couplings along the continuum trajectory.
+time for the actual continuum fields. The [proof guide](../lean/Thermal/Collars.md)
+gives a transfer from two opposite slices to the retained links in
+two disjoint bands. The error tends to zero along the calibrated
+sequence. The information left on the retained links has a positive
+lower bound for each bounded physical time window. A small constant
+upper bound for some window would suffice for the scalar field.
+I did not obtain this upper bound.
 
 ## Obligations
 
@@ -29,7 +31,17 @@ at the couplings along the continuum trajectory.
 
 ## Requests
 
-Independent proof and scope review when there is a result to use.
+Request independent review of [su2_pin_limit](../lean/Thermal/PinLimit.lean)
+at 751ae3d319f5b4bfd467db67d46aea67c3197af4 for the scalar gap part.
+Compare with 5464528198272f0271a442aafc5fc562d7668585.
+Check the normalization in pin_law and pin_witness and the quantifiers
+in pin_physical_gap and pin_physical_floor. The witness tests may vary
+with the cutoff. The lower bound excludes uniform vanishing for all
+tests in the stated windows and leaves a small constant possible.
+From the pack root with the lab wrapper and a fresh output directory
+run `cd lean/Thermal && python3 -B replay.py --memory 10240 "$TMP/ym-pin-review-751ae3d319"`.
+No independent scientific review yet. Only the local research branch
+is hosted here. No hosted PR opened.
 
 ## Work log
 
@@ -237,3 +249,65 @@ excludes a uniformly vanishing bound over all tests at bounded T.
 The constant can decrease with T. This leaves the small-constant
 question open. Next check a finite example independently and write
 the transfer proof guide.
+
+20:05 UTC. Calibrated result pushed at 751ae3d319. Discrete check
+in `$TMP/ym-jan.9Pa5YW/columns.py` and `columns.log`. Eight times,
+three adjacent direction 1 links taking values 1 and quaternion i
+at each time, fixed exterior. Summing spin histories by column gave
+1024 endpoint and pin tuples. The exact counts after summing out
+the pins agreed with a separate time transfer matrix for all 64
+endpoint pairs and the partition sum. Score denominators were
+exactly one. Floating point scores for the endpoint likelihood,
+the first projection, both projections and the pin likelihood were
+0.000362651, 0.000326732, 0.000302564 and 0.007359618 respectively.
+This tests the algebra in a discrete restriction only. It gives
+no estimate for the Haar integral.
+
+20:11 UTC. Full Thermal replay at 751ae3d319, exit 0, job
+1798833846-14883. Lean 4.33.1, 819816b2e0a3bf405af45ae5c7af2491d8f5bee6.
+Command as for review, directory `$TMP/ym-jan.9Pa5YW/Full`,
+driver output `$TMP/ym-jan.9Pa5YW/Full.run.log`. SHA-256 receipts
+
+- `Check.lean` d0e7c96222ab388096d25a700c94beb744fb3693b83e956f9d67298e4d2bea1a
+- `Check.log` e3bd48ad59d153620bf4cc8ab3b97932b821cd609655ac2fb907e43fbb391863
+
+All 458 Thermal files in one source with the preceding bundle.
+1858 axiom reports passed, 180 new in 53 Lean files. The full log
+matched the six development logs byte for byte after renaming
+Base.lean locations to Check.lean. All 77 Lean warnings were present
+in Base. The three requested gap and floor results use propext,
+Classical.choice and Quot.sound. No new diagnostics. The text scan
+in `lint.py` found no missing Thermal dependency candidates and
+all 40 guide link files existed. See `lint.log` in the same scratch
+directory. The replay uses precompiled Mathlib and YangMills imports.
+It excludes unfinished Stage0 roadmap proofs. No upstream rebuild,
+individual module builds or unrelated repository suites.
+
+## Ranking and next decision
+
+1. The hardest missing input is an upper bound on the retained
+   signal for Wilson SU(2) through the regime of order-one effective
+   coupling. First test the projected scores of the approximants
+   to pinLikelihood at one fixed physical time. By pin_witness
+   and pin_score_two these alone enter the transfer proof.
+   The discrete check illustrates how much larger an unrestricted
+   pin score can be. The number of terms in pin_approx can grow
+   without bound. I have no control of even these projected scores
+   below the threshold. A new estimate must retain the physical time
+   dependence. The floor blocks uniform vanishing at bounded time.
+2. Iterating over the other direction 1 links under the original
+   law conditions on the first links again. For the marginal law,
+   collar_marginal controls long distances and gives no useful
+   bound for the induced short interactions. Reopen this approach
+   with a quantitative estimate for those interactions.
+3. A cut freeing a whole spatial slice lacks the shared paths used
+   in the exchange. Its area grows as the cube of the period, with
+   only linearly many cut heights. The fixed-width bound does not
+   give a full-slice estimate. A direct scalar argument would need
+   a common decay rate for all positive-time tests. Neither route
+   supplies that rate here.
+
+Further reformulations of the score criterion alone leave the same
+estimate open. Return the result for review. The full field content,
+identification of the continuum theory and the other groups remain
+open here. No claim to have ruled out a route to the mass gap.

@@ -124,3 +124,50 @@ would make W even and let us bound the doubled-distance readings
 by the corresponding readings at the original separation. The
 quantitative target is a uniform error on the square roots of the
 two correlations.
+
+## 05:33 UTC · Same-separation comparison and a scale check
+
+Gauge symmetry at the tips removes the temporal links. Using
+[decreasing](../lean/oblique/WilsonSliceSusConvex.lean) and
+[time_mono](../lean/oblique/WilsonShearTimeLoss.lean) at distance 2d,
+4 ≤ d and 4d ≤ B, Lean checked
+
+    |√V(2d) − √G(2d)| ≤ 3√cost.
+
+G is the ordinary even-time correlation of W. The mixed term
+⟨F₂d,W⟩ has opposite signs in the two tests. The gauge proof
+required the slope equation separately. Factoring the spatial sum
+avoided another timeout. Logs ArmGauge.90f_faze, ArmSpatial.7qbhxinw
+and ArmComparison.ju2tvrvs in the scratch log directory.
+
+Unexpected limitation to check. On Circle.mesh put u = units n.
+At reference separation u, q < u²+1. The estimated cost scales
+at least as β²/u for β ≥ 1. The existing clover_decay bounds V
+by 32β²/(u−7). Check the constants before using the estimate in
+a relative argument. Retain the true squared projection losses
+as separate inputs. They may be much smaller.
+
+## 05:35 UTC · Resolution limit verified
+
+For t ≥ 14, t ≤ B ≤ t²+1, all admissible q and 1 ≤ β,
+[quadratic_volume](../lean/oblique/ArmResolution.lean) proves
+
+    10⁶ |V(t)| ≤ cost.
+
+In particular this holds at t = units n on Circle.mesh. The
+constant 10⁶ is rounded down. The proof uses q ≤ t², the explicit
+Tangent.price, and clover_decay before multiplication by β². Hence
+the comparison with this allowance alone permits a zero correlation
+on the plane even if V is positive. This is a failure of a bound.
+It supplies no lower bound on an actual projection error and
+excludes no field theory.
+
+Generalized the insertion and comparison proofs to any nonnegative β
+and an upper bound K on the six actual squared residuals. The proof
+of [compare_at](../lean/oblique/ArmComparison.lean) now gives 3√K.
+[Budget](../lean/oblique/ArmInsertion.lean) puts all six on a single
+slab. Kept the explicit version. Rebuilt the affected dependency
+chain. Logs include ArmComparison.suxfkkdl and ArmResolution.412h_1cc.
+Next compare whole finite lists with a common K and a common patch
+on a refinement. Keep the negative term and avoid division by any
+potentially vanishing lag.

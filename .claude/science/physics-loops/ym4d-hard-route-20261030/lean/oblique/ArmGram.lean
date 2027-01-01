@@ -77,24 +77,31 @@ theorem nested_pair (s : ℕ) (H Z : Obs G N) :
   rw [p,m]
   ring
 
-theorem loss_bound (bp : 1 ≤ β) {q : ℕ} (large : 3 ≤ q) (fit : 2*q+3 < N) :
-    (bil β (slide 2 (t:ZMod N) h) (signal β j i N + localScore β (2*q+3) j i N))^2 ≤
-      cost β q * gram β t h := by
-  let C := Patch.patch N (2*q+3)
+theorem individual (bp : 0 ≤ β) {s : ℕ} {K : ℝ}
+    (bound : Q β (Tangent.residue β L s (tr (Time.point 5) (corrected β j i N))) ≤ K) :
+    (bil β (slide 2 (t:ZMod N) h) (signal β j i N + localScore β s j i N))^2 ≤
+      K * gram β t h := by
+  let C := Patch.patch N s
   let D := Information.both L
   let H := tr (Time.point 5) (slide 2 (t:ZMod N) h)
   let Z := tr (Time.point 5) (corrected β j i N)
   let Y := D.given ct β H
-  rw [map_add,exact_score β per lo hi nh L l op j i a b (by linarith),test_readout,
+  rw [map_add,exact_score β per lo hi nh L l op j i a b bp,test_readout,
     localScore,← Columns.invariant β (Time.point 5) _ (readout β C _),undo]
   change (-bil β Y Z + bil β H (C.given ct β Z))^2 ≤ _
-  have d := nested_pair β L l (2*q+3) H Z
+  have d := nested_pair β L l s H Z
   have e : Q β Y = gram β t h := gram_eq β per lo hi nh L l op
-  let X := Tangent.residue β L (2*q+3) Z
-  have c : Q β X ≤ cost β q := corrected_bound β j i a b L l bp op large fit
+  let X := Tangent.residue β L s Z
+  have c : Q β X ≤ K := bound
   have w : bil β Y X ^ 2 ≤ Q β Y * Q β X := Orbit.cs β Y X
   rw [← e,mul_comm]
   exact d.trans_le (w.trans (mul_le_mul_of_nonneg_left c (nonneg β Y)))
+
+theorem loss_bound (bp : 1 ≤ β) {q : ℕ} (large : 3 ≤ q) (fit : 2*q+3 < N) :
+    (bil β (slide 2 (t:ZMod N) h) (signal β j i N + localScore β (2*q+3) j i N))^2 ≤
+      cost β q * gram β t h :=
+  individual β per lo hi nh L l op j i a b (by linarith)
+    (corrected_bound β j i a b L l bp op large fit)
 
 #print axioms test_readout
 #print axioms gram_eq

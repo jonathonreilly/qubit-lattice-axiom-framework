@@ -305,3 +305,45 @@ six null directions. In each, the short shifts consume at most
 1/(24u) of coordinate margin. Additive errors are controlled by
 choosing the previous tolerance after the finite coefficients
 are known. This avoids any rate for analytic continuation.
+
+## 02:32 UTC · Uniform comparison
+
+[Slots](../lean/oblique/PrepareSlots.lean),
+[Relations](../lean/oblique/PrepareRelations.lean),
+[Projection](../lean/oblique/PrepareProjection.lean),
+[Weak](../lean/oblique/PrepareWeak.lean),
+[Uniform](../lean/oblique/PrepareUniform.lean) and
+[Endpoint](../lean/oblique/PrepareEndpoint.lean) passed individually
+with eighteen clean reports. Final log suffixes are 1vkfzzd6,
+knmf2oz4, kv2bexlv, _zubfh8u, nl6keye_ and om5m5fi7.
+The first versions exceeded the elaboration limits on products and
+projection instances. Supplying the coordinate types and constructing
+the projection instance directly sufficed within the existing limits.
+
+The projection argument works. The formal statement uses the
+conjugate of the displayed weak identity. The row complement is
+a closed subspace. For C in the commutant, the diagonal actions
+of C and C* preserve it because products and adjoints stay in
+the commutant. Its projection commutes with that action. The
+compressed operator R and 1−R are contractions, and 1−R inherits
+spacelike commutation and the required density at infinity.
+
+Normalize a nonzero w to v, and take the N small translations and
+δ from the finite test for a cube of side n ≥ 2097152(1+K²) at
+tolerance 1/4. Set r = δ ‖w‖. The row constraints then force
+‖R U(−spot) v‖ ≤ 1/4 throughout the patch. The readings of
+1−R are therefore at least 3/4 there. By escapes its vacuum
+reading exceeds 1/4, but this is at most N ‖z‖/r. This yields
+the uniform constant 4(N+1)/δ, including w = 0 separately.
+There is no computed practical value of this constant.
+
+[uniform](../lean/oblique/PrepareUniform.lean) needs a unique
+vacuum, the spectral representation, ‖x‖ ≤ 1, a weak pair at
+scale u and time speed of w at most Ku ‖w‖. It imposes no
+energy cutoff on x. [estimate](../lean/oblique/PrepareEndpoint.lean)
+applies this at K = chosenK D. The resulting
+spectral_of_local_columns consumes the previous two-reading criterion
+with the local comparison proved from LocalColumns. This changes
+one conditional input. Establishing LocalColumns for the continuum
+fields, the other hypotheses and the Yang–Mills construction itself
+remain open.

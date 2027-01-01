@@ -50,3 +50,39 @@ premise registry and lab tools by object ID against the base tree.
 Branch lock and machine preflight succeeded. Model floor untested,
 ulimit unavailable. Lean 4.33.1 runs serially with a 7000 MB cap.
 Logs and scratch in /tmp/ym4d-arm.7iPDC5.
+
+## 05:18 UTC · From a finite rotation to a wall score
+
+Use the notation of [small_loss](../lean/oblique/WilsonPlaneAngleBound.lean)
+and [ratio_squared](../lean/oblique/WilsonPlaneSpatialShift.lean).
+Let D condition on both walls and C on the centered patch of radius
+2q+3 on the first wall. For a positive rotation of sine y let r
+be the Wilson density ratio and W the path ratio. Then Dr = W².
+When 160βy ≤ 1, expect W ≤ 2. Test with (CW)² to bound
+‖Dr−Cr‖² by 16‖W−CW‖². The quadratic rotation estimate should
+survive division by y². The centered difference and the symmetric
+error together control (r−1)/y. The intended outcome is a bound for
+D−C on a corrected link score, in every spatial direction.
+The first Lean drafts needed the right product namespace and an
+explicit bilinear expansion. No continuum assertion follows yet.
+
+## 05:23 UTC · Patch bound verified
+
+Lean checked [best and squared](../lean/oblique/ArmResidual.lean),
+[first_order and rotate_bound](../lean/oblique/ArmRotation.lean),
+[force_bound](../lean/oblique/ArmForce.lean) and
+[corrected_bound](../lean/oblique/ArmPatch.lean). For 1 ≤ β, q ≥ 3,
+2q+3 < N and opposed walls starting at time 5, the translated
+corrected score Z in direction 1 or 3 satisfies
+
+    Q((D−C)Z) ≤ 32 β² · 51360 √(110592 β/q).
+
+Q is the uncentered second moment. This is uniform in volume at fixed
+β and q. It loses powers of β at weak coupling. The slope has zero
+projection error and the magnetic multiplier costs at most one.
+A kernel timeout on the weight proof was fixed by making the
+translated fields explicit and increasing the local heartbeat budget.
+Build logs in the scratch log directory, files named after each module.
+Next use the reflected one-sided support to test the error against
+a conditional prediction of the distant insertion. Its squared norm
+should be a correlation at twice the distance.

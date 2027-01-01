@@ -132,6 +132,10 @@ ORDER = (
     "ChannelWord", "ChannelCenter", "ChannelDecay", "ChannelWindow",
     "ChannelPair", "ChannelLimit", "ChannelScale", "ChannelConclusion",
     "ChannelParity", "ChannelUpdate", "ChannelSlow", "ChannelDynamics",
+    "ChannelQuadratic", "ChannelRelay", "ChannelBounds", "ChannelMinor",
+    "ChannelMoment", "ChannelPredict", "ChannelCuts", "ChannelFaces",
+    "ChannelContact", "ChannelArea", "ChannelSigns", "ChannelTight",
+    "ChannelEnd",
 )
 
 

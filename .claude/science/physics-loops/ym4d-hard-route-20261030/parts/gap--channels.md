@@ -167,3 +167,46 @@ next, and prove as much of the contraction as possible in the
 actual density. Elementary lower comparison should cost the
 area of a time slice in the exponent. Need a method that
 controls the mode carried across the boundary.
+
+23:17 UTC. Pushed 68ef21482e. Trial m needed the finite measure
+instance. Trial n (1798845192-39781) checked the two inequalities
+yielding channel_step_floor. If the L² contraction from one
+shell to the next is at most q, then the alternating second
+moment is at least ((1−q)/(1+q))² times the ordinary one.
+The proof keeps two shell predictions, adding their squared
+norms to the costs with opposite signs. This gives the
+exponential rate −log q without a loss in the rate.
+
+Trials o and p failed on rewriting under integrals and function
+subtraction. p checked the count of the two time interfaces
+and the individual temporal weight bound. Trial q now includes
+the pointwise density estimate. Test the exact exponent by
+choosing opposite central signs on all the spatial links in
+two copies with unit temporal gauge. A spatial weight cancels
+in the comparison and the two temporal faces per spatial edge
+can attain both extremes at once.
+
+23:21 UTC. q failed on the name of an exponential identity.
+r and s failed on simplification in the extremisers. Trial t,
+job 1798845622-42053, passed the three-part development check
+with 2088 reports, 80 new. Combined source and report hashes
+
+    f71f76f79901c26cf01cf469b320555d1254c52a1047cff2032d1b8ca08fb3cc
+    e1afa82ccbc460472d62fad16f232a8664c8e0f883ef71e07bea65130ebda82b
+
+channel_cube_floor proves ChannelFloor β V (c/(2−c)) on
+every periodic cube with β > 0 and V ≥ 2 for c = exp(−24βV³).
+channel_ratio_iff proves sharpness of c for the uniform
+four-weight comparison itself. This leaves the optimal variance
+floor open. Constant spatial links ±1 on two copies, all
+temporal links 1, attain that four-weight ratio when the
+central layer trades places. This checks the coefficient by
+a different calculation. No independent provider check and
+no rule 14 verdict or adverse use. One-piece replay pending.
+
+Next test an averaged comparison. For a family of moves on an
+outer shell, consider the Gram matrix of the likelihood changes
+of the conditional interior law. Can a bound on this matrix
+together with a Poincaré inequality on the shell alone give a
+volume-independent bound? Need to charge predictions against
+their residuals and avoid the number of moves in the cost.

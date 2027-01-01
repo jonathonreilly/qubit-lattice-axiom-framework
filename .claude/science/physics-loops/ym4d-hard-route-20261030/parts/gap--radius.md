@@ -3351,3 +3351,58 @@ signed one. With 2^(−t)+2^(−25), a fixed early pair also
 misses the persistent tail. These examples concern the
 test logic and are not Wilson realizations. Memory guard
 passed. Nice was denied.
+
+## 22:28 UTC · Channel replay and a concrete test
+
+d3b482b9d pushed. The 18 new files and 53 reports
+passed joint build and kernel replay. The 360 session
+files imported together with 1,073 reports. Cumulative
+scoped check 1,550 files, 4,527 reports using hashed
+prior batches. Log suite-ChannelCriterion-ea7cfc9b19ffb67cde01fb1b8bad7d2083989583.txt,
+SHA256 1c19d8845a8ed8dbcef6d55c5b3879ac7d483360e08dedc375d9db6a29fae5f6.
+Only a log wording clarification followed.
+
+Test the first comparison directly under 0 ≤ β ≤ 1/64000.
+Write r=t_n(1), s=⌊r/2⌋. Compare 2r to 4s, and 2s+2
+to r, so parity will not matter. Use the lag-three
+lower bound to pay the return correction relative to
+C(r), without any matching hypothesis. Seek an explicit
+ratio bound of 5·4^(−s) on every refining mesh.
+
+## 22:30 UTC · Uniform relative decay and collapse
+
+[Channel.contraction](../lean/oblique/RadiusRelativeWilson.lean)
+and [collapse](../lean/oblique/RadiusRelativeZero.lean)
+passed individually. For every mesh, eventually every
+index with β_n ≤ 1/64000 satisfies
+
+    C_n(2r_n) ≤ 5 · 4^(−⌊r_n/2⌋) C_n(r_n).
+
+The mesh requires β_n ≥ 0. No continuum hypothesis.
+At every fixed t > 1 and on every clock tending to t,
+the ratios to C_n(r_n) tend to zero restricted to such
+indices. This includes the zero quotient convention.
+Any nonzero extracted profile eventually leaves this range
+on its selected sequence.
+
+For a positive reference we can choose q ≥ 2 with
+16000βq ≤ 1 and 1 ≤ q^(Ks) C_n(r_n) for a fixed K.
+For β > 0 this uses the lag-three lower bound, with
+the calibration q^15 β ≥ 1, propagated to 2s+2. At
+β = 0 any q ≥ 2 is available. The long arc pays
+q^((K+2)s) including the volume charge, so the relative
+error is at most 4^(−s). The outward bound contributes
+4^(1−s). Individual logs RadiusRelative{Seed,Anchor,
+Return,Wilson,Zero} .4rt20cpe, .jbf_4vet, .yc3v0r57,
+.v1i5opht, .pcy0f24i. Failed parser, rewrite, inequality
+and filter attempts .ejy2599a, .ulneisy5, .1wxzh3iq, .e8aqp_qo.
+
+Separate integer transfer-matrix check on periodic binary
+chains at four couplings including zero, sides 46,74,94,128.
+Checked 116 even and 108 odd reference positions. A tiny
+constant kernel can satisfy a full finite exponential
+upper bound yet violate doubling. Thus the absolute bound
+is insufficient. Diagnostic only, ratio.py SHA256
+c0d1bc0682140e1b81c0a86880d029c7d6a2c3bcb38732c82ff7b881690a4bb2,
+logs ratio-preflight.log, ratio-lock.log, ratio.log.
+Memory guard passed. Nice was denied.

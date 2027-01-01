@@ -31,6 +31,8 @@ ORDER = (
     "Complement", "Vacuum", "RealPair", "VacuumForm", "Energy",
     "KernelBudget", "FamilyBound", "OrbitDistance", "OddTests", "LineTests",
     "WindingBound", "WindingScale", "CubicBound",
+    "GaussianShift", "GaussianBound", "LinkCoordinates", "PairExpectation", "ActionMean",
+    "InvariantFamily", "WindingAction", "QuadraticGap",
 )
 
 

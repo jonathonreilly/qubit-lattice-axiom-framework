@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured ym-gap-1231
-lease_until: 2027-01-01T02:25Z
+lease_until: 2027-01-01T02:55Z
 
 ## State of attack
 
@@ -157,3 +157,74 @@ the excited sum above 1/42. The [existence proof](../lean/Thermal/Crossings.lean
 applies. No monotonicity of pressure in β. The estimate gives no
 positive lower bound on the delay between crossings. The constants
 from compactness have not been evaluated.
+
+02:10 UTC. Pushed 77f8423fcb. Shift1 checked the two-copy
+construction after which two lookup probes failed and one unused
+instance warning was removed. Shift2 proved a finite-step bound.
+Mean1 checked positivity and order for
+M(k) = ∫ u(x) u(y) w(x) w(y) k(gx,hy)
+with w the spatial half weight. Here g and h have independent
+gauge Haar laws, and x and y independent slice Haar laws.
+
+For sharper control, translate the j-th scaled coordinate by s
+and compensate by exp(−s tⱼ(x) − s²/2). The normalized difference
+kernel equals exp(t(x)·t(y)) times
+
+    2 − exp(−s²/2) [exp(s D) + exp(−s D)],   D = tⱼ(x)−tⱼ(y).
+
+It belongs to the closure of finite Gram kernels. The bracket
+is ≥ 2 + s² D², so applying M and taking s ↓ 0 should give
+M(D² K) ≤ M(K), K the temporal kernel. Then β M(A K) ≤ 4 |E| M(K)
+by summing over eight real coordinates per edge. Shift3 failed
+at the derivative of the exponential difference and a sign.
+Mean2 fixed both, but still failed at the last filter limit
+and a closure membership argument.
+
+02:15 UTC. Mean3 proved the coordinate limit and the action
+bound. Replaced a rewrite under a lambda in mean_jump. Mean4
+passed with no warnings through [WindingAction](../lean/Thermal/WindingAction.lean).
+In particular, if every odd multiplier on a nonnegative
+centre-invariant vacuum contracts by at most q < 1 in the Rayleigh
+quotient, then β(1−q) ≤ C L². Testing the spectral and pressure
+consequences in Replay2.
+
+Separate hand check of the mean bound. For a finite collection
+of entry vectors t, the Gram functions in a fresh Euclidean variable
+z can be taken proportional to (zⱼ−tⱼ) exp(−‖z−t‖²). Completing the
+square about (t+t′)/2 gives the factor
+(1−(tⱼ−t′ⱼ)²)/4 times exp(−‖t−t′‖²/2), up to a positive common
+constant. Indeed, the second moment of the centered Gaussian
+with weight exp(−2‖z‖²) in one coordinate is 1/4 by integration
+by parts. This checks the sign and normalization. The actual
+Lean argument uses two copies and a finite translation followed by
+the scalar limit, with no Euclidean integral formula as an input.
+
+Attempt at a lower rate. For fixed x, integrate over the second
+slice y and gauge g together. Flipping y at the seam while multiplying
+g by the compensating centre gauge shifts the set of changed temporal
+links to any of L layers. The changes have disjoint supports. For
+positive weight W and a flip T, let D = (W−W∘T)/(W+W∘T). For an
+odd function f one can insert D into ∫ Wf because W(1−D) is even.
+If all L insertions work together this gives a contraction with
+exponent at least L exp(−6 β L²). Only centre-odd tests. This
+would still go to zero at large side, even with β fixed.
+
+02:16 UTC. Replay2 passed. 514 distinct reports including 28
+new ones, the same allowed axioms and 79 inherited warnings.
+Same pinned dependencies as Replay1. SHA256
+
+- Check.lean 6db97f4690dfef6fc54e352acb2ba9f16d2e03151da35839aeb48ae4b44805f7
+- Check.log 5628849ba4658dab48610be770bfed6d88198b536dd94be809850c57e963b363
+
+[QuadraticGap](../lean/Thermal/QuadraticGap.lean) proves for some
+universal K ≥ 1, every β > 0, L ≥ 3, 0 < r ≤ 1,
+
+    K L² ≤ β r  ⇒  some excited ratio > exp(−r)
+                ⇒  0 < gap(β,L) < r.
+
+For some universal C > 0 and all n ≥ 3, β ≥ C n³ implies
+Pₙ(β) > log(1+1/22). In particular τₖ < C nₖ³. This excludes
+that range for the ordinary small-pressure test. The calibration
+is logarithmic in the inverse mesh. At a fixed physical side,
+β/n³ tends to zero, so this exclusion leaves that test open
+where it is needed.

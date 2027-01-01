@@ -25,3 +25,16 @@ available. Revisions in [the log](../parts/gap--patches.md).
   open. No outside proof or constant imported. Credit for Gaussian
   domination to Fröhlich, Simon and Spencer, and lattice reflection
   positivity to Osterwalder and Seiler, as in the GD note.
+
+## Interacting strips
+
+Following the squared trace example, I searched the same default branch
+at 498862ac88 for adjacent columns, conditional column contraction, free
+colours, cut exchanges and good layers. In particular I compared
+[the fixed-exterior comparison](../library/gap-blockstep4-astra62.md#adjacent-columns-and-the-remaining-normalization),
+lines 196–226, with its conditional one-column version at (17).
+For m columns it pays exp(2mβ) in the temporal ratio. The result
+below uses the Wilson distribution of exteriors, and a spatial
+plaquette at each free link with its three other links held fixed.
+It concerns conditional expectations. It gives no uniform relative
+comparison of partition functions.

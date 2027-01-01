@@ -99,6 +99,9 @@ ORDER = (
     "LiftBlock", "LiftBlockSwap", "LiftBlockCost", "LiftMixing",
     "LiftBlockWindow", "LiftBlockLocal", "LiftBlockGauge",
     "LiftBlockMean", "LiftBlockCov", "LiftRate", "LiftSeparation", "LiftReduction",
+    "RibbonProduct", "RibbonExchange", "RibbonCancel", "RibbonCost", "RibbonMean",
+    "RibbonFaces", "RibbonSeam", "RibbonAnchor", "RibbonSum", "RibbonBudget",
+    "RibbonPair", "RibbonIntegral", "RibbonMajorant", "RibbonEnvelope", "RibbonMixing",
 )
 
 

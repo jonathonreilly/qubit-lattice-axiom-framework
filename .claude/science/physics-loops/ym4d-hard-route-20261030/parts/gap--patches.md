@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured ym-patches-0101
-lease_until: 2027-01-01T16:01Z
+lease_until: 2027-01-01T16:40Z
 
 ## State of attack
 
@@ -493,3 +493,65 @@ An alternative sufficient target is the retained ratio in walk_gap,
 50 (walkZ)² ≤ 51 Z on the doubled box along the named cutoffs.
 There is no proof here of either estimate. Even the centred scalar
 gap remains open. No conclusion about all fields or all groups.
+
+16:06 UTC. Reopened this same checkpoint from 498862ac88. Testing
+the remaining sign-invariant terms by conditioning on links outside
+a strip of parallel spatial links. [Adjacent columns](../library/gap-blockstep4-astra62.md#adjacent-columns-and-the-remaining-normalization)
+and [conditional endpoint density](../library/cmtei-boxgap-astra62.md)
+treat worst-case exteriors. Their direct contraction scale for m
+adjacent columns involves exp(2mβ).
+
+Let direction 0 be time. Leave links in direction 1 free on a set E
+of sites where x in E implies x+e₂ outside E. There can be strong
+couplings among these variables along 3. Two replicas given the
+exterior can exchange their free links at times up to distance i
+from a reference slice. Only temporal faces across this boundary
+change the joint action. Bound the cost by their endpoint
+differences. The two links at x can be compared through the shared
+three-link path on the 12 face at x. Hence the sum of costs for d
+different boundaries should be controlled by the summed 12-face
+losses in the replicas. Try the joint moment estimate on this sum
+after integrating the exterior. The aim is uniform exponential
+decay of the absolute conditional covariance for each fixed strip
+width, even for squared traces. Dependence through the exterior
+would still be present.
+
+16:13 UTC. Use distance from one time on the periodic circle as
+the height. Cut i exchanges all free links at heights ≤ i. Write
+Dᵢ for β times the increase in the two actions together. Cancelling
+the common density of each pair and its exchange leaves a factor
+1 − exp(−max(Dᵢ,0)). The other Dⱼ are invariant because one temporal
+face crosses at most one cut. The product of the remaining factors
+is at most exp(−d exp(−b)) if ∑ max(Dᵢ,0) ≤ d b, by the tangent
+bound on exp. The two-point loss satisfies
+loss(a,d)+loss(c,b)−loss(a,b)−loss(c,d) ≤ loss(a,c)+loss(b,d).
+Each endpoint can be used twice. Compare its two copies by the
+common staple on the 12 face at that site. This should give
+∑ max(Dᵢ,0) ≤ 4β (sum of all anchor losses in both copies).
+Trying b = 32w+16 with |E| ≤ wd. The scale would be uniform in β.
+
+Development attempts/zone0 to zone5 checked the swap integration,
+cancellation, normalized conditional law and four-point inequality.
+Initial failures included guessed library names, rewriting integrals,
+simplification with function products, a Fin bound, a proof of two
+conjuncts and a duplicate name. Testing the simultaneous cost now.
+
+16:19 UTC. Through [ribbon_bound](../lean/Thermal/RibbonEnvelope.lean)
+the development check zone11 passed with one tactic style warning.
+The bound is pointwise in the exterior, with an additional term
+4 exp(−d) times the conditional expectation of the anchor score.
+Testing its exterior average. Zone6 to zone10 included a sum
+over an equivalence, a wrong library name, a rewrite in a dependent
+if, two elaboration timeouts on expanded expressions, and an extra
+tactic after field_simp. Corrected with explicit comparison terms,
+composition and simplification. The proposed decay does not apply to
+the covariance of the two conditional means.
+
+16:21 UTC. [ribbon_mixing](../lean/Thermal/RibbonMixing.lean)
+checked against the development module. Zone12 failed rewriting
+partition, then zone13.lean passed, SHA-256
+`b3a9d1c22435579c74e96d9b311b9ff5c4cee2f3d80b6c02d356d61eb146efff`,
+63 matching axiom reports. A fresh replay from source with the
+odd-period extension is in flight. The development module has the
+older canReflect definition. The strip proof uses only the hypothesis
+of wilson_joint_moment, without unfolding that condition.

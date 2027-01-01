@@ -72,3 +72,68 @@ and lab tools match Git blob IDs in the starting tree. Branch lock
 and machine preflight passed, model floor untested, ulimit
 unavailable. Serial Lean 4.33.1 with 7000 MB cap. Scratch and
 full logs under /tmp/ym4d-radius.zsj4Ql.
+
+## 16:53 UTC · Exact finite diagnostic
+
+Scratch diagnose.py SHA-256
+c535a4029a232d61e757df1e40a3d85ee847c896a06a32e0cb19a166c00d3883.
+For three integer transfer matrices on three states (including
+the cyclic example above), three skew insertions, N=64, s=1 to
+4, i=0 to 3 and 4≤t≤16−s, computed conditional event risks
+by exact column minima and predicted squares by direct products
+of ordinary and marked matrices. Checked 432 cut risks, 378
+opposed identities, 1512 paired screening estimates and 1512
+estimates in each direction. Repeated geometries are counted.
+No failures. These checks concern the recurrence only. They do
+not verify a Wilson hypothesis. Numeric preflight passed. Lock
+acquired and released, nice adjustment denied, peak RSS 19415040.
+See log/diagnose.log and log/diagnose-lock.log.
+
+For the proof allow the comparison to miss by δ in probability.
+For a centered score bounded by 4 the signed square has range
+inside [−16,16]. A discrete layer sum should therefore cost
+32δ plus arbitrarily little. The desired variance bound is
+Q(x) ≤ 16 K² Q(x−y) + 128δ with Q(y) ≤ Q(x).
+
+## 16:55 UTC · Tolerating a small probability of failure
+
+Lean checked [Cuts](../lean/oblique/RadiusCuts.lean),
+[Loss](../lean/oblique/RadiusLoss.lean),
+[Projection](../lean/oblique/RadiusProjection.lean) and
+[Screen](../lean/oblique/RadiusScreen.lean). For times or regions
+A,B with common H, the comparison asks for a decision Z from H
+with Pr[X≠Z] ≤ K Pr[X≠Y] + δ for every threshold pair on A,B.
+It is automatic if the constant minority error for X is at most
+δ. Reversing A and B costs K+1 by the triangle inequality.
+For |f|≤2 on A set v=Q(P_H f) and q=1−1/(16K²). Then
+
+    Q(P_B f) − v − 128δ ≤ q (Q(f) − v − 128δ).
+
+Apply the signed square argument above to f−P_H f and
+P_B f−P_H f. The boundedness persists when f is the prediction
+of the clover on both ends of a slab. Screening transfers the
+same inequality to the readings on the interior plane and pin.
+Logs RadiusCuts.cz0bnnkt, RadiusLoss.3_v4un3k,
+RadiusProjection.b2kd9363 and RadiusScreen.dw1w3udq.
+Earlier drafts failed on unfolding Decisions, nested absolute
+values and an ambiguous name in RadiusCuts.rcljs8m_,
+RadiusLoss.h7_54mn3 and RadiusLoss.p39o492v.
+
+## 16:56 UTC · A return offset supplies the outward estimate
+
+Lean verified [around](../lean/oblique/RadiusPin.lean) and
+[forward and backward](../lean/oblique/RadiusForward.lean).
+For N=2B, |f|≤2, f in oddSlab and s≥2, fix d with
+2(d+s)≤B. Use the comparison on 0 and B+d+s versus 0 and
+B+d with 0 shared, constant K≥1 and tolerance δ. The outward
+estimate above holds with r=1−1/(16(K+1)²), replacing u(a)
+by u(a)+128δ. For 4≤t and 2t+6≤B the return estimate
+contracts the excess over Q(P(t))+128δ by 1−1/(16K²).
+This uses the same comparison. The proof needs no lower bound
+on the cut probabilities and δ may be zero. Logs
+RadiusPin.fac9cs0i and RadiusForward.hkrt9hse.
+
+Next combine sparse return steps. Use the common floor before
+taking a product, and control the distant u(a) using the
+matching on a later dyadic lag. No estimate of K on the
+physical Wilson sequence has yet been proved.

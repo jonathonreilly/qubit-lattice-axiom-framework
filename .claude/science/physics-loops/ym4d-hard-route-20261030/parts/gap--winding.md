@@ -730,3 +730,71 @@ normalized error at bounded physical time infinitely often.
 Theorem calibrated_total proves a positive lower bound at
 bounded physical time under richness. It does not supply
 the required upper estimate.
+
+03:50 UTC. The abstract Gram bound word_gram_bound checked in Arr9.
+It uses finite arrays of continuous real kernels and their uniform
+limits. The mixed derivative follows by factoring two first
+differences and separating the diagonal exponential correction.
+Expanding the tensor product indexes the error by replacements
+of an arbitrary nonempty subset. Arr1 omitted a geometric dependency,
+Arr2 a filter namespace, and lookup probes had unknown names.
+Arr4 through Arr8 found errors with differentiated exponentials,
+the order of finite sums, a reversed equality and evaluation of
+continuous maps. The remaining errors in Arr9 are lookup probes.
+Next specialize the multilinear polynomial to the ordered matrix
+product, prove the uniform replacement bound and verify that a
+winding uses distinct links.
+
+03:56 UTC. Arr12 verified the multilinear coefficients of the
+ordered product and the column bound after arbitrary replacements.
+Arr13 to Arr15 verified the factorization of the ordinary Wilson
+weight, the distinctness of the links and the integrated bound
+
+    M((F(x)−F(y))² k) ≤ ((1+16/β)^L−1) M(k)
+
+for one real coordinate F of the winding. M is the identical
+nonnegative endpoint functional used in ActionMean. Failures
+included rewriting under a lambda, the complement instead of the
+path and a stale variable during extraction of walk_coord.
+Arr15 still failed on rewriting the sum of the gauge-invariant
+tests. Arr16 checked all steps through quadratic_first with
+one linter warning. Factored out the two common spectral steps,
+removed the warning and started Replay11.
+
+Numerical check in path_test.py and path_test.log. Compared
+quaternion products with complex matrices, and used 16 by 16
+Kronecker products of real matrices to compute the mixed
+derivative contractions. For each length 1, 2, 4, 8 and 16
+took 29 paths, β=64 times length. On these samples all four
+independent coordinate Gram matrices had positive least
+eigenvalue. Checked the entrywise majorant and the averaged
+loss on 40 nonnegative endpoint weights per length. Floating
+point diagnostic only. No eigenvalues of the Wilson transfer
+operator were inferred.
+
+04:01 UTC. Replay11 passed, 906 checked reports, 60 additional
+ones. Only the allowed axioms, 79 inherited warnings. SHA256
+
+- Check.lean 9fc8e2416f99d4302eef0534cfa33786355af81c4ce9bdbc4199c911f47dfc92
+- Check.log b0e4599496c4373b9a507b7438b67ee1d2e6b7108cfa2df59e1b9027b46d9270
+
+[LinearGap](../lean/Thermal/LinearGap.lean) gives 0 < G < r
+on cubes with side L ≥ 3 when βr ≥ 9216 L(1+r), r>0.
+The improvement over the previous constant takes effect for
+L>16. [QuadraticCrossing](../lean/Thermal/QuadraticCrossing.lean)
+gives τₖ < 4608 nₖ(nₖ+4). The upper bound on the crossing is
+still much larger than the logarithmic scale of interest.
+
+Next test a comparison of thermal pressure with mutual
+information that is uniform in volume and coupling at the cost
+of doubling time. For a fixed box let I_n denote the full
+mutual information in the law with density the square of the
+n/2 step kernel divided by Z(n). Try to show
+
+    I_{2n} ≤ 2 log Z(n) − log Z(2n) ≤ 2 I_n.
+
+Finite check in time_test.py and time_test.log. Used SVD to
+compute the operator norm, symmetric eigenvalues for the thermal
+sum and Shannon entropies on both projections. Checked 3168
+equal and unequal splits on 48 positive matrices, including
+ones close to identity. No Wilson inference from these tests.

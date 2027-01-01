@@ -4,16 +4,12 @@ namespace GapChain.Thermal
 open Wilson Wilson.Assembly ShortSteps
 noncomputable section
 
-theorem concrete_pressure {n : ℕ} (hn : 3 ≤ n) {β : ℝ}
-    (h : 576 * (n:ℝ)^2 * (n+4) ≤ β) : high < pressure n β := by
+theorem pressure_of_ratio {n : ℕ} (hn : 3 ≤ n) {β : ℝ} (hb : 0 < β)
+    (hh : ∃ i, Real.exp (-(4/(n:ℝ))) < ((torusData β hb).spectrum (cube (2*n))).ratio i) :
+    high < pressure n β := by
   have hn' : 0 < n := by omega
   have hn0 : (0:ℝ) < n := by exact_mod_cast hn'
-  have hb : 0 < β := lt_of_lt_of_le (by positivity) h
-  obtain ⟨i,hi⟩ := concrete_ratio (L := 2*n) (by omega) hb
-    (by positivity : 0 < 4/(n:ℝ)) (by
-      push_cast
-      field_simp
-      linarith only [h])
+  obtain ⟨i,hi⟩ := hh
   have he := pow_lt_pow_left₀ hi (Real.exp_pos _).le hn'.ne'
   rw [← Real.exp_nat_mul,show (n:ℝ) * -(4/(n:ℝ)) = -4 by field_simp,Real.exp_neg] at he
   have hp : Real.exp 4 ≤ 126 := by
@@ -33,12 +29,24 @@ theorem concrete_pressure {n : ℕ} (hn : 3 ≤ n) {β : ℝ}
     invert hn hf (by norm_num) (by norm_num) (by norm_num) (by norm_num)
   exact (he'.trans_lt he).not_ge ((B.member_le hn i).trans hu)
 
+theorem concrete_pressure {n : ℕ} (hn : 3 ≤ n) {β : ℝ}
+    (h : 576 * (n:ℝ)^2 * (n+4) ≤ β) : high < pressure n β := by
+  have hn' : 0 < n := by omega
+  have hn0 : (0:ℝ) < n := by exact_mod_cast hn'
+  have hb : 0 < β := lt_of_lt_of_le (by positivity) h
+  exact pressure_of_ratio hn hb (concrete_ratio (L := 2*n) (by omega) hb
+    (by positivity : 0 < 4/(n:ℝ)) (by
+      push_cast
+      field_simp
+      linarith only [h]))
+
 theorem concrete_first {τ : ℕ → ℝ} (ht : firstTimes τ) (k : ℕ) :
     τ k < 576 * (size k : ℝ)^2 * (size k+4) := by
   by_contra! h
   have he := concrete_pressure (le_trans (by decide : 3 ≤ 800) (sizes k).1) h
   exact he.ne (ht k).2.1.symm
 
+#print axioms pressure_of_ratio
 #print axioms concrete_pressure
 #print axioms concrete_first
 end

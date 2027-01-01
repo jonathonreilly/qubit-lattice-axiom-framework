@@ -53,6 +53,9 @@ ORDER = (
     "BothLinks", "ReverseEnergy", "PairFit", "PairRate", "Rectangle",
     "PairGap",
     "OrderedSum", "TotalError", "TotalRate", "TotalGap",
+    "GramArray", "ArrayExp", "ArraySlope", "LinkJet", "ArrayForm",
+    "Replacements", "WordChange", "WordGram", "MatrixWord", "MatrixCap",
+    "DistinctPath", "PathVariance", "WindingVariance", "LinearGap", "QuadraticCrossing",
 )
 
 

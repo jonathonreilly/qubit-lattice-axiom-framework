@@ -503,6 +503,77 @@ With $L=2n$ and $r=4/n$, [ConcretePressure](ConcretePressure.lean)
 gives $P_n(\beta)>\log(65/64)$ for $n\ge3$ and
 $\beta\ge576 n^2(n+4)$. Hence $\tau_k<576 n_k^2(n_k+4)$.
 
+### A linear bound in the winding length
+
+[LinearGap](LinearGap.lean) and
+[QuadraticCrossing](QuadraticCrossing.lean) improve the powers
+of the side for weak coupling. On the same cubes, for $r>0$,
+
+$$
+9216 L(1+r)\le\beta r \quad\Longrightarrow\quad 0<G<r,
+\qquad
+\tau_k<4608 n_k(n_k+4).
+$$
+
+Thus $G$ goes to zero even along growing cubes with $L/\beta\to0$.
+The crossing bound uses the high pressure test at $r=4/n$,
+$L=2n$. It still leaves the delay between crossings open.
+
+For this proof use the same five words at a **single** vertex.
+The improvement is in the estimate of the mean squared change
+of a path. Use eight real matrix entries per link. Write $a=\beta/2$.
+For a single link with vectors $x,y$ of entries,
+[LinkJet](LinkJet.lean) gives a positive Gram kernel with an extra
+index for the undifferentiated feature and one for each derivative,
+
+$$
+e^{a x\cdot y}
+\begin{pmatrix}
+1 & x_j\\
+y_i & y_i x_j + a^{-1}\delta_{ij}
+\end{pmatrix}.
+$$
+
+This follows by taking differences at a displacement $h/a$ and
+dividing by $h$. [ArraySlope](ArraySlope.lean) takes the uniform
+limit for the mixed differences, including the diagonal correction.
+No derivative of a Wilson probability measure is used.
+
+Tensor the arrays over the distinct links of the path. A real
+coordinate $F$ of the matrix product is multilinear. Use its
+coefficients on the derivative indices and $-F$ on the unshifted
+feature. [WordChange](WordChange.lean) and [WordGram](WordGram.lean)
+expand the resulting positive kernel. Relative to the exponential
+factor its value is
+
+$$
+-(F(x)-F(y))^2 +
+\sum_{\sigma\ne\varnothing} a^{-|\sigma|} F(x_\sigma)F(y_\sigma).
+$$
+
+Here $\sigma$ selects a subset of links and a real coordinate
+at each selected link. At those links insert the corresponding
+matrix unit or its multiple by $i$. Every resulting product has
+columns of Euclidean norm at most one by [MatrixCap](MatrixCap.lean).
+Hence the sum is at most $(1+16/\beta)^L-1$ for a winding of length
+$L$. Multiply back the positive Gram kernel of the unused links.
+[PathVariance](PathVariance.lean) gives
+
+$$
+M((F(x)-F(y))^2 k)\le ((1+16/\beta)^L-1) M(k).
+$$
+
+This estimate needs identical nonnegative endpoint weights.
+It does not assume independent increments along a winding.
+The eight squared changes sum to four times the link loss for
+the **product** matrix. The three paths therefore cost at most
+$6((1+16/\beta)^L-1)M(k)$ in total loss. The five-word bound
+and the complementary spectral estimate give
+$1-q\le 288((1+16/\beta)^L-1)$ when all excited ratios are at
+most $q<1$. For $\beta\ge32L$ the parenthesis is at most
+$32L/\beta$. This proves the stated upper bound. The physical
+gap requires a lower bound along a different scaling of the boxes.
+
 ### Which modes can be slower than the sheet estimate?
 
 For a centre flip in $k$ directions, [OddDecay](OddDecay.lean)

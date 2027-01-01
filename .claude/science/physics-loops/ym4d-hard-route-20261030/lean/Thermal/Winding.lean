@@ -17,22 +17,23 @@ def line (u : Slice R) (x : Vertex R) (i : Fin 3) : ℕ → SU2
   | 0 => 1
   | t+1 => u (x,i) * line u (spatialStep x i) i t
 
+theorem walk_coord (i : Fin 3) (t : ℕ) (y : Vertex R) :
+    (walk y i t i).val = ((y i).val + t) % spatialSides R i := by
+  let : NeZero (spatialSides R i) := ⟨Nat.ne_of_gt (Fin.pos (y i))⟩
+  induction t generalizing y with
+  | zero => simp [walk,Nat.mod_eq_of_lt (y i).isLt]
+  | succ t ih =>
+    have ho : (1 : Fin (spatialSides R i)).val = 1 % spatialSides R i := rfl
+    simp only [walk,ih,spatialStep,if_true,finRotate_apply,Fin.val_add,ho,
+      Nat.add_mod_mod,Nat.mod_add_mod]
+    rw [Nat.add_right_comm, Nat.add_assoc]
+
 theorem walk_loop (x : Vertex R) (i : Fin 3) : walk x i (spatialSides R i) = x := by
-  let : NeZero (spatialSides R i) := ⟨Nat.ne_of_gt (Fin.pos (x i))⟩
-  have hs (t : ℕ) (y : Vertex R) :
-      (walk y i t i).val = ((y i).val + t) % spatialSides R i := by
-    induction t generalizing y with
-    | zero => simp [walk,Nat.mod_eq_of_lt (y i).isLt]
-    | succ t ih =>
-      have ho : (1 : Fin (spatialSides R i)).val = 1 % spatialSides R i := rfl
-      simp only [walk,ih,spatialStep,if_true,finRotate_apply,Fin.val_add,ho,
-        Nat.add_mod_mod,Nat.mod_add_mod]
-      rw [Nat.add_right_comm, Nat.add_assoc]
   funext j
   by_cases h : j = i
   · subst j
     apply Fin.ext
-    rw [hs,Nat.add_mod_right,Nat.mod_eq_of_lt (x i).isLt]
+    rw [walk_coord,Nat.add_mod_right,Nat.mod_eq_of_lt (x i).isLt]
   · suffices ∀ t : ℕ, walk x i t j = x j from this _
     intro t
     induction t generalizing x with
@@ -86,6 +87,7 @@ theorem line_loop (u : Slice R) (b : Bits) (x : Vertex R) (i : Fin 3) :
     line (seam R b * u) x i (spatialSides R i) = signAt b i * line u x i (spatialSides R i) := by
   rw [seam_line _ _ _ _ _ le_rfl,if_pos (by have := (x i).isLt; omega)]
 
+#print axioms walk_coord
 #print axioms walk_loop
 #print axioms line_gauge
 #print axioms seam_line

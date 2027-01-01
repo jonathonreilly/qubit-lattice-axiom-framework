@@ -43,8 +43,9 @@ theorem word_price {L : ℕ} (hL : 3 ≤ L) {β q : ℝ} (hb : 0 < β) (hu : q <
   apply le_of_mul_le_mul_right _ (pow_pos hp 3)
   linarith only [he]
 
-theorem concrete_ratio {L : ℕ} (hL : 3 ≤ L) {β : ℝ} (hb : 0 < β) {r : ℝ} (hr : 0 < r)
-    (hk : 576 * (L:ℝ)^2 * (1+r) ≤ β*r) :
+theorem ratio_of_price {L : ℕ} (hL : 3 ≤ L) {β : ℝ} (hb : 0 < β) {r : ℝ} (hr : 0 < r)
+    {bound : ℝ} (hk : bound * (1+r) ≤ β*r)
+    (hp : ∀ q : ℝ, q < 1 → ∀ u : C(Slice (cube L),ℝ), OddBound β q u → β * (1-q) ≤ bound) :
     ∃ i, Real.exp (-r) < ((torusData β hb).spectrum (cube L)).ratio i := by
   have hq : Real.exp (-r) < 1 := Real.exp_lt_one_iff.mpr (by linarith)
   have he : r < (1-Real.exp (-r))*(1+r) := by
@@ -53,8 +54,13 @@ theorem concrete_ratio {L : ℕ} (hL : 3 ≤ L) {β : ℝ} (hb : 0 < β) {r : �
     linarith only [hx]
   by_contra! hf
   obtain ⟨u,hw⟩ := odd_bound hb (show (cube L).Valid from ⟨hL,hL,hL⟩) (Real.exp_pos _).le hq hf
-  linarith only [mul_le_mul_of_nonneg_right (word_price hL hb hq hw) (by positivity : 0 ≤ 1+r),
+  linarith only [mul_le_mul_of_nonneg_right (hp _ hq _ hw) (by positivity : 0 ≤ 1+r),
     hk,mul_lt_mul_of_pos_left he hb]
+
+theorem concrete_ratio {L : ℕ} (hL : 3 ≤ L) {β : ℝ} (hb : 0 < β) {r : ℝ} (hr : 0 < r)
+    (hk : 576 * (L:ℝ)^2 * (1+r) ≤ β*r) :
+    ∃ i, Real.exp (-r) < ((torusData β hb).spectrum (cube L)).ratio i :=
+  ratio_of_price hL hb hr hk (fun _ hq _ => word_price hL hb hq)
 
 theorem concrete_gap {L : ℕ} (hL : 3 ≤ L) {β : ℝ} (hb : 0 < β) {r : ℝ} (hr : 0 < r)
     (hk : 576 * (L:ℝ)^2 * (1+r) ≤ β*r) :
@@ -63,6 +69,7 @@ theorem concrete_gap {L : ℕ} (hL : 3 ≤ L) {β : ℝ} (hb : 0 < β) {r : ℝ}
   gap_of_ratio ⟨hL,hL,hL⟩ hb (concrete_ratio hL hb hr hk)
 
 #print axioms word_price
+#print axioms ratio_of_price
 #print axioms concrete_ratio
 #print axioms concrete_gap
 end

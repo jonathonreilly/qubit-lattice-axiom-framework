@@ -122,7 +122,8 @@ ORDER = (
     "RoomReverse", "RoomMove", "RoomTwo", "RoomLaw",
     "RoomAffinity", "RoomPass", "RoomGrid", "RoomSize",
     "RoomCube", "RoomDepth", "RoomPhysical", "RoomFloor",
-    "RoomLimit",
+    "RoomLimit", "RoomGauge", "RoomEndpoints", "RoomWalls",
+    "RoomStatistic", "RoomBorders", "RoomSparse", "RoomSignal",
 )
 
 

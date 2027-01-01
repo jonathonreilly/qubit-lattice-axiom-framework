@@ -142,3 +142,28 @@ at some fixed T for infinitely many cutoffs in allowed boxes would
 give a scalar gap of log(2)/T. No estimate like this yet. Next
 eliminate all internal axial links from the statistic by transporting
 along their lines. The wall links then include axial products.
+
+21:28 UTC. Pushed 9d31ec6994. Gauge argument in progress.
+The cylinder and its two marginal amplitudes are separately gauge
+invariant. Room means inherit this by the two Haar translations.
+Use a site gauge equal to one on each wall, defined backwards
+along direction 1 in each interior. Every surviving internal link
+in the two bands is then one. Keep the transported links based at
+walls. Some contain products of axial links in the interior.
+Run o required explicit gauge arguments. Run p passed invariance
+and found incorrect rewrites of the recursive definition. Testing
+the support count via the two boundary residues and the period end.
+
+21:32 UTC. Run q needed the right pairing of three conjuncts
+after simplification. Run r passed room_sparse_survival including
+the partial blocks. Job 1798839091-56734. Assembled SHA-256
+fbecf6edb94230d79ad01323d5a907b14ff4cd2cd43c0d8d6748f6bb2da8558f,
+runs/r.log 0a53a40a245ee3f608d2a322c8e906608af24cd78986c65cb950c5e0e080163e.
+1972 reports checked. For each T, δ > 0 and positive integer m,
+eventually there are two panels of physical thickness ≤ δ, separated
+by ≥ T/8, with at most fraction 1/m of the spatial columns in each
+band carrying data. The bounded test still has excess above
+exp(−DT)/200 with D independent of all three choices. The number
+of time slices grows. No claim of a smaller total array than one
+full spatial slice. Next test the need for an absolute upper bound
+using the thermal spectrum and the aspect ratio.

@@ -334,3 +334,46 @@ Next test for a linear lower bound on the sum of the signed drops
 under absence of a gap. The finite endpoint error in drop is
 small over the first quarter of a long list. The charge counting
 argument could then replace the uniform late bound in Adjacent.
+
+## 04:57 UTC · A positive mean forced by arbitrarily low energies
+
+Pushed the gapless example as 662b1d844.
+[Count](../lean/oblique/RecoveryCount.lean),
+[Sum](../lean/oblique/RecoverySum.lean),
+[List](../lean/oblique/RecoveryList.lean),
+[Linear](../lean/oblique/RecoveryLinear.lean),
+[Average](../lean/oblique/RecoveryAverage.lean) and
+[Mean](../lean/oblique/RecoveryMean.lean) passed, log suffixes
+4luk75dc, roelq9zm, u4jrtwai, m_tpgoxb, 3vm46t46 and gidzhoxa.
+Fixed the name cost and specified the scale to double.
+
+Put T(N) = ∑_{j<N} F(j,1). For each j < m price the reading
+at j+1 from x=Rⱼ to y=R(4m). The total boundary cost before
+the factor 3072 is at most m f(1)/2ᵐ ≤ f(1). The discounted
+sums to the common endpoint have total at most 4 T(4m)/3.
+Lean gives the following finite estimate.
+
+    ∑_{j<m} reading(j) ≤ reading(0) + 4096 T(4m) + 3072 f(1)
+
+With m=12n, if the right side is at most n tol(J), at least
+11n indices have reading ≤ tol(J). With D ≥ 6 and
+J.B ≤ 2ⁿ floorW(J), this certifies the lower bound 1/(4 R(12n))
+for all positive energies of the axis. Consequently, in the
+absence of a gap, for every sufficiently large N,
+
+    T(N) > N tol(J) / 786432.
+
+This uses Radial and t²Q ≤ H. There is no scalar column assumption
+or per-scale cap here. The [lattice form](../lean/oblique/RecoveryMean.lean)
+uses the same aligned symmetric block with V tables. At every
+sufficiently long fixed N and on every sufficiently fine mesh a
+gapless axis would require, for some common c > 0,
+
+    ∑_{j<N} Rⱼ⁸ [Gₙ(2ʲ)−64 Gₙ(2ʲ⁺¹)] > c N Gₙ(1).
+
+Theorem spectral_of_mean therefore allows one upper bound with
+arbitrarily small c on arbitrarily long lists, each at arbitrarily
+fine refinements. The theorem telescope keeps the negative final
+endpoint term. The list length is chosen before the refinement.
+All the physical assumptions of spectral_of_pairs except its test
+remain. Cheap for an actual matched Yang–Mills block is open.

@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured ym-patches-0101
-lease_until: 2027-01-01T16:30Z
+lease_until: 2027-01-01T16:01Z
 
 ## State of attack
 
@@ -12,8 +12,14 @@ worktree made directly with Git, preflight passed without a worker or
 model check. Open-ended solo research, checkpoints at most 30 minutes
 apart. Local Lean queue reports 4.33.1, commit 819816b2e0a3.
 
+The [proof guide](../lean/Thermal/Patches.md) summarizes the
+finite-volume results. The [local reduction](../lean/Thermal/LiftReduction.lean)
+has a clean Lean replay. The background covariance below is open.
+
 ## Obligations
 
+- unchecked: local_reduction -> local adjoint replacement error at every fixed physical rate
+- open: BackgroundCovariance -> decay of the replacement observables in the Wilson law
 - open: LocalDependence -> positive physical rate in the centred SU(2) scalar reconstruction
 - open: CommonFieldsAndSpectrum -> Clay for every group in the contract
 
@@ -54,7 +60,7 @@ Its pointwise counterpart would fail at large Dₛ. Lean development
 and logs under `$TMP/ym-gap.0FGuxD/proof`. Initial build in
 flight. The first probe was submitted before the import was ready.
 
-14:17 UTC. Initial.lean passed (Lean 4.33.1, 1305 reports, 79 warnings).
+14:17 UTC. Initial.lean passed (Lean 4.33.1, 1305 reports, 77 warnings).
 Attempts jet1/jet2 failed to import. The queue omits the working
 directory from LEAN_PATH. Tested a local module setup file with Lean
 and Mathlib imports. Jet3 and two short probes returned 70 without a
@@ -417,8 +423,9 @@ These check parts of the reasoning through different calculations.
   (7,7,7,7) and (8,7,7,8) gives ranks 765, 7200 and 9405.
   All 64 components from pairs of distant single-link flips in
   the two larger boxes are individually curls. On each torus take
-  the 01 faces with x₀ fixed and x₁ = 0, varying x₂ and x₃. Two such parallel winding sheets, separated
-  by half the first period rounded down, together are a curl.
+  the 01 faces with x₀ fixed and x₁ = 0, varying x₂ and x₃.
+  Two such parallel winding sheets, separated by half the first
+  period rounded down, together are a curl.
   Neither alone is a curl. This tests the need for a condition
   excluding nontrivial flux on an individual component.
 - Check of the sign tail by a second estimate. Given the links
@@ -438,3 +445,51 @@ It is exactly invariant under every link sign by lift_value,
 so conditional covariance with any test vanishes. The ordinary
 covariance of squared traces is left entirely in the background.
 Moment bounds alone provide no decay estimate in the argument.
+
+16:01 UTC. Source pushed at
+`9e30c8fed20de73dbeb67b6189b82c8760fca37d`. Lean 4.33.1 completed
+the full Thermal replay with exit 0. The exact command from this
+pack was `python3 -B lean/Thermal/replay.py --memory 10240 DIR`
+with a fresh directory. Logs and sources under
+`$TMP/ym-gap.0FGuxD/Final`, driver output in `../Final.run.log`.
+
+- Check.lean SHA-256
+  `52e47bb2ddec8c3305884122de70691496b298ac83cc26e1fe33253765983b00`.
+- Check.log SHA-256
+  `c998f76ec76feff1207aa45ff1c73a17993d503c8ee8102f223050203992df6e`.
+- 1615 axiom reports matched. The 72 added files occur once each
+  in the assembled input. All 310 names in new-statements.tsv
+  matched their reports in Check.log. 289 use propext, Classical.choice
+  and Quot.sound, 18 use propext and Quot.sound, 3 use propext alone.
+  No errors. The inherited warning prefix matches the verifier's
+  pinned digest. Corrected my earlier count of 79 to 77 actual
+  warnings plus two hints mentioning the word warning.
+- The replay checks the flattened Thermal and ShortSteps proofs
+  with selected GapChain and Excitation sources. The bundler omits
+  unfinished roadmap proofs from Stage0. Imported Mathlib, fixed
+  observable formulation and cubic transfer dependencies were used
+  as installed. No separate rebuild of those dependencies, global
+  repository suite, provider review or independent research gate.
+
+### Next decision
+
+A test of the remaining dependence is the correlation of wₚ²
+and w_q² on parallel faces. As a paper check, putting u = 1/2
+in the single-face result gives E exp(β D/2) ≤ 4. The elementary
+bound exp(x) ≥ x²/2 for x ≥ 0 gives E D² ≤ 32/β². Since
+1 − w² ≤ 2D, Cauchy–Schwarz only gives 128/β² for the absolute
+covariance this way. It has no dependence on separation. Sign
+switches leave w² unchanged, and the other approach via trimming
+needs a small bound on the retained response. None supplies
+the needed decay.
+
+The next estimate to seek is a bound on |c Cov(F,G)| for the
+explicit replacements in local_reduction, uniform in larger
+volumes and exponential in physical time for the reflected tests.
+The comparison permits a polynomial cost in the mesh in the
+prefactors, within its stated hypotheses. One must also connect
+such bounds to the actual smeared tests and infinite-volume states.
+An alternative sufficient target is the retained ratio in walk_gap,
+50 (walkZ)² ≤ 51 Z on the doubled box along the named cutoffs.
+There is no proof here of either estimate. Even the centred scalar
+gap remains open. No conclusion about all fields or all groups.

@@ -666,3 +666,115 @@ filter instance in RadiusScarcity.h2tdt27l and
 RadiusExceptions.2xzx4euj respectively. Next look for Wilson
 input on the new obstruction, including whether the fixed
 rotations can detect general spatial functions.
+
+## 17:44 UTC · Full squared changes and rare sets
+
+Pushed baaeaf9ef. log/suite-Obstacles-52e9bedef106052f352dd2398f0acef3e7eadeb5.txt,
+SHA-256 a7fa3ca321b66a7aa34c6f97dbd714e3ae44c05e8dae603c25834038b2017ee2.
+Matched 1231 earlier sources and 3558 reports, nine new modules
+and 20 new reports. LeanChecker replay and joint import with
+124 signatures passed with the same three axioms.
+
+Try to avoid loss of rare events from the conditional L¹ test.
+For ordered A_i let g_i=P_{A_i} Δ_i v and let
+ρ_i=P_{A_i} [w(T_i⁻¹ U)/w(U)]. Try the trial
+h_i=g_i/(4(1+ρ_i)). Its diagonal costs at most
+4∫(1+ρ_i) h_i². This suggests
+
+    Σ ∫ g_i²/(1+ρ_i) ≤ 4 D_j(v).
+
+Can the tail price of dropping the denominator be made smaller
+than any required negative power of the step, for a polynomial
+number of tested sites? The Wilson bound on second differences
+of log w is uniform at the chosen angle. Try to bound the kth
+moment of each ratio by exp(k(k−1)/2) using rotations k steps
+apart. This would handle unbounded orders of interaction and
+arbitrary coupling. Exact generation by conjugate rotations
+would still be separate from a bound on the variance they see.
+
+## 17:46 UTC · Power moments
+
+[Tails](../lean/oblique/RadiusTails.lean) verifies a short
+recurrence. With z=w(T⁻¹ U)/w(U) and N≥2, z(T U)≤3z(U).
+Then ∫z^(k+1)=∫(z∘T)^k≤3^k∫z^k. Thus ∫z^k≤3^(k(k−1)/2)
+at any β. Logs RadiusTails.7dxpcmlc, after exposing the
+integral in RadiusTails.4fgrwmf0. Use this slightly larger
+base for simplicity.
+
+## 17:47 UTC · Weighted estimate and a counterexample
+
+[Tilt](../lean/oblique/RadiusTilt.lean),
+[Weight](../lean/oblique/RadiusWeight.lean) and
+[Weighted](../lean/oblique/RadiusWeighted.lean) passed,
+RadiusTilt.30k2u6e9, RadiusWeight.983kw_vd and
+RadiusWeighted.o6ixtucv. Used the projection identity directly
+after a failed rewrite in RadiusTilt.otzw6a6f.
+For y_i=g_i/(1+ρ_i), the gain per site is
+
+    ∫g_i²/(1+ρ_i)=Q(y_i)+Q(T_i y_i).
+
+The cost is at most four times this, so the sum is at most
+4 D_j(v). The tests may include the pin. The coefficient is
+independent of β and the number of separated sites.
+
+Independent finite distribution checks in weighted.py
+SHA-256 fd7e03bd97f6b9a12d07d32cd228a212849b6b7cc7f45fd3c395865974cd1141.
+36 prefix cases with five states per site and a shared binary
+hidden variable. The weighted and proposed tail bounds held.
+The unrestricted unweighted analogue fails with just the
+second difference hypothesis. On the ring −L,…,L with weights
+2^(−x(x+1)/2) and T(x)=x+1, take v the indicator at L. Then
+Q(v−Tv)/Var(v)>2^L, while z(Tx)≤3z(x) still holds. Checked
+L=4,8,16,24 and moments through order eight. The example
+uses a different law from the Wilson measure.
+Preflight passed, priority change denied, peak RSS 16072704.
+Logs weighted-preflight.log, weighted-lock.log and weighted.log.
+
+## 17:48 UTC · Unweighted sums
+
+[Clip](../lean/oblique/RadiusClip.lean) and
+[Square](../lean/oblique/RadiusSquare.lean) passed. For all
+|v|≤1, R>0 and integer k≥0, with n tested sites,
+
+    Σ Q(g_i) ≤ 4(1+R) D_j(v) + 4n·3^(k(k+1)/2)/R^k.
+
+Write g_i²=(1+ρ_i)y_i g_i, use the projection identity to
+replace ρ_i by z_i in the integral and use 0≤y_i g_i≤4.
+Logs RadiusClip.jpz01xnr and RadiusSquare.o1tw5yo_, after
+expanding pointwise addition in RadiusClip.ttuhx4ze.
+
+Another way to drop the denominator should work even for
+unbounded input, with no additive error. For a rotation
+repeated m times, the total action change is still at most
+160 as it only changes one site. Test whether iterating the
+ratio bound gives z^m≤3^(m(m−1)/2) exp(160|β|). That would
+cost exp(O(√|β|)) with unrestricted number of sites.
+
+## 17:50 UTC · A bound for all sites
+
+[Slope](../lean/oblique/RadiusSlope.lean) through
+[Direct](../lean/oblique/RadiusDirect.lean) passed. Write a_k
+for the log weight after k inverse rotations. Its second
+difference is at least −1. Then a_k−a_0 ≥ k x−k(k−1)/2
+with x=a_1−a_0, and a_k−a_0≤160|β| since only one site changed.
+Take k=⌈x⌉ for x>0. Thus z≤exp(√(320|β|)), yielding
+
+    Σ Q(g_i) ≤ 4(1+exp(√(320|β|))) D_j(v).
+
+There is no cardinality or sup norm factor here. For example
+if |β|≤C log s then the coefficient is eventually smaller
+than any fixed positive power of s, by squaring the inequality
+between the exponents. No logarithmic growth law assumed of
+the actual mesh. The same estimate multiplied by
+2(W_a(v)−δ)/(Cs) is a strict upper bound for Quiet predictions
+with that step threshold. Logs RadiusSlope._cm1ozca,
+RadiusOrbit.h2n21b28 and RadiusDirect.jtf94pc4. Fixed
+tokenization and inverse cancellation in RadiusOrbit.9tpbmvf6.
+
+Next test for exact blindness. A face with one temporal leg
+moves a single spatial link as far as a spatial observable is
+concerned. Gauge invariance permits conjugating the other move
+by arbitrary SU(2) elements. This suggests that even when the
+six fixed rotations alone generate a finite subgroup there
+are no exactly blind modes with positive spread. A qualitative
+answer would leave the quantitative rate open.

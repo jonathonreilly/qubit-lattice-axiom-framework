@@ -102,6 +102,8 @@ ORDER = (
     "RibbonProduct", "RibbonExchange", "RibbonCancel", "RibbonCost", "RibbonMean",
     "RibbonFaces", "RibbonSeam", "RibbonAnchor", "RibbonSum", "RibbonBudget",
     "RibbonPair", "RibbonIntegral", "RibbonMajorant", "RibbonEnvelope", "RibbonMixing",
+    "Collar", "CollarScore", "CollarPair", "CollarEnds", "CollarSieve",
+    "CollarMajorant", "CollarDefect", "CollarLog", "CollarRatio", "CollarTilt", "CollarMarginal",
 )
 
 

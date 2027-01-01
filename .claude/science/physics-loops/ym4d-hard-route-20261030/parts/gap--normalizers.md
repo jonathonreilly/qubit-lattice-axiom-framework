@@ -13,7 +13,8 @@ at the couplings along the continuum trajectory.
 
 ## Obligations
 
-- open: StripRatio -> mixed differences of the log marginal Wilson weight
+- argued: collar_marginal -> mixed differences of the log marginal Wilson weight
+- open: BulkIntegration -> conditional ratios with free bulk on both sides
 - open: BackgroundCovariance -> decay for the remaining spatial links
 - open: LocalDependence -> positive physical rate in the scalar limit
 - open: CommonFieldsAndSpectrum -> Clay for all the groups in the contract
@@ -47,3 +48,48 @@ estimate still has to control the short interactions on the complement.
 Lean queue reports 4.33.1 at 819816b2e0a3. Started building the Thermal
 dependencies from the repository's replay.py, source SHA-256
 0313ada89349ae8b71d6a4d35cd683ddc513f650f956c11d308daf9f8571bb90.
+
+19:26 UTC. The remote hook declined physics-loop/ym-strip-jan01.
+Fast-forward to its supported research branch astra/mass-gap-laptop
+succeeded. Concentrated insertion diagnostic at periods 5 and 6,
+`$TMP/ym-jan.9Pa5YW/endpoints.py` and `endpoints.log`.
+One column with two values, inhomogeneous magnetic terms, exp β = 2.
+The exact difference of partition products was nonzero and agreed
+with the sum over pairs after the successive cuts in each case.
+This is a toy check of the identity only.
+
+Using all cut heights r through r+d−1. Only the sites with heights in
+[r,r+d] need the shared spatial paths. The two extreme cuts should
+let an independent copy remove both insertions from the exceptional
+term. The main product estimate must retain the sum of both partition
+products to avoid paying the single-cut cost on typical configurations.
+
+Development directory `$TMP/ym-jan.9Pa5YW/proof`.
+Base.lean exited 0 with 1678 reports. The Lean queue returned before
+Base.olean finished copying. Run a exited 70 with truncated input.
+Copied the complete 109933208-byte file from job 1798831194-98790,
+verified with cmp. Probes and diagnostics in runs/.
+
+19:30 UTC. Lean b hit a memory exception. Used -j1 -M10240 after
+that. Fixed a sum rewrite, index inference, integral linearity and
+remaining tactics in c to e. Run f exited 0 with all 34 axiom
+reports through collar_bound_mean. This checks the positive ratios
+with the Base module. Turning to actual changes of exterior links,
+then the unconditional covariance of projected local tests.
+
+19:32 UTC. Run g failed on an extra dsimp. Run h passed through
+collar_marginal, 43 new reports, log SHA-256
+c3e6bcea346744fb4517811dc8e64060cb125478be3a03d26fc1f906f3512e83.
+The probe body appended to Base.lean matched replay.build() byte for
+byte, SHA-256 06cf47a3c9965fe51f6153f11e308b6f0647dc58338ba0c1662e38a09a2e99e3.
+The combined logs with Base.lean locations relabelled Check.lean passed
+the replay checker. One-piece source replay still to come.
+
+The log change from simultaneous alterations at heights <r and >r+d,
+minus the sum of their separate log changes, is absolutely bounded
+by collarBound evaluated at the initial exterior, for every pair of
+alterations. This is for the normalized marginal up to an additive
+constant in its log. At fixed strip width the expected bound tends
+to zero exponentially in d when β grows sublinearly in d. It does
+not control interactions at short distances. Next try integrating
+every exterior variable on either side of the collar as well.

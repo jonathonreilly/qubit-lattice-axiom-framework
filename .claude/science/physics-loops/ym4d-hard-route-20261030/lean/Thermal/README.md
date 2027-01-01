@@ -896,6 +896,78 @@ At bounded physical time the normalized total error therefore
 has a positive lower bound. The second test asks for a small
 constant at one suitable physical scale.
 
+### Information at two time separations
+
+Fix a spatial box $B$ with all sides at least three and $\beta>0$.
+For even $n\ge4$ let $k$ be the kernel of $T^{n/2}$. Use the
+probability density $k(x,y)^2/Z_\beta(n;B)$ with respect to Haar
+measure on the two boundaries. Write $I_n(B)$ for their mutual
+information in nats. In [BoxInformation](BoxInformation.lean)
+this is twice the cost against the final marginal divided by the
+squared mass. The conclusions hold for every full link order.
+
+$$
+\begin{aligned}
+P_n(B)&=2\log Z_\beta(n;B)-\log Z_\beta(2n;B),\\
+I_{2n}(B)&\le P_n(B)\le 2I_n(B),\\
+\log(1+s_n(B))&\le I_n(B).
+\end{aligned}
+$$
+
+Here $s_n(B)$ is the sum of excited eigenvalue ratios raised
+to power $n$. To obtain the last inequality, take the product
+of the two marginal amplitudes, normalized to the same squared
+mass as $k$. Its overlap with $k$ divided by that mass is at
+most $1/\sqrt{1+s_n(B)}$ by the operator norm. Scale the product
+by $\sqrt{1+s_n(B)}$ before using the log inequality.
+The second inequality in the middle line follows by dropping
+$\log(1+s_{2n}(B))$ from the pressure formula.
+
+For the upper bound on information, [TimeSplit](TimeSplit.lean)
+splits a kernel at an intermediate time. By Cauchy–Schwarz it
+is bounded by the product of the row norm on the first interval
+and the column norm on the second. [EntropyScale](EntropyScale.lean)
+normalizes that product in the comparison of costs.
+[EntropySandwich](EntropySandwich.lean) gives, for integers $u,v\ge1$,
+
+$$
+I_{2(u+v)}(B)\le\log\frac{Z_\beta(2u;B)Z_\beta(2v;B)}{Z_\beta(2u+2v;B)}.
+$$
+
+Taking $u=v=n/2$ proves the remaining inequality.
+[ScaleInformation](ScaleInformation.lean) also allows the
+spatial side to double. With a single number denoting cube side,
+
+$$
+I_{2n}(4n)\le128\log(1+s_n(2n))\le128 P_n(2n).
+$$
+
+The factor comes from three spatial crossings and the pressure
+bound. Neither the coupling nor the number of links enters this
+factor. The change of period is essential to this argument.
+
+[InfoGap](InfoGap.lean) gives a sufficient condition for the scalar
+gap $\log(2)/T$ and vacuum uniqueness. For some fixed $T>0$,
+infinitely many calibrated cutoffs must each admit one even
+$n\ge800$ satisfying
+
+$$
+a_j(n+4)\le T,\qquad I_n(2n)\le\tfrac12\log(1807/1765).
+$$
+
+**This upper bound is open.** For $\beta\ge4608n(n+4)$ the winding
+test gives $s_n(2n)>1/55$ and thus $I_n(2n)>1/56$. It also gives
+$112\,\mathcal E(H)>Z$ for every allowed fit and full orders.
+At the rich extraction there is some finite $D>0$ such that,
+eventually for every even $n\ge800$,
+
+$$
+2I_n(2n)>\log\left(1+\frac{84}{1765}e^{-D a_j(n+4)}\right).
+$$
+
+This leaves room for a small constant at a sufficiently large
+fixed physical time. The lower estimate provides no such time.
+
 ## Replay
 
 Run `python3 -B replay.py --memory 10240 /path/to/new-directory` from here

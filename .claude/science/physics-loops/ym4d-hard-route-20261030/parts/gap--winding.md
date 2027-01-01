@@ -798,3 +798,57 @@ compute the operator norm, symmetric eigenvalues for the thermal
 sum and Shannon entropies on both projections. Checked 3168
 equal and unequal splits on 48 positive matrices, including
 ones close to identity. No Wilson inference from these tests.
+
+04:06 UTC. Time1 failed when rewriting the reference weight
+inside a log with a positivity argument. Use definitional
+equality instead. Time2 checked the lower bound, failed at
+addition under an integral and the order of associating a
+product for Fubini. Time3 checked both estimates for arbitrary
+time splits, failed only when commuting the wrong product
+in the equal-time specialization. Time4 in progress.
+
+On the enlarged cube the existing three spatial crossings
+give a factor 64 on log(1+S), where S is the excited sum.
+Doubling time and space should thus cost at most 128 on the
+original log(1+S). For the lower bound sharpened exp(4) ≤ 126
+to exp(4) ≤ 55. The winding test then gives S > 1/55 if
+β ≥ 4608 n(n+4). This is in the opposite direction from the
+smallness needed to seed a gap.
+
+04:08 UTC. Time4 passed on the spatial crossings, equal and
+unequal time inequalities, weak_info_floor and weak_total_floor.
+Lean derives I_n > 1/56 and 112 times total error > Z above
+the stated threshold in β. Started Replay12 with the calibrated
+implication in InfoGap and 932 axiom reports requested.
+
+04:10 UTC. Can small pressure give small information without
+doubling time? For general positive transfer matrices consider
+D=d+1 states. With probability x keep the state, otherwise
+resample uniformly. Choose d x⁴ = a in (0,1). The pressure
+at period four is at most 2a. The opposite-face law is the
+entrywise square of the two-step matrix divided by 1+a. Its
+diagonal carries at least a/(1+a) in total and the marginals
+are uniform. This suggests I ≥ a log D/(1+a) − 1.
+
+Exploratory only. refresh_test.py compared an explicit sum over
+the intermediate state to matrix products, joint KL and traces
+in 20 cases. The reduced computation in refresh_test.log at
+a=0.001, d=10^1000 gave pressure about 0.002 and information
+about 2.29. These matrices need no spatial lattice. The
+example cannot decide the Wilson inequality. Started Refresh1.
+
+04:12 UTC. Replay12 passed. 932 reports, 26 more than Replay11.
+Only the allowed axioms and the same 79 inherited warnings.
+SHA256
+
+- Check.lean fa5f8326a93522d0c483027538aef4084c529d2c95d4573497170fd50182329f
+- Check.log 907f42e7450a8cec80b6465620caf8b0910adb3ed8de793e5a228db90ae18d5d
+
+[BoxInformation](../lean/Thermal/BoxInformation.lean) proves
+the sandwich at fixed spatial box. With doubling of both time
+and space, [ScaleInformation](../lean/Thermal/ScaleInformation.lean)
+gives I_{2n}(4n) ≤ 128 P_n(2n). The scalar implication in
+[InfoGap](../lean/Thermal/InfoGap.lean) needs I_n(2n) at most
+log(1807/1765)/2 on one even period n ≥ 800 with a_j(n+4) ≤ T
+for infinitely many j at fixed T > 0. It gives mass at least
+log(2)/T. The information hypothesis remains open.

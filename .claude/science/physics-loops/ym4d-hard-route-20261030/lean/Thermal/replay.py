@@ -56,6 +56,8 @@ ORDER = (
     "GramArray", "ArrayExp", "ArraySlope", "LinkJet", "ArrayForm",
     "Replacements", "WordChange", "WordGram", "MatrixWord", "MatrixCap",
     "DistinctPath", "PathVariance", "WindingVariance", "LinearGap", "QuadraticCrossing",
+    "EntropyScale", "TimeSplit", "EntropySandwich", "BoxInformation", "ScaleInformation",
+    "InfoGap",
 )
 
 

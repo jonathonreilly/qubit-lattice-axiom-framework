@@ -145,3 +145,40 @@ StapleNear.b8tww4v_ and StapleFar.gzwnpvau with only standard
 axioms reported. Next combine the readings at physical lags
 one and two, then use Gram positivity to test what matching
 would force even at fixed microscopic separation.
+
+## 11:26 UTC · A restriction independent of field normalization
+
+Use [Raw.fixed](../lean/oblique/ArmRefinement.lean) at j=1 for a
+positive matched continuum reading at lag one. Assume its mesh,
+alignment and Tables hypotheses. Write s=step, b=L.B, so N=2(b+1).
+Let u(r)=V(2r) for the clover with **neither** β nor Z included.
+Then u(s)>0 and u(2s)>2δ u(s) eventually for a fixed δ>0.
+The moving bound and Q(clover)≤4 give, eventually when
+|β| ≤ 1/64000,
+
+    δ u(s) 4^(b−2s) < 4.
+
+This [bound](../lean/oblique/StapleMatch.lean) uses just two
+matched lags. Since b/s tends to infinity, for any fixed C,
+C 2^b u(s) < 1 eventually under the same restriction. Thus even
+growth of the full multiplier up to C 2^b cannot give a positive
+normalized limit on a small-coefficient subsequence. Compare
+[the earlier scale](../lean/oblique/ArmSeparation.lean), which
+has 2^(K s) with K fixed and uses a K-dependent lag.
+
+[Retention](../lean/oblique/StapleMicroscopic.lean) uses Gram
+Cauchy-Schwarz between levels i and i+2. Hence if 2^K u(5) ≥ 4
+then 2^(K(s−4)) u(s) ≥ 4 once the geometry fits. This contradicts
+the preceding estimate. [Microscopic](../lean/oblique/StapleCollapse.lean)
+therefore forces 2^K u(5) < 4 eventually on the small-coefficient
+indices for **every** fixed K. A uniform positive witness at lag
+ten would exclude this branch without any bound on normalization.
+I have no such witness. β may itself approach zero.
+
+Lean accepted StapleMatch.g2dlfjpl, StapleMicroscopic.s3gdj2ei
+and StapleCollapse.b2k_xdty. Earlier logs StapleMatch.lc63iw47
+and StapleMicroscopic.6bny6ewl record shadowing of bare and
+rewriting the wrong power. No new axioms in the passing reports.
+Next seek a criterion at a fixed physical strip width applicable
+also when the single-site expansion fails. The key obstruction
+is uniformity as β and the width in lattice units grow.

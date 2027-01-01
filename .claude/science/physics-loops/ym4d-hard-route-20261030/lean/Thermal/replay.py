@@ -124,6 +124,8 @@ ORDER = (
     "RoomCube", "RoomDepth", "RoomPhysical", "RoomFloor",
     "RoomLimit", "RoomGauge", "RoomEndpoints", "RoomWalls",
     "RoomStatistic", "RoomBorders", "RoomSparse", "RoomSignal",
+    "RoomFold", "RoomComplement", "RoomCompare", "RoomPressure",
+    "RoomWindow", "RoomExponent", "RoomAtCutoff", "RoomConclusion",
 )
 
 

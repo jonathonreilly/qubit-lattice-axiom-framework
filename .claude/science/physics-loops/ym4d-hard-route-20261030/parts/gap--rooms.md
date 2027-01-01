@@ -167,3 +167,52 @@ exp(−DT)/200 with D independent of all three choices. The number
 of time slices grows. No claim of a smaller total array than one
 full spatial slice. Next test the need for an absolute upper bound
 using the thermal spectrum and the aspect ratio.
+
+21:36 UTC. Pushed 16f3148228. Increasing the time length
+with the same cross section can improve a small eigenvalue
+bound, but restoring the required aspect costs spatial growth
+and no initial small bound is available. Instead compare the
+two observables at the same size in both directions.
+For K the half cylinder, M its marginal amplitude and Z = ∫K²,
+write L for the kernel of its square. Then L ≤ M ⊗ M by
+Cauchy–Schwarz. Integrating L² gives at most ⟨M,LM⟩, and
+KM ≤ √Z M gives an upper bound by √Z ⟨M,KM⟩ = Z²(1−B).
+The left hand side is Z(2n). Runs s and t found proof errors
+in the row integral and rewrites. Run u passed room_fold, but
+the partition cast and the projection of 1−H needed separate
+arguments. Trying to recover the *exact* bare decay exponent
+from the transported data at all late cutoffs. No lower bound
+on that exponent in physical units yet.
+
+21:37 UTC. After extracting room_back, run v left only a
+rewrite at the wrong occurrence of 2. Run w verified the
+purity upper comparison. Run x verified the full pressure
+comparison. Runs w and x stopped at an inverse lemma name
+and a multi-line tactic in a subsequent proof respectively.
+With P = log(Z(n)²/Z(2n)), C = roomCost and V = roomValue,
+
+    1 − exp(−P/4) − C ≤ V ≤ 1 − exp(−P) + C.
+
+For t ≥ 0 and p ≥ 0 take n = 2(p+3)(t+1), d = t+1, bands
+at the two ends. The design speed ρ = roomRate / (2(p+3))
+is positive and independent of β. The error is 64 n³ exp(−ρ n).
+The pressure exponent is at most a constant times the mesh
+on the extraction. Therefore it is eventually less than ρ
+for each fixed k and p. Checking the two limits in this order.
+
+21:39 UTC. Run y needed the argument of the exponential in
+room_trace_lower. Run z passed the criterion. Run aa,
+job 1798839552-60277, checked su2_room_conclusion and 1999
+reports on the combined path. Source SHA-256
+48e1e5f4402840ec9d0737a7da678c56827fb67b0955a8739e863501a58e3f90,
+runs/aa.log eda185c38d4a70bfceff39c19bea81adf1141983e9bb12e5b3095ba708ce0005.
+For each k and p, at every sufficiently late j, the uncorrected
+wall statistic is eventually positive in t and its negative log
+divided by n converges to the existing thermal exponent at j,
+even when the exponent vanishes. A positive physical limsup of
+these exponents suffices for the scalar gap. No positive limsup
+established. Next run the full replay and check the argument by
+finite orbit averaging. A search for calibrated bounds, including
+[aspect ratios](https://rstation.ai/problems/yang_mills/papers/4)
+and [curvature](https://rstation.ai/problems/yang_mills/papers/11),
+provided no estimate I could use for the missing step.

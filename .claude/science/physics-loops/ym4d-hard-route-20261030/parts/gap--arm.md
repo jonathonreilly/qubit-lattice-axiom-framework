@@ -572,3 +572,34 @@ Next bound ∑Q(vₓ) using Haar orthogonality after weighting by W.
 Aim for κ Q(F), where κ is the ratio of largest to smallest
 Wilson weights. This is likely expensive, but would specify a
 finite number of updates without any unknown wall prediction.
+
+## 06:25 UTC · Explicit duration and what it actually controls
+
+Convergence was pushed at 423365e3e. In the auxiliary norm
+∫(W f)² dHaar / Z the successive differences are orthogonal.
+[bounded_decomposition](../lean/oblique/ArmWeightedPeel.lean)
+gives ∑Q(vₓ) ≤ κ Q(F) whenever the conditional prediction of F
+vanishes. Here κ = ‖Wβ‖∞ ‖W−β‖∞. Thus
+[quantitative](../lean/oblique/ArmSpeed.lean) gives
+
+    m (Q(T^m f) − Q(g)) ≤ M κ Q(f).
+
+Choose m = ⌈w M κ Q(f) / L₀⌉ + 1 for the required multiplier w
+and positive reference L₀. Then the weighted excess is at most L₀.
+No value of g enters this choice. This can be very expensive.
+
+Lean checked [gap_iff_schedule](../lean/oblique/ArmBathGap.lean)
+with the same matching, continuum and support assumptions as
+gap_iff_lag. The forward proof of sufficiency spectral_of_schedule
+requires neither positive reference nor the support hypothesis.
+[Scheduled](../lean/oblique/ArmSchedule.lean) asks for an upper
+bound on w Q(T^m f) / L₀ in the positive case. It still costs
+w Q(g) / L₀ however large m is. The remaining estimate concerns
+correlations across physical distance. A rate for this auxiliary
+sampler alone cannot supply it.
+
+One draft needed an explicit type on an equality in if_neg.
+Logs ArmWeightedNorm.wkt1mm4n, ArmOrthogonal.hpklypif,
+ArmWeightedPeel.jfb8s_7w, ArmSpeed.pqghkxhd, ArmSchedule.c0yj0r_u
+and ArmBathGap.6j6nutv_. Next check the assembled modules and
+test the finite formulas with direct enumeration.

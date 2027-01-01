@@ -87,6 +87,7 @@ ORDER = (
     "PatchOrder", "ReflectPair", "ReflectWord", "ReflectIndex", "ReflectPath",
     "ReflectWeights", "ReflectWilson", "MaskLayers", "MaskErase",
     "MaskPermute", "MaskMoment", "RestrictedWilson", "RestrictedRatio",
+    "PatchWalk", "WalkBudget", "WalkRegion", "WalkGap", "FaceWalk",
 )
 
 

@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured ym-patches-0101
-lease_until: 2027-01-01T15:12Z
+lease_until: 2027-01-01T15:52Z
 
 ## State of attack
 
@@ -163,3 +163,38 @@ plaquette sets reached by a walk with 2m steps. There are at most
 48 n^4 choices for the first face in the ratio box. Exponential
 budgets in m should then give one bound simultaneous over all such
 sets. Aim to leave only a comparison of integrals on this region.
+
+14:55 UTC. Pushed c9fe7725ce. Build source through RestrictedRatio
+has SHA-256 `daff1ae5c30c90f6d193248d8e07f340413768660bd7ee7ad7cce686efcc03db`.
+The three failures in region3.log were library queries after the
+proofs. The general restricted criterion uses a total exclusion budget
+of 1/1000 and requires 50 Z_restricted² ≤ 51 Z_double. The implied
+multiplier 1.02/(0.999)² fits 1 + 42/1765.
+
+Development attempts/walk3.log checked the count and the mass bound.
+Walk4 also checked the conditional gap criterion. The new graph
+specialization had errors on step inverses and cardinal reduction.
+Earlier walk2 failed on a syntax error, an abbreviation and a query.
+For each nonempty connected set of m faces, insert a two-step
+excursion every time a new face is joined. At most 512 moves
+give at most 48 n^4 times 2^(18m) possible sets. Budget
+a^5 2^(−19m) per set with mesh a. Set u = 1/16 in the moment.
+The retained region simultaneously satisfies
+β totalLoss ≤ 16β + 20m for every such set, losing relative
+weight at most 96 T^4 a when a(n+4) ≤ T and log(1/a) ≤ 3β.
+The last condition holds eventually on the calibrated sequence.
+This does not yet bound the ratio of the retained integrals.
+
+Next investigate whether control of curvature transported in an
+axial gauge can help. [The coherent field example](../library/gap-wpar-fable.md#61-remark-opt-theorem-fs-is-the-limit-of-every-argument-that-reads-only-gd1-proved)
+warns that diagonal action estimates allow coherent addition of
+many small angles. Need a check of what can actually be extracted
+from transfer positivity for a long strip.
+
+14:56 UTC. Lean development check walk5.lean
+`b30265164ad5acc35e03954d1196d1af77c931c86ba2b407dd59e75c74b9d5f2`
+passed. All 99 reports in walk5.log use only the three standard
+axioms (nine omit choice). [linked_faces](../lean/Thermal/FaceWalk.lean)
+identifies the corner move graph, including identifications on short
+periods. [walk_gap](../lean/Thermal/WalkGap.lean) still requires a
+comparison with the doubled period for infinitely many cutoffs.

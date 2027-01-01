@@ -684,3 +684,44 @@ R(⌊j/q⌋)²/(1+j) eventually exceeds every constant, so the estimates
 of TwoReadings fail for this array. This checks that the numerical
 improvement is strict in this direction. There is no assertion
 that such an array comes from a gauge theory.
+
+## 03:06 UTC · Replay and the next test
+
+At 9dcaf3a922e555ef7be1ff246515cb3f95131fb3 all 62 new
+individual modules matched, the batch compiled and replayed, and
+all 187 signatures resolved in the joint import. The 883 existing
+sources matched their previous batch and replay records. 2,819
+reports in total with the same three axioms. Full log in
+log/suite-9dcaf3a92-030434.txt.
+
+Try avoiding the mixed term entirely by allowing finite repeated
+midpoints in each tail, with the same combinations for all three
+components. Near-minimizers of the heated vacuum norm in these
+sets should automatically be Cauchy by the parallelogram identity.
+This could give norm convergence with no compactness assumption.
+A one-sided upper estimate on the approximants would pass to the
+limit. The field could disappear, and the required Ward identities
+on the limit or suitable linear tests must still be established.
+
+## 03:09 UTC · Finite averages without separability
+
+[Midpoint](../lean/oblique/PrepareMidpoint.lean) and
+[Minimum](../lean/oblique/PrepareMinimum.lean) passed with five
+clean reports. Log suffixes tstcdc96 and 6z80qrgc. Fixed the
+membership witness for a closed half line. The Lean wrapper may
+queue for over a minute. Process inspection is unavailable.
+
+The net of finite repeated averages (A+B)/2 inherits adjoints,
+translation inclusion, spacelike commutation and vacuum cyclicity.
+For a sequence x and any midpoint-preserving map f into a Hilbert
+space with bounded ‖f(xₙ)‖², put aₙ equal to the infimum of
+‖f(y)‖² on finite repeated averages of the tail from n onward.
+These numbers are bounded above. Let U be their supremum.
+Choose yₙ from that tail with ‖f(yₙ)‖² < U+1/(n+1).
+For m,n ≥ k, (yₙ+yₘ)/2 belongs to the kth tail pool, so
+
+    ‖f(yₙ)−f(yₘ)‖² ≤ 4(U−aₖ) + 2/(n+1) + 2/(m+1).
+
+First take k with U−aₖ small, then n,m large. This proves the
+Cauchy property without weak compactness or a common dense set.
+The averages may reuse a term, but are always finite.

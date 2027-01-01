@@ -129,7 +129,9 @@ ORDER = (
     "RoomConclusion",
     "ChannelForm", "ChannelTrain", "ChannelSwap", "ChannelMean",
     "ChannelProject", "ChannelShell", "ChannelBound", "ChannelRadius",
-    "ChannelWord", "ChannelCenter", "ChannelDecay",
+    "ChannelWord", "ChannelCenter", "ChannelDecay", "ChannelWindow",
+    "ChannelPair", "ChannelLimit", "ChannelScale", "ChannelConclusion",
+    "ChannelParity", "ChannelUpdate", "ChannelSlow", "ChannelDynamics",
 )
 
 

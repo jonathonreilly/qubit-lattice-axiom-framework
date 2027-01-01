@@ -142,3 +142,28 @@ the first 35 lines of j.log. Full logs in the build directory.
 Trial k in progress with a specified comparison term and
 the infinite-volume and continuum arguments. No independent
 check or one-piece replay yet.
+
+23:11 UTC. Pushed the finite result in 2d3aefe629. Trial k
+failed on rewriting a Pi multiplication under the integral.
+Explicit integrability types fixed it. Trial l (1798844959-38448)
+passed with 2059 reports across the two parts (51 new), including
+su2_channel_conclusion, channel_dynamics and channel_dichotomy.
+Combined source and log hashes in that order
+
+    13caa473d50d88a35fae295d784d6ea37f66cacb335fce4c80a059b31c9f7718
+    7b3b5efb89bb9dd70d4f6e3006ec89f3a27d76153b845ec3ed6f4e0958f749e6
+
+The gap implication still requires a comparison at scale mesh².
+For the rich extraction, some D > 0 forces a witness against
+D² mesh² at every sufficiently fine cutoff on arbitrarily large
+boxes. A single P works for all stationary moves on one radial
+parity at the witness origin, with half the mean squared change
+less than 2 D² mesh² times the variance. Even a configuration
+dependent choice of parity is allowed. The converse reasoning
+would need small D, not supplied by the upper bound.
+
+Next try a lower bound via contraction of one shell onto the
+next, and prove as much of the contraction as possible in the
+actual density. Elementary lower comparison should cost the
+area of a time slice in the exponent. Need a method that
+controls the mode carried across the boundary.

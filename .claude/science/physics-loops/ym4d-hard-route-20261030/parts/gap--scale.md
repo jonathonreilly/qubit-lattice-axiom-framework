@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured scale-ATiVaE
-lease_until: 2027-01-01T08:20Z
+lease_until: 2027-01-01T05:09Z
 
 # Long physical separations for a fixed Wilson probe
 
@@ -10,6 +10,18 @@ Started on 1 January 2027 UTC at
 No user deadline. This is a research log for
 [clause G](../library/cmtev-contract-r8.md#01-done-the-clay-contract).
 The Yang–Mills construction and mass gap are open here.
+
+**Checkpoint at a35620ebe.** Read
+[spectral_of_mean](../lean/oblique/RecoveryMean.lean) with its hypotheses
+and the [test](../lean/oblique/RecoveryAverage.lean). The proof recovers
+long Wilson pairs from short tables, cancels the sixth power and
+shows what a gapless axis must pay on every sufficiently long list.
+The [fixed comparison](../lean/oblique/CircleTest.lean) passes the
+short-table and matrix checks and has limiting normalized mean 3/4.
+It excludes an inference from those checks to the missing small mean.
+The [one-slice Wilson source](../lean/oblique/CircleAligned.lean) has
+the required geometry. Its matched physical behavior remains unknown.
+See the [remaining work](#remaining-work) and [verification](#verification).
 
 ## Obligations
 
@@ -466,3 +478,78 @@ Its reversal symmetry holds by definition. This supplies the
 clock, support, oddness and reversal data of the Wilson test.
 It gives no scaling law for β or Z. No equality of Wilson
 pairs with the comparison pairs is claimed.
+
+## Remaining work
+
+1. The missing estimate is a dynamical one. For the actual SU(2)
+   clover, write Pⱼ for the packet at height 2ʲ step and let
+   A(j)=2⁴ʲ Pⱼ. The [packet identity](../lean/oblique/WilsonShearProbeGram.lean)
+   and [telescope](../lean/oblique/RecoveryAverage.lean) identify
+   four times the signed sum with
+
+       ‖A(0)‖² + 3 ∑_{j<N} ‖A(j)‖² − ‖A(N)‖²
+
+   where the last index is the list length N and the norm is
+   the Wilson L² norm at a common refinement. The target is an
+   upper bound 4 ε N ‖A(0)‖² with the quantifiers in Cheap. The
+   [integration by parts](../lean/oblique/WilsonShearLocal.lean)
+   annihilates a *corrected* score against tests ignoring the
+   rotated link. Replacing the clover by that score would drop
+   the extra arm contribution. The [torus bound](../lean/oblique/WilsonShearTorus.lean)
+   on the clover controls absolute size in bare units. It lacks
+   a lower comparison with ‖A(0)‖² through refinement. The circle
+   calculation explains why pursuing just sharper consequences
+   of the same matrix bounds cannot supply this estimate.
+   The next unresolved calculation is to control the extra
+   contribution after projection onto the common wall, keeping
+   the Wilson action and the same normalization at every height.
+2. A nontrivial physical choice of β and Z and a common short
+   table identification have to be proved. Rescaling a block
+   cannot change its positive-reference ratio. Making it zero
+   cannot realize the positive control heat. Neither a finite
+   lattice gap nor a global change of units supplies this match.
+3. The vacuum and spectral data, local approximants, translation
+   and rotation comparisons and radial upper bound must all be
+   realized together. The signed tests alone have no implication
+   for other energy channels. No construction of E, full curvature
+   family F, all-order short-distance laws S or physical gap G
+   for every group in the contract has been obtained. There is
+   no claim about the impossibility of those constructions.
+
+## Verification
+
+The last proof revision was a35620ebe7d3daa2dbb371951db98dfbfd1af8d6.
+The nine Circle modules built individually and in CircleBatch.
+All 31 axiom reports agreed. LeanChecker replay and the joint
+import check passed. The scoped verification matched the other
+997 source files and saved batches from the previous check. Across
+52 heat and 954 oblique files there were 2,984 reports, including
+122 in the 45 new modules. Only propext, Classical.choice and
+Quot.sound appeared. The conclusion of spectral_of_mean is
+conditional on its arguments. Checked the imported signature.
+
+Scratch directory /tmp/ym4d-scale.ATiVaE contains the second
+manifest and suite log in log/suite-a35620ebe.txt, SHA-256
+00f1e90e7164363a3130bfee80a949604f997d8d907f861df8431135a3624fec.
+See out/CircleBatch.log, log/replay-CircleBatch.log and
+log/import-all-circle.log. The digest for all 45 new files,
+in the same sorted path and SHA-256 format as before, is
+50522becd0bcdf0487a66add83c4249c9e03462e339cb7a41c7a7fc8aed8b65b.
+
+The independent diagnostic circle_check.py tested rational pivots
+of K, 2I−K and the odd reflected matrix on even periods 4 to 26.
+It also evaluated the endpoint formula at list lengths 1, 3 and 5
+and refinements 1 through 5. The errors below 3/4 were positive
+and decreased in each case. See log/circle_check.txt. This checks
+finite arithmetic only.
+
+For reproduction use Lean 4.33.1 and the sa-ym4-lean-3932084a
+fixture with Mathlib. Put a fresh output directory first in
+LEAN_PATH. Build lean/heat and lean/oblique in local import
+order. For each source f with stem m run
+`lean -R "$(dirname "$f")" -o "$out/$m.olean" "$f"`.
+The launcher uses one thread and a 7000 MB memory cap.
+Build products and scratch logs stay local. No monorepo-wide
+build, vocabulary lint or independent provider review. Pushed
+to the local astra/mass-gap-mini mirror only. No registry update,
+external posting or PR.

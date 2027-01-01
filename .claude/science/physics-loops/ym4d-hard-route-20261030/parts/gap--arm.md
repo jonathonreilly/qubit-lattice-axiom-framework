@@ -970,3 +970,31 @@ Logs ArmCover.5ecgjhd6, ArmBend.pn0rbmis,
 ArmShortSquare.p42di7jr, ArmFunctional.jtg2ggl_,
 ArmWindow.u28657i3. Drafts needed explicit exponent
 rewrites, a qualified count_cost and lambda reduction.
+
+## 07:06 UTC · One filtered Wilson trial on a single mesh
+
+Square estimate pushed at 2eb7c79be. [gram](../lean/oblique/ArmCompressed.lean)
+writes the short quadratic form as the Wilson prediction
+of an explicit source, squared and averaged. The source uses
+the coefficients of q₂ⱼ^m, the block X, and only the original
+grid. [best](../lean/oblique/ArmOnePacket.lean) permits any
+sum of terms centered by conditional expectation on site pairs
+outside the retained region. Its squared residual majorizes
+the prediction and the best value is attained.
+
+[Check](../lean/oblique/ArmOnePacket.lean) uses a positive
+reference, scale V(1)/lag(1), and a one-sided error ε for that
+filtered reading, at most its normalized lattice value. This
+fixes the scale and prevents using a zero reading with large
+additive slack. An earlier draft left both adjustable. Under
+calibration, [exclude](../lean/oblique/ArmPacketTest.lean)
+gives the open interval directly. The reverse uses full
+table matching and physical support. [Fit](../lean/oblique/ArmFit.lean)
+first fixes j, then uses scalar convergence of the short form.
+No bound on the error at a specified refinement follows from
+that convergence alone.
+
+Logs ArmCompressed.af1cilc7, ArmOnePacket.enhar4qq,
+ArmFit.671x06mv and ArmPacketTest.6qs_34xm.
+Next compare with a separate rational calculation using
+Chebyshev polynomials and run the assembled scope.

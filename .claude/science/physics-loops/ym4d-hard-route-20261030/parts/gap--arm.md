@@ -750,3 +750,39 @@ arithmetic tactics removed.
 Next combine this with the ultraviolet peaks and the bare
 clover bound to constrain the normalization of the matched
 observable.
+
+## 06:42 UTC · Bare reference and the resulting gap criterion
+
+Earlier-time extrapolation pushed at b4ffeb42d.
+[mandatory](../lean/oblique/ArmForced.lean) gives c > 0 and
+arbitrarily small δ = 1/(2·32^k) with
+
+    c lag(n,1) < δ⁸ early(n,k)
+
+for every sufficiently fine n at each such k. The actual time
+index on the right is L.t n δ. This holds for any matched block
+with the clock alignment and stated continuum inputs. For the
+single clover [early_cost](../lean/oblique/ArmEarlyCost.lean)
+bounds that index times the early reading by 5374781568 Z(n)²,
+uniformly in the nonnegative bare coupling. At time 1 the
+reading equals Z(n)² bare(n,0), where bare includes β² and
+omits Z(n)². Thus [bare_decay](../lean/oblique/ArmPhysicalScale.lean)
+gives bare(n,0)/a(n) → 0. For any additional table scale w at
+which the reference tends to a positive finite limit,
+w(n) Z(n)² a(n) → ∞. One cannot drop w without specifying the
+normalization. These are necessary conditions for matching.
+They only give upper control of the bare denominator.
+
+At fixed continuum assumptions and short tables, the two
+sufficient tests are [spectral_of_eleven](../lean/oblique/ArmPhysicalScale.lean)
+and [spectral_of_updates](../lean/oblique/ArmCriterion.lean).
+The converse in [equivalence](../lean/oblique/ArmCriterion.lean)
+uses physical spectral support. The positivity at the reference
+and the minimum degree follow from the other assumptions.
+A draft used Raw.fixed outside its imports. The reference
+argument now uses Recovery.normalize directly and drops the
+timing premise for that step. Logs ArmShortTicks.qwrih8wy,
+ArmForced.f93ajrb0, ArmEarlyCost.7aflt930, ArmShrink.h9ex4zgf,
+ArmPhysicalScale.y0r9c48f and ArmCriterion.zlm_qfiy.
+Next verify the assembled declarations and check the one-sided
+formula independently on finite data.

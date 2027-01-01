@@ -347,3 +347,102 @@ with the local comparison proved from LocalColumns. This changes
 one conditional input. Establishing LocalColumns for the continuum
 fields, the other hypotheses and the Yang–Mills construction itself
 remain open.
+
+## 02:36 UTC · Replay and second calculation
+
+At e52e6e2884b7969624f0519e4d32f51537fde5ce, the assembled
+PreparationBatch compiled and replayFromImports succeeded. All
+32 new modules imported together and all 98 names resolved. The
+883 prior sources matched their earlier batch texts, manifests
+and saved build and replay records. Only the same three axioms in
+2,730 reports. Full log in log/suite-e52e6e288-023234.txt.
+
+Separately tested complex matrices in columns.py, seed 384968.
+On a tensor product with all matrix units of the second factor in
+the commutant, computed the row complement numerically by singular
+value decomposition. In the square case a generic input generates
+the full space by that commutant. Then one can eliminate the slots,
+giving R = (1+∑ Fᵢ Fᵢ*/r²)⁻¹, computed by solving a linear system.
+Also compared energy expectations directly using a positive matrix
+and its commutator. All 120 trials, 40 with the resolvent comparison,
+passed at 10⁻¹⁰ tolerance, largest discrepancy or bound excess
+6.7·10⁻¹⁵, log/columns.txt. This checks signs and finite cases only.
+
+## 02:37 UTC · A necessary condition on two different scales
+
+[The previous power test](gap--boost.md#L605) allows isolated
+successes. Try to prove a different statement at power eight.
+Write Yⱼ = K Rⱼ⁸ V(8Rⱼ), Uⱼ = W(j+4), a = 4^q, F = floorW.
+If the axis has no gap, Uⱼ > F. Delay by the least m such that
+Uⱼ ≤ F a^m. The fresh term must then pay the floor, so
+F^(q+1) ≤ a Uⱼ Yⱼ^q. Also Uⱼ must ultimately come from an earlier
+sample i, with Uⱼ a^(j−1−i) ≤ Yᵢ. The product Yᵢ Yⱼ^q thus has
+a positive lower bound growing exponentially with the separation.
+Try to transfer this to ordinary Wilson readings, with i chosen
+before either refinement. Critical readings tending to zero even
+very slowly at sparse scales should require large earlier readings.
+This is a possible obstruction, with no estimate of the physical
+readings yet.
+
+## 02:40 UTC · Successful transfer
+
+[Past](../lean/oblique/PreparePast.lean),
+[Trade](../lean/oblique/PrepareTrade.lean),
+[Table](../lean/oblique/PrepareTable.lean) and
+[Relative](../lean/oblique/PrepareRelative.lean) passed, twelve
+clean reports, final log suffixes 0qw6oldf, _59evsvq, o8rs6eda
+and i8f_mc_6. Fixed the exponent rewrite and an omitted definition
+in Past.
+
+The earlier shell argument works by induction on the delay.
+Under gaplessness, for every fixed s, at every sufficiently
+large j there is s ≤ i < j with
+
+    F^(q+1) a^(j−1−i) ≤ a Yᵢ Yⱼ^q.
+
+Write Gₙ for lag at refinement n and Hₙⱼ = Rⱼ⁸ Gₙ(1+2ʲ).
+Under Grids, Aligned and the other numerical assumptions,
+Yⱼ Gₙ(1) < C Hₙⱼ eventually in j and then eventually in n,
+with the same positive C for all such j. To see this, a
+reverse inequality on arbitrarily late n transfers through
+the finite table and multiplies the original sample by at
+most one half. The remaining error times Rⱼ¹⁰ is bounded.
+Gaplessness excludes a bounded subsequence at the tenth power,
+by [endpoint_gap](../lean/oblique/ChargeBootstrap.lean) at
+q = 1. The proof uses D ≥ 6 for that step alone. It never
+divides by a Wilson reading.
+
+## 02:41 UTC · Two finite tests
+
+[Witness](../lean/oblique/PrepareWitness.lean),
+[Dips](../lean/oblique/PrepareDips.lean) and
+[Spectrum](../lean/oblique/PrepareSpectrum.lean) passed,
+eight clean reports, final log suffixes djogdqkm, 8r8yf8af
+and x6ug3ry6. The first Dips run selected an unrelated Mesh.
+
+With all the other hypotheses of spectral_of_local_columns, the
+absence of a gap forces Persistent. In particular there is c > 0
+such that for every fixed s and every sufficiently large j, some
+s ≤ i < j satisfies, for every sufficiently large n and m,
+
+    Hₙᵢ Hₘⱼ^q > c a^(j−1−i) Gₙ(1) Gₘ(1)^q.
+
+The same lower cutoff on n,m works for both, so one may also take
+n = m. This follows by choosing the common lower coefficients
+bⱼ = Yⱼ/C. The theorem spectral_of_small_products gives a gap if
+this necessary condition fails. Its sample sizes and refinement
+thresholds carry no uniformity in the separation.
+
+The second theorem, spectral_of_dips, needs just D ≥ 6. Suppose
+Hₙⱼ ≤ B Gₙ(1) with fixed positive B for all sufficiently large j,
+each with arbitrarily fine n. Suppose also for every ε > 0 that
+Hₙⱼ ≤ ε Gₙ(1) at arbitrarily large j, each with arbitrarily fine n.
+Take q = 1. Every late bᵢ is below B by the first estimate.
+At a late enough j the second would give bⱼ < c/B, in contradiction
+to bᵢ bⱼ ≥ c for at least one late i. Hence the two bounds imply a
+gap. No estimate on the rate of approach to zero, or on the
+frequency of the selected j beyond unboundedness, is required.
+
+This still needs actual decay through refinement. The numerical
+control in [ChargeControl](../lean/oblique/ChargeControl.lean)
+has no such small readings. It does not supply a Wilson model.

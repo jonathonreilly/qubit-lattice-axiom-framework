@@ -16,7 +16,7 @@ variable {α : Type*} [MeasurableSpace α] (p : FaceRay.Data α)
 
 theorem accurate {i : ℕ} {Z : ℝ} (h : (p.u (R i)).V < Z) :
     ∀ᶠ j in atTop, extra i ≤ 2^j ∧ forecast j (extra i) (data (still p) origin j) < Z := by
-  have t := (vanishes p (extra i) 1).const_mul 2
+  have t := (Recovery.vanishes p (extra i) 1).const_mul 2
   rw [mul_zero] at t
   have u : Tendsto (fun j : ℕ => (2:ℕ)^j) atTop atTop :=
     tendsto_pow_atTop_atTop_of_one_lt (by decide)

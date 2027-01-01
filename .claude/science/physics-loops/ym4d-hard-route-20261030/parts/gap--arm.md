@@ -998,3 +998,26 @@ Logs ArmCompressed.af1cilc7, ArmOnePacket.enhar4qq,
 ArmFit.671x06mv and ArmPacketTest.6qs_34xm.
 Next compare with a separate rational calculation using
 Chebyshev polynomials and run the assembled scope.
+
+## 07:07 UTC · Combined-build correction and independent diagnostics
+
+Packet criterion pushed at 0689a93e5. The combined run failed
+in ArmMargin even though individual files had passed. With
+both import paths open the name vanishes resolved to the
+spatial estimate in ArmVolume. Qualifying Recovery.vanishes
+identifies the intended short-grid limit. Failure logs in
+log/suite-0689a93e5.txt and log/failed-0689a93e5.log. Rebuild
+the affected chain and check the combined declarations again.
+
+In packet_check.py the three-term recurrence computes the
+coefficients of (3+T_{2ⁿ}(2x−1))/4 independently. Exact
+convolution, powers and finite moments checked 25 mixtures
+and 75 mode bounds (56 strict lower inequalities). For j=k=1
+the lower bound fails at x=4, outside the stated domain.
+The coefficient 1-norm of the full square already exceeds
+2^5111 at j=3, k=1. Direct entry errors can be enormously
+amplified. A separate forward calculation of the recurrence
+with threshold one and the largest profiles allowed by the
+inequalities reached at most one in 6045 boundary tests.
+See log/packet-check.txt. These diagnostics have no role as
+proof steps.

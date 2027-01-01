@@ -171,3 +171,22 @@ chain. Logs include ArmComparison.suxfkkdl and ArmResolution.412h_1cc.
 Next compare whole finite lists with a common K and a common patch
 on a refinement. Keep the negative term and avoid division by any
 potentially vanishing lag.
+
+## 05:38 UTC · Relative transfer of a complete signed test
+
+[cheap_of_plane](../lean/oblique/ArmMean.lean) now proves
+Recovery.Cheap for Circle.localBlock from PlaneMean. For each
+list of length m the absolute errors in the bare readings are
+bounded by δ times the first spatial reading when 81K is at most
+δ² times that reading. The list error is at most m·65·R(m)⁸
+times this uniform error. Only at the end multiply by Z(n)².
+There is no division by a lattice correlation. Draft repairs
+included making the singleton index explicit, qualifying names
+and supplying positivity of R. Logs ArmRelative.vksgchoo,
+ArmSample.27luz1rd, ArmList.i_tk6w0w and ArmMean.q6b_jvvg.
+
+Next test whether the relative loss condition can be removed
+by choosing larger periods with a fixed clock, couplings and
+normalizations. This changes the finite measures. Every matching
+and decay statement would need to hold on the resulting sequence.
+No transfer of a hypothesis from the smaller volumes is assumed.

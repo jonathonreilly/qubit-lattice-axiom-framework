@@ -1,7 +1,7 @@
 import Thermal.MaskPermute
 
 /-! All geometric plaquettes can be marked when at most one period
-fails to be positive and even. Every plane has a usable normal. -/
+is below two. Every plane has a usable normal. -/
 
 namespace GapChain.Thermal
 open Wilson MeasureTheory
@@ -9,7 +9,7 @@ noncomputable section
 
 variable {N : Sides} {β u : ℝ}
 
-def canReflect (N : Sides) (i : Dir) := Even (N i) ∧ 2 ≤ N i
+def canReflect (N : Sides) (i : Dir) := 2 ≤ N i
 
 theorem clear_axes (hb : 0 < β) (hu : 0 < u) (h1 : u ≤ 1)
     (s : Finset Dir) (hs : ∀ i ∈ s, canReflect N i) {P : FaceMask N} (hp : maskSymm P) :
@@ -19,8 +19,7 @@ theorem clear_axes (hb : 0 < β) (hu : 0 < u) (h1 : u ≤ 1)
   | empty => exact ⟨P,hp,le_rfl,by simp⟩
   | @insert i s _ ih =>
     obtain ⟨A,ha,hpa,he⟩ := ih fun j hj => hs j (Finset.mem_insert_of_mem hj)
-    obtain ⟨hN,h2⟩ := hs i (Finset.mem_insert_self ..)
-    obtain ⟨Q,hq,haq,hh⟩ := remove_axis hb hu h1 i hN h2 ha
+    obtain ⟨Q,hq,haq,hh⟩ := remove_axis hb hu h1 i (hs i (Finset.mem_insert_self ..)) ha
     refine ⟨Q,hq,hpa.trans haq,fun j hj => hh j ?_⟩
     exact (Finset.mem_insert.mp hj).imp_right (he j)
 

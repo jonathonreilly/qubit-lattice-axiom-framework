@@ -86,6 +86,7 @@ ORDER = (
     "TrimOrder", "TrimSquare", "TrimPatch", "TrimSum",
     "PatchOrder", "ReflectPair", "ReflectWord", "ReflectIndex", "ReflectPath",
     "ReflectWeights", "ReflectWilson", "MaskLayers", "MaskErase",
+    "OddWord", "OddPath", "OddRing", "OddMask",
     "MaskPermute", "MaskMoment", "RestrictedWilson", "RestrictedRatio",
     "PatchWalk", "WalkBudget", "WalkRegion", "WalkGap", "FaceWalk",
     "SignRegion", "SignBox",
@@ -97,7 +98,7 @@ ORDER = (
     "LiftScale", "LiftGauge",
     "LiftBlock", "LiftBlockSwap", "LiftBlockCost", "LiftMixing",
     "LiftBlockWindow", "LiftBlockLocal", "LiftBlockGauge",
-    "LiftBlockMean", "LiftBlockCov", "LiftRate",
+    "LiftBlockMean", "LiftBlockCov", "LiftRate", "LiftSeparation", "LiftReduction",
 )
 
 

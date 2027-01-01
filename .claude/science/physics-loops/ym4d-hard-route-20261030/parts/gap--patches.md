@@ -377,3 +377,64 @@ Full replay due. Current moment input still needs three even
 directions. Trying one fixed vertex and an opposite cut bond on
 an odd circle, to include odd cubic volumes. Even if successful,
 decay of the gauge invariant sign averages remains open.
+
+15:51 UTC. Pushed block estimates at 11e18216be. Odd periods
+admit a cut through the vertex at zero and its opposite bond.
+There is just one central spatial weight, nonnegative for our
+masks. Conditional on the central vertex, the form has one seam,
+and reflecting either half uses the same central vertex. This
+gives the same extremal argument as for even periods. The least
+marked maximizer cannot contain a temporal mark. [OddRing](../lean/Thermal/OddRing.lean)
+through MaskMoment and RestrictedRatio passed in attempts/odd4.lean
+`ab74cd67b66e8165fc03022ebb635e4c42c8b1947f9b90e94e98e73d1a2a049e`,
+100 matching reports. Earlier probe failures concerned guessed
+library names, a binder and equality of partially applied maps.
+The geometric joint moment now covers all tori with each side
+at least two. Testing the separation of the two enlarged link
+supports and then the full chain under the weaker hypothesis.
+
+15:56 UTC. [local_reduction](../lean/Thermal/LiftReduction.lean)
+separates the actual enlarged supports by k when input blocks
+are at distance 3k. The rate applies for t ≤ 3 a k. Odd5 failed
+because omega treated the unreduced let-bindings for cyclic distances
+as independent numbers. Odd6 passed, 293 matched reports, SHA-256
+`5a2c103601350e87891430e7de4879e27d9588b089c8b4db3a8ccc0d4ae10960`.
+The other 17 new proofs are the Trim files. Started clean Thermal
+replay at 15:53 UTC. [Proof guide](../lean/Thermal/Patches.md).
+
+Cross-checks outside Lean under `$TMP/ym-gap.0FGuxD` follow.
+These check parts of the reasoning through different calculations.
+
+- check_cycles.py and cycles2.log. Exact transfer matrix traces on
+  two states for lengths 2 to 7, 335916 cycles. Diagonal weights
+  (1,2) or (3,1). Start with symmetric matrix (8,3,7) in upper
+  triangle order, subtract either zero or the outer square of
+  (1,2) or (1,−1) at each edge. The maximum with marks never
+  exceeds the unmarked maximum. First trial cycles.log failed the
+  input positivity assertion for a different matrix (4,5,6).
+- check_components.py and components.log. Direct elimination over
+  the binary link-face incidence matrices for periods (4,4,4,4),
+  (7,7,7,7) and (8,7,7,8) gives ranks 765, 7200 and 9405.
+  All 64 components from pairs of distant single-link flips in
+  the two larger boxes are individually curls. On each torus take
+  the 01 faces with x₀ fixed and x₁ = 0, varying x₂ and x₃. Two such parallel winding sheets, separated
+  by half the first period rounded down, together are a curl.
+  Neither alone is a curl. This tests the need for a condition
+  excluding nontrivial flux on an individual component.
+- Check of the sign tail by a second estimate. Given the links
+  modulo signs, draw two sign assignments independently. Each
+  marginal is Wilson after averaging backgrounds. On a fixed
+  connected rooted k-set where all traces are opposite, the two
+  losses sum to 2k. Apply Cauchy–Schwarz to the expectation of
+  exp(β (D₁+D₂)/4) with D₁,D₂ the set losses. The joint moment
+  with u = 1/2 gives at most 4^k. The event thus costs at most
+  4^k exp(−β k/2). Grow a k-set within any larger disagreement
+  cluster and sum over at most 2^(18k) choices, giving at most
+  exp(−β k/4) per root at β ≥ 64. This checks the decay scale
+  without requiring independence of the two Wilson marginals.
+
+The limiting issue is visible already for the squared trace.
+It is exactly invariant under every link sign by lift_value,
+so conditional covariance with any test vanishes. The ordinary
+covariance of squared traces is left entirely in the background.
+Moment bounds alone provide no decay estimate in the argument.

@@ -1,4 +1,4 @@
-import Thermal.MaskErase
+import Thermal.OddMask
 
 namespace GapChain.Thermal
 open Wilson MeasureTheory
@@ -48,9 +48,20 @@ theorem mark_permute (β u : ℝ) {P : FaceMask N} (hp : maskSymm P) (σ : Equiv
   simp only [density,action_relabel,he]
 
 theorem remove_first_axis (hb : 0 < β) (hu : 0 < u) (h1 : u ≤ 1)
-    (hn : Even (N 0)) (h2 : 2 ≤ N 0) {P : FaceMask N} (hp : maskSymm P) :
+    (h2 : 2 ≤ N 0) {P : FaceMask N} (hp : maskSymm P) :
     ∃ Q : FaceMask N, maskSymm Q ∧ maskMean β u P ≤ maskMean β u Q ∧
       ∀ i, i = 0 ∨ unmarked P i → unmarked Q i := by
+  by_cases hn : Even (N 0)
+  case neg =>
+    obtain ⟨k,hk⟩ := (Nat.even_or_odd (N 0)).resolve_left hn
+    obtain ⟨m,hm⟩ : ∃ m, N 0 = m+1+(m+1)+1 := ⟨k-1,by omega⟩
+    obtain ⟨B,rfl⟩ : ∃ B : Box, N = sides (m+1+(m+1)+1) B := by
+      refine ⟨⟨N 1,N 2,N 3⟩,?_⟩
+      funext i
+      fin_cases i
+      · exact hm
+      all_goals rfl
+    exact odd_zero hb hu h1 hp
   obtain ⟨k,hk⟩ := hn
   obtain ⟨m,hm⟩ : ∃ m, N 0 = m+1+(m+1) := ⟨k-1,by omega⟩
   obtain ⟨B,rfl⟩ : ∃ B : Box, N = sides (m+1+(m+1)) B := by
@@ -62,14 +73,14 @@ theorem remove_first_axis (hb : 0 < β) (hu : 0 < u) (h1 : u ≤ 1)
   exact remove_zero hb hu h1 hp
 
 theorem remove_axis (hb : 0 < β) (hu : 0 < u) (h1 : u ≤ 1)
-    (i : Dir) (hn : Even (N i)) (h2 : 2 ≤ N i) {P : FaceMask N} (hp : maskSymm P) :
+    (i : Dir) (h2 : 2 ≤ N i) {P : FaceMask N} (hp : maskSymm P) :
     ∃ Q : FaceMask N, maskSymm Q ∧ maskMean β u P ≤ maskMean β u Q ∧
       ∀ j, j = i ∨ unmarked P j → unmarked Q j := by
   let σ := Equiv.swap (0:Dir) i
   have hi : σ 0 = i := Equiv.swap_apply_left _ _
   have h0 : (N ∘ σ) 0 = N i := congrArg N hi
   have hP : maskSymm (pullMarks P σ) := fun _ _ _ => hp _ _ _
-  obtain ⟨Q,hq,hle,hU⟩ := remove_first_axis hb hu h1 (h0.symm ▸ hn) (h0.symm ▸ h2) hP
+  obtain ⟨Q,hq,hle,hU⟩ := remove_first_axis hb hu h1 (h0.symm ▸ h2) hP
   have hs : maskSymm (pushMarks N σ Q) := fun _ _ _ => hq _ _ _
   refine ⟨_,hs,?_,?_⟩
   · rw [← mark_permute β u hp σ,← mark_permute β u hs σ,pull_push]

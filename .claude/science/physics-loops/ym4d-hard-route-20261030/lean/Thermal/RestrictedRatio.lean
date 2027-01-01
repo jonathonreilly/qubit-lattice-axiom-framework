@@ -16,7 +16,8 @@ theorem ratio_reflect {n : ℕ} (hn : 800 ≤ n) (i j : Dir) (hij : i ≠ j) :
       fin_cases k
       · exact (hk rfl).elim
       all_goals change 2*n = _; omega
-    exact ⟨hx ▸ Even.add_self n,by omega⟩
+    unfold canReflect
+    omega
   by_cases hi : i = 0
   · exact Or.inr (h j (hi ▸ hij.symm))
   exact Or.inl (h i hi)

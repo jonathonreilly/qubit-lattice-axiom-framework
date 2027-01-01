@@ -83,7 +83,7 @@ ORDER = (
     "WindingSum", "LocalResponse", "LocalGap",
     "TurnFit", "WindingTail", "TurnWindow", "LocalFloor",
     "PatchJet", "PatchKernel", "PatchMean", "PatchLayer", "PatchAxes", "PatchSlice",
-    "TrimOrder",
+    "TrimOrder", "TrimSquare", "TrimPatch", "TrimSum",
 )
 
 

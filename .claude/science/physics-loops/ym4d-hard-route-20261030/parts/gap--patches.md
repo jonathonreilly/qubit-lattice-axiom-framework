@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured ym-patches-0101
-lease_until: 2027-01-01T14:50Z
+lease_until: 2027-01-01T15:12Z
 
 ## State of attack
 
@@ -98,3 +98,32 @@ transport. No independence assumption. [slice_moment](../lean/Thermal/PatchSlice
 is the first boundary version for the squared cylinder. At u = 1/2
 the factor is 4^m. These statements leave the response on the
 retained part open, and do not address the other field sectors.
+
+14:28 UTC. Pushed through TrimOrder at e3ea67aeba after masking
+the scratch path flagged by pre-commit. The first trim probe failed
+on addition of integrable functions. Typed the integrands explicitly.
+Lean accepted the combined development file attempts/trim3.lean
+`15f75ec524aa39e4b4c082106030bf9461cfe17dd309168eebeffe388579ff53`.
+All 42 reports in attempts/trim3.log matched, no warnings. Full
+replay remains due.
+
+[trim_square](../lean/Thermal/TrimSquare.lean) proves the proposed
+constant 3. In [TrimSum](../lean/Thermal/TrimSum.lean) write r for
+the list length. Choose any patch at each end per pair and any
+0 < u ≤ 1 per pair. Their normalized scores
+u^(2m) exp((1−u)β ∑Dₚ) have expectations at most one apiece.
+Replace k by any positive continuous p ≤ k agreeing with k where
+the sum of the two scores is ≤ B = 1 + 33600 r². Then the total
+increase from restoring k is bounded by 6 r² Z/B ≤ Z/5600.
+The prefixes may intersect the patches. Only the sufficient
+implication from a bound of Z/5600 on the retained sum to a
+scalar gap was proved. No choice of p that meets this bound
+has been established.
+
+Next try all layers in one direction. On an even time circle
+cut opposite bonds. Apply positivity to reflect either half,
+replacing both cut kernels by the unmodified kernel. If the
+word maximizes the integral with the fewest marked plaquettes,
+a cut through any mark should contradict minimality. The extra
+issue is operator order for a full layer. Merely multiplying
+positive kernels in time need not preserve positivity.

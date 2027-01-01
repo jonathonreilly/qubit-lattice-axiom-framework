@@ -210,3 +210,58 @@ of the conditional interior law. Can a bound on this matrix
 together with a Poincaré inequality on the shell alone give a
 volume-independent bound? Need to charge predictions against
 their residuals and avoid the number of moves in the cost.
+
+23:26 UTC. Pushed 7c35826593. Let p_z be the conditional
+density of the interior at boundary z, relative to the original
+Haar fill. With s_u = (p_u − p_z)/√p_z the difference of two
+predictions is the inner product of s_u with the residual
+√p_z(f − E_z f). A Gram bound by I for a weighted family of
+scores allows all corresponding squared differences to be paid
+out of the same variance, regardless of family size. The
+integrated variance is exactly E f² − E (E_z f)². Thus a
+Poincaré constant exp(2 m mesh) − 1 for these changes suffices.
+
+Trial u failed on a redex, v on the growth hypothesis 1 < L,
+w at the denominator rewrite in the single-change estimate.
+w checked channel_motion_gap. x splits the uniform ratio
+proof at the two temporal cuts so the same calculation can
+also handle changes in a single spatial column. A uniform
+lower bound for all shells on the physical scale remains open.
+
+23:29 UTC. x passed with one unused simplifier argument,
+removed before y. Job 1798846052-44267 passed with 2118
+reports, 110 new. Combined source and log SHA-256
+
+    e4b5171bf2f934523012c986bc41aadd13bf081f71c16ed4e7ff880bba212f77
+    92fb1c5cd5715da72529406639082cafca13b7e8f1401aca3b68f6d33d78c750
+
+su2_channel_result gives the averaged sufficient condition and
+the existence of a centred, positive-variance test on a single
+outer shell with small cost for all simultaneous changes obeying
+the Gram bound. The sufficient inequality still needs a fixed
+positive m on the extraction. For one column of spatial links
+with temporal gauges unchanged, channel_column_bound proves an
+exp(−8β) bound independent of V. Next extend it to windows of
+spatial links and the temporal gauges whose incident links lie
+in the window, at fixed β. Also determine which boundary data
+any finite-cost test must actually read.
+
+23:32 UTC. z checked the comparison allowing up to |s|
+changed spatial labels on each of the two cuts. At a cut
+the relevant edge field is either the raw outer spatial slice
+or its rotation by the outer temporal links, according to
+orientation. Trial aa (1798846256-45229) passed with 2122
+reports, 114 new. Combined source and report hashes
+
+    192aee65dc640c73a6537af7d45357d157ad4bfb9f265a27323380bdc3a9f85a
+    4add2cd975befac364ed918ce5a58ed5f2376da19647a32c030282c7e097f6d4
+
+channel_border_read forces finite-cost tests to factor through
+these boundary data. channel_local_poincare gives a positive
+bound 2 exp(−8β |s|) independent of volume on tests reading
+the spatial labels s and the temporal links with all incident
+spatial edges in s. It is uniform in the number of time slices
+read. No claim of uniformity in β or |s|. For a witness at δ,
+channel_extent forces 2 exp(−8β |s|) < δ for every such support.
+The local inequality alone allows collective low modes. Started
+the entire Thermal replay, including the pinned earlier chain.

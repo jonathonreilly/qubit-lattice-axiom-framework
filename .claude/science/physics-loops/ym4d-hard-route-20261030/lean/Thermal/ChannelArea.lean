@@ -10,22 +10,29 @@ set_option maxHeartbeats 800000
 open Stage3 YangMills YangMills.Construction TransferOperators
 variable {V : ℕ} {β : ℝ}
 
-theorem channel_area (D : Fin V → Prop) [DecidablePred D] (hb : 0 ≤ β)
-    (hk : (channelCuts D).card ≤ 2) : ChannelRatio D β (Real.exp (-24*β*V^3)) := by
-  intro z u y w
+theorem channel_two (D : Fin V → Prop) [DecidablePred D] {x : ℝ} (hx : 0 ≤ x)
+    (hk : (channelCuts D).card ≤ 2) (z u : ChannelSpace V)
+    (hc : ∀ y w i,
+      let F := channelFill (n := fun _ => V) D
+      let T := channelFactor β i
+      (if i ∈ channelCuts D then Real.exp (-x) else 1) *
+        (T (F z w) * T (F u y)) ≤ T (F z y) * T (F u w)) :
+    ∀ y w : ChannelSpace V,
+      let W := channelWeight β V
+      let F := channelFill (n := fun _ => V) D
+      Real.exp (-(2*x)) * (W (F z w) * W (F u y)) ≤ W (F z y) * W (F u w) := by
+  intro y w
   let F := channelFill (n := fun _ => V) D
-  let e := Real.exp (-12*β*V^3)
+  let e := Real.exp (-x)
   let r (i : Fin V) := if i ∈ channelCuts D then e else 1
   have hr (i) : 0 ≤ r i := by unfold r e; split <;> positivity
-  have hl : Real.exp (-24*β*V^3) ≤ ∏ i, r i := by
+  have hl : Real.exp (-(2*x)) ≤ ∏ i, r i := by
     have he : (∏ i, r i) = e^(channelCuts D).card := by
       unfold r
       rw [← Finset.prod_filter,Finset.prod_const]
       simp
-    have hn : e ≤ 1 := Real.exp_le_one_iff.mpr (by
-      have h : 0 ≤ (12:ℝ)*β*V^3 := by positivity
-      linarith)
-    rw [he,show (-24:ℝ)*β*V^3 = 2*(-12*β*V^3) by ring,two_mul,Real.exp_add,← sq]
+    have hn : e ≤ 1 := Real.exp_le_one_iff.mpr (neg_nonpos.mpr hx)
+    rw [he,show -(2*x) = 2*(-x) by ring,two_mul,Real.exp_add,← sq]
     exact pow_le_pow_of_le_one (Real.exp_pos _).le hn hk
   dsimp only
   refine (mul_le_mul_of_nonneg_right hl (mul_nonneg (jointDensity_pos ..).le
@@ -35,7 +42,15 @@ theorem channel_area (D : Fin V → Prop) [DecidablePred D] (hb : 0 ≤ β)
   rw [← Finset.prod_mul_distrib,← Finset.prod_mul_distrib,← Finset.prod_mul_distrib]
   exact Finset.prod_le_prod (fun i _ => mul_nonneg (hr i)
     (mul_nonneg (channel_factor_pos ..).le (channel_factor_pos ..).le))
-    (fun i _ => channel_contact D hb z u y w i)
+    (fun i _ => hc y w i)
+
+theorem channel_area (D : Fin V → Prop) [DecidablePred D] (hb : 0 ≤ β)
+    (hk : (channelCuts D).card ≤ 2) : ChannelRatio D β (Real.exp (-24*β*V^3)) := by
+  intro z u
+  rw [show (-24:ℝ)*β*V^3 = -(2*(12*β*V^3)) by ring]
+  apply channel_two D (by positivity) hk z u
+  rw [show -(12*β*V^3) = -12*β*V^3 by ring]
+  exact channel_contact D hb z u
 
 theorem channel_cube_step (hv : 2 ≤ V) (hb : 0 < β) :
     ChannelStepBound β V (1 - Real.exp (-24*β*V^3)) := by
@@ -57,6 +72,7 @@ theorem channel_cube_floor (hv : 2 ≤ V) (hb : 0 < β) :
   have hh := channel_step_floor hv (sub_pos.mpr hc) (by linarith) (channel_cube_step hv hb)
   rwa [show 1-(1-c) = c by ring,show 1+(1-c) = 2-c by ring] at hh
 
+#print axioms channel_two
 #print axioms channel_area
 #print axioms channel_cube_step
 #print axioms channel_cube_floor

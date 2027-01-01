@@ -135,7 +135,10 @@ ORDER = (
     "ChannelQuadratic", "ChannelRelay", "ChannelBounds", "ChannelMinor",
     "ChannelMoment", "ChannelPredict", "ChannelCuts", "ChannelFaces",
     "ChannelContact", "ChannelArea", "ChannelSigns", "ChannelTight",
-    "ChannelEnd",
+    "ChannelEnd", "ChannelPDF", "ChannelScore", "ChannelFrame",
+    "ChannelMotion", "ChannelRate", "ChannelScoreSize", "ChannelSingle",
+    "ChannelEdge", "ChannelColumn", "ChannelRows", "ChannelWitness",
+    "ChannelResult", "ChannelBorder", "ChannelSupport", "ChannelExtent",
 )
 
 

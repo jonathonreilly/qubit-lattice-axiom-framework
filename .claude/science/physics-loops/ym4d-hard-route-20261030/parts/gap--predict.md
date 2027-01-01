@@ -191,3 +191,47 @@ lattice difference in norm, then telescope across each row. The
 far side needs density of vacuum vectors of bounded operators
 commuting with distant translates. The scalar field cyclicity axiom
 alone has not established that density here.
+
+## 02:19 UTC · A bounded detector must miss somewhere
+
+[Array](../lean/oblique/PrepareArray.lean),
+[Walk](../lean/oblique/PrepareWalk.lean),
+[Range](../lean/oblique/PrepareRange.lean),
+[Mean](../lean/oblique/PrepareMean.lean),
+[Cluster](../lean/oblique/PrepareCluster.lean) and
+[Detector](../lean/oblique/PrepareDetector.lean) passed separately
+with sixteen clean reports. Final logs end in 0z1g7zz7, jrt4l891,
+se09otro, 20lk3wmk, smbd767a and 7njlk11z. Drafts failed on
+reductions at finite indices, the complex inner product, adjoints
+and unused or deprecated simplifiers.
+
+The result is [escapes](../lean/oblique/PrepareCluster.lean).
+Use a Hermitian contraction D with commuting translates if any
+spatial coordinate separates their centers by more than the time
+separation plus 4/u. Require density of vacuum images of operators
+which commute on the vacuum with distant translates of D. Given
+the energy-momentum measure, unique vacuum and unit v of time
+speed at most Ku, suppose the vacuum reading is at most 1/4.
+Then for each integer n ≥ 2097152(1+K²), some site of the patch
+[n,2n) × [0,n)² at spacing 8/u has reading on v below 3/4.
+
+For the mean bound, approximate v by AΩ within 1/32. Approximate
+DΩ − ⟨Ω,DΩ⟩Ω by a lattice difference within 1/(16(1+‖A‖)).
+The orthogonal complement of the range of the difference consists
+of fixed vectors, hence vacuum vectors by the boost argument.
+The reading is bounded above by 3/8 plus a bounded first difference
+sufficiently far away. Summing along the first axis cancels all
+but two faces. The energy argument gives the opposing estimate on
+arbitrarily large boxes if the first box was uniformly high.
+
+For any finite family of bounded operators Fᵢ, put S = ∑ Fᵢ Fᵢ*
+and R = (1+S)⁻¹. The residual measurement D = 1−R and R itself
+are contractions. For any x, ‖R Fᵢ x‖ ≤ ‖x‖, and the vacuum
+reading of D is at most ∑ ‖Fᵢ*Ω‖². No bound on max ‖Fᵢ‖ enters.
+
+Next use nearby translations of one bounded operator to give the
+family Fᵢ. Need a finite number of translations and tolerances
+independent of u and v. Testing a weighted uniform approximation of
+positive-frequency exponentials by small-time ones. The first
+boundary uniqueness draft used unavailable tactic and lemma names.
+No Yang–Mills estimate has been established by the result so far.

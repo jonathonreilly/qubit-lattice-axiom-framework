@@ -89,6 +89,8 @@ ORDER = (
     "MaskPermute", "MaskMoment", "RestrictedWilson", "RestrictedRatio",
     "PatchWalk", "WalkBudget", "WalkRegion", "WalkGap", "FaceWalk",
     "SignRegion", "SignBox",
+    "FluxSweep", "FluxReduce", "FluxFill", "FluxGraph", "FluxCluster",
+    "LiftAction", "LiftPair",
 )
 
 

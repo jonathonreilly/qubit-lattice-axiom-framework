@@ -225,3 +225,36 @@ using directional deletion. Try to turn this simultaneous result
 into a bound on the covariance contributed by the unresolved link
 signs. For this, a small connected component of their relative
 plaquette signs needs to be realized by a change of link signs.
+
+15:10 UTC. Pushed 97875f0982. The build inventory refused an
+unlisted draft, then passed with it outside the pack. Through
+SignBox the source hash was
+`8698e53e9a762dd077348fea57b75829a23f9409d37e78d125d3ecb145f2fb9b`.
+[FluxFill](../lean/Thermal/FluxFill.lean) fills a closed mod-two
+plaquette cochain when every axis has a slice with vanishing
+transverse part. Sum on a coordinate interval, subtract the
+value on the empty slice and take the curl. The remainder on
+transverse pairs is constant in that coordinate by closure,
+hence zero. Later sweeps preserve the earlier vanishings.
+Three axes exhaust all planes. No choice of a lift to the cover
+and no classification of torus cohomology needed.
+
+Use the graph on plaquettes joining all base points in
+{x, x+e₀, x+e₁, x+e₂, x+e₃} at any x, in any planes. This
+includes opposite faces in a three-cube. Each component of
+a relative curvature separately obeys the cube equations.
+[FluxCluster](../lean/Thermal/FluxCluster.lean) realizes its
+signs alone by a link change when the component has fewer
+faces than every period.
+
+For each relative link field c use the density w(U) w(cU) /
+∑_z w(zU) with respect to product Haar and counting measure
+on c. [LiftPair](../lean/Thermal/LiftPair.lean) proves that
+summing gives the original Wilson density and that a simultaneous
+sign change supported in the relative curvature preserves the pair
+weight. Attempts/flux5 and lift1 passed. Earlier problems included
+step simplification, surplus tactics and failed library queries.
+Lift2 proved cancellation on small components and failed on
+unfolding the trace in a sum over a large one. Next try a tail
+budget depending on separation and extract an estimate on the
+actual two-point function.

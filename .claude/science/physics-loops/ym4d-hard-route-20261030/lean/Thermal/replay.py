@@ -109,6 +109,8 @@ ORDER = (
     "StripApart", "StripPartial", "StripFubini", "StripLog",
     "StripRatio", "StripFamily", "StripCollection",
     "StripColumn", "StripParity", "StripGrid",
+    "PinMean", "PinCalc", "PinTest", "PinRatio",
+    "PinLog", "PinScore", "PinGrid",
 )
 
 

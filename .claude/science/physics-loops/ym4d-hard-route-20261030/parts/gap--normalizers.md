@@ -18,7 +18,8 @@ at the couplings along the continuum trajectory.
 - argued: bulk_two -> error in reducing ordinary covariance to two disjoint sets of pins
 - argued: strip_two -> separate width dependence for disconnected strips
 - argued: strip_grid_two -> an explicit large family on even tori
-- open: Information -> loss in variational information across the two bands
+- argued: pin_info_grid -> loss in logarithmic variational tests across the two bands
+- open: Transfer -> compare these tests with the transfer criterion
 - open: BackgroundCovariance -> decay for the remaining spatial links
 - open: LocalDependence -> positive physical rate in the scalar limit
 - open: CommonFieldsAndSpectrum -> Clay for all the groups in the contract
@@ -162,3 +163,22 @@ pins divide each far test by the full sum with near tests replaced
 by their conditional means. If the conditional log estimate
 bounds the ratio after summing, the information error need not
 depend on how many terms H has.
+
+19:54 UTC. Checkerboard pushed at c94ebc7c98147ef6efcd211dd33c87aa7a5b8957.
+Runs i1 through i5 developed linearity, the log estimate and normalization,
+fixing rewrites of function applications, sums and integrals. Run i6 passed
+pin_info_grid. 23 new reports, 1809 in all, source SHA-256
+b244c982ada06a77226efca4a532c8caaf11e56d5c47c37f2df5077e38118841,
+i6 log 04cc9fecb2877e93e02c8e6aa8d3bef559321cdaae2f7314a23587e126c53c25.
+Used Grid.olean, job 1798832939-9004, from q8. Exact source match and
+combined report check as before.
+
+For a positive sum H=∑fᵢgᵢ test E log H − log(∑ E fᵢ E gᵢ).
+Replacing f by Pf and g by Qg preserves the denominator and costs
+at most the same additive error as strip_grid_two, independent of
+cardinality and size. Positivity and continuity are required throughout.
+This bounds the full test by a test on the remaining pins, conditional
+on a bound for those tests. Next compare with the spectral criterion.
+Try eliminating slices in cyclic order from one end to express a
+two-point Wilson integral using the squared cylinder. Then test its
+likelihood relative to the product of the marginals.

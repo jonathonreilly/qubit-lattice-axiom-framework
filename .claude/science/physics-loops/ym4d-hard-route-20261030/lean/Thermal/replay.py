@@ -82,6 +82,8 @@ ORDER = (
     "TurnPeak", "TurnRange", "SquareSwapEnds", "SpreadCost", "SpreadSum",
     "WindingSum", "LocalResponse", "LocalGap",
     "TurnFit", "WindingTail", "TurnWindow", "LocalFloor",
+    "PatchJet", "PatchKernel", "PatchMean", "PatchLayer", "PatchAxes", "PatchSlice",
+    "TrimOrder",
 )
 
 

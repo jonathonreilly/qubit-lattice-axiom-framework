@@ -860,3 +860,36 @@ upper estimate at one dyadic lag can certify a specific energy
 band with explicit tolerances on finitely many short samples.
 This would remove the need for arbitrarily many infrared scales
 in a sufficient test with known comparison constants.
+
+## 06:56 UTC · Finite band and short sample bound
+
+Small coefficient consequences pushed at 45fe068d5. With a
+rotation comparison J of degree P put F = budget(J)² / J.C,
+U ≥ V(1), Z ≥ V(2^i). [Pass](../lean/oblique/ArmSingle.lean)
+requires r+5 ≤ P and
+
+    1024 J.B ≤ 4^(rs) F
+    524288 · 4^(ri+i) U ≤ 4^(rs) F
+    524288 · 4^s · 2^(6i) Z ≤ F.
+
+If W(s+1)>F the last peak before s gives a contradiction
+from the second test for k<i, the third for k≥i. Thus
+[clear](../lean/oblique/ArmBand.lean) forces the field norm
+at 1/(2 R(s+1)) to vanish. This calculation stays at one
+finite scale.
+
+[forecast](../lean/oblique/ArmForecast.lean) is the short
+polynomial estimate plus its cost times the first second
+difference. It bounds the remote continuum value above
+without any V(1/2) input. Absolute per-entry errors ε cost
+ε times the sum of absolute coefficients plus 4ε times the
+cost, by [certified](../lean/oblique/ArmTolerance.lean).
+There is no small conditioning constant assumed. Logs
+ArmSingle.2m4hcbrm, ArmBand.4jk3z2d6, ArmForecast.cr4b3z12,
+ArmTolerance.1doooac2. Fixed ambiguous namespaces,
+normalization at index zero and positivity of R in drafts.
+
+Next expose the continuum constants and pass to the physical
+energy projection. For the converse test whether a spectral
+gap and supported matched law ensure the finite test can pass
+despite the coefficient cost.

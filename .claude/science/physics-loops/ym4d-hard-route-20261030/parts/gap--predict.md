@@ -868,3 +868,31 @@ bracket limit is the bracket of the actual limiting field.
 This conclusion depends on the ordered two-index hypothesis.
 Neither a claim about the diagonal product nor one about a
 physically realized rotation follows from the upper estimate.
+
+## 03:23 UTC · Gap criterion on the approximants
+
+[Recurrence](../lean/oblique/PrepareRecurrence.lean),
+[Axis](../lean/oblique/PrepareAxis.lean) and
+[Samples](../lean/oblique/PrepareSamples.lean) passed with seven
+clean reports. Log suffixes 0pqfexc_, z655vzyh and ocqvo7n5.
+Fixed a rescaling proof by isolating the common tail term before
+normalizing the polynomial expressions.
+
+Given the tests above, use the selected field in the rotation
+bound. The product of the two layer norms at v is bounded by
+‖M‖ F.N(v)². Apply ordered_bound to both orders at every
+intermediate level, then take the prescribed limit. This gives
+the same cap including both dyadic tails and hence the same
+recurrence with rotationCost. The comparison constant is obtained
+from uniform via estimate. The numerical axis now uses the original
+unscaled energy set. Its threshold follows from Averaged.exclusion.
+Beyond and vacuum uniqueness give a positive spectral value.
+
+The theorem spectral_of_samples takes these inputs at D ≥ q+5,
+q ≥ 1, plus the upper bound, grids, alignment and one of Dips,
+SmallProducts or TwoReadings. It constructs the coherent field
+internally and concludes SpectralGap E. The conclusion concerns
+the given joint projection-valued measure. This does not construct
+a representation from Wilson data, identify the pure theory, or
+prove the input estimates. In particular the two matrix tests
+are still substantive physical hypotheses.

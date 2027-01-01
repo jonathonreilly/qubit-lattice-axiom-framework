@@ -33,6 +33,8 @@ ORDER = (
     "WindingBound", "WindingScale", "CubicBound",
     "GaussianShift", "GaussianBound", "LinkCoordinates", "PairExpectation", "ActionMean",
     "InvariantFamily", "WindingAction", "QuadraticGap",
+    "SheetAverage", "MovingSheet", "LayerLoss", "OddRow", "OddDecay",
+    "RealMode", "ModeSymmetry", "EvenSpectrum", "EvenGap",
 )
 
 

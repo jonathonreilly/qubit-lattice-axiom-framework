@@ -357,6 +357,99 @@ It does not reach boxes whose side is of order the inverse mesh in
 the calibrated extraction. The pressure argument needs a lower
 bound on the delay between crossings for the physical application.
 
+## The first excitation and the centre shifts
+
+For the ordinary SU(2) Wilson transfer on a spatial cube of side
+$L\ge3$, write $T$ for the operator, $\lambda=\|T\|$ and
+$G$ for the gap in lattice units. For some universal $K\ge1$ and
+every $\beta>0$, [QuadraticGap](QuadraticGap.lean) proves
+
+$$
+0<r\le1,\qquad K L^2\le \beta r
+\quad\Longrightarrow\quad
+\exists i,\ \rho_i>e^{-r}
+\quad\Longrightarrow\quad 0<G<r.
+$$
+
+Here $\rho_i$ runs over the excited eigenvalue ratios, including
+multiplicities. In particular the gap tends to zero if
+$L^2/\beta\to0$. Taking $r=1/n$ on side $2n$ yields a pressure
+above $\log(1+1/22)$ for all $n\ge3$ and $\beta\ge 4 K n^3$.
+Thus the [first crossings](Crossings.lean) satisfy $\tau_k<C n_k^3$
+for some $C>0$. The proofs use compactness and leave $K$ unevaluated.
+
+1. [Complement](Complement.lean) uses the enumerated positive
+   slots and Parseval to bound the transfer on the orthogonal
+   complement of its top vector. [Vacuum](Vacuum.lean) smooths
+   the modulus of a top vector and sums over the eight centre shifts.
+   The resulting $u$ is continuous, nonnegative, nonzero and
+   invariant under the shifts, with $Tu\ge\lambda u$.
+2. If all excited ratios are at most $q<1$, multiplication by a
+   centre-odd $F$ takes $u$ into the complementary subspace.
+   By [Energy](Energy.lean) the integral of $(F(x)-F(y))^2$ against
+   $u(x)T(x,y)u(y)$ is at least $2(1-q)\lambda\|Fu\|_2^2$.
+3. [OddTests](OddTests.lean) uses differences of minimum losses
+   to a reference triple before and after a sign change. A fixed
+   finite family has sum of squares bounded below at every triple.
+   Each test has its own sign change. Applying these tests to the
+   three winding holonomies and summing over basepoints gives a
+   lower bound proportional to $L^3$. [LineTests](LineTests.lean)
+   bounds the total squared change by a constant times $L^2 A$,
+   where $A$ is the temporal action between the slices in any frames.
+4. [WindingScale](WindingScale.lean) first proves the weaker
+   estimate with $K L^2\log\beta$ for $\log\beta\ge1$ by bounding
+   $-\log\lambda$. [ActionMean](ActionMean.lean) removes this loss.
+   Let $M$ pair a kernel with $u$ at each end after two independent
+   gauge averages and multiplication by the spatial half weights.
+   Set $k=e^{-\beta A}$. For each matrix coordinate scaled by
+   $\sqrt{\beta/2}$, with endpoint difference $D$,
+   [GaussianShift](GaussianShift.lean) and
+   [GaussianBound](GaussianBound.lean) show positivity on the kernel
+
+   $$
+   k\left[2-e^{-s^2/2}(e^{sD}+e^{-sD})\right]
+   $$
+
+   by taking the difference of translated Gram features.
+   Divide the inequality by $s^2$ and let $s\downarrow0$ to obtain
+   $M(D^2 k)\le M(k)$. The sum of $D^2$ over the eight real entries
+   per link equals $2\beta A$, so $\beta M(A k)\le4|E|M(k)$
+   for $|E|=3L^3$ edges. Combining the estimates in
+   [WindingAction](WindingAction.lean) gives $\beta(1-q)\le C' L^2$.
+
+### Which modes can be slower than the sheet estimate?
+
+For a centre flip in $k$ directions, [OddDecay](OddDecay.lean)
+bounds the Rayleigh quotient on continuous real odd functions
+by $\lambda\exp(-L e^{-2\beta k L^2})$. The proof fixes one
+endpoint and integrates over the other endpoint and the temporal
+gauge. A [change of gauge](MovingSheet.lean) can move the same
+flip to any one of the $L$ heights. The weights changed at
+different heights have disjoint support on the temporal links.
+
+For each such involution $S$, the weight $W$ can be multiplied
+by $(W-W\circ S)/(W+W\circ S)$ without changing its integral
+against an odd function. The discarded part is even.
+[SheetAverage](SheetAverage.lean) proves the simultaneous
+insertion identity. [LayerLoss](LayerLoss.lean) bounds the product
+using the average number $k L^2$ of changed temporal links.
+
+Write $r_* = L e^{-2\beta L^2}$. Applying the inequality to
+differences under the three individual flips gives two conclusions.
+
+- [EvenSpectrum](EvenSpectrum.lean) shows that every enumerated
+  ratio above $e^{-r_*}$ has a nonzero continuous real eigenfunction
+  invariant under every centre flip and orthogonal to the vacuum.
+- [EvenGap](EvenGap.lean) proves for $0<r\le r_*$ and any nonzero
+  real continuous top eigenfunction $u$ that $G\ge r$ is equivalent
+  to $\langle f,Tf\rangle\le e^{-r}\lambda\|f\|_2^2$ for every
+  continuous real centre-invariant $f$ orthogonal to $u$.
+
+The invariant inequality remains open at the physical rate.
+Also $r_*$ tends to zero as $L$ grows at fixed positive $\beta$.
+Neither the sheet estimate nor the upper bound on $G$ supplies
+a positive large-volume rate in units of the mesh.
+
 ## Replay
 
 Run `python3 -B replay.py --memory 10240 /path/to/new-directory` from here

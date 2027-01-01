@@ -228,3 +228,75 @@ that range for the ordinary small-pressure test. The calibration
 is logarithmic in the inverse mesh. At a fixed physical side,
 β/n³ tends to zero, so this exclusion leaves that test open
 where it is needed.
+
+02:19 UTC. Pushed 91eb9d44c2. Sheet1 proved the weighted sign
+identity. Move1 failed at a dependent spatial side and a pair
+projection. Move2 checked the gauge transformation, disjoint costs,
+and continuous real modes extracted from positive complex eigenvectors.
+Its product Haar instance was missing. Move3 supplied it via the
+product of the two measure-preserving translations, and passed
+odd_decay. Fixed a linter warning and errors at rewriting the
+eigenfunction equation in the next file.
+
+Improvement to try. Count only the active directions in each sheet.
+A candidate eigenfunction can be tested separately against each
+of the three generators. One direction costs L² links on average,
+so the invariant-mode conclusion could hold below L exp(−2 β L²).
+Then test equivalence of the ordinary gap at those rates to the
+Rayleigh inequality restricted to invariant real functions.
+
+02:21 UTC. Move4 checked the charged decay and the implication
+for real modes with the three-direction cost, without warnings.
+Replaced the uniform cost by the number of flipped directions.
+Move5 checked this refinement but failed at recombining the
+three Boolean indicators. Testing an explicit coordinate identity.
+
+Independent finite check in layer_test.py. Used all seven nonempty
+direction sets and each side from one through six. For every edge
+and height compared the sign from two endpoint gauges and the
+original cut to a direct flip at that height. 47775 comparisons,
+all passed. For each of the 42 cases assigned link scores in
+{−1,0,1} with Python Random(141703), used β = log 2, and summed
+over every pattern of layer signs with rational weights. Checked the
+identity with all insertions and the bound by the L-th power of
+the single-layer hyperbolic tangent. These finite checks do not
+establish the continuous inequality.
+
+02:26 UTC. Move6 passed through [EvenGap](../lean/Thermal/EvenGap.lean).
+The candidate threshold is now r* = L exp(−2 β L²). Above
+exp(−r*) all positive eigenvalue ratios give a real continuous
+centre-invariant eigenfunction perpendicular to the top.
+The converse direction from a full gap to the invariant test
+uses Parseval again. Replay3 is checking both directions.
+
+A separate way to remove the unknown compactness constant is to
+use five words W = (1,X,Y,Z,XY) in three winding matrices based
+at each vertex. They carry distinct signs under the three axis
+flips. Aim at total squared off-diagonal trace ≥ 5 by applying
+Cauchy-Schwarz to the four-dimensional frame operator. Each
+term can be split into two real tests. If the sum of the squared
+increments is bounded by 480 times the separation, this gives
+β(1−q) ≤ 576 L² and τₖ < 576 nₖ²(nₖ+4). Testing in Lean.
+
+02:27 UTC. Replay3 passed. 546 distinct reports including 32
+new ones, the same allowed axioms and 79 inherited warnings.
+Same trust boundary as Replay1. SHA256
+
+- Check.lean d3a8571df343704396d0f42bf6bc612ed63648fca6ecd1c8aff39e833e65b58f
+- Check.log 2c8198908cde23415f5d1791580baf79a3d2417b6d4afb4ac18fb453413a5a55
+
+[OddDecay](../lean/Thermal/OddDecay.lean) bounds the Rayleigh
+quotient on continuous real tests odd under a k-direction centre
+flip by ‖T‖ exp(−L exp(−2 β k L²)). For any 0 < r ≤ r*,
+[even_gap_iff](../lean/Thermal/EvenGap.lean) identifies the full
+finite gap inequality with the centre-invariant Rayleigh test.
+[EvenSpectrum](../lean/Thermal/EvenSpectrum.lean) supplies
+a nonzero continuous real top eigenfunction. Nothing here controls
+the centre-invariant complement at the desired physical rate.
+The restriction r ≤ r* makes this equivalence inapplicable at
+any fixed positive rate as the volume grows.
+
+A separate exact quaternion implementation in five_test.py gave a
+minimum off-diagonal sum 8 and a maximum increment-to-loss ratio 96
+for the 512 Q8 triples and all 262144 ordered pairs. These are
+finite sample extrema only.

@@ -490,3 +490,49 @@ it by conversion to the power basis.
 Next examine whether the preparation hypothesis in Dynamics can be
 derived directly from the local estimate AP.1 and the polynomial
 growth of the point corners, with all constants uniform in scale.
+
+## 00:42 UTC · Preparation from a single class of local tests
+
+The following proves the estimate used from AP.2 under a version
+of [AP.1](../ym4d-fresh-attack-b-astra63/build.md#L3884).
+Assume polynomial growth N(v) ≤ V(1+v)^D for v positive. At energy
+u > 0 take k = D+2 successive uniform averages of one component on
+the time interval [0,1/(16ku)]. Work with a unit ball input x
+through u. For every v ≥ u the projected output at v is the average
+of F_i(v) on x. [Pulse](../lean/oblique/ChargePulse.lean) chooses
+
+    A = 2 (32k)^k 4^D,     L = 2·2^D + 8A.
+
+For any j, if ‖F_i(v)‖ ≤ V_j (1+R_j v)^D, write B = V_j (1+R_j u)^D.
+The [cutoff increments](../lean/oblique/ChargeSlice.lean) from
+2·2^n u to 4·2^n u have norm at most AB/4^n, by the time
+commutator estimate. The starting bound is 2^D B. Thus the
+[output](../lean/oblique/ChargeOutput.lean) w exists in H and satisfies
+
+    ‖w‖ ≤ LB,     ‖T(t)w−w‖ ≤ LBu |t|.
+
+For [the vacuum](../lean/oblique/ChargeResponse.lean) use the layer
+of rank-one operators y ↦ ⟨Ω,y⟩ F_i(v)Ω. This retains the vacuum
+bound all the way through the same sum. Denote that output by z.
+
+[RetainBand](../lean/oblique/ChargeRetainBand.lean) controls the error
+of the average at cutoff u by N(u)/8. When the optimal coefficient
+S at scale j is positive, [Select](../lean/oblique/ChargeSelect.lean)
+picks u, i and x giving S(1+R_j u)^D ≤ 8‖w‖. In particular the
+relative time variation is bounded by 8Lu |t|. No norm attainment
+is assumed. For these pulses the remaining LocalEstimate asks that
+for such bounded relative variation, ‖w‖ ≤ C‖z‖ uniformly in u.
+[Compare](../lean/oblique/ChargeCompare.lean) gives Prepared with
+constant (8CL)², including zero vacuum bounds.
+
+LocalEstimate is open. Applying the written AP.1 directly to a
+point in space with only finite time differentiability would require
+a smooth local approximation argument on the same word space.
+The result above includes construction of the two output vectors
+from finite corners. It assumes no actual point operator in H.
+
+The seven Lean runs passed with 23 axiom reports using the same
+three standard axioms. Log suffixes in order mlhlle_9, xnesd_io,
+nfhtfvrc, mfdargiv, c4o1bi6s, w58ffiut and s8487wa1. Initial
+drafts needed an explicit division equality, nonnegativity in two
+estimates, cleanup of unused binders and parentheses on a power.

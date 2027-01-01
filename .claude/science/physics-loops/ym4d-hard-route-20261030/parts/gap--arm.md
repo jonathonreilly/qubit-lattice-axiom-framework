@@ -105,3 +105,22 @@ shift of the reflected temporal links. Proof drafts needed site
 types on sums, an explicit rewrite of the shifted zero site and
 removal of unused instance arguments. Next assemble the orientations
 and retain the reflected test norm throughout.
+
+## 05:31 UTC · All orientations
+
+Lean checked [loss_bound](../lean/oblique/ArmGram.lean) and
+[insertion](../lean/oblique/ArmInsertion.lean) after factoring out
+the nested projection identity and reducing the sums before additive
+normalization. Let F = β clover and W be the sum of the projected
+corrected scores, including both orientations with the same factor
+1/4 as in four_terms. For every three-plane h,
+
+    |⟨h_t,F+W⟩|² ≤ 9 cost · ⟨h_t,θ h_t⟩.
+
+The time origin is now zero. For h = F the last factor is V(2t).
+Try h = W as well. Gauge transformations trivial at the base of
+the rotated link should remove every temporal link from W. This
+would make W even and let us bound the doubled-distance readings
+by the corresponding readings at the original separation. The
+quantitative target is a uniform error on the square roots of the
+two correlations.

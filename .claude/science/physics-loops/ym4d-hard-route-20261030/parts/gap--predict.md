@@ -550,3 +550,38 @@ For each individual bounded operator, apply the selection theorem
 using its own norm. Above the localization energy this should be
 cheap enough. Below it, the uniform local comparison should control
 the selected output using just its vacuum column.
+
+## 02:56 UTC · The operator estimate from vacuum heat
+
+[Single](../lean/oblique/PrepareSingle.lean),
+[Lift](../lean/oblique/PrepareLift.lean) and
+[Heat](../lean/oblique/PrepareHeat.lean) passed with nine clean
+reports. Log suffixes 017u61h4, o6uxlajs and n2xa0uy6. Removed
+two unused argument names in the initial version.
+
+In a vacuum net with the energy measure and vacuum uniqueness
+let B be Hermitian, localized within radius 1/(2s). Suppose
+
+    ‖B‖ ≤ V (1+s)^D,
+    ‖P_v BΩ‖ ≤ V (1+v)^D     for v > 0,
+
+where P_v is the projection onto energies up through v. Then
+
+    ‖P_v B P_v‖ ≤ C_D V (1+v)^D     for v > 0.
+
+Here C_D is independent of B, V, s and v. Start with the finite
+operator norm, so selection of a scale for the least majorant is
+legitimate. At the selected energy u ≥ s use the full norm.
+At u ≤ s the operator fits the locality margin. Apply uniform
+to the time average on the selected input. The vacuum majorant
+bounds its output on the vacuum, hence also on the selected input.
+This gives the asserted bound with no loss of powers.
+
+For v ≥ 1, a heat estimate ⟨BΩ, exp(−H/v) BΩ⟩ ≤ A v^(2D)
+suffices for the second premise up to the constant. Use the
+heat bound at 1+v for any v > 0. Thus a sequence of such B with
+s tending to infinity and common constants gives a LocalFamily
+by ShortDistance.family. The estimates are for the putative
+continuum net. They have not been obtained by taking Wilson
+limits. In particular a lattice link field cannot be substituted
+for B here without a construction relating the two.

@@ -52,6 +52,7 @@ ORDER = (
     "Front", "PairCost", "Recouple", "Interaction", "Additive",
     "BothLinks", "ReverseEnergy", "PairFit", "PairRate", "Rectangle",
     "PairGap",
+    "OrderedSum", "TotalError", "TotalRate", "TotalGap",
 )
 
 

@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured ym-gap-1231
-lease_until: 2027-01-01T04:00Z
+lease_until: 2027-01-01T04:40Z
 
 ## State of attack
 
@@ -672,3 +672,61 @@ log SHA256 d2b9bfda183b926b6beacae3ae0521a9521e1265931971ce62b42e85dbf0462a.
 Next, sum over both orders to avoid charging the largest pair cost
 once for every pair. The reverse inequality needs the same constant
 for each pair and no uniform smallness.
+
+03:40 UTC. Pushed e986a375fc. Ord1 checked exact summation over
+two orders. concentration_test.py used rational remainders after
+ten terms of log(1+z) on the binary auxiliary example
+k=1+δ(−1)^(x₁+y₁), δ=1/100, with uniform bits on each side.
+M=1+δ². In any order the active pair contributes D/M greater
+than 1/(400·6²) but E(log p)/M below 1/800, with p=√M.
+Dropping either active bit gives a constant squared density.
+Every other tested pair has k=p, including spectator pairs
+while both active bits remain. Thus at six or more bits per side
+the uniform sufficient bound fails even at zero rate, while the
+sum is below the fixed-time threshold. See concentration_test.log.
+Finite diagnostic only, outside the Wilson problem and Lean replay.
+
+03:41 UTC. Ord2 checked total_lower and total_upper, the direct
+finite implication, independent_below and total_below. The first
+full build rejected a name collision with Scale before calling
+Lean. Renamed the family of approximations to AdditiveFits and
+started Replay10b including the continuum consequences. No
+proposed smallness bound has been substituted for a proof.
+
+03:44 UTC. A further weak-coupling idea for the first crossings.
+One cannot simply replace an entropy estimate by a uniform
+finite-volume gap in the abstract trace argument. See the
+[stratified comparison](../library/gap-seed-audit-fable.md#45-what-st_q-settles-and-what-it-does-not).
+The count is a separate issue there. The conditional error
+estimate still needs a Wilson argument.
+
+Try sharpening the winding bound instead. The deterministic
+line_cost loses a factor L from Cauchy-Schwarz on the path.
+For one link with real coordinate vector v in eight dimensions,
+write k=exp(β x·y/2). Together with its differentiated features
+the kernel k should give the positive Gram array
+
+    k times [[1, x_j], [y_i, y_i x_j + (2/β) δ_ij]].
+
+Tensor these over distinct edges. A multilinear entry F of the
+full path has first row F(x) and first column F(y). Subtract
+F times the undifferentiated feature. The resulting Gram kernel
+is k_path times the sum of errors from replaced edges, minus
+k_path times (F(x)−F(y))². Every replaced word is a product of
+unitaries and coordinate matrices of norm at most one. This
+suggests an integrated cost bounded by (1+16/β)^L−1 per real
+entry, and a crossing upper bound of order n². No independence
+assumption on the Wilson links is intended.
+
+03:45 UTC. Replay10b passed, 846 reports including 18 new ones.
+Allowed axioms only, same 79 inherited warnings. SHA256
+
+- Check.lean 6cca0df5888cbc7137e1b33d6ca050a7e3dfeae4ef1f2748808d91ae386f4eeb
+- Check.log a1fe7b2b4e74da69420e5bec992a25c46ad1255e4c93b6fec3d86711ca261f2a
+
+[TotalGap](../lean/Thermal/TotalGap.lean) reduces the scalar
+problem to a sufficient upper bound of 1/800 for the total
+normalized error at bounded physical time infinitely often.
+Theorem calibrated_total proves a positive lower bound at
+bounded physical time under richness. It does not supply
+the required upper estimate.

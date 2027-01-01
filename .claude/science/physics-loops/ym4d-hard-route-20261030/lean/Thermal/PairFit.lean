@@ -41,13 +41,15 @@ theorem log_recoupled (hk : StrictAmp k) (f e : Edge R) :
     Real.log_mul (hidden_pos e hk z).ne' (front_pos f hk z).ne']
   ring
 
-theorem cost_fits (hb : 0 < β) (hk : StrictAmp k) (hs : LinkStable β k)
-    {f e : Edge R} (h : pairCost f e k ≤ d * costMass k) :
-    FitsPair k f e (4*(1+12*β)^2*d) := by
+def Allowed (f e : Edge R) (h : PairFn (Slice R)) :=
+  ∃ a b, FixedAt e a ∧ FirstFixed f b ∧ h = a + b
+
+theorem allowed_recoupled (hk : StrictAmp k) (f e : Edge R) :
+    Allowed f e (ampLog _ (recoupled_pos f e hk)) := by
   let a := ampLog (hidden e k) (hidden_pos e hk)
   let b := ampLog (front f k) (front_pos f hk) -
     ampLog (hidden e (front f k)) (hidden_pos e (front_pos f hk))
-  refine ⟨hk,a,b,?_,?_,?_⟩
+  refine ⟨a,b,?_,?_,log_recoupled hk f e⟩
   · intro g z
     simp only [a,ampLog,ContinuousMap.coe_mk,hidden_fixed e _ g z]
   · intro g z
@@ -55,24 +57,37 @@ theorem cost_fits (hb : 0 < β) (hk : StrictAmp k) (hs : LinkStable β k)
     have hv : hidden e (front f k) (put f g z).swap = hidden e (front f k) z.swap :=
       first_stays f e (front_fixed f k) g z
     simp only [b,reverseEnds,ContinuousMap.sub_apply,ampLog,ContinuousMap.coe_mk,hu,hv]
+
+theorem independent_one (hb : 0 < β) (hk : StrictAmp k) (hs : LinkStable β k)
+    (f e : Edge R) :
+    errorEnergy k (recoupled f e k hk) hk (ampLog _ (recoupled_pos f e hk)) ≤
+      4*(1+12*β)^2 * pairCost f e k := by
   have hm : costMass k = costMass (recoupled f e k hk) := by
     rw [← hidden_mass e k,← hidden_mass e (recoupled f e k hk),recoupled_end]
   have hp (z) : Real.log (recoupled f e k hk z) = Real.log (hidden e k z) +
       (Real.log (front f k z) - Real.log (hidden e (front f k) z)) :=
     DFunLike.congr_fun (log_recoupled hk f e) z
-  rw [show a+b = _ from (log_recoupled hk f e).symm,mul_assoc]
-  rw [pair_exact f e hk] at h
-  refine le_trans (reverse_energy hk (recoupled_pos f e hk) hm
-    (by positivity : 0 ≤ 12*β) ?_ ?_) (mul_le_mul_of_nonneg_left h (by positivity))
+  rw [pair_exact f e hk]
+  refine reverse_energy hk (recoupled_pos f e hk) hm (by positivity : 0 ≤ 12*β) ?_ ?_
   all_goals
     intro z
     obtain ⟨h₁,h₂⟩ := hidden_log e hk hs z
     obtain ⟨h₃,h₄⟩ := hidden_log e (front_pos f hk) (front_stable f hk hs) z
     linarith only [hp z,h₁,h₂,h₃,h₄]
 
+theorem cost_fits (hb : 0 < β) (hk : StrictAmp k) (hs : LinkStable β k)
+    {f e : Edge R} (h : pairCost f e k ≤ d * costMass k) :
+    FitsPair k f e (4*(1+12*β)^2*d) := by
+  obtain ⟨a,b,ha,hb',he⟩ := allowed_recoupled hk f e
+  refine ⟨hk,a,b,ha,hb',?_⟩
+  rw [← he,mul_assoc]
+  exact (independent_one hb hk hs f e).trans (mul_le_mul_of_nonneg_left h (by positivity))
+
 #print axioms front_stable
 #print axioms twoEnds_stable
 #print axioms log_recoupled
+#print axioms allowed_recoupled
+#print axioms independent_one
 #print axioms cost_fits
 end
 end GapChain.Thermal

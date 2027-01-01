@@ -771,6 +771,60 @@ even the best possible fits cannot have uniformly $o(a_j^6)$
 normalized squared error. The sufficient coefficient at one
 physical scale remains open.
 
+### Summing over both orders
+
+[OrderedSum](OrderedSum.lean) proves an exact identity for two
+full orders. The sum of the $N^2$ charges $D$ above equals the
+cost against the final marginal. After division by $M$ this
+equals half the mutual information of the two entire boundaries.
+For each position use the conditional density for **that**
+position. In particular the orders specify the variables being
+integrated out on both sides.
+
+Write $\mathcal E(H)=\sum_{f,e} E_{fe}(h_{fe})$ for any family of
+allowed approximations and $H_0$ for the choice $h=\log p$ at
+each position. [TotalError](TotalError.lean) gives
+
+$$
+\mathcal E(H_0) \le 4(1+12\beta)^2\sum_{f,e}D_{fe},\qquad
+\sum_{f,e}D_{fe}\le\mathcal E(H).
+$$
+
+These bounds allow concentration on a few pairs. The comparison
+constants are independent of the number of links. [TotalRate](TotalRate.lean)
+shows that on a single even period $n\ge4$, with spatial side
+$2n$, the inequality
+
+$$
+400\,\mathcal E(H) \le e^{-rn} Z_\beta(n;2n)
+$$
+
+implies $d(\beta)\ge r$ for $r>0$. At each fixed $\beta>0$,
+every strict rate $0<r<d(\beta)$ is attained on all sufficiently
+large even periods by $H_0$ for every pair of orders.
+
+[TotalGap](TotalGap.lean) gives two ways the scalar conclusion
+would follow along the extraction.
+
+* Use $r=m a_j$ for a fixed $m>0$ and pass the inequality
+  infinitely often, with period and orders allowed to vary.
+  This gives the gap $m$ and uniqueness of the vacuum.
+* For some $T>0$, infinitely often find one even $n\ge4$ with
+  $n a_j\le T$, full orders and $800\,\mathcal E(H)\le Z$.
+  This gives the gap $\log(2)/T$ and uniqueness of the vacuum.
+
+Both estimates are open. Indeed, for the extraction with richness
+there is a finite $D_0>0$ such that eventually, for **all** even
+periods $n\ge4$, orders and allowed fits,
+
+$$
+400\,\mathcal E(H)> e^{-D_0 a_j n} Z_{\beta_j}(n;2n).
+$$
+
+At bounded physical time the normalized total error therefore
+has a positive lower bound. The second test asks for a small
+constant at one suitable physical scale.
+
 ## Replay
 
 Run `python3 -B replay.py --memory 10240 /path/to/new-directory` from here

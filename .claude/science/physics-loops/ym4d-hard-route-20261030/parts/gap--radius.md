@@ -3135,3 +3135,86 @@ of the sum of residuals by the overlap inequality
 and the number of clovers touching each site. This
 could give failure of tightness even after deterministic
 recentering, without a fourth moment assumption.
+
+## 22:07 UTC · Spacetime variance committed
+
+ef769e640 pushed. ContactLoad passed the scoped suite
+on tree 241edda3ec9de8721c623218f83bee6cc58c5320,
+1,524 heat and oblique files and 4,451 axiom reports
+using the recorded prior batches. All six new modules
+and 15 reports matched the joint build. Replay and joint
+import passed for the new batch and 334 session modules
+with 997 signatures respectively. Log in the same scratch
+directory, suite-ContactLoad-241edda3ec9de8721c623218f83bee6cc58c5320.txt,
+SHA256 1b42f2c3f4d9c63c4df0df3dc27c6a3a206322b92ef10fff10c4fe1be50f9832.
+
+## 22:10 UTC · Two estimates for the clipped test
+
+For F the full signed lattice sum, P_i its prediction
+omitting site i, D_i=F−P_i and L=max(1,β), the new
+TailBox and TailCost give
+
+    L² Q(Σ D_i) ≤ (6586·81²·4147200) Σ c_x²
+
+on the even periodic Wilson torus for β ≥ 0. They
+use the support box after reindexing by i−v. TailEvent
+and TailInside give for any center b, with i=x+e₁,
+if Pr(|F−b|≥r) < 1/(2·10¹¹), then
+
+    |c_x|/3840 ≤ Lr
+    Pr(|F−b|<r, L|D_i|≥|c_x|/3840) ≥ 1/(2·10¹¹).
+
+Here 5 ≤ side. TailCap and TailPair show the nonnegative
+D_i (S(F)−S(P_i)) with S clipping at ±2r after centering
+has a lower bound on this event. The clipped prediction
+drops out of its mean by conditional orthogonality.
+Individual Lean logs RadiusTail{Box,Cost,Event,Inside,Cap,Pair}
+.93u2xqzh, .j_8qcujx, .a8jbn6im, .6l052m1d, .qq6jwq3j,
+.g29pnrj2 in order. Failed development logs .wwdam4gl,
+.q_g1xvnq, .xcy944yo, .qvnnaxr9, .eqq9s_ua include
+the heartbeat limit on the translated event. Translation
+is now separate and local_prob has an increased local
+heartbeat limit. Next sum over i, compare to Q(S) ≤ 4r²
+and test with an independent finite law.
+
+## 22:12 UTC · Probability escaping every fixed interval
+
+[Pin.short_interval](../lean/oblique/RadiusTailCollect.lean)
+uses the sum of clipped pairings and Cauchy–Schwarz.
+If a radius r > 0 interval centered at b misses less
+than 1/(2·10¹¹) probability, then
+
+    (Noise.floorCost/2)² Σ c_x² ≤ 4·Pin.totalCost·max(1,β)²·r².
+
+This is finite lattice, SU(2) Wilson, even side ≥ 6,
+β ≥ 0. No hypothesis of positive-time matching here.
+[Contact.spread](../lean/oblique/RadiusTailSpread.lean)
+applies it to coefficients Zβ c. Under Smear.Match
+and a positive continuum reading, any fixed r > 0,
+M > 0, m > 0 eventually give
+
+    Pr(|Zβ Σ c_x clover_x − b| ≥ r) ≥ 1/(2·10¹¹)
+
+simultaneously for every b and all signed weights of
+absolute mass ≥ m in some region of physical four-volume
+≤ M. In particular deterministic additive centering cannot
+make these raw Euclidean random variables tight. This
+controls the ordinary probability law. It does not rule
+out a limit of separated Schwinger functions or prove or
+refute the spectral gap. Individual logs RadiusTailCollect.hccz6q9_
+and RadiusTailSpread.ybid5rpt passed.
+
+Independent exact check on inhomogeneous nearest-neighbor
+binary cycles, lengths 7, 9, 11, 20 center/radius settings
+each. Enumerated every state, predicted by summing the
+two relative masses and compared the direct pairing to
+the fully subtracted one with rational arithmetic.
+All 7,135, 29,590 and 128,012 qualifying triples respectively
+met the inner-interval inequality. Negative control,
+subtracting the clipped residual in place of the clipped
+prediction, broke the mean identity in 130, 170 and 209
+site/settings and had negative pointwise terms throughout
+the three experiments. Diagnostic only. Scratch clipscore.py
+SHA256 7dee57b7d86d4d594c840b04e6c55ea229b906ffd564e3d4c4b395a90750930a,
+logs clipscore-preflight.log, clipscore-lock.log and
+clipscore.log. Nice was denied. Memory guard passed.

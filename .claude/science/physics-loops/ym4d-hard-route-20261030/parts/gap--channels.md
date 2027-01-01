@@ -38,3 +38,107 @@ SHA-256 27ee0902bc9bb7913bc48f5f5e0f6c0121dcbfa2fb72aabfce95db1d72ed694f.
 The model is supplied. No framework axioms or primitives enter,
 and no fitted couplings, spectral assumptions or observed mass
 will be used as proof inputs.
+
+22:52 UTC. Decision after checking the alternatives. The state
+count in [Sparse](../lean/Thermal/Sparse.lean) is essential to
+that proof. The [stratified example](../library/gap-seed-audit-fable.md#4-step-3-the-stratified-model-st_q-a-uniform-gap-on-every-box-no-seed-no-gap-of-the-limit)
+separates a cube spectral estimate from small thermal weight
+in the abstract class. It has hard constraints. The
+[third-law converse](https://rstation.ai/problems/yang_mills/papers/4)
+also has an extra entropy hypothesis. No inference against
+the strictly positive Wilson density. Searched the target,
+including library and lean, for entropy, conditional mixing,
+alternating projections, odd and even updates, and state counts.
+Related [slab method](../library/gap-mini-solve-q-fable.md#3-new-choice-a-line-by-line-check-of-as-route-from-slab-decorrelation-to-the-cube-condition)
+uses block resampling and finite speed. Checked cached main paths
+for Thermal and room proofs. The [problem statement](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf)
+sets the goal. No comprehensive priority search or PR inventory.
+
+Try instead the variance of additive functions of concentric
+pairs of layers in the actual periodic measure. For a centred
+window f take h_i to be its mean given the exterior at radius i.
+The Gibbs product should make this a function of just that shell,
+and E(h_i h_j) = E(h_j²) for i ≤ j. Compare ordinary and
+alternating sums of the same weighted h_i. Proposed sharp
+exponential rate log r for the comparison factor
+((r−1)/(r+1))². The weights start at 1 and r, then use
+(r²−1) r^i, with a final (r−1) r^i. First prove the variance
+implication, then try to bound the comparison itself. A
+nontrivial continuum limit should force an upper bound of
+order mesh squared on admissible factors. No uniform lower
+bound yet. Base job 1798843602-29675 in progress.
+
+22:54 UTC. Base compilation passed at 22:53:35. Base.log SHA-256
+afa6b3fad21593b37e348ada20c61b3a3e491c1ea7fcacf471f396248120ca5f,
+2008 reports accepted after replacing Base.lean locations by
+Check.lean. The verifier rejected new files outside the order and
+one incorrect import prefix before this check. The wrapper returned
+a partial olean. Copied the completed artifact from the queue,
+SHA-256 990675aac5bc9f2dee130ceb7f6b23a90e127adcd86f270866aa9f1212ed3fa6.
+Trial a could not locate the module. Using --setup with the
+explicit artifact path. ChannelForm and ChannelTrain in progress.
+The proposed identity is that for the ordinary and alternating
+sums P,Q through shell n+1, (r+1)² E Q² − (r−1)² E P² is
+4r E(h₀²−h₁²). The terminal weight gives a negative term involving
+only E h_{n+2}². This should retain the full log r rate.
+
+22:56 UTC. Trials b and c. The first failed on a division by
+the inner product and rewriting the wrong power. Trial c
+verified channel_schwarz, channel_train and channel_stop. It
+failed on typeclass synthesis for the product of all layers.
+Now working on the conditional means with the joint Haar
+coordinates in Stage3. The power inequality is
+
+    (r−1)² r^(2n+2) E h_{n+2}² ≤ r E h₀².
+
+It assumes the variance comparison only on sums with one
+function per shell. No conditional comparison on arbitrary
+fixed boundary links is required.
+
+23:00 UTC. Trial d resolved typeclass searches with a larger
+synthesis size and found a function-composition mismatch under
+the product integral. Trial e verified the Haar fill identities
+and failed on an extra tactic. Trials f and g needed an explicit
+test for membership, reassociation of a product and a real
+scalar in the projection inequality. Trial h passed through
+channel_radius_pos with 29 reports. The Gibbs calculation uses
+the four products obtained by inserting independent interiors
+y,w into two backgrounds that agree on the exact shell. Every
+factor sees two adjacent time layers, so either the factor is
+unchanged or the two factors exchange. This proves the conditional
+support without assuming a Markov property for smeared fields.
+Trial i specializes the variance hypothesis to actual radial
+distances and adds the covariance bound. Testing the window
+interface next.
+
+23:04 UTC. Trial i failed on beta reduction of a window mark
+and on expanding the wrong product square. Its proof source
+uses radial distances only. An additive test has one continuous
+centred summand on each pair of layers at a prescribed distance
+from the origin, with the singleton cases at the centre and
+antipode. Each step adds the new summand to P and subtracts the
+old Q from it. Trial j includes the finite windows and passage
+to an infinite-volume subsequence. Need to prove the variance
+floor on that sequence. An additional test is whether an update
+of one parity at a time can contract all these sums. Any such
+move changes P and Q by the same amount in absolute value.
+
+23:06 UTC. Lean verified channel_cov. It bounds the covariance of
+a bounded window in radius ≤ a with any bounded test at radius
+≥ a+n+2 by KM exp(−mn)/(exp(m)−1) under Radial with r = exp(m).
+This is a statement about actual periodic Wilson cubes. K,M
+are the sup norm bounds. The cost is independent of the volume.
+Trial j job 1798844550-36119 failed after this proof in the
+short-distance prefactor in channel_shift. Its assembled prefix
+agrees byte for byte through ChannelDecay with replay.build()
+on the first 11 modules. The verifier accepted 2043 reports on
+this prefix, 35 new. Source and combined Prefix.log SHA-256
+
+    073d11385cf1e3448102d35d683eb9b6fc1ddf544804d8a2ba6c3ba3600e8813
+    2063e5f2d2fcc596776a9bf75c0ea36d6c6c040b8a871aaaaba8afa861c4099d
+
+The log combines Base with locations relabelled as above and
+the first 35 lines of j.log. Full logs in the build directory.
+Trial k in progress with a specified comparison term and
+the infinite-volume and continuum arguments. No independent
+check or one-piece replay yet.

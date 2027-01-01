@@ -127,6 +127,9 @@ ORDER = (
     "RoomSignal", "RoomFold", "RoomComplement", "RoomCompare",
     "RoomPressure", "RoomWindow", "RoomExponent", "RoomAtCutoff",
     "RoomConclusion",
+    "ChannelForm", "ChannelTrain", "ChannelSwap", "ChannelMean",
+    "ChannelProject", "ChannelShell", "ChannelBound", "ChannelRadius",
+    "ChannelWord", "ChannelCenter", "ChannelDecay",
 )
 
 

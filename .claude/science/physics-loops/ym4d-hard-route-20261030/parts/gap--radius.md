@@ -347,3 +347,223 @@ prefix Radius in log/ below the scratch directory.
     Predict.09qnt7rb Sum.oligl76a Budget.2gj9hvjs Round.t9gchsui
     Convert.utghkd17 Intervals.sd_cv7sl Refresh.mlocwne5
     Uniform.o08f57ei Limit.8zfa8119 Price.nn0jgdwh Witness.8431zi_9
+
+## 17:19 UTC · Avoid paying for the volume of a plane
+
+Pushed 17639394b. Suite log
+log/suite-Sweep-6ffa655ec5c887ce8e4bbcb474601373a7fe430f.txt,
+SHA-256 4ca192034d5f5c8979f772b6ff08b58d5c98d3591c72737f13ae93f97855652c.
+Matched 1203 earlier sources and 3484 reports, 11 new modules,
+24 new reports. LeanChecker replay and joint import with 54
+signatures passed with the same three axioms.
+
+Try a static test using just the joint law of the pin and
+one time plane. Choose separated sites on the plane, one
+[calibrated rotation](../lean/oblique/WilsonScreenSix.lean) T_i
+per site. Write Δ_i=1−T_i acting on functions and let u_i be
+the Wilson adjoint difference applied to an arbitrary continuous
+test h_i reading the two planes. Each u_i pairs to zero against
+the exterior. For different sites I expect the identity
+
+    ⟨u_i,u_j⟩ = ⟨Δ_j h_i, Δ_i h_j⟩.
+
+This retains the sign and includes zero if earlier h_i omit
+later sites. For the diagonal try the full
+[density bound](../lean/oblique/WilsonResponseLaw.lean) with
+a nonconstant multiplier to get
+
+    Q(u_i) ≤ Q(Δ_i h_i) + 2 Q(T_i h_i).
+
+If both hold, Cauchy will give a lower bound on D_j(v) using
+only data in the two-plane marginal. Compare
+[the earlier mixed difference](../lean/oblique/WilsonScreenCross.lean)
+for accepted jumps and the
+[exterior multiplier](../lean/oblique/WilsonResponseMove.lean)
+for unaccepted jumps. Here test i can read its own changed site,
+and there should be no acceptance factors from the other planes.
+Search covered ordered removals, marginal Hessian bounds,
+Bochner, prefixes and dual forces. Check the sign, the direction
+of T_i in the price and the separation condition independently.
+
+## 17:20 UTC · Tests of separation and rotation direction
+
+Exact rational calculation in rotation.py SHA-256
+10c1c279516545a5b0c79973806cbfb8d94f4f323100b9f9acb7a9602900ceba.
+Three ternary variables conditionally independent given a hidden
+fourth variable. Sixty-six cases passed with 186 positive and
+210 negative ordered cross terms. Adding a direct interaction
+between sites 1 and 2 broke the mixed identity in 132 ordered
+pairs. Keep separation. For a right cyclic shift T on three
+points with weights (2,3,3), take h=1 at point 2 indexed from
+zero and zero elsewhere. With the sharp density coefficient
+3/2, replacing Q(T h) by Q(T⁻¹ h) only in the correction would
+require 9/2≤3+1. This is false. Use the forward shift there.
+There were 99 failures of that variant in the integer scan.
+No Wilson inference from these diagnostics. Numeric preflight
+and lock passed, priority change denied, RSS 19169280. Logs
+rotation-preflight.log, rotation-lock.log and rotation.log.
+
+## 17:22 UTC · A volume independent Wilson comparison
+
+[Adjoint](../lean/oblique/RadiusAdjoint.lean),
+[Mixed](../lean/oblique/RadiusMixed.lean),
+[Gram](../lean/oblique/RadiusGram.lean) and
+[Response](../lean/oblique/RadiusResponse.lean) prove the formulas
+above. In particular the diagonal coefficient two holds for all β
+with the angle chosen by Response.choose. With
+G=Σ⟨h_i,Δ_i v⟩ and M the sum of the displayed diagonal bounds
+and the mixed entries for ordered pairs, at any N≥2,
+
+    0 ≤ M,    G² ≤ M D_j(v),    2G−M ≤ D_j(v).
+
+For v and all h_i on a,j this is purely a two-plane measurement
+on the left. The action enters the proof through a second
+difference. No factor exponential in the plane volume.
+Logs RadiusAdjoint.jxx0zkf7, RadiusMixed.psa07ijh,
+RadiusGram.k6qvnnr8 and RadiusResponse._quepxs1. Fixed symmetry
+of a negated equality in RadiusGram.oau2kk13.
+
+Next restrict the tests. In the interior, conditioning x on
+a,b+i gives a gauge invariant function at the moving plane
+even for an arbitrary endpoint question. If b+i is two or
+more steps from both ends, gauge transformations at the next
+sites should remove its outgoing temporal links. Seek a
+static bound on that spatial sector. The fixed rotations
+may have blind directions. Check this before relying on them.
+
+## 17:25 UTC · Static tests and gauge symmetry
+
+[Gauge](../lean/oblique/RadiusGauge.lean) verifies the two
+symmetries. Gauge changes supported at times j,j+1 fix the
+conditional mean p_{j−b} when j≥a+2 and j+2≤b+s. In particular
+one can change all the links in direction 2 at j arbitrarily.
+Thus the tests v on a,j only need the spatial links at j and
+must be gauge invariant there. The shared pin a can still be
+read arbitrarily.
+
+[Static](../lean/oblique/RadiusStatic.lean) asks, whenever
+|v|≤1 in that sector and W_a(v)>δ, for a trial reading
+the same two planes with r_j (W_a(v)−δ) ≤ 2G−M.
+[Strength](../lean/oblique/RadiusStrength.lean) shows that if
+C Σ r_j ≥ 1 with nonnegative rates over interior times
+b<j≤b+s−2 (zero skips that time), this implies the
+width-s comparison with coefficient 1+C and defect δ.
+The proof uses monotonicity W_a(p_i)≥W_a(p_0), followed
+by the resampling telescope. No three-plane law in this
+hypothesis, and only one common pin. Logs RadiusGauge.9b68e9m3,
+RadiusStatic.0kb4wilt and RadiusStrength.8llli5gj.
+Qualified two ambiguous names in RadiusStatic.z3xq_p5p.
+
+## 17:27 UTC · Physical consequence and an unconditional subproblem
+
+[Return](../lean/oblique/RadiusReturn.lean) and
+[Spectrum](../lean/oblique/RadiusSpectrum.lean) passed,
+RadiusReturn.zxxn0as_ and RadiusSpectrum.fqhzmif1. It suffices
+to find C≥0 such that for each ε>0, arbitrarily fine cutoffs
+admit m≥1 consecutive strips with the above supply, 2ms≤B and
+
+    1024δ + 4q^m < ε u(s),    q=1−1/(16(4(C+1)+1)²).
+
+This gives the measured edge and, under the full theory
+assumptions there, the gap. No separate signal bound if this
+relative estimate is proved. I have no proof of it for general
+spatial Wilson tests.
+
+Next consider v=f_p+g_p for each of many separated sites p
+where T_p and its inverse sum to 2x times the identity on f_p,
+and g_p is independent of the p links. This includes offsets
+outside each changed site. For each pair assume only that
+one of the active pieces omits the other site. Use h_p=Δ_p v.
+The mixed entries should vanish. The rotation recurrence
+might keep the cost comparable to the sum of the squared
+first differences, without any volume factor. Check both
+signs before choosing the moves.
+
+## 17:30 UTC · Polynomial loss for many active sites
+
+[Rotation](../lean/oblique/RadiusRotation.lean) through
+[Modes](../lean/oblique/RadiusModes.lean) give a case of the
+static test. At each separated p on the plane j let v=F_p+g_p
+where g_p ignores the links at p, and
+(T_p+T_p⁻¹)F_p=2x F_p for one chosen quaternion direction,
+x=1−1/(1+640|β|). For each pair require one of the active
+functions F_p to omit the other site. The result is
+
+    (Σ Q(F_p)) / (24 (1+640|β|)²) ≤ 2G−M ≤ D_j(v).
+
+There is no volume factor. Select the sign maximizing
+K_p=Q(Δ_p F_p). Then K_p≥(1−x)²Q(F_p). Because
+T Δ F=2x Δ F+(1−T⁻¹)F, the cost of Δ F is at most
+24 K_p. Take h_p=Δ_p v/24 and use the vanishing mixed terms.
+This addresses a restricted class. General gauge invariant
+functions need not have those rotation or support properties.
+
+Logs RadiusRotation.hf9zzywx, RadiusSigns.yiaxn4e2,
+RadiusSparse.ax4d24rp and RadiusModes.z7wuo0s5. Fixed order
+of the parallelogram identity and an unused instance in
+RadiusRotation.rlmra231. RadiusModes.rlah1bq4 needed an explicit
+rotated value. Removed the linter warning in RadiusModes.rho6o3x7.
+Next check stability in mean square and test the sector limits.
+
+## 17:31 UTC · Approximation
+
+[Stable](../lean/oblique/RadiusStable.lean) shows that a trial
+for u can be used on v by halving all its multipliers. The
+resulting 2G−M is at least half the earlier lower bound minus
+Q(u−v). The Wilson cost majorizes the squared norm of the
+adjoint sum, so completing the square pays for the error.
+Log RadiusStable.x886bqod.
+
+Next remove the rotation law for a different lower bound.
+Order separated sites, and allow each multiplier to depend on
+its own link and any earlier sites, as well as the pin.
+The signed mixed entries then drop out. Can the sum of squares
+of conditional mean absolute responses be bounded by a constant
+times D_j(v), independent of the order, β and N? Test both
+the conditioning and its omission on product measures.
+
+## 17:32 UTC · Order matters
+
+Checks in prefix.py SHA-256
+a03633201ec2f5423753522aa85e0049c16f8c5f6d6f509f6883fbe9e5884a1a
+on six-state rings with x=1/2, three coordinates independent
+given a hidden binary variable, all rational. Four mode bounds,
+12 approximation bounds and 72 ordered tests of the squared
+mean absolute conditional changes passed. On three independent
+fair bits the sign of parity has variance 1. Omitting conditioning
+would give 3·2²≤6·1 for the three flips, which fails. Thus
+cannot use such an argument for general product measures.
+Preflight passed. Priority change denied and peak RSS 20086784.
+Logs prefix-preflight.log, prefix-lock.log and prefix.log.
+
+Stronger version to test in Lean. Condition Δ_i v on A_i (the
+prefix including i), take its absolute value and then the
+conditional mean e_i on B_i (the prefix without i). Try
+Σ Q(e_i) ≤ 6 D_j(v). This retains contributions localized to
+rare earlier values. Use a continuous approximation to the sign
+multiplied by e_i/6.
+
+## 17:34 UTC · Ordered bound for arbitrary observables
+
+[Envelope](../lean/oblique/RadiusEnvelope.lean),
+[Readout](../lean/oblique/RadiusReadout.lean) and
+[Ordered](../lean/oblique/RadiusOrdered.lean) prove, with no
+rotation law for v and no small coupling assumption,
+
+    Σ Q(P_{B_i} |P_{A_i} Δ_i v|) ≤ 6 D_j(v).
+
+Take B_i⊆A_i omitting site i. For each pair, at least one
+A_i must omit the other site. In particular the tests may
+include the pin and successive prefixes of the plane. The
+sites are separated as in Gram. With e_i the expression
+inside Q and y_i=P_{A_i} Δ_i v, take
+h_i=e_i y_i/(6(|y_i|+ε)). Then |h_i|≤e_i/6, with the same
+bound after T_i because e_i omits i. The diagonal is at most
+Q(e_i)/6. Summing first and sending the error to zero proves
+the claim, with no bound on the number of sites.
+
+Logs RadiusEnvelope.8ejbb93o, RadiusReadout.6wixwjm8 and
+RadiusOrdered.vphnrwn1. Removed an unused binder warning in
+RadiusEnvelope.kpcw9yji. Next seek necessary properties of a
+hypothetical failure, including how many time planes would
+have to retain information and the size of their signal.

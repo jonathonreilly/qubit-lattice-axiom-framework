@@ -411,3 +411,117 @@ StapleBinary.qoy0t0rl, StapleEvents.ao1xumlw,
 StaplePhysical.9qseb3jh, StapleCriterion.sl1wumsk.
 A further exact table diagnostic was deferred by numeric
 preflight due to machine load.
+
+## 11:52 UTC · Verification and a simpler geometry
+
+At 60d9b2842ec3aee8ebbf046c2df64fb0320df7a2,
+check_binary.py matched the exact 1179 Lean sources in
+oblique and heat. Passed separate and batch compilation of
+the new code, replay, 36 joint imports and 82 signatures.
+All 3429 axiom reports including the saved ones use only
+propext, Classical.choice and Quot.sound. See
+log/suite-60d9b2842.txt, SHA-256
+0648595a9c2d741e9046198b3f12d044d80d16da7a47b7a433e9423bccaef683.
+
+After preflight passed and the numeric lock was acquired,
+a separate diagnostic enumerated all decisions on 3 by 3
+tables. For each finite K from the exact optimal binary
+errors, cleared denominators and checked positivity of
+
+    q diag(a) + (1−q) a aᵀ / W − P diag(1/b) Pᵀ,
+
+where P is the table, a and b its row and column sums,
+W the total, q=1−1/(16 K²). The matrix kills constants,
+so a two by two minor and its diagonal suffice. Passed
+19683 positive tables with entries from {1,2,4}, and 15008
+from {0,1,3}. For the latter, 3619 had empty rows or columns,
+1056 admitted a perfectly predicted nonconstant event and
+had no finite K. Those were omitted from the matrix test.
+For uniform vertex to incident edge channels on even cycles
+of lengths 4 through 16 the exact K was half the length.
+For the centered distance from one vertex the fraction of
+variance lost was 12/(length²+8) in each case. These are
+finite arithmetic checks only. See log/binary-preflight-2.log,
+log/tables.log and tables.py, SHA-256
+c46929747c6c27705dff8526de900b0ed2f832f294a0c3f623485d70e89d33e7.
+Peak RSS 15695872, nice unavailable again, lock released.
+
+There is a shorter way round the periodic lattice. Keep the
+plane t as the **left end** of the slab. Then in the return
+estimate only the right end must move. Try conditioning through
+t and B+t+d+s to estimate t and B+t+d. This needs just one
+pin and the two observations are never simultaneous. Both
+the forward and return tests should use only three planes.
+
+## 11:58 UTC · Three planes suffice and the return may be sparse
+
+Let N=2B and take s at the same fixed physical scale as before.
+Write X and Y for threshold questions, each on the indicated
+planes. Call a comparison successful with constant k if some
+answer Z on the baseline planes has error at most k times
+the error of Y for predicting X. The quantifier over questions
+is universal, including arbitrarily rare events. See
+[Decisions](../lean/oblique/StapleEvents.lean). The new
+[Check](../lean/oblique/StapleOrigin.lean) needs only
+
+| X | Y | Baseline | Constant |
+|---|---|---|---|
+| 0 and B | s | none | k |
+| 0 and B+(i+1)s | 0 and B+is | 0 | Kᵢ |
+
+For the second row select any subset I of 0,…,s−1. With
+1 ≤ s^d u(s) and d a fixed natural, the requirement is
+
+    ∑ (i in I) 1/(16 Kᵢ²) ≥ (d+1) log s.
+
+Every Kᵢ ≥ 1 may depend on the cutoff. Only k ≥ 1 stays
+fixed. Both tests involve three time planes at a time.
+[Translation](../lean/oblique/StapleShift.lean) proves that
+these locations suffice. The earlier five-plane test needed
+a common bound on all windows including two arbitrary pins.
+
+For the proof let P(a,b) denote the projection on a,b, and
+P(a) that on a. In the outward direction apply the first
+row after [screening](../lean/oblique/StapleTriple.lean)
+through P(t,B+t). This costs q=1−1/(16 k²).
+For the [return](../lean/oblique/StapleRight.lean) set
+yᵢ=B+t+is. Keep **t as an endpoint** and use the slab
+[t,yᵢ₊₁]. The second row bounds
+
+    Q(P(t,yᵢ)f) − Q(P(t)f)
+      ≤ rᵢ (Q(P(t,yᵢ₊₁)f) − Q(P(t)f)),
+
+where rᵢ=1−1/(16 Kᵢ²) on I, and the projection bound gives
+rᵢ=1 otherwise. The [product](../lean/oblique/StapleProduct.lean)
+replaces the earlier power of the two-observation cost.
+The [sum of losses](../lean/oblique/StapleBudget.lean)
+makes this product at most s^(−d−1). Consequently,
+[on the finite torus](../lean/oblique/StapleThreePlanes.lean)
+for s≥4, 2s²≤B and 2(m+1)s+6≤B,
+
+    s u((m+1)s) ≤ (s q^m + 4m) u(s).
+
+[Dyadic decay](../lean/oblique/StapleThreeLags.lean) and
+[Triple.spectral](../lean/oblique/StapleThreeGap.lean)
+use the tests and reference lower bound together on arbitrarily
+fine cutoffs. This is a sufficient criterion under the displayed
+Tables, continuum, short distance and heat inputs. I have
+neither proved the two probability estimates along a physical
+refinement nor constructed that refinement.
+
+Passing logs under scratch log, with prefix Staple,
+Triple.nad_aiy9, Right.6ofupase, Product.dlrn9vg6,
+Budget.nucxbbs8, ThreePlanes.pltn0wg1, ThreeLags.upr1qe2u,
+Shift.cjcdap6b, Origin.nkvogxpe and ThreeGap.2lp1n9u_.
+Earlier failures include a congruence timeout and an ambiguous
+name (Triple.0xaj3jfi, Triple.r518_tg0), associativity and pair
+order (Right.eeybo7uo), ambiguous factor (Budget.nyovg6n1),
+a missing lower bound on height (ThreeLags.m5jyj_s0) and
+unused instance lints (Shift.cqfgl1q9).
+
+The combined run on tree e3aaec7d3 rejected four warnings
+on the open of Binary due to ObliqueWilson.Binary in the
+larger import set. See log/rejected-TripleBatch.log. Qualified
+the opens. Current clean individual logs with prefix Staple,
+Budget.3vl5q4ti, ThreePlanes.4gaogxnu, ThreeLags._o67yddc,
+Shift.5w0lzkro, Origin.42wyma05 and ThreeGap.r08xi_ow.

@@ -637,3 +637,39 @@ coherent in v with LocalColumns and the original degree D.
 This proof needs no separability hypothesis. Products also converge
 at any fixed common cutoff by continuity of multiplication. Removing
 that cutoff from a product is a separate issue.
+
+## 03:04 UTC · One fixed Euclidean time
+
+[Limit](../lean/oblique/PrepareLimit.lean),
+[Signal](../lean/oblique/PrepareSignal.lean),
+[Conclusion](../lean/oblique/PrepareConclusion.lean) and
+[Equivalence](../lean/oblique/PrepareEquivalence.lean) passed,
+eleven clean reports. Log suffixes jey_w60n, 8rcimtqz, r16cf47n
+and j1o36_gh. Corrected an explicit energy measure parameter,
+the order of expanding two kernels, and a missing passage from
+convergence to Cauchy.
+
+Under ShortDistance, the spectral representation and unique
+vacuum, for any **one** fixed t > 0 the following are equivalent.
+
+1. For each component, heat((Bₙ−Bₘ)Ω,t) tends to zero jointly in n,m.
+2. The entire sequence P_v Bₙ P_v tends in operator norm to
+   coherent corners for each v > 0 and each component.
+
+The forward direction uses the estimate with exp(ts) at fixed s.
+For the converse, estimate the heat of the difference at t/2
+by twice the sum of the two individual readings there. This is
+bounded uniformly in n,m by ShortDistance and monotonicity.
+Use the uniform exponential tail estimate before applying Cauchy
+at fixed cutoff. The heat of a difference uses a mixed term.
+Knowing only the two diagonal readings does not give that term.
+
+The limits have the polynomial bound and LocalColumns. The
+vacuum symmetry of Limit suffices for Isotropic. At **every**
+positive r the uncut reading of component zero converges to
+Pulse.value at r by the same uniform tail estimate. Thus one can
+identify this scalar function before constructing the limit.
+The theorem spectral_of_vacuum_tests records the resulting
+conditional implication. The premise about charges and rotation
+is on the actual limit, which has been shown to exist under
+the preceding premises. It is not a derivation of charge identities.

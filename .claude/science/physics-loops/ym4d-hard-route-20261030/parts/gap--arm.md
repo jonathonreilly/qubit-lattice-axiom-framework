@@ -325,3 +325,34 @@ Next test a necessary spatial extent for the trial. A nearer
 translated pair of walls missed by all the centering sites
 should give a lower bound by the reading at that shorter
 separation, even if the coefficient functions are nonlocal.
+
+## 05:57 UTC · Cost on the intervening slices
+
+The equivalence is on branch at fb2c363d1. For a test of length
+m+1 with m ≥ 1 at tolerance 1, assume the short tables, clock
+alignment and positive continuum reference. For every fixed m,
+eventually in n the following holds. At the last positive term m,
+every centered trial v realizing the upper bound of a successful
+test has
+
+    Q(∑_{x on D+z} vₓ) ≥ L₀/64
+
+for each z shifting the walls to within r steps of the insertion,
+4 ≤ r ≤ step. Here L₀ is the positive normalized lattice reference.
+See [necessary](../lean/oblique/ArmNecessary.lean). The proof uses
+the fourth scale reading at most L₀/256, a signed prefix bound and
+Cauchy–Schwarz against a translated wall prediction. It excludes
+missing any such cut, even for globally dependent coefficients.
+It does not preclude cancellations among cuts. Removed an unused
+instance warning in the first slice proof. Lean checked the
+conditional [spectral_of_resampling](../lean/oblique/ArmDirect.lean).
+This implication does not need positivity of the reference.
+
+For a separate check of the finite duality, scratch rational.py
+used exact weighted Gram–Schmidt on contrasts in fibers of binary
+and ternary sites with positive unequal rational weights. Across
+40 masks it found rank equal to the number of configurations less
+the number of wall states. In 160 tests, optimizing over that span
+agreed with direct conditioning. Both bounds and the residual
+identity passed. See log/rational-1.txt. This finite-state check
+does not estimate the SU(2) observables.

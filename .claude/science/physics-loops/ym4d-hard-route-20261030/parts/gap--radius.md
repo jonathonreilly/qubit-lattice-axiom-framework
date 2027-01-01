@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured radius-zsj4Ql
-lease_until: 2027-01-01T18:40Z
+lease_until: 2027-01-01T20:20Z
 
 # A pinned comparison in both directions
 
@@ -1052,3 +1052,131 @@ constant vector. A one-plane lower bound of 1/2 would fail
 already for a positive definite reversible transfer matrix.
 This is a finite diagnostic, outside the Wilson theory. It
 does not establish the asymptotic occurrence of either case.
+
+## 18:18 UTC · Remove the arithmetic assumption
+
+Pushed bc0fe2b94. log/suite-Clover-501e1d084499847ea974134b36ed8bd4d41c34d3.txt
+SHA-256 09a777ecc96ebe26beb1d459d672f69cd4bcb99cc59a7a3eda5c90dcaced9d02.
+Nine additional sources, 19 reports, 1276 and 3681 cumulative.
+Kernel replay and joint import of 86 modules with 227 signatures passed.
+
+The Aligned hypothesis used by Recovery.dyadic ties integer
+lattice ticks to exact multiples of the unit lag. Mesh.scale
+only provides convergence. Look at RecoveryOrder.short. Its
+degree is at most 2kR³ for fixed additional time k. Thus on
+grid j+1 only indices 32i for i≤2kR(j)³ should be needed.
+They lie within the available width for 2k≤R(j). Index 32i
+has the desired physical time on grid j, with even lattice
+offset even for an odd clock. The skipped entries include
+all odd samples. Positivity can be applied with increment
+16 times the finer clock. Need to control the difference
+of the resulting long lag from the desired one. Try convexity
+of the even Wilson correlations to show that two heights that
+converge to the same physical time above 1 have a difference
+negligible relative to the unit signal. Target the full gap
+implication without Aligned from sparse trimmed short tables.
+
+## 18:20 UTC · A relative modulus independent of the rate of refinement
+
+[Modulus](../lean/oblique/RadiusModulus.lean),
+[Locate](../lean/oblique/RadiusLocate.lean) and
+[Retiming](../lean/oblique/RadiusRetiming.lean). For any block
+symmetric in its time indices let f(a) be the pair at lag 2a.
+For s≤a≤b within the box and s+2^m(b−a)≤b,
+
+    2^m (f(a)−f(b)) ≤ f(s).
+
+Apply the Gram inequality 2f(a)≤f(2a−b)+f(b) recursively.
+If both physical limits are equal and greater than 1 the
+arithmetic condition holds eventually for every fixed m.
+Hence for positive reference, the normalized difference
+goes to zero with no convergence rate. Fitting a+b in the
+box is needed for monotonicity and follows from the
+physical limit of the sum. Logs RadiusModulus.mx_7__73,
+RadiusLocate.87qegckg, RadiusRetiming.zjcbnn3q after
+unfolding the height and associating the product in
+RadiusModulus.ixwz8l52, then adding the sum condition
+after RadiusRetiming.zf3mrj5j.
+
+## 18:22 UTC · Thinning the observations
+
+[Thin](../lean/oblique/RadiusThin.lean) defines Thin and
+proves it follows from Tables. At every fixed integer k≥1,
+for arbitrarily large j, use just i=0,…,2kR(j)³ at
+lag 2s+2il with 2al→tick(j), total extra physical span
+k/R(j)². Neither l nor the normalization has to agree
+between orders. For Tables use l=16 times the tick on
+grid j+1. [Trim](../lean/oblique/RadiusTrim.lean)
+recovers the normalized second difference and the full
+polynomial from this prefix. Logs RadiusThin.n13oj3uy
+and initial elaboration RadiusSparse.ym4fshgi after resolving width and time
+in RadiusThin.90j_hrkc.
+
+## 18:26 UTC · Import failure and recovery
+
+I used the existing name RadiusSparse for the new prefix proof
+in the worktree. It elaborated with the earlier compiled
+dependencies but created a cycle through RadiusModes on the
+next import. Interrupted the blocked builds RadiusReach.8g38cssd
+and RadiusReach.6kqb2pof and probes TrialReach.1zun74gz,
+ProbeReach.5myqv7cf and Sanity.ml8e9d0j. The process and
+load queries via ps and sysctl and direct SIGTERM were denied.
+Open file inspection and the session interrupt worked.
+Restored RadiusSparse.lean byte for byte from the index.
+The new proof now uses RadiusTrim. No published code affected.
+Checked all 93 Radius imports by topological sort. New module
+creation now refuses existing filenames. Rebuilding the replaced
+object and rechecking the new proof with its distinct name.
+
+## 18:28 UTC · Recovery and physical test with a freely rounded clock
+
+Logs RadiusSparse.9dgkcdqv for the restored file and
+RadiusTrim.ormc2ze9 for the new one. [Reach](../lean/oblique/RadiusReach.lean)
+gives the finite inequality at s+2R(j)^5 k l. The reading
+at twice the additional offset is bounded by the unit
+reading using reversal. [Recover](../lean/oblique/RadiusRecover.lean)
+proves convergence at every fixed positive integer on the
+original clock. Choose cost J, then the grid j, then the
+mesh. Retiming absorbs the displacement. Logs RadiusReach.4ssvjryt
+and RadiusRecover.njqf_upq after supplying positivity of J and R(j)
+in RadiusRecover.vww9mh3b.
+
+[Passage](../lean/oblique/RadiusPassage.lean) in RadiusPassage.l_tb9f67
+and [Physical](../lean/oblique/RadiusPhysical.lean) in RadiusPhysical.x0jf8qt9.
+Under the same Wightman, nontriviality, short distance,
+translation, rotation and heat comparison hypotheses and any
+symmetric block with Thin, Occasional at any 1≤r≤D+6 implies
+the physical gap. With support of the measured law in the
+physical spectrum the converse holds. No clock alignment or
+full short grid is used. This does not supply Thin, construct
+the field theory or prove Occasional for Wilson.
+
+## 18:30 UTC · From integrated time samples to a physical test
+
+Thin still asks for pointwise lattice readings at the selected
+times. Investigate a different hypothesis on the single clover.
+For every small interval inside an arbitrarily narrow band
+around time one, suppose one positive time average inside the
+interval has a scaled limit between the endpoint heat values.
+Use consecutive lags with half weights at the endpoints.
+At start 2a with 2m increments this sum can group into
+
+    C(2t) + 2C(2t+1) + C(2t+2),   a≤t<a+m.
+
+These are exactly the even pairs of the time-symmetric
+block with two identical time labels. They are monotone via
+reflection positivity despite the odd terms in the measurement.
+Try a squeeze between two fixed physical windows. Then Thin
+for this block should follow. This would use neither exact
+pointwise matching nor any assumption ruling out negative
+one-step transfer modes. It would concern the two-label block.
+Do not infer pointwise matching of the raw clover by this method.
+
+## 18:31 UTC · Combined width collision
+
+The first combined check hit an ambiguity of width with
+Wave.width, recorded in log/Drift-width.log and
+log/suite-Drift-35c18c3f96ee0da98227dc5e798b08c544b05443.txt.
+Qualified LocalTime.width. New logs RadiusThin.82jfzu5j,
+RadiusTrim._6muk59a, RadiusReach.m267geet, RadiusRecover.iczs2z56,
+RadiusPassage.rtoi70u6 and RadiusPhysical.gch18bzm.

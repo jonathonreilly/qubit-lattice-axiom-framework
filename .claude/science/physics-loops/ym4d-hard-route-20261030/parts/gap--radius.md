@@ -216,3 +216,134 @@ RadiusEdge.rxzj9606 and RadiusGap.46yj2wir. The first transfer
 draft RadiusTransfer.hxa0r1sg needed height unfolded. Remaining
 work includes obtaining the dynamical tests on the refining
 Wilson sequence and proving the matching and continuum inputs.
+
+## 17:07 UTC · From resampling to the binary comparisons
+
+Pushed cdd037807. Index 624a6ac47179415b2d11ee15d14628994c79c442
+matched 1196 previous sources and 3470 reports. Seven new modules,
+14 new reports. Batch, LeanChecker replay and joint import of
+all 13 passed, only propext, Classical.choice and Quot.sound.
+The first generator invocation failed on quoting a list of
+batch names before running Lean. Fixed the generator. Suite log
+log/suite-Paths-624a6ac47179415b2d11ee15d14628994c79c442.txt,
+SHA-256 a2d4c9dd52fdfa10dc97bbd0eaa2e4639bb850b44d13521f72fc18b1b34beb77.
+
+Next attack the constants. Fix a pin a, b≥a+2 and s≥1. Let
+p_i be the mean of a test x on a,b+s given planes a,b+i.
+By screening, these are the successive conditional means on
+the expanding slabs, so the squared increments telescope.
+For F=p_1+...+p_s, resampling plane b+i can change only p_i.
+I expect the sum of the squared resampling residuals to be at
+most Q(x)−Q(p_0), while the conditional variance of F above a
+is at least s² times that of p_0. Thus a weak Poincaré inequality
+with constant C s², restricted to sums on the pinned planes,
+could yield a width-s test with a fixed constant. Test these
+two bounds separately by enumeration. Try the Wilson inequality
+directly, keeping the actual volume dependence. Compare
+[alternating forces](gap--slices.md#0121-utc--alternating-bound-proved)
+and [single-plane noise](../lean/oblique/StapleNoise.lean).
+Searched earlier work on pinned planes, Poincaré inequalities
+and resampling in the library and attempt logs.
+
+## 17:08 UTC · Exact resampling check
+
+In scratch energy.py (SHA-256
+4a0e9511a45245a6191e0a5ce9efe43182b5059beb17bbf917b554407633a542)
+enumerated binary periodic paths of lengths 7, 8 and 9 with
+four transfer matrices and three tests. Used rational conditional
+means grouped by full prefixes for p_i and all sites except one
+for the cost of updating F. Both inequalities, the two-plane
+identity and telescoping passed in 132 cases. No Wilson rate
+inferred. Logs energy-preflight.log, energy-lock.log and energy.log
+in the log directory. Priority change denied, lock held and
+released, peak RSS 21725184.
+
+## 17:10 UTC · Two unconditional Wilson inequalities
+
+[Predict](../lean/oblique/RadiusPredict.lean) proves the prefix
+identity and bounds the i-th resampling cost by Q(p_i)−Q(p_{i−1}).
+[Sum](../lean/oblique/RadiusSum.lean) sums the costs and projects
+F back on a,b to get s p_0 exactly. No small coupling or rate
+assumption. Write D_i(g)=Q(g)−Q(P_rest(i) g) and
+W_a(g)=Q(g)−Q(P_a g). For arrays v_i reading a,b+i, |v_i|≤1,
+i=1,...,s, [Budget](../lean/oblique/RadiusBudget.lean) asks for
+
+    W_a(Σ v_i) ≤ s² (C Σ D_{b+i}(v_i) + δ).
+
+This yields W_a(x) ≤ (1+C) Q(x−y)+δ for |x|≤1 on a,b+s
+and any y on a,b. Logs RadiusPredict.p9x0tm0t, RadiusSum.1bv5c93_
+and RadiusBudget.tgp2us2e. Earlier drafts RadiusPredict.dnm3u_ax
+and RadiusSum.z_68an8q failed on a reserved word, implicit
+continuity evidence and unfolding the forecasts. Next derive
+a binary decision by rounding. Then bound the actual Wilson
+costs from below.
+
+## 17:14 UTC · Finite volume and thresholds
+
+[Round](../lean/oblique/RadiusRound.lean) uses dominated convergence
+for squared disagreement. Rounding a continuous pin prediction z
+of an approximate bit v at 1/2 costs at most four times the sum
+of the approximation error and Q(v−z).
+[Convert](../lean/oblique/RadiusConvert.lean) and
+[Intervals](../lean/oblique/RadiusIntervals.lean) give Pin with
+K=4(1+C) and error τ for any τ>4δ, and product q^m on m strips,
+q=1−1/(16(K+1)²). Logs RadiusRound.hmyleddr,
+RadiusConvert.yqdodwo9 and RadiusIntervals.5fctikhz.
+Drafts RadiusRound.kz0u5m4r, RadiusRound.6wkskzdw and
+RadiusIntervals.ibmsvnje failed on a local definition in a
+rewrite, positivity of a product and picking the wrong successor.
+
+For any real β put ρ=exp(−160 |β| N³). For v reading a,j, j≠a,
+[Refresh](../lean/oblique/RadiusRefresh.lean) and
+[Uniform](../lean/oblique/RadiusUniform.lean) give D_j(v)≥ρ W_a(v).
+After subtracting the pin mean, project v onto the remaining
+planes and call this g. Project g back onto a,j to get h.
+The Haar refresh gives Q(h)≤(1−ρ)Q(g). Since the pairing of v
+and h equals Q(g), Cauchy gives Q(g)≤(1−ρ)Q(v).
+Consequently Budget holds at C=1/(sρ), δ=0. This finite estimate
+cannot supply a bounded C for β bounded away from zero as N grows.
+Passing logs RadiusRefresh.l3jmj8gr and RadiusUniform.cezq12x_.
+An insert rewrite missed a singleton in RadiusRefresh.4_ucrw6c
+and field simplification left a zero term in RadiusUniform.wgzano28.
+Next give the precise refinement condition and test this price
+under the same hypotheses.
+
+## 17:16 UTC · What refinement requires
+
+[Limit](../lean/oblique/RadiusLimit.lean) assumes polynomial
+visibility, meaning u(s)≥s^(−d) eventually for some fixed
+natural d, and 2s²≤B eventually. For one C≥0 and each η>0,
+require arbitrarily fine cutoffs with Budget on the first s
+successive strips of width s at a=3 opposite the pin, defect
+δ=η u(s). The first strip does the outward work. Use all s for
+the return, where 4q^s/u(s) tends to zero. This implies Tests.
+
+[Price](../lean/oblique/RadiusPrice.lean) shows that under matching
+and visibility, |β|>1/64000 eventually by the
+[small coefficient estimate](../lean/oblique/StapleCollapse.lean).
+The explicit C from the Haar argument is then at least N/400,
+so that choice escapes every bound. The optimal C is unknown.
+[Witness](../lean/oblique/RadiusWitness.lean) proves that given
+these theory, room and visibility hypotheses, failure of the gap
+would force for every C≥0 some η>0 and at every sufficiently
+fine cutoff one strip with bounded tests v_i violating
+
+    W_a(Σ v_i) ≤ s² (C Σ D_{b+i}(v_i) + η u(s)).
+
+Here the v_i read only the pin and a single time plane each.
+Logs RadiusLimit.uo26i3a_, RadiusPrice.9z3xuvh8 and
+RadiusWitness.uk99gcb4. Removed a colliding variable in
+RadiusWitness.73_9r68e. Visibility and the required bounds have
+not been established physically.
+
+## 17:18 UTC · Combined build
+
+The first combined build at 4a2e11e6eb0e9ca0390a22706099ec6704eca4e5
+failed on three resolutions of off. See log/first-Sweep.txt and
+log/first-SweepBatch.log. Qualified Strip.off in Predict, Refresh
+and Uniform and rebuilt the affected chain. Passing logs in order,
+prefix Radius in log/ below the scratch directory.
+
+    Predict.09qnt7rb Sum.oligl76a Budget.2gj9hvjs Round.t9gchsui
+    Convert.utghkd17 Intervals.sd_cv7sl Refresh.mlocwne5
+    Uniform.o08f57ei Limit.8zfa8119 Price.nn0jgdwh Witness.8431zi_9

@@ -170,3 +170,39 @@ on the retained slice for sufficiently large β. The lower bound holds
 even allowing the weights to depend on the cylinder ends and lengths.
 The physical transfer gap is still open. Test the effect of splitting
 the six incident links at a vertex between spatial blocks next.
+
+09:31 UTC. Spatial blocks. G1 exposed the order of faceLoss in the
+reduced assembly and two central sign identities. G2 passed
+[StarCut](../lean/Thermal/StarCut.lean) and
+[BlockCut](../lean/Thermal/BlockCut.lean). If one edge is isolated
+from the other five incident edges at its far end by its block,
+the change of those other five reverses its magnetic response.
+The full flip is a gauge transformation. Test the mixed bound
+on that link against changes of each other block in sequence.
+G3 tests an exit from any block of starting sites that omits
+some whole plane. This includes tiles of arbitrarily large width
+when the projection onto at least one axis omits a coordinate value.
+The three-against-three split alone gives no spare cost in the
+elementary temporal estimate. It is unnecessary for the plane test.
+
+09:32 UTC. G3 failed to coerce a natural number to a finite
+coordinate. G4 checked the coordinate exit and the block estimate
+after passing to congruences in the natural numbers. Removed one
+unused simp argument. Full replay All5 started. The site partition
+statement uses mixed log bounds, distinct from the conditional
+variation statement for single links.
+
+09:37 UTC. All5 passed on all 235 staged Thermal modules. 1,054 reports,
+only the three standard axioms and 79 inherited warnings. Source SHA256
+ca24013fcee62e06117dd336494b2630d4f3e4f81ee5d71887b5c38f3f46a546
+and log SHA256
+72491645f1fda9d80af6f5a7acdcc26c6ef9a838daef4878f770a572cf382623.
+[site_block_weight](../lean/Thermal/BlockWeight.lean) gives a weighted
+row ratio at least 2β somewhere for every such partition.
+
+Try the averaged information test instead. After integrating out
+the complement of an oriented spanning tree, every remaining
+assignment should be gauge equivalent to the identity on the
+tree. Check that this symmetry survives taking square roots of
+marginals and that the conditional information sum then stops
+exactly, with no tail estimate.

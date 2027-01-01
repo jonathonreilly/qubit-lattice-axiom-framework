@@ -63,6 +63,7 @@ ORDER = (
     "SlabMoves", "SlabIntegral", "FaceRows", "ElectricRows", "StripCost", "StripWeights", "StripStep", "StripGauge", "StripProjection", "StripDecay", "StripEntropy", "StripScale", "StripGap",
     "FlatFlip", "FlipBands", "BandTrace", "CylinderFlip", "BridgeRows",
     "TiltCost", "CapMean", "PolarLink", "PolarRows", "LinkVariation",
+    "StarCut", "BlockCut", "BlockExit", "BlockWeight",
 )
 
 

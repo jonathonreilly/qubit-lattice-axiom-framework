@@ -165,3 +165,41 @@ estimates averaged over exterior links changes the test.
   [PolarLink](PolarLink.lean) and [PolarRows](PolarRows.lean) give
   the lower bound $3(1-e^{-\beta/4}(1/M_1+1/M_{-1}))$ on every
   unweighted row by telescoping over the three bands.
+
+## Grouping links by their starting sites
+
+There is also an obstruction for mixed log bounds on disjoint spatial
+blocks. Use the same bridge $F$, with arbitrary ends and positive lengths.
+Partition the vertices of a valid spatial box into nonempty sets. Each
+block must omit a whole coordinate plane, with the axis and plane free
+to depend on the block. Assign all outgoing links at a site to its
+block. In particular this covers ordinary rectangular tilings with
+more than one tile.
+
+Suppose $4c_{ab}$ bounds the mixed log difference on changing blocks
+$a$ and $b$, for every background. [cutCosts](BlockCut.lean) only
+needs a central flip of one link in $a$ and an arbitrary change in
+$b$. [BlockWeight](BlockWeight.lean) gives for all $\beta\ge0$
+
+$$
+  \sum_{b\ne a} c_{ab} \ge 2\beta
+  \quad\text{for every } a.
+$$
+
+Hence at $\beta\ge1/2$ no strictly positive weights give strict
+row contraction. These are blocks of the original links on the
+retained slice. Integrating out spatial variables first, changing
+to gauge-invariant coordinates, using overlaps or testing block
+conditional probabilities would require a separate analysis.
+
+For a given block project its sites to an axis missing a coordinate
+value. [BlockExit](BlockExit.lean) gives a projected coordinate in
+the block with its successor outside. Take an outgoing link $i$
+in that direction at such a site. The five other links incident at
+the terminal vertex all start in the missing plane. Flip these five
+links, keeping $i$ fixed. Flipping all six implements a gauge change
+at the terminal vertex. Consequently [StarCut](StarCut.lean) gives
+the same reversal of magnetic cost as in the single-link proof.
+The two cylinders again absorb at most $8\beta$ in total from
+the mixed difference of $16\beta$. Telescope the five-link change
+one exterior block at a time.

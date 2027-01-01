@@ -321,3 +321,80 @@ with the gauge action. The Lean statements concern the transfer
 matrices and weighted quadratic forms. Passing logs
 StapleCycle.d4ymm5vk and StapleCycleLoss.ah349mui, after a
 finite-index coercion mismatch in StapleCycleLoss.8r9t6q4o.
+
+## 11:41 UTC · First cumulative check and a further question
+
+Revision 0cc36d65392a06a0d297aef56f76249dafc15e61 on origin.
+Scratch check_staple.py matched the exact 1170 source files,
+including 1143 against prior batch sources, artifacts and saved
+reports. All 27 new modules compiled individually and as a
+batch, with 61 matching axiom reports, replay and joint imports
+passed. The 3408 reports together use only propext, Classical.choice
+and Quot.sound. See log/suite-0cc36d653.txt, SHA-256
+6156baaf7dec3b3a8ab3450dc687cb0a4e7a7f8e11cc1afda9fe847b88ad0bb1.
+No clean rebuild of earlier batches or repository-wide test.
+
+Further question on the missing uniformity. Can the real-valued
+comparison be obtained by checking only binary events on the
+five planes? Try thresholds of the signed square of a centered
+test. Compare errors in mean absolute value, then invert the
+signed square and use least squares conditional on the pins.
+
+## 11:48 UTC · From binary events to the continuum criterion
+
+There is now an alternative test using just probabilities of
+disagreement. Take the same two ends, middle and pin planes.
+Let X be a threshold event on the ends and pins, Y one on
+the middle and pins. The events are closed thresholds of
+continuous real scores. [Decisions](../lean/oblique/StapleEvents.lean)
+asks for an event Z on the pins alone with
+
+    Pr[X differs from Z] ≤ K Pr[X differs from Y].
+
+A common threshold is sufficient since the scores can be shifted.
+All probabilities are for the finite Wilson measure. This includes
+rare events. K must be uniform in the events and in the selected
+cutoffs. With no pins, Z is a constant decision.
+
+The proof approximates the pin decision from above with
+continuous forecasts, including at atoms. Counting integer
+thresholds yields [reconstruction and disagreement](../lean/oblique/StapleBits.lean)
+to within one. Sum the forecasts, then translate and rescale
+to get [the L¹ bound](../lean/oblique/StapleReconstruct.lean)
+with arbitrarily small slack. Apply this to x|x| and y|y|.
+With S(x)=x|x|, the inverse estimate is
+(x−z)² ≤ 2 |S(x)−S(z)|. For x centered given the pins and Q(y)≤Q(x),
+least squares and [the integrated inequalities](../lean/oblique/StapleErrors.lean)
+give Q(x) ≤ 16 K² Q(x−y). Thus for K≥1,
+[window](../lean/oblique/StapleBinary.lean) holds with
+q=1−1/(16 K²).
+
+On [Circle.mesh](../lean/oblique/CircleMesh.lean) the side is
+2(units²+1). The [visibility assumption](../lean/oblique/StaplePhysical.lean)
+is 1 ≤ s^d u(s) eventually for some fixed natural d, s=step.
+A polynomial upper bound on the complete normalization and
+a positive reference match suffice. With m=s, the return error
+times s^d tends to zero for fixed q<1. No upper bound on d
+is needed.
+
+The [spectral theorem and contrapositive](../lean/oblique/StapleCriterion.lean)
+still require the continuum, heat and Tables inputs in that
+file and visibility. Under these hypotheses it suffices to
+prove Decisions for one fixed K≥1 on arbitrarily fine cutoffs.
+Conversely, absence of a spectral gap would force a strict
+violation for every K≥1 on all sufficiently fine cutoffs.
+This gives a search for witnesses with no time filters or
+derivatives. I have not proved the uniform event comparison
+or the other missing inputs.
+
+Passing Lean logs in order, prefix Staple,
+Bits.k6pnd_d2, Compare.u6sj0aof, Reconstruct.0ygw3jkd,
+Signed.jzoixgb9, Errors.7n8kwh0_, Binary.0eig__xb,
+Events.gu31kdy0, Physical.k03srrlo, Criterion.4glg4er5.
+Earlier drafts failed on index types (Bits.admffd1i),
+integrability and pointwise addition (Compare.kcms02pn,
+Compare.lzg5gruc), absolute-value notation (Events.6rjv4370)
+and locally scoped mesh notation (Criterion.lle3t0_6).
+Criterion.tp8ab8tz exited zero but the axiom gate rejected
+two declarations with sorryAx. Spelling out the mesh resolved
+the failure. Only the final, clean version is committed.

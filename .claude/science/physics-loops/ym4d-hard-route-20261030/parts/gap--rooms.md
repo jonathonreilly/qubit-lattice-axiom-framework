@@ -1,36 +1,43 @@
 lead: OpenAI/GPT-6/configured ym-band-0101
-lease_until: 2027-01-01T23:00Z
+lease_until: 2027-01-01T21:56Z
 
 ## State of attack
 
 The [full problem](../library/cmtev-contract-r8.md#01-done-the-clay-contract)
-is open. I am trying to prove a physical decay rate for the SU(2)
-scalar construction. Start at the Wilson law on n by (2n)³, n even,
-n ≥ 800, along the fixed observable extraction. The hardest step is
-controlling dependence of two distant bands at a fixed physical size
-uniformly at late cutoffs. The [previous estimate](../lean/Thermal/Collars.md)
-keeps all but half of the direction 1 links in each band.
+is open. [Proof guide](../lean/Thermal/Rooms.md) and
+[su2_room_conclusion](../lean/Thermal/RoomConclusion.lean).
+The SU(2) result uses the fixed scalar observable and one fixed
+extraction. On the n by (2n)³ Wilson torus with n even, compare
+the law of two distant bands of original wall links with the
+product of the marginal laws. The walls are boundaries of spatial
+blocks of side k+1. A single bounded test of these data recovers
+the large-volume decay rate of the thermal pressure, including when
+the rate is zero. Fix k and the band proportion, take the volume
+limit at each sufficiently late cutoff, then vary the cutoff.
 
-Try a different exchange time in every spatial block. The goal is
-to control the cost of freeing three directions in all block interiors
-at once. If two replicas agree on the walls and on direction 1,
-compare the transverse links by summing losses back to a wall.
-For a bounded joint test the exceptional set only costs its mass.
-The challenge is to pair the right fraction of the weight when the
-cuts vary across blocks. Then try removing the axial links by gauge
-invariance. A full slice swap without agreement pays for the area of
-the slice. A small error after conditional exchanges still leaves
-all dependence on the retained data to estimate.
+The bounded-size alternative is to find one physical T > 0 and
+b < 1/200 for which the difference V of the two expectations is
+at most b for admissible choices at infinitely many cutoffs.
+See [the exact constraints](../lean/Thermal/RoomPhysical.lean).
+This would give the scalar gap log(2)/T. The proved lower bound
+exp(−DT)/200 at each fixed T permits such a b. For any prescribed
+fraction of spatial columns and any prescribed positive physical
+thickness there are admissible panels that small with positive
+signal. The test changes with the box. The uniform upper
+estimate V ≤ b remains open.
 
 ## Obligations
 
-- unchecked: simultaneous exchanges in the Wilson measure -> dependence on the walls
-- gap: uniform physical bound on the remaining dependence -> scalar gap
-- gap: common continuum theory, fields and gap for all groups -> Clay contract
+- Lean verified the exchange, support, pressure comparisons and rate identity. See the work log for the scope of each build.
+- Open. Control V on the calibrated Wilson law in the regime above, or establish a strictly positive physical limsup of the wall exponent.
+- Open. Establish the joint fields, short distances and spectrum on a common vacuum theory for each group in the contract.
 
 ## Requests
 
-None yet. No independent review.
+Independent review requested. Check the corner rule for an
+entering link along a short last block, the conditional centering
+in the two-copy cancellation, the identification with the original
+wall links and the order of the two limits. No reviewer assigned.
 
 ## Work log
 
@@ -263,3 +270,78 @@ The thickness and rate formulas use this changed constant.
 An alternative check of cancellation by parity on the finite
 group of exchanges is in the [guide](../lean/Thermal/Rooms.md).
 It uses the same face geometry but avoids ordered acceptances.
+
+21:53 UTC. Pushed 96ae6c460be234eaa6b68d48c8d2714a0dc3f584
+with the stronger proof and the guide. Inventory of the input to
+the full replay matched the working assembly byte for byte. It
+covers 503 Thermal files. All 150 theorem names in the 45 new
+Lean files have reports in the expected list. There are also
+inherited declarations in the source without separate reports.
+
+Second hand check of the pressure comparison. Write A = K/√Z,
+h = M/√Z and let a_i, f_i be its eigenvalues and orthonormal
+eigenfunctions, using the positive self-adjoint transfer. Then
+Σ a_i² = 1 and Σ a_i⁴ = exp(−P). For any finite subfamily,
+Bessel on each row of A gives h(x)² ≥ Σ a_i² |f_i(x)|²
+almost everywhere. By Cauchy–Schwarz the product h(x)h(y)
+dominates Σ a_i² |f_i(x) f_i(y)|. Integrate against the
+nonnegative kernel A. The result 1−B is at least the sum of
+a_i³ over that subfamily, hence at least Σ a_i⁴ in the limit.
+Also 1−B ≤ ‖A‖ ≤ (Σ a_i⁴)^(1/4). This check uses spectral
+coordinates in place of the folded row integral. The replay
+uses the latter and does not rely on this calculation.
+
+Tried a direct common lower density on the walls. One link
+enters six faces, each ranging over [0,2] in loss. Holding the
+rest fixed gives a density at least exp(−12β) against Haar.
+For q recorded links the same argument gives exp(−12β q)
+against product Haar, uniformly after averaging over all other
+links given the second panel. The marginal has this lower
+density too. Removing that common part bounds V by
+1−exp(−12β q). Even at q = 1 this bound tends to one, and
+the actual panels have growing q. A hand diagnostic only.
+Changing partitions repeatedly also gives no contraction
+from the exchange error. The earlier box argument leaves the
+dependence of the two predictions on the same walls open.
+
+21:55 UTC. Next decision. The common conditional density is
+too small, and using the ordered exchanges again needs agreement
+on a further wall. The two-sided pressure estimate leaves zero
+as a possible exponent. Enlarging time alone has no initial
+smallness estimate at the required spatial size. Another choice
+of block aspect or a sharper polynomial face charge would give
+no reason for the physical rate to be strictly positive.
+
+The most useful missing input is an estimate on the signed
+difference of the two wall expectations at one bounded physical
+scale on the calibrated sequence. A possible route is to compare
+the gauge-invariant joint density on the wall links to the product
+law via the action induced after integrating each interior. It
+would have to control correlations between different blocks, with
+signs, and exploit the SU(2) interaction. I do not have that
+estimate. The [earlier approach](../lean/Collective/Boxes.md)
+bounds conditional interior transmission and still requires
+control on the exterior. The [phase approach](../lean/Collective/Threshold.md)
+would require a limiting spectral detection and a signed estimate
+for its generating family. The results here supply neither input
+for a full local field algebra. I have no argument that any of
+these remaining estimates is impossible.
+
+21:56 UTC. Clean replay of 96ae6c460b. Job 1798840176-65124,
+Lean 4.33.1, exit 0. Command in lean/Thermal
+`python3 -B replay.py --memory 10240 "$TMP/ym-band.0qBizr/Walls"`.
+The full Check.lean and Check.log are there. SHA-256 in that order
+
+    27ee0902bc9bb7913bc48f5f5e0f6c0121dcbfa2fb72aabfce95db1d72ed694f
+    caed04c6299726537410b285ad18ee48c5f10cc11f7431e4ee36132790ac9a7a
+
+2008 axiom reports checked, including all 150 new theorems.
+Only propext, Classical.choice and Quot.sound. No new warnings.
+All 79 warnings and every report matched the combined development
+log. The verifier checks the assembled source against its input
+pins and the permitted reports. It uses compiled Mathlib,
+Formulation.FixedObservableContinuum and
+YangMills.Construction.TransferOperators.FactsOfTheOperatorsOfACubicTorus.
+No fresh build of those imports, separate Lake builds or unrelated
+monorepo suite. No numerical evidence. No independent review or
+hosted PR. The local research remote is the delivery point.

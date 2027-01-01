@@ -137,3 +137,82 @@ Next combine sparse return steps. Use the common floor before
 taking a product, and control the distant u(a) using the
 matching on a later dyadic lag. No estimate of K on the
 physical Wilson sequence has yet been proved.
+
+## 16:57 UTC · Next step after 7a3690ea4
+
+Pushed the two directions. The joint build on index tree
+75744a1b527d83777536c3d10e1d8a04bc7fab1a matched 1190 earlier
+sources and 3454 saved axiom reports. Six new modules, 16
+reports, joint imports and LeanChecker replay passed. Suite log
+log/suite-Radius-75744a1b527d83777536c3d10e1d8a04bc7fab1a.txt,
+SHA-256 55407970f733ddee4024326b6b91aaebb45c2ad892d87d8901435c7e28a63ef6.
+The first script wrote the RadiusBatch replay output under the
+previous batch's name in the new log directory. Verified the
+replay source and output, then renamed the file replay-RadiusBatch.log.
+
+The pin can stay fixed across a succession of comparisons in
+**both** directions. If a succession fits in one physical step,
+use the product of its factors as one outward contraction. This
+might permit every individual comparison constant to diverge.
+Test the claim with adjacent microscopic intervals and skipped
+intervals. I will allow arbitrary disjoint intervals up to half
+the opposite arc, propagating the same 128δ throughout. A
+uniform loss per physical length on an initial part of the arc
+should suffice if the entire return product there is small
+relative to the signal.
+
+## 17:00 UTC · Varying widths and constants
+
+[Route](../lean/oblique/RadiusRoute.lean) permits concatenating
+nonoverlapping comparison intervals [i,i+w] and arbitrary gaps.
+Use the larger constant K+1 on each interval in both directions
+and multiply its factors. Skips contribute one. For the return
+use a route from 0 to l≤B/2. With product p the excess over the
+one-plane prediction is at most 128δ+4p for the clover. For the
+outward estimate take a route from i≤B/2 to j≤i+s with product
+r≤q<1. The remote pin stays fixed at B+t−i across the entire
+route. After traversing the selected intervals, screening permits
+the remaining distance up to t+s. See [Arc](../lean/oblique/RadiusArc.lean).
+No bound on individual constants and no requirement that a
+successful interval start at 0.
+
+[Iterate](../lean/oblique/RadiusIterate.lean) proves that if
+256δ+4p ≤ ε u(s), 4≤s, (m+1)s≤a and 2a+6≤B, then
+
+    u((m+1)s) ≤ (q^m + m ε) u(s) + u(a).
+
+Monotonicity from [time_mono](../lean/oblique/WilsonShearTimeLoss.lean)
+absorbs the replacement r≤q after subtracting u(a).
+Logs RadiusRoute.zbjh1ibv, RadiusArc.blirdmxy and
+RadiusIterate.st16lgzu. Next fix the two distances, take the
+refinement limit and only then remove the remote distance.
+Try to extract an explicit lower energy edge for the measured
+law, separately from the gap of the target theory.
+
+## 17:05 UTC · Limit and measured edge
+
+[Transfer](../lean/oblique/RadiusTransfer.lean) uses Tests L q.
+For each ε>0, arbitrarily fine meshes have the routes and the
+error budget above. Take the matching limit at fixed j≤k with
+m=2^j−1 and a=2^k s. In [Cooling](../lean/oblique/RadiusCooling.lean)
+send k to infinity with ε=1/(k+1). The radial inequality
+bounds the last term by 2^(−k) times the reference. Thus
+
+    V(2^j) ≤ q^(2^j−1) V(1).
+
+[Edge](../lean/oblique/RadiusEdge.lean) shows E≥−log q almost
+everywhere in the **measured** law. Multiply by q^(1−2^j)
+and use the one-unit heat integral of the positive deficit
+below −log q. Any strictly positive integral contradicts
+boundedness. This is a lower bound, with no assertion that it
+is attained. [Gap](../lean/oblique/RadiusGap.lean) yields a
+positive gap of the physical spectrum under the additional
+theory hypotheses listed there. It does not assign that gap
+the value −log q.
+
+The four files passed individually. Logs RadiusTransfer.50merj9g,
+RadiusCooling._kjev85i (earlier comment in RadiusCooling.djdlkuka),
+RadiusEdge.rxzj9606 and RadiusGap.46yj2wir. The first transfer
+draft RadiusTransfer.hxa0r1sg needed height unfolded. Remaining
+work includes obtaining the dynamical tests on the refining
+Wilson sequence and proving the matching and continuum inputs.

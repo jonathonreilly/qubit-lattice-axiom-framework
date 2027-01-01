@@ -323,3 +323,49 @@ qf1dltk4, t7jsvmm7, 4vh4nbhd, r_5b76m5, m1sgnyw6, 8xko4n96,
 b63pie62, elfsm8se, 9ar26w7r. Drafts needed explicit subset and
 function equalities, namespace qualification, unfolding the
 spatial norm and correcting a negative factor. No new axioms.
+
+## 00:24 UTC · From the curl subspace to all energies
+
+[Tube](../lean/oblique/ChargeTube.lean),
+[Real](../lean/oblique/ChargeReal.lean) and
+[Orders](../lean/oblique/ChargeOrders.lean) construct both orders
+using the energy-momentum measure. Fix a bounded extension Q of a
+symmetric charge on inputs through b, a bounded local operator A,
+and x with P_b x = x. With U(z) the hyperbolic translation and
+s = 512 n/M, take
+
+    f(z) = ⟨x, P_b exp(−sH) U(z) Q* U(−z) AΩ⟩,
+    g(z) = ⟨x, exp(−sH) P_b A U(z) QΩ⟩.
+
+The first product through U(z) is a single bounded multiplier.
+At −i it reduces to P_b. Hence f(−i) = ⟨Qx,exp(−sH)AΩ⟩.
+On the real seams the spacelike margin is at least s/9. There the
+two orders agree eventually by LocalPair, an explicit projected
+commutation identity. The upper bound on g uses P_M QΩ = 0,
+and the lower half bound on f uses b ≤ M/1024. These are consequences
+of the spectral integrals. The estimates need no uniform operator
+bound over the sequence of Q's.
+
+In [Local](../lean/oblique/ChargeLocal.lean), LocalColumn requires
+density of such AΩ and differentiability of the explicit formulas
+on each half including the real seams. Under these conditions Lean
+proves P_(M/1024) Q P_b = 0. [Restricted](../lean/oblique/ChargeRestricted.lean)
+therefore only requires the vacuum columns of the translation charges
+to be smears of the curls. One may use field corners on the curl
+space extended by zero, if the subspace reduces translations and the
+physical identifications and hypotheses hold. Its numerical axis
+multiplies energies by 512 to use the existing v/2 interface and then
+undoes this change of units. The physical gap is on the original E.
+
+[Criterion](../lean/oblique/ChargeCriterion.lean) proves
+spectral_of_vacuum_charges. This removes the full-space preparation
+requirement at the price of locality and regularity. A successful
+scale j gives an empty open band through 1/(2048 R_j). The underlying
+preparation estimate even on the restricted space, the remaining
+hypotheses on local fields and the lattice and continuum data are open.
+Next test whether the separate differentiability hypothesis can be
+derived from an ordinary energy domain condition.
+
+All six builds passed, 22 reports in ve5n42ry, v5qcndkz, 735qi5ef,
+w2eo_x55, tuxw8_f3, 15n1slkd. Corrected an unfolding, absolute value
+syntax, an inverse rewrite and the adjoint orientation in failed drafts.

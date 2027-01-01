@@ -130,3 +130,53 @@ Order, Moment and Lattice passed after extracting the common
 exponent formulas. Log suffixes 6qmog3xb, i18ogk78, azac5iub.
 Next take the limit at fixed grid first, then send j and J to
 infinity in that order.
+
+## 04:37 UTC · Matching at arbitrary fixed integer lags
+
+Pushed the finite result as 3f3c29044.
+[Energy](../lean/oblique/RecoveryEnergy.lean),
+[Thermal](../lean/oblique/RecoveryThermal.lean),
+[Integral](../lean/oblique/RecoveryIntegral.lean),
+[Budget](../lean/oblique/RecoveryBudget.lean),
+[Long](../lean/oblique/RecoveryLong.lean) and
+[Anchor](../lean/oblique/RecoveryAnchor.lean) passed, logs
+h3w44qdl, 2n1mr9h6, 558vifqo, cgpknq5h, o6atm2kf, 1vop3l62.
+I supplied a missing square identity and an explicit integrable
+function, removed an unnecessary tactic and reversed an eventual
+equality pointwise.
+
+Write S for the continuum probe signal and V for the unsmeared
+heat. The second difference at tick h costs at most 16h² V(1/2).
+Indeed 1−exp(−hE) ≤ hE and E ≤ 4 exp(E/4) for E ≥ 0.
+At fixed k the scaled cost is at most 8Jk V(1/2)/R.
+The approximation evaluated on continuum entries has the same
+error with J=1, without the exterior term, since x ≤ 1 there.
+
+For positive S(1), divide each table by its own rescaled first entry
+and multiply by S(1). All tables now use sₙ=S(1)/Gₙ(1).
+The denominator is eventually positive. For a symmetric block
+sₙ Gₙ(2k+1) ≤ S(1) eventually for each k. First fix J large,
+then a large fixed table, then take sufficiently fine n.
+Thus sₙ Gₙ(k+1) tends to S(k+1). This uses Grids and Aligned.
+More generally long_lag needs only a common scaling, eventual
+nonnegativity of the scaling and a finite upper bound at 2k+1,
+possibly depending on k. It uses the same alignment. The proof
+takes no diagonal limit in k and n.
+
+## 04:38 UTC · The relative sixth power
+
+[Six](../lean/oblique/RecoverySix.lean) passed, log c5cdgge8,
+after correcting the order of divisions. On Grids, positive S(1),
+Aligned and Symmetric, the ratio Gₙ(k+1)/Gₙ(1) converges to
+S(k+1)/S(1) for each natural k. The theorem sixth_power gives
+one C > 0 such that for every k and all sufficiently fine n,
+
+    (k+1)⁶ Gₙ(k+1) < C Gₙ(1).
+
+The proof uses S(r) ≤ V(r) and the existing monotonicity of
+r⁶ V(r). It takes C=(V(1)+1)/S(1). The block stays fixed at
+each refinement. This supplies a power estimate with physical
+normalization given the stated matches. It does not produce
+the matches or imply Dips. The comparison is compatible with
+a positive multiple of r⁻⁸. I will test whether the two missing
+powers can be obtained by controlling the spin-two part alone.

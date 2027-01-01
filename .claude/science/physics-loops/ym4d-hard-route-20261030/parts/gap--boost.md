@@ -12,8 +12,9 @@ The Yang–Mills problem remains open.
 
 ## Obligations
 
-- gap: derive the threshold field of [Axis](../lean/heat/StressCharge.lean)
+- proved conditionally: derive the threshold field of [Axis](../lean/heat/StressCharge.lean)
   from local implementation on the full vacuum space and spectral theory.
+- gap: construct the full-space corners and implementing charges.
 - gap: prove the corner estimates in Rotation for the same fields.
 - gap: identify the continuum shear and prove the matching and decay
   in [gap_of_thin](../lean/oblique/WilsonShearSingle.lean).
@@ -147,8 +148,8 @@ In the previous step the last derivative still needed a bound. It can
 now be derived from growth of the original charge. Use one width r = n+1
 and an operator B on the Hilbert space, for example a fixed time smear
 with a bounded energy input projection. Write τ_t B = T(t) B T(−t).
-[Orbit](../lean/oblique/ChargeOrbit.lean) constructs the normalized
-average M on [0,r] via its integral on each vector. Strong continuity
+[Orbit](../lean/oblique/ChargeOrbit.lean) constructs the integral on
+each vector, normalized in ChargeAverage to give M on [0,r]. Strong continuity
 suffices. [Boundary](../lean/oblique/ChargeBoundary.lean) proves that
 the derivative at t=0 of T(t) M(B) − M(B) T(t) is
 
@@ -175,3 +176,40 @@ The five Lean runs passed, 20 reports with the same axiom set. Log
 suffixes 1dac4ame, n5xmonah, kjdf3xrv, ru8ywkjo, z5n1_cgp.
 Failed drafts exposed real versus complex scalar actions, an integral
 rewrite mismatch and a limit lemma name. Cleaned up a linter warning.
+
+## 1 January 2027 · 00:04 UTC · Physical energy supports
+
+[Point](../lean/oblique/ChargePoint.lean) takes three compatible
+families of bounded two-sided compressions F_i(v) to energies through
+v. Suppose each finite-window charge at input b has, at every output
+cutoff a > b, an integral representation in translated fields F_i(a).
+The same integrable profiles must work for every such a. If
+N(a) = max_i ‖F_i(a)‖ = 0 then the compressed charge is zero.
+The preceding exclusion gives zero projection on (0,b) for all
+0 < b < a. Exhaust with b = a − 1/(n+1) to get (0,a) itself.
+A possible atom at a is untouched. This uses full-space compressions.
+
+[Support](../lean/oblique/ChargeSupport.lean) takes the union over all
+vectors of the supports of their energy laws, the pushforwards under p₀.
+It misses (0,a) iff the projection is zero there.
+[Vacuum](../lean/oblique/ChargeVacuum.lean) proves that a time-fixed
+vector has spectral measure supported at the cone vertex and hence
+is fixed by all translations. With vacuum uniqueness, any vector outside
+the vacuum line gives time motion and therefore some positive energy.
+
+[Heat](../lean/oblique/ChargeHeat.lean) assumes a common finite limit Q(t)
+for each component's vacuum heat with output cutoff going to infinity.
+This includes isotropy in the normalization. Positivity, monotonicity
+and ‖F_i(u)Ω‖² ≤ exp(1) Q(1/u) now follow by integration and compression.
+[Axis](../lean/oblique/ChargeAxis.lean) constructs the numerical axis,
+proves the equivalence to the PVM gap, and gets exclusion all the way
+to 1/(2 R_j) at a successful charge test. [Wilson](../lean/oblique/ChargeWilson.lean)
+combines it with the previous Wilson Thin or Single implication. This
+does not prove Thin, matching of the observables, or realization of
+the continuum data. In particular Rotation still has to be supplied.
+
+Lean runs in order azyszmns, f6bfujdy, 6_om6rpr, 88o1vu_h, wq1n6r4l,
+h_c4ca98 passed with 22 axiom reports, no additions to the axiom set.
+Drafts needed an explicit negated equality and a measurable function
+in lambda form. Next derive the numerical estimates, tracking which
+hypotheses are needed on the full physical space.

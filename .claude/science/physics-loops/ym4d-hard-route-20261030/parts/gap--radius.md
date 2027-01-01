@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured radius-zsj4Ql
-lease_until: 2027-01-01T18:00Z
+lease_until: 2027-01-01T18:40Z
 
 # A pinned comparison in both directions
 
@@ -778,3 +778,151 @@ by arbitrary SU(2) elements. This suggests that even when the
 six fixed rotations alone generate a finite subgroup there
 are no exactly blind modes with positive spread. A qualitative
 answer would leave the quantitative rate open.
+
+## 17:51 UTC · Conjugacy
+
+Pushed 03956b6af. log/suite-Densities-1a94d416920930eb4b97b958bdf47642597b111e.txt,
+SHA-256 78f66102630b3e9511574e5e1501a9699ec5f9f157ea51fa8f0b532134793b65.
+Matched 1240 earlier sources and 3578 reports. Nine new modules
+and 28 new reports. LeanChecker replay and joint import with
+152 signatures passed with the same three axioms.
+
+If s,t in SU(2) have equal real trace, then s−t⁻¹ intertwines
+them. Either this matrix vanishes or it can be normalized to
+an SU(2) conjugator. From the class with normalized trace
+x<1, products of two elements should cover all traces from
+2x²−1 to 1. Iterate until this contains zero, then one more
+product covers everything. This would handle the exceptional
+angles in the same argument.
+
+## 17:53 UTC · Trace classes
+
+[Matrix](../lean/oblique/RadiusMatrix.lean),
+[Conjugate](../lean/oblique/RadiusConjugate.lean) and
+[Class](../lean/oblique/RadiusClass.lean) prove the
+intertwiner and trace interval claims, including x=0.
+Logs RadiusMatrix.qzb7rpe8, RadiusConjugate.5ca4dyla,
+RadiusClass.wjnx91s7. Earlier logs RadiusMatrix.pkl7quqt,
+RadiusConjugate.vnl23e_7, RadiusClass.yi_xcek9 for a determinant
+coercion, a linter warning and a namespace ambiguity.
+
+For a word with 2^n letters try the lower endpoint
+max(0,(1−z)/(1+z)) with z=4^n(1−x)/(1+x). If this is
+reachable, a single extra doubling covers SU(2) once
+4^n≥2(1+640|β|). This would let us keep the word length
+of order √(1+|β|).
+
+## 17:55 UTC · A length bound and the variance target
+
+[Double](../lean/oblique/RadiusDouble.lean) and
+[Generate](../lean/oblique/RadiusGenerate.lean) give a common
+word length l with l²<32(1+640|β|) for every element. Logs
+RadiusDouble.6ncoyae_ and RadiusGenerate.8n083qv4. Fixed a
+division rewrite from RadiusGenerate.oxqnz4y_.
+
+Target a rate for Strength at every finite β, independent of
+the observable. For a deterministic translation of a single
+spatial link write its cost as Q(v−v∘T). Gauge invariance
+should make the cost constant on conjugacy classes. For a
+translation supported on a set of k sites a bound on the
+intermediate Wilson density of exp(160k|β|) should be paid
+only once, by applying the whole argument with a common
+arbitrary starting translation. This yields a test for small
+supports as well as an expensive rate on a full plane.
+
+## 17:58 UTC · Single link reduction
+
+[Link](../lean/oblique/RadiusLink.lean),
+[Single](../lean/oblique/RadiusSingle.lean) and
+[Offer](../lean/oblique/RadiusOffer.lean) give a two-plane
+trial for each link translation of the prescribed trace.
+Its score 2G−M is at least the squared change divided by
+4(1+exp(√(320|β|))). A gauge transformation conjugates the
+rotation, and the two possible signs cover the inverse.
+This uses the spatial and gauge hypotheses on v.
+Logs RadiusLink.9z3nodos, RadiusSingle.rj84kvvi and
+RadiusOffer.be_yxff0. Earlier logs RadiusLink.ynxnqggs,
+RadiusLink.h0mr17xn, RadiusLink.oyoqwwzo, RadiusSingle.xxxx2kxt,
+RadiusSingle.zx7t4pmc and RadiusSingle.5xw0r_te. Resolved
+the SU(2) multiplication instances in the site function,
+the direction ordering and ambiguity of the turn map.
+
+## 18:00 UTC · One density factor
+
+[Sites](../lean/oblique/RadiusSites.lean),
+[Metric](../lean/oblique/RadiusMetric.lean) and
+[Path](../lean/oblique/RadiusPath.lean) prove the estimate
+for any k sites of the moving plane. Let M bound Q(Δ_i v)
+for every calibrated move on that plane. For a deterministic
+left translation R on the k sites,
+
+    Q(v−v∘R) ≤ (4k)²·32(1+640|β|)·exp(160k|β|) M.
+
+Use the Wilson norm at the original starting field for every
+segment, then bound each by the common translated density
+factor and combine by the L² triangle inequality. This handles
+all spatial gauge invariant observables with a pin elsewhere.
+Logs RadiusSites.nn8gk8u3, RadiusMetric.revlh9zy and
+RadiusPath.31fbf34m. Earlier RadiusSites.5gyi0e77,
+RadiusSites.tgevfl2y, RadiusMetric.e0d_73gl contain fixes to
+the implicit dimensions and the integral and group rewrites.
+
+Next average R against the inverse of an independent Haar field
+on the chosen k sites. This should bound variance conditional on
+any region containing the pin and the remaining moving sites.
+
+## 18:02 UTC · No exact blindness on the spatial sector
+
+[Mask](../lean/oblique/RadiusMask.lean),
+[Jensen](../lean/oblique/RadiusJensen.lean),
+[Maximum](../lean/oblique/RadiusMaximum.lean) and
+[Separation](../lean/oblique/RadiusSeparation.lean) passed.
+Logs RadiusMask.f5cerlig (factored the common mask argument
+after RadiusMask.slqfg8lt), RadiusJensen.bhn7gj3j,
+RadiusMaximum.qi_x1ukg, RadiusSeparation.gk44y2nq.
+
+At N≥2, a≠j and any real β, every spatial gauge invariant
+test v on the two planes admits a trial on those planes with
+
+    W_a(v) ≤ K(k) (2G−M),
+    K(k) = [4(k+1)]²·32(1+640|β|)·exp(160k|β|)·4(1+exp(√(320|β|))).
+
+Take k the full number of sites on j, or any subset there whose
+Haar average of v depends only on the pin. Thus Strength holds
+unconditionally with the reciprocal full-plane price and any
+nonnegative defect. Select the largest response over a finite
+set of rotations, then average the deterministic translation
+estimate on the chosen sites by Jensen. The same trial works
+for all subsets in the average estimate of Maximum.
+
+Next apply this to the mandatory slow forecasts, including
+approximation by functions of small subsets. Also check the
+size of the proved rate against the required sum on a strip.
+
+## 18:05 UTC · Approximation and quantitative shortfall
+
+[Locality](../lean/oblique/RadiusLocality.lean) and
+[Spread](../lean/oblique/RadiusSpread.lean) give for u using
+the pin and any k sites on j,
+
+    W_a(v) ≤ 2 K(k) D_j(v) + 2 exp(160k|β|) Q(v−u).
+
+Thus a Quiet forecast at rate r and nonnegative defect
+satisfies W_a(v)<4 exp(160k|β|) Q(v−u) if 4K(k)r≤1.
+For the many forecasts at rate 2/(Cs), this requires
+8K(k)≤Cs. It can be vacuous for k≥1. Used the same
+Jensen lemma for the two averages. Final logs
+RadiusJensen.gd6enwfo, RadiusMaximum.yv60o3p1,
+RadiusSeparation.0gzqvuij, RadiusLocality.n_q_9o5v and
+RadiusSpread.3zqjs9rg. First version before factoring the
+average bound in RadiusLocality.w40kv8q_.
+
+[Shortfall](../lean/oblique/RadiusShortfall.lean) proves the
+full-plane rate 1/K(N³) is at most 1/N⁶. For any 0≤C<N
+and s≤N even assigning that amount on every one of s
+planes gives C Σ r_i < 1. The proved rate fails the
+sufficient criterion on expanding meshes even before
+counting the exponential. This leaves open whether the
+optimal rate suffices. Log RadiusShortfall.6c1lpt2_,
+after unfolding the plane and adding positivity of N
+in RadiusShortfall.sfgp76_n.

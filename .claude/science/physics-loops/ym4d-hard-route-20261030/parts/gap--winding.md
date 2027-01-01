@@ -300,3 +300,53 @@ A separate exact quaternion implementation in five_test.py gave a
 minimum off-diagonal sum 8 and a maximum increment-to-loss ratio 96
 for the 512 Q8 triples and all 262144 ordered pairs. These are
 finite sample extrema only.
+
+02:32 UTC. Pushed 3f4112fff6. Frame1 and Words1 failed on
+matrix indexing, signs and the expansion of the five losses.
+Words2 passed the sign cases. The entrywise conjugation, indices
+after expanding the sums and the squared complex norm needed
+more explicit rewrites. All candidate implications from the
+word estimates elaborated. Waiting for the estimates themselves.
+
+02:34 UTC. Words3 passed all 25 new proofs on the partial assembly
+without warnings. Started Replay4. Next ask whether a local
+plaquette gives a first excitation of finite energy at every fixed
+β with no restriction on volume. This could supply BddAbove (rates T)
+in [counting_iff](../lean/Thermal/CountRate.lean) and the pressure
+limit for general β. The existing [calibrated_limit](../lean/Thermal/Extraction.lean)
+already gives a sharper result along the special extraction.
+This new aim is an upper bound on energies. Positivity of the
+limiting rate would be an additional, separate task.
+
+02:37 UTC. Plan for an arbitrary positive β. Use
+F = halfTrace of a plaquette, A its vacuum mean and G = F−A.
+Reserve degrees zero and four of the exponential of the temporal
+score on those four links. Dominate the rank one kernel G(x)G(y)
+in Gram order. On nonnegative functions the temporal factor
+from the remaining links is at least exp(−4β) times the original
+one when all constant offsets are kept. This predicts
+
+    form(Gu,Gu) ≥ w exp(−4β) form(G²u,G²u)
+    w = min(1/2,(β/2)^4/(24·8192)).
+
+Try to show u(hx) ≥ exp(−6β) u(x) for left translation h on one
+link, using four spatial plaquettes at half cost plus one temporal
+link. Averaging over h should then bound the variance below by
+d = exp(−12β) times the Haar mean of the squared half trace.
+Positivity on G²u−d u should give an excited ratio ≥ d w exp(−4β).
+The powers of β would be suitable for the strong coupling end.
+These are targets pending proof.
+
+02:38 UTC. Replay4 passed. 571 distinct reports including 25
+new ones, the same allowed axioms and 79 inherited warnings.
+Same trust boundary as Replay1. SHA256
+
+- Check.lean 0f410bf188fca95859bf837823216ad21ab52162783d486f02084650abe5c07d
+- Check.log 9a531e1badcc398880f18bd08ceb2abeceddffa0311b190ab652c5e228efb363
+
+[ConcreteGap](../lean/Thermal/ConcreteGap.lean) proves
+0 < G < r for β r ≥ 576 L²(1+r), L ≥ 3, r > 0 and β > 0.
+Thus 1152 works for K in the previous result when r ≤ 1.
+[ConcretePressure](../lean/Thermal/ConcretePressure.lean) proves
+the strict crossing estimate τₖ < 576 nₖ²(nₖ+4) using r = 4/n.
+This leaves both the delay and the physical lower rate open.

@@ -376,7 +376,8 @@ multiplicities. In particular the gap tends to zero if
 $L^2/\beta\to0$. Taking $r=1/n$ on side $2n$ yields a pressure
 above $\log(1+1/22)$ for all $n\ge3$ and $\beta\ge 4 K n^3$.
 Thus the [first crossings](Crossings.lean) satisfy $\tau_k<C n_k^3$
-for some $C>0$. The proofs use compactness and leave $K$ unevaluated.
+for some $C>0$. The first argument uses compactness. A second
+argument below gives $K=1152$.
 
 1. [Complement](Complement.lean) uses the enumerated positive
    slots and Parseval to bound the transfer on the orthogonal
@@ -416,6 +417,34 @@ for some $C>0$. The proofs use compactness and leave $K$ unevaluated.
    per link equals $2\beta A$, so $\beta M(A k)\le4|E|M(k)$
    for $|E|=3L^3$ edges. Combining the estimates in
    [WindingAction](WindingAction.lean) gives $\beta(1-q)\le C' L^2$.
+
+### Explicit constants from five products
+
+At each vertex take $W=(1,X,Y,Z,XY)$ where $X,Y,Z$ are the three
+winding matrices. Use the real and imaginary parts of
+$\operatorname{tr}(W_i W_j^{-1})$ for all ordered pairs $i\ne j$.
+Each pair changes sign under at least one axis flip because the
+two words have different parities. Put the four complex entries
+of each $W_i$ in a row of a matrix $A$. Then
+$\operatorname{tr}(A^*A)=10$, so Cauchy-Schwarz bounds
+$\operatorname{tr}((A^*A)^2)$ below by $10^2/4$. The five diagonal
+terms of the squared norm of $AA^*$ contribute 20. Thus
+[FrameBound](FrameBound.lean) gives at least 5 from the tests.
+
+[WordCost](WordCost.lean) bounds their total squared change by
+480 times the sum of three link losses between triples.
+[ConcreteGap](ConcreteGap.lean) applies the same action estimate
+with mass $5L^3$ and cost $480L^2$. If all excited ratios are at
+most $q<1$, then $\beta(1-q)\le576L^2$. In particular,
+
+$$
+r>0,\qquad 576L^2(1+r)\le\beta r
+\quad\Longrightarrow\quad 0<G<r.
+$$
+
+With $L=2n$ and $r=4/n$, [ConcretePressure](ConcretePressure.lean)
+gives $P_n(\beta)>\log(65/64)$ for $n\ge3$ and
+$\beta\ge576 n^2(n+4)$. Hence $\tau_k<576 n_k^2(n_k+4)$.
 
 ### Which modes can be slower than the sheet estimate?
 

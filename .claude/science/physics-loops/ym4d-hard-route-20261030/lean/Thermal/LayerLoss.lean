@@ -1,7 +1,7 @@
 import Thermal.MovingSheet
 
 /-! The supports for different heights are disjoint on the temporal
-links. Summing over heights counts each edge exactly once. -/
+links. Summing over heights counts each edge in an active direction once. -/
 
 namespace GapChain.Thermal
 open Wilson

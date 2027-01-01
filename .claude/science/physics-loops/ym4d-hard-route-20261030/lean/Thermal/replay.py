@@ -35,6 +35,8 @@ ORDER = (
     "InvariantFamily", "WindingAction", "QuadraticGap",
     "SheetAverage", "MovingSheet", "LayerLoss", "OddRow", "OddDecay",
     "RealMode", "ModeSymmetry", "EvenSpectrum", "EvenGap",
+    "FrameBound", "FiveWords", "WordCost", "WordTests", "ConcreteGap",
+    "ConcretePressure",
 )
 
 

@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured ym-patches-0101
-lease_until: 2027-01-01T16:40Z
+lease_until: 2027-01-01T16:28Z
 
 ## State of attack
 
@@ -12,13 +12,16 @@ worktree made directly with Git, preflight passed without a worker or
 model check. Open-ended solo research, checkpoints at most 30 minutes
 apart. Local Lean queue reports 4.33.1, commit 819816b2e0a3.
 
-The [proof guide](../lean/Thermal/Patches.md) summarizes the
-finite-volume results. The [local reduction](../lean/Thermal/LiftReduction.lean)
-has a clean Lean replay. The background covariance below is open.
+The [sign reduction](../lean/Thermal/Patches.md) and the
+[interacting strip estimate](../lean/Thermal/Ribbons.md) passed
+one combined replay in Lean. The background covariance below is
+open. Unchecked in the obligations list means awaiting independent
+scientific review.
 
 ## Obligations
 
 - unchecked: local_reduction -> local adjoint replacement error at every fixed physical rate
+- unchecked: ribbon_mixing -> exponential decay of absolute conditional covariance averaged over exteriors
 - open: BackgroundCovariance -> decay of the replacement observables in the Wilson law
 - open: LocalDependence -> positive physical rate in the centred SU(2) scalar reconstruction
 - open: CommonFieldsAndSpectrum -> Clay for every group in the contract
@@ -555,3 +558,70 @@ partition, then zone13.lean passed, SHA-256
 odd-period extension is in flight. The development module has the
 older canReflect definition. The strip proof uses only the hypothesis
 of wilson_joint_moment, without unfolding that condition.
+
+16:24 UTC. [Strip proof guide](../lean/Thermal/Ribbons.md). External
+arithmetic check only, not an input to the proofs. Under
+`$TMP/ym-gap.0FGuxD`, check_strips.py, strips.log and strips2.log.
+For time periods 4 and 5, other periods 2,2,3, take two neighbouring
+columns at the same 1 and 2 coordinates, and β = log 2. Allow
+the two link values 1 and i. Compute the Wilson weights by multiplying
+the four quaternion entries about each affected face. For squared
+normalized traces on 12 faces in different columns on opposite
+slices, the covariance from four direct sums matched the paired
+sum with the product of cancellation factors. Checked the increase
+of action by recomputing the full affected action at both exchanged
+fields. Tested all 65536 and 1048576 pairs per exterior respectively.
+The increase bound held at every pair.
+
+With identity exterior and with the first change to j,k and −i, the
+covariances were identical. On these two-state inputs the change
+subtracts a constant from the sum of traces. The second change uses
+j,j and i at another anchor, giving a different nonzero covariance
+at each period. For example at period four the values were
+4850196570/367579809761641 and 4151871864/115499378251445.
+These finite tests exercise the switching identity on an interacting
+strip. They cannot test a continuous Haar integral.
+
+The cost with free links at every time and m sites per time at
+period 2d gives w = 2m. A single exchange of the entire set loses
+its useful bound when m grows faster than log d. Keeping m small
+and eliminating strips repeatedly has another problem. The first
+conditional mean can read exterior links at all times, so its
+restriction to a second strip need not satisfy ribbonReads. Integrating
+out the first strip instead changes the second strip's law. Even
+at one column the marginal can have interactions of every temporal
+range as in the calculation in [prior](../prior/patches.md#interacting-strips).
+The derived mixing estimate cannot simply be multiplied over strips.
+
+16:28 UTC. The verified sources are pushed at
+`aeffa8c5a4559d8cd7039c47e3fe198c3436a09b`. Full Thermal replay in
+a new directory `$TMP/ym-gap.0FGuxD/Ribbon` with the same Lean
+4.33.1 command and scope as at 16:01. Exit 0. The 405 Thermal
+sources and the selected dependencies give 45499 lines.
+
+- Check.lean SHA-256
+  `0313ada89349ae8b71d6a4d35cd683ddc513f650f956c11d308daf9f8571bb90`.
+- Check.log SHA-256
+  `a4182f92424355e8c0f37c1de860833f331659a423cf77355283185cedf34d88`.
+- 1678 reports checked, zero errors, same 77 inherited warnings.
+  The previous replay source and output are exact prefixes.
+  check_thermal.py matched all 87 new Lean files and all 373 new
+  theorems from 0d22a12ae5 to the bundle and reports. Of those,
+  351 use propext, Classical.choice and Quot.sound, 19 omit choice,
+  and 3 use propext alone. See scope.log and new-statements.tsv.
+  No promotion or independent proof review.
+
+### Next decision after the strip estimate
+
+The needed physical estimate is still [the one above](#next-decision).
+In the strip approach, a useful next test would bound the effect
+of jointly integrating the exterior, including the conditional
+normalizers. For a repeated conditional expectation approach, one
+would need an estimate on the dependence of the new functions on
+the next strip and on how previously eliminated links reappear in
+later averages. Localizing only in time would still leave the
+second problem. For a single simultaneous exchange, the proven
+rate tends to zero too quickly with the number of free columns.
+The proof makes no claim that these difficulties are necessary
+for other methods. Neither the retained ratio nor a continuum
+spectral gap follows from the estimates obtained here.

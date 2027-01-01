@@ -104,6 +104,8 @@ ORDER = (
     "RibbonPair", "RibbonIntegral", "RibbonMajorant", "RibbonEnvelope", "RibbonMixing",
     "Collar", "CollarScore", "CollarPair", "CollarEnds", "CollarSieve",
     "CollarMajorant", "CollarDefect", "CollarLog", "CollarRatio", "CollarTilt", "CollarMarginal",
+    "BulkFill", "BulkWeight", "BulkIntegral", "BulkRatio",
+    "BulkPins", "BulkProject", "BulkCov", "BulkReduction",
 )
 
 

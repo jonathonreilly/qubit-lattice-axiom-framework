@@ -14,7 +14,9 @@ at the couplings along the continuum trajectory.
 ## Obligations
 
 - argued: collar_marginal -> mixed differences of the log marginal Wilson weight
-- open: BulkIntegration -> conditional ratios with free bulk on both sides
+- argued: bulk_ratio -> conditional ratios with free bulk on both sides
+- argued: bulk_two -> error in reducing ordinary covariance to two disjoint sets of pins
+- open: ManyStrips -> separate width dependence for disconnected strips
 - open: BackgroundCovariance -> decay for the remaining spatial links
 - open: LocalDependence -> positive physical rate in the scalar limit
 - open: CommonFieldsAndSpectrum -> Clay for all the groups in the contract
@@ -93,3 +95,32 @@ constant in its log. At fixed strip width the expected bound tends
 to zero exponentially in d when β grows sublinearly in d. It does
 not control interactions at short distances. Next try integrating
 every exterior variable on either side of the collar as well.
+
+19:38 UTC. After replacing absolute paths flagged by the pre-commit
+hook with $TMP, the first proof is on the research branch at
+ab30d1b3abee0e4fa32edeed529fdb647780f0b7. Run i accepted the
+factorization. Run j needed a function product expanded before
+Fubini. Runs k and l reached the Haar invariance step after accepting
+bulk_ratio. The integration uses an independent Haar field on each
+side of the collar, with the original density inside the integral.
+The four weighted integrals (both insertions, each singly, neither)
+are each compared to a product against a common reference exterior.
+Their log errors add. The remaining projection step should allow two
+disjoint conditioning bands. A further question is whether widths
+can be counted separately for spatially disjoint groups.
+
+19:39 UTC. After m failed to resolve measurability on the product
+group, supplied the two translations directly. Run n passed, 76
+new reports including 33 for the bulk argument. Combined source
+SHA-256 599755f65db0764540092fb3f4123fc3047849d2e1af2ea579eacc718d433100,
+new log 2900ca5682ebec7086ea7f199db134c7056e8a0e73b8e1e04be4c1c0519eec56.
+Verified source identity and report lists as for h.
+
+bulk_two replaces *ordinary* Wilson covariance by covariance of
+projections onto two separate sets of pins. Tests here are continuous
+in (0,1]. The first projection uses only pins within [r,r+d] and
+the second within [s,s+k] in cyclic distance, r+d < s. All other
+links are integrated in the respective conditional means. The error
+is ≤ 4 times the sum of the Wilson means of the end ratio bounds.
+The projected covariance can still carry the entire slow signal.
+Testing how to remove many spatial groups in each band at once.

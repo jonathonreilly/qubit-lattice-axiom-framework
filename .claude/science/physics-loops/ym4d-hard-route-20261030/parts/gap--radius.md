@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured radius-zsj4Ql
-lease_until: 2027-01-01T20:20Z
+lease_until: 2027-01-01T21:35Z
 
 # A pinned comparison in both directions
 
@@ -1807,3 +1807,60 @@ by 3840|β| for 640|β|≤1. This proves the uniform upper bound
 −1/8192 if |β|≤10⁻⁸. It is an expectation of a product with
 four auxiliary traces. The step from this to the unmodified
 two-clover correlation remains open.
+
+## 19:36 UTC · Reflection estimate
+
+Pushed 6cfd7d536. Log
+suite-FiveLink-dd8d7fff11796158ad1ebcff044e60bfccf1c0d9.txt
+SHA-256 ff350c145bce5b65a81655bc87f170d01937516fb63ec01304c48b32a56ad29b.
+Kernel replay passed on 19 modules with 57 reports.
+1351 cumulative sources and 3893 reports. Joint import
+passed on 161 modules and 439 signatures.
+
+Next bound an individual Taylor contribution using arbitrary
+subsets of the seam coordinates. Keep the exponential of all
+remaining coordinates inside the positive form to avoid a
+factor exponential in the boundary area. Then control a
+polynomial multiplier by induction on its expression.
+
+## 19:45 UTC · Degree bound at lag three
+
+Individual Lean logs RadiusRetainTerm.5ii0rp8c,
+RadiusReflectionForm.gntqwham, RadiusFeatureStep.adwnkuq8,
+RadiusFeatureSeries.yj4oncrt, RadiusFeaturePrice.olipoali,
+RadiusFeatureSum.jpg308zr, RadiusTraceLetters.be5wm5th,
+RadiusTraceFactors.jy5cnan3, RadiusMomentPrice.g7z3un1z,
+RadiusSelectedKernel.ncdtqsqb, RadiusFixedRatio.vewg3j3z,
+RadiusKernelRatio.aocm_9wk and RadiusLagThree._wlt1r2k.
+
+For N=2B, B≥4, 0≤β≤1 and any s selected seam coordinates
+with β|s|≤1, [lag_three](../lean/oblique/RadiusLagThree.lean)
+gives
+
+    β^16 pairing(P)^2 ≤ 16! · 3 · C · C(3).
+
+Here pairing(P)=∫D fP/Z and C is the squared multiplier cost
+in Price. For a degree-d multiplier this bounds its squared
+reflection form by C times the form with K^d inserted. Products
+add degrees by iteration. Sums of equal degree follow from the
+parallelogram inequality. Each selected spatial trace has degree
+four and cost 4^28. Extract the single Taylor degree d≤16
+after integration. The discarded coordinates are all retained
+in the density D except the selected ones. Cauchy with the
+constant function and Z_D≤3Z finish the estimate. The new
+proof permits the use of the true pairing without an additional
+sum over monomials. Use Y equal to minus the sum of traces in
+place of the sum of energies to keep Y homogeneous. Its
+exponential differs by a fixed positive scalar. The next
+obligation is to bound pairing(χ Y^k) below by a multiple
+of β³ for at least one k from 0 to 3.
+
+Independent diagnostic seamcost.py SHA-256
+e116b3c7031575a58e79f52830f345eb3d1e314b8a6007d3c97e1be2b73bf70f.
+Log seamcost.log. Exhaustive sums over two copies of five
+binary spins, selecting four coordinates and retaining one.
+Checked the constant test, single word, Taylor lower estimate,
+normalization and normalized estimate on 16 cases with a
+floating point tolerance. All passed. Negative-β odd spin
+control gave a negative form. Memory check passed. The OS
+declined nice.

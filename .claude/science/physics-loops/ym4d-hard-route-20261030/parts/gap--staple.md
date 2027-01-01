@@ -240,3 +240,44 @@ lints (Screen.kw28vo20), implicit projection arguments
 (Series.vavtyugc) and use of positivity for a one-bound
 (Lags.johe254a). Next distinguish strict contraction on each
 fixed torus from a uniform bound.
+
+## 11:36 UTC · Strict contraction at every finite coefficient
+
+For each N and each real β the finite test is strict for every
+width. [Redraw](../lean/oblique/StapleRefresh.lean) just the
+outgoing links on the middle plane j by Haar measure. The action
+changes by at most 160 N³. The conditional Wilson density on
+this plane therefore dominates Haar by
+
+    c = exp(−160 |β| N³).
+
+Write h=P_{j,K}g. [Jensen and optimality](../lean/oblique/StapleNoise.lean)
+give Q(g−h) ≥ c Q(g−avg_j h) ≥ c Q(g−P_K g), since after the
+redraw the average of h reads only K.
+[finite_window](../lean/oblique/StapleFinite.lean) concludes
+with q=1−c, using strict positivity, no smallness assumption.
+
+[The limitation](../lean/oblique/StapleObstruction.lean) is
+also checked. Take the certificate 4^(−s) on |β| ≤ 1/64000 and
+1−c elsewhere, s=step. On a matched mesh with positive
+reference, for all sufficiently fine cutoffs, **every** q ≤ 1
+at least as big as the selected certificate and **every** m
+with 2ms ≤ L.B+1 satisfy
+
+    u(s) < 10 (1−(1−q)²)^m.
+
+This directly fails the M=10 test in Fits. At larger coefficients
+the right-hand power is at least 1/2. For small coefficients
+it is at least 2^(−L.B−1) and the microscopic calculation
+already bounds u(s). Thus any witness to Fits must improve on
+these bounds infinitely often. This statement concerns the
+certificates and leaves the actual optimal loss open.
+
+Passing logs under scratch log, with Staple prefix,
+Refresh.7tb9wi4z, Noise.bllxn2fv, Finite.ea6rgifa,
+Price.h7yvjpzh and Obstruction.2rdolhud. Earlier attempts
+failed on a literal token (Refresh.kiay4_6n), pointwise
+multiplication (Noise.w9jvhaik), the expanded mask
+(Finite.x323wkj3), an instance (Price.7lg5axs0) and a lint
+(Price.s73or92g). Next check the periodic calculation through
+a separate finite model and run the cumulative suite.

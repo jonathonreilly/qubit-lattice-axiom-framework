@@ -281,3 +281,43 @@ multiplication (Noise.w9jvhaik), the expanded mask
 (Finite.x323wkj3), an instance (Price.7lg5axs0) and a lint
 (Price.s73or92g). Next check the periodic calculation through
 a separate finite model and run the cumulative suite.
+
+## 11:39 UTC · Independent transfer calculation and a plateau
+
+A separate test in scratch cycle.py uses integer powers of
+positive symmetric transition matrices and rational conditional
+averages of selected spins by direct sums. At q=1/2 it checked
+the full quadratic form by exact Schur elimination in 24617
+pin assignments across 3759 windows on cycles of length 32 or 48.
+There were 68 reflection comparisons, 36 near steps and 236
+outward expansions, counting repeated geometries at different
+widths or with different tests. See log/cycle.log and
+log/diagnostic-preflight.log. The numeric lock was acquired
+and released. nice could not lower priority despite preflight.
+The single process reported peak RSS 16400384 and passed.
+Diagnostic script SHA-256
+6f05b1fa6b9079a331edc5e7fd9567f4e04a9b7b18b1d599396e57763d571077.
+
+A pure return term occurs in this calculation. To isolate it
+in Lean, take the [three-state cycle](../lean/oblique/StapleCycle.lean)
+with T=I+J where every entry of J is one. The observable
+is the oriented cyclic change from the site one step before
+to the site one step after the insertion, zero for agreement.
+Its transfer matrix W is skew with row and column sums zero.
+Hence TW=WT=W. One observed plane has zero signed numerator.
+For a and b ordinary bonds separating the insertions,
+N=a+b+4, the negative two-insertion trace divided by the
+partition function is
+
+    −tr(W T^a W T^b) / tr(T^N) = 150 / (4^N+2).
+
+This is positive at every separation. The [loss proof](../lean/oblique/StapleCycleLoss.lean)
+gives at least half the variance left after prediction at width
+one, for arbitrary exterior weights and each fixed pin fiber.
+Thus even a uniform conditional loss does not justify dropping
+the return term for general odd tests on periodic chains.
+This model is a check on an inference, with no identification
+with the gauge action. The Lean statements concern the transfer
+matrices and weighted quadratic forms. Passing logs
+StapleCycle.d4ymm5vk and StapleCycleLoss.ah349mui, after a
+finite-index coercion mismatch in StapleCycleLoss.8r9t6q4o.

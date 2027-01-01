@@ -24,7 +24,7 @@ all dependence on the retained data to estimate.
 
 ## Obligations
 
-- gap: simultaneous exchanges in the Wilson measure -> dependence on the walls
+- unchecked: simultaneous exchanges in the Wilson measure -> dependence on the walls
 - gap: uniform physical bound on the remaining dependence -> scalar gap
 - gap: common continuum theory, fields and gap for all groups -> Clay contract
 
@@ -61,3 +61,49 @@ For the alternative spectral argument test k/(k+p) against k² and
 p² where p is the independent marginal amplitude at the same mass.
 The pointwise product of the difference with this test is k²−kp.
 This would connect a bounded test directly to thermal_overlap.
+
+21:12 UTC. Wrote RoomSwap through RoomSwitch in lean/Thermal.
+One choice function f selects a cut height in each block. Its weight
+is the product of the acceptance factors and the rejection factors
+at earlier heights. Summing over all choices should give the product
+of the individual success probabilities. When the two copies agree
+on the walls, every active link in a plaquette uses the same block
+label, so that each chosen jump changes sign and the other jumps
+are unchanged. This avoids assuming that block interiors remain
+independent after freeing both bulks. The Lean base build is running.
+Next bound the sum of positive jumps by the action in each block.
+
+21:17 UTC. Base.lean compiled with the pinned imports. Job
+1798837561-39503 returned before the olean copy was complete.
+Runs a and c exited 70 with empty logs. The driver now copies and
+hashes the 115472280-byte olean from that job before each probe.
+The exploratory Names.lean lookup found Fintype.prod_sum and some
+guessed names failed. Runs b and d found missing type annotations,
+a rewrite loop, a reversed distance, and sum and order goals.
+Run e, job 1798838179-50664, passed through room_toll_mean with
+59 new reports. Combined source matched replay.build() at SHA-256
+b3c49533b1db6dbd6f6cc8b0a71bea0745d265148e9120f24738e8939072369f.
+Log runs/e.log 959b247f102fef85fc135526d55819363b2bb1671ad1bba9df10d9f6840de287.
+The verifier accepted all 1917 reports with Base locations relabelled
+Check.lean. A one-piece replay is pending.
+
+The spatial price is quadratic in the depth. For the squared chordal
+loss, t times a link discrepancy is at most (t+1) times the next
+discrepancy plus 2t(t+1) times the two face losses. After summation,
+translation is injective. At rank k the cost is at most 2k(k+1)
+times the local sum of losses. Run f timed out in type inference and
+caught a reversal in the second projection. Use the complement of
+the cut to exchange the far argument. Swapping both replicas globally
+leaves every jump unchanged.
+
+21:20 UTC. Run g timed out reducing the swap of both copies.
+Separated symmetry of the summed action change and run h passed
+room_two. Job 1798838372-52001, 1925 reports with no new warnings,
+assembled source 2a306733f5f5f5cac64f93ef03410da22a7f5ed85a5f3f5154777312c683b007,
+runs/h.log 09e5a2c9063a3b1db65504259a6cc492787c5f0ff1b7d0a6ac419ef0a233a874.
+For a continuous joint test with values in [0,1], its diagonal
+expectation minus its expectation under independent draws is
+bounded by the corresponding difference for the two projections
+plus 8 times the number of blocks times exp(−d roomRate). This holds
+for every β > 0. Next instantiate cubes and transfer a bounded
+witness for the thermal sum.

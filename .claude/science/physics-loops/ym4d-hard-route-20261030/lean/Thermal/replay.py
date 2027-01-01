@@ -115,6 +115,11 @@ ORDER = (
     "PinLikelihood", "PinInformation", "PinProduct", "PinIndependent",
     "PinWitness", "PinTransfer", "PinGap",
     "PinThickness", "PinPhysical", "PinFloor", "PinSeparation", "PinLimit",
+    "RoomSwap", "RoomPlan", "RoomCancel", "RoomMean",
+    "RoomTest", "RoomPair", "RoomBound", "RoomCut",
+    "RoomFace", "RoomRise", "RoomSwitch", "RoomPath",
+    "RoomEnergy", "RoomSum", "RoomCharge", "RoomTail",
+    "RoomReverse", "RoomMove", "RoomTwo",
 )
 
 

@@ -566,3 +566,70 @@ All six modules passed with 19 reports using the same three axioms.
 Log suffixes x632ijmb, _x37kct4, 79hlth5i, fnyagsm_, x32dpamp
 and dzd8zuup. Corrected a spectral product direction, two set
 membership conversions, a filter expression and linter warnings.
+
+## 00:52 UTC · A weaker decay test for the same two Wilson pairs
+
+At a6579c2898d54ab17679dde5322363082d174897 the combined build,
+LeanChecker replay and joint imports passed for 68 new modules and
+230 names. The 876 covered files included 808 prior sources verified
+against their saved records. The 2,608 reports had the same axiom set.
+Local log /tmp/ym4d-charge.WBFPRX/log/suite-pulse-1798764412228.log.
+
+The previous [Thin](../lean/oblique/WilsonShearSingle.lean) test uses
+power 11 with constant one. The new [TwoReadings](../lean/oblique/ChargePower.lean)
+condition allows a fixed C > 0. Choose integers q ≥ 1 and D ≥ q+5.
+Write G_n for lag on the same block X and mesh L at refinement n,
+R_j = 2^j and H_j = R_j^8 R_(⌊j/q⌋)^2. Require for arbitrarily large
+j ≥ 1, each with arbitrarily large n,
+
+    H_j G_n(1+2^j) ≤ C G_n(1).
+
+The weight is R_j^10 for q = 1, at most R_j^9 for q = 2, and within
+a factor four of R_j^(8+2/q) in general. [Rate](../lean/oblique/ChargeRate.lean)
+also proves that the weight R_j^8 ρ^j works for any fixed ρ > 1,
+choosing q with 4 ≤ ρ^q. All the analytic inputs must hold at a
+sufficient degree for this choice. The constants may depend on the
+chosen degree. This gives no uniform conclusion as ρ decreases to one.
+
+**Proof.** Write V_j = V(8R_j). [Decay](../lean/oblique/ChargeDecay.lean)
+keeps the actual power in the old part of the majorant recurrence W.
+The earlier sixth-power shell estimate bounds all fresh contributions
+from j+4 onward. For every m ≥ 0 and K = 2^10 · 128 · 8^6 · 16²,
+
+    W(j+4+m) ≤ max(W(j+4)/4^(qm), K R_j^8 V_j 4^m).
+
+Suppose H_j V_j ≤ B along an unbounded subsequence. First apply
+this bound from one fixed successful index i. Divide by R_j² at
+any later j. The first term goes to zero and the second is bounded
+by KB/R_i². By choosing i first, W(j+4)/R_j² tends to zero on
+the full sequence. This is the extra gain used at equality of powers.
+
+[Delay](../lean/oblique/ChargeDelay.lean) and
+[Bootstrap](../lean/oblique/ChargeBootstrap.lean) now take a second
+successful j and m = ⌊j/q⌋−l. First fix l with KB/4^l ≤ floorW.
+The second term is paid. For the first use
+R_j² ≤ 4^(q(l+1)) 4^(qm) and take j large. Both terms are then
+at most floorW, forcing a gap. This argument does not require
+bounded gaps between the successful indices.
+
+The finite Wilson comparison uses the prior signed grid estimates.
+The polynomial correction has bounded cost since H_j ≤ R_j^10.
+The transfer error is exponentially small. This gives H_j V_j
+bounded on the required subsequence. [Endpoint](../lean/oblique/ChargeEndpoint.lean)
+concludes SpectralGap E. Its contrapositive lower_of_gapless gives
+strict reverse inequalities for every C > 0, eventually in j and
+then eventually in n, under the other hypotheses.
+
+**Check at the boundary.** The [control](../lean/oblique/ChargeControl.lean)
+uses [WilsonControl](../lean/oblique/WilsonControl.lean). The numerical
+shell and charge hypotheses at every D ≥ 5 permit a gapless axis with
+V(t) = 1/(3t^8). Then R_j^8 V(1+R_j) ≤ V(1) always, but
+R_j^8 ρ^j V(1+R_j) > V(1) eventually for every ρ > 1. Thus the bare
+power eight with bounded prefactor cannot suffice from the numerical
+hypotheses alone. There is no claim about realization on a Wilson mesh.
+
+Seven Lean builds passed with 24 reports. Suffixes in order Decay
+58ahg_kg, Delay 4_m18bsb, Bootstrap d35wuvic, Power 9ed897fn,
+Rate 01i5h4uo, Endpoint p2aprna2 and Control qnrs6o1f. Fixed
+a redundant simplification, an omitted section parameter and the
+occurrence selected for unfolding a power in the first attempts.

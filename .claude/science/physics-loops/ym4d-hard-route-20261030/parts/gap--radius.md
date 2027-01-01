@@ -3742,3 +3742,234 @@ excludes x=0 in that unit law. This neither excludes
 x=1 nor proves the finite estimates. All results are
 about one temporal two-point channel. There is no
 construction of a local field net in this argument.
+
+## 23:13 UTC · Verification and remaining estimates
+
+8791713a5 pushed. 15 more modules and 46 axiom reports.
+Cumulative checks passed for 1602 Lean sources, 4678 reports.
+See log/suite-OriginCriterion-2259bfc4d91414dd28abbf5671f49b08d2d33a61.txt
+in the scratch directory (SHA256
+179c678392e7cde0e4d445eb140a33a098855536495dd4087c297eb5b9739732).
+
+Revisited library/oblique-seam.md. The straight periodic
+identification produces a tangential half-period translation
+at the second diagonal cut. Axial link positivity alone
+does not discharge that comparison. The renormalized
+observable also needs control of the size of the error.
+Checking how far the finite-coupling clover argument
+can be taken away from the Haar expansion.
+
+## 23:21 UTC · A different lower bound away from the Haar point
+
+Candidate. Move the insertion itself to the seam. Add the
+[Ward correction](../lean/oblique/WilsonShearLocal.lean) to
+each outgoing term of [four_terms](../lean/oblique/WilsonShearSlice.lean)
+and its spatial reverse, then average over independent site
+gauges. Call this H. Its support should be on times 0 and 1.
+For two such insertions facing away from one another, write
+A(d) for their expectation at separation d. For d≥2 the
+correction at each end should drop out by integration by parts,
+giving (4β)² C(d). There can be a contact term at d=1.
+Site and link Cauchy inequalities would give
+
+    A(1)² ≤ Q(H) A(2),   A(2)² ≤ A(1) A(3).
+
+For i=1,3 and s=± take T(i,s,u) the trace of the
+spatial plaquette based at the origin with first edge
+in direction s i and second edge u 0. Put
+
+    L = ∑_{i,s} [T(i,s,−) − T(i,s,+)].
+
+The slopes in the correction predict 3L/4. The remaining
+terms are small when |L| is close to 8, since every
+imaginary coordinate is then small. Flipping just the
+central 0 link from 1 to −1 attains L=8. Aim to charge
+L^(2k+1) on the seam, using a local finite cover to
+give uniform positive mass to the neighborhood for
+β in a compact subset of (0,∞). This would give a
+volume-independent lower bound on C(3), for arbitrary
+fixed positive β. No claim yet on the physical scale.
+
+## 23:24 UTC · Center and orientation test
+
+[WallSlope](../lean/oblique/RadiusWallSlope.lean) passed,
+RadiusWallSlope.g5y8t_xj after resolving notation and
+the reducible carrier in .2p9bqkik and .8n7ly1qe. A
+direct rational quaternion check of both left and right
+link changes used the eight path products, recomputed
+the clover after each signed unit rotation and compared
+the summed divergence to 3L/4. The first probe failed
+already at the central field (wardcheck.log). It used
+the negative imaginary coordinate and also negated the
+generator, inconsistent with the derivative of the real
+trace. With generator +eⱼ and coordinate −Imⱼ, the
+signed identity and all 24 transverse square bounds
+passed on both extremes, identity and 48 rational
+backgrounds. See wardframe.py SHA-256
+f15cc608494391da62448f8b24c9b3fb9b0a50f42e3b1fc39318fa28b09c0bc6
+and log/wardframe.log. Memory check passed. OS declined
+nice. These checks do not test the Gibbs expectation.
+
+## 23:30 UTC · Support and contact cancellation
+
+Individual checks passed for [current](../lean/oblique/RadiusWallCurrent.lean),
+[contrast](../lean/oblique/RadiusWallContrast.lean),
+the orientation errors, [remainder](../lean/oblique/RadiusWallRemainder.lean),
+[gauge projection](../lean/oblique/RadiusWallGauge.lean),
+locality, [support](../lean/oblique/RadiusWallRange.lean)
+and [replace_H](../lean/oblique/RadiusWallOrthogonal.lean).
+At N≥2, β≥0, the unaveraged corrected sum differs from
+3L/4 by at most 1944 β √(2(8−|L|)). Projection preserves
+pairings with invariant tests. For N=2B≥8 the averaged H
+is supported on the two slices 0 and 1. Against a gauge
+invariant test ignoring slice zero it agrees in expectation
+with (4β) times the original clover.
+
+Logs RadiusWallCurrent.n6wkn3m7, Contrast.o4o79imp,
+Error.ngw3wdwx, Remainder.ucxxdo30, Gauge.necf66uj,
+Near.959oh_qf, Range.mjtxvu8t, Orthogonal.nibtt_43.
+Earlier .oy2218d6, ._0809e1t, .ppjrubqu, .sc6l2wfp
+needed explicit types and namespace resolution. After
+.ol0y5m60 switched to inverse gauges so left translation
+suffices. .zj15hj9m hit the heartbeat cap on a reducible
+continuity proof, now proved by unfolding the maps.
+Scratch.qj0c12tu retained with other draft diagnostics.
+
+## 23:35 UTC · From the interface back to the bulk
+
+[Shift](../lean/oblique/RadiusWallShift.lean),
+[Pair](../lean/oblique/RadiusWallPair.lean),
+[Cauchy](../lean/oblique/RadiusWallCauchy.lean) and
+[Height](../lean/oblique/RadiusWallHeight.lean) checked
+individually. Logs RadiusWallShift.6r4fslwl, Pair.o34cc7bp,
+Cauchy.07qich74, Height.ex8wx70c after .bykbuk7w and
+.4ujmjxhg (namespaces), .21yns1gx (continuity timeout,
+unfolded). The first contact term is A(1). Use the
+mixed form ⟨ρ(clover shifted by 1),H⟩, where ρ reflects
+about −1/2. It equals the reflected squared norm of
+the shifted H on the site cut divided by 4β for β>0.
+This avoids any need to act on the opposite insertion
+with another correction. The transfer check is queued
+behind another local Lean job.
+
+For K≥β, candidate radius ε = 1/(2(1944K+1)²).
+When |L|≥8−ε, L H ≥1. Align all links from ≤22 sites
+to within defect ε/256 of the identity, then flip the
+0 link at the origin. This gives L≥8−ε/2. A finite
+cover of SU(2) by translates yields a uniform positive
+factor in the 2k-th moment relative to (8−ε/2)^(2k).
+Away from the first region the error in the odd test
+L^(2k+1) costs only a constant times (8−ε)^(2k).
+
+## 23:36 UTC · Independent contact test
+
+Rational transfer calculation in scratch wallcost.py
+SHA-256 b9854bc52c184abeca48fb8ec7f0243c20670c08c58a7c6e845840821963909a.
+See log/wallcost.log. For a symmetric invertible
+entrywise positive matrix T and a skew three-site
+insertion C(i,j,k), solve
+
+    ∑ⱼ Tᵢⱼ Tⱼₖ H(j,k) = ∑ⱼ Tᵢⱼ Tⱼₖ C(i,j,k).
+
+This gives an edge observable by linear elimination,
+independent of the Wilson integration by parts. Direct
+enumeration on all six-step cycles with three states
+for 20 skew insertions on each of three matrices gave
+agreement at lags two and three and disagreement at
+one in every case. The site comparison passed all 60.
+The link comparison including sign and the transfer
+A(1)³ ≤ Q(H)² C(3) passed on both positive definite
+matrices. The indefinite matrix failed link or sign in
+all 20 examples and transfer in 18. Memory check passed.
+OS declined nice. These are diagnostics on general
+transfer matrices, with no inference about Wilson mass.
+
+## 23:42 UTC · Transfer verified
+
+[transfer](../lean/oblique/RadiusWallTransfer.lean) passed.
+At N=2B≥8, 0≤β≤K, if A(1)>0 then
+
+    A(1)³ ≤ (8+8000K)⁴ (4K)² C(3).
+
+The transfer proof uses two reflection inequalities and
+only one contact cancellation in the mixed term. The
+margin, local geometry, central sign and existence
+of a finite cover also passed. Logs RadiusWallTransfer.2ce6ecrl
+after .vth7_jjx (made positivity arguments explicit),
+Margin._inq0qd2, Window.bjt_2ok3, Peak.nvo4np5t after
+.hzd_9c1h, Cover.hoa2gofr after .6e4l35d9 (type
+conversion across equivalent gauge carriers). Remaining
+checks include integration of the finite cover and the
+selected crossing comparison. The comparison constants
+depend strongly on the coupling interval.
+
+## 23:43 UTC · The volume dependence
+
+[cover_mass](../lean/oblique/RadiusWallMass.lean)
+now gives the moment lower bound in the original
+Wilson law. For a finite set S with a left translate
+into defect at most ε/256 from every group element,
+at 0≤β≤K the bound is
+
+    (8−ε/2)^(2k) ≤ (|S|+1)^88 exp(3520 K) E[L^(2k)].
+
+The [slot count](../lean/oblique/RadiusWallSlots.lean)
+is at most 1408. [charged](../lean/oblique/RadiusWallPrice.lean)
+charges the m-th power to degree 4m at cost (64·4^28)^m.
+Logs RadiusWallMass.l521ls1r after .w6opvfi5, .6v8qtdjh
+and .1t3et5jc, Slots.oo8cq8yf after .o_h0nygr and
+.2ojctrp4, Price.beynfebh after .ahzhlj7u (unused simp).
+Extracting a general single-term sum and a general set
+bound resolved elaboration timeouts. Temporarily raising
+the heartbeat cap on the sum failed and was removed.
+
+## 23:45 UTC · No zero at positive finite coupling
+
+[third and strictly_positive](../lean/oblique/RadiusWallThird.lean)
+and [lattice_floor](../lean/oblique/RadiusWallRangeAll.lean)
+passed individually. For the actual periodic SU(2) Wilson
+law, Cₙ(d)=V β (clover N) d, N=2B≥8 and any β>0,
+
+    Cₙ(3)>0.
+
+For every 0<l≤K the lower bound is uniform over β∈[l,K]
+and over N. Furthermore there is a common 0<r≤1 for this
+interval such that, for all 3≤d≤N−6,
+
+    Cₙ(d) ≥ 4 r^(d−2),     Cₙ(d) ≥ r Cₙ(d−1).
+
+Here d is an integer in lattice units. These results require
+no matching or continuum premise. They imply no physical
+lower bound on the mass. They allow both exponential and
+subexponential decay on the lattice. The constants need
+not be effective as β→∞. The finite lag lower bounds
+are consistent with complete collapse of a fixed positive
+time ratio under mesh refinement.
+
+The [pointwise estimate](../lean/oblique/RadiusWallLoss.lean)
+charges the full even moment against the reduced mixed
+moment of H with L^(2k+1), plus at most
+(1+exp(2816K)·8·(8+8000K)) (8−ε)^(2k) in normalized
+units. [Choose k](../lean/oblique/RadiusWallDegree.lean)
+so the error is at most half the uniform moment floor.
+Reflection gives [positive_cost](../lean/oblique/RadiusWallPositive.lean)
+on the corrected insertion. [Transfer](../lean/oblique/RadiusWallTransfer.lean)
+and the two midpoint inequalities then apply.
+
+Logs RadiusWallWeight.fa28v60f, Charge.8vk5xz0a,
+Loss.3qmsd_6_, Moment.b21nbx9l, Degree._ibvp5b8,
+Positive.6ip4frcc, Third.6be60ub5, RangeAll.2_93673p.
+Drafts .xp76k7u8 (ambiguous total), .crx9o95r
+(explicit observable and slots), ._q82itdn (unused
+hypothesis removed), .k4ysiqtb (pointwise sum).
+
+## 23:46 UTC · Combined import repair
+
+The cumulative run on tree 0b0335aa8ed479c5eda60addb934a10594e09a6a
+matched 1631 source files and 4765 reports, then failed
+to elaborate a rewrite in rho_as_shift with the broader
+import environment. Full failure preserved at
+log/failed-WallBatch-0b0335aa8ed479c5eda60addb934a10594e09a6a.log.
+Changed the rewrite to unfold Columns.slide explicitly.
+RadiusWallShift.qvbohbrb passed. Rebuilding its dependents
+before replay.

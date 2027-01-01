@@ -59,6 +59,7 @@ ORDER = (
     "EntropyScale", "TimeSplit", "EntropySandwich", "BoxInformation", "ScaleInformation",
     "InfoGap",
     "Refresh", "SamePeriod",
+    "Tilt", "LogIntegral", "FreeSquare", "Influence", "Eliminate",
 )
 
 

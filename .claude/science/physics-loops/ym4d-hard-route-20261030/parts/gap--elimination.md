@@ -31,3 +31,25 @@ A failure of a sufficient estimate will leave the physical question open.
 ## Requests
 
 Independent check pending. No claim of a continuum gap.
+
+## One integration
+
+08:56 UTC. [FreeSquare](../lean/Thermal/FreeSquare.lean) and
+[Eliminate](../lean/Thermal/Eliminate.lean). With c measured in
+quarter oscillations, integrating k costs at most cᵢⱼ + cᵢₖ cₖⱼ.
+Interpolate both exponents on the unit interval. Two mean value
+theorems leave a covariance under a common tilt. Cauchy and the
+two variance bounds give the product with no inflation. Each
+nonnegative vector u with c u ≤ b and bₖ ≤ uₖ still satisfies
+that inequality for the updated matrix, dropping column k.
+This handles two choices of u simultaneously without a matrix
+inverse. It makes no smallness assumption on the full volume.
+
+Lean development log B3/Check.log, exit 0 on five modules with
+19 reports. A1 and A2 failed on exponential continuity and pointwise
+subtraction. B1 and B2 exposed missing topological and measure
+instances, reversed differences and negated equality elaboration.
+Fixed those and a name overlap with OrderedSum. Full replay pending.
+Next test two rows of the bound on Wilson strips in temporal gauge.
+The diagonal spatial plaquette incidences must be removed to get
+twelve neighbors per edge counted with multiplicity.

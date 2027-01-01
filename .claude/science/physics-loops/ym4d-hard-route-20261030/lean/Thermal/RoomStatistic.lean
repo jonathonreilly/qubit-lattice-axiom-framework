@@ -18,7 +18,7 @@ theorem room_on_walls (hb : 0 < β) (k : ℕ) {r l d : ℕ} (hd : 0 < d) (hg : r
     (room_witness_gauge β k t r l d (roomTree C U) (roomTree C V) U V)
 
 /-- The bias is a difference of expectations of the same continuous
-test on two sparse arrays of transported links. -/
+test on two sparse arrays of original wall links. -/
 theorem room_wall_test (hb : 0 < β) (k : ℕ) {r l d : ℕ} (hd : 0 < d) (hg : r+d < l)
     (hs : l+d ≤ t+1) :
     ∃ H : Config (RoomBox t) × Config (RoomBox t) → ℝ, roomTest H ∧

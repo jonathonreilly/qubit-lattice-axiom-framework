@@ -118,14 +118,15 @@ ORDER = (
     "RoomSwap", "RoomPlan", "RoomCancel", "RoomMean",
     "RoomTest", "RoomPair", "RoomBound", "RoomCut",
     "RoomFace", "RoomRise", "RoomSwitch", "RoomPath",
-    "RoomEnergy", "RoomSum", "RoomCharge", "RoomTail",
-    "RoomReverse", "RoomMove", "RoomTwo", "RoomLaw",
-    "RoomAffinity", "RoomPass", "RoomGrid", "RoomSize",
-    "RoomCube", "RoomDepth", "RoomPhysical", "RoomFloor",
-    "RoomLimit", "RoomGauge", "RoomEndpoints", "RoomWalls",
-    "RoomStatistic", "RoomBorders", "RoomSparse", "RoomSignal",
-    "RoomFold", "RoomComplement", "RoomCompare", "RoomPressure",
-    "RoomWindow", "RoomExponent", "RoomAtCutoff", "RoomConclusion",
+    "RoomEnergy", "RoomSum", "RoomRail", "RoomCharge",
+    "RoomTail", "RoomReverse", "RoomMove", "RoomTwo",
+    "RoomLaw", "RoomAffinity", "RoomPass", "RoomGrid",
+    "RoomSize", "RoomCube", "RoomDepth", "RoomPhysical",
+    "RoomFloor", "RoomLimit", "RoomGauge", "RoomEndpoints",
+    "RoomWalls", "RoomStatistic", "RoomBorders", "RoomSparse",
+    "RoomSignal", "RoomFold", "RoomComplement", "RoomCompare",
+    "RoomPressure", "RoomWindow", "RoomExponent", "RoomAtCutoff",
+    "RoomConclusion",
 )
 
 

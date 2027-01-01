@@ -41,30 +41,36 @@ theorem room_tree_cont (C : Rooms N ι k) (x : Site N) :
       (continuous_apply _).inv
 
 def roomWall (C : Rooms N ι k) (o : Fin (N 0)) (r d : ℕ) (e : Link N) :=
-  r ≤ ribbonHeight o e.1 ∧ ribbonHeight o e.1 ≤ r+d ∧ C.rank e.1 = 0
+  r ≤ ribbonHeight o e.1 ∧ ribbonHeight o e.1 ≤ r+d ∧ C.rank e.1 = 0 ∧ C.rank (step e.1 e.2) = 0
 
 def roomData (C : Rooms N ι k) (o : Fin (N 0)) (r d : ℕ) (X : Config N) : Config N := by
   classical
-  exact fun e => if roomWall C o r d e then X e * (roomTree C X (step e.1 e.2))⁻¹ else 1
+  exact fun e => if roomWall C o r d e then X e else 1
 
 theorem room_data_cont (C : Rooms N ι k) (o : Fin (N 0)) (r d : ℕ) :
     Continuous (roomData C o r d) := by
   refine continuous_pi fun e => ?_
   unfold roomData
   split
-  · exact (continuous_apply _).mul (room_tree_cont ..).inv
+  · exact continuous_apply _
   exact continuous_const
 
 theorem room_data_matches (C : Rooms N ι k) (o : Fin (N 0)) (r d : ℕ) (X : Config N)
     (e : Link N) (he : e ∉ roomFree C o r d) :
     roomData C o r d X e = siteGauge (roomTree C X) X e := by
   obtain ⟨ha,hb,hc⟩ := room_outside he
+  have hz : C.rank e.1 = 0 → C.rank (step e.1 e.2) = 0 := by
+    intro hs
+    by_contra hn
+    exact he (Finset.mem_filter.mpr ⟨Finset.mem_univ _,Or.inr (Or.inr (Or.inr ⟨hs,hn⟩))⟩)
   unfold roomData
   split
   · rename_i h
-    simp only [siteGauge,show roomTree C X e.1 = 1 from by rw [roomTree,dif_pos h.2.2],one_mul]
+    have hu : roomTree C X e.1 = 1 := by rw [roomTree,dif_pos h.2.2.1]
+    have hv : roomTree C X (step e.1 e.2) = 1 := by rw [roomTree,dif_pos h.2.2.2]
+    simp only [siteGauge,hu,hv,inv_one,one_mul,mul_one]
   rename_i h
-  have hn : C.rank e.1 ≠ 0 := fun hz => h ⟨ha,hb,hz⟩
+  have hn : C.rank e.1 ≠ 0 := fun hs => h ⟨ha,hb,hs,hz hs⟩
   obtain ⟨x,j⟩ := e
   have hj : j = 1 := hc.resolve_left hn
   subst j

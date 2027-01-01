@@ -32,7 +32,9 @@ theorem room_face_switch (h : roomAgree C o r d X Y)
   have hb : b ≠ 0 := ne_of_gt (lt_of_le_of_lt (Fin.zero_le a) hab)
   have hc := room_agree_symm C h
   dsimp only
-  simp only [← room_face_self,roomDelta,roomFace,room_corner C h,room_corner C hc,
+  simp only [← room_face_self,roomDelta,roomFace,room_corner C h f x a b hab.ne,
+    room_corner C h f x b a hab.ne',room_corner C hc f x a b hab.ne,
+    room_corner C hc f x b a hab.ne',
     room_cut_apply,ribbon_height_space o x b hb]
   by_cases ha : a = 0
   · subst a

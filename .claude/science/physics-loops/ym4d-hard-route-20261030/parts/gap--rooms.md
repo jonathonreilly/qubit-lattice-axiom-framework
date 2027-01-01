@@ -216,3 +216,50 @@ finite orbit averaging. A search for calibrated bounds, including
 [aspect ratios](https://rstation.ai/problems/yang_mills/papers/4)
 and [curvature](https://rstation.ai/problems/yang_mills/papers/11),
 provided no estimate I could use for the missing step.
+
+21:42 UTC. Pushed 4efa45fbbe28a2e0a97a6ff36e0fc26b4dffd90e.
+Started full replay in $TMP/ym-band.0qBizr/Full. Found the earlier
+[box calculation](../lean/Collective/Boxes.md) on checking for
+alternatives to the residual estimate. It proposes using only raw
+wall links in a different norm with a hand argument based on convexity.
+The earlier search for sparse pins missed this reference. I will try
+to remove every transported path from the Lean theorem. This changes
+the source after launch, so the full run above checks the path version.
+
+For the stronger test resample every link entering an interior from
+a wall. The argument for transverse discrepancies still works by
+following direction 1 at either endpoint. For a resampled link in
+direction 1, go up the wall in direction 2. The opposite rail is now
+a transverse discrepancy, already controlled in sum. A second stack
+of face bounds should suffice. Expect a quartic spatial price in
+place of a quadratic one. This input would remove hidden axial paths
+from the observed data. It gives no new joint law estimate by itself.
+
+21:46 UTC. Full replay of 4efa45fbbe at job 1798839610-60912
+returned 0. Command from lean/Thermal
+`python3 -B replay.py --memory 10240 "$TMP/ym-band.0qBizr/Full"`.
+Check.lean SHA-256 equals the aa assembly. Check.log SHA-256
+3d833661e8fb587303a84ab120f141258febb02aa97c11aa4efc9f109968f592.
+The log matched the combined development reports byte for byte.
+1999 reports accepted, 79 inherited warnings. Raw wall version
+in development. Run ab queued against the verified baseline.
+
+21:49 UTC. Run ab needed a local proof that a wall link was
+fixed at a face corner. Run ac passed the exchange and rate
+proofs but failed an extra support check in the omitted-link case.
+Run ad passed room_data_raw, room_sparse_survival, room_trace_limit
+and su2_room_conclusion. Job 1798840123-64822, 2008 reports.
+Source SHA-256 27ee0902bc9bb7913bc48f5f5e0f6c0121dcbfa2fb72aabfce95db1d72ed694f,
+runs/ad.log 7165532de60ce68fe5cee78980f6e7c8d862662b5d0028d2ce0ab02b86ffabd8.
+Started one-piece replay in $TMP/ym-band.0qBizr/Walls.
+
+Every retained value is an original link between wall vertices.
+For f = 2k(k+1) the sum of discrepancies at the far rails is
+at most f times the two-copy loss of the patch. The new charge
+for axial links is at most 2f(1+f) times this same patch loss.
+The earlier price in 4efa45fbbe remains available for transported
+links. The raw result here uses the larger price throughout.
+The thickness and rate formulas use this changed constant.
+An alternative check of cancellation by parity on the finite
+group of exchanges is in the [guide](../lean/Thermal/Rooms.md).
+It uses the same face geometry but avoids ordered acceptances.

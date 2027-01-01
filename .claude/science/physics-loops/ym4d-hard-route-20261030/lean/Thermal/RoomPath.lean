@@ -59,6 +59,40 @@ theorem room_detour (t : ℝ) (ht : 0 ≤ t) (x : Site N) {j : Dir} (hj : 1 < j)
   linarith only [mul_le_mul_of_nonneg_left hb ht,mul_le_mul_of_nonneg_left hd
     (show 0 ≤ t+1 by positivity)]
 
+/-- Follow an entering axial link parallel to the wall. Only
+the nearer rail is pinned. The other rail costs one transverse
+discrepancy at the next site. -/
+theorem room_turn (t : ℝ) (ht : 0 ≤ t) (x : Site N) (hx : X (x,2) = Y (x,2)) :
+    t * roomDist X Y 1 x ≤ (t+1) * roomDist X Y 1 (step x 2) +
+      4*t*(t+1)*(ribbonFace X x ⟨(1,2),by decide⟩ + ribbonFace Y x ⟨(1,2),by decide⟩ +
+        roomDist X Y 2 (step x 1)) := by
+  let a := X (x,1) * X (step x 1,2)
+  let b := X (x,2) * X (step x 2,1)
+  let c := Y (x,1) * X (step x 1,2)
+  let e := Y (x,2) * Y (step x 2,1)
+  let f := Y (x,1) * Y (step x 1,2)
+  let p : Plane := ⟨(1,2),by decide⟩
+  have hab : loss a b = ribbonFace X x p := room_face_self X x p
+  have hfe : loss f e = ribbonFace Y x p := room_face_self Y x p
+  have hcf : loss c f = roomDist X Y 2 (step x 1) := room_left ..
+  have hac : loss a c = roomDist X Y 1 x := by simp [a,c,roomDist,loss,mul_assoc]
+  have hbe : loss b e = roomDist X Y 1 (step x 2) := by
+    unfold b e
+    rw [hx,room_left]
+    rfl
+  have ha := loss_path (2*t+1) a e c
+  have hb := loss_path (2*t) e b a
+  have hc := loss_path 1 c f e
+  rw [loss_swap a e,loss_swap e c,hac] at ha
+  rw [loss_swap e b,loss_swap b a,hbe,hab] at hb
+  rw [hfe,hcf] at hc
+  apply le_of_mul_le_mul_left _ (show 0 < 2*t+1 by positivity)
+  linarith only [mul_le_mul_of_nonneg_left ha ht,
+    mul_le_mul_of_nonneg_left hb (show 0 ≤ t+1 by positivity),
+    mul_le_mul_of_nonneg_left hc (show 0 ≤ 2*t*(t+1)*(2*t+1) by positivity),
+    mul_nonneg (show 0 ≤ t*(t+1)*(2*t+1) by positivity) (room_face_nn X x p)]
+
+#print axioms room_turn
 #print axioms room_dist_nn
 #print axioms room_face_nn
 #print axioms room_left

@@ -1,4 +1,4 @@
-import Thermal.RoomSum
+import Thermal.RoomRail
 
 namespace GapChain.Thermal
 open Wilson MeasureTheory
@@ -40,7 +40,7 @@ theorem room_hit_sum (C : Rooms N ι k) (o : Fin (N 0)) (r d : ℕ) (b : ι)
   simp only [he,if_false,Finset.sum_const_zero]
   exact hn
 
-def roomPrice (k : ℕ) := (Fintype.card Plane:ℝ) * (1+4*roomFactor k)
+def roomPrice (k : ℕ) := (Fintype.card Plane:ℝ) * (1+4*roomAllowance k)
 
 theorem room_charge (h : roomAgree C o r d X Y) (b : ι) :
     (∑ i : Fin d, max (roomRise C o b (r+i.val) X Y) 0) ≤

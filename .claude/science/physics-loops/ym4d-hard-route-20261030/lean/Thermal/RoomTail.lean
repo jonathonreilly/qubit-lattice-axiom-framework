@@ -17,7 +17,7 @@ def roomToll (β w : ℝ) (k d : ℕ) (s : Plaquettes N) (X : Config N) :=
   Real.exp (-(d * roomRate k w)) + Real.exp (-(d:ℝ)) * scorePatch β (1/2) s X
 
 theorem room_price_nn (k : ℕ) : 0 ≤ roomPrice k := by
-  unfold roomPrice roomFactor
+  unfold roomPrice roomAllowance roomFactor
   positivity
 
 theorem room_tail {β w : ℝ} (hb : 0 < β) (h : roomAgree C o r d X Y)

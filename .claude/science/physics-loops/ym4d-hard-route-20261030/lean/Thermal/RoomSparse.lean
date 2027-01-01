@@ -22,9 +22,24 @@ theorem room_data_support (N : Sides) (k : ℕ) (o : Fin (N 0)) (r d : ℕ)
   unfold roomData at he
   split at he
   · rename_i h
-    exact ⟨Classical.byContradiction fun hn => room_dark hn h.2.2,h.1,h.2.1⟩
+    exact ⟨Classical.byContradiction fun hn => room_dark hn h.2.2.1,h.1,h.2.1⟩
   exact (he rfl).elim
 
+/-- Both endpoints are wall sites. Values are original link
+variables with no dependence on any omitted link. -/
+theorem room_data_raw (N : Sides) (k : ℕ) (o : Fin (N 0)) (r d : ℕ)
+    (U : Config N) (e : Link N) (he : roomData (roomGrid N k) o r d U e ≠ 1) :
+    roomData (roomGrid N k) o r d U e = U e ∧ stripKey e.1 ∈ roomWalls N k ∧
+      stripKey (step e.1 e.2) ∈ roomWalls N k ∧ r ≤ ribbonHeight o e.1 ∧ ribbonHeight o e.1 ≤ r+d := by
+  unfold roomData at he ⊢
+  split
+  · rename_i h
+    exact ⟨rfl,Classical.byContradiction fun hn => room_dark hn h.2.2.1,
+      Classical.byContradiction fun hn => room_dark hn h.2.2.2,h.1,h.2.1⟩
+  rename_i h
+  exact (he (if_neg h)).elim
+
+#print axioms room_data_raw
 #print axioms room_sparse
 #print axioms room_data_support
 end

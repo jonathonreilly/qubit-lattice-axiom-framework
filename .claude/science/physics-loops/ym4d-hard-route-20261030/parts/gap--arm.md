@@ -893,3 +893,27 @@ Next expose the continuum constants and pass to the physical
 energy projection. For the converse test whether a spectral
 gap and supported matched law ensure the finite test can pass
 despite the coefficient cost.
+
+## 06:57 UTC · An explicit interval in the original physical measure
+
+Finite inequalities pushed at 303d9f9cc. Under [Calibrated](../lean/oblique/ArmCalibration.lean),
+[interval and wilson](../lean/oblique/ArmInterval.lean) give
+E((0,2^(−s−2)))=0 together with SpectralGap E, for one
+[Test](../lean/oblique/ArmRecord.lean). No spectral support,
+alignment, extra infrared samples, limiting table match or
+energy input for p besides its intrinsic heat law in this
+implication. The error must bound the difference from p's
+continuum samples. The new finite part cannot check that
+difference without information about the physical theory.
+
+The calibration contains the actual averaged corners and
+thermal comparison. One can use B from UV, and
+
+    C = max((8 K Pulse.cost(P))² exp(1), rotationCost(P,A))
+
+given the inputs to of_bounds including LocalEstimate at K,
+the temperature bound, rotation and translations. Calibration
+exists for P=D+11 under the earlier ShortDistance assumptions.
+The proof does not compute these constants for Yang–Mills.
+Logs ArmRecord.9pnnovug, ArmCalibration.g592wnpz and
+ArmInterval.og32vcl5.

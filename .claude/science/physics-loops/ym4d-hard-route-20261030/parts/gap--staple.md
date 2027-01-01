@@ -51,3 +51,67 @@ machine preflight passed, model floor untested and ulimit
 unavailable. Lean 4.33.1 runs serially with a 7000 MB cap.
 Scratch and logs in /tmp/ym4d-staple.ORFnwJ. Vocabulary lint
 is unavailable in this sparse checkout.
+
+## 11:13 UTC · A way to remove the size of the conditioning set
+
+An integration by parts alone leaves the term in
+[upper_eq](../lean/oblique/WilsonShearRestriction.lean). The two
+opposed walls move in the same direction and the conditioning
+sets are not nested. Keep one wall fixed as a common conditioning
+set. First prove a bound on the remaining dependence with that
+wall held fixed. Test the mechanism for |β| ≤ 1/64000, where
+[spread](../lean/oblique/WilsonInfluence.lean) is available.
+The [earlier layer estimate](../lean/oblique/WilsonRelativeDecay.lean)
+uses odd tests and pays for the sites of a layer before applying
+the moment argument. Here the goal is a bound for arbitrary
+continuous tests with zero projection on the shared region,
+independent of all three region sizes. No monotonicity in β is
+assumed.
+
+For a function f control its pairing with h by the weighted
+sum of site oscillations of h. The question is whether such a
+bound for h on a region extends to every h when f reads that
+region. Minimize the cost at fixed pairing. The local updates
+should make the oscillations outside the region arbitrarily
+small. The shared region can have weight zero. Try alternating
+projections with this bound and remove the initial factor by
+[geometric_rate](../lean/oblique/WilsonMomentRate.lean).
+A literature search on the lattice Ward identities and the
+[Clay statement](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf)
+provided context only.
+
+## 11:19 UTC · Conditional estimate checked
+
+Write P_A for the Wilson conditional expectation on links based
+in A and Q for the Wilson squared L² norm. Let H be a subregion
+of both A and B. In any allowed depth let A outside H have
+depth ≤ a, and B outside H have depth ≥ b. For continuous f on A,
+
+    Q(P_B f) - Q(P_H f) ≤ 4^(-(b-a)₊) (Q(f) - Q(P_H f)).
+
+[conditional](../lean/oblique/StapleConditional.lean) assumes
+the continuous normalized trace bounded by one and |β| ≤ 1/64000
+in the existing finite Wilson model. There is no constant depending
+on the size of A, B, H or the lattice. The proof gives a weighted
+estimate for tests on the full field via
+[extend](../lean/oblique/StapleExtend.lean). At fixed pairing,
+choose tests with cost arbitrarily close to the infimum. The sum
+of oscillations off the region must tend to zero, by updating
+each such site. Zero weights are permitted on the shared region.
+[transfer](../lean/oblique/StaplePass.lean) propagates the
+estimate, [angle](../lean/oblique/StapleAngle.lean) removes its
+initial factor by powers of P_A P_B P_A, and
+[strip](../lean/oblique/StapleDistance.lean) constructs the weights.
+Subtract P_H f at the start. A direct comparison of two differently
+placed opposed pairs has distance zero if one includes both slabs.
+The next test is to condition first on a single wall.
+
+Lean logs under the scratch log directory, in dependency order,
+StapleFreeze.if47nige, StapleExtend.7lzolvfy, StaplePass.qfkhq2vx,
+StapleAngle.vwjvs_m3, StapleDistance.405v3e58 and
+StapleConditional.bxbo7he9. Each passed with zero warnings and
+reported only standard axioms. Earlier drafts failed on coercions and subtraction order (Freeze.7y2livya), infimum
+slack, strict positivity outside the region and a name collision
+(Extend.2qku7x1x and .6woccv5k), and lints or elaboration
+(Angle.0t5whsta and Distance.bqx68240). All logs have the Staple
+prefix. No continuum result follows yet.

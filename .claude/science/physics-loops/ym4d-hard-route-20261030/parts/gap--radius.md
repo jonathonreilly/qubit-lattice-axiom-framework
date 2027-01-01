@@ -1864,3 +1864,80 @@ normalization and normalized estimate on 16 cases with a
 floating point tolerance. All passed. Negative-β odd spin
 control gave a negative form. Memory check passed. The OS
 declined nice.
+
+## 19:48 UTC · Scope of the boundary test
+
+Pushed 323df5821. Log
+suite-SeamPrice-e7f4456047f4f324d49be6a67a61164f7c82b4a9.txt
+SHA-256 332786b837c977e5b5e23265ad7c5c71ae6de7f3b60407fdeedf64631d10ab86.
+Kernel replay passed on 13 modules with 44 reports.
+1364 cumulative sources and 3937 reports. Joint import
+passed on 174 modules and 483 signatures.
+
+Use the spatial faces at time zero based at the three
+origins or at one backward step from them. Select all seam
+coordinates with reflected origin within a forward step of
+this set. Overcounting costs only a fixed factor. In what
+follows Y denotes the sum of traces with positive sign, and
+the compensating weight is exp(−βY).
+
+## 19:53 UTC · One-link compensation
+
+Individual checks passed in RadiusPatch._gomlqg6,
+RadiusPatchCover.5nyktd25, RadiusPatchPrice.2banc3i9,
+RadiusPatchTouch.nb7_y12q, RadiusPatchAction.rbjycwfr,
+RadiusPatchKernel.axpeml5p. The test uses ≤240 faces and
+≤4800 marked slots. In [single_reduced](../lean/oblique/RadiusPatchKernel.lean),
+D exp(−β(Y+Tᵢ)) is invariant under arbitrary modification of
+the corresponding bottom link. This uses the period in both
+branches of the seam condition. Omitting it in single_unmarked
+failed at N=1 in RadiusPatchKernel.4g6jcvqp. The lower
+bound 4≤B applies throughout the combined argument.
+
+Simplify the planned subtraction. With E = D exp(−βY),
+multiply E fχ in the integral by 1−exp(−βTᵢ) one factor at
+a time. The extra term is odd under the center flip of link i.
+Only previous factors need to stay fixed. The same cubic
+leading term survives and the comparison E/W drops three
+terms.
+
+## 19:57 UTC · Exact subtraction
+
+Individual logs RadiusCenterFlip.p4lttetj,
+RadiusCenterSupport.x1zcook8, RadiusCenterRemoval.yqhn9uio,
+RadiusTripleCut.tjvwxhtj and RadiusFixedInsertion.lpujg4ie
+passed. [triple_cut](../lean/oblique/RadiusTripleCut.lean)
+gives ∫E fχ = ∫E fχ ∏ᵢ(1−exp(−βTᵢ)) for β≥0.
+The insertion is unchanged by fixing the seams and its
+integral under W is at most −Z/8192 at |β|≤10⁻⁸.
+Next quantify the O(β⁴) error. The mathlib bound Real.exp_bound
+applies at n=4 for |βY|≤1.
+
+Diagnostic centercheck.py SHA-256
+fd5a21cd8f637668cf3138c1cea66824c817a09e7777cd4b223e983535042c52,
+log centercheck.log. Used the edge walk from cloverloop.py.
+Recomputed 24471 retained face traces for each of the
+eight center choices on three backgrounds at side 8 with
+time-seam links set to one. Used e^β=5/4 so that the weights
+at these quaternion group points are rational. Conditioned on
+unit vertical and bottom traces at the identity choice and
+nonzero clover. All four successive sums agreed exactly in
+each case, with a common background factor removed. Removing
+the first vertical trace from the action gave zero as expected.
+The absolute-value control disagreed. This checks the
+subtraction on finite configurations only. Memory check
+passed. The OS declined nice.
+
+## 19:58 UTC · Batch correction
+
+The combined import exposed a collision of share in
+RadiusPatchAction. Log CancelLocal-ambiguous.log. Qualified
+LinkMirror.share and rebuilt the dependent chain. Passing
+logs RadiusPatchAction.3483mi8l, RadiusPatchKernel.sjpgy5fa,
+RadiusCenterFlip.whs6eukn, RadiusCenterSupport.uaclp30m,
+RadiusCenterRemoval.digeh30c, RadiusTripleCut.ecm8d_uj
+and RadiusFixedInsertion._0ebdb7h.
+
+The first retry correctly rejected a draft outside the
+staged set. Moved RadiusThreeDifferences.lean to scratch
+for the duration of this check.

@@ -244,3 +244,66 @@ and permits one small current reading in
 [window](../lean/oblique/WilsonPlaneEnvelope.lean).
 The condition is still open for the physical input. Next transfer
 the two signed readings to the Wilson lattice.
+
+## 04:47 UTC · Wilson comparison at two distances
+
+Pushed the conditional charge result as 4436db000.
+[Point](../lean/oblique/RecoveryPoint.lean) and
+[Pairs](../lean/oblique/RecoveryPairs.lean) passed, log suffixes
+yo8eybxq and 9uyrlj13. Fixed positivity of the sampling time, an
+unnecessary simplification and an unnecessary unfolding. Short
+tables for V give Grids for a Dirac probe. No physical momentum
+variable is needed in that test. On Aligned and Symmetric,
+
+    Rⱼ⁸ [Gₙ(2ʲ)−2⁶ᵐ Gₙ(2ʲ⁺ᵐ)] ≤ c Gₙ(1)
+
+at arbitrarily fine n gives F(j,m) ≤ c V(1). Zero V(1) is
+allowed because then all the late heats vanish. PairDips in
+the Wilson lattice thus suffices for Flat in the continuum.
+
+Try deriving the B identity from the rescaled mass-shell integral
+itself. With v=tE and s the squared mass, the s q and s² columns
+use t⁻⁴ s (v²−t²s)₊³ᐟ² and t⁻² s² (v²−t²s)₊¹ᐟ², respectively,
+against a common positive measure with the exponential absorbed.
+If this works, the same form in the scalar channel may reduce
+the signed test to adjacent doublings alone.
+
+## 04:51 UTC · Positive mass-shell measures and the adjacent test
+
+[Kernel](../lean/oblique/RecoveryKernel.lean),
+[Columns](../lean/oblique/RecoveryColumns.lean),
+[Deficit](../lean/oblique/RecoveryDeficit.lean),
+[Adjacent](../lean/oblique/RecoveryAdjacent.lean) and
+[Spectrum](../lean/oblique/RecoverySpectrum.lean) passed, log suffixes
+ptzz_vvd, 34skac43, kleruie5, ilhdqle4 and 9qifgd69. Fixed a
+square root limit at zero, a name collision, function subtraction,
+a division lemma, an implicit subgoal and a power rewrite.
+
+For each spin take a positive measure on (mass, scaled energy).
+Columns requires both rescaled integral formulas in the last entry
+and integrability for all t > 0. This includes a radial integral
+with the heat weight already in the measure. Lean differentiates
+x√x across zero. The derivative of the t⁴B integral on a
+neighborhood of t is dominated by 6t times the t/2 kernel of
+the other column. It follows that (t⁴B)′=−3t³C. The same
+representation shows that t⁴b, t²c and t²C are nonincreasing.
+
+Thus 4(D−6V)(2t) ≤ (D−6V)(t), so f(2t)−16 f(t) is nondecreasing.
+In particular F(j+1,1) ≤ 64 F(j,1), and F(j,m) ≤ 17ᵐ F(j,1).
+The theorem spectral_of_adjacent requires only the previous
+inequality at m=1, a uniform late bound and arbitrarily small
+upper bounds on a subsequence. The test at j is
+
+    Rⱼ⁸ [Gₙ(2ʲ)−64 Gₙ(2ʲ⁺¹)] ≤ c Gₙ(1).
+
+This conclusion about the translation PVM still requires a common
+theory, energy-momentum measure, unique vacuum, nontriviality,
+vacuum net and approximants with symmetry, translations and turns,
+the upper heat comparison against H, D ≥ 6, both column measures,
+V tables, alignment, reversal symmetry and the test. It supplies
+none of those physical data. Theorem spectral_of_pairs instead
+uses Radial and all fixed m. It does not need the column measures.
+
+Test the strength of the new inputs on the existing gapless
+control. In particular check whether even the two integral
+representations allow the critical power eight.

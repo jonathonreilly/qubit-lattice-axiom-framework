@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured radius-zsj4Ql
-lease_until: 2027-01-01T21:35Z
+lease_until: 2027-01-01T22:50Z
 
 # A pinned comparison in both directions
 
@@ -2397,3 +2397,143 @@ All 3402 comparisons passed, using 3 as an upper bound on
 e in the direction that strengthens the diagnostic. Both
 active and inactive clips. A check on the inequality in
 a toy model only. Lowering priority denied, job completed.
+
+## 20:48 UTC · Replay and many sites
+
+Pushed effab6243. Log
+suite-ClipDecay-157ef6718082f326c3dffabaf4d31060ddfdb46b.txt
+SHA-256 b18303745d8ee2f8018471649e63801ffc88004916ebba3cb3dd710bbcfd9910.
+Kernel replay passed for four modules with 14 reports.
+1438 cumulative sources, 4198 reports. Joint import passed
+for 248 modules with 744 signatures.
+
+A union bound on single-site tails does not control many
+bad sites on a connected set. Try a full chessboard
+inequality for arbitrary patterns along each axis. Use
+the moment for any list of slice labels minus the sum of
+the log moment per slice for each constant list. At a
+maximizer over lists, either reflection doubles a half
+while retaining the maximum. Thus any run of equal labels
+can be extended by shifting a reflected list, until a
+constant list attains the maximum. Apply this to the full
+energy of six plaquettes at each chosen origin. The aim
+is a cost per site, with no independence assumption.
+
+## 20:50 UTC · Maximum under reflection
+
+[fold_max](../lean/oblique/RadiusLabelFold.lean)
+uses only reflection positivity applied to a difference,
+after absorbing the penalty for each label into that
+cell's exponent. The integral for the original pattern
+is at most the arithmetic mean after copying the upper
+or lower half to the other. A maximizing pattern stays
+maximal after copying. Logs RadiusLabelHalves.k7n2s4lf,
+RadiusLabelMoment.7zpneoe4 and RadiusLabelFold.wx93uwed.
+
+## 20:53 UTC · A joint tail for arbitrary adjacent sites
+
+[label_bound](../lean/oblique/RadiusLabelMaximum.lean)
+follows by extending a constant run to half the period
+and reflecting. Each copied half then has the same label.
+One slice selection enters each label and the six face
+energies at an origin are charged together. Freezing four
+successive coordinates in [selected](../lean/oblique/RadiusSiteBound.lean)
+reduces to the pressure inequality. For every finite set
+S of sites in the even Wilson torus under the pressure
+condition, write A_S for the sum of the positive
+plaquette energies with origins in S. Then
+
+    E exp(β A_S / 32) ≤ exp(3500 |S|),
+    P(β A_S ≥ 32 (3500+r) |S|) ≤ exp(−r |S|).
+
+In particular the second bound applies if every one of
+these sites is above the local threshold. No separation,
+decoupling or change of boundary law is required.
+[SiteTail](../lean/oblique/RadiusSiteTail.lean). Logs
+RadiusLabelMaximum.2i24m6b3, RadiusSiteBill.xmsyay1d,
+RadiusSiteCell.depdk3f3, RadiusSitePattern.f2qujib_ and
+RadiusSiteBound.bnnou9kr, RadiusSiteTail.cq6lw1yc.
+
+## 20:55 UTC · Walks of high action
+
+Logs RadiusActionRoute.4xp_2d2u and RadiusLongRoutes.eupeg2_q.
+Encode a k-step nearest-neighbor walk from a fixed origin
+by its eight choices at each step. Even with loops,
+the probability there is such a walk visiting at least
+m distinct sites, with β times the average local action
+on those sites at least 32(3500+r), is at most
+exp(3k−rm) for r≥0. [hot_path](../lean/oblique/RadiusLongRoutes.lean)
+gives exp(−r(k+1)) at threshold 32(3503+r) for simple
+paths all of whose sites have high local action. To
+compare with the observable, bound the absolute product
+of two scaled shears restricted to this event.
+
+## 20:57 UTC · Price of deleting events
+
+[rare_product](../lean/oblique/RadiusRareSquare.lean)
+and [delete_event](../lean/oblique/RadiusRareShear.lean)
+pay at most (2(3500+u)²+8) exp(−u) for deleting any
+measurable event of probability ≤exp(−u) from the signed
+pair of X=(β/128) Shear.clover. Integrate the shifted
+square on the restricted measure first. These are
+unnormalized retained integrals. No assumption on the
+locations or dependence of the event. Logs
+RadiusRareSquare.bxt93pv8 and RadiusRareShear.3x34c53_.
+Compare to the scaled lag at time one, since the
+continuum normalization is not bounded here.
+
+## 21:01 UTC · Comparing to the physical reference
+
+Logs RadiusRareScale.kcm5vwlb, RadiusRareRoutes.rryt8znt,
+RadiusRareCompare.kx_2kw9_. For the actual scaled
+correlation s at the reference separation, assume
+exp(−u) ≤ s and event probability ≤ exp(−2u), u → ∞.
+The two normalized readings differ by at most
+(2(3500+2u)² + 8)exp(−u) uniformly in lattice distance.
+[kept_limit](../lean/oblique/RadiusRareCompare.lean)
+retains every fixed dyadic limit under Local and a
+positive continuum reading. [routes_negligible](../lean/oblique/RadiusRareRoutes.lean)
+works with u=k+1 for simple k-step paths anywhere at
+mean threshold β A ≥ 32·3506 per distinct site,
+provided N⁴ ≤ exp(k+1) in addition to the pressure
+and reference conditions. This union bound may be
+vacuous if k ≥ N⁴. No claim of an unconditional lower
+bound on s or of retained reflection positivity.
+
+## 21:02 UTC · Gap test on the retained fields
+
+[kept_iff](../lean/oblique/RadiusRareLag.lean) transfers
+the cofinal dyadic price both ways via equality of
+physical limits, allowing an increase of the constant by
+one. [gapless_paths](../lean/oblique/RadiusRarePhysical.lean)
+forces violation at all sufficiently large dyadic indices
+and then all sufficiently fine meshes for every constant,
+even after removing fields with any such long path.
+It requires the same physical hypotheses as the sparse
+test plus Visible L k. The converse uses spectral support.
+This leaves the price on the remaining configurations open.
+Logs RadiusRarePassage.wn7paktu, RadiusRareLag.uu_grgvy
+and RadiusRarePhysical.763txbxq.
+
+Independent check of the combinatorial inequality only.
+Exact matrix products for every three-label string,
+periods 2,4,6,8, gave no failures among 7380 cases with
+symmetric positive-entry integer matrices that need not
+be positive semidefinite. Replacing two by a nonsymmetric
+matrix and its transpose gave 6,78,726,6558 violations
+respectively. Scratch labelcheck.py SHA256
+e17553e4fd400017375fdb877f9027cd69f6c3776d115271344a14cd03fc94c8,
+log/labelcheck.log. Priority adjustment denied, memory
+guard and numeric lock used. This does not test Wilson
+matching or construct a physical theory.
+
+## 21:03 UTC · Combined check
+
+The first combined build failed where the simplifier
+elaborated slide differently. See log/HotPathBatch.failed1.log
+and suite-HotPath-4696f979ab654b20492dd9d8e48322bba16856bb.txt.
+Apply translation invariance directly. The changed file and
+its dependents passed individually. New log suffixes for
+RareShear through RarePhysical in dependency order
+2cng5165, 27z3sxbe, __ybn882, heoukjjf, 17iznymn,
+04bqvd_6, iie97fwu.

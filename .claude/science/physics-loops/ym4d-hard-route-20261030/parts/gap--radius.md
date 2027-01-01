@@ -2088,3 +2088,134 @@ The previous β^16 result remains stronger near zero. This
 covers the region of the existing flat theorem. It gives
 no upper bound on the physical correlation length as β
 increases. The large-β regime and construction remain open.
+
+## 20:15 UTC · Verification of the improved sign and witness
+
+Pushed 5d72e5691. Log
+suite-UniformThird-7d001df63e75171bfb542f3e41bc7cfccaa1ad6a.txt
+SHA-256 66b9b21d7004c960d0cc85645bcaf60e9ee4170e6cc2b81123e0420069819018.
+Kernel replay passed on 15 modules with 51 reports.
+1399 cumulative sources and 4057 reports. Joint import
+passed on 209 modules and 603 signatures.
+
+## 20:19 UTC · Large β and the actual Wilson pressure
+
+The local change estimate against product Haar uses an
+expensive density ratio over a whole spatial slice. The
+[earlier large-β estimate](../lean/oblique/WilsonTimeWeakSU.lean)
+has a log β loss even for a single expectation.
+[FacePrice](../lean/heat/FacePrice.lean) gives the entropy
+comparison but explicitly leaves the chain and gauge
+integrations open. Try to close those in Lean, starting
+with SU(2) and the original periodic lattice.
+
+Write w_b(g)=exp(−b(1−τ(g))), I(b)=∫w_b against normalized
+Haar, V=N⁴ and F=N⁴−N³. Try to bound b times the weighted
+mean of 1−τ by an absolute constant via six left translations
+through angle of order 1/√b, using Response.linear. Then
+I(2b)≥exp(−C) I(b) by the tangent inequality. Use a random
+gauge, with an extra product of w on the F time links except
+the closing links, to get
+
+    Z(β) I(kβ)^F ≥ I(2kβ)^(4V).
+
+Indeed the action is bounded by k times the sum of link
+energies for a fixed k. After a gauge change the auxiliary
+integrals are triangular on the open time lines. For the
+upper bound retain the 3F time faces away from the closing
+links. A second triangular integration should give
+Z(β/2) ≤ I(β/2)^(3F). Thus log(Z(β/2)/Z(β)) ≤ C'V for
+0≤β≤2^N. This would control the mean action without a log
+loss. It would not in itself control the relative physical
+decay. No input from unproved tree or chain estimates.
+
+## 20:21 UTC · Uniform scalar bound
+
+Individual logs RadiusOneWeight.l6sxx8l0,
+RadiusPressureSpin.0xn_wonw, RadiusPressurePoint.qfn8ezca
+and RadiusPressureDoubling._u47p2_p. For b≥1, take the
+Step with x=1−1/(2b). The two opposite rotations for
+each imaginary axis bound b·coord²·w_b by 16 times
+the sum of the two rotated weights. The central rotation
+pays for the negative half of the scalar trace. Integrating
+by Haar invariance gives b∫(1−τ)w_b ≤97 I(b), also
+immediate when b≤1. [double_I](../lean/oblique/RadiusPressureDoubling.lean)
+then gives I(b) ≤ exp(97) I(2b) by the supporting tangent.
+
+Use the fourth coordinate for the open chains so that
+all three time plaquettes start with the positive spatial
+link. Integrate the earliest remaining origin by left
+rotation of that link. The gauge integrals have the
+same triangular order with the source gauge as variable.
+
+## 20:25 UTC · Open time integration
+
+RadiusPressurePowers.fjfrd82g, RadiusOriginAverage.v636l14p,
+RadiusTriangular.bq5uqnsn and RadiusOpenChains.90_j_73k pass.
+The scalar bound iterates in dyadic steps. The field
+integral of a product indexed by links is I(β) raised to
+their count if at each earliest remaining link, left
+translation acts just on its own factor by a left
+translation. There are exactly F=N⁴−N³ nonclosing time
+links and 3F spatial links at the same origins. The
+next check is that actual plaquettes satisfy this rule.
+
+## 20:26 UTC · The closing links
+
+[upper_chain](../lean/oblique/RadiusTimeUpper.lean) proves
+Z(β) ≤ I(β)^(3F) for nonnegative coupling. Embed the
+retained plaquettes into the face sum, bound the weight
+and integrate. [gauge_integral](../lean/oblique/RadiusGaugeChain.lean)
+integrates the product on the nonclosing time links of a
+gauge transform at fixed field. It gives exactly I(β)^F.
+Logs RadiusTimeProduct.ckquco9o, RadiusTimeUpper.kjrnr6rk
+and RadiusGaugeChain.fp7iythz. The last proof needed
+explicit unfolding of the changed field for simplification.
+
+## 20:28 UTC · A link comparison at all side lengths
+
+[defect_four](../lean/oblique/RadiusLinkTriangle.lean)
+compares the plaquette energy with four times the sum of
+its four link defects via the squared chord identity.
+Enlarging the face sum to every ordered pair of axes and
+using translation for each shifted corner gives
+[action_links](../lean/oblique/RadiusLinkCount.lean) with
+k=64. This proof never requires four distinct links.
+Logs RadiusLinkTriangle.v_gisybj and RadiusLinkCount._nvjzjvr.
+Use 128β, so the scalar comparison relative to β/2
+costs eight doublings.
+
+## 20:30 UTC · Uniform one-face estimate on the SU(2) torus
+
+[lower_chain](../lean/oblique/RadiusGaugeLower.lean)
+proves I(128β)^(4N⁴) ≤ Z(β) I(64β)^F via Fubini,
+gauge invariance and the link comparison. For β≥0,
+β/2≤2^n, [log_ratio](../lean/oblique/RadiusGaugeRatio.lean)
+bounds log(Z(β/2)/Z(β)) by
+3104 N⁴ + (8 + 388 n) N³. At n=N this is at most
+3500 N⁴. The entropy inequality in FacePrice gives
+[β E S ≤ 7000 N⁴](../lean/oblique/RadiusGaugeMean.lean).
+By translation, [GaugeLocal](../lean/oblique/RadiusGaugeLocal.lean)
+gives β times the expectation of each plaquette energy,
+of the absolute clover and the absolute value of the
+pair expectation at any separation bounded by 7000,
+28000, 112000 respectively. No logarithmic dependence
+on β in that window. The constants have large slack.
+This does not give any decay with separation.
+
+Logs RadiusGaugeAll.gwpargto, RadiusGaugeLower.fc5hg7_u,
+RadiusGaugeRatio.cm8lgjvk, RadiusGaugeMean.ebfpw3m9 and
+RadiusGaugeLocal.mco1o3pe. Fixed a definitional equality
+rewrite, an inference timeout and name shadowing in drafts.
+
+Separate finite diagnostic chaincheck.py
+SHA-256 9abbd10a291db3dbcc779cb1f2c4ba105e261af8f987f07f12e0e6913141c49f.
+Logs chaincheck-preflight.log, chaincheck-lock.log and
+chaincheck.log. With Q8 links, fixed transverse data and
+1 to 4 time sites, enumerating either open map gives eight
+preimages per tuple. With identity time links and all four
+steps retained the count is 512 possible tuples out of 4096,
+a counterexample to simply extending the integration rule.
+Direct polar quadrature at seven couplings through 100000
+gave log doubling costs from 0 to 1.040 rounded up. Checks
+only. The OS denied lowering priority, the job completed.

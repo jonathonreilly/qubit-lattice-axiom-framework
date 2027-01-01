@@ -841,3 +841,30 @@ each feasible vertex. For integer v = 0,…,15 and d = 0,…,160,
 2,576 pairs, 1,856 feasible, no discrepancy in feasibility or
 the two extrema. Scratch faces.py, log/faces.txt. This checks
 only the numerical coefficients.
+
+## 03:22 UTC · The ordered bracket
+
+[JetMap](../lean/oblique/PrepareJetMap.lean),
+[TorqueMap](../lean/oblique/PrepareTorqueMap.lean) and
+[Turning](../lean/oblique/PrepareTurning.lean) passed with nine
+clean reports, log suffixes n0jp31jp, qfsbh8pn and _asmotqo.
+Corrected the scalar induction for the bounded linear map and the
+completeness parameters. Directly unifying the two expressions
+for the bracket at order 2D+24 hit the recursion limit. Proved
+their identity for arbitrary order before specialization, with
+the checker settings unchanged.
+
+The map M of triples need only be complex linear and continuous,
+commute with all simultaneous compressions and have the stated
+norm bound. Its application to a coherent family produces a
+coherent Layer. Each time average acts by a bounded linear map
+on operators by integrating translates and using the norm bound.
+At fixed energy the expression with two entries is separately
+continuous and preserves midpoints in each entry. Fixing the first,
+pass to the limit of the second via Averaged.linear. Apply that
+lemma again, with the second now fixed. This proves Averaged.twice.
+The point entry uses the same lemma once. Thus the stipulated
+bracket limit is the bracket of the actual limiting field.
+This conclusion depends on the ordered two-index hypothesis.
+Neither a claim about the diagonal product nor one about a
+physically realized rotation follows from the upper estimate.

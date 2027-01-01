@@ -84,6 +84,9 @@ ORDER = (
     "TurnFit", "WindingTail", "TurnWindow", "LocalFloor",
     "PatchJet", "PatchKernel", "PatchMean", "PatchLayer", "PatchAxes", "PatchSlice",
     "TrimOrder", "TrimSquare", "TrimPatch", "TrimSum",
+    "PatchOrder", "ReflectPair", "ReflectWord", "ReflectIndex", "ReflectPath",
+    "ReflectWeights", "ReflectWilson", "MaskLayers", "MaskErase",
+    "MaskPermute", "MaskMoment", "RestrictedWilson", "RestrictedRatio",
 )
 
 

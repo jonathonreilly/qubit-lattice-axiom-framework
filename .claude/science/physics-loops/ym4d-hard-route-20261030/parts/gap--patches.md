@@ -127,3 +127,39 @@ word maximizes the integral with the fewest marked plaquettes,
 a cut through any mark should contradict minimality. The extra
 issue is operator order for a full layer. Merely multiplying
 positive kernels in time need not preserve positivity.
+
+14:36 UTC. Pushed the two-prefix comparison at fb6085afb4 after
+a whitespace fix. Lean attempts/cone6.log checks the Gram order,
+reflection, finite maximum and period-two-inclusive temporal result.
+Developing a generalization with a separate continuous weight per
+slice. Spatial plaquettes would then be reflected with their slices.
+The maximization only needs the location of temporal marks to be
+penalized. Copying spatial weights cannot introduce any previously
+removed direction. Development failures so far were name clashes,
+unused section variables, dependent index simplification, a sum
+over a reversed half and beta reduction under the integral.
+
+14:47 UTC. Generalized reflection to arbitrary spatial weights and
+removed one marked direction per application, with previous directions
+kept clear. [MaskMoment](../lean/Thermal/MaskMoment.lean) now controls
+any subset of geometric plaquettes. The condition is two or more
+sites and even length on at least one axis of each plane. A global
+condition of this form allows one odd period. The ratio boxes use
+length 2n on each spatial axis. This proves the common-u bound of
+[the written result](../library/gap-wpar-fable.md#31-setting-and-statement)
+on a larger class of periods. The proof first differentiates in Gram
+order and then reflects gauge-averaged kernels. It does not require
+the two crossing link sets to form a forest.
+
+The auxiliary query after weight6 failed on an unknown library name.
+The proofs through wilson_joint_moment checked there. Attempts/region2
+then checked those proofs together with the general restricted ratio
+test, exit 0. Replaced two deprecated names for replay. Earlier
+failures included an if with a dependent decision procedure, an
+implicit shape parameter and rewriting inside an applied lambda.
+
+Next make the restricted domain explicit. For each size m count
+plaquette sets reached by a walk with 2m steps. There are at most
+48 n^4 choices for the first face in the ratio box. Exponential
+budgets in m should then give one bound simultaneous over all such
+sets. Aim to leave only a comparison of integrals on this region.

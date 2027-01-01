@@ -3053,3 +3053,85 @@ The issue for normalized averages is the ratio
 this directly in the smeared separated upper bound
 via temporal comparison for each pair of spatial
 translates.
+
+## 21:59 UTC · Four-dimensional replay
+
+Pushed e55e7f7cc. Kernel replay passed, 19 new modules,
+58 reports, 1518 cumulative and 4436 reports. All
+328 session modules import jointly with 982 signatures.
+Log suite-PinField-6dae4e35fba8cf15fdb85aeb7593b44b268880f5.txt,
+SHA-256 06f322f1e0bc720145ca3db6a8255e10f2ea3ff34dde3737fe607e92c971210d.
+
+## 22:01 UTC · At every coupling
+
+[between](../lean/oblique/RadiusContactSpatial.lean)
+and [small_mean](../lean/oblique/RadiusContactAverage.lean)
+extend the small-β comparison to arbitrary relative
+spatial displacements and positive averages. This gives
+t⁴ max(1,β)² times the absolute raw positive-time
+reading of Smear.spatial at most 64000² · 5374781568,
+using WilsonShearProduct.pair_bound at larger β.
+Under Smear.Match with positive shell V at one positive
+time, [divergence](../lean/oblique/RadiusContactEscape.lean)
+gives a⁴ Z² β²/max(1,β)² → +∞. The factor β² matters
+near zero. This uses Smear.Match, which involves the
+whole family of spatially averaged readings. It is
+different from the earlier local raw matching premise.
+Logs RadiusContactSpatial.v9ru_0rx, RadiusContactAverage._zhsymqh
+(spatial name collision), .arqo_95k,
+RadiusContactUniform.tftf4j2k, RadiusContactEscape.gaciwsan.
+
+## 22:03 UTC · Conditional consequence for spacetime smearing
+
+[smeared_escape](../lean/oblique/RadiusContactDiverges.lean)
+now gives ordinary variance → +∞ for Zβ times any
+signed clover sum with ∑ |c| ≥ m on some set of
+physical volume ≤ M, for fixed positive m and M,
+eventually. The set can move with n. Conversely any
+sequence with bounded variance has absolute weights
+tending to zero on every such sequence of sets.
+Assumptions are Smear.Match and a nonzero shell reading
+at a positive time. This is a restriction on an
+unsubtracted Euclidean second moment. It does not
+control the spectrum at separated times. In particular
+divergent variance by itself does not imply failure of
+tightness. Lean logs RadiusContactVolume.w9a8oo_g and
+RadiusContactDiverges.pwtyj8jo.
+
+Independent algebraic control in contactscale.py,
+SHA-256 f81443b2071bcdd5d5374621d1af3971c945ad7345d9a43252c03f492eb780c3.
+50 cases, signed product weights or uniform boxes
+on sides 2 through 6 and five couplings each, using
+identity plus the discrete time Laplacian as model
+covariance. The raw matrix calculation agrees exactly
+with the first-difference sum and the predicted lower
+bound. Expanding volume can erase the divergence in
+five controls. In four others dropping β from the
+normalization changes a vanishing quantity into a
+diverging one. No claim of a continuum match for
+these models. Logs contactscale-preflight.log,
+contactscale-lock.log, contactscale.log. Nice denied
+the priority change. Memory guard passed.
+
+## 22:04 UTC · Compatibility and a probability test
+
+The combined ContactLoad check failed on an ambiguous
+slide in RadiusContactSpatial, despite the individual
+build. Log contact-first-batch.log. Qualified the two
+Columns operations and rebuilt this source and its five
+consumers. Logs in order .hlbam3bs, .kg2obn5e, .e0gartsc,
+.5hq8to_s, .r07h2uji, .qddksquy.
+
+New target. Suppose the sum F lies within r of a
+constant b except on probability < 1/(2·10¹¹). Each
+individual weight must be small by Pin.probability.
+Test the sum of single-site residuals against F−b
+clipped at twice r. Subtracting the clipped prediction
+changes no pairing. Monotonicity makes the pointwise
+product nonnegative. Whenever F is in the central
+interval and a residual is large in the two-link
+test, a definite product survives. Bound the norm
+of the sum of residuals by the overlap inequality
+and the number of clovers touching each site. This
+could give failure of tightness even after deterministic
+recentering, without a fourth moment assumption.

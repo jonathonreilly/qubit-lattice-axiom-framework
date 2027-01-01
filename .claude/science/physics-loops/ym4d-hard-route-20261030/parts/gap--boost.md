@@ -536,3 +536,33 @@ three standard axioms. Log suffixes in order mlhlle_9, xnesd_io,
 nfhtfvrc, mfdargiv, c4o1bi6s, w58ffiut and s8487wa1. Initial
 drafts needed an explicit division equality, nonnegativity in two
 estimates, cleanup of unused binders and parentheses on a power.
+
+## 00:46 UTC · Existence of the vacuum heat from point growth
+
+[HeatStep](../lean/oblique/ChargeHeatStep.lean) proves that passing
+from a cutoff a to b ≥ a adds between zero and
+exp(−ta) ‖F_i(b)Ω‖² to the finite heat integral.
+[HeatPrice](../lean/oblique/ChargeHeatPrice.lean) and
+[HeatSeries](../lean/oblique/ChargeHeatSeries.lean) take k = 2D+1,
+cutoffs a_n = 2·2^n k/t and B = V²(1+4k)^(2D), for the initial
+polynomial bound V(1+v)^D. With 0 < t ≤ 1, the heat multiplied
+by t^(2D) is at most B initially and each increment is at most
+B/2^n. Thus the bound at every finite cutoff is 3B.
+For t > 1 compare with the heat at time one.
+
+[Isotropy](../lean/oblique/ChargeIsotropy.lean) identifies the three
+heat functions if the three vacuum norms are equal at each positive
+energy cutoff. Strong convergence as the cutoff decreases to zero
+retains a possible atom there. [Thermal](../lean/oblique/ChargeThermal.lean)
+constructs the common finite heat by a monotone limit, with the UV
+bound. [Polynomial](../lean/oblique/ChargePolynomial.lean) proves
+spectral_of_point_corners without an input heat function or separate
+UV estimate. This still needs polynomial corners, isotropy,
+LocalEstimate, the weak rotation and local translation implementations,
+the physical identification with the Euclidean curl, a unique vacuum
+and nontrivial excitation, Grids, alignment and Thin.
+
+All six modules passed with 19 reports using the same three axioms.
+Log suffixes x632ijmb, _x37kct4, 79hlth5i, fnyagsm_, x32dpamp
+and dzd8zuup. Corrected a spectral product direction, two set
+membership conversions, a filter expression and linter warnings.

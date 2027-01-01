@@ -489,6 +489,76 @@ Check.log SHA-256
 `200d6713568643ced4e55196f6c42fa6fbe1ddbaf03e2c68e8e6e4de9486f5bf`.
 No proposed winding estimate entered this build.
 
+10:48 UTC. P2 needed one reassociation under scalar
+multiplication. P3 checked the simultaneous construction of
+dyadic roots with m²(1 − halfTrace g) ≤ 2, the factorization
+of every SU(2) element into two elements of nonnegative trace,
+and the cancellation in a pair of rotations. P4 checked the
+time plaquettes. The spatial sum needed an unfold and explicit
+distribution over a sum. P5 tests both costs and averaging
+the midpoint inequality through the gauge integral.
+
+10:51 UTC. P5 elaborated the two actions. P6 passed
+23 reports including the gauge integral, convolution in time
+and marginalization over every disjoint prefix. P7 found two
+coordinate rewrites and a timeout in matching the gauge action.
+P8 passed the corrected axis argument, including the gauge
+value at the neighbor reached through the periodic seam.
+Trying to transfer the midpoint bound to one winding loop
+while freezing the other two.
+
+10:55 UTC. P9 checked the gauge move and failed on
+a filter normal form. P10 passed with peak_mid, axis_price
+and top_peak. The one-loop bound is 36β/m in log amplitude.
+P11 accepted the three-step telescoping argument and failed
+on the final arithmetic with a division. Replaced linarith by
+a ring identity there. Q1 checked transposition of the squared
+error array, with one base case of concatenation left. Testing
+a quadratic estimate for the entire remainder using a product
+weight and the entropy chain identity.
+
+10:56 UTC. Q2 passed with the corrected reversal and
+concatenation results. The quadratic cost from any terminal
+list is at most 32 H² times the mass if the final log amplitude
+has range at most H ≤ 1/4. Transposition handles the other end,
+so the total is at most 64 H² times the mass. The proposed
+application sets H = 108β/m. An escaped newline in the setup
+script left the new modules out of the first All15 order check.
+It stopped before Lean. Corrected the order and started All15
+with the finite bound and its application to the scalar test.
+
+10:58 UTC. Independently checked the Wilson layer and
+the orientation of the accumulated rotation using exact rational
+quaternions in check_axes.py. On 27 tori with sides in {3,4,5},
+check_axes.log gives 243 axis segments, 729 comparisons of
+the action bound with random, normalized and unit initial links,
+and 1,458 comparisons of normalized top variables against
+explicit ordered loop products. The test allows all shorter
+integer lengths. The dyadic constraint enters in the root
+construction. Testing whether the winding contribution tends
+to zero uniformly above any positive physical time, using the
+calibration in FixedObservableWitnesses.
+
+10:59 UTC. Two tentative module names for the next
+calibration argument collided with WindingScale and LocalLimit
+in the isolated worktree. The dependency scan exposed the
+cycle. Renamed the drafts TurnFit and TurnWindow and restored
+the originals from the index after checking it against HEAD.
+git diff --exit-code verified both paths. All15 was assembled
+earlier, including both originals, and matches the 314 staged
+modules. The follow-up modules are outside that replay.
+
+11:02 UTC. All15 passed with the winding estimate and
+the local test. All 1,299 axiom reports in order, 79 inherited
+warnings, no errors or additional axioms. The indexed 314
+Thermal modules match the replay. See the
+[argument and independent entropy calculation](../lean/Thermal/Turns.md).
+Check.lean SHA-256
+`c47853bd6377596582d68e19e9129dc0757cf8ed5dfef104b35a61e18fc45be2`.
+Check.log SHA-256
+`aca31f8b230c5e969036fd5fbcd81edbd7c421905ee929c009f3c2a66d66b8c3`.
+All16 tests the extension to fixed physical windows.
+
 ## Handoff
 
 **The Yang–Mills mass gap is open here.** The calibrated limit
@@ -546,6 +616,20 @@ The moments concern single links. They do not bound the mixed
 response of the marginal amplitude. Proving a summable estimate
 on that response at large β remains the central missing step of
 this approach.
+
+**Local version.** For n ≥ 55296βⱼ the [winding estimate](../lean/Thermal/Turns.md)
+bounds the entire contribution from pairs involving the
+last three positions by Z/4096. Use the face order on both
+boundaries. It suffices to show that
+
+    S_local / Z ≤ 1/2800
+
+on the remaining (16n³−2)² pairs under the same physical time
+constraint. The corresponding [one-copy estimate](../lean/Thermal/LocalResponse.lean)
+uses σ = β on all these positions and 1/11200 in place of
+1/5600. There is no independence assumption about the winding
+variables in the local terms. They are part of the conditioning
+data. Both local upper estimates are open.
 
 **Scope.** A scalar result would still leave the common vacuum
 and joint fields, their short-distance identification including

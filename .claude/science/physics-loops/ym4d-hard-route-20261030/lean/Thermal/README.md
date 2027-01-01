@@ -943,6 +943,13 @@ bounds the second moment of $\beta$ times the loss of any
 plaquette by $32\exp(2)$ on four-tori with all sides at least
 two. See [the proof and the remaining estimate](Marked.md).
 
+[Rotating a straight segment](Turns.md) bounds the entire
+contribution of pairs involving the last three positions by
+$64(108\beta/m)^2 Z$ for dyadic $m$ shorter than each side,
+provided $108\beta/m\le1/4$. On the standard cube, the remaining
+[sufficient test](LocalGap.lean) involves only pairs for which
+a unit plaquette is visible at both ends.
+
 ### Information at two time separations
 
 Fix a spatial box $B$ with all sides at least three and $\beta>0$.

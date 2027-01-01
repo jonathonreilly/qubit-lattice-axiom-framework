@@ -164,3 +164,8 @@ $\log(2)/T$ and unique vacuum uses the existing construction
 inputs. **The bound on the sum is open.** The single-plaquette
 moment is uniform even as $\beta\to\infty$, but it supplies
 neither $c_{fe}$ nor $w_{fe}$.
+
+The [winding estimate](Turns.md) gives a second version of this
+test with the budget $1/11200$ applied only to pairs of links
+with visible plaquette detours. It controls all the omitted
+terms in the squared amplitude test together.

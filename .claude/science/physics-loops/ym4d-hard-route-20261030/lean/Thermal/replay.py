@@ -76,6 +76,11 @@ ORDER = (
     "MarkedCycle", "MarkedTrace", "MarkedGauge", "FourthShift", "MarkedLink",
     "MarkedLoss", "MarkedLayer", "MarkedTime", "MarkedMove", "MarkedSpace",
     "MarkedPair", "MarkedSlice", "SpatialSecond", "LocalScale", "ResponseBound", "ResponseGap",
+    "LineAngle", "LineRoot", "DyadicTurn", "TwoTurns", "TurnAction",
+    "TurnFace", "TurnCost", "TurnMean", "TurnKernel", "TurnHidden",
+    "TurnAxis", "TurnFrame", "TurnTop", "TurnPrefix", "TurnMove",
+    "TurnPeak", "TurnRange", "SquareSwapEnds", "SpreadCost", "SpreadSum",
+    "WindingSum", "LocalResponse", "LocalGap",
 )
 
 

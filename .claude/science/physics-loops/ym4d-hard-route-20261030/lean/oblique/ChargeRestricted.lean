@@ -39,7 +39,7 @@ theorem vacuum_exclusion (hm : 0 < M)
   intro u hu d
   apply window_exclude hE (I.W u hu) hu d
   intro n y hy
-  refine local_corner hE hm d.le (I.locality u hu n) ?_ hy
+  refine local_corner hE hm hu.le d.le (I.locality u hu n) ?_ hy
   obtain ⟨f,_,g⟩ := I.smear u hu n
   rw [g M (by linarith)]
   simp [z]

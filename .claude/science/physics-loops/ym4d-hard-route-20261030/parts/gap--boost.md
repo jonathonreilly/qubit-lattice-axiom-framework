@@ -380,3 +380,47 @@ and moved the stale new object out of the build path. All 29 affected
 modules rebuilt in dependency order without warnings. See
 /tmp/ym4d-charge.WBFPRX/log/rename.log for the replacement receipts.
 Added an explicit unique-name assertion to the verification script.
+
+## 00:33 UTC · Regularity removed from the transfer theorem
+
+A stronger result supersedes the earlier LocalColumn premise.
+[Limits](../lean/oblique/ChargeLimits.lean),
+[Derivative](../lean/oblique/ChargeDerivative.lean) and
+[Moving](../lean/oblique/ChargeMoving.lean) take strong derivatives
+for spectral multipliers with bounded difference quotients. For the
+hyperbolic phase the exponent's difference quotient has norm at most
+82 s |p₀|, from the two reciprocals in the wide annulus.
+[Phase](../lean/oblique/ChargePhase.lean),
+[Dressed](../lean/oblique/ChargeDressed.lean) and
+[Domain](../lean/oblique/ChargeDomain.lean) give differentiability
+on each half for vectors with a resolvent factor 1/(1+|p₀|).
+The low bra multiplier already has a finite energy cutoff.
+
+That domain condition can itself be removed. In
+[Approx](../lean/oblique/ChargeApprox.lean) and
+[Regular](../lean/oblique/ChargeRegular.lean), replace each vacuum
+image separately by its spectral projection through energy r.
+The projections converge strongly and both matrix elements
+converge uniformly on their respective halves. They are thus
+continuous up to the seam and analytic in the interior. Locality
+is applied **after** these limits. There is no requirement that
+spectrally truncated operators be local.
+
+[Rectangle](../lean/oblique/ChargeRectangle.lean) and
+[Morera](../lean/oblique/ChargeMorera.lean) split any crossing
+rectangle at the real axis. The common edges cancel, so the
+continuous joined function is holomorphic on the wide annulus.
+Revised [Local](../lean/oblique/ChargeLocal.lean) now requires only
+the density of AΩ with the explicit real LocalPair identity and a
+nonnegative input cutoff. For this step alone, Q and A are bounded
+operators, and the only additional spectral input is P_M QΩ = 0.
+The application to the mass gap still needs the implementing charges
+and the earlier physical data.
+
+Ten new modules passed with 26 reports. Final suffixes in order
+Limits ws1kclr4, Derivative wzn1q7mb, Moving fcqlohj4, Phase gbd_g8vs,
+Dressed dfm0i5n0, Domain mprmj9gx, Approx nf77fbez, Regular facbgzg3,
+Rectangle 8yleejbj and Morera 6p6rs_h5. Rebuilt Local 4r3hanrn,
+Restricted g0vpkbw9 and Criterion m70fsou_. Initial drafts needed an
+instance equality, an intermediate algebraic equality and more explicit
+membership and indicator arguments.

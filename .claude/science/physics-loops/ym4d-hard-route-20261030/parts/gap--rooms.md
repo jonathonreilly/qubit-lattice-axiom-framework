@@ -107,3 +107,38 @@ bounded by the corresponding difference for the two projections
 plus 8 times the number of blocks times exp(−d roomRate). This holds
 for every β > 0. Next instantiate cubes and transfer a bounded
 witness for the thermal sum.
+
+21:22 UTC. Run i needed an explicit application of pin_law.
+Run j accepted room_independent, room_overlap_identity, room_thermal
+and room_pass. Combined source
+09858dbe77b19e3775db08ac183bc28a393eb148e0857467d2a39b7352549952,
+runs/j.log b95f999dca54ee111ef44d2f3a288a9814fd9da3ee777bf31181635321030fc1.
+1934 axiom reports checked. For the specific test k/(k+p) of the two
+slices, with p² the product law times the common mass, write B for
+its excess over independent draws. Then sqrt(1+s_n)(1−B) ≤ 1.
+At 0 < u ≤ 1, B ≤ u/100 gives P_n ≤ log(1+84u/1765).
+This requires neither approximation by separated functions nor a
+bound on their number. Trying blocks of side k+1 with incomplete
+last blocks and free links at sites strictly inside.
+
+21:26 UTC. Run k corrected modular arithmetic at wraparound.
+Run l verified the bound through room_cost_small. The partition is
+into intervals of side k+1 in each spatial coordinate, allowing short
+last intervals. Each block meets at most 4d(k+1)³ sites of a band for
+d > 0. Treat all plaquettes at those sites as the patch. The number of
+block labels in the upper bound is overcounted by using every spatial
+site. Run m needed the explicit value of k in the spectral step.
+Run n, job 1798838722-54725, passed su2_room_limit and all 1951 reports.
+Source 512cb9bba97c7bf1484b6b277a11f42449d3ace7e95f96e1d3f3ff7be0d779f8,
+runs/n.log 3351a7cd0edaab771d17c466b49c64a8f2451e23dbcb74fee752f9c1bf30c85e.
+
+For each fixed block size, the minimum band thickness ceil(16β/rate)
+has vanishing physical size. For any k and any thicker band the error
+goes to zero uniformly at bounded physical size. For some D > 0, each
+T > 0 and each fixed k, all sufficiently late cutoffs have a placement
+separated by at least T/8 where the projected bounded statistic has
+excess above exp(−DT)/200. An upper estimate strictly below 1/200
+at some fixed T for infinitely many cutoffs in allowed boxes would
+give a scalar gap of log(2)/T. No estimate like this yet. Next
+eliminate all internal axial links from the statistic by transporting
+along their lines. The wall links then include axial products.

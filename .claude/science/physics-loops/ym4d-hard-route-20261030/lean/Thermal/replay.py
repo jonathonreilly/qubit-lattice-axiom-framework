@@ -119,7 +119,10 @@ ORDER = (
     "RoomTest", "RoomPair", "RoomBound", "RoomCut",
     "RoomFace", "RoomRise", "RoomSwitch", "RoomPath",
     "RoomEnergy", "RoomSum", "RoomCharge", "RoomTail",
-    "RoomReverse", "RoomMove", "RoomTwo",
+    "RoomReverse", "RoomMove", "RoomTwo", "RoomLaw",
+    "RoomAffinity", "RoomPass", "RoomGrid", "RoomSize",
+    "RoomCube", "RoomDepth", "RoomPhysical", "RoomFloor",
+    "RoomLimit",
 )
 
 

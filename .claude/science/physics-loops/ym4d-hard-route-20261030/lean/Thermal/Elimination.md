@@ -574,6 +574,11 @@ at the same bounded physical times as the swap test. This is
 a sufficient hypothesis. The geometry alone gives no small
 coefficient $c$ or exceptional cost $w$.
 
+[A uniform plaquette moment](Marked.md) controls the expectation
+of $M$ for the scales β on local positions and one on the final
+three. The [remaining estimate](Marked.md#return-to-two-spatial-boundaries)
+concerns the coefficients and exceptional costs.
+
 ## No-Go Discipline Gate
 
 **N1.** The only unsuccessful comparisons asserted here are the

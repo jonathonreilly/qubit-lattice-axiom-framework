@@ -73,6 +73,9 @@ ORDER = (
     "FaceOrder", "FacePath", "FaceCount", "FaceLoss",
     "SwapShare", "SwapEnvelope", "DirectCharge",
     "FaceVisible", "FaceMoment", "FaceCharge", "FaceBudget", "FaceGap",
+    "MarkedCycle", "MarkedTrace", "MarkedGauge", "FourthShift", "MarkedLink",
+    "MarkedLoss", "MarkedLayer", "MarkedTime", "MarkedMove", "MarkedSpace",
+    "MarkedPair", "MarkedSlice", "SpatialSecond", "LocalScale", "ResponseBound", "ResponseGap",
 )
 
 

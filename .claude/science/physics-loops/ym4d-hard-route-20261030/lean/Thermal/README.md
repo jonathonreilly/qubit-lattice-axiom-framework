@@ -938,6 +938,11 @@ for all but the last three marked links on each end.
 gives the counting argument and the resulting estimate under the
 original two-boundary law.
 
+For every $\beta\ge0$, [wilson_face_second](MarkedSpace.lean)
+bounds the second moment of $\beta$ times the loss of any
+plaquette by $32\exp(2)$ on four-tori with all sides at least
+two. See [the proof and the remaining estimate](Marked.md).
+
 ### Information at two time separations
 
 Fix a spatial box $B$ with all sides at least three and $\beta>0$.

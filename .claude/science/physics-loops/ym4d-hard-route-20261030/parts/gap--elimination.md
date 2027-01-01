@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured ym-gap-0101
-lease_until: 2027-01-01T11:00Z
+lease_until: 2027-01-01T11:40Z
 
 ## State of attack
 
@@ -428,6 +428,67 @@ d8dad70b71fd83e9ad5444b241d064047001fa2a14a89d2598c77c9e4e4a9088
 and log SHA256
 a9667f63de31e337cf7a7f78141891520003e50428f337d210c996a34590d3f8.
 
+10:32 UTC. N1 passed the fourth-power and eight-coordinate
+inequalities. It failed on the cycle total and the operator
+coercions. N2 checked the marked trace, but the real limit
+inequality was reversed and the cycle needed reindexing before
+specializing to the transfer kernel. N3 passed the positive
+trace argument and marked_loss_bound with constant 32 exp(2).
+The temporal plaquette insertion needed associativity, and
+the translation needed an explicit expression for the product
+permutation. N4 tests the corrected formulas, permutation of
+axes and the passage from the cycle to the cylinder.
+
+10:34 UTC. N4 checked the insertion of the temporal loss and
+the passage from the marked trace to the cylinder. The translation
+still needed parentheses around the summands. Replaced an
+unavailable nonzero-Fin decomposition by the two cases of Fin.cases.
+N5 accepted wilson_face_second with the full Wilson measure. One
+rewrite of a square under a lambda remained in marked_slice.
+N6 passed all 44 reports without warnings, including spatial_second.
+All13 includes the bound for the detour orders with scale β on
+local links and 1 on the final three, followed by the calibrated
+response test. No estimate on the response coefficients is assumed
+in the plaquette argument.
+
+10:36 UTC. [Marked](../lean/Thermal/Marked.md) includes a
+separate derivation of the sign of the shifted kernel using
+a Gaussian Fourier integral. The exact check in check_marked.py
+and check_marked.log compared the ordered boundary product with
+a time seam in permuted and translated coordinates. Scaled
+matrix entries are Gaussian integers with common denominator
+5. All 8,940 oriented positions on the 16 tori of side lengths
+in {2,3} and one of lengths (2,3,4,5) agreed, including the
+factor 2 in the entry norm relation. These are orientation
+and normalization checks, independent of sampling the law.
+
+10:40 UTC. All13 elaborated the full plaquette argument through
+spatial_second. It failed on a strict positivity argument
+supplied to a nonnegativity hypothesis in local_second. Wrote
+hb.le explicitly. All14 replays the correction. The reported
+dependencies on sorryAx from the failed run are rejected.
+
+10:41 UTC. Investigating the three top positions separately.
+Their holonomies have no short detours. Try distributing a
+change of holonomy over m interior links on a straight line.
+Opposite rotations should cancel the linear terms of the
+Wilson action. If the cost scales as β/m, this could eliminate
+the need to estimate any pair involving a top position at large
+volumes. This is a proposed argument. P1 failed in the matrix
+identity for a rotation plus its inverse. P2 uses the determinant
+identity only where it contributes.
+
+10:46 UTC. All14 passed with the uniform moment and the
+normalized reduction. The 291 Thermal modules in the index
+match the replay. Independent report parsing gives 1,234
+reports in order, 287 new here since the start, only the three
+standard axioms, 79 inherited warnings, no errors.
+Check.lean SHA-256
+`c498029196e68ef7ec2ad0a01969e20f303a2c0e844ca9d7170db93d7f8d017c`.
+Check.log SHA-256
+`200d6713568643ced4e55196f6c42fa6fbe1ddbaf03e2c68e8e6e4de9486f5bf`.
+No proposed winding estimate entered this build.
+
 ## Handoff
 
 **The Yang–Mills mass gap is open here.** The calibrated limit
@@ -466,10 +527,25 @@ this cube give (16n³+1)² terms. It is the sum that has to be
 small. [SwapScale](../lean/Thermal/SwapScale.lean) tests the
 opposite direction on a rich extraction. The [face order](../lean/Thermal/FaceOrder.lean)
 separates the last three positions at each end from all the
-others. These others have a local plaquette detour. The
-[one-copy version](../lean/Thermal/Elimination.md#one-copy-estimates)
-still needs a small total budget for the response to a link
-change and the exceptional configurations.
+others. For all other positions the three remaining
+sides of a plaquette predict the marked link. The
+[one-copy estimate](../lean/Thermal/Elimination.md#one-copy-estimates)
+uses the resulting squared plaquette losses. For the
+[normalized version](../lean/Thermal/Marked.md#return-to-two-spatial-boundaries)
+take σ = β at these positions and 1 for the last three.
+Prove that, after erasing the two prefixes, the reading R
+for each pair can be bounded for the two direct samples X,Y by
+
+    w(X) + w(Y) + c σ_f σ_e L(X_f,Y_f) L(X_e,Y_e),
+
+where L is the half-trace loss and the continuous nonnegative
+w does not depend on erased links. The coefficients c ≥ 0
+and w can depend on the pair. It suffices that the sum of
+E[w] + 256 exp(2)c be at most 1/5600 at the indicated periods.
+The moments concern single links. They do not bound the mixed
+response of the marginal amplitude. Proving a summable estimate
+on that response at large β remains the central missing step of
+this approach.
 
 **Scope.** A scalar result would still leave the common vacuum
 and joint fields, their short-distance identification including

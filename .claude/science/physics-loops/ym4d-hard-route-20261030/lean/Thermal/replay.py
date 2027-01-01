@@ -60,6 +60,8 @@ ORDER = (
     "InfoGap",
     "Refresh", "SamePeriod",
     "Tilt", "LogIntegral", "FreeSquare", "Influence", "Eliminate",
+    "SlabMoves", "SlabIntegral", "FaceRows", "ElectricRows", "StripCost", "StripWeights", "StripStep", "StripGauge", "StripProjection", "StripDecay", "StripEntropy", "StripScale", "StripGap",
+    "FlatFlip", "FlipBands", "CylinderFlip", "BridgeRows",
 )
 
 

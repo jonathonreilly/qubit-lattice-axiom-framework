@@ -274,6 +274,15 @@ No such upper bound has been proved here.
   with $3k\le n^3$. The proof compares the identity slice with
   alternating centre signs. It gives no upper bound on the gap.
 
+## Integrating spatial links one by one
+
+[StripGap](StripGap.lean) gives an additional range of positive lattice
+gaps. For $0<\beta<1/14$, every rectangular spatial box with sides at
+least three and the large-volume pressure rate have the lower bound
+$\log((1-13\beta)/\beta)$. The [proof guide](Elimination.md) explains
+which estimates survive the gauge average. The fourth-power estimate
+below has the sharper asymptotic behavior as $\beta\to0$.
+
 ## The strong coupling coefficient
 
 For $0<\beta\le 1/63$ put $r=3(32\beta)^4$ and $\eta=r/(1+r)$.

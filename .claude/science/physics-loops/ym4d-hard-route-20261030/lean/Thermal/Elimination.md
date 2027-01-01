@@ -1,0 +1,122 @@
+# A bound from both ends of a Wilson strip
+
+All quantities below are in lattice units. Use the SU(2) Wilson action
+and the [large-volume pressure rate](README.md#the-large-volume-limit).
+The transfer spectrum includes every excited ratio with multiplicity.
+
+[StripGap](StripGap.lean) proves that if $\beta,q>0$ and
+$\beta(q+12+1/q)\le1$, then every excited ratio is at most $q$ on
+every rectangular spatial torus with all three sides at least three.
+Both the gap and $d(\beta)$ are at least $-\log q$. In particular,
+$0<\beta<1/14$ allows $q=\beta/(1-13\beta)<1$. The quadratic
+inequality also permits the smaller positive root. For $q<1$ it
+requires $\beta<1/14$ since $q+1/q>2$.
+
+## From one integral to the pressure rate
+
+1. Let $c_{ij}$ bound a quarter of the absolute mixed finite
+   difference of the log weight under arbitrary changes at $i,j$.
+   Integrating out $k$ gives the bound
+   $c_{ij}+c_{ik}c_{kj}$ for the remaining distinct indices.
+   [FreeSquare](FreeSquare.lean) peels off the direct error by
+   monotonicity. Interpolating the two single changes and applying
+   the mean value theorem twice gives a covariance, bounded by
+   the product of the half ranges. The diagonal entries can
+   overestimate the costs.
+2. For each nonnegative vector $u$ with $cu\le b$ and $b_k\le u_k$,
+   the same bound holds after deleting column $k$ and adding the
+   indirect terms. [Eliminate](Eliminate.lean) carries two such
+   inequalities through a finite list of integrations.
+3. Strip off the two outer half weights. Induct on the length $t+1$
+   of a temporal gauge strip. The cost within the last slice has row
+   sums at most $\beta q$, and a last link against the entire first
+   slice costs at most $\beta q^t$. One extra step brings in at most
+   $12\beta$ inside the old last slice (four faces, three other links
+   each), and $\beta$ to the corresponding new link. Use weights
+   $(q,1,0)$ and $(q^{t+1},0,1)$ on the middle, last and first slices.
+   The first middle inequality is $(\beta q+12\beta)q+\beta\le q$.
+   The second is this inequality times $q^t$.
+   [StripStep](StripStep.lean) obtains the new row bounds from
+   the untouched last rows. The integration is product Haar.
+4. Telescope over the $N$ final links. Restoring the outer factors
+   leaves the log cross ratio unchanged. Exponentiate before
+   integrating two gauge variables, one for each final configuration.
+   [StripDecay](StripDecay.lean) gives the absolute bound
+   $H=4\beta Nq^t$ on the log cross ratio of the actual cylinder $K$.
+5. The product $e^{-H}K(x,1)K(1,y)/K(1,1)$ lies between
+   $e^{-2H}K(x,y)$ and $K(x,y)$. The relative squared error is at
+   most $4H^2$. [StripEntropy](StripEntropy.lean) bounds the normalized
+   chain cost by $44H^2$ once $H\le1$. With $n=2(t+1)$ the square
+   is essential. For $N\le24n^3$, $20000H^2\le e^{-rn}$ eventually
+   for each $0<r<-\log q$. This covers both the test cube of side
+   $2n$ and, eventually, any fixed box. Apply the pressure criterion
+   on the former and the excited trace estimate on the latter.
+
+## Algebraic check of the integration constant
+
+This supplementary check uses a different inequality from the Lean
+proof. Normalize the two exponentiated increments by constants so that
+$1\le f\le X^2$ and $1\le g\le Y^2$ for $X=e^{2a},Y=e^{2b}$, with
+$a=c_{ik}, b=c_{kj}$. A zero range gives equality directly. Under
+the initial tilted probability put $A=E f, B=E g$. Then
+$E(fg)\le A+X^2(B-1)$ since $(X^2-f)(g-1)\ge0$.
+If $(A-1)/(X^2-1)\ge s=(B-1)/(Y^2-1)$, divide by $AB$ and use
+$A\ge1+s(X^2-1)$. Exchange the roles if the fractions are reversed.
+In either ordering the bound is
+
+$$
+\frac{1+s(X^2Y^2-1)}
+ {(1+s(X^2-1))(1+s(Y^2-1))}
+ \le \left(\frac{1+XY}{X+Y}\right)^2.
+$$
+
+Clearing the positive denominators gives the difference
+$(X^2-1)(Y^2-1)(1-(1+XY)s)^2$. The log of the right side is
+$2\log(\cosh(a+b)/\cosh(a-b))$. It vanishes at $a=0$. Its derivative in $a$ is
+$2(\tanh(a+b)-\tanh(a-b))\le4b$.
+This gives the same additive log cost $4ab$ before division by four.
+
+## Scope
+
+The [continuum extraction](Extraction.lean) requires control as
+$\beta_j\to\infty$. The positive lattice range here leaves
+$\limsup_j d(\beta_j)/a_j>0$ open. Even that sufficient estimate
+would address only the fixed-observable scalar construction.
+See the [work log](../../parts/gap--elimination.md).
+
+## How large a spatial comparison is necessary?
+
+Let $F(w)=\log K_{s+1}(x,w)+\log K_{t+1}(z,w)$, where $K_m$
+is the gauge-averaged transfer kernel at $m$ steps. This is the
+unnormalized log density of the retained slice between the ends.
+Fix a valid box, $s,t\ge0$ integers, any ends $x,z$ and $\beta\ge0$.
+Suppose $4c_{ij}$ bounds the mixed difference of $F$ under central
+flips of distinct links $i,j$, for every $w$. Then
+[bridge_row](BridgeRows.lean) gives
+
+$$
+\sum_{j\ne i} c_{ij}\ge6\beta\quad\text{for every }i.
+$$
+
+A link belongs to four faces. Partition the other links into three
+sets relative to this link. Use parallel links, transverse links at
+the same coordinate along its axis, and all remaining transverse
+links. Each incident face has exactly one other link in each set.
+Starting with the identity field, flipping one set reverses the
+magnetic change at the chosen link from $8$ to $-8$.
+[FlipBands](FlipBands.lean) checks the incidence even across a seam.
+
+After extracting the half spatial factor, one cylinder contributes
+at most $2\beta$ of variation at a link by integrating the last
+temporal factor. Thus even if all four variations counteract the
+magnetic change, $16\beta-8\beta=8\beta$ remains. Telescoping
+within the set charges at least $2\beta$ to that part of the row.
+Sum the three disjoint contributions.
+
+For nonnegative $c$, [bridge_weight](BridgeRows.lean) tests a link
+of minimum weight. Every strictly positive vector $u$ satisfies
+$(cu)_i\ge6\beta u_i$ somewhere. In particular when $\beta\ge1/6$,
+time blocking and positive weights cannot give $cu<u$ on this
+retained slice with these mixed bounds. Spatial block variables,
+averages over the slice, and estimates that exploit cancellation
+are outside this conclusion. It gives no upper bound on the gap.

@@ -67,6 +67,8 @@ ORDER = (
     "LinkFrame", "GaugeForest", "TreeOrder", "ForestCost", "TreeGap",
     "ForestPairs", "ForestTest",
     "TailPenalty", "PenaltyIntegral", "PairProjection", "PenaltySum",
+    "Triangular", "SquareErase", "ConditionalSquare", "SquareOrders", "SquareProduct",
+    "SquareTrace", "SquareGap", "SquareReverse", "SquareRate",
 )
 
 

@@ -286,8 +286,8 @@ $$
 $$
 
 [The scalar estimate](TailPenalty.lean) is $D\le P\le 3D$ for
-all positive $a,b$. In particular when $b$ is too large, the
-log term is absent from the maximum. For the lower comparison
+all positive $a,b$. In particular when $b\ge a$, the
+maximum equals its quadratic term. For the lower comparison
 put $x=\sqrt{a/b}$. On $a/b\le5/4$, use $\log x\le x-1$.
 Subtracting the resulting upper bound on $D$ from the first
 term gives $b^2(x-1)^2(1+2x-2x^3)\ge0$. Otherwise the second
@@ -319,3 +319,185 @@ For the scalar extraction it would suffice to find
 $4\mathcal P(H)\le Z\log(1807/1765)$ on one even period $n\ge800$
 with $a_j(n+4)\le T$ at infinitely many cutoffs. The upper
 estimate at those cutoffs remains open.
+
+## A spectral test using only squared amplitudes
+
+For each position in the two forest orders, first integrate the
+preceding links on both ends, taking a square root of the integrated
+square. Call the resulting amplitude $a$. Write $H_e$ for this
+operation at a final link, $F_f$ for the corresponding operation on
+the first end, and set
+
+$$
+ p_{fe}=\frac{(H_e a)(F_f a)}{H_e F_f a},
+ \qquad S_n=\sum_{f,e}\int (a-p_{fe})^2.
+$$
+
+Every integral uses the original product Haar measure. The erased
+coordinates have mass one. The definition uses only positive
+amplitudes of finite cylinders and their marginals. There is no
+choice of fit, logarithmic weight or smallness assumption on a
+single pair. The sum can depend on the two orders.
+
+For a box with at least three sites along each axis let $s_n$ be
+the sum of excited eigenvalue ratios raised to the power $n$.
+Write $Z=Z_\beta(n;B)$ for even $n\ge4$ and $\beta>0$. Then
+
+$$
+  1-\frac{1}{\sqrt{1+s_n}}\le 8 S_n/Z,\qquad S_n/Z\le I_n.
+$$
+
+[SquareTrace](SquareTrace.lean) gives the first inequality as a
+product. [SquareReverse](SquareReverse.lean) gives the second
+by bounding the squared distance by twice the relative entropy
+charge and summing. It follows in particular that on doubling both
+time and space from period $n$ and side $2n$, the normalized sum
+at the larger size is at most $128\log(1+s_n)$ at the smaller size.
+
+### Why errors add
+
+Let $A,B$ be two positive amplitudes and let $U=H_e A$, $V=H_e B$.
+The integral of the triangular discrimination
+$J(A,B)=(A^2-B^2)^2/(A^2+B^2)$ dominates $\int(A-B)^2$.
+The tangent of $J$ in the **squared** variables at $(U^2,V^2)$
+integrates to $\int J(U,V)$, by the defining property of marginal
+densities. Its pointwise remainder is
+
+$$
+\frac{4(AV-BU)^2(AV+BU)^2}{(A^2+B^2)(U^2+V^2)^2}
+\le 4(A-UB/V)^2.
+$$
+
+[SquareErase](SquareErase.lean) integrates this estimate.
+[SquareOrders](SquareOrders.lean) uses it twice.
+
+1. Set $Q$ equal to the amplitude after erasing the first list.
+   This depends only on the last end. Multiply by a first-end
+   factor $u$ so the amplitude $uQ$ agrees with $K$ after erasing
+   the last list. The forest identity permits this choice,
+   and it gives $\int(uQ)^2=Z$.
+2. Erase last links from $K$ and $uQ$ together. At each step the
+   comparison in the remainder reduces to $(H_e A)B/(H_e B)$
+   where $A$ is the current true amplitude and $B$ is $Q$ with
+   the same prefix erased. The factor $u$ cancels.
+3. Bound that squared difference by its own discrimination and
+   erase first links from both arguments. The factor $B/(H_e B)$
+   depends only on the final end. It cancels in the new remainder,
+   leaving exactly $4(a-p_{fe})^2$ by
+   [ConditionalSquare](ConditionalSquare.lean). The last two
+   arguments agree since erasures at opposite ends commute.
+4. The two factors of four give
+   $\int(K-uQ)^2\le16 S_n$ in [SquareProduct](SquareProduct.lean).
+   The overlap of $K$ with this product is therefore at least
+   $Z-8S_n$. The [spectral estimate](EntropySandwich.lean) bounds
+   it above by $Z/\sqrt{1+s_n}$.
+
+### The physical estimate left to prove
+
+On the cube of side $2n$, if $700 S_n\le dZ$ with $0\le d\le1$,
+then $42s_n\le d$. Indeed
+$(1-2d/175)^2(1+d/42)\ge1$. Use the existing
+[iteration](Sharp.lean) from an even $n\ge800$.
+
+* [SquareGap](SquareGap.lean) uses $d=e^{-m a_j(n+4)}$. A single
+  passing period at each of infinitely many calibrated cutoffs
+  gives the scalar gap $m>0$ and vacuum uniqueness. It also suffices
+  to take $d=1/2$ when
+  $a_j(n+4)\le T$ and target $m=\log(2)/T$.
+* At fixed $\beta>0$, [SquareRate](SquareRate.lean) shows that
+  passing with $d=e^{-r(n+4)}$ at one period implies that the
+  pressure rate is at least $r>0$. Conversely, every strictly
+  smaller positive rate passes for all sufficiently large even
+  periods and all the stated orders, using the upper estimate
+  through information and [boundary decay](BoundaryBelow.lean).
+
+The fixed-time sufficient estimate is thus $S_n/Z\le 1/1400$ on
+some such orders and period with $a_j(n+4)\le T$ for a fixed $T>0$
+infinitely often. This is a bound on a sum over increasing volumes
+at $\beta_j\to\infty$. **It remains unproved.** The strict-rate
+converse at fixed coupling gives no uniform time bound in this
+limit. All scalar implications here use the existing construction
+inputs and have the scope of [Extraction](Extraction.lean).
+
+## No-Go Discipline Gate
+
+**N1.** The only unsuccessful comparisons asserted here are the
+following three. All use the original links on a single retained
+slice of a gauge-averaged Wilson SU(2) bridge on any valid box,
+any two positive integer durations and arbitrary fixed outer ends.
+Each tries to find a nonnegative matrix satisfying the indicated uniform
+bounds and positive weights making all off-diagonal weighted
+row sums strictly less than the corresponding weight. In each
+case the proof tests every such matrix and every strictly positive
+vector. The weights may depend on the box, coupling, durations
+and ends.
+
+| Route | Attempt and result |
+|---|---|
+| A, ATTEMPTED | Bound mixed log changes under two central link flips by $4c_{ij}$ at every assignment. [bridge_row and bridge_weight](BridgeRows.lean#L73) give the lower ratio $6\beta$ somewhere, excluding contraction at $\beta\ge1/6$. The diagonal can be set to zero. |
+| B, ATTEMPTED | Bound the effect of one exterior link on the conditional mean of every continuous test into $[0,1]$ by $c_{ij}$, uniformly in the exterior. [variation_weight](LinkVariation.lean#L20) exceeds each fixed ratio $r<3$ somewhere at all sufficiently large $\beta$. Take $r=1$. |
+| C, ATTEMPTED | Replace individual links by the blocks in [site_block_weight](BlockWeight.lean#L18), each missing a plane, and use [cutCosts](BlockCut.lean#L10). A central flip against arbitrary changes in one other block gives ratio at least $2\beta$ somewhere, excluding contraction at $\beta\ge1/2$. |
+
+**N2.** These are three inequalities, with no claim of independent
+obstacles. A and C share the same bound on the two time terms.
+A and B use the same partition of neighbors. The conditional
+expectation in B and the log values in A have different units.
+
+| Pair | Does the first lower bound imply the second? | Reverse implication |
+|---|---|---|
+| A, B | Unresolved | Unresolved |
+| A, C | Unresolved for grouping links | Unresolved for the sharper single-link constant |
+| B, C | Unresolved | Unresolved |
+
+**N3.** Searched the fourteen proof files from FlatFlip through
+BlockWeight and the guide for assumption phrases. Both hits for
+“background” refer to a slice assignment, in [StarCut](StarCut.lean#L10)
+and the block hypothesis above. They are quantified data. In
+particular none of the witnesses requires an assigned positive
+probability for an exact exterior configuration. B uses the
+specified continuous version for every configuration. Changing
+this quantifier changes the question.
+
+**N4.** No prior negative finding is used as evidence. Each row
+claim rests on the corresponding new Lean theorem in N1.
+The product test in [FactorLimit](FactorLimit.lean) concerns
+pointwise rank-one fits of one time step and has a different target.
+
+**N5.** Cached standard output from the scope check on All8.
+The check matches named theorem reports. The descriptions give
+the author's assessment of their scope.
+
+```
+Check.log SHA256 3d12923e3bec067046052807d890856e5d9fa8ebc5c67d8c658aae516a44b58f
+per_element: the flip and polar tests bound every link row of a comparison uniform over exterior assignments
+per_site: each site as a singleton block is included, with the three outgoing links assigned together
+per_mode: checked and not executed — the bounds concern link changes and make no assertion about individual transfer eigenmodes
+per_block: the block claim uses a surjective site partition with a missing coordinate plane per block
+lattice_wide: some row has the stated weighted lower bound on every valid spatial torus, for the specified comparisons only
+```
+
+**N6.** Multiplying the unnormalized density by a constant leaves
+the differences and conditional laws unchanged. The tests fix
+the Wilson action, its $\beta$ and the factor four for log changes.
+Changing log units would rescale the criterion too. Time blocking
+is already quantified. Integrating spatial links before testing
+or using overlapping blocks would change the hypotheses. No
+new physical axiom or claim about framework primitives is involved.
+
+**N7.** A critic should object to comparing a worst-case exterior
+with an average in the joint thermal law. Central flips can be
+costly yet carry little probability. Use [the squared amplitude
+sum](SquareOrders.lean) after marginalization and try to prove
+$1400 S_n\le Z$ at bounded physical time. No bound on a worst-case
+single-link row is needed in that argument. This is a concrete open
+alternative outside A, B and C.
+
+**N8.** Searched the 232 no-go ledgers at e5f934cd2b89, the 234
+at cached main 8b11ae2bb95e and the 39 documents in each tree
+matching the generic negative-claim phrases. No matches in those
+sets for Dobrushin, mixed log or oscillation, conditional influence
+or variation, bridge row, retained slice or the related single-link
+and block comparison terms tested. The [earlier single-link
+study](../../library/gap-vmf-lip.md#L194) pursues an upper
+estimate. It supplies no retirement of the large-$\beta$ row
+bounds proved here. Remote PR state was unavailable.

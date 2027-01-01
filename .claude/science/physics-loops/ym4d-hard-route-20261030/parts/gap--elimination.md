@@ -284,3 +284,46 @@ and log SHA256
 The shortened pair identity and the factor-three comparison hold
 without a loss that grows in β. The two sufficient upper bounds
 in forest_energy_gap and penalty_gap are still open.
+
+09:57 UTC. J4 passed the two inductions (17 reports in total).
+The full replay All9 tests the spectral overlap and the sharp
+iteration. Aim for the following sufficient test. Use one pair of
+orders leaving forests on the cube of side 2n for some even n ≥ 800
+and sum the squared errors against the recoupled amplitudes.
+If 700 times this sum is at most Z times exp(−m aⱼ(n+4)),
+arbitrarily large periods should retain the physical rate m.
+This would not supply the needed small squared errors.
+
+10:02 UTC. All9 accepted tree_product, square_trace, square_gap,
+fixed_square_gap and square_rate. The overall run failed. In
+square_doubled the argument to rw was a number, and in square_below
+the slack term had to be unfolded. Corrected both and started All10.
+Try a two-copy estimate of each pair term. Swap the two last-link
+values and use only the positive part of the loss in the product
+of amplitudes. This keeps a bounded integrand under the two original
+conditional copies. K1 failed on function inference in mean_combine.
+
+10:05 UTC. Separate finite check of the two-copy calculation.
+For a positive real matrix K of unnormalized amplitudes, use
+counting measure and Z = ∑ Kᵢⱼ². Sum (Kᵢⱼ Kᵤᵥ − Kᵢᵥ Kᵤⱼ)₊²
+over all four indices. By exchange symmetry and matrix
+multiplication this is Z² − Tr((K Kᵀ)²). Also each entry
+of K Kᵀ K is bounded by √(Z rᵢ cⱼ) by Cauchy, where r,c are
+row and column masses. Weight by Kᵢⱼ and sum to compare the
+trace with the overlap against the recoupled amplitude. This
+gives the same factor two by a trace calculation. Exact integer
+checks in swap_checks.py and swap_checks.log covered 21,556
+positive matrices. Exhaustive alphabets {1,2,21} for sizes
+1×1, 1×4, 2×2, 2×3, 3×2, 3×3 and 250 seeded 7×9 tests. No
+transfer to a continuum estimate is assumed.
+
+10:06 UTC. All10 passed on the 255 staged Thermal modules with
+1,122 reports, the same three standard axioms and the 79 inherited
+warnings. Source SHA256
+3019131e04bc95b54ff0f49f7c662fe499d40921bda77035535b7e3f1ce62f84
+and log SHA256
+be354b45d80884961435e551fba4f92c05b67aa9333a15abd119cf4146d62bac.
+[SquareRate](../lean/Thermal/SquareRate.lean) now gives the strict
+rate equivalence at fixed β. The calibrated estimate in
+[SquareGap](../lean/Thermal/SquareGap.lean) remains a hypothesis.
+[Scope of the row bounds](../lean/Thermal/Elimination.md#no-go-discipline-gate).

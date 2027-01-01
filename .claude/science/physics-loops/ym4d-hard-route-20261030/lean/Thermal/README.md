@@ -910,6 +910,18 @@ both orders to stop with a tree of $V-1$ visible links. The exact
 sum of charges and the sufficient test with factor 400 then use
 only $(2V+1)^2$ positions for $V$ spatial sites, at all couplings.
 
+There is a [test with no logarithms in the error](Elimination.md#a-spectral-test-using-only-squared-amplitudes).
+At each marked pair integrate $(k-p)^2$ for the current amplitude
+$k$ and the recoupled amplitude $p$. Write $S_n$ for their sum.
+[SquareTrace](SquareTrace.lean) gives
+$1-1/\sqrt{1+s_n}\le8S_n/Z$, while
+[SquareReverse](SquareReverse.lean) gives $S_n/Z\le I_n$.
+For a fixed $T>0$ the open estimate $1400 S_n\le Z$ at an even
+$n\ge800$ with $a_j(n+4)\le T$ infinitely often suffices for
+the scalar gap $\log(2)/T$ by [SquareGap](SquareGap.lean).
+[SquareRate](SquareRate.lean) gives the strict-rate equivalence
+at fixed coupling.
+
 ### Information at two time separations
 
 Fix a spatial box $B$ with all sides at least three and $\beta>0$.

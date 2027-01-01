@@ -1,26 +1,47 @@
 lead: OpenAI/GPT-6/configured ym-walls-0101
-lease_until: 2027-01-02T01:00Z
+lease_until: 2027-01-01T23:39Z
 
 ## State of attack
 
 The [contract](../library/cmtev-contract-r8.md#01-done-the-clay-contract)
-remains open. I am trying to bound transmission through a periodic
-Wilson cylinder. The immediate test is whether the thermal pressure
-on spatial side 2n at time n can be made small at some bounded
-physical size along the calibrated SU(2) extraction. The [wall
-result](../lean/Thermal/RoomConclusion.lean) permits a zero rate.
-Look for a way to force a positive rate using the constraints from
-different channels of the same partition function. Test on a
-gapless spectrum before trusting any proposed upper bound.
+remains open. See the [proof guide](../lean/Thermal/Channels.md)
+and [su2_channel_result](../lean/Thermal/ChannelResult.lean).
+The proof concerns the supplied SU(2) limit of the scalar action
+density. It uses a static comparison on radial time layers of
+periodic Wilson cubes. Choose the reference coupling and extraction
+once. Write a for the mesh and β for the calibrated inverse squared
+coupling at a cutoff. The origin is arbitrary. Each shell consists
+of all time layers at one cyclic distance from it.
+
+The immediate open estimate is
+[ChannelPoincare](../lean/Thermal/ChannelMotion.lean) at
+δ = exp(2 m a) − 1 for some fixed m > 0. At infinitely many
+cutoffs it must hold for every sufficiently large box in the
+volume sequence, with all origins, radii and shell tests. This
+suffices for a scalar gap m and uniqueness of the vacuum.
+Alternatively it suffices to bound the variance of every
+alternating layer sum below by (m a)² times that of the ordinary
+sum. The [thermal wall route](gap--rooms.md) stays open too.
 
 ## Obligations
 
-- open: WilsonPressure -> SU2ScalarGap
-- open: CommonPhaseFieldsAndGap -> ClayContract
+- Lean verified the finite comparisons, conditional transfer and
+  upper constraints at the scopes recorded below.
+- Open. Prove a volume-independent lower bound at the required
+  physical scale. The coefficient 2 exp(−8β |s|) for support s
+  deteriorates for growing supports. The optimal uniform
+  four-weight constant exp(−24β V³) also vanishes as V grows.
+  These facts leave the averaged inequality undecided.
+- Open. Construct the joint fields and verify their short-distance
+  behaviour and the gap within a common vacuum theory for each
+  group in the contract.
 
 ## Requests
 
-Independent check pending for any proposed inference to a physical gap.
+Independent review requested for the two-layer boundary data,
+the Gram condition on simultaneous moves, the terminal coefficient
+in the alternating sum, and the quantifiers of the two limits.
+No reviewer assigned.
 
 ## Work log
 
@@ -265,3 +286,48 @@ read. No claim of uniformity in β or |s|. For a witness at δ,
 channel_extent forces 2 exp(−8β |s|) < δ for every such support.
 The local inequality alone allows collective low modes. Started
 the entire Thermal replay, including the pinned earlier chain.
+
+23:36 UTC. Pushed 0f0ce704cc15180c11904cf4a28c80c1b4f29354.
+In the guide, checked the balance independently by expanding
+in orthogonal differences. Lean uses induction on the sums.
+The two-state example checks the constants by direct algebra.
+Both are hand checks, outside the formal dependencies. The
+guide's 60 local file links resolve. Source inventory has 551
+Thermal modules, including 48 Channel modules.
+
+Next decision. For a large shell take changes in disjoint
+spatial blocks. The off-diagonal Gram entries are conditional
+covariances of the corresponding likelihood ratios. The row
+sum test in ChannelRows is sufficient for adding their costs.
+One must both bound these covariances and show that enough
+such changes detect the variance of a collective shell test.
+Disjoint plaquette support alone gives no factorisation of
+the conditional integral. I do not have either estimate at
+the required scale. The finite calculation places no lower
+bound on a physical mass.
+
+23:39 UTC. Full Thermal replay of 0f0ce704cc, job
+1798846312-45594, Lean 4.33.1, exit 0 at 23:38:23. From
+lean/Thermal with TMP set to the machine's short temp root
+
+    python3 -B replay.py --memory 10240 "$TMP/ym-jan1.80wksl/Full"
+
+Full source and log in that directory, Check.lean and Check.log.
+SHA-256 in that order
+
+    192aee65dc640c73a6537af7d45357d157ad4bfb9f265a27323380bdc3a9f85a
+    4add2cd975befac364ed918ce5a58ed5f2376da19647a32c030282c7e097f6d4
+
+Verified 2122 reports, all 114 new theorems present exactly once.
+Only propext, Classical.choice and Quot.sound. No sorryAx. The
+entire log equals the combined development output byte for byte,
+including all 79 inherited warnings. Each new proof file matches
+its git blob and its body appears once in the assembled suffix.
+The full replay compiled the entire pinned assembly without
+loading the development Base or Trial artifacts. The worker used
+the installed Mathlib, Formulation.FixedObservableContinuum and
+YangMills.Construction.TransferOperators.FactsOfTheOperatorsOfACubicTorus.
+No fresh compilation of those imports, standalone Lake builds,
+unrelated monorepo suite, cross-provider review or hosted PR.
+No computational estimates enter the argument. Delivery is to
+the local research remote. The positive physical gap remains open.

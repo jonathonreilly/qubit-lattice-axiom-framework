@@ -3636,3 +3636,109 @@ trapezoid match with one normalization w holds on
 There is no diagonal choice depending on t or on the clock.
 This is a continuation theorem. Matching even one such
 band for a physical trajectory remains open.
+
+## 22:59 UTC · Move the origin
+
+e815ea6a7 pushed. 20 modules and 66 reports passed,
+cumulative suite 1,587 files and 4,632 reports, kernel
+replay and 397 joint imports. suite-LawWhole-a7298f7704e9b8159c741081e17871d415eb7a5b.txt
+SHA256 94b3aadda207cc1d6def90664d5fa88fd7b4f474192f35bf377da0fc82a270e5.
+
+Can the **unshifted** spectral measure now be constructed
+from lattice bounds without matching? If Cₙ(δ)/Cₙ(1)
+stays bounded for positive δ approaching 0, extract at
+scale δ. Any sublimit there should give a compact law ν.
+The unit scale compact law μ is then C x^(1−δ) ν by
+integer determinacy. This forces zero mass at x=0 and
+integrability of exp((1−t)E) for t>δ. Try to prove
+this for all δ with the bound. The physical origin
+measure exp(E)μ need not be finite. Retain that case.
+The hard dynamical problem is to prove bounds and
+a late drop simultaneously on physical trajectories.
+
+## 23:04 UTC · Density identity
+
+[Origin.density](../lean/oblique/RadiusOriginDensity.lean)
+and Weight passed (.1inmr2hf and .nso197_p, after
+.3guwp7pd). If compact moments satisfy U(t) = C V(b+t)
+for all t≥0, C,b>0, then dμ=C x^b dν. This follows
+from the normalized zeroth moment, withDensity and
+integer determinacy. Applying it needs a second limit
+on the same subsequence at physical scale δ=1−b.
+Drafts handle earlier rescaling, positivity, overlap and
+the unbounded tilt. Shared worker is occupied again.
+Next test the exact equivalence with a finite condition
+including arbitrarily short and late lags together.
+
+## 23:05 UTC · Earlier lags cannot just be assumed
+
+Independent rational control in tilt.py, SHA256
+43a4204e4eba960ca8f034f24b41bf32532ebea3d30508f3020d8beb6c265630.
+Logs tilt{,-preflight,-lock}.log, guard passed, lock
+released, nice denied. Uniform original weights at
+xⱼ=2^(−12j) up to n=1,10,40,160. Normalized at
+1/2,1/3,1/4,1/6. Reconstructed the same unit weights
+and matched the direct geometric sums at twelve times.
+Total unshifted mass grows with n. Conversely a law
+normalized at 1 with mass 1/n at base 2^(−2n) and
+the rest at 1/4 has no lost mass in the limit. It
+passes a ratio 1/4 at every late step, yet the reading
+at 1/2 is greater than 2^n/n. Tested n=4,16,64,256
+at 78 steps of size one (starting every half unit).
+These are abstract kernels. No claim of a Wilson example.
+
+## 23:08 UTC · Earlier time normalization
+
+Lean accepted RadiusOriginUntilting.xvv3hqav after
+removing the redundant zero rewrite in .yrx2q6cp,
+Stretch.0fwcghnk, Scale.ltfesj9x, Ratio.v21w42sg.
+The rescaled mesh uses aₙ/δ and tₙ(δs). For 0<δ<1
+assume Cₙ(δ)>0 and c Cₙ(δ)≤Cₙ(1) eventually on the
+subsequence with fixed c>0. Each limit on this scale
+has v(1/δ)≥c and the original ratios converge there
+to v(t/δ)/v(1/δ) for t>δ. A draft batch to surface
+elaboration issues while sharing the Lean queue had an
+initial quoting failure in its generator. Corrected it,
+found four errors (OriginDraft.j767ylse, also
+RadiusOriginOverlap.ygeuv0_h). Changed division rewrite
+direction and simplified the lambda applications.
+
+## 23:09 UTC · Positive times from finite tests alone
+
+[Origin.construction](../lean/oblique/RadiusOriginControl.lean)
+and [Origin.criterion](../lean/oblique/RadiusOriginCriterion.lean)
+passed. Remaining logs RadiusOriginOverlap.hlk_nywg,
+AnyClock.ztnumccp, Finite.yni7nkxw (after .r9tjw2pw,
+made a function application explicit), Control.p8afv5gl,
+Support.sbiumi4p, Threshold.7lpsxwdq, Tests.wkkq3a92,
+Sufficient.npijopga, Criterion.auakp6fx.
+
+Let Cₙ(s) refer here to Averages.raw at physical time
+s using L.t, r=tₙ(1), and δᵢ=1/(i+2). Choose cᵢ>0
+and m>0. For each J, on arbitrarily late meshes require
+
+- Cₙ(δᵢ)>0 and cᵢ Cₙ(δᵢ) ≤ Cₙ(1) simultaneously
+  for 0≤i≤J,
+- one pair of **integer lags** (k+1)r, (k+2)r up to
+  Bₙ+1 with k≥J and the second raw correlation at most
+  exp(−m) times the first.
+
+This [finite condition](../lean/oblique/RadiusOriginTests.lean)
+is equivalent to existence of an increasing subsequence
+and a nonnegative-energy spectral law with heat finite
+and first heat moment finite for all t>0, heat equal to
+1 at time one, positive lower energy bound a.e., and
+the same law giving the limit of the normalized clover
+correlation at **every t>0**, for every converging time
+clock. No continuum matching assumption. Sufficiency
+retains m. Necessity allows a smaller positive m and
+works for a law on any measurable space.
+
+The earlier bounds alone, on a subsequence with one
+extracted profile, give the same construction without
+the energy threshold. The law is exp(E) times the unit
+law and [no_loss](../lean/oblique/RadiusOriginSupport.lean)
+excludes x=0 in that unit law. This neither excludes
+x=1 nor proves the finite estimates. All results are
+about one temporal two-point channel. There is no
+construction of a local field net in this argument.

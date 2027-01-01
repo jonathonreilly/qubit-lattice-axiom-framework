@@ -228,3 +228,55 @@ autocorrelation of the spatial score should therefore be bounded
 by the increase of the score's squared prediction when those
 walls are revealed in addition to the patch. This would convert a
 decay question to one about conditional variances.
+
+## 05:44 UTC · Prediction gain
+
+[variance_bound](../lean/oblique/ArmVariance.lean) passed. At
+separation 2d translate the patch to time 5 and add the two
+planes at 5−d and 5+B−d modulo 2B. Let J predict on this union.
+For each corrected score Zᵢⱼ measure
+
+    Iᵢⱼ(d) = Q(JZᵢⱼ) − Q(CZᵢⱼ) = Q((J−C)Zᵢⱼ).
+
+For β ≥ 0 and 4 ≤ d ≤ B−4,
+
+    0 ≤ G(2d) ≤ 9 max Iᵢⱼ(d)
+
+where the indices run over three colors and directions 1 and 3.
+The prediction of W on the distant planes has squared norm G(2d).
+Link integration by parts kills the full corrected score against
+that prediction. Only the prediction difference survives. This
+is a bound by an increment of squared conditional means, with no
+clover term. The unused tactic in the first pullback proof was
+removed. Logs ArmReveal.8ze1ifqx, ArmInnovation.rcax9h1p and
+ArmVariance.pwdftj3t. Next sum these positive upper bounds as a
+sufficient test, recording the lost cancellation.
+
+## 05:46 UTC · Sufficient test and independent sign check
+
+[GainMean](../lean/oblique/ArmCharges.lean) requires arbitrarily
+small per-entry totals of Z(n)² R(j)⁸ times upper bounds on the
+six prediction gains along the two successive frequent filters.
+The letter Z(n) here denotes field normalization. The new test
+drops the negative endpoint. The bound is stronger than needed.
+It has no mixed correlation or unknown positive reference on the
+right side. The uniform bound 1036802 per gain in
+[cap_gain](../lean/oblique/ArmConsequence.lean) does not supply
+the weighted estimate. Logs ArmCharges.jxh28_j1 and
+ArmConsequence.b0m7a5d_. Check the full imported hypotheses of
+spectral_of_gain during joint verification.
+
+A different implementation in scratch chain.py inverted cyclic
+Gaussian precision matrices over the rationals. It used Wick
+moments and Gaussian regression for affine magnetic multipliers
+with slopes 0, 1 and −2. This diagnoses the signs and projections
+in a separate model. It supplies no Yang–Mills estimate.
+The first run failed a mixed comparison beyond the theorem's
+range. See log/chain-wide.txt. The second retained that test
+separately. Of 54 runs there were 1584 in-range projection tests,
+36 mixed comparisons with 4d ≤ B and 396 prediction gain tests.
+All passed. Extending the two mixed error inequalities to 2d ≤ B
+gave 114 violations outside the proven range. In particular take
+B = 8, d = 4, precision diagonal 33/16 and neighbor entry −1,
+constant multiplier. See log/chain-2.txt. Keep the original
+separation restriction.

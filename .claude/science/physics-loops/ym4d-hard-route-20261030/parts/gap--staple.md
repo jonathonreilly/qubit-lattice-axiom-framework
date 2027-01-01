@@ -182,3 +182,61 @@ rewriting the wrong power. No new axioms in the passing reports.
 Next seek a criterion at a fixed physical strip width applicable
 also when the single-site expansion fails. The key obstruction
 is uniformity as β and the width in lattice units grow.
+
+## 11:32 UTC · A sufficient test at one physical width
+
+The next chain allows any β. It is a conditional result. For a
+width s in lattice steps, take the slab [j−s,j+s] and up to
+two other planes K exterior to its interior, possibly none.
+Let g be any continuous real test on the ends and K. With
+P_D again conditioning on the indicated full time planes, ask
+
+    Q(P_{j,K} g) − Q(P_K g) ≤ q (Q(g) − Q(P_K g)).
+
+[Window](../lean/oblique/StapleWindow.lean) only involves
+marginals on at most five planes. Its small-β instance holds
+with q=4^(−s). For arbitrary β the Wilson factorization gives
+[inside](../lean/oblique/StapleScreen.lean) with K retained.
+Thus Window suffices for all exterior g. This also provides
+a separate direct integration proof of the screening used above
+when the pin set is empty.
+
+[Two successive observations](../lean/oblique/StaplePair.lean)
+contract by at most D=1−(1−q)², including the case when the
+observed planes coincide. With t pinned, expand the two ends
+of the interval centered at B+t by s each time. After m steps
+with t+ms+3 ≤ B the [remaining cost](../lean/oblique/StapleAnnulus.lean)
+is at most D^m Q(f). Apply Window with no pins to the first
+plane through the preceding two-wall projection. Iterating the
+[one-step comparison](../lean/oblique/StapleAdvance.lean) gives
+
+    V(2(t+ks)) ≤ q^k V(2t) + k D^m Q(f)
+
+for [the indicated room](../lean/oblique/StapleSeries.lean).
+The two errors have different roles. One depends on physical
+lag and the other on how many strips fit on the opposite side.
+
+At s=step, [Fits](../lean/oblique/StapleLags.lean) requires a
+fixed q in (0,1) along arbitrarily fine cutoffs with enough
+space for m steps and arbitrarily small D^m relative to u(s).
+[of_normalized](../lean/oblique/StapleSpectral.lean) gives
+one way using a positive match and a bound on the normalized
+return term. Taking t=s and k=2^j−1 gives OneLag with C=2.
+Then [spectral_of_window](../lean/oblique/StapleSpectral.lean)
+uses [spectral_of_eleven](../lean/oblique/ArmPhysicalScale.lean)
+to prove SpectralGap E under exactly the displayed continuum
+and table inputs. No spectral support of the probe was used.
+The single physical width, two pins and control of the return
+term are choices in this sufficient test. I have not proved
+Fits on a physical refinement or constructed the theory.
+
+Passed logs with prefix Staple under scratch log, in order,
+Screen.w2bldn4m, Window.o62wfai8, Pair.0reksfp1,
+Annulus.i1ycxgj3, Advance.8e5h1g1v, Series.kiry8dqg,
+Lags.f2723w_d and Spectral.zmgc1z7f. Earlier failures record
+expensive congruence and unresolved membership (Screen.u2h2dyaq),
+lints (Screen.kw28vo20), implicit projection arguments
+(Annulus.khuhgi94), an unqualified successor rewrite
+(Series.vavtyugc) and use of positivity for a one-bound
+(Lags.johe254a). Next distinguish strict contraction on each
+fixed torus from a uniform bound.

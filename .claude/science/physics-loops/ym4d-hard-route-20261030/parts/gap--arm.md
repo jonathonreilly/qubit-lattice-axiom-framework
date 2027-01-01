@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured arm-7iPDC5
-lease_until: 2027-01-01T08:13Z
+lease_until: 2027-01-01T07:09Z
 
 # The one-sided Wilson observable
 
@@ -8,16 +8,45 @@ lease_until: 2027-01-01T08:13Z
 Started 1 January 2027 at 05:11 UTC, no user deadline. Base
 963c58d17200d525b256e2a1542f6ae352e5c1a7 on astra/mass-gap-mini.
 Working toward [G](../library/cmtev-contract-r8.md#01-done-the-clay-contract).
-The full construction and the gap remain open. This attempt tests
-a dynamical estimate for a finite periodic SU(2) Wilson measure.
+The full construction and the gap remain open. Latest Lean
+revision 42d82b4b1a9c5c3a2cf7c1ae62e669845ce07c8e. See
+[verification](#verification) and [next decision](#next-decision).
+
+The strongest finite result here is [Packet.exclude](../lean/oblique/ArmPacketTest.lean).
+For a given continuum theory with the stated comparisons it
+suffices to certify **one** filtered Wilson source on one
+refinement. Its inputs are [Calibrated](../lean/oblique/ArmCalibration.lean)
+and [Check](../lean/oblique/ArmOnePacket.lean), including a
+one-sided error against the continuum heat law. Its conclusion
+is that the full energy projection on (0,2^(−s−2)) vanishes
+and that positive energy occurs. Under the stronger matching
+and support assumptions packet_test also proves necessity.
+The source uses time separations between 1 and 1+2^(−j) in
+the short grid. The finite number of samples does not make the
+continuum hypotheses finite. There is no passing physical
+instance in this work.
+
+Alternative if only convergence is available and the calibration
+constants are unknown, [spectral_of_eleven](../lean/oblique/ArmPhysicalScale.lean)
+uses one lag at a time with multiplier 4^⌊j/11⌋ (2^j)^8 on
+arbitrarily large dyadic scales and then arbitrarily fine meshes.
+The earlier Cheap condition remains another sufficient test with
+its own assumptions. The bare exponential bound in
+[Mixing.finite](../lean/oblique/ArmSmallBeta.lean) applies only at
+|β| ≤ 1/64000. It does not prove the required relative estimate.
 
 ## Obligations
 
-- gap: Prove [Cheap](../lean/oblique/RecoveryAverage.lean) for a physically
-  matched block, with the same normalization at every height.
-- gap: Realize the hypotheses of [spectral_of_mean](../lean/oblique/RecoveryMean.lean)
-  together. Construct the full theory, curvature fields and short distance
-  laws in the same phase for every required group.
+- gap: Control the normalized Wilson residual and its comparison
+  error for a physical sequence, or establish the sparse relative
+  lag bound, for the actual shear clover.
+- gap: Construct the common continuum theory, short-distance
+  operators, translation and rotation estimates and heat comparison.
+  Identify the required Wilson observables in that theory. Realize
+  curvature fields and short-distance laws for every required group.
+- unchecked: The Lean implications and finite Wilson estimates here
+  have no independent research gate yet. Their use for G remains
+  conditional on all their hypotheses.
 
 ## 05:13 UTC · First test
 
@@ -1021,3 +1050,74 @@ with threshold one and the largest profiles allowed by the
 inequalities reached at most one in 6045 boundary tests.
 See log/packet-check.txt. These diagnostics have no role as
 proof steps.
+
+## 07:09 UTC · Verification after the name correction
+
+The build of ArmMargin and its twelve affected successors passed.
+The combined build, LeanChecker replay and joint imports passed
+at 42d82b4b1. Earlier logs are retained, including the failure.
+
+## Verification
+
+All 137 added Arm modules built individually under Lean 4.33.1,
+using the sa-ym4-lean-3932084a fixture with Mathlib. The same
+sources were also built in five cumulative batches with kernel
+replay from imports. Checked 363 exported reports from this work
+by joint import, including the signatures of exclude, packet_test
+and finite. Across the 52 heat and 1091 oblique files the 3347
+axiom reports used only propext, Classical.choice and Quot.sound.
+For 1006 inherited sources the scoped suite matched source texts,
+manifests and prior build and replay records. Those modules were
+not rebuilt from scratch. For a clean build put a fresh output
+directory first in LEAN_PATH and in local import order use
+`lean -R "$(dirname "$f")" -o "$out/$m.olean" "$f"` with source
+path f and module stem m. No compiled evaluator in the new proofs.
+
+Under the scratch directory listed at the start, the runner is
+check_mixing.py. SHA-256 for log/suite-42d82b4b1.txt is
+2604c1b9fd799a40a7f3f850ce45c403023d483fad107708eb449bf738af6554.
+See log/import-all-mixing.log and log/replay-MixingBatch.log.
+The digest of log/proofs.sha256, one SHA-256 and two spaces
+before each target-relative Arm source path in sorted order, is
+178320402e122550f9c0d022eee42a7c5fa3c15f236e083a3f8d8f23236095b8.
+Build products and full logs stay local. The arithmetic checks in
+this file are separate implementations on finite examples. They
+do not check the continuum construction. No monorepo-wide build,
+vocabulary lint, external review, publication or PR. No process
+rules changed. The combined check caught a real name collision
+missed by individual builds.
+
+## Next decision
+
+Use [the explicit field](../lean/oblique/ArmCompressed.lean)
+for X = Circle.localBlock on a physical mesh. For k = 2^i−1
+and 2k ≤ 2^j, put w = V(1)/lag(1), F = threshold(P,C),
+H = field(n,j,k). The main unresolved dynamical inequality is
+
+    524288 · 4^s · 2^(6i) · (w Q(H−∑vₓ) + ε) ≤ F
+
+with site-pair centering on the stated mask, the two earlier
+bounds of Pass, and the same ε satisfying Check. The best
+residual equals the conditional prediction. A proof needs an
+upper estimate relative to lag(1) with control of the error
+for that same short combination. Merely changing the filter,
+choosing a larger resampling time, or tightening constants in
+the bare bound supplies none of this. The existing absolute
+patch estimate loses the reference on the quadratic mesh.
+The raw Haar trial incurs the volume cost. The critical example
+survives an eighth-power test.
+
+The next hard calculation is to estimate the conditional
+second moment of the combined clover after Wilson integration
+by parts, keeping its extra arm and the mixed terms between
+times. A bound on each summand with absolute coefficients
+would pay the large coefficient norm. An alternative is the
+original unfiltered relative test if a weak-coupling estimate
+at separated times becomes available. No such estimate or
+physical calibration was obtained. These are research gaps,
+with no impossibility claim. More changes of powers or
+equivalent scalar tests would not address them.
+
+Resume on astra/mass-gap-mini with
+`$physics-loop --mode resume --loop ym4d-hard-route-20261030`
+and this part file. The campaign branch is on the local mirror.

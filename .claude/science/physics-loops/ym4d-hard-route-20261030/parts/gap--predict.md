@@ -235,3 +235,30 @@ independent of u and v. Testing a weighted uniform approximation of
 positive-frequency exponentials by small-time ones. The first
 boundary uniqueness draft used unavailable tactic and lemma names.
 No Yang–Mills estimate has been established by the result so far.
+
+## 02:23 UTC · Uniform approximation
+
+[Unique](../lean/oblique/PrepareUnique.lean),
+[Wave](../lean/oblique/PrepareWave.lean),
+[Span](../lean/oblique/PrepareSpan.lean) and
+[Error](../lean/oblique/PrepareError.lean) passed with nine clean
+reports, logs ending b_g0plr0, 7ribb006, 4krfngql and 46ltzyq1.
+Fixed function evaluation in a sum, decidability on the half-plane,
+coercions and a rewrite targeting the wrong constant under an integral.
+
+For any real t and ε > 0 choose finitely many |s| < 9 and coefficients
+aₛ with |exp(itp) − ∑ aₛ exp(isp)| ≤ ε(1+p) for all p ≥ 0.
+Divide the exponential by 1+p in the space of bounded continuous
+functions. Truncating the frequency at N gives entire functions of
+complex time converging uniformly on the closed upper half-plane.
+A continuous linear functional annihilating the short times must
+then annihilate all times, by gluing to zero in the lower half of
+an annulus and using uniqueness. Separate a putative point outside
+the closed span using the quotient and Hahn–Banach.
+
+On a unit vector of speed ≤ Ku the multiplier error has norm at most
+ε√(2+8K²) if the frequency is between zero and 2p₀/u on the cone.
+Only a clipped moment is needed. The clipping level may depend on
+the norm of the scalar multiplier, which disappears from the result.
+The number and coefficients of the small translates can be very
+large, but they are independent of u, the theory and its state.

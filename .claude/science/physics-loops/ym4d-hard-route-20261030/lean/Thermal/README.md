@@ -3,8 +3,9 @@
 **The mass gap remains open.** The results here concern the centred
 SU(2) action density on the fixed-observable extraction. They do not construct
 the fields in the [full contract](../../library/cmtev-contract-r8.md).
-The [pressure log](../../parts/gap--thermal.md) and the
-[counting log](../../parts/gap--counting.md) record attempts and diagnostics.
+The [pressure log](../../parts/gap--thermal.md),
+[counting log](../../parts/gap--counting.md) and
+[winding log](../../parts/gap--winding.md) record attempts and diagnostics.
 
 ## The large-volume limit
 
@@ -46,6 +47,11 @@ with $\limsup_j d_j/a_j\ge m$, including equality. In quantified
 form, each $0<r<m$ must have infinitely many $j$ with $d_j>r a_j$.
 **Positivity of this limsup is open.** There is no claim that this
 rate equals the mass in the reconstructed theory.
+
+[LocalLimit](LocalLimit.lean) now gives the pressure limit at **every**
+$\beta>0$, with $\beta$ in place of $\beta_j$ in the definition of the
+rate. See [the local trial function](#a-local-trial-function) below.
+The sharper ceiling $D a_j$ still uses the extraction.
 
 ### Why the limits hold
 
@@ -478,6 +484,62 @@ The invariant inequality remains open at the physical rate.
 Also $r_*$ tends to zero as $L$ grows at fixed positive $\beta$.
 Neither the sheet estimate nor the upper bound on $G$ supplies
 a positive large-volume rate in units of the mesh.
+
+## A local trial function
+
+Fix $\beta>0$. For any rectangular box with all sides at least 3,
+write $G$ for the ordinary SU(2) Wilson transfer gap in lattice units.
+Let $\kappa$ be the normalized Haar integral of the square of the real
+half trace on SU(2). It is positive by continuity at the identity.
+Define
+
+$$
+w=\min\left(\frac12,\frac{(\beta/2)^4}{24\cdot8192}\right),\qquad
+b=\kappa w e^{-16\beta},\qquad
+D_\beta=-\log\min(1/2,b/2).
+$$
+
+[LocalCeiling](LocalCeiling.lean) gives $0<G<D_\beta$, uniformly
+in the spatial sides. [LocalLimit](LocalLimit.lean) gives
+$10082 P_n(\beta)>e^{-D_\beta n}$ for all $n\ge3$. In particular
+the set in the definition of the rate is bounded above, so
+[counting_iff](CountRate.lean) applies at every positive $\beta$.
+The pressure limit $d(\beta)$ exists in $[0,D_\beta]$. If
+$d(\beta)>0$, [ratio_limit](RatioLimit.lean) applies as well.
+
+Take a continuous nonnegative vacuum $u$, the half trace $F$ around
+one [plaquette](Plaquette.lean), and $H=F-\alpha$ where $\alpha$ is
+the mean of $F$ against $u^2$ normalized to mass one.
+Write $B(f,g)=\langle f,Tg\rangle$.
+
+1. [OneLink](OneLink.lean) counts four incident spatial plaquettes
+   and one temporal link. A left translation on one link can reduce
+   a kernel row by at most a factor $e^{-6\beta}$. The top eigenvector
+   equation gives the same comparison almost everywhere for $u$.
+   Averaging the squared norm of $Hu$ over this translation and
+   using [HaarVariance](HaarVariance.lean) gives
+   $\|Hu\|^2\ge d\|u\|^2$ with $d=\kappa e^{-12\beta}$.
+2. Expand the exponential of the score on the four temporal
+   links of the plaquette. In the order of positive semidefinite
+   kernels, [GramEntries](GramEntries.lean) bounds $F(x)F(y)$ by
+   $4096 Q(x,y)^4$ where $Q$ sums the dot products of the real
+   entry vectors of those four links. [GramSeries](GramSeries.lean)
+   reserves terms of degrees zero and four of $\exp(\beta Q/2)$
+   to dominate $wH(x)H(y)$. All other terms remain positive
+   semidefinite.
+3. After multiplication by the remaining kernel and independent
+   gauge averages, the test factors pull out by gauge invariance.
+   The resulting test $H^2u$ is nonnegative. This permits a pointwise
+   comparison after dropping the four scores, retaining all constant
+   action offsets. [LocalForm](LocalForm.lean) obtains
+   $B(Hu,Hu)\ge w e^{-4\beta}B(H^2u,H^2u)$.
+4. Positivity on $H^2u-du$ gives
+   $B(H^2u,H^2u)\ge d\|T\|\|Hu\|^2$. Since $Hu$ is nonzero and
+   perpendicular to $u$, [LocalLevel](LocalLevel.lean) shows that
+   any common upper bound $q<1$ on the excited ratios has $q\ge b$.
+
+This controls how fast pressure can vanish. A lower bound on the
+decay rate still needs an upper estimate on pressure.
 
 ## Replay
 

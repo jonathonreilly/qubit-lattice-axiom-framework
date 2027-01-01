@@ -37,6 +37,9 @@ ORDER = (
     "RealMode", "ModeSymmetry", "EvenSpectrum", "EvenGap",
     "FrameBound", "FiveWords", "WordCost", "WordTests", "ConcreteGap",
     "ConcretePressure",
+    "GramBudget", "GramEntries", "GramSeries", "LocalTemporal", "OneLink",
+    "OneRatio", "HaarVariance", "Variance", "LocalForm", "Plaquette",
+    "Centering", "LocalLevel", "LocalCeiling", "LocalLimit",
 )
 
 

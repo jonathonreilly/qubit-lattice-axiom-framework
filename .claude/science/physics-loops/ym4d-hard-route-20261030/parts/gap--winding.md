@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured ym-gap-1231
-lease_until: 2027-01-01T02:55Z
+lease_until: 2027-01-01T03:30Z
 
 ## State of attack
 
@@ -350,3 +350,70 @@ Thus 1152 works for K in the previous result when r ≤ 1.
 [ConcretePressure](../lean/Thermal/ConcretePressure.lean) proves
 the strict crossing estimate τₖ < 576 nₖ²(nₖ+4) using r = 4/n.
 This leaves both the delay and the physical lower rate open.
+
+02:42 UTC. Pushed 4a1004da51. Local1 passed the Gram algebra
+except for a scalar argument, with one failed lookup for a
+measure-preserving identity. Local2 checked the power series
+argument, including reservation of the two terms, but timed out
+on products of matrix entries. Reversed the order by trace
+inversion before expanding. Local3 had an extra tactic in that
+calculation and no right Haar instance. Used the cyclic trace
+to change to left invariance. Local4 passed the Gram estimates
+and the variance estimate including the one-link cost. The
+remaining error there concerned pulling the invariant multiplier
+out of the averaged kernel. Local5 tests the corrected equality
+together with the gauge invariance, centering and form inequality.
+
+02:45 UTC. Local5 passed the gauge calculation. Local5 and Local6
+needed type annotations for absolute values and iterated
+subtractions in the quadratic form. Local7 passed without warnings
+through existence of the pressure limit for every positive β.
+Replay5 in progress.
+
+Independent finite calculation in local_test.py. Used Q8 on one
+square with integration over the four links at fixed plaquette
+holonomy. For exp β in {2,3,4,6,8}, a direct sum over the three
+free links agreed with the fourfold convolution of the single
+link weight for all 64 pairs of holonomies. Omitted the common
+positive constant offset from both sides. For α in
+{−1,−1/2,0,1/2,1} subtracted the centered rank one matrix at
+weight (exp β−1)^4/(16·24·8192), at least as large as w.
+All 200 leading principal minors were strictly positive in
+rational arithmetic. This checks the orientation, one finite
+analogue of the coefficient and the constant subtraction.
+It cannot establish the SU(2) result.
+
+02:46 UTC. Positive direction, strong coupling. Seek constants
+0 < c ≤ C with c β⁴ ≤ exp(−d(β)) ≤ C β⁴ as β decreases to zero.
+This would determine the coefficient of log(1/β) even after taking
+the large-volume limit. It would not reach the opposite end β→∞
+where the continuum calibration lies. No inference by continuation.
+
+The upper bound on d is already consistent with this goal.
+For the lower bound inspect the vertex gauge average on side
+six. Write X = ∑ mark and M(t) = ∫ exp(tX). Bipartiteness
+predicts symmetry, and no parallel edges should force
+∫ X² = 648 κ at any pair of input slices. Compare the fourth
+order remainder to M(1/32) via the positive cosh series.
+The matching argument in [GaugeUpper](../lean/Thermal/GaugeUpper.lean)
+gives M(1/32) < 7. This would leave spread at most 6(32β)⁴.
+Aim to turn the relative error of a rank one kernel into
+an estimate on the cube sum cubic in that error. Use
+[twice](../lean/ShortSteps/Double.lean) retaining the initial
+size. The previous [fixed_rate](../lean/Thermal/FixedRank.lean)
+only gives a fixed lower rate.
+
+02:48 UTC. Replay5 passed. 624 distinct reports including 53
+new ones, the same allowed axioms and 79 inherited warnings.
+Same trust boundary as Replay1. SHA256
+
+- Check.lean cd0ec6537f6cd551ede3704d20f8d98b4b631d929820ebce87a005b612e68cfa
+- Check.log 312ec83723cf227f027ce9ce41849b6c885c9c21b9f98ef1d801b902c50f7d6f
+
+[LocalLevel](../lean/Thermal/LocalLevel.lean) proves the
+bound planned at 02:37. Put D = −log min(1/2,κ w exp(−16β)/2).
+[LocalCeiling](../lean/Thermal/LocalCeiling.lean) gives
+0 < G < D for every valid rectangular box at fixed β > 0.
+[LocalLimit](../lean/Thermal/LocalLimit.lean) gives
+10082 Pₙ > exp(−D n) for n ≥ 3 and existence of the finite
+pressure rate d(β) ∈ [0,D]. The positivity question is separate.

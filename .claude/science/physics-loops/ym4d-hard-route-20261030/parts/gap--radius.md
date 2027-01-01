@@ -1,7 +1,53 @@
 lead: OpenAI/GPT-6/configured radius-zsj4Ql
-lease_until: 2027-01-02T00:20Z
+lease_until: 2027-01-01T23:51Z
 
 # A pinned comparison in both directions
+
+## Results and scope at handoff
+
+**The continuum problem remains open.** The calculations below
+start from the periodic SU(2) Wilson law. Write C(d) for
+[the negative of the ordinary two-point function](../lean/oblique/WilsonShearGram.lean)
+of the time-odd [clover](../lean/oblique/WilsonShearClover.lean)
+at integer separation d. N is the side length in lattice units.
+
+| Result | Lean entry points | Scope |
+| --- | --- | --- |
+| Link reflection positivity and log convexity | [positive](../lean/oblique/RadiusLinkPositive.lean), [midpoint](../lean/oblique/RadiusAllTimes.lean) | Even N≥4, β≥0, gauge-invariant tests on internal links for the link cut. The midpoint result concerns gauge-invariant odd slab observables at separations from 8 to N−8. |
+| Strictly positive separated clover | [third](../lean/oblique/RadiusWallThird.lean), [lattice_floor](../lean/oblique/RadiusWallRangeAll.lean) | Even N≥8, β>0. C(3)>0 uniformly in volume on each compact positive coupling interval. The same interval admits r>0 with C(d)≥4r^(d−2) and C(d)≥r C(d−1) for 3≤d≤N−6. |
+| Local Wilson action fluctuations | [joint_tail](../lean/oblique/RadiusSiteTail.lean) | Exponential bound for the sum over any set of sites at even N and 0≤β≤2·2^N. |
+| Ordinary covariance | [spacetime_floor](../lean/oblique/RadiusPinField.lean), [spread](../lean/oblique/RadiusTailSpread.lean) | Variance lower bound for arbitrary real weights, N≥5 and β≥0. With nonzero Smear.Match, the specified spacetime sums fail tightness even after recentering. This leaves separated correlations open. |
+| Limits of one temporal correlation | [existence](../lean/oblique/RadiusLawWilson.lean), [uniqueness per profile](../lean/oblique/RadiusLawMatch.lean), [collapse](../lean/oblique/RadiusRelativeZero.lean) | Along a subsequence the normalized limit u has a unique probability law μ on [0,1] with u(1+t)=∫ x^t dμ for t>0. The finite energy part may vanish. At β≤1/64000 the unit-normalized readings vanish in the limit for each fixed time above one. |
+| Spectral law at all positive times | [tests](../lean/oblique/RadiusOriginTests.lean), [criterion](../lean/oblique/RadiusOriginCriterion.lean) | Equivalence for a single scalar channel. The family of finite comparisons is unproved on a physical trajectory. |
+| Conditional physical gap | [spectral_of_drop](../lean/oblique/RadiusMeetingSingle.lean) | Needs the stated theory, energy-momentum, vacuum, short-distance, rotation, heat and local matching data and a late drop. No such common physical witness constructed. |
+
+### Where the estimates fall short
+
+The ratio bound gives an upper bound on the decay rate **per
+lattice step**. At spacing a, a fixed r<1 allows the upper
+bound −log(r)/a to diverge. A lower bound for the physical gap
+needs an estimate in the other direction at times separated by
+order 1/a lattice steps. The local comparison and finite cover
+do not give it. Positivity of every finite C(3) is also compatible
+with the strong coupling collapse proved above.
+
+For a refining sequence of periodic Wilson lattices, write Cₙ(d)
+for C(d) on mesh n and tₙ(s) for the integer lag corresponding
+to physical time s. Set Rₙ = tₙ(1) and δᵢ = 1/(i+2).
+Seek fixed cᵢ>0 and m>0 such that for each J, arbitrarily late
+meshes satisfy **both** comparisons.
+
+1. For all 0≤i≤J, require Cₙ(tₙ(δᵢ))>0 and
+   cᵢ Cₙ(tₙ(δᵢ)) ≤ Cₙ(Rₙ).
+2. For some k≥J with (k+2)Rₙ at most half the period, require
+   Cₙ((k+2)Rₙ) ≤ exp(−m) Cₙ((k+1)Rₙ).
+
+The exact quantifiers are in [tests](../lean/oblique/RadiusOriginTests.lean).
+Given all the continuum and matching hypotheses of
+spectral_of_drop, the second test alone suffices for a gap. Without those hypotheses, even both tests
+leave the mixed fields, Euclidean or Wightman reconstruction,
+short-distance predictions and full physical spectrum to be
+proved in one phase for each group. See the [target](../library/cmtev-contract-r8.md#01-done-the-clay-contract).
 
 ## State of attack
 
@@ -3973,3 +4019,43 @@ log/failed-WallBatch-0b0335aa8ed479c5eda60addb934a10594e09a6a.log.
 Changed the rewrite to unfold Columns.slide explicitly.
 RadiusWallShift.qvbohbrb passed. Rebuilding its dependents
 before replay.
+
+## 23:51 UTC · Verification and handoff
+
+Pushed e37974e57bb638ab9639e488aec265344fc7c404 on
+astra/mass-gap-mini to the local origin. Lean 4.33.1 accepted
+the corrected 29 modules separately and together, with 87
+axiom reports. LeanChecker replay and the joint import passed.
+All 441 new Radius modules were imported together and 1311
+reports checked. The cumulative suite matched the sources
+and prior batch records across lean/heat and lean/oblique,
+1631 sources with 4765 reports. The only reported axioms
+were propext, Classical.choice and Quot.sound. Indexed tree
+f002c4d25e7f93ece168f9efcbff068924c5f653.
+Full local record in /tmp/ym4d-radius.zsj4Ql/log/
+suite-Wall-f002c4d25e7f93ece168f9efcbff068924c5f653.txt,
+SHA-256 05b10b6f3a55caf7f1ec7c8d77e522bc4106cca6702738f55b77c967b747ef13.
+Earlier batches used their saved checks. No fresh repository-wide
+build or external review. The finite diagnostics in this log
+check specific steps and sign conventions. They cannot verify
+a continuum assumption. All 289 local references here resolve
+to files. This last change only indexes the work and records
+the handoff.
+
+**Highest priority open calculation.** Obtain a quantitative
+estimate for the separated clover at physical distances along
+one refining Wilson sequence. It must control how much of the
+short-time signal remains and force decay at large physical
+times on the same sequence. The comparisons at the top specify
+one exact target. Pinning and resampling still require control
+of the response at those distances. Pressure and local noise
+bounds leave the low-energy response undetermined. Tuning a
+single ratio at one scale would leave both the shorter times
+and the arbitrarily late pairs uncontrolled. Further changes to
+the finite polynomial degree or the fixed-step constant do not
+supply this estimate. I have no derivation of it.
+
+Even a successful scalar estimate would leave the joint continuum
+construction and its identification with Yang–Mills. The physical
+transfer theorem is conditional. No group has a completed proof
+here. No change to the endpoint status.

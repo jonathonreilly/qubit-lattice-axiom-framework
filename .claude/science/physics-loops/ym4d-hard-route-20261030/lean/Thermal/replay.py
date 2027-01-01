@@ -92,6 +92,9 @@ ORDER = (
     "FluxSweep", "FluxReduce", "FluxFill", "FluxGraph", "FluxCluster",
     "LiftAction", "LiftPair", "LiftSwitch", "LiftTail", "LiftCost",
     "LiftMean", "LiftCorrelation", "LiftDistance", "LiftPhysical",
+    "LiftObservable", "LiftReplace", "LiftProducts", "LiftNeighbour", "LiftPenalty",
+    "LiftCompare", "LiftStability", "LiftWindow", "LiftLocal", "LiftApprox",
+    "LiftScale", "LiftGauge",
 )
 
 

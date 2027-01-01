@@ -289,3 +289,44 @@ finite sum divided by a constant, a leftover volume factor and
 a name collision. Build through LiftPhysical has SHA-256
 `899bba2a0a1a948df159fdb2d5534dbe88c683e22ee40ad3d11fc802bff67308`.
 Full clean replay due after testing higher products.
+
+15:28 UTC. Pushed e5fe0a9a8a. Extended the cancellation to bounded
+continuous tests invariant under short switches at p. Replacing
+traces one at a time gives 8 m exp(−β k/4) error in any product on
+m mutually separated faces, even against a continuous function of
+all links modulo signs bounded by one. Attempts remote1 to remote4
+included failed library probes, simplification and rewriting errors.
+
+For fields U,V with equal plaquette traces in the coordinate box
+of radius k−1 around p, compare M w_p(U) to M w_p(V) by coupling
+independent sign sums. Short components cancel again. A long
+component has a rooted k-subset in the common box. Hence the
+difference is at most 2 MR(U) + 2 MR(V), where R is the sum of
+budget times score over rooted connected sets, E R ≤ 2 exp(−β k/4).
+[LiftStability](../lean/Thermal/LiftStability.lean) through LiftWindow
+passed, attempts/remote6.lean SHA-256
+`6a2d19c38049dc44f249d14889ce3dfb963595f66b9f751ab596e196ddb2b73d`,
+207 matching standard-axiom reports. Testing the minimum of
+M w_p + 2 MR over all exteriors, clipped at one, as a local
+replacement. Next bound its errors in all separated moments.
+
+15:33 UTC. [LiftLocal](../lean/Thermal/LiftLocal.lean) through
+[LiftGauge](../lean/Thermal/LiftGauge.lean) passed. Lₚ depends just on
+links with starting points in the box or its positive one-step shifts,
+modulo arbitrary signs. It is continuous, gauge invariant and bounded
+by one. |Mwₚ − Lₚ| ≤ 2 MR, with Wilson mean ≤ 4 exp(−β k/4).
+The product estimate with L in place of M costs 12 m exp(−β k/4).
+[local_power](../lean/Thermal/LiftScale.lean) gives m a^r eventually
+at fixed k = 12(r+1), uniformly in the volume and with the same
+multiplier as above. The function can depend on the torus sides.
+It does not bound correlations intrinsic to the links modulo signs.
+Remote7 and remote8 failed on a missing argument and a function
+product in a rewrite. Attempts/remote10.lean SHA-256
+`ffd49789115e79b7ee328b555bbd7d8f65c9cad70b0334f8a278dcb510103e81`,
+227 matching reports. Thermal build
+`dc2d9a804662c24784b1669b542c24da90074f7c9cac81444441fe4c26086894`.
+Next try arbitrary bounded continuous functions of two blocks of
+traces, allowing all internal separations down to zero. Switch
+all disagreement components meeting the first block at once. Then
+bound the exceptional pairs by a union over roots in that block.
+Full replay remains due.

@@ -446,3 +446,75 @@ frequency of the selected j beyond unboundedness, is required.
 This still needs actual decay through refinement. The numerical
 control in [ChargeControl](../lean/oblique/ChargeControl.lean)
 has no such small readings. It does not supply a Wilson model.
+
+## 02:44 UTC · Testing the continuum input
+
+Try a vacuum net of bounded local observables and a sequence of
+Hermitian local approximations to each point component. Require
+localization in every fixed neighborhood eventually, a uniform
+polynomial bound after compression to energy v, and only weak
+convergence of those compressions at fixed v. There is no uniform
+bound on the full operator norm. The aim is to obtain both the
+polynomial bound and LocalColumns for the limiting fields from
+these data. This bypasses any strong commutativity claim for
+unbounded operators on a common domain. It still requires a
+construction of local approximations in the actual theory.
+
+The jet of a compressed operator agrees with the compression of
+the jet. At fixed v test its time integrals by dominated convergence.
+Then the uniform output bound should allow exhaustion in the test
+vector. Keep spacelike commutation on the uncut bounded operators,
+take the weak limit only after smearing.
+
+## 02:49 UTC · Convergence after the time average
+
+[Compression](../lean/oblique/PrepareCompression.lean),
+[Averages](../lean/oblique/PrepareAverages.lean) and
+[Exhaust](../lean/oblique/PrepareExhaust.lean) passed, ten clean
+reports, log suffixes tdizno7i, rpliw9sb and eapye701.
+The first attempts at the compression proof used an ambiguous
+average and an implicit real restriction of a complex operator.
+The shared Lean lock took several minutes. The optional leanq
+directory is absent. The normal lean launcher is working.
+
+At each energy cutoff the operator norms are bounded uniformly
+in the approximation index. Thus a scalar test against a time
+average converges by dominated convergence. Repeat for all D+2
+averages. The true output is uniquely determined by its cuts,
+and [norm_output](../lean/oblique/ChargeResponse.lean) bounds
+it uniformly on the sequence for fixed input energy. This permits
+replacing the test vector by its cutoff with an error independent
+of the approximation index.
+
+Try also extracting the point corners, without prior convergence,
+when the Hilbert space is separable. A countable dense family of
+test pairs and countably many positive integer energy cutoffs should
+suffice. Recover all real cutoffs by nesting. This could still yield
+zero fields. A nonzero identified field requires further information.
+
+## 02:51 UTC · Locality on a vacuum net
+
+[Net](../lean/oblique/PrepareNet.lean),
+[LocalJet](../lean/oblique/PrepareLocalJet.lean) and
+[Approximation](../lean/oblique/PrepareApproximation.lean) passed
+with eleven clean reports. Final log suffixes r1bht4ic, e7ga_9cv
+and w2yac1fh. Fixed a time inequality and a missing inclusion of
+the energy measure in a theorem.
+
+The net uses bounded operators in balls centered at the origin,
+with closure under adjoints, inclusion after translation, spacelike
+commutation and density of the union applied to the vacuum. The
+local family at scale u is the ball of radius 2/u. For the input
+approximations, first restrict to the ball of radius 1/(2u).
+Translations by at most 1/(4u) in each coordinate, plus the time
+support of length 1/(16u), still fit. Taking averages preserves
+the commutation with the fixed external operator C. Apply the
+Hermitian identity at finite approximation index. With the
+convergence result at 02:49 both sides pass to the weak limit
+without moving C past an energy projection. This gives
+Approximation.columns. The same test on the matrix elements at
+each fixed v gives Approximation.polynomial.
+
+This addresses the analytical passage to the limit. The existence
+of the vacuum net and the norm bound on the approximations in
+Yang–Mills are separate, still unproved inputs.

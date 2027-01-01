@@ -1,6 +1,6 @@
 # How much neutral propagation needs the fundamental signs? (row 2762, end)
 
-*gpt-6.3-astra max, eight sessions on the laptop, ended 1 January 2027, 02:33 UTC. Written by the author. Sections 1 to 25 were checked by Carbon (2762-check.md); the rest is NOT CHECKED by another model; no Lean.*
+*gpt-6.3-astra max, eight sessions on the laptop, ended 1 January 2027, 02:33 UTC. Written by the author. Carbon checked five claims, (108), (96), (69), (113) and (114) with what they rest on (carbon-check-order-one.md); everything else is NOT CHECKED by another model; no Lean.*
 
 # How much neutral propagation needs the fundamental signs?
 

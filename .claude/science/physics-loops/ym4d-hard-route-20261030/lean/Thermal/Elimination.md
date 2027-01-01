@@ -497,6 +497,83 @@ rate. Thus the normalized sum stays bounded away from zero
 at each fixed $T$. The bound allows a small positive constant
 at a suitable physical time. The proof does not exhibit that time.
 
+## Which of the two marked links have a local alternative path?
+
+On **every** valid rectangular box there is an order with $2V-2$
+positions that still have a detour on one plaquette. The only
+exceptions are the final three positions. Use the same order at
+both ends. There are $(2V-2)^2$ pairs with two local detours,
+$6(2V-2)$ with one and nine with neither.
+
+[FaceOrder](FaceOrder.lean) sorts the complement of the oriented
+tree from [TreeOrder](TreeOrder.lean). Hold back all three edges
+leaving the top vertex, where all coordinates are maximal. Remove
+the other seam crossings before the interior edges. Within each
+class remove the edges further from the top first, using the sum
+of the coordinate differences as distance. At a marked edge
+$(x,d)$ away from the top let $i$ be the tree direction at $x$.
+The three other edges of the $(d,i)$ face are still visible.
+
+* The edge in direction $i$ at $x$ is in the tree.
+* The parallel edge starts one step closer to the top and has the
+  same seam status.
+* The other transverse edge is interior. If the marked edge is
+  interior, its far endpoint is closer to the top. Otherwise the
+  seam priority protects the transverse edge.
+
+[FacePath](FacePath.lean) proves this for every prefix.
+[FaceCount](FaceCount.lean) counts positions. Each final edge closes
+a straight winding path because all the preceding interior links
+along its line were forced into the tree. The estimates below use
+only the count and the local detours.
+
+### One-copy estimates
+
+Put $L(x,y)=1-\tfrac12\operatorname{ReTr}(xy^{-1})$. For a marked
+link $f$ let $p_f$ be $L$ of the link and the ordered three-link
+transport around its detour. This equals the Wilson plaquette loss.
+Set $p_f=1$ at the top. For two samples $X,X'$ with the same
+remaining exterior, [FaceLoss](FaceLoss.lean) gives
+
+$$
+ L(X_f,X'_f)^2\le 8\big(p_f(X)^2+p_f(X')^2\big).
+$$
+
+The three detour values agree in both copies. Apply the triangle
+inequality in matrix norm and square twice. At the top the claim
+follows from $L\le 2$. [FaceVisible](FaceVisible.lean) shows that
+the prediction error ignores the already integrated prefix.
+
+Here is one possible way to estimate the swap sum. For each
+position pair $f,e$ take scales $\alpha,\gamma$, a coefficient
+$c\ge0$, and a continuous nonnegative function $w$ of the two
+boundaries that ignores the two prefixes. Write $X$ for one
+sample of the boundaries and $X'$ for its conditional partner.
+Assume for every such pair
+
+$$
+ R\le w(X)+w(X')+c\,\alpha L(X_f,X'_f)\,\gamma L(X_e,X'_e).
+$$
+
+The last term is at most the sum on the two copies of
+$4cM$, where $M(X)=(\alpha p_f(X))^2+(\gamma p_e(X))^2$.
+This follows by $2uv\le u^2+v^2$ and the preceding inequalities.
+Use [FaceMoment](FaceMoment.lean) and [FaceCharge](FaceCharge.lean).
+
+Both copies have the correct marginal. [SwapShare](SwapShare.lean)
+and [SwapEnvelope](SwapEnvelope.lean) prove the integral statement
+with the exact normalization by the conditional mass.
+[DirectCharge](DirectCharge.lean) integrates the prefixes back in.
+Thus the cost of this pair is bounded by **twice** the expectation
+of $w+4cM$ under the original two-boundary law $K^2/Z$.
+
+[FaceBudget](FaceBudget.lean) sums these costs with parameters
+allowed to vary by position. [FaceGap](FaceGap.lean) requires
+the sum of the expectations of $w+4cM$ to be at most $1/5600$
+at the same bounded physical times as the swap test. This is
+a sufficient hypothesis. The geometry alone gives no small
+coefficient $c$ or exceptional cost $w$.
+
 ## No-Go Discipline Gate
 
 **N1.** The only unsuccessful comparisons asserted here are the

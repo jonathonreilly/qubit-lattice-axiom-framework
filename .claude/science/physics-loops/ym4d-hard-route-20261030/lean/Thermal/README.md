@@ -932,6 +932,12 @@ of the expectations of $(1-B/A)_+^2$ by $1/2800$.
 sum at each fixed physical time bound on the rich extraction.
 The required upper estimate is open.
 
+[FaceOrder](FaceOrder.lean) leaves a local plaquette detour
+for all but the last three marked links on each end.
+[The proof guide](Elimination.md#which-of-the-two-marked-links-have-a-local-alternative-path)
+gives the counting argument and the resulting estimate under the
+original two-boundary law.
+
 ### Information at two time separations
 
 Fix a spatial box $B$ with all sides at least three and $\beta>0$.

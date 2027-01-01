@@ -70,6 +70,9 @@ ORDER = (
     "Triangular", "SquareErase", "ConditionalSquare", "SquareOrders", "SquareProduct",
     "SquareTrace", "SquareGap", "SquareReverse", "SquareRate",
     "SwapAverage", "SwapNorm", "SwapPair", "SwapSide", "SwapTest", "SwapBound", "SwapGap", "SwapScale",
+    "FaceOrder", "FacePath", "FaceCount", "FaceLoss",
+    "SwapShare", "SwapEnvelope", "DirectCharge",
+    "FaceVisible", "FaceMoment", "FaceCharge", "FaceBudget", "FaceGap",
 )
 
 

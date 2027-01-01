@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured ym-gap-0101
-lease_until: 2027-01-01T10:44Z
+lease_until: 2027-01-01T11:00Z
 
 ## State of attack
 
@@ -368,6 +368,66 @@ extraction, whenever aⱼ(n+4) ≤ T and n ≥ 800 is even.
 Thus a small positive constant at a suitable T is the target.
 Vanishing of the normalized sum at fixed T is excluded.
 
+10:15 UTC. Pushed the verified swap test to the mirror. For the
+geometry, try listing all wrapping chords first except for the
+three starting at the top vertex. Then list interior chords.
+Within either class use decreasing distance to the top. At each
+non-top starting point x, try the face in the tree direction
+rise x. The only neighbor that could move away from the top is
+across a seam, and the new transverse edge is then interior.
+
+10:18 UTC. M1 failed on a misplaced doc comment. M2 left the
+priority comparison on the opposite side of a face open. A
+case split on whether the marked direction rises fixed it. M3
+checked the detour. M4 still had incompatible Boolean filters
+and a partially applied function in the continuity proof.
+Independently, detours.py and detours.log used an undirected
+graph with each removed edge deleted, searching the remaining
+graph for all three-link bypasses on a face. On the 27 boxes
+with sides in {3,4,5}, 351 seeded orders with varying parents
+passed for 44,226 face positions and 1,053 final positions.
+Checked connectivity and the tree edge count at the end. No
+estimate of the Wilson law is inferred from the enumeration.
+
+10:20 UTC. M5 checked the count of three exceptions on any
+valid box. Factored out continuity of the bypass map after
+timeouts in M5 and M6. For each marked pair one can try
+dominating the swap reading by w of the first copy plus w
+of the second. M6 accepted share_mass. It restores the
+second charge to the original integral by the constancy
+of a two-link marginal on both link orbits. If w also
+ignores the erased prefixes, the goal is just twice its
+expectation on the original boundary law.
+
+10:24 UTC. M7 needed the two functions under the integral
+spelled out, and M8 still spent too long reducing the SU(2)
+trace during unification. M9 accepted the composition with a
+generic continuous function. It failed on the explicit element
+for List.Pairwise and the inferred slice arguments of the loss
+estimate. M10 passed its 78 reports without warnings. A direct
+dependency scan caught a duplicate name bypass, already used
+by Influence. Renamed the three-link path facePath. The other
+flag, length_eq, is the list permutation method, unrelated to
+the arithmetic theorem in Contacts. The full replay All12 also
+tests the implication for the scalar continuum construction.
+
+10:29 UTC. Next target β² E[p²] ≤ 32 exp(2) for an arbitrary
+Wilson plaquette, independently of volume and cutoff. Use the
+marked closing edge of a transfer cycle, define a positive
+linear functional by the remaining powers, and test a Gaussian
+coordinate translation of size two. Eight real coordinates per
+SU(2) link. Try to rotate the direction of each spatial plaquette
+before applying the estimate. N1 tests the first algebraic steps.
+
+10:30 UTC. All12 passed, including the detour, the one-copy
+cost and fixed_face_gap. Its sufficient budget remains open.
+All 275 staged Thermal module bodies match the replay. Checked
+1,185 reports, the same three standard axioms and 79 inherited
+warnings. Source SHA256
+d8dad70b71fd83e9ad5444b241d064047001fa2a14a89d2598c77c9e4e4a9088
+and log SHA256
+a9667f63de31e337cf7a7f78141891520003e50428f337d210c996a34590d3f8.
+
 ## Handoff
 
 **The Yang–Mills mass gap is open here.** The calibrated limit
@@ -404,11 +464,12 @@ Wₙ / Z is an expectation of a bounded loss on two independent
 conditional copies with the same exterior. The tree orders on
 this cube give (16n³+1)² terms. It is the sum that has to be
 small. [SwapScale](../lean/Thermal/SwapScale.lean) tests the
-opposite direction on a rich extraction. Try to estimate the
-total by grouping positions by the lengths of the shortest paths
-left between the endpoints when each marked link is removed.
-One needs both a count of positions and an averaged estimate
-for each class. Neither is available here for that grouping.
+opposite direction on a rich extraction. The [face order](../lean/Thermal/FaceOrder.lean)
+separates the last three positions at each end from all the
+others. These others have a local plaquette detour. The
+[one-copy version](../lean/Thermal/Elimination.md#one-copy-estimates)
+still needs a small total budget for the response to a link
+change and the exceptional configurations.
 
 **Scope.** A scalar result would still leave the common vacuum
 and joint fields, their short-distance identification including

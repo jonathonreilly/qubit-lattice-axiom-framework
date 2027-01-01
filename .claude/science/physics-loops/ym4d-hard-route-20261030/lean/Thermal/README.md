@@ -968,6 +968,29 @@ $$
 This leaves room for a small constant at a sufficiently large
 fixed physical time. The lower estimate provides no such time.
 
+### Why change the period?
+
+[SamePeriod](SamePeriod.lean) gives an obstruction for general
+transfer matrices. For every $\epsilon>0$ and finite $C$ there
+is a symmetric positive semidefinite stochastic matrix $T$ with
+strictly positive entries for which $P_4<\epsilon$ and $I_4>C$.
+Here $Z(k)=\mathrm{Tr}(T^k)$ and the joint law of the two
+labels is $(T^2)_{ij}^2/Z(4)$.
+
+On $d+1$ labels keep the current label with probability $x$,
+otherwise resample uniformly. Take $dx^4=a$ with $0<a<1$
+fixed and $2a<\epsilon$. The marginals are uniform. The joint
+diagonal has mass at least $a/(1+a)$. Comparing the diagonal
+and the other entries separately gives
+
+$$
+P_4\le2a,\qquad I_4\ge \frac a{1+a}\log(d+1)-1.
+$$
+
+Increasing $d$ proves the assertion. A same-period estimate
+from small pressure alone would need more structure. These
+matrices have no Wilson plaquette interactions.
+
 ## Replay
 
 Run `python3 -B replay.py --memory 10240 /path/to/new-directory` from here

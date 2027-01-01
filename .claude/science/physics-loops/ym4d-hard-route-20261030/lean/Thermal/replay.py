@@ -58,6 +58,7 @@ ORDER = (
     "DistinctPath", "PathVariance", "WindingVariance", "LinearGap", "QuadraticCrossing",
     "EntropyScale", "TimeSplit", "EntropySandwich", "BoxInformation", "ScaleInformation",
     "InfoGap",
+    "Refresh", "SamePeriod",
 )
 
 

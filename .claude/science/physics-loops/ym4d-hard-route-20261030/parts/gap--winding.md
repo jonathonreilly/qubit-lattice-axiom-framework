@@ -1,9 +1,11 @@
 lead: OpenAI/GPT-6/configured ym-gap-1231
-lease_until: 2027-01-01T04:40Z
+lease_until: 2027-01-01T04:18Z
 
 ## State of attack
 
-**Open.** Starting at a9ed0510587c9b2037e475586e5ced16d9db8581 on
+**Open.** See the [handoff](#handoff) for the missing estimate.
+The [thermal guide](../lean/Thermal/README.md) gives formulas
+and replay instructions. Starting at a9ed0510587c9b2037e475586e5ced16d9db8581 on
 astra/mass-gap-laptop. This mirror serves only the research branch.
 Cached origin/main 8b11ae2bb95e is a search snapshot. Its freshness
 and the PR inventory are unknown. No ai/execution on this remote.
@@ -852,3 +854,153 @@ gives I_{2n}(4n) ≤ 128 P_n(2n). The scalar implication in
 log(1807/1765)/2 on one even period n ≥ 800 with a_j(n+4) ≤ T
 for infinitely many j at fixed T > 0. It gives mass at least
 log(2)/T. The information hypothesis remains open.
+
+04:13 UTC. Refresh1 failed on implicit matrix coercions in
+the marginal calculation. In Refresh2 a power bound needed
+a conversion from strict positivity to nonnegativity.
+Refresh3 passed the finite matrix example. The full
+builder then detected a name collision with Swap. Changed the
+new definition to refreshLaw. Replay13 started with 947
+reports requested.
+
+## No-Go Discipline Gate
+
+**N1. ATTEMPTED.** The sole claim tested here is a universal
+same-period implication. Do there exist ε > 0 and a finite C
+such that for every finite dimension and every real symmetric,
+positive semidefinite, entrywise strictly positive stochastic
+matrix T, P₄ < ε implies I₄ ≤ C? Use the full pair of opposite
+labels at period four, counting measure and Z(k) = Tr(T^k).
+[SamePeriod](../lean/Thermal/SamePeriod.lean) constructs, for
+each ε and C, a matrix with P₄ < ε and C < I₄. A bound with
+fixed constants would also have to apply to this family.
+
+**N2.** A single implication. No pair of independent conditions.
+The Wilson estimate is outside this claim.
+
+**N3.** Rechecked the definitions and scanned Refresh and
+SamePeriod for implied premises. No hits for the listed
+assumption phrases. The dimension is free. The row and column
+marginals, symmetry and positivity are proved. Finite numerical
+checks play no role in the proof.
+
+**N4.** No prior negative witness used. [FactorLimit](../lean/Thermal/FactorLimit.lean)
+concerns pointwise product approximations on Wilson slices.
+That is a different question.
+
+**N5.** The conclusion concerns full-label information and a
+full trace on a finite matrix. No estimate of a single Wilson
+link, any one spectral mode or any spatial block is excluded.
+
+**N6.** Changing log base rescales both observables and leaves
+the quantifiers intact. Bounding the dimension would change the
+premises. [BoxInformation](../lean/Thermal/BoxInformation.lean)
+obtains an upper bound at doubled period. That changes the
+left hand side. No physical premise or new axiom is required.
+
+**N7.** A critic should insist on the Wilson kernel and the
+spatial crossings. The example discards gauge averaging and the
+three directions in which the torus can be reinterpreted.
+[ScaleInformation](../lean/Thermal/ScaleInformation.lean)
+uses exactly those crossings to control I at twice the period
+on the larger cube. A uniform bound on the sum over conditional
+interactions, from the spatial plaquette geometry, might
+control information at the original period as well. The
+matrix example gives no reason to reject that attempt.
+
+**N8.** At 055173bb17 and cached main 8b11ae2bb95e the
+search covered 232 and 234 no-go ledgers respectively and
+39 documents with the generic negative terms in each tree.
+No match for mutual information, same period, inverse purity,
+boundary entropy or thermal pressure in those sets. A separate
+search in the research library finds [M-1r](../library/gap-m1r-astra62.md#information-at-any-time-separation),
+which uses growing spatial dimensions at fixed lag. It bounds
+information from below without the requirement of small
+pressure. No claim about retirement of that distinct problem,
+or priority. Remote PR state unknown.
+
+04:18 UTC. Replay13 passed on Lean 4.33.1. All 947 distinct
+reports checked, 515 above the original 432. Only propext,
+Classical.choice and Quot.sound. The 79 warnings were inherited.
+The raw baseline Base.log SHA256 before the filename substitution
+was d0bdbf58a5aa2c733b79298a80f0ca224c3e49ae9950019f7cb692079232fe76.
+Final replay SHA256
+
+- Check.lean 9234d75a1686ec3cafe7e61b17e02035180ee16125ed4f6cd1d2b682f22a128f
+- Check.log 95d4913748b3e3b208b73e7369705d4ab2b0c6b0f20fcd46a5775bdb16797e96
+
+Cached N5 scope report from the axiom log and author review
+
+```
+per_element: refresh_entry proves strict positivity of every transfer matrix entry
+per_site: checked and not executed — the labels have no decomposition into spatial sites
+per_mode: checked and not executed — the construction needs no individual spectral mode bound
+per_block: checked and not executed — there is no spatial block partition of the label set
+lattice_wide: same_period_failure compares full matrix traces and full-label information only, without a Wilson lattice
+```
+
+This is a finite matrix example. No inference of impossibility
+for the Wilson theory, and no novelty or audit claim. The replay
+uses the installed external libraries, with the same trust boundary
+as Replay1. No separate rebuild of Mathlib or the upstream
+construction, PR validation or independent physics review.
+
+## Handoff
+
+**Open.** On the SU(2) fixed-observable extraction let dⱼ be
+the large-volume decay rate at coupling βⱼ and aⱼ the mesh.
+The missing step in [best_gap](../lean/Thermal/Extraction.lean)
+is limsup dⱼ/aⱼ > 0. This is sufficient for the centred scalar
+hierarchy. Even success here would leave the joint field
+construction, the short-distance comparison including the
+stress tensor and OPE, the full physical spectrum and the other
+groups in [the contract](../library/cmtev-contract-r8.md#01-done-the-clay-contract)
+to establish.
+
+**What is available.**
+
+- [LocalLimit](../lean/Thermal/LocalLimit.lean) proves existence
+  and finiteness of the pressure rate at every β > 0.
+  [FourthRate](../lean/Thermal/FourthRate.lean) gives a strictly
+  positive volume-independent lower bound at 0 < β ≤ 1/63,
+  side ≥ 6. [FourthLimit](../lean/Thermal/FourthLimit.lean)
+  gives d(β)/log(1/β) → 4 as β decreases to zero after the
+  volume limit. The calibrated couplings leave that interval.
+- [LinearGap](../lean/Thermal/LinearGap.lean) controls the gap
+  **from above** when the spatial side is small compared to β.
+  [QuadraticCrossing](../lean/Thermal/QuadraticCrossing.lean)
+  bounds the location of the first crossings from above.
+  The physical argument needs control of their delay.
+  The rate from the centre shifts alone decreases with large side.
+- [PeakLimit](../lean/Thermal/PeakLimit.lean) identifies the
+  rate in one-link conditional information at each fixed β.
+  [TotalGap](../lean/Thermal/TotalGap.lean) and
+  [InfoGap](../lean/Thermal/InfoGap.lean) leave finite estimates
+  on the actual Wilson cylinder. Passing to the fixed-β limit
+  does not control when the estimates start along the cutoffs.
+
+**Next decision.** Try to control the sum of errors in
+[TotalError](../lean/Thermal/TotalError.lean) on one even
+period n ≥ 4, spatial side 2n, with n aⱼ ≤ T at infinitely
+many cutoffs for a fixed T. For one pair of full orders and
+one allowed family H, an upper bound 800 E(H) ≤ Z suffices.
+In particular the target concerns a sum, so the method can
+afford exceptional pairs. A promising place to use spatial
+information is the change of log conditional density when
+the two marked links are replaced in a partially integrated
+cylinder. It would be necessary to control the error averaged
+under both the original and recoupled laws, including the
+dependence on which links have been integrated out.
+
+The available one-link bound grows with β before summing over
+pairs. The determinant comparison requires an estimate of the
+excited sum itself. The new upper estimate on information at
+doubled period needs small pressure at the preceding period.
+These steps leave the same upper bound to prove. The calibrated
+lower estimate also precludes seeking vanishing normalized
+error on bounded physical scales. A small constant could work.
+An alternative is one unrestricted n with 400 E(H)/Z ≤
+exp(−m aⱼ n) for fixed m > 0. Neither upper bound has been
+derived here. Optimizing the displayed constants or producing
+more algebraic forms of these tests would leave that input
+unchanged.

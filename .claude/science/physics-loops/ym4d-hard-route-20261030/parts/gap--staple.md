@@ -115,3 +115,33 @@ slack, strict positivity outside the region and a name collision
 (Extend.2qku7x1x and .6woccv5k), and lints or elaboration
 (Angle.0t5whsta and Distance.bqx68240). All logs have the Staple
 prefix. No continuum result follows yet.
+
+## 11:22 UTC · Moving the cut
+
+Established [walls](../lean/oblique/StapleWalls.lean) at all β
+for the repository's SU(2) measure. For N=2B and 4 ≤ d ≤ B−4
+the negative ordinary correlation V(2d) of any odd three-slice
+test f equals Q(P_{d,d+B} f). The proof uses
+[two_walls](../lean/oblique/WilsonPlanePast.lean) by duality
+and [diagonal](../lean/oblique/WilsonShearGram.lean).
+The planes retain all outgoing links. With 4 ≤ r ≤ t, 2t ≤ B,
+and |β| ≤ 1/64000, [moving](../lean/oblique/StapleFar.lean)
+now gives
+
+    V(2t) ≤ 4^{−(t−r)} V(2r) + 4^{−(B−t−1)} Q(f).
+
+First the [single plane](../lean/oblique/StapleNear.lean) at t
+is inside the earlier slab and at least t−r from its ends.
+Next condition on that plane. Adding t+B costs at most the
+second term, since it lies at circular distance B−t from zero.
+The stronger far_bound subtracts Q(P_t f) from Q(f) in this
+term. No sum of absolute coefficients and no count of sites
+enter. Keeping the second term is essential to this argument.
+There is no general bound here on Q(f)/V(2r).
+
+After an explicit reduction of the side predicate in the
+failed StapleWalls.fbfdkk9b, Lean passed StapleWalls.d9r1fm5s,
+StapleNear.b8tww4v_ and StapleFar.gzwnpvau with only standard
+axioms reported. Next combine the readings at physical lags
+one and two, then use Gram positivity to test what matching
+would force even at fixed microscopic separation.

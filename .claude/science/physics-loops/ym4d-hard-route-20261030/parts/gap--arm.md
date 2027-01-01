@@ -714,3 +714,39 @@ short tables only match at and just beyond time 1. A positive
 polynomial comparison could give lower bounds at times below
 1, where high_heat forces growth. An upper bound at these
 times would require a separate justification.
+
+## 06:40 UTC · Earlier Wilson readings from the short tables
+
+Pushed the ultraviolet and reference results at ccf11e2c0.
+Fix an earlier time δ = tick k. Write h = tick(k+i) and use
+the integer n = (1−δ)/h and odd m = 2i+1. For all x ≥ 0,
+
+    x^n (1 + (n/m)(1−x))^m ≤ 1.
+
+If the base is negative, odd m suffices. Otherwise bound both
+powers by exponentials. Their exponents cancel. Substitute the
+square of the real transfer parameter. Apply the resulting
+nonnegative polynomial to the exact Hankel form starting at δ
+using [lattice](../lean/oblique/ArmEarlierLattice.lean). This
+provides a signed lower bound using just the table entries
+1+s h for 0 ≤ s ≤ m. No spectral representation on a time circle
+or inequality x ≤ 1 was assumed.
+
+For x = exp(−h E), u = (1−δ) E, the polynomial without x^n lies
+between exp(u/(1+h E+u/m)) and exp u. After multiplication by
+exp(−E) use dominated convergence at positive δ. Take the mesh
+limit for each fixed polynomial first. [earlier](../lean/oblique/ArmEarlierBound.lean)
+shows that any strict lower bound on V(δ) relative to V(1)
+holds eventually on the Wilson lattice, for every sufficiently
+large k. No symmetry beyond the block data and no positivity
+at time 1 required in this step. Logs ArmBackward.tr22s218,
+ArmMinorant._njs7mzr, ArmEarlierTime.2ryzxx26,
+ArmEarlierLattice.6tyus8uu, ArmEuler.gzshf0m6,
+ArmEarlyKernel._dhagfmw, ArmEarlyIntegral.5h4phowp and
+ArmEarlierBound.qzo_5rq_. Drafts needed a direct degree
+bound, a real power limit by comparison and redundant
+arithmetic tactics removed.
+
+Next combine this with the ultraviolet peaks and the bare
+clover bound to constrain the normalization of the matched
+observable.

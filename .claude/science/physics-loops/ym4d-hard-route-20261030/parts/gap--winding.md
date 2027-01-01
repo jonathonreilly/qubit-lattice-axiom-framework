@@ -417,3 +417,83 @@ bound planned at 02:37. Put D = −log min(1/2,κ w exp(−16β)/2).
 [LocalLimit](../lean/Thermal/LocalLimit.lean) gives
 10082 Pₙ > exp(−D n) for n ≥ 3 and existence of the finite
 pressure rate d(β) ∈ [0,D]. The positivity question is separate.
+
+02:50 UTC. Pushed f1606dc1a7. Six1 proved the graph claims.
+Six2 failed on a centre element in the middle of a product and
+the order of two finite sums. Six3 proved their sign relations,
+the degree-four remainder inequality and the reference estimate
+at 1/32. The lookup for the exponential series had three unknown
+names, but the cosh series was available directly. Six3 still
+failed when summing the diagonal and missed the Haar positivity
+statement in the partial source. Testing the full moment,
+relative error and cubic trace comparison.
+
+The interval [A,A+2r], r=3(32β)⁴, A≥1 for the gauge integral
+after division by the minor factor suggests an improved relative
+error r/(1+r). Take the common approximation A(1+r/(1+r)).
+The resulting inequality r/(1+r) ≤ 1/6 would hold for β ≤ 1/63.
+
+02:53 UTC. Six4 passed the direct error estimate without warnings.
+The variable version of [kernel_square](../lean/Thermal/Square.lean)
+gives (1−r²)‖T‖²_HS ≤ ‖T‖². At r≤1/6 this bounds the excited
+cube sum by (36/35)r³ after bounding each ratio by r. Six5 proved
+the latter step and the scalar estimate on r/(1+r) but failed to
+use r/(1+r)≤1. Six6 changes to direct division and tests the
+dyadic implication for all large cubes and the best pressure rate.
+
+02:55 UTC. Six6 passed through the trace comparison, then a
+natural-number power bound needed an implicit index and Lean
+warned on the exponent 800. Six7 passed the new proofs through
+[fourth_order](../lean/Thermal/FourthRate.lean). Two lookup probes
+for the sequence limit failed. Replaced them by the defining
+filters. Six8 passed the entire partial source including
+[fourth_limit](../lean/Thermal/FourthLimit.lean), without warnings.
+Checking Replay6.
+
+Separate check in six_test.py. Enumerated the graph by unordered
+pairs at periodic distance one. Encoded edges by incidence subsets
+and counted the zero coefficient of each power of the sign sum
+by convolution with symmetric difference. This averages over all
+2^216 vertex sign choices with unit weights on edges. The first
+four moments were 0, 648, 0, 1273968, with 648 simple squares.
+The signs are a finite analogue. For the scalar inequalities,
+checked exp(3·648/32²)<7 with a degree 20 rational expansion and
+geometric tail, and the endpoint η=1048576/6299563 at β=1/63 with
+exact fractions.
+
+02:58 UTC. Returning to the physical upper estimate for the crossed
+integral. Prior [compression analysis](../library/gap-compress-opus.md#11-identity-i1-the-thermal-sum-is-a-chi-square-mutual-information-proved)
+considers the ground-state Markov law. Here try the *squared*
+cylinder with density k(x,y)²/M and a positive reference Q(y).
+A completely different time normalization matters. The hoped-for
+upper estimate is on S(2t) for the t-step kernel k. No vacuum
+function required in the premise.
+
+Replace k by the square root of its mean square over one final
+link at a time. Do the same to Q. For each step k,Q → K,P
+try to bound the nonnegative quantity
+
+    ∫ k² log(k P / (Q K)).
+
+At each choice of all other links this compares just two
+conditional one-link laws. The sum over an ordering should be
+∫ k² log(k/(u Q)), with u the final row norm divided by the
+reference norm. Then M minus the sum is at most the integral
+of k u Q, hence at most √M ‖T‖^t. A cost of M exp(−2tr)/400
+would give a seed for the exact rate r by dyadic_best.
+No bound of this type is yet available at the calibrated scale.
+Test the reduction first.
+
+02:59 UTC. Replay6 passed. 666 distinct reports including 42
+new ones, the same allowed axioms and 79 inherited warnings.
+Same trust boundary as Replay1. SHA256
+
+- Check.lean c95f8ef1723d784a95bd7054b4e947a454e21a3ad686e7d483a4807e72ec8301
+- Check.log 3ca32236eea0600f176a321763f8f34961201fa7e617c9ee5e4623a796ceedbd
+
+For 0 < β ≤ 1/63, η = 3(32β)⁴/(1+3(32β)⁴), both d(β) and
+every finite gap on a cube of side at least six are bounded
+below by −log(5η) > 0. The upper bounds on both are D from
+Replay5. Therefore cβ⁴ ≤ exp(−d(β)) ≤ Cβ⁴ at this end,
+and d(β)/log(1/β) → 4 after the volume limit. This does
+not control any tail of a calibrated extraction.

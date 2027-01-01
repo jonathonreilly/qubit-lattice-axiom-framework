@@ -228,8 +228,8 @@ loss ever occurs, or that a gap requires it.
 ## Counting excited states
 
 On a cube of side $b$ let $N_b(E)$ count excited ratios at least
-$e^{-E}$ with multiplicity. For $\beta>0$ at which the rate set is
-bounded, [counting_iff](CountRate.lean) characterizes $d>r$ for any
+$e^{-E}$ with multiplicity. For every $\beta>0$, use [finite_rate](LocalLimit.lean)
+in [counting_iff](CountRate.lean) to characterize $d>r$ for any
 $r\ge0$. It suffices and is necessary to find one integer $t\ge800$
 with $2r\le t^2$ and, for $C=\lceil288\beta+2\rceil$,
 
@@ -273,6 +273,57 @@ No such upper bound has been proved here.
   cutoffs on every cube of side $2n$ for integers $n>0$, $k\ge0$
   with $3k\le n^3$. The proof compares the identity slice with
   alternating centre signs. It gives no upper bound on the gap.
+
+## The strong coupling coefficient
+
+For $0<\beta\le 1/63$ put $r=3(32\beta)^4$ and $\eta=r/(1+r)$.
+[FourthRate](FourthRate.lean) gives, on every cube of side $L\ge6$,
+
+$$
+0<-\log(5\eta)\le G(\beta,L)<D_\beta,\qquad
+-\log(5\eta)\le d(\beta)\le D_\beta.
+$$
+
+Here $D_\beta$ is the [local ceiling](#a-local-trial-function).
+In particular, with $c=\min(1/2,e^{-16}\kappa/(32\cdot24\cdot8192))$
+and $C=15\cdot32^4$, the pressure rate satisfies
+
+$$
+c\beta^4\le e^{-d(\beta)}\le C\beta^4.
+$$
+
+[FourthLimit](FourthLimit.lean) gives
+$d(\beta)/\log(1/\beta)\to4$ along every positive sequence tending
+to zero. The volume limit in the definition of $d$ is taken first.
+This coefficient is for the **strong coupling** end. The continuum
+calibration goes to the other end, $\beta\to\infty$.
+
+1. Fix both spatial slices on the cube of side six. Write $X$ for
+   the sum of the 648 temporal half traces, with Haar vertex gauges.
+   A sign change on one sublattice sends $X$ to $-X$.
+   Distinct edges have different endpoint sets, so flipping a
+   vertex in just one of them cancels the mixed second moment.
+   [SixDiagonal](SixDiagonal.lean) gives $\mathbb E X^2=648\kappa$,
+   independent of the slices.
+2. Set $M(t)=\mathbb E\cosh(tX)$. The six matchings give
+   $M(1/32)\le7$. In the [cosh series](CoshRemainder.lean), the
+   terms after degree two shrink by at least the fourth power
+   of the reduction in the argument. Thus
+   $A\le M(\beta)\le A+2r$, where $A=1+324\kappa\beta^2$.
+3. [SixRemainder](SixRemainder.lean) replaces $M(\beta)$ by the
+   constant $A(1+\eta)$, with relative error at most $\eta\le1/6$.
+   After restoration of the spatial factors and the action offset
+   this gives a rank one comparison with the same relative error.
+   [RelativeSquare](RelativeSquare.lean) bounds the squared
+   Hilbert–Schmidt norm of $T$ by $(1+36\eta^2/35)\|T\|^2$.
+   Remove the top slot. Each remaining ratio is at most $\eta$,
+   so [FourthSeed](FourthSeed.lean) gives $s_3\le36\eta^3/35$.
+4. [DyadicRate](DyadicRate.lean) retains the starting estimate
+   $90s_3\le(5\eta)^3$ at every doubling. Intermediate spatial
+   sizes are covered by the three successive changes of side in
+   [Double](../ShortSteps/Double.lean). In the definition of
+   $d$, any strictly smaller positive rate absorbs the fixed
+   prefactor for sufficiently large dyadic sizes.
 
 ## Weak coupling on a fixed box
 

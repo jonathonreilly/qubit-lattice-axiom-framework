@@ -40,6 +40,9 @@ ORDER = (
     "GramBudget", "GramEntries", "GramSeries", "LocalTemporal", "OneLink",
     "OneRatio", "HaarVariance", "Variance", "LocalForm", "Plaquette",
     "Centering", "LocalLevel", "LocalCeiling", "LocalLimit",
+    "SixGraph", "SixSigns", "SixDiagonal", "CoshRemainder", "SixMoment",
+    "SixRemainder", "RelativeSquare", "RelativeTrace", "FourthSeed", "DyadicRate",
+    "FourthRate", "FourthLimit",
 )
 
 

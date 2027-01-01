@@ -926,3 +926,129 @@ counting the exponential. This leaves open whether the
 optimal rate suffices. Log RadiusShortfall.6c1lpt2_,
 after unfolding the plane and adding positivity of N
 in RadiusShortfall.sfgp76_n.
+
+## 18:06 UTC · A direct test on the clover
+
+Pushed 00074dc84. log/suite-Coverage-a502159dcaad6ab8b43359ccbc0388c00eb11923.txt,
+SHA-256 c4dbffadcdd490ff42710922f3e0ce4c256765fe0f264ebe4a971cc15ddde1f9.
+Matched 1249 earlier sources and 3606 reports. The 18 new
+modules gave 56 reports. LeanChecker replay and joint import
+with 208 signatures passed with the same three axioms.
+
+A different attack on the actual prediction. If gaplessness
+forces a fixed physical window with u(t+s) close to u(t)
+and well above u(a) at a much later lag, split on whether
+the single-plane prediction at t+s already accounts for most
+of u(t+s). If it does, all predictions on {t+i,B+t} should
+lose very little as i varies from 0 to s. Otherwise
+
+    W(d) = Q(P_{t+s,B+t+s+d} f) − Q(P_{t+s} f)
+
+starts above a fixed fraction of u(s), increases, and ends
+at most 4. Therefore it can grow by a fixed factor only
+logarithmically many times. Elsewhere the total resampling loss
+should be small relative to W on the actual clover predictions.
+Use the clock of the same lattice and keep all torus paths.
+This may narrow the unresolved estimate to one operator
+instead of a supremum over arbitrary questions.
+
+## 18:10 UTC · Fixing the moving step
+
+[Drop](../lean/oblique/RadiusDrop.lean) passed in RadiusDrop.o93a0k5w.
+The existing ArmPhysicalScale.spectral_of_eleven and ArmLag.relax
+would give a gap from OneLag. Negate OneLag. For every fixed
+0<q<1, at every sufficiently late fixed dyadic index j and
+then on all sufficiently fine meshes,
+
+    lag(1) < R(j)^10 lag(2^j),    q lag(2^j−1) < lag(2^j).
+
+A single failure of the strict ratio would propagate all the
+way back to 1 by Probe.chain. Strip.late rules that out.
+This fixes the time r=2^j s in advance. No subsequence chosen
+after measuring the clover is necessary. The radial estimate
+in WilsonShearUltraviolet also gives a fixed pin control
+at 2r since 20 V(2R) ≤ V(R) for the continuum law.
+
+## 18:12 UTC · Normalization and resampling
+
+[Clock](../lean/oblique/RadiusClock.lean) gives the identity
+lag(k)=(Zβ)²u(ks) at all ticks. The radial estimate gives
+4u(2r)<u(r) for each fixed j, r=2^j s, eventually in the
+mesh. [Plateau](../lean/oblique/RadiusPlateau.lean) combines
+these with u(r)>u(s)/R(j)^10 and q u(r−s)<u(r).
+Logs RadiusClock.2zg0yfan and RadiusPlateau.3092i4h5
+after normalizing the successor in RadiusPlateau.606qi_ju.
+[Peel](../lean/oblique/RadiusPeel.lean) bounds the resampling
+cost at a deleted wall by the loss of the two-plane reading
+on any subinterval omitting that wall. Use the tower identity
+through the complement of the deleted wall, then screening
+through the original pair. Log RadiusPeel.azfvrfay.
+
+## 18:12 UTC · Forward direction and a stronger return target
+
+[Ends](../lean/oblique/RadiusEnds.lean) in RadiusEnds.rm369nxm
+and [Near](../lean/oblique/RadiusNear.lean) in RadiusNear.u1z4arw5.
+Write ε=1−q≤1/8 and δ=u(s)/R(j)^10. If
+u(r)−Q(P_r f)≤εu(r−s), the sum of the s costs on
+{r−s+i,y} is less than 4ε times every variance over the
+pin y for 2r≤y≤B+r−s. Each variance exceeds εδ.
+
+For the other case use D_i/W_i ≤ 1−W_{i−1}/W_i
+≤ log W_i − log W_{i−1}. This would control the full
+sum of relative costs along the entire return path,
+without choosing strips, a growth threshold or a
+polynomial lower bound on the bare signal.
+
+## 18:14 UTC · Actual clover and the whole path
+
+[Relative](../lean/oblique/RadiusRelative.lean) in RadiusRelative.8aelt5br,
+[Length](../lean/oblique/RadiusLength.lean) in RadiusLength.rmszqc28,
+[mass-gap obstruction](../lean/oblique/RadiusFork.lean) in
+RadiusFork.doxltc81. Fixed a missing subtraction lemma, a shadowed
+binder and an implicit real parameter after RadiusLength.8sr6m0pt,
+RadiusFork.e7_j005j and RadiusFork.1av7h0sy.
+
+Under the matched theory hypotheses, failure of SpectralGap gives
+for every 0<ε≤1/8, every sufficiently late fixed j and every
+sufficiently fine mesh the following disjunction. Put δ=εu(s)/R(j)^10.
+
+- Every 2r≤y≤B+r−s gives ∑ D/W < 4ε on the s steps ending
+  at r with y pinned.
+- With r pinned, every prefix on B+r through N−3 gives
+  ∑ D/W < log(4/δ).
+
+Here W is the predicted variance remaining over the pin at
+the moving endpoint in that summand. It exceeds δ on the
+entire selected path. All D and W refer to predictions of
+the original clover. The obstruction still requires a
+dynamical estimate to rule out both alternatives.
+
+Next check both branches with exact finite transfer kernels.
+In particular a skew mark that kills the stationary vector
+can leave almost all the signal hidden from either single
+plane. Test this before trying to remove the return.
+
+## 18:16 UTC · Independent finite conditional sums
+
+Scratch clover.py SHA-256
+ee16d99c0f333654605dd8b737ba7fa97fa4670cc519e999efe5b0d81af1a357,
+logs clover-preflight.log, clover-lock.log and clover.log.
+Preflight passed with ulimit unavailable and no named model test.
+nice denied, process monitored peak RSS 23576576 bytes, lock released.
+Integer matrix with rows (99,3,1), (3,99,1), (1,1,101),
+N=320, s=1, r=32, ε=1/8. Insert the skew matrix W
+in place of two transfers, i.e. a bounded mark W_ij/(T²)_ij.
+Use upper triangular entries (0,1,1) or (1,−1,1).
+Form conditional means by matrix products. Compute D directly
+using two independent draws between immediate neighbors,
+summing over the neighbors and pin. Exact Fraction checks of
+128 forward and 125 return costs for each mark, including the
+stepwise bound by 1−W_previous/W_current in the return case.
+
+Both marks meet the inequalities of Flat. Q(P_r f)/u(r)
+rounded to six significant figures is 0.995435 for the first
+and 0.0000389803 for the second, whose matrix kills the
+constant vector. A one-plane lower bound of 1/2 would fail
+already for a positive definite reversible transfer matrix.
+This is a finite diagnostic, outside the Wilson theory. It
+does not establish the asymptotic occurrence of either case.

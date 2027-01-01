@@ -1180,3 +1180,76 @@ log/suite-Drift-35c18c3f96ee0da98227dc5e798b08c544b05443.txt.
 Qualified LocalTime.width. New logs RadiusThin.82jfzu5j,
 RadiusTrim._6muk59a, RadiusReach.m267geet, RadiusRecover.iczs2z56,
 RadiusPassage.rtoi70u6 and RadiusPhysical.gch18bzm.
+
+## 18:32 UTC · Consecutive raw time samples
+
+Pushed d08ce13b5. log/suite-Drift-26f8c250fbbf963e579bef7eee6deaffff2a88ee.txt
+SHA-256 b820556c2fedb77a0996abf1ed9c1d24f5e6863446b59d3c99a91ff1a4648d96.
+Nine new modules, 27 reports. Replay and import of all 95
+Radius modules with 254 signatures passed on 1285 sources
+and 3708 cumulative reports.
+
+[Twin](../lean/oblique/RadiusTwin.lean) groups the raw
+trapezoidal mean into an ordinary mean of reflected pairs
+divided by 4. The two copies have no Z or β multiplier.
+[Trap](../lean/oblique/RadiusTrap.lean) brackets this by
+the two enclosing readings of that block. Continuity of
+the hypothesized continuum signal follows from convexity
+using FaceRay.support at zero. Logs RadiusTwin.g3jk7c6r and
+RadiusTrap.1i1zqf0p after fixing two stale names in
+RadiusTwin._66tf95y.
+
+## 18:34 UTC · Local averages imply Thin for the two-slice block
+
+[Enclose](../lean/oblique/RadiusEnclose.lean),
+[Squeeze](../lean/oblique/RadiusSqueeze.lean),
+[Band](../lean/oblique/RadiusBand.lean).
+Actually no limit is needed for an individual trapezoid.
+Take one nonnegative scale w_n for all raw clover pairs.
+For any x<y in a fixed positive open band containing 1
+and any ε>0, eventually in n allow a window inside (x,y)
+with w_n times its trapezoidal mean strictly between
+V(y)−ε and V(x)+ε, in continuum notation. Two disjoint
+such windows give convergence at each prescribed interior
+time for the two-slice block at scale w_n/4. Thin follows
+because its required upper times approach 1. Logs
+RadiusEnclose.onftzwp4, RadiusSqueeze.3f7el1in,
+RadiusBand.dde6fu4w. RadiusEnclose.9i9b7v4g needed a
+multiline tactic indentation fix.
+
+Next take a whole dyadic interval from r through 2r, and
+the reference interval from s through 2s in the same units.
+Can the long-time test use their two raw averages directly,
+including a converse under spectral support?
+
+## 18:39 UTC · Interval test with matching on an open band
+
+[Octave](../lean/oblique/RadiusOctave.lean) bounds the change in
+the price from j to j+1 by 1024 for r≥1. The raw mean is
+bracketed by a quarter of the two-slice readings at the two
+endpoints. [Interval](../lean/oblique/RadiusInterval.lean)
+uses the later endpoint for sufficiency and the earlier for
+necessity. [Averages](../lean/oblique/RadiusAverages.lean) gives
+the physical criterion. Under Local and the listed continuum
+inputs, if r is between 1 and D+6 it suffices that for some C>0,
+arbitrarily late dyadic intervals on arbitrarily fine lattices
+have mean at most C times the reference mean divided by
+4^⌊j/r⌋ 2^(8j). With spectral support this is necessary.
+The edge, matching and common theory remain open. Logs
+RadiusOctave.nhodu12l after Nat.succ_mul in RadiusOctave.0vlkfr_v,
+RadiusInterval.70yinlnw and RadiusAverages.pdoh8tys.
+
+Independent finite diagnostic interval.py SHA-256
+914c551807a6f35fcf0b51392a56ad240e03331c3170a914e6108fbdb610bc0e.
+Log interval.log. Exact rationals for T with diagonal d, off
+diagonal e and insertion W=(T²)₀₁ times the skew unit on two
+states. For (d,e) in (101,1), (1,101), (2,1), (1,1), N=80,128,192,
+per matrix 391 direct traces −Tr(W T^(k−2) W T^(N−k−2))/Tr(T^N)
+agreed with the formula using eigenvalues d±e. All 1359 raw
+trapezoids per matrix matched the grouped mean and brackets.
+13375 drift comparisons per matrix passed. The memory monitor
+passed, the OS denied nice after the preflight allowed it.
+For (1,101) the odd reading at 11 is negative and the grouped
+reading at 5 divided by the raw one at 10 is about 0.00009624
+at N=192. This is a check on the algebra and a warning about
+negative modes on general transfers. It gives no Wilson bound.

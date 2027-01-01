@@ -2701,3 +2701,90 @@ The squared sum bound passed with alternating unequal
 coefficients. Preflight, memory guard and lock used.
 Lowering priority denied. A check on the projection
 mechanism only.
+
+## 21:26 UTC · Back toward shorter times
+
+Pushed 579214b89. Log
+suite-NoisePair-2ea1ebc40885c5663498721ff48d420afa534e45.txt,
+SHA-256 d2065fbd66a14e20a0522258603ca64271ff2b9dd4da8b7ead80f4ee7cfacc1c.
+Kernel replay passed, 21 new modules with 61 reports,
+1478 cumulative with 4322. Joint import passed for
+288 modules and 868 signatures.
+
+The ordinary variance contains a contact contribution.
+Does it dominate even the variance of a full unit-time
+average at the normalization required by the match?
+Earlier.earlier assumes aligned clocks. ArmShrink
+uses that input with a stronger lower bound. For each
+fixed k back up by Earlier.offset k i times the actual
+thin row spacing. The resulting integer need only land
+at tick k in the physical limit. The polynomial
+minorant should give a one-sided estimate there, with
+no exact spacing assumption or measurements earlier
+than the short band. Use the continuum shell growth
+and the inverse-distance bound for the scaled clover
+to test whether the reference is little-o of 1/step.
+
+## 21:27 UTC · A one-sided estimate without alignment
+
+[Drift.earlier](../lean/oblique/RadiusBackLimit.lean)
+holds for every fixed k under Thin. If c V(1) is
+strictly below V(tick k), there is an integer half-lag
+a_n with 2 a_n times the mesh spacing tending to
+tick k, whose lattice correlation eventually exceeds
+c times the reference. No rate for this convergence
+is used. The order i is chosen using Earlier.prior
+and the cofinal grids. Only coefficients numbered
+through 2i+1 are needed. Clock identity
+Earlier.offset k i · tick(k+i) = 1 − tick k
+makes the backed-up position positive for large n.
+The exact identity of lattice indices then holds in
+the selected row. Logs RadiusBackClock.f5u_8lj7,
+RadiusBackOrder.h_yb71x4, RadiusBackLimit.sscg93sh.
+
+## 21:31 UTC · Reference loss
+
+For every fixed k the shell estimate gives growth
+at least tick(k)⁻⁴. Use a strict tick(k)⁻² lower
+target to pass through the finite minorant. At the
+resulting integer a_n the even-time estimate gives
+a_n times max(1,β)² times the raw reading ≤ 33177600.
+Eventually tick(k) step < 2a_n. Consequently step
+times the scaled reference at time one tends to zero.
+This holds with Local and positive continuum V(1),
+without knowing the field normalization or its rate.
+[negligible_ref](../lean/oblique/RadiusBackDecay.lean).
+Logs RadiusBackGrowth._c9wn4_l, RadiusBackBound.0mfj24dt,
+RadiusBackDecay.i41aohkv. Finite signed weights whose
+sum on any subset of cardinality ≤ M step is one
+satisfy M step times ordinary variance ≥ floorCost.
+RadiusBackVariance.o3v0kctr. The variance here includes
+the same-time terms.
+
+## 21:33 UTC · Normalized variance diverges
+
+[variance_escape](../lean/oblique/RadiusBackEscape.lean)
+shows Q(assembled)/ref → +∞ for any such sequence with
+fixed positive M. This includes equal weights over one
+unit of physical time at one spatial point
+([line_escape](../lean/oblique/RadiusBackMean.lean)).
+It precludes a uniformly bounded ordinary variance
+argument for that normalization. It says nothing
+adverse about the separated reflection norm, the
+mass gap, or averages smeared also in space.
+Lean logs RadiusBackEscape.n0uk6yck (ambiguous step),
+RadiusBackEscape.d6_3t43q (qualified),
+RadiusBackMean.rph7whb8 (summand inference),
+RadiusBackMean.hzosjg4d (explicit function).
+
+Independent integer calculation in backClock.py under
+the session scratch root, SHA-256
+5cf87d6e5b036881935ba5d78bfb964529b3f0b39e9774d751177ae1e399a2f8.
+Direct binomial expansion with common denominators on
+99 periodic data rows x^t + x^(N−t) with half-step
+not divisible by the continuum grid denominator
+passed the lower test. Among 48 scalar cases including
+x > 1, 16 odd minorants were negative and increasing
+degree by one to even failed 15 times. Model checks
+only. Logs backClock-preflight.log, backClock-lock.log,
+backClock.log. nice denied the priority change.

@@ -2197,7 +2197,7 @@ bounds log(Z(β/2)/Z(β)) by
 [β E S ≤ 7000 N⁴](../lean/oblique/RadiusGaugeMean.lean).
 By translation, [GaugeLocal](../lean/oblique/RadiusGaugeLocal.lean)
 gives β times the expectation of each plaquette energy,
-of the absolute clover and the absolute value of the
+of the absolute energy contrast mark and the absolute value of the
 pair expectation at any separation bounded by 7000,
 28000, 112000 respectively. No logarithmic dependence
 on β in that window. The constants have large slack.
@@ -2219,3 +2219,130 @@ a counterexample to simply extending the integration rule.
 Direct polar quadrature at seven couplings through 100000
 gave log doubling costs from 0 to 1.040 rounded up. Checks
 only. The OS denied lowering priority, the job completed.
+
+## 20:31 UTC · Check and next estimate
+
+Pushed d5cdf5c0f. Log
+suite-TimeChain-c4e9b872aa98d700aa22619a01e0e7c765e1d5ad.txt
+SHA-256 8068dc447f2a77751e3e2aaba113a963117b7992e0faf9738dba305b72034cab.
+18 modules, 66 reports. Replay and joint import passed.
+1417 cumulative sources, 4123 reports. 227 joint modules
+and 669 signatures.
+
+The pressure ratio controls the exponential moment of
+the total action. On even N=2B try to localize this by
+site reflection. Use a sum X_t of translates of oriented
+faces in a single slice t. Pair it with an identical sum
+if its direction includes the slicing axis, and the
+adjacent sum X_(t+1) otherwise. Thus the paired Y_t
+reflects to Y_(-t-1). If A(m) is the mean exponential
+of the first m paired sums, the wall inequality should
+give A(a+b)^2 ≤ A(2a)A(2b) for a,b≤B. Use the convexity
+of log A on even lengths to bound A(1)^N by A(N), then
+apply this in each coordinate. Aim for a uniform
+exponential moment of β times the local action and
+consequently a uniform β² bound on the absolute pair.
+
+## 20:33 UTC · A whole line from one cell
+
+[mirror_cost](../lean/oblique/RadiusStripMirror.lean)
+follows by applying Wall.positive to the difference of
+two fitted strings with a real multiplier. A translated
+reflected interval abuts its partner. The even lengths
+have increasing differences of log costs. Pairing with
+the empty interval also controls the one-cell value.
+[along_line](../lean/oblique/RadiusStripBound.lean)
+proves N log E exp(Y_0) ≤ log E exp(∑ Y_t) for any
+fitted family, on every even side.
+Logs RadiusStripCost.ko8wnq9l, RadiusStripMirror.75cip9wg
+and RadiusStripBound._u2vrmhg. Used the natural residue
+bijection explicitly after a coercion mismatch in a draft.
+
+## 20:35 UTC · Orientation and the wall
+
+[StripFace](../lean/oblique/RadiusStripFace.lean) fits
+each pair into the actual half torus including wall
+links. Add these inequalities over families by applying
+the reflection argument to the sum in the exponent.
+[axis_bound](../lean/oblique/RadiusStripAxis.lean)
+holds for any chosen axis and any finite list of face
+orientations whose origins are in its zero plane. The
+cost doubles in the exponent when the list is spread
+over that axis. Logs RadiusStripFace.h6aerp5o,
+RadiusStripPlane.ss8dfowr and RadiusStripAxis.q97po_tw.
+
+## 20:37 UTC · A single exponential moment
+
+The product bijection in StripBox and induction in
+StripFour show that a single exponential at β/32
+is controlled after four axes by the pressure at β/2.
+[face_exp](../lean/oblique/RadiusFaceExponential.lean)
+proves E exp(β·energy p/32) ≤ exp(3500) when N is
+even and β≥0 with β/2≤2^N. Logs RadiusStripBox.9vejf3jo,
+RadiusStripFour.adhzu_66 and RadiusFaceExponential._402q0ms.
+Use convexity to cover the signed energy contrast, then
+apply the tail shift at 3500 for a polynomial bound.
+
+## 20:40 UTC · Separate the two sources
+
+Terminology correction. WilsonMarks defines mark as a
+difference of four plane energy averages. ObliqueWilson.pair
+uses that source. It is distinct from the off-diagonal
+Shear.clover entering V and Averages.raw. Corrected the
+GaugeLocal comment and the descriptions above to specify
+the first observable. The proof statements are unchanged.
+The old pressure batch will be checked as part of the
+next batch because the source hash changed.
+
+RadiusFaceTail.6xcyfgey gives a bound on E exp |f| stable
+under signed averages. This directly applies to the
+energy contrast scaled by β/128. For shear, the existing
+WilsonShearEnergy.coupling_bound already proves a sharper
+second moment uniformly, without the pressure condition.
+The new target there is exponential integrability, including
+a bound on the discarded part after truncation.
+
+## 20:41 UTC · Signed averages and the loop orientation
+
+Logs RadiusGaugeLocal.f2lqcb2t, RadiusMarkTail.ais1vxoh,
+RadiusShiftSquare.mk53eymr and RadiusColdPair.cyl0d71y.
+The mark tail probability beyond 128(3500+r)/β at
+positive β is at most exp(−r). Shifting the scalar
+square at 3500 gives a second moment ≤3502² in these
+units and an absolute product bound by the same argument.
+[flip_plaquette](../lean/oblique/RadiusOrientedEnergy.lean)
+turns the first edge by exchanging its axis with time,
+reflecting, and exchanging back. Reversing the loop
+covers the other edge. Log RadiusOrientedEnergy.wgq22j8l.
+
+## 20:43 UTC · Exponential moment for the shear itself
+
+[OrientedTail](../lean/oblique/RadiusOrientedTail.lean)
+covers all choices of forward and backward edges.
+[dot_defect](../lean/oblique/RadiusShearDominate.lean)
+bounds |contraction x y| by defect x + defect y using
+the SU(2) norm identity. Pass through the two alternating
+averages for each term, then sum the two terms. Thus,
+on the original N=2B Wilson law if 0≤β and β/2≤2^N,
+
+    E exp(|β·Shear.clover/128|) ≤ exp(3500),
+    P(β |Shear.clover| ≥ 128(3500+r)) ≤ exp(−r).
+
+[ShearTail](../lean/oblique/RadiusShearTail.lean).
+Logs RadiusOrientedTail.i5u0ntil, RadiusShearDominate.wm7wr2kn
+and RadiusShearTail.pu1y_8g7. In particular this controls
+the large local values in units of 1/β. There is no
+estimate of their signed response to a far insertion yet.
+
+Independent check with integer transfer matrices via
+tr(T^m A^(N−m)), without using lattice reflection code.
+boardcheck.py SHA-256 73a2a3c27589dcfb50feb6a1e3dc13d48644341239e00ad5f63f5f7a5b99d678.
+Logs boardcheck-preflight.log, boardcheck-lock.log,
+boardcheck.log. All 12400 inequalities through N=50 passed
+for two noncommuting symmetric choices of T against A.
+For the one-sided weight T=diag(2,3,5) A, B=1,
+A=[[2,4,1],[4,1,7],[1,7,3]], the split 0,1 would require
+286225 ≤ 282072. Pairing the adjacent copies avoids this
+failure. This is a diagnostic for general reflection,
+not a counterexample on the Wilson law. Lowering process
+priority was denied again, the diagnostic completed.

@@ -1,6 +1,6 @@
 import RadiusGaugeMean
 
-/-! Wilson expectations on the finite torus. No logarithmic loss for a face, the absolute clover or its two-point function. -/
+/-! Wilson expectations on the finite torus. No logarithmic loss for a face, the absolute energy contrast mark or its two-point function. -/
 noncomputable section
 open MeasureTheory YangMills.Wilson Finset
 namespace ObliqueWilson.Time.Staple.Radius

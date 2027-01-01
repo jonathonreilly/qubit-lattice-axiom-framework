@@ -1535,3 +1535,105 @@ RadiusRawClock.u0r1_o5w, RadiusRawLimit.1tl2s0ww,
 RadiusRawTables.je9xs3ff, RadiusLogStrip.eev2pp8_,
 RadiusLongStrip.u3k7gt_0, RadiusCountDrops.kkmgf780,
 RadiusStripScales.f82gn945, RadiusManyScales.ac5rvvxr.
+
+## 19:04 UTC · Retain the coupling in the far bound
+
+Pushed 168308df6. Combined log
+suite-ManyScales-762df3b4430ddfe7a85bfe8dff048df37f54d424.txt
+SHA-256 832493c7dee709b8c45a24211503353e31086614a92a54474b6c8081c65f4a66.
+12 sources and 34 reports passed together with kernel replay.
+1318 cumulative sources, 3807 reports. Joint import passed on
+128 sources with 353 signatures.
+
+[Previous small coupling calculation](gap--staple.md#L157)
+excludes a witness bounded below at lag ten, with alignment
+and table matching. Such a witness faces an immediate problem
+at β approaching zero. Seek instead to exclude every fixed
+power of β as a lower bound. Recover the first two readings
+from the band alone. For the far path keep the rejection
+factor proportional to |β| in the one-site Wilson update.
+An update at x charges origins of links on the same face.
+Their depths differ by at most one by Depth.face, improving
+the distance two bound for this neighborhood. Aim for one
+factor p of attenuation per layer when 16000·|β|·p≤1. A
+volume power in front is affordable on the long arc. This
+suggests a direct covariance estimate with the pin erased,
+bypassing a separate Hilbert space angle estimate at variable
+rate. Check β=0 separately. This handles the small coupling
+branch only. No claim on the large-β trajectory.
+
+## 19:11 UTC · Local estimate
+
+[Rejection](../lean/oblique/RadiusRejection.lean) through
+[LayerCharge](../lean/oblique/RadiusLayerCharge.lean) passed.
+Individual logs RadiusRejection.9cdfrgel, RadiusProposal.p7zodmv1,
+RadiusDescent.y5l4nagt, RadiusPinnedCost.so2_m2pa and
+RadiusLayerCharge.8krneiwv. The exclusive writer declined
+the in-use name RadiusRefresh. Used RadiusProposal.
+
+Rejecting a complete site proposal costs at most 160|β| times
+its oscillation. Thus two proposals leave at most 320|β| times
+that oscillation at each of at most 25 neighbors, including the
+site being erased. Other influences do not increase. Applied
+the cost argument of StapleExtend with weight zero on H and
+p^−max(depth−1,0) off H. Hold the pairing fixed. Each update
+outside the source and the pin is allowed, so near the infimum
+the oscillations outside both sets are small. Erase off-pin
+oscillations using pairing_error and the vanishing of all pin
+pairings. This proves pinned_cost even with zero absolute first
+moment. Next apply it to the difference of two predictions.
+
+## 19:14 UTC · Uniform return bound
+
+Individual passes RadiusBackArc.v_pcgge6, RadiusFarPrice.ts33usxa,
+RadiusVolumeLoss.wktz4ddb, RadiusTwoValues.yi3szu3z,
+RadiusAnyRate.hwo5ntox and RadiusEarlySite.rwm8n0jk.
+For N=2B, β in the small range and 2≤q with 16000|β|q≤1,
+the clover satisfies
+
+    C(2t) ≤ 4^(r−t) C(2r) + 16 N^4 / q^(B−t−1)
+
+when 4≤r≤t and 2t≤B. Combining this with raw_dyadic at j=1
+gives, for each fixed integer K, eventually
+
+    q^(Ks) C(2s) < 1
+
+uniformly in such q, where s is the first physical step.
+Used only Local matching and positive V at 1 and 2. Half of
+B−1 suffices to absorb the polynomial volume. Taking q
+arbitrarily large rules out β=0 eventually. Next use the site
+midpoint inequality from lag two onward. The first Cauchy
+inequality also bounds the absolute value at lag three. The
+aim is to expose a fixed-distance unnormalized test even on
+sequences with β going to zero.
+
+## 19:16 UTC · Power exclusion
+
+[EarlyRetention](../lean/oblique/RadiusEarlyRetention.lean)
+through [FlatSignal](../lean/oblique/RadiusFlatSignal.lean)
+passed individually. Logs RadiusEarlyRetention.u8dpt0hd,
+RadiusEarlySignal.5nnc93xo and RadiusFlatSignal.i5m8tr0z.
+Site reflection gives |C(r)|² ≤ 4 C(2(r−1)). Starting at
+r−1, a lower bound of 4/c on C(2(r−1)) propagates to
+4/c^s on C(2s), c≥1. Thus for each K and M, eventually on
+the small-β branch, simultaneously for 3≤r≤s+1,
+
+    0 < β,    2^K |C(r)| < 4 β^M.
+
+Here q=1/(16000β) gives q^15 β≥1. A fixed power witness
+anywhere in the interval, even at a moving lag, would force
+β>1/64000 eventually. No witness is assumed in flat. No
+proof yet of Local, signal positivity for the physical theory,
+or the witness in exclude_power.
+
+Independent diagnostic rates.py SHA-256
+2944b8309629ebbcbef4db5c50d4394fc564b869a908586b7d141292c5a5ec1a
+in scratch, log rates.log. Periodic two-state chain, weight
+1+u x y with u=1/(32000q), q in {4,8,32,10000}, so
+0<atanh(u)≤2u. Used the difference of neighboring spins
+as odd insertion. Exact conditional summation over four marked
+spins agreed with 420 values from the two eigenvalues.
+164 return, 812 near and 4000 propagation checks passed.
+Strict increase with the second plane at N=32, t=8, q=10000.
+Memory check passed. The OS declined nice. This is a check
+of finite identities in a different model.

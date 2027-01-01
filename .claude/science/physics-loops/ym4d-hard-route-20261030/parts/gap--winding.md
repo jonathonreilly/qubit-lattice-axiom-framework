@@ -633,3 +633,42 @@ Both the lower witness for every ordering and the sufficient
 one-order estimate are now in [PeakGap](../lean/Thermal/PeakGap.lean).
 The former uses the richness hypothesis of calibrated_limit.
 The sufficient estimate remains a hypothesis. No independent review.
+
+03:29 UTC. Finite checks in interaction_test.py and
+interaction_test.log. Enumerated 12 pairs of orders per scale
+on positive five-bit laws split into two and three bits. Tested
+six scales. The two-link information from projected Shannon
+entropies agreed with direct conditional relative entropy. The
+sum recovered the whole information and the error estimate held
+using the additive fit anchored at zero in both coordinates.
+This checks the coefficient and marginal normalization on these
+examples only.
+
+03:32 UTC. Pair4 checked the additive error bound and the
+two-sided decomposition after fixing two underspecified terms
+which exhausted the Lean heartbeat budget. Earlier checks failed
+on those terms and algebraic normalizations. In the reverse
+direction a rewrite hit the left product first. Pair5 now tests
+the correction, using the candidate h=log p and a loss
+4(1+12β)². At fixed β a polynomial loss in side also preserves
+all strict rates.
+
+03:33 UTC. Pair5 passed including the reverse inequality, the
+ordinary finite spectral implication and its strict converse.
+For any two full orders, let the tested pair run through their
+N² positions. At each position use the amplitude with the earlier
+links in the respective orders integrated out. A sufficient
+normalized squared error is exp(−rn)/(400 N²) at every pair, where
+the error uses k²+p² and the normalizer is M=∫k². For a strict
+rate below d(β), even the fit log p eventually attains this at
+every pair for every pair of orders. The side threshold can vary
+with β and the strict rate. In particular there is no uniform
+pass along the extraction from this statement.
+
+03:39 UTC. Replay9 passed, 828 reports including 51 new ones, only the
+allowed axioms and 79 inherited warnings. Source SHA256
+af8404edc45902c093620fb71daebec7ab8044f16bea08369740b2f19642c34f,
+log SHA256 d2b9bfda183b926b6beacae3ae0521a9521e1265931971ce62b42e85dbf0462a.
+Next, sum over both orders to avoid charging the largest pair cost
+once for every pair. The reverse inequality needs the same constant
+for each pair and no uniform smallness.

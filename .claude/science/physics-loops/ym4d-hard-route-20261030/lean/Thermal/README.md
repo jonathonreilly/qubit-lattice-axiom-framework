@@ -703,6 +703,74 @@ has a position with $400N j(e,H)>e^{-D a_j n}$. This witness
 can depend on the cutoff, cube and ordering. The estimates use
 the ordinary Wilson transfer, including all electric sectors.
 
+### Interactions between two links
+
+[PairRate](PairRate.lean) tests one link on **each** boundary.
+Choose two full orders. For each pair of positions, integrate
+out the earlier links on both sides, always on the squared
+amplitude. Write $k$ for the square root of this current density.
+It still has squared mass $M=Z_\beta(n;2n)$. Let $f$ be the
+initial link and $e$ the final one. Put
+
+$$
+A=(\int k^2\,dy_e)^{1/2},\quad B=(\int k^2\,dx_f)^{1/2},\quad
+C=(\iint k^2\,dx_f\,dy_e)^{1/2},\qquad p=AB/C.
+$$
+
+[Recouple](Recouple.lean) shows that $p^2$ has the same marginal
+as $k^2$ on dropping either link. It makes the two links independent
+conditional on all other remaining links. Write
+
+$$
+D=\int k^2\log(k/p),\qquad
+E(h)=\int (k^2+p^2)(\log k-h)^2 .
+$$
+
+Here $D/M$ is half the conditional mutual information. Allow
+$h$ to be the sum of two continuous functions, one independent
+of $e$, the other independent of $f$. They can depend on the
+other retained links. [Additive](Additive.lean) and
+[PairFit](PairFit.lean) give
+
+$$
+D\le E(h),\qquad E(\log p)\le4(1+12\beta)^2 D.
+$$
+
+The first inequality follows from $\log u\le u-1$ and two squares.
+The integrated correction $(k^2-p^2)(h-\log p+1/2)$ vanishes
+by marginal matching. For the second, the one-link bound controls
+$|\log(k/p)|$ by $12\beta$. [Rectangle](Rectangle.lean) gives
+another explicit choice of $h$. Fix reference values $a,b$ of
+the two links, suppress the remaining arguments, and use the residual
+
+$$
+\log k(x,y)-h(x,y)=
+\log \frac{k(x,y) k(a,b)}{k(a,y) k(x,b)} .
+$$
+
+[BothLinks](BothLinks.lean) compares the pair costs to the
+one-link costs. If at every pair there is an allowed $h$ with
+
+$$
+E(h)/M\le e^{-rn}/(400 N^2),
+$$
+
+the one-link test passes along the chosen final order. This gives
+$d(\beta)\ge r$ for $r>0$. Every strict rate $0<r<d(\beta)$
+passes on all sufficiently large even periods. Here $N=24n^3$.
+This equivalence allows *any* additive fit in the specified class.
+It does not require the explicit four-point residual to be small.
+
+[PairGap](PairGap.lean) gives the scalar conclusion if the
+estimate holds at $r=m a_j$ for infinitely many calibrated
+cutoffs, with some orders and even period at each cutoff.
+For the rich extraction some finite $D_0>0$ fails at $r=D_0 a_j$
+for every pair of orders and every even period at least four
+on all sufficiently late cutoffs. Thus at bounded physical time
+even the best possible fits cannot have uniformly $o(a_j^6)$
+normalized squared error. The sufficient coefficient at one
+physical scale remains open.
+
 ## Replay
 
 Run `python3 -B replay.py --memory 10240 /path/to/new-directory` from here

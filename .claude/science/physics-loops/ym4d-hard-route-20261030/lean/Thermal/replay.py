@@ -49,6 +49,9 @@ ORDER = (
     "BoundaryBelow", "BoundaryGap",
     "Marginal", "Mutual", "LinkRatio", "LinkCeiling", "LinkSignal",
     "Peak", "PeakLimit", "PeakScale", "Prefix", "PeakGap",
+    "Front", "PairCost", "Recouple", "Interaction", "Additive",
+    "BothLinks", "ReverseEnergy", "PairFit", "PairRate", "Rectangle",
+    "PairGap",
 )
 
 

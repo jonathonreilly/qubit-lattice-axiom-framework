@@ -270,3 +270,56 @@ imaginary-time matrix element at zero spatial displacement. Try a
 holomorphic exponential weight with modes 1 and 2 to force decay at
 this point for e small compared with M. Then a Laplace support argument
 would be needed. This is a proposal, pending tests.
+
+## 00:19 UTC · The annulus and signed moments
+
+The analytic test worked. [Weight](../lean/oblique/ChargeWeight.lean)
+uses the explicit Laurent polynomial
+
+    w(z) = 3/2 − i(z−1/z)/2 − (z²+z⁻²)/40.
+
+Write y = Im z / |z|. On both |z| = 8 and |z| = 1/8,
+
+    Re w = 3/2 + 65 y/16 − (4097/2560)(1−2 y²).
+
+Then Re w ≤ 8 y for y ≥ 0 and Re w ≤ y/2 for y ≤ 0.
+At −i it equals 11/20. [Annulus](../lean/oblique/ChargeAnnulus.lean)
+applies maximum modulus to the joined function times exp(8 n w).
+Upper and lower bounds K exp(−64 n y) and K exp(−4 n y)
+on the corresponding semicircles give K exp(−4.4 n) at −i.
+[Glue](../lean/oblique/ChargeGlue.lean) proves gluing on agreement
+at the real seams when each order is differentiable up to the seam
+on the slightly larger open annulus with radii 1/9 and 9.
+
+The [Laplace test](../lean/oblique/ChargeLaplace.lean) is for complex
+matrix elements. If for each y in a dense set, eventually in n,
+
+    |⟨x, exp(−ntH) y⟩| ≤ K_y 16^(−n),
+
+then P_b x = 0 for t > 0 and tb ≤ 1/2. The point is that both
+the constant and the starting time can depend on y. No claim
+about the sign or variation of the off-diagonal measure is needed.
+Start with p₀ = exp(−tH) and iterate p ↦ 3p²−2p³. It preserves [0,1]
+and [1/2,1]. A bound c 16^(−n) on moments of a multiplier times
+exp(−ntH) costs a factor 1/16 after multiplying by p₀, by shifting n.
+At each iteration a cost r becomes at most 3r²+2r³ ≤ r/2. See
+[Cubic](../lean/oblique/ChargeCubic.lean),
+[Moments](../lean/oblique/ChargeMoments.lean) and
+[Damp](../lean/oblique/ChargeDamp.lean). Thus the filtered matrix
+elements tend to zero on the dense set. Each filter is a contraction,
+and its distance from the identity on P_b is at most 1/2 by
+[Retain](../lean/oblique/ChargeRetain.lean). Approximating P_b x
+from the dense set now proves the claim.
+
+[Separation](../lean/oblique/ChargeSeparation.lean) combines these
+results. [Hyperbola](../lean/oblique/ChargeHyperbola.lean) computes
+the multiplier norm. At the annulus boundaries its exponent is
+−s y times a number between p₀/8 and 8p₀ on the cone. Thus
+s = 512 n/M suggests input and output ≤ M/1024. Next bind the
+joined functions to translations of actual charge columns.
+
+All ten Lean runs passed with 35 reports, in order royx57i6,
+qf1dltk4, t7jsvmm7, 4vh4nbhd, r_5b76m5, m1sgnyw6, 8xko4n96,
+b63pie62, elfsm8se, 9ar26w7r. Drafts needed explicit subset and
+function equalities, namespace qualification, unfolding the
+spatial norm and correcting a negative factor. No new axioms.

@@ -917,3 +917,32 @@ exists for P=D+11 under the earlier ShortDistance assumptions.
 The proof does not compute these constants for Yang–Mills.
 Logs ArmRecord.9pnnovug, ArmCalibration.g592wnpz and
 ArmInterval.og32vcl5.
+
+## 07:00 UTC · Finite criterion in both directions
+
+Physical interval pushed at 2abf075f0. In [finite_test](../lean/oblique/ArmFiniteTest.lean)
+the gap is equivalent to existence of a passing row at some
+s for every calibrated B,C at P=D+11, under table matching
+and spectral support. No clock alignment or symmetry of the
+block is used here. [Slack](../lean/oblique/ArmAttain.lean)
+takes r=2 and s=2i. The edge beats t^10, so the third test
+allows a strict margin for all sufficiently large i. The
+first two are eventually automatic with U=V(1)+1. For each
+i choose a sufficiently fine short grid, then choose the
+[positive tolerance](../lean/oblique/ArmMargin.lean) before
+the refinement. Convergence of that fixed finite list
+supplies [a witness](../lean/oblique/ArmOneMesh.lean).
+This is existence conditional on the stated data. The
+coefficient growth may make the required precision extreme.
+Corrected the direction of a denominator inequality and
+an exponent split in drafts. Logs ArmMargin.gche0xuh,
+ArmOneMesh.k4qmsbut, ArmAttain.7ij9h5l4 and ArmFiniteTest.dul188si.
+
+New approach to the actual Wilson observable. Put
+qₙ(x)=(1+bendₙ(x))/2. For 0≤x≤1 I get qₙ₊₁≥qₙ⁴.
+The numerator of the difference is
+(1−b)² (15−6b−b²) at b=bendₙ. Also q₀²≥x. Try using
+qₙ^(2m) as a square majorant for x^(m·4ⁿ). It may give
+a finite criterion using a positive Wilson packet with no
+second-difference correction. Check whether the same upper
+estimate from the current forecast proves completeness.

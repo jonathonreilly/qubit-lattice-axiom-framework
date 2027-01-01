@@ -1941,3 +1941,57 @@ and RadiusFixedInsertion._0ebdb7h.
 The first retry correctly rejected a draft outside the
 staged set. Moved RadiusThreeDifferences.lean to scratch
 for the duration of this check.
+
+## 19:59 UTC · Integral identity verified
+
+Pushed 14cf25226. Log
+suite-CancelLocal-c6551af6758981c8ca307f9878934a3845727548.txt
+SHA-256 3bedd2d49f9cce233725daf0489dc625ebf35cf877b678e768e134a6b678619b.
+Kernel replay passed on 11 modules with 41 reports.
+1375 cumulative sources and 3978 reports. Joint import
+passed on 185 modules and 524 signatures.
+
+Use β≤10⁻²⁰ as a sufficient bound. The intended error
+estimate for the three differences is 7β⁴. Replacing the
+density ratio costs at most 10080β times the leading
+insertion. Taylor through degree three on the remaining
+spatial patch should cost at most 6·240⁴β⁴ after normalization.
+
+## 20:04 UTC · No approach to β = 0
+
+Individual Lean logs RadiusThreeDifferences.dpcpkcz0,
+RadiusCutError.vm5ivq43, RadiusCubicWeight.ae1gp8rx,
+RadiusCompensatedSign.nxcxmafe, RadiusCubicSign.bzq7olrv,
+RadiusCubicTerms.k1m2_p8t, RadiusDegreeSaving.iybi7yt2,
+RadiusLagWitness.ftn8kf0j and RadiusExcludeZero.e7zn5ec5.
+All passed. [lag_witness](../lean/oblique/RadiusLagWitness.lean)
+gives, at N=2B, B≥4, 0≤β≤10⁻²⁰,
+
+    C(3) ≥ c β^16
+    c = (1/131072)² / (16! · 3 · 4^28 · (4^240 · 4^28)³) > 0.
+
+The compensated integral divided by Z is ≤−β³/16384.
+Taylor through degree three gives a normalized sum of four
+terms ≤−β³/32768. One term has magnitude ≥β³/131072.
+Use 10+2k ≥ 4+4k to charge its full squared coefficient
+with only β^10. This improves the proposed exponent 22 to 16.
+No assumption about a continuum limit enters this estimate.
+
+[away_from_zero](../lean/oblique/RadiusExcludeZero.lean)
+uses flat to show L.β n > 10⁻²⁰ eventually for any
+Averages.Local p L with (p.u 1).V and (p.u 2).V positive.
+No upper bound on the common normalization is needed.
+This does not exclude the rest of the interval up to
+1/64000, prove β grows, or give a gap for large β.
+
+Independent arithmetic check powercheck.py SHA-256
+70a1b1ddfe74156c3e636f89b7243ccaf2ceb38fddc8089fc3de632c8b25957a,
+log powercheck.log. Used the geometric tail majorant starting
+at each omitted power. Retained margin per β³ exceeds 1/32768
+at 10⁻²⁰, 10⁻²² and 10⁻⁴⁰. Failed margin control at 1/64000.
+Cauchy on the sum of four individually weighted terms gives
+the same sufficient exponent 16. An attempted 15 leaves a
+negative power in this comparison. This is a limitation of
+the argument. Rational exponential intervals passed all
+3125 scalar cases at the stated threshold. Memory check
+passed. The OS declined nice.

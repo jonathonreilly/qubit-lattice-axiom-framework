@@ -725,3 +725,26 @@ For m,n ≥ k, (yₙ+yₘ)/2 belongs to the kth tail pool, so
 First take k with U−aₖ small, then n,m large. This proves the
 Cauchy property without weak compactness or a common dense set.
 The averages may reuse a term, but are always finite.
+
+## 03:11 UTC · Local averages and the missing mixed term
+
+[Damping](../lean/oblique/PrepareDamping.lean),
+[Blend](../lean/oblique/PrepareBlend.lean) and
+[AverageLimit](../lean/oblique/PrepareAverageLimit.lean) passed
+with eight clean reports, log suffixes l_fz59zn, 090x1aso and
+54oq1w_h. Fixed the energy measure inclusion, ambiguous application
+lemmas, the dependent index for induction, and a redundant parameter.
+
+Apply the minimization with f(A) = exp(−H/2) A₀Ω on triples.
+The net of averages admits the same localization tests. Each
+selected triple uses only the nth tail, so localization holds
+eventually at every fixed radius. The common polynomial estimate
+on compressions is unchanged by averaging. The vacuum symmetry
+also passes to the averages, hence the projected vacuum vectors
+of the other two components are Cauchy at every cutoff as well.
+LocalFamily.average now gives actual norm limits at all positive
+cutoffs, Isotropic and LocalColumns. No separability, no assumed
+convergence of matrix elements and no mixed term are required.
+The averages must be allowed to depend on the sequence. In
+particular this cannot give convergence of an oscillating family
+before averaging.

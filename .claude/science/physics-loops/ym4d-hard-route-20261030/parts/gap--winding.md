@@ -560,3 +560,76 @@ Next try q equal to the square root of the final marginal density
 without normalization. Test whether conditioning on a distant
 slice must change one final link law on average. Keep the supremum
 over subsets separate from any supremum over configurations.
+
+03:19 UTC. Marg1 confirms the exact splitting against the actual
+marginal q(y)=√∫k(x,y)²dx. For every partial list, using any
+other reference adds a nonnegative cost, equal to the chain cost
+of q against the other reference. Marg2 checks the one-link bound.
+Changing one final link multiplies k by at most exp(6β). The bound
+survives an arbitrary list of marginalizations and also holds for
+q. Each normalized link charge against this q is ≤ 12β and ≤
+(32β|E|+12) S(2t). These are averaged conditional divergences.
+The maximum under consideration varies the set of links hidden
+and the link tested. It does not vary the conditioning values.
+
+03:20 UTC. Independent finite test in marginal_test.py and
+marginal_test.log. Enumerated every subset for positive two-row
+kernels with one, three, five and seven final bits and two
+interaction strengths. Computed mutual information from Shannon
+entropies of projections, with a biased Bernoulli law for the
+reference penalty. Checked the split, cap twice the log oscillation
+of the amplitude, total versus number of links times maximal charge,
+and thermal lower bound on total by explicit eigenvalues. No
+Wilson calibration or inference from these floating point tests.
+
+03:22 UTC. Marg4 verified the decay law for linkPeak even at
+d(β)=0. A different declaration already used cells, and the
+physical inequality after field_simp had already cancelled the
+positive logarithm. Fixing both. The [earlier conditional
+calculation](../library/gap-seed4-astra62.md#many-dense-histories-in-the-same-reveal-order)
+treats a neutral projection, delayed links with bounded known
+detours and a different aspect ratio. It gives no inverse-volume
+estimate in the ordinary problem at all positions of one order.
+I have not assumed its hand estimates.
+
+03:23 UTC. Marg5 passed. The finite signal also admits a witness
+in every prescribed order if d(β) lies below a proposed rate.
+The extra physical conclusions are in Replay8. For n=2t (t actual
+transfers), N=24n³, define J as the supremum of normalized link
+costs against the true marginal. On an extraction with finite
+dⱼ ≤ D₀aⱼ, take D=D₀+1. A witness should obey
+
+    400N j(e,H) > exp(−D aⱼ n)
+
+where j(e,H) is half the conditional mutual information of e
+with the opposite face given all links H after e in the ordering.
+If aⱼ n ≤ T, this forces J/aⱼ³ above exp(−DT)/(9600T³).
+The complementary estimate J/aⱼ³ ≤ 1/(19200T³) infinitely often
+at some fixed T would suffice, with no rate hypothesis beyond it.
+
+03:27 UTC. Next attempt. Test one link on each boundary while
+retaining a specified set of other links at each end. Use f for
+the initial link, e for the final link and k for the current
+amplitude after all other unobserved links are integrated out.
+Write A, B and C for integrating out e, f or both in the same
+square-root convention. The product conditional amplitude is
+p=AB/C. Try to prove for every approximation h to log k that
+is additive in the two tested links
+
+    ∫ k² log(k/p) ≤ ∫ (k²+p²) (log k−h)².
+
+For this it is important that k² and p² have the same marginal
+on dropping either of the two links. The interaction estimate
+would permit arbitrary one-link potentials including large
+spatial boundary terms, with no factor exponential in β.
+
+03:27 UTC. Replay8 passed. 777 checked reports, 49 new ones,
+same allowed axioms and 79 inherited warnings. SHA256
+
+- Check.lean 65bdde7adae74e50538a44807a81765ccedf0b2dca71692eb9d46db939b1f6fc
+- Check.log 898ea1d6a1ef3563213e184f4b02e8cfc87d1fd2b463c5a48f3a2c6a39de1e59
+
+Both the lower witness for every ordering and the sufficient
+one-order estimate are now in [PeakGap](../lean/Thermal/PeakGap.lean).
+The former uses the richness hypothesis of calibrated_limit.
+The sufficient estimate remains a hypothesis. No independent review.

@@ -641,6 +641,68 @@ $m>0$ at infinitely many calibrated cutoffs. The version requiring
 each smaller positive mass is equivalent to the hypothesis of
 [best_gap](Extraction.lean). The calibrated estimate remains open.
 
+### Reading one link
+
+The choice $q(y)=(\int k(x,y)^2\,dx)^{1/2}$ minimizes every partial
+sum, by the exact splitting in [Mutual](Mutual.lean). Use the
+probability density $k(x,y)^2/M$. Let $X$ be the entire initial
+boundary and $Y$ the final boundary. For a set $H$ of observed
+final links and a remaining link $e$, the normalized charge is
+
+$$
+j(e,H)=\tfrac12 I(X;Y_e\mid Y_H).
+$$
+
+The Lean definition [linkCost](Mutual.lean) takes a list of links
+to integrate out before testing $e$. These are the links outside
+$H\cup\{e\}$. Divide by $M$ to get $j$. The conditional information
+averages over the observed values, including $X$.
+
+Write $n=2t$ and $N=24 n^3$ for the time period and spatial link
+count on side $2n$. Put $J_n=\sup_{e,H}j(e,H)$, called
+[linkPeak](Peak.lean) at index $t-1$. For every $\beta>0$,
+
+$$
+0<J_n\le\min(12\beta,(32\beta N+12)s_n),\qquad
+\lim_{n\to\infty,\ n\ {\rm even}} -\frac{\log J_n}{n}=d(\beta).
+$$
+
+[LinkRatio](LinkRatio.lean) and [LinkCeiling](LinkCeiling.lean)
+bound the log change of each amplitude under a single link move
+by $6\beta$, even after integrating out any number of links.
+[LinkSignal](LinkSignal.lean) proves the thermal bound. For $r>d$
+one must have $400 N J_n>e^{-rn}$, since otherwise the full sum
+passes the test. For $0<r<d$ the common reference row bound gives
+$400 J_n\le e^{-rn}$ eventually. These statements and the uniform
+ceiling prove [PeakLimit](PeakLimit.lean).
+
+[PeakGap](PeakGap.lean) quantifies what this requires at physical
+scale. For the rich calibrated extraction there is a finite $D>0$
+so that at every sufficiently late cutoff and for every even $n\ge4$
+with $a_j n\le T$,
+
+$$
+a_j^3 e^{-DT}<9600 T^3 J_n(\beta_j).
+$$
+
+For a fixed $T>0$ a sufficient **upper** estimate at infinitely
+many cutoffs is $19200 T^3 J_n(\beta_j)\le a_j^3$ at just one
+such $n$ per cutoff. This would give the scalar gap $(\log 2)/T$
+and uniqueness of its vacuum. The lower bound rules out a
+little-oh estimate relative to $a_j^3$ at bounded physical time.
+It leaves the dependence on $T$ of the relevant coefficient open.
+
+It also suffices to take **one ordering** and check only its $N$
+positions. Integrate away links in that order. At each link $e$,
+take $H$ to be the links after it. If on infinitely many cutoffs
+some even $n\ge4$ and ordering give
+$400N j(e,H)\le e^{-m a_j n}$ throughout, then the scalar
+gap is at least $m>0$. Conversely, for some $D>0$ and all late
+cutoffs of the rich extraction, every ordering on every such cube
+has a position with $400N j(e,H)>e^{-D a_j n}$. This witness
+can depend on the cutoff, cube and ordering. The estimates use
+the ordinary Wilson transfer, including all electric sectors.
+
 ## Replay
 
 Run `python3 -B replay.py --memory 10240 /path/to/new-directory` from here

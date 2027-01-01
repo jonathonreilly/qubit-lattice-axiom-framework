@@ -47,6 +47,8 @@ ORDER = (
     "EntropyPositive", "EntropyRow", "EntropySpectral", "EntropyTrace", "EntropyUpper",
     "PickRow", "ChainRow", "CrossRatio", "ChainThermal", "BoundaryRate",
     "BoundaryBelow", "BoundaryGap",
+    "Marginal", "Mutual", "LinkRatio", "LinkCeiling", "LinkSignal",
+    "Peak", "PeakLimit", "PeakScale", "Prefix", "PeakGap",
 )
 
 

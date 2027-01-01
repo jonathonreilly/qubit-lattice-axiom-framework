@@ -198,3 +198,30 @@ axioms (nine omit choice). [linked_faces](../lean/Thermal/FaceWalk.lean)
 identifies the corner move graph, including identifications on short
 periods. [walk_gap](../lean/Thermal/WalkGap.lean) still requires a
 comparison with the doubled period for infinitely many cutoffs.
+
+15:02 UTC. Pushed eefb5cefc6. Investigated long holonomies. The
+time-frame source bound, the first moment and the weaker rectangle
+exponent were already in the [conjunction study](../library/gap-conj-astra62.md#the-time-reserve-on-the-bare-wilson-torus)
+and [rectangle note](../library/gap-par-wilson-astra62.md). A
+midpoint shift depending on both endpoints is outside the space
+of contractions of the half-layer. No new rectangle theorem.
+A search on Gaussian overlap and lattice rectangle estimates did
+not supply the missing inequality.
+
+Pursuing the centre ambiguity in a different way. For A = log(1/a)
+and β ≥ 0.37 A, choose u = 1/256. Give m faces a budget
+exp(−4.02 A) 2^(−19m). When A ≥ 10000 and m ≥ 11, the
+retained mean normalized trace is ≥ 0.001. The margin uses
+11 × 0.999 × 0.37 × 255/256 > 4.05. The total excluded fraction
+is at most 96 T^4 exp(−A/50). This threshold is asymptotic only.
+
+[SignRegion](../lean/Thermal/SignRegion.lean),
+[SignBox](../lean/Thermal/SignBox.lean). Development sign2.log
+passed, including sign_box for every fixed ε > 0. Attempt sign1
+failed on subset coercion and a library query. Two retained fields
+cannot have opposite traces on a connected set of size 11. Compare
+[the earlier lifting argument](../library/gap-solve12-astra62.md#deleting-plaquettes-incident-to-one-direction)
+using directional deletion. Try to turn this simultaneous result
+into a bound on the covariance contributed by the unresolved link
+signs. For this, a small connected component of their relative
+plaquette signs needs to be realized by a change of link signs.

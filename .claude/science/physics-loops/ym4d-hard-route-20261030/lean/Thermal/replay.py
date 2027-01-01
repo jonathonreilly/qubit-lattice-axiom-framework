@@ -88,6 +88,7 @@ ORDER = (
     "ReflectWeights", "ReflectWilson", "MaskLayers", "MaskErase",
     "MaskPermute", "MaskMoment", "RestrictedWilson", "RestrictedRatio",
     "PatchWalk", "WalkBudget", "WalkRegion", "WalkGap", "FaceWalk",
+    "SignRegion", "SignBox",
 )
 
 

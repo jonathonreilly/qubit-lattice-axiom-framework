@@ -164,3 +164,30 @@ Next connect the initial speed and locality hypotheses to the grid.
 A first speed draft parsed the square outside the minimum. The
 clipped moment needs min(a², |p₀|²), with the second argument
 parenthesized.
+
+## 02:13 UTC · Lattice periods
+
+[Fixed](../lean/oblique/PrepareFixed.lean) passed after removing an
+unused tactic. Final log suffix ydy758zl, three clean reports.
+For a vector fixed by translation through r > 0 along axis one,
+boost the displacement nr by t/(nr). The time component tends to t
+and the spatial excess tends to zero. The distance to invariance
+under the tilted translation is at most twice the displacement of
+the fixed vector under the boost, hence tends to zero. This gives
+time invariance for every t. The previous spectral argument then
+implies vacuum membership for a unique vacuum.
+
+[Velocity](../lean/oblique/PrepareVelocity.lean) and
+[Space](../lean/oblique/PrepareSpace.lean) also passed, logs ending
+236fplk6 and dvu65cvb. Three clean reports each. Fixed parsing of
+powers, finite index reductions, the order of factors in the sine
+bound and an unnecessary tactic combinator. For 0 < t ≤ 1 the
+pointwise majorant of u² sin(tf)/t is u² + min((u/t)², |p₀|²).
+The spectral integral of the minimum is at most (Ku)² by a bounded
+limit of time difference quotients.
+
+Testing the mean version. Approximate a nonvacuum column by one
+lattice difference in norm, then telescope across each row. The
+far side needs density of vacuum vectors of bounded operators
+commuting with distant translates. The scalar field cyclicity axiom
+alone has not established that density here.

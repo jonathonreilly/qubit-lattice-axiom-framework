@@ -377,3 +377,92 @@ fine refinements. The theorem telescope keeps the negative final
 endpoint term. The list length is chosen before the refinement.
 All the physical assumptions of spectral_of_pairs except its test
 remain. Cheap for an actual matched Yang–Mills block is open.
+
+## 05:00 UTC · Verification at 2dc62af958990bfb619d434474c5cba9ff6e79ab
+
+All 36 new modules compiled individually. The combined
+RecoveryBatch matched all 91 reports, passed replayFromImports
+in LeanChecker, and a separate joint import resolved the 91
+declarations. The 961 older sources matched their previous batches,
+saved records of replay and 2,862 reports, reused without compiling
+again. The only reported axioms are propext, Classical.choice and
+Quot.sound. This scoped suite covers 52 heat and 945 oblique
+sources. These checks share the Lean kernel.
+
+Under /tmp/ym4d-scale.ATiVaE see log/suite-2dc62af95.txt,
+SHA-256 6c726fd384abb5db62ef161d553792915de523fe35558fe7c578287971170f01,
+out/RecoveryBatch.log, log/replay-RecoveryBatch.log and
+log/import-all-recovery.log. The digest of the sorted lines
+`lean/oblique/Recovery….lean <lowercase SHA-256>\n` with one
+space and LF is 09b8a18961dcd309f86636b411125e1afa3abc6dfec6cb79a99e2d9120fd171a.
+
+A separate rational check in radial.py changes variable to
+√(1−s t²), expands the integer powers and integrates monomials.
+It recovered A, B, C and tested the final subtraction for lists
+of length 0 through 128 with three backgrounds. See log/radial.txt.
+This diagnostic tests the constants, not the existence of a field.
+
+The [previous finite comparison](../lean/oblique/WilsonShearBarrier.lean)
+changes the kernel parameter with the distance. I will test a fixed
+inverse eighth power on every time circle, including both propagation
+directions. The question is whether Gram positivity, finite volume
+bounds, short tables and the new radial identities can coexist
+with a positive mean under the same physical refinement. This
+would test a potential shortcut to Cheap before using the Wilson
+law. Such a comparison is distinct from a Yang–Mills realization.
+
+## 05:04 UTC · A fixed profile through refinement
+
+[Profile](../lean/oblique/CircleProfile.lean),
+[Form](../lean/oblique/CircleForm.lean),
+[Operator](../lean/oblique/CircleOperator.lean),
+[Gram](../lean/oblique/CircleGram.lean) and
+[Limit](../lean/oblique/CircleLimit.lean) passed, log suffixes
+677u_n3j, h1cyzj44, h57vrbxq, 773dkaf2 and z_xxkcn3.
+Removed unused instances, split on equality inside a dependent
+conditional, reduced a lambda, used the inverse limit before
+taking the eighth power and expanded the pointwise inverse.
+
+Use the same scalar kernel in the two active directions. At
+separation d on a circle of period M use diagonal 1 and off
+diagonal −[1/d⁸+1/(M−d)⁸]/6. Removed row mass is at most one.
+Tensor with two identity directions. The covariance lies between
+zero and four times the identity in quadratic form order.
+Reflection with the odd sign is positive in either active
+direction. Each arm of the reflected form is the integral of
+a positive form using the gapless control's energy density.
+
+At any fixed positive physical time x, multiply the negative
+off-diagonal entry by 2/a⁸ where a is the mesh spacing. The
+limit is 1/(3x⁸). The volume assumption in Mesh ensures
+a(M−d) tends to infinity. No adjustment of the profile with x
+or lattice spacing was used.
+
+## 05:07 UTC · The fixed comparison fails the mean test
+
+[Test](../lean/oblique/CircleTest.lean) and
+[Source](../lean/oblique/CircleSource.lean) passed, logs gtdx1371
+and 9l8_oyci. Removed an unused simplification. The entries
+come from a point source in the comparison covariance.
+All the short tables match the control. The same rescaling
+2/a⁸ gives 1/3 at the reference and m/4 for the signed sum
+of any fixed length m in the limit. For every m > 0 and c < 3/4
+the proposed upper bound fails eventually in the refinement.
+This defeats the proposed shortcut using just the displayed
+covariance and spectral constraints. There is no comparison
+Wilson measure, field construction or violation of the actual
+Yang–Mills conjecture in this example.
+
+[Mesh](../lean/oblique/CircleMesh.lean) and
+[Aligned](../lean/oblique/CircleAligned.lean) passed, logs
+wr6h6hv1 and 3w5d2slb. Opened the namespace of before, reduced
+the pointwise inverse and simplified 2². Use U=4·2⁵ⁿ sites per
+unit, spacing 1/U, side 2(U²+1), and times ⌊rU⌋. The mesh is
+aligned for all rows j by n ≥ j. Bare couplings are any
+nonnegative sequence and Z any real sequence. The one-slice
+Wilson clover at the origin, with its built-in factor Zβ, fits
+at every fixed dyadic distance eventually on *any* Mesh.
+Its reversal symmetry holds by definition. This supplies the
+clock, support, oddness and reversal data of the Wilson test.
+It gives no scaling law for β or Z. No equality of Wilson
+pairs with the comparison pairs is claimed.

@@ -1,4 +1,4 @@
-import ChargeWindow
+import ChargeWardWindow
 
 /-! Point fields compressed on both sides by the full energy projection.
 No bounded point operator on the whole spectrum is presumed. -/

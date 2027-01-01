@@ -163,7 +163,7 @@ that k averages have kth derivative δ^k B, bounded by
 any constant real-linear reading of two columns on [0,kr],
 including both orders in the commutator.
 
-[Window](../lean/oblique/ChargeWindow.lean) gives spectral exclusion
+[Window](../lean/oblique/ChargeWardWindow.lean) gives spectral exclusion
 from a charge B_n with norm o(r^k), a translation identity throughout
 [0,kr] for each fixed test and all sufficiently large n, and the
 vanishing low corner. A bound C r^4 permits k=5. This power is
@@ -369,3 +369,14 @@ derived from an ordinary energy domain condition.
 All six builds passed, 22 reports in ve5n42ry, v5qcndkz, 735qi5ef,
 w2eo_x55, tuxw8_f3, 15n1slkd. Corrected an unfolding, absolute value
 syntax, an inverse rewrite and the adjoint orientation in failed drafts.
+
+## 00:27 UTC · Repair to the module paths
+
+The combined source inventory failed before batch compilation. Two
+different files had the module name ChargeWindow. Kept the old
+[heat module](../lean/heat/ChargeWindow.lean) unchanged and renamed my
+time-window module ChargeWardWindow. Fixed the import in ChargePoint
+and moved the stale new object out of the build path. All 29 affected
+modules rebuilt in dependency order without warnings. See
+/tmp/ym4d-charge.WBFPRX/log/rename.log for the replacement receipts.
+Added an explicit unique-name assertion to the verification script.

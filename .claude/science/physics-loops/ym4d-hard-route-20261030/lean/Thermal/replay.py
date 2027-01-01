@@ -114,6 +114,7 @@ ORDER = (
     "PinCycle", "PinLayer", "PinEnds", "PinCover", "PinApprox",
     "PinLikelihood", "PinInformation", "PinProduct", "PinIndependent",
     "PinWitness", "PinTransfer", "PinGap",
+    "PinThickness", "PinPhysical", "PinFloor", "PinSeparation", "PinLimit",
 )
 
 

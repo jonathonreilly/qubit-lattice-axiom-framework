@@ -20,7 +20,9 @@ at the couplings along the continuum trajectory.
 - argued: strip_grid_two -> an explicit large family on even tori
 - argued: pin_info_grid -> loss in logarithmic variational tests across the two bands
 - argued: pin_gap -> scalar gap given a pin window with explicit error
-- open: Calibrated -> remove the additive error on the calibrated sequence
+- argued: pin_physical_gap -> remove the additive error on the calibrated sequence
+- argued: su2_pin_limit -> the thin bands retain positive information at fixed time
+- open: PinUpper -> sufficiently small constant on the retained fields
 - open: BackgroundCovariance -> decay for the remaining spatial links
 - open: LocalDependence -> positive physical rate in the scalar limit
 - open: CommonFieldsAndSpectrum -> Clay for all the groups in the contract
@@ -208,3 +210,30 @@ normalization. Letting δ decrease gives pin_transfer. Thus
 pin_gap via fixed_info_gap is conditional on the new pinWindow.
 Next estimate pinError in the calibrated physical window and
 compare to the info_required obstruction.
+
+20:04 UTC. Transfer argument pushed at 5bc5c513ce68bb7bcb162e8d2076e521c8458ec5.
+Used Opposite.olean from a9, job 1798833630-13445. Runs b1 through
+b5 passed. 13 further reports. The six pieces matched replay.build()
+exactly at SHA-256 d0e7c96222ab388096d25a700c94beb744fb3693b83e956f9d67298e4d2bea1a.
+Combined checker passed 1858 reports, b5 log SHA-256
+b2f4e12a52516732b78aaf6356ceb97beb47f47f32e5f9b473de33754e990ff0.
+Started a fresh one-piece replay with the lab wrapper in
+$TMP/ym-jan.9Pa5YW/Full.
+
+For d at least ceil(256 exp(144) β), the per-column cost is
+≤ exp(−100β) for β ≥ 1. pin_physical_error takes the sum over
+the full spatial volume to zero uniformly in any bounded physical
+time window on the test cubes. The minimum thickness in physical
+units also tends to zero. pin_physical_gap would suffice with any
+fixed b < log(1807/1765)/2 as a bound on the pin scores in suitable
+boxes. This hypothesis is still open.
+
+su2_pin_limit uses the existing rich fixed observable extraction.
+For any T>0 it gives a c(T)>0 and, on every sufficiently late
+cutoff, a box with a(n+4) ≤ T and actual pin tests scoring above
+c(T) at separation ≥ T/8. The tests and their sizes can vary
+with cutoff. Even allowing other placements, pin_physical_floor
+excludes a uniformly vanishing bound over all tests at bounded T.
+The constant can decrease with T. This leaves the small-constant
+question open. Next check a finite example independently and write
+the transfer proof guide.

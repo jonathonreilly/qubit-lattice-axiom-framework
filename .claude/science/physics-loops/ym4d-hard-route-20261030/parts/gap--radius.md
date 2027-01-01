@@ -567,3 +567,102 @@ RadiusOrdered.vphnrwn1. Removed an unused binder warning in
 RadiusEnvelope.kpcw9yji. Next seek necessary properties of a
 hypothetical failure, including how many time planes would
 have to retain information and the size of their signal.
+
+## 17:37 UTC · Coherent forecasts
+
+Pushed e05414a99. log/suite-Spatial-4ed64e659214882f9e772c361d8072d07f8bafbf.txt,
+SHA-256 131c80642a4f7f8e5cbc51d59dbbed6c0d9862dddc903dfc90bc2e4ebd7bad9a.
+Matched 1214 earlier sources and 3508 reports. The 17 new
+modules gave 50 reports. LeanChecker replay and joint import
+with 104 signatures passed with the same three axioms.
+
+Use failure of the estimate for bounded functions on the two
+ends of one strip. This is stronger information than failure
+of the static tests separately on the moving planes. If the
+physical gap fails under the earlier hypotheses, try to find a
+single question x with nearly the same answer on every plane
+of a strip, with variance over the pin above a fixed fraction
+of u(s). The total squared loss over the strip should be
+arbitrarily small relative to that variance. Then many interior
+planes simultaneously have gauge invariant forecasts with small
+actual resampling errors, which also makes all of the ordered
+and mode tests small. Keep track of which constants can depend
+on the chosen relative error.
+
+## 17:39 UTC · One common question
+
+[Slow](../lean/oblique/RadiusSlow.lean) and
+[Signal](../lean/oblique/RadiusSignal.lean) passed, logs
+RadiusSlow.7rl8_33g and RadiusSignal.zmdu45kw.
+Failure of Estimate with K=C+1 yields |f|≤1 on a,b+s.
+With p_i=P_{a,b+i} f, W=W_a(p_0) and L=Q(f)−Q(p_0),
+
+    C L + δ < W,    L=Σ Q(p_{i+1}−p_i),
+    Q(f−p_i)≤L,      W≤W_a(p_i).
+
+These are predictions for a common endpoint function of the
+Wilson field. The function need not equal the clover insertion.
+Each step also bounds the full cost of resampling its new plane.
+Count the steps smaller than 2(W−δ)/(C s) and exclude the last
+two to retain the gauge symmetry.
+
+## 17:40 UTC · A count and a sharper target
+
+[Count](../lean/oblique/RadiusCount.lean) proves at least
+(s−3)/2 interior predictions are Quiet. On each such plane j,
+
+    δ<W_a(v),   D_j(v)<2(W_a(v)−δ)/(C s).
+
+[Detect](../lean/oblique/RadiusDetect.lean) then bounds the
+signed trials, ordered sums and mode approximations for each
+of those very same v. Logs RadiusCount.mwgnbdjd and
+RadiusDetect.19_nmt07.
+
+It should cost only logarithmically many exceptional strips.
+For any m consecutive strips fitting in the arc, form the chain
+that skips a strip whenever it has a Slow witness. If k strips
+lack such a witness then the product is q^k and any one of
+them works for the outward direction. Thus a gapless theory
+should force η u(s) ≤ 4 q^k for fixed η>0 eventually at every m,
+without assuming visibility or quadratic room. At polynomial
+visibility this would leave only O(log s) exceptions.
+
+## 17:42 UTC · Necessary pattern for gaplessness
+
+[Skip](../lean/oblique/RadiusSkip.lean),
+[Threshold](../lean/oblique/RadiusThreshold.lean),
+[Scarcity](../lean/oblique/RadiusScarcity.lean),
+[Exceptions](../lean/oblique/RadiusExceptions.lean) and
+[Obstruction](../lean/oblique/RadiusObstruction.lean) passed.
+Fix C>0. Under all the theory hypotheses of RadiusGap,
+if E has no spectral gap there exists η>0 such that eventually
+for every m with 2ms≤B, with B=L.B(n)+1,
+
+    η u(s) ≤ 4 q^k,     q=rateAt C.
+
+Here k counts the strips with no Slow endpoint at defect
+δ=η u(s), among the m consecutive width-s strips beginning at
+3+B with pin 3. No visibility assumption in that statement.
+Indeed each successful strip contributes q to the return product,
+any one gives the outward comparison and if the displayed
+inequality fails then k>0 since η can be chosen ≤1. The tolerance
+5δ in Cuts gives the control test with ε=2048η.
+
+Under polynomial visibility with power d, all except at most
+
+    (log(4/η)+d log s)/(−log q)
+
+of those m strips therefore have a Slow endpoint and many Quiet
+forecasts. This is meaningful when m is large enough compared
+with log s. No assertion here that meshes grow that fast. The
+question can differ between strips. The parameter η can shrink
+as C increases. No conclusion that these functions are an
+eigenmode of a continuum Hamiltonian.
+
+Logs RadiusSkip.86c8_l1r, RadiusThreshold.h54cjrc1,
+RadiusScarcity.uvy_2o4j, RadiusExceptions.p08vq2mm and
+RadiusObstruction.wp172q5m. Fixed a let binding and the classical
+filter instance in RadiusScarcity.h2tdt27l and
+RadiusExceptions.2xzx4euj respectively. Next look for Wilson
+input on the new obstruction, including whether the fixed
+rotations can detect general spatial functions.

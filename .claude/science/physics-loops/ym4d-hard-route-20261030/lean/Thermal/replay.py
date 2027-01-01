@@ -69,6 +69,7 @@ ORDER = (
     "TailPenalty", "PenaltyIntegral", "PairProjection", "PenaltySum",
     "Triangular", "SquareErase", "ConditionalSquare", "SquareOrders", "SquareProduct",
     "SquareTrace", "SquareGap", "SquareReverse", "SquareRate",
+    "SwapAverage", "SwapNorm", "SwapPair", "SwapSide", "SwapTest", "SwapBound", "SwapGap", "SwapScale",
 )
 
 

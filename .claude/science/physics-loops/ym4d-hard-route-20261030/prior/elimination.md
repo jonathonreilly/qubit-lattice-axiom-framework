@@ -7,13 +7,13 @@ Searched the local research sources and an archive of cached main
 filenames. Terms included Dobrushin, mixed oscillation, Schur,
 marginalization, conditional information, uniform gap and 1/14.
 
-* [Extraction](../lean/Thermal/Extraction.lean#L35), "theorem best_gap",
+* [Extraction](../lean/Thermal/Extraction.lean#L38), "theorem best_gap",
   uses rates at infinitely many cutoffs. The fixed-β limit alone
   leaves the limit of the rate in physical units open.
-* [FourthRate](../lean/Thermal/FourthRate.lean#L23), "theorem fourth_best",
+* [FourthRate](../lean/Thermal/FourthRate.lean#L24), "theorem fourth_best",
   uses β ≤ 1/63. [CrossRatio](../lean/Thermal/CrossRatio.lean#L48)
   has a bound "2*β*Fintype.card (Edge R)" independent of time.
-  [BoundaryRate](../lean/Thermal/BoundaryRate.lean#L44) gives the
+  [BoundaryRate](../lean/Thermal/BoundaryRate.lean#L41) gives the
   consumer "theorem boundary_rate".
 * [Single-link method](../library/gap-vmf-lip.md#L194) credits
   Dobrushin. The [cell study](../library/gap-cells-carbon.md#L14)

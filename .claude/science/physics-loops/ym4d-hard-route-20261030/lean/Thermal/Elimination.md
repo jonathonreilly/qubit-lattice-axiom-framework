@@ -419,6 +419,84 @@ converse at fixed coupling gives no uniform time bound in this
 limit. All scalar implications here use the existing construction
 inputs and have the scope of [Extraction](Extraction.lean).
 
+## Two copies with the same exterior
+
+The [squared amplitude test](#a-spectral-test-using-only-squared-amplitudes)
+can be reached using only bounded readings on pairs of conditional
+samples. For each marked position keep the current amplitude $a$,
+after the two prefixes have been erased. Given the exterior of
+links $f,e$, write $a(x,y)$ for its value at the two remaining
+marked links, and put
+
+$$
+ M=\int a(x,y)^2\,dx\,dy,\qquad A=a(x,y)a(x',y'),\qquad
+ B=a(x,y')a(x',y).
+$$
+
+Sample the exterior with density $M/Z$ and draw two independent
+pairs with density $a^2/M$ at that exterior. All densities use
+normalized Haar measure. Thus the marked links are sampled jointly
+in each copy. Exchange only the last link across copies. Record
+
+$$
+  R=\left(1-\frac{B}{A}\right)_+^2\in[0,1],\qquad
+  W_n/Z=\sum_{f,e}\mathbb E R.
+$$
+
+[SwapSide](SwapSide.lean) and [SwapTest](SwapTest.lean) implement
+the integral as $(A-B)_+^2/M$ against Haar measure, including the
+exterior. The marked values in the code are Haar translates of
+the current values. The unchanged first marked value is integrated
+with the original slice. The two final values are obtained by
+independent translates. [SwapBound](SwapBound.lean) bounds each
+unnormalized charge by $Z$.
+
+For a direct proof keep $x,y$ and the exterior fixed. As functions
+of $x',y'$, the root mean squares of $A$ and $B$ are $a(x,y)\sqrt M$
+and $p_{fe}(x,y)\sqrt M$. [SwapNorm](SwapNorm.lean) proves the
+squared difference of these norms is at most the integrated squared
+difference. [SwapPair](SwapPair.lean) evaluates both norms.
+Exchanging $y,y'$ makes the two signs of $A-B$ contribute equally.
+Consequently $S_n\le 2W_n$.
+
+[SwapGap](SwapGap.lean) uses one even period $n\ge800$ on the
+spatial cube of side $2n$, on infinitely many calibrated cutoffs.
+It suffices to have $1400 W_n/Z\le e^{-m a_j(n+4)}$ for fixed
+$m>0$, or $W_n/Z\le1/2800$ with $a_j(n+4)\le T$ for fixed $T>0$.
+These imply the respective scalar gaps $m$ and $\log(2)/T$ and
+vacuum uniqueness. Each summand is bounded. A bound of this size
+on their **sum** is open. A rare exceptional event costs at most
+its probability for its own marked pair. Those probabilities also
+have to be summed.
+
+In particular the cube has $V=(2n)^3$ sites. With both lists given
+by [chordList](TreeOrder.lean) there are $(16n^3+1)^2$ positions.
+If a position is chosen uniformly, the sufficient fixed-time
+threshold for its mean reading is therefore
+
+$$
+    \mathbb E_{\mathrm{position}}\mathbb E R
+       \le \frac{1}{2800(16n^3+1)^2}.
+$$
+
+This is an arithmetic restatement of the sum condition. It does
+not require that every position have such a small contribution.
+
+[SwapScale](SwapScale.lean) gives a constraint in the other
+direction. On the rich extraction there is a finite $D>0$ such
+that at all sufficiently late cutoffs, for every allowed period
+and orders with $n\ge800$ and $a_j(n+4)\le T$,
+
+$$
+  e^{-DT}/1400 < W_n/Z.
+$$
+
+Indeed [the calibrated upper bound on the rate](Extraction.lean)
+excludes passing the squared amplitude test at a still larger
+rate. Thus the normalized sum stays bounded away from zero
+at each fixed $T$. The bound allows a small positive constant
+at a suitable physical time. The proof does not exhibit that time.
+
 ## No-Go Discipline Gate
 
 **N1.** The only unsuccessful comparisons asserted here are the

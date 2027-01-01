@@ -1,7 +1,11 @@
 lead: OpenAI/GPT-6/configured ym-gap-0101
-lease_until: 2027-01-01T10:21Z
+lease_until: 2027-01-01T10:44Z
 
 ## State of attack
+
+**Open.** The [handoff](#handoff) states the remaining physical
+estimate. See the [proof guide](../lean/Thermal/Elimination.md)
+for the lattice results, assumptions and comparison tests.
 
 2027-01-01 08:51 UTC. Started at e5f934cd2b89 on the shared research
 branch. [Prior work](../prior/elimination.md). Cached main 8b11ae2bb95e
@@ -327,3 +331,92 @@ be354b45d80884961435e551fba4f92c05b67aa9333a15abd119cf4146d62bac.
 rate equivalence at fixed β. The calibrated estimate in
 [SquareGap](../lean/Thermal/SquareGap.lean) remains a hypothesis.
 [Scope of the row bounds](../lean/Thermal/Elimination.md#no-go-discipline-gate).
+
+10:08 UTC. K2 required explicit functions for continuity of
+powers, unfolding the two link translations for the continuity
+tactic and unfolding copySide once. It checked the marginal
+identities partner_mass and cross_norm. K3 includes the
+one-sided average and the summation.
+
+10:09 UTC. K3 passed the pointwise square comparison and the
+bound by one full mass for a single swap. The symmetry step
+failed on a rewrite underneath a lambda. The transpose continuity
+proof hit the elaborator heartbeat limit. Used integral_add
+directly and factored out sum_sides for a general continuous
+function. Removed the five unused simp arguments. No change
+to limits or warning checks.
+
+10:09 UTC. K4 passed on all 39 reduced reports without
+diagnostics. All11 now tests the sum, both sufficient criteria
+and the physical-scale lower bound. The dependency scan first
+found a missing direct path from SwapScale to Extraction in the
+import graph. Added the import. The concatenated test alone
+would not have detected it.
+
+10:14 UTC. All11 passed on all 263 staged Thermal module
+bodies. Lean 4.33.1 via Thermal/replay.py --memory 10240 using
+the lab's compiled upstream imports. Checked 1,149 reports
+(202 added) against the source names and allowed axioms
+propext, Classical.choice and Quot.sound. The 79 warnings are
+inherited. Source SHA256
+92a11c4f7346f3b89d9abc9bcd0b57b616e707ca42ec1af9434b65e7c7a46adc
+and log SHA256
+3e00d42a3cf5357afe6c708f5a4c2389b79a81b9f910589e0f8a6fdbd7957c47.
+In particular calibrated_swaps gives Wₙ / Z > exp(−DT)/1400
+for some D > 0 at all sufficiently late cutoffs in a rich
+extraction, whenever aⱼ(n+4) ≤ T and n ≥ 800 is even.
+Thus a small positive constant at a suitable T is the target.
+Vanishing of the normalized sum at fixed T is excluded.
+
+## Handoff
+
+**The Yang–Mills mass gap is open here.** The calibrated limit
+uses βⱼ → ∞. For the SU(2) fixed-observable construction a
+sufficient target is limsup d(βⱼ)/aⱼ > 0, where aⱼ is the mesh
+and d is the thermodynamic pressure rate. See
+[best_gap](../lean/Thermal/Extraction.lean#L38).
+The positive lower bound from
+[strip_wilson](../lean/Thermal/StripGap.lean) works at 0 < β < 1/14,
+on every valid rectangular spatial torus and for d. The earlier
+[fourth-power estimate](../lean/Thermal/FourthRate.lean) is
+sharper as β decreases to zero. No extrapolation along the
+calibrated trajectory is justified.
+
+**Next estimate.** For some fixed T > 0, at infinitely many
+cutoffs choose one even n ≥ 800 with aⱼ(n+4) ≤ T. On the
+spatial cube of side 2n use the amplitude for n/2 time steps.
+Keep an oriented tree visible on each end and order the
+remaining links. With Sₙ defined in
+[SquareOrders](../lean/Thermal/SquareOrders.lean) prove
+
+    Sₙ / Z ≤ 1/1400.
+
+[fixed_square_gap](../lean/Thermal/SquareGap.lean) then gives
+a scalar gap of log(2)/T and a unique vacuum. One may instead
+try 700 Sₙ / Z ≤ exp(−m aⱼ(n+4)) for a fixed positive m
+without bounding the physical time. Both estimates are open.
+The [strict-rate equivalence](../lean/Thermal/SquareRate.lean)
+does not control the required time uniformly along the cutoffs.
+
+[SwapGap](../lean/Thermal/SwapGap.lean) gives an alternative
+target Wₙ / Z ≤ 1/2800 in the same time window. Each term of
+Wₙ / Z is an expectation of a bounded loss on two independent
+conditional copies with the same exterior. The tree orders on
+this cube give (16n³+1)² terms. It is the sum that has to be
+small. [SwapScale](../lean/Thermal/SwapScale.lean) tests the
+opposite direction on a rich extraction. Try to estimate the
+total by grouping positions by the lengths of the shortest paths
+left between the endpoints when each marked link is removed.
+One needs both a count of positions and an averaged estimate
+for each class. Neither is available here for that grouping.
+
+**Scope.** A scalar result would still leave the common vacuum
+and joint fields, their short-distance identification including
+the stress tensor and operator products, the full physical
+spectrum and the other groups in the
+[contract](../library/cmtev-contract-r8.md#01-done-the-clay-contract).
+The calibrated statements use the existing construction inputs.
+The separate transfer estimates in StripGap assume only the
+indicated parameters and box hypotheses. The bridge inequalities
+apply only to the [specified uniform comparisons](../lean/Thermal/Elimination.md#no-go-discipline-gate).
+No broader research route is retired by this record.

@@ -922,6 +922,16 @@ the scalar gap $\log(2)/T$ by [SquareGap](SquareGap.lean).
 [SquareRate](SquareRate.lean) gives the strict-rate equivalence
 at fixed coupling.
 
+A [two-copy sufficient test](Elimination.md#two-copies-with-the-same-exterior)
+takes two independent draws of the marked pair given the exterior.
+Let $A$ be the product of their amplitudes and $B$ the product
+after exchanging the two final-link values. At the same bounded
+physical time, it suffices to bound the sum over marked positions
+of the expectations of $(1-B/A)_+^2$ by $1/2800$.
+[SwapScale](SwapScale.lean) gives a positive lower bound for that
+sum at each fixed physical time bound on the rich extraction.
+The required upper estimate is open.
+
 ### Information at two time separations
 
 Fix a spatial box $B$ with all sides at least three and $\beta>0$.

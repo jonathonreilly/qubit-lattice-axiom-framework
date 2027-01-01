@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured boost-20261231
-lease_until: 2027-01-01T01:00Z
+lease_until: 2027-01-01T02:00Z
 
 # From spatial charges to the energy projection
 
@@ -10,15 +10,31 @@ and its local origin agreed at b04bb7cf5a94cccf02db7844069e923df9feabf6.
 No user deadline. Research on [clause G](../library/cmtev-contract-r8.md#01-done-the-clay-contract).
 The Yang–Mills problem remains open.
 
+The main new result is [local_corner](../lean/oblique/ChargeLocal.lean).
+For the fixture's Poincaré representation and energy-momentum measure
+let P_v project through energy v. For M > 0 and 0 ≤ b ≤ M/1024,
+assume the bounded operator Q has a dense set of vacuum images satisfying
+[LocalPair](../lean/oblique/ChargeOrders.lean). Then
+
+    P_M Q Ω = 0   implies   P_(M/1024) Q P_b = 0.
+
+The [application](../lean/oblique/ChargeRestricted.lean) uses only
+the vacuum columns of the translation charges in the curl subspace.
+[spectral_of_vacuum_charges](../lean/oblique/ChargeCriterion.lean)
+gives the conditional spectral gap on the original space.
+
 ## Obligations
 
-- proved conditionally: derive the threshold field of [Axis](../lean/heat/StressCharge.lean)
-  from local implementation on the full vacuum space and spectral theory.
-- gap: construct the full-space corners and implementing charges.
-- gap: prove the corner estimates in Rotation for the same fields.
-- gap: identify the continuum shear and prove the matching and decay
+- Lean proves the threshold in [Axis](../lean/heat/StressCharge.lean)
+  assuming local implementation, with the rescaling in restrictedAxis.
+- Lean proves the Rotation bounds assuming the weak rotation identity,
+  polynomial preparation and a short-time heat bound.
+- Open. Construct the corners, common heat limit, implementing charges
+  and rotation identity in one theory. Prove preparation and UV control.
+- Open. Identify the continuum shear and prove the matching and decay
   in [gap_of_thin](../lean/oblique/WilsonShearSingle.lean).
-- gap: construct E, F, S and G together for each required group.
+- Open. Prove E, F, S and G together for each required group. Even for
+  SU(2) the hypotheses of the spectral theorem here are uninstantiated.
 
 ## 23:43 UTC · Decision and prior work
 
@@ -424,3 +440,53 @@ Rectangle 8yleejbj and Morera 6p6rs_h5. Rebuilt Local 4r3hanrn,
 Restricted g0vpkbw9 and Criterion m70fsou_. Initial drafts needed an
 instance equality, an intermediate algebraic equality and more explicit
 membership and indicator arguments.
+
+## 00:36 UTC · Joint verification and controls
+
+At 3291bce6b83d0d5afb4f0eb717e78d975fe14e75 all 55 new sources
+matched the individual build records. Lean imported them together
+and checked 188 names. A combined build in dependency order against
+ShearBatch agreed on all 188 axiom reports. LeanChecker replayed
+the new combined module from imports. Its source SHA-256 is
+8536eba5097d5b774eb26175cb7908838dd8c720300c826e0101ccd1662eee49
+and the object SHA-256 is
+8324e8a5e1a0d3bf839fac10a7e27cb9461d287f749298e1d916fca405760dbd.
+The scoped suite covers 52 heat and 811 oblique sources. The unchanged
+808 matched their earlier batch sources, manifests and saved build
+and replay records. Used those records without recompiling them.
+The 2,566 reports used only propext, Classical.choice and Quot.sound.
+No whole-monorepo build or independent provider review. The combined
+replay checks the proofs with the same kernel.
+
+Local files in /tmp/ym4d-charge.WBFPRX include verify.py,
+log/suite-1798763599013.log, out/ChargeBatch.log,
+log/replay-ChargeBatch.log and log/import-all.log.
+
+For a separate arithmetic control, parametrize z as
+r(1−t² ± 2it)/(1+t²), with t ≥ 0, r = 8 or 1/8. Put
+T = (z−1/z)/2, X = (z+1/z)/2, q = ±1 the endpoints of
+the cone ratio. For c = 512 above and c = 1/2 below, expand
+
+    (1+t²)² (c Im(T−qX) − 8 Re w(z)).
+
+In each case the polynomial is reciprocal of degree four.
+Its degree-four Bernstein coefficients on [0,1] are all at least
+257/320. Reciprocity covers the rest. This tests the boundary
+constants by a different calculation. At r = 8, t = 1, q = −1 on
+the lower arc, replacing c by 1 makes the expression negative.
+Thus doubling the low cutoff at fixed time fails this estimate
+with the favorable damping discarded. Optimality is unknown.
+
+Also checked the elementary limitation of vacuum information alone.
+In three coordinates of energies 0, b and 2M, for 0 < b < M/1024,
+swap the first and last coordinates and fix the middle one. The
+vacuum condition holds while the middle vector survives. This
+linear algebra example has no relativistic locality hypothesis.
+The controls are separate from the Lean proof. See controls.py and
+log/controls2.log in the same local directory. The first attempt
+in log/controls.log tested reciprocity in the wrong basis. Corrected
+it by conversion to the power basis.
+
+Next examine whether the preparation hypothesis in Dynamics can be
+derived directly from the local estimate AP.1 and the polynomial
+growth of the point corners, with all constants uniform in scale.

@@ -786,3 +786,46 @@ ArmForced.f93ajrb0, ArmEarlyCost.7aflt930, ArmShrink.h9ex4zgf,
 ArmPhysicalScale.y0r9c48f and ArmCriterion.zlm_qfiy.
 Next verify the assembled declarations and check the one-sided
 formula independently on finite data.
+
+## 06:47 UTC · Checks through 1bd03aa2e and a further Wilson test
+
+The assembled suite at 1bd03aa2e passed. Scratch logs for this
+step are under the existing arm-7iPDC5 scratch directory. See
+log/suite-1bd03aa2e.txt, digest
+e995f85d1428f8371fcac598e5cf1ad5c7ce40332f693d7d991802125002bf09.
+All 110 new modules checked individually, then in batches with
+kernel replay. Joint imports check 300 reports on this work,
+3284 in the 1116-module heat and oblique scope, all confined to
+propext, Classical.choice and Quot.sound. Prior sources checked
+against recorded builds. A scratch signal.py collided with the
+Python module before Lean could run. See log/name-collision.txt,
+corrected to check_signal.py. In log/backcheck.txt a separate
+rational calculation with repeated two-point filters checked
+5760 Hankel trials, including 960 equalities and 2263 strictly
+negative lower bounds. The even alternative fails already at
+degree two, x = 4, shift 2. Also 4096 degree comparisons.
+These finite tests cannot supply the Wilson inequality.
+
+Next test small |β| on the actual time cuts. Try to avoid a
+wall volume factor in the oscillation estimate, first for the
+clover at a single site. If the bare reading decays exponentially
+in the time index even there, matching at all fixed times with
+positive signal should force a very large normalization. A
+relative estimate would be stronger still.
+
+## 06:49 UTC · Volume independent exponential estimate on time translates
+
+[Footprint](../lean/oblique/ArmFootprint.lean) places the actual
+shear clover in Local.patch N. Reflection centers all its time
+translates. [TimeRadius](../lean/oblique/ArmTimeRadius.lean)
+uses cyclic time alone for the depth. Updates inside price < 1
+leave the translated clover unchanged. Apply the single site
+comparison to both signs of the source. Thus for |β| ≤ 1/64000
+and 2t ≤ N the [finite estimate](../lean/oblique/ArmSmallBeta.lean)
+is 2^t |V(β clover,t)| ≤ 64000 β². This includes all real β
+in that interval. No wall volume enters. Logs ArmFootprint.z5b9q0v4,
+ArmTimeRadius.7yzpcmzu, ArmOscillation.35ljmu5e, ArmSmallBeta._5unll3p.
+Drafts had an unused instance and an ambiguous Pi.single domain.
+This uses the existing WilsonInfluence constants. Larger β and
+relative estimates are outside this step. Next apply Raw.fixed
+at arbitrarily large fixed times.

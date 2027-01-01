@@ -2916,3 +2916,140 @@ floorCost = 10⁻¹¹/3840². This is a uniform contact
 bound and does not estimate the separated spectrum.
 Logs RadiusConsecutiveBounds.k9hompt1 (unused instance),
 .ev979tjn (clean).
+
+## 21:49 UTC · Consecutive batch verified
+
+Pushed 934cc72d0. Kernel replay passed for 12 modules
+and 36 reports. The cumulative scoped check covers
+1499 modules with 4378 reports, joint import 309
+modules with 924 signatures. Log
+suite-AllParity-3e09885a0723a30824c7f919093b84767fed7b94.txt,
+SHA-256 63638a6a240eba757a01eee2148183995cd3d8601f23cdfc90a92e9f00dedbf8.
+
+## 21:50 UTC · Uniqueness in four dimensions
+
+[only_one](../lean/oblique/RadiusPinUnique.lean)
+now gives exactly the base site, both directions and
+all four signs, on side N ≥ 5. Subtracting transverse
+coordinates forces the two offsets to be +1 and −1.
+No nonzero positive integer ≤ 4 is zero mod N.
+The other two edge directions then fix the signs of
+the starting edges, and the base is determined. Logs
+RadiusPinGeometry.au7fk2u5 (branch syntax), .4wjdr2kq,
+RadiusPinUnique.t6xcsecl and RadiusPinLinks.pk9dphkg.
+A single outgoing site should suffice to bound the
+mean square if the other selected link varies freely
+inside the pointwise mixed test.
+
+## 21:54 UTC · Counting nearby residuals
+
+A single translated projection can use Patch.mask at
+the origin, which is invariant under Fold.mirror.
+For an insertion at x translate its projection test to
+the site x+e₁. For a clover with coefficient c(x) the
+two-link difference of that residual should be c(x)
+times the single-clover difference. For the sum, a
+change of a distant site leaves the conditional
+density at an omitted origin unchanged when it lies
+outside Local.nbr 0. If the same two sites cannot
+enter a common clover either, the residuals should be
+orthogonal. Retain a finite multiplicity in Bessel's
+estimate even when all requested coefficients are
+nonzero.
+
+Independent test for the overlap argument while the
+Lean worker is occupied. Exact enumeration on three
+inhomogeneous binary cycles of lengths 7, 9, 11 with
+nearest-neighbor interactions and signed three-site
+terms. All 58 unordered pairs of errors at distances
+above two were orthogonal. Every distance-two pair was
+nonorthogonal. The sum of conditional variances divided
+by the raw second moment exceeded one on each cycle,
+but was below five as required by the overlap estimate.
+This is a check on the general Hilbert space argument
+only. Script condfour.py, SHA-256
+d14da7cefae4932880772fde68e0f5fcf0857078d3998b3e8d825e1c06af97cf.
+Logs condfour-preflight.log, condfour-lock.log, condfour.log.
+Memory guard used, nice denied.
+
+## 21:55 UTC · Draft for the full field
+
+Nineteen modules from RadiusPinGeometry through
+RadiusPinField on disk. Only the first three are
+individually verified as of this entry. For the overlap
+set use the union of Local.nbr 0 with differences
+of the radius-one coordinate box. Cardinality at most
+25 + 81² = 6586. The candidate cost per squared
+coefficient of the scaled shear is floorCost/6586.
+Next use WilsonShearTorus.spacetime for the other
+direction when β ≥ 1 and WilsonShearRefinement.escapes
+to test the consequences at the smeared normalization.
+
+## 21:57 UTC · One term survives
+
+[remote and single_piece](../lean/oblique/RadiusPinExact.lean)
+are now verified. The two rotations annihilate every
+other translate in the mixed difference. Exactly
+−1/16 times the mixed difference of the (+,+,+,−)
+contraction remains. Lean logs RadiusPinAction.t148_7xx,
+RadiusPinExact.vlqo327w (sequence focus), .lqy_xkmw.
+The holonomy product itself passed on the first attempt,
+followed by a frame name collision in RadiusPinProduct.ns2h8xni,
+then semireducible G.Carrier and SU in .hwdd9nz5 and
+.gvyj5ksu.
+
+## 21:57 UTC · A criterion for an arbitrary observable
+
+[probability](../lean/oblique/RadiusPinMass.lean)
+gives probability at least 10⁻¹¹ of magnitude ≥1/3840
+in scaled units for *any* continuous observable with
+the same two-link difference as the origin clover.
+Both spins enter as inverses. Reversing both signs
+keeps the mixed difference unchanged. Use the nine
+squared frame entries and the 36-event upper cover,
+charging each preimage through the changes of density
+in the two different link directions.
+[coefficient_cost](../lean/oblique/RadiusPinMoment.lean)
+extends this to a quadratic bound for a multiple of
+that response. Logs RadiusPinProduct.7sjx_df4,
+RadiusPinChange._p6zuvcn, RadiusPinTransfer.uvd2bz8b,
+RadiusPinObserve.1wlss7s6 (implicit type mismatch),
+._obmdube, RadiusPinMass.pbx6kv7o, RadiusPinMoment.q2sflrqk.
+
+## 21:59 UTC · Four-dimensional lower bound
+
+[spacetime_floor](../lean/oblique/RadiusPinField.lean)
+holds on the actual periodic SU(2) Wilson measure
+for every N ≥ 5 and every β ≥ 0. The mean of the
+weighted clover is zero. For *all* coefficients c on
+the entire torus the variance of max(1,β) times the sum
+is at least (10⁻¹¹/3840²)/6586 times ∑ c². Odd volumes
+are included. Together with WilsonShearTorus.spacetime
+this gives uniform two-sided bounds on even volumes
+for β ≥ 1. No lower bound on separated correlations
+follows directly.
+
+[local_cost](../lean/oblique/RadiusPinCoeff.lean)
+uses the residual obtained by projecting onto every
+site except x+e₁. The omitted point is translated to
+the origin for Patch.mask, whose permitted regions
+must respect the exchange of axes 0 and 1. For two
+sites outside one another's overlap set, the residual
+of one ignores the other. This uses both the local
+conditional density ratio and the support of each
+summand. The residuals are then orthogonal. Sum the
+remaining pairs over displacements, paying the two
+squares separately, and test the sum of residuals
+against 6586 times the original signal.
+
+Lean logs RadiusPinErase.ao25a3cp (linear composition),
+.9o8tfnlq, RadiusPinProject.pcnc_vqk, RadiusPinLocal.gqfxjnb4
+(weight expansion), .3414ruar, RadiusPinCoeff.gfd9f18a
+(ambiguous expand and function coercion), .g2vslvng,
+RadiusPinBox.bjjoug0_, RadiusPinOverlap.kpnn9s65,
+RadiusPinBessel.m9p67t3_, RadiusPinField.rfz6k6bf.
+The issue for normalized averages is the ratio
+β²/max(1,β)² if β approaches zero. Try to handle
+this directly in the smeared separated upper bound
+via temporal comparison for each pair of spatial
+translates.

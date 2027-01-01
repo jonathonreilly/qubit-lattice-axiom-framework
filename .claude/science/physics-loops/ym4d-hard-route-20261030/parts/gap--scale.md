@@ -180,3 +180,67 @@ normalization given the stated matches. It does not produce
 the matches or imply Dips. The comparison is compatible with
 a positive multiple of r⁻⁸. I will test whether the two missing
 powers can be obtained by controlling the spin-two part alone.
+
+## 04:42 UTC · Cancel the leading sixth power
+
+Pushed the matching and relative bound as c1275f545. The
+[pointwise shell](../lean/heat/FaceRay.lean) only gives
+D−6V = 4(b+c)+20C/3 whereas H = 5C+20B/3. In particular
+a pure B coefficient gives D=6V with H=3V. The
+[projection](../lean/oblique/PrepareShell.lean) allows this.
+The sixth power alone cannot control the curl.
+
+Try a *separate* radial identity −tB′=4B+3C on the spin-two
+coefficient. For fixed x put f(t)=t⁶V(t) and subtract
+(20/9)x(t−x)t⁴B(t) from f(t) for t ≥ x. The subtraction
+vanishes at x and costs at most (x/t)f(t) later. Its derivative
+should allow a bound on the charge from a difference of f at
+two times. Test first with a probe at the origin, for which
+S=V. This identity is absent from the current numerical shell.
+I will keep its use explicit.
+
+## 04:44 UTC · Two-time charge estimate
+
+[Heat](../lean/oblique/RecoveryHeat.lean),
+[Radial](../lean/oblique/RecoveryRadial.lean) and
+[Drop](../lean/oblique/RecoveryDrop.lean) passed, log suffixes
+1wwiimgk, 1s2ck97d and nizs3fwj. Corrected a local definition
+rewrite, a conversion among function spaces and the quadratic
+coefficient in the C term. The V derivative follows by dominated
+differentiation, using the first moment at half the time. The B
+derivative follows if B has its own heat and its radial first
+moment. No B spectral measure was constructed.
+
+Under Radial and t² Q(t) ≤ H(t), for y ≥ 2x > 0,
+
+    x⁸ Q(2x) ≤ 3 [f(x)−f(y)+(x/y) f(x)].
+
+The derivative of the adjusted heat is at most −x t⁴ H(t)/3
+for t ≥ x. The mean value theorem on [x,2x] uses decreasing Q.
+On [2x,y] the derivative stays nonpositive. The endpoint error
+uses the sixth power theorem. This pays the curl without charging
+any constant part of f in the limit y → ∞. Next use finite scales
+in this comparison and in the rotation test.
+
+## 04:45 UTC · Rotation from bounded drops and small intervals
+
+[Tail](../lean/oblique/RecoveryTail.lean) and
+[Window](../lean/oblique/RecoveryWindow.lean) passed, log suffixes
+bbe2qrzr, jf0h49kt. Fixed the successor rewrite, a name collision,
+the factor swapped in the division proof and a simplification of max.
+
+Let F(j,m) = Rⱼ² [f(Rⱼ)−f(Rⱼ₊ₘ)]. The exact splitting at m
+discounts what follows by 4⁻ᵐ. If all sufficiently late F(j,1)
+are bounded above by B > 0, then F(j,m) ≤ 2B for all m there.
+At an index j where F(j,m) ≤ b for *every* m, the previous
+estimate gives reading(j+1) ≤ 3072 b. No infinite time matching
+enters this argument.
+
+Theorem gap_of_flat uses Rotation with D ≥ 6, Radial and the
+upper comparison t²Q ≤ H. Besides the late bound on F(j,1)
+it suffices that for each fixed m and each ε > 0, arbitrarily
+late j satisfy F(j,m) ≤ ε. This bounds the old charge envelope
+and permits one small current reading in
+[window](../lean/oblique/WilsonPlaneEnvelope.lean).
+The condition is still open for the physical input. Next transfer
+the two signed readings to the Wilson lattice.

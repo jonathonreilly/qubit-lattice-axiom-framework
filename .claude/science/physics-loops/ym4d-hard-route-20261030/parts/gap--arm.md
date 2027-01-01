@@ -471,3 +471,77 @@ The scaled payment for fixed r tends to 4^⌊j/r⌋ / 3 at each j.
 This example is at the level of the numerical assumptions.
 It is neither a Wilson realization nor a Wightman counterexample.
 Logs ArmPhysical.9mo8hsro and ArmEighth.b45g8oxv.
+
+## 06:11 UTC · Direct trial without the wall prediction
+
+The scoped suite at 267af7def48a9caa6fbb1f0d2e9338c11129bd2c
+passed. The first 58 modules built individually and in two batches
+with 169 reports and joint signature checks. The independent
+envelope.py ran the forward recurrence using exact rational numbers
+on the largest nonincreasing profiles allowed by two point bounds.
+For 10,931 cases with D from 6 to 14 and initial 1/2 the resulting
+value was at most 1/8 against threshold 1. With the eighth-power
+control profile the same upper envelope exceeded 1 in all cases.
+See log/envelope-1.txt. These are scalar checks only.
+
+Try applying peel directly to H, leaving the explicit residual
+avg_D(W H)/W. Its squared size should equal the optimal squared
+prediction reweighted by density(β) density(−β) on the walls.
+For each fixed wall, apply the existing SU(2) coercivity estimate
+at zero coupling to the sewn action. The difference from the full
+action is exterior at every base with neighborhood avoiding the
+wall. Use the log of W/density(β) to test whether the extra factor
+necessarily diverges with the period. This would rule out the
+direct construction even if correlations at fixed physical
+separation are very small but positive.
+
+## 06:15 UTC · A volume obstruction for the explicit trial
+
+Lean checked that for f, with g the exact Wilson prediction on D,
+
+    Eβ[stage(f)^2 | D] = g² density_D(β) density_D(−β).
+
+Here stage is the terminal value after erasing all free sites.
+[Product](../lean/oblique/ArmProduct.lean) bounds the factor from
+below by 1 + |S| β²/76800 if every base in S has neighborhood
+disjoint from D. Indeed, for V Haar and W the weight with retained
+values fixed, set x = log(EW/W). Then x² ≤ 4(exp x + exp(−x) − 2).
+The [conditional action estimate](../lean/oblique/ArmCoercivity.lean)
+follows from Response.regression at coupling zero applied to the
+full action minus an exterior function. Use one complete layer at
+time 2 with |S| = N³ for walls starting at 5. This proves
+[inflate](../lean/oblique/ArmInflation.lean).
+
+If the short tables match with positive V(1), each fixed dyadic
+reading remains a positive fraction of the reference. The fraction
+need not be uniform in j. When N³β² tends to infinity, in particular
+for β eventually at least 1, the raw upper trial therefore fails
+at every fixed j, whatever the finite constant C. See
+[failure](../lean/oblique/ArmFailure.lean). This concerns one choice
+of trial. Exact attainment by peeling f−g still holds. Drafts needed
+the nonzero period, a qualified local source, pointwise simplification
+of integrals and removal of an unused instance. Logs include
+ArmCoercivity.e53kylm1, ArmProduct.rni28kxt, ArmLayer.mk_8ccql,
+ArmInflation.gaivpoxx and ArmFailure.db0163_o.
+
+Next test how well a wall approximation a in place of g must
+already predict f if the construction on f−a is to work.
+
+## 06:16 UTC · Correction cost and a different update
+
+For any continuous a on D, [accuracy](../lean/oblique/ArmCorrection.lean)
+gives the cost of applying the same construction to f−a, then
+adding a. It is at least Q(g) + N³β² Q(g−a)/76800. A good trial
+of this form therefore needs an estimate on the error of a that
+gets stricter as the box grows. No blanket impossibility for
+wall approximations follows.
+
+Instead take T to be the mean of all the conditional Wilson
+resamplings used to define Centered. Try to prove convergence
+to the exact prediction with a finite error estimate. For
+F = ∑vₓ and S = ∑_{k<m} T^k F, test 2⟨S,F⟩ by the sum over sites
+of twice the pairing of the local projection error with vₓ.
+The corresponding quadratic form is ⟨S,(1−T)S⟩ = ⟨S,F−T^m F⟩.
+Expect the sum of the squared iterates up to m to cost at most
+the number of sites times ∑Q(vₓ). This would give a specified
+sequence of trials with no wall prediction input.

@@ -518,3 +518,35 @@ each fixed v gives Approximation.polynomial.
 This addresses the analytical passage to the limit. The existence
 of the vacuum net and the norm bound on the approximations in
 Yang–Mills are separate, still unproved inputs.
+
+## 02:52 UTC · Existence of compatible compressions
+
+[Selection](../lean/oblique/PrepareSelection.lean),
+[Riesz](../lean/oblique/PrepareRiesz.lean),
+[Coherent](../lean/oblique/PrepareCoherent.lean) and
+[Family](../lean/oblique/PrepareFamily.lean) passed with thirteen
+clean reports. Log suffixes olxp4sk8, izrokg90, 8odzoen4 and
+o3wbe0rc. Fixed complex conjugation of the scalar limit and the
+reduction of a bundled functional to its underlying function.
+
+In a separable Hilbert space choose a single subsequence on
+the product of closed discs for the tests at positive integer cuts.
+The norm bounds permit extension by density in each argument.
+Riesz representation supplies the limiting bounded operators.
+Compress any higher integer cutoff limit to v to get the real
+cutoff limit. Uniqueness gives consistency on all overlaps,
+including atoms of the spectral measure. LocalFamily.extract gives
+the limiting corners, polynomial growth and LocalColumns.
+A symmetry implemented by fixed energy-preserving isometries
+on the vacuum columns implies Isotropic. A strictly positive lower
+bound on a fixed compressed matrix element in absolute value
+ensures a nonzero limit. Neither of these facts justifies passing
+a product of two weak operator limits to the limit of products.
+
+Next try deriving the norm assumption for LocalFamily. It might
+suffice to bound a two-point vacuum expectation uniformly and to
+bound the operator norm only at the inverse localization radius.
+For each individual bounded operator, apply the selection theorem
+using its own norm. Above the localization energy this should be
+cheap enough. Below it, the uniform local comparison should control
+the selected output using just its vacuum column.

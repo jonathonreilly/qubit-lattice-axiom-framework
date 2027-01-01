@@ -262,3 +262,46 @@ Only a clipped moment is needed. The clipping level may depend on
 the norm of the scalar multiplier, which disappears from the result.
 The number and coefficients of the small translates can be very
 large, but they are independent of u, the theory and its state.
+
+## 02:28 UTC · A weaker locality test to try
+
+[Approx](../lean/oblique/PrepareApprox.lean),
+[Tests](../lean/oblique/PrepareTests.lean) and
+[Room](../lean/oblique/PrepareRoom.lean) passed, logs ending
+znb5q06i, dsbnu8au and v7qejtwa. Eight clean reports. Adjusted
+the empty sum case and removed an unused section variable.
+A further propagation proof needed explicit reduction of a
+function application. That check is pending.
+
+A projection may avoid the need to approximate an unbounded field
+by bounded ones. For each small translation i let xᵢ,wᵢ,zᵢ be
+the respective translates of the input, output and vacuum output.
+Try just the weak identity ⟨Ω,Cwᵢ⟩ = ⟨zᵢ,Cxᵢ⟩ for bounded C
+commuting with the local family. In H plus one copy of H per test,
+project onto the orthogonal complement of the rows (Cwᵢ,−r Cxᵢ)
+with the second entry in slot i. Call the first diagonal block
+of this projection R. Each row for C = 1 gives ‖R wᵢ‖ ≤ r when
+‖x‖ ≤ 1. The vector (Ω,(zᵢ/r)ᵢ) belongs to the complement, so
+‖(1−R)Ω‖ ≤ ∑ ‖zᵢ‖/r. If C and C* preserve the subspace, the
+projection commutes with C acting diagonally. Thus 1−R should
+be in the required double commutant.
+
+This proof would permit genuinely weak locality data. I put the
+unused implementation draft for the bounded-only route in scratch
+as SupplyDraft.lean, unverified. The independently useful bounded
+resolvent theorem stays in the tree.
+
+## 02:31 UTC · Finite translation tests
+
+[Reach](../lean/oblique/PrepareReach.lean) and
+[Travel](../lean/oblique/PrepareTravel.lean) passed, four clean
+reports, logs ending v3yqojby and zz_s80lg. For each finite selection
+of targets −spot(u,i), a speed constant K and a tolerance ε,
+there are finitely many shift functions b and δ > 0 that work
+for all scales. Each |bⱼ(u)| is at most 1/(4u). If a contraction
+R takes each U(b(u))v to a vector of norm at most δ, it takes
+each target translate to a vector of norm at most ε. Propagate by
+six null directions. In each, the short shifts consume at most
+1/(24u) of coordinate margin. Additive errors are controlled by
+choosing the previous tolerance after the finite coefficients
+are known. This avoids any rate for analytic continuation.

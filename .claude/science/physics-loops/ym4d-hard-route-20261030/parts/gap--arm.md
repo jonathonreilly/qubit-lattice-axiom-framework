@@ -654,3 +654,63 @@ b, choose the rotation width 2/b. If all v ≥ b have N(v) ≤ c v⁵
 then the quadratic comparison may improve c to K c². A small c
 would force vanishing above b and hence at every cutoff. Can this
 obstruction be carried to the vacuum heat and the reference lag?
+
+## 06:33 UTC · Critical growth at high energy
+
+The improved single-lag criterion was pushed at b7788b6f5.
+For b > 0 use the rotation identity at time width 2/b, with
+intermediate cutoffs 2·2^n b. If N(v) ≤ c v⁵ throughout v ≥ b
+then [quadratic](../lean/oblique/ArmQuadratic.lean) gives
+N(b) ≤ K c² b⁵ with K = 10 C·2⁵·4¹⁰, C the rotation cost input.
+[zero_tail](../lean/oblique/ArmHighPeaks.lean) iterates this
+inequality simultaneously above b for c ≤ 1/(2K). A vanishing
+tail contradicts the translation response on an excited state.
+The [degree floor](../lean/oblique/ArmDegreeFloor.lean) is D ≥ 5.
+Thus the sparse lag test can always use at least r = 11 under
+its physical hypotheses.
+
+The first drafts needed a cancelled factor removed after field
+simplification, the norm abbreviation reinstated for rewriting
+and extraction of the starting cutoff from eventually_atTop.
+Logs ArmHigh.2uznttlb, ArmQuadratic.8file6tw,
+ArmHighPeaks.ncfch72n and ArmDegreeFloor.jpyxcat4.
+
+To test whether this persists on vacuum columns use only energies
+at or above the input cutoff in the norm and time variation
+bounds. A global polynomial bound still supplies convergence.
+This distinction is proved in [map_high](../lean/oblique/ArmTailMap.lean)
+and [vacuum_high](../lean/oblique/ArmTailColumn.lean). Qualified
+the pulse constants to avoid a name clash. Logs ArmTailMap.q3j4z02d
+and ArmTailColumn.1d33q2by. Next compare a nearly maximizing
+operator on that tail to its vacuum response.
+
+## 06:36 UTC · Vacuum and reference are live
+
+For the same nontrivial theory the vacuum cannot avoid all
+high energy peaks. At every a ≥ 1, compare N(a)/(1+a)^D to
+the supremum of the three vacuum column norms divided by
+(1+v)^D on v ≥ a. [tail_output](../lean/oblique/ArmTailSelect.lean)
+selects an input near the supremum for the operators. Apply the
+local comparison at this input. [fifth](../lean/oblique/ArmTailVacuum.lean)
+shows that a tail bound V v⁵ on the vacuum implies
+N(a) ≤ 8 K cost(D) 2^D V a⁵. This uses D ≥ 5. Hence a fixed
+fraction of v⁵ is attained by a vacuum column at arbitrarily
+large v. [high_heat](../lean/oblique/ArmHighVacuum.lean)
+and the first moment give, for some c > 0,
+
+    c v⁸ < V(1/(2v)) at arbitrarily large v.
+
+Here V(t) is again the continuum coefficient of the reflected
+odd square. Thus [positive_signal](../lean/oblique/ArmSignal.lean)
+holds at every positive time. This removes the reference
+positivity assumption under the physical data. It does not
+identify the support with the physical energies. Drafts needed
+a redundant ring removed and explicit power multiplication.
+Logs ArmTailSelect.5hgpv24d, ArmTailVacuum.ff5wkwsf,
+ArmHighVacuum.vlul4vgf and ArmSignal.g6pdrbgp.
+
+Next investigate a consequence on the original lattice. The
+short tables only match at and just beyond time 1. A positive
+polynomial comparison could give lower bounds at times below
+1, where high_heat forces growth. An upper bound at these
+times would require a separate justification.

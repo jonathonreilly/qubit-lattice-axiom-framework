@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured boost-20261231
-lease_until: 2027-01-01T02:00Z
+lease_until: 2027-01-01T00:54Z
 
 # From spatial charges to the energy projection
 
@@ -10,7 +10,16 @@ and its local origin agreed at b04bb7cf5a94cccf02db7844069e923df9feabf6.
 No user deadline. Research on [clause G](../library/cmtev-contract-r8.md#01-done-the-clay-contract).
 The Yang–Mills problem remains open.
 
-The main new result is [local_corner](../lean/oblique/ChargeLocal.lean).
+The current endpoint is
+[spectral_of_two_readings](../lean/oblique/ChargeEndpoint.lean).
+It returns a spectral gap on the entire energy-momentum measure
+**conditionally**. For the same physical block and exponent D ≥ 6,
+the new [Wilson test](../lean/oblique/ChargePower.lean) allows
+power 10 and a fixed positive prefactor. At D ≥ 7, power 9
+suffices. See the 00:52 entry for the general exponent and the
+order of limits. No successful physical sequence is established.
+
+The main locality result is [local_corner](../lean/oblique/ChargeLocal.lean).
 For the fixture's Poincaré representation and energy-momentum measure
 let P_v project through energy v. For M > 0 and 0 ≤ b ≤ M/1024,
 assume the bounded operator Q has a dense set of vacuum images satisfying
@@ -18,21 +27,35 @@ assume the bounded operator Q has a dense set of vacuum images satisfying
 
     P_M Q Ω = 0   implies   P_(M/1024) Q P_b = 0.
 
-The [application](../lean/oblique/ChargeRestricted.lean) uses only
-the vacuum columns of the translation charges in the curl subspace.
-[spectral_of_vacuum_charges](../lean/oblique/ChargeCriterion.lean)
-gives the conditional spectral gap on the original space.
+The [application](../lean/oblique/ChargeRestricted.lean) matches
+only the vacuum columns of translation charges to the curls.
+The local implementation still acts on the full space.
+
+At e9ad2672eb71bc73f8350527900c7dffcca9f906, 75 new modules passed
+Lean 4.33.1 and combined proof replay. The [verification record](#verification-and-reproduction)
+gives scope and local log paths.
 
 ## Obligations
 
 - Lean proves the threshold in [Axis](../lean/heat/StressCharge.lean)
   assuming local implementation, with the rescaling in restrictedAxis.
-- Lean proves the Rotation bounds assuming the weak rotation identity,
-  polynomial preparation and a short-time heat bound.
-- Open. Construct the corners, common heat limit, implementing charges
-  and rotation identity in one theory. Prove preparation and UV control.
-- Open. Identify the continuum shear and prove the matching and decay
-  in [gap_of_thin](../lean/oblique/WilsonShearSingle.lean).
+- Lean constructs the heat and proves the UV and Rotation bounds
+  from polynomial growth, equal vacuum norms, the weak rotation
+  identity and [LocalEstimate](../lean/oblique/ChargeCompare.lean).
+- Open. Construct the HermitianScalarTheory representation, its
+  energy-momentum measure, unique vacuum and a vector outside the
+  vacuum line. Realize the [corners](../lean/oblique/ChargePoint.lean),
+  polynomial growth, [isotropy](../lean/oblique/ChargeThermal.lean),
+  LocalEstimate, [rotation](../lean/oblique/ChargeTorque.lean)
+  and [translation charges](../lean/oblique/ChargeRestricted.lean)
+  in that theory.
+- Open. Match the [continuum shell](../lean/heat/FaceRay.lean) to
+  the same theory through the stated curl identity. Supply its
+  momentum and probe, match a common Wilson block on the
+  [short grids](../lean/oblique/WilsonShearLocalTest.lean), establish
+  [alignment](../lean/oblique/WilsonShearNear.lean) and prove TwoReadings.
+  The old [Thin](../lean/oblique/WilsonShearSingle.lean) condition
+  is another sufficient test.
 - Open. Prove E, F, S and G together for each required group. Even for
   SU(2) the hypotheses of the spectral theorem here are uninstantiated.
 
@@ -633,3 +656,71 @@ Seven Lean builds passed with 24 reports. Suffixes in order Decay
 Rate 01i5h4uo, Endpoint p2aprna2 and Control qnrs6o1f. Fixed
 a redundant simplification, an omitted section parameter and the
 occurrence selected for unfolding a power in the first attempts.
+
+**Separate check of the exponent.** At a gapless axis let F = floorW,
+U = W(j+4). Choose the least m with 4^(qm) ≥ U/F. Since U > F this
+gives m ≥ 1 and 4^m < 4(U/F)^(1/q). The recurrence estimate then
+forces K R_j^8 V_j 4^m > F. As 4^⌊j/q⌋ ≥ (R_j²)^(1/q)/4,
+
+    H_j V_j > F/(16K) · (F R_j²/U)^(1/q).
+
+If the left side were bounded along an unbounded subsequence, the
+first use of the subsequence above would send U/R_j² to zero.
+This checks the choice of delay by a different optimization. It
+shares the recurrence estimate with Lean and gives no independent
+check of Wilson matching or the full proof.
+
+## Verification and reproduction
+
+1 January 2027, 00:54 UTC. The source revision is
+e9ad2672eb71bc73f8350527900c7dffcca9f906 on astra/mass-gap-mini.
+Only the part log changes after this point. Of the 883 Lean sources
+in the two directories, 52 are in heat and 831 in oblique.
+Checked all against the git tree. The 808 unchanged sources matched
+the saved batch sources, manifests and earlier verification records.
+All 75 new modules compiled individually without warnings, imported
+together with 254 name checks, and agreed on their 254 axiom reports
+with a joint build. LeanChecker replayed EndpointBatch from imports.
+The 2,632 reports including the prior 2,378 list only propext,
+Classical.choice and Quot.sound. No sorry, admit or native_decide
+in the new proofs. These checks cover the heat and oblique proof
+chain. No monorepo build or external review was performed.
+
+Local directory /tmp/ym4d-charge.WBFPRX holds the individual receipts,
+endpoint.py, log/suite-endpoint-1798764786175.log, out/EndpointBatch.log,
+log/replay-EndpointBatch.log and log/import-all-endpoint.log.
+The SHA-256 digests of the combined source and object respectively are
+
+    12c216547c226b743d83363fe28eec86c629e416866f3eac7187ed3828632463
+    76d2a9faa9615f5860e9dee4ee3d65d89da7d270c88b3f8c0822e38fa9b96645
+
+To reproduce the individual checks with the sa-ym4-lean-3932084a
+fixture and Mathlib, prepend a fresh output directory to LEAN_PATH.
+Follow local imports in dependency order over lean/heat and lean/oblique.
+For each file f with module basename m, use
+
+    lean -R "$(dirname "$f")" -o "$out/$m.olean" "$f"
+
+The local launcher supplies -j1 and -M 7000. Import ChargeControl
+for the latest criterion and the separate exponent control.
+The theorem checked in the joint signature log is
+
+    ObliqueWilson.Time.Shear.Probe.LocalTime.Endpoint.spectral_of_two_readings
+
+Its conclusion [SpectralGap E](../lean/oblique/ChargeInterval.lean)
+includes an empty positive open band and a nonempty larger positive
+band. No numerical value for the physical mass has been found.
+
+## Remaining decision
+
+The decisive finite question is a dynamical estimate for a single
+matched block. By [the Gram formula](../lean/oblique/WilsonShearProbeGram.lean),
+one can target the norm of its conditional prediction, for the same
+block, at the two separations. With D = 7 the required norm gain
+is a factor bounded by a constant times R_j^(−9/2) on the stated
+subsequences. The sign and the Gram identity give no such estimate.
+The scale-invariant control explains why a fourth-power gain in norm
+alone would leave a gap in this approach. There is also no construction
+here of the continuum local fields satisfying the stated inputs.
+Neither additional changes of exponent nor replay of these conditional
+proofs would establish either missing dynamical fact.

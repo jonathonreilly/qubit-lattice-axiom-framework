@@ -545,3 +545,30 @@ The corresponding quadratic form is ⟨S,(1−T)S⟩ = ⟨S,F−T^m F⟩.
 Expect the sum of the squared iterates up to m to cost at most
 the number of sites times ∑Q(vₓ). This would give a specified
 sequence of trials with no wall prediction input.
+
+## 06:21 UTC · Convergence of repeated Wilson resamplings
+
+The raw-trial obstruction was pushed at a1a5cb7d1. For the
+heat-bath update T, [descent](../lean/oblique/ArmDescent.lean)
+proves m Q(T^m F) ≤ M ∑Q(vₓ) where M is the number of sites.
+This uses positivity and symmetry of T and the telescoping
+primitive. [speed](../lean/oblique/ArmIterate.lean) applies the
+bound to F = f−g. The excess Q(T^m f)−Q(g) equals Q(T^m f−g).
+For eventually positive reference, [mix_iff_trials](../lean/oblique/ArmBathTest.lean)
+gives the test with a finite time depending on j and n.
+
+I accidentally reused the tracked ArmSum filename in an uncommitted
+draft. This made a circular import and stalled a check. Interrupted
+that check, moved the new source to ArmBathSum, restored ArmSum
+from the verified commit and rebuilt it. Source and object SHA-256
+matched the earlier manifest at 820e31f10 exactly. No change to
+ArmSum on the branch. Process listing was denied. Targeted file
+handle inspection and the build logs sufficed. Other draft repairs
+included unfolding bil and using subtraction cancellation explicitly.
+See ArmSum.viq1w8wk, ArmBathSum.mn1cc9ku, ArmDescent.39lj0nyv,
+ArmIterate.wjawpg4s and ArmBathTest.535mgf00.
+
+Next bound ∑Q(vₓ) using Haar orthogonality after weighting by W.
+Aim for κ Q(F), where κ is the ratio of largest to smallest
+Wilson weights. This is likely expensive, but would specify a
+finite number of updates without any unknown wall prediction.

@@ -356,3 +356,71 @@ the number of wall states. In 160 tests, optimizing over that span
 agreed with direct conditioning. Both bounds and the residual
 identity passed. See log/rational-1.txt. This finite-state check
 does not estimate the SU(2) observables.
+
+## 06:00 UTC · Test a single widely separated pair
+
+At proof revision 624060361f3d3f3f223e7c8319d2ef4040ae7a6e
+the relative estimate is still open. Try a different consequence
+of the rotation charge. Put hⱼ = 2^(6j) V(2ʲ). If there is no gap,
+scale_hit from index one forces, for every sufficiently large s,
+a k < s with 4^s times a positive constant below
+
+    16^k ( hₖ − hₗ + 2^(k−l) hₖ )
+
+for each l ≥ s. This uses drop with just the upper heat hypothesis.
+Set s = 2i−a, l = 6i. For fixed a the k ≤ i part after division by
+4^s tends to zero by convergence of h. The last term is bounded by
+2^(−3a) h₀. The k > i part is bounded by 4^(−a) 16^i (hᵢ − h₆ᵢ).
+Thus a bounded subsequence of that signed expression should suffice
+by taking a large fixed a. No assumption h → 0. Test in Lean and
+then pass just these two heights through the matched short tables.
+
+## 06:03 UTC · An isolated pair suffices conditionally
+
+Lean checked [peak](../lean/oblique/ArmPeak.lean),
+[divergence](../lean/oblique/ArmDivergence.lean) and
+[obstruction](../lean/oblique/ArmIsolated.lean). Start scale_hit at
+d+1 after making the oscillation of h beyond d sufficiently small.
+This eliminates the finite initial segment. If arbitrarily low
+positive energies exist on the charge axis, the signed expression
+
+    t^10 (V(t) − t^30 V(t^6)),   t = 2^i
+
+tends to positive infinity. Assumptions here are Rotation with
+D ≥ 6, Radial and the signal upper bound. With short tables and
+alignment for a symmetric block the same divergence holds relative
+to lag 1, first taking sufficiently fine meshes for each fixed i.
+One bounded subsequence of that relative cost rules out the
+gapless case. The y = t^6 endpoint cancels a possible constant
+in y^6 V(y). Drafts needed a weak inequality, an unused binder
+removed and explicit inclusion of the rotation. See logs
+ArmPeak.y8dl9cue, ArmDivergence.wy00exem and ArmIsolated.rx1st6om.
+
+Next check the one-lag corollary, the converse under physical
+spectral support and a positive reference, and the precise
+Wightman implication. No estimate for the relative cost on
+refining Wilson measures has been established.
+
+## 06:04 UTC · One-lag test and converse
+
+Lean verified [alternatives](../lean/oblique/ArmSpectralTest.lean).
+At D ≥ 6 with the same preparation, matching and radial assumptions,
+it suffices to have one finite C and arbitrarily large j with
+
+    t^10 lag(n,t) ≤ C lag(n,1),   t = 2^j
+
+on arbitrarily fine meshes at each such j. Positivity at the fixed
+farther lag permits dropping the subtraction. Conversely, under
+spectral support of the measured law in the theory's energy set
+and positive reference V(1), a gap gives this inequality for
+all sufficiently large j and sufficiently fine meshes at each
+fixed j for any C > 0. The two tests are then equivalent to the
+spectral statement. No inference from the desired gap to the
+physical premises has been used in the sufficient direction.
+See logs ArmTen.wmqeqay8, ArmSupport.5eu87gvs, ArmSpectralTest.cel93fks.
+
+Next check whether the single positive reading admits a better
+exponent if the preparation estimates are available at D > 6.
+The coefficient multiplying the old envelope is 2^(10−2D).
+The proof so far used 1/4. Also test removing Radial by using
+the first spectral moment directly for this positive test.

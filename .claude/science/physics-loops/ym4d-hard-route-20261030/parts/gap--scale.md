@@ -61,3 +61,72 @@ against the starting tree by git object ID. Machine preflight and
 branch lock succeeded. Model floor untested, ulimit unavailable.
 Lean 4.33.1 runs serially with the launcher's 7000 MB cap.
 Scratch and logs in /tmp/ym4d-scale.ATiVaE.
+
+## 04:29 UTC · Transfer modes on the whole half-line
+
+[Power](../lean/oblique/RecoveryPower.lean),
+[Bend](../lean/oblique/RecoveryBend.lean) and
+[Mode](../lean/oblique/RecoveryMode.lean) passed with five axiom
+reports, only propext, Classical.choice and Quot.sound. Log suffixes
+8ara19sk, 1u9ft0e7 and 22r5ck4g. Fixed the absolute value notation,
+square rewrites and a power rewrite which had selected the left side.
+
+For any x ≥ 0 put w = max(1,x), D = 4^n and b = bend(n,x).
+Here b₀ = x and bₙ₊₁ = (2bₙ−1)². Lean gives 0 ≤ b ≤ w^D and
+|b−x^D| ≤ D² (x−1)² w^D by iterating the difference of squares.
+Telescoping m powers and splitting at w^(Dm) = J gives, for J ≥ 1,
+
+    |x^(Dm)−b^m| ≤ J m D² (x−1)² + x^(2Dm)/J.
+
+The large-mode term needs a bound at twice the extra lag.
+At x = 2, n = 1, m = 1 the difference is 16−9 = 7.
+At x = 0 the reflected polynomial can be 1. Neither endpoint
+is discarded. Next apply the estimate under a positive Hankel
+functional and pay the second difference from the short grid.
+
+## 04:33 UTC · A finite Wilson comparison
+
+[Reverse](../lean/oblique/RecoveryReverse.lean) and
+[Ceiling](../lean/oblique/RecoveryCeiling.lean) passed, logs
+swr1z274 and ubqym4q7. On a torus of period 2B write F for the list
+of m odd observables. Let p(a) denote its pair at separation 2a.
+For a+b+m=B+1, p(b) equals the pair at 2a for the reversed list.
+Indeed the two offsets sum to 2B after swapping and reversing the
+slice indices. This works also for m=0. In between, the common-wall
+Gram formula gives 2p(i+1) ≤ p(i)+p(i+2). Thus p never exceeds the
+larger endpoint if a ≥ 5. Symmetric lists need only the starting
+value. A single slice is allowed. Neither sign restrictions on
+the coefficients nor a physical spectrum enter.
+
+[Order](../lean/oblique/RecoveryOrder.lean),
+[Moment](../lean/oblique/RecoveryMoment.lean) and
+[Lattice](../lean/oblique/RecoveryLattice.lean) passed before extracting
+the common exponent formulas, logs gxvb1awk, qmrs6chh, tyxsl_19.
+I corrected the exponent associations, polynomial degree arguments,
+one missing import and a collision on the name row.
+
+For k from 1 to R use n=2j and m=2kR in the mode estimate.
+Write Hᵢ for table entries, T for the pairing of those entries
+with the coefficients of b^m, and G for lag. The finite estimate is
+
+    |G(k+1)−T| ≤ 2JkR⁹ (H₂−2H₁+H₀) + G(2k+1)/J.
+
+It requires the aligned even tick, initial height at least 4,
+and room through lag 2k+1. In the polynomial variable y, x=y².
+Both signs of the bound yield a nonnegative polynomial of degree
+at most 4Dm. The Hankel functional is positive to this degree
+by the existing Wilson packet theorem. The short degree 2kR³
+is at most 2R⁴. No long-lag matching was used.
+
+A separate check used rational kernels z^s+z^(2B−s), summed for
+z=3/4, 7/8, 1. It built b by the linear Chebyshev recurrence,
+convolved the source itself and evaluated the resulting double
+sum. All twelve source and grid combinations passed for four J
+values. See reciprocal.py and log/reciprocal.log in scratch.
+This checks examples and indexing only. No independent provider
+review. The proof is the Lean argument.
+
+Order, Moment and Lattice passed after extracting the common
+exponent formulas. Log suffixes 6qmog3xb, i18ogk78, azac5iub.
+Next take the limit at fixed grid first, then send j and J to
+infinity in that order.

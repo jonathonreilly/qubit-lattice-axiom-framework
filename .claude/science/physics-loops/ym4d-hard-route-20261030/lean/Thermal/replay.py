@@ -95,6 +95,9 @@ ORDER = (
     "LiftObservable", "LiftReplace", "LiftProducts", "LiftNeighbour", "LiftPenalty",
     "LiftCompare", "LiftStability", "LiftWindow", "LiftLocal", "LiftApprox",
     "LiftScale", "LiftGauge",
+    "LiftBlock", "LiftBlockSwap", "LiftBlockCost", "LiftMixing",
+    "LiftBlockWindow", "LiftBlockLocal", "LiftBlockGauge",
+    "LiftBlockMean", "LiftBlockCov", "LiftRate",
 )
 
 

@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured ym-patches-0101
-lease_until: 2027-01-01T15:52Z
+lease_until: 2027-01-01T16:30Z
 
 ## State of attack
 
@@ -330,3 +330,50 @@ traces, allowing all internal separations down to zero. Switch
 all disagreement components meeting the first block at once. Then
 bound the exceptional pairs by a union over roots in that block.
 Full replay remains due.
+
+15:39 UTC. Pushed 0b2a5142fa. [LiftBlock](../lean/Thermal/LiftBlock.lean)
+unites arbitrary numbers of small components meeting a block A.
+The union can be larger than a period. For f determined by the
+traces on A and g invariant under flips with curl in the union
+of the coordinate boxes of radius k−1, both bounded by one,
+[LiftBlockCost](../lean/Thermal/LiftBlockCost.lean) estimates
+|M(fg)(U) − Mf(V) Mg(U)| by half the sum of the two bounds
+B(U), B(V) whenever traces agree on those boxes. Here
+B = 4∑_{p∈A} MRₚ is independent of f and g.
+
+With V = U, [conditional_mixing](../lean/Thermal/LiftMixing.lean)
+gives E |M(fg) − Mf Mg| ≤ 8 |A| exp(−β k/4) for continuous
+tests. Applies to any g made of traces strictly outside those
+boxes. Remote adjoint data can also enter g. The absolute value
+precedes the average over backgrounds. Attempts/block4.lean
+`8382d986d3a3c02563060aa0197cad2ffe6b2bb46cc1ae8cb225148bff10febb`
+passed against NewBase.olean (remote10), 18 matching reports.
+Block2 failed on rewriting with decidable membership, block3
+left an unnecessary tactic. Testing the local infimum and the
+equivalent covariance criterion for this larger class.
+
+15:45 UTC. [local_block_cov](../lean/Thermal/LiftBlockCov.lean)
+compares Wilson covariances with two local replacements, including
+the change of both centering constants. For f,g bounded by one on
+A,B with B outside the union of k-boxes around A, the absolute
+difference is ≤ (2|A|+|B|) 8 exp(−β k/4). Each replacement is
+continuous and invariant under site gauge transformations and
+independent link signs. Its links start in the union of boxes or
+one step forward. The two enlarged supports can overlap if k is
+too large. [block_rate](../lean/Thermal/LiftRate.lean) eventually
+bounds the absolute difference multiplied by |c| by a^r exp(−m t)
+for every fixed m > 0 and natural d,r, simultaneously for
+24(d+r+1) ≤ k ≤ min period, t ≤ a k, |c| (2|A|+|B|) a^d ≤ 1.
+
+Block5 failed on a library name and block8 on the representation
+of pointwise function addition. Block9 returned 70 with empty log
+and truncated scratch object files. Restored both from their
+original builds and checked equality of the copies. Block10 passed,
+43 matching reports, SHA-256 of attempts/block10.lean
+`3e9fcbdb2ce2c5a45af7ddaebf4fa3c00c28f0cbfefb6dce7f882d60df3868fe`.
+Thermal build through LiftRate
+`ebd321f961afcdad5cbfd9a45208706b44f04b8083af4cb64a620e6cc445cfb2`.
+Full replay due. Current moment input still needs three even
+directions. Trying one fixed vertex and an opposite cut bond on
+an odd circle, to include odd cubic volumes. Even if successful,
+decay of the gauge invariant sign averages remains open.

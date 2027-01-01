@@ -104,7 +104,7 @@ the same coordinate along its axis, and all remaining transverse
 links. Each incident face has exactly one other link in each set.
 Starting with the identity field, flipping one set reverses the
 magnetic change at the chosen link from $8$ to $-8$.
-[FlipBands](FlipBands.lean) checks the incidence even across a seam.
+[BandTrace](BandTrace.lean) checks the incidence even across a seam.
 
 After extracting the half spatial factor, one cylinder contributes
 at most $2\beta$ of variation at a link by integrating the last
@@ -120,3 +120,48 @@ time blocking and positive weights cannot give $cu<u$ on this
 retained slice with these mixed bounds. Spatial block variables,
 averages over the slice, and estimates that exploit cancellation
 are outside this conclusion. It gives no upper bound on the gap.
+
+## Changing the probability law of one link
+
+Keep the same retained slice and quantify over the same boxes, ends
+and durations. Fix the exterior of link $i$ at $w$, writing $w_i=1$
+as a placeholder. Its conditional density at $g$ is proportional to
+$\exp F(\operatorname{rotateLink}(i,g)\,w)$ against normalized Haar
+measure. Use this continuous version at every exterior configuration.
+
+For $j\ne i$, let $c_{ij}$ dominate the change in conditional expectation
+of every continuous function into $[0,1]$ when only exterior link $j$
+changes. A total variation bound (supremum over events) suffices, by
+integrating the superlevel probabilities. [variation_weight](LinkVariation.lean)
+gives, for every $r<3$, at all sufficiently large $\beta$, uniformly over
+the stated data, and for every strictly positive vector $u$,
+
+$$
+  \exists i,\qquad \sum_{j\ne i} c_{ij}u_j > r u_i.
+$$
+
+In particular this rules out weighted strict contraction by these
+single-link total variation bounds at large $\beta$. It says nothing
+about the gap of a sampler. Blocking the spatial variables or using
+estimates averaged over exterior links changes the test.
+
+* One test function suffices. Clip $1/2+5\operatorname{halfTrace}(g)$
+  to $[0,1]$. For the identity exterior use pole $b=1$. After any
+  one of the three band flips use $b=-1$. The spatial action as a
+  function of $g$ is a constant plus $4L(g,b)$, where
+  $L(g,b)=1-\operatorname{halfTrace}(g b^{-1})$.
+  [BandTrace](BandTrace.lean) checks both orientations of each face.
+* The log change from the two time factors together, going from $v$
+  to $g$, is at most $\beta(1+2L(g,v))$. [TiltCost](TiltCost.lean)
+  uses the squared matrix norm of $x-g+v$ before integration over
+  gauges and the previous slice. If $L(g,b)\ge9/10$ and $L(v,b)<1/140$,
+  use $4L(g,v)\le5L(g,b)+20L(v,b)$.
+  The total log change divided by positive $\beta$ is at most
+  $1-3L(g,b)/2+14L(v,b)\le-1/4$.
+* Put $M_b=\int(1-140L(v,b))_+\,dv>0$. Integrating first in $g$ then
+  against this bump in $v$ bounds the mean error from the desired
+  endpoint value by $e^{-\beta/4}/M_b$. The error is one minus the
+  test at the first pole, and the test itself at the second.
+  [PolarLink](PolarLink.lean) and [PolarRows](PolarRows.lean) give
+  the lower bound $3(1-e^{-\beta/4}(1/M_1+1/M_{-1}))$ on every
+  unweighted row by telescoping over the three bands.

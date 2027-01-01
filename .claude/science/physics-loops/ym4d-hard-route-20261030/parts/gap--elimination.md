@@ -127,3 +127,46 @@ This uses the lab's compiled upstream imports. The checked bound on
 both the lattice gap and d is log((1−13β)/β) at 0 < β < 1/14.
 The projected bridge row lower bound is 6β for every link. Neither
 estimate supplies the needed large-β lower bound on d.
+
+09:23 UTC. F1 passed the refined temporal estimate and geometry.
+F2 needed an explicit change of the integrand for two zero cases
+and the identity trace. F3 checked the two polar means, then failed
+to unfold polarError for a limit and reported one redundant tactic.
+F4 includes the weighted result and the test against all continuous
+functions into [0,1]. Shared the spatial partition and telescoping
+proofs for both comparisons. The upper bounds used for concentration
+come from the exact transfer integrals at arbitrary time.
+
+09:25 UTC. F4 elaborated all 66 reports on the reduced source.
+Removed an unused binder name and started the full replay in All4.
+The integrated source matches the 231 staged Thermal module bodies.
+A dependency scan found no reference to a Thermal declaration
+missing from the transitive import list of any added file.
+
+Separate sanity checks in exact_crosscheck.py and exact_crosscheck.log,
+outside the proof. Traversed oriented loops on all 27 boxes with
+each side in {3,4,5}, including the seams. Direct quaternion products
+matched all 331,776 marked tests, using four group elements and
+four backgrounds. The algebraic check of the integration constant
+also agreed on an exact interpolation grid. A separate check of the
+polar estimate uses the triangle inequality in normalized matrix
+norm. Each time term costs at most the chord length between g and v,
+bounded by √(2L(g,b)) + √(2L(v,b)). Thus the log difference divided
+by β is at most −4u + 4v' + 2√(2u) + 2√(2v') where u ≥ 9/10 and
+0 ≤ v' ≤ 1/140 are the losses to the pole. This decreases in u and
+increases in v'. Bounding the roots at the corner by 27/20 and 3/25
+gives −221/350, consistent with the Lean bound −1/4.
+These checks do not supply an independent review or an inference
+from a finite sample to the mass gap.
+
+09:28 UTC. All4 passed with 1,045 reports, only the same three standard
+axioms and the 79 inherited warnings. Full replay source SHA256
+3af55e3c5dbc806d70fb3769489acd93a6972e531180996fa39103604dfe71bb
+and log SHA256
+c974a3311c56a350f0f63cb3c207da87703c708e97f606066862d6e1f442616a.
+[variation_weight](../lean/Thermal/LinkVariation.lean) rules out
+weighted contraction using uniform single-link conditional variation
+on the retained slice for sufficiently large β. The lower bound holds
+even allowing the weights to depend on the cylinder ends and lengths.
+The physical transfer gap is still open. Test the effect of splitting
+the six incident links at a vertex between spatial blocks next.

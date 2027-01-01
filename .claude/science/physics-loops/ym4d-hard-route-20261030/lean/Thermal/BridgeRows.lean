@@ -1,4 +1,4 @@
-import Thermal.FlipBands
+import Thermal.BandTrace
 import Thermal.CylinderFlip
 import Thermal.Plaquette
 
@@ -14,10 +14,11 @@ def signCosts (F : Slice R → ℝ) (c : Edge R → Edge R → ℝ) :=
     F (turn i (dark R) (turn j (dark R) w)) - F (turn j (dark R) w) -
       (F (turn i (dark R) w) - F w) ≤ 4*c i j
 
-theorem sign_telescope (h : signCosts F c) (i : Edge R) (s : Finset (Edge R))
-    (hi : i ∉ s) (w : Slice R) (hw : ∀ j, w j = if j ∈ s then centerMinus else 1) :
-    F (turn i (dark R) w) - F w - (F (turn i (dark R) 1) - F 1) ≤
-      4 * ∑ j ∈ s, c i j := by
+theorem band_telescope (i : Edge R) (G : Slice R → ℝ) (d : Edge R → ℝ)
+    (h : ∀ j, i ≠ j → ∀ w, w i = 1 → G (turn j (dark R) w) - G w ≤ d j)
+    (s : Finset (Edge R)) (hi : i ∉ s)
+    (w : Slice R) (hw : ∀ j, w j = if j ∈ s then centerMinus else 1) :
+    G w - G 1 ≤ ∑ j ∈ s, d j := by
   induction s using Finset.induction_on generalizing w with
   | empty =>
     rw [show w = 1 by funext j; simpa using hw j]
@@ -30,10 +31,18 @@ theorem sign_telescope (h : signCosts F c) (i : Edge R) (s : Finset (Edge R))
       · subst k; simp [turn,rotateLink,dark,hw,hj]
       rw [turn_other _ _ _ hk,hw]
       simp [hk]
-    have he := h i j h'.1 (turn j (dark R) w)
+    have he := h j h'.1 (turn j (dark R) w) (by rw [ha,if_neg h'.2])
     rw [center_twice] at he
     rw [Finset.sum_insert hj]
     linarith only [he,ih h'.2 _ ha]
+
+theorem sign_telescope (h : signCosts F c) (i : Edge R) (s : Finset (Edge R))
+    (hi : i ∉ s) (w : Slice R) (hw : ∀ j, w j = if j ∈ s then centerMinus else 1) :
+    F (turn i (dark R) w) - F w - (F (turn i (dark R) 1) - F 1) ≤
+      4 * ∑ j ∈ s, c i j := by
+  rw [Finset.mul_sum]
+  exact band_telescope i (fun v => F (turn i (dark R) v) - F v) (fun j => 4*c i j)
+    (fun j hij v _ => h i j hij v) s hi w hw
 
 def bandSet (i : Edge R) (k : Fin 3) :=
   Finset.univ.filter fun j => j ≠ i ∧ edgeBand i j = k
@@ -52,17 +61,19 @@ theorem bridge_band (hv : R.Valid) (hb : 0 ≤ β) (s t : ℕ) (x z : Slice R)
     (ht _)
   linarith only [hh,ha,hd,congrArg (fun a : ℝ => β*a) (band_action hv i k)]
 
+theorem band_partition (c : Edge R → Edge R → ℝ) (i : Edge R) :
+    ∑ k, ∑ j ∈ bandSet i k, c i j = ∑ j ∈ Finset.univ.erase i, c i j := by
+  simp only [bandSet,Finset.sum_filter]
+  have hf : Finset.univ.erase i = Finset.univ.filter (fun j => j ≠ i) := by ext; simp
+  rw [Finset.sum_comm,hf,Finset.sum_filter]
+  apply Finset.sum_congr rfl
+  intro j _
+  by_cases hj : j = i <;> simp [hj]
+
 theorem bridge_row (hv : R.Valid) (hb : 0 ≤ β) (s t : ℕ) (x z : Slice R)
     (h : signCosts (sliceBridge β s t x z) c) (i : Edge R) :
     6*β ≤ ∑ j ∈ Finset.univ.erase i, c i j := by
-  have he : ∑ k, ∑ j ∈ bandSet i k, c i j = ∑ j ∈ Finset.univ.erase i, c i j := by
-    simp only [bandSet,Finset.sum_filter]
-    have hf : Finset.univ.erase i = Finset.univ.filter (fun j => j ≠ i) := by ext; simp
-    rw [Finset.sum_comm,hf,Finset.sum_filter]
-    apply Finset.sum_congr rfl
-    intro j _
-    by_cases hj : j = i <;> simp [hj]
-  rw [← he]
+  rw [← band_partition]
   have hh := Finset.sum_le_sum (s := Finset.univ)
     (fun k _ => bridge_band hv hb s t x z h i k)
   norm_num at hh
@@ -82,6 +93,8 @@ theorem bridge_weight (hv : R.Valid) (hb : 0 ≤ β) (s t : ℕ) (x z : Slice R)
   rw [Finset.sum_mul]
   exact Finset.sum_le_sum fun j hj => mul_le_mul_of_nonneg_left (hi j hj) (hc i j)
 
+#print axioms band_telescope
+#print axioms band_partition
 #print axioms sign_telescope
 #print axioms bridge_band
 #print axioms bridge_row

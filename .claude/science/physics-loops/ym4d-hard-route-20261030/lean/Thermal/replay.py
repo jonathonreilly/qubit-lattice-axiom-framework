@@ -61,7 +61,8 @@ ORDER = (
     "Refresh", "SamePeriod",
     "Tilt", "LogIntegral", "FreeSquare", "Influence", "Eliminate",
     "SlabMoves", "SlabIntegral", "FaceRows", "ElectricRows", "StripCost", "StripWeights", "StripStep", "StripGauge", "StripProjection", "StripDecay", "StripEntropy", "StripScale", "StripGap",
-    "FlatFlip", "FlipBands", "CylinderFlip", "BridgeRows",
+    "FlatFlip", "FlipBands", "BandTrace", "CylinderFlip", "BridgeRows",
+    "TiltCost", "CapMean", "PolarLink", "PolarRows", "LinkVariation",
 )
 
 

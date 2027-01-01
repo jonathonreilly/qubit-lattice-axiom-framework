@@ -592,6 +592,55 @@ Write $B(f,g)=\langle f,Tg\rangle$.
 This controls how fast pressure can vanish. A lower bound on the
 decay rate still needs an upper estimate on pressure.
 
+## Boundary conditional entropies
+
+For $t\ge2$ transfers take the ordinary cylinder kernel $k(x,y)$
+on a spatial cube of side $4t$. The Lean index for the cylinder
+is $t-1$. Its squared mass $M=\int k^2$ is $Z_\beta(2t;4t)$.
+Choose any strictly positive continuous reference $q(y)$ and order
+the final links. At a link $e$ replace $k,q$ by
+
+$$
+K=\sqrt{\int k^2\,dy_e},\qquad Q=\sqrt{\int q^2\,dy_e}.
+$$
+
+Charge $\int k^2\log(kQ/(qK))$ before each replacement, with
+normalized Haar measures throughout. Write $C$ for the sum of
+these charges. Dividing one charge by $M$ gives half the mean
+relative entropy between the two conditional laws of that link.
+The first boundary and the other remaining final links are held
+fixed. The reference ignores the first boundary.
+
+* [EntropyPositive](EntropyPositive.lean) proves every charge
+  nonnegative. [EntropyRow](EntropyRow.lean) uses the chain identity
+  to produce $u(x)$ with $\|u q\|_2^2=M$ and
+  $M-C\le\int k u q\le\|T\|^t\sqrt M$.
+  Consequently if $C/M\le\varepsilon\le1/400$, then the excited
+  sum $s_{2t}$ is at most $5\varepsilon/2$ by
+  [EntropyTrace](EntropyTrace.lean).
+* In the other direction, [ChainThermal](ChainThermal.lean) gives
+  one row $q(y)=k(x_0,y)$ for which **every** order has
+  $C/M\le(32\beta |E|+12)s_{2t}$. Here $|E|$ counts spatial
+  links. [PickRow](PickRow.lean) chooses the anchor by integrating
+  the squared two-by-two determinant. [CrossRatio](CrossRatio.lean)
+  bounds the logarithm of the cross ratio by $2\beta |E|$ using
+  only the final transfer. This controls the cost of a small
+  denominator in [EntropyUpper](EntropyUpper.lean).
+
+For $r>0$, [BoundaryTest](BoundaryRate.lean) asks for one $t$,
+one full ordering and one reference with $400 C\le M e^{-2tr}$.
+A pass gives a lattice gap of at least $r$ on all cubes of side
+at least $4t$ and $d(\beta)\ge r$. Conversely every
+$0<r<d(\beta)$ passes on all sufficiently large cubes of this
+form by [BoundaryBelow](BoundaryBelow.lean). The size threshold
+can depend on $\beta$ and $r$.
+
+[BoundaryGap](BoundaryGap.lean) gives the scalar gap and vacuum
+uniqueness **if** the test passes for $r=m a_j$ with a fixed
+$m>0$ at infinitely many calibrated cutoffs. The version requiring
+each smaller positive mass is equivalent to the hypothesis of
+[best_gap](Extraction.lean). The calibrated estimate remains open.
+
 ## Replay
 
 Run `python3 -B replay.py --memory 10240 /path/to/new-directory` from here

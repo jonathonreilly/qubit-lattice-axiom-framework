@@ -43,6 +43,10 @@ ORDER = (
     "SixGraph", "SixSigns", "SixDiagonal", "CoshRemainder", "SixMoment",
     "SixRemainder", "RelativeSquare", "RelativeTrace", "FourthSeed", "DyadicRate",
     "FourthRate", "FourthLimit",
+    "Erase", "EraseAll", "EraseMean", "EntropyChain", "EntropyBound",
+    "EntropyPositive", "EntropyRow", "EntropySpectral", "EntropyTrace", "EntropyUpper",
+    "PickRow", "ChainRow", "CrossRatio", "ChainThermal", "BoundaryRate",
+    "BoundaryBelow", "BoundaryGap",
 )
 
 

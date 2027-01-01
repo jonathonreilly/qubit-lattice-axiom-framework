@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured ym-gap-1231
-lease_until: 2027-01-01T03:30Z
+lease_until: 2027-01-01T04:00Z
 
 ## State of attack
 
@@ -497,3 +497,66 @@ below by −log(5η) > 0. The upper bounds on both are D from
 Replay5. Therefore cβ⁴ ≤ exp(−d(β)) ≤ Cβ⁴ at this end,
 and d(β)/log(1/β) → 4 after the volume limit. This does
 not control any tail of a calibrated extraction.
+
+03:05 UTC. Erase5 partial replay checks the chain identity,
+nonnegativity of every link cost, and row_factor for continuous
+strictly positive amplitudes. Full coverage of the final links is
+essential in row_factor. Repetitions are allowed. The product uQ
+has the mass M of k and M minus the chain cost is at most their
+inner product. The inequality is log x ≤ x − 1 applied to uQ/k.
+The next question is whether the converse can lose just a
+polynomial in side length, so this test detects the same rate.
+
+03:09 UTC. Partial replay EraseGrid1 verifies the forward implication.
+For 0 ≤ ε ≤ 1/400 the thermal sum S at period 2t is at most 5ε/2
+if the cost for t steps is ≤ εM. From a single box of side 4t,
+ε = exp(−2tr)/400 gives both d(β) ≥ r and the lattice lower bound
+r on all larger cubes. Here t counts transfers. The Lean index
+is t−1. The reverse route uses q(y)=k(x₀,y) and
+u(x)=k(x,y₀)/k(x₀,y₀). Try choosing the anchor p=(x₀,y₀)
+by averaging the determinant against two independent Haar pairs.
+By gauge_bounds the log of the cross ratio should be ≤ 2β|E|
+regardless of t. A polynomial loss would preserve every strict rate.
+
+03:10 UTC. Independent finite check in entropy_test.py and
+entropy_test.log in the local run directory. Counting measure, two
+rows, eight columns, explicit two by two eigenvalues, determinant
+enumeration and conditional probabilities computed by grouping.
+All six orders worked. The example k(x,y)=1+δ(−1)^(x+∑yᵢ)
+with δ=1/2 has thermal sum 1/4. Every separate final bit is
+uniform even given x, hence gives zero unconditional cost against
+a constant. The full cost divided by M is 0.1840321. All of it
+appears when the other two bits are retained. The chain cannot
+in general be replaced by a sum of single-link marginal tests.
+This is a finite auxiliary example, outside the Wilson lattice.
+
+03:13 UTC. Reverse bound in EraseGrid2. For every β>0, valid box
+and t≥2 there exists one row x₀ independent of the order for which
+
+    C(k,k(x₀,·))/M ≤ (32β|E| + 12) S(2t).
+
+The integral of the squared determinant is 2(M²−Z(4t)).
+Pointwise log(a/b)≤H gives
+a² log(a/b)−(a²−b²)/2 ≤ (4H+3)(a−b)² by separating a≤2b.
+The terminal cost inequality takes care of the normalization of
+the product. The row selection averages the error multiplied by
+k(x₀,y₀)² to remove its denominator. Both strict implications
+for d(β) check in the finite proof. Removed one unused assumption
+from loss_absorb. Replay7 now includes the scalar implication.
+
+03:17 UTC. Replay7 passed with 728 checked reports, 62 new ones.
+Same allowed axioms, 79 inherited warnings and trust boundary.
+SHA256
+
+- Check.lean 26e9d1b30da49c902ea626aa3e12ad6f1e91da3e714168cfee1ae6ec5a7da66f
+- Check.log c227a59425b42d222bba5ff5d5415426dda02eadf5e05d72c911f5d82548eec1
+
+[BoundaryGap](../lean/Thermal/BoundaryGap.lean) verifies the
+equivalence to the hypothesis of best_gap when each smaller
+positive mass is tested. A fixed positive physical mass passing
+infinitely often would suffice. It remains to find such a mass.
+
+Next try q equal to the square root of the final marginal density
+without normalization. Test whether conditioning on a distant
+slice must change one final link law on average. Keep the supremum
+over subsets separate from any supremum over configurations.

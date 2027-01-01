@@ -1389,3 +1389,149 @@ equaled the sum of both interiors plus the direct crossing
 terms in every case. Preflight allowed nice, OS denied it
 again. Memory monitor passed. These finite checks do not
 approximate the Wilson continuum limit.
+
+## 18:49 UTC · From link reflection to all lags
+
+Pushed da0862459. Log
+suite-LinkPositive-d661df542d01ad3af3901bcd3417aedf0aa530f4.txt
+SHA-256 c84037fd161687bb71986efeee687a7f58bd763f0ae6d408e27bd3fb204eeabf.
+13 new sources and 45 reports passed together with kernel
+replay. 1306 cumulative sources, 3773 reports, 116 Radius
+modules and 319 signatures checked in the joint import.
+
+For an odd three-slice source f write C(k)=−cross(f,f,k).
+Site reflection gives positive Gram matrices with entries
+C(i+j). Seek the same with entries C(i+j+1) from link
+reflection. Adjacent differences would then show convexity
+at every interior lag. Use the periodic symmetry to get
+monotonicity to the midpoint and squeeze arbitrary single
+readings between filtered ones.
+
+## 18:51 UTC · No parity restriction on the raw order bound
+
+[OddShift](../lean/oblique/RadiusOddShift.lean) translates
+an odd three-slice source to a height 1≤i≤B−3 and reflects it
+to minus its copy at −1−i. [ShiftedForm](../lean/oblique/RadiusShiftedForm.lean)
+gives the 2×2 form with entries C(i+j+1) for every pair of
+heights there. [AllTimes](../lean/oblique/RadiusAllTimes.lean)
+uses this and the site Gram identity on C(i+j). At β≥0 for
+an odd gauge invariant source, C(a)≥0 on 8≤a≤N−8 and
+
+    C(b)² ≤ C(a) C(2b−a)   if 8≤a≤b and 2b−a≤N−8.
+
+[Unfiltered](../lean/oblique/RadiusUnfiltered.lean) then gives
+C(b)≤C(a) for 8≤a≤b, a+b≤N. Choose a maximum on [a,N−a]
+and reflect it into the first half. This handles a zero
+boundary value too. Logs RadiusOddShift.e0dj744i after the
+slide rewrite in RadiusOddShift.cbi0awjd, RadiusShiftedForm.pybkayr7,
+RadiusAllTimes.uo48_rc8 after a zeta reduction fix in RadiusAllTimes.l0tqwvmg
+and RadiusUnfiltered.a6t_24s_.
+The mesh already requires β≥0. Next recover C at any mesh
+clock approaching a time interior to the matched band, then
+use that for a one-clover test with no field factor in it.
+
+## 18:53 UTC · Band averages determine the unfiltered clover
+
+[RawClock](../lean/oblique/RadiusRawClock.lean) encloses
+a raw reading at k by the filtered readings at ⌊k/2⌋±1,
+a displacement of at most four time steps.
+[RawLimit](../lean/oblique/RadiusRawLimit.lean) recovers the
+point at any t in the band for any k_n with a_n k_n→t.
+[RawTables](../lean/oblique/RadiusRawTables.lean) gives Tables
+for the unscaled singleton and, when V(1)>0, convergence of
+the reference-normalized raw readings at every fixed dyadic
+time. No alignment and no β or Z factors in the measurement.
+Logs RadiusRawClock.b2718n1o, RadiusRawLimit.2y8nv0kt,
+RadiusRawTables.mawbued3 after unfolding LocalTime.time
+in RadiusRawTables.g30r2t7d. Next revisit the dynamical
+obstruction directly on this raw clover.
+
+## 18:55 UTC · Try macroscopic strips at many scales
+
+The earlier Fork uses a fixed physical width s and a small
+error parameter. Instead take h=2^j s and r=2h. Split at
+pinQ(r) ≥ u(r)/2, where u(t)=C(2t). If true, the excess W
+along [h,r] with any pin y between 2r and B+h should exceed
+u(r)/4 by pinQ(y)≤u(2r)<u(r)/4. Therefore ∑D/W should cost
+at most log(4u(h)/u(r)) by a telescoping logarithm. Otherwise
+use the return arc from B+r with W>u(r)/2. No shrinkage of
+the near strip relative to the measurement distance.
+
+If the physical theory is gapless, failure of OneLag for
+the unfiltered singleton implies 2^(10J)u(2^J s)>u(s)
+for every sufficiently large fixed J on all fine meshes.
+By monotonicity, fewer than J/2 of the first J ratios can
+cost 2^20 or more. Thus the strip dichotomy with a uniform
+near sum bound should hold simultaneously on over half
+the scales for that same box. Test the quantifiers explicitly.
+This would also make the far denominator proportional to the
+actual signal. Still need dynamics to exclude either outcome.
+
+## 18:57 UTC · Finite strip alternative
+
+[LogStrip](../lean/oblique/RadiusLogStrip.lean) sums on a
+strip from t to 2t by logarithmic differences.
+[LongStrip](../lean/oblique/RadiusLongStrip.lean) proves
+the announced dichotomy if u(t)<C u(2t), 4u(4t)<u(2t)
+and 0<u(2t). At pinQ(2t)≥u(2t)/2, all allowed distant
+pins give W>u(2t)/4 and ∑D/W<log(4C) across all t steps.
+Otherwise the return arc has W>u(2t)/2 and each prefix has
+∑D/W<log(8/u(2t)). Logs RadiusLogStrip.a7yg41dd after
+unfolding the local name in RadiusLogStrip.8bab_u2i,
+RadiusLongStrip.nfeodx23. For the count use that the
+factor 4 is already paid by every step. Aim for r times
+the number of exceptions less than J with C=4·2^(8r).
+
+## 18:59 UTC · Many scales on the same box
+
+[CountDrops](../lean/oblique/RadiusCountDrops.lean),
+[StripScales](../lean/oblique/RadiusStripScales.lean) and
+[ManyScales](../lean/oblique/RadiusManyScales.lean). With
+Local p L and the continuum assumptions displayed in many,
+if the physical gap is absent then for each integer r≥1, all
+large enough m and all fine enough n depending on m,
+
+    r · #{j<m missing the alternative} < m.
+
+Here t=2^j s, u(2t)>0 is required, C=4·2^(8r).
+Over the first m scales the factor 4 in each drop uses
+2m powers of two. Each missing alternative uses at least
+8r more. The strict overall budget is 10m. Both the
+exception set and the branch of the alternative can vary
+with the box. For r=2 more than half the scales therefore
+have either the near bound 20 log 2 across the full
+dyadic interval or the return bound above. To conclude
+the physical gap it suffices to rule out both branches
+on enough scales of arbitrarily fine lattices for
+arbitrarily large m. No such dynamical bound proved.
+Logs RadiusCountDrops.dx612yfu after fixing the exponent
+and strict index in RadiusCountDrops.icia2_e2,
+RadiusStripScales.5_0nfm9n, RadiusManyScales.dctjswrf.
+
+Independent diagnostic many.py SHA-256
+530aa13b2b01655b59c0842340cd262915d405d8f3f61c763e2522232b0fd3ef.
+Log many.log. On a 144-cycle with three states and transfer
+eigenvalues 20,17,11, used a skew insertion with and without
+constant-mode coupling. Direct traces satisfied all order and
+midpoint tests on the first half away from contact. Computed
+the resampling loss by subtracting the squared conditional
+mean given both neighbors and the pin. Exact rational tests
+on t=4,8 included 636 near costs for all pins and 114 return
+costs for all prefixes. The log comparisons also passed in
+floating point. Tested the strict count for steps 2,3,9,10,18,26
+in log base two, m=1,…,7 and r=1,…,4. All 452872 admissible
+cases passed. Memory monitor passed. The OS denied nice.
+These small models do not check the continuum hypotheses.
+
+## 19:01 UTC · Combined build
+
+ManyScales-slide.log and
+suite-ManyScales-4fd8cdad58af983fe76d403de32da34c32144355.txt
+record the failed combined rewrite with slide. Qualified
+Columns.slide in OddShift. Rebuilt the chain. New logs
+RadiusOddShift.vms2hohr, RadiusShiftedForm.1iym42tf,
+RadiusAllTimes.0yzq5jv3, RadiusUnfiltered.rl2sd39b,
+RadiusRawClock.u0r1_o5w, RadiusRawLimit.1tl2s0ww,
+RadiusRawTables.je9xs3ff, RadiusLogStrip.eev2pp8_,
+RadiusLongStrip.u3k7gt_0, RadiusCountDrops.kkmgf780,
+RadiusStripScales.f82gn945, RadiusManyScales.ac5rvvxr.

@@ -213,3 +213,60 @@ h_c4ca98 passed with 22 axiom reports, no additions to the axiom set.
 Drafts needed an explicit negated equality and a measurable function
 in lambda form. Next derive the numerical estimates, tracking which
 hypotheses are needed on the full physical space.
+
+## 00:11 UTC · Rotation on actual compressed operators
+
+[Layer](../lean/oblique/ChargeLayer.lean) and [Pair](../lean/oblique/ChargePair.lean)
+control the two orders in a weak commutator. Use coherent cutoffs of a
+charge A and curl B. Compare the pair at cutoffs v ≥ u > b, with external
+vectors projected through b, after k averages of A of width r. The
+difference pairs the part of the averaged charge above u against B(v).
+The norm cost per unit input pair is at most
+
+    2 (2/(r(u−b)))^k ‖A(v)‖ ‖B(v)‖.
+
+[Scales](../lean/oblique/ChargeScales.lean) and [Sum](../lean/oblique/ChargeSum.lean)
+take a = (1+2^(−i))/(2 R_j), b the next cutoff, r = 8·4^i R_j,
+u = 2^n a, v = 2u and k = 2D+24. With a bound
+N(v) ≤ V (1+R_j v)^D the separation and the product of the two powers
+of the weight cost at most 3^(2D) 4^(−12i) 2^(−n). The sum is
+uniform in the final cutoff. [Torque](../lean/oblique/ChargeTorque.lean)
+assumes an actual weak rotation law at the point with smeared charge
+of L¹ cost C r^5 before the time averages. Passing the two orders
+to that limit and testing all vector pairs gives
+
+    N(b) ≤ 2 C r^5 (N(a)^2 + 4·3^(2D) V² 4^(−12i)).
+
+[Budget](../lean/oblique/ChargeBudget.lean) rescales this to Rotation.
+[Prepare](../lean/oblique/ChargePrepare.lean) and
+[Envelope](../lean/oblique/ChargeEnvelope.lean) use a full-space
+version of AP.5 on whole envelopes and the short-time bound to construct
+the least coefficient V. [Dynamics](../lean/oblique/ChargeDynamics.lean)
+proves spectral_of_dynamics. The physical inputs still include a weak
+rotation identity, preparation on the full space, finite-window
+translation charges, a common heat limit, the UV estimate, nontriviality
+and vacuum uniqueness, the Grids, alignment, curl identification and
+Thin. None of this verifies those inputs for Yang–Mills.
+
+All nine new runs passed with 30 reports. Log suffixes in order
+8sjfhoda, lc6k5uyi, bc5n2om5, juxenznm, llqqihk4, 2cwygvqp,
+y5ioznhe, mj393af_ and 81vv7ndb. Failed drafts needed an integral
+rewrite direction, notation unfolding, explicit factors in the
+geometric induction, explicit comparison by equalities, a real-division
+identity and inclusion of parameters in the final implication.
+
+## Next test · Locality on a hyperbola
+
+The full-space AP.5 remains a stronger premise than the proof in the
+notes. To try to remove it, suppose a local observable X creates only
+energies ≥ M from the vacuum. Let A be a second local observable,
+ψ have energy ≤ e. Write f for ⟨ψ,X(t,x)AΩ⟩, g for ⟨ψ,A X(t,x)Ω⟩.
+On the hyperbola t = s(z−1/z)/2, x = s(z+1/z)/2 in one space
+direction, the real seams in 1/8 ≤ |z| ≤ 8 are spacelike with margin
+≥ s/8. For large s, locality should glue the two orders on this annulus.
+The lower half has possible growth from the bra. The upper half
+has decay from the vacuum gap. At z = −i the lower order reads an
+imaginary-time matrix element at zero spatial displacement. Try a
+holomorphic exponential weight with modes 1 and 2 to force decay at
+this point for e small compared with M. Then a Laplace support argument
+would be needed. This is a proposal, pending tests.

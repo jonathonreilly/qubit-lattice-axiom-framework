@@ -3218,3 +3218,136 @@ the three experiments. Diagnostic only. Scratch clipscore.py
 SHA256 7dee57b7d86d4d594c840b04e6c55ea229b906ffd564e3d4c4b395a90750930a,
 logs clipscore-preflight.log, clipscore-lock.log and
 clipscore.log. Nice was denied. Memory guard passed.
+
+## 22:13 UTC · Replay of the probability bound
+
+Pushed 2041d909a. All eight sources and 23 reports
+matched. TailSpread passed replay and joint imports.
+Cumulative check of 1,532 heat and oblique files and
+4,474 reports, including 342 session files with 1,020
+reports, using the hashed previous results. Log
+suite-TailSpread-1f0da97ea9bb6f07a5c2bcc166f3b5f4681dfa1b.txt
+SHA256 29792285ed0db283b9e0a7b7c3cfdea887f366b2aa7fcf7e29fe40c9f7af81e3.
+The gap route still needs control of the positive-time
+ratios. A bound on the ordinary variance cannot directly
+supply this estimate.
+
+## 22:17 UTC · Extract a time channel before matching
+
+Use the full lag k near physical time t in the original
+mesh clock. Normalize the Wilson clover by its value at
+the clock for time one. Define a zero quotient to be zero.
+On times t > 1 positivity and decreasing order supply
+a compact interval [0,1] without an input continuum law,
+nonzero reading, width estimate or rate assumption.
+Try countable subsequence extraction, the midpoint bound
+to prove continuity and independence of rounding, then
+Gram positivity for every finite collection of positive
+times shifted by 1/2. Try to pass a single distant relative
+drop to all signed quadratic forms in this channel.
+A nonzero limit is a separate matter. A zero limit or
+a single temporal sector does not meet the contract.
+
+## 22:19 UTC · Subsequence extraction
+
+[Channel.extract](../lean/oblique/RadiusChannelLimit.lean)
+proved individually. It applies to every mesh. For all
+t > 1 and every clock k with a_n k_n → t, on one common
+subsequence the ratios C_n(k_n)/C_n(t_n(1)) converge
+to the same function u(t). C is V of the raw clover.
+No rate for the mesh, no time matching, no nonzero
+assumption. Zero denominator yields the zero function
+on that mesh index.
+
+Normalize to [0,1] after the first reading. If a ≤ b and
+there is room to double the displacement m times to
+the left, the drop is at most 2^(−m) by midpoint convexity.
+Clip finitely many exceptional terms per positive rational
+time above one to [0,1]. Compactness of the countable
+product supplies a subsequence. Every interior window is
+then Cauchy from one fixed rational approximation for
+each tolerance. Logs RadiusChannel{Bounds,Interior,Clock,
+Window,Dense,Limit} ._r8rpsqe, .qa9f6fg8, .gn3g3r8u,
+.m3avujfb, .j1a7i070 and .9chi4ifc. Next pass the entire
+signed prediction matrix and simultaneous shifts.
+
+## 22:21 UTC · Positive limiting matrices
+
+[Regular](../lean/oblique/RadiusChannelRegular.lean),
+[Matrix](../lean/oblique/RadiusChannelMatrix.lean) and
+[Quadratic](../lean/oblique/RadiusChannelQuadratic.lean)
+passed individually. Logs ._82m7akp, .swub2ctb and .aa75xgp5
+after fixing a filter application in .12ny4j5w.
+Each u is nonincreasing, continuous on (1,∞) and for every
+finite set s_i > 1/2 with real coefficients c_i, the function
+
+    H(t) = Σ_i Σ_j c_i c_j u(s_i+s_j+t)
+
+is nonnegative and H((t+r)/2)² ≤ H(t)H(r) for t,r ≥ 0.
+Try tilting by exp(mt). If one arbitrarily late unit drop
+has rate ≥ m, log convexity down to the reference should
+bound the tilt on the integer grid. This would bound
+exp(mt) H(t) for all t. A bounded nonnegative midpoint
+convex function on the half-line cannot increase. This
+would give the full shift inequality on this sector.
+
+## 22:24 UTC · Exact real-time shift bound
+
+RadiusChannelGrid, Late and Envelope passed individually,
+logs .7g3g_hpi, .cg58eixq, .p9wg9ji3. If at arbitrarily
+large integer k and lattice indices on the subsequence
+
+    exp(m) C_n((k+2)r_n) ≤ C_n((k+1)r_n),
+
+where r_n=t_n(1) and both positions fit in the first half
+period, backwards midpoint inequalities give a bound
+exp(jm) u(j+1) ≤ 1 for every integer j ≥ 1. The finite
+inequality also covers zeros. For m ≥ 0 the bound on
+exp(tm) u(t+1+δ) is then exp(m) for every t ≥ 0 and
+δ > 0. [Channel.shift_bound](../lean/oblique/RadiusChannelRate.lean)
+now proves exp(hm) H(t+h) ≤ H(t) for all h,t ≥ 0.
+The proof also gives this at m = 0 unconditionally.
+The cancellation issue for signed sums disappears after
+bounding every exponential tilt by its own finite constant
+and applying midpoint convexity. Logs .irollizx and .p8scwfmq
+after a power rewrite repair in .4lat3923. This rate is
+for a restricted time channel. No bound at positive m is
+known on the sought trajectory.
+
+## 22:27 UTC · Two checks on one mesh
+
+[Channel.criterion](../lean/oblique/RadiusChannelCriterion.lean)
+is an equivalence without continuum matching. For some
+δ,m > 0, for arbitrarily large lower cutoffs j, on
+arbitrarily late mesh indices n, require both
+
+    C_n(r_n) > 0,    δ C_n(r_n) ≤ C_n(2 r_n)
+    exp(m) C_n((k+2)r_n) ≤ C_n((k+1)r_n)
+
+for some k ≥ j with (k+2)r_n ≤ B_n+1. Here r_n = t_n(1).
+These conditions are equivalent to existence of a
+subsequence realizing a strictly positive continuous
+u on (1,∞) with nonnegative signed forms and a positive
+exponential shift rate on all of them. Necessity uses
+a strictly smaller rate. The actual finite tests are
+open. Even passing them would only control the single
+time channel. No identification of the spectrum or
+construction of spacetime fields follows here. Logs
+RadiusChannel{Live,Converse,Select,Criterion} .8zhjy8x2,
+.kppff9ru, .z1hawf4d, .bfay92cj.
+
+Independent diagnostic temporal.py SHA256
+1692865987b592cee996b33de93e76c86bfb724fcd03f6d88058c5f5f6f424b9,
+logs temporal-preflight.log, temporal-lock.log and
+temporal.log. Exact rational mixtures of powers.
+Compared 2,880 signed limiting sums with spectral
+squares. Checked 264 backwards implications and
+36,195 finite modulus inequalities in periodic examples.
+Controls. For F(t)=2^(−t)+2^(t−48), the ratio at 13
+to 12 is 8388610/16777217. Yet c=(1/2,−1) at s=(1,2)
+has H(1)=2 H(0)>0. The forward part cancels identically.
+Thus a finite scalar comparison need not give a finite
+signed one. With 2^(−t)+2^(−25), a fixed early pair also
+misses the persistent tail. These examples concern the
+test logic and are not Wilson realizations. Memory guard
+passed. Nice was denied.

@@ -1995,3 +1995,96 @@ negative power in this comparison. This is a limitation of
 the argument. Rational exponential intervals passed all
 3125 scalar cases at the stated threshold. Memory check
 passed. The OS declined nice.
+
+## 20:08 UTC · Attempt to cover the full flat estimate
+
+The ExcludeZero check matched the staged source hashes and
+individual records. Its batch is queued behind another Lean job.
+Proposed improvement, pending verification. Put
+
+    H = E exp(−β(T₁+T₂+T₃)).
+
+The three bottom rotations leave H unchanged. The fourth
+rotation changes the effective action by at most 2. The fifth
+leaves both the selected kernel and the spatial compensation
+unchanged. It can change at most eight plaquettes, plus the
+three displayed traces. Thus the total action change is ≤24,
+giving relative error ≤1/1024 at β≤1/64000. In the five-link
+average first sum out the three bottom rotations. By transport,
+the remaining factor (excluding H) is bounded by 2/64.
+Then replace H by its unrotated value for an absolute error
+≤1/32768 times H. The signed coefficient −3/16384 leaves
+a margin of 5/32768 in units of H.
+
+The triple difference identity uses H times the product
+of exp(βTᵢ)−1. With β≤1/64000, the quadratic remainder
+in each factor gives a total error at most 8β⁴ including
+the clover bound. This is small enough. Use H ≥ D/2
+and Taylor through degree eight in the spatial traces.
+Retaining degree ≤36 in the positive form should give
+a power witness on the full interval, hence eventual
+β>1/64000 for nonzero local matching by exclude_power.
+
+Exact finite check spincost.py SHA-256
+744f901d8acdc6a2f6b2bbe19724d802f7aadc56d004d3af9783e7e646e65357,
+log spincost.log. Used the centercheck.py lattice walk and
+all 8⁵ signed unit choices at each of three backgrounds.
+Only six residual faces met the two outer links. At
+exp(β)=64001/64000 all three relative weighted means
+were ≤−5/32768. The proposed lower margin in D units at
+β=1/64000 is above 1/131072. Keeping the same coarse
+estimates, truncating at order seven or extending β
+to 1/50000 failed the margin check. Memory check passed.
+The OS declined nice.
+
+## 20:11 UTC · Haar limit result replayed
+
+Shared queue cleared. Pushed d853d59d2. Log
+suite-ExcludeZero-6842c92505a71cab99e16e53f5cff3026ac37d40.txt
+SHA-256 bd9ba1c2357ab868b27cb458e33bc73a89aadb76f6c5b2112033ecd15037a1ad.
+Kernel replay passed on 9 modules with 28 reports.
+1384 cumulative sources and 4006 reports. Joint import
+passed on 194 modules and 552 signatures.
+
+## 20:13 UTC · Sharper coefficient
+
+The proposed residual estimate now passes individually.
+Logs RadiusSingleCost.kn_3uao6, RadiusResidualAction.6j3j80aw,
+RadiusResidualLinks.h_agagyy, RadiusRaisedCost.cv6fui61,
+RadiusTwistCost.58ucpt4p, RadiusInnerAverage.521i0dgt,
+RadiusOuterAverage._1csfmai, RadiusFineLoss.pr68m0dc,
+RadiusBoostBound.bplx_sde and RadiusResidualMass.tveabzju.
+
+[residual_bound](../lean/oblique/RadiusOuterAverage.lean)
+bounds the insertion mean with density H by −5/32768
+times the mass of H. [medium_sign](../lean/oblique/RadiusResidualMass.lean)
+gives ∫E fχ ≤ −β³Z/80000 at 0≤β≤1/64000.
+Here compare H to W directly to get the mass lower
+bound. The remaining series will use the old bound
+on the mass of D from above.
+
+## 20:15 UTC · Full explicit strong coupling exclusion
+
+Individual logs RadiusPolynomialSum.166lhvxs,
+RadiusNinthError.jqvi4xq4, RadiusAnyDegree.6cla3gm7,
+RadiusUniformThird.4eyslmgy and RadiusExcludeSmall.3_8a8p86
+passed. [uniform_third](../lean/oblique/RadiusUniformThird.lean)
+gives the following at every N=2B, B≥4 and 0≤β≤1/64000.
+
+    C(3) ≥ c β^26
+    c = (1/900000)² / (36! · 3 · 4^28 · (4^240 · 4^28)^8).
+
+For truncation order m, the controlling degree is ≤4+4m,
+and charging the coefficients requires β^(4+2m).
+The ninth-order remainder for m=8 is at most β³/10⁷.
+One normalized term has magnitude ≥β³/900000. This
+costs another six powers upon squaring.
+
+[exclude_small](../lean/oblique/RadiusExcludeSmall.lean)
+now gives 1/64000 < β eventually under Averages.Local and
+the two positive physical values. A real subsequential limit
+must be ≥1/64000, without a strict inequality at the endpoint.
+The previous β^16 result remains stronger near zero. This
+covers the region of the existing flat theorem. It gives
+no upper bound on the physical correlation length as β
+increases. The large-β regime and construction remain open.

@@ -673,3 +673,14 @@ The theorem spectral_of_vacuum_tests records the resulting
 conditional implication. The premise about charges and rotation
 is on the actual limit, which has been shown to exist under
 the preceding premises. It is not a derivation of charge identities.
+
+## 03:05 UTC · Boundary example
+
+[Boundaries](../lean/oblique/PrepareBoundaries.lean) passed with
+two clean reports, log suffix 2r2qythu. Consider the scalar ratio
+Hₙⱼ/Gₙ(1) = 1/(1+j) for all n with Gₙ(1) positive.
+The estimates of Dips hold. For every fixed positive integer q,
+R(⌊j/q⌋)²/(1+j) eventually exceeds every constant, so the estimates
+of TwoReadings fail for this array. This checks that the numerical
+improvement is strict in this direction. There is no assertion
+that such an array comes from a gauge theory.

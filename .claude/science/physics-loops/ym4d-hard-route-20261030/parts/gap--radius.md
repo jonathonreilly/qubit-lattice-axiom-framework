@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured radius-zsj4Ql
-lease_until: 2027-01-01T22:50Z
+lease_until: 2027-01-02T00:20Z
 
 # A pinned comparison in both directions
 
@@ -3406,3 +3406,105 @@ is insufficient. Diagnostic only, ratio.py SHA256
 c0d1bc0682140e1b81c0a86880d029c7d6a2c3bcb38732c82ff7b881690a4bb2,
 logs ratio-preflight.log, ratio-lock.log, ratio.log.
 Memory guard passed. Nice was denied.
+
+## 22:33 UTC · Replay and physical connection
+
+642cae2e9 pushed. RelativeWilson passed with five new
+sources and ten reports. Cumulative total 1,555 files and
+4,537 reports, with 365 session imports and 1,083 reports.
+Log suite-RelativeWilson-20cc619e2509f4f55e506d4dbe015390b2a617ee.txt,
+SHA256 48ef09b1600a24d8c2d988474dc09c55eaf4675904fbee0bbd160f4973e328e6.
+
+Next compare an extracted profile to the FaceRay law.
+The existing Local hypothesis recovers the dyadic values.
+If exp((R_j−1)m) u(R_j) is bounded, FaceEdge.restrict
+can read the measured lower edge. In reverse, a measured
+edge bounds the tilted profile on the same sequence.
+Test whether bounds on arbitrarily late samples control
+the tilted signed forms in between by midpoint convexity.
+Keep the distinction between the measured law and physical
+spectrum. Examine both directions of that last implication.
+
+## 22:35 UTC · Measured edge at every rate
+
+Theorems in RadiusMeetingMaximum, Form, Heat and Edge passed
+individually. Logs .3ctiyvcy, .9wcy_dsy, .7u6wjlfu,
+.cfwht4hv. Corrected elaboration of IsMaxOn from
+._danantx. [Channel.exact_rate](../lean/oblique/RadiusMeetingEdge.lean)
+applies if the measured V is positive and V(t) ≤ A u(t)
+at arbitrarily late times, u(t) ≤ B V(t) at arbitrarily
+late times. A,B are positive constants and times may
+differ. For each m, E ≥ m almost everywhere for that
+law iff the signed shift bound holds at rate m, including
+the nonzero and regularity clauses in Decay. Sufficiency
+for E ≥ m needs only the first comparison. In the reverse
+direction the tilted signed forms are midpoint convex and
+continuous. Their arbitrarily late bounded values suffice
+by maximizing on compact intervals and reflecting a
+maximum to an endpoint. Positivity of measured V is not
+a statement that the same finite lattice path is live.
+Next prove the comparisons from Local and separately
+pass to the physical statement with all hypotheses.
+
+## 22:39 UTC · From local averages to the measured edge
+
+Lean accepted RadiusMeetingUnit.gmytmoz7 (after .hpgy51x_
+and .2bfe5e7b), Compare.lrzz243d and Axis.prsxls4r.
+Under Local and V(1)>0, the native clock gives a strictly
+positive reference eventually. For every extracted limit u,
+
+    V(2^j) = V(1) u(2^j),   j ≥ 1.
+
+This supplies both comparisons, with the same normalizations
+for every j. A positive measured edge implies the axis gap
+given the rotation and first moment domination. Now test
+physical transfer with the exact assumptions on the net.
+
+## 22:40 UTC · Physical transfer
+
+Lean passed RadiusMeetingPhysical.nw23qtdk (after fixing
+an unnecessary unfold in .xnpu4j7e), Test.m4oohibf.
+[Channel.spectral](../lean/oblique/RadiusMeetingTest.lean)
+uses the physical data, Local and the two raw Wilson tests.
+The converse uses physical support too. This leaves all
+the actual field and matching obligations in force.
+Can the finite test be reduced? With positive V the
+nondegeneracy check can be removed entirely. Extract
+along any sequence satisfying the late condition or
+any sequence failing a fixed comparison. Use the exact
+measured characterization. RadiusMeetingLate.ft1z12qh
+passed after the namespace fix from .lfegntvi. At a
+tested nonnegative rate a drop at escaping times suffices.
+Each strictly smaller rate passes eventually at **each**
+fixed pair beyond the unit reference, along the full mesh.
+
+## 22:41 UTC · One late pair and sharpness
+
+[Sharp](../lean/oblique/RadiusMeetingSharp.lean) passed
+._qwzv095 after replacing the complex normed space
+exponential elaboration from ._163ipie with Real.continuous_exp.
+[Single](../lean/oblique/RadiusMeetingSingle.lean) passed
+.5k9grmc_. Given Local, V positive, m > 0, define r = tₙ(1)
+and Cₙ(a) by Averages.raw. For each requested J look for
+arbitrarily late meshes with **one** k ≥ J such that
+
+    (k+2) r ≤ Bₙ+1,   exp(s) Cₙ((k+2)r) ≤ Cₙ((k+1)r).
+
+This works for every 0<s<m iff the measured E≥m a.e.
+Equivalently, for every such s and each fixed k≥1 the
+test passes eventually. For the conditional physical
+conclusion any one positive s with the escaping-pair
+property suffices. Physical support is required here
+only for the converse. No identification of the measured
+edge with the size of a physical gap.
+
+Independent rational control in edge.py, hash
+d136211ffb2134165084922422d250f3879b076f90a2f4f05cd8421723cabe79,
+edge{,-lock,-preflight}.log. Nice denied, lock released.
+Signed pair sums agree with mode squares in 500 tests.
+A weight 10⁻⁵⁰ at a slower mode first broke the sampled
+bound at t=512. The single-mode mesh with ratio 1/2+1/(4n)
+for n from 1 to 100 always fails at the limiting rate
+and passes at ratio 51/100 starting at n=25. A finite
+model diagnostic only. Neither Local nor the required
+drop has been proved on a physical Wilson trajectory.

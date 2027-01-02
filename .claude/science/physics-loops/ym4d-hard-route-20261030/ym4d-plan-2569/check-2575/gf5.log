@@ -1,0 +1,4 @@
+m=5 n=81 J=324: tail mass 1.219e-10 <= 2exp(-n^2/J) 3.210e-09: True
+  |X(T)-A| on radiation 1.526e-16 <= bound 3.135e-02 <= 2/m^2 8.000e-02: True
+  coefficient recursion ok True; log l1 118.63 <= n log 7 157.62: True; norm T_n(2x-1) = T_n(3): True
+  lower bounds on log l1: (26) best 14.45 at l=16; Laguerre form 16.76 at l=26; consistent True

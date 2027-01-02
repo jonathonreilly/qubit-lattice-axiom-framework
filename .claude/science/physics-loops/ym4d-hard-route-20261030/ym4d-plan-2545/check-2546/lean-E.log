@@ -1,0 +1,4 @@
+'CheckE.s0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckE.yn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckE.sn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckE.singles' depends on axioms: [propext, Classical.choice, Quot.sound]

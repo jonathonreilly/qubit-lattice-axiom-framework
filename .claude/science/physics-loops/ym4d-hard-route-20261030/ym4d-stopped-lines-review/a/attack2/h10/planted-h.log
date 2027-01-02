@@ -1,0 +1,12 @@
+# planted instanton rho=3, m=8, b=1, beta=6, tilt h=0.4, without (11)
+reference field and outer links from inst0-8-1-3.bin; every path restarts from it (planted), 12 heat-bath sweeps
+m=8 b=1 f=0.00000 q=1 h=0.4 beta=6 : D links 40000, C links 16384; lowest Mtilde(Uf) = -0.596866 beta = -3.5812; eps*beta=0.01
+ |clover charge| in the box after 15 cooling sweeps: start 0.816, end 0.815, smallest at end 0.788
+ paths 40  mean |gUg^-1-Uf|^2 per link 0.1122
+   t*beta     C(t)        err      k0<= -lnC/t   err    slope(dlnC)   [units of beta: k0/beta]
+   0.4000  1.122971e+00 5.1e-03    -1.7397  0.0675    -1.7397(0.0770)  [-0.28994]
+   0.8000  1.390033e+00 1.1e-02    -2.4700  0.0618    -3.2003(0.0697)  [-0.41166]
+   1.2000  1.744391e+00 1.9e-02    -2.7820  0.0553    -3.4062(0.0566)  [-0.46367]
+   1.6000  2.191241e+00 2.8e-02    -2.9418  0.0479    -3.4209(0.0620)  [-0.49029]
+   2.0000  2.751555e+00 4.1e-02    -3.0365  0.0444    -3.4155(0.0728)  [-0.50608]
+./fk2 8 1 0 1 0.4 6 0.01 2.0 5 40 1 2 inst0-8-1-3.bin  61.13s user 0.11s system 99% cpu 1:01.25 total

@@ -1,0 +1,47 @@
+Row 1906. Shared default numeric lease. Guarded integer runs, one at a time.
+
+First Laurent Gram test.
+nice: setpriority: Operation not permitted
+A norm ratio <= 42347/50000 factor radius ratio <= 42347/50000 strip norm <= 34/3
+D norm ratio <= 37517/50000 factor radius ratio <= 37517/50000 strip norm <= 14/3
+E norm ratio <= 32361/50000 factor radius ratio <= 70711/100000 strip norm <= 3133/2187
+C norm ratio <= 7841/100000 factor radius ratio <= 70711/100000 strip norm <= 862/2187
+N norm ratio <= 37/625 factor radius ratio <= 70711/100000 strip norm <= 1702/2187
+48-grid sums 17153852442666 18514391278139 7858582381347 7863869217186
+charged ratio 42347/50000 neutral ratio 70711/100000
+full bulk tail <= 297/5000000000
+b0 outward in millionths 757056 791901
+lower bounds on entry margins -2809/25000000 9026843/100000000
+entry included False
+Guard: effective nice 15; peak RSS 65175552 bytes; child exit 0.
+
+Signed Gram squared.
+nice: setpriority: Operation not permitted
+A norm ratio <= 15891/20000 factor radius ratio <= 15891/20000 strip norm <= 34/3
+D norm ratio <= 37517/50000 factor radius ratio <= 37517/50000 strip norm <= 14/3
+E norm ratio <= 32361/50000 factor radius ratio <= 70711/100000 strip norm <= 3133/2187
+C norm ratio <= 7841/100000 factor radius ratio <= 70711/100000 strip norm <= 862/2187
+N norm ratio <= 37/625 factor radius ratio <= 70711/100000 strip norm <= 1702/2187
+48-grid sums 17153852442666 18514391278139 7858582381347 7863869217186
+charged ratio 15891/20000 neutral ratio 70711/100000
+full bulk tail <= 297/5000000000
+b0 outward in millionths 758131 790827
+lower bounds on entry margins 12023/12500000 9134263/100000000
+entry included True
+Guard: effective nice 15; peak RSS 63750144 bytes; child exit 0.
+
+Independent 48-point neutral entry combined with the signed charged stencil
+charged entry outward billionths 521243594 553826445
+neutral entry outward billionths 236943774 236943775
+combined bare entry outward billionths 758187368 790770219
+entry margins downward in billionths 1018177 91398971
+sufficient full B2 window after subtracting c, inward billionths 728270219 820687368
+Guard: effective nice 15; peak RSS 24690688 bytes; child exit 0.
+
+Fresh scalar data replay. SHA-256 after the header 479e4e60b359dc75ea0a46fd5f91d4b9e3f551a9c437df363f5749ae052ac29f
+charged entry outward billionths 521243594 553826445
+neutral entry outward billionths 236943774 236943775
+combined bare entry outward billionths 758187368 790770219
+entry margins downward in billionths 1018177 91398971
+sufficient full B2 window after subtracting c, inward billionths 728270219 820687368
+Guard: effective nice 15; peak RSS 26853376 bytes; child exit 0.

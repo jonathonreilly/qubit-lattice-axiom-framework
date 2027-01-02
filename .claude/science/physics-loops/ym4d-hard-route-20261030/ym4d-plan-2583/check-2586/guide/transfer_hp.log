@@ -1,0 +1,10 @@
+families used 260 ; of these the vacuum-ratio tests were skipped for 10 with a vacuum component below 1e-25
+(P)             largest lhs/rhs = 1.0                    1-ratio = 4.4503e-78
+(U1)            largest lhs/rhs = 1.0                    1-ratio = 4.4503e-78
+(CA)            largest lhs/rhs = 0.9154961169557        1-ratio = 0.084504
+(CC) m=1        largest lhs/rhs = 0.999959069082983      1-ratio = 4.0931e-5
+(CC) B upper    largest lhs/rhs = 0.999999030481009      1-ratio = 9.6952e-7
+(CC) m=2        largest lhs/rhs = 0.998467031757993      1-ratio = 0.001533
+(CC) m=3        largest lhs/rhs = 0.981890439196287      1-ratio = 0.01811
+(CC) m=D        largest lhs/rhs = 0.931429002360392      1-ratio = 0.068571
+(CB)            largest lhs/rhs = 0.980243850639789      1-ratio = 0.019756

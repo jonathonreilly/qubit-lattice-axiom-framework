@@ -1,0 +1,24 @@
+Check of a draft proof chain in lattice Yang-Mills (FINISH row 2458, part A).
+
+WHAT TO CHECK. ~/ym4d-lead/check-2458/build-snapshot.md is a frozen copy (SHA-256 6188ea5571748f495dae381b125443eaee2b73b8c406ea245ae6fa8b4977e8a6, taken 2026-12-13 00:00Z, 9716 lines) of a working draft written by OpenAI gpt-6.3-astra (persistent mode, FINISH row 2453). The run is still going, so the live file will change; check this snapshot only. The author labels its results PROVED; nobody else has checked them, except sections 23-31, which FINISH row 2457 checked (library/check-2453-s23-31-fable.md in LANE; it found those sections hold given earlier inputs).
+
+Your scope is the inputs that sections 23-31 rely on:
+- section 13 (lines 1730-2242), in particular the short-torus pressure estimate log Z_s = V f_lin + O(log beta), Lemmas 35-37, Theorem 43, Corollary 44 and the interpolation (151);
+- sections 19-21 (lines 2829-3222): Theorem 58, Lemma 59, Theorems 60 and 61, Theorem 63, Lemma 64, and estimates (208)-(218).
+These are statements about the actual periodic Wilson lattice measure at large bare beta.
+
+For each numbered result:
+1. Is the statement precise (quantifiers, constants, uniformity in the volume and periods, which measure)?
+2. Does the proof establish it? Check every step. Where a step uses another section of the draft or a file in the team's record (paths such as LANE/library/...), read that input and check what is used. Where it cites the literature, check that the cited statement exists in that form and that its hypotheses hold here.
+3. Verdict: HOLDS, HOLDS AFTER CORRECTION (give the correction), GAP (the exact unproved step), or FALSE (a counterexample or the failing step).
+Then say what your scope establishes as a whole, and whether that matches the author's own scope statements. Give line numbers for everything.
+
+Try to break the results, not to confirm them. A clear negative is as useful as a confirmation. Do not reward length or effort. Your context is limited: write each verdict to your output file as soon as you reach it.
+
+CONTEXT (read only as needed). The target behind all this is the Yang-Mills existence and mass gap problem as stated by Jaffe and Witten. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030 (GOAL.md, FINISH.md work log, library/). The author's own summary is ~/ym4d-lead/check-2458/checkpoint-snapshot.md. Do not read the live run folder ~/ym4d-lead/astra63-goal/.
+
+Process appendix (fixed text added by the team lead to every lane brief; it does not change the task above).
+1. Honesty. Label every claim PROVED (complete written proof), CHECKED (by whom), ARGUED, GUESSED or CITED (with file and line). Report failures, gaps and negative results as plainly as successes. A finite example or a floating-point computation is a guide, never a proof step.
+2. Lean. Exact finite computations that a proof uses go to the Lean 4.36.0 kernel on the Mac mini (ssh bridger; call ~/.elan/bin/lean -j1 -M 4000 <file>; work in your own folder under "/Volumes/SANDISK SSD/lean-replay/r2458a"). Use plain decide or a proof term; no native_decide, no sorry; run #print axioms after every theorem and report the output verbatim. Start a Lean job only when the Mini shows at least 40 percent free memory (memory_pressure) and a load average under 20.
+3. Machines. Python or other numerics: nice, one BLAS thread (OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1), under 2 GB of memory, in ~/ym4d-lead/check-2458/A/scratch/. The laptop has 8 GB and three other runs are active: one numeric job at a time. Never print host names.
+4. Output. Write ~/ym4d-lead/check-2458/A/check.md. Create it with your first write and add to it as you go. It opens with one provenance line (model, effort, snapshot SHA-256, "not an audit"). End with a line beginning "RESULT:" giving the verdict per result, the first failing or unproved step in the chain, and what the chain establishes. Do not edit any other file, and do not commit, push or post anything.

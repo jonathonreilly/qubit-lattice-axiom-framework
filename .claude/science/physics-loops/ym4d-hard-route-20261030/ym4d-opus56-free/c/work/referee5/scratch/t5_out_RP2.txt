@@ -1,0 +1,15 @@
+RP2 beta=2.00 s= 4 const    drift v=+0.0035(0.0056)  R(h,h)=+1.9645(0.0125)  R/(beta_eff|h|^2)=+0.3974(0.0025)   1s
+RP2 beta=2.00 s= 4 iid      drift v=-0.2447(0.0085)  R(h,h)=+0.0567(0.0117)  R/(beta_eff|h|^2)=+0.0115(0.0024)   2s
+RP2 beta=2.00 s= 4 spiral0  drift v=+0.0036(0.0079)  R(h,h)=+0.7000(0.0189)  R/(beta_eff|h|^2)=+0.1416(0.0038)   2s
+RP2 beta=2.00 s= 4 spiral1  drift v=+0.0140(0.0047)  R(h,h)=+0.9631(0.0124)  R/(beta_eff|h|^2)=+0.1948(0.0025)   3s
+RP2 beta=2.00 s= 4 mix      drift v=-0.1413(0.0062)  R(h,h)=+0.9865(0.0126)  R/(beta_eff|h|^2)=+0.1995(0.0026)   4s
+RP2 beta=2.00 s= 8 const    drift v=-0.0353(0.0181)  R(h,h)=+1.4194(0.0310)  R/(beta_eff|h|^2)=+0.2327(0.0051)   1s
+RP2 beta=2.00 s= 8 iid      drift v=+0.0234(0.0232)  R(h,h)=-0.0679(0.0428)  R/(beta_eff|h|^2)=-0.0111(0.0070)   2s
+RP2 beta=2.00 s= 8 spiral0  drift v=-0.2810(0.0231)  R(h,h)=+0.1777(0.0388)  R/(beta_eff|h|^2)=+0.0291(0.0064)   3s
+RP2 beta=2.00 s= 8 spiral1  drift v=+0.0054(0.0177)  R(h,h)=+0.9552(0.0454)  R/(beta_eff|h|^2)=+0.1566(0.0074)   4s
+RP2 beta=2.00 s= 8 mix      drift v=+0.0551(0.0343)  R(h,h)=+0.1635(0.0571)  R/(beta_eff|h|^2)=+0.0268(0.0094)   5s
+RP2 beta=2.00 s=16 const    drift v=+0.0088(0.0577)  R(h,h)=+0.7348(0.0614)  R/(beta_eff|h|^2)=+0.1104(0.0092)   1s
+RP2 beta=2.00 s=16 iid      drift v=+0.0425(0.0502)  R(h,h)=+0.1864(0.0687)  R/(beta_eff|h|^2)=+0.0280(0.0103)   2s
+RP2 beta=2.00 s=16 spiral0  drift v=-0.7201(0.0604)  R(h,h)=-0.5418(0.1701)  R/(beta_eff|h|^2)=-0.0814(0.0256)   3s
+RP2 beta=2.00 s=16 spiral1  drift v=+0.0301(0.0685)  R(h,h)=+0.4593(0.0771)  R/(beta_eff|h|^2)=+0.0690(0.0116)   4s
+RP2 beta=2.00 s=16 mix      drift v=-0.0644(0.0798)  R(h,h)=+0.0785(0.0910)  R/(beta_eff|h|^2)=+0.0118(0.0137)   5s

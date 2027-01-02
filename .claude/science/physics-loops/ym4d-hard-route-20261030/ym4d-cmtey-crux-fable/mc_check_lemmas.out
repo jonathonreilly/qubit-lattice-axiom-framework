@@ -1,0 +1,12 @@
+Check 1 (Lemma 3.1/3.2): plaquette, kappa, kappa*E[u], E[u o tau], naive standard error
+  (0,0)  kappa=+0.02200  kappa*E[u]=+0.00955  E[u o tau]=+0.00961  se~0.00040
+  (0,1)  kappa=+0.05631  kappa*E[u]=+0.02438  E[u o tau]=+0.02466  se~0.00040
+  (0,2)  kappa=-0.01454  kappa*E[u]=-0.00630  E[u o tau]=-0.00644  se~0.00040
+  (1,0)  kappa=+0.01180  kappa*E[u]=+0.00511  E[u o tau]=+0.00524  se~0.00040
+  (1,1)  kappa=-0.03846  kappa*E[u]=-0.01666  E[u o tau]=-0.01726  se~0.00040
+  (1,2)  kappa=+0.00804  kappa*E[u]=+0.00348  E[u o tau]=+0.00341  se~0.00040
+  (2,0)  kappa=-0.00200  kappa*E[u]=-0.00087  E[u o tau]=-0.00183  se~0.00039
+  (2,1)  kappa=+0.03081  kappa*E[u]=+0.01334  E[u o tau]=+0.01353  se~0.00040
+  (2,2)  kappa=-0.07654  kappa*E[u]=-0.03313  E[u o tau]=-0.03331  se~0.00039
+  largest |difference| in units of 3 naive standard errors: 0.817 (naive errors ignore autocorrelation between the 40 measurements, so they are too small)
+Check 2 (Lemma 3.6): theta=0.7: cos(theta)*E[sum u] = +0.66311,  E[sum u o tau] = +0.66325,  naive se ~ 0.00048

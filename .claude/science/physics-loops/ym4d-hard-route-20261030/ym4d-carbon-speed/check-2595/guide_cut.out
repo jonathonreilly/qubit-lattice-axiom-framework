@@ -1,0 +1,7 @@
+beta=0.7 m=1  max|E[N_b|X0]|=8.4e-14  rel.err of level identity=1.6e-15 | dS(t)=0.00966, score form 0.00966, C-S bound 0.02321 | E[N_b^2]=0.28238  E[M_proj^2]=1.46456
+beta=0.7 m=3  max|E[N_b|X0]|=9.6e-14  rel.err of level identity=1.6e-14 | dS(t)=0.00111, score form 0.00111, C-S bound 0.00141 | E[N_b^2]=0.00591  E[M_proj^2]=1.89876
+beta=2.0 m=1  max|E[N_b|X0]|=8.6e-12  rel.err of level identity=2.0e-15 | dS(t)=0.00057, score form 0.00057, C-S bound 0.00459 | E[N_b^2]=0.00158  E[M_proj^2]=0.15138
+beta=2.0 m=3  max|E[N_b|X0]|=8.9e-12  rel.err of level identity=1.4e-14 | dS(t)=0.00012, score form 0.00012, C-S bound 0.00025 | E[N_b^2]=0.00003  E[M_proj^2]=0.16319
+beta=6.0 m=1  max|E[N_b|X0]|=5.8e-04  rel.err of level identity=2.7e-14 | dS(t)=0.00003, score form 0.00003, C-S bound 0.00024 | E[N_b^2]=0.00000  E[M_proj^2]=0.01455
+beta=6.0 m=3  max|E[N_b|X0]|=5.8e-04  rel.err of level identity=1.3e-12 | dS(t)=0.00001, score form 0.00001, C-S bound 0.00001 | E[N_b^2]=0.00000  E[M_proj^2]=0.01482
+free mode: K_beta(x,y)=sqrt(beta)K_1(sqrt(beta)x,sqrt(beta)y); b=x/(2beta) gives N_b=0 identically (hand)

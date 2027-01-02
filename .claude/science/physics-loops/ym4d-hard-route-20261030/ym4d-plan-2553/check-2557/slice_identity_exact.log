@@ -1,0 +1,5 @@
+range one, N=12 n=8 l=5: identity holds in 36 instances, fails in 0
+range one, N=11 n=7 l=4: identity holds in 33 instances, fails in 0
+range one, N=12 n=9 l=6: identity holds in 36 instances, fails in 0
+control, range two, N=11 n=7 l=4: identity holds in 0 instances, fails in 22
+nice python3 slice_identity_exact.py  10.96s user 0.03s system 99% cpu 11.025 total

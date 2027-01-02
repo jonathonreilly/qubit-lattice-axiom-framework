@@ -1,0 +1,11 @@
+Starting ClassicalCheck
+Free 80%; load 1.86 1.84 1.78
+79577dc90f11c37328e2d43a5660a256bad44ffaca3054e8bbd6e66df250cfd0  ClassicalCheck.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.ClassicalCheck.curl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ClassicalCheck.third' does not depend on any axioms
+'R2456.ClassicalCheck.comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ClassicalCheck.deriv' does not depend on any axioms
+'R2456.ClassicalCheck.cancel' does not depend on any axioms
+'R2456.ClassicalCheck.ratios' does not depend on any axioms
+Finished ClassicalCheck

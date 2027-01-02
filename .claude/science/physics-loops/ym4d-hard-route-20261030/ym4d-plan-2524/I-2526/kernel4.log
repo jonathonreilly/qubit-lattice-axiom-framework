@@ -1,0 +1,12 @@
+'Soft2526.nullExpansion' depends on axioms: [propext, Quot.sound]
+'Soft2526.boostBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Soft2526.weightedSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Soft2526.normalization' does not depend on any axioms
+'Soft2526.excessWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Soft2526.jumpDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Soft2526.jointPlateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Soft2526.timeMargins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Soft2526.productBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Soft2526.replicaDifference' depends on axioms: [propext, Quot.sound]
+'Soft2526.obstructionPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Soft2526.stapleGeometry' does not depend on any axioms

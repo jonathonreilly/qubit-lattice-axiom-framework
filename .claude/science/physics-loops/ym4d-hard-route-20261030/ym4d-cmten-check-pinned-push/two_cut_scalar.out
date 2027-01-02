@@ -1,0 +1,72 @@
+[n=[4, 4, 4, 4] cd=3] R2 max|L11-L10-L01+L00| (exact int): 0
+[n=[4, 4, 4, 4]] R1 max spectral mismatch vs Fourier (two copies / doubled): 4.796e-14
+[n=[4, 4, 4, 4]] connected components (00,10,01,11): (2, 1, 1, 2)
+[n=[4, 4, 4, 4]] R5 mixed logdet direct M: -0.351772535744
+[n=[4, 4, 4, 4]] R5 mixed logdet Fourier 4ld(B)-2ld(2B): -0.351772535743
+[n=[4, 4, 4, 4]] R5 quadrature of -intint tr(H^-1 X H^-1 Y): -0.351772510372
+[n=[4, 4, 4, 4]] R3 min/max eigenvalue over 5x5 grid (floor m2=1.0, ceiling m2+16): 1.000000000000 / 17.000000000000
+[n=[4, 4, 4, 4]] R7 per-site c=1.7: shift of mixed / directional: 0.000e+00 / 0.000e+00
+[n=[4, 4, 4, 4]] R7 per-torus c=1.7: shift of mixed / directional (expect 1.061256502124 / -0.530628251062): 1.061256502124 / -0.530628251062
+[n=[8, 4, 4, 4] cd=3] R2 max|L11-L10-L01+L00| (exact int): 0
+[n=[8, 4, 4, 4]] R1 max spectral mismatch vs Fourier (two copies / doubled): 6.217e-14
+[n=[8, 4, 4, 4]] connected components (00,10,01,11): (2, 1, 1, 2)
+[n=[8, 4, 4, 4]] R5 mixed logdet direct M: -0.640652208748
+[n=[8, 4, 4, 4]] R5 mixed logdet Fourier 4ld(B)-2ld(2B): -0.640652208748
+[n=[8, 4, 4, 4]] R5 quadrature of -intint tr(H^-1 X H^-1 Y): -0.640652182251
+[n=[8, 4, 4, 4]] R3 min/max eigenvalue over 5x5 grid (floor m2=1.0, ceiling m2+16): 1.000000000000 / 17.000000000000
+[n=[8, 4, 4, 4]] R7 per-site c=1.7: shift of mixed / directional: 0.000e+00 / 0.000e+00
+[n=[8, 4, 4, 4]] R7 per-torus c=1.7: shift of mixed / directional (expect 1.061256502124 / -0.530628251062): 1.061256502124 / -0.530628251062
+[n=[8, 8, 4, 4] cd=3] R2 max|L11-L10-L01+L00| (exact int): 0
+[n=[8, 8, 4, 4]] R1 max spectral mismatch vs Fourier (two copies / doubled): 9.770e-14
+[n=[8, 8, 4, 4]] connected components (00,10,01,11): (2, 1, 1, 2)
+[n=[8, 8, 4, 4]] R5 mixed logdet direct M: -1.184294675963
+[n=[8, 8, 4, 4]] R5 mixed logdet Fourier 4ld(B)-2ld(2B): -1.184294675963
+[n=[8, 8, 4, 4]] R5 quadrature of -intint tr(H^-1 X H^-1 Y): skipped (size)
+[n=[8, 8, 4, 4]] R3 min/max eigenvalue over 3x3 grid (floor m2=1.0, ceiling m2+16): 1.000000000000 / 17.000000000000
+[n=[8, 8, 4, 4]] R7 per-site c=1.7: shift of mixed / directional: 0.000e+00 / 0.000e+00
+[n=[8, 8, 4, 4]] R7 per-torus c=1.7: shift of mixed / directional (expect 1.061256502124 / -0.530628251062): 1.061256502124 / -0.530628251062
+[n=[8, 8, 8, 4] cd=3] R2 max|L11-L10-L01+L00| (exact int): 0
+[n=[8, 8, 8, 4]] R1 max spectral mismatch vs Fourier (two copies / doubled): 1.670e-13
+[n=[8, 8, 8, 4]] connected components (00,10,01,11): (2, 1, 1, 2)
+[n=[8, 8, 8, 4]] R5 mixed logdet direct M: -2.215100076242
+[n=[8, 8, 8, 4]] R5 mixed logdet Fourier 4ld(B)-2ld(2B): -2.215100076242
+[n=[8, 8, 8, 4]] R5 quadrature of -intint tr(H^-1 X H^-1 Y): skipped (size)
+[n=[8, 8, 8, 4]] R3 min/max eigenvalue over 3x3 grid (floor m2=1.0, ceiling m2+16): 1.000000000000 / 17.000000000000
+[n=[8, 8, 8, 4]] R7 per-site c=1.7: shift of mixed / directional: 0.000e+00 / 0.000e+00
+[n=[8, 8, 8, 4]] R7 per-torus c=1.7: shift of mixed / directional (expect 1.061256502124 / -0.530628251062): 1.061256502126 / -0.530628251063
+[n=[4, 4, 4, 4] cd=3] R2 max|L11-L10-L01+L00| (exact int): 0
+[n=[4, 4, 4, 4]] R1 max spectral mismatch vs Fourier (two copies / doubled): 4.796e-14
+[n=[4, 4, 4, 4]] connected components (00,10,01,11): (2, 1, 1, 2)
+[n=[4, 4, 4, 4]] R4 massless corner nullities (00,10,01,11): (2, 1, 1, 2)
+[n=[4, 4, 4, 4]] R4 interior (s,t), nullity, first positive eigenvalue: [((0.5, 0.0), 1, 0.381966011250103), ((0.0, 0.5), 1, 0.38196601125011453), ((0.5, 0.5), 1, 1.000000000000025), ((0.25, 0.75), 1, 0.8819660112500873), ((1.0, 0.5), 1, 0.38196601125010515)]
+[n=[4, 4, 4, 4]] R8 corner (0, 0): pinned I, mean-zero I + (1/2)sum log V_comp, components sizes: -507.122879066609, -507.122879066609, [256, 256]
+[n=[4, 4, 4, 4]] R8 corner (0, 1): pinned I, mean-zero I + (1/2)sum log V_comp, components sizes: -508.957785356150, -508.957785356150, [512]
+[n=[4, 4, 4, 4]] R8 corner (1, 0): pinned I, mean-zero I + (1/2)sum log V_comp, components sizes: -508.957785356150, -508.957785356150, [512]
+[n=[4, 4, 4, 4]] R8 corner (1, 1): pinned I, mean-zero I + (1/2)sum log V_comp, components sizes: -507.122879066609, -507.122879066609, [256, 256]
+[n=[4, 4, 4, 4]] R8 mixed (pin) - mixed (mean-zero), expected log(V/2)=4.852030263920: 4.852030263920
+[n=[4, 4, 4, 4]] massless mixed log integral, mean-zero measure: -1.182217684838
+[n=[8, 4, 4, 4] cd=3] R2 max|L11-L10-L01+L00| (exact int): 0
+[n=[8, 4, 4, 4]] R1 max spectral mismatch vs Fourier (two copies / doubled): 6.928e-14
+[n=[8, 4, 4, 4]] connected components (00,10,01,11): (2, 1, 1, 2)
+[n=[8, 4, 4, 4]] R4 massless corner nullities (00,10,01,11): (2, 1, 1, 2)
+[n=[8, 4, 4, 4]] R4 interior (s,t), nullity, first positive eigenvalue: [((0.5, 0.0), 1, 0.3819660112501069), ((0.0, 0.5), 1, 0.38196601125010077), ((0.5, 0.5), 1, 0.5857864376268898), ((0.25, 0.75), 1, 0.5857864376268841), ((1.0, 0.5), 1, 0.38196601125010365)]
+[n=[8, 4, 4, 4]] R8 corner (0, 0): pinned I, mean-zero I + (1/2)sum log V_comp, components sizes: -1017.915570712299, -1017.915570712299, [512, 512]
+[n=[8, 4, 4, 4]] R8 corner (0, 1): pinned I, mean-zero I + (1/2)sum log V_comp, components sizes: -1020.375403059944, -1020.375403059944, [1024]
+[n=[8, 4, 4, 4]] R8 corner (1, 0): pinned I, mean-zero I + (1/2)sum log V_comp, components sizes: -1020.375403059944, -1020.375403059944, [1024]
+[n=[8, 4, 4, 4]] R8 corner (1, 1): pinned I, mean-zero I + (1/2)sum log V_comp, components sizes: -1017.915570712300, -1017.915570712299, [512, 512]
+[n=[8, 4, 4, 4]] R8 mixed (pin) - mixed (mean-zero), expected log(V/2)=5.545177444480: 5.545177444479
+[n=[8, 4, 4, 4]] massless mixed log integral, mean-zero measure: -0.625512749191
+[decay trans=3 m2=1.0 L=4] M (Fourier), |M|, walk bound, ok: -2.304715e-01, 2.304715e-01, 2.645024e+06, True
+[decay trans=3 m2=1.0 L=8] M (Fourier), |M|, walk bound, ok: -3.663499e-03, 3.663499e-03, 2.075457e+06, True
+[decay trans=3 m2=1.0 L=12] M (Fourier), |M|, walk bound, ok: -7.719064e-05, 7.719064e-05, 1.628539e+06, True
+[decay trans=3 m2=1.0 L=16] M (Fourier), |M|, walk bound, ok: -1.642453e-06, 1.642453e-06, 1.277857e+06, True
+[decay trans=3 m2=1.0 L=24] M (Fourier), |M|, walk bound, ok: -7.439667e-10, 7.439667e-10, 7.867755e+05, True
+[decay trans=3 m2=1.0 L=32] M (Fourier), |M|, walk bound, ok: 9.094947e-13, 9.094947e-13, 4.844169e+05, True
+[decay trans=3 m2=1.0 L=48] M (Fourier), |M|, walk bound, ok: 0.000000e+00, 0.000000e+00, 1.836354e+05, True
+[decay trans=3 m2=0.25 L=4] M (Fourier), |M|, walk bound, ok: -1.211772e+00, 1.211772e+00, 4.631703e+07, True
+[decay trans=3 m2=0.25 L=8] M (Fourier), |M|, walk bound, ok: -1.527237e-01, 1.527237e-01, 4.353185e+07, True
+[decay trans=3 m2=0.25 L=12] M (Fourier), |M|, walk bound, ok: -2.107342e-02, 2.107342e-02, 4.091416e+07, True
+[decay trans=3 m2=0.25 L=16] M (Fourier), |M|, walk bound, ok: -2.910341e-03, 2.910341e-03, 3.845387e+07, True
+[decay trans=3 m2=0.25 L=24] M (Fourier), |M|, walk bound, ok: -5.550993e-05, 5.550993e-05, 3.396824e+07, True
+[decay trans=3 m2=0.25 L=32] M (Fourier), |M|, walk bound, ok: -1.058760e-06, 1.058760e-06, 3.000585e+07, True
+[decay trans=3 m2=0.25 L=48] M (Fourier), |M|, walk bound, ok: -3.838068e-10, 3.838068e-10, 2.341380e+07, True

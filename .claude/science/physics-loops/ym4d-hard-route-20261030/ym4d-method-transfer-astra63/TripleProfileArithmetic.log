@@ -1,0 +1,7 @@
+Free 68%; load 1.61 1.59 1.60
+50ac647e323ff117c58f53140d0522d82a6878ef52ff2169c8eebe2d0910e04b  TripleProfileArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.tripleProfileWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.tripleProfileStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.tripleProfileBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.tripleProfileCone' does not depend on any axioms

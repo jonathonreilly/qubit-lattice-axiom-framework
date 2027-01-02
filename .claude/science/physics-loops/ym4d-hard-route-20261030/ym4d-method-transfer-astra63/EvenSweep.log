@@ -1,0 +1,5 @@
+Free 61%; load 1.82 1.69 1.68
+0e0f37bcb48d95be7ff8821bc416e3eb339d1eb9801afb4a4cdcf6a8c283252c  EvenSweep.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.EvenSweep.safe' does not depend on any axioms
+'R2456.EvenSweep.sums' does not depend on any axioms

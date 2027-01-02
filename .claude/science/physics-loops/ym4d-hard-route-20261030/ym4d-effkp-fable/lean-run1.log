@@ -1,0 +1,9 @@
+'EffKP.bessel7' does not depend on any axioms
+'EffKP.pure7' does not depend on any axioms
+'EffKP.mixed7fug' does not depend on any axioms
+'EffKP.mixed7walk' does not depend on any axioms
+'EffKP.final7' does not depend on any axioms
+'EffKP.crude45' does not depend on any axioms
+'EffKP.sigma45' does not depend on any axioms
+'EffKP.propA45' does not depend on any axioms
+nice ~/.elan/bin/lean -j1 -M 4000 EffKP.lean  0.28s user 0.38s system 22% cpu 2.870 total

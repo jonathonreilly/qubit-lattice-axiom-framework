@@ -1,0 +1,24 @@
+'Pole2541.bubble' depends on axioms: [propext]
+'Pole2541.kite' depends on axioms: [propext]
+'Pole2541.oneLoop' depends on axioms: [propext]
+'Pole2541.twoLoop' depends on axioms: [propext]
+'Pole2541.numbers' depends on axioms: [propext]
+'Pole2541.split' depends on axioms: [propext]
+        2.34 real         2.25 user         0.09 sys
+           632897536  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               40619  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                3468  involuntary context switches
+         33423812196  instructions retired
+          9917909123  cycles elapsed
+           294018920  peak memory footprint

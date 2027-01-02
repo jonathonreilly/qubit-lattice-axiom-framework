@@ -1,0 +1,26 @@
+P=12: integer phases agree with the quaternion build at 20 nodes
+P=12: t = 2pi/12, four-cycle angle 4t = 2/3 pi
+ kind      k  r^k*op_row(box)  r^k*HS_row(box)  r^k*HS/2_row(box)
+ adjacent   1         1.200969         2.401937           1.200969
+ adjacent   2         1.442326         2.884651           1.442326
+ adjacent   3         1.676758         3.353516           1.676758
+ adjacent   4         1.796492         3.592983           1.796492
+ adjacent   5         1.832094         3.551082           1.775541
+ adjacent   6         1.826482         3.335242           1.667621
+ adjacent   7         1.803157         3.112282           1.556141
+ adjacent   8         1.800086         2.949254           1.474627
+ adjacent   9         1.823178         2.858935           1.429468
+ adjacent  10         1.863429         2.825701           1.412850
+ adjacent  11         1.911806         2.831526           1.415763
+ parallel   1         1.200969         2.401937           1.200969
+ parallel   2         1.442326         2.884651           1.442326
+ parallel   3         1.621328         3.242656           1.621328
+ parallel   4         1.746423         3.492847           1.746423
+ parallel   5         1.761115         3.419954           1.709977
+ parallel   6         1.749764         3.189160           1.594580
+ parallel   7         1.718332         2.970057           1.485029
+ parallel   8         1.709964         2.813106           1.406553
+ parallel   9         1.731522         2.723166           1.361583
+ parallel  10         1.769481         2.689154           1.344577
+ parallel  11         1.814841         2.692420           1.346210
+all > 1: op True, HS True, HS/2 True

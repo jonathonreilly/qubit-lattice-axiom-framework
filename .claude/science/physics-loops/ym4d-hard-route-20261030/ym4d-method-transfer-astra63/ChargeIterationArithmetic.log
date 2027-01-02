@@ -1,0 +1,9 @@
+Free 71%; load 2.02 1.79 1.69
+4f90d1b7aa2e5cb1ddb0d30a9733b2fb0e4f8e319608f3f65e847b784e880ef8  ChargeIterationArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.chargeWeights' does not depend on any axioms
+'R2456.chargeAnnulus' does not depend on any axioms
+'R2456.chargeBands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.chargePower' depends on axioms: [propext, Quot.sound]
+'R2456.chargeSteps' depends on axioms: [propext, Quot.sound]
+'R2456.chargeSums' depends on axioms: [propext, Classical.choice, Quot.sound]

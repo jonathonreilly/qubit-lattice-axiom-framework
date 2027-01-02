@@ -1,0 +1,8 @@
+tree bonds 624 (sites in enlarged cube 625, so 624 expected)
+link noise 2.0000: max |Delta|/(beta sum H over enlarged cubes) = 0.007   size of A1-A2 seen 1.46e+00
+link noise 0.5000: max |Delta|/(beta sum H over enlarged cubes) = 0.069   size of A1-A2 seen 1.59e+00
+link noise 0.1000: max |Delta|/(beta sum H over enlarged cubes) = 0.297   size of A1-A2 seen 1.22e+00
+link noise 0.0200: max |Delta|/(beta sum H over enlarged cubes) = 0.392   size of A1-A2 seen 4.54e-02
+link noise 0.0040: max |Delta|/(beta sum H over enlarged cubes) = 0.367   size of A1-A2 seen 2.54e-03
+link noise 0.0008: max |Delta|/(beta sum H over enlarged cubes) = 0.459   size of A1-A2 seen 9.43e-05
+involution 1.1e-14  mark exchange 2.0e-14  outside unchanged 0.0e+00  boundary-only action change 4.7e-11  -> PASS

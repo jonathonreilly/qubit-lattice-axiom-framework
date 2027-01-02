@@ -1,0 +1,6 @@
+pole x0, nodes (80, 24, 24) (13) 2.9e-03 at kappa 30.5, projection 8.0e-04
+pole x0, nodes (100, 36, 36) (13) 2.9e-07 at kappa 30.5, projection 2.3e-08
+pole x0, nodes (120, 48, 48) (13) 2.7e-12 at kappa 0.2, projection 7.0e-13
+pole x0, nodes (140, 64, 64) (13) 1.8e-13 at kappa 0.2, projection 2.1e-12
+pole w,  nodes (200,8,12) (13) 3.3e-13 at kappa 0.2, projection 3.9e-14
+nice /usr/local/bin/python3 -I g4b_angular_diag.py  42.71s user 0.88s system 99% cpu 43.597 total

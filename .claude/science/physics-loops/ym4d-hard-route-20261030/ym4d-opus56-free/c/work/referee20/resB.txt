@@ -1,0 +1,21 @@
+L 8 b 0.92000 hot nt 1000 nm 60000 nor 3 seed 301  e 0.305253 +- 0.000052  sd(e) 0.006895  C=4L^4var 0.7790  sec 34.2
+L 8 b 0.92000 cold nt 1000 nm 60000 nor 3 seed 302  e 0.305237 +- 0.000052  sd(e) 0.006866  C=4L^4var 0.7724  sec 31.0
+L 8 b 0.93000 hot nt 1000 nm 60000 nor 3 seed 301  e 0.313395 +- 0.000078  sd(e) 0.007271  C=4L^4var 0.8663  sec 31.2
+L 8 b 0.93000 cold nt 1000 nm 60000 nor 3 seed 302  e 0.313385 +- 0.000096  sd(e) 0.007244  C=4L^4var 0.8597  sec 30.7
+L 8 b 0.93500 hot nt 1000 nm 60000 nor 3 seed 301  e 0.317882 +- 0.000082  sd(e) 0.007542  C=4L^4var 0.9320  sec 30.6
+L 8 b 0.93500 cold nt 1000 nm 60000 nor 3 seed 302  e 0.318067 +- 0.000268  sd(e) 0.009493  C=4L^4var 1.4764  sec 30.6
+L 8 b 0.94000 hot nt 1000 nm 60000 nor 3 seed 301  e 0.322568 +- 0.000083  sd(e) 0.007779  C=4L^4var 0.9916  sec 30.5
+L 8 b 0.94000 cold nt 1000 nm 60000 nor 3 seed 302  e 0.473860 +- 0.000184  sd(e) 0.011124  C=4L^4var 2.0274  sec 31.5
+L 8 b 0.94500 hot nt 1000 nm 60000 nor 3 seed 301  e 0.327969 +- 0.000075  sd(e) 0.008314  C=4L^4var 1.1324  sec 33.2
+L 8 b 0.94500 cold nt 1000 nm 60000 nor 3 seed 302  e 0.482947 +- 0.000130  sd(e) 0.009831  C=4L^4var 1.5833  sec 33.1
+L 8 b 0.95000 hot nt 1000 nm 60000 nor 3 seed 301  e 0.333863 +- 0.000124  sd(e) 0.008964  C=4L^4var 1.3166  sec 33.7
+L 8 b 0.95000 cold nt 1000 nm 60000 nor 3 seed 302  e 0.490407 +- 0.000094  sd(e) 0.009125  C=4L^4var 1.3642  sec 33.7
+L 8 b 0.95500 hot nt 1000 nm 60000 nor 3 seed 301  e 0.446947 +- 0.016242  sd(e) 0.073405  C=4L^4var 88.2811  sec 33.4
+L 8 b 0.95500 cold nt 1000 nm 60000 nor 3 seed 302  e 0.497135 +- 0.000085  sd(e) 0.008733  C=4L^4var 1.2494  sec 32.9
+L 8 b 0.96000 hot nt 1000 nm 60000 nor 3 seed 301  e 0.503043 +- 0.000061  sd(e) 0.008309  C=4L^4var 1.1312  sec 27.7
+L 8 b 0.96000 cold nt 1000 nm 60000 nor 3 seed 302  e 0.503028 +- 0.000101  sd(e) 0.008421  C=4L^4var 1.1618  sec 26.9
+L 8 b 0.97000 hot nt 1000 nm 60000 nor 3 seed 301  e 0.513870 +- 0.000080  sd(e) 0.007878  C=4L^4var 1.0167  sec 26.8
+L 8 b 0.97000 cold nt 1000 nm 60000 nor 3 seed 302  e 0.513824 +- 0.000089  sd(e) 0.007857  C=4L^4var 1.0114  sec 30.6
+L 8 b 0.98000 hot nt 1000 nm 60000 nor 3 seed 301  e 0.523495 +- 0.000068  sd(e) 0.007520  C=4L^4var 0.9265  sec 31.6
+L 8 b 0.98000 cold nt 1000 nm 60000 nor 3 seed 302  e 0.523482 +- 0.000073  sd(e) 0.007524  C=4L^4var 0.9276  sec 33.5
+done

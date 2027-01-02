@@ -1,0 +1,43 @@
+r(1) bracket: 0.24019372387008975 0.24019372387008975  1/r(1) ~ 4.163306117610534
+arc adjacent k= 1 endpoints=     5 sumN=        5 sumZ=         5 sum sqrt(Z) <=         5.00  sum sqrt(N) >=         5.00  (2S)^(1/k) <= 10.0000  2 S r(1)^k <= 2.40194  no [exact marks agree]
+arc adjacent k= 2 endpoints=    25 sumN=       25 sumZ=        25 sum sqrt(Z) <=        25.00  sum sqrt(N) >=        25.00  (2S)^(1/k) <= 7.0711  2 S r(1)^k <= 2.88465  no [exact marks agree]
+arc adjacent k= 3 endpoints=   121 sumN=      125 sumZ=       125 sum sqrt(Z) <=       122.66  sum sqrt(N) >=       122.66  (2S)^(1/k) <= 6.2600  2 S r(1)^k <= 3.39944  no [exact marks agree]
+arc adjacent k= 4 endpoints=   419 sumN=      625 sumZ=       689 sum sqrt(Z) <=       515.32  sum sqrt(N) >=       498.43  (2S)^(1/k) <= 5.6660  2 S r(1)^k <= 3.43049  no [exact marks agree]
+arc adjacent k= 5 endpoints=  1167 sumN=     3125 sumZ=      3773 sum sqrt(Z) <=      1941.25  sum sqrt(N) >=      1807.69  (2S)^(1/k) <= 5.2218  2 S r(1)^k <= 3.10399  no [exact marks agree]
+arc adjacent k= 6 endpoints=  2672 sumN=    15625 sumZ=     21481 sum sqrt(Z) <=      6542.61  sum sqrt(N) >=      5790.07  (2S)^(1/k) <= 4.8543  2 S r(1)^k <= 2.51276  no [exact marks agree]
+arc adjacent k= 7 endpoints=  5471 sumN=    78125 sumZ=    127893 sum sqrt(Z) <=     20665.56  sum sqrt(N) >=     17205.47  (2S)^(1/k) <= 4.5653  2 S r(1)^k <= 1.90638  no
+arc adjacent k= 1 endpoints=     5 sumN=        5 sumZ=         5 sum sqrt(Z) <=         5.00  sum sqrt(N) >=         5.00  (2S)^(1/k) <= 10.0000  2 S r(1)^k <= 2.40194  no [exact marks agree]
+arc adjacent k= 2 endpoints=    25 sumN=       25 sumZ=        25 sum sqrt(Z) <=        25.00  sum sqrt(N) >=        25.00  (2S)^(1/k) <= 7.0711  2 S r(1)^k <= 2.88465  no [exact marks agree]
+arc adjacent k= 3 endpoints=   121 sumN=      125 sumZ=       125 sum sqrt(Z) <=       122.66  sum sqrt(N) >=       122.66  (2S)^(1/k) <= 6.2600  2 S r(1)^k <= 3.39944  no [exact marks agree]
+arc adjacent k= 4 endpoints=   419 sumN=      625 sumZ=       689 sum sqrt(Z) <=       515.32  sum sqrt(N) >=       498.43  (2S)^(1/k) <= 5.6660  2 S r(1)^k <= 3.43049  no [exact marks agree]
+arc adjacent k= 5 endpoints=  1167 sumN=     3125 sumZ=      3773 sum sqrt(Z) <=      1941.25  sum sqrt(N) >=      1807.69  (2S)^(1/k) <= 5.2218  2 S r(1)^k <= 3.10399  no [exact marks agree]
+arc adjacent k= 6 endpoints=  2672 sumN=    15625 sumZ=     21481 sum sqrt(Z) <=      6542.61  sum sqrt(N) >=      5790.07  (2S)^(1/k) <= 4.8543  2 S r(1)^k <= 2.51276  no [exact marks agree]
+arc adjacent k= 7 endpoints=  5471 sumN=    78125 sumZ=    127893 sum sqrt(Z) <=     20665.56  sum sqrt(N) >=     17205.47  (2S)^(1/k) <= 4.5653  2 S r(1)^k <= 1.90638  no
+arc adjacent k= 1 endpoints=     5 sumN=        5 sumZ=         5 sum sqrt(Z) <=         5.00  sum sqrt(N) >=         5.00  (2S)^(1/k) <= 10.0000  2 S r(1)^k <= 2.40194  no [exact marks agree]
+arc adjacent k= 2 endpoints=    25 sumN=       25 sumZ=        25 sum sqrt(Z) <=        25.00  sum sqrt(N) >=        25.00  (2S)^(1/k) <= 7.0711  2 S r(1)^k <= 2.88465  no [exact marks agree]
+arc adjacent k= 3 endpoints=   121 sumN=      125 sumZ=       125 sum sqrt(Z) <=       122.66  sum sqrt(N) >=       122.66  (2S)^(1/k) <= 6.2600  2 S r(1)^k <= 3.39944  no [exact marks agree]
+arc adjacent k= 4 endpoints=   419 sumN=      625 sumZ=       689 sum sqrt(Z) <=       515.32  sum sqrt(N) >=       498.43  (2S)^(1/k) <= 5.6660  2 S r(1)^k <= 3.43049  no [exact marks agree]
+arc adjacent k= 5 endpoints=  1167 sumN=     3125 sumZ=      3773 sum sqrt(Z) <=      1941.25  sum sqrt(N) >=      1807.69  (2S)^(1/k) <= 5.2218  2 S r(1)^k <= 3.10399  no [exact marks agree]
+arc adjacent k= 6 endpoints=  2672 sumN=    15625 sumZ=     21481 sum sqrt(Z) <=      6542.61  sum sqrt(N) >=      5790.07  (2S)^(1/k) <= 4.8543  2 S r(1)^k <= 2.51276  no [exact marks agree]
+arc adjacent k= 7 endpoints=  5471 sumN=    78125 sumZ=    127893 sum sqrt(Z) <=     20665.56  sum sqrt(N) >=     17205.47  (2S)^(1/k) <= 4.5653  2 S r(1)^k <= 1.90638  no
+arc adjacent k= 1 endpoints=     5 sumN=        5 sumZ=         5 sum sqrt(Z) <=         5.00  sum sqrt(N) >=         5.00  (2S)^(1/k) <= 10.0000  2 S r(1)^k <= 2.40194  no [exact marks agree]
+arc adjacent k= 2 endpoints=    25 sumN=       25 sumZ=        25 sum sqrt(Z) <=        25.00  sum sqrt(N) >=        25.00  (2S)^(1/k) <= 7.0711  2 S r(1)^k <= 2.88465  no [exact marks agree]
+arc adjacent k= 3 endpoints=   121 sumN=      125 sumZ=       125 sum sqrt(Z) <=       122.66  sum sqrt(N) >=       122.66  (2S)^(1/k) <= 6.2600  2 S r(1)^k <= 3.39944  no [exact marks agree]
+arc adjacent k= 4 endpoints=   419 sumN=      625 sumZ=       689 sum sqrt(Z) <=       515.32  sum sqrt(N) >=       498.43  (2S)^(1/k) <= 5.6660  2 S r(1)^k <= 3.43049  no [exact marks agree]
+arc adjacent k= 5 endpoints=  1167 sumN=     3125 sumZ=      3773 sum sqrt(Z) <=      1941.25  sum sqrt(N) >=      1807.69  (2S)^(1/k) <= 5.2218  2 S r(1)^k <= 3.10399  no [exact marks agree]
+arc adjacent k= 6 endpoints=  2672 sumN=    15625 sumZ=     21481 sum sqrt(Z) <=      6542.61  sum sqrt(N) >=      5790.07  (2S)^(1/k) <= 4.8543  2 S r(1)^k <= 2.51276  no [exact marks agree]
+arc adjacent k= 7 endpoints=  5471 sumN=    78125 sumZ=    127893 sum sqrt(Z) <=     20665.56  sum sqrt(N) >=     17205.47  (2S)^(1/k) <= 4.5653  2 S r(1)^k <= 1.90638  no
+arc parallel k= 1 endpoints=     5 sumN=        5 sumZ=         5 sum sqrt(Z) <=         5.00  sum sqrt(N) >=         5.00  (2S)^(1/k) <= 10.0000  2 S r(1)^k <= 2.40194  no [exact marks agree]
+arc parallel k= 2 endpoints=    25 sumN=       25 sumZ=        25 sum sqrt(Z) <=        25.00  sum sqrt(N) >=        25.00  (2S)^(1/k) <= 7.0711  2 S r(1)^k <= 2.88465  no [exact marks agree]
+arc parallel k= 3 endpoints=   117 sumN=      125 sumZ=       125 sum sqrt(Z) <=       120.31  sum sqrt(N) >=       120.31  (2S)^(1/k) <= 6.2199  2 S r(1)^k <= 3.33450  no [exact marks agree]
+arc parallel k= 4 endpoints=   411 sumN=      625 sumZ=       689 sum sqrt(Z) <=       510.16  sum sqrt(N) >=       493.16  (2S)^(1/k) <= 5.6518  2 S r(1)^k <= 3.39613  no [exact marks agree]
+arc parallel k= 5 endpoints=  1123 sumN=     3125 sumZ=      3781 sum sqrt(Z) <=      1902.63  sum sqrt(N) >=      1769.48  (2S)^(1/k) <= 5.2009  2 S r(1)^k <= 3.04223  no [exact marks agree]
+arc parallel k= 6 endpoints=  2579 sumN=    15625 sumZ=     21513 sum sqrt(Z) <=      6427.19  sum sqrt(N) >=      5678.03  (2S)^(1/k) <= 4.8400  2 S r(1)^k <= 2.46843  no [exact marks agree]
+arc parallel k= 7 endpoints=  5289 sumN=    78125 sumZ=    128253 sum sqrt(Z) <=     20316.31  sum sqrt(N) >=     16884.99  (2S)^(1/k) <= 4.5542  2 S r(1)^k <= 1.87416  no
+arc parallel k= 1 endpoints=     5 sumN=        5 sumZ=         5 sum sqrt(Z) <=         5.00  sum sqrt(N) >=         5.00  (2S)^(1/k) <= 10.0000  2 S r(1)^k <= 2.40194  no [exact marks agree]
+arc parallel k= 2 endpoints=    25 sumN=       25 sumZ=        25 sum sqrt(Z) <=        25.00  sum sqrt(N) >=        25.00  (2S)^(1/k) <= 7.0711  2 S r(1)^k <= 2.88465  no [exact marks agree]
+arc parallel k= 3 endpoints=   117 sumN=      125 sumZ=       125 sum sqrt(Z) <=       120.31  sum sqrt(N) >=       120.31  (2S)^(1/k) <= 6.2199  2 S r(1)^k <= 3.33450  no [exact marks agree]
+arc parallel k= 4 endpoints=   411 sumN=      625 sumZ=       689 sum sqrt(Z) <=       510.16  sum sqrt(N) >=       493.16  (2S)^(1/k) <= 5.6518  2 S r(1)^k <= 3.39613  no [exact marks agree]
+arc parallel k= 5 endpoints=  1123 sumN=     3125 sumZ=      3781 sum sqrt(Z) <=      1902.63  sum sqrt(N) >=      1769.48  (2S)^(1/k) <= 5.2009  2 S r(1)^k <= 3.04223  no [exact marks agree]
+arc parallel k= 6 endpoints=  2579 sumN=    15625 sumZ=     21513 sum sqrt(Z) <=      6427.19  sum sqrt(N) >=      5678.03  (2S)^(1/k) <= 4.8400  2 S r(1)^k <= 2.46843  no [exact marks agree]
+arc parallel k= 7 endpoints=  5289 sumN=    78125 sumZ=    128253 sum sqrt(Z) <=     20316.31  sum sqrt(N) >=     16884.99  (2S)^(1/k) <= 4.5542  2 S r(1)^k <= 1.87416  no

@@ -1,0 +1,13 @@
+closed surfaces counted: 536870912 (expected 2^29 = 536870912), empty: 1, area 6 (one cube): 27
+control: Zgen 3.97359346759  Zunif 3.97359346759
+one cube, t=0.7: Z=1.117649000 (1+t^6=1.117649000); (1965) right side 1.026724640 [(1+t^9)^(2/3)=1.026724640]; Lemma right side 1.315470870
+random sets: 4000; violations of the Lemma: 0; violations of (1965): 443; smallest (log rhs - log Z)/log Z = 0.0065
+  hill climb 0: smallest relative margin 0.41671 (log Z=1.2185)
+  hill climb 1: smallest relative margin 0.18512 (log Z=0.0098)
+  hill climb 2: smallest relative margin 0.62678 (log Z=0.0560)
+  hill climb 3: smallest relative margin 0.40661 (log Z=0.6976)
+  hill climb 4: smallest relative margin 0.20135 (log Z=4.6707)
+  hill climb 5: smallest relative margin 0.43162 (log Z=0.6645)
+  hill climb 6: smallest relative margin 0.45131 (log Z=0.6944)
+  hill climb 7: smallest relative margin 0.40684 (log Z=0.6957)
+best attempt to violate: relative margin 0.18512 (negative would be a violation; 0 is reached at uniform weights)

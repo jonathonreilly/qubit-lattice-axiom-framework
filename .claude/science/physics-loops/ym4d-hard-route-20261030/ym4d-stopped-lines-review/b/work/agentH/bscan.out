@@ -1,0 +1,7 @@
+# quotient against b at fixed beta=6, n=6
+n=6 b=2 R=0 beta=6.000 Phi=0.500pi del=0.000 even=0 : mean G per link = 0.3496 +- 0.0031  max_j E|d_jF|=0.9077  <F>=0.0129 +- 0.0167
+n=6 b=2 R=2 beta=6.000 Phi=0.500pi del=0.000 even=0 : mean G per link = -5.1357 +- 0.0471  max_j E|d_jF|=0.9063  <F>=-0.0177 +- 0.0153
+n=6 b=4 R=0 beta=6.000 Phi=0.500pi del=0.000 even=0 : mean G per link = 0.3676 +- 0.0043  max_j E|d_jF|=0.8973  <F>=0.0299 +- 0.0311
+n=6 b=4 R=2 beta=6.000 Phi=0.500pi del=0.000 even=0 : mean G per link = -5.7161 +- 0.0762  max_j E|d_jF|=0.8955  <F>=-0.0549 +- 0.0309
+n=6 b=7 R=0 beta=6.000 Phi=0.500pi del=0.000 even=0 : mean G per link = 0.4713 +- 0.0083  max_j E|d_jF|=0.8800  <F>=0.0985 +- 0.0801
+n=6 b=7 R=2 beta=6.000 Phi=0.500pi del=0.000 even=0 : mean G per link = -7.4950 +- 0.1342  max_j E|d_jF|=0.8774  <F>=0.1141 +- 0.0752

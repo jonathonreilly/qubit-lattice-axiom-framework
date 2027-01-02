@@ -1,0 +1,24 @@
+cases 400  S/Y range 0.7626 .. 1.0000, median 0.9998
+S5a    tests   182  largest (lhs - rhs) -3.096e-10  ok
+S5b    tests   182  largest (lhs - rhs) -1.783e-08  ok
+S7     tests   400  largest (lhs - rhs) -8.198e-06  ok
+PS     tests   400  largest (lhs - rhs) -6.721e-11  ok
+floor  tests   400  largest (lhs - rhs) -2.022e-09  ok
+sel    tests   800  largest (lhs - rhs) -4.268e-11  ok
+S9     tests   400  largest (lhs - rhs) -8.987e-09  ok
+S11a   tests  2400  largest (lhs - rhs) +1.924e-11  ok
+S11b   tests  2400  largest (lhs - rhs) -4.441e-16  ok
+S11    tests  2400  largest (lhs - rhs) -5.551e-16  ok
+S12    tests 17636  largest (lhs - rhs) +0.000e+00  ok
+S13    tests   153  largest (lhs - rhs) -2.554e-06  ok
+S14    tests   306  largest (lhs - rhs) +9.583e-16  ok
+strip  tests   153  largest (lhs - rhs) -1.327e-15  ok
+closest approach to equality: (S5) first inequality lhs/rhs max 1.0000 ; (S11) F/(S/Y) max 1.0000
+worst S11a trial 322 m=4 L=8 n=1 eps=0.966 c=0.05281 ell=97.36 p=0.999999945 b=0.999999916 B=0.999999916 s=0.999999996 mg2=2.789e-03 mw=1.000e+00 mw2=1.000e+00 J=1.000e+00
+worst S11 trial 104 m=6 L=14 n=1 eps=0.875 c=0.2868 ell=0.6731 p=1.000000000 b=1.000000000 B=1.000000000 s=1.000000000 mg2=8.225e-02 mw=1.000e+00 mw2=1.000e+00 J=8.911e-01
+double-precision flags on (S11) recomputed with 80 digits: 3
+  trial 313 c=1.568e-05 ell=0.06628 mg2=2.459e-10 : double b-B=+1.036e-07 ; 80-digit b-B=-6.934e-12, F-S/Y=-1.098e-03
+  trial 313 c=1.963e-06 ell=15.22 mg2=3.854e-12 : double b-B=+2.440e-03 ; 80-digit b-B=-6.280e-08, F-S/Y=-1.098e-03
+  trial 313 c=4.045e-06 ell=25.39 mg2=1.637e-11 : double b-B=+3.382e-04 ; 80-digit b-B=-3.315e-08, F-S/Y=-1.098e-03
+80-digit violations: 0
+criterion NOT met

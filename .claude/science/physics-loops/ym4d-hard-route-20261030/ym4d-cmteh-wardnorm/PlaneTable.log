@@ -1,0 +1,5 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'d_table' depends on axioms: [propext]
+'triplet_sum' depends on axioms: [propext]
+'d_exchange_odd' depends on axioms: [propext]
+exit=0

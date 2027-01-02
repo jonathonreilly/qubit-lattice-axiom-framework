@@ -1,0 +1,10 @@
+b=3: double-cubic brute 4.708504801097 formula 4.708504801097 diff 2.75e-14
+b=3: ghost-square brute -0.141403749428 formula -0.141403749428 diff -3.33e-16
+b=3: sum G(A^2+B^2) 0.040075944460 vs -2 sum G^2 S 0.040075944460 diff 1.39e-17
+b=4: double-cubic brute 17.135390425702 formula 17.135390425702 diff 1.85e-13
+b=4: ghost-square brute -0.719740347311 formula -0.719740347311 diff 3.89e-15
+b=4: sum G(A^2+B^2) 0.043041041541 vs -2 sum G^2 S 0.043041041541 diff 0.00e+00
+b=16: g_b=0.154387 I_b=0.380294 1-4g_b-I_b=+2.159e-03
+b=24: g_b=0.154690 I_b=0.380272 1-4g_b-I_b=+9.685e-04
+b=32: g_b=0.154796 I_b=0.380268 1-4g_b-I_b=+5.465e-04
+b=40: g_b=0.154846 I_b=0.380267 1-4g_b-I_b=+3.503e-04

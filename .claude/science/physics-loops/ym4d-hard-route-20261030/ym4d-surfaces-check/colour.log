@@ -1,0 +1,7 @@
+(6, 6, 6, 6) colour classes = straight lines of length L_i; plaquettes rainbow: OK
+(6, 8, 10, 12) colour classes = straight lines of length L_i; plaquettes rainbow: OK
+(8, 6, 6, 6) colour classes = straight lines of length L_i; plaquettes rainbow: OK
+(26, 6, 6, 6) colour classes = straight lines of length L_i; plaquettes rainbow: OK
+(4, 4, 4, 4) colour classes = straight lines of length L_i; plaquettes rainbow: OK
+(2, 2, 2, 2) colour classes = straight lines of length L_i; plaquettes rainbow: OK
+cube boundaries, all colour-c subsets in T: 165888 cases; max of 2|E'|-(4F-F_g) = 0

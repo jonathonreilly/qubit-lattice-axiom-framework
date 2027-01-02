@@ -1,0 +1,11 @@
+run 0 done: log G = 0.00667 +- 0.00189
+run 1 done: log G = 0.62885 +- 0.00283
+run 2 done: log G = 3.64860 +- 0.00473
+  check at b=.85: E chi_p = 0.41427 +- 0.00018
+run 3 done: log G = 0.35033 +- 0.00259
+Z_*       = 1.00669 (rel.err 0.0019)
+H_0       = 1.85061 (rel.err 0.0047)   claimed < 2.31
+E s_p in the joint law = 0.17134 +- 0.00023 ; H_dp = 0.31709   claimed < 0.45
+sum H_c^2 = 37.4097 (rel.err 0.0089)   claimed <= 110, majorant 71.7
+norm of (H_c) off 0 and the squares = 5.0834   claimed <= 7.9
+Y_3       = 1.41953 (rel.err 0.0026)   claimed < 2.9

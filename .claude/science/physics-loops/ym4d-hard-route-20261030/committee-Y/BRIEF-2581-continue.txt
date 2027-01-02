@@ -1,0 +1,3 @@
+Continue the unfinished job of ./BRIEF-first.txt. An earlier session of the same author stopped before the job was finished.
+
+Read ./BRIEF-first.txt in full first: its question, appendix and footer stay in force. The working file is ./plan-2579-L.md and the checkpoint is ./ym4d-L-2581/checkpoint.md. Read both, then go on with the same proof under PLAN section 3, rule 3, in the same files. You choose how. End the working file with a new "CHECKPOINT:" line if the job is not finished, and write a "RESULT:" line only when it is.

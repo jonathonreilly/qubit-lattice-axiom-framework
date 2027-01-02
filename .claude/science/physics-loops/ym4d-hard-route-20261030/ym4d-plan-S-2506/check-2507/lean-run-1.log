@@ -1,0 +1,21 @@
+Fri Dec 18 23:54:30 EST 2026
+'C2507.scatter_add' depends on axioms: [propext, Quot.sound]
+'C2507.scatter_kprod' depends on axioms: [propext, Quot.sound]
+'C2507.bridge_sign' does not depend on any axioms
+'C2507.exchange_sign' does not depend on any axioms
+'C2507.exchange_even' does not depend on any axioms
+'C2507.orientation_sign' does not depend on any axioms
+'C2507.exp_second_sign' does not depend on any axioms
+'C2507.replicate_odd' depends on axioms: [propext, Quot.sound]
+'C2507.ghost_cycle' depends on axioms: [propext, Quot.sound]
+'C2507.ghost_inversions_small' does not depend on any axioms
+'C2507.bulk_lit_rank' depends on axioms: [propext, Quot.sound]
+'C2507.bulk_merge_rank' depends on axioms: [propext, Quot.sound]
+'C2507.bulk_close_count' depends on axioms: [propext, Quot.sound]
+'C2507.mark_lit_rank' depends on axioms: [propext, Quot.sound]
+'C2507.mark_merge_rank' depends on axioms: [propext, Quot.sound]
+'C2507.mark_close_count' depends on axioms: [propext, Quot.sound]
+'C2507.scaling_count' depends on axioms: [propext, Quot.sound]
+'C2507.trace_count' depends on axioms: [propext, Quot.sound]
+exit 0
+Fri Dec 18 23:54:32 EST 2026

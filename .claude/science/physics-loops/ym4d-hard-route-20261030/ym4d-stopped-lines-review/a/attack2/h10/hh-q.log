@@ -1,0 +1,38 @@
+## other gauge prices q (units of beta), m=4 b=1, f=0.05, h=0
+Mtilde on C: m=4 b=1 f=0.05000 q=0 h=0 type=0 plane=12 fold=-999  lowest -1.599864  (-4f = -0.200000) sum w^2 1.000000
+  with (11): 81 inner vertices, lowest -0.629932, |BY| = 1.10e-11
+Mtilde on C: m=4 b=1 f=0.05000 q=0.25 h=0 type=0 plane=12 fold=-999  lowest -0.752577  (-4f = -0.200000) sum w^2 1.000000
+  with (11): 81 inner vertices, lowest -0.269367, |BY| = 4.68e-12
+Mtilde on C: m=4 b=1 f=0.05000 q=0.5 h=0 type=0 plane=12 fold=-999  lowest -0.231913  (-4f = -0.200000) sum w^2 1.000000
+  with (11): 81 inner vertices, lowest -0.206527, |BY| = 3.17e-12
+Mtilde on C: m=4 b=1 f=0.05000 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.202404  (-4f = -0.200000) sum w^2 1.000000
+  with (11): 81 inner vertices, lowest -0.201842, |BY| = 4.29e-13
+Mtilde on C: m=4 b=1 f=0.05000 q=1.5 h=0 type=0 plane=12 fold=-999  lowest -0.245765  (-4f = -0.200000) sum w^2 1.000000
+  with (11): 81 inner vertices, lowest -0.237609, |BY| = 6.66e-12
+Mtilde on C: m=4 b=1 f=0.05000 q=2 h=0 type=0 plane=12 fold=-999  lowest -0.315570  (-4f = -0.200000) sum w^2 1.000000
+  with (11): 81 inner vertices, lowest -0.293428, |BY| = 1.24e-11
+Mtilde on C: m=4 b=1 f=0.05000 q=4 h=0 type=0 plane=12 fold=-999  lowest -0.789371  (-4f = -0.200000) sum w^2 1.000000
+  with (11): 81 inner vertices, lowest -0.692124, |BY| = 1.27e-11
+Mtilde on C: m=4 b=1 f=0.05000 q=10 h=0 type=0 plane=12 fold=-999  lowest -3.602914  (-4f = -0.200000) sum w^2 1.000000
+  with (11): 81 inner vertices, lowest -3.517219, |BY| = 1.36e-11
+Mtilde on C: m=4 b=1 f=0.05000 q=50 h=0 type=0 plane=12 fold=-999  lowest -24.649647  (-4f = -0.200000) sum w^2 1.000000
+  with (11): 81 inner vertices, lowest -24.557193, |BY| = 3.89e-12
+## the same at f=0
+Mtilde on C: m=4 b=1 f=0.00000 q=0 h=0 type=0 plane=12 fold=-999  lowest -1.583592  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 81 inner vertices, lowest -0.609812, |BY| = 1.38e-12
+Mtilde on C: m=4 b=1 f=0.00000 q=0.25 h=0 type=0 plane=12 fold=-999  lowest -0.748519  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 81 inner vertices, lowest -0.085882, |BY| = 1.86e-12
+Mtilde on C: m=4 b=1 f=0.00000 q=0.5 h=0 type=0 plane=12 fold=-999  lowest -0.095212  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 81 inner vertices, lowest -0.025607, |BY| = 2.25e-12
+Mtilde on C: m=4 b=1 f=0.00000 q=1 h=0 type=0 plane=12 fold=-999  lowest 0.000000  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 81 inner vertices, lowest 0.000000, |BY| = 2.86e-15
+Mtilde on C: m=4 b=1 f=0.00000 q=1.5 h=0 type=0 plane=12 fold=-999  lowest -0.022724  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 81 inner vertices, lowest -0.016932, |BY| = 9.39e-13
+Mtilde on C: m=4 b=1 f=0.00000 q=2 h=0 type=0 plane=12 fold=-999  lowest -0.078058  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 81 inner vertices, lowest -0.059203, |BY| = 2.74e-12
+Mtilde on C: m=4 b=1 f=0.00000 q=4 h=0 type=0 plane=12 fold=-999  lowest -0.560196  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 81 inner vertices, lowest -0.471165, |BY| = 3.27e-13
+Mtilde on C: m=4 b=1 f=0.00000 q=10 h=0 type=0 plane=12 fold=-999  lowest -3.454057  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 81 inner vertices, lowest -3.373036, |BY| = 2.00e-13
+Mtilde on C: m=4 b=1 f=0.00000 q=50 h=0 type=0 plane=12 fold=-999  lowest -24.514465  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 81 inner vertices, lowest -24.416268, |BY| = 6.51e-13

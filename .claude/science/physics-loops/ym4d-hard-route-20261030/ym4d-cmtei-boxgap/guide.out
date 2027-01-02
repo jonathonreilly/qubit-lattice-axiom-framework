@@ -1,0 +1,16 @@
+spatial/temporal face maxima (3, 4, 5, 3) 1 2
+spatial/temporal face maxima (4, 4, 4, 4) 1 2
+chain beta=0.25, largest step ratio=0.0628161, ceiling=0.2449187, final/initial=3.619675e-09
+chain beta=0.816, largest step ratio=0.2121404, ceiling=0.6728869, final/initial=1.012834e-05
+chain beta=2, largest step ratio=0.5062813, ceiling=0.9640276, final/initial=0.0006224052
+chain beta=5, largest step ratio=0.7920831, ceiling=0.9999092, final/initial=0.000378613
+slope surrogate D=1000, log column density-error exponent=14.4395
+slope surrogate D=1000000, log column density-error exponent=-21.9997
+slope surrogate D=1000000000, log column density-error exponent=-342.2154
+odd two-state reading: conditional connected=0.0000000, unconditional connected=0.6400000
+per_element: tested finite quaternion row ratios with opposite endpoint fields.
+per_site: checked selected edge labels on every face of the two guide tori.
+per_mode: the inversion-odd sign retains its environmental covariance.
+per_block: seven inhomogeneous transitions contract in the discrete column guide.
+lattice_wide: enumerated column incidences only. No full pressure was evaluated.
+maximum resident set (Darwin bytes) 15728640

@@ -1,0 +1,35 @@
+WHAT WE WANT
+
+The one full check of INPUT.md by a reader who did not write it. INPUT.md was written by another model (Claude Opus 5.6). You are a model from another provider. Nobody outside the author's own model has read it. We want to know whether the claims named below are true as stated, and if not, exactly where they fail and what survives.
+
+WHY
+
+The goal behind this work is the Yang-Mills mass gap. These claims would change what we have to prove. If one of them is wrong, every later attack that uses it is wasted. If they hold, they set the target of our next plan. A clean FAIL is worth as much to us as a clean HOLD.
+
+THE CLAIMS
+
+From INPUT.md, an account of what a Yang-Mills world without a mass gap would look like. In this order of importance:
+1. Theorem 5 (section 9.1, item 5): inequality (I), from one cold coupling on, with an average of kappa below 9 pi^2/22, gives a mass gap of the continuum theory; and the remark that the Wilson action may be replaced on the way by any piecewise smooth path of plaquette actions.
+2. Theorem 6 (section 9.1, item 6): zeros of the partition functions must approach the smallest warm coupling, and a zero-free distance keeps a whole stretch of couplings cold; and the statement for symmetric boxes.
+3. Theorem 4 (section 9.1, item 4): the sum over 1/C(r).
+4. Theorems 1 and 2 (section 2).
+5. The claim that (I) must fail in a world without a gap, for U(1), for SU(5) with the Wilson action, and at the first-order line of the mixed SU(2) action.
+The rest of INPUT.md is context. If you see an error there that matters for the gap, name it, but do not check it line by line.
+
+WHAT WE NEED TO KNOW FOR EACH CLAIM
+
+- HOLDS, HOLDS AFTER CORRECTION (give the correction), FAILS (give the first step that fails and, if you can, a counterexample), or OPEN (say what you could not settle).
+- Derive the load-bearing steps yourself, by your own route where you can, before you read the author's proof of them. Say which steps you derived and which you only read.
+- For every step that quotes an outside text: does the text say that, at that place, with those quantifiers and that order of limits? The outside texts are taken as given; do not replay them. A statement that is only read off from a proof there is not a statement of the text: say which ones these are and whether the reading is right.
+- Test the claims against theories that must not pass: weakly coupled U(1) (a massless photon), Yang-Mills times a free photon, conformal gauge theories, two coexisting phases, many species.
+- Does a hypothesis contain the conclusion, or something as hard? Say plainly what each claim changes for somebody who wants to prove the mass gap, and what it does not.
+- What would you do next with this, if you wanted the mass gap? New arguments of your own go in a separate last section, marked as unchecked.
+
+BACKGROUND AND HOUSE RULES
+
+INPUT.md is a frozen copy of 2026-12-25, 04:47 local time. It calls "the record" the files in drafts/, above all drafts/one-coupling.md, whose Appendix A has (E1) to (E6) and which is itself being checked in another session: take its Corollary 7.7 and Theorem 9 as given, but derive (E1) and Lemma A1 yourself. canli/nov15-text/cym.txt is the November 2026 construction behind it. The scripts that INPUT.md names in scratch/ are not in this folder. record/ is our lane's record (record/FINISH.md, record/library/). Statements there are claims to weigh.
+Label statements PROVED (complete proof written by you or checked line by line), CHECKED (you read the source and it says this), ARGUED, GUESS or CITED (file and line). Report failures and gaps as plainly as successes. Floating point numbers are a guide, never a proof step. The Mac mini with Lean is not reachable from this sandbox; mark finite steps as not kernel-checked.
+Machine: this laptop has 8 GB of memory and other work is running on it. At most one numerical process at a time, one BLAS thread, under 500 MB. Search large files with grep before you read ranges.
+Write your answer to ./attack.md. Create it with your first write and add to it as you go; if it already exists when you start, an earlier session stopped early: read it and continue it. Scratch work goes to ./work/. Write nothing outside this folder. Work alone, without subagents. Do not commit, push or post anything. Do not copy home folder paths or host names. We do not need verdicts on credit or novelty.
+End attack.md with a line that begins "RESULT:" and says for each claim whether it holds, and names the first step that is not proved.
+When the check is complete and the RESULT line is written, create an empty file ./STOP. If you run out of room before that, leave no STOP file: the next session goes on from attack.md.

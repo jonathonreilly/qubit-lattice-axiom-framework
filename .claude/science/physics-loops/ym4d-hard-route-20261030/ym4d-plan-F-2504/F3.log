@@ -1,0 +1,16 @@
+'FixedObservation.holderTrace' does not depend on any axioms
+'FixedObservation.smallParameter' does not depend on any axioms
+'FixedObservation.shellPowers' does not depend on any axioms
+'FixedObservation.chartMargins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedObservation.iterateShell' depends on axioms: [propext, Quot.sound]
+'FixedObservation.energyPowers' does not depend on any axioms
+'FixedObservation.gaussianShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedObservation.stripPowers' does not depend on any axioms
+'FixedObservation.parametrixPowers' does not depend on any axioms
+'FixedObservation.variationPowers' does not depend on any axioms
+'FixedObservation.windowPowers' does not depend on any axioms
+'FixedObservation.retainedDirection' depends on axioms: [propext, Quot.sound]
+'FixedObservation.finalVolume' depends on axioms: [propext, Quot.sound]
+'FixedObservation.signWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedObservation.signProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedObservation.templatePowers' does not depend on any axioms

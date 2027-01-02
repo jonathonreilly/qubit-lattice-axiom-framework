@@ -1,0 +1,7 @@
+Starting UniformBandC
+Free 80%; load 2.06 1.91 1.80
+9e9a64ed0dddeccc14bac9f88928da80e553f3c2f6477c8725724d38db5a5321  UniformBandC.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.UniformBandC.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.UniformBandC.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished UniformBandC

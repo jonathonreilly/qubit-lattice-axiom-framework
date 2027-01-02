@@ -1,0 +1,10 @@
+identity beta Cov(v.U,f) = E<R v, grad f> (four basis v):
+ beta 0.9  max |lhs-rhs| 6.034339689597878e-07  sizes [np.float64(-0.21057), np.float64(-0.42556), np.float64(-0.04461), np.float64(-0.30824)]
+ beta 3.0  max |lhs-rhs| 1.0625949362602638e-05  sizes [np.float64(0.19471), np.float64(0.23539), np.float64(1.08473), np.float64(-2.75751)]
+ beta 12.0  max |lhs-rhs| 5.03913288885105e-06  sizes [np.float64(0.05349), np.float64(-0.2835), np.float64(0.19259), np.float64(0.36978)]
+size of R - I_U/6 (L2, Frobenius), S = sum of six staples at chord ~ beta^-1/2 from a common link:
+ beta    25  mean 0.03672  times sqrt(beta) 0.1836
+ beta   100  mean 0.01785  times sqrt(beta) 0.1785
+ beta   400  mean 0.00886  times sqrt(beta) 0.1772
+ beta  1600  mean 0.00442  times sqrt(beta) 0.1770
+ beta  6400  mean 0.00221  times sqrt(beta) 0.1768

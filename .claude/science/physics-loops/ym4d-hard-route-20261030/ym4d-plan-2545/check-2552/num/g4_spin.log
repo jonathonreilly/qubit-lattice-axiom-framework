@@ -1,0 +1,26 @@
+Part A: exact, path enumeration against the closed forms
+  N=1 2L=8 n=1 lam=1/2 step=0 : Y=1  S=86613/87637  s1^N=86613/87637  m=255/257  centred ratio=84/341  -> match
+  N=1 2L=8 n=1 lam=9/10 step=1 : Y=1  S=31817845000157941/49036533400157941  s1^N=31817845000157941/49036533400157941  m=56953279/143046721  centred ratio=199754100/342800821  -> match
+  N=1 2L=10 n=2 lam=2/3 step=0 : Y=1  S=4163413153/4405277857  s1^N=4163413153/4405277857  m=58025/60073  centred ratio=172368/953317  -> match
+  N=2 2L=6 n=1 lam=3/4 step=0 : Y=1  S=824073993342721/1652473312890625  s1^N=824073993342721/1652473312890625  m=11336689/23280625  centred ratio=673981572240/1965726866833  -> match
+  N=2 2L=8 n=1 lam=1/2 step=1 : Y=1  S=7501811769/7680243769  s1^N=7501811769/7680243769  m=65025/66049  centred ratio=1866188772/7620707897  -> match
+  N=3 2L=4 n=1 lam=4/5 step=0 : Y=1  S=116615529280102481/1437391639464422481  s1^N=116615529280102481/1437391639464422481  m=50243409/683797841  centred ratio=116304654221754497200/1527466923891154697283  -> match
+Part B: limits, mesh limit taken first (v = T exactly), then P -> infinity; N = P^2, eps = P^-4
+  T=0.25 P=    20 : P(1-s1)=0.9756097458  s1^N=2.05258e-9  m=5.81e-1562  centred retention=2.05258e-9  J_1 in [0.999999997945, 0.999999997945]  min eig of U_v=0.998750780925
+  T=0.25 P=   100 : P(1-s1)=0.9950248756  s1^N=3.71698e-44  m=1.0e-60000  centred retention=3.71698e-44  J_1 in [1.0, 1.0]  min eig of U_v=0.99995000125
+  T=0.25 P=  1000 : P(1-s1)=0.9995002499  s1^N=5.07554e-435  m=1.0e-9000000  centred retention=5.07554e-435  J_1 in [1.0, 1.0]  min eig of U_v=0.9999995
+  T=0.25 P= 10000 : P(1-s1)=0.9999500025  s1^N=1.13547e-4343  m=1.0e-1200000000  centred retention=1.13547e-4343  J_1 in [1.0, 1.0]  min eig of U_v=0.999999995
+  T=0.25 P=100000 : P(1-s1)=0.999995  s1^N=3.56295e-43430  m=1.0e-150000000000  centred retention=3.56295e-43430  J_1 in [1.0, 1.0]  min eig of U_v=0.99999999995
+  T=1.0 P=    20 : P(1-s1)=3.636363597  s1^N=1.38016e-35  m=5.81e-1562  centred retention=1.38016e-35  J_1 in [1.0, 1.0]  min eig of U_v=0.995012479193
+  T=1.0 P=   100 : P(1-s1)=3.921568627  s1^N=1.81568e-174  m=1.0e-60000  centred retention=1.81568e-174  J_1 in [1.0, 1.0]  min eig of U_v=0.999800019999
+  T=1.0 P=  1000 : P(1-s1)=3.992015968  s1^N=6.60323e-1738  m=1.0e-9000000  centred retention=6.60323e-1738  J_1 in [1.0, 1.0]  min eig of U_v=0.999998000002
+  T=1.0 P= 10000 : P(1-s1)=3.99920016  s1^N=1.66147e-17372  m=1.0e-1200000000  centred retention=1.66147e-17372  J_1 in [1.0, 1.0]  min eig of U_v=0.99999998
+  T=1.0 P=100000 : P(1-s1)=3.999920002  s1^N=1.61145e-173718  m=1.0e-150000000000  centred retention=1.61145e-173718  J_1 in [1.0, 1.0]  min eig of U_v=0.9999999998
+  T=4.0 P=    20 : P(1-s1)=11.42857129  s1^N=6.44598e-148  m=5.81e-1562  centred retention=6.44598e-148  J_1 in [1.0, 1.0]  min eig of U_v=0.980198673307
+  T=4.0 P=   100 : P(1-s1)=14.81481481  s1^N=4.37239e-697  m=1.0e-60000  centred retention=4.37239e-697  J_1 in [1.0, 1.0]  min eig of U_v=0.999200319915
+  T=4.0 P=  1000 : P(1-s1)=15.87301587  s1^N=1.38053e-6949  m=1.0e-9000000  centred retention=1.38053e-6949  J_1 in [1.0, 1.0]  min eig of U_v=0.999992000032
+  T=4.0 P= 10000 : P(1-s1)=15.98721023  s1^N=7.38026e-69488  m=1.0e-1200000000  centred retention=7.38026e-69488  J_1 in [1.0, 1.0]  min eig of U_v=0.99999992
+  T=4.0 P=100000 : P(1-s1)=15.9987201  s1^N=6.7216e-694872  m=1.0e-150000000000  centred retention=6.7216e-694872  J_1 in [1.0, 1.0]  min eig of U_v=0.9999999992
+Part C: product of the spin chain with a second independent chain carrying its own mark, exact
+  S(product mark)=246217271553/3041683015625 = S(flip)*S(obs)=246217271553/3041683015625 ; Y(product)=9/73 = 9/73 ; S/Y: flip 28706689/40650625, obs 953/1025, product 27357474617/41666890625 -> match
+criterion NOT met

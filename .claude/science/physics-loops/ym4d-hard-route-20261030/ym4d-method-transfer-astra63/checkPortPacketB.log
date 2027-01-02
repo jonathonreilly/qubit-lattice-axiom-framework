@@ -1,0 +1,20 @@
+Starting PortPacketB
+Free 58%; load 1.56 1.81 2.01
+9f5c8b4fc08d5058d57e4af94934ebce89b31389dd085938bda111c7b36fc2b3  PortPacketB.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.PortPacketB.inverse' depends on axioms: [propext]
+'R2456.PortPacketB.row0' depends on axioms: [propext]
+'R2456.PortPacketB.row1' depends on axioms: [propext]
+'R2456.PortPacketB.row2' depends on axioms: [propext]
+'R2456.PortPacketB.row3' depends on axioms: [propext]
+'R2456.PortPacketB.row4' depends on axioms: [propext]
+'R2456.PortPacketB.row5' depends on axioms: [propext]
+'R2456.PortPacketB.row6' depends on axioms: [propext]
+'R2456.PortPacketB.row7' depends on axioms: [propext]
+'R2456.PortPacketB.row8' depends on axioms: [propext]
+'R2456.PortPacketB.row9' depends on axioms: [propext]
+'R2456.PortPacketB.row10' depends on axioms: [propext]
+'R2456.PortPacketB.row11' depends on axioms: [propext]
+'R2456.PortPacketB.radius' does not depend on any axioms
+'R2456.PortPacketB.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished PortPacketB

@@ -1,0 +1,10 @@
+3pi^2/11 = 2.6917102912061885  doublings per unit inverse coupling = c/ln2 = 3.883317088632956
+x=2^1600: log2(r_Lambda/unit) ~ 3.8833 * 2^1600 ; g^2=4/x -> log2 g^(2/3) = -532.7
+beta drop from unit scale to r=4*2^16*n_S (log r~13.2 for n_S=1): 4.63521252299707
+R*sqrt(sigma)=1.0  glueball part 7.724e-02  electric part 5.728e+00  total 5.805e+00  pass(<=1/4096=2.44e-04)? False
+R*sqrt(sigma)=1.5  glueball part 9.137e-03  electric part 1.314e+00  total 1.323e+00  pass(<=1/4096=2.44e-04)? False
+R*sqrt(sigma)=2.0  glueball part 1.301e-03  electric part 1.892e-01  total 1.905e-01  pass(<=1/4096=2.44e-04)? False
+R*sqrt(sigma)=2.5  glueball part 2.112e-04  electric part 1.780e-02  total 1.801e-02  pass(<=1/4096=2.44e-04)? False
+R*sqrt(sigma)=3.0  glueball part 3.669e-05  electric part 1.081e-03  total 1.118e-03  pass(<=1/4096=2.44e-04)? False
+R*sqrt(sigma)=3.5  glueball part 6.523e-06  electric part 4.117e-05  total 4.769e-05  pass(<=1/4096=2.44e-04)? True
+R*sqrt(sigma)=4.0  glueball part 1.160e-06  electric part 9.633e-07  total 2.124e-06  pass(<=1/4096=2.44e-04)? True

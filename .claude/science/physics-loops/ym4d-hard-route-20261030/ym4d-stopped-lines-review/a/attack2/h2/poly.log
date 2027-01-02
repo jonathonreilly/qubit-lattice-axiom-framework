@@ -1,0 +1,9 @@
+0 D'(v)/D = 1 closed form 4/((n+1)^2(n+2)^2): True  at 2v: 1  at 4v: 1  at v/2: 1  at v/8: 1
+1 D'(v)/D = 1/9 closed form 4/((n+1)^2(n+2)^2): True  at 2v: 8.11  at 4v: 200  at v/2: 0.611  at v/8: 0.972
+2 D'(v)/D = 1/36 closed form 4/((n+1)^2(n+2)^2): True  at 2v: 219  at 4v: 1.11e+05  at v/2: 0.296  at v/8: 0.932
+3 D'(v)/D = 1/100 closed form 4/((n+1)^2(n+2)^2): True  at 2v: 9.76e+03  at 4v: 1e+08  at v/2: 0.124  at v/8: 0.882
+4 D'(v)/D = 1/225 closed form 4/((n+1)^2(n+2)^2): True  at 2v: 5.84e+05  at 4v: 1.2e+11  at v/2: 0.0551  at v/8: 0.822
+5 D'(v)/D = 1/441 closed form 4/((n+1)^2(n+2)^2): True  at 2v: 4.25e+07  at 4v: 1.73e+14  at v/2: 0.0299  at v/8: 0.756
+6 D'(v)/D = 1/784 closed form 4/((n+1)^2(n+2)^2): True  at 2v: 3.55e+09  at 4v: 2.88e+17  at v/2: 0.0176  at v/8: 0.685
+7 D'(v)/D = 1/1296 closed form 4/((n+1)^2(n+2)^2): True  at 2v: 3.3e+11  at 4v: 5.31e+20  at v/2: 0.0106  at v/8: 0.613
+8 D'(v)/D = 1/2025 closed form 4/((n+1)^2(n+2)^2): True  at 2v: 3.31e+13  at 4v: 1.06e+24  at v/2: 0.00696  at v/8: 0.54

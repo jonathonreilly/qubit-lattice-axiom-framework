@@ -1,0 +1,23 @@
+# Reading log (closer reading of crux notes; continues the list in the summary)
+- 2033 gap-direction-1201-fable.md: read whole. Rows A and B named there were run (2038 GUIDE not refuted; 2039 theorem). (H-typ) = crux in another form.
+- 2052 check: read L60-155. (H) PUR implication holds.
+- 2203 cmte-opencrux-astra62: end read. Remaining: order-one lower bound on off-diagonal spin blocks = purity itself.
+- 2245 cmteh-thermalport-astra62: end read. Consumer for the October family; missing input = seed.
+- 2241/2254 exit and check: read again. Homogeneous exit open; needs (FU): charged comparison + neutral trace.
+- 2257 (FU-B): read whole.
+- 2252 cmteh-nexito-astra62: read L99-206. (9) = neutral gap on four fixed physical boxes, for all neutral events; (8) controls simple long loops only. Equivalent; nothing new named.
+- 2261 cmtei-boxgap-astra62: read L150-201. Next step (7): static susceptibility of one inversion-odd word, (1+beta)^2 sum_a Cov(H_0,H_a) <= C. Gaussian Maxwell also satisfies it (massless comparison in the note) -> even if true it says nothing about a gap.
+- 2271 cmtei-neutralslice-opus: end read. Split: fine loss W(B) + coarse table V_pi(B). V_pi = the seed for finitely many observations; W(B) ultraviolet. Later rows 2299/2309 bound the seen part; the unseen part is the low-energy complement.
+- 2295 cmtej-odd-susceptibility: end read. (S1) is an ultraviolet estimate ("Maxwell passes with a massless photon").
+- 2287 cmtej-neutral-resolution: end read. Names an untried coupling of sibling conditional laws for the first refinement increment: ultraviolet only (fine loss), leaves V_pi.
+- 2291 cmtej-neutral-volume: end read. (6): one spatial doubling multiplies the neutral excited trace by at most 4; needs a seed at the cube and is itself a statement at physical size.
+- 2431 cmtew-crux-fable-5-2: L230-307 read. OneFoldSA; lines (a)-(g) each stop at the seed. Names one theorem not written: the 64-twist electric map with an unstable fixed point u=0.199 (order-one electric threshold), "would change a constant in (T_D), not its kind".
+- 2432 cmtew-crux-carbon: headings and Section 7.5. SeedKappaSA (64-twist Pfaffian cubic seed), equivalent to PurIo.passingCutoffs. No weaker input.
+- 2292 cmtej-flux-average: L187-253 read. SU(2) duplication (Ginibre) PROVED to fail at 4^4 (S2), table L201-214. (FU-B) neither proved nor refuted at beta=1 for any P>=3; "No counterexample was found or built". No Monte Carlo falsifier was run -> my test T2.
+- Sylvester 1980 is on file: library/prior/gap-lit-assoc.md L201-216 (graph counterexamples for spin dimension >= 3; not a gauge statement).
+- 2301 cmtek-aligned-twists, 2321 cmtem-twisted-pair: ends read. (8): odd short-time weights at running coupling; model witness only on comparison grid; needs neutral hypothesis first.
+- 2312/2317, 2423/2427, 2349/2351: re-read for S2-S4; line refs verified.
+- 2337 Q1 (L9-24): N(r) not run; reversal trigger = mechanism for within-bin variance. Q2: local stress and October anchor parked.
+- 2309 cmtel-cylinder-splitting: L146-229 read. Seen part uniform; unseen (within-grid) variance open; almost-vacuum label costs log 2.
+- 2336 cmteq-low-energy-complement: L58-146 read. Electric half = 7 twist deficits <= 8/4097; neutral half has no partition-function form there; side must be s >= 3.88 W' past the crossover.
+- 2417 cmtev-crux-gpt-6.2-astra: L186-330 read, with check L139-219. (9)-(10): full electric twist screened after deleting O(D^2 log^2 D) plaquettes; restoration cost = twist free energy. Not selective (holds for U(1) sign twists).

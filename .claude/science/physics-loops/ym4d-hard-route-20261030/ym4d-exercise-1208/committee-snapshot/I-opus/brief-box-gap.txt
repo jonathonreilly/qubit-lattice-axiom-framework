@@ -1,0 +1,107 @@
+Probe: the pressure entrance for SU(2) Wilson theory at one physical size
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+The record reduces this target to one finite-volume inequality, stated below. Solve it: prove it, or
+prove its neutral half, or find the step or model that shows the reduction cannot be closed this way.
+Choose the method freely.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/. Unless
+this brief says otherwise, no second model has checked a result cited here. Check what you use against
+the primary file. Another run of this same brief may be in progress on a model of another provider.
+Do not read its output.
+
+THE INEQUALITY (the entrance)
+
+- Measure. Haar measure on SU(2) links of the periodic hypercubic torus (Z/N)^4, weight
+  prod_p exp(beta Re U_p), Re q = tr q / 2. Z_beta(N^4) is the partition function on the full
+  untwisted periodic torus.
+- Calibration. beta_k = betaAt(L, M, k, g0) (LANE/lean/gapchain/GapChain/Stage0.lean L151). Along it
+  the lattice spacing is a_k = L^(-k), and beta_k / (k log L) -> g_1 = 11/(3 pi^2) (asymptotic freedom).
+- Entrance. Fix (L, M, g0) admitted by the release's Offset theorem and an integer r >= 1. Prove that
+
+      A_r = { k : 16 log Z_{beta_k}((r L^k)^4) - log Z_{beta_k}((2 r L^k)^4) <= 1/100 }
+
+  is infinite. Write D = r L^k and Phi_2(D) for the left side. See library/cmte-pressure-opus.md
+  L111-130 (row 2214, Reduction R-E).
+
+WHAT THE ENTRANCE GIVES (consumers; read them, do not re-prove them)
+
+- Row 2214 (Opus; arithmetic Lean-checked, analysis by hand): A_r infinite gives SU(2) witnesses with
+  HasMassGap and a unique vacuum through the release's Offset theorem (cmte-pressure-opus.md L111-125).
+- Row 2245 (Codex, unchecked; a check runs in parallel): on the October construction the entrance at
+  the actual couplings gives a physical gap >= log(10/7)/(2r) and the OS reconstruction data
+  (library/cmteh-thermalport-astra62.md L1-10, §7 L252-268).
+- Row 2206 (Opus check of a Codex row, checked): once Phi_2 <= 1/100 at one D, doubling contracts it,
+  s_{j+1} <= 70 s_j^2 (library/cmte-contraction-opus.md). So one D per k suffices.
+
+WHAT IS KNOWN ABOUT THE INEQUALITY (results, not limits on your method; overturn any you can)
+
+- Sufficient form (row 2214, PROVED there): theta_i <= 1/3000 for i = 0..3, where theta_i is the full
+  thermal sum (all eight electric-flux sectors, all multiplicities) at period D on the spatial box
+  (2D)^i x D^(3-i) (cmte-pressure-opus.md L127-130).
+- Necessary neutral part (row 2252, Codex, unchecked; a check runs in parallel): the crossing bound (9)
+  for neutral events on the four boxes, library/cmteh-nexito-astra62.md L139-146. Within
+  relaxation-time factors it is equivalent to a neutral gap in physical units on those boxes
+  (L148-171). The same note proves (8): loop events with enough private links are near Haar at the
+  calibrated couplings, and it says which events (8) misses.
+- A test that reproduces itself across a time join (row 2247, Codex, unchecked; a check runs in
+  parallel): if the conditional staple-moment response is <= 1/64 on each half-slab, the joined slab
+  passes and the neutral excited trace is <= 1/7688 (library/cmteh-nexitc-astra62.md L1-21). Its open
+  base case is (14), L575-599.
+- Charged part: the slab-to-torus flux bridge is proved for Z_2 and U(1) and open for SU(2)
+  (row 2257, library/cmteh-fluxbridge-opus.md L179-205). Small one-wall stiffness alone cannot give the
+  entrance (row 2241 Theorem K, checked by Codex in row 2254 in its profile-wide scope).
+- Strong coupling: the entrance and the crossing bound hold for 0 <= beta <= 0.816009490 on even
+  tori with periods >= 26 (FINISH.md L72 yardstick; row 2252 L187).
+- Weak coupling: the stiffness is controlled only for heights up to beta^(1/400) lattice units
+  (row 2246, library/cmteh-signedsusc-opus.md L1-13, §4.3 L103-114). At the calibrated couplings the
+  physical side is D = r L^k = r exp(beta_k / g_1 + o(k)) lattice units.
+- Proved failures of particular methods: the positive-part bound on the pressure defect is false
+  (row 2243 (13), library/cmteh-wilsonentrance-astra62.md L181-200); a cluster form does not exist at
+  beta_k (row 2249, library/cmteh-signedext-opus.md); product or dressed-product references in an open
+  cell fail at order g^0 (rows 2244, 2256); no Ward identity normalizes the stress (row 2251).
+- Features that separate Wilson from the counterexamples on file: log-affinity of the weight in
+  x = tr U/2 (row 2252 L17-33); a matched-head high-occupation moment (row 2243 §6); the non-Abelian
+  commutator vertices (row 2246 §4.4); an inversion-odd six-link word that single-plaquette monitors
+  cannot see (row 2247 L487-573).
+
+THE TASK
+
+1. Before any computation is read, write down the criteria of a GUIDE (cheap falsifier) for your
+   mechanism, then run it. Exact small cases or numerics are guides, never proof steps.
+2. Prove the entrance, or its neutral half ((9) on all four boxes with one h and one r' independent of
+   k, on infinitely many k), at the calibrated couplings. A proved lemma at a named coupling or scale
+   that is a step of your proof counts as a partial deliverable. State it exactly.
+3. If you find that a step of the reduction fails, give the model or computation that shows it.
+
+TESTS (fixed now; a valid mechanism must meet all five)
+
+T1. Strong coupling (beta <= 0.816): it must pass.
+T2. Four-dimensional compact U(1) at weak coupling (Coulomb phase, no gap): it must fail. Name the step.
+T3. Five-dimensional SU(2) at weak coupling (no gap expected; heuristic is enough): it must fail.
+T4. The coexistence twins of rows 1948 (library/gap-select-astra62.md) and 1953
+    (library/gap-wpar-astra62.md, first part): they fail the entrance at every D >= 3, so the mechanism
+    must fail for them. Name the property of the Wilson weight that they lack.
+T5. The inversion-odd word of row 2247: say how the mechanism controls it.
+
+Kill rule. A mechanism that passes T2, T3 or T4 is not a proof of the entrance: record it as a K3 for
+that style and change style. If the run ends without a proved lemma at a named coupling or scale, write
+the first unproved step exactly. That step must not be the entrance itself or an equivalent restatement
+(FINISH rule 13 (d)); if it is, say so plainly.
+
+DELIVERABLE
+
+A note with: the GUIDE criteria and results; the proof, the partial lemma, or the counterexample;
+T1-T5; the first unproved step exactly; and a RESULT line. Lean 4.36.0 kernel for any finite
+computation that is a proof step. In that kernel decide does not reduce comparisons of rational
+numbers: state them over Nat or Int with the denominators cleared. Say exactly which statement the
+kernel checked.
+
+HOW THE RESULT WILL BE USED
+
+A proof of the entrance, given the consumers above, answers the SU(2) target as the record states it.
+A proof of the neutral half leaves only the charged half. A model of another provider will check any
+proof before anything builds on it.

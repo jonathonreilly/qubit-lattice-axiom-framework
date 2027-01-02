@@ -1,0 +1,6 @@
+Free 80%; load 2.11 2.00 1.83
+7686f50c3590c0ebbc8c26b69ad2de8a574f7e7f8565f2cb8cf663ba05213dae  BinaryEnvelope.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.BinaryEnvelope.hydro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.BinaryEnvelope.radicals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.BinaryEnvelope.prices' depends on axioms: [propext, Classical.choice, Quot.sound]

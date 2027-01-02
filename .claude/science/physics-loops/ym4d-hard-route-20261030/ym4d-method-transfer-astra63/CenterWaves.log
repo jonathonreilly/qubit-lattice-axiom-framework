@@ -1,0 +1,7 @@
+Free 66%; load 1.52 1.79 1.81
+3d94db461e5cf8c99b9b800a23f3621ecb0960c3b18aa0c78da67596cb3928f2  CenterWaves.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.CenterWaves.translation' does not depend on any axioms
+'R2456.CenterWaves.chargeMargins' does not depend on any axioms
+'R2456.CenterWaves.energyMargins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CenterWaves.logMargin' depends on axioms: [propext]

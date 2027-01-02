@@ -1,0 +1,85 @@
+Class witnesses
+selection-preserving isometries 512 selected pairs 6
+arc representatives and orbit sizes [(0, 128), (4, 64)]
+unselected link representatives and orbit sizes [(0, 32)]
+Z4 ball nodes 42524 complementary link IDs 51879
+
+Per orbit: ordinary r C(2r) Dord(r), marked r N0(2r) D0(r)
+orbit 0
+ordinary 1 0 5
+marked 1 0 5
+ordinary 2 1 25
+marked 2 0 25
+ordinary 3 28 133
+marked 3 4 125
+ordinary 4 257 1169
+marked 4 1 689
+ordinary 5 5120 12005
+marked 5 60 3773
+ordinary 6 92653 168553
+marked 6 476 21481
+ordinary 7 1758684 2799973
+marked 7 3736 127893
+ordinary 8 34605273 50720673
+marked 8 31145 800449
+ordinary 9 696783992 970084293
+marked 9 274880 5299765
+ordinary 10 14325880713 19199989753
+marked 10 2378528 37293593
+ordinary 11 299599801268 389781031109
+marked 11 20901844 277767469
+ordinary 12 6356180014517 8072944280369
+orbit 1
+ordinary 1 0 5
+marked 1 0 5
+ordinary 2 0 25
+marked 2 0 25
+ordinary 3 28 141
+marked 3 4 125
+ordinary 4 200 1201
+marked 4 0 689
+ordinary 5 4480 12629
+marked 5 60 3781
+ordinary 6 83004 176329
+marked 6 452 21513
+ordinary 7 1590028 2911389
+marked 7 3532 128253
+ordinary 8 31685160 52554465
+marked 8 30072 803681
+ordinary 9 643590416 1001337445
+marked 9 261728 5323077
+ordinary 10 13327408296 19759719929
+marked 10 2262664 37508217
+ordinary 11 280395834140 400163996909
+marked 11 19931040 279669437
+ordinary 12 5978875996628 8270906531473
+
+Exact marks per anchor orbit
+zero 0 0 48 8 720 5616 44016
+distinct nonzero profiles 946
+
+Class-by-class comparisons
+r 10 short mark length 12 realized count profiles 178 rooted words 1135320 maxima [(0, 0, 16, 16, 232, 1976), (0, 2, 0, 32, 144, 1210)]
+S [0, 8, 336, 2856, 58880, 1073240, 20429584, 403582824, 8148633600, 167916678888, 3518381746704] DS 97667180368844
+Z [0, 0, 48, 8, 720, 5616, 44016, 369448, 3245952] DZ 448381612 HC {14: 3072312, 16: 19236632, 18: 127380856} DH 896763224
+r 11 short mark length 14 realized count profiles 946 rooted words 21564904 maxima [(0, 0, 16, 16, 232, 1976, 15456), (0, 2, 0, 32, 144, 1210, 10288)]
+S [0, 8, 336, 2856, 58880, 1073240, 20429584, 403582824, 8148633600, 167916678888, 3518381746704] DS 97667180368844
+Z [0, 0, 48, 8, 720, 5616, 44016, 369448, 3245952, 28078880] DZ 3340817500 HC {16: 19236632, 18: 127380856, 20: 896763224} DH 6681635000
+nonempty realized marks through 14 at one link 1429051
+zero mark (0, 0, 48, 8, 720, 5616, 44016)
+ord.out all 192 rows agree
+marked10.out all 192 rows agree
+marked11.out all 192 rows agree
+hvec12.out all 32 roots and both maximal vectors agree
+hvec14.out all 32 roots and both maximal vectors agree
+per selected node C 4 168 1428 29440 536620 10214792 201791412 4074316800 83958339444 1759190873352
+per selected node N 0 24 4 360 2808 22008 184724 1622976 14039440 123469456
+per selected node D 30 150 750 4134 22654 128950 768078 4809158 31845214 224190806 1670408750
+per selected node O 48833590184422
+all count comparisons passed
+
+Arc resources
+peak resident bytes 1156513792
+
+Per-mark resources
+peak resident bytes 33701888

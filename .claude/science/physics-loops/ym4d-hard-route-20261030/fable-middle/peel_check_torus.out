@@ -1,0 +1,26 @@
+0x000001  k= 1  max accepted bulk=   64  best(C)*cell=   64  ok
+0x7fffff  k=23  max accepted bulk=  768  best(C)*cell=  768  ok
+0xffffff  k=24  max accepted bulk=  768  best(C)*cell=  768  ok
+0x000003  k= 2  max accepted bulk=  128  best(C)*cell=  128  ok
+0x005055  k= 6  max accepted bulk=  256  best(C)*cell=  256  ok
+0x777777  k=18  max accepted bulk=  656  best(C)*cell=  656  ok
+0x77f7ff  k=21  max accepted bulk=  736  best(C)*cell=  736  ok
+0x3fffff  k=22  max accepted bulk=  768  best(C)*cell=  768  ok
+0x001011  k= 3  max accepted bulk=  176  best(C)*cell=  176  ok
+0x155557  k=12  max accepted bulk=  496  best(C)*cell=  496  ok
+0x377557  k=15  max accepted bulk=  576  best(C)*cell=  576  ok
+0xc2c063  k= 9  max accepted bulk=  544  best(C)*cell=  544  ok
+0x239eed  k=14  max accepted bulk=  688  best(C)*cell=  688  ok
+0x958507  k=10  max accepted bulk=  496  best(C)*cell=  496  ok
+0xf76806  k=12  max accepted bulk=  640  best(C)*cell=  640  ok
+0x0e9a8d  k=11  max accepted bulk=  560  best(C)*cell=  560  ok
+0x55113d  k=11  max accepted bulk=  576  best(C)*cell=  576  ok
+0xe0c677  k=13  max accepted bulk=  672  best(C)*cell=  672  ok
+0x5966eb  k=14  max accepted bulk=  704  best(C)*cell=  704  ok
+0xfcb042  k=11  max accepted bulk=  640  best(C)*cell=  640  ok
+0x4ca829  k= 9  max accepted bulk=  496  best(C)*cell=  496  ok
+0x172080  k= 6  max accepted bulk=  352  best(C)*cell=  352  ok
+0xb9c48c  k=11  max accepted bulk=  624  best(C)*cell=  624  ok
+0xa9f186  k=12  max accepted bulk=  656  best(C)*cell=  656  ok
+0xd6c93f  k=15  max accepted bulk=  672  best(C)*cell=  672  ok
+RESULT: TORUS-CHECK-OK

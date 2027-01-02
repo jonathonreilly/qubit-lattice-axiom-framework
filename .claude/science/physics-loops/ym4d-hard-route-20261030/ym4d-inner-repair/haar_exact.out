@@ -1,0 +1,11 @@
+cube, all labels 1: 1/16
+straight ten-face shell: 1/256
+straight, middle label 1 kept: 0
+straight, middle label 2: tr^2 network: 1/128
+straight, middle label 2: tr(U^2) network: 0
+straight, middle label 2: chi_2 value: 1/256
+bent ten-face shell: 1/256
+bent, middle label 2: chi_2 value: 1/256
+two cubes meeting in one link: 1/256
+CHECK PASS: middle label 2 value 1/256 on straight and bent pairs
+nice python3 haar_exact.py  0.19s user 0.01s system 91% cpu 0.227 total

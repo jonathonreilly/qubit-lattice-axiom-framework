@@ -1,0 +1,30 @@
+In file included from slab.cpp:3:
+./../ym4d-gbn-guide/guide.cpp:334:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
+  334 | }
+      | ^
+1 warning generated.
+{
+  "lock": {
+    "expires_at": "2026-12-01T20:42:19.128279+00:00",
+    "holder_id": "row2038-64481",
+    "owner": "row2038-64481",
+    "pid": 64487,
+    "purpose": "centre-neutral slab GUIDE",
+    "started_at": "2026-12-01T17:42:19.128279+00:00"
+  },
+  "status": "acquired"
+}
+nice: setpriority: Operation not permitted
+DONE 300_1_4_J_00_0 3.07 resource nice 15 free 40 rss 1982464 seconds 2.58125 seed_key 36326384
+DONE 300_1_6_J_00_0 8.73 resource nice 15 free 40 rss 2850816 seconds 8.70565 seed_key 36329264
+DONE 300_1_8_J_00_0 20.76 resource nice 15 free 41 rss 3342336 seconds 20.7364 seed_key 36332144
+DONE 230_1_4_J_00_0 2.49 resource nice 15 free 44 rss 1966080 seconds 2.46633 seed_key 35318384
+DONE 230_1_6_J_00_0 8.77 resource nice 15 free 43 rss 2916352 seconds 8.75166 seed_key 35321264
+DONE 230_1_8_J_00_0 20.38 resource nice 15 free 43 rss 3325952 seconds 20.353 seed_key 35324144
+DONE 260_1_4_J_00_0 2.5 resource nice 15 free 43 rss 1916928 seconds 2.47495 seed_key 35750384
+DONE 260_1_6_J_00_0 8.69 resource nice 15 free 43 rss 2834432 seconds 8.6665 seed_key 35753264
+DONE 260_1_8_J_00_0 20.39 resource nice 15 free 44 rss 3342336 seconds 20.3695 seed_key 35756144
+{
+  "lock": null,
+  "status": "released"
+}

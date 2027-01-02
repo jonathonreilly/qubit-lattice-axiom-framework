@@ -1,0 +1,9 @@
+R2328_negcontrol.lean:31:49: error: Tactic `decide` proved that the proposition
+  gaussLower 32 = true
+is false
+R2328_negcontrol.lean:32:49: error: Tactic `decide` proved that the proposition
+  gaussLower 64 = true
+is false
+R2328_negcontrol.lean:33:49: error: Tactic `decide` proved that the proposition
+  gaussLower 128 = true
+is false

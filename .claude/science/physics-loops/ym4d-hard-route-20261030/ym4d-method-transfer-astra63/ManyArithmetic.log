@@ -1,0 +1,6 @@
+Free 73%; load 1.61 1.76 1.74
+bab658e916bc5e7b221d4af2dcb87595010f8eb1a6714da9b61d18a9d868b003  ManyArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.blankCost' does not depend on any axioms
+'R2456.manyPowers' does not depend on any axioms
+'R2456.boxMargins' does not depend on any axioms

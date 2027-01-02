@@ -1,0 +1,3 @@
+Row 2535, written before the runs (Claude Opus 5.6, 2026-12-21). Stop rule from row 2534: if (LN2) is a planar mass gap with no saving from the finite box, stop the route.
+C1 (Prop 2, 2D version): 2D SU(N) torus, F(t) = 4 log Z(t) - log Z(4t) must be >= 2 log(1+r), r = second/first transfer eigenvalue over the side. A single violation refutes the inequality.
+C2 (twin): U(N), weight exp(a |Tr U|^2) = exp(N^2 a |tr U|^2). Claim: Z_N(a) -> 1/(1-a) for a < 1, so the order-one part is -log(1-a), unbounded, while every planar solution has tr U = 0. Exact: E|Tr U|^(2k) = sum of f_lambda^2 over partitions of k with at most N rows. Refuted if Z_N(a) does not approach 1/(1-a).

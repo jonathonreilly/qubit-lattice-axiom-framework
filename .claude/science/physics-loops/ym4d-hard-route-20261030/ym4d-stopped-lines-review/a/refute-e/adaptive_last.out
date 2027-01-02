@@ -1,0 +1,9 @@
+(1) correct price models 6000 violations 0 best ratio 0.92466 at s,rho,load,W = (0.968, 0.701, 0.009, 0.031)
+(1) wrong price (last object at single marks only) models 6000 violations 684 best ratio 1.18046 at s,rho,load,W = (0.749, 0.721, 0.0024, 0.013)
+(1) climbing from structured models correct price evaluations 44179 violations 0 best ratio 0.97880
+(1) climbing from structured models wrong price evaluations 46597 violations 29992 best ratio 1.18454
+(2) cases 1263240
+    A largest exact sum / bound (1414): 0.92548 (1, 0.505, 0.0003, 0.0)
+    B largest exact sum / bound (1414): 0.063798 (2, 0.995, 0.3025, 0.0275)
+    C g=1 largest exact sum / bound (1414): 6.7359e+08 (40, 0.505, 0.0031, 0.0003)
+    C g=s^a largest exact sum / bound (1414): 0.03378 (1, 0.995, 0.3025, 0.0275)

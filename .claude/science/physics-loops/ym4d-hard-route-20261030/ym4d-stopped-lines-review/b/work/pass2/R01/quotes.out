@@ -1,0 +1,126 @@
+OK  LINE? cited=['294', '267'] | note 1 | This is the seed itself after subtraction of the explicitly bounded term. | [('library/cmtev-crux-gpt-6.2-astra.md', [298])] | ...  **First step not proved.** (12), L294–298: 
+OK   | note 1 | each tree link has four further incident plaquettes and $m=b$ | [('library/cmtev-crux-gpt-6.2-astra.md', [213])] | ...ther plaquettes; with all plaquettes present 
+OK   | note 1 | An upper bound on that seam cost at physical size is still a bound on the twist free energ | [('library/cmtev-crux-gpt-6.2-astra.md', [274])] | ...ttes and $m=b$" (L213). (10) is an identity: 
+OK   | note 1 | Equation (1) concerns a particular triangle inequality. It leaves the signed value $\nu(1) | [('library/cmtev-crux-gpt-6.2-astra.md', [63])] | ...tests named and not carried out**  - 1.a L63 
+OK   | note 1 | This argument also allows any finite positive gauge-invariant patch with this same rim, di | [('library/cmtev-crux-gpt-6.2-astra.md', [161])] | ...od for the signed value is named. - 1.b L161 
+OK   | note 1 | extra contacts breaking up to a sufficiently small constant times $D^4/(\log D)^2$ joins o | [('library/cmtev-crux-gpt-6.2-astra.md', [195])] | ...vals with one free rim per patch. - 1.c L195 
+OK   | note 1 | Equation (8) bounds further individual intervals without bounding the aggregate in (12). | [('library/cmtev-crux-gpt-6.2-astra.md', [298])] | ...^4/(\log D)^2$ joins on the SA ray" and L298 
+OK  LINE? cited=[] | note 1 | support expansion | [('library/cmtev-crux-gpt-6.2-astra.md', [7, 53, 92]), ('library/cmtev-crux-gpt-6.2-astra-check.md', [211])] | ... which (8) applies. Later: not found (words: 
+MISSING LINE? cited=[] | note 1 | partition scheme | [] | ...ater: not found (words: "support expansion", 
+OK  LINE? cited=[] | note 1 | Penrose | [('FINISH.md', [1394, 1403])] | ...ds: "support expansion", "partition scheme", 
+OK  LINE? cited=[] | note 1 | interval | [('library/cmtev-crux-gpt-6.2-astra.md', [63, 96, 102, 154]), ('library/gap-pinned-cell-gauge-max.md', [138]), ('library/cmteh-checkmixture-astra62.md', [66])] | ...t expansion", "partition scheme", "Penrose", 
+OK  LINE? cited=[] | note 1 | This is a K3 obstruction to this particular restoration of (8). | [('library/cmtev-crux-gpt-6.2-astra.md', [215])] | ...= e^{-2β} + rest, used to thin the exterior: 
+OK   | note 1 | It rejects only that split | [('library/cmtev-crux-gpt-6.2-astra-check.md', [25])] | ...open by the wording (row 2420 says the same: 
+OK  LINE? cited=['25'] | note 1 | thinning | [('library/cmtev-crux-gpt-6.2-astra.md', [433]), ('FINISH.md', [1530, 2053, 2087, 2509]), ('library/gap-solve18-astra62.md', [212])] | ...t split", its L25). Later: not found (words: 
+OK  LINE? cited=['25'] | note 1 | constant part | [('library/cmtev-crux-gpt-6.2-astra.md', [213]), ('ym4d-method-transfer-astra63/transfer.md', [7788, 23485, 24552, 31777]), ('ym4d-method-transfer-1214-astra63/transfer.md', [3112])] | ...s L25). Later: not found (words: "thinning", 
+MISSING LINE? cited=['25'] | note 1 | Edwards-Sokal | [] | ...t found (words: "thinning", "constant part", 
+OK  LINE? cited=[] | note 1 | constant split | [('library/cmtev-crux-gpt-6.2-astra.md', [215])] | ...thinning", "constant part", "Edwards-Sokal", 
+OK   | note 1 | Its neutral excitations and the full physical transfer still require separate control. | [('library/cmtev-crux-gpt-6.2-astra.md', [251])] | ...a, not just the version, is dead. - 1.e L251 
+OK   | note 1 | the restoration cost is the twist free energy itself | [('committee-Y/opus/brief-crux-y.txt', [163])] | ...check.md:137`); the phase-Y brief closes it: 
+OK   | note 1 | No other group's physical-size seed or October continuum consumer is obtained here. | [('library/cmtev-crux-gpt-6.2-astra.md', [286])] | ... other group: the twist step needs a centre; 
+OK   | note 1 | A comparison with the October trajectory and its registered fields would require additiona | [('library/cmtev-crux-gpt-6.2-astra.md', [300])] | ...inuum consumer is obtained here." - 1.h L300 
+OK   | note 2 | It is a bound on the method, not a disproof of an $O(n^2)$ cost | [('library/cmtev-crux-grok-4.7.md', [190])] | ...g the square used ‖L‖²/λ_min and gave O(n⁴): 
+OK   | note 2 | The Sussman–Alpoge and October entrances sit far outside this window | [('library/cmtev-crux-grok-4.7.md', [11])] | ...Cn²) is far from the physical ray β ~ log n (
+OK   | note 2 | A bound with $K_E n^2\log n$ in place of $K_E n^2$ would still close the conditional theor | [('library/cmtev-crux-grok-4.7.md', [186])] | ...teps named and not carried out**  - 2.a L186 
+OK   | note 2 | An entrywise bound $\|(A^{-1})_{ee'}|\le C\log n$, if proved, would restore an $O(n^2\log  | [('library/cmtev-crux-grok-4.7.md', [192])] | ...:53-120`), confirmed by row 2424. - 2.b L192 
+OK   | note 2 | Neither the guide eigenvalue nor an entrywise inverse bound is a premise. | [('library/cmtev-crux-grok-4.7-check.md', [120])] | ...". Not proved, and not needed: row 2421 L120 
+OK   | note 2 | Not touched, and not claimed | [('library/cmtev-crux-grok-4.7.md', [202])] | ...inuum limit, axioms, short-distance control: 
+OK   | note 2 | the opposite direction | [('FINISH.md', [1754]), ('ym4d-method-transfer-astra63/transfer.md', [560, 12575, 51360]), ('../_astra-thread/research/mass-gap/ym4d-20261215/followup/sources44.md', [23])] | ...cessary lower bound on the side of any seed, 
+OK   | note 3 | It does not reject (8), and it does not reject every restoration. | [('library/cmtev-crux-gpt-6.2-astra-check.md', [213])] | ...sion of it?** One version, by its own words: 
+OK   | note 3 | Neither negative result is a counterexample to E(r). | [('library/cmtev-crux-gpt-6.2-astra-check.md', [217])] | ...es not reject every restoration." (L213) and 
+OK   | note 3 | the same $P_D$ is subtracted on both sides | [('library/cmtev-crux-gpt-6.2-astra-check.md', [189])] | ...(12) and SeedSA does end this decomposition: 
+OK   | note 3 | The brief's prose sentence that allows some lattice side $3\le D\le r/a$, rather than the  | [('library/cmtev-crux-gpt-6.2-astra-check.md', [191])] | ... 3.a L191 The brief's form with a free side: 
+OK   | note 3 | This is weaker than fixing D = r L^k | [('library/cmtei-checkthermalport-opus.md', [36])] | ... `library/cmtei-checkthermalport-opus.md:36` 
+OK   | note 3 | This check did not re-tile that Möbius band square by square. | [('library/cmtev-crux-gpt-6.2-astra-check.md', [55])] | ... 3.b L55 One geometric count not re-checked: 
+OK   | note 3 | This check did not replay that file. | [('library/cmtev-crux-gpt-6.2-astra-check.md', [49])] | ... - 3.c L49 The limit β/(k log L) → 11/(3π²): 
+OK   | note 4 | An upper majorant above budget is no lower bound on the cost | [('library/cmtev-crux-grok-4.7-check.md', [124])] | ...ed step was a failure of one upper estimate (
+OK   | note 4 | Its conclusion is a finite-volume lower bound, in the opposite direction to the desired sm | [('library/cmtev-crux-grok-4.7-check.md', [130])] | ... proves is the wrong direction for the seed: 
+OK   | note 4 | a calibrated small-defect entrance on the required SA cutoffs or October period-by-period  | [('library/cmtev-crux-grok-4.7-check.md', [168]), ('FINISH.md', [2513])] | ...t" (L130).  **First step not proved.** L168: 
+OK   | note 4 | The October existential, the aligned SA seed, and the neutral trace each stay open. | [('library/cmtev-crux-grok-4.7-check.md', [128])] | ...e. the seed.  **Named and left**  - 4.a L128 
+OK  LINE? cited=[] | note 4 | This gives a necessary lower bound on any possible witness side. | [('library/cmtev-crux-grok-4.7-check.md', [128])] | ..., and the neutral trace each stay open." and 
+OK   | note 4 | awaits its own independent check | [('library/cmtev-crux-grok-4.7-check.md', [134])] | .... No use for an upper bound on Φ. - 4.b L134 
+OK   | note 4 | Equality of leading slopes provides no transfer of phases, couplings at a given cutoff, or | [('library/cmtev-crux-grok-4.7-check.md', [128])] | ...pendent check": done in row 2424. - 4.c L128 
+OK  LINE? cited=[] | note 4 | first failing line none | [('FINISH.md', [1121, 2516]), ('library/cmtev-crux-grok-4.7-check-2424.md', [188])] | ...row 2424 checked it line by line and reports 
+OK   | note 5 | The window cannot be applied to a named numerical pair until some explicit upper bound on  | [('library/cmtev-crux-grok-4.7-check-2424.md', [157])] | ...≥ 4C₀ (L91).  **Named and left**  - 5.a L157 
+OK  LINE? cited=[] | note 5 | explicit upper bound | [('library/cmtev-crux-grok-4.7-check-2424.md', [157])] | ...ved." Not done later (words searched: "C_*", 
+OK   | note 5 | The neutral entrance S1c is a different predicate and is not addressed. | [('library/cmtev-crux-grok-4.7-check-2424.md', [171])] | ...which small boxes at huge β fail. - 5.b L171 
+OK  LINE? cited=['163'] | note 5 | whose body was not re-proved here | [('library/cmtev-crux-grok-4.7-check-2424.md', [165])] | ...t. - 5.c L163–165 the coupling law is cited, 
+OK   | note 6 | Supplies **no** unconditional upper bound on $\Phi_{\kappa, 2}(r L^k; \beta_k)$. | [('library/cmtew-crux-carbon.md', [435])] | ...roposes.** For `SeedKappaSA`: nothing. L435: 
+OK   | note 6 | the exact first unpaid step at physical size is **in-law variance cancellation** | [('library/cmtew-crux-carbon.md', [310])] | ...k; \beta_k)$." For the stiffness route: L310 
+OK  LINE? cited=[] | note 6 | or the all-neutral-event crossing bound of row 2252 | [('library/cmtew-crux-carbon.md', [310])] | ...lation**" of the frame-defect mass in (2.4), 
+OK   | note 6 | *Stays open:* typical-pin bounds under the outer Wilson marginal on $\omega$, and in-law v | [('library/cmtew-crux-carbon.md', [456])] | ...see Errors.)  **Named and left**  - 6.a L456 
+OK   | note 6 | Existential 4D O2 remains open | [('library/gap-collapse-frame-check-astra.md', [545]), ('FINISH.md', [1132])] | ...brary/gap-collapse-frame-check-astra.md:545` 
+OK   | note 6 | the typical-field form is open | [('committee-Y/opus/brief-crux-y.txt', [173])] | ...row 2432. The last committee text still says 
+OK   | note 6 | The frame exists only while the non-abelian part of the block-scale field is small, that i | [('library/gap-pinned-cell-gauge-max.md', ['499-500'])] | ...s written; (2) row 1011 says where it lives: 
+OK   | note 6 | A typical-pin version needs, for example, a common good set | [('library/cmteh-checkmixture-astra62.md', [95])] | ... 2254 leaves typical pins outside that kill: 
+OK   | note 6 | $\inf_{\tilde{n}}$ cannot be moved inside $\mathbb{E}_{\boldsymbol{\beta}, \omega}$ withou | [('library/cmtew-crux-carbon.md', [309])] | ...teh-checkmixture-astra62.md:95`). - 6.b L309 
+OK   | note 6 | The multipliers at each time depend only on earlier original layers | [('library/gap-solve17-astra62.md', [329])] | ...w 1177, `library/gap-solve17-astra62.md:329` 
+OK   | note 6 | *Stays open:* cancellation of that bulk defect mass against $-\operatorname{Var}_{\boldsym | [('library/cmtew-crux-carbon.md', [457])] | ...ast c w². So the variant is done. - 6.c L457 
+OK  LINE? cited=[] | note 6 | variance cancellation | [('library/cmtew-crux-carbon.md', [310, 456]), ('library/cmtew-crux-carbon-check.md', [163])] | ...de{n}))$ in (2.4)." Later: not found (words: 
+OK  LINE? cited=[] | note 6 | frame defect | [('library/gap-pinned-cell-gauge-max.md', [478]), ('FINISH.md', [1232, 1288, 1340]), ('library/cmtew-crux-carbon-check.md', [34, 158, 163])] | ...: not found (words: "variance cancellation", 
+OK   | note 6 | *Stays open:* non-deterministic multi-scale vortex free-energy mechanisms for row 1161 `(1 | [('library/cmtew-crux-carbon.md', [458])] | ... has no exit to the seed on file. - 6.d L458 
+OK   | note 6 | The representation relocates the crux; it does not shrink it | [('library/gap-brainstorm-max.md', [106])] | ...moving decimation (Tomboulis), rows 797–801, 
+OK   | note 6 | Theorem 3.3 (PROVED) | [('library/cmtey-crux-fable.md', [224])] | ... row 2482, `library/cmtey-crux-fable.md:224` 
+OK   | note 6 | allow genuinely compensated rotations of several link directions | [('../_astra-thread/research/mass-gap/ym4d-20261215/followup/sources44.md', [23])] | ...l an area in lattice units. Left open there: 
+OK  LINE? cited=[] | note 6 | vortex | [('library/cmtew-crux-carbon.md', [458, 464]), ('library/gap-pinned-cell-gauge-max.md', [397]), ('library/gap-solve17-astra62.md', [162])] | ...no attempt at either in later rounds (words: 
+OK  LINE? cited=[] | note 6 | twist ratio | [('library/cmteh-checkmixture-astra62.md', [142]), ('library/gap-solve17-astra62.md', [108, 412, 424]), ('library/gap-brainstorm-max.md', [94, 331])] | ... at either in later rounds (words: "vortex", 
+OK  LINE? cited=[] | note 6 | compensated rotation | [('../_astra-thread/research/mass-gap/ym4d-20261215/followup/sources44.md', [23])] | ...ater rounds (words: "vortex", "twist ratio", 
+OK  LINE? cited=[] | note 6 | several link directions | [('../_astra-thread/research/mass-gap/ym4d-20261215/followup/sources44.md', [23])] | ...tex", "twist ratio", "compensated rotation", 
+OK   | note 6 | all of (I1) to (I3) stop | [('library/opus56-free-b.md', [1240])] | ...ctive coupling is of order one (L1240 there: 
+OK   | note 6 | need have no relation to | [('library/gap-solve9-astra62.md', [176])] | ...own (4.1), so it cannot see a gap; the sizes 
+OK   | note 6 | One open lattice estimate, (N-phys), suffices in either flux alternative | [('library/gap-neutral-chain-check-astra.md', [142])] | ...f only, and the gap clause does not need it: 
+OK   | note 6 | Reaching the full Clay problem from SA still requires extending beyond the scalar plaquett | [('library/cmtew-crux-carbon.md', [444])] | ... by Φ_κ. A constant, not an idea. - 6.g L444 
+OK   | note 6 | (higher-rank $G$ replaces $n_x \in S^2$ by a local Cartan frame | [('library/cmtew-crux-carbon.md', [425])] | ...hy". Consumer side, not the seed. - 6.h L425 
+OK   | note 6 | controls weak-coupling blocks of side $S \lesssim \sqrt{\beta}$ | [('library/cmtew-crux-carbon.md', [310])] | ...33 L87). So the claim in L310 that Theorem 2 
+OK   | note 6 | $\Phi_{\kappa, 2} \ge 15\log 2 > 1/100$ | [('library/cmtew-crux-carbon.md', [426])] | ...epairable; L184 is false for d=2 only. L426: 
+OK   | note 6 | K3 closing row 2325 C3's open covariant question | [('library/cmtew-crux-carbon.md', [466]), ('FINISH.md', [2540])] | ...L104, L456 and the log row `FINISH.md:2540` (
+OK  LINE? cited=['172'] | note 7 | equivalent over sides to the open passing neutral purity test | [('library/cmtew-crux-carbon-check.md', [178])] | ...t unproved step L172–178: the Pfaffian seed, 
+OK   | note 7 | Rotating the extension with the interior field would change L136. This calculation leaves  | [('library/cmtew-crux-carbon-check.md', [72])] | ...ixed before the integration. It says so: L72 
+OK   | note 7 | The asserted $O(1/\beta)$ expectation requires different frames or a different integration | [('library/cmtew-crux-carbon-check.md', [87])] | ...l bound at any size. The open door it names, 
+OK   | note 7 | It gives no lower bound on the true SU(2) vortex free energy, no upper bound on it of the  | [('library/cmtew-crux-carbon-check.md', [117])] | ...U(2) twist cost. One trial family only: L117 
+OK   | note 7 | **(c) on the SA family**, existentially equivalent to the already open `(PUR-io)` | [('library/cmtew-crux-carbon-check.md', [164])] | ...sses were done (6.d). - Pfaffian seed. L164: 
+OK   | note 7 | A particular extended test with weights bounded below throughout the bulk is a different a | [('library/cmtew-crux-carbon-check.md', [87])] | ... see the first item above and 6.a. - 7.b L87 
+OK   | note 7 | No typical-field or gauge-intrinsic Hessian obligation is closed by it. † | [('library/cmtew-crux-carbon-check.md', [162])] | ... check's own number 2, see above. - 7.c L162 
+OK   | note 7 | For a **(b)** physical reduction one would still need weighted control or variance cancell | [('library/cmtew-crux-carbon-check.md', [163])] | ...sian obligation is closed by it. †" and L163 
+OK   | note 7 | Strictness on the calibrated SU(2) family is unproved. | [('library/cmtew-crux-carbon-check.md', [38])] | ...gap: rows 2241/2254 and 2252/2263. - 7.d L38 
+OK   | note 7 | **at each sufficiently late selected bare coupling**, before changing the cutoff | [('library/cmtew-crux-carbon-check.md', [180])] | ...er seed. - 7.e L180 condition (13) must hold 
+OK   | note 7 | The new Pfaffian-to-Offset implication is a written proof using those declarations. | [('library/cmtew-crux-carbon-check.md', [139])] | ...re changing the cutoff". See 6.e. - 7.f L139 
+OK  LINE? cited=[] | note 7 | SeedKappa | [('FINISH.md', [2540]), ('library/cmtew-crux-carbon.md', [315, 323, 328, 329])] | ...hose declarations." Never formalised (words: 
+OK  LINE? cited=['152'] | note 7 | entranceSetKappa | [('library/cmtew-crux-carbon.md', [322, 323, 337, 352])] | ...ions." Never formalised (words: "SeedKappa", 
+OK   | note 7 | requires additional finite-volume spectral information | [('library/cmtew-crux-carbon-check.md', [152])] | ... a numerical floor for the coexistence twins 
+OK   | note 7 | The selected SA scalar theory still requires a field extension or comparison to reach the  | [('library/cmtew-crux-carbon-check.md', [180])] | ...". Not done; no use for the seed. - 7.h L180 
+OK   | note 8 | Compact U(1) admits the same four-axis argument. | [('library/cmtew-crux-fable-5-2-check.md', [145])] | ...ansfer, axis exchange and centre flips: L145 
+OK   | note 8 | It is equivalent to existence of the SA seed with at most a factor two in physical side. | [('library/cmtew-crux-fable-5-2-check.md', [161])] | ...st step not proved.** L155–161: `OneFoldSA`. 
+OK   | note 8 | That is a gain in constants only | [('library/opus56-free-b.md', [39])] | ...tions of this kind, L33–37, with the verdict 
+OK   | note 8 | **(c) The physical input is equivalent when the physical side may be chosen.** | [('library/cmtew-crux-fable-5-2-check.md', [136])] | ...ductions are right and end at the seed: L136 
+OK   | note 8 | I have no mechanism for it. | [('library/cmtew-crux-fable-5-2.md', [286])] | ...*" The author names no method: row 2431 L286 
+OK  LINE? cited=[] | note 8 | A sufficiently small mean KL implies the full fold bound, and no KL estimate is proved. Ev | [('library/cmtew-crux-fable-5-2-check.md', [141])] | ...opposite slice given two independent slices: 
+OK  LINE? cited=[] | note 8 | mean KL | [('library/cmtew-crux-fable-5-2-check.md', [141])] | ...ess is a stronger demand in general." Later: 
+OK  LINE? cited=['5931', '1427'] | note 8 | The principal obstacle is the sum of conditional informations. | [('ym4d-method-transfer-astra63/transfer.md', [5958])] | ...-astra63/transfer.md:5931-5958`; it stops at 
+OK   | note 8 | Controls on the intermediate purities are open on the physical boxes. | [('library/cmtew-crux-fable-5-2-check.md', [51])] | ... of the seed, or stronger than it. - 8.b L51 
+OK   | note 8 | The idealized scalar iteration would additionally need the required purity ratios at *each | [('library/cmtew-crux-fable-5-2-check.md', [87])] | ...ies are open on the physical boxes." and L87 
+OK   | note 8 | I did not write this theorem. | [('library/cmtew-crux-fable-5-2.md', [236])] | ...part is controlled. Row 2431 L236 says of it 
+OK   | note 8 | lacks uniformity in the other long period | [('library/cmtew-crux-fable-5-2-check.md', [52])] | ...o do. - 8.c L52 the limit z → 1 on thin tori 
+OK  LINE? cited=['673'] | note 8 | the isotropic torus | [('library/cmtew-crux-fable-5-2.md', [238])] | ...al O(4) models) is ARGUED there and stops at 
+OK   | note 8 | A gap bound by itself still lacks the trace multiplicities. This exploratory paragraph sup | [('library/cmtew-crux-fable-5-2-check.md', [87])] | ....d L87 on the coupling derivative of a fold: 
+OK   | note 8 | no route on file reaches it | [('library/gap-direction8-fable.md', [210]), ('FINISH.md', [1738])] | ..." The route is (VIR-down) of rows 1610–1649; 
+OK   | note 8 | The latter leaves multiplicities open: $m_D-1$ equal excited levels of box energy $c$ cont | [('library/cmtew-crux-fable-5-2-check.md', [136])] | ...ry/gap-direction8-fable.md:210`). - 8.e L136 
+OK   | note 8 | it is true for compact U(1) | [('library/gap-l3-direction-fable.md', [291])] | ...elta) of row 720, on file as the blind half: 
+OK   | note 8 | The missing electric condition cannot be discarded. | [('library/cmtew-crux-fable-5-2-check.md', [140])] | ...nt together are the neutral seed. - 8.f L140 
+OK   | note 8 | Neither a particular proof method nor a calibrated value of $r$ follows from the reduction | [('library/cmtew-crux-fable-5-2-check.md', [161])] | ...utral-chain-check-astra.md:142`). - 8.g L161 
+OK   | note 8 | If both crux runs return only restatements of the core or single-style K3s, stop current-m | [('FINISH.md', [2542])] | ...k the lead applied a rule, `FINISH.md:2542`: 
+MISSING LINE? cited=['686'] | note 0 | Review L… | [] | ...200, L385–395, L515–540, L565–580, L686–712. 
+MISSING LINE? cited=[] | note 0 | On the four-cell, bounded curl energy fails for the classical minimiser and for every fixe | [] | ...n is shut by an argument of mine.** It says: 
+OK   | note 0 | Together with the minimum argument this gives classical energy zero at small flux. | [('library/cmtew-crux-carbon-check.md', [25])] | ...ero: `library/cmtew-crux-carbon-check.md:25` 
+OK   | note 0 | The classical example rules out a classical-minimizer allowance, even with a fixed additiv | [('library/cmtew-crux-carbon-check.md', [162])] | ...the curl energy is zero (same file L27; L162 
+MISSING LINE? cited=['72', '72'] | note 0 | Averaged or gauge-rotated extensions are not excluded | [] | ...where the energy is at least b (L26, L72). - 
+OK   | note 0 | FAILS as inferred | [('library/cmtew-crux-carbon-check.md', [34])] | ...4, L178); the claimed K3 for the frame bound 
+OK  LINE? cited=['224'] | note 0 | Rightly stopped | [('../review.md', [575, 576, 577, 578])] | ...the separate thread (item 6.d).  The verdict 
+MISSING LINE? cited=['691'] | note 0 | The all-pin stiffness bound by covariant curl fails: at the classical minimiser the curl e | [] | ...ict "Rightly stopped" stands. Proposed text: 
+MISSING LINE? cited=['691'] | note 0 | Best sufficient constant on file | [] | .../2434): two statements are out of date.**  - 
+MISSING LINE? cited=[] | note 0 | One theorem is named and not written, an order-one threshold for the electric part given n | [] | ...t is checked and explicit for every D ≥ 3. - 
+OK  LINE? cited=['690'] | note 0 | a better constant, not a mechanism | [('../review.md', [694])] | ...d explicit numbers, a constant.  The verdict 
+MISSING LINE? cited=['180'] | note 0 | New crux runs came anyway (rows 2453 to 2486) | [] | ...hecked).  **5. Review L180 (rows 2431–2434): 
+OK   | note 0 | This is trigger (1) of row 2340 | [('FINISH.md', [2545])] | ...7, launched the same day on a new top model: 
+OK   | note 0 | unproved for 4D SU(2); proved only in 2D (C8); false | [('library/cmtey-crux-neon-check.md', [385])] | ...eck says of the related quantities p₁ and h: 
+missing 9

@@ -1,0 +1,18 @@
+kappa := -(4) sum_j c_j R_ij /(s_i P_oi);  claim (2157): kappa = 4
+generic-d conservation                         N=2 dim=  8  P!=0:  8  F(0)!=0:  0  pairwise identity violated:  0  (2157) violated:  0  kappa values: ['4']
+d=4 conservation                               N=2 dim=  8  P!=0:  8  F(0)!=0:  0  pairwise identity violated:  0  (2157) violated:  0  kappa values: ['4']
+generic-d conservation                         N=3 dim= 26  P!=0: 26  F(0)!=0:  0  pairwise identity violated: 14  (2157) violated:  0  kappa values: ['4']
+d=4 conservation                               N=3 dim= 26  P!=0: 26  F(0)!=0:  0  pairwise identity violated: 14  (2157) violated:  0  kappa values: ['4']
+generic-d conservation                         N=4 dim= 55  P!=0: 55  F(0)!=0:  0  pairwise identity violated: 38  (2157) violated:  0  kappa values: ['4']
+d=4 conservation                               N=4 dim= 55  P!=0: 55  F(0)!=0:  0  pairwise identity violated: 38  (2157) violated:  0  kappa values: ['4']
+o in the tower, s_1=s_o, generic d             N=2 dim=  8  P!=0:  8  F(0)!=0:  0  pairwise identity violated:  0  (2157) violated:  0  kappa values: ['4']
+o in the tower, s_1=s_o, d=4                   N=2 dim=  8  P!=0:  8  F(0)!=0:  0  pairwise identity violated:  0  (2157) violated:  0  kappa values: ['4']
+o in the tower, s_1=s_o, generic d             N=3 dim= 26  P!=0: 26  F(0)!=0:  0  pairwise identity violated: 14  (2157) violated:  0  kappa values: ['4']
+o in the tower, s_1=s_o, d=4                   N=3 dim= 26  P!=0: 26  F(0)!=0:  0  pairwise identity violated: 14  (2157) violated:  0  kappa values: ['4']
+o in the tower, s_1=s_o, generic d             N=4 dim= 55  P!=0: 53  F(0)!=0:  0  pairwise identity violated: 38  (2157) violated:  0  kappa values: ['4']
+o in the tower, s_1=s_o, d=4                   N=4 dim= 55  P!=0: 53  F(0)!=0:  0  pairwise identity violated: 38  (2157) violated:  0  kappa values: ['4']
+negative controls:
+all constraints                                N=3 dim= 26  P!=0: 26  F(0)!=0:  0  pairwise identity violated: 13  (2157) violated:  0  kappa values: ['4']
+no crossing on the diagonal                    N=3 dim= 31  P!=0: 31  F(0)!=0:  0  pairwise identity violated: 16  (2157) violated:  6  kappa values: ['-1034/19', '-116', '-139/8', '-28876/551', '-380/121', '-764/19']
+only the zz,zz entry bounded                   N=3 dim= 87  P!=0: 87  F(0)!=0:  0  pairwise identity violated: 79  (2157) violated: 79  kappa values: ['-1028/103', '-104/7', '-13/8', '-1796/37', '-2', '-2212/1807']
+no conservation at k^2=0                       N=3 dim= 43  P!=0: 43  F(0)!=0: 43  pairwise identity violated: 27  (2157) violated: 43  kappa values: ['-1216/21', '-127/7', '-1288/171', '-1874/105', '-19168/353', '-205/84']

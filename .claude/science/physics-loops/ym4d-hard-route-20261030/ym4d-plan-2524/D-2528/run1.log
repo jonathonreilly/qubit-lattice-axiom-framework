@@ -1,0 +1,21 @@
+'Dip2528.restTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dip2528.powers' does not depend on any axioms
+'Dip2528.omittedEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dip2528.sparseDip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dip2528.contourIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dip2528.contourBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dip2528.contourSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dip2528.shellClearance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dip2528.boxBudgets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dip2528.boostCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dip2528.boostDegrees' does not depend on any axioms
+'Dip2528.interpolationNodes' does not depend on any axioms
+'Dip2528.iterationIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dip2528.powerMargin' depends on axioms: [propext, Quot.sound]
+'Dip2528.windowCross' depends on axioms: [propext, Quot.sound]
+'Dip2528.quat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dip2528.wilsonCounts' does not depend on any axioms
+'Dip2528.binaryCleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dip2528.probeMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dip2528.doubling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dip2528.maxwellCross' depends on axioms: [propext, Classical.choice, Quot.sound]

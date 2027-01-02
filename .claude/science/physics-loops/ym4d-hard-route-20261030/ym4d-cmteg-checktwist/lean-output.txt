@@ -1,0 +1,7 @@
+'TwistCheck2228.spatialFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistCheck2228.spatialSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistCheck2228.threeAxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistCheck2228.ceilingConstants' does not depend on any axioms
+'TwistCheck2228.primitiveStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistCheck2228.prefixIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistCheck2228.profileSum' depends on axioms: [propext, Classical.choice, Quot.sound]

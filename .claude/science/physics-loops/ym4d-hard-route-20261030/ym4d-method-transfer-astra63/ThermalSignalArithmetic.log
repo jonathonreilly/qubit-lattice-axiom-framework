@@ -1,0 +1,6 @@
+Free 72%; load 1.65 1.68 1.74
+99f6baa7492f4312a761e035ac1c0945a2174e31cf9665a30eae4be3805f3ce2  ThermalSignalArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.signalPowers' does not depend on any axioms
+'R2456.signalWindow' does not depend on any axioms
+'R2456.signalMove' does not depend on any axioms

@@ -1,0 +1,96 @@
+'Wick2541.count_free' depends on axioms: [propext]
+'Wick2541.free_0_2' depends on axioms: [propext]
+'Wick2541.count_v3v3' depends on axioms: [propext]
+'Wick2541.v3v3_0_8' depends on axioms: [propext]
+'Wick2541.v3v3_8_16' depends on axioms: [propext]
+'Wick2541.v3v3_16_24' depends on axioms: [propext]
+'Wick2541.v3v3_24_32' depends on axioms: [propext]
+'Wick2541.v3v3_32_40' depends on axioms: [propext]
+'Wick2541.v3v3_40_48' depends on axioms: [propext]
+'Wick2541.v3v3_48_56' depends on axioms: [propext]
+'Wick2541.v3v3_56_64' depends on axioms: [propext]
+'Wick2541.v3v3_64_72' depends on axioms: [propext]
+'Wick2541.v3v3_72_80' depends on axioms: [propext]
+'Wick2541.v3v3_80_88' depends on axioms: [propext]
+'Wick2541.v3v3_88_96' depends on axioms: [propext]
+'Wick2541.v3v3_96_104' depends on axioms: [propext]
+'Wick2541.v3v3_104_112' depends on axioms: [propext]
+'Wick2541.v3v3_112_120' depends on axioms: [propext]
+'Wick2541.v3v3_120_128' depends on axioms: [propext]
+'Wick2541.v3v3_128_136' depends on axioms: [propext]
+'Wick2541.v3v3_136_144' depends on axioms: [propext]
+'Wick2541.v3v3_144_152' depends on axioms: [propext]
+'Wick2541.v3v3_152_160' depends on axioms: [propext]
+'Wick2541.v3v3_160_168' depends on axioms: [propext]
+'Wick2541.v3v3_168_176' depends on axioms: [propext]
+'Wick2541.v3v3_176_184' depends on axioms: [propext]
+'Wick2541.v3v3_184_192' depends on axioms: [propext]
+'Wick2541.v3v3_192_200' depends on axioms: [propext]
+'Wick2541.v3v3_200_208' depends on axioms: [propext]
+'Wick2541.v3v3_208_216' depends on axioms: [propext]
+'Wick2541.v3v3_216_224' depends on axioms: [propext]
+'Wick2541.v3v3_224_232' depends on axioms: [propext]
+'Wick2541.v3v3_232_240' depends on axioms: [propext]
+'Wick2541.v3v3_240_248' depends on axioms: [propext]
+'Wick2541.v3v3_248_256' depends on axioms: [propext]
+'Wick2541.v3v3_256_264' depends on axioms: [propext]
+'Wick2541.v3v3_264_272' depends on axioms: [propext]
+'Wick2541.v3v3_272_280' depends on axioms: [propext]
+'Wick2541.v3v3_280_288' depends on axioms: [propext]
+'Wick2541.v3v3_288_296' depends on axioms: [propext]
+'Wick2541.v3v3_296_304' depends on axioms: [propext]
+'Wick2541.v3v3_304_312' depends on axioms: [propext]
+'Wick2541.v3v3_312_320' depends on axioms: [propext]
+'Wick2541.v3v3_320_328' depends on axioms: [propext]
+'Wick2541.v3v3_328_336' depends on axioms: [propext]
+'Wick2541.v3v3_336_344' depends on axioms: [propext]
+'Wick2541.v3v3_344_352' depends on axioms: [propext]
+'Wick2541.v3v3_352_360' depends on axioms: [propext]
+'Wick2541.v3v3_360_368' depends on axioms: [propext]
+'Wick2541.v3v3_368_372' depends on axioms: [propext]
+'Wick2541.count_v4' depends on axioms: [propext]
+'Wick2541.v4_0_8' depends on axioms: [propext]
+'Wick2541.v4_8_16' depends on axioms: [propext]
+'Wick2541.v4_16_24' depends on axioms: [propext]
+'Wick2541.count_gh' depends on axioms: [propext]
+'Wick2541.gh_0_8' depends on axioms: [propext]
+'Wick2541.gh_8_10' depends on axioms: [propext]
+'Wick2541.count_t1a' depends on axioms: [propext]
+'Wick2541.t1a_0_8' depends on axioms: [propext]
+'Wick2541.t1a_8_16' depends on axioms: [propext]
+'Wick2541.t1a_16_24' depends on axioms: [propext]
+'Wick2541.t1a_24_32' depends on axioms: [propext]
+'Wick2541.t1a_32_36' depends on axioms: [propext]
+'Wick2541.count_t1b' depends on axioms: [propext]
+'Wick2541.t1b_0_8' depends on axioms: [propext]
+'Wick2541.t1b_8_16' depends on axioms: [propext]
+'Wick2541.t1b_16_24' depends on axioms: [propext]
+'Wick2541.t1b_24_32' depends on axioms: [propext]
+'Wick2541.t1b_32_36' depends on axioms: [propext]
+'Wick2541.count_t1t1' depends on axioms: [propext]
+'Wick2541.t1t1_0_6' depends on axioms: [propext]
+'Wick2541.assemble1' depends on axioms: [propext]
+Wick2541.lean:1790:0: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'Wick2541.assemble2' does not depend on any axioms
+      152.36 real       150.49 user         1.88 sys
+          2268987392  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              181023  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+               11280  involuntary context switches
+       1971388272559  instructions retired
+        655827757714  cycles elapsed
+          1868571648  peak memory footprint

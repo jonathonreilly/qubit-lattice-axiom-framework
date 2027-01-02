@@ -1,0 +1,11 @@
+target 0 block 1 len 8 rank 8
+target 0 block 2 len 12 rank 11
+null [('E020', 0.936), ('E130', 0.351)]
+target 1 block 1 len 14 rank 14
+target 1 block 2 len 10 rank 10
+target 3 block 1 len 12 rank 12
+target 3 block 2 len 8 rank 8
+target 22 block 1 len 40 rank 40
+target 22 block 2 len 41 rank 41
+target 42 block 1 len 44 rank 44
+target 42 block 2 len 37 rank 37

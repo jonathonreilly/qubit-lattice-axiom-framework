@@ -1,0 +1,102 @@
+id	file	disposition	test or missing input
+1	active-slope-bands.md	pressure	Needs calibrated pressure, cutoff or two-sided recursion estimates. See §11.
+2	adjoint-comparison.md	local	Local response, twist or commutator estimate missing a transfer comparison.
+3	analytic-secants.md	slit	Needs a bounded analytic continuation with enough gain. See §11.
+4	birth-rank.md	other	Requires another representation, observable or ensemble. No direct path to the seed identified.
+5	block-axis-subtraction.md	transport	Needs a uniform conditional, dissipative or sensitivity estimate on the interacting path.
+6	block-logdet.md	local	Local response, twist or commutator estimate missing a transfer comparison.
+7	capped-intersections.md	transport	Needs a uniform conditional, dissipative or sensitivity estimate on the interacting path.
+8	casimir-split.md	tails	Needs coefficient, tail, spectral count or truncation estimates at physical size.
+9	character-colength.md	other	Requires another representation, observable or ensemble. No direct path to the seed identified.
+10	chronological-witness.md	transport	Needs a uniform conditional, dissipative or sensitivity estimate on the interacting path.
+11	circle-cycle.md	local	Local response, twist or commutator estimate missing a transfer comparison.
+12	collar-moments.md	tails	Needs coefficient, tail, spectral count or truncation estimates at physical size.
+13	common-strip.md	slit	Needs a bounded analytic continuation with enough gain. See §11.
+14	complementary-delays.md	pressure	Needs calibrated pressure, cutoff or two-sided recursion estimates. See §11.
+15	conditional-plateau.md	labels	Needs recoverability from finite labels, label mixing or a uniform conditional error bound.
+16	covariance-odds.md	transport	Needs a uniform conditional, dissipative or sensitivity estimate on the interacting path.
+17	covariance-scales.md	tails	Needs coefficient, tail, spectral count or truncation estimates at physical size.
+18	covariance-square.md	local	Local response, twist or commutator estimate missing a transfer comparison.
+19	cover-comparison.md	pressure	Needs calibrated pressure, cutoff or two-sided recursion estimates. See §11.
+20	cross-extension.md	slit	Needs a bounded analytic continuation with enough gain. See §11.
+21	crossed-singlet.md	local	Local response, twist or commutator estimate missing a transfer comparison.
+22	cumulant-registers.md	tails	Needs coefficient, tail, spectral count or truncation estimates at physical size.
+23	cutoff-difference.md	pressure	Needs calibrated pressure, cutoff or two-sided recursion estimates. See §11.
+24	cycle-potential.md	transport	Needs a uniform conditional, dissipative or sensitivity estimate on the interacting path.
+25	density-retracing.md	transport	Needs a uniform conditional, dissipative or sensitivity estimate on the interacting path.
+26	direction-stops.md	transport	Needs a uniform conditional, dissipative or sensitivity estimate on the interacting path.
+27	endpoint-parity.md	local	Local response, twist or commutator estimate missing a transfer comparison.
+28	endpoint-tail.md	tails	Needs coefficient, tail, spectral count or truncation estimates at physical size.
+29	entropy-joining.md	labels	Needs recoverability from finite labels, label mixing or a uniform conditional error bound.
+30	entropy-refinement.md	labels	Needs recoverability from finite labels, label mixing or a uniform conditional error bound.
+31	exclusive-splits.md	transport	Needs a uniform conditional, dissipative or sensitivity estimate on the interacting path.
+32	exterior-witness-packing.md	transport	Needs a uniform conditional, dissipative or sensitivity estimate on the interacting path.
+33	extreme-inversion-blocks.md	other	Requires another representation, observable or ensemble. No direct path to the seed identified.
+34	fiber-repair.md	repaired	Prompted the small-correction and menu test in §10.2.
+35	form-maximum.md	other	Requires another representation, observable or ensemble. No direct path to the seed identified.
+36	gap-charging.md	transport	Needs a uniform conditional, dissipative or sensitivity estimate on the interacting path.
+37	kernel-entropy.md	labels	Needs recoverability from finite labels, label mixing or a uniform conditional error bound.
+38	lobatto-noise.md	tails	Needs coefficient, tail, spectral count or truncation estimates at physical size.
+39	matched-slopes-openai-b33.md	pressure	Needs calibrated pressure, cutoff or two-sided recursion estimates. See §11.
+40	matching-insertions.md	other	Requires another representation, observable or ensemble. No direct path to the seed identified.
+41	mode-termination.md	other	Requires another representation, observable or ensemble. No direct path to the seed identified.
+42	moment-amplification.md	tails	Needs coefficient, tail, spectral count or truncation estimates at physical size.
+43	moving-mass.md	other	Requires another representation, observable or ensemble. No direct path to the seed identified.
+44	multiplicity-cutoff.md	tails	Needs coefficient, tail, spectral count or truncation estimates at physical size.
+45	nef-subtraction.md	other	Requires another representation, observable or ensemble. No direct path to the seed identified.
+46	nested-cut.md	tails	Needs coefficient, tail, spectral count or truncation estimates at physical size.
+47	observation-rank.md	tails	Needs coefficient, tail, spectral count or truncation estimates at physical size.
+48	one-sided-overlap.md	local	Local response, twist or commutator estimate missing a transfer comparison.
+49	optimizer-drift.md	transport	Needs a uniform conditional, dissipative or sensitivity estimate on the interacting path.
+50	outer-work.md	local	Local response, twist or commutator estimate missing a transfer comparison.
+51	overlap-table-openai-b33.md	labels	Needs recoverability from finite labels, label mixing or a uniform conditional error bound.
+52	parent-thinning.md	transport	Needs a uniform conditional, dissipative or sensitivity estimate on the interacting path.
+53	port-closure.md	other	Requires another representation, observable or ensemble. No direct path to the seed identified.
+54	posterior-deficit.md	labels	Needs recoverability from finite labels, label mixing or a uniform conditional error bound.
+55	prefix-flux.md	transport	Needs a uniform conditional, dissipative or sensitivity estimate on the interacting path.
+56	pressure-trials.md	pressure	Needs calibrated pressure, cutoff or two-sided recursion estimates. See §11.
+57	profile-chords.md	pressure	Needs calibrated pressure, cutoff or two-sided recursion estimates. See §11.
+58	projective-packing.md	repaired	Prompted the small-correction and menu test in §10.2.
+59	quantile-contact.md	pressure	Needs calibrated pressure, cutoff or two-sided recursion estimates. See §11.
+60	radial-annuli.md	labels	Needs recoverability from finite labels, label mixing or a uniform conditional error bound.
+61	range-weighted-kac.md	pressure	Needs calibrated pressure, cutoff or two-sided recursion estimates. See §11.
+62	rank-default.md	labels	Needs recoverability from finite labels, label mixing or a uniform conditional error bound.
+63	rank-witness.md	tails	Needs coefficient, tail, spectral count or truncation estimates at physical size.
+64	rare-increments.md	other	Requires another representation, observable or ensemble. No direct path to the seed identified.
+65	relative-block-truncation.md	tails	Needs coefficient, tail, spectral count or truncation estimates at physical size.
+66	repeat-correction.md	tails	Needs coefficient, tail, spectral count or truncation estimates at physical size.
+67	repeated-spectral-tests.md	tails	Needs coefficient, tail, spectral count or truncation estimates at physical size.
+68	replica-loss.md	labels	Needs recoverability from finite labels, label mixing or a uniform conditional error bound.
+69	response-invariant.md	pressure	Needs calibrated pressure, cutoff or two-sided recursion estimates. See §11.
+70	same-set-capacity.md	other	Requires another representation, observable or ensemble. No direct path to the seed identified.
+71	seed-charging.md	transport	Needs a uniform conditional, dissipative or sensitivity estimate on the interacting path.
+72	shell-entropy.md	transport	Needs a uniform conditional, dissipative or sensitivity estimate on the interacting path.
+73	signed-lift.md	other	Requires another representation, observable or ensemble. No direct path to the seed identified.
+74	simplex-gram-lift.md	other	Requires another representation, observable or ensemble. No direct path to the seed identified.
+75	singleton-witnesses.md	transport	Needs a uniform conditional, dissipative or sensitivity estimate on the interacting path.
+76	skew-flux.md	local	Local response, twist or commutator estimate missing a transfer comparison.
+77	slit-transfer.md	slit	Needs a bounded analytic continuation with enough gain. See §11.
+78	spectral-clock.md	tails	Needs coefficient, tail, spectral count or truncation estimates at physical size.
+79	star-semigroup.md	tails	Needs coefficient, tail, spectral count or truncation estimates at physical size.
+80	subcolumn-sampling.md	local	Local response, twist or commutator estimate missing a transfer comparison.
+81	swap-recursion.md	transport	Needs a uniform conditional, dissipative or sensitivity estimate on the interacting path.
+82	switching-energy.md	transport	Needs a uniform conditional, dissipative or sensitivity estimate on the interacting path.
+83	tagged-errors.md	labels	Needs recoverability from finite labels, label mixing or a uniform conditional error bound.
+84	tangent-shear.md	other	Requires another representation, observable or ensemble. No direct path to the seed identified.
+85	tensor-remainder.md	tails	Needs coefficient, tail, spectral count or truncation estimates at physical size.
+86	tent-pairs.md	labels	Needs recoverability from finite labels, label mixing or a uniform conditional error bound.
+87	threshold-drift.md	pressure	Needs calibrated pressure, cutoff or two-sided recursion estimates. See §11.
+88	tilted-tails.md	tails	Needs coefficient, tail, spectral count or truncation estimates at physical size.
+89	tower-ghost.md	other	Requires another representation, observable or ensemble. No direct path to the seed identified.
+90	transmission-tilt.md	transport	Needs a uniform conditional, dissipative or sensitivity estimate on the interacting path.
+91	transport-slack.md	transport	Needs a uniform conditional, dissipative or sensitivity estimate on the interacting path.
+92	two-band-probes-openai-b33.md	local	Local response, twist or commutator estimate missing a transfer comparison.
+93	two-direction-descent.md	transport	Needs a uniform conditional, dissipative or sensitivity estimate on the interacting path.
+94	two-end-matching.md	pressure	Needs calibrated pressure, cutoff or two-sided recursion estimates. See §11.
+95	two-ended-centering.md	labels	Needs recoverability from finite labels, label mixing or a uniform conditional error bound.
+96	two-restorations.md	labels	Needs recoverability from finite labels, label mixing or a uniform conditional error bound.
+97	vanishing-variations.md	transport	Needs a uniform conditional, dissipative or sensitivity estimate on the interacting path.
+98	ward-commutator.md	local	Local response, twist or commutator estimate missing a transfer comparison.
+99	weighted-thinning.md	repaired	Prompted the small-correction and menu test in §10.2.
+100	window-covariance-repair.md	labels	Needs recoverability from finite labels, label mixing or a uniform conditional error bound.
+101	zero-transfer.md	pressure	Needs calibrated pressure, cutoff or two-sided recursion estimates. See §11.

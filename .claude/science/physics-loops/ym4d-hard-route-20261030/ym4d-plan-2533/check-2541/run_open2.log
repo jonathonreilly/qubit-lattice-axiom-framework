@@ -1,0 +1,20 @@
+stats {'matchings': 206, 'colour': 'DGCA', 'terms': 5448}
+vertex pole X^0: 92 monomials
+vertex pole X^1: 8 monomials
+vertex pole X^2: 0 monomials
+tree vertex = (-1) * S1
+structures: monomials on shell [8, 32, 4, 16]
+X^0: monomials 92, on shell 60; in span of S1..S4 on shell: True (rank 4), coefficients c1..c4 = ['-2', '7/6', '-1/12', '-2'] ; off shell in span: False
+X^1: monomials 8, on shell 8; in span of S1..S4 on shell: True (rank 4), coefficients c1..c4 = ['-1/2', '0', '0', '0'] ; off shell in span: True
+X^2: monomials 0, on shell 0; in span of S1..S4 on shell: True (rank 4), coefficients c1..c4 = ['0', '0', '0', '0'] ; off shell in span: True
+
+units a/eps, a = g^2 C_A/(16 pi^2); X = 1 - xi; pole of the 1PI vertex relative to the tree vertex S1
+vS(D) = c1 + (D-2) c2 + c4  [traceless delta_bd contraction]
+   X^0: value at D=4: -5/3 ; slope dv/dD at 4: 7/6 ; plus leg 5/3 -> total at D=4: 0
+   X^1: value at D=4: -1/2 ; slope dv/dD at 4: 0 ; plus leg 1/2 -> total at D=4: 0
+   X^2: value at D=4: 0 ; slope dv/dD at 4: 0 ; plus leg 0 -> total at D=4: 0
+vP(D) = c1 + 2(D-1) c2 + D(D-1) c3 + c4  [full contraction]
+   X^0: value at D=4: 2 ; slope dv/dD at 4: 5/3 ; plus leg 5/3 -> total at D=4: 11/3
+   X^1: value at D=4: -1/2 ; slope dv/dD at 4: 0 ; plus leg 1/2 -> total at D=4: 0
+   X^2: value at D=4: 0 ; slope dv/dD at 4: 0 ; plus leg 0 -> total at D=4: 0
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 nice -n 10 python3 open2.py  1.39s user 0.02s system 99% cpu 1.413 total

@@ -1,0 +1,1 @@
+./run_mix.sh > mix.txt  593.12s user 3.43s system 99% cpu 10:00.74 total

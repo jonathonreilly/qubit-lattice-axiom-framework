@@ -1,0 +1,18 @@
+walk classes mod 2Z^4: 3328 ; through complementary rep 1376 ; through selected rep 798
+root complementary type 0
+ total  6 blocks 12  sum(g=1) 48.000000  sum(g) 48.000000000  by number of walks: 1:48.000000
+ total  8 blocks 8  sum(g=1) 40.000000  sum(g) 8.835203350  by number of walks: 1:1.767041 2:7.068163
+ total 12 blocks 548  sum(g=1) 7776.000000  sum(g) 3779.136909507  by number of walks: 2:3779.136910
+ total 14 blocks 1152  sum(g=1) 18432.000000  sum(g) 6434.424832359  by number of walks: 2:6434.424832
+ total 16 blocks 4688  sum(g=1) 69568.000000  sum(g) 14613.682164199  by number of walks: 2:14510.613055 3:103.069109
+ total 18 blocks 9760  sum(g=1) 624640.000000  sum(g) 153476.548527181  by number of walks: 3:153476.548527
+ total 20 blocks 68106  sum(g=1) 4366080.000000  sum(g) 933701.586876568  by number of walks: 3:933668.417425 4:33.169452
+root selected type 0
+ total  6 blocks 12  sum(g=1) 48.000000  sum(g) 48.000000000  by number of walks: 1:48.000000
+ total  8 blocks 4  sum(g=1) 20.000000  sum(g) 4.417601675  by number of walks: 1:0.883520 2:3.534081
+ total 12 blocks 424  sum(g=1) 6208.000000  sum(g) 3417.729251497  by number of walks: 2:3417.729251
+ total 14 blocks 936  sum(g=1) 14976.000000  sum(g) 5577.212152452  by number of walks: 2:5577.212152
+ total 16 blocks 3383  sum(g=1) 50464.000000  sum(g) 11955.997498612  by number of walks: 2:11908.797626 3:47.199872
+ total 18 blocks 7216  sum(g=1) 461824.000000  sum(g) 135515.144911098  by number of walks: 3:135515.144911
+ total 20 blocks 53628  sum(g=1) 3435264.000000  sum(g) 832887.384237660  by number of walks: 3:832873.418153 4:13.966085
+./blocks 8 20 1  12.14s user 0.02s system 99% cpu 12.166 total

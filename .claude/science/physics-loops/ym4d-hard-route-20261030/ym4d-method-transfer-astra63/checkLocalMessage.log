@@ -1,0 +1,10 @@
+Starting LocalMessage
+Free 65%; load 2.81 2.60 2.60
+3270e542921baa95f14abd3a72b531027f3b6be56f35025c7a56923fbaddf5de  LocalMessage.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.LocalMessage.times' does not depend on any axioms
+'R2456.LocalMessage.box' does not depend on any axioms
+'R2456.LocalMessage.scales' does not depend on any axioms
+'R2456.LocalMessage.ranks' depends on axioms: [propext, Quot.sound]
+'R2456.LocalMessage.logs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished LocalMessage

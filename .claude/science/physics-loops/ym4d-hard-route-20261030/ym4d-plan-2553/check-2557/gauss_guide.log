@@ -1,0 +1,26 @@
+separation gives P_E P_F = P_(E u F)         checks   176  failures 0  largest lhs/rhs 0.000000  control violated 23 times
+(34) slice bound, 2D rectangles              checks   240  failures 0  largest lhs/rhs 0.009839  control violated 0 times
+(35) 0 <= Gamma <= C_1 sum_i G_i, 2D         checks   144  failures 0  largest lhs/rhs 0.062498  control violated 38 times
+(37) both lines, 2D, k=3                     checks    84  failures 0  largest lhs/rhs 0.297100  control violated 0 times
+(38) face and slab bounds, 2D                checks   247  failures 0  largest lhs/rhs 0.123681  control violated -1 times
+(43) p=2: tree sum of G_i <= V_root, 2D      checks   144  failures 0  largest lhs/rhs 0.050972  control violated 28 times
+
+SUMMARY seed 2557 mass 0.6 rep 6 : total failures 0
+
+separation gives P_E P_F = P_(E u F)         checks   163  failures 0  largest lhs/rhs 0.000000  control violated 25 times
+(34) slice bound, 2D rectangles              checks   240  failures 0  largest lhs/rhs 0.065539  control violated 8 times
+(35) 0 <= Gamma <= C_1 sum_i G_i, 2D         checks   144  failures 0  largest lhs/rhs 0.062452  control violated 41 times
+(37) both lines, 2D, k=3                     checks    84  failures 0  largest lhs/rhs 0.834167  control violated 0 times
+(38) face and slab bounds, 2D                checks   241  failures 0  largest lhs/rhs 0.035518  control violated -1 times
+(43) p=2: tree sum of G_i <= V_root, 2D      checks   144  failures 0  largest lhs/rhs 0.035283  control violated 9 times
+
+SUMMARY seed 11 mass 0.05 rep 6 : total failures 0
+
+separation gives P_E P_F = P_(E u F)         checks   152  failures 0  largest lhs/rhs 0.000000  control violated 17 times
+(34) slice bound, 2D rectangles              checks   240  failures 0  largest lhs/rhs 0.423726  control violated 8 times
+(35) 0 <= Gamma <= C_1 sum_i G_i, 2D         checks   144  failures 5  largest lhs/rhs 0.062043  control violated 28 times
+(37) both lines, 2D, k=3                     checks    84  failures 0  largest lhs/rhs 0.841076  control violated 0 times
+(38) face and slab bounds, 2D                checks   252  failures 0  largest lhs/rhs 0.033168  control violated -1 times
+(43) p=2: tree sum of G_i <= V_root, 2D      checks   144  failures 0  largest lhs/rhs 0.010471  control violated 0 times
+
+SUMMARY seed 12 mass 0.005 rep 6 : total failures 5

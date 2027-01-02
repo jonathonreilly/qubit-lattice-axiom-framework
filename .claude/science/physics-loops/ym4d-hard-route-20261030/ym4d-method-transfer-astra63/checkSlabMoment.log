@@ -1,0 +1,9 @@
+Starting SlabMoment
+Free 63%; load 2.35 2.56 2.57
+e0a0cb640520309741ef0f5d7ce6c8a5aefb21593997a705af5eec4178711be1  SlabMoment.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.SlabMoment.sums' does not depend on any axioms
+'R2456.SlabMoment.projected' does not depend on any axioms
+'R2456.SlabMoment.triple' depends on axioms: [propext, Quot.sound]
+'R2456.SlabMoment.balance' does not depend on any axioms
+Finished SlabMoment

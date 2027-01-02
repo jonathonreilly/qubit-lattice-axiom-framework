@@ -1,0 +1,8 @@
+Free 71%; load 1.52 1.73 1.70
+c067e8bf092d05e467f87ed96236a5f4a7acaca0b700b1fac969e3a5bcf5e94f  SpinCalibrationArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.spinScaleStep' does not depend on any axioms
+'R2456.spinRelative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.spinCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.spinSums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.spinTraceSplit' depends on axioms: [propext, Quot.sound]

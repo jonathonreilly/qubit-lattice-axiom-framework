@@ -1,0 +1,5 @@
+Free 72%; load 1.86 1.84 1.73
+1c5554d8f5a5cb60236dd5b3599b157df72e7980ba391260b940d158637ce19b  EntropyArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.entropyWeights' does not depend on any axioms
+'R2456.entropyBands' does not depend on any axioms

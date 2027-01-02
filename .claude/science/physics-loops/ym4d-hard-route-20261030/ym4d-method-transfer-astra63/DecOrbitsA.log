@@ -1,0 +1,5 @@
+Free 80%; load 1.81 1.78 1.74
+eea6a895335c1db08d782e2b7ebf79deccb42c5bb21096b714a0162baeadc718  DecOrbitsA.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.DecOrbitsA.geom' depends on axioms: [propext]
+'R2456.DecOrbitsA.upper' depends on axioms: [propext, Classical.choice, Quot.sound]

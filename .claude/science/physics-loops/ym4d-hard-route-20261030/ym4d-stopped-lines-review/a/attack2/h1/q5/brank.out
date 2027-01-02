@@ -1,0 +1,6 @@
+torus 4, box side 4: sites 256 rank 160 relations 96  rank/h = 0.62500 (12/13 = 0.92308)
+torus 6, box side 6: sites 1296 rank 960 relations 336  rank/h = 0.74074 (12/13 = 0.92308)
+torus 8, box side 8: sites 4096 rank 3264 relations 832  rank/h = 0.79688 (12/13 = 0.92308)
+torus 8, box side 5: sites 625 rank 625 relations 0  rank/h = 1.00000 (12/13 = 0.92308)
+torus 8, box side 6: sites 1296 rank 1296 relations 0  rank/h = 1.00000 (12/13 = 0.92308)
+( ./q5/brank 4; ./q5/brank 6; ./q5/brank 8; ./q5/brank 8 5; ./q5/brank 8 6; )  0.00s user 0.00s system 1% cpu 0.323 total

@@ -1,0 +1,4 @@
+k = 4 adjacent: 419 end arcs, per-arc (N, Zeq, H) multisets of brute.py and pairs.c agree; Zeq total 689
+k = 4 parallel: 411 end arcs, per-arc (N, Zeq, H) multisets of brute.py and pairs.c agree; Zeq total 689
+k = 5 adjacent: 1167 end arcs, per-arc (N, Zeq, H) multisets of brute.py and pairs.c agree; Zeq total 3773
+k = 5 parallel: 1123 end arcs, per-arc (N, Zeq, H) multisets of brute.py and pairs.c agree; Zeq total 3781

@@ -1,0 +1,29 @@
+~/ym4d-lead/opus-laptop/words/check-2710/guide.py:131: RuntimeWarning: overflow encountered in power
+  S=np.cumsum(R**(2*np.arange(2000.0))*el)
+== A. periodic chain, exact sums: (5),(6),(14),(19),(28), log-convexity, Prop A
+ eigenvalues [1.0000e+00 4.0206e-01 9.6390e-02 1.6240e-02 1.6800e-03 7.0000e-05]
+ (5) max error 4.3e-19   (6) max error 1.4e-16
+ log-convex N: True  ratios [0.1398 0.1604 0.1616 0.1623 0.187  1.     5.3477 6.1608 6.1882]
+ (14) v_0=N_0 0.0e+00, v_i-v_{i+1}=l_i 4.3e-19, v_i<=N_i True
+ remote-wall floor E|E(F|X_h)|^2 = 5.173e-12 <= N_j for all j<h-2: True
+ (19) identity error 2.6e-18
+ (28) violations in 1200 random scores: 0
+ Prop A: v_i^(1/2i) at i=5,10,20: [np.float64(0.2249), np.float64(0.3007), np.float64(0.3477)]  lambda1/lambda0 = 0.4021
+== B. rotor chain, one angle per slice: (26),(27),(30)
+ (26) lhs 0.4886368378 rhs 0.4886368378   mean of Z 1.0e-16
+ (27) lhs 27.4615835747 rhs 27.4615835747
+ (30) price 0.9917149591 vs 0.9917149591 ; saving 0.9568016651 vs 0.9568016651
+== C. the constant c_0 of (31): inf (1+a)^2 min(axial, transverse variance) on S^3
+ c_0 = 0.2500 at a = 0.00 ; Haar value 1/4
+== D. free photon, F = F_12(0,t0)-F_12(0,t0+1), t0=1, d=1
+ h=  8  v_i/N_i(infinite volume), i=0..5: [1.00012 1.00208 1.01077 1.03774 1.11822 1.34074]
+ h= 16  v_i/N_i(infinite volume), i=0..5: [1.      1.00003 1.00015 1.00043 1.00066 1.00018]
+ h= 32  v_i/N_i(infinite volume), i=0..5: [1.      1.      1.      1.00001 1.00003 1.00007]
+ h= 64  v_i/N_i(infinite volume), i=0..5: [1. 1. 1. 1. 1. 1.]
+ i^7 l_i * pi^2/(20*6*2^-6) at i=10,100,1000: [0.286, 0.8709, 0.9861]
+ R=1.01 partial sums/N_0 at k=10,100,1000,2000: ['1', '1', '1', '1']  first k with sum>2N_0: None
+ R=1.05 partial sums/N_0 at k=10,100,1000,2000: ['1', '1', '1.12e+24', '2.02e+64']  first k with sum>2N_0: 357
+ R=1.20 partial sums/N_0 at k=10,100,1000,2000: ['1.02', '7.87e+03', '2.38e+139', 'inf']  first k with sum>2N_0: 67
+        0.67 real         0.43 user         0.05 sys
+           168656896  maximum resident set size
+           154321400  peak memory footprint

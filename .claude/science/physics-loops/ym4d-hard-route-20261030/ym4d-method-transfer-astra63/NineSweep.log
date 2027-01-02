@@ -1,0 +1,5 @@
+Free 67%; load 1.47 1.62 1.63
+d74f4d216cafd4d6279237109391bb478d676ff3952faf3a816104f25feadd01  NineSweep.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.NineSweep.sums' depends on axioms: [propext]
+'R2456.NineSweep.safe' does not depend on any axioms

@@ -1,0 +1,107 @@
+Probe: the finite-volume entrance to the SU(2) mass gap, by any mechanism that tells Wilson apart from its twins
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap. This
+probe attacks the one inequality on which the team's chain to the gap now rests. Solve it. You choose
+the method.
+
+What exists. Two constructions of continuum limits are public; neither proves a gap. The team has a Lean
+chain that turns one finite-volume lattice inequality, the entrance below, into a mass gap and a unique
+vacuum for the scalar sector of the Sussman-Alpoge release (LANE/ym4d-term/GapChain/CubicSeed.lean
+L169-219). At strong bare coupling the team has a full Kotecky-Preiss expansion of the Wilson measure
+(|beta| <= 0.8160 on every rectangular 4D torus with all periods even and >= 26; FINISH.md L72). The
+entrance is needed at the calibrated couplings, which grow like K log L. Between the two lies the range
+where the effective coupling is of order one. Every route the team has tried has stopped there.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/. Unless
+this brief says otherwise, no second model has checked a result cited here. Check what you use against
+the primary file. Before you derive anything, grep the record for your idea (LANE/FINISH.md,
+LANE/library/, LANE/library/prior/): if it is there, start from what is there.
+
+THE INEQUALITY (row 2080, library/gap-phi-engine-astra62.md item (1); checked by Claude Opus in row
+2206, library/cmte-contraction-opus.md: HOLDS for beta >= 0, integer sides D >= 3, full untwisted Z only)
+
+Wilson weight prod_p exp(beta (tr U_p / 2 - 1)), normalized Haar measure. Z(D^4) is the full untwisted
+periodic partition function on the torus of side D. Phi_2(D) = 16 log Z(D^4) - log Z((2D)^4).
+Calibration: a_K = L^-K with L >= 13 odd; beta_K = betaAt L M K g0, the release's calibrated coupling,
+with beta_K / (K log L) -> g1 = 11/(3 pi^2) (LANE/lean/gapchain/GapChain/PurIo.lean).
+
+    ENTRANCE.  For one fixed physical side r and infinitely many j on the release's witness sequence
+    (chosen first), Phi_2(r L^{K_j}) <= 1/100 at beta = beta_{K_j}.
+
+The minimum deliverable of a round (FINISH rule 13 (a)) is one named inequality on the way to the
+entrance, proved on a stated range, with its role in the chain stated; or a counterexample model.
+
+WHAT ANY PROOF MUST DO (checked or proved results; a proof that ignores one of these is wrong)
+
+M1. Tell Wilson from its twins. One-plaquette SU(2) weights exist that agree with Wilson on any finite
+    set of local tests, are reflection positive, and have first-order coexistence at the relevant
+    coupling, so they fail the entrance: row 1953 (library/gap-wpar-astra62.md; checked by row 1958),
+    w_R(x) = e^{-b(1-x)} + e^t e^{-Rb(1-x)}, R >= 2^512; row 1948 (library/gap-select-astra62.md
+    section 3; checked by row 1952), a positive-type family that matches any finite set of Wilson log
+    modes. Any mechanism must name the step that fails for each twin.
+M2. Stiffness alone does not exit (row 2241, library/cmteg-exit-opus.md; unchecked, a check runs in
+    parallel): small one-wall stiffness, even uniformly over coupling profiles, holds for the row-1953
+    twin. Any property that passes to plaquette-level mixtures of Wilson profiles cannot imply the
+    entrance. A neutral, mixture-detecting quantity must enter.
+M3. Neutral spectators (row 2076 item 2, checked): tensoring with a massless neutral spectator keeps
+    every wall response and raises the periodic defect. Wall-response data alone cannot be universal.
+M4. Flux sectors (row 2239 Example B, library/cmteg-thermal-opus.md L264-290; unchecked): a neutral gap
+    and every neutral seed do not control electric flux. The charged input is separate.
+M5. Local junctions save nothing (row 2229, checked: local no-saving results; a capped product
+    counterexample at beta = 2). The first unproved physical step there is a full Wilson exterior
+    estimate uniform in transverse geometry and strong enough to beat the count.
+M6. Row 2194 (checked by row 2197) gives a full rooted Kotecky-Preiss expansion for single-scale SU(2)
+    Wilson densities with signed heads and bounded gauge-invariant perturbations. It is a strong-side
+    tool. Do not spend this run extending a Kotecky-Preiss range.
+M7. Twist estimates (row 2218, checked by row 2228): fixing the cut alone does not give exactness;
+    comparisons of flat and rough pins remain open.
+M8. The infrared target of row 2202, checked by row 2231: the first unproved input is the seed at the
+    target couplings; uniform all-field thermal errors in the mesh-first limit are still required.
+M9. Schwinger-Dyson identities alone are not selective (row 2234; unchecked): they are homogeneous
+    between two periods and compact U(1) shares their linear structure. Positivity alone gives no gap
+    (U(1) has termwise character positivity and a massless phase).
+
+Not progress (FINISH rule 13 (d)): a new equivalent form of the entrance, a new name for the
+low-energy neutral term, or a catalogue of gaps. Four recent attacks on the neutral term ended at
+restatements (rows 2234, 2236, 2237, 2238); do not add a fifth.
+
+THE TASK
+
+1. GUIDE first (criteria fixed in writing before any run). Choose your mechanism. Before any proof,
+   test it on the twins of M1 and on four-dimensional U(1), exactly where possible. Say which way each
+   estimator bounds the quantity; a Monte Carlo value bounds nothing.
+2. Prove one named inequality on the way to the entrance at order-one coupling, with its role in the
+   chain, or prove the entrance. Or exhibit a model that satisfies every hypothesis your mechanism uses
+   and fails the entrance.
+3. If neither, state the first unproved step exactly and say why it is not a restatement of the
+   entrance.
+4. Spend at most about 20 percent of the run on obstructions, unless an obstruction is your result.
+
+TESTS (fixed now)
+
+T1. Twins of row 1953 and row 1948: your mechanism fails for each at a named step.
+T2. Four-dimensional compact U(1): your argument fails at weak coupling at a named step.
+T3. Five-dimensional SU(2) at weak coupling (heuristic): name the step that must fail.
+T4. Strong coupling (KP range): your argument holds there, or say why it need not.
+T5. Neutral spectator product (M3): your class excludes it, or your hypothesis does.
+
+Kill rule. A model meeting every hypothesis of your mechanism and failing the entrance is a K1 result
+for that mechanism and a full deliverable. If this round and one more end without the minimum
+deliverable, the line ends (FINISH rule 13 (c)).
+
+DELIVERABLE
+
+A note with: the mechanism and why it is selective; the GUIDE and its fixed criteria; T1-T5; the
+inequality proved, or the model, or the first unproved step; and a RESULT line. Lean 4.36.0 kernel for
+any finite computation that is a proof step. In that kernel decide does not reduce comparisons of
+rational numbers: state them over Nat or Int with the denominators cleared. Say exactly which statement
+the kernel checked.
+
+HOW THE RESULT WILL BE USED
+
+A selective mechanism that passes T1-T5 becomes a new route with its own probes. A model shows what any
+route must exclude and joins the list above. A model of another provider will check any result before
+anything builds on it.

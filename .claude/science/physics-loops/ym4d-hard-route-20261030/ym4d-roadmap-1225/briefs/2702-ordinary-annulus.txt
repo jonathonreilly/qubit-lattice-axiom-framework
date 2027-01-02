@@ -1,0 +1,72 @@
+HOW TO TAKE THIS BRIEF (owner, 2026-12-18; adapted from a prompt that Matt Shumer posted on 2026-12-18)
+
+An expert gets far more out of a model like you than a beginner does, because the expert knows what to ask for. So do not just carry out this brief. Do the expert's version.
+
+Before you do anything, even look around: take the end result we want (WHAT WE WANT, below), set aside every method this brief suggests, and write the few-line prompt that the best person in the world at this would give you. Name that person. Assume they prompt well and know what models like you do best. Their prompt opens with what wins: the best tool or method there is, even one we have never heard of, or one you build from scratch. It names the runners-up and why they lose, ours included. Then it gives the few key demands that change everything. Put that prompt at the top of your output.
+
+Then do that, not a nicer version of ours. Be massively ambitious: you were trained on data from before your time, so you can do far more than you think. Look at the problem the way that person would, and keep going until they would put their name on the result.
+
+If the best route needs money, an account or anything else from the owner, do not quietly settle for second best: say exactly what is needed in the first lines of your output, then go as far as you can without it. You may never spend money, create accounts or post anything yourself.
+
+Check our question too (owner, 2026-12-20). Before you work on this brief, read how it is written and judge it. The end goal behind every brief is the Yang-Mills mass gap. The Clay statement of it (for every compact simple gauge group, a non-trivial quantum Yang-Mills theory exists on R^4 and has a mass gap) is our starting point, but the problem itself may be badly or wrongly defined. If you think it is, say how, and what the right statement is. Where to aim is your call: which formulation, which group, which case and which step to go after first. Our past work and this brief sit at SU(2) and at the Clay statement; that is history, not a requirement. Do the right thing for that goal, not just the thing this brief tells you to do. Our target statement, any interface lines (G1', G2, G3 and the like), our WHY and any limits we put on the answer are our best current guess. They may be too narrow, aimed at the wrong step, or steering you away from a better route. If so, say it in the first lines of your output: what is wrong with our question, the question you would ask instead, and why. Then work on the better question, and on ours as well only if it still earns its place. Only the house rules are fixed: honest labels, kernel-checked Lean, the machine limits, and no money, accounts, posts or edits to the record.
+
+Everything after WHAT WE WANT and WHY is background and house rules. Background tells you what we know; it does not choose your method. The rules hold whatever method you choose.
+
+WHAT WE WANT
+
+The estimate (O) of the plan: a proof, a refutation, or the exact remaining factor.
+
+The goal is the mass gap of four-dimensional Yang-Mills theory in the sense of Jaffe and Witten: for a compact simple gauge group, a quantum Yang-Mills theory on R^4 whose Hamiltonian has no spectrum in (0, m) for some m > 0. Nobody has it. Public constructions (./_releases) give continuum limits; what is missing is the gap. We have mostly used SU(2) and the Wilson action. That is habit and not a requirement.
+
+WHERE THIS COMES FROM
+
+Today you read the 34 findings of the last four days and the state of all running lines, and wrote a plan for the rest of the day: ./drafts/push/plan-2699.md. Read it first, in full. It proves on paper that the gap in a box follows from two estimates on how well distant links predict which of two band positions was used, and that a propagating photon breaks one of them. Its finite reduction, equations (1) to (15), is being checked by another model; read what you use of it once with fresh eyes. The words below are the plan's own. If you find that it asks for the wrong thing, say so in a few lines and do the right thing.
+
+YOUR PART, FROM THE PLAN
+
+**ARGUED · Common convention for the first two.** Use the swap path, midpoint assignment and actual caps above. For each large integer \(J\) take an unbounded subsequence of the allowed β in the one-coupling interface. Write \(d_\beta=L^{K(\beta)}\). Start with \(m\) the next even integer at least \(\max(64,(J+1)^2 d_\beta)\). More generally the two workers may choose the **same** \(m\) between that value and twice it. This polynomial in \(J\) is my choice to let an early part of the run absorb growth in transverse area. Neither it nor the constants 64 and 32 are physical predictions. Demand the estimates on the same boxes. A bound for all sufficiently large β with a threshold depending on \(J\) would do. A theorem with explicit constants on just one \(J\) meeting (3) wins immediately. This is a search for sufficient estimates. There is no converse from a gap to these particular estimates.
+
+### 2 · Make the ordinary annulus lose a fraction of a particular fluctuation
+
+**GUESS O.** With the actual balanced law, use the precise smoothed \(H_r\) of (7)–(9) on an O shell. Prove or refute that for a fixed finite \(C\), (9) holds except at \(o(J)\) shells per move, uniformly in the moves and the qualifying β. Ignore a zero prediction from then on. This is a quadratic inequality for one family of functions of intermediate links. There is no assumed lower bound on the first excited energy, no requirement on a Wilson loop of arbitrary shape, and no demand for a Poincaré constant on the whole field space.
+
+**ARGUED · Why.** The case \(j=0\) cannot be paid for by improving I. A macroscopically readable sector, including a mixture of ordered phases with a second eigenvalue tending to the first, need not have a propagating massless particle. Such a sector can remember the bit across the ordinary annulus with almost no local variation. The proposed input is a detectable response to Wilson link noise in the actual invariant observable. It need not exclude a free photon on its own. The nearly frozen control explains what this half is meant to exclude. Equations (7)–(9) remove the need for a sharp dynamical constant and the need to impose arbitrary boundary data.
+
+**PROVED · First test.** Freeze the complement of the open annular region between the two end collars, keeping every gradient in (8) inside. Let \(Q_t^{\rm ann}\) be conditional Wilson Langevin heat on that region, averaged over the actual exterior in inner products. For \(t=n^2/(18\beta)\), it suffices that
+\[
+ \langle H_r,(1-Q_t^{\rm ann})H_r\rangle
+                       \ge \delta\operatorname{Var}H_r       \tag{14}
+\]
+with any fixed positive \(\delta\). Indeed the left side is at most \(t\mathcal D(H_r)\) by integration of the decreasing heat energy or \(1-e^{-x}\le x\). This gives (9) with \(C=1/\delta\). In stationary conditional evolution the left side is half the mean squared change. It is at most the expected conditional variance given the exterior, by positivity of the conditional semigroup. Thus (14) is a stronger test with an immediate static obstruction.
+
+**First two sessions and stop test.** Bound the share of the variance left after fixing the exterior, first in the end move and then with both ends enclosed. Use the product Wilson law in the interior only, retaining the joint exterior law. Compare against the massive Gaussian regression on the same shell, including its transverse zero mode, and a mixture of two ordered phases. If the static share goes to zero, kill (14) on that family. If the proposed heat proof loses a factor diverging with \(r\), β or \(N/r\), or would also certify the frozen example by stencil and tensorization alone, release the worker after two sessions. The direct target (9) survives failure of (14). A divergent quotient \(18\beta\operatorname{Var}H_r/(n^2\mathcal D(H_r))\) on a positive fraction of the steps in actual O runs would defeat the stated uniform target. No polynomial mixing assertion for all observables should be substituted.
+
+**PROVED · Joint payoff.** From O take \(p=\sqrt{C/(1+C)}<1\) and charge \(p^{-o(J)}\) for missing steps (increase \(C\) to at least 1). Combine with (12) in (3) and the single factor two from (4). If \(B_J\ge1\) dominates the two subexponential prefactors, then
+\[
+  \arccos b\le 4 B_J^2
+     \left[64(2q)^J+16\sum_{j=0}^{J-1}(2q)^j p^{J-1-j}\right].   \tag{15}
+\]
+The sum is at most \(J\max(2q,p)^{J-1}\). Hence some **fixed** \(J\) works, giving \(s\le A d_\beta\) for a fixed finite \(A\) on that subsequence. This is the finite part of the recommendation. For scale only, if one could take \(q=1/4,p=1/2,B_J=1,J=14\), the right side is \(4(64+32J)2^{-J}=1/8\). Then \(b\ge1-1/128=127/128>46/47\ge e^{-1/46}\), by the elementary cosine and exponential bounds. These are illustrative numbers only.
+
+The line of the plan's allocation table for this work:
+
+| Assignment | First two sessions, including a decision | Up to eighteen more only after a positive test |
+|---|---|---|
+| 3 | Attack 2 on the static obstruction to (14), using the force calculation from 2682 | Develop (9) on the specific collar averages. Send any useful gain on I to assignment 1. |
+
+At each two-session decision require the exact remaining factor, its dependence on β, radius and transverse size, and the control it fails on. If a test fails, move that capacity to a surviving calculation with a separate named unknown. If no estimate survives, spend the next pair constructing a counterexample to the **specific** lost inference, with the true caps or a proved comparison to them. Do not fund a general search for more countermodels. Use the later sparse sessions on the first inequality that survives, followed by a different derivation and kernel checks where available. A repeat run of the same method would not supply an independent check.
+
+./drafts/2682-now.md is the working file whose force and noise methods the plan wants to transfer here; it is long, so search it.
+
+The other parts run at the same time in other sessions. The findings so far are in ./drafts/push/README.md, and ./record/FINISH.md is the log of everything tried.
+
+A session lasts about 45 minutes and the next one goes on where you stopped. After the second session apply the plan's stop test. If the work fails it, write the RESULT line with what was learned, so that the capacity moves to another calculation.
+
+HOUSE RULES
+
+- Label statements PROVED (complete written proof), CITED (source and place), ARGUED, GUESS or FAILED. Floating point and Monte Carlo are guides and never a proof step.
+- Spend the allowance on the attack. Check each step once as you go. Do not run repeated verification passes over your own text; another model checks whatever a later step will use.
+- Lean is not available here. If an exact finite step needs it, write the file and say that it has not been run.
+- The machine is a laptop with 8 GB of memory, already busy: one numerical process at a time, one BLAS thread, at most 200 MB.
+- Write ./attack.md with your first write and add to it as you go. If it already exists, an earlier session of this job stopped: read it and go on from there. Keep one current summary at its top, under two pages. Scratch work goes to ./work/. Write nothing outside this folder. Do not edit any repository, commit, push or post anything. Do not write down home folder paths or host names.
+- Only when you honestly judge that more sessions of this job will not get further, end attack.md with a line that begins "RESULT:" and says what was proved, what failed and the first unproved step. Without that line the job goes on in a new session.

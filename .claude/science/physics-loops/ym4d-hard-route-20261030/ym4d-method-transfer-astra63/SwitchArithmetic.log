@@ -1,0 +1,5 @@
+Free 72%; load 1.71 1.75 1.75
+2164afe7ca15c21e50a0cbc23d6bf7d51e4b2b9b19322c015219c469b4eb36fd  SwitchArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.switchWindows' does not depend on any axioms
+'R2456.switchExponent' does not depend on any axioms

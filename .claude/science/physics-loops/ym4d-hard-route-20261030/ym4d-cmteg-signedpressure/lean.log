@@ -1,0 +1,12 @@
+'R2234.fierz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2234.casimir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2234.q2_constants' does not depend on any axioms
+'R2234.contraction_constants' does not depend on any axioms
+'R2234.star_threshold' does not depend on any axioms
+'R2234.t4_exact' does not depend on any axioms
+'R2234.J1_at_4_neg' does not depend on any axioms
+'R2234.t3_exact' does not depend on any axioms
+'R2234.J1_at_3_pos' does not depend on any axioms
+'R2234.cut_graph_replay' does not depend on any axioms
+'R2234.chess_count' does not depend on any axioms
+~/.elan/bin/lean -j1 -M 4000 R2234.lean  0.25s user 0.09s system 46% cpu 0.735 total

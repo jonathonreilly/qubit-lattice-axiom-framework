@@ -1,0 +1,841 @@
+YM/AnalyticNext/GRID_STOP_ATTENUATION/Coarrival/Core.lean	121	      unfold Z; rw [tail_is,Pi.sub_apply]; unfold unitVec; rw [map_smul,he,smul_zero,map_zero]; unfold SectionData.places
+YM/AnalyticNext/GRID_STOP_ATTENUATION/Coarrival/Open.lean	36	variable (S : SectionData F) (o : Site n)
+YM/AnalyticNext/GRID_STOP_ATTENUATION/Coarrival/Open.lean	49	  unfold kit Vessel.full SectionData.places
+YM/AnalyticNext/GRID_STOP_ATTENUATION/Primary/Folio.lean	76	  · simp_rw [masked_eq _ _ _ _ hh, SectionData.places]
+YM/AnalyticNext/GRID_STOP_ATTENUATION/Primary/Folio.lean	87	  · rw [masked_eq _ _ _ _ hh,SectionData.places,show (C.localSection d).evaluate 0=0 from map_zero (X.eval_linear.mk' _)]; rfl
+YM/AnalyticNext/GRID_STOP_ATTENUATION/Primary/Readout.lean	71	  unfold SectionData.places; change (fun _ => (T.evaluate _ _)) = _; simp_rw [T.eval_linear.map_add,T.eval_linear.map_smul,show T.evaluate F.e0=1 from (h.sections d).unit]
+YM/AnalyticNext/GRID_STOP_ATTENUATION/Primary/Readout.lean	158	      unfold SectionData.places v0; rw [hF0,map_smul,T.coords_unit,S.eval_linear.map_smul,(show S.evaluate T.e0=1 from (h.sections _).unit)]; simp -- scaled conjugate identity only
+YM/Bid/Loan.lean	79	structure Clocks (P : Paper H N p F) (X : SectionData F) (A : Hol G) (W : Worth) (k : ℕ) : Prop where
+YM/Bid/Loan.lean	102	      ∀ N p d k (F : Labels.Frame G d) (P : Paper H N p F) (S : SectionData F) (A : Hol G), Paper.Clocks P S A W k →
+YM/Bid/Loan.lean	115	structure Woke {l m} (P : Duet H F N p l m) (A : Hol G) (W : Worth) (B : SectionData F) (w : ℝ) : Prop where
+YM/Bid/Loan.lean	135	    ∀ (N p d k o : ℕ) (F : Labels.Frame G d) (B : SectionData F) (A : Hol G), ∀ P : Duet H F N p k o, ∀ w : ℝ,0≤ w → Duet.Woke P A W B w →
+YM/Bid/Loan.lean	141	structure RefLi (H : History G) (f : Frames G) (X : ∀ d,SectionData (f.level d)) (Y : Hol G) (r : ℕ → ℕ) : Prop where
+YM/Bid/Source.lean	55	def pop {F : Labels.Frame G d} (T : SectionData F) := ∀ i : F.Index, ∃ (m : ℕ) (B : Fin m → Slot),
+YM/Bid/Source.lean	60	      ∃ T : SectionData F, T.Sound H ∧ pop T
+YM/Bid/Source.lean	63	def Credit {F : Labels.Frame G d} (T : SectionData F) (k P : ℕ) (w : ℝ) :=
+YM/Bid/Source.lean	68	def G07 : Prop := ∀ (G : Gauge) (H : Hol G) (d : ℕ) (F : Labels.Frame G d) (T : SectionData F), T.Sound H → pop T →
+YM/Bid/Source.lean	73	  builds : ∃ B : ∀ d : ℕ,SectionData (F.level d),(∀ d, (B d).Sound H) ∧ (∀ d,pop (B d)) ∧
+YM/Bid/Source.lean	79	  have ht (i) : ∃ Q : SectionData (F.level i), Q.Sound H ∧ pop Q := by
+YM/Extension/UV/Canon/Launch.lean	24	-- deploy on ALL even bigger delays. SectionData costs retained for Guard consumers.
+YM/Extra/MULTISOURCE_BOUNDS/Columns.lean	26	def extent (T : SectionData F) : ℕ := T.stencil.sup fun z => univ.sup fun i => (z i).natAbs
+YM/Extra/MULTISOURCE_BOUNDS/Columns.lean	28	lemma small_footprint (T : SectionData F) (o : Site n) {B : ℕ} (he : extent T ≤ B) :
+YM/Extra/MULTISOURCE_BOUNDS/Columns.lean	48	lemma placed_columns (T : SectionData F) (v : F.Coeff) (o : Site n) :
+YM/Extra/MULTISOURCE_BOUNDS/Columns.lean	58	lemma exists_price (T : SectionData F) : ∃ C : ℝ, 1 ≤ C ∧ ∀ i : F.Index,
+YM/Extra/MULTISOURCE_BOUNDS/Columns.lean	65	def price (T : SectionData F) : ℝ := (exists_price T).choose
+YM/Extra/MULTISOURCE_BOUNDS/Columns.lean	66	lemma price_pos (T : SectionData F) : 1 ≤ price T := (exists_price T).choose_spec.1
+YM/Extra/MULTISOURCE_BOUNDS/Columns.lean	68	lemma full (T : SectionData F) (v : F.Coeff) (o : Site n) (U : Config G n) :
+YM/Extra/MULTISOURCE_BOUNDS/Columns.lean	75	lemma full_scaled (T : SectionData F) (v : F.Coeff) (o : Site n) {t g : ℝ} (hg : 0<g)
+YM/Extra/MULTISOURCE_BOUNDS/Columns.lean	89	lemma analytic (T : SectionData F) (P : BudgetPoint) (v : F.Coeff) (o : Site n) {C : ℝ}
+YM/Extra/MULTISOURCE_BOUNDS/Delays.lean	24	abbrev Sections (L : Frames G) := ∀ d, SectionData (L.level d)
+YM/Extra/MULTISOURCE_TRAJECTORIES/Initial.lean	107	  unfold footprint place SectionData.footprint
+YM/Extra/MULTISOURCE_TRAJECTORIES/Prepared.lean	52	lemma coefficient_density (P : Rep G n) (D : SectionData F) (A : Coefficient F n) (o : Site n) :
+YM/Extra/MULTISOURCE_TRAJECTORIES/Prepared.lean	74	lemma based {C : Hol G} {D : SectionData F} {T : TransferData F H N p} {r : ℕ} (h : T.Based C D r) : (transfer T).Based C D r where
+YM/Extra/MULTISOURCE_TRAJECTORIES/Probes.lean	115	      simpa only [SectionData.footprint, map_zero, zero_add] using Finset.mem_image_of_mem (fun x => wrap (C.side N p) x + Q.point i) (h.sections (Q.d i)).anchored)
+YM/Extra/SOURCE_HISTORIES/Accompany.lean	27	variable (B : SectionData F) (H : History G) (N p : ℕ) (A : Hol G) (W : Worth) (M : Music F H N p)
+YM/Extra/SOURCE_HISTORIES/Aggregate.lean	15	variable {F : Labels.Frame G d} (B : SectionData F) (H : History G) (N p m : ℕ) (A : Hol G)
+YM/Extra/SOURCE_HISTORIES/Aggregate.lean	17	theorem atom_mono {B : SectionData F} {H : History G} {N p m} {A : Hol G} {f x} {c₁ c₂ t₁ t₂ : ℝ}
+YM/Extra/SOURCE_HISTORIES/Beside.lean	36	    (hk : R.Lawful σ C Λ δ w) (hp : P.remBound o R k p) (hq : Q.remBound o R k q) (B : SectionData F) :
+YM/Extra/SOURCE_HISTORIES/Beside.lean	45	variable (B : SectionData F) (H : History G) (N p i : ℕ) (A : Hol G) (W : Worth)
+YM/Extra/SOURCE_HISTORIES/Birth.lean	19	variable {n : Side} {G : Gauge} {d : ℕ} {F : Labels.Frame G d} (S : SectionData F)
+YM/Extra/SOURCE_HISTORIES/Birth.lean	30	    simp only [supplement,map_add,SectionData.places,S.eval_linear.map_add,Pi.add_apply]; abel
+YM/Extra/SOURCE_HISTORIES/Birth.lean	32	  simp only [supplement,map_smul,SectionData.places,S.eval_linear.map_smul,Pi.smul_apply,smul_sub]
+YM/Extra/SOURCE_HISTORIES/Birth.lean	38	  simp only [map_add,map_smul,SectionData.places,S.eval_linear.map_add, Frame.scaled_unit,
+YM/Extra/SOURCE_HISTORIES/Birth.lean	82	    simp only [map_add,map_smul,SectionData.places,S.eval_linear.map_add, Frame.scaled_unit,
+YM/Extra/SOURCE_HISTORIES/ColumnStep.lean	15	variable {F : Labels.Frame G d} (B : SectionData F) (H : History G) (N p m : ℕ) (A : Hol G)
+YM/Extra/SOURCE_HISTORIES/Counter.lean	21	variable (B : SectionData F) (H : History G) (N p : ℕ) (A : Hol G) (W : Worth) (M : Music F H N p)
+YM/Extra/SOURCE_HISTORIES/Issue.lean	39	    RefLi H (frames G) (localSection G) (hol G) r := by
+YM/Extra/SOURCE_HISTORIES/Issue.lean	64	  reads : RefLi H (frames G) (localSection G) (hol G) r
+YM/Extra/SOURCE_HISTORIES/LocalDebt.lean	88	variable {F : Labels.Frame G d} (B : SectionData F) (H : History G) (N p m : ℕ)
+YM/Extra/SOURCE_HISTORIES/Merge.lean	100	def part (S : SectionData F) (o : Site n) (R : Rep G n) (U : Config G n) : F.Coeff →ₗ[ℂ] ℂ where
+YM/Extra/SOURCE_HISTORIES/Merge.lean	105	    · simp only [Pi.add_apply,masked_eq _ _ _ _ he, map_add, SectionData.places, S.eval_linear.map_add]; abel
+YM/Extra/SOURCE_HISTORIES/Merge.lean	109	    · simp only [Pi.smul_apply,masked_eq _ _ _ _ he,map_smul,SectionData.places,S.eval_linear.map_smul,smul_add,RingHom.id_apply]
+YM/Extra/SOURCE_HISTORIES/Merge.lean	116	    (B : SectionData F) (U) :
+YM/Extra/SOURCE_HISTORIES/Peel.lean	27	variable (B : SectionData F) (R : Rep G n) (P : Coefficient F n)
+YM/Extra/SOURCE_HISTORIES/Peel.lean	41	input uses its actual RefLi.Credit for B. -/
+YM/Extra/SOURCE_HISTORIES/Pencil.lean	25	theorem stretch_density (S : SectionData F) (R : Rep G n) (o : Site n) (c : ℂ) (P : Coefficient F n) (U) :
+YM/Extra/SOURCE_HISTORIES/Pencil.lean	110	    (B : SectionData F) (U) :
+YM/Extra/SOURCE_HISTORIES/Play.lean	75	lemma play_integrable {m d p : ℕ} {F : Labels.Frame G d} {B : SectionData F} {A : Hol G}
+YM/Extra/SOURCE_HISTORIES/Replay.lean	23	variable (B : SectionData F) (H : History G) (N p : ℕ) (A : Hol G)
+YM/Extra/SOURCE_HISTORIES/Song.lean	20	variable (B : SectionData F) (H : History G) (N p : ℕ) (A : Hol G)
+YM/Extra/SOURCE_HISTORIES/Song.lean	69	      · intro a b; funext U; simp [i,SectionData.places,B.eval_linear.map_add]
+YM/Extra/SOURCE_HISTORIES/Song.lean	70	      intro a b; funext U; simp [i,SectionData.places,B.eval_linear.map_smul]
+YM/Extra/SOURCE_HISTORIES/Unit.lean	44	theorem primary_density (S : SectionData F) (R : Rep G n) (v : F.Coeff) (U) :
+YM/Extra/SOURCE_HISTORIES/Unit.lean	51	theorem unit_density (S : SectionData F) (R : Rep G n) (o : Site n) :
+YM/Extra/SOURCE_HISTORIES/Unit.lean	58	    by_cases ht : Healthy R.p.threshold (S.footprint o) U <;> simp [Frame.e0,ht,SectionData.places,SectionData.evaluate]
+YM/Extra/WILSON_STARTUP/Author.lean	21	def diameter (C : SectionData F) := C.stencil.sup (fun x => Finset.univ.sup fun i => (x i).natAbs)
+YM/Extra/WILSON_STARTUP/Author.lean	23	lemma stencil (C : SectionData F) (b : BudgetPoint) (n : Side) (h : diameter C ≤ b.B) (o : Site n) : Tight b (C.footprint o) := by
+YM/Extra/WILSON_STARTUP/Author.lean	34	structure Ready (a : Levels G) (C : SectionData F) (N : ℕ) : Prop where
+YM/Extra/WILSON_STARTUP/Author.lean	38	lemma suppression (C : SectionData F) : ∀ᶠ s : ℝ in atTop,∀ b : BudgetPoint, b.threshold=temp s →
+YM/Extra/WILSON_STARTUP/Author.lean	51	lemma attain (C : SectionData F) : ∀ᶠ x : ℝ in atTop, ∀ a : Levels G, ∀ N,
+YM/Extra/WILSON_STARTUP/Author.lean	63	def initialData (H : History G) (C : SectionData F) (N p : ℕ) (o : Site (H.S.side N p)) (v : F.Coeff) :=
+YM/Extra/WILSON_STARTUP/Author.lean	66	structure Prepared (H : History G) (C : SectionData F) (A : Hol G) (N p : ℕ) (o : Site (H.S.side N p)) : Prop where
+YM/Extra/WILSON_STARTUP/Author.lean	73	theorem issue (H : History G) (C : SectionData F) (N p : ℕ) (h : C.Sound A) (ha : Ready H.levels C N)
+YM/Extra/WILSON_STARTUP/Builder.lean	25	    {I : Supply.Wait Y} {S : Labels.Frames G} {X : ∀ d, SectionData (S.level d)}
+YM/Extra/WILSON_STARTUP/Copies.lean	25	variable {G : Gauge} {d : ℕ} {n : Side} {F : Frame G d} (S : SectionData F)
+YM/Extra/WILSON_STARTUP/Copies.lean	45	def quote (S : SectionData F) (r : ℝ) := (cost_turn F).choose * (1+|r|)* Mark.price S
+YM/Extra/WILSON_STARTUP/Cylinder.lean	35	def realMaskFree (C : SectionData F) (o : Site n) (R : Rep G n) : F.Coeff →ₗ[ℂ] Config G n → ℂ :=
+YM/Extra/WILSON_STARTUP/Cylinder.lean	42	def probe (C : SectionData F) (o : Site n) (R : Rep G n) := realMaskFree C o R ∘ₗ F.core
+YM/Extra/WILSON_STARTUP/Cylinder.lean	44	def inscription (C : SectionData F) (o : Site n) (R : Rep G n) (v : F.Coeff) (i : ℕ) (U : Config G n) :=
+YM/Extra/WILSON_STARTUP/Cylinder.lean	47	def entry (C : SectionData F) (o : Site n) (R : Rep G n) (v : F.Coeff) : Coefficient F n where
+YM/Extra/WILSON_STARTUP/Cylinder.lean	53	theorem fee_linear (C : SectionData F) (o : Site n) (R : Rep G n) : IsLinearMap ℂ (fun v : F.Coeff => (entry C o R v).forced) := by
+YM/Extra/WILSON_STARTUP/Cylinder.lean	60	lemma format (C : SectionData F) (ha : C.Sound A) (o : Site n) (R : Rep G n) (h : R.activities.ForcedFamily R.p) (v : F.Coeff) :
+YM/Extra/WILSON_STARTUP/Cylinder.lean	90	theorem probe_unit (C : SectionData F) (ha : C.Sound A) (o : Site n) (R : Rep G n) : realMaskFree C o R F.e0 = 1 := by
+YM/Extra/WILSON_STARTUP/Cylinder.lean	91	  change C.places (F.scaled _ F.e0) o = _; funext U; simp [SectionData.places,ha.unit]
+YM/Extra/WILSON_STARTUP/Cylinder.lean	96	def unseen (C : SectionData F) (o : Site n) (R : Rep G n) (v : F.Coeff) (U : Config G n) :=
+YM/Extra/WILSON_STARTUP/Cylinder.lean	99	lemma bulk_match (C : SectionData F) (ha : C.Sound A) (o : Site n) (R : Rep G n) (v : F.Coeff) (U : Config G n) :
+YM/Extra/WILSON_STARTUP/Cylinder.lean	112	lemma mark_product (C : SectionData F) (o : Site n) (R : Rep G n) (h : Wide R) (ht : Tight R.p (C.footprint o))
+YM/Extra/WILSON_STARTUP/Cylinder.lean	136	lemma encoding (C : SectionData F) (ha : C.Sound A) (o : Site n) (R : Rep G n) (h : Wide R) (ht : Tight R.p (C.footprint o))
+YM/Extra/WILSON_STARTUP/Fast.lean	7	Every SectionData family fixed as in the physical `Family` before scheduling,
+YM/Extra/WILSON_STARTUP/Fast.lean	22	  (X : ∀ d, SectionData (S.level d))
+YM/Extra/WILSON_STARTUP/ForMix.lean	13	    {I : Supply.Wait Y} {S : Labels.Frames G} {X : ∀ d, SectionData (S.level d)}
+YM/Extra/WILSON_STARTUP/MixPay.lean	49	variable {R : Census V} {S : SectionData F} {o : V → Site n} {P : Rep G n} {v : V → F.Coeff} {δ C w : ℝ}
+YM/Extra/WILSON_STARTUP/MixPay.lean	52	def fullCost (v : V → F.Coeff) (S : SectionData F) (b : BudgetPoint) (i : V) := Mark.scale S b * F.coeffSize (F.core (v i))
+YM/Extra/WILSON_STARTUP/MixPay.lean	54	def pricedK (S : SectionData F) (P : Rep G n) (v : V → F.Coeff) (f : ℕ → ℝ) (j : ℕ) (x : R.Mode) := f j * ∏ i ∈ x.val,fullCost v S P.p i
+YM/Extra/WILSON_STARTUP/MixPay.lean	81	def tokenK (Q : Bands R P) (S : SectionData F) (v : V → F.Coeff) (f : ℕ → ℝ) (q : ℕ × ℕ) :=
+YM/Extra/WILSON_STARTUP/MixPay.lean	109	structure DataCost (S : SectionData F) (o : V → Site n) (b : BudgetPoint) (v : V → F.Coeff) (C w : ℝ) : Prop where
+YM/Extra/WILSON_STARTUP/MixRoom.lean	10	variable {G : Gauge} {n d : ℕ} {m : Side} {V : Type} {F : Frame G d} {S : SectionData F}
+YM/Extra/WILSON_STARTUP/MixRoom.lean	14	def Cap (v : F.Coeff) (S : SectionData F) (C g w : ℝ) :=
+YM/Extra/WILSON_STARTUP/Mixture.lean	23	variable (R : Census V) (S : SectionData F) (o : V → Site n) (P : Rep G n) (v : V → F.Coeff)
+YM/Extra/WILSON_STARTUP/SourceInk.lean	21	private lemma whole (C : SectionData F) : ∃ c : ℝ, 1 ≤ c ∧ ∀ v : F.Coeff, ∀ U : CoverConfig G,
+YM/Extra/WILSON_STARTUP/SourceInk.lean	41	def price (C : SectionData F) := (whole C).choose
+YM/Extra/WILSON_STARTUP/SourceInk.lean	43	theorem price_ge_one (C : SectionData F) : 1 ≤ price C := (whole C).choose_spec.1
+YM/Extra/WILSON_STARTUP/SourceInk.lean	45	def scale (C : SectionData F) (b : BudgetPoint) := (b.threshold⁻¹)^slotOrder F * price C
+YM/Extra/WILSON_STARTUP/SourceInk.lean	47	theorem scale_pos (C : SectionData F) (b : BudgetPoint) : 0 < scale C b :=
+YM/Extra/WILSON_STARTUP/SourceInk.lean	52	lemma whole_scaled (C : SectionData F) (b : BudgetPoint) (v : F.Coeff) (U : CoverConfig G) :
+YM/Extra/WILSON_STARTUP/SourceInk.lean	67	theorem fees (C : SectionData F) (ha : C.Sound A) (o : Site n) (R : Rep G n) (v : F.Coeff)
+YM/FullVolume/Cross.lean	70	   receipts : ∃ (V:∀ d, SectionData (R.family.labels.level d)) (W:Push.Mark.Weave G),∃ U e,(∀ d:ℕ,Push.Mark.Portfolio R.family.params (V d) (W d)) ∧ Hearthside R.family V W U e (fly R.alloy.B.a)
+YM/FullVolume/Dusk/Albion.lean	13	    (h:Mauve C W u ψ φ δ ζ r D)(hF:Fridge C u ζ){f:Extraction.Order} {N p d:ℕ} (V:∀ d:ℕ,SectionData (C.labels.level d))(R:Mark.Weave G)(hV:∀ d, Mark.Portfolio C.params (V d) (R d))(hG:G.Simple)
+YM/FullVolume/Dusk/Cargo.lean	40	theorem ridgeT : Mauve (Album.family T W C S) R.w φ (waybill L!) w π ζ M (doorT C)∧ Fridge Z! φ ζ ∧ (∃ (V:∀ d:ℕ,SectionData ((Labels.frames G).level d)) (Y:Push.Mark.Weave G), ∃ P b,(∀ d:ℕ,Push.Mark.Portfolio (hol G) (V d) (Y d)) ∧ Hearthside Z! V Y P b ζ) ∧ Extraction.Wcmain Z!:=by
+YM/FullVolume/Dusk/Grove.lean	9	variable {G : Gauge}{n : Side}{d:ℕ} (F:Labels.Frame G d) (B:SectionData F)
+YM/FullVolume/Dusk/Grove.lean	22	variable {B:SectionData F}{H:History G}{V0:Hol G}{N p m:ℕ}{D:Desk G (H.S.side (m+1) p)}(hw:Well (H.rep N p (m+1)) D (Real.sqrt (H.levels.clock.forcedAllowance (m+1))))
+YM/FullVolume/Dusk/Jaws.lean	9	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H:History G) (N p m:ℕ)(Y:Hol G)
+YM/FullVolume/Dusk/Realt.lean	12	    (h:Mauve C W u ψ φ δ ζ r D)(hF:Fridge C u ζ){f:Extraction.Order} {N p d:ℕ} (V:SectionData (C.labels.level d)) (hV:V.Sound C.params)
+YM/FullVolume/Fields/Capital.lean	65	lemma boreal {d:ℕ} {F:Labels.Frame G d}{n:Side}(R:Rep G n)(A:Hol G)(T:SectionData F)(t:Motion)(x:Site n)(y:ℂ){f:Coefficient F n}(h:f.Format 0 A R): Measurable (radiant y t x (f.exponentialEntry 0 T R))∧ ∀ i,Measurable (sunny R f.forced t x y i):=by
+YM/FullVolume/Fields/Cowl.lean	34	variable (T:SectionData F)
+YM/FullVolume/Fields/Cowl.lean	50	variable {F} (T:SectionData F)
+YM/FullVolume/Fire.lean	14	    (h:Scrim C W u ψ φ δ ζ r D)(hF:Fridge C u ζ){f:Extraction.Order} {N p d:ℕ} (V:∀ d:ℕ,SectionData (C.labels.level d))(R:Mark.Weave G)(hV:∀ d, Mark.Portfolio C.params (V d) (R d))(hG:G.Simple)
+YM/FullVolume/Fire.lean	17	structure Hearthside (C:Family G)(V:∀ d:ℕ,SectionData (C.labels.level d))(R:Mark.Weave G)(P:∀ d,Cutoffs→ (C.label d≃ₗ[ℂ] C.label d))(b:Presentation C)(ζ:ℕ→ℕ→ℝ): Prop where
+YM/FullVolume/Forge.lean	63	       Fridge Z (far A.B.a) (fly A.B.a) ∧ (∃ (V:∀ d, SectionData ((Z).labels.level d)) (W:Push.Mark.Weave G), ∃ U e,(∀ d:ℕ,Push.Mark.Portfolio (Z).params (V d) (W d)) ∧ Hearthside Z V W U e (fly A.B.a)) ∧
+YM/FullVolume/Glitz/PriceG.lean	18	abbrev Effort {G:Gauge}{s:Side}{d:ℕ}{F:Labels.Frame G d}(S_: YM.Source.SectionData F)(R : Rep G s) (Y:YM.Source.Hol G)(X:ℕ→Support s)(Mc:Local.Raw F s)(p:F.Coeff)(«w» «δ» t r:ℝ): Prop := ∃ a b c, Mc.Format 0 X R ∧ Tare Mc 0 X Y S_ R «w» «δ» (Real.sqrt «δ») a b c ∧ (∃ x₁ y₁:ℝ, YM.Planned.GuardedAtom.Deck Mc 0 X R (Real.sqrt «δ») x₁ y₁ ∧ Push.Local.factor Y S_ R.p.supportExponent «w»*x₁= a)∧ Local.turnCost R.p.order R.p.power*a+(b+c) ≤ r ∧
+YM/FullVolume/Glitz/Sachet.lean	51	variable {T: YM.Labels.Frame G j}(S' : YM.Source.SectionData T)
+YM/FullVolume/Hearth.lean	34	theorem hearthstone (cost:ℕ→ℕ→ℝ)(d':ℕ→ℕ) (T:∀ d:ℕ,SectionData ((Labels.frames G).level d))(R:Push.Mark.Weave G)(hM:∀ d,Push.Mark.Portfolio (hol G) (T d) (R d))(hc:dusk A.delay cost)(hN:paper M.p cost T d') (hF: d' ≤ M.p.floorL)(H:(C! Xf).Makes) : Scrim (C! Xf) K (far a') (waybill a') (near a') (renal a') (fly a') (mutt a' Q) D ∧ Fridge (C! Xf) (far a') (fly a')∧ ∃ P b, Hearthside (C! Xf) T R P b (fly a') :=by
+YM/FullVolume/Lit.lean	13	    (V:∀ d,Source.SectionData (C.labels.level d))(R:Push.Mark.Weave G)(hV: ∀ d:ℕ,Push.Mark.Portfolio C.params (V d) (R d))
+YM/FullVolume/Luna/Berries.lean	17	variable {S:ℕ→Support n}{d k:ℕ}{F:Labels.Frame G d}{C: SectionData F}{Y:Hol G}{R:sun→RG.Rep G n}
+YM/FullVolume/Luna/Bulks.lean	21	variable {S:ℕ→Support n}{d k:ℕ}{F:Labels.Frame G d}{C: SectionData F}{Y:Hol G}{R:sun→RG.Rep G n}
+YM/FullVolume/Luna/Doves.lean	131	-- packaging. interpret with SectionData Local. bind tol progress.
+YM/FullVolume/Luna/Eaves.lean	111	def galY (F0:Labels.Frame G d)(x:Chord.Flight A N m n)(C:YM.Source.SectionData F0)(Y:YM.Source.Hol G)(Xp:Keeper (H.moment x).p (H.moment x).activities)(U:Cloud x.val) := gala Xp C Y (plot H x (((D.L (A.B.a.clock.J (m+1))).val:ℂ)^d) F0 U) (Blush.scope (H.sight x) U 0)
+YM/FullVolume/Luna/Eaves.lean	112	def codY (F0:Labels.Frame G d)(x:Chord.Flight A N m n)(C:YM.Source.SectionData F0)(Y:YM.Source.Hol G)(U:Cloud x.val) := coda C Y 0 (Blush.scope (H.sight x) U 0) (plot H x (((D.L (A.B.a.clock.J (m+1))).val:ℂ)^d) F0 U) (H.moment x)
+YM/FullVolume/Luna/Eaves.lean	113	variable (xL:F0.Coeff)(C:SectionData F0)(Y₀:YM.Source.Hol G)(hc:Local.Readable Y₀ C (A.B.a.budget m) (A.B.a.S.side m n) (authors A.B.a m))
+YM/FullVolume/Luna/Espir.lean	22	variable {S:ℕ→Support n}{d k:ℕ}{F:Labels.Frame G d}{C: SectionData F}{Y:Hol G}{R:sun→RG.Rep G n}
+YM/FullVolume/Luna/Patrol.lean	115	variable (xL:F0.Coeff)(C:SectionData F0)(Y₀:YM.Source.Hol G)(hc:Local.Readable Y₀ C (A.B.a.budget m) (A.B.a.S.side m n) (authors A.B.a m))
+YM/FullVolume/Luna/PayX.lean	115	variable (xL:F0.Coeff)(C:SectionData F0)(Y₀:YM.Source.Hol G)(hc:Local.Readable Y₀ C (A.B.a.budget m) (A.B.a.S.side m n) (authors A.B.a m))
+YM/FullVolume/Luna/Priest.lean	113	variable (xL:F0.Coeff)(C:SectionData F0)(Y₀:YM.Source.Hol G)(hc:Local.Readable Y₀ C (A.B.a.budget m) (A.B.a.S.side m n) (authors A.B.a m))
+YM/FullVolume/Luna/Rings.lean	17	variable {S:ℕ→Support n}{d k:ℕ}{F:Labels.Frame G d}{C: SectionData F}{Y:Hol G}{R:sun→RG.Rep G n}
+YM/FullVolume/Luna/Terms.lean	22	variable {S:ℕ→Support n}{d k:ℕ}{F:Labels.Frame G d}{C: SectionData F}{Y:Hol G}{R:sun→RG.Rep G n}
+YM/FullVolume/Luna/Terms.lean	60	def Flames (Y:Hol G)(C:SectionData F)(B:BudgetPoint)(X:ℕ→Support n)(M:sun→Push.Local.Raw F n)(t:sun)(i:ℕ):= Push.Local.rebate Y C (0:Site n) (X i) B.threshold ((M t).bulk i)
+YM/FullVolume/Luna/Triumph.lean	113	variable (xL:F0.Coeff)(C:SectionData F0)(Y₀:YM.Source.Hol G)(hc:Local.Readable Y₀ C (A.B.a.budget m) (A.B.a.S.side m n) (authors A.B.a m))
+YM/FullVolume/Mark/Booths.lean	9	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}{B:SectionData F}{H:History G} {N p m:ℕ} {Y:Hol G}
+YM/FullVolume/Mark/Carts.lean	41	lemma expo (B : SectionData F)(h:P.Format 0 Y R): (book P.x (capture P K)).exponentialEntry 0 B R=P.exponentialEntry 0 B R:=by
+YM/FullVolume/Mark/Carts.lean	50	lemma pays (B : SectionData F)(h:P.Format 0 Y R)(hx:P.remBound 0 R κ t){σ u v w q:ℝ}(hp:R.Lawful σ u v w q): (book P.x (capture P K)).density 0 B R=P.density 0 B R:=
+YM/FullVolume/Mark/Curses.lean	16	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}{B:SectionData F}{H:History G} {N p m:ℕ} {Y:Hol G}
+YM/FullVolume/Mark/Hinge.lean	11	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}{B:SectionData F}{H:History G} {N p m:ℕ} {Y:Hol G}
+YM/FullVolume/Mark/Latch.lean	16	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H:History G) (N p m:ℕ)(Y:Hol G)
+YM/FullVolume/Mark/Mint.lean	16	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p i : ℕ) (Y : Hol G)
+YM/FullVolume/Mark/Nursery.lean	26	        {B:SectionData F}{W:Worth}{T:Heading F}{X:Set Wing}{D':GaugeDoor (H.rep N p (m+1)) (H.rep N p m)}(A:Tool F H N p m)(hA:Tool.Cap A B Y W D' T u ξ w X)(ha:Afford A.plate Y (H.rep N p (m+1)) (H.rep N p m))(hB:Well (H.rep N p (m+1)) E (Real.sqrt (H.levels.clock.forcedAllowance (m+1))))(hD:Well (H.rep N p m) D (Real.sqrt (H.levels.clock.forcedAllowance m)))(hw:roomCost H.levels W)(hk:Bank W H.levels): Club F Y E D ((H.levels.params m).columns) ((H.levels.params (m+1)).columns) (ξ* (H.levels.params (m+1)).columns*Motion.orbitCost F):=
+YM/FullVolume/Mark/Sanctum.lean	17	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H:History G) (N p m:ℕ)(Y:Hol G)
+YM/FullVolume/Mark/Sanctum.lean	60	structure Cap (B:SectionData F)(Y:Hol G)(W: Worth)(D:GaugeDoor (H.rep N p (m+1)) (H.rep N p m))(T:Heading F)(u ζ v:ℝ)(X:Set Wing):Prop where
+YM/FullVolume/Mark/Sight.lean	11	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}{B:SectionData F}{H:History G} {N p m:ℕ} {Y:Hol G}
+YM/FullVolume/Mark/Sight.lean	13	variable {n:Side}{R:Rep G n}{T : SectionData F}{c₀ c₁ c₂:ℝ}
+YM/FullVolume/Mark/Slate.lean	10	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p m : ℕ) (A : Hol G)
+YM/FullVolume/Mark/Vega.lean	10	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}{B:SectionData F}{Y:Hol G}{H:History G}{N p m:ℕ}{u w v:ℝ}
+YM/FullVolume/Mark/Vega.lean	18	def Boasts (T:Tool F H N p m)(Q:Voice F H p m)(P:Voice F H p (m+1))(B: SectionData _)(Y:Hol G) {D:Desk G (H.S.side (m+1) p)}(hz:Well (H.rep N p (m+1)) D (Real.sqrt (H.levels.clock.forcedAllowance (m+1)))) := ∀ h:Heard B H N p Y (m+1) P, ∀ x,Q.plays x=(measure h T.up hz).point T (P.index x) -- binder F shadow
+YM/FullVolume/Mark/Vega.lean	46	def Portal (B:SectionData F)(H:History G)(N p:ℕ)(Y:Hol G)(W:Worth)(k':ℕ)(D:∀ m,k' ≤ m → m < N → GaugeDoor (H.rep N p (m+1)) (H.rep N p m))(Q:ℕ→ℝ) {S:∀ i,Desk G (H.S.side i p)} (ζ:∀ i,k' ≤ i → i<N → Well (H.rep N p (i+1)) (S (i+1)) (Real.sqrt (H.levels.clock.forcedAllowance (i+1)))) (U:∀ i,k' ≤ i →i<N → Tool F H N p i) (M:Extra.Histories.Music F H N p): Prop:= Sung B H N p Y W k' M∧∀ i:ℕ,∀ h:k' ≤ i,∀ he:i<N, Carol B H N p i (D i h he) (M.tone (i+1)) (M.tone i) (Q i)∧ Chorus H N p i (M.tone i)∧ Boasts (U i h he) (M.tone i) (M.tone (i+1)) B Y (ζ i h he)
+YM/FullVolume/Mark/Wheels.lean	26	variable (B : SectionData F) (H : History G) (N p : ℕ) (A : Hol G)
+YM/FullVolume/Moneys.lean	18	    (V:∀ d,Source.SectionData (C.labels.level d))(R:Push.Mark.Weave G)(hV: ∀ d:ℕ,Push.Mark.Portfolio C.params (V d) (R d))
+YM/FullVolume/Ocean.lean	14	variable {f:Extraction.Order}{N p d:ℕ}(V:SectionData (C.labels.level d))(hV:V.Sound C.params)
+YM/FullVolume/Panel/Fares.lean	8	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p i : ℕ) (Y : Hol G)
+YM/FullVolume/Panel/Fleece.lean	8	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p i : ℕ) (Y : Hol G)
+YM/FullVolume/Panel/Spokes.lean	10	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}{n:Side}{R E : Rep G n}{Y:Hol G} {κ a b t e u w c σ v:ℝ} {Z : Support n} {B: SectionData F} {ι:Type}
+YM/FullVolume/Panel/Spokes.lean	50	structure Have (R:Rep G n) (X:Local.Raw F n) (S:ℕ→Support n)(B: SectionData F)(Y:Hol G)(w u κ:ℝ):Prop where
+YM/FullVolume/Panel/Spokes.lean	53	abbrev gala (K:Keeper R.p R.activities)(B:SectionData F)(Y:Hol G)(M:Local.Raw F n)(S:ℕ→Support n):= closeK K (mint (K.supply (fun i=>joint B 0 (S i))) M Y)
+YM/FullVolume/Rank/Esteem.lean	22	lemma priceU (m:Motion)(x:S.orient.activities.Moves m.1 0){P:Coefficient F n} (T:SectionData F)(hS:T.Sound A)(hx:n.val≥2)(h:P.Format 0 A R){v:ℝ}(hp:P.remBound 0 R S.k v): let Q:= audition x P
+YM/FullVolume/Rank/Esteem.lean	27	lemma rhythm (m:Motion)(x:S.orient.activities.Moves m.1 0)(T:SectionData F)(hS:T.Sound A)(hx:n.val≥2): Hue (fun i=> audition x (P i)) (fun i=>audition x (Q i)) A S:=by
+YM/FullVolume/Rank/Mesa.lean	37	variable {B:SectionData F}{R R':ℕ→ Rep G n}(h:∀ n, Along S.orient (R n))(hp:∀ n,Along S.orient (R' n))
+YM/FullVolume/Rank/Pads.lean	23	lemma conforms {D:Desk G (H.S.side (m+1) p)}{E:Desk G (H.S.side m p)} (U: Tool F H N p m){T:Heading F}{S:SectionData F}{Z:Worth}{Q:GaugeDoor (H.rep N p (m+1)) (H.rep N p m)}{c ζ v W}(hP:Tool.Cap U S A Z Q T c ζ v W)(ha:Well (H.rep N p (m+1)) D (Real.sqrt (H.levels.clock.forcedAllowance (m+1))))(hw:Well (H.rep N p m) E (Real.sqrt (H.levels.clock.forcedAllowance m)))(hp:roomCost H.levels Z)(hf:Bank Z H.levels) (O:∀ m':Extra.Histories.Motion,E.orient.activities.Moves m'.1 0) (T':Gram F A D ((H.levels.params (m+1)).columns))(k:Keeper E.orient.p E.orient.activities)(hk:cart («R»:=H.rep N p m) U.down=cart k)(x:F.Coeff):Entails E k (SiteMarks _ _ E O U.shot D _ T' x) (T'.index U hP ha hp hf x) (T'.recorded U hP ha hw hp hf x):=by
+YM/FullVolume/Rank/Pads.lean	25	lemma pitches {f c: Side}{D: Desk G f} (E:Desk G c)(S:SectionData F)(O:∀ m':Extra.Histories.Motion,E.orient.activities.Moves m'.1 0){a:ℝ} (T:Gram F A D a) (x:F.Coeff) (hS:S.Sound A)(hc:2≤c.val) (P Q:ℕ→F.Index→ File G f→ Coefficient F c)(he:∀ i,Hue (fun n=>P n i (Coin.uses (T.scythe i))) (fun n=>Q n i (Coin.uses (T.scythe i))) A E): Hue (fun n=> SiteMarks f c E O (P n) D a T x) (fun n=> SiteMarks f c E O (Q n) D a T x) A E:= Hue.multiple (chips F) x (fun i=> Hue.rhythm (he i.2) _ (O i.1) S hS hc)
+YM/FullVolume/Reel/Arch.lean	74	    change (ST).e0 0+ masked _ _ _ U= _; rw [Size.unit_core]; by_cases h: Healthy (R_).p.threshold ((p_).footprint 0) U <;> simp [h,Frame.e0,SectionData.places,SectionData.evaluate]
+YM/FullVolume/Reel/Booster.lean	10	variable {G:Gauge}{n:Side}{t v:ℝ}{d:ℕ}{F:Labels.Frame G d}(T: SectionData F)(R:Rep G n) {Y:Hol G}(hY:T.Sound Y) (o:Site n) {e:ℝ}
+YM/FullVolume/Reel/Mold.lean	11	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}{n:Side}{R E : Rep G n}{Y:Hol G} {κ a b t e u w c σ v:ℝ} {Z : Support n} {B: SectionData F} {ι:Type}
+YM/FullVolume/Reel/Vibrate.lean	12	variable {G:Gauge}{n N p m d:ℕ}{F:Labels.Frame G d} {H:History G}{Y:Hol G}{B:SectionData F} {L:Side}
+YM/FullVolume/Roll/Compass.lean	26	-- deploy on ALL even bigger delays. SectionData costs retained for Guard consumers.
+YM/FullVolume/Silent.lean	25	private lemma radius_uniform {B : Frame G d} {H : Hol G} (X : SectionData B) (he : Portfolio H X (R d)) :
+YM/FullVolume/Silent.lean	61	theorem hole (V:SectionData (C.labels.level d))(he:Portfolio C.params V (R d))(M:C.Makes) (a:Rowe C d) (h:∀ i:ℕ × ℕ, (C.factory d i.1 i.2).terminal (a i) ∈ carrier C R d i.1 i.2):
+YM/FullVolume/Silent.lean	99	variable {G:Gauge}{C:Family G}(H:C.Makes)(B:Stock.Tabs C.path.levels){f:Extraction.Order}{N p d:ℕ}(V:SectionData (C.labels.level d)) (R:Mark.Weave G)
+YM/FullVolume/Spiral/Bale.lean	46	abbrev TopY (S:SectionData F)(R:Rep G n)(H:HasSlots R.p R.activities) (k:ℕ) := born S (fond R) (0:Site n) (coat H) k
+YM/FullVolume/Spiral/Bale.lean	47	lemma bingo (S:SectionData F)(H:History G)(N p:ℕ)(h:HasSlots (H.rep N p N).p (H.rep N p N).activities)(k:ℕ): (Guard.summit F S H N p _ (Keeper.blank h) k).plays = TopY F S (H.rep N p N) h k:= rfl
+YM/FullVolume/Spiral/Bale.lean	48	lemma tube2 (S:SectionData F)(R:Rep G n)(H:HasSlots R.p R.activities)(t:F.Coeff)(k:ℕ)(c:Attach.Cluster R (S.footprint (0:Site n))): (TopY F S R H k t).forced (badge _ k H c)= Attach.chunk R _ c (supplement S R 0 t):= by exact line_stamp (fond R) _ (coat H) k _ _ -- type mismatch
+YM/FullVolume/Spiral/Bale.lean	49	lemma blank1 (S:SectionData F)(R:Rep G n)(H:HasSlots R.p R.activities)(k:ℕ)(t:F.Coeff)(j:ℕ)(hx:j∉ Set.range (badge (S.footprint (0:Site n)) k H)) : (TopY F S R H k t).forced j=0:= by exact line_empty (fond R) _ (coat H) _ _ hx
+YM/FullVolume/Spiral/Dome.lean	42	variable {R: SectionData F}(hR:R.Sound Y)(hn:2 ≤ n.val)
+YM/FullVolume/Spiral/Forum.lean	71	lemma whorls (m:Motion)(x:P.orient.activities.Moves m.1 0)(B:SectionData F)(hc:B.Sound Y)(hf:2≤ n.val): Forum (fun i=> audition x (p i)) q (Motion.patch F m y) Y P (orbitCost F*a) (turnCost P.orient.p.order P.orient.p.power*b):=by
+YM/FullVolume/Spiral/Linen.lean	81	variable (V:∀ m:Motion,P.orient.activities.Moves m.1 0) (R: SectionData F)(hR:R.Sound Y)(hn:2 ≤ n.val)(w:F.Coeff)
+YM/FullVolume/Spiral/North.lean	24	variable (A:SectionData F)(x:F.Coeff)(Y:Hol G)(hS:A.Sound Y)
+YM/FullVolume/Spiral/Quartz.lean	22	variable (B:SectionData F)(V:∀ z:Motion,P.orient.activities.Moves z.1 0)
+YM/FullVolume/Spiral/Rune.lean	10	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}{n:Side}{R E : Rep G n}{Y:Hol G} {κ a b t e u w c σ v:ℝ} {Z : Support n} {B: SectionData F} {ι:Type}
+YM/FullVolume/Spiral/Thorn.lean	26	lemma twist (m:Motion)(x:P.orient.activities.Moves m.1 0)(R:SectionData F)(hs:R.Sound Y)(hc:2≤n.val): Swerve (audition x f) (audition x g) Y P:=by
+YM/FullVolume/Spiral/Walt.lean	70	variable (R':SectionData F)(V:∀ z:Motion,P.orient.activities.Moves z.1 0)(hs:R'.Sound Y)(hn: 2≤n.val)
+YM/FullVolume/Stage/Comm.lean	25	-- deploy on ALL even bigger delays. SectionData costs retained for Guard consumers.
+YM/FullVolume/Unlatch.lean	33	          Fridge Z (far A.B.a) (fly A.B.a) ∧ (∃ (V:∀ d, SectionData ((Labels.frames G).level d)) (W:Push.Mark.Weave G), ∃ U e,(∀ d:ℕ,Push.Mark.Portfolio (hol G) (V d) (W d)) ∧ Hearthside Z V W U e (fly A.B.a)) ∧
+YM/Further/CORRECTED_LIFT_COEFFICIENTS/Hist.lean	137	    unfold printed; simp_rw [←primary_apply h hr hp,map_add]; funext U; rw [SectionData.places,F.map_add]; rfl
+YM/Further/CORRECTED_LIFT_COEFFICIENTS/Hist.lean	138	  intro r a; unfold printed; simp_rw [←primary_apply h hr hp,map_smul]; funext U; rw [SectionData.places,F.map_smul]; rfl
+YM/Further/ITERATION_RECIPE_PRODUCER/Entrance.lean	72	    (hK : RefLi C.path C.labels C.localSection C.params C.ref) : Terminal C m N p (hm.trans hN) v (tide C s d N) := by
+YM/Further/ITERATION_RECIPE_PRODUCER/Joint.lean	39	    ∀ h : History G, h.levels = a → RefLi h s.B.frames s.B.entry s.B.hol ref
+YM/Further/ITERATION_RECIPE_PRODUCER/Paper.lean	26	variable {G : Gauge} {d : ℕ} {F : Labels.Frame G d} (S : SectionData F) (H : History G) (N p : ℕ) {A : Hol G}
+YM/Further/ITERATION_RECIPE_PRODUCER/Paper.lean	52	      · intro a b; funext U; simp [i,SectionData.places,S.eval_linear.map_add]
+YM/Further/ITERATION_RECIPE_PRODUCER/Paper.lean	53	      intro a b; funext U; simp [i,SectionData.places,S.eval_linear.map_smul]
+YM/Further/ITERATION_RECIPE_PRODUCER/Paper.lean	79	  reads : RefLi H B.frames B.entry B.hol ref
+YM/Further/ITERATION_RECIPE_PRODUCER/Paper.lean	88	    (he : ∀ d N p, ref d ≤ N → Mark.Prepared H (B.entry d) B.hol N p 0) (hC : RefLi H B.frames B.entry B.hol ref)
+YM/Further/PHYSICAL_PERIOD_LIMIT_F933/Homeland.lean	91	variable {d N p : ℕ} {F : Labels.Frame G d} (u : Bool) (s : Signed) {C : History G} (S : SectionData F)
+YM/Further/PHYSICAL_PERIOD_LIMIT_F933/Sectioning.lean	34	variable {G : Gauge} {n : Side} {i j d N m p l : ℕ} {F : Labels.Frame G d} {H : Hol G} {X : SectionData F} {B : Rep G n} {W : Worth}
+YM/Further/PHYSICAL_PERIOD_LIMIT_F933/Sectioning.lean	73	variable {T : SectionData F} {A : Hol G} {R : Rep G n}
+YM/Further/PHYSICAL_PERIOD_LIMIT_F933/Sectioning.lean	159	abbrev Ink.roles (D : Ink H0 N p) (i : ℕ) (U : SectionData F) := fun j => joint U (0:Site (H0.S.side i p)) (D.raw i j)
+YM/Further/PHYSICAL_PERIOD_LIMIT_F933/Sectioning.lean	161	variable (D : Ink H0 N p) (S : SectionData F) (A : Hol G)
+YM/Further/PHYSICAL_PERIOD_LIMIT_F933/SmallAuth.lean	20	variable (S : SectionData F) (hS : S.Sound R)
+YM/Further/PHYSICAL_PERIOD_LIMIT_F933/WardDisk.lean	15	    {c : ℝ} {H : History G} {K : Coefficient F n} (S : SectionData F) {B : Hol G} (h : S.Sound B)
+YM/MergeProof/Accord.lean	10	variable (B : SectionData F) (H : History G) (N p : ℕ) (A : Hol G) (W : Worth) (M : Music F H N p)
+YM/MergeProof/Alpaca.lean	14	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p : ℕ)
+YM/MergeProof/Alpaca.lean	20	def booster (B:SectionData F)(R:Rep G n)(o:Site n)(v:F.Coeff): MergeProof.Response G n:= Pi.single (B.footprint o) (supplement B R o v)
+YM/MergeProof/Antilles.lean	10	variable (B : SectionData F) (H : History G) (N p : ℕ) (A : Hol G) (W : Worth) (M : Music F H N p)
+YM/MergeProof/Apres.lean	17	variable (p:Sheet G)(R:Push.Mark.Weave G) (V:∀ d:ℕ,SectionData ((Labels.frames G).level d)) (H:∀ d,Push.Mark.Portfolio (hol G) (V d) (R d))
+YM/MergeProof/Apres.lean	20	def paper (p:Sheet G)(b:ℕ→ℕ→ℝ)(V:∀ d:ℕ,SectionData ((Labels.frames G).level d)) (l:ℕ→ℕ):Prop:= ∀ d i:ℕ,d  ≤  i → ∀ L:Side,l i ≤ L.val → (2*(1+(p.profile i).columns)*sphere (p.profile i) ((V d).stencil ∪(localSection G d).stencil).card (b d i)  ≤  Bid.puffs L*sliver ((Labels.frames G).level d)) ∧ Bid.Credit (V d) (p.profile i).order (p.profile i).power (b d i) ∧ 0  ≤  b d i ∧ ∀ j:ℕ,j  ≤  i → (1+2*(p.profile j).columns)* Doors.rate L  ≤  Bid.barunit L
+YM/MergeProof/Bakery.lean	10	variable {G:Gauge}{d:ℕ}(H:History G) (A:Hol G){F:Labels.Frame G d}(T:SectionData F)
+YM/MergeProof/Ballet.lean	47	variable {H:Hol G}{T:SectionData F} (p: Coefficient F n) (x:Site n)(h:T.Sound H) (π : R.activities.Moves m.1 x)
+YM/MergeProof/Bootle.lean	14	variable {d:ℕ} {F:Labels.Frame G d}(T:SectionData F)(D:V→ Coefficient F n)
+YM/MergeProof/Brioche.lean	10	variable {G:Gauge}{d:ℕ}(H:History G) (A:Hol G){F:Labels.Frame G d}(T:SectionData F)
+YM/MergeProof/Canopy.lean	15	    (h:Scrim C W u ψ φ δ ζ r D)(hF:Fridge C u ζ){f:Extraction.Order} {N p d:ℕ} (V:SectionData (C.labels.level d)) (hV:V.Sound C.params)
+YM/MergeProof/Canopy.lean	24	structure Braze (V:SectionData (C.labels.level d)) (a : ℕ→ℝ) : Prop where
+YM/MergeProof/Canopy.lean	29	def matter (V:SectionData (C.labels.level d)) (i p:ℕ)(w:(C.labels.level d).Index→ C.label d)(j:(C.labels.level d).Index)(ζ:ℕ→ℕ→ℝ)(E:ℕ→ℝ):Prop:=∀ k m:ℕ,C.ref d  ≤  k→k < i→Stock.Tabs.opens C.path.levels 1 m k→∀ a:Motion,∀ hm:m  ≤  i,(center C.S p hm 0).rootTest (C.beta i p) (dance a (initial V C.path i p (Size.axis F j) 0-initial (T) C.path i p (w j) 0))  ≤  cider C ζ d m k*E i*RelayDifference.flight C (-RelayDifference.gamma) (i,p)
+YM/MergeProof/Canopy.lean	30	structure Hearth (V:SectionData (C.labels.level d)) (ζ:ℕ→ℕ→ℝ)(E:ℕ→ℝ) (P:∀ N p:ℕ,C.label d≃ₗ[ℂ] C.label d) (U:∀ N p:ℕ,(C.labels.level d).Index→ C.label d): Prop where
+YM/MergeProof/Canyon.lean	13	variable {f:Extraction.Order}{N p d:ℕ}(V:SectionData (C.labels.level d))(hV:V.Sound C.params)
+YM/MergeProof/Canyon.lean	23	def hallmarks (V:SectionData (C.labels.level d)) (W:Rowe C d):Trial C:=fun i j=> initial V C.path i j (W (i,j))
+YM/MergeProof/Cashew.lean	10	variable {G:Gauge}{f c:Side}{ι V:Type*}{d:ℕ}{F:Labels.Frame G d}{T:SectionData F}{o:Site f}
+YM/MergeProof/Chalet.lean	15	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p i : ℕ) (Y : Hol G)
+YM/MergeProof/Chaletbin.lean	12	variable {f:Extraction.Order}{N p d:ℕ}(V:SectionData (C.labels.level d)) (R : Mark.Weave G)
+YM/MergeProof/Champere.lean	61	        simp only [SectionData.places,X.eval_linear.map_smul, show X.evaluate F.e0=1 from (h.sections _).unit]
+YM/MergeProof/Crisp.lean	9	variable {G:Gauge}{d:ℕ} (H:History G) (A:Hol G){F:Labels.Frame G d}(T:SectionData F)
+YM/MergeProof/Croissant.lean	11	variable {G:Gauge}{d:ℕ}(H:History G) (A:Hol G){F:Labels.Frame G d}(T:SectionData F)
+YM/MergeProof/Domino.lean	15	variable {F:Labels.Frame G d}(V:SectionData F){N m p:ℕ} (P:Coefficient F (A.S.side m p))(a:Motion)(y : Site (A.S.side m p))
+YM/MergeProof/East/Canes.lean	19	private lemma when_all {n:Side}(R : Rep G n) (U : Config G n) (hr : flags R.p.threshold U = ∅) (F : Labels.Frame G d) (S : SectionData F) (P : Coefficient F n) :
+YM/MergeProof/Eureka.lean	14	    (h:Scrim C W u ψ φ δ ζ r D)(hF:Fridge C u ζ){f:Extraction.Order} {N p d:ℕ} (V:∀ d:ℕ,SectionData (C.labels.level d))(R:Mark.Weave G)(hV:∀ d, Mark.Portfolio C.params (V d) (R d))(hG:G.Simple)
+YM/MergeProof/Flavor.lean	9	variable {G:Gauge}{n:Side}{ι:Type*}{d:ℕ}{F:Labels.Frame G d}{o:Site n}{B:SectionData F}
+YM/MergeProof/Flavor.lean	60	def coda (B:SectionData F)(Z:Hol G)(o:Site n)(X:ℕ→Support n)(M:Local.Raw F n)(R:Rep G n):= clipSum (fun i=>joint B o (X i)) (fun i=> rebate Z B o (X i) R.p.threshold (M.bulk i))
+YM/MergeProof/Fleece.lean	8	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p i : ℕ) (Y : Hol G)
+YM/MergeProof/Fondue.lean	16	lemma platter (R:Rep G n)(S:Keeper R.p R.activities)(A:Hol G) (T:SectionData F){D:Support n}{f y p:Config G n→ℂ}{x:F.Coeff}{v δ σ C Λ r h:ℝ} (hp:R.Lawful σ C Λ δ v)(hv:0 < v) (ht:D.card*v≤1)
+YM/MergeProof/Gelatin.lean	9	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p m : ℕ) (A : Hol G)
+YM/MergeProof/Hens.lean	14	lemma coin_primary {d:ℕ}{F:Labels.Frame G d} (T:SectionData F)(P:Coefficient F n) (o:Site n):coin A (P.exponentialEntry o T A) P.forced=P.density o T A:=rfl -- decEq
+YM/MergeProof/Inception.lean	11	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p : ℕ) {A:Hol G}
+YM/MergeProof/Inns.lean	33	lemma chaletrail (cost:ℕ→ℕ→ℝ)(d':ℕ→ℕ) (T:∀ d:ℕ,SectionData ((Labels.frames G).level d))(R:Push.Mark.Weave G)(hM:∀ d,Push.Mark.Portfolio (hol G) (T d) (R d))(hc:dusk A.delay cost)(hN:paper M.p cost T d') (hF: d' ≤ M.p.floorL)(H:(C! Xf).Makes) : Scrim (C! Xf) K (far a') (waybill a') (near a') (renal a') (fly a') (mutt a' Q) D ∧ ∃ P b, Scotia (C! Xf) R P b:=by
+YM/MergeProof/Jubilee.lean	13	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p i : ℕ)
+YM/MergeProof/Largo.lean	9	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p : ℕ)(A:Hol G) (W : Worth)
+YM/MergeProof/Maid.lean	10	variable {G:Gauge}{V:Type}[Fintype V][DecidableEq V]{d:ℕ}{F:Labels.Frame G d}(B: SectionData F){s:Side} (A:Rep G s)(o:Site s)(P:Coefficient F s)
+YM/MergeProof/Marimba.lean	51	variable (C) (V:SectionData (C.labels.level d)) (H:C.Makes)(hV:V.Sound C.params)
+YM/MergeProof/Marimba.lean	55	lemma notationL (Y:History G)(d:ℕ) (F:Labels.Frame G d)(S:SectionData F) (N p:ℕ)(o:Site (Y.S.side N p)):
+YM/MergeProof/Marimba.lean	58	   · intro x y; funext U; simp only [Pi.add_apply,Pi.smul_apply,smul_eq_mul,initial,map_add,SectionData.places,S.eval_linear.map_add]; ring
+YM/MergeProof/Marimba.lean	59	   intro x y; funext U; simp only [Pi.add_apply,Pi.smul_apply,smul_eq_mul,initial,map_smul,SectionData.places,S.eval_linear.map_smul]; ring
+YM/MergeProof/Marimba.lean	68	   · change star (((C.S.a N:ℂ)^d)⁻¹ * V.places (x v) 0 _) = _ * V.places (x _) 0 _; rw [he,hb]; unfold SectionData.places; rw [hV.ordinary_real]; simp; exact Or.inl rfl
+YM/MergeProof/Matter.lean	18	variable (V:SectionData (C.labels.level d)) (hV:V.Sound C.params)
+YM/MergeProof/Memo.lean	10	variable {G:Gauge}{f c:Side}{D:ℕ}{F:Labels.Frame G D}{B:SectionData F}
+YM/MergeProof/Meringue.lean	10	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p m : ℕ) (A : Hol G)
+YM/MergeProof/Montage.lean	14	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p i : ℕ) (Y : Hol G)
+YM/MergeProof/North/Shasta.lean	11	variable {ι:Type}{G:Gauge}{N d n p m:ℕ}(H:History G)(B:SectionData ((Labels.frames G).level d))
+YM/MergeProof/North/Shasta.lean	33	def Throws (H:History G)(N p m:ℕ)(D:GaugeDoor (H.rep N p (m+1)) (H.rep N p m))(A:Source.Hol G) (B:SectionData ((Labels.frames G).level d)) (x:ℝ): Prop:=∀ (q:Set Wing)(M: Lotus.Leaf (H.rep N p (m+1))),M.turn∈q → 0∈ M.crest → Coupon B H N p m A (prose M) (entry M) 0 D q (Complex.ofReal ∘ M.cicada) 0 (x* load M) (x* load M) (2*load M)
+YM/MergeProof/North/Sprite.lean	9	variable {G:Gauge}{d:ℕ}(H:History G) (A:Hol G){F:Labels.Frame G d}(T:SectionData F)
+YM/MergeProof/Orchestra.lean	8	variable {G:Gauge}{n:Side}{ι:Type*}{d:ℕ}{F:Labels.Frame G d}{o:Site n}{B:SectionData F}
+YM/MergeProof/Parterre.lean	12	    (h:Scrim C W u ψ φ δ ζ r D){f:Extraction.Order} {N p d:ℕ} (V:SectionData (C.labels.level d)) (hV:V.Sound C.params)
+YM/MergeProof/Parterre.lean	32	         let Y:SectionData L:= ⟨X,0⟩; exact nonwrapping_placement Y o he
+YM/MergeProof/Puffs.lean	155	    {F : Labels.Frame G d} {B : SectionData F} {A : Hol G} {N p k o : ℕ}
+YM/MergeProof/Renaissance.lean	25	variable (B : SectionData F) (H : History G) (N p : ℕ) (A : Hol G)
+YM/MergeProof/Ruby.lean	11	variable {G:Gauge}{d:ℕ} (H:History G) (A:Hol G){F:Labels.Frame G d}(T:SectionData F)
+YM/MergeProof/Serenity.lean	23	-- deploy on ALL even bigger delays. SectionData costs retained for Guard consumers.
+YM/MergeProof/SkyProbe.lean	24	private lemma radius_uniform {B : Frame G d} {H : Hol G} (X : SectionData B) (he : Portfolio H X (R d)) :
+YM/MergeProof/SkyProbe.lean	59	theorem skyprobes (V:SectionData (C.labels.level d))(he:Portfolio C.params V (R d)) (δ:ℝ)(hδ:0 < δ)(n:ℕ)
+YM/MergeProof/Sonata.lean	10	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p i : ℕ) (Y : Hol G)
+YM/MergeProof/South/Wakes.lean	10	variable {G:Gauge}{d:ℕ}(H:History G) (A:Hol G){F:Labels.Frame G d}(T:SectionData F)
+YM/MergeProof/SpringT.lean	20	variable {d:ℕ}{F:Labels.Frame G d}(S:SectionData F)(M:Extra.Histories.Music F A N p)
+YM/MergeProof/Stow.lean	21	lemma reentry {P Q:Coefficient F n}{B:SectionData F} (h:P.exponentialEntry o B R=Q.exponentialEntry o B R)
+YM/MergeProof/Velvet.lean	16	variable {G:Gauge}{d:ℕ}(H:History G) (A:Hol G){F:Labels.Frame G d}(T:SectionData F)
+YM/MergeProof/Visit.lean	8	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p i : ℕ) (Y : Hol G)
+YM/MergeProof/Volley.lean	9	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p i : ℕ) (Y : Hol G)
+YM/MergeProof/Volumes.lean	29	lemma hall {ι:Type*}(B:SectionData F)(e:ℕ≃ι×ℕ)(P:ι→ Coefficient F n){t : ι → ℝ}{v : ℝ}(hp:0 < v)
+YM/MergeProof/Volumes.lean	37	lemma duo_exp (B:SectionData F){P Q:Coefficient F n}{t u v:ℝ}(hp:P.remBound o R t u)(hq:Q.remBound o R t v): (beside P Q).exponentialEntry o B R=P.exponentialEntry o B R+Q.exponentialEntry o B R:=by
+YM/MergeProof/Wallet.lean	10	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p i : ℕ) (Y : Hol G)
+YM/MergeProof/Weathervane.lean	8	variable {G:Gauge}{n:Side}{ι:Type*}{d:ℕ}{F:Labels.Frame G d}{o:Site n}{B:SectionData F}
+YM/MergeProof/West/Palis.lean	14	variable {d:V → ℕ}{F:(i:V)→ Labels.Frame G (d i)} (T:(i:V)→SectionData (F i)) (D:(i:V)→Coefficient (F i) n)
+YM/MergeProof/West/Pamu.lean	14	variable {d:V → ℕ} {F:(i:V)→Labels.Frame G (d i)}(T:(i:V)→SectionData (F i))(D:(i:V)→ Coefficient (F i) n)
+YM/MultiNext/SIGNED_SOURCE_CONTINUATION/Body.lean	82	def density (D : Body F n) (o : Site n) (X : SectionData F) (R : Rep G n) (U : GridU n) :=
+YM/MultiNext/SIGNED_SOURCE_CONTINUATION/Body.lean	89	    (X : SectionData F) (H : R.Lawful α β Λ δ w) :
+YM/MultiNext/SIGNED_SOURCE_CONTINUATION/Hear.lean	27	def porter (C : SectionData F) (o : Site n) : F.Coeff →L[ℂ] ℂ := LinearMap.toContinuousLinearMap
+YM/MultiNext/SIGNED_SOURCE_CONTINUATION/Hear.lean	31	        by_cases hh : Healthy R.p.threshold (C.footprint o) x <;> simp [hh,SectionData.places,SectionData.evaluate]; ring
+YM/MultiNext/SIGNED_SOURCE_CONTINUATION/Hear.lean	33	        by_cases hh : Healthy R.p.threshold (C.footprint o) x <;> simp [hh,SectionData.places,SectionData.evaluate]; ring }
+YM/MultiNext/SIGNED_SOURCE_CONTINUATION/Hear.lean	42	lemma billed_reduces (D : Body F n) (C : SectionData F) {a b c d w : ℝ} (h : R.Lawful a b c d w) (he : cap o R U D κ r) :
+YM/MultiNext/SIGNED_SOURCE_CONTINUATION/Hear.lean	112	lemma density_rollup {a b d g w : ℝ} (h : R.Lawful a b d g w) (X : SectionData F) {c : I → ℝ}
+YM/MultiNext/SIGNED_SOURCE_CONTINUATION/Letters.lean	114	variable {κ r a b c d w : ℝ} (X : SectionData F)
+YM/MultiNext/VACUUM_STABILITY/Tune/Canonical.lean	22	    (S : SectionData A) (v : A.Coeff) : Prop where
+YM/Next/FOUNDATIONS/JetReads.lean	240	lemma nonwrapping_placement {F : Labels.Frame G d} (T : SectionData F) (o : Site n)
+YM/Next/FOUNDATIONS/JetReads.lean	253	theorem placed_reads {F : Labels.Frame G d} {H : Hol G} (T : SectionData F)
+YM/Next/FOUNDATIONS/Primary.lean	101	def localSection : ∀ d : ℕ, SectionData ((Labels.frames G).level d) := (learns G).builds.choose
+YM/Next/FOUNDATIONS/Primary.lean	103	theorem sound (d : ℕ) : (localSection G d).Sound (hol G) :=
+YM/Next/FOUNDATIONS/Primary.lean	106	theorem valuation (d : ℕ) : Bid.pop (localSection G d) :=
+YM/Next/FOUNDATIONS/Primary.lean	109	theorem credit_mono {d : ℕ} {F : Labels.Frame G d} (X : SectionData F) {k P : ℕ} {a b : ℝ}
+YM/Next/FOUNDATIONS/Primary.lean	189	    Bid.RefLi H (Labels.frames G) (localSection G) (hol G) r := by
+YM/Next/FOUNDATIONS/Split.lean	24	lemma combination_bound {d : ℕ} {F : Labels.Frame G d} {T : SectionData F}
+YM/Next/MULTISOURCE/Single.lean	18	variable (k : Coefficient F n) (C : SectionData F) (o : Site n)
+YM/Next/MULTISOURCE/Stencil.lean	23	variable {G : Gauge} {n : Side} {d : ℕ} {F : Frame G d} (X : SectionData F)
+YM/Next/MULTISOURCE/Times.lean	34	    nth_rw 1 [h1]; rw [map_add, map_smul, F.scaled_unit,SectionData.places,X.eval_linear.map_add]
+YM/Next/RANK/Spaces.lean	70	    unfold SectionData.places SectionData.evaluate; rw [map_sum,map_sum]; simp_rw [map_smul];rfl
+YM/Next/RANK/Stall.lean	179	def creds (Y : SectionData W) (U : Config G n) := (Real.exp (Q.exponent U):ℂ) • (
+YM/Next/RANK/Stall.lean	184	    (v : V) (U : Config G n) (HQ : Q.Lawful σ α Λ δ η) (hN : (K v).remBound 0 Q e z) (Y : SectionData W) :
+YM/Next/RANK/TrueWind.lean	22	private lemma when_all (R : Rep G n) (U : Config G n) (hr : flags R.p.threshold U = ∅) (F : Frame G d) (S : SectionData F) (P : Coefficient F n) :
+YM/Next/RANK/TrueWind.lean	139	      unfold SectionData.places SectionData.evaluate; rw [map_sum,map_sum]; simp_rw [map_smul]; rfl
+YM/Next/SCHEDULE/Layers.lean	130	  entry : ∀ d : ℕ, SectionData (frames.level d)
+YM/Next/SCHEDULE/Layers.lean	131	  sound d : (entry d).Sound hol
+YM/Next/SCHEDULE/Levels.lean	113	    ∀ H : History G, H.levels = a → RefLi H s.B.frames s.B.entry s.B.hol r := by
+YM/Next/WARD_BIN/Clients.lean	73	lemma shift_author (X : SectionData F) (u : Cover) (x : F.Coeff) : Affordable (moves u X.stencil) 0 (shifts G u (X.evaluate x)) :=
+YM/Next/WARD_BIN/Clients.lean	75	lemma shift_client (X : SectionData F) (hs : X.Sound H) (u : Cover) (F' : Labels.Frame G l) (k P : ℕ)
+YM/Next/WARD_BIN/Clients.lean	100	structure Gallery (d : ℕ) (H : Hol G) (F : Frames G) (X : ∀ i, SectionData (F.level i)) where
+YM/Next/WARD_BIN/Clients.lean	107	lemma populate (d : ℕ) (H : Hol G) (F : Frames G) (X : ∀ i, SectionData (F.level i)) : Nonempty (Gallery d H F X) := by
+YM/Next/WARD_BIN/Clients.lean	116	variable {Z : Frames G} {X : ∀ i,SectionData (Z.level i)}
+YM/Next/WARD_BIN/Clients.lean	137	lemma credits (h : ∀ i,(X i).Sound H) (hp : ∀ i,Bid.pop (X i)) : Nonempty (Loans A) := by
+YM/Next/WARD_BIN/Coin.lean	215	def canonical (Q : SectionData F) (t : ℝ) (x : F.Coeff) := Q.evaluate (F.scaled t⁻¹ x)
+YM/Next/WARD_BIN/Coin.lean	229	private lemma vector_cost (Q : SectionData F) (h : Q.Sound H) (hp : pop Q) (ht : Q.stencil ⊆ S)
+YM/Next/WARD_BIN/Coin.lean	255	lemma primary_price (Q : SectionData F) (h : Q.Sound H) (hp : pop Q) (ht : Q.stencil ⊆ S)
+YM/Next/WARD_BIN/Fiscal.lean	48	variable {H : Hol G} {F : Frames G} {L : ∀ i,SectionData (F.level i)} (A : Gallery d H F L)
+YM/Next/WARD_BIN/Pennies.lean	19	variable (C : SectionData F) {c w k σ K Λ v κ' : ℝ} {R : Rep G n} (D : Pad R.activities R.p)
+YM/Next/WARD_BIN/Pennies.lean	22	def pennies (C : SectionData F) (D : Pad R.activities R.p) (S : Finset Cover) (o : Site n) (i : ℕ) :
+YM/Next/WARD_BIN/Printing.lean	21	    {F : Labels.Frame G d} {X : SectionData F} {R : Rep G n} {o : Site n} {t : ℝ}
+YM/Next/WARD_BIN/Printing.lean	30	lemma write_unitpart (X : SectionData F) (hs : X.Sound H) (t : ℝ) (x : F.Coeff) (U : CoverConfig G) :
+YM/Next/WARD_BIN/Printing.lean	41	lemma canonical_linear (X : SectionData F) (t : ℝ) : IsLinearMap ℂ (canonical X t) :=
+YM/Next/WARD_BIN/Printing.lean	45	def germ_v (X : SectionData F) (t : ℝ) (o : Site n) (u : Form G) (x : F.Coeff) : Config G n → ℂ :=
+YM/Next/WARD_BIN/Printing.lean	48	def wages (X : SectionData F) (Y : Support n) (t : ℝ) (o : Site n) (u : Form G) (x : F.Coeff)
+YM/Next/WARD_BIN/Printing.lean	52	def gap (X : SectionData F) (Y : Support n) (t : ℝ) (o : Site n) (u : Form G) (x : F.Coeff) := places o u - wages X Y t o u x
+YM/Next/WARD_BIN/Printing.lean	58	lemma soup (X : SectionData F) (hs : X.Sound H) {u : Form G} {q : Label G d} {c : ℝ} (h : Coin H F S k b o u q c)
+YM/Next/WARD_BIN/Printing.lean	114	structure Pressed (X : SectionData F) (P : Coefficient F n) (Y : Support n) (t : ℕ) (o : Site n) (R : Rep G n)
+YM/Next/WARD_BIN/Printing.lean	142	def stipend (H : Hol G) (X : SectionData F) (b : BudgetPoint) (S : Finset Cover) (o : Site n) (c : ℝ) := ∀ x,
+YM/Next/WARD_BIN/Printing.lean	144	lemma tips (X : SectionData F) (hs : X.Sound H) (hp : Bid.pop X) (ht : X.stencil ⊆ S) :
+YM/Next/WARD_BIN/Printing.lean	184	def kit (X : SectionData F) (S : Finset Cover) (t : ℕ) (o : Site n) {R : Rep G n} (D : Pad R.activities R.p) (u : Form G) (x : Label G d) : Baton F n :=
+YM/Next/WARD_BIN/Printing.lean	188	    (u : V →ₗ[ℂ] Form G) (X : SectionData F) (S : Finset Cover) (t : ℕ) (o : Site n) {R : Rep G n} (D : Pad R.activities R.p) :
+YM/Next/WARD_BIN/Printing.lean	225	lemma kit_starts (X : SectionData F) {S : Finset Cover} (t : ℕ) (o : Site n) {R : Rep G n}
+YM/Next/WARD_BIN/Rack.lean	27	lemma pricing {Z : Frames G} {H : Hol G} (X : ∀ i,SectionData (Z.level i)) (h : ∀ i, (X i).Sound H)
+YM/Next/WARD_BIN/Rack.lean	28	    (hp : ∀ i,Bid.pop (X i)) (d : ℕ) : ∃ G : Gallery d H Z X, Nonempty G.Loans := by
+YM/Next/WARD_BIN/Strands.lean	69	variable {H : Hol G} {D : SectionData F} (P : Coefficient F n)
+YM/Next/WARD_BIN/Strands.lean	71	def single (P : Coefficient F n) (o : Site n) (D : SectionData F) (bp : BudgetPoint) : Rib G n :=
+YM/Next/WARD_BIN/Wake.lean	28	    {S : SectionData F} {W : Worth}
+YM/Next/WARD_BIN/Wake.lean	52	structure Purchases (l m N : ℕ) (W : Worth) (S : SectionData F) (Y : Hol G) : Prop where
+YM/OPE/Columns/Accounts.lean	16	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p : ℕ)(A:Hol G) (W : Worth)
+YM/OPE/Columns/HeadingStep.lean	16	variable (B : SectionData F) (H : History G) (N p : ℕ) (A : Hol G)
+YM/PertExtension/BarePrescription.lean	30	def topMatrix (S : SectionData F) (H : Hol G)(h : S.Sound H)(p : Bid.pop S) :=
+YM/PertExtension/BarePrescription.lean	33	def topBasisComplex (S : SectionData F)(H : Hol G)(h : S.Sound H)(p : Bid.pop S)(v : F.Index) : F.Coeff :=
+YM/PertExtension/BarePrescription.lean	35	def topBasis (S : SectionData F)(H : Hol G)(h : S.Sound H)(p : Bid.pop S)(v j : F.Index) : ℝ := (topBasisComplex S H h p v j).re
+YM/PertExtension/BarePrescription.lean	37	lemma topBasis_unit (S : SectionData F)(H : Hol G)(h : S.Sound H)(p : Bid.pop S): topBasis S H h p 0= Pi.single (M:=fun _=>ℝ) 0 1 := by
+YM/PertExtension/BarePrescription.lean	52	lemma even_slot (S : SectionData F)(H : Hol G)(h : S.Sound H)(p : Bid.pop S)(i j : F.Index)(ht:Odd ((F.grades i).2+(F.grades j).2)) :topBasis S H h p i j=0:= by
+YM/PertExtension/BarePrescription.lean	57	variable (S : SectionData F)(H : Hol G)(h : S.Sound H)(p : Bid.pop S)
+YM/PertExtension/BareSlot.lean	18	variable {F : Labels.Frame G d}(C : SectionData F)
+YM/PertExtension/BareSlot.lean	78	lemma pre_field {Hol : Hol G}(h : C.Sound Hol)(s : Bid.pop C)(i : F.Index)(o : Site n) :
+YM/PertExtension/BareWords.lean	17	variable {F : Labels.Frame G d}{C : SectionData F}{H : Hol G}(h : C.Sound H)(p : pop C)
+YM/PertExtension/BareWords.lean	27	@[simp] lemma unit_zero : fieldAt C 0 (n:=n) o=1 := funext fun u=>by unfold fieldAt SectionData.places; change (C.evaluate F.e0 _).re = _;rw [h.unit]; rfl
+YM/PertExtension/FiltrationRule.lean	20	variable {S : SectionData F}{h : Hol G}
+YM/PertExtension/FiltrationRule.lean	83	                                                            exact continuous_const.mul ((Complex.continuous_re).comp (SectionData.continuous_places S _ _))
+YM/PertExtension/FiltrationRule.lean	117	lemma packet_comparison (hh : S.Sound h)(hv : Bid.pop S):
+YM/PertExtension/FiltrationRule.lean	122	theorem finite (hh : S.Sound h)(hv : Bid.pop S): Aspiration (physicalRead S q m B w Ψ) (diagramRead S q m B w Ψ):=
+YM/PertExtension/MixedRule.lean	30	  S : SectionData F
+YM/PertExtension/MixedRule.lean	33	  chosen : Bid.pop S
+YM/PertExtension/PaintTop.lean	83	variable {H : Hol G}{S : SectionData F}
+YM/PertExtension/PaintTop.lean	93	def rendered (S : SectionData F)(p : pop S) : Rendered F := (Classical.choose (chooseData S p)).color
+YM/PertExtension/PureBasis.lean	67	def word (H : Hol G)(S : ∀ n, SectionData (F.level n)) (hS : ∀ n,(S n).Sound H)(pop : ∀ n,Bid.pop (S n))(t : Fin ((recorded F d).m+1)) : Word G :=
+YM/PertExtension/TopCalibration.lean	23	def Valid (E : Data F)(S:SectionData F) :=∀ i,S.evaluate (Pi.single i 1) =(lumin (E.shape i) ∘ mapped (E.columns i))
+YM/PertExtension/TopCalibration.lean	25	lemma chooseData (S : SectionData F)(p : pop S) :∃ E : Data F,Valid E S:=by
+YM/PertExtension/TopCalibration.lean	28	lemma Valid.harmonious {S : SectionData F}(E : Data F)(he : Valid E S){H : Hol G}(h : S.Sound H) : Harmonious E H := by
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Blush/Parcel.lean	50	variable {T: YM.Labels.Frame G j}(S' : YM.Source.SectionData T)
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Blush/Ribbon.lean	23	variable {R2 : Rep G c}(hp:R2.p=B) (ink:YM.Source.SectionData F) -- check namespace
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Cub/Direction.lean	13	lemma leading (P:Flight j i){F:Frame G d}(T:SectionData F) {A:Hol G}(h:T.Sound A)(hp: Bid.pop T)(K:KernelChoices) (ht:4 ≤ i)(hd:d≤j){w c : ℝ}(hg:Blend 2 w c) : Forecast (matrix T h (Carrier.stored P _ K.penalty_pos ht) w c) (Seal.cap T h K.penalty_pos ht hp P.legal hd hg.ratio):=by
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Cub/Finery.lean	33	variable {F₁: Labels.Frame G d}(F:SectionData F₁)
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Cub/Finery.lean	42	       unfold Local.presented; change F.places _ _ _= _; rw [he]; unfold SectionData.places SectionData.evaluate; rw [map_smul,map_smul]; exact (Complex.real_smul ..).symm
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Cub/Pieces.lean	29	variable (p:Probe G d)(M:SectionData F)(A:Hol G) (h : M.Sound A) (hp:Bid.pop M)
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Cub/Reroute.lean	18	variable {G:Gauge} {n : Side} {m d:ℕ}{F:Frame G d} {R:Rep G n}{T: SectionData F} {A: Hol G}
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Cub/Speed.lean	12	variable {G:Gauge} {n : Side} {m d:ℕ}{F:Frame G d} {R:Rep G n}{T: SectionData F} {A: Hol G}{c:ℝ}
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Cub/Vault.lean	35	lemma brimmed {τ:ℝ}{R2:Rep G c}(Z:Source.Hol G){T:Source.SectionData F}(ht:R2.p=B)(hf:(Blush.screen H r K R' v F).Format o (scope H r o) R2)(hB: Local.Readable Z T B c τ):
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Venue.lean	52	-- deploy on ALL even bigger delays. SectionData costs retained for Guard consumers.
+YM/Planned/ATOM_FORCED_ESTIMATE/Letters.lean	194	lemma income {o : Site n} {e : ℕ → ℝ} {C v w paid : ℝ} {A : Hol G} {T : SectionData F}
+YM/Planned/ATOM_GUARDED_LAYOUT/Assembly.lean	25	SectionData; fit/Sound/Credit for those are NOT automatic.
+YM/Planned/ATOM_GUARDED_LAYOUT/Assembly.lean	34	  {B : SectionData F}
+YM/Planned/ATOM_GUARDED_LAYOUT/Fine.lean	22	  {A : Hol G} {B : SectionData F} {R : Rep G n} {o : Site n}
+YM/Planned/ATOM_GUARDED_LAYOUT/Fine.lean	81	    by_cases h : Healthy R.p.threshold (B.footprint o) U <;> simp [M,exactSlot,h,SectionData.places,SectionData.evaluate]
+YM/Planned/ATOM_GUARDED_LAYOUT/Guards.lean	113	variable {d : ℕ} {F : Labels.Frame G d} {R : Rep G n} {Y : Hol G} {B : SectionData F} {o : Site n}
+YM/Planned/ATOM_GUARDED_LAYOUT/Intake.lean	33	  {M : Raw F n} {R : Rep G n} {X : ℕ → Support n} {o : Site n} {A : Hol G} {B : SectionData F}
+YM/Planned/ATOM_GUARDED_LAYOUT/Intake.lean	39	structure Tare (M : Raw F n) (o : Site n) (X : ℕ → Support n) (A : Hol G) (B : SectionData F) (R : Rep G n)
+YM/Planned/ATOM_GUARDED_LAYOUT/Orbit.lean	39	variable {P : Coefficient F n} {R : Rep G n} {o : Site n} {A : Hol G} {B : SectionData F}
+YM/Planned/ATOM_REGULAR_ESTIMATE/LargeL.lean	21	structure Before (A : Hol G) (T : SectionData F) (r : ℕ) (u v : Stage) (C w : ℝ) (L : Side) : Prop where
+YM/Planned/ATOM_REGULAR_ESTIMATE/Reopen.lean	23	variable {F : Labels.Frame G d} {o : Site m} {M : Raw F m} {X : ℕ → Support m} {A : Hol G} {T : SectionData F}
+YM/Planned/ATOM_REGULAR_ESTIMATE/Reopen.lean	70	def Full {F : Labels.Frame G d} (T : SectionData F) (H : History G) (N p m : ℕ) (A : Hol G)
+YM/Planned/ATOM_REGULAR_ESTIMATE/Reopen.lean	80	lemma Full.paid {F : Labels.Frame G d} {T : SectionData F} {H : History G} {N p m : ℕ} {A : Hol G} {c t : ℝ}
+YM/Planned/PRIMARY_INTEGRAL_295/Atrium.lean	33	def size (T:SectionData F):ℕ:= ∑ i∈T.stencil,Laurent.size i
+YM/Planned/PRIMARY_INTEGRAL_295/Atrium.lean	35	lemma trails (T:SectionData F)(r:Ratio c f)(x:Site f)(h:x∈inspected (T.footprint 0)) : separation 0 (r.parent x) ≤ Atrium.size T +5:=by
+YM/Planned/PRIMARY_INTEGRAL_295/Atrium.lean	43	variable (S:StepData c f) (B:ℕ) (T:SectionData F)(X: Forest S.ratio)
+YM/Planned/PRIMARY_INTEGRAL_295/Atrium.lean	68	structure Date (T:SectionData F)(x:ℝ)(L:Patch):Prop where
+YM/Planned/PRIMARY_INTEGRAL_295/Atrium.lean	73	variable (T:SectionData F)(P : Tube G S)(B: Forest S.ratio) (i:S.Choices)(ε:ℝ)(η: Pulse G) (h : Date T x S.patch)
+YM/Planned/PRIMARY_INTEGRAL_295/Atrium.lean	75	def lantern (T:SectionData F)(x:ℝ)(P : Tube G S)(B: Forest S.ratio)(i:S.Choices)(ε:ℝ)(η: Pulse G) (h : Date T x S.patch): Torch G S:=
+YM/Planned/PRIMARY_INTEGRAL_295/Cabins.lean	48	def Trail (g:Ratio c f) (T:SectionData F) (r:ℕ) :=
+YM/Planned/PRIMARY_INTEGRAL_295/Cabins.lean	51	lemma Saddle.agrees (g:Ratio c f) (T:SectionData F) {b} (h : Saddle t z r p b) (ht : Trail g T r) :
+YM/Planned/PRIMARY_INTEGRAL_295/Castles.lean	37	structure Fortune (T:SectionData F) (H:Hol G) (S:StepData c f) (Q:Teller G) (p:BudgetPoint) (X:Support c)
+YM/Planned/PRIMARY_INTEGRAL_295/Castles.lean	49	structure Lode (T:SectionData F) (S:StepData c f) (A:Tube G S) (Y:F.Index→Config G c→ℂ)
+YM/Planned/PRIMARY_INTEGRAL_295/Castles.lean	61	structure Museum (T:SectionData F) (H:Hol G) (S:StepData c f) (A:Tube G S) (Y:F.Index→Config G c→ℂ) (p:BudgetPoint) (X:Support c)
+YM/Planned/PRIMARY_INTEGRAL_295/Chrysalis.lean	34	variable (T:SectionData F)(H:Hol G)(U:∀ n,Knurls G n)(J order Power:ℕ) (Φ:Avalanche) (L : Side)(π:ℝ) (hp:1≤π)
+YM/Planned/PRIMARY_INTEGRAL_295/Colas.lean	27	def dawn (T:SectionData F)(r:ℕ)(θ t ξ:ℝ)(i:F.Index): Config G c→ℂ:= (S.ratio.count.val:ℝ)^d •
+YM/Planned/PRIMARY_INTEGRAL_295/Colas.lean	30	variable {T:SectionData F}{H:Hol G} {Q:Teller G} {X:Support c}{A:BudgetPoint} {V:Tube G S}
+YM/Planned/PRIMARY_INTEGRAL_295/Colas.lean	33	structure Story (T:SectionData F)(H:Hol G)(Q:Teller G)(V:Tube G S)(A:BudgetPoint)(X:Support c)
+YM/Planned/PRIMARY_INTEGRAL_295/Columns.lean	23	def slant (T : SectionData F) (v : F.Coeff) : Dev T.stencil G → ℂ := T.evaluate v ∘ pore
+YM/Planned/PRIMARY_INTEGRAL_295/Columns.lean	26	def column (T : SectionData F) (i : F.Index) : Dev T.stencil G → ℂ := slant T (copy F i)
+YM/Planned/PRIMARY_INTEGRAL_295/Columns.lean	28	lemma lead_probe (H : Hol G) (T : SectionData F) (hT : T.Sound H) (i : F.Index) (k : ℕ) (hk : k≤d) (J : Jet G) :
+YM/Planned/PRIMARY_INTEGRAL_295/Columns.lean	65	lemma slant_smooth (T : SectionData F) (v : F.Coeff) : ContDiff ℝ ω (slant T v) :=
+YM/Planned/PRIMARY_INTEGRAL_295/Columns.lean	67	lemma column_smooth (T : SectionData F) (i : F.Index) : ContDiff ℝ ω (column T i) := slant_smooth ..
+YM/Planned/PRIMARY_INTEGRAL_295/Columns.lean	94	lemma radials_vanish (T : SectionData F) (h : Bid.pop T) (i : F.Index) (k : ℕ) (hk : k < (F.grades i).2) :
+YM/Planned/PRIMARY_INTEGRAL_295/Columns.lean	115	theorem lower (H : Hol G) (T : SectionData F) (hT : T.Sound H) (i : F.Index) (w : Fin n → ℕ) (hw : ∑ j,w j < (F.grades i).1)
+YM/Planned/PRIMARY_INTEGRAL_295/Dawning.lean	26	structure Fruition (T:SectionData F) (S:StepData c f) (K:Till) (Y : F.Index→Config G c→ℂ) (W:Lines S.ratio.count)
+YM/Planned/PRIMARY_INTEGRAL_295/Dawning.lean	45	structure Worth (T:SectionData F) (H:Hol G) (S:StepData c f) (p:BudgetPoint) (X:Support c) (K:Till)
+YM/Planned/PRIMARY_INTEGRAL_295/Dawning.lean	57	structure Loom (T:SectionData F) (H:Hol G) (S:StepData c f) (Y:F.Index→Config G c→ℂ) (X:Support c) (W:Lines S.ratio.count)
+YM/Planned/PRIMARY_INTEGRAL_295/Decks.lean	24	structure Deck (T:SectionData F)(r k χ:ℕ)(u:ℝ):Prop where
+YM/Planned/PRIMARY_INTEGRAL_295/Decks.lean	36	variable {T:SectionData F} {V W:Config G c} (t ξ:ℝ)
+YM/Planned/PRIMARY_INTEGRAL_295/Decks.lean	78	def baron (t ξ:ℝ)(T:SectionData F) (i:F.Index) (y:E):ℂ:=
+YM/Planned/PRIMARY_INTEGRAL_295/Decks.lean	88	lemma truth {y:E} (T:SectionData F) (i:F.Index) (ξ:ℝ) (ht:‖t • b y‖≤trust S.patch S.kernel G) :
+YM/Planned/PRIMARY_INTEGRAL_295/Decks.lean	104	variable {T:SectionData F} (hd:Deck P T r k χ C)
+YM/Planned/PRIMARY_INTEGRAL_295/East.lean	28	variable (T : SectionData F) {A : Hol G} {K : Carrier.Lines M} (h : T.Sound A) (hK : Whole K) (Y : Side)
+YM/Planned/PRIMARY_INTEGRAL_295/East.lean	76	lemma later_only (hF : Bid.pop T) (f c : ℝ) (i b : F.Index) (hb : (F.grades b).2 < (F.grades i).2) :
+YM/Planned/PRIMARY_INTEGRAL_295/East.lean	115	theorem toll (hF : Bid.pop T) (hj : 4≤j) (hd : d≤j) (hp : 1≤π) : ∃ C:ℝ,1≤C ∧
+YM/Planned/PRIMARY_INTEGRAL_295/East.lean	142	variable {k} (hF : Bid.pop T) {f c : ℝ}
+YM/Planned/PRIMARY_INTEGRAL_295/Exports.lean	26	structure Bystand (T : SectionData F) (H : History G) (N p m : ℕ) (A : Hol G) (η : ℝ) : Prop where
+YM/Planned/PRIMARY_INTEGRAL_295/Exports.lean	37	variable (T : SectionData F) (hT : T.Sound A) (b : Bid.pop T)
+YM/Planned/PRIMARY_INTEGRAL_295/Fizz.lean	97	structure Law (S:StepData c f) (T : SectionData F) (t ξ:ℝ) (V : Θ→ Gush G S E) (φ : Θ→ℝ≥0) : Prop where
+YM/Planned/PRIMARY_INTEGRAL_295/Fizz.lean	111	structure Fount (T : SectionData F) (H : Hol G) (S : StepData c f) (Y : F.Index→Config G c→ℂ)
+YM/Planned/PRIMARY_INTEGRAL_295/Gala.lean	37	structure Pennant (T:SectionData F)(b:Patch)(Λ:KernelChoices)(v: Bloom G)(U: Triumph.Keys G)(a:Funk)
+YM/Planned/PRIMARY_INTEGRAL_295/Gleams.lean	25	def tint (T:SectionData F)(r:ℕ)(θ t ξ:ℝ)(i:F.Index) := Set.indicator (Zone c G r θ) (fun V:Config G c=> P.quest V t ξ T i)
+YM/Planned/PRIMARY_INTEGRAL_295/Gleams.lean	27	variable {T:SectionData F}{H:Hol G} (i:F.Index)(h:Relic P Q T r k χ C t M s) (hg:ξ∈Set.Ioc 0 1) (ht:T.Sound H)
+YM/Planned/PRIMARY_INTEGRAL_295/HighTable.lean	20	variable (T : SectionData F) {A : Hol G} (h : T.Sound A)
+YM/Planned/PRIMARY_INTEGRAL_295/Junction.lean	80	theorem shadeJourney {F : Labels.Frame G d} (A : Hol G) (B : SectionData F) (h : B.Sound A) (b : Bid.pop B) (i : F.Index) (M : ℝ)
+YM/Planned/PRIMARY_INTEGRAL_295/Ledger.lean	13	variable (T : SectionData F) {A : Hol G} (h : T.Sound A) (k : ℝ) (hk : 0<k) (hj : 4≤j) (ht : 4≤t)
+YM/Planned/PRIMARY_INTEGRAL_295/Levels.lean	76	lemma same_chart {F:Labels.Frame G d} (T:SectionData F)(i N p:ℕ) : let K:=A.B.a; let S:=K.clock.op i p; let x:=K.clock.hatBeta i
+YM/Planned/PRIMARY_INTEGRAL_295/Lumos.lean	43	lemma treasure {H:Hol G}(T : SectionData F)(ht:T.Sound H)(i:F.Index)(t ξ:ℝ)(h:(P.staged (Lattice.gauge z V)).PosSemidef) :
+YM/Planned/PRIMARY_INTEGRAL_295/Lumos.lean	49	     unfold Torch.heap; exact (P.lamps_fine ξ).smul (((SectionData.continuous_places T (Place.copy F i) (0:Site f)).comp (P.keel_fine W t ξ)).const_smul (t^(F.grades i).2)⁻¹)
+YM/Planned/PRIMARY_INTEGRAL_295/Menders.lean	43	structure CalendarEarn (T : SectionData F) (H : Hol G) (J : LinePrice) (j : ℕ) (B : Roof T.stencil G) (A : Till)
+YM/Planned/PRIMARY_INTEGRAL_295/Menders.lean	55	structure HorsePower (T : SectionData F) (H : Hol G) (S : StepData c f) (Y : F.Index→Config G c→ℂ)
+YM/Planned/PRIMARY_INTEGRAL_295/Novas.lean	55	def heap (V:Config G c) (t ξ:ℝ)(T:SectionData F)(i:F.Index):= fun x:P.Starry=> P.lamps ξ x • ((t^(F.grades i).2)⁻¹ •
+YM/Planned/PRIMARY_INTEGRAL_295/Novas.lean	58	def quest (V:Config G c)(t ξ:ℝ)(T:SectionData F)(i:F.Index):ℂ:=∫ x:P.Starry,P.heap V t ξ T i x∂multivariateGaussian 0 (P.staged V)
+YM/Planned/PRIMARY_INTEGRAL_295/Ovens.lean	36	structure Entry (T : SectionData F) (A : Hol G) (Y : F.Index→Config G n→ℂ) (L : Side) (K : Lines L)
+YM/Planned/PRIMARY_INTEGRAL_295/Ovens.lean	44	variable (T : SectionData F) (A : Hol G) (h : T.Sound A) (b : Bid.pop T) (i : F.Index)
+YM/Planned/PRIMARY_INTEGRAL_295/Packing.lean	21	variable {G : Gauge} {d : ℕ} {F : Labels.Frame G d} {n : Side} {A : Hol G} {T : SectionData F}
+YM/Planned/PRIMARY_INTEGRAL_295/Packing.lean	43	def unitOutput (A : Hol G) (T : SectionData F) (a : ℝ) (K : ℕ) (C w : ℝ) := 2*factor A T a w * unitRaw a K C + 1
+YM/Planned/PRIMARY_INTEGRAL_295/Pearl.lean	20	variable (T : SectionData F) {A : Hol G} {K : Lines M} (h : T.Sound A) (hK : Whole K)
+YM/Planned/PRIMARY_INTEGRAL_295/Pearl.lean	68	private lemma echo_add (v w : F.Coeff) (X : Snap G d) : seen T (v+w) K X=seen T v K X+seen T w K X := by simp [seen,slant,SectionData.evaluate]
+YM/Planned/PRIMARY_INTEGRAL_295/Pearl.lean	70	private lemma echo_smul (a : ℂ) (X : Snap G d) : seen T (a • v) K X=a • seen T v K X := by simp [seen,slant,SectionData.evaluate]
+YM/Planned/PRIMARY_INTEGRAL_295/Pillar.lean	20	variable {F:Labels.Frame G d} (T:SectionData F) (S:StepData c f)
+YM/Planned/PRIMARY_INTEGRAL_295/Postcards.lean	109	theorem measured {F : Labels.Frame G d} {H : Hol G} (T : SectionData F) (h : T.Sound H) (b : Bid.pop T)
+YM/Planned/PRIMARY_INTEGRAL_295/Radical.lean	43	def Gate (T : SectionData F) (L : Side) (Y : F.Index→Config G n→ℂ) (path : E→Config G n) (Q : E→Dev T.stencil G)
+YM/Planned/PRIMARY_INTEGRAL_295/Radical.lean	57	lemma consume (T : SectionData F) (i : F.Index) (hi : i≠0) {Y : F.Index→Config G n→ℂ} {path : E →Config G n} {Q}
+YM/Planned/PRIMARY_INTEGRAL_295/Radical.lean	84	theorem pouch (T : SectionData F) (b : Bid.pop T) (i : F.Index) (k : ℕ) (z R : ℝ) :
+YM/Planned/PRIMARY_INTEGRAL_295/Raffle.lean	53	variable (T : SectionData F) (A : Hol G) (Φ : Avalanche) (h : LinePrice) (B : Roof T.stencil G) (L : Side) (j K : ℕ)
+YM/Planned/PRIMARY_INTEGRAL_295/Ranches.lean	26	structure Flush (T:SectionData F) (S:StepData c f) (K:Till) (Y : F.Index→Config G c→ℂ) (W:Lines S.ratio.count)
+YM/Planned/PRIMARY_INTEGRAL_295/Ranches.lean	36	structure Cities (T:SectionData F) (H:Hol G) (S:StepData c f) (K:Till) (Y:F.Index→Config G c→ℂ) (W:Lines S.ratio.count)
+YM/Planned/PRIMARY_INTEGRAL_295/Ritual.lean	23	structure Relic (Q:Teller G) (T:SectionData F)(r k χ:ℕ)(C t M s:ℝ):Prop where
+YM/Planned/PRIMARY_INTEGRAL_295/Ritual.lean	30	variable {T:SectionData F} (h:Relic P Q T r k χ C t M s)
+YM/Planned/PRIMARY_INTEGRAL_295/Sculpt.lean	73	variable (T : SectionData F) {A : Hol G} (hT : T.Sound A)
+YM/Planned/PRIMARY_INTEGRAL_295/Shapes.lean	75	variable (T : SectionData F) (P: E→Config G c) (S) (Y:F.Index→Config G c→ℂ)
+YM/Planned/PRIMARY_INTEGRAL_295/Solves.lean	77	private lemma streak {U:E→ Config G f} {x:E}(T:SectionData F)(v:F.Coeff) (h:∀ i,ContDiffAt ℝ k (fun y=> G.mat (U y i)) x):
+YM/Planned/PRIMARY_INTEGRAL_295/Solves.lean	98	variable (P:Torch G S) {T:SectionData F} (h:Relic P Q T r k χ C t M s) (b:E→Dir G c)(hb:‖b 0‖≤M)(hf:ContDiffAt ℝ k b 0)
+YM/Planned/PRIMARY_INTEGRAL_295/Solves.lean	143	     have hm : Continuous (Λ y):=(P.lamps_fine ξ).smul (((SectionData.continuous_places T (Place.copy F i) (0:Site f)).comp (Z.lit_continuous t ξ y)).const_smul α)
+YM/Planned/PRIMARY_INTEGRAL_295/Stain.lean	10	including the measured response error; T is always the *one* SectionData
+YM/Planned/PRIMARY_INTEGRAL_295/Stain.lean	19	variable (T : SectionData F) {A : Hol G} (h : T.Sound A)
+YM/Planned/PRIMARY_INTEGRAL_295/Stain.lean	143	lemma keeps_degree (hF : Bid.pop T) (i : F.Index) (hm : m ≤ d) (hl : n ≤ d) (hn : n < (F.grades i).2) :
+YM/Planned/PRIMARY_INTEGRAL_295/Stain.lean	199	lemma print_later (hF : Bid.pop T) (i b : F.Index) (hb : (F.grades b).2 < (F.grades i).2) :
+YM/Planned/PRIMARY_INTEGRAL_295/Tones.lean	11	from the actual SectionData, no other direction identifications. The
+YM/Planned/PRIMARY_INTEGRAL_295/Tones.lean	96	abbrev tint (T : SectionData F) (i : F.Index) := coat (column T i) (F.grades i).2
+YM/Planned/PRIMARY_INTEGRAL_295/Tones.lean	98	lemma columnPrice (T : SectionData F) (h : Bid.pop T) (i : F.Index) (k : ℕ) (R : ℝ) :
+YM/Planned/PRIMARY_INTEGRAL_295/Tones.lean	103	lemma columnCostLower (A : Source.Hol G) (T : SectionData F) (h : T.Sound A) (i : F.Index) (t : ℝ)
+YM/Planned/PRIMARY_INTEGRAL_295/Twists.lean	121	variable {F : Labels.Frame G d} (T : SectionData F) (v : F.Coeff) (H : Hol G) (h : T.Sound H)
+YM/Planned/PRIMARY_INTEGRAL_295/Units.lean	75	variable {T : Labels.Frame G d} (A : Hol G) (B : SectionData T) (h : B.Sound A) (b : Bid.pop B) (i : T.Index)
+YM/Planned/PRIMARY_INTEGRAL_295/Warehouse.lean	61	variable (T : SectionData F) {A : Hol G} (h : T.Sound A) (b : Bid.pop T) (D : Supplies j t d) (K : KernelChoices)
+YM/Planned/PRIMARY_INTEGRAL_295/Warehouse.lean	81	variable {A : Hol G} {T : SectionData F} (H : History G) (N p m : ℕ)
+YM/Planned/PRIMARY_INTEGRAL_295/Warehouse.lean	92	variable (T : SectionData F) (A : Hol G) (D : supply H m d)
+YM/Planned/PRIMARY_INTEGRAL_295/Warehouse.lean	120	structure Allow (hT : T.Sound A) (b : Bid.pop T) (C η δ : ℝ) : Prop where
+YM/Planned/PRIMARY_INTEGRAL_295/Warehouse.lean	127	variable (T : SectionData F) {A : Hol G} (hT : T.Sound A) (b : Bid.pop T)
+YM/Planned/PRIMARY_INTEGRAL_295/ZeroPath.lean	48	lemma section_comp {F : Labels.Frame G d} (H : Hol G) (T : SectionData F) (v : F.Coeff) (hT : T.Sound H) : -- {F}
+YM/Progress/JOINT_CALENDAR/Delivery.lean	76	    ∀ H : History G, H.levels = a → RefLi H s.B.frames s.B.entry s.B.hol r
+YM/ProjectorNext/PROJECTOR_EQUIVARIANCE/Fringe.lean	63	    (C : SectionData F) (hc : C.Sound H)
+YM/ProjectorNext/PROJECTOR_EQUIVARIANCE/Hues.lean	65	lemma pigment_density (S : SectionData F) (h : S.Sound H) (o : Site n) :
+YM/ProjectorNext/PROJECTOR_EQUIVARIANCE/Hues.lean	128	lemma paint_density (a : ℂ) (S : SectionData F) (o : Site n) :
+YM/ProjectorNext/PROJECTOR_EQUIVARIANCE/Move.lean	103	variable (M : R.activities.Moves t b) (C : SectionData F) {H : Hol G}
+YM/ProjectorNext/PROJECTOR_EQUIVARIANCE/Move.lean	112	    unfold SectionData.footprint
+YM/ProjectorNext/PROJECTOR_EQUIVARIANCE/Panel.lean	76	lemma panel_density (S : SectionData F) (Q : ι → Coefficient F n) {σ C Λ δ w : ℝ} (hr : R.Lawful σ C Λ δ w)
+YM/ProjectorNext/PROJECTOR_EQUIVARIANCE/Panel.lean	89	        · simp only [map_add, masked_eq _ _ _ U hh, SectionData.places,S.eval_linear.map_add,Pi.add_apply]; abel
+YM/ProjectorNext/PROJECTOR_EQUIVARIANCE/Panel.lean	93	        · simp only [map_smul, masked_eq _ _ _ U hh, SectionData.places,S.eval_linear.map_smul,Pi.smul_apply]; exact (smul_add _ _ _).symm
+YM/ProjectorNext/PROJECTOR_EQUIVARIANCE/Test.lean	58	lemma atCore (C : SectionData F) {A : Hol G} (hc : C.Sound A) (o : Site n) (t : ℝ)
+YM/ProjectorNext/PROJECTOR_EQUIVARIANCE/Test.lean	66	  simp only [SectionData.places,C.eval_linear.map_add,C.eval_linear.map_smul,hc.unit]; simp [add_comm]
+YM/ProjectorNext/PROJECTOR_EQUIVARIANCE/Test.lean	72	lemma noFlagCharge (P : Coefficient F n) (o : Site n) (C : SectionData F) {A : Hol G} (hc : C.Sound A)
+YM/ProjectorNext/PROJECTOR_EQUIVARIANCE/Test.lean	81	lemma flat_inj (C : SectionData F) {A : Hol G} (hc : C.Sound A) (o : Site n)
+YM/ProjectorNext/PROJECTOR_EQUIVARIANCE/Test.lean	107	variable (C : SectionData F) {A : Hol G} (hc : C.Sound A) (o : Site n)
+YM/ProjectorNext/PROJECTOR_EQUIVARIANCE/Test.lean	149	  rw [scaled_bar,SectionData.places,SectionData.places,hc.ordinary_real]; exact add_right_cancel hy
+YM/ProofPorts/GRID_RENEWED_RESERVES/LedgerSheet.lean	31	variable {A : Hol G} {S : SectionData F}
+YM/ProofPorts/GRID_RENEWED_RESERVES/Speeds.lean	37	lemma canon_first (o : Site n) {i : F.Index} (hi : i≠0) {P : BudgetPoint} {A : Hol G} {H : SectionData F} {w : ℝ}
+YM/Push/CUTOFF_PROJECTORS/Stencil.lean	63	private lemma restored {F : Labels.Frame G d} {s : SectionData F} {H : Hol G} (h : s.Sound H)
+YM/Push/CUTOFF_PROJECTORS/Stencil.lean	72	  simp only [SectionData.places, s.eval_linear.map_add,s.eval_linear.map_smul,h.unit]
+YM/Push/GRID_APPROXIMATION/Candidates.lean	50	  unfold candidate initial SectionData.places
+YM/Push/GRID_APPROXIMATION/Match.lean	43	variable {H} {l m d k N p : ℕ} {F : Labels.Frame G d} {S : SectionData F} {A : Hol G}
+YM/Push/LOCAL_SPLITTING/Atoms.lean	51	structure Readable (H : Hol G) (T : SectionData F) (B : BudgetPoint) (n : Side) (w : ℝ) : Prop where
+YM/Push/LOCAL_SPLITTING/Atoms.lean	64	def presented (T : SectionData F) (o : Site n) (t : ℝ) : F.Coeff →ₗ[ℂ] (Config G n → ℂ) where
+YM/Push/LOCAL_SPLITTING/Atoms.lean	70	def primary (T : SectionData F) (o : Site n) (t : ℝ) : F.Coeff →ₗ[ℂ] (Config G n → ℂ) :=
+YM/Push/LOCAL_SPLITTING/Atoms.lean	78	variable {H : Hol G} {T : SectionData F} {B : BudgetPoint} {w : ℝ}
+YM/Push/LOCAL_SPLITTING/Atoms.lean	141	      rw [hp,map_smul,F.coords_unit,SectionData.places,T.eval_linear.map_smul,h.sound.unit]; simp
+YM/Push/LOCAL_SPLITTING/BundleMoves.lean	65	variable {X : ℕ → Support n} {A : Hol G} {T : SectionData F} {o : Site n}
+YM/Push/LOCAL_SPLITTING/Clocks.lean	31	variable {G : Gauge} {d k N p : ℕ} {F : Labels.Frame G d} {H : RG.History G} {A : Hol G} {T : SectionData F}
+YM/Push/LOCAL_SPLITTING/Clocks.lean	37	structure PreData (T : SectionData F) (H : RG.History G) (k N p : ℕ) where
+YM/Push/LOCAL_SPLITTING/Clocks.lean	45	structure Aligned (T : SectionData F) (X : ℕ → Support n) (K : F.Coeff → Raw F n) : Prop where
+YM/Push/LOCAL_SPLITTING/Comparison.lean	100	theorem compareModels {R : Rep G n} {A : Hol G} {T : SectionData F} {o : Site n} {X : ℕ → Support n} {w ε : ℝ} {g : ℕ → Directions G n → ℂ} {M : Raw F n} {y : F.Coeff}
+YM/Push/LOCAL_SPLITTING/Delay.lean	56	theorem delay (T : SectionData F) (u : ℝ) : ∃ s : ℝ, ∀ C : Levels G, ∀ m, (C.params m).supportExponent ≤ u → s ≤ C.clock.hatBeta m →
+YM/Push/LOCAL_SPLITTING/Direct.lean	23	variable {B : BudgetPoint} {R : Rep G n} {T : SectionData F} {A : Hol G}
+YM/Push/LOCAL_SPLITTING/Direct.lean	54	variable {H : RG.History G} {k a : ℝ} {T : SectionData F} {A : Hol G}
+YM/Push/LOCAL_SPLITTING/Funding.lean	19	def atomRadius (T : SectionData F) : ℕ := T.stencil.sup fun x => Finset.univ.sup fun i => (x i).natAbs
+YM/Push/LOCAL_SPLITTING/Funding.lean	20	def atomTiles (T : SectionData F) : ℕ := (atomRadius T + atomRadius T + 1)^4
+YM/Push/LOCAL_SPLITTING/Funding.lean	22	theorem atomTiles_price (T : SectionData F) (B : BudgetPoint) (o : Site n) : coverNumber B.B (T.footprint o) ≤ atomTiles T := by
+YM/Push/LOCAL_SPLITTING/Funding.lean	32	def factor (A : Hol G) (T : SectionData F) (u w : ℝ) := Real.exp ((u+2)*atomTiles T) * atomPrice A F w
+YM/Push/LOCAL_SPLITTING/Funding.lean	55	theorem price_join {X : Support n} (T : SectionData F) (A : Hol G) (o : Site n) {B : BudgetPoint} {a w : ℝ}
+YM/Push/LOCAL_SPLITTING/Funding.lean	70	theorem income_of_reserved {R : Rep G n} {M : Raw F n} {A : Hol G} {T : SectionData F} {X : ℕ → Support n} {o : Site n} {a b v w paid : ℝ} {e : ℕ → ℝ}
+YM/Push/LOCAL_SPLITTING/Initial.lean	20	theorem full_cost (T : SectionData F) : ∃ K : ℝ, 1 ≤ K ∧ ∀ i : F.Index, ∀ U : CoverConfig G, ‖T.evaluate (Pi.single i 1) U‖ ≤ K := by
+YM/Push/LOCAL_SPLITTING/Initial.lean	27	def fullPrice (T : SectionData F) := (full_cost T).choose
+YM/Push/LOCAL_SPLITTING/Initial.lean	31	theorem full_presented (T : SectionData F) (o : Site n) (B : BudgetPoint) (v : F.Coeff) (U : Config G n) :
+YM/Push/LOCAL_SPLITTING/Initial.lean	51	def complement (T : SectionData F) (o : Site n) (t : ℝ) := presented T o t - primary T o t
+YM/Push/LOCAL_SPLITTING/Initial.lean	53	theorem attaches {T : SectionData F} (h : T.Sound A) (o : Site n) (v : F.Coeff) (t : ℝ) :
+YM/Push/LOCAL_SPLITTING/Initial.lean	59	theorem bill {T : SectionData F} (h : T.Sound A) (o : Site n) (B : BudgetPoint) (v : F.Coeff) (U : Config G n) :
+YM/Push/LOCAL_SPLITTING/Initial.lean	68	  simp only [presented,LinearMap.coe_mk, AddHom.coe_mk,F.scaled_unit,SectionData.places,h.unit]
+YM/Push/LOCAL_SPLITTING/Initial.lean	71	variable {T : SectionData F} {R : Rep G n} {o : Site n} {S : Slots R.activities (fun _ : Unit => T.footprint o)}
+YM/Push/LOCAL_SPLITTING/Initial.lean	118	def bareConstant (T : SectionData F) (u : ℝ) := Real.exp (u*atomTiles T)*fullPrice T * (2*(T.stencil.card:ℝ))
+YM/Push/LOCAL_SPLITTING/Initial.lean	120	theorem bare_charge (T : SectionData F) (o : Site n) (v : F.Coeff) (B : BudgetPoint) {w : ℝ} (hp : 0 < w) (h : (T.stencil.card:ℝ)*w ≤ 1) :
+YM/Push/LOCAL_SPLITTING/Initial.lean	133	def BareDelay (T : SectionData F) (B : BudgetPoint) (w : ℝ) :=
+YM/Push/LOCAL_SPLITTING/Initial.lean	136	theorem thick {T : SectionData F} {o : Site n} {R : Rep G n} {S : Slots R.activities (fun _ : Unit => T.footprint o)} (h : T.Sound A) (v : F.Coeff) {w : ℝ}
+YM/Push/LOCAL_SPLITTING/Initial.lean	142	theorem charges (H : RG.History G) (N p : ℕ) {T : SectionData F} {o : Site (H.S.side N p)} {S : Slots (H.rep N p N).activities (fun _ : Unit => T.footprint o)}
+YM/Push/LOCAL_SPLITTING/ProductDensity.lean	44	def bill (A : Hol G) (T : SectionData F) (o : Site n) (X : Support n) (B : BudgetPoint) (w v κ a b : ℝ) :=
+YM/Push/LOCAL_SPLITTING/ProductDensity.lean	47	theorem income {A : Hol G} (T : SectionData F) {w a b v κ : ℝ} (h : Readable A T R.p n w) {f g : Config G n → ℂ} (hr : R.activities.KBound R.p v)
+YM/Push/LOCAL_SPLITTING/Raw.lean	27	variable {A : Hol G} {T : SectionData F} {o : Site n} {X : ℕ → Support n} {B : BudgetPoint}
+YM/Push/LOCAL_SPLITTING/Raw.lean	38	def rawMass (A : Hol G) (T : SectionData F) (o : Site n) (X : Support n) (B : BudgetPoint) (w c : ℝ) :=
+YM/Push/LOCAL_SPLITTING/Raw.lean	41	def rawMerge (A : Hol G) (T : SectionData F) (o : Site n) (X : Support n) (B : BudgetPoint) (w v c : ℝ) :=
+YM/Push/LOCAL_SPLITTING/Raw.lean	44	def Income (M : Raw F n) (o : Site n) (X : ℕ → Support n) (A : Hol G) (T : SectionData F) (R : Rep G n) (w v κ paid : ℝ) :=
+YM/Push/LOCAL_SPLITTING/Raw.lean	49	def eval (M : Raw F n) (o : Site n) (X : ℕ → Support n) (T : SectionData F) (R : Rep G n) (U : Config G n) : ℂ :=
+YM/Push/LOCAL_SPLITTING/Raw.lean	55	def build (M : Raw F n) (o : Site n) (X : ℕ → Support n) (A : Hol G) (T : SectionData F) (R : Rep G n)
+YM/Push/LOCAL_SPLITTING/Reanchor.lean	43	variable (T : SectionData F) (o : Site n) (R : Rep G n) (P : Coefficient F n) in
+YM/Push/LOCAL_SPLITTING/Reanchor.lean	48	variable (T : SectionData F) (o : Site n) (P : Coefficient F n) in
+YM/Push/LOCAL_SPLITTING/Reanchor.lean	53	variable {A : Hol G} {T : SectionData F} {o : Site n} {R : Rep G n} {P : Coefficient F n}
+YM/Push/LOCAL_SPLITTING/Reanchor.lean	69	variable (T : SectionData F) (o b : Site n) (R : Rep G n) (L : Nonempty (Reserve R.activities))
+YM/Push/LOCAL_SPLITTING/Slices.lean	28	variable {G : Gauge} {c f : Side} {d : ℕ} {F : Labels.Frame G d} {A : Hol G} {T : SectionData F}
+YM/Push/LOCAL_SPLITTING/Slices.lean	45	def layerMass (A : Hol G) (T : SectionData F) (J : ℝ) (B : BudgetPoint) (w a : ℝ) (i : ℕ) := Real.exp (B.supportExponent*((count i + atomTiles T:ℕ):ℝ)) * (atomPrice A F w * layerBound G J B a i)
+YM/Push/LOCAL_SPLITTING/Slices.lean	46	def layerMerge (A : Hol G) (T : SectionData F) (J : ℝ) (B : BudgetPoint) (w v a : ℝ) (i : ℕ) := layerMass A T J B w a i * Real.exp (((count i+T.stencil.card:ℕ):ℝ)*v)
+YM/Push/LOCAL_SPLITTING/Slices.lean	47	def layerTotal (A : Hol G) (T : SectionData F) (c : Side) (J : ℝ) (B : BudgetPoint) (w v κ a : ℝ) :=
+YM/Push/LOCAL_SPLITTING/Slices.lean	58	private theorem rawPrices (T : SectionData F) (A : Hol G) (o : Site c) (B : BudgetPoint) (J w v a : ℝ) (h : T.Sound A)
+YM/Push/LOCAL_SPLITTING/Step.lean	35	variable {G : Gauge} {d N p m : ℕ} {F : Labels.Frame G d} {H : RG.History G} {A : Hol G} {T : SectionData F}
+YM/Push/LOCAL_SPLITTING/Step.lean	47	structure Prices (A : Hol G) (T : SectionData F) (H : RG.History G) (m : ℕ) (W : Worth) (w σ D q ε : ℝ) : Prop where
+YM/Push/LOCAL_SPLITTING/Step.lean	56	structure Output (A : Hol G) (T : SectionData F) (H : RG.History G) (N p m : ℕ) (o : Site (H.S.side (m+1) p))
+YM/Push/LOCAL_SPLITTING/Transport.lean	92	theorem footprint_turn {A : Hol G} {T : SectionData F} (ht : T.Sound A) (s : Signed) (o b : Site n) :
+YM/Push/LOCAL_SPLITTING/Transport.lean	94	  unfold SectionData.footprint
+YM/Push/LOCAL_SPLITTING/Transport.lean	121	theorem density_reorient {A : Hol G} {T : SectionData F} (ht : T.Sound A) (P : Coefficient F n) :
+YM/Push/PRICE_COMPILER/Authors.lean	35	makes this part easy to use for RefLi. -/
+YM/Push/PRICE_COMPILER/Authors.lean	131	/-- Read the conditional history cuts with the **same** profile. For RefLi
+YM/Push/PRICE_COMPILER/Authors.lean	144	    Bid.RefLi H (Labels.frames G) (localSection G) (hol G) r := by
+YM/Push/PRICE_COMPILER/Compiler.lean	117	        Bid.RefLi H (Labels.frames G) (Next.Foundations.localSection G) (Next.Foundations.hol G) r := by
+YM/Push/RELAY_DIFFERENCE/Opening.lean	153	        simp only [SectionData.places,X.eval_linear.map_smul, show X.evaluate F.e0=1 from (h.sections _).unit]
+YM/Push/RELAY_DIFFERENCE/Subtraction.lean	155	    (ha : P.remBound o R κ p) (hb : Q.remBound o R κ q) (S : SectionData F) (U : Config G n) :
+YM/Push/RELAY_DIFFERENCE/Subtraction.lean	183	    (h : P.remBound o R κ p) (hp : Q.remBound o R κ q) (hR : R.Lawful σ c Λ δ w) (S : SectionData F) :
+YM/Push/RELAY_MARK/Assembly.lean	30	lemma commissioned (G : Gauge) (H : Hol G) (f : Frames G) : ∃ (T : ∀ d,SectionData (f.level d)) (R : Weave G),
+YM/Push/RELAY_MARK/Automorphism.lean	4	# From triangular jet test to actual SectionData production
+YM/Push/RELAY_MARK/Cutoff.lean	103	private lemma radius_uniform {B : Frame G d} {H : Hol G} (X : SectionData B) (he : Portfolio H X (R d)) :
+YM/Push/RELAY_MARK/Linear.lean	75	private lemma basis_offer (H : Hol G) (d : ℕ) (F : Labels.Frame G d) (T : SectionData F)
+YM/Push/RELAY_MARK/Linear.lean	76	    (ht : T.Sound H) (hv : Bid.pop T) : ∃ x : Switch G d,
+YM/Push/RELAY_MARK/Portfolio.lean	25	    ∃ T : SectionData B, pop T ∧ 0∈T.stencil ∧ (∀ s:Signed,T.stencil.image s.act=T.stencil) ∧
+YM/Push/RELAY_MARK/Portfolio.lean	38	  let T : SectionData B := ⟨box c,x ∘ₗ B.coords.symm.toLinearMap⟩
+YM/Push/RELAY_MARK/Portfolio.lean	49	polynomial data needed to put the equation label into this SectionData.
+YM/Push/RELAY_MARK/Portfolio.lean	51	structure Portfolio {B : Frame G d} (H : Hol G) (T : SectionData B)
+YM/Push/RELAY_MARK/Portfolio.lean	61	    ∃ T : SectionData B, Portfolio H T (twist h.toCampaign) ∧
+YM/Push/RELAY_MARK/Portfolio.lean	102	    ∃ (T : SectionData B), ∃ R, Portfolio H T R := by
+YM/Push/RELAY_MARK/Transit.lean	21	def Agreed (G : Gauge) (H : Hol G) (f : Frames G) (T : ∀ d,SectionData (f.level d)) (R : Weave G) :=
+YM/Push/RELAY_MARK/Transit.lean	69	  unfold SectionData.places; simp only [(C.localSection e).eval_linear.map_smul,Pi.smul_apply]
+YM/Push/STRESS_FLUX/LinkD.lean	92	lemma regular_places {d : ℕ} {F : Labels.Frame G d} (D : SectionData F) (v : F.Coeff) (o : Site n) : RegularD (D.places v o) := by
+YM/RG05Readout/Address/Lit.lean	19	variable (o:Site n) (S:SectionData F)(R: Rep G n)
+YM/RG05Readout/Address/Mobile.lean	28	lemma offset (S:SectionData F){A: Hol G}(hn:2 ≤ n.val)(P:Coefficient F n){v w:ℝ}(ht:S.Sound A)(hf:P.Format 0 A R) (hv:P.remBound 0 R v w) : ∃ Q:Coefficient F n,
+YM/RG05Readout/Address/Reprice.lean	21	variable (Y : Hol G) (o:Site n) (B:SectionData F) (Z:SectionData T) (R: RG.Rep G n) (x:F.Coeff)
+YM/RG05Readout/Address/Reprice.lean	58	lemma unit_at (T : Labels.Frame G e) (D:SectionData T) : primary D o R.p.threshold T.e0=1:=by
+YM/RG05Readout/Address/Saved.lean	13	variable {G: Gauge}{n:Side}{d e k:ℕ} {F:Labels.Frame G d}{T:Labels.Frame G 0}{X:SectionData T}{Z:SectionData F}{A:Hol G}{R:Rep G n}{o:Site n}{c v w t u a b η κ σ Λ C δ w' : ℝ}{P Q:Tape G n}
+YM/RG05Readout/Address/Snap.lean	21	variable {G: Gauge}{n:Side}{d e k:ℕ} {F:Labels.Frame G d} (P:Coefficient F n)(o:Site n)(B:SectionData F)(R:RG.Rep G n)
+YM/RG05Readout/Address/Snap.lean	37	lemma invoice_zero (B:SectionData F) (o:Site n) : invoice (Extra.Histories.primary o 0) o B R=0:=by
+YM/RG05Readout/Address/Snap.lean	80	inductive Necklace (T:Labels.Frame G 0)(Z:SectionData T)(H:Hol G)(R:Rep G n)(o:Site n) (κ:ℝ)(s:ℕ) : Tape G n → ℝ → Prop where
+YM/RG05Readout/Offsets/Coupons.lean	16	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p i : ℕ) (Y : Hol G)
+YM/RG05Readout/Offsets/Null.lean	16	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p m : ℕ) (A : Hol G)
+YM/RG05Readout/Offsets/Predict.lean	85	variable {F:Labels.Frame G d}(M:SectionData F){A:Hol G}
+YM/RG05Readout/Offsets/Torus.lean	19	lemma torus_stencil (M:SectionData F)(w y:ℝ)(hw:0<w)(x:ℝ)(A:Hol G)(p:Probe G d)(i:F.Index)(a:Cover):
+YM/RG05Readout/Offsets/Torus.lean	27	    unfold SectionData.places SectionData.evaluate; rw [map_smul,map_smul]; exact (Complex.real_smul ..).symm
+YM/RG05Readout/Offsets/Torus.lean	46	lemma there_smooth (S:SectionData F) (i:F.Index)(a:Cover) : ContDiff ℝ ω (there S i a) :=
+YM/RG05Readout/Offsets/Torus.lean	49	lemma there_cost (M:SectionData F) (i:F.Index) (a:Cover)(h:Bid.pop M) (k:ℕ) :
+YM/RG05Readout/Offsets/Torus.lean	69	variable (p:Probe G d)(M:SectionData F)(A:Hol G) (h:M.Sound A) (hP:Bid.pop M)
+YM/RG08/April/Caps.lean	66	def beginner (sh:∀ i,h.filter i ≤1)(H:Hol G)(S:SectionData F)(hv:S.Sound H)(ht:Bid.pop S)(hd:d ≤ D): Boundary F W D k h.filter h.paid where
+YM/RG08/April/Caps.lean	75	theorem faction (sh:∀ i,h.filter i≤1)(H:Hol G)(S:SectionData F)(hv:S.Sound H)(hP:Bid.pop S)(hd:d≤D)(v:Boundary F W D k h.filter h.paid)(ht:Paid F h H)(hw:W.Admits)(i:I₀)(hk:e≤k)(u:ℕ)(hS:(Mason.kiosk W).Good fun i=>(h.filter i)⁻¹):∃ (A B c:ℝ)(b d:ℕ),0≤A∧0≤B∧0<c∧∀ j:Haven W,
+YM/RG08/Arcade/Key.lean	30	variable {S : SectionData (F.level d)}{S':SectionData (F.level j)}{h:1/2≤R}{hD:d+1≤D}{hD':j+1≤D}{B:Signals P Q E τ H S h hD}{B':Signals P Q E τ H S' h hD'}(b:Offer w)
+YM/RG08/Atrium/Ibis.lean	47	lemma standardized (H:Source.Hol G)(T:SectionData X)(h:T.Sound H)(hb:Bid.pop T)(hd:d≤D):Threads D (Fete.encore T)∧ask (Fete.encore T)=1:=by
+YM/RG08/Calendar/Tolls.lean	20	variable {I Y:Type} {G:Gauge}{K:KernelChoices} {a:Ask}{N:Names G K}{P:Hol G}{F:Frames G}{Ω:∀ i, SectionData (F.level i)}{b:Dialect P Ω N a} {p:Finset (Fin a.n)}
+YM/RG08/Calendar/Venture.lean	17	variable {I J:Type} {G:Gauge}{K:KernelChoices} {F:Frames G}{p:Hol G}{Ω:∀ i,SectionData (F.level i)} {a:Ask} {P:Names G K}{b:Dialect p Ω P a}
+YM/RG08/Calendar/Venture.lean	22	lemma treasure (hp:G.Simple)(hD:LocalRatio D)(hs:∀ i,(Ω i).Sound p)(hv:∀ i,Bid.pop (Ω i))(hV:NearZ L u)(hP:∀ i,a.max_h+5≤ L.clock.J (u i).start)(he:∀ k, Affords (treasury D w) L (u k).start) (ν:G.ColorIndex):
+YM/RG08/Calendar/Venture.lean	31	   fields d: Bid.pop (C.localSection d)
+YM/RG08/Calendar/Venture.lean	41	lemma same_frames {F V:Frames G} {S:∀ i,SectionData (F.level i)}{S':∀ i,SectionData (V.level i)}{P P':Hol G}
+YM/RG08/Calendar/Venture.lean	46	lemma same_pop {F V:Frames G} {S:∀ i,SectionData (F.level i)}{S':∀ i,SectionData (V.level i)}(hv:F=V)(hp:HEq S S')(he:∀ i,Bid.pop (S i)) : ∀ i,Bid.pop (S' i):=by subst V; obtain rfl:=eq_of_heq hp; exact he
+YM/RG08/Calendar/Vocals.lean	50	variable {C':Frames G}{P:Hol G}{Ω:∀ i,SectionData (C'.level i)}
+YM/RG08/Calendar/Vocals.lean	51	abbrev Lineage (P:Hol G)(Ω:∀ i,SectionData (C'.level i))(B:Names G K)(a:Ask)(i:Fin (a.max_h+1)):= Signals B.fund B.cov a.E a.τ P (Ω i) a.Rhalf (a.Dplus i)
+YM/RG08/Calendar/Vocals.lean	53	structure Dialect (P:Hol G)(Ω:∀ i,SectionData (C'.level i))(B:Names G K) (a:Ask) where
+YM/RG08/Calendar/Vocals.lean	66	lemma wishes (h:∀ i,(Ω i).Sound P)(hp:∀ i,Bid.pop (Ω i))(B:Names G K)(a:Ask): Nonempty (Dialect P Ω B a) := by
+YM/RG08/Calendar/Vocals.lean	92	lemma loaded (h:∀ i,(Ω i).Sound P)(hp:∀ i,Bid.pop (Ω i))(g:G.Simple)(hd: LocalRatio D)(hv:NearZ X u)(he:∀ k,a.max_h+2≤ X.clock.J (u k).start)(hc:∀ k, Affords (consents b) X (u k).start)(hB:Ball B D ν u a.E a.vac): Lights b u ν D:= by
+YM/RG08/Creek/Cheeks.lean	12	variable {X:Chain} {G:Gauge}{E e r d τ D j t f i k m n :ℕ}{R θ C w ρ χ:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}
+YM/RG08/Creek/Kinks.lean	14	variable {X:Chain} {G:Gauge}{E e r d τ D j t f i k m n :ℕ}{R θ C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}
+YM/RG08/Creek/Pup.lean	12	variable {X:Chain} {G:Gauge}{E e r d τ D j t f i k m n :ℕ}{R θ C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}
+YM/RG08/Creek/Pup.lean	39	variable {F: ∀ i:I, Labels.Frame G (a i)}{A: ∀ i,SectionData (F i)}{hZ:∀ i:I,a i+1≤D} {B':∀ i, Signals P Q E τ H (A i) h (hZ i)}
+YM/RG08/Creek/Root.lean	12	variable {X:Chain} {G:Gauge}{E e r d τ D j t f i k m n :ℕ}{R θ C C' w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}
+YM/RG08/Creek/Signs.lean	12	variable {X:Chain} {G:Gauge}{E e r d τ D j t i k m l n s :ℕ}{R θ C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}
+YM/RG08/Creek/Treaty.lean	12	variable {X:Chain} {G:Gauge}{E e r d τ D j t f i k m n :ℕ}{R θ C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}
+YM/RG08/Door/Cash.lean	14	variable {X:Chain}{G:Gauge}{E e r d τ D j t i k m l n s :ℕ}{R θ C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Door/Chants.lean	14	variable {X:Chain}{G:Gauge}{E e r d τ D j t i k m l n s :ℕ}{R θ C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Door/Conseil.lean	14	variable {X:Chain}{G:Gauge}{E e r d τ D j t i k m l n s :ℕ}{R θ C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Door/Facts.lean	13	variable {X:Chain} {G:Gauge}{E e r d τ D j t i k m l n s :ℕ}{R θ C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Door/Facts.lean	32	   pop: Bid.pop Ω
+YM/RG08/Door/Ferry.lean	14	variable {X:Chain} {G:Gauge}{E e r d τ D j t i k m l :ℕ}{R θ C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Door/Inward.lean	15	variable {X:Chain}{G:Gauge}{E e r d τ D j t i k m l n s :ℕ}{R θ C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Door/Kino.lean	27	variable {X:Chain}{G:Gauge}{E e r d τ D j t i k m :ℕ}{R C A:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Door/Lodge.lean	14	variable {κ : KernelChoices}{G : Gauge} {i k d t r e j D τ E:ℕ} {F : Labels.Frame G d}{T:SectionData F}(H:Hol G) {R w v A B Z C:ℝ} {P:KPrices κ}{K:Lending G κ}{g:KGate P}
+YM/RG08/Door/Lodge.lean	19	structure Signals (K0:KPrices κ)(P:Lending G κ)(E τ:ℕ)(H:Hol G)(T:SectionData F)(h:1/2≤R)(ht:d+1≤D) where
+YM/RG08/Door/Lodge.lean	34	lemma orient (P:KPrices κ)(K:Lending G κ)(τ E:ℕ)(h:1/2≤R)(hp:d+1≤D)(hS:T.Sound H)(hB:Bid.pop T): Nonempty (Signals P K E τ H T h hp) := by
+YM/RG08/Door/Miles.lean	14	variable {X:Chain}{G:Gauge}{E e r d τ D j t i k m l n s :ℕ}{R θ C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Door/North.lean	14	variable {X:Chain}{G:Gauge}{E e r d τ D j t i k m l n s :ℕ}{R θ C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Door/Oriel.lean	15	variable {X:Chain} {G:Gauge}{E e r d τ D j t i k m l n s :ℕ}{R θ C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Door/Receive.lean	12	variable {X:Chain}{G:Gauge}{E e r d τ D N i k: ℕ}{R w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Door/Setup.lean	14	variable {K : KernelChoices}{G : Gauge} {i k d t r j D:ℕ} (s : ℝ){F : Labels.Frame G d}{T:SectionData F}(H:Hol G)(h:T.Sound H)(hB:Bid.pop T) {R w v A B Z C:ℝ} {P:KPrices K}{Q:Lending G K}
+YM/RG08/Door/Snow.lean	13	variable {X:Chain}{G:Gauge}{E e r d τ D j t i k m l n s :ℕ}{R θ C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Door/Tuba.lean	13	variable {X:Chain} {G:Gauge}{E e r d τ D j t i k m l n s :ℕ}{R θ C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Door/Wane.lean	14	variable {X:Chain}{G:Gauge}{E e r d τ D j t i k m l n s :ℕ}{R θ C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Fete/Muse.lean	18	def opus (T:SectionData X)(c:Accent X)(n:ℕ):Pack n E:=bandF window (ton (astro T c.ear) n) (concert c.test.play)
+YM/RG08/Fete/Muse.lean	20	lemma opus_power (T:SectionData X)(c:Accent X){n:ℕ}(v:Pearl)(x:Fin n→Fin (p+1))(z:Y): sonic (opus T c n) v (fun j=>pluck (x j).val z)=loot (concert c.test.play) 0 v * Tensor.coeff (astro T c.ear) n 0 (fun j=>Tensor.diagonal (Tensor.coeff flume (x j).val 0) z):=by
+YM/RG08/Fete/Muse.lean	24	lemma opus_synth (T:SectionData X)(c:Accent X)(f:Pearl)(X0:Y):
+YM/RG08/Fete/Muse.lean	30	lemma opus_harm (T:SectionData X)(c:Accent X)(f:Pearl):
+YM/RG08/Fete/Muse.lean	41	lemma opus_tile (T:SectionData X)(a:X.Index)(H:Hol G)(h:T.Sound H)(hk:k≤d)(hl:p≤d):
+YM/RG08/Fete/Muse.lean	54	lemma opus_price (T:SectionData X){H:Hol G}(h:T.Sound H)(c y:Accent X)(v:y.test.play=c.test.play):
+YM/RG08/Fete/Muse.lean	68	lemma opus_curve (T:SectionData X)(c y:Accent X)(hv:y.test.play≠c.test.play):
+YM/RG08/Fete/Muse.lean	70	lemma opus_low (T:SectionData X)(a:Accent X)(h:Bid.pop T)(hn:n<(X.grades a.ear).2):opus T a n=0:=by
+YM/RG08/Fete/Muse.lean	75	theorem encore_project (T:SectionData X){H:Hol G}(h:T.Sound H)(ht:Bid.pop T)(e:ℕ)(c y:Accent X): Trill.project X (encore T c) e y=if e=0 ∧ c=y then 1 else 0:=by
+YM/RG08/Fete/Oboes.lean	46	def encore (T:SectionData X)(a:Accent X): GrainS (Ed G Cover):=fun e n=> if n=e+(X.grades a.ear).2 then bandF window (ton (astro T a.ear) n) (concert a.test.play) else 0
+YM/RG08/Fete/Oboes.lean	47	lemma encore_form (T:SectionData X)(a:Accent X): Skiff.Lit (X.grades a.ear).2 (encore T a):=by
+YM/RG08/Fete/Oboes.lean	49	lemma encore_price (T:SectionData X)(a:Accent X)(hd:d≤D)(σ:ℝ)(hs:0<σ)(e n:ℕ):∃ C:ℝ,0≤C ∧ Sings (stance _) D hs (encore T a e n) C:=by
+YM/RG08/Fete/Oboes.lean	51	lemma encore_permit (T:SectionData X)(a:Accent X)(h:d≤D):Permit D (X.grades a.ear).2 (encore T a):=by
+YM/RG08/Fete/Olds.lean	18	lemma live_bond (T:SectionData X)(c:Accent X)(f:Pearl)(x:E→Dig)(n e:ℕ):
+YM/RG08/Fete/Olds.lean	21	lemma live_range (T:SectionData X)(c:Accent X)(f:Pearl)(x:E→Dig)(i e:ℕ):
+YM/RG08/Fete/Olds.lean	27	lemma live_wake (T:SectionData X)(c:Accent X)(h:Bid.pop T)(f:Pearl)(x:E→Dig)(e:ℕ):
+YM/RG08/Fete/Olds.lean	81	lemma cast_announce (w:G.El)(T:SectionData X)(Ho:Hol G)(h:T.Sound Ho)(a:X.Index): astro T a ∘ roll (keyed w T.stencil) =ᶠ[𝓝 0] astro T a ∘ roll (cleared G T.stencil):=by
+YM/RG08/Fete/Olds.lean	105	lemma gas_pay (T:SectionData X)(Ho:Hol G)(h:T.Sound Ho)(a:X.Index)(w:G.El)(x:E→Dig)(b:Nd G Cover→Dig):
+YM/RG08/Fete/Olds.lean	121	theorem encore_calls (T:SectionData X)(Ho:Hol G)(h:T.Sound Ho)(ht:Bid.pop T)(c:Accent X):Weald.Calls (X.grades c.ear).2 (encore T c):=by
+YM/RG08/Fete/Spins.lean	51	def astro (T:SectionData X)(a:X.Index): Still (Matin G T.stencil):= fun x=> (Place.column T a (punch G T.stencil x)).re
+YM/RG08/Fete/Spins.lean	54	lemma lamp (T:SectionData X)(a:X.Index): Pace (astro T a):=by
+YM/RG08/Fete/Spins.lean	58	lemma silence (T:SectionData X)(a:X.Index)(h:Bid.pop T)(n:ℕ)(hn:n<(X.grades a).2):Tensor.coeff (astro T a) n 0=0:=by
+YM/RG08/Fete/Spins.lean	64	lemma astro_live (H:Hol G)(T:SectionData X)(h:T.Sound H)(a:X.Index)(x:Cellar (Matin G T.stencil)): (astro T a x:ℂ)=Place.column T a (punch G T.stencil x):=by
+YM/RG08/Harvest/Eye.lean	15	variable {I W:Type}{n k i:ℕ}{X:Chain}{G:Gauge}{E e r d τ D j t l N:ℕ}{ν:G.ColorIndex}{F:Labels.Frame G d}{Ω:SectionData F}{H:Hol G}{D':ChartRatio G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}{R:ℝ}{h:1/2≤R}{hD:d+1≤D} {T:Signals P Q E τ H Ω h hD}
+YM/RG08/Harvest/Eye.lean	36	lemma power_top (U:Native (Letter F))(K N:ℕ)(X':Chain) (b:ℕ)(hp:Ω.Sound H)(hc:Bid.pop Ω)(g:Profile D)(hx:Continuous x): Via G d (fun j:W => marchFi X K (x j) d g (fun n=>Plot.masters X ν D' T N K n U) N):= by
+YM/RG08/Harvest/Eye.lean	43	variable {hT:∀ i, A i+1≤ D} {K:∀ i,Labels.Frame G (A i)}{Φ:∀ i,SectionData (K i)} {V:∀ i:M, Signals P Q E τ H (Φ i) h (hT i)}
+YM/RG08/Harvest/Gild.lean	15	variable {I J M:Type} {u:I→Windows}{n k i:ℕ}{X:Chain}{G:Gauge}{E e r d τ D j t l N:ℕ}{ν:G.ColorIndex}{F:Labels.Frame G d}{Ω:SectionData F}{H:Hol G}{D':ChartRatio G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}{R:ℝ}{h:1/2≤R}{hD:d+1≤D} {T:Signals P Q E τ H Ω h hD}{A:Grotto G P k E τ}
+YM/RG08/Harvest/Plum.lean	15	variable {I J M:Type} {u:I→Windows}{n k i:ℕ}{X:Chain}{G:Gauge}{E e r d τ D j t l N:ℕ}{ν:G.ColorIndex}{F:Labels.Frame G d}{Ω:SectionData F}{H:Hol G}{D':ChartRatio G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}{R:ℝ}{h:1/2≤R}{hD:d+1≤D} {T:Signals P Q E τ H Ω h hD}{A:Grotto G P k E τ}
+YM/RG08/Harvest/Roots.lean	15	variable {I J M:Type} {u:I→Windows}{n k i:ℕ}{X:Chain}{G:Gauge}{E e r d τ D j t l N:ℕ}{ν:G.ColorIndex}{F:Labels.Frame G d}{Ω:SectionData F}{H:Hol G}{D':ChartRatio G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}{R:ℝ}{h:1/2≤R}{hD:d+1≤D} {T:Signals P Q E τ H Ω h hD}{A:Grotto G P k E τ}
+YM/RG08/Harvest/Vein.lean	15	variable {I J M:Type} {u:I→Windows}{n k j m N i:ℕ}{X:Chain}{G:Gauge}{E e r d τ D t:ℕ}{ν:G.ColorIndex}{F:Labels.Frame G d}{Ω:SectionData F}{H:Hol G}{D':ChartRatio G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}{R:ℝ}{h:1/2≤R}{hD:d+1≤D}{T:Signals P Q E τ H Ω h hD}
+YM/RG08/Harvest/Vein.lean	29	lemma book_incomes (H:Hol G)(Ω:SectionData F)(hp:Ω.Sound H)(hm: Bid.pop Ω)(hd:d≤D)(hR:1/2≤R)(g:Exam D)(w:W→ E4)(hw:Continuous w)(x:E4)(p:Cover)(α:ℝ)(s:Native (Letter F)):
+YM/RG08/Lyt/Axis.lean	14	variable {X:Chain}{κ: KernelChoices}{G:Gauge}{E J:Type}{D d k t n τ s e i j r:ℕ}{σ θ p : J→ℝ}{w':ℝ}{T:Labels.Frame G d}{H:SectionData T}{P:KPrices κ}{g:KGate P}{Q:Lending G κ}{hp:1/2≤w'}{hD:d+1 ≤ D}{h:Hol G}{M:Signals P Q e τ h H hp hD}
+YM/RG08/Lyt/Bearing.lean	13	variable {X:Chain}{G:Gauge}{D d k t n τ s E e i j r:ℕ}{w':ℝ}{T:Labels.Frame G d}{H:SectionData T}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{hp:1/2≤w'}{hD:d+1 ≤ D}{h:Hol G}{M:Signals P Q E τ h H hp hD}{ν:G.ColorIndex}{D':ChartRatio G}{S:Prism G X.kernel g Q E}
+YM/RG08/Lyt/Hatch.lean	13	variable {X:Chain}{G:Gauge}{D d k t n τ s E e i j r:ℕ}{w':ℝ}{T:Labels.Frame G d}{H:SectionData T}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{hp:1/2≤w'}{hD:d+1 ≤ D}{h:Hol G}{M:Signals P Q E τ h H hp hD}{ν:G.ColorIndex}{D':ChartRatio G}{S:Prism G X.kernel g Q E}
+YM/RG08/Lyt/Spindle.lean	14	variable {X:Chain}{G:Gauge}{D d k t n τ s E e i j r:ℕ}{w':ℝ}{T:Labels.Frame G d}{H:SectionData T}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{hp:1/2≤w'}{hD:d+1 ≤ D}{h:Hol G}{M:Signals P Q E τ h H hp hD}{ν:G.ColorIndex}{D':ChartRatio G}{S:Prism G X.kernel g Q E}
+YM/RG08/Lyt/Supplies.lean	13	variable {X:Chain}{G:Gauge}{D d k t n τ s E e i j r:ℕ}{w':ℝ}{T:Labels.Frame G d}{H:SectionData T}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{hp:1/2≤w'}{hD:d+1 ≤ D}{h:Hol G}{M:Signals P Q E τ h H hp hD}{ν:G.ColorIndex}{D':ChartRatio G}{S:Prism G X.kernel g Q E}
+YM/RG08/Needle/Ascent.lean	36	variable (H:Hol G)(S:SectionData F) (hp:d≤D) (hR:1/2≤R)
+YM/RG08/Needle/Ascent.lean	44	lemma decks (K : KPrices X.kernel) (h:X.Wake G)(ht:LocalRatio T)(hs:S.Sound H)(hm:Bid.pop S)(N m : ℕ)(he:m≤N)(hB:d≤ X.J m): Genuine H (Φ N m) := by
+YM/RG08/Needle/Ascent.lean	53	lemma dice_step (K: KPrices X.kernel) (h:X.Wake G)(ht:LocalRatio T)(hs:S.Sound H)(hm: Bid.pop S)(N m:ℕ)(he:m<N)(hB:d ≤ X.J (m+1)): let f:=Φ N (m+1);
+YM/RG08/Needle/Blip.lean	16	variable {G:Gauge} {p m c f L:Side}{v w R A B:ℝ}{D d e j r n i k t:ℕ}{τ:ℕ}{F:Labels.Frame G d}{T:SectionData F}
+YM/RG08/Needle/Fonts.lean	27	variable {φ: ReadsU F D R} {Q: Hol G} {X: SectionData F}
+YM/RG08/Needle/Fonts.lean	51	lemma section_genuine (X:SectionData F)(hP:X.Sound P)(hB:Bid.pop X)(h:d≤D)(hp:1/2≤R):
+YM/RG08/Needle/Fonts.lean	58	lemma abstractMinor (h:Genuine P φ)(hP:X.Sound P)(hp: Bid.pop X)(hv:d≤D)(hx:1/2≤R) :
+YM/RG08/Needle/Pale.lean	17	variable {G:Gauge} {p m c f L:Side}{v w R A B:ℝ}{D d e j r n i k t:ℕ}{τ:ℕ}{F:Labels.Frame G d}{T:SectionData F}
+YM/RG08/Needle/Soak.lean	18	variable {V U : BoardU D R G} {Ω:SectionData F}
+YM/RG08/Needle/Soak.lean	53	    (he:Fair Q)(hr:1/2≤R)(hp:Ω.Sound H)(hB:Bid.pop Ω)(hh:d≤D)(hZ:Whole Z)(hT:Speaks (painted G (Carrier.linesOf P s)) Z Q.tree) (hx:Genuine H φ) (i b:Letter F)(ho:slot i=slot b) : hot (mapU H Q φ) 0 b i=leadingV H Ω hh hr P s i b := by
+YM/RG08/Needle/Soak.lean	69	    (he:Fair Q)(hr:1/2≤R)(hp:Ω.Sound H)(hB:Bid.pop Ω)(hh:d≤D)(hZ: ∃ Z,Whole Z ∧ Speaks (painted G (Carrier.linesOf P s)) Z Q.tree)(hv:Genuine H φ) :
+YM/RG08/Pill/Facing.lean	13	variable {X:Chain}{G:Gauge}{E e N r d τ D j t i k m l n s :ℕ}{R θ C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Pill/Listen.lean	14	variable {X:Chain}{G:Gauge}{E e N r d τ D j t i k m l n s :ℕ}{R θ C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Pill/Marsh.lean	13	variable {X:Chain}{G:Gauge}{E e N r d τ D j t i k m l n s :ℕ}{R θ C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Pill/Reams.lean	13	variable {X:Chain}{G:Gauge}{E e N r d τ D j t i k m l n s :ℕ}{R θ C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Pill/Spoil.lean	31	variable {X:Chain}{G:Gauge}{E e N r d τ D j t i k m l n s :ℕ}{R θ C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Pill/Zoar.lean	14	variable {X:Chain}{G:Gauge}{E e N r d τ D j t i k m l n s :ℕ}{R θ C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Pivot/Better.lean	10	variable {I E : Type} {L: Side} {G:Gauge} {R c:ℝ} {r d n D t j : ℕ} {F:Frame G d} {S:SectionData F}
+YM/RG08/Pivot/Better.lean	29	    (b:Letter F)(he:slot b=r)(hX:S.Sound H)(hT:Bid.pop S)(ht:d≤D):
+YM/RG08/Pivot/Checks.lean	12	variable {I E : Type} {L: Side} {G:Gauge} {R c:ℝ} {r d n D t j : ℕ} {F:Frame G d} {S:SectionData F} {V:ReadsU F D R} {H:Hol G} {M:Session (Letter F)}
+YM/RG08/Pivot/Checks.lean	37	variable (X:Chain)(u:G.ColorIndex)(σ:ChartRatio G)(p:Hol G)(S:SectionData F)(he:d≤D)(hx:1/2≤R)
+YM/RG08/Pivot/Checks.lean	42	variable (K:KPrices X.kernel)(hp:X.Wake G)(hσ : LocalRatio σ)(hS:S.Sound p)(hB:Bid.pop S)
+YM/RG08/Pivot/Month.lean	11	variable {I E : Type} {L: Side} {G:Gauge} {R c:ℝ} {r d n D t j k : ℕ} {F:Frame G d} {S:SectionData F} {V:ReadsU F D R}
+YM/RG08/Pivot/Worth.lean	13	variable {G : Gauge} {R:ℝ} {d r j l n e D E τ : ℕ} {H : Hol G} {F: Labels.Frame G d} {Ω: SectionData F}
+YM/RG08/Plot/Alto.lean	15	variable {I J M:Type} {u:I→Windows}{n k i:ℕ}{X:Chain}{G:Gauge}{E e r d τ D j t l:ℕ}{ν:G.ColorIndex}{F:Labels.Frame G d}{Ω:SectionData F}{H:Hol G}{D':ChartRatio G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}{R:ℝ}{h:1/2≤R}{hD:d+1≤D} {T:Signals P Q E τ H Ω h hD}{A:Grotto G P k E τ}
+YM/RG08/Plot/Brook.lean	16	variable {I J M:Type} {u:I→Windows}{n k i:ℕ}{X:Chain}{G:Gauge}{E e r d τ D j t l:ℕ}{ν:G.ColorIndex}{F:Labels.Frame G d}{Ω:SectionData F}{H:Hol G}{D':ChartRatio G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}{R:ℝ}{h:1/2≤R}{hD:d+1≤D}{T:Signals P Q E τ H Ω h hD}{A:Grotto G P k E τ}
+YM/RG08/Plot/Carousel.lean	13	variable {I J M:Type} {u:I→Windows}{n k i:ℕ}{X:Chain}{G:Gauge}{E E' e r d τ D j t l:ℕ}{ν:G.ColorIndex}{F:Labels.Frame G d}{Ω:SectionData F}{H:Hol G}{D':ChartRatio G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}{R:ℝ}{h:1/2≤R}{hD:d+1≤D}{T:Signals P Q E τ H Ω h hD}{A:Grotto G P k E τ}
+YM/RG08/Plot/Flares.lean	54	variable {G:Gauge}{E e r d τ D t l:ℕ}{ν:G.ColorIndex}{F:Labels.Frame G d}{Ω:SectionData F}{H:Hol G}{D':ChartRatio G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}{R:ℝ}{h:1/2≤R}{hD:d+1≤D}{T:Signals P Q E τ H Ω h hD}
+YM/RG08/Plot/Isle.lean	15	variable {I J M:Type} {u:I→Windows}{n k i:ℕ}{X:Chain}{G:Gauge}{E e r d τ D j t l:ℕ}{ν:G.ColorIndex}{F:Labels.Frame G d}{Ω:SectionData F}{H:Hol G}{D':ChartRatio G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}{R:ℝ}{h:1/2≤R}{hD:d+1≤D}{T:Signals P Q E τ H Ω h hD}
+YM/RG08/Plot/Isle.lean	22	variable {A₀: M→ℕ} {hT:∀ i, A₀ i+1≤D}{W: ∀ i:M, Labels.Frame G (A₀ i)}{B':∀ i:M,SectionData (W i)} {Y:∀ i:M, Signals P Q E τ H (B' i) h (hT i)}
+YM/RG08/Plot/Profit.lean	15	variable {I J M:Type} {u:I→Windows}{n k i:ℕ}{X:Chain}{G:Gauge}{E e r d τ D j t l:ℕ}{ν:G.ColorIndex}{F:Labels.Frame G d}{Ω:SectionData F}{H:Hol G}{D':ChartRatio G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}{R:ℝ}{h:1/2≤R}{hD:d+1≤D}{T:Signals P Q E τ H Ω h hD}{A:Grotto G P k E τ}
+YM/RG08/Plot/Wave.lean	18	variable {I J M:Type} {u:I→Windows}{n k i:ℕ}{X:Chain}{G:Gauge}{E e r d τ D j t l:ℕ}{ν:G.ColorIndex}{F:Labels.Frame G d}{Ω:SectionData F}{H:Hol G}{D':ChartRatio G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}{R:ℝ}{h:1/2≤R}{hD:d+1≤D}{T:Signals P Q E τ H Ω h hD}{A:Grotto G P k E τ}
+YM/RG08/Run/Choir.lean	15	variable {I J : Type}{u : I→Windows}{w:J→ShoreP u}{X:Chain}{G:Gauge}{E e r d τ D j t i k m l n s :ℕ}{R θ C:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Run/Eclog.lean	13	variable {I J : Type}{u : I→Windows}{w:J→ShoreP u}{X:Chain}{G:Gauge}{E e r d τ D j t i k m l n s :ℕ}{R θ C:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Run/Haven.lean	13	variable {X:Chain}{G:Gauge}{E e N r d τ D j t i k m l n s :ℕ}{R θ C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Run/Rill.lean	15	variable {I J:Type}{u:I→Windows}{w:J→ ShoreP u} {X:Chain}{G:Gauge}{E e N r d τ D j t i k m l n s :ℕ}{R θ A C:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Run/Ships.lean	43	variable {X:Chain}{G:Gauge}{E e N r d τ D j t i k m l s :ℕ}{R θ A C w:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Run/Snow.lean	15	variable {I J:Type}{u:I→Windows}{w:J→ ShoreP u} {X:Chain}{G:Gauge}{E e N r d τ D j t i k m l n s :ℕ}{R θ C:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Run/Storm.lean	14	variable {I J:Type}{u:I→Windows}{w:J→ ShoreP u} {X:Chain}{G:Gauge}{E e N r d τ D j t i k m l n kN o s :ℕ}{R θ C:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Run/Work.lean	15	variable {I J:Type}{u:I→Windows}{w:J→ ShoreP u} {X:Chain}{G:Gauge}{E e N r d τ D j t i k m l n s :ℕ}{R θ A C:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Sideshow/Elevation.lean	19	lemma Silo.root {H:Hol G}{T:SectionData X}(hT:T.Sound H)(ht:Bid.pop T)(hp:0<σ)(hd:d≤D):Silo X D k hp (Fete.encore T):=by
+YM/RG08/Spin/Aura.lean	11	variable {G:Gauge}{E e r d τ D j t n k m l :ℕ}{R:ℝ}{F:Labels.Frame G d}{H:Hol G}{S:SectionData F}{s:Signed} -- c unbound
+YM/RG08/Spin/Cork.lean	12	variable {G:Gauge}{E e r d τ D j t n k m l :ℕ}{R:ℝ}{F:Labels.Frame G d}{H:Hol G}{S:SectionData F} {c : Side}{s:Signed}
+YM/RG08/Spin/Cork.lean	18	lemma setSl_bill (H:Hol G)(S:SectionData F)(hp:S.Sound H)(s:Signed) (b:Letter F)(i : Site c)(v: Link G c) : setSl S b c i (input G c (orderTurn s v))=∑ j∈degreeT F b.label, actor F s j b.label*(S.places (Place.copy F j) (s.act i) (input G c v)).re:= by
+YM/RG08/Spin/Cork.lean	24	    · unfold L; rw [show s.act i=affine s 0 i from (add_zero ..).symm,← SectionData.placed_signed S hp s]; exact congr_arg _ (flip_links ..)
+YM/RG08/Spin/Cork.lean	28	private def zed (S:SectionData F)(i: F.Index)(n:Side)(o: Site n)(v : Link G n):= (S.places (Place.copy F i) o (input G n v)).re
+YM/RG08/Spin/Cork.lean	29	lemma sp_arc (H:Hol G)(S:SectionData F)(hp:S.Sound H)(s:Signed)(b:Letter F)(i:Site c)(v:Link G c)(n:ℕ):
+YM/RG08/Spin/Cork.lean	44	theorem outlines (H:Hol G)(S:SectionData F)(he:S.Sound H)(s:Signed) (hp:d≤D)(hr:0≤R): Spun s (fun i=> startU S i hp hr) := by
+YM/RG08/Spin/Flash.lean	12	variable {G:Gauge}{c f : Side}{E e r d τ D j t n k m l :ℕ}{R C:ℝ}{F:Labels.Frame G d}{H:Hol G}{S:SectionData F}{s:Signed}{h:1/2≤R}{X Y: BoardU D R G}
+YM/RG08/Spin/Neat.lean	12	variable {G:Gauge}{c f : Side}{E e r d τ D j t n k m l :ℕ}{R:ℝ}{F:Labels.Frame G d}{H:Hol G}{S:SectionData F}{h:1/2≤R}{Z : Ratio c f}
+YM/RG08/Taste/Broth.lean	14	variable {I J:Type} {u:I→Windows}{w:J→ShoreP u}{X:Chain}{G:Gauge}{E e r d τ D j t n k m l :ℕ}{R:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Taste/Bureau.lean	14	variable {I J W:Type} {u:I→Windows}{w:J→ShoreP u}{X:Chain}{G:Gauge}{E e r d τ D j t n k m l :ℕ}{R:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Taste/Counter.lean	15	variable {I J W:Type} {u:I→Windows}{w:J→ShoreP u}{X:Chain}{G:Gauge}{E e r d τ D j t n k m l :ℕ}{R:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Taste/Manor.lean	13	variable {I J W:Type} {u:I→Windows}{w:J→ShoreP u}{X:Chain}{G:Gauge}{E e r d τ D j t n k m l :ℕ}{R:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Taste/Soups.lean	13	variable {I J:Type} {u:I→Windows}{w:J→ShoreP u}{X:Chain}{G:Gauge}{E e r d τ D j t n k m l :ℕ}{R:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Taste/Swallow.lean	14	variable {I J W:Type} {u:I→Windows}{w:J→ShoreP u}{X:Chain}{G:Gauge}{E e r d τ D j t n k m l :ℕ}{R:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Taste/Table.lean	14	variable {I J W:Type} {u:I→Windows}{w:J→ShoreP u}{X:Chain}{G:Gauge}{E e r d τ D j t n k m l :ℕ}{R:ℝ}{F:Labels.Frame G d}{Ω:SectionData F}{ν:G.ColorIndex}{D':ChartRatio G}{H:Hol G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}
+YM/RG08/Town/Alone.lean	15	variable {I J:Type}{u : I→Windows}{w:J→ShoreP u}{X:Chain}{G:Gauge}{E e n r d τ D j k t ε:ℕ}{ν:G.ColorIndex}{F:Labels.Frame G d}{Ω:SectionData F}{H:Hol G}{D':ChartRatio G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}{R:ℝ}{h:1/2≤R}{hD:d+1≤D}{T:Signals P Q E τ H Ω h hD}{A:Grotto G P k E τ}
+YM/RG08/Town/Bauble.lean	16	variable {I J:Type}{u : I→Windows}{w:J→ShoreP u}{X:Chain}{G:Gauge}{E e n r d τ D j k t ε:ℕ}{ν:G.ColorIndex}{F:Labels.Frame G d}{Ω:SectionData F}{H:Hol G}{D':ChartRatio G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}{R:ℝ}{h:1/2≤R}{hD:d+1≤D}{T:Signals P Q E τ H Ω h hD}{A:Grotto G P k E τ}
+YM/RG08/Town/Plaine.lean	16	variable {I J:Type}{u : I→Windows}{w:J→ShoreP u}{X:Chain}{G:Gauge}{E e n r d τ D j k t ε i:ℕ}{ν:G.ColorIndex}{F:Labels.Frame G d}{Ω:SectionData F}{H:Hol G}{D':ChartRatio G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}{R:ℝ}{h:1/2≤R}{hD:d+1≤D}{T:Signals P Q E τ H Ω h hD}{A:Grotto G P k E τ}
+YM/RG08/Town/Tau.lean	15	variable {I J:Type}{u : I→Windows}{w:J→ShoreP u}{X:Chain}{G:Gauge}{E e n r d τ D j k t ε:ℕ}{ν:G.ColorIndex}{F:Labels.Frame G d}{Ω:SectionData F}{H:Hol G}{D':ChartRatio G}{P:KPrices X.kernel}{g:KGate P}{Q:Lending G X.kernel}{S:Prism G X.kernel g Q E}{R:ℝ}{h:1/2≤R}{hD:d+1≤D}{T:Signals P Q E τ H Ω h hD}{A:Grotto G P k E τ}
+YM/RG08/Vale/Album.lean	4	# The normalized *formal* projection onto SectionData coordinates
+YM/RG08/Vale/Basket.lean	16	variable {G:Gauge} {p m c f L:Side}{R S:ℝ}{D d e j r n i k t:ℕ} {τ:ℕ}{F:Labels.Frame G d}{T:SectionData F}
+YM/RG08/Vale/Detail.lean	17	variable {F:Labels.Frame G d}(T:SectionData F)(b:Letter F) {V : BoardU D R G}
+YM/RG08/Vale/Detail.lean	18	variable (H:Hol G)(h:T.Sound H)(hP: Bid.pop T)(hz:d≤D)(hR:0≤R)
+YM/RG08/Vale/Leader.lean	16	variable {G:Gauge} {p m c f L:Side} {R S A B:ℝ} {D d e j r n i k t:ℕ} {τ:ℕ} {F:Labels.Frame G d} {T:SectionData F}
+YM/RG08/Vale/Leader.lean	30	variable (H: Hol G)(h:T.Sound H)(hh:Bid.pop T)(hx:1/2≤R)(hS:0<S)(hp:4≤n)(hj:4≤j)(hy:d+2 ≤ j)(hz:d+1≤D)
+YM/RG08/Vale/Pennant.lean	17	variable {F: Labels.Frame G d} {T : SectionData F} {V : BoardU D R G}
+YM/RG08/Vale/Salt.lean	17	variable (Z : Finset Cover){F: Labels.Frame G d} {T : SectionData F} {V : BoardU D R G}
+YM/RG08/Vale/Salt.lean	34	lemma slants (T:SectionData F)(v:F.Coeff)(p:Site m) (x : Link G m): (T.places v p) (input G m x)=slant T v (salon T.stencil G p x) := by
+YM/RG08/Vale/Sculpt.lean	16	variable {G:Gauge} {p m c f L:Side}{R S:ℝ}{D d e j r n i k t:ℕ}{F:Labels.Frame G d}{T:SectionData F}
+YM/RG08/Vale/Sculpt.lean	25	lemma crown_read (A:SectionData F)(x:Fin r→ Potential G)(a:Fin r→ℕ)(hp:∀ i,x i∈rangeLt _ (a i)) :
+YM/RG08/Vale/Sculpt.lean	55	lemma projected (H:Hol G)(hx:T.Sound H)(hp:Bid.pop T)(h:d≤D)(hv:0≤R)(v:Letter F) (hb:slot v=slot b): invest H (startU T b h hv 0 (slot b)) v= if v=b then 1 else 0 := by
+YM/RG08/Vale/Sculpt.lean	64	def leadingV (H:Hol G)(T:SectionData F) (he:d≤D)(hv:1/2≤R)(K:Flight j n)(s:ℝ)(b v:Letter F) :=
+YM/RG08/Vale/Sculpt.lean	67	theorem capitalT (H:Hol G)(hx:T.Sound H)(hp:Bid.pop T)(K:Flight j n)(hs:0<S)(he:4≤n)(hr:d≤j)(v:Letter F)(hl:slot b=slot v)(hT:fee v≤fee b):
+YM/RG08/Vale/Styles.lean	17	variable {F: Labels.Frame G d} (T : SectionData F)(b : Letter F) {V : BoardU D R G}
+YM/RG08/Vale/Styles.lean	33	lemma crown_small (b' : Bid.pop T)(h : j < slot b) : crownP T b j=0 := by
+YM/RG08/Vale/Styles.lean	63	variable (hp: Bid.pop T)
+YM/RG12/Burst/Keys.lean	67	variable {τ:ℝ}(g:Hol G) {S':SectionData F}(hΓ : Local.Readable g S' B c τ)
+YM/RG12/Spins/Beet.lean	18	variable {e:ℕ}{U0:Labels.Frame G e}(N:SectionData U0)(a:U0.Index)(w:ℂ→L[ℝ]ℝ)
+YM/RG12/Spins/Beet.lean	63	lemma leaseP (g:G.Simple)(h:Bid.pop N)(hSlots:(U0.grades a).2=2)(hw:‖w‖ ≤1)(hr:P.threshold ≤2*B.threshold)(hg:B.Regular X JK)(hτ:B.supBounds o X JK t)(hX:coverNumber B.B X≤1) (ht:B.B ≤2*radiusB x)(hY:Walled S X Y x r)(hu:0<u)(hn:4≤p)
+YM/RG12/Spins/Cache.lean	20	variable {e:ℕ}{U0:Labels.Frame G e}(N:SectionData U0)(a:U0.Index)(w:ℂ→L[ℝ]ℝ)
+YM/RG12/Spins/Comet.lean	13	variable (p:Probe G d)(M:SectionData F)(A:Hol G) (h : M.Sound A) (hp:Bid.pop M)
+YM/RG12/Spins/Forte.lean	19	variable {e:ℕ}{U0:Labels.Frame G e}(N:SectionData U0)(a:U0.Index)(w:ℂ→L[ℝ]ℝ)
+YM/RG12/Spins/Forte.lean	27	lemma payment (h:Bid.pop N)(hSlots:(U0.grades a).2=2)(hw:‖w‖ ≤1)(hr:P.threshold ≤2*B.threshold) (hF:B.Regular X JK)(hY:Walled S X Y x r)(hu:0<u)(hn:4≤p)
+YM/RG12/Spins/Slotty.lean	18	variable {e:ℕ}{U0:Labels.Frame G e}(N:SectionData U0)(a:U0.Index)(w:ℂ→L[ℝ]ℝ)
+YM/RG12/Spins/Slotty.lean	20	lemma purchase (J:Patch)(hJ:J.Branches Pt.bind G)(g:G.Simple)(p':ℕ)(hn:4≤p)(t:ℝ) (ht:0≤t)(hη:0<η)(h:Bid.pop N)(r:ℕ):∀ᶠ x in atTop,∀ β:ℝ, betaF G x J.L/2 ≤ β→
+YM/RG12/Spins/Stencils.lean	16	    {Fr:Labels.Frame G m} (F:SectionData Fr) (o:Site f)(a:Fr.Index)
+YM/RG12/Spins/Stencils.lean	28	   unfold Push.Local.presented; change F.places v o _ = _; rw [he]; unfold SectionData.places SectionData.evaluate; rw [map_smul,map_smul]; rw [Complex.real_smul]; refine congr_arg (fun i=>(_ * (i:ℂ))) ?_
+YM/RG12/Spins/Stencils.lean	40	lemma no_low {q:ℕ}(hLi:Bid.pop F)(hq:q<(Fr.grades a).2): iteratedFDeriv ℝ q (D!) 0=0:= by
+YM/RG12/Spins/Stencils.lean	45	variable (hLi:Bid.pop F)(hslots:(Fr.grades a).2=2)(w:ℂ →L[ℝ] ℝ)(hw:‖w‖ ≤ 1)
+YM/RG12/Spins/Sundial.lean	18	variable {e:ℕ}{U0:Labels.Frame G e}(N:SectionData U0)(a:U0.Index)(w:ℂ→L[ℝ]ℝ)
+YM/RG12/Spins/Sundial.lean	40	lemma merit (h:Bid.pop N)(hSlots:(U0.grades a).2=2)(hw:‖w‖ ≤1)(hr:P.threshold ≤2*B.threshold)(hn:4≤p)
+YM/RG12/Spins/Vial.lean	44	variable {e:ℕ}{U0:Labels.Frame G e}(N:SectionData U0)(α:U0.Index)(w:ℂ →L[ℝ]ℝ)
+YM/RG12/Spins/Vial.lean	49	lemma primary (h:Bid.pop N)(hz:(U0.grades α).2=2)(hw:‖w‖≤1)(hr:P.threshold≤2*B.threshold)(hg:B.Regular X (JK))(hY:Walled S X Y x r)(hu:0<u)(hn:4≤p)
+YM/RG17/Columns.lean	19	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}{B:SectionData F}{H:History G} {N p m:ℕ} {Y:Hol G}
+YM/RemainderComparison/Passion/Seated.lean	17	   sectionQ : SectionData basis
+YM/RemainderComparison/Passion/Seated.lean	57	    unfold Local.presented SectionData.places; dsimp only [LinearMap.coe_mk, AddHom.coe_mk]; rw [Local.scaled_star,h.sound.ordinary_real]
+YM/Source/Construction.lean	28	  localSection (d : ℕ) : SectionData (labels.level d)
+YM/Source/Construction.lean	86	  simp only [Pi.smul_apply, smul_eq_mul, SectionData.places, (h.sections d).ordinary_real]; simp [F,T]
+YM/Source/Construction.lean	98	  simp only [T,F,Pi.smul_apply, Frame.scaling, SectionData.placed_signed (C.localSection d) (h.sections d)]
+YM/Source/Construction.lean	124	    simp [SectionData.places, h.map_add, mul_add]
+YM/Source/Construction.lean	127	  simp only [map_smul,SectionData.places, h.map_smul, Pi.smul_apply]; rw [smul_comm q]
+YM/Source/Insertion.lean	37	def exponentialEntry (o : Site n) (C : SectionData F) (R : Rep G n) (U : Config G n) : ℂ :=
+YM/Source/Insertion.lean	48	def density (o : Site n) (C : SectionData F) (R : Rep G n) (U : Config G n) : ℂ :=
+YM/Source/Insertion.lean	77	def initial (C : SectionData F) (H : RG.History G) (N p : ℕ) (v : F.Coeff)
+YM/Source/Insertion.lean	87	def cylinder (C : SectionData F) (v : F.Coeff) := initial C H N p (T.terminal.symm v)
+YM/Source/Insertion.lean	89	structure Based (A : Hol G) (C : SectionData F) (r : ℕ) : Prop where
+YM/Source/Insertion.lean	118	theorem cylinder_shift (C : SectionData F) (v : F.Coeff) (o b : Site (H.S.side N p)) U :
+YM/Source/Insertion.lean	121	theorem origin_unit {A : Hol G} {C : SectionData F} (h : C.Sound A) (r : ℕ) (hb : T.Based A C r)
+YM/Source/Insertion.lean	129	  rw [Pi.smul_apply, SectionData.places, C.eval_linear.map_smul]
+YM/Source/Local.lean	103	structure SectionData (F : Frame G d) where
+YM/Source/Local.lean	107	namespace SectionData
+YM/Source/Local.lean	108	variable (C : SectionData F)
+YM/Source/Local.lean	168	end SectionData
+YM/Source/Preservation.lean	66	theorem envelope {A B : ℝ} (s : SectionData F) (hr : R.Lawful σ C Λ δ w) (h : P.remBound o R A B)
+YM/Source/Preservation.lean	88	variable {H : History G} {A : Hol G} {C : SectionData F} {N p r : ℕ} {T : TransferData F H N p}
+YM/Source/Preservation.lean	90	theorem cylinder_cont (T : TransferData F H N p) (C : SectionData F) (x : Site (H.S.side N p))
+YM/Trace/Physicalv2/Germ.lean	134	lemma intrinsic_at {n:Side}{R:Rep G n} (B: SectionData F) (hb:B.Sound A) (o:Site n) (hsize:∀ x∈B.stencil,∀ i:Axis,20*((x i).natAbs+1)≤n.val)(hd:d≤R.p.order)(hp:d≤R.p.power)(hw: ∀ v,HasOrderAt (B.places v o) 1 d) (q v:Coefficient F n) (hq:q.Format o A R)(hv:v.Format o A R)(eq : ∃ κ r,q.remBound o R κ r)(ev : ∃ κ r,v.remBound o R κ r)
+YM/TraceExtension/Margin/Ansel.lean	16	lemma footprint_im (T:SectionData F): ∀ᶠ t:ℝ in atTop,∀ n:Side,T.footprint (0:Site n)⊆tempQ t:=by
+YM/TraceExtension/Margin/Ansel.lean	19	variable (K:Labels.Frames G) (L:∀ d,SectionData (K.level d))(H:Hol G)
+YM/TraceExtension/Margin/Ansel.lean	22	abbrev PurchaseR(C:SectionData F)(H:Hol G){n:Side}(R:Rep G n)(x:ℝ)(φ:Peat G n):Prop:= ∃ Z,AtomD C H R Z (filmR φ) (Weir.smoke x) (Shunt.grantS x) x ∧ Z.x= Triple H F x R φ
+YM/TraceExtension/Margin/Ansel.lean	30	structure WorthB (K:Labels.Frames G)(L:∀ d, SectionData (K.level d))(H:Hol G)(S:Stage)(x:ℝ)(Λ:ℝ) {n:Side}(R:Rep G n)(Q:Quilt (K.level 5) n) : Prop where
+YM/TraceExtension/Margin/Ansel.lean	41	structure StoreQ (K : Labels.Frames G)(L:∀ d,SectionData (K.level d))(H:Hol G)(S:Stage)(x:ℝ):Prop where
+YM/TraceExtension/Margin/Ansel.lean	43	lemma taxes(G:Gauge) (S:Stage)(h:G.Simple) (K:Labels.Frames G)(L:∀ d,SectionData (K.level d))(H:Hol G): ∀ᶠ x:ℝ in atTop, StoreQ K L H S x:=by
+YM/TraceExtension/Margin/Beans.lean	14	variable {a b c:ℝ}{T:SectionData Z}{S:Stage}{k m q:ℕ}{U:Finset GreenA}{Q L:Finset ℕ}
+YM/TraceExtension/Quince/Attar.lean	10	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p i : ℕ) (Y : Hol G)
+YM/TraceExtension/Quince/Lilt.lean	8	variable {G:Gauge}{n:Side}{R:Rep G n}{o:Site n}{H:Hol G}{d:ℕ}{F:Frame G d}{Y:SectionData F}{x:F.Coeff}
+YM/TraceExtension/Quince/Nadir.lean	30	variable {A: Hol G} {T:SectionData F}{k f c π:ℝ} (h:T.Sound A){i j:ℕ}
+YM/TraceExtension/Quince/Nadir.lean	31	lemma eve_cols (P:Flight i j)(hp:0<k)(he:d ≤ i)(ht:4 ≤ j)(hl:Bid.pop T)(hm:d≤5)(hG:G.Simple)(hB:Blend π f c) (v:F.Coeff):
+YM/TraceExtension/Quince/Nadir.lean	47	lemma eve_actual (P:Flight i j)(hp:0<k)(he:d≤ i)(ht:4 ≤ j)(hl:Bid.pop T)(hm:d≤5)(hG:G.Simple)(hB:Blend π f c)(v:F.Coeff)(x:F.Index)(hx:x≠0):let V:= Seal.donne T h hp ht hl P he hB
+YM/TraceExtension/Quince/Pix.lean	15	variable (p:Probe G d)(M:SectionData F)(A:Hol G) (h : M.Sound A) (hp:Bid.pop M)
+YM/TraceExtension/Quince/Surrey.lean	16	variable {F : Labels.Frame G d} (B : SectionData F) (H : History G) (N p m : ℕ) (A : Hol G)
+YM/TraceExtension/Quince/Unison.lean	9	variable (S : SectionData F)
+YM/TraceExtension/Quince/Unison.lean	10	def wipe (S:SectionData F)(P:Coefficient F n)(R:Rep G n)(U:Config G n):ℂ:= Local.presented S (0:Site n) R.p.threshold P.x U+∑' i,P.regular i U
+YM/TraceExtension/Quince/Unum.lean	8	variable {G:Gauge}{n:Side}{R:Rep G n}{o:Site n}{H:Hol G}{d:ℕ}{F:Frame G d}{Y:SectionData F}{x:F.Coeff}
+YM/TraceExtension/Shunt/Cavity.lean	9	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}{n:Side} {T:SectionData F}{H:Hol G}{R:Rep G n}{x v w p c k u a:ℝ}
+YM/TraceExtension/Shunt/Cavity.lean	16	lemma trend(S : Stage) {H:Hol G} (T:SectionData F)(c:ℝ)(hc:0 ≤ c) :∀ᶠ x:ℝ in atTop,∀ (n:Side)(Λ:ℝ)(R:Rep G n), Age S x Λ R→ Keeper R.p R.activities→ Readable H T R.p n c→ T.footprint (0:Site n) ⊆ tempQ x →∀ (X:Peat G n), ClimateJ R X x (trayF x) (wideM x)→∃ Z:Coefficient F n,AtomD T H R Z (filmR X) (Weir.smoke x) (grantS x) x ∧ Z.x=Push.Local.weighted H F 0 (tempQ x) R.p.threshold (filmR X):=by
+YM/TraceExtension/Shunt/Glyph.lean	8	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}{n:Side} {T:SectionData F}{H:Hol G}{R:Rep G n}{v w p c k u a:ℝ}
+YM/TraceExtension/Shunt/Jelly.lean	9	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}{n:Side} {T:SectionData F}{H:Hol G}{R:Rep G n}{x v w p c k u a:ℝ} {J: Dart G n}{A:Stage}
+YM/TraceExtension/Shunt/Jelly.lean	19	variable {G:Gauge}{F:Labels.Frame G 5}{n:Side}{T:SectionData F}{H:Hol G}{R:Rep G n}{v w m:ℕ}{Y:Gal G n}{S:Stage}{x c:ℝ}{J:Dart G n}
+YM/TraceExtension/Shunt/Post.lean	14	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}{n:Side} (T:SectionData F)(H:Hol G)(R:Rep G n){Zκ:ℝ}
+YM/TraceExtension/Shunt/Ramps.lean	8	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}{n:Side} (T:SectionData F)(H:Hol G)(R:Rep G n){v w c k:ℝ}
+YM/TraceExtension/Shunt/Ready.lean	9	variable {G:Gauge}{F:Labels.Frame G 5}{n:Side} {T:SectionData F}{H:Hol G}{R:Rep G n}{x a b c d:ℝ}
+YM/TraceExtension/Shunt/Ready.lean	17	structure Combat (T:SectionData F)(H:Hol G)(R:Rep G n)(x:ℝ)(J:Dart G n)(U:Finset GreenA)(P L:Finset ℕ)(k q:ℕ)(b:Axis)(X: Coefficient F n) :Prop where
+YM/TraceExtension/Shunt/Ready.lean	24	lemma trendH (G:Gauge)(S:Stage)(F:Labels.Frame G 5)(C:SectionData F)(H:Hol G)(k d:ℕ)(p:ℝ)(hp:0 ≤ p):∀ᶠ x:ℝ in atTop,∀ (q:ℕ),1100≤q→ q≤ towerH x d→∀ (n:Side) (Λ:ℝ)(R:Rep G n)(J:Dart G n),
+YM/TraceExtension/Slate/April.lean	62	lemma reachBW {S:Stage}{x:ℝ}{n:Side} {Q:Labels.Frames G}{q:Quilt (Q.level 5) n}{H:Hol G}{T:∀ d,SectionData (Q.level d)}{L₁:ℝ}{R:Rep G n}(H':WorthB Q T H S x L₁ R q): Nonwrapping (tempQ x (n:=n)) 0:=by
+YM/TraceExtension/Terrace/Ell.lean	29	lemma cleave{T:SectionData F}{H:Hol G} (R:Rep G n){f:Film G n}{Z:Coefficient F n}(hp: Proxy T H R (tower (canvasR x)) Z f v t w) : Interior (Push.GridApprox.window 0 (Sliver x)) (Z.exponentialEntry 0 T R):=by
+YM/UVExtension/Case/Serenity.lean	24	-- deploy on ALL even bigger delays. SectionData costs retained for Guard consumers.
+YM/UVExtension/Eyelet/Shelves.lean	56	lemma respect (h:∀ i:ℕ,a!∈P.support i)(B:SectionData F): (Pat).exponentialEntry 0 B R=P.exponentialEntry 0 B R:=by
+YM/UVExtension/Eyelet/Shelves.lean	61	lemma mirrors {u v μ δ C a b :ℝ}(h:∀ i:ℕ,a!∈P.support i)(hp:P.remBound 0 R u v)(hr:R.Lawful μ δ C a b)(B:SectionData F): (Pat).density 0 B R=P.density 0 B R:= reentry (respect P K h _) hr (rem_dominated (priced P K h hp)) (rem_dominated hp) (stows K P)
+YM/UVExtension/Eyelet/Wares.lean	54	variable {T:SectionData F}
+YM/UVExtension/Fallow/Fife.lean	12	variable (V:SectionData (C.labels.level d))(he: V.Sound C.params)(x:ℕ→ C.label d) (Y:∀ N p:ℕ,C.label d≃ₗ[ℂ] C.label d) {X:∀ N p,(C.labels.level d).Index→ C.label d}{E:ℕ→ℝ}
+YM/UVExtension/Fallow/Micro.lean	25	lemma radiusH {B : Frame G d} {H : Hol G} (X : SectionData B) (he : Portfolio H X (R d)) :
+YM/UVExtension/Fallow/Micro.lean	54	variable (V:SectionData (C.labels.level d))(he: V.Sound C.params)(x:ℕ→ C.label d)
+YM/UVExtension/Forest/Cave.lean	38	lemma paidLinen {dN:ℕ→ℕ}{E:ℕ→ℕ→ℝ}{T:∀ d:ℕ,SectionData ((Labels.frames G).level d)}(hf:dN≤M.p.floorL)(h0:∀ i,i+3≤A.B.a.clock.J (t i))(hm:Legato.paper M.p E T dN) : Lisle t A.B.a:=by
+YM/UVExtension/Gale/Turret.lean	69	private lemma donation (R V:Rep G n) (he:R.p=V.p){d:ℕ}{F:Frame G d}(u:F.Coeff)(S:SectionData F): supplement S (plate R) 0 u=supplement S (plate V) 0 u:=by
+YM/UVExtension/Gale/Turret.lean	72	lemma enlist {d:ℕ}{F:Frame G d}(i0:D) (h:R=V i0)(S:SectionData F)(H:∀ i,Shelf (plate (V i)).activities)(x:F.Coeff)(C:ℝ)(hx:∀ i, ‖supplement S (plate R) 0 x i‖≤Extra.Histories.fullCost F B C * F.coeffSize (F.core x))(hw:0≤w)(k:ℝ)(he:Extra.Histories.fee F B (S.footprint (0:Site n)) C w ≤ k)(hp:Stalk (Concert.bell (V i0).activities.forced B.B B.supportExponent) T (fun i j U=> ↑((V i).activities.K j U)) w): Stalk (boxGoal G n B) T (fun i=>profile (V i).activities (Extra.Histories.born S (plate (V i)) 0 (H i) q x).forced) (k*F.coeffSize (F.core x)):=by
+YM/UVExtension/Harvest/Wheat.lean	13	   wage (d) : ∃ (V:SectionData (C.labels.level d))(R:Push.Mark.Weave G)(E:ℕ→ℝ), Push.Mark.Portfolio C.params V (R d)∧ Braze (C:=C) V E
+YM/UVExtension/Harvest/Wheat.lean	35	lemma insured (cost:ℕ→ℕ→ℝ)(d':ℕ→ℕ) (T:∀ d:ℕ,SectionData ((Labels.frames G).level d))(R:Push.Mark.Weave G)(hM:∀ d,Push.Mark.Portfolio (hol G) (T d) (R d))(hc:dusk A.delay cost)(hN:paper M.p cost T d') (hF: d' ≤ M.p.floorL) : Harrow (Family.mk (Vintage.YM.Extra.Histories.Issue.trail B) (hol G) (Labels.frames G) (localSection G) t X) (far A.B.a) (fly A.B.a):=by
+YM/UVExtension/Lacing/Chunk.lean	10	variable (B : SectionData F) (H : History G) (N p : ℕ) (A : Hol G) (W : Worth) (M : Music F H N p)
+YM/UVExtension/Lacing/Circles.lean	10	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p : ℕ)(A:Hol G) (W : Worth)
+YM/UVExtension/Lacing/Couplet.lean	10	variable (B : SectionData F) (H : History G) (N p : ℕ) (A : Hol G) (W : Worth) (M : Music F H N p)
+YM/UVExtension/Lacing/Loads.lean	12	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p m : ℕ) (A : Hol G)
+YM/UVExtension/Lacing/Merge.lean	12	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p m : ℕ) (A : Hol G)
+YM/UVExtension/Lacing/Reprise.lean	22	variable (B : SectionData F) (H : History G) (N p : ℕ) (A : Hol G)
+YM/UVExtension/Lacing/Wallet.lean	13	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p m : ℕ) (A : Hol G)
+YM/UVExtension/Rafter/Arches.lean	11	    {T:Opening D Z}{A:Hol G}{U:Labels.Frame G d}{B:SectionData U}
+YM/UVExtension/Rafter/Canvas.lean	9	    {T:Opening D Z}{A:Hol G}{U:Labels.Frame G d}{B:SectionData U}
+YM/UVExtension/Rafter/Late.lean	9	    {T:Opening D Z}{A:Hol G}{U:Labels.Frame G d}{B:SectionData U}
+YM/UVExtension/Rainfall/Jet.lean	10	variable {G:Gauge}{d:ℕ}{F:Labels.Frame G d}(B:SectionData F) (H : History G) (N p m : ℕ) (A : Hol G)
+YM/UVExtension/Rainfall/Post.lean	58	variable (B:SectionData F) (H: History G)(N p m:ℕ)(A:Hol G)
+YM/UVExtension/Rainfall/Trail.lean	9	variable {G:Gauge}{c:Side}{n d:ℕ}{F:Frame G d}{B:SectionData F}{H:Hol G}{u v k t a b w σ x y:ℝ}{ι:Type}
+YM/UVExtension/Rainfall/Trail.lean	65	structure Valid (M:Local.Raw F c) (X:ℕ→Support c)(R:Rep G c)(u:ℝ)(B:SectionData F)(H:Hol G)(w v:ℝ):Prop where
+YM/UVExtension/Rainfall/Trail.lean	73	def wallet (X:ℕ→Support c)(B:SectionData F)(M:Local.Raw F c)(H:Hol G):= mint (K.supply (fun i=> joint B 0 (X i))) M H
+YM/UVExtension/Swell/Moor.lean	44	       · unfold g SectionData.places; simp only [map_add,Pi.smul_apply,Pi.add_apply,L.eval_linear.map_add,smul_add]
+YM/UVExtension/Swell/Moor.lean	45	       unfold g SectionData.places; simp only [map_smul,Pi.smul_apply,L.eval_linear.map_smul]; rw [smul_comm]
+YM/UVExtension/Wet/Laces.lean	9	variable {G:Gauge}{n:Side}{κ ι α :Type}{v: Filter ι}{u t a b c η w:ℝ}{p:BudgetPoint}{F:κ→ RegularAddress n}{A:Hol G}{d:ℕ}{U:Labels.Frame G d}{B:SectionData U}
+YM/UVExtension/Wet/Rad.lean	20	variable {F:ι→κ→ Config G n→ℂ}{d:ℕ}{U:Labels.Frame G d}{H: Hol G} {B:SectionData U}
+YM/Work/G06.lean	49	  let A : SectionData F := ⟨box r,E.toLinearMap.comp Q⟩
+YM/Work/G07.lean	12	in the degree, chosen SectionData or k or P.
+YM/Work/G09.lean	184	    {F : Labels.Frame G d} {B : SectionData F} {A : Hol G} {N p k o : ℕ}
+YM/Work/G09.lean	211	    {F : Labels.Frame G d} {B : SectionData F} {A : Hol G} {N p k o : ℕ}

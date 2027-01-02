@@ -1,0 +1,6 @@
+Starting Nonzero
+Free 80%; load 1.80 1.81 1.78
+7017cfff84fa630dd04e5db537e9c299237d155614d507f9c113687e700b75b7  Nonzero.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Nonzero.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished Nonzero

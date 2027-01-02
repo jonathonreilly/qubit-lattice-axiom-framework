@@ -1,0 +1,18 @@
+Starting BesselRows
+Free 67%; load 1.41 1.53 1.60
+28ce24b78f13d5b644fec844bf5fbeb5af3f26eaf932e0ea26951b1d403d40f5  BesselRows.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.BesselRows.orders' does not depend on any axioms
+'R2456.BesselRows.swap' depends on axioms: [propext, Quot.sound]
+BesselRows.lean:10:15: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2456.BesselRows.roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.BesselRows.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.BesselRows.small' does not depend on any axioms
+'R2456.BesselRows.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.BesselRows.hilbert' does not depend on any axioms
+Finished BesselRows

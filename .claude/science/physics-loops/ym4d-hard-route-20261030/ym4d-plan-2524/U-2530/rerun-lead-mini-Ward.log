@@ -1,0 +1,12 @@
+'Ward.charge_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ward.pair_degree' depends on axioms: [propext]
+'Ward.changed_support' depends on axioms: [propext]
+'Ward.changed_coeff' depends on axioms: [propext]
+'Ward.lap_charge' depends on axioms: [propext]
+'Ward.low_pairs' depends on axioms: [propext]
+'Ward.low_triples' depends on axioms: [propext]
+'Ward.scale_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ward.two_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ward.earlier_at_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ward.control' does not depend on any axioms
+exit=0

@@ -1,0 +1,6 @@
+Free 72%; load 1.81 1.80 1.69
+667c36bd91156a580e696778418387ea7820a7d5807026bf1a60c9367efbf71e  RecordArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.recordSizes' does not depend on any axioms
+'R2456.squaredLossPowers' does not depend on any axioms
+'R2456.recordThreshold' does not depend on any axioms

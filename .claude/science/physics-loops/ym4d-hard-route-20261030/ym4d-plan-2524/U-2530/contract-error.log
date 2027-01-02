@@ -1,0 +1,288 @@
+Contract.lean:51:7: error: Application type mismatch: The argument
+  m
+has type
+  T
+but is expected to have type
+  Int
+in the application
+  Prod.mk m
+Contract.lean:62:26: error: Tactic `decide` failed to reduce
+  @decide (changed (J 1) A A = dotD A A ∧ changed D A A = (0, 0, 0, 0, 0, 0)) instDecidableAnd
+to `true` or `false`.
+
+Reduction got stuck at
+  match sorry.fst, -0 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+Contract.lean:62:26: error: Tactic `decide` failed to reduce
+  @decide (changed (J 1) A c = dotD A c ∧ changed D A c = (0, 0, 0, 0, 0, 0)) instDecidableAnd
+to `true` or `false`.
+
+Reduction got stuck at
+  match sorry.fst, -0 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+Contract.lean:62:26: error: Tactic `decide` failed to reduce
+  @decide (changed (J 1) A K = dotD A K ∧ changed D A K = (0, 0, 0, 0, 0, 0)) instDecidableAnd
+to `true` or `false`.
+
+Reduction got stuck at
+  match sorry.fst, -1 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+Contract.lean:62:26: error: Tactic `decide` failed to reduce
+  @decide (changed (J 1) A src = dotD A src ∧ changed D A src = (0, 0, 0, 0, 0, 0)) instDecidableAnd
+to `true` or `false`.
+
+Reduction got stuck at
+  match sorry.fst, -0 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+Contract.lean:62:26: error: Tactic `decide` failed to reduce
+  @decide (changed (J 1) c A = dotD c A ∧ changed D c A = (0, 0, 0, 0, 0, 0)) instDecidableAnd
+to `true` or `false`.
+
+Reduction got stuck at
+  match sorry.fst, 0 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+Contract.lean:62:26: error: Tactic `decide` failed to reduce
+  @decide (changed (J 1) c c = dotD c c ∧ changed D c c = (0, 0, 0, 0, 0, 0)) instDecidableAnd
+to `true` or `false`.
+
+Reduction got stuck at
+  match sorry.fst, 0 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+Contract.lean:62:26: error: Tactic `decide` failed to reduce
+  @decide (changed (J 1) c K = dotD c K ∧ changed D c K = (0, 0, 0, 0, 0, 0)) instDecidableAnd
+to `true` or `false`.
+
+Reduction got stuck at
+  match sorry.fst, 0 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+Contract.lean:62:26: error: Tactic `decide` failed to reduce
+  @decide (changed (J 1) c src = dotD c src ∧ changed D c src = (0, 0, 0, 0, 0, 0)) instDecidableAnd
+to `true` or `false`.
+
+Reduction got stuck at
+  match sorry.fst, 0 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+Contract.lean:62:26: error: Tactic `decide` failed to reduce
+  @decide (changed (J 1) K A = dotD K A ∧ changed D K A = (0, 0, 0, 0, 0, 0)) instDecidableAnd
+to `true` or `false`.
+
+Reduction got stuck at
+  match sorry.fst, -1 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+Contract.lean:62:26: error: Tactic `decide` failed to reduce
+  @decide (changed (J 1) K c = dotD K c ∧ changed D K c = (0, 0, 0, 0, 0, 0)) instDecidableAnd
+to `true` or `false`.
+
+Reduction got stuck at
+  match sorry.fst, -0 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+Contract.lean:62:26: error: Tactic `decide` failed to reduce
+  @decide (changed (J 1) K K = dotD K K ∧ changed D K K = (0, 0, 0, 0, 0, 0)) instDecidableAnd
+to `true` or `false`.
+
+Reduction got stuck at
+  match sorry.fst, -0 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+Contract.lean:62:26: error: Tactic `decide` failed to reduce
+  @decide (changed (J 1) K src = dotD K src ∧ changed D K src = (0, 0, 0, 0, 0, 0)) instDecidableAnd
+to `true` or `false`.
+
+Reduction got stuck at
+  match sorry.fst, -0 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+Contract.lean:62:26: error: Tactic `decide` failed to reduce
+  @decide (changed (J 1) src A = dotD src A ∧ changed D src A = (0, 0, 0, 0, 0, 0)) instDecidableAnd
+to `true` or `false`.
+
+Reduction got stuck at
+  match sorry.fst, 0 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+Contract.lean:62:26: error: Tactic `decide` failed to reduce
+  @decide (changed (J 1) src c = dotD src c ∧ changed D src c = (0, 0, 0, 0, 0, 0)) instDecidableAnd
+to `true` or `false`.
+
+Reduction got stuck at
+  match sorry.fst, 0 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+Contract.lean:62:26: error: Tactic `decide` failed to reduce
+  @decide (changed (J 1) src K = dotD src K ∧ changed D src K = (0, 0, 0, 0, 0, 0)) instDecidableAnd
+to `true` or `false`.
+
+Reduction got stuck at
+  match sorry.fst, 0 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+Contract.lean:62:26: error: Tactic `decide` failed to reduce
+  @decide (changed (J 1) src src = dotD src src ∧ changed D src src = (0, 0, 0, 0, 0, 0)) instDecidableAnd
+to `true` or `false`.
+
+Reduction got stuck at
+  match sorry.fst, 0 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+'Contract.derive' depends on axioms: [propext, sorryAx]
+Contract.lean:69:2: error: Tactic `decide` failed to reduce
+  @decide (changed (J (-1)) A K ≠ dotD A K ∧ changed (J (-1)) c src ≠ dotD c src) instDecidableAnd
+to `true` or `false`.
+
+Reduction got stuck at
+  match sorry.fst, -1 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+'Contract.wrong_ghost' depends on axioms: [propext, sorryAx]
+'Contract.q_shift' depends on axioms: [propext, Quot.sound]
+'Contract.odd_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contract.taylor_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contract.homotopy_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contract.rank_step' depends on axioms: [propext, Quot.sound]
+'Contract.short_and_long' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+'Strip2528.incidence' does not depend on any axioms
+'Strip2528.chordSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strip2528.anglePowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strip2528.siteAveraging' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strip2528.tiltedProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strip2528.radialFlux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strip2528.radialMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strip2528.circleMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strip2528.betweenMeans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strip2528.balanceTail' depends on axioms: [propext, Quot.sound]
+'Strip2528.projectionError' depends on axioms: [propext, Quot.sound]
+'Strip2528.correlationSign' depends on axioms: [propext, Quot.sound]

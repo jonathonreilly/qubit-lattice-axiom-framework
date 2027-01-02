@@ -1,0 +1,99 @@
+0. log Z(3,4) at K=0.44: 11.8077259454; Z(6,11) = Z(11,6): 0.0e+00; Det: -1.4e-14
+1. Ordered 2D Ising (H = spin flip): e_2(v) of the even sector; e_2(w), e_3(w) of the full list; 4n times the lowest even excitation energy at L = 8n
+   K-Kc=0.005 n= 4  e_2(v)=5.423e-02  e_2(w)=2.786e-01  e_3(w)=1.748e-02   lowest even excitation * 4n at L=8n: 3.20
+   K-Kc=0.005 n= 8  e_2(v)=4.754e-02  e_2(w)=2.737e-01  e_3(w)=1.449e-02   lowest even excitation * 4n at L=8n: 3.39
+   K-Kc=0.005 n=16  e_2(v)=4.446e-02  e_2(w)=2.722e-01  e_3(w)=1.286e-02   lowest even excitation * 4n at L=8n: 4.05
+   K-Kc=0.005 n=32  e_2(v)=3.762e-02  e_2(w)=2.687e-01  e_3(w)=1.011e-02   lowest even excitation * 4n at L=8n: 5.99
+   K-Kc=0.020 n= 4  e_2(v)=5.173e-02  e_2(w)=2.774e-01  e_3(w)=1.557e-02   lowest even excitation * 4n at L=8n: 4.03
+   K-Kc=0.020 n= 8  e_2(v)=3.911e-02  e_2(w)=2.697e-01  e_3(w)=1.062e-02   lowest even excitation * 4n at L=8n: 5.95
+   K-Kc=0.020 n=16  e_2(v)=2.146e-02  e_2(w)=2.604e-01  e_3(w)=5.342e-03   lowest even excitation * 4n at L=8n: 10.58
+   K-Kc=0.020 n=32  e_2(v)=3.665e-03  e_2(w)=2.518e-01  e_3(w)=8.891e-04   lowest even excitation * 4n at L=8n: 20.44
+   K-Kc=0.050 n= 4  e_2(v)=4.059e-02  e_2(w)=2.710e-01  e_3(w)=1.108e-02   lowest even excitation * 4n at L=8n: 6.93
+   K-Kc=0.050 n= 8  e_2(v)=1.583e-02  e_2(w)=2.577e-01  e_3(w)=3.904e-03   lowest even excitation * 4n at L=8n: 12.77
+   K-Kc=0.050 n=16  e_2(v)=1.484e-03  e_2(w)=2.507e-01  e_3(w)=3.627e-04   lowest even excitation * 4n at L=8n: 24.95
+   K-Kc=0.050 n=32  e_2(v)=6.343e-06  e_2(w)=2.500e-01  e_3(w)=1.582e-06   lowest even excitation * 4n at L=8n: 49.61
+   K-Kc=0.100 n= 4  e_2(v)=2.004e-02  e_2(w)=2.600e-01  e_3(w)=5.079e-03   lowest even excitation * 4n at L=8n: 12.40
+   K-Kc=0.100 n= 8  e_2(v)=1.848e-03  e_2(w)=2.509e-01  e_3(w)=4.530e-04   lowest even excitation * 4n at L=8n: 24.21
+   K-Kc=0.100 n=16  e_2(v)=9.234e-06  e_2(w)=2.500e-01  e_3(w)=2.302e-06   lowest even excitation * 4n at L=8n: 48.12
+   K-Kc=0.100 n=32  e_2(v)=1.187e-10  e_2(w)=2.500e-01  e_3(w)=2.967e-11   lowest even excitation * 4n at L=8n: 96.09
+2. Direct sum e^{sV} Z_{K1} + Z_{K2}, K1 = Kc+x (two vacua), K2 = Kc-x (one vacuum), s tuned so that both weigh the same at n0:
+   x=0.05 n0= 6 n= 3  e_2=3.854e-01 e_3=7.185e-02 e_4=6.770e-03 e_5=3.296e-04
+   x=0.05 n0= 6 n= 6  e_2=3.628e-01 e_3=5.717e-02 e_4=3.744e-03 e_5=1.064e-04
+   x=0.05 n0= 6 n=12  e_2=3.079e-01 e_3=2.807e-02 e_4=4.754e-04 e_5=3.144e-06
+   x=0.05 n0= 6 n=24  e_2=2.516e-01 e_3=7.943e-04 e_4=1.101e-07 e_5=6.928e-12
+   x=0.05 n0=12 n= 6  e_2=3.688e-01 e_3=6.059e-02 e_4=4.296e-03 e_5=1.315e-04
+   x=0.05 n0=12 n=12  e_2=3.459e-01 e_3=4.550e-02 e_4=1.479e-03 e_5=1.710e-05
+   x=0.05 n0=12 n=24  e_2=3.277e-01 e_3=3.529e-02 e_4=1.115e-04 e_5=1.176e-07
+   x=0.05 n0=12 n=48  e_2=2.819e-01 e_3=1.541e-02 e_4=1.360e-07 e_5=4.422e-13
+   x=0.10 n0= 6 n= 3  e_2=3.724e-01 e_3=6.316e-02 e_4=4.919e-03 e_5=1.882e-04
+   x=0.10 n0= 6 n= 6  e_2=3.456e-01 e_3=4.534e-02 e_4=1.455e-03 e_5=1.765e-05
+   x=0.10 n0= 6 n=12  e_2=3.283e-01 e_3=3.550e-02 e_4=9.796e-05 e_5=9.332e-08
+   x=0.10 n0= 6 n=24  e_2=2.853e-01 e_3=1.697e-02 e_4=1.139e-07 e_5=2.855e-13
+   x=0.10 n0=12 n= 6  e_2=3.467e-01 e_3=4.597e-02 e_4=1.546e-03 e_5=1.961e-05
+   x=0.10 n0=12 n=12  e_2=3.346e-01 e_3=3.787e-02 e_4=1.390e-04 e_5=1.746e-07
+   x=0.10 n0=12 n=24  e_2=3.333e-01 e_3=3.702e-02 e_4=9.979e-07 e_5=1.003e-11
+   x=0.10 n0=12 n=48  e_2=3.323e-01 e_3=3.667e-02 e_4=3.829e-11 e_5=-1.388e-18
+   x=0.20 n0= 6 n= 3  e_2=3.470e-01 e_3=4.619e-02 e_4=1.604e-03 e_5=2.482e-05
+   x=0.20 n0= 6 n= 6  e_2=3.342e-01 e_3=3.761e-02 e_4=9.594e-05 e_5=9.302e-08
+   x=0.20 n0= 6 n=12  e_2=3.333e-01 e_3=3.703e-02 e_4=3.657e-07 e_5=1.410e-12
+   x=0.20 n0= 6 n=24  e_2=3.329e-01 e_3=3.688e-02 e_4=4.551e-12 e_5=-2.776e-18
+   x=0.20 n0=12 n= 6  e_2=3.342e-01 e_3=3.761e-02 e_4=9.635e-05 e_5=9.379e-08
+   x=0.20 n0=12 n=12  e_2=3.333e-01 e_3=3.704e-02 e_4=3.727e-07 e_5=1.464e-12
+   x=0.20 n0=12 n=24  e_2=3.333e-01 e_3=3.704e-02 e_4=4.934e-12 e_5=2.776e-18
+   x=0.20 n0=12 n=48  e_2=3.333e-01 e_3=3.704e-02 e_4=-1.735e-17 e_5=-4.510e-18
+3. Random search, 2D, n = 4..10: direct sums/products of up to 4 near-critical blocks with shifts tuned at the scale n
+   m=1   decade of e_{m+1}(w_n): count, max e(w_2n)/e(w_n), max e(w_2n)/e(w_n)^2
+        1e-11       7  0.000e+00  0.000e+00
+        1e-10      10  0.000e+00  0.000e+00
+        1e-9       16  8.156e-09  0.000e+00
+        1e-8       14  6.684e-08  0.000e+00
+        1e-7       21  7.758e-07  8.470e-01
+        1e-6       26  6.182e-06  9.025e-01
+        1e-5       43  1.029e-04  1.049e+00
+        1e-4       74  1.146e-03  1.197e+00
+        1e-3      232  1.464e-02  1.520e+00
+        1e-2      977  3.696e-01  3.724e+00
+        1e-1    18283  1.000e+00  6.689e+00
+   m=2   decade of e_{m+1}(w_n): count, max e(w_2n)/e(w_n), max e(w_2n)/e(w_n)^2
+        1e-11      12  2.497e-06  0.000e+00
+        1e-10      24  2.500e-07  0.000e+00
+        1e-9       30  3.834e-08  0.000e+00
+        1e-8       46  8.107e-07  0.000e+00
+        1e-7       79  1.111e-05  1.358e+01
+        1e-6      143  1.765e-04  2.045e+01
+        1e-5      296  4.616e-03  5.218e+01
+        1e-4      704  4.215e-01  4.240e+02
+        1e-3     3674  9.808e-01  7.263e+02
+        1e-2    14197  1.003e+00  6.440e+01
+        1e-1      127  9.600e-01  9.112e+00
+        smallest e(w_n) with e(w_2n) > e(w_n): 6.5751e-02 -> 6.5954e-02, n=7, [(0.0, 'Prod'), (1.21595, 'Ising')]
+   m=3   decade of e_{m+1}(w_n): count, max e(w_2n)/e(w_n), max e(w_2n)/e(w_n)^2
+        1e-11      75  2.599e-06  0.000e+00
+        1e-10      97  4.049e-06  0.000e+00
+        1e-9      146  1.361e-04  0.000e+00
+        1e-8      250  2.691e-03  0.000e+00
+        1e-7      387  1.194e-01  1.222e+05
+        1e-6     1840  9.521e-01  4.263e+05
+        1e-5     1632  5.377e-01  2.080e+04
+        1e-4     5397  1.118e+00  8.842e+03
+        1e-3     8287  1.043e+00  6.762e+02
+        1e-2      762  9.957e-01  9.058e+01
+        smallest e(w_n) with e(w_2n) > e(w_n): 1.2629e-04 -> 1.4102e-04, n=7, [(0.0, 'Det'), (1.1639, 'Vac')]
+   m=4   decade of e_{m+1}(w_n): count, max e(w_2n)/e(w_n), max e(w_2n)/e(w_n)^2
+        1e-11     252  3.844e-03  0.000e+00
+        1e-10     985  8.886e-01  0.000e+00
+        1e-9      920  7.242e-01  0.000e+00
+        1e-8      913  5.777e-01  0.000e+00
+        1e-7     1399  1.292e+00  9.576e+06
+        1e-6     3977  1.213e+00  2.547e+05
+        1e-5     4562  1.093e+00  9.106e+04
+        1e-4     4989  1.103e+00  9.061e+03
+        1e-3      320  8.464e-01  7.266e+02
+        smallest e(w_n) with e(w_2n) > e(w_n): 1.3493e-07 -> 1.7434e-07, n=7, [(0.0, 'Det'), (1.1639, 'Vac')]
+   for comparison the gapless minimal array (mu=0), n=4..64: e_2..e_5 = ['1.507e-01 1.546e-03 3.171e-06 1.766e-09', '1.492e-01 1.329e-03 2.146e-06 7.202e-10', '1.491e-01 1.317e-03 2.095e-06 6.795e-10']
+   and m+1 vacua: (m+1)^-(m+1) = ['2.500e-01', '3.704e-02', '3.906e-03', '3.200e-04']
+4. 20000 more random arrays: those with e_{m+1}(w_n) below the value of the minimal gapless array at the same n
+   m=1:  5143 arrays; max e(w_2n)/e(w_n) = 0.999, max e(w_4n)/e(w_n) = 0.997; if below half of that value: 0.214, 0.006
+   m=2:  4631 arrays; max e(w_2n)/e(w_n) = 0.980, max e(w_4n)/e(w_n) = 0.974; if below half of that value: 0.169, 0.001
+   m=3:  3760 arrays; max e(w_2n)/e(w_n) = 0.951, max e(w_4n)/e(w_n) = 0.937; if below half of that value: 0.156, 0.001
+   m=4:  2263 arrays; max e(w_2n)/e(w_n) = 0.888, max e(w_4n)/e(w_n) = 0.859; if below half of that value: 0.127, 0.000

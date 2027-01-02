@@ -1,0 +1,5 @@
+'Rectangle.single' depends on axioms: [propext]
+'Rectangle.doubleStep' depends on axioms: [propext]
+'Rectangle.change' depends on axioms: [propext]
+'Rectangle.frame' depends on axioms: [propext]
+'Rectangle.separable' depends on axioms: [propext]

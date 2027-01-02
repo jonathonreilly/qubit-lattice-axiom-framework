@@ -1,0 +1,12 @@
+steps n | free links per cell | scalars per label (log2) | log2 log2 H0 | log2 of the exponent needed for Y (Y=2^(2^41) gives 41)
+1 m=2^-32 244 18.8 23.64 27.22 ok
+2 m=2^-32 20008 25.16 29.99 33.58 ok
+2 m=2^-64 20008 25.16 30.64 34.22 ok
+3 m=2^-32 1620892 31.5 36.33 39.92 ok
+3 m=2^-96 1620892 31.5 37.42 41.0 FAILS
+4 m=2^-32 131292496 37.84 42.67 46.26 FAILS
+4 m=2^-128 131292496 37.84 44.1 47.68 FAILS
+5 m=2^-32 10634692420 44.18 49.01 52.6 FAILS
+5 m=2^-160 10634692420 44.18 50.71 54.3 FAILS
+universal drop per step g1*log 3 = 0.4081  guide second step 0.503; steps needed ~ 10^6.62e+11
+note: d0=2^10 >= 3*244 = 732 ; D=2^20 >= 625*732 = 457500 ; H0=2^(2^26); h=2^(-2^30)

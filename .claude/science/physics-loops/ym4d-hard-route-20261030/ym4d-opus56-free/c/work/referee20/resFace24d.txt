@@ -1,0 +1,3 @@
+face Lx 24 Ly 24 bM 1.08500 bT 32.000 hot nt 1000 nm 4000 nor 3 seed 85  eM 0.460028 +- 0.000318 sd 0.001762 C 4.122 eT 0.954078 sec 183.0
+face Lx 24 Ly 24 bM 1.08500 bT 32.000 cold nt 1000 nm 4000 nor 3 seed 85  eM 0.518174 +- 0.000161 sd 0.001156 C 1.772 eT 0.954347 sec 184.4
+doneR12

@@ -1,0 +1,146 @@
+Probe: the SU(2) mass gap at one physical size
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+The team's record reduces the gap to one finite statement at one physical size, stated below. Solve
+it: prove it, or find the model or computation that shows a proof of your kind cannot reach it.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+Unless this brief says otherwise, no second model has checked a result cited here. Check what you use
+against the primary file. Earlier attempts at this statement are rows 2282, 2283 and 2298. You may
+read them. Another model may be running this brief now; do not read its output.
+
+THE MEASURE AND THE TWO SEEDS
+
+- Measure. Haar probability on SU(2) links of the periodic torus, weight
+  prod_p exp(-beta(1 - Re tr U_p/2)). Z_beta(n^4) is the untwisted partition function and
+  Phi_2(D; beta) = 16 log Z_beta(D^4) - log Z_beta((2D)^4).
+- Families. Prove a seed on ONE family, at the family's own coupling, with D = r/a:
+  (Oct) the October family (github.com/yang-mills-group/OpenAI-YM-20261028 at 3456e5e75cf8):
+        coupling beta_{N,P}, mesh a_N; for one fixed physical side r, arbitrarily fine good meshes N
+        at each of cofinally many periods P of the refined order, the same coupling on every
+        auxiliary box of a pair.
+  (SA)  the Sussman-Alpoge family: beta_k = betaAt(L,M,k,g0) (LANE/lean/gapchain/GapChain/Stage0.lean
+        line 151), a = L^{-k}, infinitely many k.
+  On both, beta/log(1/a) -> g_1 = 11/(3 pi^2).
+- Seed E(r), the full seed: Phi_2(r/a; beta) <= 1/100. Equivalently up to a factor 1.02,
+  W = 8 theta_0 + 4 theta_1 + 2 theta_2 + theta_3 <= 1/200, theta_j the full thermal sum (all eight
+  flux sectors, all multiplicities) at period D on the box (2D)^j x D^(3-j) (row 2262 Lemma E, checked
+  by row 2284). Consumer: row 2245, checked by rows 2260 and 2274: a gap for the October selected
+  theory. Once Phi_2 <= 1/100, doubling contracts: Phi_2(2x) <= 70 Phi_2(x)^2 (row 2206, checked).
+- Seed N(r), the neutral seed: on the periodic cube of side n = r/a (4 | n, n >= 2^70), the excited
+  thermal sum of the states even under the three centre flips, at period floor(n/512), is at most 1/2
+  in units of the full vacuum. Consumer: row 2281 Theorem 7.1, checked with correction by row 2297,
+  then row 2279 (checked by rows 2280, 2289): one gapped October phase with a nonzero excitation.
+- Relation (row 2297, PROVED there): E(r) gives N(2^15 r). For Wilson SU(2), N(r) together with the
+  open condition (13) of row 1161 (a sublinear elementary twist cost) gives E(r). So for Wilson the
+  two seeds are one problem up to a fixed side factor. E(r) is the form that makes sense for groups
+  without centre.
+
+WHAT IS PROVED AT THE TWO ENDS
+
+- Strong coupling: the full seed holds for 0 <= beta <= 0.816009490 on even tori with periods >= 26
+  (FINISH.md yardstick line, checked).
+- Weak coupling, all at a deep-ultraviolet scale:
+  - The ultraviolet anchor (row 2299, checked by row 2306): on one existential choice of SA data,
+    0 <= Phi_2(n L^K; beta_K) <= S_0 n^4 at every late cutoff, for every large multiple n of L. S_0 is
+    finite and not explicit. The anchor's unit mesh has inverse coupling at least 2^1600; nothing there
+    estimates its side in confinement units.
+  - The slow-level count (row 2300, checked by row 2307): a bounded raw defect bounds the number of
+    transfer levels with rescaled energy at most one, all sectors and multiplicities. It allows one
+    level to approach the vacuum, and it holds for free massless and massive fields too.
+  - Row 2298 (unchecked; a check may exist as LANE/library/cmtel-checkcrossover-opus.md): on the
+    growing ultraviolet box n_beta = 512 ceil[(log(2+beta))^{1/8}] the eight electric sectors at zero
+    spatial momentum have equal weight within beta^{-3/2+o(1)}, the centre-even excited weight is
+    beta^{3/2+o(1)} in vacuum units, and Phi_2 = 15 A_beta + O(n^4), A_beta = (3/2) log beta +
+    log log(2+beta).
+  - The record's weak construction is existential, with threshold y_F > 2^2800 (rows 1464, 1467).
+- GUIDES (not proofs): the full seed is expected near r sqrt(sigma) = 2.9-3.2, with the flux sectors
+  carrying most of W (rows 2283, 2286, 2302). For N(r), the period r/512 is above the deconfinement
+  temperature unless r sqrt(sigma) is at least several hundred (row 2302).
+
+WHAT EARLIER ROUNDS FOUND (results, not limits on your method)
+
+- Every estimate of the collective term on one box reduced to the gap at physical size: rows 2272
+  (10), 2282 (9) and (11), 2287, 2288, 2295, 2301 (8).
+- Every comparison with strong coupling worked only far inside the strong region: rows 2291, 2292,
+  2287, 2278, 2301 (beta D^2 <= 1/200000).
+- Weak-side extensions reach polynomial widths (rows 2246, 2268, 2275); a wall tail at height two is
+  proved and checked (rows 2303, 2308); a decrement over widths up to e^{sqrt beta} is open (row 2298
+  (14)).
+- One scale-flow style failed: one-character potential moving with a width reset stays weak through
+  the physical scale (row 2298 §1, unchecked unless the check above exists).
+- No exit is known from a stiffness bound to a seed (row 2241 Theorem K, checked by row 2254; row
+  2252).
+- The two-dimensional O(3) and O(4) mass-gap proofs (OpenAI, 2026; rows 1006-1012) cross their band
+  with a pinned-cell stiffness iteration over all cells, pins and strengths. In 4D SU(2) that class
+  fails (row 1011 Propositions B and B', kept by its cross-provider check recorded in row 1011).
+
+MUST AVOID (checked by a second provider)
+
+- Product, dressed-product or register-product references in open cells (rows 2244, 2256; checked by
+  2266, 2273; 2290 re-derives 2273 on Wilson).
+- Stiffness hypotheses over all coupling profiles as an exit (row 2241 Theorem K, checked by 2254).
+- The neutral crossing bound (9) with a free constant as a sufficient target (row 2263).
+- Collision-weighted bin sampling in the neutral slice test (row 2271 (CS); corrected in rows 2282 (1)
+  and 2284).
+- Pointwise transverse adjoint-line ordering (row 2264, confirmed by row 2292).
+- The 2D pinned-cell class over all pins and strengths, transferred as is (row 1011, B and B').
+
+UNCHECKED; you may challenge
+
+- Row 2298 §1 (the width-projection K3) and §2, unless the check above exists; then use its scope.
+- Row 2283: log-concavity of the one-plaquette Haar density is not an SU(2)-specific property (K3).
+- Row 2288: the locked-seam picture. Row 2294: the reduction to a soft-current variance.
+- Row 2197: entry of a blocked action into the strong cluster class needs Wilson purity near 1e-137.
+- Row 2301: the four neutral bounds leave the aligned twisted sum underdetermined.
+
+THE TASK
+
+1. Before reading any computation, write down the criteria of a GUIDE (a cheap falsifier) for your
+   mechanism, then run it. Exact small cases or numerics are guides, never proof steps.
+2. Prove E(r) or N(r) on one family. Any style.
+3. A partial deliverable is a lemma at a named scale or coupling inside the band, uniform in the
+   cutoff, that bears on the collective term: the coarse, signed, zero-momentum part that U(1), the
+   coexistence twins and massless Maxwell keep. A lemma only on terms already paid, or only at the
+   deep-ultraviolet scale of the anchor, does not count.
+4. If a step fails, give the model or computation that shows it.
+Spend at most about 20 percent of the run on obstructions, unless an obstruction is your result.
+
+TESTS (fixed now; a valid mechanism must meet all of them)
+
+T1. Strong coupling (beta <= 0.816): it must pass.
+T2. Four-dimensional compact U(1) at weak coupling: it must fail. Name the step and the ledger.
+T3. Five-dimensional SU(2) at weak coupling (a heuristic is enough): it must fail.
+T4. The coexistence twins of rows 1948 (library/gap-select-astra62.md) and 1953
+    (library/gap-wpar-astra62.md): they fail the seed at every size. Name the property of the Wilson
+    weight that they lack and the step that uses it.
+T5. Massless Gaussian Maxwell: every static or local bound you use either fails there, or you name the
+    later step that fails there.
+T6. If your proof works at a fixed intermediate bare coupling, it must use a quantitative SU(2) fact
+    there: SU(N >= 5) Wilson theory has first-order bulk transitions at fixed bare couplings (row 2283
+    §3, ARGUED; row 2282 T6).
+T7. The spectator model of row 2214 §4 (library/cmte-pressure-opus.md): transfer structure and the
+    value of the defect alone give no crossing. Name the dynamical input your step uses that the
+    spectator lacks.
+T8. Two-loop drift (row 2268): no additive O(1) error carried across exponentially many scales.
+
+Kill rule. A mechanism that passes T2, T3, T4, T5 or T7 is not a proof. Record it as a K3 for that
+style. If the run ends without a deliverable of task 2 or 3, write the first unproved step exactly.
+If that step is the seed itself, the collective term, or an equivalent restatement, say so plainly.
+
+DELIVERABLE
+
+A note with: the GUIDE criteria and results; the proof, the lemma, or the counterexample; T1-T8;
+which ledgers your argument pays (neutral, flux, vacuum, multiplicity); the first unproved step
+exactly; and a RESULT line. Lean 4.36.0 kernel for any finite computation that is a proof step. In
+that kernel decide does not reduce comparisons of rational numbers: state them over Nat or Int with
+the denominators cleared. Say exactly which statement the kernel checked.
+
+HOW THE RESULT WILL BE USED
+
+A proof of E(r) on the October family, given row 2245, gives the SU(2) gap for the October selected
+theory. A proof of N(r) gives one gapped October phase through rows 2281 and 2279. A model of another
+provider will check any proof or lemma before anything builds on it.

@@ -1,0 +1,3 @@
+'R2456.PriceDropB.roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PriceDropB.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PriceDropB.tail' depends on axioms: [propext, Classical.choice, Quot.sound]

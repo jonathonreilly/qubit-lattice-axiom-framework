@@ -1,0 +1,47 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'Check2521.shift_exponent' depends on axioms: [propext, Quot.sound]
+'Check2521.bulk_legs' depends on axioms: [propext, Quot.sound]
+'Check2521.marked_legs' depends on axioms: [propext, Quot.sound]
+'Check2521.padding_bulk' depends on axioms: [propext, Quot.sound]
+'Check2521.padding_marked' depends on axioms: [propext, Quot.sound]
+'Check2521.integrations' depends on axioms: [propext, Quot.sound]
+'Check2521.long_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2521.long_table_improved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2521.residual_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2521.scale_check' depends on axioms: [propext, Quot.sound]
+'Check2521.strip_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2521.return_path' depends on axioms: [propext, Quot.sound]
+'Check2521.valence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2521.parity_order_three' depends on axioms: [propext, Quot.sound]
+'Check2521.chiral_contraction' depends on axioms: [propext]
+'Check2521.chiral_complete' depends on axioms: [propext]
+'Check2521.chiral_difference' depends on axioms: [propext]
+'Check2521.chiral_orthogonal' depends on axioms: [propext]
+'Check2521.orient_eps' depends on axioms: [propext]
+'Check2521.det_chord' depends on axioms: [propext, Quot.sound]
+'Check2521.ins_perm' does not depend on any axioms
+'Check2521.isort_perm' does not depend on any axioms
+'Check2521.strictInc_pairwise' depends on axioms: [propext]
+'Check2521.strictInc_nodup' depends on axioms: [propext]
+'Check2521.cutGraft_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2521.cg_theta' depends on axioms: [propext]
+'Check2521.cg_dumbbell' depends on axioms: [propext]
+'Check2521.cg_doubleLoop' depends on axioms: [propext]
+'Check2521.cg_triangleDouble' depends on axioms: [propext]
+'Check2521.cg_twoBubbles' depends on axioms: [propext]
+'Check2521.cg_sunsetTadpole' depends on axioms: [propext]
+'Check2521.cg_thetaSubdivided' depends on axioms: [propext]
+'Check2521.count_sectors' depends on axioms: [propext]
+'Check2521.cg_bubbleBridge' depends on axioms: [propext]
+'Check2521.cg_k4minus' depends on axioms: [propext]
+'Check2521.control_theta' depends on axioms: [propext]
+'Check2521.cg_bubbleBridge_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2521.cg_k4minus_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2521.Reach.trans' does not depend on any axioms
+'Check2521.project' does not depend on any axioms
+'Check2521.lift' does not depend on any axioms
+'Check2521.same_components' does not depend on any axioms
+real 28.83
+user 25.45
+sys 0.77
+exit=0

@@ -1,0 +1,7 @@
+[PASS] Maxwell Hafnian V=2 (pairings=3): exact=2/6561 <= row_cap^V=4/6561
+[PASS] Maxwell Hafnian V=4 (pairings=105): exact=57465620/14348907 <= row_cap^V=759333136/43046721
+[PASS] Reflection signs (all T_{mu,nu} and D) and L^infty slab buffers verified.
+[PASS] Constructive 4-direction null-stress identity & 2082 rational annulus points (min |q(n)| = 13/80 > 0).
+[PASS] Exact octave-convolution tail identity (6.4) verified for all k = 0..11.
+[PASS] Exact §8.3 Lyapunov identities S_0 = Z(0) and S_j - S_{j+1} = (1-q)D_j verified.
+ALL EXACT RATIONAL CHECKS PASSED.

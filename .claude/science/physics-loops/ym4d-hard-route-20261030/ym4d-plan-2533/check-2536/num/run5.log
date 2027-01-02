@@ -1,0 +1,4 @@
+f(2) = -1.9275, growth constant = 4.7369
+G5' max of lhs - rhs = -1.9090 need <= 0: ok
+G6  min of lhs - rhs = 19.0451 need >= 0: ok
+bounds on u, max violation = -2.53e-06: ok ; log c after 399 steps -1675.0, log y 5258.4

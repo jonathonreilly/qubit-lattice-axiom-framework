@@ -1,0 +1,8 @@
+Y=torus dim 1, M=2: one-loop time to strong coupling log xi = 4.514 * beta_M  (largest eigenvalue left: -0.003)
+Y=torus dim 1, M=3: one-loop time to strong coupling log xi = 4.290 * beta_M  (largest eigenvalue left: 0.000)
+Y=torus dim 1, M=4: one-loop time to strong coupling log xi = 4.110 * beta_M  (largest eigenvalue left: 0.071)
+Y=torus dim 1, M=6: one-loop time to strong coupling log xi = 3.834 * beta_M  (largest eigenvalue left: 0.116)
+Y=torus dim 2, M=2: one-loop time to strong coupling log xi = 8.220 * beta_M  (largest eigenvalue left: 0.073)
+Y=torus dim 2, M=3: one-loop time to strong coupling log xi = 9.600 * beta_M  (largest eigenvalue left: 191841872554.667)
+Y=torus dim 2, M=4: one-loop time to strong coupling log xi = 10.093 * beta_M  (largest eigenvalue left: 0.027)
+Y=torus dim 2, M=5: one-loop time to strong coupling log xi = 10.403 * beta_M  (largest eigenvalue left: 0.020)

@@ -1,0 +1,13 @@
+== C_windows | System-wide memory free percentage: 67%
+'Check2544.spat_esc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.climb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.esc_spat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.allWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.entryEscapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.oneVisitReachesLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.quarterMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.eventualIsNotUniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 0.65
+user 0.54
+sys 0.10
+exit 0

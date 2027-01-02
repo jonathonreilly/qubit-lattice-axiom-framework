@@ -1,0 +1,8 @@
+Free 68%; load 1.71 1.74 1.76
+6cf8f30dce0b5f4729c0caeef2afa27fa5da6d1c80c2eaa3bba369ed81f2307a  RayArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.angularPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.rayRectangle' does not depend on any axioms
+'R2456.rayTail' does not depend on any axioms
+'R2456.traceReflection' does not depend on any axioms
+'R2456.planeScale' depends on axioms: [propext, Classical.choice, Quot.sound]

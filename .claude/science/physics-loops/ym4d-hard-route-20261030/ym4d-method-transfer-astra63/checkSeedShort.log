@@ -1,0 +1,55 @@
+Starting SeedShort
+Free 67%; load 1.56 1.58 1.67
+0cd86785c12be5948f2010ca3332eac1ea83896b8ba43e8002d4ba8ab35447d3  SeedShort.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.SeedShort.step0' does not depend on any axioms
+'R2456.SeedShort.step1' does not depend on any axioms
+'R2456.SeedShort.step2' does not depend on any axioms
+'R2456.SeedShort.terminal' does not depend on any axioms
+Finished SeedShort
+Starting SeedShortB
+Free 67%; load 1.56 1.58 1.67
+2669554faa91742515d57f5e2b148addb6d4215e1ee820518d2b7f81d582d2dc  SeedShortB.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.SeedShortB.step0' does not depend on any axioms
+'R2456.SeedShortB.step1' does not depend on any axioms
+'R2456.SeedShortB.step2' does not depend on any axioms
+'R2456.SeedShortB.terminal' does not depend on any axioms
+Finished SeedShortB
+Starting SeedChain
+Free 67%; load 1.56 1.58 1.67
+aba31b618e6ac4834ba4c7c83ff788f89f02c0ad96efb22a474248b95cdbef11  SeedChain.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.SeedChain.step0' does not depend on any axioms
+'R2456.SeedChain.step1' does not depend on any axioms
+'R2456.SeedChain.step2' does not depend on any axioms
+'R2456.SeedChain.step3' does not depend on any axioms
+'R2456.SeedChain.step4' does not depend on any axioms
+'R2456.SeedChain.step5' does not depend on any axioms
+'R2456.SeedChain.step6' does not depend on any axioms
+'R2456.SeedChain.step7' does not depend on any axioms
+'R2456.SeedChain.step8' does not depend on any axioms
+'R2456.SeedChain.step9' does not depend on any axioms
+'R2456.SeedChain.step10' does not depend on any axioms
+'R2456.SeedChain.step11' does not depend on any axioms
+'R2456.SeedChain.step12' does not depend on any axioms
+'R2456.SeedChain.terminal' does not depend on any axioms
+Finished SeedChain
+Starting SeedChainB
+Free 67%; load 1.56 1.58 1.67
+7b38cb3e2c63b7947f256be65d459390d11f8d4dc5398c58eb54c623ca4edee0  SeedChainB.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.SeedChainB.step0' does not depend on any axioms
+'R2456.SeedChainB.step1' does not depend on any axioms
+'R2456.SeedChainB.step2' does not depend on any axioms
+'R2456.SeedChainB.step3' does not depend on any axioms
+'R2456.SeedChainB.step4' does not depend on any axioms
+'R2456.SeedChainB.step5' does not depend on any axioms
+'R2456.SeedChainB.step6' does not depend on any axioms
+'R2456.SeedChainB.step7' does not depend on any axioms
+'R2456.SeedChainB.step8' does not depend on any axioms
+'R2456.SeedChainB.step9' does not depend on any axioms
+'R2456.SeedChainB.step10' does not depend on any axioms
+'R2456.SeedChainB.step11' does not depend on any axioms
+'R2456.SeedChainB.terminal' does not depend on any axioms
+Finished SeedChainB

@@ -1,0 +1,11 @@
+kappa     K        ||f+||/||f-||    log ratio / (K^3 log(2+K))
+    0     28.60               1   0
+    5     30.14         1.20024   1.92e-06
+   10     31.68         1.44307   3.28e-06
+   20     34.78         2.11201   4.93e-06
+   40     41.13         4.98632   6.13e-06
+   80     55.98         8.54008   3.01e-06
+  160    108.25         4.77839   2.62e-07
+  320    209.93         2.70735   2.01e-08
+  640    381.61         2.02048   2.13e-09
+largest value of the last column: 6.13e-06 ; the proof's C is astronomically larger, so no contradiction

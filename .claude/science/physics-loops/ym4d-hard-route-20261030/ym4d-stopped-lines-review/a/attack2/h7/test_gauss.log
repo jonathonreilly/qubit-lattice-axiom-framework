@@ -1,0 +1,96 @@
+d=2 L=3 kappa=1 twist=0 active links per cell 10 (expected (d-1)L^d+1 = 10)
+  R_c= 2  scalar per cell -1.270042079539438  minus R_c=14: +6.351e-03   smallest eigenvalue 0.171573
+  R_c= 3  scalar per cell -1.276058443383170  minus R_c=14: +3.342e-04   smallest eigenvalue 0.171573
+  R_c= 4  scalar per cell -1.276372373805124  minus R_c=14: +2.028e-05   smallest eigenvalue 0.171573
+  R_c= 5  scalar per cell -1.276391324384988  minus R_c=14: +1.331e-06   smallest eigenvalue 0.171573
+  R_c= 6  scalar per cell -1.276392563474423  minus R_c=14: +9.201e-08   smallest eigenvalue 0.171573
+  R_c= 7  scalar per cell -1.276392648875766  minus R_c=14: +6.605e-09   smallest eigenvalue 0.171573
+  R_c= 8  scalar per cell -1.276392654992302  minus R_c=14: +4.882e-10   smallest eigenvalue 0.171573
+  R_c=10  scalar per cell -1.276392655477678  minus R_c=14: +2.850e-12   smallest eigenvalue 0.171573
+  R_c=12  scalar per cell -1.276392655480511  minus R_c=14: +1.732e-14   smallest eigenvalue 0.171573
+  R_c=14  scalar per cell -1.276392655480528  minus R_c=14: +0.000e+00   smallest eigenvalue 0.171573
+d=2 L=3 kappa=1 twist=3.14159 active links per cell 10 (expected (d-1)L^d+1 = 10)
+  R_c= 2  scalar per cell -1.282474678730768  minus R_c=14: -6.082e-03   smallest eigenvalue 0.203384
+  R_c= 3  scalar per cell -1.276723541872818  minus R_c=14: -3.309e-04   smallest eigenvalue 0.184076
+  R_c= 4  scalar per cell -1.276412884988442  minus R_c=14: -2.023e-05   smallest eigenvalue 0.179392
+  R_c= 5  scalar per cell -1.276393985654844  minus R_c=14: -1.330e-06   smallest eigenvalue 0.176363
+  R_c= 6  scalar per cell -1.276392747469222  minus R_c=14: -9.199e-08   smallest eigenvalue 0.175031
+  R_c= 7  scalar per cell -1.276392662084946  minus R_c=14: -6.604e-09   smallest eigenvalue 0.174059
+  R_c= 8  scalar per cell -1.276392655968747  minus R_c=14: -4.882e-10   smallest eigenvalue 0.173515
+  R_c=10  scalar per cell -1.276392655483380  minus R_c=14: -2.851e-12   smallest eigenvalue 0.172815
+  R_c=12  scalar per cell -1.276392655480546  minus R_c=14: -1.821e-14   smallest eigenvalue 0.172435
+  R_c=14  scalar per cell -1.276392655480528  minus R_c=14: +0.000e+00   smallest eigenvalue 0.172206
+d=2 L=3 kappa=1e-06 twist=0 active links per cell 10 (expected (d-1)L^d+1 = 10)
+  R_c= 2  scalar per cell 7.753536540326522  minus R_c=14: +1.410e+00   smallest eigenvalue 0.000000
+  R_c= 3  scalar per cell 6.910909775962836  minus R_c=14: +5.674e-01   smallest eigenvalue 0.000000
+  R_c= 4  scalar per cell 6.635299436610916  minus R_c=14: +2.918e-01   smallest eigenvalue 0.000000
+  R_c= 5  scalar per cell 6.514195949607057  minus R_c=14: +1.707e-01   smallest eigenvalue 0.000000
+  R_c= 6  scalar per cell 6.451093124093218  minus R_c=14: +1.076e-01   smallest eigenvalue 0.000000
+  R_c= 7  scalar per cell 6.414349204585801  minus R_c=14: +7.085e-02   smallest eigenvalue 0.000000
+  R_c= 8  scalar per cell 6.391213268579398  minus R_c=14: +4.771e-02   smallest eigenvalue 0.000000
+  R_c=10  scalar per cell 6.364996673452838  minus R_c=14: +2.149e-02   smallest eigenvalue 0.000000
+  R_c=12  scalar per cell 6.351390969373671  minus R_c=14: +7.889e-03   smallest eigenvalue 0.000000
+  R_c=14  scalar per cell 6.343502451096177  minus R_c=14: +0.000e+00   smallest eigenvalue 0.000000
+d=3 L=3 kappa=1 twist=0 active links per cell 55 (expected (d-1)L^d+1 = 55)
+  R_c= 2  scalar per cell -24.110341703123602  minus R_c=14: +5.558e-02   smallest eigenvalue 0.056555
+  R_c= 3  scalar per cell -24.160765671788152  minus R_c=14: +5.158e-03   smallest eigenvalue 0.058728
+  R_c= 4  scalar per cell -24.165267369573428  minus R_c=14: +6.564e-04   smallest eigenvalue 0.056555
+  R_c= 5  scalar per cell -24.165823874222678  minus R_c=14: +9.988e-05   smallest eigenvalue 0.057371
+  R_c= 6  scalar per cell -24.165906703173281  minus R_c=14: +1.705e-05   smallest eigenvalue 0.056555
+  R_c= 7  scalar per cell -24.165920604577863  minus R_c=14: +3.146e-06   smallest eigenvalue 0.056976
+  R_c= 8  scalar per cell -24.165923137130164  minus R_c=14: +6.136e-07   smallest eigenvalue 0.056555
+  R_c=10  scalar per cell -24.165923724650806  minus R_c=14: +2.604e-08   smallest eigenvalue 0.056555
+  R_c=12  scalar per cell -24.165923749529473  minus R_c=14: +1.164e-09   smallest eigenvalue 0.056555
+  R_c=14  scalar per cell -24.165923750693192  minus R_c=14: +0.000e+00   smallest eigenvalue 0.056555
+d=3 L=3 kappa=1 twist=3.14159 active links per cell 55 (expected (d-1)L^d+1 = 55)
+  R_c= 2  scalar per cell -24.201841246276000  minus R_c=14: -3.592e-02   smallest eigenvalue 0.069408
+  R_c= 3  scalar per cell -24.169966785045933  minus R_c=14: -4.043e-03   smallest eigenvalue 0.059495
+  R_c= 4  scalar per cell -24.166493928257978  minus R_c=14: -5.702e-04   smallest eigenvalue 0.059774
+  R_c= 5  scalar per cell -24.166015796926764  minus R_c=14: -9.205e-05   smallest eigenvalue 0.057696
+  R_c= 6  scalar per cell -24.165940014579085  minus R_c=14: -1.626e-05   smallest eigenvalue 0.057974
+  R_c= 7  scalar per cell -24.165926813260871  minus R_c=14: -3.062e-06   smallest eigenvalue 0.057149
+  R_c= 8  scalar per cell -24.165924355026718  minus R_c=14: -6.042e-07   smallest eigenvalue 0.057350
+  R_c=10  scalar per cell -24.165923776729610  minus R_c=14: -2.591e-08   smallest eigenvalue 0.057063
+  R_c=12  scalar per cell -24.165923751977605  minus R_c=14: -1.162e-09   smallest eigenvalue 0.056907
+  R_c=14  scalar per cell -24.165923750815796  minus R_c=14: +0.000e+00   smallest eigenvalue 0.056814
+d=3 L=3 kappa=1e-06 twist=0 active links per cell 55 (expected (d-1)L^d+1 = 55)
+  R_c= 2  scalar per cell -14.891214425042005  minus R_c=14: +1.625e+00   smallest eigenvalue 0.000000
+  R_c= 3  scalar per cell -16.071159245833751  minus R_c=14: +4.453e-01   smallest eigenvalue 0.000000
+  R_c= 4  scalar per cell -16.340460563324523  minus R_c=14: +1.760e-01   smallest eigenvalue 0.000000
+  R_c= 5  scalar per cell -16.431744202675969  minus R_c=14: +8.471e-02   smallest eigenvalue 0.000000
+  R_c= 6  scalar per cell -16.470556116287337  minus R_c=14: +4.590e-02   smallest eigenvalue 0.000000
+  R_c= 7  scalar per cell -16.489673394693643  minus R_c=14: +2.678e-02   smallest eigenvalue 0.000000
+  R_c= 8  scalar per cell -16.500114344045645  minus R_c=14: +1.634e-02   smallest eigenvalue 0.000000
+  R_c=10  scalar per cell -16.510121873559804  minus R_c=14: +6.332e-03   smallest eigenvalue 0.000000
+  R_c=12  scalar per cell -16.514368086790281  minus R_c=14: +2.086e-03   smallest eigenvalue 0.000000
+  R_c=14  scalar per cell -16.516453810182124  minus R_c=14: +0.000e+00   smallest eigenvalue 0.000000
+d=4 L=3 kappa=1 twist=0 active links per cell 244 (expected (d-1)L^d+1 = 244)
+  R_c= 2  scalar per cell -163.563302186576067  minus R_c=12: +1.233e-01   smallest eigenvalue 0.019041
+  R_c= 3  scalar per cell -163.674391658988696  minus R_c=12: +1.219e-02   smallest eigenvalue 0.020208
+  R_c= 4  scalar per cell -163.684658134289009  minus R_c=12: +1.921e-03   smallest eigenvalue 0.019041
+  R_c= 5  scalar per cell -163.686184165281674  minus R_c=12: +3.948e-04   smallest eigenvalue 0.019473
+  R_c= 6  scalar per cell -163.686482816502235  minus R_c=12: +9.613e-05   smallest eigenvalue 0.019041
+  R_c= 7  scalar per cell -163.686552735068801  minus R_c=12: +2.621e-05   smallest eigenvalue 0.019263
+  R_c= 8  scalar per cell -163.686571241267842  minus R_c=12: +7.702e-06   smallest eigenvalue 0.019041
+  R_c=10  scalar per cell -163.686578232497567  minus R_c=12: +7.112e-07   smallest eigenvalue 0.019041
+  R_c=12  scalar per cell -163.686578943690392  minus R_c=12: +0.000e+00   smallest eigenvalue 0.019041
+d=4 L=3 kappa=1 twist=3.14159 active links per cell 244 (expected (d-1)L^d+1 = 244)
+  R_c= 2  scalar per cell -163.739498251066493  minus R_c=12: -5.292e-02   smallest eigenvalue 0.023504
+  R_c= 3  scalar per cell -163.693081849525328  minus R_c=12: -6.503e-03   smallest eigenvalue 0.019785
+  R_c= 4  scalar per cell -163.687769599266176  minus R_c=12: -1.190e-03   smallest eigenvalue 0.020200
+  R_c= 5  scalar per cell -163.686854400029006  minus R_c=12: -2.753e-04   smallest eigenvalue 0.019331
+  R_c= 6  scalar per cell -163.686652687788836  minus R_c=12: -7.355e-05   smallest eigenvalue 0.019556
+  R_c= 7  scalar per cell -163.686600662951861  minus R_c=12: -2.153e-05   smallest eigenvalue 0.019192
+  R_c= 8  scalar per cell -163.686585802532107  minus R_c=12: -6.669e-06   smallest eigenvalue 0.019331
+  R_c=10  scalar per cell -163.686579789950287  minus R_c=12: -6.568e-07   smallest eigenvalue 0.019226
+  R_c=12  scalar per cell -163.686579133136178  minus R_c=12: +0.000e+00   smallest eigenvalue 0.019170
+d=4 L=3 kappa=1e-06 twist=0 active links per cell 244 (expected (d-1)L^d+1 = 244)
+  R_c= 2  scalar per cell -154.707077439459454  minus R_c=12: +1.361e+00   smallest eigenvalue 0.000000
+  R_c= 3  scalar per cell -155.817461194420218  minus R_c=12: +2.502e-01   smallest eigenvalue 0.000000
+  R_c= 4  scalar per cell -155.993015184930641  minus R_c=12: +7.464e-02   smallest eigenvalue 0.000000
+  R_c= 5  scalar per cell -156.038734525655457  minus R_c=12: +2.892e-02   smallest eigenvalue 0.000000
+  R_c= 6  scalar per cell -156.054556020447421  minus R_c=12: +1.310e-02   smallest eigenvalue 0.000000
+  R_c= 7  scalar per cell -156.061137225872159  minus R_c=12: +6.518e-03   smallest eigenvalue 0.000000
+  R_c= 8  scalar per cell -156.064251171367715  minus R_c=12: +3.404e-03   smallest eigenvalue 0.000000
+  R_c=10  scalar per cell -156.066779893458232  minus R_c=12: +8.752e-04   smallest eigenvalue 0.000000
+  R_c=12  scalar per cell -156.067655054200287  minus R_c=12: +0.000e+00   smallest eigenvalue 0.000000

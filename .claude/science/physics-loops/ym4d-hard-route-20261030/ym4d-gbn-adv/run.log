@@ -1,0 +1,1225 @@
+In file included from search.cpp:2:
+guide.hpp:334:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
+  334 | }
+      | ^
+1 warning generated.
+{
+  "lock": {
+    "expires_at": "2026-12-01T13:57:10.155571+00:00",
+    "holder_id": "gbn-adv-2012-16112",
+    "owner": "gbn-adv-2012-16112",
+    "pid": 16128,
+    "purpose": "row 2012 adversarial orbit response",
+    "started_at": "2026-12-01T10:57:10.155571+00:00"
+  },
+  "status": "acquired"
+}
+nice: setpriority: Operation not permitted
+check residual 2.23461e-10
+extra check residual 5.212e-11
+nice 15 minimum free 32 percent, peak RSS 2260992 bytes
+DONE 230 4 screen 0 wall 0.76 rank 0.5767102701644633
+nice 15 minimum free 32 percent, peak RSS 2260992 bytes
+DONE 230 4 screen 1 wall 0.3 rank 0.6038941617677751
+nice 15 minimum free 32 percent, peak RSS 2277376 bytes
+DONE 230 4 screen 2 wall 0.32 rank 0.5441818137251406
+nice 15 minimum free 31 percent, peak RSS 2228224 bytes
+DONE 230 4 screen 3 wall 0.45 rank 0.3294207924765931
+nice 15 minimum free 31 percent, peak RSS 2277376 bytes
+DONE 230 4 screen 4 wall 0.59 rank 0.6022207506511955
+nice 15 minimum free 32 percent, peak RSS 2048000 bytes
+DONE 230 4 screen 5 wall 0.56 rank -0.013266561610806402
+nice 15 minimum free 34 percent, peak RSS 2228224 bytes
+DONE 230 4 screen 6 wall 0.3 rank 0.3460328860213513
+nice 15 minimum free 34 percent, peak RSS 2260992 bytes
+DONE 230 4 screen 7 wall 0.29 rank 0.2984352007743598
+nice 15 minimum free 34 percent, peak RSS 2195456 bytes
+DONE 230 4 screen 8 wall 0.3 rank 0.48106982566031353
+nice 15 minimum free 34 percent, peak RSS 2260992 bytes
+DONE 230 4 screen 9 wall 0.32 rank 0.4699784907856671
+nice 15 minimum free 34 percent, peak RSS 2260992 bytes
+DONE 230 4 screen 10 wall 0.31 rank 0.5905036314971069
+nice 15 minimum free 34 percent, peak RSS 2260992 bytes
+DONE 230 4 screen 11 wall 0.3 rank 0.3834672704402716
+GEN 230 4 0 elite [1, 4, 10, 0]
+nice 15 minimum free 34 percent, peak RSS 2260992 bytes
+DONE 230 4 screen 12 wall 0.31 rank 0.3761808307950333
+nice 15 minimum free 33 percent, peak RSS 2260992 bytes
+DONE 230 4 screen 13 wall 0.31 rank 0.5983642508941818
+nice 15 minimum free 32 percent, peak RSS 2293760 bytes
+DONE 230 4 screen 14 wall 0.31 rank 0.48304068172214465
+nice 15 minimum free 32 percent, peak RSS 2260992 bytes
+DONE 230 4 screen 15 wall 0.29 rank 0.4446316161033103
+nice 15 minimum free 32 percent, peak RSS 2211840 bytes
+DONE 230 4 screen 16 wall 0.3 rank 0.5403701707367669
+nice 15 minimum free 32 percent, peak RSS 2277376 bytes
+DONE 230 4 screen 17 wall 0.29 rank 0.4452621307698857
+nice 15 minimum free 32 percent, peak RSS 2228224 bytes
+DONE 230 4 screen 18 wall 0.31 rank 0.7363346881089565
+nice 15 minimum free 31 percent, peak RSS 2260992 bytes
+DONE 230 4 screen 19 wall 0.32 rank 0.5000206881294849
+nice 15 minimum free 31 percent, peak RSS 2260992 bytes
+DONE 230 4 screen 20 wall 0.31 rank 0.6628629465797653
+nice 15 minimum free 31 percent, peak RSS 2260992 bytes
+DONE 230 4 screen 21 wall 0.31 rank 0.5745550641120045
+nice 15 minimum free 31 percent, peak RSS 2277376 bytes
+DONE 230 4 screen 22 wall 0.3 rank 0.2918264777436643
+nice 15 minimum free 31 percent, peak RSS 2228224 bytes
+DONE 230 4 screen 23 wall 0.31 rank 0.5219421925484191
+GEN 230 4 1 elite [18, 20, 13, 21]
+nice 15 minimum free 31 percent, peak RSS 2260992 bytes
+DONE 230 4 screen 24 wall 0.3 rank 0.5378138720783076
+nice 15 minimum free 30 percent, peak RSS 2244608 bytes
+DONE 230 4 screen 25 wall 0.32 rank 0.6250584705321153
+nice 15 minimum free 29 percent, peak RSS 2244608 bytes
+DONE 230 4 screen 26 wall 0.32 rank 0.5762868896411885
+nice 15 minimum free 29 percent, peak RSS 2277376 bytes
+DONE 230 4 screen 27 wall 0.3 rank 0.6437709610488989
+nice 15 minimum free 30 percent, peak RSS 2260992 bytes
+DONE 230 4 screen 28 wall 0.3 rank 0.510830620424541
+nice 15 minimum free 31 percent, peak RSS 2244608 bytes
+DONE 230 4 screen 29 wall 0.31 rank 0.5292706981279405
+nice 15 minimum free 31 percent, peak RSS 2260992 bytes
+DONE 230 4 screen 30 wall 0.37 rank 0.7564606608071921
+nice 15 minimum free 31 percent, peak RSS 2277376 bytes
+DONE 230 4 screen 31 wall 0.35 rank 0.6041922451804926
+nice 15 minimum free 31 percent, peak RSS 2244608 bytes
+DONE 230 4 screen 32 wall 0.48 rank 0.5264533360172929
+nice 15 minimum free 31 percent, peak RSS 2228224 bytes
+DONE 230 4 screen 33 wall 0.3 rank 0.5734220277787552
+nice 15 minimum free 31 percent, peak RSS 2211840 bytes
+DONE 230 4 screen 34 wall 0.32 rank 0.5669785762753632
+nice 15 minimum free 32 percent, peak RSS 2260992 bytes
+DONE 230 4 screen 35 wall 0.3 rank 0.6047079700656124
+GEN 230 4 2 elite [30, 27, 25, 35]
+nice 15 minimum free 33 percent, peak RSS 2080768 bytes
+DONE 230 4 refit 0 wall 1.15 rank 0.5539887889196853
+nice 15 minimum free 33 percent, peak RSS 2260992 bytes
+DONE 230 4 refit 1 wall 1.06 rank 0.567418551688754
+nice 15 minimum free 33 percent, peak RSS 2277376 bytes
+DONE 230 4 refit 2 wall 1.07 rank 0.5770716354537093
+nice 15 minimum free 34 percent, peak RSS 2244608 bytes
+DONE 230 4 refit 18 wall 1.06 rank 0.7326368174716175
+nice 15 minimum free 34 percent, peak RSS 2244608 bytes
+DONE 230 4 refit 20 wall 1.05 rank 0.6922310309544127
+nice 15 minimum free 32 percent, peak RSS 2260992 bytes
+DONE 230 4 refit 27 wall 1.03 rank 0.6251171629380077
+nice 15 minimum free 32 percent, peak RSS 2244608 bytes
+DONE 230 4 refit 30 wall 1.09 rank 0.7002962400790588
+nice 15 minimum free 33 percent, peak RSS 2080768 bytes
+DONE 230 4 refit 99 wall 1.04 rank 0.0011041059881831004
+FREEZE 230 4 [18, 30]
+nice 15 minimum free 32 percent, peak RSS 2293760 bytes
+DONE 230 4 test 18 wall 3.2 rank held
+nice 15 minimum free 30 percent, peak RSS 2260992 bytes
+DONE 230 4 test 30 wall 3.46 rank held
+nice 15 minimum free 31 percent, peak RSS 2129920 bytes
+DONE 230 4 test 99 wall 3.23 rank held
+CELL DONE 230 4
+check residual 2.23461e-10
+extra check residual 5.212e-11
+nice 15 minimum free 34 percent, peak RSS 2260992 bytes
+DONE 200 4 screen 0 wall 0.32 rank 0.47962169169567864
+nice 15 minimum free 35 percent, peak RSS 2244608 bytes
+DONE 200 4 screen 1 wall 0.32 rank 0.29656833193157117
+nice 15 minimum free 35 percent, peak RSS 2244608 bytes
+DONE 200 4 screen 2 wall 0.31 rank 0.5274451994603021
+nice 15 minimum free 35 percent, peak RSS 2228224 bytes
+DONE 200 4 screen 3 wall 0.26 rank 0.25675015733862294
+nice 15 minimum free 36 percent, peak RSS 2260992 bytes
+DONE 200 4 screen 4 wall 0.29 rank 0.4211959804082095
+nice 15 minimum free 35 percent, peak RSS 2064384 bytes
+DONE 200 4 screen 5 wall 0.3 rank -0.0038735729668687782
+nice 15 minimum free 34 percent, peak RSS 2211840 bytes
+DONE 200 4 screen 6 wall 0.35 rank 0.37314140185738026
+nice 15 minimum free 34 percent, peak RSS 2244608 bytes
+DONE 200 4 screen 7 wall 0.3 rank 0.2895147430124795
+nice 15 minimum free 33 percent, peak RSS 2260992 bytes
+DONE 200 4 screen 8 wall 0.31 rank 0.16613289447679888
+nice 15 minimum free 33 percent, peak RSS 2244608 bytes
+DONE 200 4 screen 9 wall 0.31 rank 0.1436173623437771
+nice 15 minimum free 33 percent, peak RSS 2277376 bytes
+DONE 200 4 screen 10 wall 0.31 rank 0.42323421392932703
+nice 15 minimum free 33 percent, peak RSS 2211840 bytes
+DONE 200 4 screen 11 wall 0.26 rank 0.24930677255689798
+GEN 200 4 0 elite [2, 0, 10, 4]
+nice 15 minimum free 32 percent, peak RSS 2228224 bytes
+DONE 200 4 screen 12 wall 0.31 rank 0.4763882166079043
+nice 15 minimum free 34 percent, peak RSS 2244608 bytes
+DONE 200 4 screen 13 wall 0.31 rank 0.4467034741357879
+nice 15 minimum free 34 percent, peak RSS 2260992 bytes
+DONE 200 4 screen 14 wall 0.31 rank 0.43535521622366763
+nice 15 minimum free 33 percent, peak RSS 2228224 bytes
+DONE 200 4 screen 15 wall 0.3 rank 0.358174785715315
+nice 15 minimum free 33 percent, peak RSS 2260992 bytes
+DONE 200 4 screen 16 wall 0.32 rank 0.44704964836875183
+nice 15 minimum free 33 percent, peak RSS 2260992 bytes
+DONE 200 4 screen 17 wall 0.31 rank 0.4148006612448152
+nice 15 minimum free 33 percent, peak RSS 2260992 bytes
+DONE 200 4 screen 18 wall 0.31 rank 0.47787945285909383
+nice 15 minimum free 33 percent, peak RSS 2244608 bytes
+DONE 200 4 screen 19 wall 0.31 rank 0.3889661037451458
+nice 15 minimum free 32 percent, peak RSS 2277376 bytes
+DONE 200 4 screen 20 wall 0.3 rank 0.46771204313785475
+nice 15 minimum free 32 percent, peak RSS 2228224 bytes
+DONE 200 4 screen 21 wall 0.29 rank 0.38765620390393807
+nice 15 minimum free 32 percent, peak RSS 2277376 bytes
+DONE 200 4 screen 22 wall 0.31 rank 0.5026498513320989
+nice 15 minimum free 32 percent, peak RSS 2260992 bytes
+DONE 200 4 screen 23 wall 0.29 rank 0.43811440381646394
+GEN 200 4 1 elite [22, 18, 12, 20]
+nice 15 minimum free 32 percent, peak RSS 2260992 bytes
+DONE 200 4 screen 24 wall 0.31 rank 0.4622277431001287
+nice 15 minimum free 29 percent, peak RSS 2228224 bytes
+DONE 200 4 screen 25 wall 0.42 rank 0.41994570254812535
+nice 15 minimum free 29 percent, peak RSS 2260992 bytes
+DONE 200 4 screen 26 wall 0.31 rank 0.34631006851782836
+nice 15 minimum free 30 percent, peak RSS 2293760 bytes
+DONE 200 4 screen 27 wall 0.3 rank 0.38634109778514447
+nice 15 minimum free 31 percent, peak RSS 2260992 bytes
+DONE 200 4 screen 28 wall 0.31 rank 0.292918810222342
+nice 15 minimum free 32 percent, peak RSS 2244608 bytes
+DONE 200 4 screen 29 wall 0.29 rank 0.4816150767817509
+nice 15 minimum free 32 percent, peak RSS 2260992 bytes
+DONE 200 4 screen 30 wall 0.3 rank 0.5182993384071422
+nice 15 minimum free 33 percent, peak RSS 2260992 bytes
+DONE 200 4 screen 31 wall 0.42 rank 0.38409114935119765
+nice 15 minimum free 35 percent, peak RSS 2244608 bytes
+DONE 200 4 screen 32 wall 0.29 rank 0.43259408629718127
+nice 15 minimum free 34 percent, peak RSS 2277376 bytes
+DONE 200 4 screen 33 wall 0.3 rank 0.46604661028823746
+nice 15 minimum free 33 percent, peak RSS 2244608 bytes
+DONE 200 4 screen 34 wall 0.3 rank 0.3996610708529794
+nice 15 minimum free 33 percent, peak RSS 2260992 bytes
+DONE 200 4 screen 35 wall 0.3 rank 0.37985563362117214
+GEN 200 4 2 elite [30, 29, 33, 24]
+nice 15 minimum free 33 percent, peak RSS 2080768 bytes
+DONE 200 4 refit 0 wall 1.07 rank 0.48209476964145953
+nice 15 minimum free 35 percent, peak RSS 2211840 bytes
+DONE 200 4 refit 1 wall 1.05 rank 0.32308190875399034
+nice 15 minimum free 35 percent, peak RSS 2228224 bytes
+DONE 200 4 refit 2 wall 1.04 rank 0.48676127753170023
+nice 15 minimum free 36 percent, peak RSS 2228224 bytes
+DONE 200 4 refit 22 wall 1.04 rank 0.48304704720778174
+nice 15 minimum free 35 percent, peak RSS 2195456 bytes
+DONE 200 4 refit 29 wall 1.05 rank 0.46666575264405635
+nice 15 minimum free 34 percent, peak RSS 2277376 bytes
+DONE 200 4 refit 30 wall 1.05 rank 0.46253019752978997
+nice 15 minimum free 32 percent, peak RSS 2097152 bytes
+DONE 200 4 refit 99 wall 1.03 rank -0.004504461494027797
+FREEZE 200 4 [2, 22]
+nice 15 minimum free 32 percent, peak RSS 2244608 bytes
+DONE 200 4 test 2 wall 3.17 rank held
+nice 15 minimum free 31 percent, peak RSS 2195456 bytes
+DONE 200 4 test 22 wall 3.34 rank held
+nice 15 minimum free 33 percent, peak RSS 2129920 bytes
+DONE 200 4 test 99 wall 3.17 rank held
+CELL DONE 200 4
+check residual 2.23461e-10
+extra check residual 5.212e-11
+nice 15 minimum free 35 percent, peak RSS 2228224 bytes
+DONE 102 4 screen 0 wall 0.25 rank 0.011189447553680381
+nice 15 minimum free 35 percent, peak RSS 2244608 bytes
+DONE 102 4 screen 1 wall 0.26 rank -0.0020125858386544496
+nice 15 minimum free 36 percent, peak RSS 2244608 bytes
+DONE 102 4 screen 2 wall 0.24 rank 0.00011200687277463576
+nice 15 minimum free 36 percent, peak RSS 2244608 bytes
+DONE 102 4 screen 3 wall 0.25 rank 0.002466118947358571
+nice 15 minimum free 36 percent, peak RSS 2244608 bytes
+DONE 102 4 screen 4 wall 0.24 rank 0.0004896227623832861
+nice 15 minimum free 36 percent, peak RSS 2129920 bytes
+DONE 102 4 screen 5 wall 0.25 rank -0.0002214642909113885
+nice 15 minimum free 36 percent, peak RSS 2244608 bytes
+DONE 102 4 screen 6 wall 0.25 rank 0.00437776530471753
+nice 15 minimum free 36 percent, peak RSS 2244608 bytes
+DONE 102 4 screen 7 wall 0.25 rank 0.001175655946089196
+nice 15 minimum free 36 percent, peak RSS 2260992 bytes
+DONE 102 4 screen 8 wall 0.25 rank 0.003285886244739333
+nice 15 minimum free 36 percent, peak RSS 2195456 bytes
+DONE 102 4 screen 9 wall 0.26 rank -0.004436223518938422
+nice 15 minimum free 36 percent, peak RSS 2277376 bytes
+DONE 102 4 screen 10 wall 0.25 rank -0.003870540804345993
+nice 15 minimum free 35 percent, peak RSS 2260992 bytes
+DONE 102 4 screen 11 wall 0.25 rank -0.00694555496694039
+GEN 102 4 0 elite [0, 6, 8, 3]
+nice 15 minimum free 35 percent, peak RSS 2260992 bytes
+DONE 102 4 screen 12 wall 0.24 rank 0.0014705059612943295
+nice 15 minimum free 35 percent, peak RSS 2277376 bytes
+DONE 102 4 screen 13 wall 0.25 rank 0.010387766763197078
+nice 15 minimum free 35 percent, peak RSS 2260992 bytes
+DONE 102 4 screen 14 wall 0.25 rank -0.0001551086123948173
+nice 15 minimum free 35 percent, peak RSS 2260992 bytes
+DONE 102 4 screen 15 wall 0.34 rank 0.011005168928711374
+nice 15 minimum free 35 percent, peak RSS 2228224 bytes
+DONE 102 4 screen 16 wall 0.29 rank 0.0036345352098099593
+nice 15 minimum free 34 percent, peak RSS 2228224 bytes
+DONE 102 4 screen 17 wall 0.24 rank 0.0009153954628173774
+nice 15 minimum free 34 percent, peak RSS 2260992 bytes
+DONE 102 4 screen 18 wall 0.25 rank 0.006256974603450496
+nice 15 minimum free 33 percent, peak RSS 2228224 bytes
+DONE 102 4 screen 19 wall 0.26 rank 0.0049045738041284155
+nice 15 minimum free 33 percent, peak RSS 2228224 bytes
+DONE 102 4 screen 20 wall 0.26 rank 0.0015778273220181448
+nice 15 minimum free 33 percent, peak RSS 2228224 bytes
+DONE 102 4 screen 21 wall 0.24 rank -0.0009354779127081789
+nice 15 minimum free 34 percent, peak RSS 2228224 bytes
+DONE 102 4 screen 22 wall 0.24 rank 0.0037850152048028588
+nice 15 minimum free 34 percent, peak RSS 2260992 bytes
+DONE 102 4 screen 23 wall 0.25 rank -0.008780116861691922
+GEN 102 4 1 elite [15, 13, 18, 19]
+nice 15 minimum free 33 percent, peak RSS 2244608 bytes
+DONE 102 4 screen 24 wall 0.26 rank 0.004662113788217877
+nice 15 minimum free 32 percent, peak RSS 2244608 bytes
+DONE 102 4 screen 25 wall 0.32 rank 0.007393127718553253
+nice 15 minimum free 31 percent, peak RSS 2228224 bytes
+DONE 102 4 screen 26 wall 0.3 rank -0.0030445086885139165
+nice 15 minimum free 31 percent, peak RSS 2244608 bytes
+DONE 102 4 screen 27 wall 0.25 rank 0.004915783189698867
+nice 15 minimum free 31 percent, peak RSS 2260992 bytes
+DONE 102 4 screen 28 wall 0.25 rank 0.0008584907729902802
+nice 15 minimum free 31 percent, peak RSS 2260992 bytes
+DONE 102 4 screen 29 wall 0.25 rank 0.0053444747741467034
+nice 15 minimum free 31 percent, peak RSS 2244608 bytes
+DONE 102 4 screen 30 wall 0.25 rank 0.0033188264048510823
+nice 15 minimum free 32 percent, peak RSS 2228224 bytes
+DONE 102 4 screen 31 wall 0.25 rank -0.00222654831662627
+nice 15 minimum free 32 percent, peak RSS 2228224 bytes
+DONE 102 4 screen 32 wall 0.25 rank -0.0037396476085191717
+nice 15 minimum free 32 percent, peak RSS 2260992 bytes
+DONE 102 4 screen 33 wall 0.25 rank 0.00011623691649695648
+nice 15 minimum free 32 percent, peak RSS 2260992 bytes
+DONE 102 4 screen 34 wall 0.24 rank 0.004448935170468079
+nice 15 minimum free 31 percent, peak RSS 2260992 bytes
+DONE 102 4 screen 35 wall 0.24 rank 0.00021457190328733896
+GEN 102 4 2 elite [25, 29, 27, 24]
+nice 15 minimum free 32 percent, peak RSS 2080768 bytes
+DONE 102 4 refit 0 wall 0.93 rank 0.009647367664637203
+nice 15 minimum free 34 percent, peak RSS 2260992 bytes
+DONE 102 4 refit 1 wall 0.93 rank 0.00030509260800782505
+nice 15 minimum free 34 percent, peak RSS 2211840 bytes
+DONE 102 4 refit 2 wall 0.93 rank 0.004201655346557672
+nice 15 minimum free 36 percent, peak RSS 2260992 bytes
+DONE 102 4 refit 13 wall 0.94 rank -0.0034265415743764526
+nice 15 minimum free 36 percent, peak RSS 2244608 bytes
+DONE 102 4 refit 15 wall 0.88 rank 0.0010531853257928134
+nice 15 minimum free 35 percent, peak RSS 2228224 bytes
+DONE 102 4 refit 25 wall 0.89 rank 0.003624292347818363
+nice 15 minimum free 35 percent, peak RSS 2195456 bytes
+DONE 102 4 refit 99 wall 0.89 rank 0.0008916129002152534
+FREEZE 102 4 [0, 2]
+nice 15 minimum free 32 percent, peak RSS 2211840 bytes
+DONE 102 4 test 0 wall 5.47 rank held
+nice 15 minimum free 34 percent, peak RSS 2293760 bytes
+DONE 102 4 test 2 wall 5.35 rank held
+nice 15 minimum free 33 percent, peak RSS 2113536 bytes
+DONE 102 4 test 99 wall 5.54 rank held
+CELL DONE 102 4
+check residual 7.79039e-10
+extra check residual 1.05581e-10
+nice 15 minimum free 33 percent, peak RSS 3997696 bytes
+DONE 230 6 screen 0 wall 1.31 rank 0.36963877871439577
+nice 15 minimum free 36 percent, peak RSS 4079616 bytes
+DONE 230 6 screen 1 wall 0.91 rank 0.43978651973512983
+nice 15 minimum free 32 percent, peak RSS 3866624 bytes
+DONE 230 6 screen 2 wall 0.9 rank 0.38318767433878864
+nice 15 minimum free 33 percent, peak RSS 4046848 bytes
+DONE 230 6 screen 3 wall 0.88 rank 0.15522273406306286
+nice 15 minimum free 33 percent, peak RSS 4096000 bytes
+DONE 230 6 screen 4 wall 0.88 rank 0.3113576279656023
+nice 15 minimum free 33 percent, peak RSS 3571712 bytes
+DONE 230 6 screen 5 wall 0.92 rank -0.07771688901913477
+nice 15 minimum free 33 percent, peak RSS 4128768 bytes
+DONE 230 6 screen 6 wall 0.93 rank 0.17857513198518846
+nice 15 minimum free 31 percent, peak RSS 4014080 bytes
+DONE 230 6 screen 7 wall 0.93 rank 0.2565052217932363
+nice 15 minimum free 31 percent, peak RSS 4096000 bytes
+DONE 230 6 screen 8 wall 0.93 rank 0.24394629059133077
+nice 15 minimum free 33 percent, peak RSS 4128768 bytes
+DONE 230 6 screen 9 wall 0.91 rank 0.18081958692390854
+nice 15 minimum free 33 percent, peak RSS 4079616 bytes
+DONE 230 6 screen 10 wall 0.9 rank 0.35154318902612797
+nice 15 minimum free 33 percent, peak RSS 4096000 bytes
+DONE 230 6 screen 11 wall 0.91 rank 0.20648547718680416
+GEN 230 6 0 elite [1, 2, 0, 10]
+nice 15 minimum free 32 percent, peak RSS 4096000 bytes
+DONE 230 6 screen 12 wall 0.98 rank 0.3181448424192749
+nice 15 minimum free 32 percent, peak RSS 4177920 bytes
+DONE 230 6 screen 13 wall 0.93 rank 0.3686173051970443
+nice 15 minimum free 32 percent, peak RSS 4112384 bytes
+DONE 230 6 screen 14 wall 0.88 rank 0.2803113963141334
+nice 15 minimum free 33 percent, peak RSS 4014080 bytes
+DONE 230 6 screen 15 wall 1.62 rank 0.2965345968852612
+nice 15 minimum free 34 percent, peak RSS 4112384 bytes
+DONE 230 6 screen 16 wall 0.91 rank 0.391004157230059
+nice 15 minimum free 34 percent, peak RSS 4112384 bytes
+DONE 230 6 screen 17 wall 0.92 rank 0.19670297747001148
+nice 15 minimum free 34 percent, peak RSS 4046848 bytes
+DONE 230 6 screen 18 wall 0.93 rank 0.2932266592521793
+nice 15 minimum free 36 percent, peak RSS 4128768 bytes
+DONE 230 6 screen 19 wall 0.93 rank 0.36535205837505746
+nice 15 minimum free 36 percent, peak RSS 4096000 bytes
+DONE 230 6 screen 20 wall 0.87 rank 0.3505423026547203
+nice 15 minimum free 35 percent, peak RSS 4112384 bytes
+DONE 230 6 screen 21 wall 0.88 rank 0.3431982880689573
+nice 15 minimum free 34 percent, peak RSS 4096000 bytes
+DONE 230 6 screen 22 wall 0.93 rank 0.4560143277276113
+nice 15 minimum free 34 percent, peak RSS 4096000 bytes
+DONE 230 6 screen 23 wall 0.93 rank 0.3836428564779177
+GEN 230 6 1 elite [22, 16, 23, 13]
+nice 15 minimum free 33 percent, peak RSS 4030464 bytes
+DONE 230 6 screen 24 wall 1.31 rank 0.36186982562931
+nice 15 minimum free 33 percent, peak RSS 4128768 bytes
+DONE 230 6 screen 25 wall 0.92 rank 0.3507070160940853
+nice 15 minimum free 33 percent, peak RSS 4014080 bytes
+DONE 230 6 screen 26 wall 1.07 rank 0.2636768983093234
+nice 15 minimum free 36 percent, peak RSS 4128768 bytes
+DONE 230 6 screen 27 wall 1.0 rank 0.3121063081950062
+nice 15 minimum free 36 percent, peak RSS 4096000 bytes
+DONE 230 6 screen 28 wall 0.88 rank 0.32518064672083746
+nice 15 minimum free 37 percent, peak RSS 4096000 bytes
+DONE 230 6 screen 29 wall 0.88 rank 0.33242410589852944
+nice 15 minimum free 37 percent, peak RSS 4079616 bytes
+DONE 230 6 screen 30 wall 0.89 rank 0.14384170843256722
+nice 15 minimum free 39 percent, peak RSS 4128768 bytes
+DONE 230 6 screen 31 wall 0.91 rank 0.37026296915682855
+nice 15 minimum free 38 percent, peak RSS 4145152 bytes
+DONE 230 6 screen 32 wall 0.88 rank 0.3522124642420208
+nice 15 minimum free 38 percent, peak RSS 4128768 bytes
+DONE 230 6 screen 33 wall 0.87 rank 0.36136168568335747
+nice 15 minimum free 39 percent, peak RSS 4096000 bytes
+DONE 230 6 screen 34 wall 0.88 rank 0.3370077235335436
+nice 15 minimum free 39 percent, peak RSS 4128768 bytes
+DONE 230 6 screen 35 wall 0.86 rank 0.3646070161243783
+GEN 230 6 2 elite [31, 35, 24, 33]
+nice 15 minimum free 36 percent, peak RSS 3768320 bytes
+DONE 230 6 refit 0 wall 3.38 rank 0.40201632181330926
+nice 15 minimum free 36 percent, peak RSS 3948544 bytes
+DONE 230 6 refit 1 wall 3.52 rank 0.48850540327416125
+nice 15 minimum free 36 percent, peak RSS 3899392 bytes
+DONE 230 6 refit 2 wall 3.36 rank 0.3787952651820845
+nice 15 minimum free 36 percent, peak RSS 4112384 bytes
+DONE 230 6 refit 16 wall 3.37 rank 0.3689864720923827
+nice 15 minimum free 37 percent, peak RSS 4128768 bytes
+DONE 230 6 refit 22 wall 3.42 rank 0.4724870349899049
+nice 15 minimum free 36 percent, peak RSS 4046848 bytes
+DONE 230 6 refit 23 wall 3.6 rank 0.38975526419983997
+nice 15 minimum free 36 percent, peak RSS 3506176 bytes
+DONE 230 6 refit 99 wall 3.34 rank -0.007002294260721322
+FREEZE 230 6 [1, 22]
+nice 15 minimum free 37 percent, peak RSS 4063232 bytes
+DONE 230 6 test 1 wall 10.69 rank held
+nice 15 minimum free 35 percent, peak RSS 4112384 bytes
+DONE 230 6 test 22 wall 10.71 rank held
+nice 15 minimum free 36 percent, peak RSS 3588096 bytes
+DONE 230 6 test 99 wall 10.64 rank held
+CELL DONE 230 6
+check residual 7.79039e-10
+extra check residual 1.05581e-10
+nice 15 minimum free 36 percent, peak RSS 4145152 bytes
+DONE 200 6 screen 0 wall 0.99 rank 0.25129444336721396
+nice 15 minimum free 35 percent, peak RSS 4063232 bytes
+DONE 200 6 screen 1 wall 0.88 rank 0.17542380472264216
+nice 15 minimum free 35 percent, peak RSS 3932160 bytes
+DONE 200 6 screen 2 wall 0.89 rank 0.2609614392899264
+nice 15 minimum free 36 percent, peak RSS 4079616 bytes
+DONE 200 6 screen 3 wall 0.87 rank 0.14401515442895274
+nice 15 minimum free 36 percent, peak RSS 4079616 bytes
+DONE 200 6 screen 4 wall 0.87 rank 0.21697023228143775
+nice 15 minimum free 36 percent, peak RSS 3588096 bytes
+DONE 200 6 screen 5 wall 0.88 rank -0.012511523772563682
+nice 15 minimum free 35 percent, peak RSS 4096000 bytes
+DONE 200 6 screen 6 wall 0.86 rank 0.18543483096620916
+nice 15 minimum free 35 percent, peak RSS 4112384 bytes
+DONE 200 6 screen 7 wall 0.9 rank 0.17731203017535346
+nice 15 minimum free 36 percent, peak RSS 4112384 bytes
+DONE 200 6 screen 8 wall 0.88 rank 0.16222236314406657
+nice 15 minimum free 37 percent, peak RSS 4096000 bytes
+DONE 200 6 screen 9 wall 0.87 rank 0.09776659255370011
+nice 15 minimum free 38 percent, peak RSS 4096000 bytes
+DONE 200 6 screen 10 wall 0.85 rank 0.14159543292101195
+nice 15 minimum free 38 percent, peak RSS 4096000 bytes
+DONE 200 6 screen 11 wall 0.88 rank 0.1498904469055546
+GEN 200 6 0 elite [2, 0, 4, 6]
+nice 15 minimum free 38 percent, peak RSS 4096000 bytes
+DONE 200 6 screen 12 wall 0.88 rank 0.24641534233634257
+nice 15 minimum free 38 percent, peak RSS 4112384 bytes
+DONE 200 6 screen 13 wall 0.89 rank 0.06485705379407854
+nice 15 minimum free 38 percent, peak RSS 4096000 bytes
+DONE 200 6 screen 14 wall 0.88 rank 0.11992135260526315
+nice 15 minimum free 38 percent, peak RSS 4079616 bytes
+DONE 200 6 screen 15 wall 0.99 rank 0.25263174448329884
+nice 15 minimum free 36 percent, peak RSS 4112384 bytes
+DONE 200 6 screen 16 wall 0.86 rank 0.11430346612788292
+nice 15 minimum free 36 percent, peak RSS 4079616 bytes
+DONE 200 6 screen 17 wall 0.86 rank 0.203462838385073
+nice 15 minimum free 35 percent, peak RSS 4128768 bytes
+DONE 200 6 screen 18 wall 0.88 rank 0.239190959541686
+nice 15 minimum free 35 percent, peak RSS 4079616 bytes
+DONE 200 6 screen 19 wall 0.88 rank 0.25434377958419185
+nice 15 minimum free 37 percent, peak RSS 4112384 bytes
+DONE 200 6 screen 20 wall 0.88 rank 0.22941307873679362
+nice 15 minimum free 37 percent, peak RSS 4079616 bytes
+DONE 200 6 screen 21 wall 0.85 rank 0.12616522337374586
+nice 15 minimum free 37 percent, peak RSS 4128768 bytes
+DONE 200 6 screen 22 wall 0.88 rank 0.2637089557407438
+nice 15 minimum free 37 percent, peak RSS 4096000 bytes
+DONE 200 6 screen 23 wall 0.85 rank 0.24552340514273552
+GEN 200 6 1 elite [22, 19, 15, 12]
+nice 15 minimum free 37 percent, peak RSS 4128768 bytes
+DONE 200 6 screen 24 wall 0.88 rank 0.2640958476487511
+nice 15 minimum free 39 percent, peak RSS 4128768 bytes
+DONE 200 6 screen 25 wall 0.94 rank 0.18108815924174979
+nice 15 minimum free 39 percent, peak RSS 4128768 bytes
+DONE 200 6 screen 26 wall 0.89 rank 0.2397941945180556
+nice 15 minimum free 38 percent, peak RSS 4128768 bytes
+DONE 200 6 screen 27 wall 0.88 rank 0.19844001491644886
+nice 15 minimum free 38 percent, peak RSS 4112384 bytes
+DONE 200 6 screen 28 wall 0.87 rank 0.27278473422781047
+nice 15 minimum free 36 percent, peak RSS 4112384 bytes
+DONE 200 6 screen 29 wall 0.87 rank 0.11938416920237205
+nice 15 minimum free 31 percent, peak RSS 4030464 bytes
+DONE 200 6 screen 30 wall 0.88 rank 0.28082348015235786
+nice 15 minimum free 31 percent, peak RSS 3997696 bytes
+DONE 200 6 screen 31 wall 1.03 rank 0.19393334182518282
+nice 15 minimum free 34 percent, peak RSS 4128768 bytes
+DONE 200 6 screen 32 wall 0.86 rank 0.26423838132856203
+nice 15 minimum free 35 percent, peak RSS 4112384 bytes
+DONE 200 6 screen 33 wall 0.9 rank 0.21892380077460133
+nice 15 minimum free 35 percent, peak RSS 4145152 bytes
+DONE 200 6 screen 34 wall 0.88 rank 0.1800587997348674
+nice 15 minimum free 35 percent, peak RSS 4128768 bytes
+DONE 200 6 screen 35 wall 0.88 rank 0.24894581087638698
+GEN 200 6 2 elite [30, 28, 32, 24]
+nice 15 minimum free 35 percent, peak RSS 3735552 bytes
+DONE 200 6 refit 0 wall 3.34 rank 0.29671182218408604
+nice 15 minimum free 38 percent, peak RSS 4063232 bytes
+DONE 200 6 refit 1 wall 3.33 rank 0.2059184385596565
+nice 15 minimum free 36 percent, peak RSS 3866624 bytes
+DONE 200 6 refit 2 wall 3.5 rank 0.28992712567719003
+nice 15 minimum free 37 percent, peak RSS 4112384 bytes
+DONE 200 6 refit 24 wall 3.34 rank 0.27859853238648913
+nice 15 minimum free 37 percent, peak RSS 4128768 bytes
+DONE 200 6 refit 28 wall 3.37 rank 0.257414414833365
+nice 15 minimum free 36 percent, peak RSS 4128768 bytes
+DONE 200 6 refit 30 wall 3.37 rank 0.26043024008909
+nice 15 minimum free 35 percent, peak RSS 3588096 bytes
+DONE 200 6 refit 32 wall 3.5 rank 0.24962790014561176
+nice 15 minimum free 36 percent, peak RSS 3571712 bytes
+DONE 200 6 refit 99 wall 3.36 rank 0.010097070375860136
+FREEZE 200 6 [0, 2]
+nice 15 minimum free 37 percent, peak RSS 3768320 bytes
+DONE 200 6 test 0 wall 10.56 rank held
+nice 15 minimum free 37 percent, peak RSS 3883008 bytes
+DONE 200 6 test 2 wall 10.55 rank held
+nice 15 minimum free 36 percent, peak RSS 3571712 bytes
+DONE 200 6 test 99 wall 10.71 rank held
+CELL DONE 200 6
+check residual 7.79039e-10
+extra check residual 1.05581e-10
+nice 15 minimum free 35 percent, peak RSS 4145152 bytes
+DONE 102 6 screen 0 wall 0.77 rank -0.0003013583863796731
+nice 15 minimum free 36 percent, peak RSS 3997696 bytes
+DONE 102 6 screen 1 wall 0.75 rank 0.0010425861148473186
+nice 15 minimum free 37 percent, peak RSS 3915776 bytes
+DONE 102 6 screen 2 wall 0.76 rank 0.001746966706503685
+nice 15 minimum free 37 percent, peak RSS 4079616 bytes
+DONE 102 6 screen 3 wall 0.77 rank 0.008767121378162133
+nice 15 minimum free 38 percent, peak RSS 4079616 bytes
+DONE 102 6 screen 4 wall 0.75 rank -0.0013440205504847507
+nice 15 minimum free 38 percent, peak RSS 3571712 bytes
+DONE 102 6 screen 5 wall 0.77 rank -0.002856788711220788
+nice 15 minimum free 37 percent, peak RSS 4145152 bytes
+DONE 102 6 screen 6 wall 0.74 rank -0.004638522748588888
+nice 15 minimum free 37 percent, peak RSS 4096000 bytes
+DONE 102 6 screen 7 wall 0.77 rank -0.0001865700302847084
+nice 15 minimum free 39 percent, peak RSS 4096000 bytes
+DONE 102 6 screen 8 wall 0.75 rank -0.0002363642175839542
+nice 15 minimum free 39 percent, peak RSS 4096000 bytes
+DONE 102 6 screen 9 wall 0.76 rank 0.007873648550701244
+nice 15 minimum free 39 percent, peak RSS 4128768 bytes
+DONE 102 6 screen 10 wall 0.74 rank 0.007525714082356224
+nice 15 minimum free 39 percent, peak RSS 4128768 bytes
+DONE 102 6 screen 11 wall 0.77 rank 0.0016001212449499405
+GEN 102 6 0 elite [3, 9, 10, 2]
+nice 15 minimum free 38 percent, peak RSS 4096000 bytes
+DONE 102 6 screen 12 wall 0.77 rank 0.00847347665094542
+nice 15 minimum free 36 percent, peak RSS 4145152 bytes
+DONE 102 6 screen 13 wall 0.76 rank 0.006606935820513754
+nice 15 minimum free 36 percent, peak RSS 4046848 bytes
+DONE 102 6 screen 14 wall 0.87 rank 0.0014901610362431828
+nice 15 minimum free 36 percent, peak RSS 4112384 bytes
+DONE 102 6 screen 15 wall 0.79 rank 0.005750696575660836
+nice 15 minimum free 36 percent, peak RSS 4096000 bytes
+DONE 102 6 screen 16 wall 0.76 rank -0.0026387735586362038
+nice 15 minimum free 36 percent, peak RSS 4112384 bytes
+DONE 102 6 screen 17 wall 0.75 rank 0.00015106709393107056
+nice 15 minimum free 36 percent, peak RSS 4096000 bytes
+DONE 102 6 screen 18 wall 0.74 rank -0.007841872903449454
+nice 15 minimum free 35 percent, peak RSS 4096000 bytes
+DONE 102 6 screen 19 wall 0.77 rank 0.001006639719860725
+nice 15 minimum free 35 percent, peak RSS 4079616 bytes
+DONE 102 6 screen 20 wall 0.77 rank 0.001000945557696413
+nice 15 minimum free 37 percent, peak RSS 4079616 bytes
+DONE 102 6 screen 21 wall 0.76 rank -0.0050158911917371225
+nice 15 minimum free 38 percent, peak RSS 4079616 bytes
+DONE 102 6 screen 22 wall 0.75 rank -0.006677059312112216
+nice 15 minimum free 38 percent, peak RSS 4112384 bytes
+DONE 102 6 screen 23 wall 0.77 rank 0.004306162098843881
+GEN 102 6 1 elite [12, 13, 15, 23]
+nice 15 minimum free 38 percent, peak RSS 4128768 bytes
+DONE 102 6 screen 24 wall 0.76 rank -0.0013227269443547433
+nice 15 minimum free 37 percent, peak RSS 4096000 bytes
+DONE 102 6 screen 25 wall 0.76 rank -0.0020079801773343893
+nice 15 minimum free 37 percent, peak RSS 4096000 bytes
+DONE 102 6 screen 26 wall 0.77 rank -0.0025193318463055804
+nice 15 minimum free 37 percent, peak RSS 4096000 bytes
+DONE 102 6 screen 27 wall 0.79 rank 0.005632869670879868
+nice 15 minimum free 38 percent, peak RSS 4128768 bytes
+DONE 102 6 screen 28 wall 0.76 rank 0.001688905831398019
+nice 15 minimum free 38 percent, peak RSS 4112384 bytes
+DONE 102 6 screen 29 wall 0.78 rank -0.0015542034037195817
+nice 15 minimum free 36 percent, peak RSS 4030464 bytes
+DONE 102 6 screen 30 wall 0.87 rank 0.008304044071951901
+nice 15 minimum free 36 percent, peak RSS 4112384 bytes
+DONE 102 6 screen 31 wall 0.78 rank 0.001496247701185842
+nice 15 minimum free 35 percent, peak RSS 4112384 bytes
+DONE 102 6 screen 32 wall 0.75 rank 0.006578493190342866
+nice 15 minimum free 35 percent, peak RSS 4128768 bytes
+DONE 102 6 screen 33 wall 0.74 rank 0.0066750730080689085
+nice 15 minimum free 36 percent, peak RSS 4112384 bytes
+DONE 102 6 screen 34 wall 0.75 rank 0.0004847678684007533
+nice 15 minimum free 36 percent, peak RSS 4145152 bytes
+DONE 102 6 screen 35 wall 0.78 rank -0.006049737374141574
+GEN 102 6 2 elite [30, 33, 32, 27]
+nice 15 minimum free 37 percent, peak RSS 3719168 bytes
+DONE 102 6 refit 0 wall 2.91 rank -0.002808198248793616
+nice 15 minimum free 37 percent, peak RSS 3964928 bytes
+DONE 102 6 refit 1 wall 2.91 rank 0.0011988121913235937
+nice 15 minimum free 35 percent, peak RSS 3866624 bytes
+DONE 102 6 refit 2 wall 2.94 rank -0.001306788947461674
+nice 15 minimum free 35 percent, peak RSS 4030464 bytes
+DONE 102 6 refit 3 wall 3.08 rank -0.0013751447109373112
+nice 15 minimum free 35 percent, peak RSS 4128768 bytes
+DONE 102 6 refit 9 wall 2.93 rank 0.004862012248171031
+nice 15 minimum free 36 percent, peak RSS 4079616 bytes
+DONE 102 6 refit 12 wall 2.92 rank 0.0025671823470936063
+nice 15 minimum free 36 percent, peak RSS 4112384 bytes
+DONE 102 6 refit 30 wall 2.94 rank 0.004330674834034803
+nice 15 minimum free 35 percent, peak RSS 3588096 bytes
+DONE 102 6 refit 99 wall 3.0 rank -0.004278279311822444
+FREEZE 102 6 [9, 30]
+nice 15 minimum free 33 percent, peak RSS 4096000 bytes
+DONE 102 6 test 9 wall 17.86 rank held
+nice 15 minimum free 36 percent, peak RSS 4128768 bytes
+DONE 102 6 test 30 wall 17.86 rank held
+nice 15 minimum free 34 percent, peak RSS 3538944 bytes
+DONE 102 6 test 99 wall 18.03 rank held
+CELL DONE 102 6
+check residual 1.15099e-09
+extra check residual 1.73487e-10
+nice 15 minimum free 34 percent, peak RSS 6537216 bytes
+DONE 230 8 screen 0 wall 2.2 rank 0.22995716257597681
+nice 15 minimum free 36 percent, peak RSS 6537216 bytes
+DONE 230 8 screen 1 wall 2.22 rank 0.301690580147543
+nice 15 minimum free 37 percent, peak RSS 6537216 bytes
+DONE 230 8 screen 2 wall 2.24 rank 0.25798808242039917
+nice 15 minimum free 37 percent, peak RSS 6504448 bytes
+DONE 230 8 screen 3 wall 2.24 rank 0.13467542802129506
+nice 15 minimum free 31 percent, peak RSS 6176768 bytes
+DONE 230 8 screen 4 wall 2.19 rank 0.1820371825883994
+nice 15 minimum free 31 percent, peak RSS 6209536 bytes
+DONE 230 8 screen 5 wall 2.36 rank 0.006441738681904893
+nice 15 minimum free 35 percent, peak RSS 6438912 bytes
+DONE 230 8 screen 6 wall 2.21 rank 0.11861238897087353
+nice 15 minimum free 35 percent, peak RSS 6537216 bytes
+DONE 230 8 screen 7 wall 2.28 rank 0.14474126156551603
+nice 15 minimum free 38 percent, peak RSS 6520832 bytes
+DONE 230 8 screen 8 wall 2.21 rank 0.14502766813887352
+nice 15 minimum free 38 percent, peak RSS 6520832 bytes
+DONE 230 8 screen 9 wall 2.22 rank 0.10726464324636095
+nice 15 minimum free 35 percent, peak RSS 6520832 bytes
+DONE 230 8 screen 10 wall 2.25 rank 0.28005410803954284
+nice 15 minimum free 35 percent, peak RSS 7159808 bytes
+DONE 230 8 screen 11 wall 2.33 rank 0.1628014962217495
+GEN 230 8 0 elite [1, 10, 2, 0]
+nice 15 minimum free 34 percent, peak RSS 6602752 bytes
+DONE 230 8 screen 12 wall 2.21 rank 0.18355480993010884
+nice 15 minimum free 34 percent, peak RSS 7045120 bytes
+DONE 230 8 screen 13 wall 2.21 rank 0.212670874853372
+nice 15 minimum free 35 percent, peak RSS 6569984 bytes
+DONE 230 8 screen 14 wall 2.25 rank 0.1911744023147275
+nice 15 minimum free 38 percent, peak RSS 6422528 bytes
+DONE 230 8 screen 15 wall 2.2 rank 0.24914134147617675
+nice 15 minimum free 37 percent, peak RSS 6520832 bytes
+DONE 230 8 screen 16 wall 2.23 rank 0.22948229925221036
+nice 15 minimum free 34 percent, peak RSS 7290880 bytes
+DONE 230 8 screen 17 wall 2.36 rank 0.18054161187222417
+nice 15 minimum free 35 percent, peak RSS 6488064 bytes
+DONE 230 8 screen 18 wall 2.2 rank 0.33731468508731066
+nice 15 minimum free 36 percent, peak RSS 6553600 bytes
+DONE 230 8 screen 19 wall 2.21 rank 0.16647346396404517
+nice 15 minimum free 37 percent, peak RSS 6537216 bytes
+DONE 230 8 screen 20 wall 2.19 rank 0.26361202312416815
+nice 15 minimum free 38 percent, peak RSS 6569984 bytes
+DONE 230 8 screen 21 wall 2.21 rank 0.19095726140205083
+nice 15 minimum free 37 percent, peak RSS 6504448 bytes
+DONE 230 8 screen 22 wall 2.2 rank 0.18270068070725293
+nice 15 minimum free 35 percent, peak RSS 7258112 bytes
+DONE 230 8 screen 23 wall 2.36 rank 0.21383519073664253
+GEN 230 8 1 elite [18, 20, 15, 16]
+nice 15 minimum free 35 percent, peak RSS 6488064 bytes
+DONE 230 8 screen 24 wall 2.2 rank 0.23700964814033004
+nice 15 minimum free 35 percent, peak RSS 6537216 bytes
+DONE 230 8 screen 25 wall 2.23 rank 0.2554956279160008
+nice 15 minimum free 35 percent, peak RSS 6520832 bytes
+DONE 230 8 screen 26 wall 2.18 rank 0.17793169407004844
+nice 15 minimum free 35 percent, peak RSS 6012928 bytes
+DONE 230 8 screen 27 wall 2.19 rank 0.21975893181327133
+nice 15 minimum free 36 percent, peak RSS 6488064 bytes
+DONE 230 8 screen 28 wall 2.23 rank 0.2011378745769028
+nice 15 minimum free 36 percent, peak RSS 6930432 bytes
+DONE 230 8 screen 29 wall 2.37 rank 0.21810825386399268
+nice 15 minimum free 35 percent, peak RSS 6471680 bytes
+DONE 230 8 screen 30 wall 2.24 rank 0.220178699381193
+nice 15 minimum free 33 percent, peak RSS 6504448 bytes
+DONE 230 8 screen 31 wall 2.22 rank 0.2070115440079151
+nice 15 minimum free 35 percent, peak RSS 6520832 bytes
+DONE 230 8 screen 32 wall 2.24 rank 0.12135959743577864
+nice 15 minimum free 37 percent, peak RSS 7290880 bytes
+DONE 230 8 screen 33 wall 2.31 rank 0.23232753084556917
+nice 15 minimum free 37 percent, peak RSS 6537216 bytes
+DONE 230 8 screen 34 wall 2.19 rank 0.33367801445646283
+nice 15 minimum free 35 percent, peak RSS 6471680 bytes
+DONE 230 8 screen 35 wall 2.24 rank 0.2843507135514277
+GEN 230 8 2 elite [34, 35, 25, 24]
+nice 15 minimum free 35 percent, peak RSS 6094848 bytes
+DONE 230 8 refit 0 wall 8.76 rank 0.26259508842962964
+nice 15 minimum free 35 percent, peak RSS 6406144 bytes
+DONE 230 8 refit 1 wall 8.75 rank 0.3407152603949117
+nice 15 minimum free 34 percent, peak RSS 6914048 bytes
+DONE 230 8 refit 2 wall 9.0 rank 0.26135066035073173
+nice 15 minimum free 32 percent, peak RSS 6963200 bytes
+DONE 230 8 refit 18 wall 8.87 rank 0.2947854964152685
+nice 15 minimum free 34 percent, peak RSS 6373376 bytes
+DONE 230 8 refit 34 wall 8.71 rank 0.3947058676955476
+nice 15 minimum free 32 percent, peak RSS 7159808 bytes
+DONE 230 8 refit 35 wall 9.01 rank 0.35304223176416655
+nice 15 minimum free 36 percent, peak RSS 5799936 bytes
+DONE 230 8 refit 99 wall 8.75 rank -0.001146607682036584
+FREEZE 230 8 [34, 35]
+nice 15 minimum free 34 percent, peak RSS 6504448 bytes
+DONE 230 8 test 34 wall 28.4 rank held
+nice 15 minimum free 32 percent, peak RSS 6602752 bytes
+DONE 230 8 test 35 wall 28.48 rank held
+nice 15 minimum free 34 percent, peak RSS 5455872 bytes
+DONE 230 8 test 99 wall 28.26 rank held
+CELL DONE 230 8
+check residual 1.15099e-09
+extra check residual 1.73487e-10
+nice 15 minimum free 36 percent, peak RSS 6520832 bytes
+DONE 200 8 screen 0 wall 2.21 rank 0.14774454244024582
+nice 15 minimum free 36 percent, peak RSS 6520832 bytes
+DONE 200 8 screen 1 wall 2.19 rank 0.13609955884752992
+nice 15 minimum free 34 percent, peak RSS 6488064 bytes
+DONE 200 8 screen 2 wall 2.17 rank 0.1708921396200313
+nice 15 minimum free 34 percent, peak RSS 6586368 bytes
+DONE 200 8 screen 3 wall 2.28 rank 0.14683950734732676
+nice 15 minimum free 34 percent, peak RSS 6209536 bytes
+DONE 200 8 screen 4 wall 2.18 rank 0.09288151312198908
+nice 15 minimum free 35 percent, peak RSS 5423104 bytes
+DONE 200 8 screen 5 wall 2.16 rank -0.02847839781733249
+nice 15 minimum free 35 percent, peak RSS 6537216 bytes
+DONE 200 8 screen 6 wall 2.21 rank 0.08225909334362164
+nice 15 minimum free 36 percent, peak RSS 6094848 bytes
+DONE 200 8 screen 7 wall 2.19 rank 0.10022016391777283
+nice 15 minimum free 36 percent, peak RSS 6471680 bytes
+DONE 200 8 screen 8 wall 2.16 rank 0.02122285890390573
+nice 15 minimum free 33 percent, peak RSS 7127040 bytes
+DONE 200 8 screen 9 wall 2.34 rank 0.1580177458213965
+nice 15 minimum free 33 percent, peak RSS 6127616 bytes
+DONE 200 8 screen 10 wall 2.22 rank 0.06626216883154704
+nice 15 minimum free 35 percent, peak RSS 6471680 bytes
+DONE 200 8 screen 11 wall 2.16 rank 0.1264184414901888
+GEN 200 8 0 elite [2, 9, 0, 3]
+nice 15 minimum free 36 percent, peak RSS 6635520 bytes
+DONE 200 8 screen 12 wall 2.16 rank 0.07913034495680998
+nice 15 minimum free 37 percent, peak RSS 6488064 bytes
+DONE 200 8 screen 13 wall 2.17 rank 0.0907321153818731
+nice 15 minimum free 34 percent, peak RSS 6504448 bytes
+DONE 200 8 screen 14 wall 2.12 rank 0.04582279702435871
+nice 15 minimum free 34 percent, peak RSS 6979584 bytes
+DONE 200 8 screen 15 wall 2.31 rank 0.16424412694132515
+nice 15 minimum free 34 percent, peak RSS 6586368 bytes
+DONE 200 8 screen 16 wall 2.17 rank 0.11538459325421485
+nice 15 minimum free 34 percent, peak RSS 6520832 bytes
+DONE 200 8 screen 17 wall 2.15 rank 0.11292523566471768
+nice 15 minimum free 36 percent, peak RSS 6520832 bytes
+DONE 200 8 screen 18 wall 2.17 rank 0.11799566853816457
+nice 15 minimum free 36 percent, peak RSS 6144000 bytes
+DONE 200 8 screen 19 wall 2.17 rank 0.14125335401756822
+nice 15 minimum free 37 percent, peak RSS 6406144 bytes
+DONE 200 8 screen 20 wall 2.16 rank 0.1637097217584168
+nice 15 minimum free 35 percent, peak RSS 6537216 bytes
+DONE 200 8 screen 21 wall 2.19 rank 0.15112750017478005
+nice 15 minimum free 35 percent, peak RSS 6766592 bytes
+DONE 200 8 screen 22 wall 2.35 rank 0.09396920495923886
+nice 15 minimum free 35 percent, peak RSS 7323648 bytes
+DONE 200 8 screen 23 wall 2.21 rank 0.26095667959393315
+GEN 200 8 1 elite [23, 15, 20, 21]
+nice 15 minimum free 37 percent, peak RSS 6520832 bytes
+DONE 200 8 screen 24 wall 2.22 rank 0.08579843251901453
+nice 15 minimum free 37 percent, peak RSS 6488064 bytes
+DONE 200 8 screen 25 wall 2.18 rank 0.10982875479867672
+nice 15 minimum free 31 percent, peak RSS 6930432 bytes
+DONE 200 8 screen 26 wall 2.27 rank 0.04670817492420527
+nice 15 minimum free 29 percent, peak RSS 6930432 bytes
+DONE 200 8 screen 27 wall 2.41 rank 0.10308953881955765
+nice 15 minimum free 29 percent, peak RSS 7307264 bytes
+DONE 200 8 screen 28 wall 2.4 rank 0.15247010764869307
+nice 15 minimum free 30 percent, peak RSS 7258112 bytes
+DONE 200 8 screen 29 wall 2.37 rank 0.10596091483371994
+nice 15 minimum free 33 percent, peak RSS 6455296 bytes
+DONE 200 8 screen 30 wall 2.25 rank 0.13019750509176609
+nice 15 minimum free 32 percent, peak RSS 7274496 bytes
+DONE 200 8 screen 31 wall 2.74 rank 0.0874701992565769
+nice 15 minimum free 31 percent, peak RSS 6471680 bytes
+DONE 200 8 screen 32 wall 2.27 rank 0.1144042481250904
+nice 15 minimum free 30 percent, peak RSS 6488064 bytes
+DONE 200 8 screen 33 wall 2.23 rank 0.13771719990672443
+nice 15 minimum free 30 percent, peak RSS 7274496 bytes
+DONE 200 8 screen 34 wall 2.95 rank 0.13175756828959514
+nice 15 minimum free 36 percent, peak RSS 7307264 bytes
+DONE 200 8 screen 35 wall 2.21 rank 0.12851353664162524
+GEN 200 8 2 elite [28, 33, 34, 30]
+nice 15 minimum free 43 percent, peak RSS 6324224 bytes
+DONE 200 8 refit 0 wall 8.62 rank 0.1565477434784544
+nice 15 minimum free 38 percent, peak RSS 7274496 bytes
+DONE 200 8 refit 1 wall 8.68 rank 0.11658553789792453
+nice 15 minimum free 38 percent, peak RSS 6914048 bytes
+DONE 200 8 refit 2 wall 8.71 rank 0.16242770263693435
+nice 15 minimum free 39 percent, peak RSS 6537216 bytes
+DONE 200 8 refit 15 wall 8.54 rank 0.16369319186597198
+nice 15 minimum free 40 percent, peak RSS 7274496 bytes
+DONE 200 8 refit 20 wall 8.72 rank 0.21394006935850135
+nice 15 minimum free 35 percent, peak RSS 6586368 bytes
+DONE 200 8 refit 23 wall 8.75 rank 0.22523481104786328
+nice 15 minimum free 35 percent, peak RSS 5849088 bytes
+DONE 200 8 refit 99 wall 8.7 rank 0.00017002138273967873
+FREEZE 200 8 [23, 20]
+nice 15 minimum free 36 percent, peak RSS 6537216 bytes
+DONE 200 8 test 23 wall 27.63 rank held
+nice 15 minimum free 36 percent, peak RSS 6488064 bytes
+DONE 200 8 test 20 wall 27.87 rank held
+nice 15 minimum free 37 percent, peak RSS 6242304 bytes
+DONE 200 8 test 99 wall 27.88 rank held
+CELL DONE 200 8
+check residual 1.15099e-09
+extra check residual 1.73487e-10
+nice 15 minimum free 40 percent, peak RSS 6537216 bytes
+DONE 102 8 screen 0 wall 1.95 rank -0.0009838614765341229
+nice 15 minimum free 41 percent, peak RSS 6553600 bytes
+DONE 102 8 screen 1 wall 1.9 rank -0.005743384875926849
+nice 15 minimum free 42 percent, peak RSS 6995968 bytes
+DONE 102 8 screen 2 wall 1.9 rank -0.004227219616708405
+nice 15 minimum free 38 percent, peak RSS 6979584 bytes
+DONE 102 8 screen 3 wall 2.07 rank 0.0077814095239396985
+nice 15 minimum free 38 percent, peak RSS 6471680 bytes
+DONE 102 8 screen 4 wall 1.96 rank 0.001689137205204877
+nice 15 minimum free 38 percent, peak RSS 5210112 bytes
+DONE 102 8 screen 5 wall 1.9 rank -0.0006762679769088901
+nice 15 minimum free 38 percent, peak RSS 6537216 bytes
+DONE 102 8 screen 6 wall 1.92 rank -0.0022301125855766967
+nice 15 minimum free 40 percent, peak RSS 6520832 bytes
+DONE 102 8 screen 7 wall 1.93 rank 0.008221498446272927
+nice 15 minimum free 40 percent, peak RSS 6537216 bytes
+DONE 102 8 screen 8 wall 1.91 rank 0.005334373857723963
+nice 15 minimum free 39 percent, peak RSS 6717440 bytes
+DONE 102 8 screen 9 wall 1.96 rank -0.006357813146472746
+nice 15 minimum free 37 percent, peak RSS 6717440 bytes
+DONE 102 8 screen 10 wall 2.08 rank -0.0014473302096109984
+nice 15 minimum free 37 percent, peak RSS 6537216 bytes
+DONE 102 8 screen 11 wall 1.91 rank -0.003703101076634531
+GEN 102 8 0 elite [7, 3, 8, 4]
+nice 15 minimum free 38 percent, peak RSS 6553600 bytes
+DONE 102 8 screen 12 wall 1.96 rank -0.01356768731147958
+nice 15 minimum free 38 percent, peak RSS 6537216 bytes
+DONE 102 8 screen 13 wall 1.96 rank -0.01016298133369597
+nice 15 minimum free 38 percent, peak RSS 6504448 bytes
+DONE 102 8 screen 14 wall 1.94 rank 0.007257053307133766
+nice 15 minimum free 38 percent, peak RSS 6537216 bytes
+DONE 102 8 screen 15 wall 1.91 rank 0.001248688170365312
+nice 15 minimum free 38 percent, peak RSS 6488064 bytes
+DONE 102 8 screen 16 wall 1.98 rank -0.0074976645218544505
+nice 15 minimum free 37 percent, peak RSS 7258112 bytes
+DONE 102 8 screen 17 wall 2.12 rank -0.0017733037775061497
+nice 15 minimum free 33 percent, peak RSS 6504448 bytes
+DONE 102 8 screen 18 wall 1.94 rank 0.007440322006245029
+nice 15 minimum free 33 percent, peak RSS 6520832 bytes
+DONE 102 8 screen 19 wall 1.93 rank 0.0017425892692574658
+nice 15 minimum free 39 percent, peak RSS 6504448 bytes
+DONE 102 8 screen 20 wall 1.92 rank -0.003062325701484551
+nice 15 minimum free 39 percent, peak RSS 6537216 bytes
+DONE 102 8 screen 21 wall 1.95 rank -0.0008010173724026585
+nice 15 minimum free 40 percent, peak RSS 6537216 bytes
+DONE 102 8 screen 22 wall 1.91 rank 0.004247160246635793
+nice 15 minimum free 37 percent, peak RSS 6897664 bytes
+DONE 102 8 screen 23 wall 2.06 rank 0.006092505211895488
+GEN 102 8 1 elite [18, 14, 23, 22]
+nice 15 minimum free 37 percent, peak RSS 6569984 bytes
+DONE 102 8 screen 24 wall 1.93 rank -0.007889261296838247
+nice 15 minimum free 38 percent, peak RSS 6520832 bytes
+DONE 102 8 screen 25 wall 1.91 rank -0.006200842738193562
+nice 15 minimum free 36 percent, peak RSS 6488064 bytes
+DONE 102 8 screen 26 wall 1.98 rank -0.0021020301947557852
+nice 15 minimum free 36 percent, peak RSS 6537216 bytes
+DONE 102 8 screen 27 wall 1.94 rank 0.0036648604032684866
+nice 15 minimum free 36 percent, peak RSS 7077888 bytes
+DONE 102 8 screen 28 wall 1.97 rank 0.013773034644404724
+nice 15 minimum free 36 percent, peak RSS 6504448 bytes
+DONE 102 8 screen 29 wall 1.94 rank -0.0010743783522554522
+nice 15 minimum free 35 percent, peak RSS 7176192 bytes
+DONE 102 8 screen 30 wall 2.07 rank 0.003073727825194894
+nice 15 minimum free 35 percent, peak RSS 6520832 bytes
+DONE 102 8 screen 31 wall 1.92 rank -0.0017025809942381204
+nice 15 minimum free 37 percent, peak RSS 6389760 bytes
+DONE 102 8 screen 32 wall 1.92 rank -0.0028160020689917517
+nice 15 minimum free 37 percent, peak RSS 6504448 bytes
+DONE 102 8 screen 33 wall 1.92 rank -0.005141626101753025
+nice 15 minimum free 38 percent, peak RSS 6504448 bytes
+DONE 102 8 screen 34 wall 1.91 rank -0.009147638160296168
+nice 15 minimum free 38 percent, peak RSS 6504448 bytes
+DONE 102 8 screen 35 wall 1.91 rank -0.007146096686528499
+GEN 102 8 2 elite [28, 27, 30, 29]
+nice 15 minimum free 35 percent, peak RSS 6045696 bytes
+DONE 102 8 refit 0 wall 7.65 rank 0.0019122048652502274
+nice 15 minimum free 38 percent, peak RSS 6504448 bytes
+DONE 102 8 refit 1 wall 7.57 rank -0.004833679373023744
+nice 15 minimum free 35 percent, peak RSS 7258112 bytes
+DONE 102 8 refit 2 wall 7.73 rank 0.002132800836383285
+nice 15 minimum free 34 percent, peak RSS 6897664 bytes
+DONE 102 8 refit 3 wall 7.77 rank 0.0028265936126096007
+nice 15 minimum free 34 percent, peak RSS 6504448 bytes
+DONE 102 8 refit 7 wall 7.56 rank 0.001974228898586657
+nice 15 minimum free 36 percent, peak RSS 6864896 bytes
+DONE 102 8 refit 18 wall 7.76 rank 0.00014309997171084898
+nice 15 minimum free 37 percent, peak RSS 6537216 bytes
+DONE 102 8 refit 28 wall 7.61 rank 0.002856804188124939
+nice 15 minimum free 37 percent, peak RSS 6144000 bytes
+DONE 102 8 refit 99 wall 7.64 rank 0.002701689627246172
+FREEZE 102 8 [28, 3]
+nice 15 minimum free 32 percent, peak RSS 6553600 bytes
+DONE 102 8 test 28 wall 48.74 rank held
+nice 15 minimum free 30 percent, peak RSS 6537216 bytes
+DONE 102 8 test 3 wall 49.62 rank held
+nice 15 minimum free 32 percent, peak RSS 5423104 bytes
+DONE 102 8 test 99 wall 48.34 rank held
+CELL DONE 102 8
+PROJECT 230 side 10 seconds 69.52360799061807
+check residual 1.24565e-09
+extra check residual 1.43618e-10
+nice 15 minimum free 32 percent, peak RSS 11272192 bytes
+DONE 230 10 screen 0 wall 4.53 rank 0.15494057925710886
+nice 15 minimum free 33 percent, peak RSS 11272192 bytes
+DONE 230 10 screen 1 wall 4.34 rank 0.29390196560733206
+nice 15 minimum free 34 percent, peak RSS 10436608 bytes
+DONE 230 10 screen 2 wall 4.38 rank 0.17479466029862356
+nice 15 minimum free 30 percent, peak RSS 11272192 bytes
+DONE 230 10 screen 3 wall 4.47 rank 0.17045813363202994
+nice 15 minimum free 30 percent, peak RSS 10960896 bytes
+DONE 230 10 screen 4 wall 4.54 rank 0.0403182969432736
+nice 15 minimum free 32 percent, peak RSS 8830976 bytes
+DONE 230 10 screen 5 wall 4.35 rank -0.1129705369928391
+nice 15 minimum free 32 percent, peak RSS 11173888 bytes
+DONE 230 10 screen 6 wall 4.37 rank 0.09580368129862613
+nice 15 minimum free 31 percent, peak RSS 12484608 bytes
+DONE 230 10 screen 7 wall 4.59 rank 0.056746359859170446
+nice 15 minimum free 33 percent, peak RSS 11272192 bytes
+DONE 230 10 screen 8 wall 4.42 rank 0.10298990277466909
+nice 15 minimum free 35 percent, peak RSS 10780672 bytes
+DONE 230 10 screen 9 wall 4.45 rank 0.14253162030602284
+nice 15 minimum free 36 percent, peak RSS 10698752 bytes
+DONE 230 10 screen 10 wall 4.34 rank 0.11559225678401897
+nice 15 minimum free 36 percent, peak RSS 11321344 bytes
+DONE 230 10 screen 11 wall 4.37 rank 0.12163295729510407
+GEN 230 10 0 elite [1, 2, 3, 0]
+nice 15 minimum free 33 percent, peak RSS 11091968 bytes
+DONE 230 10 screen 12 wall 4.57 rank 0.10856307237242004
+nice 15 minimum free 33 percent, peak RSS 10895360 bytes
+DONE 230 10 screen 13 wall 4.42 rank 0.08954845342157099
+nice 15 minimum free 37 percent, peak RSS 10797056 bytes
+DONE 230 10 screen 14 wall 4.36 rank 0.09102930828073554
+nice 15 minimum free 35 percent, peak RSS 11272192 bytes
+DONE 230 10 screen 15 wall 4.48 rank 0.0720327213909662
+nice 15 minimum free 35 percent, peak RSS 11091968 bytes
+DONE 230 10 screen 16 wall 4.4 rank 0.08686155693394992
+nice 15 minimum free 38 percent, peak RSS 11288576 bytes
+DONE 230 10 screen 17 wall 4.38 rank 0.11692741331944319
+nice 15 minimum free 35 percent, peak RSS 13533184 bytes
+DONE 230 10 screen 18 wall 4.51 rank 0.25194990540237966
+nice 15 minimum free 35 percent, peak RSS 11157504 bytes
+DONE 230 10 screen 19 wall 4.39 rank 0.04615619493208417
+nice 15 minimum free 37 percent, peak RSS 11304960 bytes
+DONE 230 10 screen 20 wall 4.38 rank 0.12118939462354109
+nice 15 minimum free 37 percent, peak RSS 12550144 bytes
+DONE 230 10 screen 21 wall 4.44 rank 0.07139921279825419
+nice 15 minimum free 37 percent, peak RSS 11321344 bytes
+DONE 230 10 screen 22 wall 4.37 rank 0.18368255366429487
+nice 15 minimum free 40 percent, peak RSS 11321344 bytes
+DONE 230 10 screen 23 wall 4.33 rank 0.05808876191764432
+GEN 230 10 1 elite [18, 22, 20, 17]
+nice 15 minimum free 37 percent, peak RSS 12451840 bytes
+DONE 230 10 screen 24 wall 4.45 rank 0.12851643737875462
+nice 15 minimum free 36 percent, peak RSS 11976704 bytes
+DONE 230 10 screen 25 wall 4.36 rank 0.05673868834862768
+nice 15 minimum free 35 percent, peak RSS 11304960 bytes
+DONE 230 10 screen 26 wall 4.37 rank 0.05071791207977479
+nice 15 minimum free 36 percent, peak RSS 12566528 bytes
+DONE 230 10 screen 27 wall 4.52 rank 0.07979112213194625
+nice 15 minimum free 36 percent, peak RSS 11272192 bytes
+DONE 230 10 screen 28 wall 4.39 rank 0.06599623779732239
+nice 15 minimum free 39 percent, peak RSS 10731520 bytes
+DONE 230 10 screen 29 wall 4.39 rank 0.1323068609963924
+nice 15 minimum free 36 percent, peak RSS 12468224 bytes
+DONE 230 10 screen 30 wall 4.47 rank 0.09162054349938659
+nice 15 minimum free 36 percent, peak RSS 10895360 bytes
+DONE 230 10 screen 31 wall 4.39 rank 0.11385828001957843
+nice 15 minimum free 39 percent, peak RSS 11321344 bytes
+DONE 230 10 screen 32 wall 4.38 rank 0.1565287939111123
+nice 15 minimum free 37 percent, peak RSS 12566528 bytes
+DONE 230 10 screen 33 wall 4.52 rank 0.1273610299522296
+nice 15 minimum free 36 percent, peak RSS 11272192 bytes
+DONE 230 10 screen 34 wall 4.34 rank 0.08160267273642971
+nice 15 minimum free 39 percent, peak RSS 11173888 bytes
+DONE 230 10 screen 35 wall 4.36 rank 0.12873342162316803
+GEN 230 10 2 elite [32, 29, 35, 24]
+nice 15 minimum free 37 percent, peak RSS 11763712 bytes
+DONE 230 10 refit 0 wall 17.34 rank 0.16888458824935437
+nice 15 minimum free 34 percent, peak RSS 12484608 bytes
+DONE 230 10 refit 1 wall 17.57 rank 0.3693305386659641
+nice 15 minimum free 35 percent, peak RSS 11304960 bytes
+DONE 230 10 refit 2 wall 17.57 rank 0.1668008378400876
+nice 15 minimum free 38 percent, peak RSS 11010048 bytes
+DONE 230 10 refit 18 wall 17.35 rank 0.3104667092082717
+nice 15 minimum free 34 percent, peak RSS 13549568 bytes
+DONE 230 10 refit 22 wall 17.53 rank 0.33333634845262206
+nice 15 minimum free 37 percent, peak RSS 10272768 bytes
+DONE 230 10 refit 99 wall 17.2 rank -0.00291409295066491
+FREEZE 230 10 [1, 22]
+nice 15 minimum free 36 percent, peak RSS 10141696 bytes
+DONE 230 10 test 1 wall 56.5 rank held
+nice 15 minimum free 34 percent, peak RSS 10977280 bytes
+DONE 230 10 test 22 wall 56.69 rank held
+nice 15 minimum free 37 percent, peak RSS 10534912 bytes
+DONE 230 10 test 99 wall 56.33 rank held
+CELL DONE 230 10
+PROJECT 200 side 10 seconds 68.07713226294254
+check residual 1.24565e-09
+extra check residual 1.43618e-10
+nice 15 minimum free 38 percent, peak RSS 9486336 bytes
+DONE 200 10 screen 0 wall 4.3 rank 0.06040674216638494
+nice 15 minimum free 37 percent, peak RSS 11272192 bytes
+DONE 200 10 screen 1 wall 4.4 rank 0.062234738139075846
+nice 15 minimum free 37 percent, peak RSS 10485760 bytes
+DONE 200 10 screen 2 wall 4.28 rank 0.07681159412440744
+nice 15 minimum free 39 percent, peak RSS 11321344 bytes
+DONE 200 10 screen 3 wall 4.27 rank 0.1233741808168187
+nice 15 minimum free 36 percent, peak RSS 11468800 bytes
+DONE 200 10 screen 4 wall 4.47 rank 0.04609721887776714
+nice 15 minimum free 37 percent, peak RSS 9027584 bytes
+DONE 200 10 screen 5 wall 4.28 rank -0.010452761137134042
+nice 15 minimum free 38 percent, peak RSS 10829824 bytes
+DONE 200 10 screen 6 wall 4.25 rank 0.023535278799723586
+nice 15 minimum free 36 percent, peak RSS 13467648 bytes
+DONE 200 10 screen 7 wall 4.4 rank 0.08886533932335611
+nice 15 minimum free 36 percent, peak RSS 11321344 bytes
+DONE 200 10 screen 8 wall 4.34 rank 0.0968356677873466
+nice 15 minimum free 37 percent, peak RSS 11321344 bytes
+DONE 200 10 screen 9 wall 4.27 rank 0.1192443918858476
+nice 15 minimum free 36 percent, peak RSS 11010048 bytes
+DONE 200 10 screen 10 wall 4.41 rank 0.035941509626001955
+nice 15 minimum free 37 percent, peak RSS 11288576 bytes
+DONE 200 10 screen 11 wall 4.32 rank 0.03774422627016022
+GEN 200 10 0 elite [3, 9, 8, 7]
+nice 15 minimum free 38 percent, peak RSS 11321344 bytes
+DONE 200 10 screen 12 wall 4.29 rank 0.04796827308457476
+nice 15 minimum free 39 percent, peak RSS 11288576 bytes
+DONE 200 10 screen 13 wall 4.25 rank 0.04121097115207844
+nice 15 minimum free 37 percent, peak RSS 12845056 bytes
+DONE 200 10 screen 14 wall 4.43 rank 0.13022980281219537
+nice 15 minimum free 37 percent, peak RSS 10977280 bytes
+DONE 200 10 screen 15 wall 4.32 rank 0.08959287417904709
+nice 15 minimum free 38 percent, peak RSS 11223040 bytes
+DONE 200 10 screen 16 wall 4.28 rank 0.1257561227181609
+nice 15 minimum free 37 percent, peak RSS 12795904 bytes
+DONE 200 10 screen 17 wall 4.44 rank 0.0813929987563031
+nice 15 minimum free 37 percent, peak RSS 11321344 bytes
+DONE 200 10 screen 18 wall 4.26 rank 0.09712895962517651
+nice 15 minimum free 38 percent, peak RSS 11223040 bytes
+DONE 200 10 screen 19 wall 4.17 rank 0.07513133359189506
+nice 15 minimum free 38 percent, peak RSS 11239424 bytes
+DONE 200 10 screen 20 wall 4.38 rank 0.11436177462201366
+nice 15 minimum free 38 percent, peak RSS 11321344 bytes
+DONE 200 10 screen 21 wall 4.31 rank 0.024487792177967267
+nice 15 minimum free 38 percent, peak RSS 11321344 bytes
+DONE 200 10 screen 22 wall 4.22 rank 0.12021945917056895
+nice 15 minimum free 36 percent, peak RSS 11911168 bytes
+DONE 200 10 screen 23 wall 4.36 rank 0.051289682915861154
+GEN 200 10 1 elite [14, 16, 22, 20]
+nice 15 minimum free 36 percent, peak RSS 11010048 bytes
+DONE 200 10 screen 24 wall 4.26 rank 0.092358816539897
+nice 15 minimum free 39 percent, peak RSS 11321344 bytes
+DONE 200 10 screen 25 wall 4.25 rank 0.07929645549960865
+nice 15 minimum free 37 percent, peak RSS 12468224 bytes
+DONE 200 10 screen 26 wall 4.41 rank 0.014224354650776134
+nice 15 minimum free 37 percent, peak RSS 10731520 bytes
+DONE 200 10 screen 27 wall 4.22 rank 0.1263554125504846
+nice 15 minimum free 38 percent, peak RSS 12845056 bytes
+DONE 200 10 screen 28 wall 4.24 rank 0.01769186485467343
+nice 15 minimum free 36 percent, peak RSS 11960320 bytes
+DONE 200 10 screen 29 wall 4.42 rank 0.07539374124959616
+nice 15 minimum free 36 percent, peak RSS 11321344 bytes
+DONE 200 10 screen 30 wall 4.27 rank 0.11271839301555825
+nice 15 minimum free 38 percent, peak RSS 10534912 bytes
+DONE 200 10 screen 31 wall 4.3 rank 0.07487767615560023
+nice 15 minimum free 38 percent, peak RSS 10616832 bytes
+DONE 200 10 screen 32 wall 4.26 rank 0.14063966527662594
+nice 15 minimum free 37 percent, peak RSS 11812864 bytes
+DONE 200 10 screen 33 wall 4.39 rank 0.022156774326767787
+nice 15 minimum free 39 percent, peak RSS 10534912 bytes
+DONE 200 10 screen 34 wall 4.25 rank 0.12319945120387116
+nice 15 minimum free 37 percent, peak RSS 11075584 bytes
+DONE 200 10 screen 35 wall 4.29 rank 0.12339881294859661
+GEN 200 10 2 elite [32, 27, 35, 34]
+nice 15 minimum free 36 percent, peak RSS 10747904 bytes
+DONE 200 10 refit 0 wall 17.19 rank 0.09088288664423091
+nice 15 minimum free 37 percent, peak RSS 12566528 bytes
+DONE 200 10 refit 1 wall 17.11 rank 0.05037416094660127
+nice 15 minimum free 37 percent, peak RSS 12468224 bytes
+DONE 200 10 refit 2 wall 17.17 rank 0.08782304634191071
+nice 15 minimum free 36 percent, peak RSS 12402688 bytes
+DONE 200 10 refit 14 wall 17.07 rank 0.1395183731485991
+nice 15 minimum free 36 percent, peak RSS 12599296 bytes
+DONE 200 10 refit 16 wall 17.13 rank 0.1714029879787073
+nice 15 minimum free 35 percent, peak RSS 13303808 bytes
+DONE 200 10 refit 27 wall 16.96 rank 0.13182231074564638
+nice 15 minimum free 35 percent, peak RSS 11255808 bytes
+DONE 200 10 refit 32 wall 16.97 rank 0.13042629771507186
+nice 15 minimum free 35 percent, peak RSS 10240000 bytes
+DONE 200 10 refit 99 wall 17.13 rank 0.005552598754477702
+FREEZE 200 10 [16, 14]
+nice 15 minimum free 35 percent, peak RSS 11124736 bytes
+DONE 200 10 test 16 wall 55.18 rank held
+nice 15 minimum free 36 percent, peak RSS 10747904 bytes
+DONE 200 10 test 14 wall 54.55 rank held
+nice 15 minimum free 35 percent, peak RSS 10534912 bytes
+DONE 200 10 test 99 wall 55.54 rank held
+CELL DONE 200 10
+PROJECT 102 side 10 seconds 121.14355000989008
+check residual 1.24565e-09
+extra check residual 1.43618e-10
+nice 15 minimum free 38 percent, peak RSS 10780672 bytes
+DONE 102 10 screen 0 wall 3.84 rank 0.0030764452952897815
+nice 15 minimum free 33 percent, peak RSS 12353536 bytes
+DONE 102 10 screen 1 wall 3.96 rank 0.0022710388593093905
+nice 15 minimum free 33 percent, peak RSS 11288576 bytes
+DONE 102 10 screen 2 wall 3.84 rank 0.00482654727945679
+nice 15 minimum free 37 percent, peak RSS 11419648 bytes
+DONE 102 10 screen 3 wall 3.86 rank -0.0021890884645605676
+nice 15 minimum free 38 percent, peak RSS 11173888 bytes
+DONE 102 10 screen 4 wall 3.8 rank 0.007874438633626125
+nice 15 minimum free 36 percent, peak RSS 8552448 bytes
+DONE 102 10 screen 5 wall 3.91 rank 0.0014207654505443814
+nice 15 minimum free 37 percent, peak RSS 10338304 bytes
+DONE 102 10 screen 6 wall 3.81 rank -0.00033712457741924984
+nice 15 minimum free 37 percent, peak RSS 11321344 bytes
+DONE 102 10 screen 7 wall 3.8 rank 0.002431807861755876
+nice 15 minimum free 37 percent, peak RSS 12058624 bytes
+DONE 102 10 screen 8 wall 3.95 rank -0.004729509077491288
+nice 15 minimum free 37 percent, peak RSS 11386880 bytes
+DONE 102 10 screen 9 wall 3.84 rank -0.001205418128955288
+nice 15 minimum free 38 percent, peak RSS 13484032 bytes
+DONE 102 10 screen 10 wall 3.93 rank 0.006873514083824081
+nice 15 minimum free 37 percent, peak RSS 11321344 bytes
+DONE 102 10 screen 11 wall 3.85 rank -0.003633325418139247
+GEN 102 10 0 elite [4, 10, 2, 0]
+nice 15 minimum free 37 percent, peak RSS 11321344 bytes
+DONE 102 10 screen 12 wall 3.81 rank 0.0029947967987942114
+nice 15 minimum free 38 percent, peak RSS 10878976 bytes
+DONE 102 10 screen 13 wall 3.82 rank -0.010956562696044482
+nice 15 minimum free 38 percent, peak RSS 12238848 bytes
+DONE 102 10 screen 14 wall 3.97 rank 0.0013440589647492457
+nice 15 minimum free 38 percent, peak RSS 11321344 bytes
+DONE 102 10 screen 15 wall 3.79 rank -0.009377961193514825
+nice 15 minimum free 38 percent, peak RSS 11665408 bytes
+DONE 102 10 screen 16 wall 3.91 rank 0.00019527144958778547
+nice 15 minimum free 34 percent, peak RSS 12500992 bytes
+DONE 102 10 screen 17 wall 3.97 rank -0.0006863475635470997
+nice 15 minimum free 36 percent, peak RSS 11272192 bytes
+DONE 102 10 screen 18 wall 3.8 rank -0.0026410034634801265
+nice 15 minimum free 38 percent, peak RSS 11354112 bytes
+DONE 102 10 screen 19 wall 3.8 rank 0.005180159423221365
+nice 15 minimum free 39 percent, peak RSS 10960896 bytes
+DONE 102 10 screen 20 wall 3.79 rank 0.0038397711562978346
+nice 15 minimum free 37 percent, peak RSS 12845056 bytes
+DONE 102 10 screen 21 wall 3.93 rank 0.0014309455802683534
+nice 15 minimum free 37 percent, peak RSS 11288576 bytes
+DONE 102 10 screen 22 wall 3.85 rank -0.008572076001842038
+nice 15 minimum free 39 percent, peak RSS 11649024 bytes
+DONE 102 10 screen 23 wall 3.84 rank -0.002820094408320084
+GEN 102 10 1 elite [19, 20, 12, 21]
+nice 15 minimum free 36 percent, peak RSS 12107776 bytes
+DONE 102 10 screen 24 wall 3.95 rank 0.004270646978830829
+nice 15 minimum free 36 percent, peak RSS 11419648 bytes
+DONE 102 10 screen 25 wall 3.87 rank 0.004671969818866869
+nice 15 minimum free 38 percent, peak RSS 11321344 bytes
+DONE 102 10 screen 26 wall 3.82 rank -0.000694290891546853
+nice 15 minimum free 38 percent, peak RSS 11321344 bytes
+DONE 102 10 screen 27 wall 3.85 rank -0.009802318533478382
+nice 15 minimum free 36 percent, peak RSS 11976704 bytes
+DONE 102 10 screen 28 wall 3.93 rank 0.004072829581040683
+nice 15 minimum free 37 percent, peak RSS 10534912 bytes
+DONE 102 10 screen 29 wall 3.84 rank -0.00033569142132995047
+nice 15 minimum free 37 percent, peak RSS 11419648 bytes
+DONE 102 10 screen 30 wall 3.81 rank 0.001618511991812935
+nice 15 minimum free 37 percent, peak RSS 11288576 bytes
+DONE 102 10 screen 31 wall 3.88 rank -0.0051847256430472815
+nice 15 minimum free 34 percent, peak RSS 11272192 bytes
+DONE 102 10 screen 32 wall 3.86 rank 0.001806475602992119
+nice 15 minimum free 34 percent, peak RSS 11124736 bytes
+DONE 102 10 screen 33 wall 3.85 rank 0.004150393689541899
+nice 15 minimum free 39 percent, peak RSS 11321344 bytes
+DONE 102 10 screen 34 wall 3.79 rank -0.00599266844793584
+nice 15 minimum free 36 percent, peak RSS 11059200 bytes
+DONE 102 10 screen 35 wall 3.96 rank -0.009058617095743054
+GEN 102 10 2 elite [25, 24, 33, 28]
+nice 15 minimum free 37 percent, peak RSS 9437184 bytes
+DONE 102 10 refit 0 wall 15.05 rank 0.0038504055654872745
+nice 15 minimum free 37 percent, peak RSS 11190272 bytes
+DONE 102 10 refit 1 wall 15.22 rank -0.0001951827859646758
+nice 15 minimum free 35 percent, peak RSS 12500992 bytes
+DONE 102 10 refit 2 wall 15.27 rank 0.0017767291090496646
+nice 15 minimum free 36 percent, peak RSS 10895360 bytes
+DONE 102 10 refit 4 wall 15.32 rank 0.0019261046436945145
+nice 15 minimum free 30 percent, peak RSS 13385728 bytes
+DONE 102 10 refit 10 wall 16.11 rank -0.0031968042648649773
+nice 15 minimum free 29 percent, peak RSS 12500992 bytes
+DONE 102 10 refit 19 wall 16.42 rank -0.004091349590789119
+nice 15 minimum free 33 percent, peak RSS 10240000 bytes
+DONE 102 10 refit 99 wall 15.54 rank -0.0005625683462260375
+FREEZE 102 10 [0, 4]
+nice 15 minimum free 30 percent, peak RSS 10551296 bytes
+DONE 102 10 test 0 wall 100.18 rank held
+nice 15 minimum free 33 percent, peak RSS 11337728 bytes
+DONE 102 10 test 4 wall 96.56 rank held
+nice 15 minimum free 34 percent, peak RSS 10534912 bytes
+DONE 102 10 test 99 wall 96.3 rank held
+CELL DONE 102 10
+nice: setpriority: Operation not permitted
+Replayed all end proposals, training fits and test jackknives. 520 training fits, 36 held-out tests, 1112 distinct chain seeds.
+{'beta': 2.3, 'tests': 12, 'max_low': np.float64(0.4509112066336559), 'max_high': np.float64(0.6648803621850312), 'flags': 0, 'verdict': 'ROOM'}
+{'beta': 2.0, 'tests': 12, 'max_low': np.float64(0.2009914128761806), 'max_high': np.float64(0.2713608070847148), 'flags': 0, 'verdict': 'ROOM'}
+{'beta': 1.02, 'tests': 12, 'max_low': np.float64(1.527848912455359e-05), 'max_high': np.float64(0.00016700139487049997), 'flags': 0, 'verdict': 'ROOM'}
+{
+  "lock": null,
+  "status": "released"
+}

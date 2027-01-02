@@ -1,0 +1,5 @@
+Haar moments, induced caps, connected grids and box boundaries verified.
+Column-mask inversion reproduces the symbolic cycle difference for N = 4, 6, 8.
+The rational lower bound on the annulus eigenvalue ratio exceeds (29/125)^4.
+Signed log contrast divided by tau^2 x^4 lies in [-79990/10000, -79989/10000].
+The connected-grid lower bound exceeds 4 at L = 5^12.

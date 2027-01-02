@@ -1,0 +1,23 @@
+'Check2503.eq8_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2503.commutator_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2503.eq13_alternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2503.eq13_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2503.eq13_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2503.square_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2503.square_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2503.eq29_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2503.product_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2503.eq32_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2503.eq32_polarization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2503.eq32_constant_at_point' depends on axioms: [propext]
+'Check2503.cofactor_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2503.even_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2503.labels_27' does not depend on any axioms
+'Check2503.pressure_factors' does not depend on any axioms
+'Check2503.times_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2503.exponents_39' does not depend on any axioms
+'Check2503.exponents_45' does not depend on any axioms
+'Check2503.margins_10' does not depend on any axioms
+'Check2503.counts_24' does not depend on any axioms
+'Check2503.constants_47' does not depend on any axioms
+exit=0

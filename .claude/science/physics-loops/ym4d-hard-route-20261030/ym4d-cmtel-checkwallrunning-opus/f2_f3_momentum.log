@@ -1,0 +1,11 @@
+s=4: F=-0.7914546240 (Richardson pair -0.7914546213,-0.7914546238) GUIDE=-0.7914546237 diff=-2.73e-10 F+g1*log s=-0.276431
+   F3: E_G Q_J^2/s^5=0.396646  E_G Q_J^2/(s^2 log s)=18.3117  F7: rooted var/((s/3)(1-s^-3))-1=-5.55e-16  [0s]
+s=6: F=-1.1053983035 (Richardson pair -1.1053982559,-1.1053983006) slope_vs_prev=0.774280 F+g1*log s=-0.439740
+   F3: E_G Q_J^2/s^5=0.417673  E_G Q_J^2/(s^2 log s)=50.3513  F7: rooted var/((s/3)(1-s^-3))-1=-3.33e-16  [0s]
+s=8: F=-1.2667272314 (Richardson pair -1.2667268543,-1.2667272078) GUIDE=-1.2667272316 diff=+2.02e-10 slope_vs_prev=0.560789 F+g1*log s=-0.494192
+   F3: E_G Q_J^2/s^5=0.425769  E_G Q_J^2/(s^2 log s)=104.8327  F7: rooted var/((s/3)(1-s^-3))-1=-5.66e-15  [1s]
+s=12: F=-1.4566406109 (Richardson pair -1.4566337603,-1.4566401828) slope_vs_prev=0.468384 F+g1*log s=-0.533470
+   F3: E_G Q_J^2/s^5=0.432855  E_G Q_J^2/(s^2 log s)=301.0063  F7: rooted var/((s/3)(1-s^-3))-1=-1.67e-15  [2s]
+s=16: F=-1.5792478245 (Richardson pair -1.5791951788,-1.5792445342) GUIDE=-1.5792478275 diff=+2.99e-09 slope_vs_prev=0.426190 F+g1*log s=-0.549201
+   F3: E_G Q_J^2/s^5=0.436078  E_G Q_J^2/(s^2 log s)=644.2263  F7: rooted var/((s/3)(1-s^-3))-1=-2.89e-14  [8s]
+peak RSS MB 77.5

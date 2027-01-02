@@ -1,0 +1,25 @@
+'FixedObservation.holderTrace' does not depend on any axioms
+'FixedObservation.smallParameter' does not depend on any axioms
+'FixedObservation.shellPowers' does not depend on any axioms
+'FixedObservation.chartMargins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedObservation.iterateShell' depends on axioms: [propext, Quot.sound]
+'FixedObservation.energyPowers' does not depend on any axioms
+'FixedObservation.gaussianShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedObservation.stripPowers' does not depend on any axioms
+'FixedObservation.parametrixPowers' does not depend on any axioms
+'FixedObservation.variationPowers' does not depend on any axioms
+'FixedObservation.windowPowers' does not depend on any axioms
+'FixedObservation.retainedDirection' depends on axioms: [propext, Quot.sound]
+F.lean:87:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 0
+  d ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a + b - e ≥ 1
+where
+ a := ↑(4 * 2 * c) * ↑v
+ b := ↑(2 * c) * ↑v
+ d := ↑v
+ e := ↑(12 * c) * ↑v
+'FixedObservation.finalVolume' depends on axioms: [propext, sorryAx]

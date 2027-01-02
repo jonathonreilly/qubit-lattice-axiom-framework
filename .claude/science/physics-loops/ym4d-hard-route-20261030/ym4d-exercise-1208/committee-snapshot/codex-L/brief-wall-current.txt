@@ -1,0 +1,19 @@
+Estimate the signed current variance on a height-two compact Wilson slab at exponentially large spatial width.
+
+Take four-dimensional SU(2) Wilson theory on [0,2]×(Z/n)³, with identity spatial links on both walls at zero source, β→∞, n=ceil exp(√β), and V=n³. Integrate every middle spatial link and temporal link with its Wilson weight and Haar probability. In the moving-wall frame let S be the shifted plaquette action without β, J=−β∂_θ S|₀ the score for the top wall rotated in direction 1, and δ_βY=div_Haar Y−β YS. Use exactly the range-O(m) vector field Y_m of row 2275 (13)–(16), with the translation-invariant unrooted convention. Define W_m=J+δ_βY_m=Σ_x A_{m,x} and σ_{2,m}=(2/V) Var_β W_m.
+
+Try to prove for this genuine interacting, zero-source law
+
+    limsup_{m→∞} limsup_{β→∞} σ_{2,m}(β, ceil exp(√β)) = 0.
+
+An explicit upper bound strictly below 1/50 for a suitable slowly growing m(β) would also give a useful height-two contribution. State the slack and the known Gaussian approximation error for that choice. The two-height stiffness estimate ultimately compares two different Wilson laws at heights 2 and 128. The height-two result alone pays one term.
+
+First fix a cheap falsifier. Recover (2/V)Var W_m=2Σ_y Cov(A_{m,0},A_{m,y}), with its signs, in the unrooted measure. Check your proposed inequality in the Gaussian slab at fixed m on the lowest spatial Fourier modes, including the constant-mode quotient. Record an explicit failure criterion if your method loses the commutator cancellation or grows with n. A one-point alignment estimate can hold for a collective random variable with variance of order V² in its sum. Display this control if your argument uses the wall tail as a covariance estimate.
+
+The new input is the checked height-two result of rows 2303 and 2308. For w_x=(T_{0,x}T_{1,x})^(−1) it gives Pr[d(w_x,w_o)>η]≤8 exp[−βη²/(64π²)] uniformly in the torus. With η=24π β^(−1/4), the union bound gives β²V Pr[max_x d(w_x,w_o)>η]≤512β² exp(−3√β) for large β. This pays the exceptional part of the bare score. For W_m include its actual m-dependent bound and justify the order of limits. The Gaussian residual variance of the same corrected score tends to zero in the stencil limit.
+
+Try a conditional-variance decomposition under the true middle-link marginal or differentiate a source deformation that retains the Haar-integrated positive kernel of row 2303. Identify the projected soft term after the local Ward identity. Account for both the conditional variance and the variance of the conditional mean with the correct normalization. One possible sufficient bound is σ_{2,m}≤C E^G_{2,n,m}+ε_m+o_{β;m}(1), with C uniform, ε_m→0 and E^G the Gaussian residual in row 2294. Another is a uniform summable estimate for the signed spatial covariance plus control of its local part. Track any nonuniform coefficient in a large-distance bound. Differentiating a partition-function inequality needs justification of its direction and of the inserted observable. A bound conditional on fixed middle links cannot use the full ensemble's reflection positivity for free.
+
+Primary notes in the lane library are cmtei-widestiffness-astra62.md (1), (12)–(16), cmtej-signed-stiffness.md §§3–5,8, cmtek-wall-tail.md §§1–4, and cmtek-checkwalltail-opus.md C1–C6. Recheck the variance reduction where it is used. A single flat-coordinate Hessian comparison already incurs a defect at least h n²/(2π²β) at the origin. Identify what your estimate controls in its place.
+
+Return an actual bound at this long width, a uniform bound for a specified covariance term with the unpaid term displayed, or a failed estimate with its n, β and m dependence. A new wall tail for the same observable or a finite-volume perturbation with unbounded constants ends this approach. Distinguish this test from a growing-height pinned-wall inequality and from control of a periodic partition function.

@@ -1,0 +1,13 @@
+short route start (2,3) y0=0.0081 r=0.177 : tail condition True ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.21166, limit rate 0.17742
+   caps (rounded up): (2,3) 8.10e-3 (2,4) 2.57e-2 (3,5) 1.27e-2 (4,6) 7.42e-3 (5,8) 9.02e-3 (6,10) 9.61e-3 (8,12) 4.95e-3 (11,16) 2.99e-3 (14,21) 2.26e-3 (19,27) 8.53e-4 (26,36) 2.52e-4 (36,48) 4.05e-5 (52,66) 2.08e-6 (79,95) 1.40e-8 (130,146) 1.13e-12
+short route start (2,3) y0=0.0086 r=0.041 : tail condition True ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.08639, limit rate 0.04142
+   caps (rounded up): (2,3) 8.60e-3 (2,4) 2.76e-2 (3,5) 1.43e-2 (4,6) 8.81e-3 (5,8) 1.17e-2 (7,11) 1.04e-2 (10,15) 7.83e-3 (14,21) 7.08e-3 (19,29) 6.57e-3 (27,40) 4.34e-3 (40,57) 2.19e-3 (64,87) 6.36e-4 (99,147) 1.94e-4
+short route start (1,2) y0=0.024 r=0.059 : tail condition True ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.10954, limit rate 0.06007
+   caps (rounded up): (1,2) 2.40e-2 (2,3) 8.53e-3 (2,4) 2.73e-2 (3,5) 1.40e-2 (4,6) 8.59e-3 (5,8) 1.12e-2 (7,11) 9.73e-3 (10,15) 7.05e-3 (14,21) 5.95e-3 (20,30) 4.45e-3 (31,44) 1.92e-3 (52,70) 4.44e-4 (90,126) 5.24e-5
+short route start (2,4) y0=0.0275 r=0.044 : tail condition True ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.08859, limit rate 0.04578
+   caps (rounded up): (2,4) 2.75e-2 (3,5) 1.42e-2 (4,6) 8.78e-3 (5,8) 1.16e-2 (7,11) 1.03e-2 (10,15) 7.72e-3 (14,21) 6.91e-3 (19,29) 6.33e-3 (27,40) 4.08e-3 (41,58) 1.84e-3 (66,89) 4.71e-4 (104,150) 9.98e-5
+short route start (1,3) y0=0.092 r=0.073 : tail condition True ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.13162, limit rate 0.07863
+   caps (rounded up): (1,3) 9.20e-2 (2,3) 8.47e-3 (2,4) 2.71e-2 (3,5) 1.38e-2 (4,6) 8.42e-3 (5,8) 1.09e-2 (7,11) 9.26e-3 (10,15) 6.50e-3 (14,21) 5.21e-3 (20,29) 3.04e-3 (30,42) 1.29e-3 (49,65) 2.38e-4 (84,113) 1.58e-5
+short route start (1,4) y0=0.165 r=0.063 : tail condition True ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.11373, limit rate 0.07093
+   caps (rounded up): (1,4) 1.65e-1 (2,4) 2.73e-2 (3,5) 1.40e-2 (4,6) 8.57e-3 (5,8) 1.12e-2 (7,11) 9.68e-3 (10,15) 6.99e-3 (13,20) 6.83e-3 (18,27) 4.71e-3 (26,38) 2.65e-3 (39,55) 9.88e-4 (63,83) 1.41e-4 (104,137) 7.30e-6
+ALL SHORT ROUTES PROVE THE PRINTED LINES: True

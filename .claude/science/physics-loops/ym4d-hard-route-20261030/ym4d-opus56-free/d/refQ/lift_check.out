@@ -1,0 +1,2 @@
+plaquettes and period relations tested 701184 failures 0
+python3 -I lift_check.py  7.56s user 0.02s system 99% cpu 7.577 total

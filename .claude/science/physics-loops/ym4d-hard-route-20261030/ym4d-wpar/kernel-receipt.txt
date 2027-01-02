@@ -1,0 +1,41 @@
+Row 2189. Lean 4.36.0, arm64-apple-darwin24.6.0, 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9.
+Both final invocations exited 0. Each used one thread, nice -n 10 and -j1 -M 4000.
+System memory free at the final start of each invocation: 65%.
+ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0. Files import Std.
+
+PathStencil.lean
+SHA-256 416922548b16171449409f0befd5b135e4cb4a3c47b84e70fe19d1e53deb51af
+3 theorems. Peak RSS 1242251264 bytes.
+'WParPaths.sevenPathsOnOneEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WParPaths.incidenceRowSum' does not depend on any axioms
+'WParPaths.pairedSquareMiddleBonds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ReturnBounds.lean
+SHA-256 08c51e015bbc78ac60a421327e79da2bdfa8a5dfe84b155b83683637d67a3f58
+24 theorems. Peak RSS 650428416 bytes.
+'WPar2189.seamMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WPar2189.bareMomentPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WPar2189.lastPinFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WPar2189.firstFitFails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WPar2189.transverseVariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WPar2189.axialMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WPar2189.axialVariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WPar2189.previousPinFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WPar2189.secondFitFails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WPar2189.oldCurrentNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WPar2189.newCurrentNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WPar2189.polarLowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WPar2189.principalAliasDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WPar2189.regularCap' depends on axioms: [propext]
+'WPar2189.goodFieldCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WPar2189.smallStapleCost' does not depend on any axioms
+'WPar2189.bareTailCost' does not depend on any axioms
+'WPar2189.primitiveChordCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WPar2189.horizonConstants' does not depend on any axioms
+'WPar2189.horizonTail' does not depend on any axioms
+'WPar2189.namedHorizon' does not depend on any axioms
+'WPar2189.cutAndCircle' does not depend on any axioms
+'WPar2189.pinnedTreeIncidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WPar2189.pinnedIntegralCost' does not depend on any axioms
+
+Total: 27 theorems.

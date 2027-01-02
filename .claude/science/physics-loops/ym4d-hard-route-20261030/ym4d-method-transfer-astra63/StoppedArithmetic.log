@@ -1,0 +1,9 @@
+Free 72%; load 1.88 1.74 1.68
+6f0e852dd2b3bccd70e0cbd3405a131de075066e4f30dfef4d456118fe2ba852  StoppedArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.coarsePowers' does not depend on any axioms
+'R2456.coldMargins' does not depend on any axioms
+'R2456.sideConditions' does not depend on any axioms
+'R2456.meshScaling' does not depend on any axioms
+'R2456.pairedSizes' depends on axioms: [propext]
+'R2456.fourthPower' depends on axioms: [propext]

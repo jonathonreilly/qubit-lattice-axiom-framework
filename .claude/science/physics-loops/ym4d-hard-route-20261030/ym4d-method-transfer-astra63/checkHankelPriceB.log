@@ -1,0 +1,10 @@
+Starting HankelPriceB
+Free 67%; load 2.02 1.77 1.68
+bbfbf9da503c17a7a33478bd6d56f4149a774b000feca1e7815119e192833b25  HankelPriceB.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.HankelPriceB.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.HankelPriceB.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.HankelPriceB.exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.HankelPriceB.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.HankelPriceB.sumDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished HankelPriceB

@@ -1,0 +1,3 @@
+{'blocks': 250, 'two': 5836, 'maxblock': 0.832972725337787, 'maxw': 0.7928839174153627, 'maxroot': 2.504817772547569, 'fail': 0}
+maxblock exact 4801922/5764801 maxw exact 13326/16807
+nice python3 -I explore_sim.py 7 25 10  1127.92s user 1.75s system 99% cpu 18:51.98 total

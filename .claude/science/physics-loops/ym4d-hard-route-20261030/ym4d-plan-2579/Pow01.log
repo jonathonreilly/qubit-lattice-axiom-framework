@@ -1,0 +1,7 @@
+'ResponsePowers.tree_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponsePowers.virtuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponsePowers.null_leg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponsePowers.calibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponsePowers.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponsePowers.interference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponsePowers.profile' depends on axioms: [propext, Quot.sound]

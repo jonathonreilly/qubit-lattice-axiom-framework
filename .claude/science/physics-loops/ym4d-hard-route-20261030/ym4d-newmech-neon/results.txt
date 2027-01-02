@@ -1,0 +1,35 @@
+========================================================================
+EXACT CERTIFICATES FOR ALL FIVE CANDIDATES (FINISH ROW 2105)
+========================================================================
+
+[C1: SF-SHEET Hand-Certifiable Rational Bounds]
+  r_1^{SU(2)}(1/2)   in [0.12371792, 0.12371793], hand upper = 193/1560 = 0.12371795
+  r_1^{SU(2)}(11/20) in [0.13579904, 0.13579905], hand upper = 212531/1565040 = 0.13579909
+  r_1^{U(1)}(1/2)    in [0.24249961, 0.24249962], hand lower = 8/33 -> 5*r_1 >= 40/33 > 1
+  r_1^{SU(2)}(3/5)   in [0.14779943, 0.14779944], hand lower = 30/203 -> 7*r_1 >= 210/203 > 1 (5D fails!)
+  [KP-CERT beta=1/2] x=7/50, a=1/100, b=1/200:
+    S_emb <= 0.00833947, S_imm <= 0.00003017, S_tot <= 0.00836964 < a = 0.010000 [PASS]
+    exp-arg y = 4a + 2b = 1/20, r1_hi = 0.12371795 < x*(1-y) = 0.13300000 [PASS]
+    Theorem S seed (conditional on SF-IMM, using e^t >= (1+t/12)^12): h = 47080 gives Delta_per < 1/10084 => S(h,2h) < 1/5041!
+  [KP-CERT beta=11/20] x=29/200, a=3/200, b=1/1000:
+    S_emb <= 0.01443279, S_imm <= 0.00003017, S_tot <= 0.01446296 < a = 0.015000 [PASS]
+    exp-arg y = 4a + 2b = 31/500, r1_hi = 0.13579909 < x*(1-y) = 0.13601000 [PASS]
+
+[C2: REP-SWAP Exact Kill at beta = 1/2]
+  c0(1/2) in [1.03157722, 1.03157723], c0(1) in [1.13031820, 1.13031821]
+  E[D^2]/Z^4 >= 0.25456910, M <= 2.21772920
+  E_{1-plaq}[omega_p] >= 0.05739409 > 1/19 = 0.05263158 [KILLED!]
+
+[C3: SCHUR-LOOP Exact Stieltjes Kill at beta = 1/2]
+  S_1(-3/2) in [0.41573547, 0.41573548], S_2(-3/2) in [0.29246829, 0.29246830]
+  inf_{s0^2} M_gen(1/2) in [1.05524418, 1.05524419] > 1 [KILLED by 5.5%!]
+  4D U(1) at beta=1/2: S_0(-3/2) = J_0(sqrt(6)) in [-0.02296697, -0.02296696] < 0 [POLE CROSSED!]
+  5D SU(2) at beta=1/2: M_gen(5D) >= 3.506916 >> 1 [KILLED!]
+
+[C4: DECIM-4C Exact Results at beta = 1/2]
+  r_1(1/2) >= 12/97 = 0.12371134
+  Explicit R_e=0 config: sum_j |Delta_F| >= 60 + 2*(7/5) + 2*(17/10) + 3*2 = 361/5 = 72.2
+  Single-link Dobrushin on mu_rem: alpha_link(1/2) >= 1083/970 = 1.116495 > 1 [KILLED!]
+
+[C5: SHEET-2D Exact Kill at beta = 1/2]
+  Raw-link 2D-sheet Dobrushin at F=0: alpha = 3*beta = 3/2 > 1 at beta=1/2 (5D SU(2): 9/4; 4D U(1): 3) [KILLED!]

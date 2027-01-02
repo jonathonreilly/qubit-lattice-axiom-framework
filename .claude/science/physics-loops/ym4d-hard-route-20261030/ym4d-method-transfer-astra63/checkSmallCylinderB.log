@@ -1,0 +1,10 @@
+Starting SmallCylinderB
+Free 63%; load 2.11 1.77 1.69
+6a63461b813bc6d7f42cd0738a667f5339ecec1ff6a887be4d5c39c616e7b56e  SmallCylinderB.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.SmallCylinderB.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SmallCylinderB.germs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SmallCylinderB.capA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SmallCylinderB.ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SmallCylinderB.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished SmallCylinderB

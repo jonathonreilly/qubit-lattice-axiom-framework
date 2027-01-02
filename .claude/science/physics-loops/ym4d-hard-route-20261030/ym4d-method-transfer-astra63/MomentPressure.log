@@ -1,0 +1,9 @@
+Free 66%; load 1.72 1.75 1.83
+207ca255992e1af9efe88ec337499a2599ef2084fbdcddbbc33cea7fb55933b0  MomentPressure.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.MomentPressure.boostedWeights' does not depend on any axioms
+'R2456.MomentPressure.thinMargins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.MomentPressure.shellExponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.MomentPressure.highExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.MomentPressure.mixedAngular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.MomentPressure.massPrices' does not depend on any axioms

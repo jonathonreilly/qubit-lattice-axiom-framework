@@ -1,0 +1,4 @@
+raw floating point: 165 cases of 200000
+largest value of max(ev)^n among them (n = the power where it happens): 9.2131844914e-314
+exact rational arithmetic, violations: 0
+floating point after scaling the top eigenvalue to 1, violations: 0 of 200000

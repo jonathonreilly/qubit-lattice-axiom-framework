@@ -1,0 +1,12 @@
+lam    0.5  Ex 0.1237179283  b_par 2.4238630455e-01  b_perp 2.4743585656e-01  rel diff 9.8e-14
+lam    2.0  Ex 0.4331274267  b_par 1.6270949214e-01  b_perp 2.1656371336e-01  rel diff 4.3e-14
+lam   10.0  Ex 0.8541853083  b_par 1.4111866547e-02  b_perp 8.5418530832e-02  rel diff 4.1e-12
+lam   60.0  Ex 0.9751059419  b_par 4.1310501244e-04  b_perp 1.6251765698e-02  rel diff 9.8e-11
+closed form vs quadrature worst 9.8e-11 PASS
+lam 100  lam^2 b_par 1.492385 (3/2)   lam b_perp 0.985038 (1)
+lam 1000  lam^2 b_par 1.499249 (3/2)   lam b_perp 0.998500 (1)
+beta 1.0 H 2.4060  K by (25) 3.609925883e-02  direct 3.609925883e-02  rel 1.3e-14
+beta 2.5 H 1.6290  K by (25) -6.905863645e-02  direct -6.905863645e-02  rel 6.7e-14
+beta 4.0 H 2.1402  K by (25) -3.656155513e-02  direct -3.656155513e-02  rel 2.7e-13
+beta 6.0 H 1.0097  K by (25) -1.477889570e-03  direct -1.477889570e-03  rel 4.0e-13
+(25) worst 4.0e-13 PASS

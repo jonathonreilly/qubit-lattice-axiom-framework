@@ -1,0 +1,13 @@
+Problem. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay Mathematics Institute. Our team's current working target is SU(2): the full Osterwalder-Schrader axioms with O(4) symmetry, growth and clustering, plus a mass gap. You may argue for a different target if it is a better path to the full problem.
+
+Resources. Several AI models from different providers, two machines, the Lean 4 proof assistant, and our team's research record. Do not read the record until you are told to (Phase B).
+
+Task. Tell us how you would attack the whole problem.
+- What is its true shape?
+- Where does the essential difficulty lie?
+- Which route or routes would you take, and why?
+- What are the first concrete steps?
+- How would we know early that a route is wrong?
+- What should a team like ours not spend effort on?
+
+Nothing here limits your approach.

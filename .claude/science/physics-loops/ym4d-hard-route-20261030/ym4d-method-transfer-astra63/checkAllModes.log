@@ -1,0 +1,20 @@
+Starting AllModes
+Free 78%; load 1.86 1.88 1.88
+9ed8642a1f9fb795a737ecbe38eeb6e435424da74299c643b4a26f1d9ef4dee4  AllModes.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.AllModes.emptyCap' depends on axioms: [propext, Quot.sound]
+AllModes.lean:6:45: error: expected ';' or line break
+'R2456.AllModes.poles' does not depend on any axioms
+'R2456.AllModes.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AllModes.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AllModes.specialTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AllModes.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AllModes.harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AllModes.denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+AllModes.lean:28:56: warning: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2456.AllModes.induction' depends on axioms: [propext, Classical.choice, Quot.sound]

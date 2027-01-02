@@ -1,0 +1,9 @@
+beta=4/5  J=256  spatial cube=1  time cuts=2  loop length=6
+face cutoff=300  target cutoff=160  dyadic bits=8192
+P(component | neighbor, component boundary zero) = [0.994182450, 0.994182451]
+threshold 1/(1+z^6) = [0.485078935, 0.485078936]
+fundamental weight / empty weight = [54.153670688, 54.153670689]
+marked fundamental weight / empty weight = [57.485212664, 57.485212665]
+4*x^6 = 531441/3906250000
+hand lower bound on fundamental odds = 2460375/262144 > 9
+hand lower bound on conditional component probability > 9/10

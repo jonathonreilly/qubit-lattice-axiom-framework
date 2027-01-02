@@ -1,0 +1,7 @@
+Free 72%; load 1.87 1.67 1.60
+de155844a3c5237415e0aa76fff38ffc1bc0000429f397420279fa04872454df  BandArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.widthExponents' does not depend on any axioms
+'R2456.gaugePower' does not depend on any axioms
+'R2456.wavePower' does not depend on any axioms
+'R2456.seamWindows' does not depend on any axioms

@@ -1,0 +1,13 @@
+theta (3 parallel edges)             E=3 sectors=    6 left=    18 right=    18 injective=True into=True onto=True
+triangle + doubled edge              E=4 sectors=   24 left=    96 right=    96 injective=True into=True onto=True
+double edge + self-loop              E=3 sectors=    6 left=    18 right=    18 injective=True into=True onto=True
+dumbbell (two self-loops, bridge)    E=3 sectors=    5 left=    16 right=    16 injective=True into=True onto=True
+two bubbles in a chain               E=4 sectors=   24 left=    96 right=    96 injective=True into=True onto=True
+bubble chain with bridge             E=5 sectors=   76 left=   420 right=   420 injective=True into=True onto=True
+K4 minus an edge                     E=5 sectors=  108 left=   552 right=   552 injective=True into=True onto=True
+theta with a subdivided edge         E=4 sectors=   24 left=    96 right=    96 injective=True into=True onto=True
+four parallel edges                  E=4 sectors=   24 left=    96 right=    96 injective=True into=True onto=True
+K4                                   E=6 sectors=  648 left=  3960 right=  3960 injective=True into=True onto=True
+sunset with tadpole                  E=4 sectors=   24 left=    96 right=    96 injective=True into=True onto=True
+ALL AGREE
+exit=0

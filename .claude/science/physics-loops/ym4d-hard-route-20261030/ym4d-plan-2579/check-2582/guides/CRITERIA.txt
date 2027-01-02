@@ -1,0 +1,30 @@
+Criteria, written before any run of this checker. Guides are floating point. They can refute a claim or show a slip; they prove nothing.
+
+G1  Link moments behind (25), (27) (return L:420-482).
+    Closed form (Bessel) against direct quadrature: relative difference < 1e-8 for lambda in {0.5, 2, 10, 60}.
+    lambda^2 b_par -> 3/2 and lambda b_perp -> 1: error at lambda = 1e3 below 1 percent, decreasing along 1e2, 1e3.
+    (25) against a direct integral over S^3 with random staples: relative difference < 1e-6.
+    FAIL if any of these is missed.
+
+G2  Sign test (26) on the actual SU(2) Wilson law, periodic 6^4 lattice, weight exp(beta ReTr/2), heat bath.
+    beta in {8, 16, 32, 64}. Pair a = forward time plaquette, b = one forward spatial plaquette of a spatial link.
+    PASS if the fractions of links with beta^2 K_e >= 0.02 and with beta^2 K_e <= -0.02 both stay above 0.02 and
+    do not fall by more than a factor 2 between beta = 16 and beta = 64, and the median |error of (27)| falls with beta.
+    REFUTES (26) at this scope if one of the two fractions tends to zero.
+
+G3  Positive lower bound (16)-(24) on an exactly solvable gauge chain (one SU(2) link per slice, time plaquettes only).
+    G = sum c_n r_n^{i} chi_n, r_n = I_{n+1}(beta)/I_1(beta). Exact increments against (19) with 24|beta| and against (21), (24).
+    FAIL if any lower bound exceeds the exact increment (beyond quadrature error 1e-6).
+    Also report the captured fraction as beta grows. No pass or fail attached to that number.
+
+G4  Half-commutator identity (L:153-161) and the real-time form of the tail bound: a two-particle toy with explicit energies.
+    Ordered integral with an odd time weight against minus the reversed one after n -> -n. FAIL if they differ by > 1e-8 relative.
+
+G5  Ward example 5.2: at random Euclidean momenta C.p = 0, tr C = 0, C(p,k) = C(p,p-k), D.k = 0, tr D = 2(k.p)^2 + k^2 p^2.
+    On shell: traced D = m^4/2 and C spatial = 3 m^4 (k k^t - |k|^2/3). FAIL above 1e-10 relative.
+
+G6  Lattice gauge divergence identity (L:487-490) with the stated signs, on random gauge invariant loops. FAIL above 1e-10.
+
+G2b Added after G2 and before its run. (26) claims uniformity in the exterior. Box of side s = beta inside a larger periodic lattice, all other links
+    frozen at independent Haar values (a hostile exterior). beta = s = 12, lattice 14^4. Links whose base point is at distance >= 4 from the faces.
+    PASS if both fractions of G2 stay above 0.02 and within a factor 2 of the periodic values, and beta <1-p> in the core stays below 3.

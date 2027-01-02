@@ -1,0 +1,20 @@
+Free 80%; load 1.79 1.85 1.78
+b19320e47dabe9c454cb86f7f3d9fdc7b3282d9f1ddf68b1137efda4c8f313f9  UniformBandB.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+UniformBandB.lean:17:45: error: Tactic `decide` failed to reduce
+  @decide
+    (b * u < 2 / 3 ∧
+      b / 6 < 1 ∧
+        b ^ 2 / 20 < 1 ∧
+          (2 * a - 2 * d 8) / (1 + d 9) - 176 / 10000 > p ∧
+            (2 * a * w - 2 * d 8) / (1 + d 9) - 176 / 10000 > p * (9 / 10) ∧
+              w ^ 3 < (9 / 10) ^ 2 ∧ j < l ∧ l < 23 / 1000)
+    instDecidableAnd
+to `true` or `false`.
+
+Reduction got stuck at
+  match 0 - ((b * u).num + 1) with
+  | Int.ofNat m => isTrue ⋯
+  | Int.negSucc i => isFalse ⋯
+'R2456.UniformBandB.small' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'R2456.UniformBandB.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

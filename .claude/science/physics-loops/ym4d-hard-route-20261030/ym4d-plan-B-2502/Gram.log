@@ -1,0 +1,3 @@
+'GramCheck.polarize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GramCheck.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GramCheck.evenAverage' depends on axioms: [propext, Classical.choice, Quot.sound]

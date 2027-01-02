@@ -1,0 +1,8 @@
+Starting ThreeMatchings
+Free 67%; load 1.89 2.15 2.20
+9c32cd56da121da49903a441042f9fd0637abfca68db07320f0036a2fc8dd084  ThreeMatchings.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.ThreeMatchings.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ThreeMatchings.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ThreeMatchings.small' does not depend on any axioms
+Finished ThreeMatchings

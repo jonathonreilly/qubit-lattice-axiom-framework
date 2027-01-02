@@ -1,0 +1,7 @@
+S body in PLAN: True  S body in BRIEF-2567: True
+C body in PLAN: True  C body in BRIEF.txt: True  BRIEF.txt = BRIEF-2568: True
+process appendix identical in both briefs: True
+strip-1.log embedded verbatim in INPUT: True
+strip-2.log embedded verbatim in INPUT: True
+strip-3.log embedded verbatim in INPUT: True
+INPUT lines 530 last line starts RESULT: True

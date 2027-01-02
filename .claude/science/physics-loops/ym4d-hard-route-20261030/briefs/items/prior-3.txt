@@ -1,0 +1,12 @@
+Task (FINISH row 387, rule 0b): write three prior-work digests, library/prior/b-in.md, library/prior/cm-o3.md and library/prior/fc.md. This is a reading task; prove nothing. (An earlier run of the first two was lost before commit; redo them.)
+
+Targets: b-in = the base bound on the core (B-in) named in library/ca-claude.md (its Result, item 1, and every place it is used there, and in library/ca-f.md), which the account uses at CA-I 136724-136733 and 138438-138450; cm-o3 = item O3 of gates/cm-gate.md (the old-terms consumer CA-II 59540-59618: the family and domain identification needed for CM; FINISH row 378); fc = the frame-change lemma FC that library/stage-claude.md names as open (under a one-frame reading of CMP 122a), with the rest of H-STAGE it lists.
+
+For each target, search the whole folder (git grep for its symbols, equation numbers, the account labels and the Balaban paper and equation numbers it uses) and the complete account index sa-index/ca-full/index.tsv and leaves.tsv. Report, with path:line for each item:
+1. The exact target statement and every place it is stated (ours and theirs, with their status label).
+2. Every proved result in our folder or their account that implies the target, a special case, or one step of it (say which and what is still missing).
+3. Every earlier attempt and the exact step where it failed.
+4. Every consumer of the target and the weakest statement that consumer needs; say if a weaker statement than the target would serve all consumers.
+5. Any other lane or FINISH row on the same or an overlapping statement.
+6. One line: "covered", "partly covered: <what remains>" or "not covered".
+Be exhaustive in search but short in text (aim for under 150 lines per digest). Write the files one by one from the start.

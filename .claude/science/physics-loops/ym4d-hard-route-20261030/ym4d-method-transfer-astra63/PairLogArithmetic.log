@@ -1,0 +1,7 @@
+Free 73%; load 1.65 1.61 1.60
+197952e02052af45685b43550dcfe97c608710b0b1f7066c39e909b83249e0ab  PairLogArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.historySplit' does not depend on any axioms
+'R2456.groupStep' does not depend on any axioms
+'R2456.distances' does not depend on any axioms
+'R2456.gains' does not depend on any axioms

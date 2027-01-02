@@ -1,0 +1,3 @@
+sets rejected for a repeated seam (book-type), by j: [0, 0, 24, 600, 5112]
+chain classes per site, j = 1..5: [4, 36, 420, 4380, 41436]
+python3 -I -B chains_count.py 5  131.42s user 0.19s system 99% cpu 2:11.64 total

@@ -1,0 +1,28 @@
+structure G1
+  so,si,sj= 5/3 9 4  N(q2)= 0 + -8/15 q2 + 2/15 q4 + 0 q6 ;  N(-si)= 78/5   -si*n^T(so,si)= 54/5  ratio*4= 52/9
+  so,si,sj= 1/2 2/3 4  N(q2)= 0 + -16/9 q2 + 4/9 q4 + 0 q6 ;  N(-si)= 112/81   -si*n^T(so,si)= 16/81  ratio*4= 28
+  so,si,sj= 7/5 2/5 4  N(q2)= 0 + -40/63 q2 + 10/63 q4 + 0 q6 ;  N(-si)= 88/315   -si*n^T(so,si)= 8/315  ratio*4= 44
+structure G2
+  so,si,sj= 1 5/2 7/2  N(q2)= 0 + -1 q2 + 4/9 q4 + 0 q6 ;  N(-si)= 95/18   -si*n^T(so,si)= 10/3  ratio*4= 19/3
+  so,si,sj= 1 4 3  N(q2)= 0 + -8/9 q2 + 4/9 q4 + 0 q6 ;  N(-si)= 32/3   -si*n^T(so,si)= 8  ratio*4= 16/3
+  so,si,sj= 1/2 2 1  N(q2)= 0 + -2/3 q2 + 8/9 q4 + 0 q6 ;  N(-si)= 44/9   -si*n^T(so,si)= 4  ratio*4= 44/9
+structure G2t
+  so,si,sj= 3 9/2 3/2  N(q2)= 0 + -4/9 q2 + 2/27 q4 + 0 q6 ;  N(-si)= 7/2   -si*n^T(so,si)= 5/2  ratio*4= 28/5
+  so,si,sj= 7/3 1/3 7/2  N(q2)= 0 + -8/9 q2 + 2/21 q4 + 0 q6 ;  N(-si)= 58/189   -si*n^T(so,si)= 16/189  ratio*4= 29/2
+  so,si,sj= 1 2/3 1  N(q2)= 0 + -2/3 q2 + 2/9 q4 + 0 q6 ;  N(-si)= 44/81   -si*n^T(so,si)= 20/81  ratio*4= 44/5
+structure G3
+  so,si,sj= 1/5 6 5/3  N(q2)= 0 + -25/27 q2 + 5/9 q4 + 0 q6 ;  N(-si)= 230/9   -si*n^T(so,si)= 20  ratio*4= 46/9
+  so,si,sj= 5/4 3 2  N(q2)= 0 + -8/45 q2 + 4/45 q4 + 0 q6 ;  N(-si)= 4/3   -si*n^T(so,si)= 4/5  ratio*4= 20/3
+  so,si,sj= 3 5 3/2  N(q2)= 0 + -1/18 q2 + 1/27 q4 + 0 q6 ;  N(-si)= 65/54   -si*n^T(so,si)= 25/27  ratio*4= 26/5
+structure G4
+  so,si,sj= 1/5 7/3 7/5  N(q2)= 0 + 16/9 q2 + -10/9 q4 + 0 q6 ;  N(-si)= -826/81   -si*n^T(so,si)= -532/81  ratio*4= 118/19
+  so,si,sj= 1/4 1/2 4  N(q2)= 0 + 34/9 q2 + -8/9 q4 + 0 q6 ;  N(-si)= -19/9   -si*n^T(so,si)= -1/3  ratio*4= 76/3
+  so,si,sj= 1 6/5 6/5  N(q2)= 0 + 22/45 q2 + -2/9 q4 + 0 q6 ;  N(-si)= -68/75   -si*n^T(so,si)= -44/75  ratio*4= 68/11
+structure G5
+  so,si,sj= 5/4 2/5 2  N(q2)= 0 + 0 q2 + 0 q4 + 0 q6 ;  N(-si)= 0   -si*n^T(so,si)= 0  ratio*4= None
+  so,si,sj= 1/4 1 6/5  N(q2)= 0 + 0 q2 + 0 q4 + 0 q6 ;  N(-si)= 0   -si*n^T(so,si)= 0  ratio*4= None
+  so,si,sj= 3 2 9  N(q2)= 0 + 0 q2 + 0 q4 + 0 q6 ;  N(-si)= 0   -si*n^T(so,si)= 0  ratio*4= None
+structure G5t
+  so,si,sj= 5/3 5/2 1  N(q2)= 0 + 0 q2 + 0 q4 + 0 q6 ;  N(-si)= 0   -si*n^T(so,si)= 0  ratio*4= None
+  so,si,sj= 5/4 3 2/5  N(q2)= 0 + 0 q2 + 0 q4 + 0 q6 ;  N(-si)= 0   -si*n^T(so,si)= 0  ratio*4= None
+  so,si,sj= 9/4 1/2 2  N(q2)= 0 + 0 q2 + 0 q4 + 0 q6 ;  N(-si)= 0   -si*n^T(so,si)= 0  ratio*4= None

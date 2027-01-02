@@ -1,0 +1,60 @@
+'CheckV.su2_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.casimir_su2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.machin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.ratio_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.sq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.expand_about_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.tangent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.chord_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckV.lean:175:37: warning: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CheckV.lean:175:50: warning: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'CheckV.v6_to_v3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.cap_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.pressure_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.dmax' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckV.lean:226:37: warning: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CheckV.lean:226:50: warning: Variable name `hl` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hl
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'CheckV.v1_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckV.lean:233:33: warning: Variable name `hP` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hP
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'CheckV.v9_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.reverse_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.reverse_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.coefficient_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.v22_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.pay_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.consumer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.consumer_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.factor_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.two_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckV.wave_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 ~/.elan/bin/lean -j1 -M 4000   0.67s user 0.16s system 85% cpu 0.960 total
+exit=0

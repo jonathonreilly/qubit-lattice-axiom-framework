@@ -1,0 +1,8 @@
+N=1 S=1 distance 0.5: V^2 beta^2 Cov = +0.00000000 -0.00000000 / beta     (quartic -0.000000 cubic +0.000000 measure +0.000000, all x V^2)   V^2 c1/lo
+N=1 S=2 distance 0.5: V^2 beta^2 Cov = +0.00000000 +0.25781250 / beta     (quartic +4.898437 cubic -4.640625 measure +0.000000, all x V^2)   V^2 c1/lo
+N=1 S=3 distance 0.5: V^2 beta^2 Cov = +0.00000000 +24.49069475 / beta     (quartic +83.408859 cubic -58.918164 measure +0.000000, all x V^2)   V^2 c1
+N=1 S=4 distance 0.5: V^2 beta^2 Cov = +0.00000000 +215.40705375 / beta     (quartic +552.593023 cubic -337.185969 measure +0.000000, all x V^2)   V^2
+N=1 S=5 distance 0.5: V^2 beta^2 Cov = +0.00000000 +1008.27583184 / beta     (quartic +2299.878980 cubic -1291.603148 measure +0.000000, all x V^2)   
+N=1 S=6 distance 0.5: V^2 beta^2 Cov = +0.00000000 +3384.38436536 / beta     (quartic +7245.629647 cubic -3861.245282 measure +0.000000, all x V^2)   
+N=3 S=4 distance 1.5: V^2 beta^2 Cov = +0.00000000 +297.85620531 / beta     (quartic +177.953864 cubic +119.902342 measure -0.000000, all x V^2)   V^2
+N=3 S=5 distance 1.5: V^2 beta^2 Cov = +0.00000000 +1175.68385601 / beta     (quartic +685.946894 cubic +489.736962 measure +0.000000, all x V^2)   V^

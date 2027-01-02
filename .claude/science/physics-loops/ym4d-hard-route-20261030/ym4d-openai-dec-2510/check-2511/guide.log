@@ -1,0 +1,11 @@
+(a) Q8 square: gauge-averaged four-link density equals 1 + lam^4 chi(U) chi(V) for all U: True
+(a) Q8 mixture variance B = 1/50331648 (1/50331648 = 1/50331648): True
+(b) toy rows (40 random T, k = 2 or 3 edges): {'mono': True, 'ceiling': True, 'Hle': True, 'Ile': True, 'incr': True, 'var6': True, 'cq': True, 'Fempty': True}
+(c) seam identity (3) with 3 children on 50 random laws: True; two-child increment formula: True
+(d) compression inequality of INPUT:529-531 on 500 random PSD matrices: True
+(e) Russo-Margulis identity, exact, 20 random set functions on 4 links: True
+(f) R = [[5,2],[2,4]]/7, three own channels: (monotone, below 2 log Tr R) per step = [(True, True), (True, True), (True, True)]
+(g) discard lemma on 300 random bad sets: removed <= #bad/lambda and all offenders removed: True
+(h) V = 10: 2 log J = 5.1573 (V/2 = 5.0), -log A = 1.352e-02
+(h) V = 20: 2 log J = 10.0134 (V/2 = 10.0), -log A = 9.080e-05
+(h) V = 40: 2 log J = 20.0001 (V/2 = 20.0), -log A = 4.122e-09

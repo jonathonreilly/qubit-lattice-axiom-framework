@@ -1,0 +1,8 @@
+column S: 0 mismatching entries of 6284 keys
+column B0: 0 mismatching entries of 6284 keys
+column B1: 0 mismatching entries of 6284 keys
+column B2: 0 mismatching entries of 6284 keys
+column C2: 0 mismatching entries of 6284 keys
+column N2: 0 mismatching entries of 6284 keys
+length2: mine 23328 stencil 23328 equal: True
+RESULT: all six integer columns and length2 EQUAL

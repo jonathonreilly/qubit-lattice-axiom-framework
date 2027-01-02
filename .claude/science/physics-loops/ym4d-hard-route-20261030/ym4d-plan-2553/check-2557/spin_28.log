@@ -1,0 +1,3 @@
+TEST 28 ring N=10 any law: checks 12, failures 0, largest lhs/rhs 0.26361187636446615, control (constant 1/2) violated 3 times
+TEST 28 ring N=12 ring law: checks 12, failures 0, largest lhs/rhs 0.011169493398341786, control (constant 1/2) violated 0 times
+TEST 28 ring N=12 any law: checks 12, failures 0, largest lhs/rhs 0.1718782248121175, control (constant 1/2) violated 1 times

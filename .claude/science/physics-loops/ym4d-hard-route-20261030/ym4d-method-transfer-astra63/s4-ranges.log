@@ -1,0 +1,377 @@
+===== S4.assembly 1–151 / 151 =====
+1 \section{A fixed reference box and the lower mass bound}
+\label{sec:assembly}
+Fix $L$ and then $H$ large enough for all preceding estimates and
+for $\varepsilon_H\le1/9$ in Lemma~\ref{lem:alignment}. This choice
+precedes the selection of $K_0,M_0$ and is used for both mass bounds.
+All estimates needed to compare different cutoffs have now been
+established. We first make that comparison at the level of actual
+partition functions, then choose the reference box only once.
+Let $I_H$ be the terminal interval in Proposition~\ref{rg:admission}.
+For an admitted $r$-step trajectory ending at $h\in I_H$, write its
+initial coupling as $\beta_r(h)$. The exact integrations and the bulk
+scalar convention give
+\begin{equation}
+\label{eq:blocked-partition}
+Z_{\beta_r(h)}(ML^r,ML^r)
+=e^{v_r(h)M^2}\mathcal Z_{r,h}(M),\qquad
+\mathcal Z_{r,h}(M)=\int f_{r,h,M}(V)\,\dd\nu_M(V).
+20 \end{equation}
+Here $\nu_M$ is product probability measure on the coarse $M\times M$
+torus, $f_{r,h,M}$ is the complete positive density, and $v_r(h)$ is
+independent of $M$. Only this last independence matters; the scalar
+need not converge or be close for different depths.
+The notation $\beta_r(h)$ does not assert uniqueness: every estimate
+is uniform over all admitted trajectories with the specified endpoints.
+28 \begin{proposition}[Comparison of cutoffs]
+\label{prop:cutoff}
+There are constants $C_H,c_H,d_H>0$ and a finite depth threshold such
+that, for all admitted $N\ge K$, $h\in I_H$, and dyadic
+$M\ge M_{\min}(L,H)$ with $(2M)^2\le e^{c_HK}$,
+\begin{equation}
+\label{eq:cutoff-comparison}
+|D_N(h;M)-D_K(h;M)|\le C_He^{-d_HK},\qquad
+D_r(h;M)=\Delta_{\beta_r(h)}(ML^r).
+\end{equation}
+The constants do not depend on the ratio of the two bare couplings or
+on $N-K$.
+40 \end{proposition}
+\begin{proof}
+Theorem~\ref{rg:matching} gives a local discrepancy
+$\delta_K\le C_He^{-\gamma_HK}$ for the two terminal representations.
+Apply Theorem~\ref{thm:relative-comparison} with their common terminal
+coupling. There is one set $G$ such that, under each normalized law,
+\[
+\mu_i(G^c)\le C_HM^2e^{-a_HK},
+\]
+and on $G$ the logarithms of the complete densities differ by at most
+\[
+C_HM^2\delta_K e^{\zeta_HK},\qquad 0<\zeta_H<\gamma_H/2.
+\]
+This includes the regular exponent and the signed covering sum.
+Choose $c_H<\min(a_H,\gamma_H-\zeta_H)$, and decrease it if any
+admissible-volume restriction requires this. Both bounds then decrease
+exponentially with $K$ whenever $M^2\le e^{c_HK}$.
+Lemma~\ref{cmp:normalization}, which uses the exceptional probability
+60 under both laws, consequently gives
+\[
+|\log\mathcal Z_{N,h}(M)-\log\mathcal Z_{K,h}(M)|
+\le C_He^{-d_HK}
+\]
+for some $d_H>0$ and all sufficiently large $K$.
+The scalar in \eqref{eq:blocked-partition} cancels exactly:
+\[
+D_r(h;M)=4\log\mathcal Z_{r,h}(M)-\log\mathcal Z_{r,h}(2M),
+\]
+because $4M^2-(2M)^2=0$. Apply the normalization bound at $M$ and $2M$;
+the factor of five is absorbed in $C_H$.
+\end{proof}
+The size requirement is explicit in terms of the constants in the
+construction. For a prescribed coarse box and error $\varepsilon$, it
+suffices that
+\begin{equation}
+\label{eq:K-threshold}
+K\ge\max\left\{K_{\rm adm}(L,H),\frac{2\log(2M)}{c_H},
+80 \frac{\log(C_H/\varepsilon)}{d_H}\right\},
+\qquad N\ge K.
+\end{equation}
+Here $K_{\rm adm}$ includes both trajectory admission and the lower
+depth threshold in Proposition~\ref{prop:cutoff}.
+Calibration gives
+\begin{equation}
+\label{eq:beta-depth}
+\beta_r(h)=\frac{\log L}{\pi}r+\frac1{2\pi}\log r+O_{L,H}(1).
+\end{equation}
+Thus the shorter depth controls the required largeness of both bare
+inverse couplings. The proof gives finite thresholds through a specified
+order of inequalities; it does not supply a useful numerical value for
+them. The two trajectories must have the same terminal kinetic
+coupling. Mere largeness of two arbitrarily chosen bare couplings is
+not that matching condition.
+97 \begin{theorem}[Lower bound]
+\label{thm:lower}
+There are fixed $K_0,M_0$, independent of the final depth, such that
+100 \begin{equation}
+\label{eq:lower-depth}
+\gap(\beta_N(h))\ge\frac{\log2}{M_0L^N},
+\qquad N\ge K_0,\quad h\in I_H.
+\end{equation}
+In particular $\gap(\beta)\ge c\sqrt\beta e^{-\pi\beta}$ for every
+sufficiently large bare coupling, with $c>0$.
+\end{theorem}
+\begin{proof}
+Temporarily let the reference depth $K$ grow. Choose a dyadic $M_K$ with
+$\log M_K=K^{3/4}+O(1)$, and put $n_K=M_KL^K$.
+Since $\log M_K=o(K)$, Proposition~\ref{prop:cutoff} admits $M_K$ and
+$2M_K$ for all large $K$. By calibration and
+Theorem~\ref{thm:preliminary}, uniformly for $h\in I_H$,
+\[
+\log\frac{n_K}{\Xi(\beta_K(h))}
+=K^{3/4}-O_{L,H}(\sqrt{K\log K})\longrightarrow+\infty.
+\]
+The ratio grows faster than every polynomial in $K$, whereas the
+120 logarithm of the polynomial prefactor in the preliminary estimate is
+only $O_{L,H}(K)$. Hence
+\[
+\sup_{h\in I_H}D_K(h;M_K)\longrightarrow0.
+\]
+Choose one finite $K_0$ for which all admissibility requirements hold
+and
+\[
+\sup_{h\in I_H}D_{K_0}(h;M_{K_0})+C_He^{-d_HK_0}\le2^{-10}.
+\]
+Fix $M_0=M_{K_0}$. The cutoff comparison now gives
+$D_N(h;M_0)\le2^{-10}$ for every $N\ge K_0$.
+Proposition~\ref{prop:criterion}, and uniqueness of the periodic limit
+from Theorem~\ref{thm:preliminary}, prove \eqref{eq:lower-depth}.
+Neither the reference depth nor the coarse box subsequently changes.
+Finally, \eqref{eq:calibration} identifies $L^{-N}$ with
+$\sqrt\beta e^{-\pi\beta}$ up to fixed positive factors.
+Proposition~\ref{rg:admission} covers every sufficiently large bare
+coupling, so this proves the last assertion.
+140 \end{proof}
+Figure~\ref{fig:fixed-reference-box} summarizes the order of choices.
+\input{figures/fixed-reference-box}
+The exponent $3/4$ is only a convenient choice between $1/2$ and $1$.
+More generally an error $o(\beta)$ in the logarithm of the preliminary
+length can be absorbed in a subexponentially growing reference box.
+Calibration fixes the physical size of a coarse cell; comparison
+transfers a small partition-function test to a fixed number of those
+cells. Both facts are needed for the bound.
+===== S4.upper 1–142 / 142 =====
+1 \section{An upper bound from correlated block observables}
+\label{sec:upper}
+A lower bound for the full gap must exclude all low-energy sectors.
+For an upper bound one nonvanishing correlation at a controlled
+distance suffices. We obtain such a correlation from the terminal
+spins, then pull it back through the observation kernels to two bounded
+observables of the original spins. The only estimate from
+Section~\ref{cmp:section} needed here is the one-law rarity bound of
+Lemma~\ref{cmp:rarity}. Its proof uses (C1), (C3), and (C4), already
+verified for each retained density; it uses neither relative comparison
+of two densities nor matching of their terminal couplings.
+14 \subsection{Alignment and the microscopic observables}
+16 \begin{lemma}[Alignment of retained spins]
+\label{lem:alignment}
+For the actual retained densities of Theorem~\ref{thm:rg-closure},
+uniformly in the cutoff depth and the admitted terminal coupling,
+20 \begin{equation}
+\label{cmp:alignment}
+\mathbb E|V_X-V_{X+e}|^2\le\varepsilon_H,\qquad
+\varepsilon_H=(t_H/C_1)^2+4e^{-\sigma_H}
+\longrightarrow0\quad(H\to\infty).
+\end{equation}
+If $H$ is large enough that $\varepsilon_H\le1/9$, then
+\begin{equation}
+\label{cmp:block-correlation}
+\mathbb E[V_0^{(1)}V_{3e}^{(1)}]\ge\frac18.
+\end{equation}
+At depth $N$ this is the correlation of two centered original-spin
+observables of norm at most one, supported in their respective
+ancestral blocks of side $L^N$.
+\end{lemma}
+\begin{proof}
+Apply Lemma~\ref{cmp:rarity} to a single bond. Outside its flagged
+event the squared chord is at most $(t_H/C_1)^2$, and everywhere
+it is at most $4$. This proves \eqref{cmp:alignment}.
+40 Along three consecutive bonds, Cauchy--Schwarz gives
+\[
+\mathbb E|V_0-V_{3e}|^2
+\le3\sum_{j=0}^2
+\mathbb E|V_{je}-V_{(j+1)e}|^2
+\le9\varepsilon_H.
+\]
+The spins are unit vectors, so
+$\mathbb E[V_0\cdot V_{3e}]\ge1-9\varepsilon_H/2\ge1/2$.
+The exact joint law is $O(4)$-invariant. Therefore every component
+has mean zero and
+$\mathbb E[V_0^{(1)}V_{3e}^{(1)}]
+=\frac14\mathbb E[V_0\cdot V_{3e}]$, proving
+\eqref{cmp:block-correlation}.
+Condition on the original spins $\sigma$, and define
+\begin{equation}
+\label{eq:block-observable}
+F_X(\sigma)=\mathbb E[V_X^{(1)}\mid\sigma],\qquad
+\|F_X\|_\infty\le1.
+60 \end{equation}
+Each observation kernel reads only the spins in its block. Iterating
+this fact, all auxiliary observation variables and fallback tags that
+produce $V_X$ lie in its ancestral block. Distinct ancestral blocks
+use disjoint auxiliary variables, independent conditional on $\sigma$.
+Integrating these block trees shows that $F_X$ depends only on the
+original spins in its block and $\mathbb E F_X=0$. For disjoint blocks,
+\[
+\mathbb E[F_XF_Y]=\mathbb E[V_X^{(1)}V_Y^{(1)}].
+\]
+In particular, choosing $e=e_1$ in the time direction gives
+\begin{equation}
+\label{eq:block-correlation}
+\mathbb E[F_0F_{3e_1}]\ge1/8.
+\end{equation}
+\end{proof}
+The finite-torus conclusion passes to the periodic infinite-volume
+state at each fixed depth $N$. To justify this even for a measurable
+fallback rule, approximate the bounded local functions $F_X$ and
+80 their products by continuous functions in product-Haar $L^1$.
+The nearest-neighbor model has finite-support marginal densities
+bounded uniformly in the surrounding torus, with a bound depending
+only on that fixed support and its fixed bare coupling; this follows
+by bounding the finitely many incident interaction terms in its
+conditional density. The approximation is therefore uniform in the
+torus size. Local convergence then proves the claim. This passage
+uses no continuum construction.
+89 \subsection{Transfer across the actual support gap}
+The choice of $H$ at the start of Section~\ref{sec:assembly} already
+ensures $\varepsilon_H\le1/9$. It remains to compare the correlation
+\eqref{eq:block-correlation} with the distance between the two
+microscopic supports.
+We will use the following direct consequence of the full transfer gap.
+If real centered bounded observables $F,G$ are supported in time slabs
+$[-r,0]$ and $[d,d+s]$, respectively, then
+\begin{equation}
+100 \label{eq:actual-slab}
+|\Cov(F,G)|\le\norm F_\infty\norm G_\infty e^{-\gap d}.
+\end{equation}
+Indeed let $\theta$ reflect in the zero-time plane, and translate $G$
+by $-d$. Their half-space vectors satisfy
+$\Cov(F,G)=\langle[\theta F],T^d[\tau_{-d}G]\rangle$.
+Each vector has norm at most its sup norm, by the reflected
+expectation defining that norm. Both vectors are perpendicular to the
+vacuum. Applying the definition of $\gap$ proves
+\eqref{eq:actual-slab}. Bounded measurable observables follow by local
+$L^2$ approximation and Cauchy--Schwarz. This argument uses the actual
+infinite-volume Hilbert space and makes no claim that finite-cylinder
+eigenvalues converge individually.
+114 \begin{proposition}[Upper bound]
+\label{prop:upper}
+For all the admitted trajectories used above,
+\begin{equation}
+\label{eq:upper-depth}
+\gap(\beta_N(h))\le(\log8)L^{-N}.
+120 \end{equation}
+\end{proposition}
+\begin{proof}
+The observables in \eqref{eq:block-observable} are centered and bounded
+by one. Their ancestral blocks, indexed by $0$ and $3e_1$, are
+separated by at least $L^N$ time steps, as shown in
+Figure~\ref{fig:block-supports}. Apply \eqref{eq:actual-slab} to
+\eqref{eq:block-correlation} to get
+$1/8\le e^{-\gap(\beta_N(h))L^N}$, which proves the result.
+\end{proof}
+\input{figures/block-supports}
+\begin{proof}[Completion of Theorem~\ref{thm:main}]
+Theorem~\ref{thm:preliminary} gives existence and uniqueness of the
+periodic local limit. Proposition~\ref{rg:admission} supplies all
+required trajectories and covers every sufficiently large bare
+coupling. Theorem~\ref{thm:lower} and Proposition~\ref{prop:upper}
+give the two bounds in depth units. Proposition~\ref{prop:calibration}
+140 converts them to \eqref{eq:target}. Every choice of constants was made
+before the final depth $N$.
+\end{proof}
+===== S4.physical 1–114 / 114 =====
+1 \section{Physical units and the role of a continuum limit}
+\label{sec:physical}
+Choose a physical reference length $\ell_{\mathrm{ref}}>0$ and terminal
+coupling $h=H$. A microscopic time separation of $n$ steps then equals
+$a_Nn$, with $a_N=\ell_{\mathrm{ref}}L^{-N}$. Since
+$e^{-\gap n}=e^{-(\gap/a_N)(a_Nn)}$, the mass in these units is
+$m_{{\rm phys},N}=\gap(\beta_N(H))/a_N$. The proved bounds are
+\begin{equation}
+\label{eq:physical-bounds}
+\boxed{\displaystyle
+\frac{\log2}{M_0\ell_{\mathrm{ref}}}
+\le m_{{\rm phys},N}\le\frac{\log8}{\ell_{\mathrm{ref}}},
+\qquad N\ge K_0.}
+\end{equation}
+These are uniform bounds for cutoff theories. They require neither
+convergence of their measures nor convergence of the numerical sequence
+of masses. Equally, if one prescribes
+$a(\beta)\Lambda=A\sqrt\beta e^{-\pi\beta}(1+o(1))$ with positive
+20 fixed $A,\Lambda$, Theorem~\ref{thm:main} bounds the physical mass above
+and below by positive multiples of $\Lambda$.
+The half-logarithm in \eqref{eq:calibration} matters. Write
+$\xi_{\rm lat}=\gap^{-1}$ for the inverse full gap. Knowing only
+$\log\xi_{\rm lat}/\beta\to\pi$ would also allow
+$\xi_{\rm lat}=\beta^{-1/2}e^{\pi\beta+\sqrt\beta}$, whose inverse
+vanishes in these physical units. Our proof bounds the entire
+multiplicative error.
+30 \subsection{What would pass to an existing continuum theory}
+We state separately the precise spectral implication if an appropriate
+continuum limit is available. This is not used to prove
+\eqref{eq:physical-bounds}.
+36 \begin{proposition}
+\label{prop:continuum}
+Let $a_j\downarrow0$ and let $T_j$ be positive lattice transfer
+contractions with normalized vacua $\Omega_j$ and full gaps $m_j$ satisfying
+40 $\liminf_jm_j/a_j\ge m_*>0$. Suppose a limiting theory has Hilbert
+space $\HH$, normalized vacuum $\Omega$, and a strongly continuous semigroup
+$e^{-t\mathsf H}$ with $\mathsf H\ge0$ self-adjoint and
+$\mathsf H\Omega=0$. Suppose a set of centered vectors $u$ dense in
+$\Omega^\perp$ has
+centered lattice approximants $u_j\perp\Omega_j$ and nonnegative
+integers $n_j(t)$ such that
+\[
+\norm{u_j}^2\to\norm u^2,\qquad
+\langle u_j,T_j^{n_j(t)}u_j\rangle
+\to\langle u,e^{-t\mathsf H}u\rangle,
+\qquad a_jn_j(t)\to t
+\]
+for every $t\ge0$. Then
+\[
+\spec(\mathsf H)\subset\{0\}\cup[m_*,\infty),\qquad
+\ker\mathsf H=\C\Omega.
+\]
+\end{proposition}
+60 \begin{proof}
+For every $t>0$, the lattice gap gives
+\[
+\langle u_j,T_j^{n_j(t)}u_j\rangle
+\le e^{-(m_j/a_j)a_jn_j(t)}\norm{u_j}^2.
+\]
+Pass to the limit and extend by density. For every $u\perp\Omega$,
+$\langle u,e^{-t\mathsf H}u\rangle\le e^{-m_*t}\norm u^2$.
+Positivity of its spectral measure excludes spectral weight below
+$m_*$, including at zero, on that subspace.
+\end{proof}
+The norm convergence can instead be imposed after positive-time
+regularization. More precisely, for each $u$ in a dense subset of
+$\Omega^\perp$, suppose there are centered lattice vectors $v_j$ and
+some $s>0$. Define their autocorrelations by
+\[
+C_j(t)=\langle v_j,T_j^{\lfloor t/a_j\rfloor}v_j\rangle
+\qquad(t\ge0),
+\]
+80 and assume that
+\[
+C_j(s+r)\longrightarrow\langle u,e^{-r\mathsf H}u\rangle
+\quad(r\ge0).
+\]
+The case $r=0$ gives $C_j(s)\to\|u\|^2$. For $t>s$, positivity of
+the lattice spectral measure gives
+$C_j(t)\le e^{-(m_j/a_j)(t-s+o(1))}C_j(s)$.
+Apply this with $t=s+r$ and pass to the limit to obtain the same
+quadratic-form bound as in the proposition. Thus no bound on
+$\|v_j\|$, or on an unnormalized field renormalization constant,
+is needed. Euclidean covariance is a separate condition if the energy
+gap is to be interpreted as a relativistic mass gap.
+An upper bound needs a surviving observable. Low-energy cutoff states
+can disappear from a chosen limiting Hilbert space: the positive energy
+measures $j^{-1}\delta_1+(1-j^{-1})\delta_R$, $R>1$, have spectral
+bottom one but converge to $\delta_R$. A sufficient observable-survival condition is the following: in the
+same limiting theory there are centered vectors $f,g$, with
+$\|f\|,\|g\|\le1$, and a time separation $d\ge\ell_{\mathrm{ref}}$,
+100 such that the separated cutoff block cross correlations converge to
+$\langle f,e^{-d\mathsf H}g\rangle\ge1/8$. Then, writing
+$m_{\mathrm{cont}}$ for the spectral bottom on $\Omega^\perp$,
+\[
+1/8\le |\langle f,e^{-d\mathsf H}g\rangle|
+\le e^{-dm_{\mathrm{cont}}}
+\le e^{-\ell_{\mathrm{ref}}m_{\mathrm{cont}}},
+\]
+so $m_{\mathrm{cont}}\le(\log8)/\ell_{\mathrm{ref}}$.
+The mixed-correlation convergence and norm bounds are additional
+hypotheses; separate convergence of observables without these properties
+would not suffice. These convergence requirements identify the
+additional input for a statement about a continuum spectrum. The
+finite and positive mass bounds in physical units have already been
+proved without that input.

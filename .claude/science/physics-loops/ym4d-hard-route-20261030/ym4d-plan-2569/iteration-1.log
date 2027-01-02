@@ -1,0 +1,34 @@
+Iteration.lean:12:0: warning: automatically included section variable(s) unused in theorem `Iteration.boost`:
+  [LE R]
+  [LT R]
+  [IsLinearOrder R]
+  [LawfulOrderLT R]
+  [OrderedRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LE R] [LT R] [IsLinearOrder R] [LawfulOrderLT R] [OrderedRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Iteration.boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Iteration.lean:26:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  v * q
+in the target expression
+  v ^ 2 - a ^ 2 * q ^ 2 = t ^ 2 + u ^ 2 - a ^ 2
+
+R : Type
+inst✝⁵ : CommRing R
+inst✝⁴ : LE R
+inst✝³ : LT R
+inst✝² : IsLinearOrder R
+inst✝¹ : LawfulOrderLT R
+inst✝ : OrderedRing R
+t u a v q : R
+re : v ^ 2 - a ^ 2 * q ^ 2 = t ^ 2 + u ^ 2 - a ^ 2
+im : v * q = t
+h :
+  (1 - q ^ 2) * (t ^ 2 + u ^ 2 + a ^ 2 * q ^ 2) - u ^ 2 =
+    (t - t) * (t + t) + q ^ 2 * (t ^ 2 + u ^ 2 - a ^ 2 - (t ^ 2 + u ^ 2 - a ^ 2))
+⊢ (1 - q ^ 2) * (t ^ 2 + u ^ 2 + a ^ 2 * q ^ 2) = u ^ 2
+'Iteration.radius' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Iteration.contour_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iteration.one_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iteration.kill' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,17 @@
+  C3a m>=k           cases      2 worst 0.00297439  at it0 n=(2,2,1) t=(0.118,0.118,0.118) eps=0.01 k=1 m=1 i=2 d=2.97e-06
+  C3b                cases      5 worst 1  at it0 n=(2,2,1) t=(0.118,0.118,0.118) eps=0.01 k=1 m=1 p=0 d=0.01
+  C3c                cases      1 worst -1.47789e-10  at it0 n=(2,2,1) t=(0.118,0.118,0.118) eps=0.01 k=1 m=1 p=2 d=4.85e-14
+  C4 o<=.01Q         cases      5 worst 4.57413e-12  at it0 n=(2,2,1) t=(0.118,0.118,0.118) eps=0.01 k=1 m=1 p=3 o=1.14e-14 bound=0.0025
+  Cd o<=1.2e-4Q      cases      2 worst 1.11698e-24  at it0 n=(2,2,1) t=(0.118,0.118,0.118) eps=0.01 k=1 m=2 p=2 o=8.38e-30 bound=0.000625
+  Ce                 cases      1 worst 2.55352e-12  at it0 n=(2,2,1) t=(0.118,0.118,0.118) eps=0.01 k=1 o=2.3e-14
+  6b twist           cases      1 worst 7.7183e-13  at it0 n=(2,2,1) t=(0.118,0.118,0.118) eps=0.01 k=1
+  6b loop finite     cases      4 worst 0.0429571  at it0 n=(2,2,1) t=(0.118,0.118,0.118) eps=0.01 k=1 T=1 R=1 W=0.118
+  C5a                cases      2 worst 0.707089  at it0 n=(2,2,1) t=(0.118,0.118,0.118) eps=0.01 k=1 T=2 R=2 W=0.000195
+  C5b W<=c^(T/n0)    cases      6 worst 0.999995  at it0 n=(2,2,1) t=(0.118,0.118,0.118) eps=0.01 k=1 T=2 R=2 W=0.000195
+  6b loop ~infinite  cases      4 worst 0.128871  at it0 n=(2,2,1) t=(0.118,0.118,0.118) eps=0.01 torus(4,4,32) T=1 R=1 W=0.118
+  6c polyakov        cases      2 worst 0.000137913  at it0 n=(2,2,1) t=(0.118,0.118,0.118) eps=0.01 L=4 N1=4 R=1 c=0.000195
+  Cf                 cases      1 worst 2.48451e-12  at it0 n=(2,2,1) t=(0.118,0.118,0.118) eps=0.01 L=4 k=1 m=1 o=2.3e-14
+  x^L                cases      2 worst 0.000339931  at it0 n=(2,2,1) t=(0.118,0.118,0.118) eps=0.01 L=4 k=1 m=1 i=2 d=2.97e-06
+  d1(L,m;p)          cases      1 worst -1.68315e-11  at it0 n=(2,2,1) t=(0.118,0.118,0.118) eps=0.01 L=4 k=1 m=1 p=2 d=4.85e-14
+  (Cc)               cases     25 worst 0.999717  at it0 n=(2,2,1) t=(0.118,0.118,0.118) eps=0.01 N=(2,4,2) i=0 j=1 Nj'=9
+./z2test2 1 0 1 16 4  77.87s user 0.10s system 99% cpu 1:18.00 total

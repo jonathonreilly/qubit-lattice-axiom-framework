@@ -1,0 +1,10 @@
+'Estimates.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Estimates.root_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Estimates.example_parameters' does not depend on any axioms
+'Estimates.window' does not depend on any axioms
+'Estimates.comparison' does not depend on any axioms
+'Estimates.face_multiplicity' does not depend on any axioms
+'Estimates.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Estimates.box_powers' depends on axioms: [propext]
+'Estimates.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Estimates.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]

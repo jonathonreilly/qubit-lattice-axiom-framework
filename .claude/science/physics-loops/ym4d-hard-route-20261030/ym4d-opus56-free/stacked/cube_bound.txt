@@ -1,0 +1,9 @@
+zmin 6.169 S0 2.1671 S1 4.4148 U 0.7231 Ein 3.9960 | q <= 9.74 h <= 8.75 Y <= 839 e^{-2D} <= 8.58e+07 | N <= 7.20e+10 M <= 1.83e+11
+n = 24: |K - Q_n| <= 1.1e-01
+n = 28: |K - Q_n| <= 4.1e-04
+n = 32: |K - Q_n| <= 1.6e-06
+n = 16: Q_n = -0.632860116897   max |F| at the nodes 5.155   (6 s)
+n = 24: Q_n = -0.632860116897   max |F| at the nodes 5.211   (27 s)
+n = 32: Q_n = -0.632860116897   max |F| at the nodes 5.230   (83 s)
+truncation of the sums over n: max change of D, q, h: 1.4e-14 1.6e-13 3.2e-14
+python3 cube_bound.py 16 24 32  113.54s user 0.98s system 98% cpu 1:56.36 total

@@ -1,0 +1,4 @@
+R2274neg.lean:1:42: error: Tactic `decide` proved that the proposition
+  2 ^ 26 ≤ 2 ^ 24 + 1
+is false
+exit=1

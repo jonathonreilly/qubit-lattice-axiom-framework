@@ -1,0 +1,19 @@
+trivial pin, instanton inside: m=8 b=2 rho=2.00: S_D before 19.80012, after cooling 19.80012 (2 pi^2 = 19.739), sweeps 0, max plaquette action 0.0838
+Mtilde on C: m=8 b=2 f=0.00000 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.492752  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 2401 inner vertices, lowest -0.480547, |BY| = 1.50e-11
+trivial pin, instanton inside: m=8 b=2 rho=2.50: S_D before 21.48634, after cooling 21.48634 (2 pi^2 = 19.739), sweeps 0, max plaquette action 0.0395
+Mtilde on C: m=8 b=2 f=0.00000 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.459749  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 2401 inner vertices, lowest -0.447502, |BY| = 1.65e-11
+trivial pin, instanton inside: m=8 b=2 rho=2.50: S_D before 21.48634, after cooling 19.31385 (2 pi^2 = 19.739), sweeps 5, max plaquette action 0.1009
+Mtilde on C: m=8 b=2 f=0.00000 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.505072  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 2401 inner vertices, lowest -0.496932, |BY| = 1.14e-11
+trivial pin, instanton inside: m=8 b=2 rho=3.00: S_D before 23.80450, after cooling 23.80450 (2 pi^2 = 19.739), sweeps 0, max plaquette action 0.0206
+Mtilde on C: m=8 b=2 f=0.00000 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.431097  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 2401 inner vertices, lowest -0.420634, |BY| = 8.17e-12
+trivial pin, instanton inside: m=8 b=2 rho=3.00: S_D before 23.80450, after cooling 20.07867 (2 pi^2 = 19.739), sweeps 5, max plaquette action 0.0464
+Mtilde on C: m=8 b=2 f=0.00000 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.485741  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 2401 inner vertices, lowest -0.473447, |BY| = 2.60e-11
+trivial pin, instanton inside: m=8 b=2 rho=3.00: S_D before 23.80450, after cooling 1.41929 (2 pi^2 = 19.739), sweeps 20, max plaquette action 0.0019
+Mtilde on C: m=8 b=2 f=0.00000 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.004352  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 2401 inner vertices, lowest -0.004293, |BY| = 1.49e-10
+bash sing.sh  89.76s user 0.27s system 99% cpu 1:30.27 total

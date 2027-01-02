@@ -1,0 +1,7 @@
+'Pin.open_cover' depends on axioms: [propext, Quot.sound]
+'Pin.gap_belongs_to_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pin.add_hidden_partition_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pin.pin_resistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pin.odd_middle_pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pin.cross_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pin.off_axis_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

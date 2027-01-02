@@ -1,0 +1,19 @@
+TEST A: section 7.5 recipe. Expect the framed link rotation to be recovered from commutator readings only,
+        and to be unchanged when any link or square lift changes sign.
+  300 Haar trials: max |recovered - true framed rotation| = 2.74e-09 ; max change under sign flips = 0.00e+00
+TEST B: section 8.1. Expect: average over the two orders in each product of q_beta(A C^s, B D^t) = q(a+s c, b+t d) + O(1/beta);
+        and the polarization (32) recovers (a x b).(c x d) to O(1/beta).
+   beta=100 : max |obs - q| = 5.901e+01 (times beta: 5901.46) ; max polarization error = 1.633e+00 (times beta: 163.29)
+   beta=1000 : max |obs - q| = 5.009e+00 (times beta: 5008.92) ; max polarization error = 2.507e-01 (times beta: 250.75)
+   beta=10000 : max |obs - q| = 1.964e-01 (times beta: 1963.64) ; max polarization error = 2.258e-02 (times beta: 225.78)
+   beta=100000 : max |obs - q| = 1.797e-02 (times beta: 1796.79) ; max polarization error = 1.387e-03 (times beta: 138.70)
+TEST C: chain behind (23) on finite toy transfers (n states, strips of radius w on a circle of b steps).
+        Expect: A(p_S) <= exp(-D(b)); |A(p_S) - exp(-D(b))| <= 2 sqrt(2 ||f - f'||_1);
+        ||f - f'||_1 <= 2 sqrt(M(b-4w) - M(b)) sqrt(M(b-4w)) / M(b); squared L2 difference of a gap factor = M(b-4w) - M(b).
+   n=2 w=1 b= 8 : A(p_S)=0.999282  exp(-D)=0.999999  ||f-f'||_1=3.08e-02  L2^2=7.181976e-04  M(b-4w)-M(b)=7.181976e-04  all three bounds hold: True
+   n=2 w=1 b=12 : A(p_S)=1.000000  exp(-D)=1.000000  ||f-f'||_1=5.84e-12  L2^2=2.977799e-23  M(b-4w)-M(b)=0.000000e+00  all three bounds hold: False
+   n=2 w=1 b=20 : A(p_S)=1.000000  exp(-D)=1.000000  ||f-f'||_1=5.45e-09  L2^2=6.430661e-17  M(b-4w)-M(b)=5.551115e-16  all three bounds hold: True
+   n=3 w=1 b= 8 : A(p_S)=0.999965  exp(-D)=1.000000  ||f-f'||_1=5.95e-03  L2^2=3.562998e-05  M(b-4w)-M(b)=3.562998e-05  all three bounds hold: True
+   n=3 w=1 b=16 : A(p_S)=1.000000  exp(-D)=1.000000  ||f-f'||_1=4.09e-07  L2^2=1.475733e-13  M(b-4w)-M(b)=1.474376e-13  all three bounds hold: True
+   n=2 w=2 b=12 : A(p_S)=0.999919  exp(-D)=1.000000  ||f-f'||_1=1.01e-02  L2^2=8.064199e-05  M(b-4w)-M(b)=8.064199e-05  all three bounds hold: True
+   n=2 w=2 b=24 : A(p_S)=1.000000  exp(-D)=1.000000  ||f-f'||_1=2.25e-16  L2^2=2.499544e-32  M(b-4w)-M(b)=0.000000e+00  all three bounds hold: True

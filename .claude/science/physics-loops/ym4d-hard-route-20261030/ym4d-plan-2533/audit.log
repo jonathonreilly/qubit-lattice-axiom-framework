@@ -1,0 +1,14 @@
+GOAL pin 4a527a761560b4b5e5fa822d74d0c0dd1a409834c079bdf6c975b5ad81357f11
+body matched 0 1772
+body matched J 2837
+body matched H 2978
+body matched M 3168
+body matched C 1857
+body matched P 1446
+sources and log matched Angles 14
+sources and log matched Free 6
+Traceback (most recent call last):
+  File "(SSD)/Mac Storage/Work/Codex/ym4d/astra-plan-2533/ym4d-plan-2533/audit.py", line 39, in <module>
+    assert s.startswith('> **Expert prompt') and s.splitlines()[-1].startswith('RESULT:')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

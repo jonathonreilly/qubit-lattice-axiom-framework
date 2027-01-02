@@ -1,0 +1,20 @@
+71% free
+Radial.lean:4:64: error: Tactic `decide` failed to reduce
+  @decide (4 / 9 - 29 / 54 + 1 / 12 + 1 / 48 > 0) (Rat.instDecidableLt 0 (4 / 9 - 29 / 54 + 1 / 12 + 1 / 48))
+to `true` or `false`.
+
+After unfolding the instances `decEq`, `instDecidableEqBool`, `instDecidableEqNat`, `Bool.decEq`, `isFalse`, `isTrue`, `Int.decEq`, `Int.decLt`, `Int.decNonneg`, `Int.instDecidableEq`, `Nat.decEq`, and `Rat.instDecidableLt`, reduction got stuck at
+  match (4 / 9 - 29 / 54 + 1 / 12 + 1 / 48).num - (0 + 1) with
+  | Int.ofNat m => isTrue ⋯
+  | Int.negSucc i => isFalse ⋯
+'radialLow' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Radial.lean:8:66: error: Tactic `decide` failed to reduce
+  @decide (49 / 48 * (3 / 2) * (25 / 4) > 64 / 63 * (22 / 3 + 25 / 18))
+    ((64 / 63 * (22 / 3 + 25 / 18)).instDecidableLt (49 / 48 * (3 / 2) * (25 / 4)))
+to `true` or `false`.
+
+After unfolding the instances `instDecidableEqBool`, `Bool.decEq`, `Int.decLt`, `Int.decNonneg`, and `Rat.instDecidableLt`, reduction got stuck at
+  match 0 - ((64 / 63 * (22 / 3 + 25 / 18)).num + 1) with
+  | Int.ofNat m => isTrue ⋯
+  | Int.negSucc i => isFalse ⋯
+'radialHigh' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

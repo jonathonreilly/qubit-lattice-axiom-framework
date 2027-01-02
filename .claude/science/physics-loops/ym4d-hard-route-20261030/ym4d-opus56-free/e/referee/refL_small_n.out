@@ -1,0 +1,11 @@
+n=3: cap lost
+n=4: z at b=96: 5.82387048 (need >= 6.815: False), smallest z on the way 5.823870, cap at (a,b)=(55,96): 3.5558e-02
+n=5: z at b=96: 6.49673998 (need >= 6.815: False), smallest z on the way 6.496740, cap at (a,b)=(55,96): 2.4183e-02
+n=6: z at b=96: 6.78228081 (need >= 6.815: False), smallest z on the way 6.782281, cap at (a,b)=(55,96): 2.0534e-02
+n=7: z at b=96: 6.83872714 (need >= 6.815: True), smallest z on the way 6.812307, cap at (a,b)=(55,96): 1.9880e-02
+n=8: z at b=96: 6.85114429 (need >= 6.815: True), smallest z on the way 6.813804, cap at (a,b)=(55,96): 1.9739e-02
+n=9: z at b=96: 6.85985450 (need >= 6.815: True), smallest z on the way 6.814630, cap at (a,b)=(55,96): 1.9641e-02
+n=10: z at b=96: 6.87564722 (need >= 6.815: True), smallest z on the way 6.816130, cap at (a,b)=(55,96): 1.9464e-02
+n=11: z at b=96: 6.87530882 (need >= 6.815: True), smallest z on the way 6.816444, cap at (a,b)=(55,96): 1.9468e-02
+n=12: z at b=96: 6.87147461 (need >= 6.815: True), smallest z on the way 6.816444, cap at (a,b)=(55,96): 1.9511e-02
+n=13: z at b=96: 6.87006731 (need >= 6.815: True), smallest z on the way 6.816444, cap at (a,b)=(55,96): 1.9527e-02

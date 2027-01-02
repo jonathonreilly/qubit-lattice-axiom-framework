@@ -1,0 +1,30 @@
+face 32x32x16x16 bM=1.0900 bT=32 cold block 1 (1500 sweeps, nor 3) eM=0.52581 sd=0.01892 eT=0.95443  [55 s]
+face 32x32x16x16 bM=1.0900 bT=32 cold block 2 (1500 sweeps, nor 3) eM=0.51983 sd=0.00095 eT=0.95435  [114 s]
+s32c.bin chi 120.90  F 21.20  xi_2nd 11.06
+face 32x32x16x16 bM=1.0900 bT=32 s32c.bin block 1 (200 sweeps, nor 3) eM=0.52092 sd=0.00092 eT=0.95437  [8 s]
+s32c.bin chi 118.95  F 21.33  xi_2nd 10.91
+face 32x32x16x16 bM=1.0900 bT=32 s32c.bin block 1 (200 sweeps, nor 3) eM=0.52111 sd=0.00091 eT=0.95437  [8 s]
+s32c.bin chi 119.58  F 21.27  xi_2nd 10.97
+face 32x32x16x16 bM=1.0900 bT=32 s32c.bin block 1 (200 sweeps, nor 3) eM=0.52099 sd=0.00082 eT=0.95437  [8 s]
+s32c.bin chi 118.25  F 21.43  xi_2nd 10.84
+face 32x32x16x16 bM=1.0900 bT=32 s32c.bin block 1 (200 sweeps, nor 3) eM=0.52033 sd=0.00055 eT=0.95435  [8 s]
+s32c.bin chi 117.78  F 21.18  xi_2nd 10.89
+face 32x32x16x16 bM=1.0900 bT=32 s32c.bin block 1 (200 sweeps, nor 3) eM=0.52033 sd=0.00091 eT=0.95437  [8 s]
+s32c.bin chi 115.62  F 22.51  xi_2nd 10.37
+face 32x32x16x16 bM=1.0900 bT=32 s32c.bin block 1 (200 sweeps, nor 3) eM=0.52164 sd=0.00071 eT=0.95436  [9 s]
+s32c.bin chi 120.18  F 20.90  xi_2nd 11.12
+face 32x32x16x16 bM=1.0900 bT=32 hot block 1 (1500 sweeps, nor 3) eM=0.46468 sd=0.02980 eT=0.95383  [65 s]
+face 32x32x16x16 bM=1.0900 bT=32 hot block 2 (1500 sweeps, nor 3) eM=0.47766 sd=0.00186 eT=0.95416  [125 s]
+s32h.bin chi 35.20  F 19.91  xi_2nd 4.47
+face 32x32x16x16 bM=1.0900 bT=32 s32h.bin block 1 (200 sweeps, nor 3) eM=0.48043 sd=0.00121 eT=0.95417  [7 s]
+s32h.bin chi 37.35  F 20.99  xi_2nd 4.50
+face 32x32x16x16 bM=1.0900 bT=32 s32h.bin block 1 (200 sweeps, nor 3) eM=0.48077 sd=0.00134 eT=0.95418  [8 s]
+s32h.bin chi 36.39  F 20.46  xi_2nd 4.50
+face 32x32x16x16 bM=1.0900 bT=32 s32h.bin block 1 (200 sweeps, nor 3) eM=0.47854 sd=0.00149 eT=0.95414  [9 s]
+s32h.bin chi 35.79  F 19.81  xi_2nd 4.58
+face 32x32x16x16 bM=1.0900 bT=32 s32h.bin block 1 (200 sweeps, nor 3) eM=0.47735 sd=0.00077 eT=0.95415  [8 s]
+s32h.bin chi 35.20  F 19.30  xi_2nd 4.63
+face 32x32x16x16 bM=1.0900 bT=32 s32h.bin block 1 (200 sweeps, nor 3) eM=0.47759 sd=0.00129 eT=0.95415  [7 s]
+s32h.bin chi 37.04  F 20.19  xi_2nd 4.66
+face 32x32x16x16 bM=1.0900 bT=32 s32h.bin block 1 (200 sweeps, nor 3) eM=0.48014 sd=0.00094 eT=0.95416  [8 s]
+s32h.bin chi 39.63  F 19.24  xi_2nd 5.25

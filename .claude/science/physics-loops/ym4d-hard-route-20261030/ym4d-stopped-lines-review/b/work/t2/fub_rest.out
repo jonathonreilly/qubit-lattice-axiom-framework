@@ -1,0 +1,3 @@
+D=4 P=6 T=6 torus beta=2.500  logR fwd -1.36569 +- 0.08513  bwd -1.18081 +- 0.08610  R=0.279920  deficit=0.720080
+D=4 P=6 T=6 slab  beta=2.500  logR fwd -2.58341 +- 0.07294  bwd -2.55367 +- 0.07540  R=0.076647  deficit=0.923353
+done

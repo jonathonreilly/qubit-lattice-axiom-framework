@@ -1,0 +1,7 @@
+Free 72%; load 1.37 1.77 1.69
+65e4eff11448315c3f5e4db7f240780bfca093b123d698d2848d7a0bb4aded54  PhaseGridArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.pairClearances' does not depend on any axioms
+'R2456.spherePhaseBounds' does not depend on any axioms
+'R2456.oddHeightOffset' does not depend on any axioms
+'R2456.twoNumerators' depends on axioms: [propext]

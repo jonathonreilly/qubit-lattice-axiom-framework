@@ -1,0 +1,8 @@
+'R2320.deckOrder' does not depend on any axioms
+'R2320.siteScale' depends on axioms: [propext]
+'R2320.torusSurplus' does not depend on any axioms
+'R2320.axisPairs' does not depend on any axioms
+'R2320.localCounts' does not depend on any axioms
+'R2320.curlCountingBound' does not depend on any axioms
+'R2320.pathLengthAllowance' does not depend on any axioms
+'R2320.su2NormalCountExample' does not depend on any axioms

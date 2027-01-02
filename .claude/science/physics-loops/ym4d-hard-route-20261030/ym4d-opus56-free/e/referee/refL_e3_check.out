@@ -1,0 +1,5 @@
+T=5: 25 pairs, last cap 2.6427e-06, tail test 2.003382 (>2: True), least rate on the route 0.3211/T
+T=7: 32 pairs, last cap 1.4673e-05, tail test 2.002938 (>2: True), least rate on the route 0.3541/T
+T=10: 39 pairs, last cap 1.3980e-04, tail test 2.000624 (>2: True), least rate on the route 0.3859/T
+T=11: 27 pairs, last cap 1.8926e-04, tail test 2.000258 (>2: True), least rate on the route 0.3996/T
+T=13: 27 pairs, last cap 5.4945e-04, tail test 2.000526 (>2: True), least rate on the route 0.4188/T

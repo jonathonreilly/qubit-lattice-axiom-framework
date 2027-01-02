@@ -1,0 +1,16 @@
+T12 Z=1e+02 <A'(g)>/norm = 9.683418e-03 
+T12 Z=1e+03 <A'(g)>/norm = 1.483989e-04  local exponent 1.8146
+T12 Z=1e+04 <A'(g)>/norm = 1.029391e-06  local exponent 2.1589
+T12 Z=1e+05 <A'(g)>/norm = 2.937324e-09  local exponent 2.5446
+trace Z=1e+02 <A'(g)>/norm = 2.385999e-02 
+trace Z=1e+03 <A'(g)>/norm = 3.017511e-03  local exponent 0.8980
+trace Z=1e+04 <A'(g)>/norm = 3.538099e-04  local exponent 0.9309
+trace Z=1e+05 <A'(g)>/norm = 3.704813e-05  local exponent 0.9800
+dirac Z=1e+02 <A'(g)>/norm = 7.166731e-03 
+dirac Z=1e+03 <A'(g)>/norm = 1.345190e-04  local exponent 1.7265
+dirac Z=1e+04 <A'(g)>/norm = 2.122421e-06  local exponent 1.8020
+dirac Z=1e+05 <A'(g)>/norm = 2.564938e-08  local exponent 1.9178
+maxwell Z=1e+02 <A'(g)>/norm = 1.158532e-01 
+maxwell Z=1e+03 <A'(g)>/norm = 1.870084e-02  local exponent 0.7920
+maxwell Z=1e+04 <A'(g)>/norm = 2.561926e-03  local exponent 0.8633
+maxwell Z=1e+05 <A'(g)>/norm = 2.767471e-04  local exponent 0.9665

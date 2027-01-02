@@ -1,0 +1,34 @@
+c_h=0.0176500753
+Maxwell: int g^2 a = 6.77666139e-05  c_h*that = 1.19608584e-06
+   Q=   4.0  I=1.10213718e-06  I/(c_h int g^2 a)=0.921453   ratio to previous Q: 0.0000
+   Q=   8.0  I=1.17722210e-06  I/(c_h int g^2 a)=0.984229   ratio to previous Q: 1.0681
+   Q=  16.0  I=1.19162606e-06  I/(c_h int g^2 a)=0.996271   ratio to previous Q: 1.0122
+   Q=  32.0  I=1.19498440e-06  I/(c_h int g^2 a)=0.999079   ratio to previous Q: 1.0028
+   Q=  64.0  I=1.19580720e-06  I/(c_h int g^2 a)=0.999767   ratio to previous Q: 1.0007
+   Q= 128.0  I=1.19601200e-06  I/(c_h int g^2 a)=0.999938   ratio to previous Q: 1.0002
+   Q= 256.0  I=1.19606317e-06  I/(c_h int g^2 a)=0.999981   ratio to previous Q: 1.0000
+scalar minimal: int g^2 a = 4.31065147e-05  c_h*that = 7.60833231e-07
+   Q=   4.0  I=3.25773866e-09  I/(c_h int g^2 a)=0.004282   ratio to previous Q: 0.0000
+   Q=   8.0  I=3.67740836e-10  I/(c_h int g^2 a)=0.000483   ratio to previous Q: 0.1129
+   Q=  16.0  I=2.71860305e-11  I/(c_h int g^2 a)=0.000036   ratio to previous Q: 0.0739
+   Q=  32.0  I=1.77864792e-12  I/(c_h int g^2 a)=0.000002   ratio to previous Q: 0.0654
+   Q=  64.0  I=1.12475509e-13  I/(c_h int g^2 a)=0.000000   ratio to previous Q: 0.0632
+   Q= 128.0  I=7.05046928e-15  I/(c_h int g^2 a)=0.000000   ratio to previous Q: 0.0627
+   Q= 256.0  I=4.40979684e-16  I/(c_h int g^2 a)=0.000000   ratio to previous Q: 0.0625
+scalar improved xi=1/6: int g^2 a = 4.31065147e-05  c_h*that = 7.60833231e-07
+   Q=   4.0  I=3.55456143e-09  I/(c_h int g^2 a)=0.004672   ratio to previous Q: 0.0000
+   Q=   8.0  I=4.16438100e-10  I/(c_h int g^2 a)=0.000547   ratio to previous Q: 0.1172
+   Q=  16.0  I=3.10894619e-11  I/(c_h int g^2 a)=0.000041   ratio to previous Q: 0.0747
+   Q=  32.0  I=2.03964042e-12  I/(c_h int g^2 a)=0.000003   ratio to previous Q: 0.0656
+   Q=  64.0  I=1.29071502e-13  I/(c_h int g^2 a)=0.000000   ratio to previous Q: 0.0633
+   Q= 128.0  I=8.09223043e-15  I/(c_h int g^2 a)=0.000000   ratio to previous Q: 0.0627
+   Q= 256.0  I=5.06160550e-16  I/(c_h int g^2 a)=0.000000   ratio to previous Q: 0.0625
+Dirac m=0.7: int g^2 a = 6.77666139e-05  c_h*that = 1.19608584e-06
+   Q=   4.0  I=3.91353784e-08  I/(c_h int g^2 a)=0.032720   ratio to previous Q: 0.0000
+   Q=   8.0  I=1.35662722e-08  I/(c_h int g^2 a)=0.011342   ratio to previous Q: 0.3466
+   Q=  16.0  I=3.70291015e-09  I/(c_h int g^2 a)=0.003096   ratio to previous Q: 0.2729
+   Q=  32.0  I=9.47599500e-10  I/(c_h int g^2 a)=0.000792   ratio to previous Q: 0.2559
+   Q=  64.0  I=2.38310717e-10  I/(c_h int g^2 a)=0.000199   ratio to previous Q: 0.2515
+   Q= 128.0  I=5.96665878e-11  I/(c_h int g^2 a)=0.000050   ratio to previous Q: 0.2504
+   Q= 256.0  I=1.49222156e-11  I/(c_h int g^2 a)=0.000012   ratio to previous Q: 0.2501
+./refI_B  300.78s user 0.42s system 99% cpu 5:01.69 total

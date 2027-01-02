@@ -1,0 +1,10 @@
+face 16x16x16x16 bM=1.0700 bT=32 hot block 1 (1500 sweeps, nor 0) eM=0.39798 sd=0.04199 eT=0.95362  [7 s]
+face 16x16x16x16 bM=1.0700 bT=32 hot block 2 (1500 sweeps, nor 0) eM=0.42648 sd=0.00327 eT=0.95394  [13 s]
+face 16x16x16x16 bM=1.0700 bT=32 hot block 3 (1500 sweeps, nor 0) eM=0.43006 sd=0.00191 eT=0.95397  [19 s]
+face 16x16x16x16 bM=1.0700 bT=32 hot block 4 (1500 sweeps, nor 0) eM=0.42707 sd=0.00175 eT=0.95395  [26 s]
+acceptance 0.9941
+face 16x16x16x16 bM=1.0700 bT=32 cold block 1 (1500 sweeps, nor 0) eM=0.52345 sd=0.03099 eT=0.95438  [7 s]
+face 16x16x16x16 bM=1.0700 bT=32 cold block 2 (1500 sweeps, nor 0) eM=0.51003 sd=0.00228 eT=0.95430  [13 s]
+face 16x16x16x16 bM=1.0700 bT=32 cold block 3 (1500 sweeps, nor 0) eM=0.50839 sd=0.00174 eT=0.95430  [20 s]
+face 16x16x16x16 bM=1.0700 bT=32 cold block 4 (1500 sweeps, nor 0) eM=0.50925 sd=0.00179 eT=0.95431  [26 s]
+acceptance 0.9942

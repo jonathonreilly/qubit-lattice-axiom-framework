@@ -1,0 +1,9 @@
+Free 67%; load 2.02 2.31 2.21
+96141a5de08f0912a5a2bbe25af6a38ae68ca9c1f60c5a902449b4b38d9661bf  MirrorGroupsC.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.MirrorGroups.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+MirrorGroupsC.lean:11:37: error(lean.unknownIdentifier): Unknown constant `Int.mul_self_nonneg`
+'R2456.MirrorGroups.gain' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'R2456.MirrorGroups.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.MirrorGroups.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.MirrorGroups.gapPrices' depends on axioms: [propext, Classical.choice, Quot.sound]

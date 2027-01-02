@@ -1,0 +1,10 @@
+'R2585Costs.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585Costs.absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585Costs.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585Costs.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585Costs.fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585Costs.skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585Costs.spherical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585Costs.receipts' does not depend on any axioms
+'R2585Costs.radius' depends on axioms: [propext, Quot.sound]
+'R2585Costs.dyad' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+S = 1/5041 (Theorem S)                 m a = 11.69, m b = 23.38, rate filter m a = 8.53
+S = 1/1650 (rows 705/707)              m a = 10.42, m b = 20.84, rate filter m a = 7.41
+S = 1/200 (sufficient for Theorem OF)  m a = 7.96, m b = 15.91, rate filter m a = 5.30
+fold Phi_B(a) = 1/100 (Theorem OF)     m a = 7.95, m b = 15.91, S there = 0.00501

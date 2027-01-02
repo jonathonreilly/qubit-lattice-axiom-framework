@@ -1,0 +1,5 @@
+'Wick2541.count_free' depends on axioms: [propext]
+'Wick2541.free_0_2' depends on axioms: [propext]
+'Wick2541.count_t1t1' depends on axioms: [propext]
+'Wick2541.t1t1_0_6' depends on axioms: [propext]
+ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 ~/.elan/bin/lean -j1 -M 4000   0.94s user 0.09s system 99% cpu 1.030 total

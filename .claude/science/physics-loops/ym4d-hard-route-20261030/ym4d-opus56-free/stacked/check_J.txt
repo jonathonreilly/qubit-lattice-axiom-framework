@@ -1,0 +1,10 @@
+t 0 (w_B,M^t w_E) = 1.5   C_t = 1.5
+t 1 (w_B,M^t w_E) = 18.1875   C_t = 18.1875
+t 2 (w_B,M^t w_E) = 256.8046875   C_t = 256.8046875
+t 3 (w_B,M^t w_E) = 4077.9169921875   C_t = 4077.9169921875
+t 4 (w_B,M^t w_E) = 70026.19665527344   C_t = 70026.19665527344
+largest eigenvalue of M 23.420488653366405  formula 23.420488653366405  min component 0.008144600801075402  spread 2.7948494907281685e-10
+three chairs at a corner (np.float64(-0.031159974074141422), np.float64(5.837643302255707e-05))  exact -0.03125
+octagon-octagon (np.float64(0.01558002384611339), np.float64(2.246990802282383e-05))  exact 0.015625
+hexagon-octagon (np.float64(0.015644856220731432), np.float64(3.0180186832181666e-05))  exact 0.015625
+loop P^3 Q^(+-1) with c_P c_Q (np.float64(-0.12509201960917005), np.float64(0.000106612494968788))  exact -0.125

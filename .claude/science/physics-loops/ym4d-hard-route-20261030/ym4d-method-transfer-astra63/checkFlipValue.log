@@ -1,0 +1,15 @@
+Starting FlipValue
+Free 80%; load 2.06 1.76 1.72
+27d2721f6e6b3247f5dd60536233845078b20de0cc5431b68cd3c707a0d1254c  FlipValue.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.FlipValue.jet15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FlipValue.jet16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FlipValue.test1' does not depend on any axioms
+'R2456.FlipValue.inverse1' does not depend on any axioms
+'R2456.FlipValue.value1' does not depend on any axioms
+'R2456.FlipValue.jet4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FlipValue.jet5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FlipValue.test0' does not depend on any axioms
+'R2456.FlipValue.inverse0' does not depend on any axioms
+'R2456.FlipValue.value0' does not depend on any axioms
+Finished FlipValue

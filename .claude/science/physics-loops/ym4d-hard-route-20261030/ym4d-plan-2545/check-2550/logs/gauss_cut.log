@@ -1,0 +1,16 @@
+  free      uniform  lam_0=5.46e-02 q_max=0.00000 Var/M^2=   0.819 mass/M^2=0.819 | P_high/M^2=0.3917 <= 2 P_box/M^2=1.6078 True | clean box max Y/M^2=0.804 dirty=     nan | (K11) ratio 0.150
+  free      wave     lam_0=5.46e-02 q_max=0.00000 Var/M^2=   0.804 mass/M^2=0.804 | P_high/M^2=0.3900 <= 2 P_box/M^2=1.5839 True | clean box max Y/M^2=0.797 dirty=     nan | (K11) ratio 0.149
+  free      random   lam_0=5.46e-02 q_max=0.00000 Var/M^2=   0.373 mass/M^2=0.373 | P_high/M^2=0.3088 <= 2 P_box/M^2=0.7463 True | clean box max Y/M^2=0.468 dirty=     nan | (K11) ratio 0.086
+  free      onelink  lam_0=5.46e-02 q_max=0.00000 Var/M^2=   0.349 mass/M^2=0.349 | P_high/M^2=0.2897 <= 2 P_box/M^2=0.6964 True | clean box max Y/M^2=0.348 dirty=     nan | (K11) ratio 0.085
+  free      bump     lam_0=5.46e-02 q_max=0.00000 Var/M^2=   0.746 mass/M^2=0.746 | P_high/M^2=0.4135 <= 2 P_box/M^2=1.4772 True | clean box max Y/M^2=0.742 dirty=     nan | (K11) ratio 0.139
+  well      uniform  lam_0=4.59e-05 q_max=0.99973 Var/M^2= 123.822 mass/M^2=0.819 | P_high/M^2=0.3928 <= 2 P_box/M^2=6.0410 True | clean box max Y/M^2=0.804 dirty=  10.369 | (K11) ratio 0.172
+  well      wave     lam_0=4.59e-05 q_max=0.99973 Var/M^2= 215.736 mass/M^2=0.804 | P_high/M^2=0.3961 <= 2 P_box/M^2=9.5611 True | clean box max Y/M^2=0.797 dirty=  12.608 | (K11) ratio 0.172
+  well      random   lam_0=4.59e-05 q_max=0.99973 Var/M^2=   0.406 mass/M^2=0.373 | P_high/M^2=0.3091 <= 2 P_box/M^2=0.7792 True | clean box max Y/M^2=0.400 dirty=   0.499 | (K11) ratio 0.093
+  well      onelink  lam_0=4.59e-05 q_max=0.99973 Var/M^2= 114.818 mass/M^2=0.349 | P_high/M^2=0.2994 <= 2 P_box/M^2=5.3817 True | clean box max Y/M^2=0.000 dirty=   2.863 | (K11) ratio 0.172
+  well      bump     lam_0=4.59e-05 q_max=0.99973 Var/M^2= 670.170 mass/M^2=0.746 | P_high/M^2=0.3912 <= 2 P_box/M^2=27.7339 True | clean box max Y/M^2=0.563 dirty=  15.049 | (K11) ratio 0.172
+  scatter   uniform  lam_0=1.80e-02 q_max=0.81682 Var/M^2=   0.946 mass/M^2=0.819 | P_high/M^2=0.4025 <= 2 P_box/M^2=1.8159 True | clean box max Y/M^2=nan dirty=   0.969 | (K11) ratio 0.139
+  scatter   wave     lam_0=1.80e-02 q_max=0.81682 Var/M^2=   0.930 mass/M^2=0.804 | P_high/M^2=0.4072 <= 2 P_box/M^2=1.8043 True | clean box max Y/M^2=nan dirty=   0.973 | (K11) ratio 0.138
+  scatter   random   lam_0=1.80e-02 q_max=0.81682 Var/M^2=   0.400 mass/M^2=0.373 | P_high/M^2=0.3169 <= 2 P_box/M^2=0.7990 True | clean box max Y/M^2=nan dirty=   0.553 | (K11) ratio 0.084
+  scatter   onelink  lam_0=1.80e-02 q_max=0.81682 Var/M^2=   0.352 mass/M^2=0.349 | P_high/M^2=0.2894 <= 2 P_box/M^2=0.7023 True | clean box max Y/M^2=nan dirty=   0.351 | (K11) ratio 0.077
+  scatter   bump     lam_0=1.80e-02 q_max=0.81682 Var/M^2=   0.794 mass/M^2=0.746 | P_high/M^2=0.4164 <= 2 P_box/M^2=1.5584 True | clean box max Y/M^2=nan dirty=   0.795 | (K11) ratio 0.126
+  well strength 0.2712, r^2=484, 33 r^2=15972, time 8 s

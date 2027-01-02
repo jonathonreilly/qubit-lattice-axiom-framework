@@ -1,0 +1,7 @@
+r* = 1.76108, z* = 6.804687
+b/a = 4/3 : smallest z 6.98690, two-level ratio x = 0.005299, (b/a) log Z(a) - log Z(b) <= 0.00612 ; S alone: exp(fold a/b)-1 = 0.00460
+b/a = 3/2 : smallest z 6.83354, two-level ratio x = 0.010507, (b/a) log Z(a) - log Z(b) <= 0.01460 ; S alone: exp(fold a/b)-1 = 0.00978
+b/a = 5/3 : smallest z 6.80572, two-level ratio x = 0.016850, (b/a) log Z(a) - log Z(b) <= 0.02674 ; S alone: exp(fold a/b)-1 = 0.01617
+b/a = 2   : smallest z 6.80469, two-level ratio x = 0.033295, (b/a) log Z(a) - log Z(b) <= 0.06440 ; S alone: exp(fold a/b)-1 = 0.03272
+b/a = 3   : smallest z 6.80469, two-level ratio x = 0.103495, (b/a) log Z(a) - log Z(b) <= 0.29434 ; S alone: exp(fold a/b)-1 = 0.10309
+b/a = 4   : smallest z 6.80469, two-level ratio x = 0.182470, (b/a) log Z(a) - log Z(b) <= 0.66931 ; S alone: exp(fold a/b)-1 = 0.18214

@@ -1,0 +1,340 @@
+{
+  "lock": {
+    "expires_at": "2026-12-01T19:53:39.122824+00:00",
+    "holder_id": "drift-guide-2042-36950",
+    "owner": "drift-guide-2042-36950",
+    "pid": 40642,
+    "purpose": "row 2042 Wilson drift guide",
+    "started_at": "2026-12-01T16:53:39.122824+00:00"
+  },
+  "status": "acquired"
+}
+whole action, link derivative, angle and gauge residual 1.39301e-08
+start b102_n1_l4_h0_g0 2026-12-01T16:53:39Z
+free_min=65 rss_bytes=1441792
+done b102_n1_l4_h0_g0 2026-12-01T16:53:39Z
+start b102_n1_l4_h0_g1 2026-12-01T16:53:39Z
+free_min=65 rss_bytes=1441792
+done b102_n1_l4_h0_g1 2026-12-01T16:53:40Z
+start b102_n1_l4_h1_g0 2026-12-01T16:53:40Z
+free_min=65 rss_bytes=1441792
+done b102_n1_l4_h1_g0 2026-12-01T16:53:40Z
+start b102_n1_l4_h1_g1 2026-12-01T16:53:40Z
+free_min=65 rss_bytes=1441792
+done b102_n1_l4_h1_g1 2026-12-01T16:53:40Z
+start b160_n1_l4_h0_g0 2026-12-01T16:53:40Z
+free_min=65 rss_bytes=1441792
+done b160_n1_l4_h0_g0 2026-12-01T16:53:40Z
+start b160_n1_l4_h0_g1 2026-12-01T16:53:40Z
+free_min=65 rss_bytes=1441792
+done b160_n1_l4_h0_g1 2026-12-01T16:53:41Z
+start b160_n1_l4_h1_g0 2026-12-01T16:53:41Z
+free_min=65 rss_bytes=1441792
+done b160_n1_l4_h1_g0 2026-12-01T16:53:41Z
+start b160_n1_l4_h1_g1 2026-12-01T16:53:41Z
+free_min=65 rss_bytes=1441792
+done b160_n1_l4_h1_g1 2026-12-01T16:53:41Z
+start b230_n1_l4_h0_g0 2026-12-01T16:53:41Z
+free_min=65 rss_bytes=1441792
+done b230_n1_l4_h0_g0 2026-12-01T16:53:41Z
+start b230_n1_l4_h0_g1 2026-12-01T16:53:41Z
+free_min=65 rss_bytes=1441792
+done b230_n1_l4_h0_g1 2026-12-01T16:53:41Z
+start b230_n1_l4_h1_g0 2026-12-01T16:53:41Z
+free_min=65 rss_bytes=1441792
+done b230_n1_l4_h1_g0 2026-12-01T16:53:42Z
+start b230_n1_l4_h1_g1 2026-12-01T16:53:42Z
+free_min=65 rss_bytes=1441792
+done b230_n1_l4_h1_g1 2026-12-01T16:53:42Z
+start b102_n2_l4_h0_g0 2026-12-01T16:53:42Z
+free_min=65 rss_bytes=1441792
+done b102_n2_l4_h0_g0 2026-12-01T16:53:42Z
+start b102_n2_l4_h0_g1 2026-12-01T16:53:42Z
+free_min=65 rss_bytes=1441792
+done b102_n2_l4_h0_g1 2026-12-01T16:53:43Z
+start b102_n2_l4_h1_g0 2026-12-01T16:53:43Z
+free_min=65 rss_bytes=1441792
+done b102_n2_l4_h1_g0 2026-12-01T16:53:43Z
+start b102_n2_l4_h1_g1 2026-12-01T16:53:43Z
+free_min=65 rss_bytes=1441792
+done b102_n2_l4_h1_g1 2026-12-01T16:53:44Z
+start b160_n2_l4_h0_g0 2026-12-01T16:53:44Z
+free_min=65 rss_bytes=1441792
+done b160_n2_l4_h0_g0 2026-12-01T16:53:44Z
+start b160_n2_l4_h0_g1 2026-12-01T16:53:44Z
+free_min=65 rss_bytes=1441792
+done b160_n2_l4_h0_g1 2026-12-01T16:53:45Z
+start b160_n2_l4_h1_g0 2026-12-01T16:53:45Z
+free_min=65 rss_bytes=1441792
+done b160_n2_l4_h1_g0 2026-12-01T16:53:45Z
+start b160_n2_l4_h1_g1 2026-12-01T16:53:45Z
+free_min=65 rss_bytes=1441792
+done b160_n2_l4_h1_g1 2026-12-01T16:53:46Z
+start b230_n2_l4_h0_g0 2026-12-01T16:53:46Z
+free_min=65 rss_bytes=1441792
+done b230_n2_l4_h0_g0 2026-12-01T16:53:46Z
+start b230_n2_l4_h0_g1 2026-12-01T16:53:46Z
+free_min=65 rss_bytes=1441792
+done b230_n2_l4_h0_g1 2026-12-01T16:53:47Z
+start b230_n2_l4_h1_g0 2026-12-01T16:53:47Z
+free_min=65 rss_bytes=1441792
+done b230_n2_l4_h1_g0 2026-12-01T16:53:47Z
+start b230_n2_l4_h1_g1 2026-12-01T16:53:47Z
+free_min=65 rss_bytes=1441792
+done b230_n2_l4_h1_g1 2026-12-01T16:53:48Z
+start b102_n4_l4_h0_g0 2026-12-01T16:53:48Z
+free_min=65 rss_bytes=1441792
+done b102_n4_l4_h0_g0 2026-12-01T16:53:49Z
+start b102_n4_l4_h0_g1 2026-12-01T16:53:49Z
+free_min=65 rss_bytes=1441792
+done b102_n4_l4_h0_g1 2026-12-01T16:53:50Z
+start b102_n4_l4_h1_g0 2026-12-01T16:53:50Z
+free_min=65 rss_bytes=1441792
+done b102_n4_l4_h1_g0 2026-12-01T16:53:51Z
+start b102_n4_l4_h1_g1 2026-12-01T16:53:51Z
+free_min=65 rss_bytes=1441792
+done b102_n4_l4_h1_g1 2026-12-01T16:53:52Z
+start b160_n4_l4_h0_g0 2026-12-01T16:53:52Z
+free_min=65 rss_bytes=1441792
+done b160_n4_l4_h0_g0 2026-12-01T16:53:53Z
+start b160_n4_l4_h0_g1 2026-12-01T16:53:53Z
+free_min=65 rss_bytes=1441792
+done b160_n4_l4_h0_g1 2026-12-01T16:53:54Z
+start b160_n4_l4_h1_g0 2026-12-01T16:53:54Z
+free_min=65 rss_bytes=1441792
+done b160_n4_l4_h1_g0 2026-12-01T16:53:55Z
+start b160_n4_l4_h1_g1 2026-12-01T16:53:55Z
+free_min=65 rss_bytes=1441792
+done b160_n4_l4_h1_g1 2026-12-01T16:53:56Z
+start b230_n4_l4_h0_g0 2026-12-01T16:53:56Z
+free_min=65 rss_bytes=1441792
+done b230_n4_l4_h0_g0 2026-12-01T16:53:57Z
+start b230_n4_l4_h0_g1 2026-12-01T16:53:57Z
+free_min=65 rss_bytes=1441792
+done b230_n4_l4_h0_g1 2026-12-01T16:53:58Z
+start b230_n4_l4_h1_g0 2026-12-01T16:53:58Z
+free_min=64 rss_bytes=1441792
+done b230_n4_l4_h1_g0 2026-12-01T16:54:00Z
+start b230_n4_l4_h1_g1 2026-12-01T16:54:00Z
+free_min=64 rss_bytes=1441792
+done b230_n4_l4_h1_g1 2026-12-01T16:54:01Z
+start b102_n1_l8_h0_g0 2026-12-01T16:54:01Z
+free_min=64 rss_bytes=1441792
+done b102_n1_l8_h0_g0 2026-12-01T16:54:02Z
+start b102_n1_l8_h0_g1 2026-12-01T16:54:02Z
+free_min=64 rss_bytes=1441792
+done b102_n1_l8_h0_g1 2026-12-01T16:54:04Z
+start b102_n1_l8_h1_g0 2026-12-01T16:54:04Z
+free_min=64 rss_bytes=1441792
+done b102_n1_l8_h1_g0 2026-12-01T16:54:05Z
+start b102_n1_l8_h1_g1 2026-12-01T16:54:05Z
+free_min=64 rss_bytes=1441792
+done b102_n1_l8_h1_g1 2026-12-01T16:54:07Z
+start b160_n1_l8_h0_g0 2026-12-01T16:54:07Z
+free_min=64 rss_bytes=1441792
+done b160_n1_l8_h0_g0 2026-12-01T16:54:08Z
+start b160_n1_l8_h0_g1 2026-12-01T16:54:08Z
+free_min=64 rss_bytes=1441792
+done b160_n1_l8_h0_g1 2026-12-01T16:54:10Z
+start b160_n1_l8_h1_g0 2026-12-01T16:54:10Z
+free_min=64 rss_bytes=1441792
+done b160_n1_l8_h1_g0 2026-12-01T16:54:12Z
+start b160_n1_l8_h1_g1 2026-12-01T16:54:12Z
+free_min=64 rss_bytes=1441792
+done b160_n1_l8_h1_g1 2026-12-01T16:54:13Z
+start b230_n1_l8_h0_g0 2026-12-01T16:54:13Z
+free_min=64 rss_bytes=2916352
+done b230_n1_l8_h0_g0 2026-12-01T16:54:15Z
+start b230_n1_l8_h0_g1 2026-12-01T16:54:15Z
+free_min=64 rss_bytes=1441792
+done b230_n1_l8_h0_g1 2026-12-01T16:54:17Z
+start b230_n1_l8_h1_g0 2026-12-01T16:54:17Z
+free_min=64 rss_bytes=1441792
+done b230_n1_l8_h1_g0 2026-12-01T16:54:19Z
+start b230_n1_l8_h1_g1 2026-12-01T16:54:19Z
+free_min=65 rss_bytes=1441792
+done b230_n1_l8_h1_g1 2026-12-01T16:54:21Z
+start b102_n2_l8_h0_g0 2026-12-01T16:54:21Z
+free_min=65 rss_bytes=2998272
+done b102_n2_l8_h0_g0 2026-12-01T16:54:25Z
+start b102_n2_l8_h0_g1 2026-12-01T16:54:25Z
+free_min=65 rss_bytes=2949120
+done b102_n2_l8_h0_g1 2026-12-01T16:54:28Z
+start b102_n2_l8_h1_g0 2026-12-01T16:54:28Z
+free_min=65 rss_bytes=2949120
+done b102_n2_l8_h1_g0 2026-12-01T16:54:31Z
+start b102_n2_l8_h1_g1 2026-12-01T16:54:31Z
+free_min=65 rss_bytes=2949120
+done b102_n2_l8_h1_g1 2026-12-01T16:54:34Z
+start b160_n2_l8_h0_g0 2026-12-01T16:54:34Z
+free_min=65 rss_bytes=2932736
+done b160_n2_l8_h0_g0 2026-12-01T16:54:38Z
+start b160_n2_l8_h0_g1 2026-12-01T16:54:38Z
+free_min=65 rss_bytes=2916352
+done b160_n2_l8_h0_g1 2026-12-01T16:54:42Z
+start b160_n2_l8_h1_g0 2026-12-01T16:54:42Z
+free_min=65 rss_bytes=2932736
+done b160_n2_l8_h1_g0 2026-12-01T16:54:46Z
+start b160_n2_l8_h1_g1 2026-12-01T16:54:46Z
+free_min=65 rss_bytes=2949120
+done b160_n2_l8_h1_g1 2026-12-01T16:54:50Z
+start b230_n2_l8_h0_g0 2026-12-01T16:54:50Z
+free_min=65 rss_bytes=3047424
+done b230_n2_l8_h0_g0 2026-12-01T16:54:55Z
+start b230_n2_l8_h0_g1 2026-12-01T16:54:55Z
+free_min=65 rss_bytes=3506176
+done b230_n2_l8_h0_g1 2026-12-01T16:54:59Z
+start b230_n2_l8_h1_g0 2026-12-01T16:54:59Z
+free_min=65 rss_bytes=3063808
+done b230_n2_l8_h1_g0 2026-12-01T16:55:04Z
+start b230_n2_l8_h1_g1 2026-12-01T16:55:04Z
+free_min=65 rss_bytes=3080192
+done b230_n2_l8_h1_g1 2026-12-01T16:55:08Z
+start b102_n4_l8_h0_g0 2026-12-01T16:55:08Z
+free_min=65 rss_bytes=3702784
+done b102_n4_l8_h0_g0 2026-12-01T16:55:15Z
+start b102_n4_l8_h0_g1 2026-12-01T16:55:15Z
+free_min=65 rss_bytes=3686400
+done b102_n4_l8_h0_g1 2026-12-01T16:55:22Z
+start b102_n4_l8_h1_g0 2026-12-01T16:55:22Z
+free_min=65 rss_bytes=3702784
+done b102_n4_l8_h1_g0 2026-12-01T16:55:29Z
+start b102_n4_l8_h1_g1 2026-12-01T16:55:29Z
+free_min=65 rss_bytes=3670016
+done b102_n4_l8_h1_g1 2026-12-01T16:55:36Z
+start b160_n4_l8_h0_g0 2026-12-01T16:55:36Z
+free_min=65 rss_bytes=3702784
+done b160_n4_l8_h0_g0 2026-12-01T16:55:44Z
+start b160_n4_l8_h0_g1 2026-12-01T16:55:44Z
+free_min=66 rss_bytes=3686400
+done b160_n4_l8_h0_g1 2026-12-01T16:55:53Z
+start b160_n4_l8_h1_g0 2026-12-01T16:55:53Z
+free_min=66 rss_bytes=3670016
+done b160_n4_l8_h1_g0 2026-12-01T16:56:01Z
+start b160_n4_l8_h1_g1 2026-12-01T16:56:01Z
+free_min=66 rss_bytes=3719168
+done b160_n4_l8_h1_g1 2026-12-01T16:56:09Z
+start b230_n4_l8_h0_g0 2026-12-01T16:56:09Z
+free_min=66 rss_bytes=3686400
+done b230_n4_l8_h0_g0 2026-12-01T16:56:19Z
+start b230_n4_l8_h0_g1 2026-12-01T16:56:19Z
+free_min=66 rss_bytes=3702784
+done b230_n4_l8_h0_g1 2026-12-01T16:56:29Z
+start b230_n4_l8_h1_g0 2026-12-01T16:56:29Z
+free_min=66 rss_bytes=3686400
+done b230_n4_l8_h1_g0 2026-12-01T16:56:39Z
+start b230_n4_l8_h1_g1 2026-12-01T16:56:39Z
+free_min=66 rss_bytes=3653632
+done b230_n4_l8_h1_g1 2026-12-01T16:56:48Z
+start b102_n1_l6_h0_g0 2026-12-01T16:56:48Z
+free_min=66 rss_bytes=1441792
+done b102_n1_l6_h0_g0 2026-12-01T16:56:49Z
+start b102_n1_l6_h0_g1 2026-12-01T16:56:49Z
+free_min=66 rss_bytes=1441792
+done b102_n1_l6_h0_g1 2026-12-01T16:56:50Z
+start b102_n1_l6_h1_g0 2026-12-01T16:56:50Z
+free_min=66 rss_bytes=1441792
+done b102_n1_l6_h1_g0 2026-12-01T16:56:50Z
+start b102_n1_l6_h1_g1 2026-12-01T16:56:50Z
+free_min=66 rss_bytes=1441792
+done b102_n1_l6_h1_g1 2026-12-01T16:56:51Z
+start b160_n1_l6_h0_g0 2026-12-01T16:56:51Z
+free_min=66 rss_bytes=1441792
+done b160_n1_l6_h0_g0 2026-12-01T16:56:51Z
+start b160_n1_l6_h0_g1 2026-12-01T16:56:51Z
+free_min=66 rss_bytes=1441792
+done b160_n1_l6_h0_g1 2026-12-01T16:56:52Z
+start b160_n1_l6_h1_g0 2026-12-01T16:56:52Z
+free_min=66 rss_bytes=1441792
+done b160_n1_l6_h1_g0 2026-12-01T16:56:53Z
+start b160_n1_l6_h1_g1 2026-12-01T16:56:53Z
+free_min=66 rss_bytes=1441792
+done b160_n1_l6_h1_g1 2026-12-01T16:56:54Z
+start b230_n1_l6_h0_g0 2026-12-01T16:56:54Z
+free_min=66 rss_bytes=1441792
+done b230_n1_l6_h0_g0 2026-12-01T16:56:54Z
+start b230_n1_l6_h0_g1 2026-12-01T16:56:54Z
+free_min=66 rss_bytes=1441792
+done b230_n1_l6_h0_g1 2026-12-01T16:56:55Z
+start b230_n1_l6_h1_g0 2026-12-01T16:56:55Z
+free_min=66 rss_bytes=1441792
+done b230_n1_l6_h1_g0 2026-12-01T16:56:56Z
+start b230_n1_l6_h1_g1 2026-12-01T16:56:56Z
+free_min=66 rss_bytes=1441792
+done b230_n1_l6_h1_g1 2026-12-01T16:56:57Z
+start b102_n2_l6_h0_g0 2026-12-01T16:56:57Z
+free_min=66 rss_bytes=1441792
+done b102_n2_l6_h0_g0 2026-12-01T16:56:58Z
+start b102_n2_l6_h0_g1 2026-12-01T16:56:58Z
+free_min=66 rss_bytes=1441792
+done b102_n2_l6_h0_g1 2026-12-01T16:57:00Z
+start b102_n2_l6_h1_g0 2026-12-01T16:57:00Z
+free_min=66 rss_bytes=1441792
+done b102_n2_l6_h1_g0 2026-12-01T16:57:01Z
+start b102_n2_l6_h1_g1 2026-12-01T16:57:01Z
+free_min=66 rss_bytes=1441792
+done b102_n2_l6_h1_g1 2026-12-01T16:57:02Z
+start b160_n2_l6_h0_g0 2026-12-01T16:57:02Z
+free_min=66 rss_bytes=1441792
+done b160_n2_l6_h0_g0 2026-12-01T16:57:04Z
+start b160_n2_l6_h0_g1 2026-12-01T16:57:04Z
+free_min=66 rss_bytes=1441792
+done b160_n2_l6_h0_g1 2026-12-01T16:57:06Z
+start b160_n2_l6_h1_g0 2026-12-01T16:57:06Z
+free_min=66 rss_bytes=1441792
+done b160_n2_l6_h1_g0 2026-12-01T16:57:07Z
+start b160_n2_l6_h1_g1 2026-12-01T16:57:07Z
+free_min=66 rss_bytes=1441792
+done b160_n2_l6_h1_g1 2026-12-01T16:57:09Z
+start b230_n2_l6_h0_g0 2026-12-01T16:57:09Z
+free_min=66 rss_bytes=1441792
+done b230_n2_l6_h0_g0 2026-12-01T16:57:11Z
+start b230_n2_l6_h0_g1 2026-12-01T16:57:11Z
+free_min=66 rss_bytes=1441792
+done b230_n2_l6_h0_g1 2026-12-01T16:57:13Z
+start b230_n2_l6_h1_g0 2026-12-01T16:57:13Z
+free_min=66 rss_bytes=1441792
+done b230_n2_l6_h1_g0 2026-12-01T16:57:15Z
+start b230_n2_l6_h1_g1 2026-12-01T16:57:15Z
+free_min=66 rss_bytes=1441792
+done b230_n2_l6_h1_g1 2026-12-01T16:57:17Z
+start b102_n4_l6_h0_g0 2026-12-01T16:57:17Z
+free_min=66 rss_bytes=2932736
+done b102_n4_l6_h0_g0 2026-12-01T16:57:20Z
+start b102_n4_l6_h0_g1 2026-12-01T16:57:20Z
+free_min=66 rss_bytes=2932736
+done b102_n4_l6_h0_g1 2026-12-01T16:57:22Z
+start b102_n4_l6_h1_g0 2026-12-01T16:57:22Z
+free_min=66 rss_bytes=2867200
+done b102_n4_l6_h1_g0 2026-12-01T16:57:25Z
+start b102_n4_l6_h1_g1 2026-12-01T16:57:25Z
+free_min=66 rss_bytes=2932736
+done b102_n4_l6_h1_g1 2026-12-01T16:57:28Z
+start b160_n4_l6_h0_g0 2026-12-01T16:57:28Z
+free_min=64 rss_bytes=2916352
+done b160_n4_l6_h0_g0 2026-12-01T16:57:32Z
+start b160_n4_l6_h0_g1 2026-12-01T16:57:32Z
+free_min=65 rss_bytes=2916352
+done b160_n4_l6_h0_g1 2026-12-01T16:57:35Z
+start b160_n4_l6_h1_g0 2026-12-01T16:57:35Z
+free_min=65 rss_bytes=2867200
+done b160_n4_l6_h1_g0 2026-12-01T16:57:39Z
+start b160_n4_l6_h1_g1 2026-12-01T16:57:39Z
+free_min=65 rss_bytes=2916352
+done b160_n4_l6_h1_g1 2026-12-01T16:57:42Z
+start b230_n4_l6_h0_g0 2026-12-01T16:57:42Z
+free_min=66 rss_bytes=2981888
+done b230_n4_l6_h0_g0 2026-12-01T16:57:46Z
+start b230_n4_l6_h0_g1 2026-12-01T16:57:46Z
+free_min=66 rss_bytes=3031040
+done b230_n4_l6_h0_g1 2026-12-01T16:57:51Z
+start b230_n4_l6_h1_g0 2026-12-01T16:57:51Z
+free_min=66 rss_bytes=3063808
+done b230_n4_l6_h1_g0 2026-12-01T16:57:55Z
+start b230_n4_l6_h1_g1 2026-12-01T16:57:55Z
+free_min=66 rss_bytes=2981888
+done b230_n4_l6_h1_g1 2026-12-01T16:57:59Z
+{
+  "lock": null,
+  "status": "released"
+}

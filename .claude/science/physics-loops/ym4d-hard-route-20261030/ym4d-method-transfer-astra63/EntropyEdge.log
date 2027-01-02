@@ -1,0 +1,5 @@
+Free 81%; load 1.37 1.51 1.59
+1864350fd643bba786874e03d8353f8dfd83580e130ddffb4277f14efee81803  EntropyEdge.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.EntropyEdge.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.EntropyEdge.interior' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,51 @@
+Check.lean:33:40: error: (kernel) excessive memory consumption detected
+'Check.count_ok' depends on axioms: [sorryAx]
+Check.lean:37:4: error: (kernel) excessive memory consumption detected
+Check.lean:43:40: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (shapeOK = true) = true → decide (shapeOK = true) = true
+Check.lean:43:8: error: (kernel) excessive memory consumption detected
+'Check.shape_ok' depends on axioms: [shapeOK, shape_ok]
+Check.lean:47:0: error: (kernel) excessive memory consumption detected
+Check.lean:47:0: error: (kernel) application type mismatch
+  Q.casesOn t fun a b c d k => k ⋯ ⋯ ⋯ ⋯
+argument has type
+  (a b c d : Rat) → (a = a → b = b → c = c → d = d → P) → P
+but function has type
+  ((a b c d : Rat) → fun {t} => Q.noConfusionType P t t) → fun {t} => Q.noConfusionType P t t
+Check.lean:47:0: error: (kernel) excessive memory consumption detected
+Check.lean:47:0: error: (kernel) excessive memory consumption detected
+Check.lean:47:0: error: (kernel) excessive memory consumption detected
+Check.lean:47:0: error: (kernel) excessive memory consumption detected
+Check.lean:47:0: error: (kernel) excessive memory consumption detected
+Check.lean:52:4: error: (kernel) excessive memory consumption detected
+Check.lean:61:13: error: (kernel) excessive memory consumption detected
+Check.lean:61:20: error: (kernel) excessive memory consumption detected
+Check.lean:61:28: error: (kernel) excessive memory consumption detected
+Check.lean:59:8: error: (kernel) excessive memory consumption detected
+'Check.second_derivative' depends on axioms: [propext, second_derivative, Classical.choice, Quot.sound, Q.mul]
+Check.lean:64:13: error: (kernel) excessive memory consumption detected
+Check.lean:64:20: error: (kernel) excessive memory consumption detected
+Check.lean:64:36: error: (kernel) excessive memory consumption detected
+Check.lean:63:8: error: (kernel) excessive memory consumption detected
+'Check.trace_is_dot' depends on axioms: [propext, trace_is_dot, Classical.choice, Quot.sound, Q.mul]
+Check.lean:67:13: error: (kernel) excessive memory consumption detected
+Check.lean:67:20: error: (kernel) excessive memory consumption detected
+Check.lean:67:36: error: (kernel) excessive memory consumption detected
+Check.lean:66:8: error: (kernel) excessive memory consumption detected
+'Check.trace_inverse_is_dot' depends on axioms: [propext, trace_inverse_is_dot, Classical.choice, Quot.sound, Q.mul]
+Check.lean:70:13: error: (kernel) excessive memory consumption detected
+Check.lean:70:20: error: (kernel) excessive memory consumption detected
+Check.lean:70:28: error: (kernel) excessive memory consumption detected
+Check.lean:69:8: error: (kernel) function expected
+  norm_mul._proof_1_3 x
+'Check.norm_mul' depends on axioms: [propext, norm_mul, Classical.choice, Quot.sound, Q.mul]
+Check.lean:75:4: error: (kernel) excessive memory consumption detected
+Check.lean:77:4: error: (kernel) excessive memory consumption detected
+Check.lean:82:82: error: (kernel) excessive memory consumption detected
+Check.lean:81:8: error: (kernel) excessive memory consumption detected
+'Check.sign_cost' depends on axioms: [sorryAx, sign_cost]
+ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 ~/.elan/bin/lean -j1 -M 4000   19.87s user 1.12s system 96% cpu 21.834 total

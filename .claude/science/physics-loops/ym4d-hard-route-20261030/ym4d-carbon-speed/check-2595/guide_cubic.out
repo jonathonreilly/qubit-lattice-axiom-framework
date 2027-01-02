@@ -1,0 +1,9 @@
+(1) hand formula against quadrature, worst error 4.9e-14 over 200 random cases
+(2) lattice sums, u=6, m=D/6; E[N_b^2] = beta^-3 * F
+  D=6   F(all triples)=11.2338  F(one mode with m w<=6)=11.2338  removed by the transport: 62.77
+  D=12  F(all triples)=8.8517  F(one mode with m w<=6)=8.7305  removed by the transport: 480.9
+  D=24  F(one mode with m w<=6)=6.6747
+  D=48  F(one mode with m w<=6)=6.3595
+(3) continuum limit of the same sum, cutoff |n|<=N, and 2F(2N)-F(N) (tail is O(1/N))
+  u=6  N=12: 5.0101  N=24: 5.5939  N=48: 5.8668   extrapolated 6.1777 6.1396   per u^3: 0.0284
+  u=9  N=12: 15.5431  N=24: 18.7783  N=48: 20.1908   extrapolated 22.0136 21.6032   per u^3: 0.0296

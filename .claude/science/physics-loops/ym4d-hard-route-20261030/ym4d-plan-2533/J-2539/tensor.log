@@ -1,0 +1,6 @@
+'Curl2539.treeD' depends on axioms: [propext]
+'Curl2539.crossedAD' depends on axioms: [propext]
+'Curl2539.crossedBC' depends on axioms: [propext]
+'Curl2539.centralFace' depends on axioms: [propext]
+'Curl2539.lastFace' depends on axioms: [propext]
+'Curl2539.coding' does not depend on any axioms

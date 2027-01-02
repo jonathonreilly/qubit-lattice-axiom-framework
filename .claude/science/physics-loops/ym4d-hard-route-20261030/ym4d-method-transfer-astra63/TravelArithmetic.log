@@ -1,0 +1,7 @@
+Free 72%; load 1.62 1.75 1.67
+e25a5bbdab2124432f1bbadb469bffee2a9eb12c0fe249adc3fd38e4a3a39f0f  TravelArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.travelScales' does not depend on any axioms
+'R2456.travelMass' does not depend on any axioms
+'R2456.travelCuts' does not depend on any axioms
+'R2456.travelDims' does not depend on any axioms

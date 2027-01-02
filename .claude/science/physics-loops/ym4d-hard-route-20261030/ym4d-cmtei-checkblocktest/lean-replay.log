@@ -1,0 +1,26 @@
+System-wide memory free percentage: 67%
+566328f25efd6c369117cf6dbf497c2e4d8c9077a578eec3018cd50814ed9ac2  R2247Margin.lean
+== R2247Margin.lean
+'R2247.twin_contradiction' does not depend on any axioms
+'R2247.balanced_variance' does not depend on any axioms
+'R2247.tolerance_budget' does not depend on any axioms
+'R2247.propagated_budget' does not depend on any axioms
+'R2247.sewing_denominator' does not depend on any axioms
+'R2247.charged_margin' does not depend on any axioms
+'R2247.four_shape_margin' does not depend on any axioms
+'R2247.strong_prefactor' does not depend on any axioms
+'R2247.link_constants' does not depend on any axioms
+'R2247.strong_initial_pair' does not depend on any axioms
+'R2247.strong_pair_step' does not depend on any axioms
+'R2247.ordered_tail_budget' does not depend on any axioms
+'R2247.chair_edges' does not depend on any axioms
+'R2247.inverted_chair_edges' does not depend on any axioms
+exit 0
+== R2265Check.lean
+'R2265.join_margin' does not depend on any axioms
+'R2265.trace_denominator' does not depend on any axioms
+'R2265.charged_product' does not depend on any axioms
+'R2265.strong_window' does not depend on any axioms
+'R2265.doubling_instance' does not depend on any axioms
+'R2265.doubling_C3' does not depend on any axioms
+exit 0

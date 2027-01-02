@@ -1,0 +1,4 @@
+(D1) max of ||(1-D)g|| / ((sqrt(tau)/2)(sum||u||^2)^(1/2)) over 300 random cases: 0.951894  (must be <= 1)
+(D2) max of <Om,D Om> / ((1/tau) sum||F Om||^2): 0.995679  (must be <= 1)
+(D3) max ||[B,B']|| for commuting columns: 9.76e-17
+(L2) max of sum<B_k>^2/(4 b <G>) over 1200 random states: 0.1283  (must be <= 1)

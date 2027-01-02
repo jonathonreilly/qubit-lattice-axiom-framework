@@ -1,0 +1,18 @@
+'Check2513.holderStepFails' depends on axioms: [propext, Quot.sound]
+'Check2513.holderCorrected' does not depend on any axioms
+'Check2513.affinityExponents' does not depend on any axioms
+'Check2513.pairing1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2513.pairing2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2513.pairing3' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check2513.lean:114:96: error: unexpected token 'set_option'; expected '#guard_msgs', 'abbrev', 'add_decl_doc', 'axiom', 'binder_predicate', 'builtin_cbv_simproc', 'builtin_cbv_simproc_decl', 'builtin_dsimproc', 'builtin_dsimproc_decl', 'builtin_grind_propagator', 'builtin_initialize', 'builtin_simproc', 'builtin_simproc_decl', 'cbv_simproc', 'cbv_simproc_decl', 'class', 'coinductive', 'declare_simp_like_tactic', 'declare_syntax_cat', 'def', 'dsimproc', 'dsimproc_decl', 'elab', 'elab_rules', 'example', 'grind_propagator', 'inductive', 'infix', 'infixl', 'infixr', 'initialize', 'instance', 'macro', 'macro_rules', 'notation', 'opaque', 'postfix', 'prefix', 'recall', 'recommended_spelling', 'register_error_explanation', 'register_tactic_tag', 'register_try?_tactic', 'simproc', 'simproc_decl', 'structure', 'syntax', 'tactic_extension', 'theorem' or 'unif_hint'
+'Check2513.pairingSamples' depends on axioms: [propext]
+'Check2513.oddFacBound' depends on axioms: [propext, Quot.sound]
+'Check2513.chebNorm' does not depend on any axioms
+'Check2513.chebSample' does not depend on any axioms
+'Check2513.limitsAlgebra' depends on axioms: [propext, Quot.sound]
+'Check2513.thermalCoefficients' does not depend on any axioms
+'Check2513.packingBookkeeping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2513.quaternionTable' does not depend on any axioms
+'Check2513.curlVariation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2513.oscillatorAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+nice -n 10 ~/.elan/bin/lean -j1 -M 4000 Check2513.lean  8.91s user 0.19s system 99% cpu 9.109 total

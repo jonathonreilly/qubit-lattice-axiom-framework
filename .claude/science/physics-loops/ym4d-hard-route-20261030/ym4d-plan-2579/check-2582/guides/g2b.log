@@ -1,0 +1,4 @@
+free links 76032 expected 4(s-1)s^3 = 76032
+core base points 256
+beta=s=12, Haar exterior: beta<1-p> core 0.769   frac(b2K>=.02) 0.5055   frac(b2K<=-.02) 0.3251   samples 15360
+nice -n 10 /usr/local/bin/python3.12 -I g2b.py  18.96s user 1.55s system 99% cpu 20.507 total

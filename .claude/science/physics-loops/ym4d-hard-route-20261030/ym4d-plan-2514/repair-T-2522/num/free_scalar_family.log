@@ -1,0 +1,15 @@
+t^5 Z[D,D] = 3*(6*xi - 1)**2/(32*pi**5)
+t^5 Z[X,X] = 1/(160*pi**5)
+t^5 Z[Y1,Y2] = (120*xi**2 - 40*xi + 3)/(320*pi**5)
+t^5 Z[J44,J44] = 0
+t^5 Z[J44,D] = 0
+t^5 Z[J11,J22] = (120*xi**2 - 40*xi + 3)/(320*pi**5)
+check trace value         : 0
+check spin-two value      : 0
+check K = Z_D/9 - Z_X/6   : 0
+check K closed form       : 0
+pointwise <D D> x^8 pi^4  : 6*(6*xi - 1)**2
+conformal t^5 Z[X,X]      = 3*C_T/(160*pi)
+  at C_T = 1/(3 pi^4)     = 1/(160*pi**5)
+conformal trace two-point = 0
+conformal t^5 K           = -C_T/(320*pi)

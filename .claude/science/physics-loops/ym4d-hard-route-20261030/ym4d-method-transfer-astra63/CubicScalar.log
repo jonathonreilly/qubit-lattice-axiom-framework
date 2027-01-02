@@ -1,0 +1,17 @@
+Free 80%; load 1.84 1.74 1.72
+59a190e4fcdb35be17373329a7f0528162eed41cc8cde802ff7e2592db4105e0  CubicScalar.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.CubicScalar.previous0' does not depend on any axioms
+'R2456.CubicScalar.previous1' does not depend on any axioms
+'R2456.CubicScalar.previous2' does not depend on any axioms
+'R2456.CubicScalar.previous3' does not depend on any axioms
+'R2456.CubicScalar.previous4' does not depend on any axioms
+'R2456.CubicScalar.previous5' does not depend on any axioms
+'R2456.CubicScalar.previous6' does not depend on any axioms
+'R2456.CubicScalar.previous7' does not depend on any axioms
+'R2456.CubicScalar.previous8' does not depend on any axioms
+'R2456.CubicScalar.w7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CubicScalar.w10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CubicScalar.w11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CubicScalar.extract' does not depend on any axioms
+'R2456.CubicScalar.factors' does not depend on any axioms

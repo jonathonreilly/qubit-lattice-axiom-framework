@@ -1,0 +1,10 @@
+Free 65%; load 1.97 1.86 1.91
+4fa42df14073891e10b0f03c8cd6f7c00b234bd56360a6dad340b9a90d126275  AngularDetector.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.AngularDetector.geometry' depends on axioms: [propext, Quot.sound]
+'R2456.AngularDetector.modulation' depends on axioms: [propext, Quot.sound]
+'R2456.AngularDetector.support' does not depend on any axioms
+'R2456.AngularDetector.profile' does not depend on any axioms
+'R2456.AngularDetector.costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AngularDetector.energy' does not depend on any axioms
+'R2456.AngularDetector.iterative' depends on axioms: [propext, Quot.sound]

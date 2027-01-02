@@ -1,0 +1,43 @@
+set_option maxHeartbeats 0
+set_option maxRecDepth 50000
+
+abbrev C := Nat × Nat
+abbrev Triple := Nat × Nat × Nat
+abbrev Terms := List (Int × Triple)
+def d (a b : Nat) : Int := if a == b then 1 else 0
+def eps (i j k : Nat) : Int :=
+  d i 1*(d j 2*d k 3-d j 3*d k 2)+d i 2*(d j 3*d k 1-d j 1*d k 3)+d i 3*(d j 1*d k 2-d j 2*d k 1)
+def sp (i : Nat) := (i-1)%3+1
+def sgn (i : Nat) : Int := if i ≤ 3 then 1 else -1
+def revC (c : C) : C := (c.2,c.1)
+def sC (c : C) : C := (sp c.1,sp c.2)
+def co (i : Nat) := if i ≤ 3 then i+3 else i-3
+def next (i : Nat) := i%3+1
+def prev (i : Nat) := (i+1)%3+1
+def mate (i j : Nat) : Nat := if i ≤ 3 then j else j+3
+def cy (p : Triple) : Triple := (p.2.1,p.2.2,p.1)
+def sw (p : Triple) : Triple := (p.1,p.2.2,p.2.1)
+def perm3 (f : Triple → Int) (p : Triple) : Int :=
+  f p+f (cy p)+f (cy (cy p))+f (sw p)+f (sw (cy p))+f (sw (cy (cy p)))
+def s3 (f : Nat → Int) : Int := f 1+f 2+f 3
+def s4 (f : Nat → Int) : Int := f 0+s3 f
+def tm (a b i j : Nat) : Int :=
+  if a == 0 then (if b == 0 then d i j else -eps b i j)
+  else if b == 0 then -eps a i j
+  else d a i*d b j + d b i*d a j - d a b*d i j
+def cv (i j a b : Nat) : Int :=
+  if i ≤ 3 then (if j ≤ 3 then 0 else tm a b i (sp j))
+  else if j ≤ 3 then tm a b j (sp i) else 0
+def sumT (l : Terms) (f : Nat → Nat → Nat → Int) : Int :=
+  match l with
+  | [] => 0
+  | (w,i,j,k)::xs => w*f i j k+sumT xs f
+def choices (c : C) (f : Nat → Nat → Int) : Int :=
+  f c.1 c.2+f c.2 c.1
+def brd (l : Terms) : Bool :=
+  decide (l.length ≤ 100) && l.all fun z =>
+     decide (z.1.natAbs ≤ 100) &&
+     (if z.2.1 < 4 then
+       decide (0 < z.2.2.1 ∧ z.2.2.1 ≤ z.2.2.2 ∧ z.2.2.2 ≤ 6)
+     else decide (z.2.1 - 4 ≤ z.2.2.1 ∧ 0 < z.2.2.1 ∧
+                   z.2.2.1 ≤ z.2.2.2 ∧ z.2.2.2 ≤ 3 ∧ z.2.1 ≤ 7))

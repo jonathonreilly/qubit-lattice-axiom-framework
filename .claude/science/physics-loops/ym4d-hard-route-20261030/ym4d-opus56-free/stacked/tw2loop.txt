@@ -1,0 +1,36 @@
+local expansion error at z=.02,.01 (ratio must be 32 or more): [np.float64(-1.180227785443108e-09), np.float64(-3.6223385981693597e-11)]
+N=1 S=1  max linear term of log J 0.0e+00  <beta E> = 1.500000 +0.187500/beta   <beta B> = 3.000000 +0.937500/beta
+   distance 0.5: V^2 beta^2 Cov = +0.00000000  +0.00000000 / beta
+   (8 s)
+N=3 S=1  max linear term of log J 0.0e+00  <beta E> = 2.045455 +0.414431/beta   <beta B> = 2.454545 +0.509968/beta
+   distance 0.5: V^2 beta^2 Cov = +1.78512393  +1.31826404 / beta
+   distance 1.5: V^2 beta^2 Cov = -0.00000000  +0.05926383 / beta
+   distance 2.5: V^2 beta^2 Cov = +1.78512393  +1.31826404 / beta
+   (24 s)
+N=5 S=1  max linear term of log J 0.0e+00  <beta E> = 2.050459 +0.418176/beta   <beta B> = 2.449541 +0.504821/beta
+   distance 0.5: V^2 beta^2 Cov = +5.05007986  +3.75133212 / beta
+   distance 1.5: V^2 beta^2 Cov = +0.05050080  +0.13686947 / beta
+   distance 2.5: V^2 beta^2 Cov = +0.00000000  +0.00325300 / beta
+   distance 3.5: V^2 beta^2 Cov = +0.05050080  +0.13686947 / beta
+   distance 4.5: V^2 beta^2 Cov = +5.05007986  +3.75133212 / beta
+   (41 s)
+N=7 S=1  max linear term of log J 0.0e+00  <beta E> = 2.050510 +0.418238/beta   <beta B> = 2.449490 +0.504745/beta
+   distance 0.5: V^2 beta^2 Cov = +9.89999130  +7.35526616 / beta
+   distance 1.5: V^2 beta^2 Cov = +0.10101001  +0.27133142 / beta
+   distance 2.5: V^2 beta^2 Cov = +0.00101011  +0.00474370 / beta
+   distance 3.5: V^2 beta^2 Cov = -0.00000000  +0.00009663 / beta
+   distance 4.5: V^2 beta^2 Cov = +0.00101011  +0.00474370 / beta
+   distance 5.5: V^2 beta^2 Cov = +0.10101001  +0.27133142 / beta
+   distance 6.5: V^2 beta^2 Cov = +9.89999131  +7.35526616 / beta
+   (57 s)
+N=9 S=1  max linear term of log J 0.0e+00  <beta E> = 2.050510 +0.418238/beta   <beta B> = 2.449490 +0.504744/beta
+   distance 0.5: V^2 beta^2 Cov = +16.36532268  +12.15876421 / beta
+   distance 1.5: V^2 beta^2 Cov = +0.16701014  +0.44859603 / beta
+   distance 2.5: V^2 beta^2 Cov = +0.00170400  +0.00790899 / beta
+   distance 3.5: V^2 beta^2 Cov = +0.00001703  +0.00011389 / beta
+   distance 4.5: V^2 beta^2 Cov = +0.00000000  +0.00000216 / beta
+   distance 5.5: V^2 beta^2 Cov = +0.00001706  +0.00011389 / beta
+   distance 6.5: V^2 beta^2 Cov = +0.00170402  +0.00790899 / beta
+   distance 7.5: V^2 beta^2 Cov = +0.16701013  +0.44859603 / beta
+   distance 8.5: V^2 beta^2 Cov = +16.36532269  +12.15876421 / beta
+   (74 s)

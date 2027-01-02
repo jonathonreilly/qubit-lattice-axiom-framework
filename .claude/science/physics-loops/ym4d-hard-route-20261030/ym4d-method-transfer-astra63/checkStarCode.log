@@ -1,0 +1,8 @@
+Starting StarCode
+Free 67%; load 2.10 1.79 1.72
+b30d982bb8fc069ffef2e9fa12edc2002fce5c918774e6703f47b0677a413709  StarCode.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.StarCode.grid' does not depend on any axioms
+'R2456.StarCode.costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.StarCode.bins' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished StarCode

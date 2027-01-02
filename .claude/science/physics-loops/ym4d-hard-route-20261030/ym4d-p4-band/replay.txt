@@ -1,0 +1,2 @@
+Integer geometry checks passed.
+Lean 4.36.0 unavailable. Kernel cross-check pending.

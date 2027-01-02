@@ -1,0 +1,27 @@
+Problem. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay Mathematics Institute. Our team's current working target is SU(2): the full Osterwalder-Schrader axioms with O(4) symmetry, growth and clustering, plus a mass gap. You may argue for a different target if it is a better path to the full problem.
+
+Resources. Several AI models from different providers, two machines, the Lean 4 proof assistant, and our team's research record. Do not read the record until you are told to (Phase B).
+
+Task. Tell us how you would attack the whole problem.
+- What is its true shape?
+- Where does the essential difficulty lie?
+- Which route or routes would you take, and why?
+- What are the first concrete steps?
+- How would we know early that a route is wrong?
+- What should a team like ours not spend effort on?
+
+Nothing here limits your approach.
+
+---
+Logistics from the team lead (not part of the task): this is Phase Y (FINISH rows 2477-2478). Information only, not limits; check every item at its source.
+- Why now. On 2026-12-16 the lead found that rows 2474 and 2476 ran on crux briefs the lead wrote itself, outside an owner-approved committee plan (FINISH note in commit 767670e56), and asked the owner whether to reconvene the committee. The owner answered on 2026-12-17, verbatim: "if you pull the committee back together make sure to look at hte progress the astra max research thread has obtained". The lead convened this phase on that answer.
+- The Astra max research thread. The owner runs it directly; the lead does not orchestrate it. Branch codex/ym4d-gap-20261215 of the team repository, started 2026-12-15, 244 commits ahead of main, pinned here at 8e6059353ffaaeb06949ca680be50b8c7961bcbe (2026-12-17 03:51Z); it is still running and may move past this pin. Its GOAL.md names its lead as OpenAI GPT-6.3-Astra at max effort. A copy at the pin is at ~/ym4d-lead/carbon-Y/_astra-thread (commit in COMMIT.txt). Entry points: research/mass-gap/ym4d-20261215/README.md (the round-by-round record, newest first), .claude/science/physics-loops/ym4d-gap-20261215/GOAL.md and parts/gap.md, and research/mass-gap/ym4d-20261215/followup/ (notes, scripts and outputs). By its own labels every argument there is same-lineage and not independently reviewed. The lead read only README.md lines 1-271, GOAL.md and VERIFICATION.txt, and checked none of its arguments.
+- Lane work since Phase X (rows 2451-2476 of FINISH.md, each with its folder and library note named in its row). Rows 2451-2453 were dispatched at the owner's request; most later rows were set up by the lead. Row 2466 restates the cube test (2567) as a link-covariance estimate (65); Carbon checked that equivalence in row 2475. Rows 2473 and 2476 (Carbon) and 2474 (gpt-6.3-astra) attacked (2567) or (65) and returned partial results. Rows 2474 and 2476 are the lead-written crux briefs named above.
+- Models. All nine gpt-6.3-astra runs stopped on 2026-12-16 when both Codex accounts reached their usage limits (FINISH rows 2453-2474 say "STOPPED"); Codex gives retry dates of 2026-12-21 (laptop) and 2026-12-22 (Mac mini). The owner wrote on 2026-12-14: "we can use neon, carbon, astra 6.3 or fable 5.2", and asked the team to stop using Grok. Until the retry dates the team can run Anthropic models and Google's Carbon and Neon (one Google session at a time).
+- Unchanged since Phase X: FINISH rule 14 (owner, 2026-12-09: "If we find our completion tests were wrong we need to redo everything they rejected. We should have the highest possible bar on a test"). Endpoints: strong 0.816009490, weak existential, nothing proved inside the band.
+
+In ~/ym4d-lead/committee/Y-opus/report.md answer in your own judgement:
+(1) What is the most likely route to progress on the mass gap now, given the record and the Astra research thread? Compare the alternatives you see.
+(2) Does the skeleton the lane works to need to change for that? Name the file you take as the current skeleton. If yes, write the change in ~/ym4d-lead/committee/Y-opus/skeleton.md with what changes and why.
+(3) Write one brief for each next probe you would run, on the same terms as Phase F. Each goes verbatim to a model that has read neither plan, followed only by the fixed process appendix at ~/ym4d-lead/committee/process-appendix.txt and a footer with its output path. Put each brief in its own file ~/ym4d-lead/committee/Y-opus/brief-<short-name>.txt, and list them in ~/ym4d-lead/committee/Y-opus/index.md with the provider you prefer (Anthropic, OpenAI, Google, either), its kind, and the order to run them in. No brief is a valid answer.
+Name what in the record and the thread you rely on, with rows, paths and commits. Create report.md with your first write and add to it as you go. You may read the research record (~/ym4d-lead/clone, ~/Projects/Physics), the committee folders and the thread copy. Do not read the other member's Phase Y folder (~/ym4d-lead/carbon-Y/_committee). Write nothing outside ~/ym4d-lead/committee/Y-opus. Do not edit any repository, commit, push or post anything. If you cannot write files, give the full text of each file in your final message under a heading naming its path.

@@ -1,0 +1,3 @@
+'baseComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'augmentedPrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'squareAndSix' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,18 @@
+One square, empty magnetic mask: fundamental multiplicity 1
+Two squares, shared vertex: fundamental pair multiplicity 2
+Separate square product: fundamental pair multiplicity 1
+Omitted neutral trace > 0.000000000000001333
+SU2, spatial d=4: 7776 states, S > 0.0002839822
+U1, spatial d=3: 1296 states, S > 0.0769865369
+SU2, spatial d=3, free-electric S < 0.0000979306
+Full three-dimensional IC product minus one < 0.0001149858
+5D SU2, full magnetic IC product minus one > 0.0001987518
+4D U1, full magnetic IC product minus one > 0.0009550919
+Wilson 0.0000000256208417 0.0000000256208418
+even 0.0000000514857211 0.0000000514857212
+flat 0.0000000368756652 0.0000000368756653
+Common-edge normalization loss > 0.000034498113
+1 pair(s), cap trace excess > 0.000103501482
+2 pair(s), cap trace excess > 0.000207013676
+Rejected at 2 pair(s)
+2 pair(s), physical trace excess < 0.000173836263

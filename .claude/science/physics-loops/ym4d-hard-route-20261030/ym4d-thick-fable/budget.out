@@ -1,0 +1,38 @@
+PART 1 (exact rational lower bounds)
+beta = 7/10  r1 >= 0.171533044266  zeta(cube) >= 1.0189411046e-04  32 zeta(cube) >= 0.00326061
+   a = 1/20  L_low(a) >= 0.005007   a - L_low(a) <= 0.044993
+   a = 2/25  L_low(a) >= 0.006396   a - L_low(a) <= 0.073604
+   a = 1/10  L_low(a) >= 0.007534   a - L_low(a) <= 0.092466
+   a = 1/8   L_low(a) >= 0.009252   a - L_low(a) <= 0.115748
+beta = 1  r1 >= 0.240193723870  zeta(cube) >= 7.6815428516e-04  32 zeta(cube) >= 0.02458094
+   a = 1/20  L_low(a) >= 0.043137   a - L_low(a) <= 0.006863
+   a = 2/25  L_low(a) >= 0.056506   a - L_low(a) <= 0.023494
+   a = 1/10  L_low(a) >= 0.067862   a - L_low(a) <= 0.032138
+   a = 1/8   L_low(a) >= 0.085673   a - L_low(a) <= 0.039327
+beta = 1, k0 = 20: grid proof that L_low(a) + tail_low(a) > a on (0, a_div): True (least margin 1.8273); at a = 1/5 the tail is divergent: True
+beta = 1, k0 = 40: grid proof that L_low(a) + tail_low(a) > a on (0, a_div): True (least margin 0.0833); at a = 1/5 the tail is divergent: True
+beta = 1, k0 = 60: grid proof that L_low(a) + tail_low(a) > a on (0, a_div): True (least margin 0.0178); at a = 1/5 the tail is divergent: True
+
+PART 2 (floats, guide only)
+growth constant 7/2 (row 2148, induced spheres)
+   beta 0.70: least even k0 with L_known + tail <= a: (16, 0.0753)
+   beta 0.75: least even k0 with L_known + tail <= a: (20, 0.08360000000000001)
+   beta 0.80: least even k0 with L_known + tail <= a: (22, 0.052700000000000004)
+   beta 0.85: least even k0 with L_known + tail <= a: (28, 0.054400000000000004)
+   beta 0.90: least even k0 with L_known + tail <= a: (36, 0.0507)
+   beta 1.00: least even k0 with L_known + tail <= a: (76, 0.051500000000000004)
+growth constant 11/3 (all thin sheets, this row)
+   beta 0.70: least even k0 with L_known + tail <= a: (18, 0.0719)
+   beta 0.75: least even k0 with L_known + tail <= a: (22, 0.0674)
+   beta 0.80: least even k0 with L_known + tail <= a: (26, 0.050100000000000006)
+   beta 0.85: least even k0 with L_known + tail <= a: (34, 0.0492)
+   beta 0.90: least even k0 with L_known + tail <= a: (44, 0.0392)
+   beta 1.00: least even k0 with L_known + tail <= a: (126, 0.0473)
+growth constant that would close with exact data through 19 sites (k0 = 20), beta = 1:
+   rate 2.0: best margin 0.04080 at a = 0.1443
+   rate 2.2: best margin 0.03800 at a = 0.1389
+   rate 2.4: best margin 0.02695 at a = 0.1193
+   rate 2.5: best margin 0.01583 at a = 0.1015
+   rate 2.6: best margin 0.00062 at a = 0.0794
+   rate 2.8: best margin -0.03941 at a = 0.0275
+   rate 3.0: best margin -0.09635 at a = 0.0001

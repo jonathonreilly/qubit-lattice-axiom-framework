@@ -1,0 +1,18 @@
+Wed Dec 23 23:08:40 EST 2026
+trivial pin, instanton inside: m=6 b=2 rho=2.00: S_D before 20.46949, after cooling 20.46949 (2 pi^2 = 19.739), sweeps 0, max plaquette action 0.0838
+Mtilde on C: m=6 b=2 f=0.00000 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.776772  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 625 inner vertices, lowest -0.753681, |BY| = 1.49e-11
+   small-instanton limit -8(1/cos(pi/(m+1))-1) = -0.8793
+trivial pin, instanton inside: m=8 b=2 rho=2.00: S_D before 19.80012, after cooling 19.80012 (2 pi^2 = 19.739), sweeps 0, max plaquette action 0.0838
+Mtilde on C: m=8 b=2 f=0.00000 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.492752  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 2401 inner vertices, lowest -0.480547, |BY| = 1.50e-11
+   small-instanton limit -8(1/cos(pi/(m+1))-1) = -0.5134
+trivial pin, instanton inside: m=10 b=2 rho=2.00: S_D before 19.43188, after cooling 19.43188 (2 pi^2 = 19.739), sweeps 0, max plaquette action 0.0838
+Mtilde on C: m=10 b=2 f=0.00000 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.348670  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 6561 inner vertices, lowest -0.345658, |BY| = 8.61e-12
+   small-instanton limit -8(1/cos(pi/(m+1))-1) = -0.3377
+trivial pin, instanton inside: m=12 b=2 rho=2.00: S_D before 19.21486, after cooling 19.21486 (2 pi^2 = 19.739), sweeps 0, max plaquette action 0.0838
+Mtilde on C: m=12 b=2 f=0.00000 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.265498  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 14641 inner vertices, lowest -0.264348, |BY| = 1.10e-12
+   small-instanton limit -8(1/cos(pi/(m+1))-1) = -0.2394
+trivial pin, instanton inside: m=14 b=2 rho=2.00: S_D before 19.07947, after cooling 19.07947 (2 pi^2 = 19.739), sweeps 0, max plaquette action 0.0838

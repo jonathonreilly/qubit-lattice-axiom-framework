@@ -1,0 +1,28 @@
+'Ward2539.counting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ward2539.traces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ward2539.longitudinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ward2539.angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ward2539.gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ward2539.dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ward2539.regroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ward2539.poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ward2539.conversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ward2539.units' depends on axioms: [propext, Classical.choice, Quot.sound]
+        0.50 real         0.37 user         0.10 sys
+           669794304  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               43015  page reclaims
+                  83  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                1457  involuntary context switches
+          6301300467  instructions retired
+          2074555457  cycles elapsed
+           132358920  peak memory footprint

@@ -1,0 +1,42 @@
+===  2062 gap-e2-read-luna.md
+  L9: 8e658c00900bf723cbe90436eb1f78fca4f287e008a85c21fdceaf59e61db219`); the row-692 release note; and the cited outline and account ranges below. This is a reading record. I did not run Lean in this lane.
+  L41: - The group's historical source build and kernel replay pass are reported facts from its records, not a replay by this lane. The requested lane replay was not run.
+===  2075 gap-adjoint-astra62.md
+  L346: each next step is defined with $|x_{u+1}-x_u|\le2B'$ while all prior
+===  2107 gap-cells-check-astra62.md
+  L23:  the script. We used the definitions located at lines 925–1034 and 1128–1159 of `ym4d-cells-carbon/verify_cells_q12.py` to identify the terms in its stated criterion. We did not run, import or copy the verifier or use its witnesses. Our verifier builds a necessary inequality from a subset of positive terms. It uses no KP parameter scan, dual numbers, full polymer sums or stored 
+===  2128 gap-exercise-fable-2128.md
+  L323: Limits: short runs, one seed, no error bars, sides <= 8. It supports belief e2 and nothing else. An adversarial check by another model was not run (no subagents); under the skill this failure reading of uniform methods at beta = 1 stays a belief until checked.
+===  2133 gap-nodeweights-fable-2133.md
+  L18: - F2 was not run (kill rule of the brief).
+===  2135 gap-annealed-fable-2135.md
+  L127: Why no larger k. The pair count grows by a factor near 20 per step (1.9e10 ordered pairs at k = 10, 3.9e11 at k = 11). k = 11 was within reach (hours) and was not run: by the ratios above it cannot pass. ARGUED, not proved: Theta_k(1) does not tend to 0, because H[0] >= Zeq and the equal-mark counts grow at rate 5 (row 2128, Lemma L).
+===  2142 panel-fable-2142.md
+  L211: - Tests: T1 PASS (2D families, lens width up to 2). T2 no FLAG (4^4, |Im b| <= 0.10). T3, T4 not run.
+===  2149 gap-ent-check-opus.md
+  L7: scripts were not run and no code was taken from them; I read the row's
+===  2150 gap-thick-fable-2150.md
+  L108: h on five rays minus one edge). N_v then needs recoupling sums that I did not program. Row 2146 has only the upper bound |D_24| < 2.354e-6 (CITED), no lower bound. So T1 was not run on this support.
+===  2158 gap-surfaces-check-opus.md
+  L43: - Did not replay SurfaceChecks.lean and did not run ym4d-surfaces/check.py. Did not recheck the sections before "Signed surface coefficients" (CPS normalisation, the shared-link 1/16 vs 11/144 example, the absolute-map bound) beyond the moment and A_1
+===  2162 gap-cpsrate-check-opus.md
+  L8: Own scripts: ym4d-cpsrate-check/ (written independently; the lane's ym4d-cpsrate/*.py were not run or read).
+===  2164 gap-forest-check-opus.md
+  L24: e use only degree >= 2 at every occupied link, so they hold for every support with a nonzero colouring. No counterexample support can exist once A and B hold globally. I did not run a separate support search.
+  L52: - I did not replay ForestChecks.lean and did not run ym4d-forest/check.py. I did not check the cube 1/16 contraction, the 30-pair count's "positive for every beta" paragraph, the K3 falsifier at 4/5, or the ARGUED section; none is load-bearing for the 
+===  2171 gap-sheet-check-opus.md
+  L76: - I did not run the row's scripts or replay the Lean files (the lead's replay is reported as rc = 0).
+===  2180 gap-walk85b-fable.md
+  L176: - Not tried: a route from the four-link contraction test (passes below 0.8610, row 2110) to an activity
+===  2184 gap-walk85c-fable.md
+  L128: **Verdict.** Method D ends here by its decision rule. I did not attempt its two lemmas.
+  L203: - The two lemmas of Method D (anchor deferral, parity-weighted collision) were not attempted. The deferral
+===  2187 gap-walk85c-repair-check-opus.md
+  L172: - I did not run Lean; the lead replays it.
+===  2192 gap-weak-construct-fable.md
+  L118: ced in $\ell^2$ (row 1955's common-frame bound TG is the tool on file). At $Y \le 100$ the constants must come from kernel-checked lattice sums, as on the strong side. I did not run this.
+===  2197 gap-effkp-check-opus.md
+  L7: Lean was not run (the lead replayed it; I read the receipt). Scratch scripts: `effkp_check.py`, `oneface.py`
+===  2198 cmte-slab-fable.md
+  L298: and at $d=3$, $b=2$, $n=24$ range 3 retains at least $0.744$. Cases $(2,3,1)$ at $n=48$, $(2,4,1)$ at $n=32$, $(3,2,1)$ and $(4,2,1)$ remain straddling; the optimisation was not run for them (range 2 at $bd=6$ and $bd=8$, and the larger boxes).
+  L471: $c=1$ at $(b,d)=(2,4)$ for $n=4bd$, at $(3,2)$ and $(4,2)$, at $(2,2)$ for $n\ge32$ and $(2,3)$ for $n=48$; and at $(3,1)$, $(4,1)$ for $n\ge8bd$, where the optimisation was not run. (ii) $c=2$, $b=3$ in the limit $d,n\to\infty$: $[0.647,0.676]$. In both the unresolved term is $\epsilon$: the loss of the optimal range-$R$ treatment of the gapped spatial-link blocks, which is kno

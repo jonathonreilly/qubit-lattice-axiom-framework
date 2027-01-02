@@ -1,0 +1,10 @@
+Starting AmplifyPrice
+Free 81%; load 2.39 2.07 1.84
+538cf7524b80c47e87f5b154609c17e4b06b1f7b2cee0f69629837e8c7662dcc  AmplifyPrice.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.AmplifyPrice.ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AmplifyPrice.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AmplifyPrice.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AmplifyPrice.counting' does not depend on any axioms
+'R2456.AmplifyPrice.pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished AmplifyPrice

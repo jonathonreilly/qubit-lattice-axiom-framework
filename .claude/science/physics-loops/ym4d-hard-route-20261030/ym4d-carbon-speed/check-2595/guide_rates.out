@@ -1,0 +1,32 @@
+1/kappa=2.691710  log5041=8.525360
+
+III.3: K must be < (1+alpha) log(gamma_max)/(kappa log2)
+  u=9       gamma_max=1.0527  allowed kappa*K/(1+alpha)=0.07415  allowed K=0.1996
+  u=12      gamma_max=1.2896  allowed kappa*K/(1+alpha)=0.36687  allowed K=0.9875
+  u=18      gamma_max=1.5264  allowed kappa*K/(1+alpha)=0.61010  allowed K=1.6422
+  u=35      gamma_max=1.7564  allowed kappa*K/(1+alpha)=0.81264  allowed K=2.1874
+  u=100     gamma_max=1.9147  allowed kappa*K/(1+alpha)=0.93715  allowed K=2.5225
+  u=1000    gamma_max=1.9915  allowed kappa*K/(1+alpha)=0.99384  allowed K=2.6751
+  u=8064    gamma_max=1.9989  allowed kappa*K/(1+alpha)=0.99924  allowed K=2.6897
+  u=10000   gamma_max=1.9991  allowed kappa*K/(1+alpha)=0.99938  allowed K=2.6901
+  least u for K=1/kappa at alpha=1/1310: 8064
+
+Thermal rate in units of R(beta)=-dlog a/dbeta (-> 1/kappa) on the shell w=u:
+  u=18   M t=22.05  K_hyb/R at t=D: 0.8730, at t=t_start: 0.8799 ; (R): V/(w sqrt S)/R = 1.1474 ; K_hyb*log2/log(gmax) = 1.4422 ; (R)-consumer 1.8807
+  u=35   M t=39.90  K_hyb/R at t=D: 0.9276, at t=t_start: 0.9305 ; (R): V/(w sqrt S)/R = 1.0989 ; K_hyb*log2/log(gmax) = 1.1451 ; (R)-consumer 1.3522
+  u=100  M t=106.34  K_hyb/R at t=D: 0.9722, at t=t_start: 0.9727 ; (R): V/(w sqrt S)/R = 1.0486 ; K_hyb*log2/log(gmax) = 1.0379 ; (R)-consumer 1.1190
+  u=300  M t=307.92  K_hyb/R at t=D: 0.9903, at t=t_start: 0.9904 ; (R): V/(w sqrt S)/R = 1.0214 ; K_hyb*log2/log(gmax) = 1.0112 ; (R)-consumer 1.0430
+  least u with alpha=1/1310, asymptotic gas formula: III.3 4149 ; (R)+(H) 25120
+
+IV: kappa*rho >= kappa*K_odd. Winding string with x=sigma L t: K_odd/R = 2(1-2/(x+1)) (two transverse modes)
+  x=12    K_odd/R=1.692
+  x=18    K_odd/R=1.789
+  x=29    K_odd/R=1.867
+  x=60    K_odd/R=1.934
+  x=1000  K_odd/R=1.996
+  gamma_max(u,780e^-u): u=18 1.5264, u=15 1.4316
+  beta_min(K=2.6917)=0.1010  (2/19=0.1053)
+  beta_min(K=2.5230)=0.1104  (2/19=0.1053)
+  beta_min(K=2.1870)=0.1349  (2/19=0.1053)
+  beta_min(K=1.6420)=0.2050  (2/19=0.1053)
+  sup slope on beta>=2/19: 2.6116

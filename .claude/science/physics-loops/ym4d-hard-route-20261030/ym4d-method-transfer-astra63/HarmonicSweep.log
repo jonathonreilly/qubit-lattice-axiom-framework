@@ -1,0 +1,11 @@
+Free 66%; load 1.56 1.63 1.67
+41b90e030ccb011edb93a418442017ce144974755b61e6675d74c233b6ee6f32  HarmonicSweep.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.HarmonicSweep.safe' does not depend on any axioms
+HarmonicSweep.lean:62:34: error: Tactic `decide` failed to reduce
+  @decide (report sweep) (instDecidableReport sweep)
+to `true` or `false`.
+
+Reduction got stuck at
+  (sweep % B ^ 3).beq D
+'R2456.HarmonicSweep.sums' depends on axioms: [propext, sorryAx]

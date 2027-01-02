@@ -1,0 +1,11 @@
+N,E frame                          max deviation 9.09e-13
+(2163) algebra                     max deviation 1.40e-12
+(2164)                             max deviation 7.42e-10
+h_l                                max deviation 9.61e-14
+n.l                                max deviation 5.96e-15
+(2166) out                         max deviation 8.63e-14
+(2166) in, as displayed (-m/t)     max deviation 1.22e+00
+(2166) in, corrected (-m/h_l)      max deviation 5.74e-11
+(2167)                             max deviation 5.77e-15
+leading 2166                       max deviation 1.59e-01   (bounded: error is O(1/t) as claimed)
+numerical factor 2 pi (-4)/(3 (2pi)^3) /4 /2 = -0.0042217160 ; -1/(6 (2 pi)^2) = -0.0042217160

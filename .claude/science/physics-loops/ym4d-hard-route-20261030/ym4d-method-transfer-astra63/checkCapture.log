@@ -1,0 +1,8 @@
+Starting Capture
+Free 63%; load 2.43 2.35 2.41
+a2e8733fc4441ef4bb1e522e0ee51b3aec7f13c46e7d9cd647ff387b481a803b  Capture.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Capture.sizes' does not depend on any axioms
+'R2456.Capture.single' does not depend on any axioms
+'R2456.Capture.retained' does not depend on any axioms
+Finished Capture

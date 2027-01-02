@@ -1,0 +1,4 @@
+'Prefix.leftFactor' does not depend on any axioms
+'Prefix.distributed' depends on axioms: [propext]
+        5.15 real         0.15 user         0.60 sys
+time: sysctl kern.clockrate: Operation not permitted

@@ -1,0 +1,10 @@
+Free 67%; load 2.32 2.32 2.35
+e8c4bfb6833476d7909b93eae27f3bbd6877b6b9e6c89acf29bea9262a85f2d4  CharacterPass.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.CharacterPass.smoothing' does not depend on any axioms
+'R2456.CharacterPass.separation' does not depend on any axioms
+'R2456.CharacterPass.marks' depends on axioms: [propext]
+'R2456.CharacterPass.abundant' depends on axioms: [propext, Quot.sound]
+'R2456.CharacterPass.levels' depends on axioms: [propext, Quot.sound]
+'R2456.CharacterPass.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CharacterPass.sine' depends on axioms: [propext, Classical.choice, Quot.sound]

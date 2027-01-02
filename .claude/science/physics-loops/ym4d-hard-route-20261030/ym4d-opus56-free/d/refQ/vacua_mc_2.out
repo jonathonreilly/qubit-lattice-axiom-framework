@@ -1,0 +1,5 @@
+M3 2 g (0,0) beta 400 : log Z = -66.0793 +- 0.0218   prediction log(2 kappa^N/det L0^g) = -66.0806   difference 0.0013   (det L0^g = 98304.0)
+M3 2 g (1,0) beta 400 : log Z = -66.2454 +- 0.0129   prediction log(2 kappa^N/det L0^g) = -66.2392   difference -0.0062   (det L0^g = 115200.0)
+M3 2 g (0,1) beta 400 : log Z = -66.2407 +- 0.0157   prediction log(2 kappa^N/det L0^g) = -66.2392   difference -0.0015   (det L0^g = 115200.0)
+M3 2 g (1,1) beta 400 : log Z = -66.2857 +- 0.0178   prediction log(2 kappa^N/det L0^g) = -66.3162   difference 0.0304   (det L0^g = 124416.0)
+./vacua_mc 2 40000 400 8  103.04s user 0.17s system 99% cpu 1:43.37 total

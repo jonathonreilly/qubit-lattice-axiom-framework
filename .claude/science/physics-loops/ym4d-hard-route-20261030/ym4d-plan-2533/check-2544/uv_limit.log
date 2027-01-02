@@ -1,0 +1,4 @@
+a=1024 G=10.00  a*Psi=7.2185  q=0.5491  one-step test (a*Psi<1): False
+a=1034 G=10.05  a*Psi=7.1712  q=0.5564  one-step test (a*Psi<1): False
+a=1100 G=10.30  a*Psi=7.0614  q=0.5894  one-step test (a*Psi<1): False
+a=1448 G=11.50  a*Psi=5.8480  q=0.7418  one-step test (a*Psi<1): False

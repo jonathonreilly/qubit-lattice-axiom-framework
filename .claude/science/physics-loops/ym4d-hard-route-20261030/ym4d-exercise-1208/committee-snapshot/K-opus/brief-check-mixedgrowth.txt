@@ -1,0 +1,65 @@
+Check: arity-uniform Osterwalder-Schrader growth for mixed words of the trace and a traceless stress component
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+This brief asks for a check of one result on the growth axiom, not for work on the gap.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+The construction is the October release, github.com/yang-mills-group/OpenAI-YM-20261028 at
+3456e5e75cf8, with the working group's adapter at github.com/yang-mills-group/YM at 319ecd52742.
+No second model has checked the result below.
+
+THE RESULT UNDER CHECK
+
+Row 2296, library/cmtej-mixed-growth.md (Codex gpt-6.2-astra max). Lean file and log in
+LANE/ym4d-cmtej-mixed-growth/. Read the whole note.
+
+- Labels: Theta, the centred trace of the selected energy tensor, and X = J_11 - J_22 (§2).
+- Main claim (1) and §§3-4: there are s, alpha, beta > 0 and gamma such that, for every phase i, every
+  arity n, every label word v in {Theta, X}^n and every diagonal-flat joint Schwartz test f,
+  the absolute integral of K_{i,v} f is at most alpha beta^n (n!)^gamma P_{n,s}(f). §4 also gives, for
+  each fixed integer h >= 0, a bound with prefactor beta_h^n (n!)^{-h} and seminorm P_{n,5+A+h}.
+- The step that supplies uniformity over words (§3): the construction's operator-norm bound for a
+  whole buffered slab, applied before the word is specialized, and its transfer to each phase.
+- §4: the passage from cube separation to the joint Schwartz seminorm (Taylor expansion at a nearest
+  diagonal point, integration).
+- §5: mixed Euclidean axioms on this domain: reflection positivity, clustering in a character, and
+  the rotation costs.
+- §6: two failures: single-direction (polarization) data do not determine the mixed words, and a
+  simple vacuum with a gap does not give the growth bound (an abstract counterexample).
+- §7: beyond flat tests the raw integral fails for some nonflat tests; the first open uniform
+  inequality is (7), for the actual contact extension.
+
+LOAD-BEARING STEPS
+
+C1. §3: that the cited operator-norm bound is stated in the source for a whole buffered slab with
+    constants chosen before the arity and the word, and that the phase transfer keeps them.
+    Quote the source declarations and their quantifier order. The note says the source's Capped
+    statement chooses its order and constant after the arity and word; check that the proof never
+    uses Capped where the uniform bound is needed.
+C2. §4: the Taylor step on diagonal-flat tests and the resulting seminorm index 5 + A + h; the
+    factorial trade for each fixed h.
+C3. §5: reflection positivity and clustering for mixed words on the stated domain, and the stated
+    O(4) rotation costs for X.
+C4. §6: the two counterexamples, as stated.
+C5. Scope: the test domain (diagonal-flat joint tests only), and which parts of the full T0 growth
+    and O(4) obligations remain open, beginning with (7).
+
+METHOD
+
+Re-derive each step. Read the October and adapter sources at the pinned revisions. Exact finite
+constants go to the Lean 4.36.0 kernel (decide over Nat or Int with denominators cleared); say
+exactly which statement the kernel checked.
+
+DELIVERABLE
+
+One verdict per step C1-C5: HOLDS, HOLDS WITH CORRECTION (give it), or FAILS (give the first failing
+step and a counterexample where one exists). Then the exact scope of what is proved. End with a
+RESULT line.
+
+HOW THE RESULT WILL BE USED
+
+The result covers part of the growth axiom of the team's target theorem. A pass lets the field-side
+work build on it. The contact extension (7) waits for that and for progress on the gap.

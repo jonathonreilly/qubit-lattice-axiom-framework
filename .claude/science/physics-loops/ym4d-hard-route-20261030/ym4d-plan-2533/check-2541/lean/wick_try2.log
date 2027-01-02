@@ -1,0 +1,37 @@
+'Wick2541.count_v3v3' depends on axioms: [propext]
+'Wick2541.v3v3_0_40' depends on axioms: [propext]
+'Wick2541.v3v3_40_80' depends on axioms: [propext]
+'Wick2541.v3v3_80_120' depends on axioms: [propext]
+'Wick2541.v3v3_120_160' depends on axioms: [propext]
+'Wick2541.v3v3_160_200' depends on axioms: [propext]
+'Wick2541.v3v3_200_240' depends on axioms: [propext]
+'Wick2541.v3v3_240_280' depends on axioms: [propext]
+'Wick2541.v3v3_280_320' depends on axioms: [propext]
+'Wick2541.v3v3_320_360' depends on axioms: [propext]
+'Wick2541.v3v3_360_372' depends on axioms: [propext]
+'Wick2541.count_v4' depends on axioms: [propext]
+'Wick2541.v4_0_24' depends on axioms: [propext]
+'Wick2541.count_gh' depends on axioms: [propext]
+'Wick2541.gh_0_10' depends on axioms: [propext]
+'Wick2541.count_t1a' depends on axioms: [propext]
+'Wick2541.t1a_0_36' depends on axioms: [propext]
+'Wick2541.count_t1b' depends on axioms: [propext]
+'Wick2541.t1b_0_36' depends on axioms: [propext]
+      105.92 real       103.53 user         2.27 sys
+          3642392576  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              333140  page reclaims
+                   3  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                9061  involuntary context switches
+       1228637860494  instructions retired
+        463255709401  cycles elapsed
+          3283085320  peak memory footprint

@@ -1,0 +1,9 @@
+Starting ZilchWeyl
+Free 80%; load 1.54 1.66 1.62
+c741013f39b85e3059b4ea2a6c06b42381deff5d1ae7e171b05eb32ffa17ce21  ZilchWeyl.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.ZilchWeyl.first' does not depend on any axioms
+'R2456.ZilchWeyl.second' does not depend on any axioms
+'R2456.ZilchWeyl.third' does not depend on any axioms
+'R2456.ZilchWeyl.sum' does not depend on any axioms
+Finished ZilchWeyl

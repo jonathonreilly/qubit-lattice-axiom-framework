@@ -1,0 +1,8 @@
+Free 67%; load 2.15 2.33 2.22
+d4074c2109d48d9af2b8bdacc2e8c81a2ae212b02261daf76f3dfda350b15dec  MirrorGroupsD.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.MirrorGroups.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.MirrorGroups.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.MirrorGroups.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.MirrorGroups.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.MirrorGroups.gapPrices' depends on axioms: [propext, Classical.choice, Quot.sound]

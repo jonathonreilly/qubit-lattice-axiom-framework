@@ -1,0 +1,16 @@
+012 divZ 21 21
+012 divT 21 16
+012 tdiv 21 21
+012 t 21 16
+012 divT divZ 21 21
+012 divT tdiv 21 21
+012 divT divZ tdiv 21 21
+012 divZ tdiv 21 21
+012 divZ 22 22
+012 divT 22 18
+012 tdiv 22 18
+012 t 22 18
+012 divT divZ 22 22
+012 divT tdiv 22 18
+012 divT divZ tdiv 22 22
+012 divZ tdiv 22 22

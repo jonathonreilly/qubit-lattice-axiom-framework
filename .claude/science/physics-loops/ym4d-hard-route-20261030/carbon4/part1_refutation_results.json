@@ -1,0 +1,28 @@
+{
+  "theorem_1_1": {
+    "max_interval_dev_alt_over_s": "1",
+    "max_interval_dev_signed_over_s": "2",
+    "odd_cutoffs_checked_in_records": 30,
+    "iaem_violation_factor_nonneg_odd_q": "4",
+    "iaem_violation_factor_nonneg_even_q": "4",
+    "iaem_violation_factor_signed_odd_q": "8",
+    "iaem_violation_factor_signed_even_q": "8"
+  },
+  "theorem_1_2": {
+    "log10_x0_floor_row1847": "867.2674",
+    "log10_iaem_rhs_upper_bound": "-868.1234",
+    "subregime_IIb_beta1e4_lhs_per_cscheme": "3.11646020e-5",
+    "log10_violation_ratio_IIb_beta1e4": "863.62",
+    "log10_violation_ratio_I_beta1e12": "843.87"
+  },
+  "theorem_1_3": {
+    "secant_lhs_over_rhs_at_nK_2pow16_L13": "3.282448e-05",
+    "A_s_over_sqrt_y_cut": {
+      "s=2^16": 388486228082688.0,
+      "s=2^20": 2.5451518647324377e+19,
+      "s=2^24": 1.6679568563417216e+24
+    },
+    "y_inf_slack_at_s_2pow16": "8761735906990.00"
+  },
+  "status": "ALL_CHECKS_PASSED"
+}

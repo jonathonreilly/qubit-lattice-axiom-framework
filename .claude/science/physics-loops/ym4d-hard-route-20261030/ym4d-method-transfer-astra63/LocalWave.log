@@ -1,0 +1,11 @@
+Free 65%; load 2.60 2.44 2.43
+9468a08fe80561e911d72823ab5a568755c2ba4aac1de8b709ed44e70ac3f075  LocalWave.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.LocalWave.blocks' does not depend on any axioms
+'R2456.LocalWave.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LocalWave.spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LocalWave.solve' depends on axioms: [propext, Quot.sound]
+'R2456.LocalWave.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LocalWave.symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LocalWave.energies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LocalWave.field' does not depend on any axioms

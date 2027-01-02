@@ -1,0 +1,13 @@
+cycles by length: {3: 32, 4: 102, 5: 288, 6: 640, 7: 960, 8: 744} total 2766
+root sum of x^d = 14439776/5764801 2.504817772547569 < 3: True
+distinct incomplete K with a completion: 49544
+max S(K) over K with a >=2-edge component, K not a single 2-edge path: 14578/16807 0.8673766882846433 K= [(0, 2), (0, 3), (1, 2)]
+number of such K with S(K) > 1: 0
+2-edge path opp S = {Fraction(135764, 117649)} [1.1539749594131696] x 7^6 = [Fraction(135764, 1)]
+2-edge path perp S = {Fraction(132658, 117649)} [1.1275743950224821] x 7^6 = [Fraction(132658, 1)]
+n_j opp {2: 5, 3: 16, 4: 36, 5: 56, 6: 48}
+n_j perp {1: 1, 2: 3, 3: 11, 4: 31, 5: 56, 6: 50}
+max S_f(K) over incomplete K with >=2-edge component, f not in V(C): 13326/16807 0.7928839174153627 <= 4/5: True K= [(0, 2), (0, 4)] f= 5
+block bound opp 110532/117649 0.9395064981427806 <1: True
+block bound perp 114770/117649 0.9755289037730878 <1: True
+done

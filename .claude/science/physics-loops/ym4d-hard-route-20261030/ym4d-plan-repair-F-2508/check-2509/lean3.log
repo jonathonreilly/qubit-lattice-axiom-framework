@@ -1,0 +1,7 @@
+'Limits2509.rankOne' does not depend on any axioms
+'Limits2509.residual' depends on axioms: [propext]
+'Limits2509.commonTime' does not depend on any axioms
+'Limits2509.pastBudget' depends on axioms: [propext, Quot.sound]
+'Limits2509.observationTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Limits2509.gaussianDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Limits2509.interior' depends on axioms: [propext, Quot.sound]

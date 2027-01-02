@@ -1,0 +1,44 @@
+## Check2501 official run
+2026-12-19T02:23:15Z
+toolchain file: leanprover/lean4:v4.36.0
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+System-wide memory free percentage: 71%
+forbidden-token scan (native_decide|sorry|admit|axiom decl):
+4:Lean 4.36.0, core only (Init). No native_decide, no sorry.
+affbcb4d97741b070d82ce9b097219c61d8d85667c3b6c10b847ffd90d45395a  Check2501.lean
+command: nice -n 10 ~/.elan/bin/lean -j1 -M 4000 Check2501.lean
+'Check2501.crossing_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.crossing_from_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.crossing_coeffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.twoDrop_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.twoDrop_lower_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.opening_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.opening_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.four_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.shape_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.const_224' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.C_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.doubling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.W_doubling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.refIndep_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.refIndep_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.downVar_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.downVar_le_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.cnt_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.cnt_le_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.cnt_succ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.cnt_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.cnt_union3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.cnt_shift_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.cnt_shift1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.cnt_shift2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.markov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.step13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.prefix13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.density_consts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.window_consts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.thermal_consts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.scalar_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.onePlusP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2501.secant38' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

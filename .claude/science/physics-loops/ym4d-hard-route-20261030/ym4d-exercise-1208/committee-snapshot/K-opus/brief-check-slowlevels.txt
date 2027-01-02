@@ -1,0 +1,108 @@
+Check: does a bounded pressure defect bound the slow levels of one calibrated SU(2) Wilson cube?
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+This brief asks for a check of one result, not for a new proof of the gap.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+Unless this brief says otherwise, no second model has checked a result cited here. Check what you
+use against the primary file.
+
+THE RESULT UNDER CHECK
+
+Row 2300, library/cmtek-slow-levels.md (Claude Opus 5.5; no other model has checked it). Lean file
+and scripts: LANE/ym4d-cmtek-slow-levels/. Read the whole note (382 lines).
+
+- The setting. The Sussman-Alpoge (SA) family: admitted data (L, M, g0), a = L^-k,
+  beta_k = betaAt(L, M, k, g0), Wilson SU(2) weight exp(-beta(1 - x)) per plaquette with x the
+  half-trace, Haar probability. D = r L^k with r in 8N. T is the exact untwisted transfer on the
+  periodic spatial cube D^3, all electric flux sectors. T~ is the truncated transfer of row 2282
+  (library/cmtej-cruxledger-openai.md, equations (9)-(11)): every plaquette factor replaced by
+  s_q(x) with q = ceil((log(D+1))^2). The target count (11) of row 2282 is
+  #{i > 0 : u_i > 0 and -D log u_i <= 1} <= C for all k in an infinite set K, where u_i are the
+  normalized eigenvalues of T~.
+- Lemma 1 (§2). (i) ||T - T~|| <= (1 - d_q) lambda_0 and the eigenvalue shifts; (ii) normalized
+  powers; (iii) the count sandwich with threshold shift eta = 4 D eps e^{E/D}; (iv) for late k,
+  D eps <= 6 D^4 (2.1/log D)^{(log D)^2}. Step (iv) uses beta_k <= (38/100) log D for late k, from
+  the SA slope 11/(3 pi^2), and two arithmetic facts that the Lean kernel checked given
+  pi > 314/100 and e < 272/100 (not kernel-checked).
+- Lemma 2 (§3). (a) The min-max implication for a projector Q that need not commute with T~;
+  (b) its converse; (c) the half-slab identity; (d) the two-scale and multiscale criterion.
+- Theorem A (§4). For every beta >= 0 and D >= 3, with B_j = (2D)^j x D^{3-j},
+  sum_{j=0}^3 2^{3-j} log(1 + theta_{B_j}(D)) <= Phi_2(D), where Phi_2(D) = 16 log Z(D^4) - log Z((2D)^4).
+  Hence (A2) and, on the cube, N_{0,k}(E) <= e^{E + eta_k}(exp[Phi_2(r L^k; beta_k)/8] - 1)
+  (Corollary A). Also the e^{E/4} envelope and the half-time sums on all four shapes.
+- The reduction. (11) holds on any infinite set of cutoffs on which Phi_2(r L^k; beta_k) stays
+  bounded. The note leaves that bound (the "UV anchor", H_UV) open.
+- §5: the projector route, its first failed estimate (E1), and four rejected dictionaries.
+- §6: tests, and what a positive count leaves before (9) of row 2282.
+
+Row 2299 (library/cmtek-uvanchor.md, Claude Fable 5.2, unchecked; a separate check is running)
+claims the anchor on the SA family for sides n with L | n and n >= n_*. Its Lemma S proves the cube
+case of Theorem A by a similar doubling argument, so it is not a second method.
+
+The brief that produced row 2300 asked, before the count is promoted, for a check of the count by a
+different mathematical method.
+
+WHY THE CHECK MATTERS
+
+If Theorem A and Lemma 1 hold, and row 2299 holds, the team has a bounded count of slow levels on
+the SA family at every late cutoff. That count is an input to the gap route of row 2282. The team
+will build on it only after a model of another provider checks it.
+
+LOAD-BEARING STEPS, in order of weight
+
+C1. Theorem A. Re-derive fact (1), 2F(B x t) - F(B x 2t) >= log(1 + theta_B(t)), and the
+    telescoping of Phi_2 into four one-axis doublings. Check that the i-th bracket is the
+    time-doubling defect of the box B_{i-1} at time D, using the symmetry of F in the four periods.
+    Check the transfer-operator facts this uses for the Wilson action: a positive self-adjoint
+    trace-class transfer in each direction, Z = Tr T^t for every integer t >= 1, all flux sectors.
+    Say where the record cites them.
+C2. A second derivation of the cube count. Derive the bound on #{a > 0 : -D log(lambda_a/lambda_0)
+    <= E} in terms of Phi_2(D), or a bound of the same use, by a method that does not telescope
+    one-axis doublings. Compare the two bounds. If you find no second method, say so and say why.
+    A computation on a solvable model is a guide, not a second method.
+C3. Lemma 1. (i) the operator-norm bound from pointwise kernel domination, and the step
+    0 <= T - T~ <= (1 - d_q) T for the kernels after the gauge and temporal-link integrals, with
+    d_q = (1 - p_q)^{2m} and m = 3 D^3; (ii) and (iii) as stated; (iv) the late-k bound on beta_k
+    (check the cited SA slope statement, LANE/lean/gapchain/GapChain/PurIo.lean L355-361, and its
+    quantifiers), the Chernoff bound for the Poisson tail, and the claim that D eps is smaller than
+    every power of 1/D.
+C4. Corollary A and the reduction to H_UV. Check the constants C = floor(e^2(e^{S/8} - 1)) and the
+    case C = 0. Check the composition with row 2299: which sides r (r in 8N and L | r), which
+    admitted data (L, M, g0), and which cutoffs. State whether the two rows, if both hold, give (11)
+    exactly as row 2282 states it, or a weaker form.
+C5. Lemma 2. (a) the min-max step for a non-commuting Q; (b) the converse; (c) the half-slab
+    identity, including the positivity of Omega~ and the reversibility of the chain; (d) the
+    two-scale and multiscale bounds.
+C6. The envelope and the half-time sums (§4). Check the chains of doublings and the step numbers
+    used for the weights.
+C7. §5 and §6. Is (E1) the first failed estimate of the projector route as constructed? Is the
+    contractible-loop rejection PROVED as stated? Are Spectrum A, Spectrum B and the massless test
+    correct, and does the reduction of (9) to a first-level suppression follow?
+
+METHOD
+
+- Re-derive each step in your own words. Read row 2282 §§2-3 and row 2214 (library/cmte-pressure-
+  opus.md) only as needed.
+- Before any computation, write down what result of each finite check would falsify the step.
+- Exact finite constants go to the Lean kernel (Lean 4.36.0). In that kernel, decide does not reduce
+  comparisons of rational numbers: state them over Nat or Int with the denominators cleared. Say
+  exactly which statement the kernel checked.
+- Spend at most about 20 percent of the run on obstructions beyond these steps.
+
+DELIVERABLE
+
+A note with one verdict per step C1-C7: HOLDS, HOLDS WITH CORRECTION (give the correction), or FAILS
+(give the first failing step and a counterexample or model where one exists). For C2, give the
+second derivation in full, or the reason none was found. Then the scope of what is proved: for which
+family, couplings, sides, cutoffs and thresholds. End with a RESULT line.
+
+HOW THE RESULT WILL BE USED
+
+The team lead relays the verdict to the owner. If C1-C4 hold and row 2299 holds, the team records a
+checked bounded slow-level count on the SA family and moves to the first-level suppression that (9)
+needs. If C1 or C3 fails, the count goes back to an open input. A model of another provider checks
+any counterexample before it is used.

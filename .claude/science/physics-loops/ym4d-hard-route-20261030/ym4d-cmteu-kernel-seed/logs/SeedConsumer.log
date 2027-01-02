@@ -1,0 +1,8 @@
+'GapChain.KernelSeed.phi_eq_Phi2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.Phi2_eq_cubicDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.Phi2_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.cubicDefect_of_Phi2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.exp_three_tenths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.purity_of_cubicDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.passing_of_entrance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.su2_fixed_observable_gap_of_seed' depends on axioms: [propext, Classical.choice, Quot.sound]

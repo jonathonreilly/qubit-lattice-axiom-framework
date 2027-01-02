@@ -1,0 +1,8 @@
+Free 64%; load 2.16 1.85 1.74
+5d7b00668c1d97b62c0c4aab2d0c5b75b90eedb801d9ce17ab8f04fff52fbc47  StackCode.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.StackCode.fractions' does not depend on any axioms
+'R2456.StackCode.margins' does not depend on any axioms
+'R2456.StackCode.frequency' does not depend on any axioms
+'R2456.StackCode.rankCosts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.StackCode.growth' does not depend on any axioms

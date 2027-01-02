@@ -1,0 +1,1296 @@
+                                                     Microcausality and Energy-Positivity in all frames
+                                                        imply Lorentz Invariance of dispersion laws
+                                                                                  by
+                                                               Jacques Bros1 and Henri Epstein2
+                                     1
+                                         Service de Physique Théorique, CEA-Saclay, F-91191 Gif-sur-Yvette, France
+                                     2
+                                          Institut des Hautes Etudes Scientifiques, F-91440 Bures-sur-Yvette, France
+
+                                     Abstract. A new presentation of the Borchers-Buchholz result of the Lorentz-invariance
+
+
+
+
+arXiv:hep-th/0204118v1 15 Apr 2002
+                                     of the energy-momentum spectrum in theories with broken Lorentz symmetry is given in
+                                     terms of properties of the Green’s functions of microcausal Bose and Fermi-fields. Strong
+                                     constraints based on complex geometry phenomenons are shown to result from the interplay
+                                     of the basic principles of causality and stability in Quantum Field Theory: if microcausality
+                                     and energy-positivity in all Lorentz frames are satisfied, then it is unavoidable that all
+                                     stable particles of the theory be governed by Lorentz-invariant dispersion laws; in all
+                                     the field sectors, discrete parts outside the continuum as well as the thresholds of the
+                                     continuous parts of the energy-momentum spectrum, with possible holes inside it, are
+                                     necessarily represented by mass-shell hyperboloids (or the light-cone). No violation of this
+                                     geometrical fact can be produced by spontaneous breaking of the Lorentz symmetry, even
+                                     if the field-theoretical framework is enlarged so as to include short-distance singularities
+                                     wilder than distributions.
+
+                                                                          1- Introduction
+
+                                          In a recent work [1], it has been advocated that the occurrence of spontaneous Lorentz
+                                     and CPT violations in Quantum Field Theories governed by suitable non-local Lagrangians
+                                     can very well generate non-Lorentz-invariant dispersion laws (1) which avoid the problems
+                                     with stability and causality. Such Lorentz violation effects produced at Planck scale might
+                                     then in principle be observed at lower energies in particle physics. In support of their
+                                     claim, the authors of [1] have produced examples of possible “non-local models” in which
+                                     the quadratic part of the Lagrangian corresponds to a dispersion law p0 = ω(~     p) enjoying
+                                     the following properties:
+                                          a) The hypersurface M with equation p0 = ω(~   p) differs from a Lorentz-invariant mass
+                                     shell hyperboloid,
+                                                                                                         +
+                                          b) M is contained in the positive energy-momentum cone V (p0 ≥ |~       p|),
+                                          c) For every momentum p~, the “group velocity condition” |∂ω(~    p)| ≤ 1 holds, which
+                                     means that M admits a space-like (or light-like) tangent hyperplane at each of its points.
+
+                                         (1)
+                                          We prefer keeping here the terminology of “dispersion law” (used traditionally e.g.
+                                     in Thermal Quantum Field Theory) rather than adopting the new usage of “dispersion
+                                     relation”, which is of course confusing in a domain where (Cauchy-type) dispersion relations
+                                     relating the absorptive and dispersive parts of Feynman-type amplitudes remain a basic
+                                     tool of frequent use.
+
+                                                                                  1
+      While condition b) expresses energy-positivity in all Lorentz frames, condition c) en-
+sures that all wave-packets satisfying the dispersion law p0 = ω(~   p) propagate “essentially”
+with a subluminal (or luminal) velocity; essentially means “up to the quantum spreading
+of wave-packets, of the order of the Planck constant”, as it is the case for the solutions of
+the Klein-Gordon and Dirac equations. However, in spite of this causal interpretation in
+terms of particle wave-packets, condition c) should by no means be taken as a criterion of
+microcausality for the underlying Quantum Field Theory. Microcausality states that the
+commutator (resp. anticommutator) [Φ(x), Φ(x′ )]∓ of a boson (resp.fermion) field Φ(x)
+should vanish in the whole region of relativistic spacelike separation {(x, x′ ); (x−x′ )2 < 0}.
+As we shall see below, the “group velocity condition” c) only appears as a necessary con-
+sequence of microcausality, but the converse is not true. This is why, without underesti-
+mating the interest of the mentioned examples of [1] satisfying conditions a), b) and c), it
+appeared worthwhile to us to warn the field-theorist community that such examples cannot
+correspond to field models satisfying microcausality. In fact, at a high level of general-
+ity including field theories with local singularities of arbitrary strength (i.e. wilder than
+distributions) in spacetime, the requirement of microcausality represents such a strong
+constraint that, when combined with energy positivity in all frames, it definitely implies
+the following properties:
+      i) any dispersion law describing particles generated by the field is Lorentz invariant,
+namely thepcorresponding hypersurface M is a sheet of hyperboloid with equation of the
+form p0 = p~2 + m2 (or the light cone ∂V + if m = 0).
+      ii) In all the sectors (or collision channels) of the space of states of the (interacting)
+field theory considered, the hypersurfaces which border the continuous part of the energy-
+momentum spectrum, including possible holespin the latter, are also Lorentz-invariant,
+namely sheets of hyperboloid of the form p0 = p~2 + Mi2 (or the light-cone).
+     It is the purpose of the present paper to give a hopefully elementary and self-contained
+proof of the latter facts, which have been established long ago in a general, although slightly
+different, framework by Borchers and Buchholz. As a matter of fact, the interest for the
+possible occurrence of Lorentz-symmetry breaking is not new and it has already been a sub-
+ject of deep investigation in the framework of the basic principles of Quantum Field Theory
+(QFT): the latter two properties of Lorentz-invariance of the energy-momentum spectrum
+have indeed been proven in a paper by H.J. Borchers and D. Buchholz entitled “The
+Energy-Momentum Spectrum in Local Field Theories with Broken Lorentz-Symmetry”[2]
+completed by a paper by H.J. Borchers entitled “Locality and covariance of the spec-
+trum”[3] in the general framework of Algebraic QFT (or “Local Quantum Physics”) [4].
+In this deep analysis, generalizing similar results already obtained in [5] (see also [6] for a
+complete survey of the question), it was proven that the interplay of a weak form of mi-
+crocausality, namely the commutativity of local observables attached to pairs of mutually
+space-like regions, together with energy-positivity in all Lorentz frames was sufficient to
+produce a Lorentz-invariant shape of the energy-momentum spectrum, even if the Lorentz-
+symmetry was broken in the considered physical representation of the field observables.
+In view of the always vivid interest of the community for the possible occurrence of some
+form of Lorentz-symmetry violation emerging from the spontaneous breaking at Planck
+scale of a “fundamental field or string theory” (see [1] and references therein), but also
+
+                                               2
+of its apparent unawareness of the results of [2,3], we think it useful to give a revival to
+these results in a way which we hope to be accessible to the current field-theorist reader.
+In fact, we wish to give here a new presentation of these unexpected properties of geomet-
+rical nature in energy-momentum space in terms of propagators and Green’s functions of
+microcausal Bose and Fermi-fields. We shall thus avoid using the less familiar formulation
+of Algebraic QFT, and will focus on the contrary on the phenomena of complex geometry
+which play a basic role in this matter and still hold in a context of indefinite-metric (see
+our concluding remarks).
+      Some preliminary comments on the exact content of properties i) and ii) (announced
+above) and on the relevant concepts and field-theoretical framework used in our approach
+are necessary.
+      As in [2,3], the proof of properties i) and ii) which we shall give is of a general
+nature, i.e. non-perturbative and in fact independent of any Lagrangian formulation of
+the field model. However, our method is close to the preoccupations of [1] by its use of
+such basic objects as the transforms of causal (retarded and advanced) propagators of the
+fields in energy-momentum space. In the approach of [1], the dispersion laws of particles
+are always associated with given quadratic parts of field Lagrangians incorporating explicit
+Lorentz-symmetry breaking coefficients of appropriate type. Such dispersion laws therefore
+correspond to particles which are “elementary” with respect to the field introduced in the
+Lagrangian, namely they appear as associated with poles of the propagator of this field in
+energy-momentum space. To be complete, another case of dispersion laws also deserves to
+be considered, namely those which correspond to “composite” particles of the field: the
+latter appear as associated with poles of the four-point (or higher n-point) functions of the
+field in energy-momentum space; for example, this is the case for the hadronic particles if
+the fundamental fields are those of the standard model.
+      Here we shall show in detail the previously announced geometrical properties of
+Lorentz invariance for the poles of propagators (corresponding to the case considered in
+[1]) and we shall also indicate the derivation of the corresponding equally valid results
+for the poles of four-point (or n-point) functions. We shall thus be concerned with sta-
+ble (elementary or composite) particles, corresponding to discrete parts of the spectrum,
+not embedded in the continuum. The case of unstable particles corresponding to possible
+complex poles of the Green’s functions in unphysical sheets is excluded from our study.
+      We wish to stress that the somewhat surprising phenomenon of geometrical Lorentz-
+invariance produced in the present problem has to do with peculiar properties of complex
+geometry in several complex variables. This phenomenon occurs as soon as the retarded
+and advanced propagators (or more general n−point functions) have Fourier-Laplace trans-
+forms, holomorphic in specific “tube domains” of complex energy-momentum space which
+correspond in a very general way to the causal support properties of these functions in
+spacetime, expressing the microcausality of the fields. (2) The traditional framework
+of QFT in which these analyticity properties of Green’s functions in complex energy-
+momentum space have been derived (see [8,9,17] and references therein) is the Wightman-
+ (2)
+     Such properties, which are also closely related to the Jost-Lehmann-Dyson (JLD)
+formula for causal commutators[7], have been thoroughly exploited in [2,3] precisely in the
+spirit of [7].
+
+                                             3
+LSZ [18,19] axiomatic framework in which the various n−point functions of the fields are
+supposed to be tempered distributions. As an application of the theory of Fourier-Laplace
+transforms of tempered distributions with causal supports, making use of the notion of
+“boundary values of analytic functions in the sense of distributions” (see e.g. [12]), the
+previously mentioned analyticity domains of the Green’s functions in momentum space
+have been obtained together with polynomial increase properties of the functions in their
+respective domains. From the viewpoint of the Lagrangian formalism of QFT, this frame-
+work is supposed to fit with conventional (renormalizable) field models whose Lagrangian
+only involves a finite number of derivatives of the fields. In the various examples of con-
+ventional type of [1] in which Lorentz- symmetry-breaking terms have been introduced so
+as to produce a non-Lorentz-invariant dispersion law (condition a)), it was found that the
+conditions b),c) listed at the beginning of this introduction could not be satisfied simul-
+taneously: this fact is indeed consistent with our property i) since (as shown below) the
+violation of the group-velocity condition c) implies the violation of microcausality.
+     We now emphasize the existence of enlarged frameworks of QFT, making use of the
+general mathematical setting of hyperfunction theory (see e.g. [20] and references therein,
+the first generalization in this direction being the theory of Jaffe fields [21]). In the hy-
+perfunction setting, the retarded and advanced Green’s functions in spacetime may have
+arbitrarily wild singularities; as we shall see below, this does not prevent their Fourier-
+Laplace transforms from being well-defined in the relevant complex domains of momentum
+space, although they no longer have a polynomial rate of increase at infinity in these do-
+mains. The analyticity properties of these transforms still express (at a high degree of
+generality) the microcausality property of such possible theories, which is now defined
+in terms of appropriately chosen classes of test-functions. It will then be clear from our
+geometrical proof of properties i) and ii) that this proof works for the class of all holo-
+morphic functions in the domains considered, and therefore that the loss of polynomial
+increase properties in such general field theories does not invalidate the results. From the
+viewpoint of the Lagrangian formalism of QFT, this very general framework of QFT (im-
+plying no limitation on the strength of short-distance singularities) should cover (provided
+they exist!) all nonconventional models whose Lagrangian involves an infinite number of
+derivatives of the fields.
+     In our section 2, we shall first specify the basic analyticity properties of retarded and
+advanced two-point functions in tube domains, which express microcausality in complexi-
+fied energy-momentum space; for completeness, we shall explain the result in elementary
+terms for the non-trivial case of QFT in the hyperfunction setting, in comparison with the
+standard result for Wightman fields in the setting of tempered distributions. This sketch of
+the general case is presented here (in Sec. 2.1) for convincing the reader that the validity
+of analyticity in complex momentum space is not submitted to restrictions due to lack
+of convergence of the Fourier integrals; however, this matter is outside our main purpose
+which is the derivation of properties i) and ii) and it may be skipped without inconve-
+nience by the reader. Then we describe the procedure through which information on the
+energy-momentum spectrum is encoded in this general approach in complex momentum
+space. We then formulate three basic results of complex geometry, called Properties A,
+B and C, whose physical consequences in terms of admissible dispersion laws are derived
+
+                                              4
+in a straightforward way: Property A explains why the velocity group condition c) of dis-
+persion laws is implied by microcausality under a weak requirement of energy-positivity.
+Properties B and C provide a proof of the previous statements (i) and ii)) for the dis-
+persion laws of elementary particles and for the thresholds (and possible holes) of the
+continuous spectrum, under the joint requirement of microcausality and energy-positivity
+in all frames. A complete proof of Properties A, B and C is given in this section. In
+section 3, it is shown that similar consequences of microcausality and (weak or strong)
+energy-positivity requirements can be formulated in terms of momentum-space analyticity
+properties of four-point (resp. more generally 2n−point) Green’s functions established in
+[8,9] (resp. [17d),e)]). The exact counterparts of Properties A,B,C, called respectively
+A’,B’,C’, are then described and these phenomena of complex geometry are shown to im-
+ply the corresponding statements (i) and ii)) for the dispersion laws of composite particles
+and for the thresholds (and possible holes) of the continuous spectrum in the channels
+considered. Section 4 gives concluding remarks.
+
+2 Shape of the energy-momentum spectral supports for the two-point functions
+
+           2.1 Expressing microcausality in complex momentum space
+
+     For simplicity, we first recall the basic analyticity property in complex momentum
+space by using conventional Fourier integrals (as if the fields were “good functions ” of
+x) before explaining why this property still holds with a high degree of generality in the
+rigorous settings of tempered distributions and hyperfunctions, corresponding respectively
+to conventional and nonconventional field theories.
+     Let F + (p) and F − (p) (with p = (p0 , ~p)) be respectively the Fourier transforms of the
+vacuum expectation values of the retarded and advanced (anti-)commutators of a general
+(fermion or boson) quantum field Φ(x):
+                             Z
+                                                    x       x
+                  F (p) = i eip·x θ(x0 ) < [Φ( ), Φ(− )]± > dx0 d~x,
+                    +
+                                                                                            (1)
+                                                    2       2
+                             Z
+                                                      x       x
+                F (p) = −i eip·x θ(−x0 ) < [Φ( ), Φ(− )]± > dx0 d~x.
+                  −
+                                                                                           (1′ )
+                                                      2       2
+For writing the latter, we have assumed as usual that the space of states in which the field
+is acting carries a representation of the group of spacetime translations and that the field is
+invariant under this representation; energy and momentum operators are the corresponding
+generators of this group. It is of current use to exploit the analyticity properties of F + (p)
+and F − (p) respectively in the upper and lower half-planes of the complexified energy
+variable p0 . However, the postulate of microcausality for the field Φ(x) implies much
+more. In fact, it requires that the retarded and advanced propagators occurring under
+the integrals at the r.h.s. of Eqs (1) and (1’) have respectively their supports contained
+                                                +                    −
+in the closed forward and backward cones V (x0 ≥ |~x|) and V (x0 ≤ −|~x|). It then
+follows that the integrals (1) and (1’) remain convergent and define analytic functions of
+the complex energy-momentum vector k = p + iq, still denoted by F + (k) and F − (k),
+
+                                               5
+in the respective domains T + (p arbitrary, q ∈ V + ) and T − (p arbitrary, q ∈ V − );
+V + = −V − is the open forward cone: q0 > |~q|. T + and T − are called the “forward and
+backward tubes”; they contain respectively the upper and lower half-planes in all their
+one-dimensional sections by (complexified) time-like straight lines, interpreted as energy
+variables in all possible Lorentz frames. F ± (k) are the “Fourier-Laplace transforms” of the
+retarded and advanced propagators in complex energy-momentum space; their boundary
+values F ± (p) on the reals from (respectively) T ± are the Fourier transforms themselves of
+these propagators.
+     In view of the local singularities of the fields, the previous derivation of this basic ana-
+lyticity property has to be corrected under two respects in realistic cases, namely i) splitting
+in a meaningful way the “(anti-)commutator function” C(x) =< [Φ( x2 ), Φ(− x2 )]± > with
+           +     −
+support V ∪ V into its retarded and advanced components R(x) and A(x) with respec-
+                +        −
+tive supports V and V , in such a way that C(x) = −i(R(x) − A(x)) (this was done
+formally in Eqs (1) and (1’) by using the Heaviside multipliers θ(±x0 )), and ii) giving a
+sense to the formal integrals of (1) and (1’) when p is replaced by k = p + iq respectively
+taken in T + and T − .
+      In the framework of Wightman-LSZ fields where C(x) is a tempered distribution,
+there exists a standard splitting procedure (see e.g. [9]) which defines R(x) and A(x) as
+                                                      +        −
+tempered distributions with respective supports V and V (up to an ambiguity which
+is simply a linear combination of δ(x) with derivatives of the latter). Then in view of
+this support property the Fourier-Laplace exponential ei(p+iq)·x is seen to be a good test-
+function, respectively for R(x) provided q is taken in V + and for A(x) provided q is taken in
+V − , which justifies the corresponding analyticity property of F ± (p + iq) in T ± . Moreover
+these functions are proved to have polynomial increase for k = p + iq tending to infinity in
+T ± and to be bounded by an inverse power of |q| near the reals: for p real, F ± (p) are then
+defined as distribution boundary values of F ± (k) from the respective tube domains T ± .
+The Fourier transform C̃(p) of C(x) in the (L. Schwartz) sense of tempered distributions,
+which has to be a measure (for spectral reasons, see below), is then given by the following
+relation between distributions C̃(p) = −i(F + (p) − F − (p)).
+     In the enlarged framework of QFT where the definition of field operators is given in
+the sense of hyperfunction theory (see e.g. [20]), C(x) is a hyperfunction on x−space,
+namely a functional on an appropriate space A of analytic functions ϕ(x). However, if
+one needs this concept in order to include arbitrarily wild local singularities in x−space,
+one may keep as a basic requirement the fact that in momentum space, the “spectral
+function” C̃(p) =< Φ̃(p)Φ̃(−p) > − < Φ̃(−p), Φ̃(p) > (3) remains a distribution and even
+a measure in p0 , depending continuously on p~. This is still a consequence of the existence
+of a unitary representation of the spacetime translations acting on the field operators
+in the Hilbert space of states; more intuitively speaking, if one excludes phenomena of
+infrared divergences, the contributions δ(p0 − ω(~
+                                                 p)) associated with dispersion laws of the
+theory are still considered as dominant singularities in momentum space. However, C̃(p)
+
+ (3)
+    Here the “bracket notation” in terms of operator products is used only for its suggestive
+content; no (infinite!) energy-momentum conservation δ−function is involved in it.
+
+                                               6
+is no longer a tempered distribution (i.e. it may have nonpolynomial increase at infinity,
+in correspondence with the wild local singular behaviour of C(x)). Mathematically, this
+means that a reasonable space A of test-functions is the space of functions ϕ(x) whose
+Fourier transforms ϕ̃(p) belong to the Schwartz space D (functions infinitely differentiable
+with compact support): A is a space of entire functions ϕ(x + iy) which decrease more
+rapidly than any inverse power of |x| in the reals and are bounded by linear exponentials
+of y. Then the Fourier transformation relating C and C̃ is defined in the usual way
+by the formula (C, ϕ) = (C̃, ϕ̃). Typically, a hyperfunction C(x) satisfying the previous
+requirements admits a “concrete representative” (defined up to an arbitrary entire function
+of x) which is a function Ĉ(z0 , ~x), holomorphic with respect to z0 = x0 + iy0 in the cut-
+plane excluding the reals. Ĉ must be polynomially bounded at infinity (corresponding to
+the distribution character of C̃(p)), but its behaviour near the reals may be arbitrarily
+wild, corresponding to the idea that the hyperfunction C(x) is (in a heuristic sense) the
+“jump of Ĉ across the reals”. What remains indeed concretely defined is the following
+integral (independent of η, η > 0, for all ϕ in A ):
+          Z    Z +∞       h                                                             i
+ (C, ϕ) = d~x        dx0 Ĉ(x0 + iη, ~x) ϕ(x0 + iη, ~x) − Ĉ(x0 − iη, ~x) ϕ(x0 − iη, ~x) .
+                 −∞
+                                                                                               (2)
+ Microcausality and splitting: the formulation of a support condition like microcausality
+ cannot be done as in the case of distributions by using localized test-functions since A does
+ not contain such functions. But making use of the representative Ĉ of C, one can formulate
+ the microcausality condition by postulating that the jump of Ĉ across the reals vanishes
+                           +      −
+ in the complement of V ∪ V , or in other words that Ĉ(x0 , ~x) is holomorphic there (in
+ x0 ). Now it can be shown that a splitting of the form Ĉ(z0 , ~x) = −i(R̂(z0 , ~x) − Â(z0 , ~x))
+ can always be done (with an ambiguity consisting in functions carrying a singularity only
+ at (x0 , ~x) = 0) in such a way that R̂ and Â be holomorphic in the cut z0 -plane (for all
+~x), polynomially bounded at infinity and such that the jumps of R̂ and Â across the reals
+                                                   +        −
+ vanish respectively in the complements of V and V . The feasibility of this splitting
+ which is not surprising for |~x| 6= 0, (since the “retarded and advanced cuts” are separated
+ in that case) requires more mathematical knowledge for ~x = 0; such a decomposition
+ belongs to a category called “Cousin’s problem” which is standard in complex analysis.
+ Applying the procedure of formula (2) for defining the hyperfunctions R(x) and A(x) with
+ respective representatives R̂ and Â, one thus obtains for C a satisfactory splitting of the
+ form C(x) = −i(R(x) − A(x)).
+Analyticity in the tubes T ± : applying the definition (2) to R and A, and taking into
+account the location of the corresponding cuts for R̂ and Â in the corresponding formulae,
+one can perform a contour distortion argument which yields the following alternative forms:
+                                Z    Z
+                      (R, ϕ) = d~x         dz0 R̂(z0 , ~x) ϕ(z0 , ~x),                  (2′ )
+                                                 γ + (~
+                                                      x)
+                                   Z         Z
+                        (A, ϕ) =       d~x                 dz0 Â(z0 , ~x) ϕ(z0 , ~x),        (2′′ )
+                                             γ − (~
+                                                  x)
+
+
+                                                            7
+where γ + (~x) and γ − (~x) are folded contours which surround respectively the half-lines
+x0 ≥ |~x| and x0 ≤ −|~x| in the z0 −plane. One now notices that the entire function
+ei(p0 +iq0 )z0 −i(~p+i~q)·~x is an acceptable test-function ϕ in (2’) if (q0 , q~) is in V + , and in
+(2”) if (q0 , q~) is in V − . One thus justifies again in this very general case the fact that
+F + (k) = (R, eik·x ) and F − (k) = (A, eik·x ) are respectively holomorphic in the tubes T +
+and T − . Moreover, by taking into account the distance η of the contours γ ± (~x) to the
+corresponding cuts in the z0 −plane, one would show that these Fourier-Laplace transforms
+of R and A now satisfy bounds of the following form in their respective tube domains:
+
+                                   |F ± (k)| ≤ Mη eη(|p0 |+|q0 |) ,
+
+where the positive number η can be given an arbitrary value (the dependence on η of the
+corresponding constant Mη being unspecified).
+
+                          2.2 A problem of analytic completion
+                                                                            R
+     So in the sector generated by “one-field vector-states” of the form ϕ(x)Φ(x)dx >,
+with ϕ varying in the relevant space of test-functions (corresponding to the field-theoretical
+framework which one wishes to consider), microcausality is fully expressed by the analyt-
+icity of the pair of functions (F + , F − ) in the corresponding domains T + , T − . Now any
+usable information on the support of the energy-momentum spectrum of the theory in this
+sector amounts to specifying an open subset R of the (real) energy-momentum space in
+which the distributions < Φ̃(p)Φ̃(−p) > and < Φ̃(−p), Φ̃(p) > vanish together. In fact,
+                                                              +     −
+such a support property implies the coincidence relation F|R    = F|R , since the expression
+
+                     F + (p) − F − (p) = iC̃(p) = i < [Φ̃(p), Φ̃(−p)]± >                         (3)
+
+vanishes in R. It then follows from a standard theorem of complex analysis called the “edge-
+of-the-wedge theorem” (still valid in the case of holomorphic functions with distribution-
+like boundary values, see [10] and references therein), that F + (k) and F − (k) then admit
+a common analytic continuation F (k) which is analytic in the union of T + , T − and of
+a complex neighborhood of the real set R; in other words, F + and F − “communicate
+analytically” through R, as functions of the set of complex variables k = (k0 , ~k).
+     It is one of the basic phenomena of Analysis and Geometry in several complex variables
+that arbitrary (connected) subsets of complex space Cn are not in general “natural” for
+the class of holomorphic functions: this means that for such a general subset Σ, all the
+functions holomorphic in Σ admit an analytic continuation in a common larger domain Σ̂,
+called the holomorphy envelope of Σ. This phenomenon, which does not exist in the single-
+variable case, involves exclusively geometrical properties of the set Σ and the extension
+from Σ to Σ̂ can always be done in principle by an appropriate use of the Cauchy integral
+formula; this analytic completion procedure presents a strong analogy with the procedure
+of taking the convex hull Š of a subset S in the ordinary real space Rn , the notion of a
+“natural holomorphy domain” in Cn being a certain generalisation of the notion of “convex
+domain” in Rn (see e.g. [11,12] and references therein). As a matter of fact, the most
+
+                                                  8
+standard and useful result in this connection is the so-called “tube theorem” (see e.g. [12])
+which we shall apply below: Any domain D in Cn which is “tube-shaped”, i.e. of the form
+Rn + iB admits a holomorphy envelope which is the tube D̂ = Rn + iB̌, where B̌ is the
+convex hull of B in Rn .
+      It turns out that sets of the form ΣR = T + ∪ T − ∪ R are not natural and that,
+for various choices of R of physical interest, the corresponding holomorphy envelope Σ̂ or
+parts of it can be computed and unexpectedly strong results then follow. Cases when R
+itself can be extended to a larger real region R̂ (namely R̂ = Σ̂ ∩ Rn ⊃ R) are specially
+interesting, since they correspond to enlarging the region on which the “spectral function”
+< [Φ̃(p), Φ̃(−p)]± > is proven to vanish, and therefore to refining our information on the
+support of the distribution < Φ̃(p)Φ̃(−p) >, called “spectral support”. Properties A and
+C given below are precisely of this type. Property B is a basic example of a holomorphy
+envelope for a domain ΣR which exactly corresponds to the case when energy-positivity is
+satisfied in all frames.
+       2.3 Microcausality implies dispersion laws with subluminal velocities
+
+      If energy-positivity is required to hold only in privileged frames, such as the laboratory
+frame and a set of frames which have small velocities with respect to the latter (4) , there
+exists a maximal region R̂ of the form −ω(~      p) < p0 < ω(~   p) (with ω(~ p) ≥ γ|~ p| for some
+positive constant γ) in which the (anti-)commutator function < [Φ̃(p), Φ̃(−p)]± > vanishes.
+We claim that, due to microcausality, the hypersurface with equation p0 = ω(~             p) is not
+arbitrary: it has to be a space-like hypersurface. In fact, the geometry of the relativistic
+light-cone is deeply involved in the implications of microcausality, as it results from the
+following
+      Property A (“Double-cone theorem”):
+Let Ra,b be a neighborhood (in real p−space) of a given time-like segment ]a, b[ with end-
+points a and b (b in the future of a). Then any function F (k) holomorphic in ΣRa,b admits
+an analytic continuation in a (complex) domain which contains the real region ⋄ba , where
+⋄ba is the “double-cone” defined as the set of all points p such that p is in the future of a
+and in the past of b.
+      Interpretation of Property A:
+      Let M (p0 = ω(~    p)) be the hypersurface bordering the vanishing region R̂ of the
+(anti-)commutator function of a certain field theory satisfying microcausality and energy-
+positivity in privileged frames. Then for each point b = (ω(~     p), ~p) in M, there exists some
+interval of the form ω(~ p) − ǫ < p0 < ω(~  p) and some open neighborhood Ra,b of the time-
+like segment ]a, b[ defined by this interval (i.e. a ≡ (ω(~  p) − ǫ, p~)) which lies in R̂. It then
+follows from Property A that the propagator F (k) of this theory has to be analytic in
+the full double-cone ⋄ba , and therefore that the corresponding (anti-)commutator function
+must vanish in this double-cone: therefore, ⋄ba belongs to R̂, and this argument holds for
+every point b of M, which shows that M has to be a spacelike hypersurface.
+      Similarly, assume that the vanishing region R̂ is accompanied by another pair of
+maximal vanishing regions R̂±    1 of the form ω(~ p) < |p0 | < ω1 (~
+                                                                    p) of the (anti-)commutator
+
+ (4)
+       This refers to the notion of “concordant frames” introduced in [1]
+
+                                                9
+function. Then p0 = ω(~    p) appears as the dispersion law of a particle corresponding to a
+        Z(~
+          p)
+pole k0 −ω(~p) of the propagator F (k). So the previous argument shows in this case that
+both the hypersurface M describing the dispersion law of the particle and the hypersurface
+M1 (p0 = ω1 (~   p)) bordering the region R̂+1 have to be spacelike. The argument extends
+of course to the case of any (ordered) set of dispersion laws corresponding to several
+particles. Therefore, for every particle appearing with an energy gap in the propagator of
+the field considered, microcausality alone implies that condition c) (subluminal or luminal
+velocities) is satisfied by such a particle.
+                                                p0
+                                                       δε
+                                               1
+                                                         ȟλ for |λ − 1| < η
+
+
+
+
+                                                                                 p1
+                     −1                        0                      1
+
+
+                     ⋄                                          ȟ1
+
+
+
+                                  ȟλ
+                                               −1
+
+
+
+                      Fig. 1. The “double-cone” ⋄ and the curves ȟλ
+      Proof of Property A:
+      This theorem, which can be seen as a generalisation of a similar property (corollary of
+the “mean value Asgeirsson theorem”) for the solutions of the wave-equation [13], has been
+proved by Vladimirov [14] and by Borchers [15]. The main geometrical idea is displayed
+by treating a typical case in two-dimensional energy-momentum space with coordinates
+(p0 , p1 ). We take for ]a, b[ the segment δ =] − 1, +1[ of the time axis and for Ra,b a thin
+rectangle δǫ of the form: |p0 | < 1, |p1 | < ǫ. The tubes T + , T − in the complexified space
+with coordinates (k0 = p0 + iq0 , k1 = p1 + iq1 ) are defined respectively by the conditions
+q0 + q1 > 0, q0 − q1 > 0 and q0 + q1 < 0, q0 − q1 < 0, and we shall show that the real region
+obtained by analytic completion of T + ∪ T − ∪ δǫ contains the “double-cone” ⋄ (a square
+in this case!) defined by the inequalities: |p0 − p1 | < 1, |p0 + p1 | < 1. One introduces the
+
+                                             10
+family of complex curves hλ with equation [k02 − (k1 − 1)2 ] = λ[k02 − (k1 + 1)2 ], where the
+parameter λ varies in a complex neighborhood V of the real interval ]0, +∞[. Except for
+h1 which is the (complexified) p0 −axis, all these curves are hyperbolae, and ⋄ is generated
+by the (real) arcs h̆λ of hλ parametrized by −1 < p0 < 1 (with |p1 | < 1) when λ varies
+from 0 to +∞; in a subinterval of the form |λ − 1| < η (for some η determined by ǫ), h̆λ
+remains inside the rectangle δǫ (see fig 1).
+      One then checks that for any function F (k0 , k1 ) holomorphic in T + ∪T − ∪δǫ the change
+of complex variables (k0 , k1 ) → (k0 , λ) is admissible. It allows one to define F (k0 , λ) =
+F (k0 , k1 (k0 , λ)) as an analytic function for λ varying in V and k0 varying in a ring-shaped
+domain Dλ , which surrounds and excludes a neighborhood of a real interval of the form
+−1 + α(λ) ≤ p0 ≤ 1 − α(λ) (fig 2a). This comes from the fact that for 0 < λ < +∞, the
+full upper (resp. lower) half-plane in the variable k0 represents a set of points (k0 , k1 ) of hλ
+in T + (resp. T − ) (5) and that these two half-planes are connected by small real intervals
+] − 1, −1 + α[, ]1 − α, 1[ which represent points in δǫ . Moreover, for 1 − η < λ < 1 + η the
+full unit disk |k0 | < 1 is in the analyticity domain of F (fig 2b), the corresponding arcs h̆λ
+being all contained in δǫ .
+
+
+
+
+                     •                                                       •
+       −1 −1+α(λ)    0        1−α(λ)   1                  −1                 0             1
+
+
+
+
+           a) λ arbitrary in V                                 b) 1 − η < λ < 1 + η
+
+
+                         Fig. 2. Initial analyticity domains of F (k0 , λ)
+                                          in the k0 -plane
+
+
+ (5)
+     To see this, one can e.g. rewrite the equation of hλ as follows: U−1  U+1
+                                                                                 = λ VV −1
+                                                                                        +1
+                                                                                           with
+U = k0 + k1 , V = k0 − k1 , which entails (for λ > 0) the condition ℑm U × ℑm V > 0, and
+therefore the fact that all complex points (k0 , k1 ) ≡ (U, V ) in hλ belong either to T + or to
+T − according to whether ℑm k0 ≡ 12 (ℑm U + ℑm V ) is positive or negative.
+
+                                                11
+Now consider the Cauchy integral
+                                            1        F (k0′ , λ) ′
+                                                 I
+                               I(k0 , λ) =             ′
+                                                                dk0 ,
+                                           2iπ    γλ k0 − k0
+
+where γλ has its support in Dλ , is homotopic to the (anticlockwise) unit circle and equal
+to it for λ = 1. In view of the latter analyticity property of F , one has I(k0 , λ) = F (k0 , λ)
+for 1 − η < λ < 1 + η and therefore I(k0 , λ) provides an analytic continuation of F (k0 , λ)
+itself inside the full disk bordered by γλ and therefore on the real interval ] − 1, +1[ of
+the variable k0 , for all λ in the interval ]o, +∞[. By coming back to the original variables
+(k0 , k1 ), this shows that F admits an analytic continuation in the full region ⋄. In the most
+general version of the theorem in two dimensions, the neighborhood Ra,b of the given time-
+like segment ]a, b[ is considered as a union of rectangles of the previous δǫ −type, whose
+thickness ǫ tends to zero while they tend to ]a, b[: the double-cone (or square) ⋄ba |d=2 is
+then clearly obtained as the union of the corresponding squares ⋄ obtained in the previous
+procedure of analytic completion . Finally the proof of the theorem in the d−dimensional
+case is obtained by applying the two-dimensional result in all the planar sections passing
+by a and b, since i) the two-dimensional sections of the tubes T ± are the corresponding
+tubes of the (complexified) planar sections, and ii) ⋄ba is generated by the union of all
+double-cones of the previous type ⋄ba |d=2 in these planar sections.
+
+     2.4 Microcausality and energy-positivity in all frames imply Lorentz in-
+variant spectral supports
+     A basic implication of microcausality together with energy-positivity in all frames is
+the fact that propagators F (k) of the underlying fields have to be holomorphic in a domain
+which is invariant under all complex Lorentz transformations, even if these propagators
+are not Lorentz invariant functions due to the fact that the Lorentz symmetry is broken
+in the representation of the fields under consideration. The key property which is at the
+origin of this peculiarity is the following
+      Property B (“Källen-Lehmann domain”):
+Let R = R0 be the set of all space-like energy-momentum vectors p = (p0 , ~p) : |p0 | <
+ p|. Then any function F (k) holomorphic in ΣR0 = T + ∪ T − ∪ R0 admits an analytic
+|~
+continuation in the domain Σ̂R0 which is the set of all complex vectors k = (k0 , ~k) such
+that k 2 ≡ k02 − ~k 2 is different from any positive number and from zero.
+      Interpretation of Property B:
+      Energy-positivity in all Lorentz frames implies that the distribution < Φ̃(p)Φ̃(−p) >
+                                     +
+vanishes in the complement of V and therefore, in view of (3), that the coincidence relation
+  +        −
+F|R 0
+       = F|R 0
+               is satisfied . Property B then implies the analyticity of the propagator F (k) in
+the full “cut-domain” Σ̂R0 . Our denomination of “Källen-Lehmann domain” for the latter
+is motivated by the fact that in the usual case when Lorentz invariance (or covariance) of
+the field is postulated, the analyticity domain Σ̂R0 is directly obtained as a byproduct of
+the Källen-Lehmann integral representation of the propagator
+                                                Z ∞
+                                           2         ρ(σ)
+                               F (k) ≡ F (k ) =             dσ,
+                                                 0  σ − k2
+
+                                                 12
+since the image of Σ̂R0 in the variable k 2 is the usual cut-plane domain C \ R+ . Here, how-
+ever, this Lorentz-invariant domain (considered in the full complex k−space) is obtained
+without any assumption of Lorentz covariance and of boundedness of the functions, but
+purely on the basis of microcausality and energy-positivity.
+     Moreover, one will show that any further information on the spectral support which
+is superimposed to the conditions of Property B implies the Lorentz-invariant shape of
+all the components of the spectral support together with the invariance under complex
+Lorentz transformations of the corresponding analyticity domain of the propagator. This
+is the purpose of the following property, whose statement in the present form is valid for
+any spacetime dimension d ≥ 3; we postpone to the proof the corresponding statement for
+the two-dimensional case, which requires a little more care in view of the decomposition
+of the light-cone into two straight-lines (the so-called “left and right-movers”).
+     Property C (Lorentz-invariance of the borders of the spectral supports); case d ≥ 3:
+If R is any real open set, not necessarily connected, containing R0 then every function
+F (k) holomorphic in ΣR = T + ∪ T − ∪ R admits an analytic continuation in the (Lorentz-
+invariant) set R̂ of all real vectors p whose Minkowskian norm p2 has a value already taken
+at some vector in R. Moreover the domain Σ̂R in which every such function F (k) can be
+analytically continued is the set of vectors k such that k 2 takes all possible complex values
+and all real values taken by p2 when p varies in R.
+        Interpretation of Property C:
+        It is easy to see that Property C (in its first part) implies that if microcausality
+and energy-positivity are satisfied, then the most general type of set R̂ where the (anti-)
+commutator function (3) has to vanish is a set composed of one distinguished region RM0
+of the form −∞ < p2 < M0 2 , with M0 ≥ 0 and of zero, one or several disjoint Lorentz-
+                                     2
+invariant regions of the form M ′ i < p2 < Mi2 , where M ′ 1 ≥ M0 and M ′ i+1 ≥ Mi , i =
+1, . . . , l−1, Ml ≤ ∞. This implies in turn that the support of < Φ̃(p)Φ̃(−p) > is exactly the
+                                                                                  2
+union of all the “thick (or thin) hyperbolic shells” defined by Mi2 ≤ p2 ≤ M ′ i+1 , p0 ≥ 0,
+(i = 0, 1, . . . , l − 1), p2 ≥ Ml2 (and of the origin if < Φ̃(p)) >6= 0). The equality case
+Mi = M ′ i+1 corresponds to some “thin shell” p2 = Mi2 . This thin shell situation occurs
+precisely p when the distribution < Φ̃(p)Φ̃(−p) > describes a particle with dispersion law
+p0 = p~2 + Mi2 . No possibility is left for a Lorentz-symmetry breaking dispersion law.
+(Note that in this argument, the positivity of the Hilbert-space norm, implying the fact
+that the previous distribution is a positive measure factoring out a δ(p2 − Mi2 ), has not
+been used).
+     The proofs of Properties B and C given below are based on purely geometrical ar-
+guments. Both of them rely on a standard analytic completion procedure of geometrical
+type, namely the “tube theorem” (stated at the beginning of this section); apart from the
+recourse to this piece of knowledge in complex geometry, these proofs are completely self-
+contained. The analytic completion procedure is actually at work in the two-dimensional
+case, which we treat at first, while the general d− dimensional case will be reducible to
+the latter.
+    For the two-dimensional case, Property C must be properly restated as follows:
+
+                                              13
+    Property C (Lorentz-invariance of the borders of the spectral supports); case d = 2:
+If R is any real open set, not necessarily connected, containing R0 then every function
+F (k) holomorphic in ΣR = T + ∪ T − ∪ R admits an analytic continuation in the (Lorentz-
+invariant) set Σ̂R obtained by adding to Σ̂R0 the set of all (real or complex) vectors k
+obtained by the action of real or complex Lorentz transformations on all vectors in R.
+
+      We note that in the d−dimensional case, the latter version of Property C is equivalent
+to the former. In fact, the set of all vectors k obtained from a given vector p = p 6= 0 in R
+by real or complex Lorentz transformations is the full complexified hyperboloid k 2 = p2 if
+p2 6= 0 or the full complexified light cone k 2 = 0 if p2 = 0. However in the two-dimensional
+case, the latter statement differs from the former if R contains vectors p such that p2 = 0.
+In that case, the set of vectors k obtained from such a vector p by the action of real or
+complex Lorentz transformations is not the full light cone but only the complexified line of
+left or right-movers which the given vector p itself belongs to. In other words, one of these
+two lines may very well be a singular set of the propagator, and therefore contribute to
+the spectral support, although the other line doesn’t; in such a case the parity symmetry
+of the spectral support is then broken but its Lorentz invariance is still preserved.
+    Proof of Properties B and C in the two-dimensional case:
+     We here consider the case when k = (k0 , k1 ) varies in C2 , corresponding to two-
+dimensional field-theory. In the complex variables (U = k0 + k1 , V = k0 − k1 ), the
+domains T ± are described as T + : ℑm U > 0, ℑm V > 0, T − : ℑm U < 0, ℑm V < 0,
+and R0 is the real set: p2 = U V < 0. Let us then pass to the logarithmic variables u =
+log U, v = log V and use the fact that any function F (k) ≡ F (U, V ) = F (eu , ev ) ≡ f (u, v)
+is holomorphic and 2π−periodic with respect to the variables u and v in the image of
+T + ∪ T − ∪ R0 in the space of these variables. One easily sees that the domain T + is
+one-to-one mapped (periodically) onto each one of the following (tube-shaped) domains
+Θ+       2     +                     +
+  l = R +iBl (l integer) where Bl is the square 0 < ℑm u−2lπ < π, 0 < ℑm v+2lπ < π
+and similarly for T onto each one of the domains Θ−
+                    −                                           2      −
+                                                          l = R + iBl (l integer) where Bl
+                                                                                             −
+
+is the square −π < ℑm u − 2lπ < 0, π < ℑm v + 2lπ < 2π. As seen on fig 3, the set of
+all squares Bl+ and Bl− form a connected set if one adds to them the common boundary
+vertices represented by all the points b l = (ℑm u = lπ, ℑm v = (−l + 1)π), with l integer.
+                                         2
+But as one easily checks, the sets θ l = R2 + ib l belong precisely to the (periodic) image of
+                                     2            2
+the set R0 (U V = eu+v < 0; eu , ev real). The function f (u, v) is therefore holomorphic in
+the union of all the tube-shaped sets Θ+        −
+                                           l , Θl and θ 2l and even (in view of the invariance
+of this edge-of -the-wedge configuration by all real translations in R2 ) in a connected
+open tube Θ = R2 + iB such that B is the union of all sets Bl+ , Bl− together with open
+neighborhoods of all the points b l . Then in view of the tube theorem, f (u, v) admits a
+                                   2
+
+(2π−periodic) analytic continuation in the tube Θ̂ = R2 +iB̌, where B̌, namely the convex
+hull of B, is (as shown by fig 3) the domain B̌ : 0 < ℑm u + ℑm v < 2π. F (k) therefore
+admits an analytic continuation in the inverse image of the tube Θ̂ in the original variables,
+which is the set of all k ≡ (U, V ) such that 0 < arg U + arg V ≡ arg k 2 < 2π, namely the
+domain Σ̂R0 described in Property B.
+
+                                              14
+                                                  ℑv
+                −
+               B−1        b−1
+
+
+
+                           +
+                          B−1        b−1/2
+
+
+
+                                      B0−             b0
+
+
+
+                                                      B0+   b1/2
+
+                                             0                                       ℑu
+
+                                                            B1−        b1
+
+
+
+                                                                       B1+        b3/2
+
+
+
+                                                                                   B2−
+
+                               Fig. 3. The set B (dark gray)
+                             and its convex hull B̌ (light gray)
+     The domain Σ̂R0 can also be seen as the union of all complex hyperbolae hζ in C2
+with equation k 2 = U V = ζ such that ζ belongs to the cut-plane C \ [0, ∞[. Let us
+now assume that in addition to R0 , the set R contains a given point p = (U , V ) with
+p2 = ζ ≥ 0. To be specific, consider the case when one has: U > 0 and V ≥ 0 and
+put U = et > 0, V = ζe−t ≥ 0, with t real; the remaining cases would be treated
+similarly by i) exchanging the roles of U and V and ii) changing (U, V ) into (−U, −V )
+in the following. We now use the fact that any function F (k) ≡ F (U, V ) analytic in
+ΣR = T + ∪ T − ∪ R is analytic in a complex neighborhood of p and therefore in particular
+in a set of the form N (p) = {k = (U, V ); U = et , V = ζe−t ; (ζ, t) ∈ S1 }, where
+S1 = {(ζ, t); ζ − ǫ < ζ < ζ + ǫ, |t − t| < ρ}. It also follows from Property B that
+the image G of such a function F (U, V ) in the space of complex variables (ζ, t), namely
+G(ζ, t) ≡ F (et , ζe−t ), is analytic in the set S2 = {(ζ, t); |ζ − ζ| < ǫ, ℑm ζ 6= 0; t ∈ C}
+(with periodicity with respect to the translations t → t + 2ilπ). Putting these two facts
+together, namely the analyticity of G(ζ, t) in the union of the sets S1 and S2 , and making
+
+                                                 15
+the new change of variables
+
+                                      ζ −ζ +ǫ
+                            α = log           , β = i log(t − t),
+                                      ζ +ǫ−ζ
+
+                                                        α
+one checks that the function g(α, β) ≡ G(ζ + ǫ eeα −1 +1 , t + e
+                                                                −iβ
+                                                                    ) is holomorphic in the
+                                        2
+following tube-shaped domain T = R + iB, where B is the union of the (disconnected)
+open set {(ℑm α, ℑm β); 0 < |ℑm α| < π2 ; ℑm β arbitrary} with the “connection interval”
+{(ℑm α, ℑm β); ℑm α = 0; ℑm β < log ρ} (see fig 4). Now since the convex hull of B is
+                                                              π
+obviously the domain B̌ = {(ℑm α, ℑm β); −π     2 < ℑm α < 2 ; ℑm β arbitrary}, the tube
+theorem implies that g(α, β) admits an analytic continuation in R2 + iB̌, and therefore
+that G(ζ, t) admits an analytic continuation in the set {(ζ, t); |ζ − ζ| < ǫ, t ∈ C} (with
+periodicity with respect to the translations t → t + 2ilπ). Coming back to F (U, V ), this
+shows that F admits an analytic continuation in a set which is the union of all complex
+curves parametrized by U = et , V = ζe−t ; t ∈ C, for ζ varying in the disk |ζ − ζ| < ǫ.
+These curves are complex hyperbolae except for the one corresponding to the value ζ = 0,
+which is the straight-line V = 0, namely the (complexified) “right-mover” component of
+the light-cone. All these curves can be seen as generated by the action of all real or complex
+Lorentz transformations (parametrized by t) on the set N (p) and Property C is therefore
+established for the two-dimensional case.
+
+
+                                                ℑβ
+
+
+
+
+                                                log ρ
+
+
+                                                                            ℑα
+                         − π2                   0                   π
+                                                                    2
+
+
+
+
+                                  Fig. 4. The set B (gray)
+
+                                              16
+     As a by-product of the latter, we stress the following result which is used below:
+     Property B with masses:
+Let R = Rµ be the set of all real energy-momentum vectors p such that p2 < µ2 . Then
+any function F (k) holomorphic in ΣRµ = T + ∪ T − ∪ Rµ admits an analytic continuation
+in the domain Σ̂Rµ which is the set of all complex vectors k such that k 2 belongs to the
+cut-plane C \ [µ2 , +∞[.
+     Remark It is sufficient that R is known to contain (neighborhoods of) one point p
+on the line V = 0 and one point p′ on the line U = 0 (besides R0 ) in order to obtain
+an analyticity domain Σ̂R of the previous type Σ̂Rµ : in fact, Property C implies that
+both complex lines U = 0 and V = 0 are contained in the domain, except maybe for the
+point U = V = 0 which is not obtained by the previous analytic completion procedure.
+However, this point must also belong to the domain since an analytic function of two
+complex variables cannot be singular at an isolated point surrounded by its domain of
+analyticity (see e.g. [11]): it admits an analytic continuation at this isolated point defined
+by an appropriate Cauchy integral.
+     Proof of Properties B and C in the d-dimensional case:
+     The general case when k = (k0 , ~k) varies in Cd (e.g. d = 4 for field theory in the
+physical Minkowskian space) will be treated by appropriately using the previous two-
+dimensional results in sections of Cd by (complexified) planes containing a time-direction.
+     Let k = p+iq be any vector in Cd such that k 2 ∈ C\[0, +∞[. In the affine Minkowskian
+space Rd consider the point P such that [OP ] ≡ p and the time-like plane Π passing by P
+and generated by q and the unit vector e0 of the time-axis (or choose one of these planes
+and call it Π in the degenerate case when q is along e0 or is the null vector). There is a
+unique decomposition p = p′ + p⊥ such that p′ is parallel to Π and p⊥ is orthogonal to Π
+and therefore spacelike, if not the null vector: p2⊥ = −ρ2 ≤ 0. Introducing the complexified
+space Π(c) of Π and the two-dimensional vector variable k ′ = p′ + iq such that every point
+k = p + iq in Π(c) can be uniquely written as k = k ′ + p⊥ with k ′ orthogonal to p⊥ , one
+        2
+has: k ′ = k 2 + ρ2 . In Π(c) the section of the domain ΣR0 = T + ∪ T − ∪ R0 is represented
+                                                                         +        −
+in the vector-variable k ′ as the union of the two-dimensional tubes T ′ and T ′ defined
+          2
+by ℑm k ′ > 0 and respectively ℑm k0′ > 0, ℑm k0′ < 0, and of the real region defined by
+  2
+p′ = p2 − p2⊥ = p2 + ρ2 < ρ2 . Therefore since the given vector k = p′ + p⊥ + iq ≡ k ′ + p⊥
+               2
+is such that k ′ = k 2 + ρ2 ∈ C \ [ρ2 , +∞[, it follows from the two-dimensional Property B
+with masses, applied in k ′ −space to the restriction F ′ (k ′ ) = F|Π(c) (k) of any function F (k)
+analytic in ΣR0 , that F ′ admits an analytic continuation at k ′ and therefore that F itself
+can be analytically continued at the given vector k. This shows that Property B holds in
+the d−dimensional case.
+     Proof of Property C: let us assume that in addition to R0 , the set R contains a given
+vector p = [OP ] with p2 ≥ 0. Considering at first the case p2 > 0, we know that the
+two-sheeted hyperboloid H(P ) with equation p2 = p2 can be seen as the union of all the
+hyperbolae hα (P ) passing by P which are the sections of H(P ) by all the two-dimensional
+planes Πα containing the parallel to the time axis passing by P . In the complexified space
+of each (Minkowskian-type) plane Πα , the domain ΣR admits a restriction represented
+
+                                                17
+by a two-dimensional domain of the form ΣRα , where Rα contains P in addition to a
+region of the form p2α < ρ2α , corresponding to the intersection of R0 by Πα . Therefore, in
+view of Property C for the two-dimensional case the whole hyperbola hα (P ) (and even its
+complexified) belongs to the holomorphy envelope Σ̂Rα of ΣRα . Since this is true for all
+hyperbolae hα (P ), the full hyperboloid H(P ) itself belongs to the holomorphy envelope
+Σ̂R of ΣR . In the case p2 = 0 (with P 6= 0)), H(P ) is the light-cone and the previous
+argument of analytic completion in the union of all hyperbolic sections by the planes Πα
+yields the whole light-cone deprived from the “light-ray” distinct from [OP ] and contained
+in the (unique) plane Πα0 passing by the origin. However, this exceptional light-ray can
+be recovered by replacing P by a neighbouring point P ′ also such that [OP ′ ]2 = 0: this is
+always possible since R is an open set. (We also note that for the same reason one thus
+obtains in that case an open set R̂ of the form p2 < ǫ2 , the isolated point p = 0 being also
+obtained according to the remark given at the end of the two-dimensional case). We have
+thus established the first part of Property C, namely the analytic completion at all real
+vectors p whose corresponding value of p2 is taken by some vector p = [OP ] in R.
+     In order to establish the second part, we can now assume that R is the union of R0
+together with a set of hypersurfaces Hµ of the form p2 = µ2 , with µ ≥ 0; then there
+                                                                                      (c)
+remains to prove that all the points of the corresponding complex hypersurfaces Hµ can
+be reached by the previous analytic completion procedure. Here again, one can proceed as
+                                                                            (c)
+in the proof of Property B, namely taking any given vector k = p+iq in Hµ , one considers
+the complex two-dimensional configuration in the corresponding plane Π(c) (specified above
+in the proof of Property B). Now the section of Hµ by the plane Π is a hyperbola contained
+in the region RΠ of the corresponding section, so that as a result of Property C in the
+two-dimensional case, the holomorphy envelope contains all the points of the corresponding
+complex hyperbola, which includes by construction the given point k. For the case µ = 0,
+the same method still works, including the treatment of the vectors k = p + iq such that
+p2 = q 2 = 0, which belong to complexified light-rays: the latter are again obtained by
+the two-dimensional version of Property C in the special case of the right and left movers
+(no complex light-ray can be excluded since each light-ray has all its real points in the
+analyticity domain). This ends the proof of Property C in the general case.
+
+3 Shape of the energy-momentum spectral supports for the N −point functions
+
+We shall now show that the previous Rstudy can be repeated for the sector generated by
+“two-field vector-states” of the form ϕ(x, x′ )Φ(x)Φ(x′ ) > dxdx′ . It is in fact possible
+to perform a similar treatment in complex momentum space, in which propagators of the
+fields are now replaced by four-point functions of the latter: the corresponding results on
+the form of dispersion laws will then apply to composite particles appearing as “two-field
+bound-states”. Subsequently, we shall indicate the existence of a similar treatment for the
+sectors of “n−field vector states” in terms of 2n−point Green’s functions with applications
+to dispersion laws of composite particles appearing as “n−field bound states”, with n ≥ 3.
+The validity of such a general study relies in an essential way on the general formalism of
+the analytic Green’s functions of interacting fields in complex momentum space [17].
+     The basic fact is that there exists an analog of formula (3) for the four-point function,
+
+                                             18
+which can be written as follows (see again (3) for our use of the bracket notation):
+
+           F + (p; p1 , p2 ) − F − (p; p1 , p2 ) =< [R̃(p1 , p − p1 ), R̃(p2 , −p − p2 )]± >    (4)
+
+where R̃ denotes the Fourier transform of a retarded two-point field operator carrying the
+total energy-momentum p:
+                           Z
+                                     ′   ′
+           R̃(p , p − p ) = eip·x eip ·(x −x) θ(x′0 − x0 ) [Φ(x′ ), Φ(x)]± dxdx′
+               ′       ′
+                                                                                       (5)
+
+and where F + (p; p1 , p2 ) and F − (p; p1 , p2 ) are distributions affiliated with the “generalized
+retarded four-point functions” (see [8,9]).
+
+     Here again, any usable information on the support of the energy-momentum spectrum
+of the theory in the corresponding two-field sector will amount to specifying an open subset
+R in the space of energy-momentum vectors (p, p1 , p2 ) whose boundary only depend on the
+total energy-momentum vector p in which the distributions < R̃(p1 , p−p1 )R̃(p2 , −p−p2 ) >
+and < R̃(p2 , −p−p2 )R̃(p1 , p−p1 ) > vanish together. In view of (4), such a support property
+(corresponding to the knowledge of the “intermediate states in the latter matrix elements”)
+                                          +      −
+then implies the coincidence relation F|R   = F|R  .
+
+     Moreover, as in the case of propagators, the postulate of microcausality for the field
+Φ(x) implies properties of analytic continuation of the previous objects in complex energy-
+momentum space, which play a crucial role. These properties hold (together with poly-
+nomial bounds) in the tempered-distribution setting of Wightman-LSZ fields considered
+in [17]; however they could also be justified (with a corresponding release of the bounds)
+in the hyperfunction setting along the same lines as in Sec. 2.1. Even if the description
+of these properties is more complicated, due to the occurrence of three complex energy-
+momenta k = p + iq, k1 = p1 + iq1 , k2 = p2 + iq2 , the situation reproduces the case of
+propagators as far as the total energy-momentum p is concerned. In fact, F + and F − are
+boundary values of holomorphic functions from tubes T + , T − whose projections onto the
+space of complex total energy-momentum k = p + iq are respectively T + : q ∈ V + and
+T − : q ∈ V − , so that formula (4) still appears (like (3)) as a discontinuity formula: it
+indicates that the discontinuity between the two holomorphic functions F + (k; k1 , k2 ) and
+F − (k; k1 , k2 ) is known to vanish on the set R.
+
+    However we must describe more carefully the situation concerning the analyticity
+properties of these functions in the “internal momenta” k1 and k2 . First, it is clear from
+formula (5) that in view of the support property of the retarded product (x′ − x contained
+    +
+in V ), R̃ is the boundary value of an (operator-valued) analytic function R̃(k ′ , p − k ′ )
+from the tube k ′ = p′ + iq ′ : q ′ ∈ V + for all real p. Therefore the r.h.s. of Eq.(4) is the
+boundary value of a holomorphic function ∆F (p; k1 , k2 ) of (k1 , k2 ) in the tube Θ defined
+by the conditions q1 ∈ V + , q2 ∈ V + for all real p.
+    Now it is also shown [8,9] that the domains of analyticity of F + , F − implied by
+microcausality are the tubes T + and T − defined by the following conditions:
+
+                              T + : q ∈ V + , q1 ∈ V + , q2 ∈ V +                               (6)
+
+                                                   19
+                      T − : −q ∈ V + , q + q1 ∈ V + , q + q2 ∈ V +                          (7)
+and one easily checks that these two tubes admit precisely as their common boundary (at
+q = 0) the tube Θ for all real p. On the latter, there holds the following discontinuity
+formula for the boundary values of F + and F − :
+
+                       ∆F (p; k1 , k2 ) = F + (p; k1 , k2 ) − F − (p; k1 , k2 ).            (8)
+
+      The main geometrical difference with respect to the case of propagators is that the
+tubes T + and T − in the big complex (k, k1 , k2 )−space are not opposite as it is the case
+for T + and T − in k−space. As a matter of fact, in view of (6) and (7), the union of the
+tubes T + and T + admits a convex hull Ť which is contained in the tube defined by the
+conditions q1 ∈ V + , q2 ∈ V + , q + q1 ∈ V + , q + q2 ∈ V + . Now in such a situation, and
+                                     +     −
+provided the coincidence relation F|R  = F|R   holds true, there exists a generalized version
+of the edge-of-the-wedge theorem [10], which states that F + (k; k1 , k2 ) and F − (k; k1 , k2 )
+still admit a common analytic continuation F (k; k1 , k2 ). The latter is analytic in the union
+of T + , T − and of a complex set N (R) of the following form: N (R) is the intersection of
+a complex neighborhood of R with the convex hull Ť of T + ∪ T − ; in other words, F + and
+F − “communicate analytically” through the complex set N (R) which is bordered by R,
+although not being analytic anymore in R itself.
+     In the present situation, the open set R is always of the following “cylindric” form:
+p1 and p2 are arbitrary and p varies in an open set R (namely the projection of R onto
+p−space). Then the equivalence of the following two statements (proved in [8,9]) deserves
+to be stressed:
+     a) the boundary values of F + (k; k1 , k2 ) and F − (k; k1 , k2 ) coincide on R,
+    b) ∆F (p; k1 , k2 ) vanishes as an analytic function of (k1 , k2 ) in Θ for all p in R.
+     Property b) means that the “bridge” in which F + and F − have a common analytic
+continuation contains not only the “small”set N (R) but the “large common face” defined
+by the conditions (k1 , k2 ) in Θ for all p in R.
+
+     As in Sec. 2, one is then led to make use of an analytic completion procedure in order
+to enlarge the primitive (“non-natural”) set ΣR = T + ∪ T − ∪ N (R), in which F (k; k1 , k2 )
+is known to be analytic. It turns out that one can obtain results very similar to those of
+Sec 2, which reproduce the corresponding physical interpretations. In fact, the Properties
+A’, B’ and C’ listed below can be seen as exact counterparts of the respective Properties
+A, B and C, since they involve identical regions (now called) R and R̂ in the space of the
+total energy-momentum p, while the additional analyticity properties with respect to the
+internal energy-momenta k1 and k2 are a remnant of microcausality in these variables.
+
+    i) Dispersion laws with subluminal velocities
+     Under the weak assumption that energy-positivity only holds in privileged Lorentz
+frames (see Sec 2-1 and (4) ), microcausality implies that all the hypersurfaces Mi and M
+representing respectively dispersion laws p0 = ωi (~ p) of one-particle states and the border of
+the continuous energy-momentum spectrum of “intermediate states in the matrix elements”
+< R̃(p1 , p − p1 )R̃(p2 , −p − p2 ) > have to be space-like hypersurfaces.
+
+                                                   20
+     This follows from
+
+     Property A’:
+Let Ra,b be the set of all points (p, p1 , p2 ) such that p belongs to a neighborhood of a
+given time-like segment ]a, b[ with end-points p = a and p = b (b in the future of a). Then
+any function F (k; k1 , k2 ) holomorphic in ΣRa,b = T + ∪ T − ∪ N (Ra,b ) admits an analytic
+continuation in a (complex) domain which contains the set of all points (p, k1 , k2 ) such
+that p belongs to the double-cone ⋄ba and (k1 , k2 ) varies arbitrarily in the tube Θ.
+      The argument of Sec 2-1, based on the consideration of time-like segments ]a, b[ with
+b contained in M or M1 , then shows again the necessity of the space-like character of
+these hypersurfaces. In fact, for all such choices of ]a, b[, the conclusion of Property A’
+implies that the discontinuity ∆F (p; k1 , k2 ) of F vanishes for all p in ⋄ba and (k1 , k2 ) in Θ
+and therefore that the distribution < [R̃(p1 , p − p1 ), R̃(p2 , −p − p2 )]± > vanishes for all p
+in ⋄ba and (p1 , p2 ) arbitrary.
+
+    ii) Lorentz invariance of dispersion laws
+     Under the (usual) strong assumption that energy-positivity holds in all Lorentz frames,
+microcausality implies (as in Sec 2-2) that all the hypersurfaces Mi and M represent-
+ing respectively dispersion laws p0 = ωi (~    p) of one-particle states and the border of the
+continuous energy-momentum spectrum of “intermediate states in the matrix elements”
+      1 , p − p1 )R̃(p2 , −p
+< R̃(pp                    p − p2 ) > have to be hyperboloid-shells with equations of the form
+                 2
+p0 = p~ + mi , p0 = p~2 + M 2 . This follows from the applicability of
+          2
+
+
+     Property B’:
+Let R = R0 be the set of all (real) configurations (p, p1 , p2 ) such that the total energy-
+momentum vector p = (p0 , ~p) belongs to the following region R0 : |p0 | < |~   p|. Then any
+function F (k; k1 , k2 ) holomorphic in ΣR0 = T + ∪ T − ∪ R0 admits an analytic continuation
+in the domain Σ̂R0 which is the set of all complex configurations (k, k1 , k2 ) belonging to
+the convex hull Ť of T + ∪ T − and such that k 2 ≡ k02 − ~k 2 is different from any positive
+number and from zero,
+     supplemented by
+     Property C’ (Lorentz-invariance of the borders of the spectral supports):
+If R is any real open set, not necessarily connected, containing R0 and of “cylindric
+form” p ∈ R, with R ⊃ R0 , p1 , p2 arbitrary, then every function F (k; k1 , k2 ) holomorphic
+in ΣR = T + ∪ T − ∪ R admits an analytic continuation in the set of all configurations
+(p, k1 , k2 ) such that (k1 , k2 ) belongs to the tube Θ and p varies in an open set R̂ defined
+as in Property C: it is (for d ≥ 3) the set of all real vectors p whose Minkowskian norm p2
+has a value already taken at some vector in R. Equivalently (but then including the case
+d = 2), it is the set of all vectors p obtained from vectors in R by the action of a (real)
+Lorentz transformation.
+    The conclusion of Property C’ implies that the discontinuity ∆F (p; k1 , k2 ) of the
+holomorphic function F (k; k1 , k2 ) vanishes for all p in R̂ and (k1 , k2 ) in Θ and therefore
+
+                                               21
+that the distribution < [R̃(p1 , p − p1 ), R̃(p2 , −p − p2 )]± > vanishes for all p in R̂ and
+(p1 , p2 ) arbitrary. It thus expresses the property of Lorentz invariance of the borders of
+the energy-momentum spectrum and therefore (according to the same analysis as in Sec
+2-2) the results announced above follow.
+      A derivation of Properties A’,B’ and C’ can be given along the same line as the proofs
+of Properties A,B and C presented above in Sec. 2. Let us only mention here that Property
+A’ corresponds to a specific case of the double-cone theorem for tubes T + , T − in general
+(i.e. non-opposite) situations (see [16]) and that Property B’ is exactly the statement given
+in Theorem 1 of [8] for the case of n = 3 vector variables, with m = 0.
+
+    Remark: In the statements previously given under i) and ii), the constraints which
+were obtained concern the shape of the energy-momentum spectrum as it appears in
+the subspace
+         R of two-field states generated by retarded products of the following form
+R[ϕ] >= ϕ(x, x′ ) θ(x′0 − x0 ) [Φ(x′ ), Φ(x)]± > dxdx′ . (6) However, it is clear that the
+same treatment and results are valid as well for two-field states generated by the corre-
+sponding advanced products, and therefore for the subspace generated by all states of the
+form C[ϕ] >= ϕ(x, x′ ) [Φ(x′ ), Φ(x)]± > dxdx′ (for all admissible test-functions ϕ).
+             R
+
+
+The general case:
+     We shall now end this section by explaining why the previous treatment of spectral
+properties of the space of “two-field states” can be generalized to the spaces of “n−field
+states” for all n ≥ 3. Although it is not here the right place for presenting this general
+treatment with all its technical details, it is still possible to indicate briefly how it works.
+     The formalism of generalized retarded operators (g.r.o.) [17] allows one to introduce
+generalized absorptive parts: these are expectation values of (anti-) commutators of the
+following form < [R̃α ({pi ; i ∈ I}), R̃α′ ({p′i′ ; i′ ∈ I ′ })]± >, where the operators R̃α ({pi ; i ∈
+I}) and R̃α′ ({p′i′ ; i′ ∈ I ′ }) denote the Fourier transforms of n−point g.r.o. Rα , Rα′ with
+supports contained in relevant corresponding salient cones Cα and Cα′ in the space of
+differences xj − xk (resp. x′j ′ − x′k′ ) of space-time vectors: these cones are (non-trivial)
+analogs of the supports of the usual retarded and advanced operators of the case n = 2
+(i.e. x1 − x2 ∈ V̄ ± ). In our notation, I and I ′ represent disjoint subsets of n elements
+(|I| = |I ′ | = n) of the set {1, 2, , · · · , 2n} and the corresponding     energy-momenta     pi , p′i′
+are linked by the energy-momentum conservation law p = i∈I pi = − i′ ∈I ′ p′i′ , p being
+                                                                     P            P
+the total energy-momentum of the corresponding channel (I, I ′ ) of the 2n−point function
+of the
+    P fields considered;        as previously (see (3) ), it is understood that the distribution
+δ({ i∈I pi } + { i′ ∈I ′ p′i′ }) has been factored out in the brackets < >.
+                  P
+
+
+     We then claim that for each n and each (I, I ′ ) there exists a complete set of g.r.o.
+Rα , Rα′ whose Fourier transforms satisfy a discontinuity formula analogous to (4) of the
+
+ (6)
+     Rigorously speaking, the passage from support properties of the “scalar” distribution
+< R̃(p1 , p − p1 )R̃(p2 , −p − p2 ) > to corresponding support properties of the vector-valued
+distribution ϕ → R[ϕ] > relies on a Hilbert-space-norm argument.
+
+                                                   22
+following form
+
+            +                      ′     ′   ′      −                     ′     ′   ′
+           Fα,α ′ ({pi ; i ∈ I}; {pi′ ; i ∈ I }) − Fα,α′ ({pi ; i ∈ I}; {pi′ ; i ∈ I }) =
+
+
+
+
+                        < [R̃α ({pi ; i ∈ I}), R̃α′ ({p′i′ ; i′ ∈ I ′ })]± >;                     (9)
+                 ±                      ′     ′   ′
+in the latter, Fα,α  ′ ({pi ; i ∈ I}; {pi′ ; i ∈ I }) are distributions affiliated with the “general-
+
+ized retarded 2n−point functions” which are boundary values of analytic functions (still de-
+             ±                       ′   ′      ′                           +      −
+noted by) Fα,α  ′ ({ki ; i ∈ I}; {ki′ ; i ∈ I }) from respective tubes Tα,α′ , Tα,α′ , in the space of
+
+complex vectors ki = pi +iqi , ki′′ = p′i′ +iqi′′ , such that k = p+iq = i∈I ki = − i′ ∈I ′ ki′′ .
+                                                                              P            P
+These pairs of tubes play the same role as the pair (T + , T − ) of the case of two-field states:
+                 +                −                                            +
+all points in Tα,α  ′ (resp. Tα,α′ ,) satisfy the condition q = ℑmk ∈ V          (resp. V − ). Micro-
+causality is a basic ingredient in the proof of the previous statement, which relies on the
+results of [17 d), e)].
+
+     We are again led to express the energy-momentum spectral assumptions of the theory
+in the corresponding n−field sector by specifying an open subset R in the space of energy-
+momentumP       vectors pi , p′i′ whose boundary only depend on the total energy-momentum
+vector p = i∈I pi , in which the distributions < R̃α ({pi ; i ∈ I})R̃α′ ({p′i′ ; i′ ∈ I ′ }) > and
+< R̃α′ ({p′i′ ; i′ ∈ I ′ })R̃α ({pi ; i ∈ I}) > vanish together. Here again, the edge-of-the-wedge
+                                    +          −
+theorem [10] implies that Fα,α         ′ and Fα,α′ have a common analytic continuation Fα,α′ in a
+                               +         −
+set of the form ΣR = Tα,α        ′ ∪ Tα,α′ ∪ N (R).
+
+
+      One could then present the “n−field-state version” of Properties A’, B’ and C’ in a
+way which closely parallels the two-field state case. For brevity , we shall not repeat the
+full statements and the corresponding physical interpretations which are identical to those
+listed above in paragraphs i) and ii) under the respective “weak” and “strong” forms of
+the energy-positivity condition. To exhibit the parallelism of the geometry of the n−field
+case with the one of the two-field case, it is sufficient to make a little more precise the
+description of the situation in the sets of energy-momentum vectors ki and ki′′ and the
+                                         +      −
+characterization of the domains Tα,α       ′ , Tα,α′ , and of their common face in the subspace
+
+k = p real.
+                                                                                         p
+      For p real, we introduce the sets of complex vectors KIP= {k i = kP         i − n ; i ∈ I}
+and KI′ ′ = {k ′i′ = ki′′ + np ; i′ ∈ I ′ } linked by the relations i∈I k i =                  ′
+                                                                                     i′ ∈I ′ k i′ = 0;
+correspondingly QI P = ℑmKI (resp.Q′I ′ = ℑmKI′ ′ ) is the set of all qi (resp. qi′′ ) such that
+                                  ′                                            ′                   ′
+P
+   i∈I qi = 0 (resp.     i′ ∈I ′ qi′ = 0). Each of the sets of vectors KI , KI ′ (resp. QI , QI ′ )
+varies in a space of (n − 1) independent complex (resp. real) energy-momentum vectors.
+      By taking into account analogs of formula (5) for the operators R̃α and R̃α′ together
+with linear identities between them (called “Steinmann relations” [17]), one can deduce
+from the support properties of Rα and Rα′ (namely supp Rα ⊂ Cα , supp Rα′ ⊂ Cα′ ) the
+following analyticity property: the r.h.s. of Eq.(9) is for every real p the boundary value of
+an analytic function ∆Fα,α′ (p; KI , KI′ ′ ) of (KI , KI′ ′ ), holomorphic in a well-defined tube
+Θα,α′ (playing the same role as Θ in the case n = 2). This tube is specified by a set
+of conditions of the following type in the space of the imaginary parts (QI , QI ′ ). There
+exists a set Πα of partitions (J, L) of I and a set Π′α′ of partitions (J ′ , L′ ) of I ′ such
+
+                                                   23
+that the defining conditions for Θα,α′ are: qJ = −qL ∈ V + and qJ′ ′ = −qL               ′
+                                                                                            ′ ∈ V
+                                                                                                     +
+                                                                                                        for
+all (J, L) in Πα and all (J ′ , L′ ) P
+                                     in Π′α′ : in the latter   the    notation qJ (resp. q ′
+                                                                                           J ′ ) refers  to
+                                                                   ′                           ′
+                                                      P
+the corresponding partial sum i∈J qi (resp.              i′ ∈J ′ qi′ ). The sets Πα and Πα′ are not
+arbitrary but must satisfy the so-called “cell-conditions” (see [17]) which express the fact
+                                                              ′                                    ′
+that no linear subspace with equation qM = 0 or qM                ′ = 0, with M ⊂ I and M            ⊂ I′
+intersects the domain Θα,α′ .
+                                            +         −                            +
+     Now it can be shown that the tubes Tα,α   ′ and Tα,α′ in which the functions Fα,α′ and
+ −
+Fα,α ′ are holomorphic are defined by the following conditions:
+
+
+
+                            +
+                           Tα,α ′ : q ∈ V + , −qL ∈ V + and qJ′ ′ ∈ V +                               (10)
+
+for all (J, L) in Πα and all (J ′ , L′ ) in Π′α′ ;
+
+              −
+             Tα,α ′ : −q ∈ V + , qJ = −qL + q ∈ V + and qJ′ ′ + q = −qL
+                                                                      ′
+                                                                        ′ ∈ V
+                                                                              +
+                                                                                                      (11)
+
+for all (J, L) in Πα and all (J ′ , L′ ) in Π′α′ .
+     These two tubes admit as their common boundary (at q = 0) the tube Θα,α′ for all
+real p. On the latter, there holds the following discontinuity formula for the boundary
+           +          −
+values of Fα,α ′ and Fα,α′ :
+
+                                  ∆Fα,α′ (p; KI , KI′ ′ ) =
+     +                      ′     ′   ′          −                     ′     ′   ′
+    Fα,α ′ ({ki ; i ∈ I}; {ki′ ; i ∈ I })|q=0 − Fα,α′ ({ki ; i ∈ I}; {ki′ ; i ∈ I })|q=0 .            (12)
+                                                                                      +           −
+     One easily checks that the defining conditions (10), (11) of the tubes Tα,α        ′ and Tα,α′
+
+are completely analogous to the defining conditions (6), (7) of T + and T − , up to the
+replacement of the two vector variables q1 , q2 by all the vector variables −qL , qJ′ ′ corre-
+sponding to the sets of partitions Πα , Πα′ .
+     As a matter of fact, it is known (see [17]) that it is sufficient to consider a subset
+of g.r.o. called “Steinmann monomials” Rα , Rα′ for which each of the corresponding
+sets Πα , Πα′ contains exactly n − 1 partitions (one also says that the corresponding cell-
+conditions are “simplicial”); in fact, the most general g.r.o. are linear combinations of these
+Steinmann monomials. It then turns out that in this restricted class of g.r.o. the analog
+of Property B’ coincides with Theorem 1 of [8] in its general n−vector form (with m = 0):
+                                                                        +       −
+this property states that any function holomorphic in ΣR0 = Tα,α          ′ ∪ Tα,α′ ∪ N (R0 ) (with
+
+R0 now defined by the conditions |p0 | < |~    p|, KI and KI′ ′ real and arbitrary), admits an
+                                                                                          +      −
+analytic continuation at all the points (k, KI , KI′ ′ ) in the convex hull of the tube Tα,α ′ ∪Tα,α′
+
+such that k 2 ≡ k02 − ~k 2 is different from any positive number and from zero. Property C’
+then follows from B’ as in the case n = 2, while Property A’ corresponds again to the
+double-cone theorem in a geometrical situation of general type.
+     These considerations can be completed by a remark similar to the one given at the end
+of the case n = 2 (including footnote (6) ): since the g.r.o. generate (by linear combinations
+of Steinmann monomials) all the multiple (anti-)commutators of n field operators, the con-
+straints on the energy-momentum spectrum apply to the subspace generated by all states
+
+                                                     24
+                        R
+of the form C[ϕ] >= ϕ(x1 , . . . , xn−1 , xn )[Φ(x1 ), [. . . , [Φ(xn−1 , Φ(xn )]..]] > dx1 . . . dxn .
+(for all admissible test-functions ϕ).
+
+                                    4 Concluding remarks
+      In this paper, we have displayed the geometrical constraints on the shape of the energy-
+momentum spectrum which result from microcausality together with (weak or strong)
+energy-positivity requirements in any (boson or fermion) interacting field theory. The
+Lorentz-invariant shape of the spectrum is therefore proven for possibly existing cases of
+field theories with Lorentz symmetry breaking with a high degree of generality. This is
+due to the purely geometrical character of our method, based on analyticity properties in
+several complex variables, which has allowed a strict exploitation of the latter requirements
+in terms of the analytic Green’s functions of the fields: it is in terms of these objects that
+the spectral constraints are expressed and the degree of generality which is reached in this
+approach presents various aspects.
+      As already noticed (see our Remark in Sec. 3 and footnote (6) ), the Hilbert space
+interpretation of these constraints can be done separately. An advantage of the Green’s
+function approach is therefore the fact that the constraints obtained are still proven to hold
+in an indefinite-metric framework, as for example in the usual treatment of the QCD-fields
+with a gauge-fixing preserving the microcausality conditions for the Green’s functions.
+      Concerning the fact, already stressed above, that the results apply to the case of
+possible nonconventional field theories with arbitrarily wild short-distance singularities
+(i.e. of hyperfunction type, as specified in Sec. 2.1), we can say that the generality of the
+results goes even further: the latter are valid as soon as the Green’s functions are analytic
+in the relevant tube domains of momentum space without any restriction on the increase
+of these functions at infinity, which can be considered as the most general expression of
+microcausality (note that mild exponential bounds in the energy were still obtained in the
+x−space hyperfunction setting, as noticed at the end of Sec. 2.1). In this connection, the
+method applies for example to the special case of Green’s functions enjoying a very regular
+behaviour at large real energy-momenta, but exponentially increasing at purely imaginary
+energies: this is precisely the case for the Green’s functions of the fields generated (via
+space-time translations) by local observables in the “local quantum physics” framework
+of [4], which were considered in the original works by Borchers and Buchholz [2,3] on the
+present subject.
+
+                                            References
+
+
+[1] V.A. Kostelecký and R. Lehnert, Phys. Rev. D 63, 065008 (2001).
+[2] H.J. Borchers and D. Buchholz, Commun. Math. Phys. 97, 169-185 (1985).
+[3] H.J. Borchers, Fizika (Zagreb) 17, 289-304 (1985).
+[4] R. Haag, Local Quantum Physics (Springer-Verlag, Berlin-Heidelberg-New York, 1992).
+[5] H.J. Borchers, Commun. Math. Phys. 22, 49-54 (1962).
+
+                                                  25
+[6] H.J. Borchers, Translation Group and Particle Representations in Quantum Field
+Theory (Springer, New York, 1996).
+[7] R. Jost and H. Lehmann, Nouvo Cimento 5, 1598-1610 (1957); F.J. Dyson, Phys. Rev.
+110, 1460-1464 (1958).
+[8] J. Bros , H. Epstein and V. Glaser, Nuovo Cimento 31 , 1265-1302 (1964).
+[9] H. Epstein, Some analytic properties of scattering amplitudes in quantum field theory in
+“Particle Symmetries and Axiomatic Field Theory”, Brandeis Summer School 1965,(Gor-
+don and Breach, New York,1966).
+[10] H. Epstein, Journ. Math. Phys. 1, 524-531 (1960).
+[11] S. Bochner and W.T. Martin, Several complex variables (Princeton University Press,
+Princeton, NJ, 1948).
+[12] A.S. Wightman, Analytic functions of several complex variables in “Relations de dis-
+persion et particules élémentaires”, Les Houches Summer School 1960, C. De Witt and R.
+Omnes eds (Hermann, Paris, 1960).
+[13] L. Asgeirsson, Math. Ann. 113, 321 (1936).
+[14] V.S. Vladimirov, Doklady Akad. Nauk SSSR 134, 251 (1960).
+[15] H.J. Borchers, Nuovo Cimento 19, 787-796 (1961).
+[16] J. Bros , H. Epstein, V. Glaser and R.Stora, in “Hyperfunctions and Theoretical
+Physics”, Lecture Notes in Mathematics 449, 185 (Springer-Verlag, Berlin, 1975).
+[17] -a) D. Ruelle, Nuovo Cimento 19, 356 (1961) and Thesis, Zurich 1959;
+     -b) O. Steinmann, Helv. Phys. Acta 33, 257 (1960); 33, 347 (1960);
+     -c) H.Araki and N. Burgoyne, Nuovo Cimento 18, 342 (1960); H. Araki, J. Math.
+Phys. 2, 163 (1961);
+     -d) J. Bros, Comptes-rendus RCP no 25, CNRS Strasbourg (1967) and Thesis, Paris
+1970;
+     -e) H. Epstein, V. Glaser and R. Stora, General Properties of the n-point Functions
+in Local Quantum Field Theory in “Structural Analysis of Collision Amplitudes”, Les
+Houches June Institut 1975, R. Balian and D. Iagolnitzer eds (North-Holland, Amsterdam,
+1976).
+[18] R. F. Streater and A. S. Wightman, PCT, Spin and Statistics and all that, Benjamin,
+New York (1964)
+[19] H. Lehmann, K. Symanzik and W. Zimmermann, Nuovo Cimento 1, 205 (1955) and
+6, 319 (1957)
+[20] S. Nagamachi and N. Mugibayashi, Letters in Math. Phys. 1, 259-264 (1976).
+[21] A. Jaffe, Phys. Rev. 158, 1454 (1967).
+
+
+
+
+                                              26
+

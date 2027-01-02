@@ -1,0 +1,33 @@
+CHECKED, guide only. 2.4.1 1.3.0 []
+test_angle.py. Extra columns check sharp factor and FD discrepancy.
+test_angle.py:10: RuntimeWarning: divide by zero encountered in scalar divide
+test_angle.py:10: RuntimeWarning: invalid value encountered in scalar divide
+random families: 4000 violations 29 largest ratio |theta'|/bound inf
+Ising 2D   L=D= 4 s/sc=0.6 delta=7.682e-02 theta'=   1.2787 fd=   1.2787 bound=   2.3667 sqrtVar=   4.0707 ok=True sharp=True fd_error=3.45e-10
+Ising 2D   L=D= 4 s/sc=0.9 delta=4.444e-01 theta'=   1.0824 fd=   1.0824 bound=   3.2530 sqrtVar=   4.5366 ok=True sharp=True fd_error=1.68e-10
+Ising 2D   L=D= 4 s/sc=1.0 delta=5.662e-01 theta'=   0.6309 fd=   0.6309 bound=   2.8288 sqrtVar=   4.0166 ok=True sharp=True fd_error=3.41e-10
+Ising 2D   L=D= 4 s/sc=1.1 delta=6.381e-01 theta'=   0.2964 fd=   0.2964 bound=   2.2453 sqrtVar=   3.3454 ok=True sharp=True fd_error=3.21e-10
+Ising 2D   L=D= 6 s/sc=0.6 delta=1.651e-02 theta'=   0.9842 fd=   0.9842 bound=   1.6485 sqrtVar=   5.3759 ok=True sharp=True fd_error=4e-10
+Ising 2D   L=D= 6 s/sc=0.9 delta=3.722e-01 theta'=   1.8838 fd=   1.8838 bound=   4.7526 sqrtVar=   7.5392 ok=True sharp=True fd_error=1.77e-09
+Ising 2D   L=D= 6 s/sc=1.0 delta=5.667e-01 theta'=   0.9528 fd=   0.9528 bound=   4.1536 sqrtVar=   6.7959 ok=True sharp=True fd_error=8.07e-10
+Ising 2D   L=D= 6 s/sc=1.1 delta=6.598e-01 theta'=   0.2875 fd=   0.2875 bound=   2.9072 sqrtVar=   5.4336 ok=True sharp=True fd_error=9.43e-10
+Ising 2D   L=D= 8 s/sc=0.6 delta=3.412e-03 theta'=   0.6112 fd=   0.6112 bound=   0.9769 sqrtVar=   6.8484 ok=True sharp=True fd_error=7.58e-10
+Ising 2D   L=D= 8 s/sc=0.9 delta=3.011e-01 theta'=   2.7073 fd=   2.7073 bound=   6.0457 sqrtVar=  10.4507 ok=True sharp=True fd_error=5.1e-09
+Ising 2D   L=D= 8 s/sc=1.0 delta=5.670e-01 theta'=   1.2722 fd=   1.2722 bound=   5.4873 sqrtVar=   9.7149 ok=True sharp=True fd_error=1.72e-09
+Ising 2D   L=D= 8 s/sc=1.1 delta=6.735e-01 theta'=   0.2370 fd=   0.2370 bound=   3.3306 sqrtVar=   7.4837 ok=True sharp=True fd_error=1.81e-09
+Ising 2D   L=D=10 s/sc=0.6 delta=7.020e-04 theta'=   0.3496 fd=   0.3496 bound=   0.5431 sqrtVar=   8.4650 ok=True sharp=True fd_error=4.29e-10
+Ising 2D   L=D=10 s/sc=0.9 delta=2.360e-01 theta'=   3.4402 fd=   3.4402 bound=   7.0301 sqrtVar=  13.1723 ok=True sharp=True fd_error=9.26e-09
+Ising 2D   L=D=10 s/sc=1.0 delta=5.671e-01 theta'=   1.5911 fd=   1.5911 bound=   6.8285 sqrtVar=  12.7359 ok=True sharp=True fd_error=3.41e-09
+Ising 2D   L=D=10 s/sc=1.1 delta=6.818e-01 theta'=   0.1769 fd=   0.1769 bound=   3.5478 sqrtVar=   9.4877 ok=True sharp=True fd_error=2.38e-09
+Potts q=5  L=D= 2 s/sc=0.6 delta=5.144e-01 theta'=   1.0831 fd=   1.0831 bound=   2.4992 sqrtVar=   2.4992 ok=True sharp=True fd_error=1.23e-10
+Potts q=5  L=D= 2 s/sc=0.9 delta=1.202e+00 theta'=   0.5444 fd=   0.5444 bound=   2.1362 sqrtVar=   2.1362 ok=True sharp=True fd_error=3.3e-11
+Potts q=5  L=D= 2 s/sc=1.0 delta=1.367e+00 theta'=   0.3362 fd=   0.3362 bound=   1.8260 sqrtVar=   1.8260 ok=True sharp=True fd_error=8.28e-11
+Potts q=5  L=D= 2 s/sc=1.1 delta=1.474e+00 theta'=   0.1895 fd=   0.1895 bound=   1.5081 sqrtVar=   1.5081 ok=True sharp=True fd_error=8.22e-11
+Potts q=5  L=D= 4 s/sc=0.6 delta=4.653e-02 theta'=   0.9553 fd=   0.9553 bound=   1.7022 sqrtVar=   3.5658 ok=True sharp=True fd_error=2.38e-10
+Potts q=5  L=D= 4 s/sc=0.9 delta=9.104e-01 theta'=   2.1786 fd=   2.1786 bound=   5.6272 sqrtVar=   6.8941 ok=True sharp=True fd_error=2.03e-09
+Potts q=5  L=D= 4 s/sc=1.0 delta=1.418e+00 theta'=   0.7641 fd=   0.7641 bound=   4.4570 sqrtVar=   5.6768 ok=True sharp=True fd_error=1.44e-09
+Potts q=5  L=D= 4 s/sc=1.1 delta=1.579e+00 theta'=   0.1268 fd=   0.1268 bound=   2.7011 sqrtVar=   3.8926 ok=True sharp=True fd_error=5.65e-10
+test_exact.py. Rechecks the same random draws at higher precision.
+families 4000 violations 0 largest ratio 0.70619678 cases with 1-q below 1e-13: 167
+Maximum below the sharp constant: True
+Peak RSS bytes 322813952

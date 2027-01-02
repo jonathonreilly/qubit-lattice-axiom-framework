@@ -1,0 +1,45 @@
+== local_certificate
+source first, 4y=b*: included lower grid point 127911351707/250000000000
+restricted reset and path-floor failure at 2733/5000 outer ratio exceeds 1.0004 on sufficiently large squares
+sharp hand, 4y=b*: included lower grid point 102465514983/200000000000
+4y 251/500 included lower grid point 255656623713/500000000000 active factor 573223491761/594690000000
+4y 29090793258785186118200000000000000000000/57935406997525775571031979165207758882207 included lower grid point 102289291831/200000000000 active factor 961991900170073842635357508990329207220668025010232710360335136918928600945492838341274/998041877466249995334148878282471847125830922028288513167391951783286101760278592995905
+        0.05 real         0.03 user         0.01 sys
+            18251776  maximum resident set size
+            10076568  peak memory footprint
+exit 0
+== curvature_certificate
+unperturbed square-root caps at 1/2 : 14737 21022
+unperturbed square-root caps at 141/100 : 16322 24136
+five crossing columns at m = 2 [993618, 991714, 990351, 997429, 992221]
+five crossing columns at m = 3 [997854, 995941, 994573, 1001036, 995842]
+five crossing columns at m = 4 [1002148, 1000226, 998852, 1004664, 999485]
+curvature bounds through the top of the price interval: [102109, 114471, 129527] rounded defect 105003/10000000
+        0.04 real         0.02 user         0.00 sys
+            18857984  maximum resident set size
+            10633624  peak memory footprint
+exit 0
+== short_certificate
+child row slack, floor in 1e-6 of displayed integer units: [561120, 527700, 771760, 976100, 214260, 635800, 446850]
+first-visit slack, same units: [189300, 528660, 240120, 274370, 735260]
+root and far slack, floor at 1e-8: [2185, 6042, 7737, 6144, 3989, 716]
+short edge 25859/50000 bulk 35270133/35305000 physical allowance 524613/598212608 positive margin 292052129767/2639987015680000
+        0.05 real         0.03 user         0.01 sys
+            20840448  maximum resident set size
+            12468632  peak memory footprint
+exit 0
+== split_certificate
+convolution in exact grid-squared units: [[1021403909240, 7457195184, 3873882678], [8082879417, 4583008077, 3376724217], [2593912165, 1958724259, 1658393913], [833052646, 721780244, 662609082], [257380897, 239917880, 228747784], [53038143, 51225445, 49930907]]
+child row slack, min at each section, floor in 1e-12: 0 [842701, 236489, 250685, 251610, 262649]
+child row slack, min at each section, floor in 1e-12: 1 [193195, 210000, 275345, 36771, 6957]
+first-visit row slack, floor in 1e-12: [137138, 625406, 644659, 964571, 587356, 359922, 510163, 879873, 982988, 534884, 44219]
+first-visit weight, floor in 1e-9: 25764867
+root and far row slack, floor in 1e-12: [206493, 525277, 86311, 305706, 916029, 820807, 321377, 761144, 353145, 966973, 456448, 488962, 564544, 407479, 252306]
+root deficits in exact grid-squared units: [15783692556, 8187306914, 17050497763, 9623751750, 7051030034, 5426765351, 4063179197, 3422074785, 1734608497, 1491575733, 1351483038, 537213344, 486825732, 116574157, 0]
+circuit counts (four, one step, two steps plus rectangles): [(4, 10, 34), (8, 12, 36), (6, 10, 32), (8, 10, 40), (10, 14, 44), (10, 16, 46), (10, 18, 50), (10, 20, 54), (10, 20, 60), (10, 20, 62), (10, 20, 64), (10, 20, 64), (10, 20, 64), (10, 20, 64), (10, 20, 64)]
+split edge 52021/100000 bulk 176085443407/176087500000 square power 31 finite 1021047/132808441856 positive margin 2916853070295519/730809578291200000000
+smaller square 13/25 bulk 8053429797204333761421436/8061904854217562981126875 power 24 finite 1023/1048576 positive margin 639412716839275352157611739/8453519944416035320498094080000
+        0.10 real         0.07 user         0.01 sys
+            22036480  maximum resident set size
+            13533592  peak memory footprint
+exit 0

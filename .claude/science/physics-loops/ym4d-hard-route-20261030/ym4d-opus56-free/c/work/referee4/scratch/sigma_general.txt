@@ -1,0 +1,756 @@
+
+=== PAGE 1 ===
+SUPERPOLYNOMIAL DECAY OF CORRELATIONS AT ALL
+TEMPERATURES IN TWO-DIMENSIONAL LATTICE SIGMA MODELS
+WITH NON-ABELIAN SYMMETRY
+DYLAN Z. LIU
+Abstract. Let K be a compact connected semisimple Lie group acting on a compact manifold
+M with an invariant probability measure, and consider a nearest-neighbour lattice model on Z2
+whose pair interaction is a smooth K-invariant function on M×M, with couplings of either sign
+bounded by β. We prove that for every β <∞the correlation between a K-charged observable
+at the origin and an arbitrary observable at distance R is bounded by exp(−clog R log log R),
+uniformly in the finite volume, the couplings and the boundary condition. The result applies to
+the principal chiral models of all compact simple groups, to the CPN−1, Grassmannian and RPn−1
+models, and to classical Heisenberg models with couplings of both signs. Apart from the O(n)
+models with nonnegative couplings and the O(4) model, for which exponential decay was obtained
+recently, the previously available low-temperature bounds for these models were algebraic, with
+an exponent proportional to 1/β. The proof extends to this setting the fourth-order rotation
+inequality and the annular twist estimate recently obtained for O(n) models, and replaces the
+sign-cluster representation used there by an argument in which the interiors of nested annuli are
+rotated independently and the rotations are averaged.
+1. Introduction
+Let Kbe a compact connected Lie group acting smoothly on a compact manifold M that carries
+a K-invariant probability measure µ, and let Φ: M ×M →R be a smooth function invariant
+under the diagonal action of K. We consider lattice models on Z2 with a priori measure µat each
+site and Boltzmann weight exp {x,y}bxyΦ(σx,σy) , the sum running over nearest-neighbour
+pairs. The O(n) models, the principal chiral models, the CPN−1 and Grassmannian models and
+the RPn−1 models are of this form. When K is non-Abelian these models are asymptotically free
+[15, 3, 5, 16], and correlations of K-charged observables are expected to decay exponentially at
+every positive temperature. For Abelian K this is false: the plane rotator has a low-temperature
+phase with algebraic decay [7].
+Rigorous results at low temperature have been limited. The Mermin–Wagner argument and its
+extensions exclude spontaneous breaking of the continuous symmetry [12, 6], and the complex-
+rotation method of McBryan and Spencer gives algebraic upper bounds C|x|−c/β, whose exponent
+vanishes as β →∞[11, 8]. Exponential decay has been established at high temperature [1] and,
+for O(n) models, for large n [9]. Aru, Garban and Sep´ulveda recorded exponential decay at all
+temperatures for the two-dimensional Heisenberg model as an open problem [2]. A recent unrefer-
+eed manuscript [13] proves exponential decay at every temperature for the nearest-neighbour O(n)
+models with n ≥3, free boundary conditions and nonnegative couplings. The argument there
+has two parts. A fourth-order rotation inequality, applied with two non-commuting infinitesimal
+rotations and a multiscale family of test functions, shows that rotating the inner boundary layer
+of an annulus of radius N relative to the outer one changes the partition function by a factor
+1−O(1/log N). The sign-cluster representation of the three-component model [17, 4] then turns
+this into a bound on crossing probabilities and, by coarse graining, into exponential decay; this
+second part uses the reflection symmetry of the sphere and the positivity of the couplings. A com-
+panion manuscript on sharp mass bounds for the O(4) model [14] obtains, as a preliminary step,
+1
+=== PAGE 2 ===
+2 DYLAN Z. LIU
+exponential decay of charged correlations for O(4) uniformly over couplings of either sign and
+fixed right twists; its argument combines a stiffness iteration that uses the quaternion structure
+of S3 with coarse orientation variables and disagreement percolation.
+We show that the first part of that argument holds in the generality described above, for cou-
+plings of either sign and arbitrary boundary data (Theorem 2.1). The second part is replaced
+by a decoupling argument that uses only the symmetry. The interiors of nested annuli around
+the origin are rotated by independent elements of K; after averaging, a K-charged observable
+inside the innermost annulus is coupled to the exterior of the outermost one only through the
+product of the twist defects of the individual annuli (Theorem 2.2). Since roughly log R disjoint
+nested annuli separate the origin from distance R, and the defect of an annulus of radius N is
+O(1/log N), correlations decay faster than any power of the distance, with the explicit bound
+exp(−clog Rlog log R) (Corollary 2.3). All estimates are uniform in the finite volume, the cou-
+plings in [−β,β], the boundary condition and edge-dependent interactions that commute with K,
+and therefore hold in every infinite-volume Gibbs state.
+The principal chiral models, the CPN−1, Grassmannian and RPn−1 models and the Heisen-
+berg models with couplings of both signs satisfy the hypotheses (Section 2.4). For the principal
+chiral models of compact simple groups other than SU(2), the CPN−1 models with N ≥3, the
+Grassmannian and RPn−1 models, and the Heisenberg models with couplings of both signs and
+n̸= 4, no low-temperature bound stronger than the algebraic decay of [11] appears to have been
+known. The method does not give an exponential rate. The sign-cluster step of [13] has no
+evident analogue for non-spherical targets, since the Ising systems embedded by reflections are
+then frustrated, and with nested annuli the number of independent decoupling events between
+two points grows only logarithmically in their distance.
+2. Setting and results
+2.1. Models. Throughout, K is a compact connected Lie group with Lie algebra k, equipped
+with an Ad-invariant norm |·|. A triple (a,b,c) ∈k3 is an su(2)-triple if
+[a,b] = c, [b,c] = a, [c,a] = b.
+Such triples exist if and only if K is non-Abelian. For an su(2)-triple the one-parameter subgroup
+t →etc is periodic; we write Tc ∈{2π,4π}for its period. Applying Adu, u ∈K, or a cyclic
+permutation to an su(2)-triple gives another one with the same norms.
+The group K acts smoothly on a compact manifold M preserving a probability measure µ. For
+g ∈k let ˆ g be the vector field ˆ gf(s) = d
+dtf(etgs) t=0. To each edge e of the lattice is attached an
+interaction Φe ∈C∞(M ×M) with Φe(us,us′) = Φe(s,s′) for u∈K; it need not be symmetric.
+Fix ν >0 and put
+(1) κ= max
+1≤k≤4 sup
+e
+sup
+ˆ
+ˆ
+g1···
+gkΦe(s,·) (s
+′) : s,s
+′∈M, gr ∈k, |gr|≤ν ,
+which we assume finite; this holds, for instance, when the Φe range over a set that is compact in
+C4(M ×M). All su(2)-triples below satisfy |a|= |b|= |c|≤ν. The translation-invariant case
+Φe = Φ is the main one; edge-dependent interactions include backgrounds that commute with K,
+such as Φe(g,h) = Re Tr(g∗hUe) on M= SU(2) with K= SU(2) acting on the left and arbitrary
+fixed Ue ∈SU(2).
+Let G= (V,E) be a finite subgraph of the nearest-neighbour graph of Z2. Each edge is oriented
+as e = (x,y) with y−x a positive unit vector. A coupling array is b = (be)e∈E with |be|≤β.
+Given P ⊆V and boundary data ξ∈MP, the finite-volume measure on MV\P is
+1
+(2) ⟨f⟩=
+Z f(σ) exp
+beΦe(σx,σy)
+dµ(σx), σ|P = ξ.e=(x,y)∈E
+x∈V\P
+=== PAGE 3 ===
+SUPERPOLYNOMIAL DECAY IN NON-ABELIAN LATTICE SIGMA MODELS 3
+For x∈Z2 let ∥x∥= ∥x∥∞.
+2.2. The annular twist estimate. For an integer N ≥2 let DN = {x∈Z2 : N ≤∥x∥≤2N},
+with inner layer IN = {∥x∥= N}and outer layer ON = {∥x∥= 2N}.
+Theorem 2.1. There is an absolute constant C0 with the following property. Let (a,b,c) be an
+su(2)-triple, let G = (V,E) be any subgraph of the nearest-neighbour graph on DN, let |be|≤β,
+and let ξI ∈MV∩IN
+, ξO ∈MV∩ON be arbitrary. Let Z(t) denote the integral in (2) with P=
+V ∩(IN ∪ON), f = 1, and boundary data etcξI on IN and ξO on ON. Then
+(3) min t∈R
+Z(t) ≥ 1−C0T2
+(1 + βκ)2
+c
+log N max
+Z(t).
+t∈R
+For the O(3) model with nonnegative couplings and constant boundary data this is [13, Propo-
+sition 3.1]. The proof in Sections 3 and 4 follows that argument; it uses neither the sign of the
+couplings nor the form of the boundary data.
+2.3. Decoupling across nested annuli. Write DN(z) for the translate of DN by z, and similarly
+for its layers. Let 2 ≤N1 < N2 <···< Nk with 2Ni < Ni+1, so that the annuli DNi (z) are
+pairwise disjoint and nested.
+Theorem 2.2. Assume that K is semisimple and that k contains an su(2)-triple (a,b,c) such
+that {Aduc: u∈K}spans k. There is an integer m= m(K,c) with the following property. Put
+(1 + βκ)2
+1−(1−ηN)m
+ηN = C0T2
+c
+log N , δN =
++
+∈[0,∞].
+(1−ηN)m
++
+Let G = (V,E) be a finite subgraph of Z2, let |be|≤β, let z ∈Z2, and let the boundary data be
+prescribed on a set P ⊆{x: ∥x−z∥>2Nk}. Let F be a bounded measurable function of the spins
+in {x: ∥x−z∥≤N1}such that
+(4)
+F(uσ) du= 0 for every configuration σ,
+K
+where u acts on all spins simultaneously and du is Haar probability measure. Let H be a bounded
+measurable function of the spins in {x: ∥x−z∥≥2Nk}and of the boundary data. Then
+(5) ⟨FH⟩ ≤ ∥F∥∞∥H∥∞
+k
+δNi.
+i=1
+If K is simple, every su(2)-triple satisfies the spanning condition, because the span of {Aduc}
+is a nonzero ideal. For K= SO(n), n ≥3, including n = 4, where so(4)∼
+= su(2) ⊕su(2), one
+can take the triple of rotation generators in the first three coordinate planes: the generator c of
+rotations in the (1,2)-plane has nonzero components in both simple ideals of so(4). Condition
+(4) holds, for example, when F(σ) = f(σz) and f has zero average over every K-orbit in M; if K
+acts transitively on M, this means M fdµ= 0.
+Corollary 2.3. Under the hypotheses of Theorem 2.2, for every ϵ>0 there is Cϵ = Cϵ(βκ,Tc,m)
+such that, if F is as in Theorem 2.2 with N1 replaced by 2 and H depends only on spins at distance
+at least R≥3 from z and on the boundary data,
+|⟨FH⟩| ≤ Cϵ∥F∥∞∥H∥∞exp−
+1
+log 3−ϵ log R log log R .
+The same bound holds for every infinite-volume Gibbs measure of a model on Z2 with couplings
+in [−β,β], and for ⟨f(σz)g(σw)⟩with ∥z−w∥≥R whenever f or g has zero average over every
+K-orbit.
+=== PAGE 4 ===
+4 DYLAN Z. LIU
+2.4. Examples. In each example the action, the measure and Φ are smooth, so κ<∞.
+Example 2.4 (Principal chiral models). Let G be a compact connected simple Lie group, M= G
+with Haar measure, and Φ(g,h) = Re χρ(g−1h) for a unitary representation ρ with character χρ;
+the standard choice for G= SU(N) is the fundamental representation, Φ(g,h) = Re Tr(g∗h).
+Take K= G acting by left multiplication. The matrix coefficients g→ρ′(g)ij of every nontrivial
+irreducible representation ρ′ satisfy (4), so ⟨Re Tr(g∗
+0gx)⟩decays faster than any power for every
+β.
+Example 2.5 (CPN−1 and Grassmannian models). Let M = Grk(FN), F ∈{R,C}, realized as
+orthogonal projections Π of rank k, with Φ(Π,Π′) = Tr(ΠΠ′), invariant measure, and K= SO(N)
+(for F= R, N ≥3) or K= SU(N) (for F= C, N ≥2). For k = 1, F= C this is the CPN−1
+model with Φ([z],[w]) = |⟨z,w⟩|2. The entries of Π−
+k
+NI satisfy (4).
+Example 2.6 (RPn−1 models). Let M= RPn−1
+, n≥3, K= SO(n), and Φ(s,s′) = (s·s′)2. The
+entries of the tensor ssT
+1
+−
+n
+I satisfy (4).
+Example 2.7 (Heisenberg models with couplings of both signs). Let M= Sn−1
+, n ≥3, K=
+SO(n) and Φ(s,s′) = s·s′. Theorem 2.2 applies to every coupling array with |be|≤β, for instance
+to antiferromagnetic or random-sign (±J) couplings, and to every boundary condition. For each
+fixed realization of the couplings the spin correlations ⟨σα
+0 σα′
+x ⟩therefore decay faster than any
+power, and so does their square, the Edwards–Anderson correlation.
+The framework also allows additional variables on which K acts trivially: if M= M1 ×Y with
+K acting on M1 only, µ= µ1 ⊗µY and Φe smooth on M ×M, the theorems apply unchanged.
+Variables attached to edges or plaquettes can be treated in the same way. Suppose the full measure
+is a probability measure on pairs (σ,ω) such that, conditionally on ω, the law of σ is of the form
+(2) with K-invariant interactions Φe(·
+,·; ω) obeying (1) uniformly in ω. Theorem 2.2 applies to
+the conditional law for every ω, with F and H allowed to depend on ω, and averaging over ω
+gives (5) for the full measure.
+Example 2.8 (Gauge–Higgs models in two dimensions). Let ω = (Ue) be link variables in a
+compact group G ⊆U(N) with any gauge-invariant weight, and let σx ∈SU(N) be a Higgs field
+with weight exp ebeRe Tr(σ∗
+xUeσy) . Right multiplication σx →σxk, k ∈SU(N), commutes
+with gauge transformations and leaves the weight invariant. Conditionally on the links the Higgs
+field is a principal chiral model with edge-dependent interactions that commute with K= SU(N)
+acting on the right, so gauge-invariant observables such as the traceless part of σ∗
+xUγσy, with Uγ
+the parallel transport along a path γ of bounded length, have correlations that decay faster than
+any power for all couplings.
+3. Rotation identities and the fourth-order inequality
+In this section G= (V,E) is an arbitrary finite oriented graph, P ⊆V, ξ ∈MP, and |be|≤β.
+Fix an su(2)-triple (a,b,c). For an edge field A= (Ae)e∈E ∈kE put
+Z(A) = exp
+beΦe(σx,eAe σy)
+dµ(σx), W(A) = Z(A)
+= eH(A)
+,
+Z(0)
+e=(x,y)
+x/ ∈P
+where H(A) = ebe Φe(σx,eAe σy)−Φe(σx,σy) and ⟨·⟩is the measure (2). For F: V →k write
+(dF)e = Fy−Fx.
+Lemma 3.1 (Gauge identity). Let F: V → k vanish on P and be small enough that Be =
+log eFx eFy−Fx e−Fy is defined by the principal logarithm near the identity. Then Z(dF) = Z(B).
+If all Fx lie in one line Rg, then B = 0 and Z(dF) = Z(0).
+=== PAGE 5 ===
+SUPERPOLYNOMIAL DECAY IN NON-ABELIAN LATTICE SIGMA MODELS 5
+Proof. Substitute σx = e−Fx σ′
+x at every x / ∈ P; this preserves dµ. By invariance of Φe,
+Φe(e−Fx σ′
+x,eFy−Fx e−Fy σ′
+y) = Φe(σ′
+x,eFx eFy−Fx e−Fy σ′
+y), and the same holds when x or y lies in P
+because F vanishes there. If Fx ∈Rg for all x, the three exponentials commute and their product
+is the identity. □
+Derivatives of W and Hare taken at A = 0 and extended complex-multilinearly; changes of
+variables always use real rotations. By the Baker–Campbell–Hausdorff formula,
+(6) Be =
+1
+2 [Fx,Fy] + O(|F|3).
+For v1,...,vk: E →C and g1,...,gk ∈{a,b,c},
+(7) DkH(v1g1,...,vkgk) =
+Je(g1,...,gk)
+vr(e),
+e
+where
+k
+r=1
+Je(g1,...,gk) = be
+k!
+π∈Sk
+ˆ
+gπ(1)···
+ˆ
+gπ(k)Φe(σx,·) (σy),
+ˆ
+since Φe(σx,eXσy) is the time-one value along the flow of
+X and X →ˆ
+X is linear. Hence
+|Je|≤βκ. We write X= DH, Hk = DkH, and Xg(v) = X(vg); these are real for real arguments.
+For scalar edge forms h,k define the complex bilinear form
+R(h,k) =−D2W(hc,kc) =−H2(hc,kc) + X(hc)X(kc).
+Lemma 3.2. Let f: V →C vanish on P, g∈{a,b,c}, and let h be a complex edge form. Then
+(8)
+|Xg(df)|2 ≤βκ∥df∥2
+2,
+¯
+¯
+(9)
+R(h,
+h) = −⟨H2(hc,
+hc)⟩−⟨|X(hc)|2⟩≤βκ∥h∥2
+2,
+and R(h+ df,k) = R(h,k+ df) = R(h,k).
+Proof. For real f, Lemma 3.1 with F= tfg gives W(t(df)g) = 1; the second t-derivative at 0 is
+⟨H2((df)g,(df)g) + Xg(df)2⟩= 0, and (7) gives (8). For complex f= f1 + if2 add the bounds
+for f1 and f2. In (9) the coefficient of |he|2 in H2(hc,
+¯
+hc) is Je(c,c), bounded by βκ. For real
+h,f, Lemma 3.1 with F= fc gives W((h+ df)c) = W(hc); differentiating in independent real
+multiples of h and df and extending linearly gives the last statement. □
+For vertex functions f,g let S(f,g)e =
+1
+¯
+2 (fxgy−gxfy). Then S(f,
+f) is purely imaginary, and
+on each edge
+(10) S(f,g) + 1
+2 d(fg) = 1
+2 (fx + fy) dg, S(f,g)−
+1
+2 d(fg) =−
+1
+2 (gx + gy) df.
+Proposition 3.3 (Fourth-order rotation inequality). Let (fi)i∈I be a finite family of complex
+¯
+functions on V vanishing on P, and put ui = dfi, Tel = iui(e)ui(l) and Q= iS(fi,
+fi). Then
+¯
+(11) R(Q,
+Q) ≤Kβ∥T∥2
+HS + βκ
+min ∥fi∥2
+∞∥dfj∥2
+2, ∥fj∥2
+∞∥dfi∥2
+2 ,
+i,j∈I
+with Kβ = 6(βκ)2 + 4(βκ)3/2 + βκ.
+Proof. Fix i,j and differentiate the identity W(dF) = W(B(F)) of Lemma 3.1 in the four direc-
+tions
+F(1) = fia, F(2) =
+¯
+fib, F(3) =
+¯
+fja, F(4) = fjb,
+that is, with A1 = uia, A2 = ¯ uib, A3 = ¯ uja, A4 = ujb on the left. Since B has no linear term,
+the fourth derivative of the right side is DW[B1234] + D2W[Brs,Br′s′], the sum running over
+the three pairings of {1,2,3,4}, where Brs and B1234 are the coefficients of ϵrϵs and ϵ1ϵ2ϵ3ϵ4 in
+B( rϵrF(r)).
+=== PAGE 6 ===
+¯
+fj)c,
+Writing Si = S(fi,
+h=
+6 DYLAN Z. LIU
+The coefficient B1234 vanishes. Since B is a Lie series in Fx and Fy, B1234 lies in the Lie
+algebra generated by a and b, which is span{a,b,c}. Conjugation by eπa fixes a and negates
+b and c; by equivariance of B it maps B1234 to itself, since two of the four directions change
+sign. Hence B1234 ∈Ra. Conjugation by eπb shows B1234 ∈Rb, so B1234 = 0. By (6), Brs =
+1
+2 [F(r)
+x ,F(s)
+y ] + [F(s)
+x ,F(r)
+y ] , which gives B13 = B24 = 0 and
+¯
+¯
+B12 = S(fi,
+fi)c, B34 = S(
+fj,fj)c=−S(fj,
+¯
+¯
+B14 = S(fi,fj)c, B23 = S(
+fj,
+fi)c=−S(fi,fj) c.
+¯
+fi) and Sij= S(fi,fj) we obtain
+D4W(uia,¯
+uib,¯
+uja,ujb) = R(Si,Sj) + R(Sij,Sij).
+¯
+Summing over i,j and using
+Q=−Q,
+¯
+(12) R(Q,
+Q) =
+R(Sij,Sij)−
+D4W(uia,¯
+uib,¯
+uja,ujb).
+i,j
+i,j
+Cross terms. By the last statement of Lemma 3.2 and (10), R(Sij,Sij) = R(h,
+¯
+h) both for
+1
+2 (fi,x + fi,y) dfj and for h=−
+1
+2 (fj,x + fj,y) dfi. By (9),
+R(Sij,Sij) ≤βκmin ∥fi∥2
+∞∥dfj∥2
+2, ∥fj∥2
+∞∥dfi∥2
+2.
+Fourth derivative. Write Xr = X(Ar) and Hr1···rk
+= Hk(Ar1 ,...,Ark ). Expanding D4⟨eH⟩over
+the fifteen set partitions of {1,2,3,4}, the four terms X1X2X3X4+H12X3X4+H34X1X2+H12H34
+factor as (X1X2 + H12)(X3X4 + H34). After summation over i,j their contribution is
+i
+Xa(ui)Xb(¯ ui) + H2(uia,¯
+uib)
+2
+≥0,
+because the coefficients Je are real. For the other eleven terms let te be the edge form l →Tel
+and ρe = ∥te∥2. Since te = d iui(e)
+¯
+fi is the gradient of a function vanishing on P, (8) gives
+⟨|Xg(te)|2⟩≤βκρ2
+¯
+e and the same for
+te. Summation over i,j turns each remaining term into an
+expression of one of the forms
+JeXg(se)Xg′(s
+′
+e),
+JeJ′
+l TelTel or
+JeJ′
+lT2
+e
+e,l
+e,l
+el,
+JeTeeXg(se),
+JeT2
+ee,
+e
+e
+with se,s′
+e ∈{te,¯
+te}, Tee = i|ui(e)|2, and coefficients of the form (7). There are four terms of
+the first kind, two of the second, four of the third and one of the fourth. By Cauchy–Schwarz
+the expectation of each term of the first two kinds is at most (βκ)2∥T∥2
+HS in absolute value, each
+term of the third kind is at most
+(βκ)3/2
+T2
+ee
+1/2
+ρ2
+e
+1/2
+≤(βκ)3/2∥T∥2
+HS,
+e
+e
+and the last term is at most βκ∥T∥2
+HS. Hence i,j D4W(uia,¯
+uib,¯
+uja,ujb) ≥−Kβ∥T∥2
+HS, and
+(12) gives (11). □
+Remark 3.4. The identity (12) is the analogue of [13, (2.15)]. Only the upper bound (9) and the
+gradient invariance of Rare used; no positivity of R, no sign of the couplings and no property of
+the boundary data enter.
+=== PAGE 7 ===
+SUPERPOLYNOMIAL DECAY IN NON-ABELIAN LATTICE SIGMA MODELS 7
+4. Proof of Theorem 2.1
+We use the multiscale test family of [13, Section 3], which does not depend on the model. Fix
+a smooth Θ: R2 →[0,1] equal to 1 on a neighbourhood of [−1,1]2 and supported in (−2,2)2, and
+let A= {z : 1 < ∥z∥∞< 2}. For m = 1,2 let gm = ∂mΘ, choose a smooth χm supported in A
+with χm = 1 on supp gm, and set ϕm,±=
+1
+2 (χm ±gm), so that ϕ2
+m,+−ϕ2
+m,−
+= gm. For p∈Z2 let
+rp = ∥p∥∞and define
+fm,±,p(x) = r−3/2
+p ϕm,±(x/N) exp 2πip·x/(16N), 1 ≤rp ≤N, ±pm >0,
+restricted to V. These functions vanish on IN ∪ON. On an edge e = (x,x+ em) put he =
+Θ((x+ em)/N)−Θ(x/N) and
+˜
+he =
+1
+N ϕm,+(x/N)ϕm,+((x+ em)/N)−ϕm,−(x/N)ϕm,−((x+ em)/N).
+In this section C denotes constants depending only on Θ and the χm, which may change from
+line to line.
+˜
+¯
+Lemma 4.1 ([13, Lemma 3.2]). With the family above, iS(fi,
+fi) =−iλN
+h, where λN =
+˜
+N 1≤rp≤N,p1>0 r−3
+p sin 2πp1/(16N) ≥1
+2 log N. Moreover ∥h∥2 ≤C, ∥h+
+h∥∞ ≤C/N, ∥h−
+˜
+h∥1 ≤C/N, and
+∥T∥2
+HS +
+min ∥fi∥2
+∞∥dfj∥2
+2,∥fj∥2
+∞∥dfi∥2
+2 ≤C(1 + log N).
+i,j
+Proof. On an edge e= (x,x+ ej) a single mode gives
+¯
+S(fp,
+fp)e =−ir−3
+p ϕ(x/N)ϕ((x+ ej)/N) sin 2πpj/(16N).
+For j ̸= mthe frequency set of the group (m,±) is invariant under pj →−pj, so the sum vanishes;
+for j= m the two signs give ±N−1λN times ϕm,±ϕm,±, and the two coordinate directions give
+the same sum by symmetry. Keeping only p1 = r, |p2|≤r and using sin(πr/(8N)) ≥r/(4N)
+for r ≤N gives λN ≥ N
+r=1(2r+ 1)/(4r2) ≥1
+2 log N. Taylor expansion at the midpoint of each
+˜
+edge gives he,
+he = N−1gm + O(N−3) on O(N2) edges, hence the three norm bounds. For a
+mode on shell r, ∥fi∥∞ ≤Cr−3/2 and ∥dfi∥2 ≤Cr−1/2; there are O(r) modes on shell r, and
+choosing in each minimum the supremum norm of the mode on the larger shell bounds the double
+sum by C r≤N s≤rrsr−3s−1 ≤C(1 + log N). For T, fix one group and let U be the matrix
+1/2
+with columns r
+p dfp, so that the contribution of the group to T is Udiag(r−1
+p )U∗. Embedding
+the annulus in the torus (Z/16NZ)2, the columns of the Fourier matrix Fx,p = e2πip·x/(16N) are
+orthogonal with norm 16N, and on edges of direction j
+Uj= PjM∆j ϕFdiag(r−1
+p ) + PjMϕ(j) Fdiag (e2πipj /(16N) −1)/rp ,
+with ∆jϕ(x) = ϕ((x+ ej)/N)−ϕ(x/N), ϕ(j)(x) = ϕ((x+ ej)/N), and Pj the restriction to edges
+of E. Both terms have operator norm at most C, so ∥Udiag(r−1
+p )U∗∥HS ≤C pr−2
+p
+1/2 ≤
+C(1 + log N)1/2. Summing the four groups gives the bound on ∥T∥2
+HS. □
+Proof of Theorem 2.1. Write ΘN(x) = Θ(x/N), so that h= dΘN, and let ⟨·⟩t, Wt, Rt refer to the
+boundary data (etcξI,ξO). The substitution σx = e−sΘN (x)cσ′
+x at the integrated vertices removes
+the edge field shc: on edges between integrated vertices the three exponentials commute and
+cancel; on edges meeting ON nothing changes because ΘN = 0 there; on an edge joining x∈IN
+to an integrated vertex y the factor becomes e−sc acting on σ′
+y, which by invariance of Φe is the
+same as replacing ξI(x) by escξI(x). Hence Wt(shc) = Z(t+ s)/Z(t) and
+(13) Rt(h,h) =−Z′′(t)/Z(t).
+=== PAGE 8 ===
+8 DYLAN Z. LIU
+Apply Proposition 3.3 to the family of Lemma 4.1. Since Rt is bilinear and
+˜
+his real, Rt(Q,
+¯
+Q) =
+˜
+λ2
+NRt(
+h,
+˜
+h), so
+˜
+Rt(
+h,
+˜
+h) ≤
+C(Kβ + βκ)(1 + log N)
+C(1 + βκ)2
+(log N)2 ≤
+.
+log N
+˜
+To pass to h, put d= h−
+h. If Rt(h,h) ≤ 0 there is nothing to prove. Otherwise (9)
+gives ⟨X(hc)2⟩t < −⟨H2(hc,hc)⟩t ≤βκ∥h∥2
+2 ≤Cβκ. Pointwise, |X(dc)|≤βκ∥d∥1 ≤Cβκ/N
+˜
+˜
+˜
+˜
+and |H2(hc,hc) −H2(
+hc,
+hc)| ≤ βκ e|de||he +
+he| ≤ Cβκ/N2. With X(hc)2
+−X(
+hc)2 =
+˜
+˜
+X(dc) 2X(hc)−X(dc) and Cauchy–Schwarz this gives Rt(h,h) ≤Rt(
+h,
+h) + C(1 + βκ)2/N.
+With (13),
+C(1 + βκ)2
+Z′′(t) ≥−δZ(t), δ=
+log N ,
+for all t. The function Z is positive, smooth and Tc-periodic. Let Z(t0) = max Z; then Z′(t0) = 0
+and Z′′ ≥−δmax Z, so for |t−t0|≤Tc/2 we get Z(t) ≥max Z(1−δT2
+c/8). Periodicity gives
+(3). □
+5. Proof of Theorem 2.2 and Corollary 2.3
+Lemma 5.1. Let K be compact connected and let c ∈k be such that {Aduc : u ∈K}spans k.
+There are m∈N and u1,...,um ∈K such that every element of K equalsm
+j=1 exp(tjAduj c) for
+some tj ∈R.
+Proof. Choose v1,...,vd, d = dim K, such that the Advj c form a basis of k. The map (tj) →
+j exp(tjAdvj c) has invertible differential at 0, so its image contains an open neighbourhood U
+of the identity, which we may take symmetric. Since K is connected, qUq = K; the sets Uq are
+open and increasing, so by compactness Uq = K for some q. Take m= dq, repeating the vj. □
+Proof of Theorem 2.2. Take z = 0. Write L−
+i = {∥x∥= Ni}, L+
+i = {∥x∥= 2Ni}, Ai = {Ni <
+∥x∥< 2Ni}, and let Ω be the set of vertices of V \P outside iAi. For configurations τ of Ω
+define the annulus integrals
+Zi(τ) = exp
+e∩Ai̸=∅
+beΦe(σx,σy)
+x∈Ai∩V
+dµ(σx),
+in which σ = τ on L±
+i . Every edge meeting Ai has its other endpoint in Ai ∪L−
+i ∪L+
+i , and no
+edge joins L−
+i to L+
+i because Ni ≥2. Hence
+Z⟨FH⟩= F(τ)H(τ) w(τ)
+k
+Zi(τ)
+dµ(τx),
+i=1
+x∈Ω
+where w collects the edges not meeting any Ai, together with the boundary data.
+Step 1 (invariance). For R = (R1,...,Rk) ∈Kk define a map on configurations of Ω: a vertex
+x with 2Ni−1 ≤∥x∥≤Ni (with N0 := 0) is rotated by Rk···Ri, and vertices with ∥x∥≥2Nk
+are not rotated. This map preserves dµ. Each edge counted in w joins two vertices rotated
+by the same element, so w is invariant, and so is H. The spins of {∥x∥≤N1}are rotated by
+Rk···R1. The layer L−
+i is rotated by Rk···Ri and L+
+i by Rk···Ri+1; by invariance of the Φe
+under the simultaneous rotation of both layers and of the integration variables in Ai, Zi becomes
+Zi(Ri·τ), where Ri·τ denotes τ with τ|L−
+replaced by Riτ|L−
+. Averaging over independent
+i
+i
+Haar-distributed R1,...,Rk,
+(14) Z⟨FH⟩= Hw
+Kk
+F(Rk···R1τ)
+k
+i=1
+dµ(τx).
+Zi(Ri·τ) dR
+x∈Ω
+=== PAGE 9 ===
+SUPERPOLYNOMIAL DECAY IN NON-ABELIAN LATTICE SIGMA MODELS 9
+¯
+¯
+Step 2 (defects). Put
+Zi(τ) = K Zi(R·τ) dR and εi(R) = Zi(R·τ)/
+Zi(τ)−1, so that
+K εidR = 0. By Lemma 5.1, every R ∈ K is a product of m elements exp(tjAduj c), and
+Aduj (a,b,c) is an su(2)-triple. Theorem 2.1, applied m times to the annulus graph of Ai ∪L±
+i
+with successively rotated inner data (the intra-layer edges are rotation invariant and play no
+role), gives Zi(RR′
+·τ) ≥ (1−ηNi )mZi(R′
+·τ) for all R,R′ ∈ K. Hence minRZi(R·τ) ≥
+(1−ηNi )m
++ maxRZi(R·τ), and therefore |εi(R)|≤δNi.
+¯
+Step 3 (expansion). Inside the bracket of (14) write iZi(Ri·τ) = i
+Zi i(1 + εi(Ri))
+and expand the product over subsets S ⊆{1,...,k}. If j / ∈S, integrate first over Rj: with
+U= Rk···Rj+1 and V′
+= Rj−1···R1 fixed, K F(URjV′τ) dRj= K F(Rτ) dR= 0 by (4) and
+invariance of Haar measure. Only S= {1,...,k}survives, so the bracket is bounded in absolute
+¯
+¯
+value by ∥F∥∞ i
+Zi iδNi . The same expansion with F= H = 1 gives Z= w i
+Zi dµ,
+since εidR= 0. Dividing proves (5). □
+Proof of Corollary 2.3. Since ηN →0, there is N∗ depending on βκ,Tc,m with mηN ≤ 1
+4 and
+hence δN ≤ 4mηN ≤ A/log N for N ≥ N∗, where A = 4mC0T2
+c(1 + βκ)2. Choose N1 ≥
+max(N∗,e2A) and Ni = 3i−1N1. Theorem 2.2 applies with {∥x−z∥≤N1}in place of {∥x−z∥≤2},
+after enlarging the support of F, and with every k such that 2Nk <R, i.e. k= ⌈log3(R/(2N1))⌉.
+Then δN1 ≤1
+2 and δNi ≤A/((i−1) log 3) for i≥2, so
+k
+δNi ≤
+1
+2
+(A/log 3)k−1
+(k−1)! ≤exp−(k−1) log (k−1) log 3
+eA ,
+i=1
+and k−1 ≥log R/log 3−c′with c′depending on N1. This gives the bound for large R; increasing
+Cϵ covers the remaining R.
+For an infinite-volume Gibbs measure ν, the conditional distribution of the spins in a box B
+given the configuration outside B is the finite-volume measure (2) with that boundary condition.
+Conditioning on the exterior of a box containing the annuli and applying the finite-volume bound
+to F and Eν[H |·] gives the same estimate for ν. For ⟨f(σz)g(σw)⟩with g charged, apply the
+theorem with centre w and the roles of f,g exchanged. □
+6. Remarks
+Abelian symmetry. If k contains no su(2)-triple, Proposition 3.3 is empty: the commutator
+[Fx,Fy] vanishes and the twist field Q cannot be produced. This is consistent with the algebraic
+decay of the plane rotator at low temperature [7]. The same mechanism is visible when a global
+non-Abelian symmetry is reduced to an Abelian one by a background connection: for the O(4)
+model with edge interactions σx·Qeσy, Qe = diag(1,1,ϵe,ϵe) and e∈∂pϵe =−1 for every
+plaquette p, the residual symmetry is SO(2) ×SO(2). In Monte Carlo simulations of this model
+on 64 ×64 tori at β = 2, the correlation of the (1,2)-components at distance 32 is 0.26, compared
+with 0.006 for the spin correlation without background, and its dependence on the size of the
+torus is consistent with algebraic decay. This indicates that the conclusion of Theorem 2.2 does
+not extend to background connections that break the global symmetry.
+Finite-range interactions and other lattices. The proofs use the nearest-neighbour structure
+only to separate the regions inside and outside each annulus by its two boundary layers. For
+interactions of range r one takes layers of width r; the test family and the decoupling argument
+are unchanged. The same applies to periodic planar lattices.
+Exponential decay. In [13] the twist estimate is combined with the sign-cluster representation
+of the O(3) model, in which the reflections of one spin coordinate form a ferromagnetic Ising
+system whose clusters carry the spin correlation, and O(n) with n > 3 is reduced to n = 3 by
+conditioning. For the targets of Section 2.4 other than spheres, reflections of the target embed Ising
+=== PAGE 10 ===
+10 DYLAN Z. LIU
+systems with couplings of both signs, and conditioning on part of the spin produces background
+connections rather than reduced coupling strengths. Theorem 2.2 uses only nested annuli, of
+which there are of order log R between two points at distance R; an exponential rate requires
+decoupling events along a path. In [14] such events are produced for O(4) by coarse orientation
+variables and disagreement percolation, starting from a small stiffness of pinned squares under
+linear twists. Those later steps use only the group structure of the target, but the stiffness input
+is stronger than Theorem 2.1, which controls twists that are constant on the two boundary layers
+of an annulus; a linear twist of a square with connected pinned boundary is not of this form
+modulo gradients of functions vanishing on the boundary. The stiffness is obtained in [14] by
+an iteration over scales that uses the quaternion structure of S3. In a companion paper [10] we
+carry out this iteration and the coarse-orientation argument for general compact semisimple K,
+with a rate that is not sharp, and obtain exponential decay of K-charged correlations under the
+hypotheses of Theorem 2.2. That proof is considerably longer than the present one and depends
+on the structure of the argument in [14].
+References
+[1] M. Aizenman and B. Simon, Local Ward identities and the decay of correlations in ferromagnets, Comm. Math.
+Phys. 77 (1980), 137–143.
+[2] J. Aru, C. Garban and A. Sep´ulveda, Percolation for 2D classical Heisenberg model and exit sets of vector
+valued GFF, Comm. Math. Phys. 406 (2025), Paper No. 37.
+[3] E. Br´ezin and J. Zinn-Justin, Spontaneous breakdown of continuous symmetries near two dimensions, Phys.
+Rev. B 14 (1976), 3110–3120.
+[4] M. Campbell and L. Chayes, The isotropic O(3) model and the Wolff representation, J. Phys. A 31 (1998),
+L255–L259.
+[5] A. D’Adda, M. L¨uscher and P. Di Vecchia, A 1/n expandable series of non-linear σ models with instantons,
+Nuclear Phys. B 146 (1978), 63–76.
+[6] R. L. Dobrushin and S. B. Shlosman, Absence of breakdown of continuous symmetry in two-dimensional models
+of statistical physics, Comm. Math. Phys. 42 (1975), 31–40.
+[7] J. Fr¨ohlich and T. Spencer, The Kosterlitz–Thouless transition in two-dimensional Abelian spin systems and
+the Coulomb gas, Comm. Math. Phys. 81 (1981), 527–602.
+[8] M. Gagnebin and Y. Velenik, Upper bound on the decay of correlations in a general class of O(N)-symmetric
+models, Comm. Math. Phys. 332 (2014), 1235–1255.
+[9] A. J. Kupiainen, On the 1/n expansion, Comm. Math. Phys. 73 (1980), 273–294.
+[10] D. Z. Liu, Exponential decay of charged correlations at all temperatures in two-dimensional lattice sigma
+models with non-Abelian symmetry, preprint, 2026.
+[11] O. A. McBryan and T. Spencer, On the decay of correlations in SO(n)-symmetric ferromagnets, Comm. Math.
+Phys. 53 (1977), 299–302.
+[12] N. D. Mermin and H. Wagner, Absence of ferromagnetism or antiferromagnetism in one- or two-dimensional
+isotropic Heisenberg models, Phys. Rev. Lett. 17 (1966), 1133–1136.
+[13] OpenAI, Exponential decay in two-dimensional classical O(n) models, manuscript dated September 23, 2026,
+https://github.com/openai/math.
+[14] OpenAI, Sharp mass bounds for the two-dimensional O(4) model, manuscript dated September 23, 2026,
+https://github.com/openai/math.
+[15] A. M. Polyakov, Interaction of Goldstone particles in two dimensions. Applications to ferromagnets and massive
+Yang–Mills fields, Phys. Lett. B 59 (1975), 79–81.
+[16] E. Witten, Instantons, the quark model, and the 1/N expansion, Nuclear Phys. B 149 (1979), 285–320.
+[17] U. Wolff, Collective Monte Carlo updating for spin systems, Phys. Rev. Lett. 62 (1989), 361–364.
+Email address: zol608@g.harvard.edu

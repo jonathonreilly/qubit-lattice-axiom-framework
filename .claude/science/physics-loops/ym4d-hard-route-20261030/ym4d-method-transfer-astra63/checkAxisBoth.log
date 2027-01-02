@@ -1,0 +1,17 @@
+Starting AxisBoth
+Free 76%; load 1.37 2.01 2.71
+95d38e32377e6f8df2af184ad6caedc0f4032556a58433b7f33d5bd4ef6f240a  AxisBoth.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.AxisBoth.prod0' does not depend on any axioms
+'R2456.AxisBoth.prod1' does not depend on any axioms
+'R2456.AxisBoth.prod2' does not depend on any axioms
+AxisBoth.lean:61:71: error: Tactic `decide` proved that the proposition
+  part (List.take 1 (List.drop 3 (two 2 0 1))) = -1343225856
+is false
+'R2456.AxisBoth.prod3' depends on axioms: [sorryAx]
+'R2456.AxisBoth.prod4' does not depend on any axioms
+AxisBoth.lean:65:70: error: Tactic `decide` proved that the proposition
+  part (List.take 1 (List.drop 5 (two 2 0 1))) = 6494355456
+is false
+'R2456.AxisBoth.prod5' depends on axioms: [sorryAx]
+'R2456.AxisBoth.sum' does not depend on any axioms

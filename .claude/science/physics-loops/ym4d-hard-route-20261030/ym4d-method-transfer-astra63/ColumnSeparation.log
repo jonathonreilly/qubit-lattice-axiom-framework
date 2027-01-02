@@ -1,0 +1,20 @@
+Free 64%; load 3.19 2.70 2.60
+d3b540a1bdf94f3daeec689a076573309f5466e3617b3f3284be9dba541386bc  ColumnSeparation.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.ColumnSeparation.shifts' does not depend on any axioms
+'R2456.ColumnSeparation.margins' does not depend on any axioms
+ColumnSeparation.lean:10:53: warning: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ColumnSeparation.lean:11:23: warning: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2456.ColumnSeparation.codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ColumnSeparation.heat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ColumnSeparation.entropy' does not depend on any axioms

@@ -1,0 +1,10 @@
+Starting ImpactPowers
+Free 66%; load 2.23 2.17 2.02
+ce039e69ca014c2410744a03479cf1b501996febac5eaae187fb9640977e0870  ImpactPowers.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.ImpactPowers.columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ImpactPowers.scaling' does not depend on any axioms
+'R2456.ImpactPowers.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ImpactPowers.index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ImpactPowers.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished ImpactPowers

@@ -1,0 +1,137 @@
+# Statements from the held crux text (~/ym4d-lead/committee/S-opus/brief-crux.txt, lines 1-133; copied by the lead 2026-12-08 for rows 2354-2355; the sections EARLIER ATTEMPTS and after are omitted here and belong to the closed list)
+
+Note by the lead: the task wording inside this copy (for example "Solve it" and "do not read committee reports") belongs to the earlier probe brief it was taken from. It does not apply to rows 2354-2355; BRIEF.md in this folder governs.
+
+Probe: the SU(2) mass gap at one physical size
+
+The problem. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4 with
+the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a positive Hamiltonian
+gap. You may argue for a different target if it is a better path to the full problem.
+
+Solve it. First consider how best to attack it, then do it. Prove the estimate below, or prove a
+different sufficient estimate together with its consumer, or prove the strongest true statement toward
+it, or show by a model or computation that it is false. Choose your own method. Work independently.
+Another model may run this brief; do not read its output, and do not read committee reports.
+
+The record is a resource, not a set of limits. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/
+ym4d-hard-route-20261030. "Row N" is row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md); notes
+are in LANE/library/. Unless this brief says "checked", no second model has checked a result cited
+here. Check against the primary file anything you use. Before you claim a result is new, grep the lane
+for it.
+
+WHAT THE RECORD REDUCES THE GAP TO
+
+- Measure. Haar probability on each SU(2) link of a periodic 4-torus, weight
+  prod_p exp(-beta(1 - Re tr U_p/2)), one factor per geometric plaquette. Z_beta(X) is the untwisted,
+  unnormalized partition function on X, and Phi_2(D; beta) = 16 log Z_beta(D^4) - log Z_beta((2D)^4).
+- Two families. Work on ONE, at that family's own coupling.
+  (Oct) The October construction (github.com/yang-mills-group/OpenAI-YM-20261028 at
+        3456e5e75cf8d4cd558955a5c7638fba2d68f464). Fix one witness and its refinement. Mesh a_N = 1/d_N,
+        coupling beta = C.path.beta N p N on every auxiliary box, for target period P = period(p). The
+        estimate is needed on arbitrarily fine good meshes N at each of cofinally many refined periods P.
+        Mesh limits come before volume limits.
+  (SA)  The Sussman-Alpoge family. Fix one common choice of L, M, delta and 0 < g0 < delta. Mesh
+        a = L^-k, beta_k = betaAt(L,M,k,g0) (LANE/lean/gapchain/GapChain/Stage0.lean, line 151), on
+        infinitely many k, with aligned sides D = r L^k.
+  On both, beta/log(1/a) -> 11/(3 pi^2). Neither release relates its coupling to the other's beyond
+  o(log(1/a)) (row 2313).
+- The seed E(r). For ONE physical side r of your choice, fixed independently of the cutoff (it may
+  depend on the fixed construction data, including non-explicit witnesses), Phi_2(D; beta) <= 1/100 at a
+  side D with 3 <= D <= r/a, on the cutoffs the family requires. State r and every admissibility
+  condition you use. No physical size is calibrated against the string tension in either family.
+- Propagation (row 2080, checked by row 2206; beta >= 0, integer D >= 3, full untwisted Z). Once
+  Phi_2(D) <= 1/100, the same coupling gives Phi_2(2D) <= 70 Phi_2(D)^2.
+- Consumers.
+  - October, E(r): a gap of at least log(10/7)/(2r) for the October selected theory (row 2245, checked
+    by rows 2260 and 2274).
+  - SA, E(r): row 2214 P7 and lean/gapchain/GapChain/Offset.lean, su2_fixed_observable_gap_of_infinite_
+    passing, give selected witnesses with simple vacuum and gap gapRate(2^15 r) for the centered
+    smeared plaquette-energy scalar. Row 2334 (checked) found that the continuum implication covers the
+    selected volume-first scalar hierarchy only.
+  - October, the neutral alternative N(r): on the periodic spatial cube of side n = r/a_N (4 | n,
+    n >= 2^70), Tr(P_el0 T^u)/lambda_0^u - 1 <= 1/2 with u = floor(n/512). It gives one gapped phase of
+    weight at least 1/8 (row 2281 Theorem 7.1 with the correction of row 2297; rows 2279, 2280, 2289).
+    Equality with the publicly selected phase is open. E(r) gives N(2^15 r) (row 2297).
+  If you prove a different sufficient estimate, prove its consumer too and state its family, phase,
+  field domain and multiplicities.
+- What a counterexample must show. E(r) asks for one side. To refute it on a family, show that for
+  every admissible fixed side r the inequality fails at every sufficiently late cutoff of that family.
+  Failure at one side, on a different set of (D, beta) pairs, or on only some cutoffs refutes nothing.
+
+THE SAME ESTIMATE IN SPECTRAL FORM (identities; use them or not)
+
+- Fold form (row 2325 (A), checked; re-derived in rows 2328, 2329, 2334). Spatial boxes
+  B_j = (2D)^j D^(3-j), j = 0..3, weights w_j = 2^(3-j). With T_j the positive probability-Haar transfer
+  on the gauge quotient of B_j, lambda_0 its top eigenvalue and theta_j(t) = Tr (T_j/lambda_0)^t - 1:
+  Phi_2 = sum_j w_j l_j and log(1 + theta_j(D)) <= l_j <= 2 log(1 + theta_j(D)). The traces keep all
+  momenta, all eight electric sectors and all multiplicities.
+- Electric and neutral parts (row 2214 section 3, by Fourier inversion; row 2336 section 3, with a
+  written proof; neither checked by a second model). Let Z^v(B_j x t), v in (Z/2)^3, be the partition
+  function with the 't Hooft twist v in the time-space planes (one sheet of temporal plaquettes enters
+  with the sign of U_p flipped, row 2336 Lemma 3.1), z_v = Z^v/Z in (0, 1], and theta^neu_j(t) the
+  excited trace of the electrically neutral sector. Then, exactly,
+      1 + theta_j(t) = (8 / sum_v z_v) (1 + theta^neu_j(t)).
+  So E(r) holds if sum_j w_j [ -log(avg_v z_v^(j)(D)) + log(1 + theta^neu_j(D)) ] <= 1/200, and E(r)
+  implies that the same sum is at most 1/100. The first part is 't Hooft's twist (vortex) free energy on
+  the box; the second is the neutral excited trace.
+
+WHAT IS PAID
+
+- High energies (row 2330, checked by row 2334). At any fixed r, uniformly in the cutoff on SA, the
+  excited weight above a box energy c_j proportional to S_0 r_0 r^3 is at most 2^-14 per shape (S_0 and
+  the anchor r_0 are finite and not explicit), and the part seen by a bare skeleton graph is o(D^-m).
+  Neither touches a state of box energy O(r). Row 2334 on what is left: "even a single unseen slow
+  state can exhaust it."
+- The identity-field scalar on SA (row 2338: a check by one provider of a derivation by another, from
+  the SA release at 3932084a9b82). Let F(t,n;V) be SA's positive blocked density at depth t on the
+  coarse n^4 torus, A(t,n) = 16 log F(t,n;1) - log F(t,2n;1) and I(t,n) = integral F(t,n;V)/F(t,n;1)
+  dHaar(V). Then Phi_2(n L^t) = A(t,n) + 16 log I(t,n) - log I(t,2n) exactly, and on a freshly chosen
+  common parameter table |A(k,n)| <= C_* n^4 exp(-a_* n) at every late k. So all of Phi_2 but 1/1000 is
+  the fold of the normalized coarse integrals. The release bounds log I only extensively, and the bound
+  16 log I(k,n) - log I(k,2n) <= 9/1000 forces the full excited trace on the cube below e^(1/800) - 1.
+
+WHERE THE SIDE MUST BE
+
+- SA (rows 2299, 2306; checked): at every late cutoff the inverse coupling at the unit scale lies in
+  [y, W'] with y >= 2^1600; W' is finite and not explicit.
+- Rows 2336 and 2338 (ARGUED there, not checked; both by the same model, from the same small-volume
+  physics): with one-loop running and the published small-volume spectrum, every SA side with
+  s log 2 + log r_0 much less than 2.69 y (r = 2^s r_0) is a weak-coupling small box, where E(r) fails;
+  the seed can hold only past the crossover, about s >= 3.88 W' + O(1). The same question for October
+  rests on its non-explicit level-0 coupling (row 2313).
+- GUIDES only: the seed is expected near r sqrt(sigma) = 3, with the electric part dominant on the
+  cube (rows 2283, 2286, 2302, 2336 section 2.4).
+- Lower bounds on Phi_2 in weakly coupled small boxes are expected, and one is proved off both
+  families (row 2339 below). They are not counterexamples to E(r).
+
+WHAT IS KNOWN AT THE TWO ENDS
+
+- Strong coupling: full Kotecky-Preiss for bare Wilson SU(2) for |beta| <= 0.816009490 on even tori
+  with periods >= 26 (FINISH.md yardstick line, checked). It has no consumer on either trajectory by
+  itself.
+- Effective actions: row 2194 (checked by row 2197) proves Kotecky-Preiss for Wilson densities with
+  gauge-invariant perturbations ||K_X|| <= eps e^(-kappa n_X), e.g. (beta_0, eps, kappa) =
+  (7/10, 1/2, 368). Row 2195 (unchecked) proves a narrow class at 4/5 (eps = 3e-4, kappa = 11/2) and
+  finds that no source hands over an action in this format; Balaban's small-field action is a
+  background-field Wilson action at weak coupling.
+- Weak coupling: the record's weak control is existential (y_F > 2^2800, rows 1464, 1467); SA's flow
+  stops at the floor y above. No tool on file carries control from there to order-one coupling.
+
+THEORIES A VALID PROOF MUST TELL APART (information; each is on file)
+
+- Weak 4D compact U(1) and massless Maxwell: positive transfer, reflection positivity, a strong-coupling
+  gap, and twelve transverse one-photon slots on (2D)^3 with box energy below pi (row 2334). No gap.
+- Weak 5D SU(2) (heuristic): same group and local weight; deconfined.
+- The coexistence twins of rows 1948 and 1953 (library/gap-select-astra62.md,
+  library/gap-wpar-astra62.md): 4D SU(2), reflection positive, close to Wilson at large beta, small
+  wall stiffness (row 2241 Theorem K, checked by 2254), yet Phi_2 > 1/100 at every side. Bare
+  single-parameter log-affinity separates them (row 2252, checked by 2263).
+- Spectators and normalization: a decoupled nearly static neutral two-state factor changes no
+  normalized, conditional, charged or bare-graph reading but adds log[(1+x)^2/(1+x^2)] to a fold
+  (rows 2214 section 4, 2319 section 3.1, 2334); a factor c per connected torus adds 15 log c.
+- A massive free field at fixed m r passes the seed; a requirement that a gapped field violates is
+  stronger than the target (rows 2326, 2328, 2329).
+- SU(N >= 5) Wilson theory has first-order bulk transitions at fixed bare couplings (row 2283 section 3,
+  ARGUED): a proof at a fixed intermediate bare coupling must use a quantitative SU(2) fact there.
+

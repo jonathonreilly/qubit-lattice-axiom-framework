@@ -1,0 +1,9 @@
+m=3 L=4 n=1 s0=0 cplx=False comps=1 | rel err Z 8.9e-16 Y 1.6e-16 S 7.9e-16 R_- 1.9e-15 | Y=E[Q ThetaQ] 3.2e-16 | densities 4.2e-16 predictors 5.4e-16 Jk=A 6.9e-18 | S/Y=0.999974  S*R_- - Y^2=2.341e-07
+Traceback (most recent call last):
+  File "(SSD)/Mac Storage/Work/Codex/ym4d/check-2552/check-2552/num/g1_compress.py", line 81, in <module>
+    o = run(*c)
+        ^^^^^^^
+  File "(SSD)/Mac Storage/Work/Codex/ym4d/check-2552/check-2552/num/g1_compress.py", line 27, in run
+    assert 0 <= s0 and s0 + 1 <= L - 2 * n - 1, "mark must leave blank steps before row L-2n"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: mark must leave blank steps before row L-2n

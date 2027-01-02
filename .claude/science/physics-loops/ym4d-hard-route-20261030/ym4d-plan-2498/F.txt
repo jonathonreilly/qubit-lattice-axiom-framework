@@ -1,0 +1,17 @@
+G1' Interface — the checked Wilson result in PLAN §5 controls a positive part of the doubled-period pressure only after the observation strength has tended to zero with refinement. The missing handover is to a fixed nonzero observation strength. On fixed-aspect physical cubes the balanced two-stiffness comparator retains a signal. Its spatial density after opening space is a separate question.
+G2 — no upper bound on the unobserved part of the pressure, the full trace or a seed is asked for.
+G3 — the physical time and the finite observation time are free. The latter must be independent of the mesh, volume and physical time.
+
+WHAT WE WANT
+
+On the pure four-dimensional SU(2) matched Wilson family and extraction of question A, prove that there exists a single finite noise time τ₀>0 such that at every sufficiently large fixed physical time t,
+
+    limsup_{L→∞} limsup_{refinement} (B/n)^3 [-log A(τ₀)] = 0.
+
+Here B/d_N→t and n/d_N→L, with compatible even periods, identical couplings on B and 2B and all physical states included. For the joint density p of an exact spatial row X and the independently heat-noised opposite row Z on an n^3 by B periodic torus, A(τ) is the integral of the square root of p(x,z)p(x',z')p(x',z)p(x,z') with probability Haar measures. The noise acts on every spatial link of the second row by round unit-S³ heat of time τ with generator Δ. Use the actual unmodified measure. The matched selection and joint limiting conventions are those of LANE/ym4d-fresh-attack-astra63/build.md §§67,77–80,256,592,993, especially (3459). Use only statements confirmed in the attached check of PLAN.
+
+WHY
+
+At zero noise the negative logarithm is the entire doubled-period cost. The checked part reaches noise times that grow without bound. At fixed nonzero signal the number of observed links per physical volume diverges. A uniform answer here would locate the unresolved pressure in a bounded noise interval even after the spatial sides open. Keep separate any stronger result already at fixed aspect. It can hold even if the remaining cost describes radiation. It would not suffice for A or a mass gap.
+
+Give a complete proof or the strongest proved physical input with the residual cost made explicit. State the precise scope of any comparator and any unresolved limit. A change of logarithmic cutoff by itself does not establish the target. No bare-coupling increment or novelty assessment. Name public work used.

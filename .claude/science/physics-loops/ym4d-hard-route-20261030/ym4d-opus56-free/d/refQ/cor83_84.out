@@ -1,0 +1,18 @@
+finite box: |rho_Lam(T)-rho_inf(T)| * e^{m'} for T <= 2m'-1 (claimed bounded)
+  s 4 m' 1 2.69e-02  s 4 m' 2 2.23e-03  s 4 m' 3 2.30e-04  s 4 m' 4 2.49e-05
+  s 8 m' 1 2.70e-02  s 8 m' 2 2.20e-03  s 8 m' 3 2.20e-04  s 8 m' 4 2.31e-05
+  s 16 m' 1 2.70e-02  s 16 m' 2 2.19e-03  s 16 m' 3 2.18e-04  s 16 m' 4 2.27e-05
+rho(T) T^{1/2} e^{pi T/2}, continuum, T=1..16 (claimed >= c):
+   [1.578, 1.653, 1.676, 1.688, 1.7, 1.705, 1.711, 1.714]
+Hermite coefficients: sig, f_1(numerical), sig P(|X|<1/sig), g_2
+    0.1  0.10000  0.10000  0.01414
+    0.3  0.29974  0.29974  0.12586
+    1.0  0.68269  0.68269  0.28107
+    3.0  0.78335  0.78335  0.12128
+   10.0  0.79656  0.79656  0.03748
+U(1), n=1, one XY spin: Phi(1) = 4 log Z(1,1) - log Z(2,2) (hypothesis of Prop. 7.4 needs <= 0.02; two spins: twice this)
+  beta 0.5  Phi(1) = 2.980
+  beta 2  Phi(1) = 5.452
+  beta 8  Phi(1) = 7.591
+  beta 32  Phi(1) = 9.684
+python3 -I cor83_84.py  0.53s user 0.01s system 99% cpu 0.540 total

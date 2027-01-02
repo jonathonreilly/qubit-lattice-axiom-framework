@@ -1,0 +1,8 @@
+(1) free control: worst ratio 0.6362 (<=1); eigenvalue formula error 1.3e-15; full sum vs z^2 (Q^-1)_11: 5.6e-16
+(2) critical strength in the large box 0.18750
+   r=6   Y_z/M^2=   0.979   Y_z/(M^2 r^2)=0.0272
+   r=10  Y_z/M^2=   1.506   Y_z/(M^2 r^2)=0.0151
+   r=16  Y_z/M^2=   2.624   Y_z/(M^2 r^2)=0.0103
+   r=24  Y_z/M^2=   4.917   Y_z/(M^2 r^2)=0.0085
+   r=32  Y_z/M^2=   8.580   Y_z/(M^2 r^2)=0.0084
+   r=40  Y_z/M^2=  14.678   Y_z/(M^2 r^2)=0.0092

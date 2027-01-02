@@ -1,0 +1,50 @@
+FINISH table rows scanned: 2299; library files scanned: 2328
+term | FINISH rows | library files | first rows
+Durhuus | 10 | 76 | 784, 819, 825
+Karabali / KKN | 1 | 7 | 688
+Singer | 5 | 40 | 688, 690, 1042
+deformed YM / adiabatic continuity / double trace | 3 | 46 | 744, 1004, 1005
+femto / small volume | 13 | 114 | 656, 661, 702
+heteroclinic / unstable manifold | 0 | 2 | 
+Fradkin-Shenker / Osterwalder-Seiler / complementarity | 19 | 149 | 683, 685, 704
+Higgs | 46 | 176 | 688, 770, 813
+positive plaquette | 3 | 70 | 795, 885, 1013
+heat-kernel / Manton action | 1 | 29 | 2244
+perfect / fixed-point action | 0 | 7 | 
+stochastic localisation | 3 | 18 | 915, 968, 2113
+Polchinski | 10 | 69 | 689, 690, 813
+a-theorem / Komargodski | 2 | 23 | 702, 1002
+3D SU(2) / 3D gauge | 9 | 38 | 712, 992, 1139
+Lanford / Feigenbaum | 2 | 12 | 1394, 1418
+interval arithmetic | 18 | 26 | 1326, 1394, 1418
+Gopfert | 11 | 53 | 656, 688, 735
+dimensional reduction | 2 | 14 | 1067, 1664
+paramagnet | 4 | 43 | 936, 947, 1526
+Nielsen / Savvidy | 6 | 36 | 1067, 1102, 1104
+background field | 11 | 121 | 153, 684, 1011
+hierarchical | 8 | 77 | 688, 689, 736
+Koch / Wittwer | 2 | 10 | 1394, 1418
+Gawedzki | 12 | 21 | 688, 689, 713
+Dyson-Wilson | 0 | 0 | 
+Kennedy / Rychkov | 6 | 34 | 1101, 1394, 1418
+Hogreve | 0 | 0 | 
+toron / twist eater / fractional instanton | 20 | 152 | 930, 931, 933
+helicity modulus / vortex free energy | 10 | 88 | 661, 662, 781
+closed class | 9 | 24 | 1438, 1439, 1441
+Lyapunov / c-theorem / monotone quantity | 8 | 64 | 708, 713, 839
+gradient flow / Wilson flow | 9 | 71 | 720, 915, 1004
+Schrodinger functional / step scaling | 11 | 94 | 662, 702, 711
+finite-size scaling | 1 | 20 | 749
+(G-SU2) / (FU-B) | 4 | 6 | 2257, 2264, 2267
+two-sided | 57 | 393 | 266, 271, 682
+frameless | 2 | 16 | 1139, 1140
+one-form symmetry | 4 | 33 | 745, 752, 931
+Polyakov-loop potential / GPY | 0 | 4 | 
+NOCRIT | 12 | 65 | 708, 711, 714
+Zwanziger | 3 | 26 | 1032, 1043, 1537
+Faddeev-Popov | 6 | 50 | 217, 842, 862
+Coulomb gauge | 4 | 23 | 280, 1042, 1043
+anti-screening | 1 | 12 | 1291
+Payne-Weinberger | 0 | 4 | 
+fundamental modular | 2 | 5 | 1032, 1043
+ghost | 8 | 60 | 1064, 1864, 1875

@@ -1,0 +1,7 @@
+Free 71%; load 1.40 1.67 1.67
+49c64c43c099d44b3104c7cde93c206d17a5014f114c56d4be94cacc31daf127  ShearStressArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.shearFrameDirections' does not depend on any axioms
+'R2456.shearTiltPolynomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.shearSeries' depends on axioms: [propext, Quot.sound]
+'R2456.shearCube' does not depend on any axioms

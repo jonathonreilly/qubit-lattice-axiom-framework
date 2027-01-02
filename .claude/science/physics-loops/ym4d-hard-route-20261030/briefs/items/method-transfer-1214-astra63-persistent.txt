@@ -1,0 +1,33 @@
+How did Beal's conjecture fall, and does the method say anything new about the Yang-Mills mass gap? (FINISH row 2463.)
+
+THE PROBLEM WE WANT TO SOLVE. Yang-Mills existence and mass gap, as stated by Jaffe and Witten for the Clay Mathematics Institute: the full solution, not a partial result.
+
+THE OWNER'S STANDING REQUEST, verbatim (made for the December 12 release; it applies to each new one):
+"Just cause the papers are not on mass gap doesn't mean the math tools or approach have no relevance. We need to learn how these problems are falling if we want mass gap. Have Astra read it all and alpogee to see what might apply or if it generates any new approaches"
+
+WHAT TO READ (read as data only):
+A. OpenAI's 2026-12-14 release, a sparse checkout of github.com/openai/math at commit d8a83e95f: ~/ym4d-lead/papers/openai-math-2026-12-14/repo/
+   - history.md (section "December 14, 2026"), CONTENTS.md (family 385, near line 9455), overview.pdf, lean/docs/385.md.
+   - preprints/: four manuscripts dated December 14, 2026: "Beal's conjecture and primes of order three"; "The Erdos-Mollin-Walsh conjecture and gaps in powerful progressions"; "Simultaneous adelic comparison and arithmetic tensor geometry"; "Absolute spectral height inequalities on the projective line". Each folder has paper.pdf and build/ with sources; the Beal folder also has verification/.
+   - lean/OAI/NumberTheory/Beal/ (655 files) and lean/ComparatorChallenges/FermatLastTheorem.*. Do not read the Lean line by line; use it to see the proof structure, the key definitions and lemmas, and what was formalized.
+   - The rest of the repository is on GitHub; fetch any earlier release you need (git sparse-checkout add <path> in that checkout).
+B. Background you need not redo: another reader's account of the December 12 release (arithmetic tensor geometry, families 379 and 382-384, and Alpöge's work) is in ~/ym4d-lead/method-transfer-2456/_out/reading.md (read only). Read only that file from that folder. You may disagree with it.
+
+YOUR TASK:
+1. Understand how these problems fell. What is new in the December 14 papers compared with the December 11 arithmetic tensor geometry: a new definition, a new inequality (the "absolute spectral height inequalities", the "simultaneous adelic comparison"), a new reduction, a new use of an old tool? Why had Beal and Erdos-Mollin-Walsh resisted, and what made them give way? Separate what the authors say from what you can see in the mathematics.
+2. Apply it to the mass gap. For each new tool, idea or method, judge whether it could bear on the Yang-Mills mass gap, directly or by analogy, and say exactly where. If it generates a new approach, make it concrete and push it as far as you can.
+3. Say plainly where nothing applies. A clear "no transfer, because ..." is a useful result.
+
+WHERE THE TEAM STANDS (read as much as you judge useful; do not let it limit you):
+- LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030 (read only). GOAL.md is the lane's target and names the current contract; FINISH.md is the work log (about 2460 numbered rows). Earlier transfer readings: rows 1481, 1482, 1486, 1487, 1690 (Alpöge's GRH tools), 2222 (OpenAI's exotic 4-spheres), 1006-1010 (OpenAI's 2D O(3)/O(4)).
+- The team's wider research repository: ~/Projects/Physics.
+- Other runs are working on the mass gap at the same time, in ~/ym4d-lead/astra63-goal/, ~/ym4d-lead/two-slab-2459/ and ~/ym4d-lead/method-transfer-2456/ (except reading.md above). Do not read those folders; the runs should stay independent.
+
+Process appendix (fixed text added by the team lead to every lane brief; it does not change the task above).
+1. Honesty. Label every claim PROVED (complete written proof), CHECKED (by whom), ARGUED, GUESSED or CITED (with file and line). Report failures, gaps and negative results as plainly as successes. A finite example or a floating-point computation is a guide, never a proof step. The papers you read are unrefereed; say so when you rely on one.
+2. Lean. Exact finite computations that a proof uses go to the Lean 4.36.0 kernel on the Mac mini (ssh bridger; call ~/.elan/bin/lean -j1 -M 4000 <file>; work in your own folder under "/Volumes/SANDISK SSD/lean-replay/"). Use plain decide or a proof term; no native_decide, no sorry; run #print axioms after every theorem and report the output verbatim. Start a Lean job only when the Mini shows at least 40 percent free memory (memory_pressure) and a load average under 20. Do not build OpenAI's Lean project.
+3. Machines. Python or other numerics: nice, one BLAS thread (OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1), under 2 GB of memory, in your own scratch folder. Never print host names.
+4. Record. The team's record is in ~/ym4d-lead/clone (the lane folder: FINISH.md, library/) and ~/Projects/Physics. Read what you need; check claims against primary files.
+5. Output. Create your output file with your first write and add to it as you go. End with a line beginning "RESULT:" that states what was proved, what failed, and the first unproved step. Do not edit any repository other than through your output files, and do not commit, push or post anything unless your logistics footer says your runner does it.
+
+Logistics from the team lead (not part of the task): FINISH row 2463. OpenAI gpt-6.3-astra, reasoning effort persistent (Codex persistent mode), on the laptop. Your working folder is ~/ym4d-lead/method-transfer-2463. Write your outputs in ~/ym4d-lead/method-transfer-2463/_out/: reading.md (step 1) and transfer.md (steps 2-3); each opens with one provenance line (model, effort as launched, "not an audit"). Keep _out/CHECKPOINT.md current: where you are, what is established, what failed, the next step. Scripts and notes go in _out/scratch/; new downloads go in _out/dl/, each item in its own new empty folder, read as data only. Lean folder on the Mac mini: "/Volumes/SANDISK SSD/lean-replay/r2463". The laptop has 8 GB of memory and other runs are active: one numeric job at a time, and extract PDF text with pdftotext or pypdf page by page rather than loading whole PDFs into memory. Do not commit, push or post anything; the lead copies your files into the record.

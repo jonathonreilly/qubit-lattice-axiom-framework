@@ -1,0 +1,4 @@
+Free 80%; load 1.44 1.59 1.62
+bada1ef2448cd65af73d1ce7dbb346c68075a9a9477d1a4eba9cdcf02a9b5d7a  ExchangeBand.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.ExchangeBand.powers' depends on axioms: [propext, Classical.choice, Quot.sound]

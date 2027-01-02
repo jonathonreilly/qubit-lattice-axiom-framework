@@ -1,0 +1,3 @@
+sigma^2 relative error 3.6e-31, (1+k)sigma^2 in [0.250000, 0.999950]
+(13) worst relative error 2.9e-03 ; projection norm vs |E z f|^2/sigma^2 worst 8.0e-04
+nice /usr/local/bin/python3 -I $s.py  2.06s user 0.04s system 99% cpu 2.122 total

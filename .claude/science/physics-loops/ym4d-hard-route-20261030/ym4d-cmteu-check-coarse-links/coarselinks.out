@@ -1,0 +1,13 @@
+'CoarseLinks.volume_ratio' depends on axioms: [propext]
+'CoarseLinks.box_condition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseLinks.fibre_sixteen_origin' does not depend on any axioms
+'CoarseLinks.fibre_sixteen_other' does not depend on any axioms
+'CoarseLinks.six_plaquettes' does not depend on any axioms
+'CoarseLinks.six_plaquettes'' does not depend on any axioms
+'CoarseLinks.one_shared' does not depend on any axioms
+'CoarseLinks.eleven_total' does not depend on any axioms
+'CoarseLinks.marked_number' does not depend on any axioms
+'CoarseLinks.marked_separated' does not depend on any axioms
+'CoarseLinks.marked_plaquettes' does not depend on any axioms
+'CoarseLinks.connected_slope' does not depend on any axioms
+       27.98 real        27.04 user         0.72 sys

@@ -1,0 +1,9 @@
+Negative2554.lean:14:46: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (cases.length = 505) = true → decide (cases.length = 505) = true
+220
+2
+ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 nice -n 10 ~/.elan/bin/lean -j1 -M    0.13s user 0.07s system 90% cpu 0.220 total

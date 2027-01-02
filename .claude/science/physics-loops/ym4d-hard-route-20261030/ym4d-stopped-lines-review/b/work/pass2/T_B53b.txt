@@ -1,0 +1,1570 @@
+12316 # 131. Truncating the curvature of a lattice connection
+12328 Theo 325. ** There is a connection \(U'\) with all face chords \(\le C_G\lambda\), agreeing with \(U\) on every edge with both en
+12404 # 132. The price of removing one cluster
+12461 # 133. Integrating an inverse short gas
+12485 Theo 330. ** Use \(R\le b^K\) for any fixed \(K\) as in §129. There is a fixed \(q_0=q_0(K)\) such that whenever \(q\ge q_0,\ h=
+12518 # 134. Controlling a full reference score
+12586 # 135. Removing the volume multiplier on local energy events
+12608 Coro 335. ** In Theorem 330 one can take \(q_0=2\) independently of \(K\).
+12612 # 136. A local renormalization of the pressure derivative
+12623 Theo 337. ** For any fixed \(A,K>0\), use \(p\) sufficiently large in terms of these and the fixed geometric data. At every suffi
+12672 # 137. A pressure difference in the matched order of limits
+12674 Coro 338. ** For fixed dyadic enlargements of \(D_*\) the family of pressure differences \(f_D-f_{D_*}\) is uniformly Lipschitz o
+12678 Theo 339. ** On any interval of bounded offsets of the bare parameter about the matched value, suppose (662) with fixed \(m>0\) o
+12703 # 138. Following a real interval growing with the cutoff
+12753 Theo 342. ** Given \(\sigma,m>0\), there is \(\delta_0>0\) with the following property for any fixed \(0<\delta\le\delta_0\). Sup
+12766 Theo 343 (conditional)
+12800 # 139. A positive local upper density, including the exceptional fields
+12810 Prop 344. ** Put \(\omega_i=e^{-b_i^3}\). At sufficiently late levels:
+12846 # 140. Relative comparison through a clean cell
+12883 # 141. Paying only for defects crossing the cut
+12939 # 142. Passing a joint occurrence to the coarser law
+12981 # 143. Uniform positivity through infinitely many refinements
+12983 Theo 348. ** In the setting of §§139–142 fix \(P\), \(\alpha>0,\ r>0\), a bound on the additional bare shift, and use any of 
+13018 # 144. A first Wilson gap at fixed physical period
+13020 Theo 349. ** For the simply connected matched choice of Lemma 323, fix a sufficiently large **supplied** physical period \(P\). U
+13055 # 145. A swap of almost full power in the actual law
+13072 Theo 351. ** Let \({\cal F}\) be any measurable function bounded between zero and one of an inside list, an exterior list, and \(
+13104 # 146. Arbitrary joint tests and the two probability comparisons
+13110 Theo 352. ** Write \(L=\log(dp/dq)\). There are constants \(c,C,\zeta>0\) such that uniformly for \(u\ge 2\),
+13149 # 147. Local equivalence on arbitrary larger tori
+13153 Theo 353. ** Suppose the first list is contained with its endpoints in a box of physical side \(Q/4\). The second may be the **en
+13176 # 148. A winding cut and its cost on a finite cover
+13225 Theo 355 (statement, proved in §§149–150)
+13235 # 149. A probability estimate on the skew torus
+13286 # 150. Keeping one seam at all resolutions
+13320 Theo 355. ** We cannot simply use Lemma 358 on the whole cuts (805), since a block grid need not close around \((r,h)\). Cut open
+13343 # 151. Ordinary and diagonal analytic bounds at fixed short period
+13381 # 152. A real upper bound with a corner
+13404 Prop 362. ** For \(\mathcal U\) as in (815) and \(k\) sufficiently large in terms of \(T,H\), there is a finite \(J_1(T,H)\) such
+13431 # 153. A uniform power saving in the bulk pressure
+13451 Theo 364. ** In the setting of Theorem 212, with (812a), there are absolute constants \(0<\eta,\gamma<1\) such that for all suffi
+13478 # 154. Finite-size consequences of the bulk bound
+13480 Theo 365. ** Decreasing \(\nu\) in Theorem 364 if necessary to have \(0<\nu<1\), one has for all large fixed \(R\)
+13508 # 155. The contraction with both sides of the scale interval moving
+13533 Theo 368. ** There exist fixed \(C_0\) and absolute \(0<\gamma,\eta<1\) such that with \(T\) a sufficiently large multiple of fou
+13577 Coro 369. ** There are fixed \(C,\epsilon,\nu>0\), \(0<\nu<1\), such that in the setting of Theorem 277 for all physical \(R\ge Q
+13592 Coro 370 (arbitrary real \(\beta\)
+13609 # 156. Filling the central obstruction for any global form
+13649 # 157. Heavy paths and the ratio expansion
+13694 # 158. Conditional screening without simple connectivity or a volume cutoff
+13696 Theo 374. ** In the hypotheses of Theorem 191, dropping simple connectivity, take \(w\ge b^{2000}\) in blocks. Then the following
+13727 Coro 375. ** For **all** the connected global forms of Corollary 185 the following now hold.
+13739 # 159. A discrete flux readable on distant slabs
+13759 Theo 377 (persistence at a fixed physical size)
+13781 # 160. Central projections at finite spatial volume
+13785 Theo 378. ** After common subselection in Lemma 302 there are mutually orthogonal projections \(\Pi_\sigma\), indexed by \(\sigma
+13818 # 161. Leaving up to two directions compact
+13830 Theo 379. ** With the same uniformity as (820), and absolute \(0<\nu<1\) decreased if necessary, for every such list at all fixed
+13865 # 162. Eliminating the late return and a range of the count input
+13875 Theo 381 (smaller spectator area)
+13892 Coro 382 (three growing dimensions)
+13911 # 163. A large first excitation at one endpoint can replace the count test
+13976 # 164. A conditional full-gap theorem with first excitations only
+14003 Theo 385 (conditional)
+14032 # 165. Repeated logarithmic derivatives of different factors
+14087 # 166. Keeping the repeated tests after compression
+14134 # 167. The derivative comparison without simple connectivity
+14136 Theo 390. ** In the matched setting just used, Theorem 337 holds for all the groups in Theorem 374, with log norm bound \(b_j^{14
+14158 # 168. A band of nearly equal top eigenvalues
+14204 # 169. Eliminating spatial characters of the bottom band locally
+14238 # 170. Comparing the means when the persistent readings can differ
+14244 Theo 394 (local mean comparison)
+14294 # 171. Applying the zero count to a whole band
+14376 # 172. A conditional full-gap theorem allowing soft sectors
+14378 Theo 396 (conditional)
+14410 # 173. A bounded trace with one arbitrarily longer side
+14414 Theo 397. ** For each \(M\ge2\) there exist finite \(B_M\ge2,\ D_M\ge1\) such that for the positive transfer systems of §50 it s
+14443 # 174. Retaining the exact low evolution
+14491 # 175. The uniform mean inside the band
+14493 Theo 399. ** Assume (881) throughout the even-grid interval of Theorem 394. For every common bounded mark as in that theorem, wit
+14522 # 176. A scalar function of the ordinary masses
+14550 Prop 401. ** In the setting of Lemma 384 use \(b,c\) fixed dyadic multiples of \(Q_*\) between \(R\) and \(C_1 R\), and \(u=R/2\)
+14591 # 177. One pair of spectators and a polynomial tolerance
+14606 Theo 403 (conditional)
+14636 # 178. Shape and coupling compactness for the individual eigenvalues
+14673 Theo 405. ** In (893)–(894) one can extract a **single** subsequence giving joint locally uniform convergence in lengths and \(
+14692 # 179. A finite sampling consequence at each physical scale
+14712 Coro 407 (conditional finite parameter sampling)
+14719 # 180. Analytic spectral polynomials from crossed temperatures
+14723 Theo 408. ** Take any limit from Theorem 405 at a fixed offset and use the spectral coordinates (893). At a spatial triple \(\mat
+14762 # 181. What fixed-cube positivity gives for other shapes
+14764 Coro 409. ** For the simply connected choices of Theorem 349 at any fixed offset bound, the first gap has a strictly positive low
+14789 # 182. Changing the physical denominator with a common fine part
+14842 # 183. The price of the extra steps in the original Wilson parameter
+14863 Theo 414. ** Let \(\beta_N\) be the original matched bare parameter on *any* tuning period. For every sufficiently large \(u\), f
+14889 # 184. A better pressure bound at a family of positive offsets
+14891 Theo 415. ** Use the selected original family of Lemma 411. In this section let \(s\) mean an **increase** from the inverse coupl
+14915 # 185. Transport under a diminishing first gap
+14959 # 186. A sublinear lower bound in units of inverse box size suffices
+14978 Theo 418 (conditional, just comparable sections)
+15035 # 187. Uniformity under a larger choice of calendars
+15069 # 188. A uniform finite interval covers the whole transport
+15071 Theo 421. ** With the choices of Lemma 419 there is \(C_*<\infty\) with the following properties. For each sufficiently large \(u
+15107 Coro 422 (all positive displacements)
+15117 Coro 423 (one class of tests at bounded offsets)
+15128 # 189. A cutoff for differentiating a density comparison
+15165 # 190. A small real interval and its integrated cost
+15194 # 191. Real logarithms at two accuracies
+15253 # 192. A log comparison with an exponentially growing box in level units
+15292 # 193. A polynomial price after integration
+15318 # 194. A more expensive estimate used only on the exceptional set
+15350 # 195. Transport with a logarithm in the gap hypothesis
+15352 Theo 432. ** Under the hypotheses of Lemma 431, including (926), there is a common rule \(a_\beta\) of the microscopic field, of 
+15374 # 196. Varying one period with two prescribed spectators
+15376 Prop 433. ** Fix an integer \(r_*\ge1\), \(A<\infty\) and an accuracy power \(D_0>5\). Let \(P\) be a sufficiently large dyadic m
+15414 # 197. Successive changes of unit
+15441 Coro 435. ** On such a subinterval take \(q\) to be the smallest dyadic multiple of \(Q_*\) at least \(Q_*\alpha'\). Then \(q\le 
+15446 # 198. A logarithmic sufficient lower bound in boxes of bounded aspect ratio
+15450 Theo 436 (conditional)
+15515 # 199. Two slices, one circle, two temperatures
+15558 Theo 438 (the near-product test)
+15586 # 200. No smallness condition for the one-circle estimate
+15633 Theo 440. ** For the setting of Lemma 437 with no restriction on \(B\),
+15664 # 201. Removing the aspect loss
+15668 Theo 441. ** For the same single loop, if \(1\le t\le L/4\), then
+15698 Coro 442. ** It suffices for the full gap that, on spatial cubes of side \(L\) with the same time period, there be cuts at \(0,t\
+15707 # 202. A bounded replacement for the second moment
+15723 Theo 443. ** In the setting of §199 with \(1\le t\le L/4\), it suffices for (950) with \(C\) enlarged to replace \(B\) by \(B_{1
+15773 Coro 444 (a bounded near-product test)
+15791 # 203. The test on a single intermediate law
+15793 Theo 445. ** Return to any of the connected groups of §158. For a sufficiently large supplied \(P\in4\mathbb N\) use the origina
+15813 # 204. Total variation and the entropy of the heat weights
+15869 Coro 448. ** For matched cubes of physical side \(P\) large, not necessarily supplied, at any of the bounded offsets in (669), \(
+15879 # 205. Following the entropy along the diagonal of four periods
+15900 Coro 450. ** There is an absolute \(C\) such that
+15910 # 206. A better finite threshold by infinitesimal enlargement
+15926 Prop 452. ** Let \(m\ge2\) be an integer. Put \(A=3m/(m-1)\) and choose \(b>A(1+e^{-b})\). In Proposition 32 it suffices to have
+15954 # 207. An equation with only earlier sizes on the right
+15981 Theo 454 (logarithmic mean)
+16013 # 208. Sampling variation
+16037 # 209. Amplification in a conditional Gibbs law
+16069 # 210. Signed projection and separated charges
+16071 Theo 456. ** Fix an integer \(k\ge2\) and put \(n=2k,\ K=8(n+1)\). Suppose (974) is available at radius \(R\). For each centre \(
+16119 Coro 457. ** Put \(R_j=R_0 K^j\) with \(R_0\ge20\) fixed. In expanding \(h_{R_j}\) fully into products of \(h_{R_0}\), there are 
+16126 # 211. A many-test comparison with no rounding loss
+16148 Coro 459. ** Suppose each base cost \(h_{R_0}\le1\) in (976) has a forward input scope of radius at most \(Q/32\) as in Lemma 458
+16155 # 212. A cell including the whole history
+16183 # 213. A fixed stopping level on arbitrary large rectangles
+16185 Theo 461. ** Fix \(0<\alpha<1\). In the setting of Lemma 460 there are \(j_*,\eta,c>0\) and \(r_*>0\) such that one can stop at *
+16201 Coro 462. ** In (973) one may use a **fixed** \(j\ge j_*\), independent of \(P\), and replace the half-width one of the bands by 
+16208 # 214. Conditional densities and a local specification in the limit
+16214 Theo 464. ** Take the fixed \(j\) of Theorem 461. Write \(\nu_D\) for the law of \(U_j\) and \(\Lambda\) for a set of \(l\) of it
+16245 # 215. Keeping absolute log normalization down to a fixed level
+16249 Theo 465. ** Fix the data in §213, using \(Q\) large enough also for (925) as its reference \(q\). Set \(D_*\) equal to the \(Q\
+16300 # 216. Allowing multiple soft levels with only one rectangular measurement
+16352 # 217. A logarithmic threshold at a single aspect
+16354 Theo 468. ** There is an absolute constant \(C\) with the following property. Fix any finite \(B\ge1\). On cofinally many matched
+16388 # 218. Passing a common observation through the scales
+16435 # 219. Reducing two readings to their overlap
+16439 Theo 470. ** In the setting of §218, fix \(r,\rho>0\) and a tolerance \(\alpha>0\). There exist \(m,\delta>0\), with \(m\) a suf
+16454 Coro 471. ** Let a label on a supplied cube have readings with error \(o(1)\) on each of two closed sets \(E,F\), in the sense of
+16465 # 220. Changing the length behind a slab
+16502 # 221. Replacing a reading on rectangles
+16539 # 222. A first gap on every bounded range of rectangular sections
+16541 Theo 475. ** For the simply connected choices of §218, let \(P\) be any fixed sufficiently large supplied period as in §220 and
+16564 # 223. Exact rigidity by reducing multiplicities modulo a prime
+16582 Theo 477. ** In the first sentence of Lemma 476 there are at most \(r\) real numbers \(a_i\), with repetitions allowed, such that
+16598 # 224. Vanishing at a single spatial length
+16633 Theo 479 (a one-point tail criterion)
+16647 # 225. A sector for each individual energy
+16707 Theo 482. ** In (1009) the number of strictly positive transfer bases, counted with multiplicity, is independent of \(b\) on this
+16716 # 226. Motion of Wilson energy levels
+16718 Theo 483. ** Use the two-axis notation of (643), allowing varying spectators. Measure lengths in any units with lattice spacing \
+16762 # 227. A prime in the geometry
+16784 Theo 485. ** At the same bare coupling, for any integers \(h,v\ge3\),
+16807 # 228. Extrapolate before forming the exterior trace
+16881 # 229. A polynomial cost for a Wilson one-box test
+16883 Prop 487. ** Use the Wilson family with any bare parameters, and \(r,p,K\) as in Lemma 486. Put
+16911 Theo 489. ** There is an absolute \(C\) such that for any fixed \(B\ge2\), for all sufficiently large lattice \(n\) in terms of \
+16940 # 230. Linear size of the prime
+16959 # 231. Two polynomial comparisons for positive sums
+16996 # 232. Growing a bounded range of shapes
+17091 # 233. Cubic, up to a logarithm, in the count bound
+17093 Theo 494. ** In Theorem 489 one may replace (1031) by
+17137 # 234. Keeping only the cost of detecting unit counts
+17214 # 235. A quadratic sufficient aspect
+17216 Prop 498. ** In §232 take \(K\ge512\) fixed. Lemma 493 holds for
+17243 Theo 499. ** Let \(B_0\ge2\) be fixed. On the Wilson lattice, for an absolute \(C\) and all sufficiently large \(L\) depending on
+17259 # 236. A less costly overlap
+17269 Theo 501. ** In the aligned fixed-resolution experiment after (1042), suppose the pair of coarse time bands has affinity at least
+17281 # 237. Short physical periods
+17297 # 238. A common transfer limit for all rational shifts
+17353 # 239. Excluding nonintegral profinite momenta
+17368 Theo 506. ** For the thermal limits of Lemma 504 in both frames, at every fixed finite spatial size, **every** label in (1057) is
+17399 # 240. An array at all integer displacements
+17440 # 241. Small changes of length and a group of frequencies
+17469 # 242. Fourier approximation of one energy group
+17511 # 243. Rigidity of a moving multiset
+17543 # 244. From one rational line to all microscopic changes
+17583 # 245. No skew motion on the integer grid
+17627 Theo 514. ** Every map \(A_i\) in (1071) for (1067) is zero.
+17643 # 246. From highly divisible sizes to arbitrary sizes
+17700 # 247. Actual momentum tightness
+17702 Theo 517. ** In the matched families of Lemma 502 take the spatial lengths in a fixed compact subinterval of \((0,\infty)\) and a
+17736 Coro 518. ** In (1056) one can take **arbitrary** \(r_a\to r\) with the displacement on the grid, including \(r\) irrational, and
+17753 # 248. Joint momenta and rational sublists
+17755 Prop 519. ** On a further subsequence of the matched families chosen in §237 the full translation trace of the ordinary transfer
+17794 # 249. Taking out the denominator from complex length bounds
+17798 Theo 520. ** At real \(t>0\), the following bound holds uniformly on compact subsets of \(\{{\rm Re}\,z>0\}\), with \(t\) and the
+17837 Coro 521. ** The individual sector heat sums \(S_{\mathbf k}\), with the *exact* momentum \(\mathbf k\) in (1082), continue holom
+17848 # 250. Momentum against energy by oscillation on a short interval
+17850 Theo 522. ** Fix any compact intervals of strictly positive lengths for the spatial sizes in (1082). Uniformly on these intervals
+17899 Coro 523. ** At arbitrary fixed positive sizes the translation trace is \(C^\infty\) in the closing fractions, with locally unifo
+17903 # 251. A rate and transport at fixed momentum
+17905 Theo 524. ** Restrict any of the ordered thermal spectra in (1082) to an arbitrary fixed subset of the joint integer momenta. The
+17953 Theo 527. ** With the assumptions of Theorem 522 there are constants \(C<\infty\), \(0<\theta<1\) such that
+17964 # 252. A positive finite-volume gap for motion, on every global form
+17970 Theo 528. ** For every limiting spectrum of §248 and for the single tangential momentum of the diagonal frame, if \(e(\mathbf k)
+18022 # 253. One normalized translation allowed to have very small expectation
+18059 Theo 530. ** Fix \(0<\alpha<1,\ 0<\delta<(1-\alpha)/4\). Take \(u=L^\alpha\) and \(q(L)=\lfloor L^\delta\rfloor\). In the absence
+18089 # 254. A scale integral which cancels the long-time ground energy
+18110 Theo 532. ** Suppose \(a(x)\to0\) and \(\int^\infty |c'(x)|\,dx<\infty\) under Lemma 531. If the full gap fails, then on every su
+18141 # 255. At fixed shape the same character suffices
+18177 Theo 534. ** A sufficient condition for the full gap in any one of the ordered representatives of §253 is
+18212 # 256. Passing a bulk pressure estimate through exponent two
+18226 Theo 535. ** For \(1<d<1+\nu\), all \(R\ge Q_1\) and \(1\le j\le3\),
+18260 Coro 536. ** In an ordered representative of the matched choices assume the common fixed physical gap \(m>0\) in (655) for the th
+18278 # 257. Exponential propagation of a local test by exposing high risks
+18284 Theo 537. ** There are \(L,K,c,C>0\), independent of the number of coordinates in a cell, with the following property. For every 
+18354 # 258. Exponential accuracy at a fixed physical resolution
+18381 Theo 539. ** In Theorem 461 one may replace (982) by
+18408 # 259. A fixed lattice carrying an entire low-energy subspace
+18428 Theo 541 (exact retention)
+18468 # 260. From the measured space to all the reconstructed fields
+18515 # 261. A criterion entirely on one fixed probability law
+18517 Theo 544. ** Let \(\Sigma_j\) be the support of the joint projection measure of \(T_j\) and the three unitary grid translations o
+18558 # 262. Thermal and vacuum probabilities on a whole spatial slice
+18611 # 263. A lower tail for the finite-volume vacuum transition
+18613 Theo 546. ** Use the vacuum probability \(\pi\) of §262 and the reversible kernel density
+18654 Coro 547. ** On the stationary Wilson path in infinite time at these fixed spatial lengths, the joint law of the two complete his
+18676 # 264. A long cylinder and the zero-temperature space
+18682 Theo 549. ** In the simply connected setting of §262 take any fixed aligned spatial section and any joint refining limit as in �
+18698 # 265. What the whole family of periodic readings determines
+18766 # 266. The positive pieces detected by the observations
+18821 # 267. Recovering multiplicities despite the missing normalization
+18823 Theo 554. ** For every group and fixed aligned spatial section in §265, the normalized periodic data at a single sufficiently hi
+18852 Coro 555. ** For any such \(D\), the individual compressed data
+18867 # 268. Absolute momenta and a finite-period consequence
+18869 Theo 556. ** The data in Theorem 554 determine the simultaneous characters of the spatial \(j\)-grid on each retained energy thro
+18881 Coro 557 (finite separation)
+18893 # 269. The cost of observing two thick bands
+18909 Theo 558. ** With these notations
+18969 # 270. A measurement-scale bound for the boundary price
+18992 Theo 560. ** Use exactly the measurements, directed energy window \((u_0/T,v_0/T)\) and \(\Theta_T\) of §101. For any fixed posi
+19008 Coro 561. ** In one ordered representative write
+19028 # 271. What remains in the large-distance law
+19056 Theo 564. ** Fix a finite menu of packets, their centres marked, of radii at most \(W\) in the maximum norm. The readings can be 
+19063 Coro 565. ** For a packet with values in a fixed finite set \(I\), all limits on finite recursively separated tests, after a comm
+19076 # 272. A price for each detectable label, regardless of its probability
+19114 Theo 567. ** For any fixed subselection of §271 on which the mixture in Corollary 565 has been taken, put
+19129 Theo 568. ** Suppose \(K\) distinct labels occur as in Theorem 567. Write \(\mathcal E_j(B)\) for the increasingly ordered energi
+19162 # 273. A single spatial extension for the whole time history
+19178 Theo 569. ** Take any time-translation invariant probability \(\widehat\mu\) on \(D_0\) at relative entropy cost \(h\) from the W
+19250 Coro 570. ** Put \(\beta'=\mathfrak b/(P-d)\). On the \(B\)-section one has
+19277 Coro 571. ** For tests on a time slab of width \(w\) in (1186) one can replace \(2\sqrt\eta\) by \(4\sqrt{\eta+w e(B)}\), includi
+19295 # 274. Comparing the law of two actual observations with the whole heat list
+19297 Theo 572. ** In Theorem 569 take two observed arcs of widths \(v,w\) with a gap \(t>0\), \(l=v+t+w\le P-d\). Zero widths are allo
+19341 Coro 573. ** With either end read on a single slice, say \(v=0\), one has
+19357 # 275. A heat bound from a Gram matrix in just one observed law
+19359 Theo 574. ** Use aligned readings \(X,Y\) of a slice in the same transverse region of side \(B/2\) at times differing by \(t\). T
+19425 Theo 576. ** In the setting of (1195), for every fixed finite \(n\) and all the indicated scalar observations,
+19444 # 276. Exact removal of the spatial predictor in a positive spectral form
+19492 Theo 578. ** With these thin observations, in (1198) one can use
+19506 # 277. Which thin measurements have bounded one-step energy?
+19508 Theo 579. ** Use a Wilson lattice with its actual inverse coupling \(\beta>0\) and mesh \(a\). Take Euclidean coordinates in the 
+19549 # 278. A continuous spatial variational bound for the entire heat list
+19593 Theo 581. ** Use either the whole gauge-invariant sector or its intersection with a sum of spatial translation characters. At \(0
+19624 # 279. An odd gradient on a pair of actual thermal cuts
+19665 Theo 583. ** Work on the actual matched cubes with the inputs of Theorem 242. Fix any \(0<\alpha<1/2\), and any \(\delta>0\). In 
+19716 # 280. One movable field with the opposite one pinned
+19758 # 281. The first information at low signal has to close a loop
+19760 Theo 585. ** Let \(X\) be a group field on the oriented edges (one orientation per edge) of a simple graph with \(N\) edges, boun
+19808 # 282. A finite signal window and a matrix of linear responses
+19894 Theo 588. ** Use \(t_-=c_1 L^{-3/4}\) from §281 and \(t_+\) from Lemma 587, on the matched tails where \(t_+>t_-\). For each ind
+19929 # 283. No sum over returns is needed
+19954 Theo 590. ** Take nonnegative integrable deterministic cutoffs \(d_j^0(t)\) on \([t_-,t_+]\). Put
+19981 # 284. An available bound on the matrix integral
+19998 # 285. Turning a rare odd amplitude into a balanced bit
+20035 Theo 593. ** Fix \(b>0,\ 0<\alpha<1/2\), and an integral \(r\) with \(ar\to b\). On each supplied cube take the progression \(j_0
+20063 # 286. A test on a single event in the original, untilted ensemble
+20065 Theo 594. ** Use the progression of §285. For each pair of successive cuts \(X,Y\) define the following number, using the *origi
+20102 # 287. A finite-window discriminant for the event test
+20104 Theo 595. ** Let \(A\) be any event in (1246), \(p=\Pr(Y\in A)\), and \(\kappa(A)\) its boundary ratio. Use **true** pairs \(X,Y\
+20144 # 288. The event test at finite resolution
+20166 Theo 597. ** On the actual tori use (1246) with \(b\) a sufficiently large **fixed integer**, \(r=b/a\), and the nested arcs cent
+20190 # 289. Escape at every fixed period without a first gap
+20214 Theo 599. ** Consider a time circle of length \(L\) and the four slices in cyclic order \(Y_1,X_1,X_2,Y_2\) with intervening leng
+20244 # 290. A count-free bound by moving a reflection
+20246 Theo 600. ** At the **last** step \(j+2r=L/2\) of the progression one can remove both the heat count and the probability floor. I
+20309 # 291. A joint disk before taking the mesh limit
+20335 # 292. A linear bound for the momentum transfer of a local observation
+20337 Theo 603. ** Take the Wilson circle with \(L\) steps, a multiple of four, and one spatial direction also of length \(L\). The oth
+20365 # 293. What a fast spatial character would have to hide
+20373 Coro 604. ** Uniformly for the marks of Theorem 603,
+20391 Theo 605. ** Let \(f\) be a unit transfer eigenfunction of energy \(E\) and nonzero momentum label \(k\), \(K_*=|k|_L\). Use the 
+20415 # 294. Continuing a whole joint law across two empty intervals
+20446 # 295. A predictor with all the microscopic readings
+20448 Theo 607. ** With the choices of Lemma 502 the product expansion restriction in Theorem 232 can be removed. In Theorem 238 it and
+20454 Coro 608. ** In (1200) one may use the sigma field generated by **all links of the preceding boxes**. One may even use all boxes 
+20463 # 296. Moving a strip through a hole in the other copy
+20496 Theo 610. ** Take the physical cube of period \(P\) of §237 and use one spatial direction. In that circle fix \(n\ge1\) closed i
+20524 # 297. Almost complete spatial coverage and a quantitative alternative
+20526 Coro 611. ** Fix a physical cube of §296 with the choices of Lemma 526. Given \(0<\epsilon<1/4\), take \(n=\lceil4/\epsilon\rcei
+20548 # 298. A false converse and the order of the last-step bound
+20550 Prop 612. ** Fix \(b>0\), \(0<\alpha<1/2\) and \(m>0\). There are finite state positive transfer systems with continuous physical
+20585 # 299. A local version which survives the volume limit first
+20587 Prop 612. ** The entire thermal section may be the wrong location for the event. Separate a local odd mark from a second copy by 
+20589 Theo 613. ** Use the inputs of Theorem 242 and any \(0<\alpha<1\). Fix a physical increment \(b>0\), and let \(T=N b\), with \(N\
+20631 # 300. A test on bounded regions of a compatible family of laws
+20633 Coro 614. ** Take \(b\) a sufficiently large fixed multiple of four in (1277). Use §§258–259 and fix one compatible extractio
+20663 # 301. From a finite experiment with pins to a first gap in infinite volume
+20731 # 302. How small would the number have to be?
+20733 Theo 617. ** Use the matched positive laws and the hypotheses for Theorem 242. Work in physical lengths and put
+20791 # 303. Removing both partition functions
+20819 Theo 620. ** There are constants \(\lambda_R,c_R>0\) depending only on \(R\) and dimension such that (1289) holds in the strictly
+20843 # 304. A shorter finite list of tests, on one cube only
+20868 Theo 622. ** Take one sufficiently large supplied \(Q\) divisible by four. Number the four axes. For \(r=0,1,2,3\), imagine a rec
+20889 # 305. A projection with two different norms
+20903 Theo 623. ** There is a linear map \({\cal T}:L^2(P)\to\ell^2\) with
+20932 Coro 624 (a tail statement)
+20953 # 306. A family of entropy comparisons
+20957 Theo 625. ** For every \(1<q<\infty\) take
+20990 Coro 626. ** Take the positive matched cube test with the same periods and refinements as (945). Let the time and spatial length 
+21003 # 307. A bounded comparison that costs the log cutoff
+21039 # 308. A local quadrature for changing all four periods
+21071 # 309. One doubling of size, using bounded functions of ordinary fields
+21073 Theo 629. ** Use the matched positive choices and the same phase inputs as in Proposition 452. Fix \(b>6(1+e^{-b})\), \(g_*=\log(
+21109 # 310. One unconditioned pair at a fixed resolution
+21129 Theo 631. ** Take a sufficiently large fixed physical side \(P\in4\mathbb N\) and a sufficiently high **fixed** resolution \(j\) 
+21140 Coro 632. ** For a condition using only total variation and the same fixed resolution as in Theorem 631, let \(P_0\) instead use 
+21156 # 311. Many separating cuts and a relative error
+21205 # 312. The local logarithm with prescribed pins
+21260 # 313. A relative estimate on disjoint balls
+21297 Coro 636. ** At any prescribed family \(\mathcal V\) of distinct centres, including ones whose balls overlap, with separately pre
+21309 # 314. Charging a large conditional likelihood at every cut
+21313 Theo 637. ** With \(0<\zeta<1\) from (1327), \(n=\lceil A\log P\rceil\) for a sufficiently large fixed \(A\), one has for suffici
+21352 # 315. Keeping a linear exponential in the first term
+21354 Theo 638. ** With the notation of (1334), one can strengthen it to
+21379 # 316. The gain in the accessible order
+21381 Theo 639. ** Keep (1321)'s fixed spatial resolution, bands and measurement \(P_0\). With either \(\nu\) in (821) or just \(\nu=0\
+21421 # 317. An absolute threshold on one doubling, in total variation
+21425 Theo 640. ** In Lemma 449 fix a physical \(T\ge 8Q\) and \(0<d\le\log 2\). Put \(\phi(z)=z\log(e/z)\) on \([0,1]\), with value ze
+21466 Coro 641. ** Under the positive matched inputs used in Theorem 629 take the nodes of (1316), a sufficiently large fixed \(T\), an
+21477 # 318. Logarithmically many observed pairs
+21505 Theo 643. ** Use the inputs and quantifiers of Theorem 629. For sufficiently large fixed \(T\) a multiple of four, choose \(d_j\)
+21534 # 319. Coarsening the observations while increasing the increments
+21536 Coro 644. ** In Theorem 643 the following rounded nodes work, with a possibly smaller absolute tolerance. Put \(H\) as there, \(y
+21542 # 320. Preserving the exceptional-site count during a swap
+21548 Theo 645. ** In the actual pair experiment of Theorem 351, use the common pins allowed there. In particular any prescribed single
+21594 # 321. Adding the prices along one true history
+21624 Theo 648. ** In this seed history the local likelihood bound (1327) holds with **every** \(\zeta<1\), \(\zeta>0\), at a sufficien
+21641 # 322. One pair, one fixed resolution and a constant threshold
+21643 Theo 649. ** For the simply connected matched choice in §320 fix the reference \(Q\) and a sufficiently high fixed observation l
+21677 # 323. Which group has to pass the test?
+21681 Theo 650 (local descent for an explicit regulator)
+21702 # 324. Perturbing the last observations
+21735 # 325. An integrability gain on the forward step
+21806 # 326. From a global inequality and a local price to the full gap
+21808 Theo 653. ** At one fixed sufficiently high \(j\), take the coarsened laws of §259 with unit cells on the supplied cubes. It suf
+21864 Coro 654 (averaged local price)
+21881 # 327. One ancestor for each change
+21921 # 328. A logarithmic Sobolev inequality at one grid would suffice by itself
+21923 Theo 657. ** Keep hypothesis 1 of Theorem 653 alone. There is no need for hypothesis 2 or (1377)–(1378). Then for bounded funct
+21968 # 329. An inequality just for rare invariant events
+22033 # 330. Keeping the probability test only on the infinite law
+22065 Theo 661. ** Estimate (1387) on one law of §259, at one sufficiently high fixed \(j\), suffices for the full physical gap in The
+22087 # 331. Where the information in a violating event has to go
+22114 Theo 663. ** Take any law for \(Y\), use the same independent observation noise, and draw \(Y'\) as in §329. Write \(P\) for the
+22156 # 332. From rare recurrence to a low-cost smooth change of probability
+22158 Theo 664. ** In Theorem 663 take first a finite system, with gauge-invariant \(U\). There is a gauge-invariant positive smooth pr
+22203 # 333. A perturbation of the actual Wilson law at the same entropy cost
+22257 # 334. The part of the entropy curvature forced by the gauge group
+22296 Theo 667. ** On the finite \(j\)-grid let \(e^{-V}\) be the positive density of \(\nu\) relative to Haar. Write
+22331 # 335. Sparse separators and a density question
+22337 Theo 668 (information after deleting part of a shell)
+22368 # 336. The two local logs
+22427 # 337. Changing the exterior with only a bounded number of colors
+22489 # 338. A subvolume estimate and an unconditional alternative
+22491 Theo 672. ** With (1414), for all sufficiently large integers \(M\) one has
+22525 # 339. Restoring the tested links after an erasure
+22575 # 340. Almost exponential reverse tail for distant readings
+22577 Theo 674. ** In (798), for the joint and product of separated lists without shared pins, both tails may be replaced by
+22612 # 341. Moving many interiors in a single comparison
+22654 # 342. A recursion on marginal entropies
+22658 Theo 676. ** There are fixed \(C,C_0\) such that
+22690 Theo 677 (joint form)
+22705 # 343. Charging the extra samples to the coarser information
+22747 # 344. A probability estimate at the scale of a large boundary
+22753 Theo 679. ** On the indicated tails one has
+22803 # 345. Entropy of many alternative walls on the actual large torus
+22807 Theo 680. ** There exist such random patterns with
+22845 # 346. Vanishing density on the Wilson and fixed grids
+22847 Theo 681. ** Use the simply connected choices of §§341–345 and a fixed sufficiently high \(j\) in the reference history of §
+22886 # 347. Placing another box in the space left by a previous cut
+22916 # 348. Entropy up to a surface term
+22918 Theo 683. ** In (1449) one can replace the volume coefficient by \(C_{j,\epsilon} M^{-1+\epsilon}\) for **every** \(\epsilon>0\).
+22962 # 349. A weaker infrared question
+23014 # 350. A local entropy estimate with an upper cutoff on the test
+23059 # 351. Cells named by the sample itself
+23079 Theo 687. ** There is a sufficiently large fixed starting integer \(s_0\), chosen independently of \(j\) and the extra noise, and
+23111 # 352. A norm bound only on the rare disagreement events
+23113 Theo 688. ** Fix the geometric parameters of Lemma 655. For all sufficiently high fixed \(j\), with the concentration of the nois
+23152 # 353. Ordinary Poincaré, or just escape below one probability threshold
+23154 Theo 689. ** Use the choices of Theorem 688 and the compatible limit in §259. Take the experiment of §329 on this **one infinit
+23194 # 354. Discarding information stationary along even one axis
+23243 # 355. A sampling inequality only on a reflection character
+23245 Theo 693. ** In the setting of Theorem 689 it suffices for the full gap to have
+23297 # 356. Classical frequency of a slow sampling mode
+23364 # 357. The two continuations and the thermal cut in frequency
+23390 Theo 698 (quadratic sampling cost)
+23413 # 358. Adding frequencies inside one law
+23487 # 359. A test at any classical momentum, including the corner
+23489 Theo 701. ** In the setting of Theorem 689 write \(\Sigma^{\rm sam}\) for the support of the joint resolution of \((A,S_0,S_1,S_2
+23512 Coro 702 (alternation by a single step)
+23543 # 360. Removing the noise and the blocked fields from the statement
+23580 Theo 704 (one signed correlation of two grids of bare walls)
+23601 # 361. Uniformity and the number of shifts of the walls
+23637 # 362. An obstruction on the actual refining sequence
+23654 Prop 707. ** The analogues of (1491) using wall spacing **two or three** instead of five fail on the actual ordered limits, for e
+23670 # 363. A covering for conditional resampling
+23710 # 364. Making the two coefficients equal
+23763 # 365. A quadratic profile and its threshold
+23819 # 366. A finite conditional test for the original Wilson law
+23821 Theo 711. ** Use the matched choice with (1133), for any of the groups there. Fix one \(\rho\) as in §363 and one sufficiently l
+23863 # 367. Is there room to lower this threshold by projection algebra alone?
+23865 Theo 712. ** For the graph of §363 and weights (1499), the asymptotic number \(L_*\) is optimal among tests of the form (1502) v
+23928 # 368. A bound for truncated Gaussian conditional updates
+23976 # 369. Gauge invariance and shared updating regions do not by themselves improve the constant
+23978 Prop 714. ** Retain the exact geometry of overlapping link sets \(B_z\) from §363 on arbitrarily fine meshes and the same compac
+23998 # 370. The common data may be enlarged a little
+24031 # 371. Combining two predictions with shared links
+24033 Theo 716. ** In the setting of Lemma 715 suppose \(f\in[0,1]\) is a function of the bare links in \(A,B\), and \(g\in[0,1]\) a fu
+24051 Coro 717. ** On each fixed such \(P\) take a fixed finite open cover in physical coordinates of the four-torus. Assign a link to 
+24072 # 372. Testing the local inequality only up to an error on bounded readings
+24074 Theo 718. ** In Theorem 711 take the simply connected choices of Theorem 716. Keep \(w,\rho,\delta>0\) as in the local test, writ
+24140 # 373. Stability under local sources, even on several separated supports
+24195 # 374. Concentration strong enough to transfer a microscopic law
+24206 Theo 722. ** Assume (1517). Use an arbitrary rectangle \(D\) of all physical sides at least \(S\) with the common mesh and coupli
+24237 # 375. A single local test in the physical limit
+24239 Theo 723. ** In the simply connected setting of §373 a sufficient condition for the **full** gap is (1517), at just one \(Q\), w
+24261 # 376. Paying a fixed positive error in the local test
+24297 # 377. Which additional patch laws to test
+24334 # 378. From the local tests to a heat count
+24336 Theo 726. ** In §377 there exists a fixed **strictly positive** tolerance \(\epsilon_*\) such that a sufficient condition for th
+24388 # 379. Removing the microscopic variables from these calculations
+24420 # 380. Errors for the projections of the fixed-grid law
+24485 # 381. A Poincaré test at fixed resolution with a nonzero tolerance
+24487 Theo 731. ** Fix \(w,\rho,\delta\) as in §379. Choose the reference, \(j\) and the one fixed sufficiently large auxiliary \(S\) 
+24516 # 382. A finite alphabet and a finite list of scalar inequalities
+24532 Theo 734. ** Use (1499) at sufficiently large fixed radius with fixed \(\delta>0\), and (1549) at one fixed \(k\ge k_0\). There i
+24553 # 383. Changing the time without changing an observation
+24609 Coro 736. ** For \(i=1,3\) put
+24622 # 384. Two time derivatives as a correlation
+24673 Theo 739 (bounded correlations control the heat capacity)
+24686 # 385. A test using only bounded functions on four slices
+24690 Theo 740. ** Use the simply connected choices with (1000), (542), (968). Fix \(c>0\), \(C<\infty\). Take \(S\) any sufficiently l
+24738 # 386. One local comparison for different time circumferences
+24815 # 387. A positive tolerance with no observation masks
+24817 Theo 743. ** Use the simply connected choices of Theorem 740. Fix the choices through (1568) and a sufficiently large supplied \(
+24853 # 388. One marginal on one fixed grid
+24868 Theo 744. ** With the choices of Theorem 743 and the charts just specified, there exist fixed \(k_0\) and \(\epsilon_*>0\) such t
+24903 Coro 745 (a single table)
+24919 # 389. A different endpoint from positivity of a square
+24936 Theo 746. ** With \(m_T=\sum_i p_i E_i=-g'(T)\) the thermal mean energy above the leading energy,
+24995 # 390. A polynomial number of bounded correlation tests, for all global forms
+24997 Theo 747. ** In the matched setting of (542), (968), for **all the connected groups** there, take a sufficiently large multiple \
+25051 # 391. A displacement at fixed circumference
+25101 # 392. The orientations of one cycle and the conditional bridges
+25161 # 393. Two bounded covariance tests on one rectangle
+25163 Theo 751. ** On the single rectangle of time circumference \(S\) and spatial section \((2S)^3\), with \(S\) a sufficiently large 
+25197 # 394. The original local comparison with a positive tolerance
+25199 Theo 752. ** In the simply connected choices of §375 the **original** test (1513) suffices with a strictly positive tolerance. M
+25219 Theo 753 (one unconditioned table, original balls)
+25231 # 395. Two specified readings, with no supremum
+25293 Theo 755 (two scalar inequalities)
+25322 # 396. Why I kept a size dependence in the small covariance
+25324 Prop 756. ** In the general positive transfer setting, polynomial control of the earlier log heat sum together with \(\alpha_s,\a
+25357 # 397. Quantitative bounds on both sides of the new test
+25372 Theo 757. ** For all the transfers in §391,
+25426 Coro 758 (an explicit open inequality)
+25442 # 398. Opening a hole by moving a different part of the observation
+25460 Theo 760 (exponential moments for complementary observations)
+25479 # 399. Disjoint omissions on two nearby slices
+25526 Theo 762. ** For every integer \(j\ne0\) and either endpoint \(X\) one has
+25549 # 400. A required transmission of continuous information across the empty layer
+25591 Theo 764. ** In the setting of Theorem 762 let \(h=s/P,\ W=1+PE\), assume \(hW\le1\), and fix any positive integer \(q\). For eve
+25604 Coro 765. ** Suppose on these retained lists one cannot bound \(K_*\) by any fixed polynomial in \(W\) with uniform constants. Th
+25615 # 401. Removing the eigenfunction weights from a sufficient estimate
+25634 Theo 766. ** Let \(e=p_0+1\), with \(p_0\ge1\) as in (1607). There are constants \(c_0,c_1,C_0>0\) at fixed \(P\) such that for a
+25695 # 402. A measurement on the ordinary torus for the preceding bound
+25711 Theo 767. ** For the hypotheses of Theorem 766 with \(h=1/N\),
+25751 # 403. Many short steps and a common hidden angle
+25790 Coro 769. ** Partition the phase circle into \(n\) equal arcs, with a common rotation, and let \(Y_i\) be the arc index of \(Z_i\
+25799 # 404. A likelihood tail on one ordinary cube
+25829 Theo 771 (a necessary probability in the actual periodic law)
+25866 Coro 772. ** At the fixed \(P\), suppose that for some \(0<\delta<1\) and \(c,\zeta>0\), at all large \(n\) one has
+25885 # 405. A stationary winding obstruction to the likelihood test
+25887 Prop 773. ** Even for translation-invariant, spatially gauge-invariant positive transfers on compact simple group links, all fini
+25923 # 406. Reveal what is invariant under moving both neighbors together
+25978 # 407. A one-sided test of angular information
+25990 Theo 775. ** For every fixed \(B>0\) there are constants \(\eta_B,c_P,C_B>0\) such that for all large fixed \(n\), a retained lev
+26050 # 408. From a four-cycle permutation to every spatial translation
+26075 Theo 777 (a single permutation detects moving states)
+26118 # 409. A single bounded statistic allowing persistent labels
+26126 Theo 778 (a fast growing sequence)
+26154 Theo 779 (fixed aspect)
+26174 # 410. Almost proportional periods, a logarithmic band and one comparison
+26176 Theo 780. ** For all large integers \(i\) take
+26190 Coro 781 (the four bands)
+26205 Coro 782 (one local response, without the overlap input)
+26219 # 411. Reversible kernels whose first and second steps almost agree
+26305 # 412. Three partition sums control the permutation
+26307 Theo 784. ** In Theorem 777, with \(T=4q\), write
+26367 # 413. A gap test using three untwisted partition sums
+26369 Theo 785. ** In the ordered limits of §253, at every fixed positive time \(T\) and spatial side \(L\) put
+26394 # 414. Almost unchanged pairs can still carry almost entirely moving states
+26398 Prop 786. ** On the circle with Haar probability there are positive symmetric transfers with time normalized so \(T=4\), for whic
+26442 # 415. Separating the number of levels from the number of occupied residues
+26508 # 416. Keeping the small translation losses as all the lengths increase
+26587 # 417. A one-cube estimate with a linear price in each of two counts
+26589 Prop 791. ** The conditions (1675) imply the full gap in the matching order of §253, for the absolute choices above.
+26600 Theo 792. ** In the ordered representative of §253 fix \(B_0\ge2,\ r=\lceil16B_0\rceil\). Let \(p_*\le p\le C_1 r\) be prime. It
+26648 Coro 793 (one cube and three times)
+26656 Theo 785. ** For (1688) the needed smallness of one ordinary difference depends on the count and aspect. The saving is that it co
+26658 # 418. The inverse-square law for an upper bound
+26662 Theo 794. ** Use the setting of Theorem 212, in physical units, including the refinement order with bounded shifts there. Write \
+26702 Theo 795 (log count bounded by area)
+26721 # 419. Propagating along a strip of fixed width
+26762 # 420. A first-gap test at the inverse-square endpoint
+26770 Theo 799. ** There are absolute \(\eta_0>0,K<\infty,c_0>0,C<\infty\) such that under (1695),
+26822 # 421. The residual coefficient and a single pair of spectators
+26831 Prop 800. ** Along any sequences of spectator lists \({\bf c}(R)\) of length \(j\le2\) all of whose entries tend to infinity,
+26840 Theo 801 (conditional)
+26867 # 422. A constant in inverse length units on a tail of sizes
+26871 Theo 802 (conditional)
+26929 # 423. Bounding the coefficient by an experiment on a fixed interval
+26933 Theo 803 (conditional pressure bound)
+26963 # 424. Testing the inverse-square obstruction by an exact spectrum
+27018 # 425. A model with the correct order and even reciprocal rational shifts
+27020 Prop 805. ** For positive lengths \(t,b,c,d\) use the four independent coordinates
+27044 Prop 806. ** There is a simultaneous assignment of integer three-momenta to the model, giving a strictly positive trace at every 
+27059 # 426. The diagonal detects a failure of (1719)
+27061 Prop 807. ** With the assignment (1719), a positive unshifted diagonal transfer as in §84 is impossible.
+27080 # 427. A positive decomposition forced by integer weights
+27117 # 428. A sign in the wrong direction for the inverse-square model
+27140 Theo 810. ** The ordinary lists (1716) admit **no** assignment of integer momenta giving all the following properties.
+27167 # 429. A consequence on the actual selected thermal lists
+27173 Theo 811. ** For each nonzero such pair, on an open dense set of \((t,b,d)\in (P_*,\infty)^3\),
+27203 # 430. Sublinear cost of every pair of residues on long sections
+27205 Theo 812. ** Use the hypotheses of Theorem 811. Fix an integer \(q>1\), any residue pair in \((\mathbb Z/q\mathbb Z)^2\), and a p
+27238 # 431. Every exact transverse pair
+27240 Theo 813. ** For the representative and range in §429 there is an **open** set \(\mathcal G\) of full measure in the triples \((
+27265 # 432. Mass near the identity for all three angles
+27291 Coro 815. ** On these aligned triples, for all sufficiently large \(t\) as in (609),
+27300 # 433. What can be detected by two local tests on a long cylinder?
+27337 # 434. Exponential moments of translated pairs
+27390 # 435. Moving an observable across the twisted seam
+27445 # 436. A uniform substitution on one interval of bounded length
+27468 # 437. Strict cost away from zero in physical displacement
+27470 Theo 822. ** At every triple in \(\mathcal G\) of Theorem 813, choose any \(\eta>0\). Then there are \(\delta>0\) and \(c_0\) suc
+27502 # 438. Individual three-momenta at bounded physical momentum
+27504 Theo 823. ** In the matched simply connected representative used in §429, the list on **every** finite positive rectangular sect
+27541 # 439. When can the strip be narrow?
+27574 # 440. A conditional full-gap theorem counting only bounded energies
+27624 Theo 826 (bounded energy alternative)
+27651 # 441. The large multiplicity has to move
+27677 Theo 828. ** These probabilities satisfy
+27707 # 442. The same states evade every bounded observation on a strip
+27717 Theo 829. ** Under the failure assumption of §441 there are choices of the positive constants \(\gamma,\eta\) in (1763) so small
+27742 # 443. Recovery in operator norm, without a heat-count loss
+27750 Theo 830. ** There is a single probability kernel \(q\) from the \(U_j\) readings in distance \(r/2\) of the region to the bare d
+27792 Coro 831. ** On any subspace of the spectral span through energy \(E\) in excitation units, the centered matrices (1766) of the t
+27802 # 444. An entire high-dimensional subspace with local scalar action
+27822 Theo 833. ** Suppose (1755) on an unbounded set and failure of the full-gap conclusion. Use \(Y\in[Y_*/2,Y_*]\), \(0<\nu<1/2,\ 0<
+27876 # 445. Curvature in place of pressure
+27920 # 446. An edge in the rescaled pressure
+27933 Theo 836. ** Consider any locally uniform limit on \(0<v<\infty\)
+27987 # 447. A second transition with a completely specified form of the law
+28044 # 448. An ideal gas law at low total heat
+28046 Theo 839. ** In the failure alternative of §447, after further extraction there is a positive measure \(\nu\) of total mass \(\e
+28089 # 449. Exchanging long and short sides at nearly fixed area
+28112 Theo 841. ** Fix \(0<\alpha_-<\alpha_+<\infty\), \(U<\infty\), \(\alpha_-Y\le L\le\alpha_+Y\). For a reduced fraction \(l/p\) wit
+28151 # 450. Extending the first gaps to arbitrarily long sections
+28199 # 451. A whole range of exponential aspect ratios
+28203 Theo 843. ** Along a further subsequence, locally uniformly for \(\beta>\sigma\), there is a limit
+28255 # 452. First excitation beyond quadratic length
+28257 Theo 844. ** On the same extraction put
+28280 # 453. A spectral comparison with precision set by the length
+28303 Coro 846. ** Write \(y_i=e^{-E_i(L)}\) and fix a closed interval \(J\subset(0,2e_*)\) in **energy**. Take \(2\le Q_R\le L/(D'R^2)
+28318 # 454. Exponentially narrow common bands
+28320 Theo 847. ** Use any fixed differentiability point \(\beta>\sigma\) sufficiently far to the right that \(e=I'(\beta)<2e_*\), and 
+28363 # 455. Near the start of the exponential range
+28380 Theo 849. ** Suppose (1755) and failure as in §446. There exist arbitrarily small **fixed** \(\rho>0\), with a corresponding fix
+28406 # 456. No exceptional transverse shape
+28427 Theo 851. ** The set \(\mathcal G\) of §431 can be taken to be **all** triples in the stated domain. More explicitly, for every 
+28439 # 457. Smooth angular cost in the long cylinder
+28507 # 458. Energy and individual transverse momentum pairs
+28539 Theo 856. ** Let \(K=(k_b,k_d)\) be the integer transverse momentum pair and put
+28570 # 459. The obstruction to counting in a fixed energy window
+28611 # 460. An imaginary period and the crossed eigenfunctions
+28660 # 461. Moving one observation through the other in the long coordinate
+28692 # 462. Sliding a mark against an entire complementary arc
+28717 Coro 861. ** Let \(A\) be any one real mark of modulus at most one of time width at most \(w\), centered at \(t/4\) and of fixed 
+28728 # 463. A local prediction from two full cuts
+28753 # 464. Erasing the part close to the mark
+28785 # 465. No exponentially accurate nonzero energy period
+28787 Theo 864. ** For the simply connected representatives of Theorem 851, let \(K\) be any compact subset of
+28808 # 466. A local density at fixed energy resolution
+28834 Theo 866. ** For any bounded interval \(U\) of the real line, open, closed or half open, in the ordinary thermal probability,
+28853 Coro 867 (counts in a fixed energy interval)
+28867 # 467. Towards an exact three-momentum count
+28917 # 468. Conditional domination for a sloping cut
+28991 # 469. Entire determinants without reflection in the cut
+29004 Theo 870. ** On the real compact parameter ranges of §468,
+29042 Coro 872. ** For \(|x|\) in any fixed bounded range and all \(y,\theta\) in compact ranges, the characteristic function
+29050 # 470. Smoothness including the physical long displacement
+29067 Theo 874. ** There is a smooth real function \(\mathcal J_t(\xi)\) near zero, separately even with \(\mathcal J_t(0)=0\), with a 
+29082 # 471. Large spatial displacements at a complex time
+29086 Theo 875. ** Use \(t,b,d\) on a compact subrange as in §468, \(|y|\le Y_0\) for any fixed finite \(Y_0\), both transverse angles
+29144 # 472. Four observables in one local limit
+29146 Theo 876. ** Use the ordinary thermal probability on sections \(b,c,d\), with \(t,b,d>P_*\) as above. For the three integer label
+29203 # 473. Turning the long direction while keeping the compact period
+29240 # 474. Lifting the logarithms of a whole finite group
+29278 # 475. Joint analyticity of the finite part at a straight period
+29280 Theo 879. ** Let \(\lambda_j^a(t,x)\) be the axial exponents of Lemma 878, and \(\lambda_j^d(r,s)\) the diagonal ones. Fix \(t_0>
+29305 # 476. A bound for every long momentum at bounded energy density
+29325 Coro 881. ** For any fixed \(B<\infty\), *every* position with excitation energy \(E_i(c)\le Bc\) satisfies
+29333 Theo 882 (a cone in the long direction)
+29363 # 477. Keeping a character through a change of time direction
+29377 # 478. A complex length bound at exponential scale
+29415 # 479. Diagonal determinants at a fixed residue of the compact translation
+29458 # 480. Matching at real parameters without a local spectral gap
+29533 # 481. A maximum over the common roots
+29551 # 482. A linear momentum bound through the entire spectrum
+29553 Theo 888. ** There are absolute \(C<\infty,\ 0<\delta_0<1\) such that in the matched limit, for a spatial section with three leng
+29595 # 483. A common domain for imaginary translations
+29599 Coro 889. ** At the sizes of (1889) the translated heat sum
+29632 # 484. An unconditional polynomial lower bound for the moving part
+29634 Theo 890. ** With the conventions of (1889), a nonzero label \(k\) in one chosen direction satisfies
+29658 # 485. From residues to physical momentum in the dilute regime
+29706 # 486. A positive analytic density at exponential resolution
+29746 Theo 894. ** For any small fixed \(\epsilon>0,\ \eta_0>0\), one can find \(s>0,d>0\) such that for all sufficiently large \(R\) t
+29768 # 487. Prescribing absolute momentum on locally indistinguishable spaces
+29770 Theo 895. ** In the alternative of (1897), choose \(\beta>\sigma\) so close to \(\sigma\) that \(\rho>0\) is sufficiently small a
+29808 # 488. A polynomial section and a first-variation test
+29810 Theo 896. ** Let \(D_2>8\) be fixed, \(L=R^{D_2}\), with any fixed-factor rounding. Take the same assumptions on (1755), failure 
+29828 Coro 897 (a sufficient momentum test)
+29836 # 489. Computing a translation charge by conditional scores
+29887 # 490. A finite upper bound on the endpoint weights
+29918 # 491. A criterion involving only observations of ordinary paths
+29920 Theo 900 (conditional)
+29936 # 492. A closing path in place of the two eigenfunctions
+29972 # 493. A stop allowing a logarithmic measurement slab
+30004 # 494. Only an edge score, only polynomial accuracy
+30006 Theo 904 (conditional)
+30040 # 495. The part that can be certified by a fixed reference test
+30050 Theo 905. ** Given any fixed \(A>0\), take \(s\) sufficiently small depending on \(A,D_2,R_0\), and \(\epsilon_s\) sufficiently s
+30075 Coro 906 (actual observations)
+30090 # 496. Moving the displacement off the measurement grid
+30134 # 497. A fixed-width bridge test
+30148 Theo 909. ** Under (1755) and failure, every such local sum \(J\) obeys
+30169 # 498. Rounding the first-gap sequence
+30183 # 499. The test on two actual measured bands
+30203 Theo 912. ** Take
+30225 # 500. Changing the volume in a signed array estimate
+30238 Theo 913 (signed volume comparison)
+30273 # 501. Operator norms from the signed array
+30275 Theo 914. ** Use the same reference, \(B,h\), and the same slot condition in **three spatial directions only** on a section of si
+30310 # 502. Keep a single section and open the time direction
+30347 # 503. Smooth cylinder correlations
+30351 Theo 916. ** On the choice of §502, take any countable collection of \(X>16Q\). There is a common limiting table \(S_X\) for eac
+30382 # 504. Exponential decay at the edge of the same section
+30386 Theo 917. ** Use the setting and choice of \(S_X\) of Theorem 916, rounding the spatial periods to equal multiples of \(400a\). S
+30429 # 505. The null fields are the same
+30445 Theo 918. ** Take simultaneous limits \(P_d\) of the \(P_{d,i}\) on the refining choice. Then at **every** degree,
+30470 # 506. The same derivatives, inclusions and conserved tensor
+30472 Theo 919. ** Use the identifications (1951). All the degree inclusions and the ordinary constant-coefficient derivatives of the r
+30499 # 507. Collapsing several insertions in a different state
+30524 Theo 920 (one comparison field at every shape)
+30554 # 508. Same OPE, different vacuum expectations
+30565 Theo 921. ** The formula (1958), including the **same coefficients**, holds with all readings on \(S_X\) or all on \(S_*\). Arbit
+30587 # 509. Recovering the charges and rotations
+30589 Theo 922. ** On every \(S_X\), and on \(S_*\), the **local** translation and rotation shells give exactly the prescribed actions 
+30624 # 510. Every fixed perturbative order in one common calibration
+30634 Theo 923. ** In this calibration \(S_X,S_*\) have the **same separated asymptotic expansions** of measured correlations as \(S\),
+30660 # 511. Keeping the error in a chamber until the last step
+30704 # 512. Arbitrary relative speeds in a fusion tree
+30713 Theo 927. ** For every fixed \(n\ge0\), with \(H(r)\) as in §511, the following stronger kind of error estimate holds on the mat
+30758 Coro 928. ** Both single-cluster and nested power-log coefficient and spectator estimates of the cited Y/PhysicalOPE files hold o
+30764 # 513. Reconstructing the new state. A polynomial bound on operators
+30768 Theo 929. ** Under (1943) take an unbounded sequence with \(E_2(X;X,X)\ge m>0\) and a limit \(S_*\) as in Theorem 922. There is a
+30815 # 514. Fields on a common real-time domain
+30819 Theo 930. ** There are linear fields \(\Phi(v,f)\) on the common invariant \(\mathcal D_\infty\) for Schwartz tests \(f\) on spac
+30858 # 515. Poincaré covariance, spectral support and locality
+30860 Theo 931. ** The fields of Theorem 930 on the common polynomial domain are Poincaré covariant for the connected group, have the 
+30886 # 516. Normalization of real-time translations and rotations
+30888 Theo 932. ** In the convention \(U(t,x)=\exp i(tH+x\cdot\mathbf P)\), a symmetric Hermitian stress tensor of the reconstructed th
+30925 # 517. What a first gap on spatial cubes would buy
+30927 Theo 933 (changing the infrared limit)
+30949 # 518. A time tie without a gap or a rotation law
+30979 # 519. Four insertions suffice for finite propagation speed
+30997 Theo 936 (a local continuation on arbitrary endpoints)
+31018 # 520. Local real-time charges in an as yet unoriented theory
+31020 Theo 937. ** On any \(S_*\) from the choices of §518 there are real-time fields with all the properties of Theorem 930. There is
+31047 # 521. What the classical measure does to energy zero
+31067 Theo 939 (commutation at energy zero)
+31095 # 522. Detecting boost breaking with just the energy density
+31104 Theo 940 (a necessary infrared cost for broken boosts)
+31149 # 523. Symmetry on the whole subspace of energy zero
+31155 Theo 942. ** Assume (1990). The action of the connected Poincaré group in Theorem 940 fixes \({\cal Z}\) pointwise. All \(C(U)\)
+31183 # 524. Selecting a vacuum in the cylinder limit
+31185 Theo 943. ** Under (1990) the table \(S_*\) admits a probability representation
+31223 # 525. One difference on one section at a time
+31225 Theo 944 (no finite-section gaps needed)
+31264 # 526. A new attempt to remove (1990)
+31289 # 527. All four local real-time theories on the same data
+31291 Theo 946. ** In \(S_{\rm r}\) each choice of coordinate time gives the conclusion of Theorem 937, with a common finite speed and 
+31325 # 528. A cone from crossing the time axes
+31348 Theo 948 (a cone in every reading)
+31370 # 529. The stress sum rule and its reversed sign
+31372 Theo 949. ** On \(S_{\rm r}\) the four Euclidean expectations \(S_{\rm r}(J_{aa})\) are equal. In each choice of time the measure
+31414 # 530. Two odd and two even reflections
+31416 Theo 950. ** Let \(B\) be a finite real linear combination of separated Euclidean words on \(S_{\rm r}\), with real Euclidean lab
+31472 # 531. Passing the Euclidean charge between two time cuts
+31536 # 532. Continuous rotations on arbitrary rectangular limits
+31538 Theo 952. ** Every limit \(S_{\rm r}\) of §526 is covariant under the full reference \(O(4)\) action. There is no first-gap or s
+31547 # 533. Why a character cannot undo the symmetry
+31549 Theo 953. ** On \(S_{\rm r}\), every \(C(U)\) of (1986) is invariant under simultaneous Euclidean isometries on the positions and
+31571 # 534. One nonnegative test on ordinary tori
+31573 Theo 954. ** At each fixed rectangle \(\mathbf T=(T,\mathbf L)\) use the periodic reading in §526 after refinement. Take a fixed
+31612 # 535. Keep just one integer triple, even zero
+31643 Theo 956 (pointwise momentum limit)
+31661 # 536. A fixed interval anywhere at a single momentum
+31687 Theo 958 (one hole in one list)
+31701 Coro 959 (finite count at one momentum)
+31714 # 537. Restricting to a sign sector
+31716 Coro 960. ** Suppose the fixed-section ground is simple in the limiting lists, for example on the choices of (1000). On arbitrary
+31737 # 538. Can one allow a polynomial count instead?
+31741 Theo 961 (local fields on the full list)
+31766 # 539. Square sums and almost commuting operators
+31828 # 540. A polynomial lower bound with arbitrary exponent
+31850 Theo 966 (single-mode multiplication)
+31891 # 541. A polynomial count in one band at one momentum would suffice
+31893 Theo 967. ** In the setting of §535, suppose for one bounded physical momentum \(p_{\bf L}(K)\) per expanding spatial rectangle 
+31917 Coro 968 (a single heat coefficient)
+31930 Coro 969 (uniform form of the obstruction)
+31941 # 542. A sign issue above the leading space
+31956 # 543. An entire function for the exchange of two spatial averages
+31958 Theo 970. ** Use \(U\) as in §542 and \(W=W_U\). Let \(\psi\) be any unit vector on the limiting list of the section, supported 
+31997 # 544. The normalized readings of bounded-energy states are locally positive
+31999 Theo 971. ** At the fixed-section continuum choices use any sequence of unit simultaneous energy and translation eigenvectors \(\
+32020 Theo 972 (energy preservation on finite bands)
+32041 # 545. How much energy can be kept on the two outer boundaries?
+32045 Theo 973. ** In the setting of Theorem 961, let the three spatial lengths tend to infinity. On each section use a convex combinat
+32082 # 546. The low frequencies must act on every low state
+32109 Coro 975. ** For a fixed \(d>0\) with \({\cal G}(d)\) false, any \(E_*\) and the corresponding test, put \(D_k=[A_k^*,A_k]\) as i
+32134 # 547. Counts relative to an arbitrary population below bounded energy
+32136 Theo 976. ** Let \(N(E)\) count the whole list through energy \(E\) at a section, with multiplicity, and allow \(0\le E\le E_*\) 
+32170 # 548. Opposite momentum increments have the same commutator
+32211 # 549. Relative counts at one exact momentum
+32213 Theo 978. ** Suppose \({\cal G}(d)\) fails. For each fixed even \(n\ge2\) and \(E_*<\infty\) there exist \(0<a<b<d\) and \(c_n>0\
+32234 Coro 979. ** Let \(N_K(E)\) count the levels of momentum \(K\) through \(E\). Take any expanding sequence of the sections just co
+32247 # 550. A reference experiment with just sixteen copies
+32282 # 551. Continuing an inequality of repeated measurements
+32304 # 552. An array bound for unbounded real-time fields
+32314 Theo 982. ** For the general arrays of §550 and polynomials \(A_\alpha\) as above, put \(Z=\prod_\alpha A_\alpha\), in any cell 
+32332 Coro 983. ** Let \(\omega\) be any state supported on energies through \(E\) on the destination, with a density matrix of trace o
+32344 # 553. Three local prices and a thermal inequality
+32370 Theo 985 (thermal test using actual real-time fields)
+32418 # 554. A pressure descent with exponent four
+32429 Theo 986. ** Fix \(s_0>Q\). Suppose
+32469 # 555. Removing the fourth pressure from the price
+32471 Theo 987. ** In (2070)–(2074), including the two-level versions, one can replace
+32503 # 556. Exponential suppression on the sites with just one mark
+32551 # 557. Every subset has enough norm after damping
+32584 # 558. Exponentially many states from a very weak transition
+32586 Theo 991. ** Fix any field label \(\Phi\) as in Theorem 961. Use the ground spectral response on the list at a point of the spati
+32647 # 559. A relation between thermal pressure and the logarithm of a spectral weight
+32653 Theo 992. ** Use one common representative for the pressures and these laws. Take \(\beta>0\) as in (2084). For some \(C_*,c_*>0\
+32701 # 560. The cost of crossing all the integers
+32723 Theo 994. ** Suppose on a tail \(x\ge x_0\) there is a nonnegative \(C^1\) majorant \(w(x)\ge W(e^x)\) such that \(w\to0\) and
+32776 Coro 995. ** In particular the following upper bound suffices on a tail,
+32785 # 561. A test with two finite lengths and the endpoint constant
+32787 Theo 994. ** Keep the majorant hypothesis and (2094). It suffices for \(q\) to be positive locally absolutely continuous, tending
+32793 Theo 996. ** In log length \(x\) abbreviate \(u(x)=U(e^x,e^x)\), \(\pi(x)=\Pi(e^x)\), \(v(x)=W(e^x)\). Any nonnegative nonincreas
+32825 # 562. A limit that keeps the first change of shape
+32885 # 563. Linear comparison for several simultaneous translations
+32895 Theo 998. ** Under (2103), after further subselection the functions in (2106) have continuous limits \(F,\gamma\) locally uniform
+32958 # 564. Saving a power with two long spatial directions
+32970 Theo 1000. ** With the order \(a\le b\le c\le d\) of (2107) put \(z=c/b,\ J=cd/(ab)\). Then
+32995 # 565. An angular average with uniform faces
+33027 # 566. A power saving for a short time on a cube
+33029 Theo 1002. ** With \(0<a\le L,\ R=L/a\), the first change of the unshifted mass satisfies
+33080 # 567. The slope of the first change vanishes in every direction
+33084 Theo 1003. ** In Theorem 998,
+33139 Coro 1004. ** For ordered lengths,
+33150 # 568. Growth slower than the integrated pressure
+33152 Theo 1005. ** Write \(\mathcal D(x)=D(e^x)\). Under (2102) and failure of the gap,
+33168 Theo 1006 (a majorant test)
+33190 Coro 1007. ** In particular any of the following suffice.
+33206 # 569. A finite interval with a power gain
+33210 Theo 1008. ** In the matched limit of (1082), (1889), take \(x_*\) large enough for those conclusions above length \(e^{x_*}\), w
+33315 # 570. Trading powers between one and two finite periods
+33317 Theo 1009. ** For some numerical \(c>0\) and **every** \(0<\epsilon<1\), a sufficient condition for the full gap in the same matc
+33364 # 571. Lowering the energy of an arbitrary input
+33398 # 572. Paying for consecutive lowerings at the same cell
+33434 # 573. Turning a large overlap into another lowering
+33512 # 574. A count from a transition between arbitrary low states
+33514 Theo 1015. ** Fix any \(K\ge1\). With the labels and grid choices of §571 there are \(J,\eta,\beta,c,C>0\), \(J\) integral, such
+33573 # 575. Matrix elements with a prescribed energy transfer
+33577 Theo 1016. ** Fix \(K\ge1\) and a finite number of labels. There are \(C,c,\eta,\beta>0\) such that for \(0<a\le1\) and large \(h
+33632 # 576. A nonlinear inequality for the spatial momentum density
+33672 Theo 1019 (a single small norm opens an interval)
+33695 # 577. From energy transfers to the full compression
+33710 Theo 1021. ** In a theory as in §575 there are fixed \(0<\delta<1,\ K_*>1,\ m>0\) such that if (2154) holds for the components o
+33741 # 578. A one-period pressure criterion with a logarithmic loss
+33743 Theo 1022. ** On the matched representative of §§550 and 559 there are \(t_*,C,c>0\) such that at **one** \(t\ge t_*\) and **on
+33783 # 579. Normalizing on a short section
+33866 # 580. Odd trace powers force spatial transfer
+33892 Theo 1026. ** There are fixed \(K\ge1,\ p_*>0,\ c_*>0\) such that with (2170) on the cubes of Lemma 1024, some component \(F_i\) 
+33923 # 581. A compact test over a range of transfer errors
+33977 # 582. Product bounds and a forbidden number of transfers
+34028 # 583. The count with spatial modulations
+34030 Theo 1030. ** In the circumstances of Lemma 1024, at every sufficiently small record scale there is a cube \(L_0\le L\le8 L_0\) w
+34069 # 584. Only two logarithms in the cost scale
+34078 Theo 1031. ** With the construction inputs of Theorem 1022 and (2167), failure to obtain the gapped candidate implies that for **
+34117 # 585. A smooth inverse from a local time average
+34152 Theo 1033 (positive local inverse)
+34201 # 586. Bounded operators that commute at spacelike separation
+34203 Theo 1034. ** Suppose a family of operators on \({\cal D}\) as in §585, with their formal adjoints, is localized in compact sets
+34234 Coro 1035. ** The conclusion applies to all smeared fields and their finite polynomials in Theorems 961 and 952, using the prescr
+34251 # 587. Uniform comparison with the vacuum on all low states
+34262 Theo 1037 (a local norm estimate)
+34306 # 588. A large local matrix requires a vacuum response
+34308 Theo 1038. ** Consider any of the theories in Theorem 1037, possibly different along a sequence, and use arbitrary common units f
+34361 # 589. A single family of tests for all phase normalizations
+34428 # 590. Passing the bounded measurements to the ground mixture
+34461 # 591. A bound that does not charge for the number of normalizations
+34500 # 592. No prescribed rate of running of the thermal coefficient
+34502 Theo 1045. ** Use the construction inputs of Theorem 1022, with the common limiting pressures and the field limits on the lists o
+34537 # 593. A quantitative vacuum test for an unbounded field
+34577 # 594. The timelike spin-two measure at its dimensionless scale
+34604 Theo 1048. ** In a gapless such character, for every \(\eta>0\) there is \(c_\eta>0\) such that
+34652 # 595. One logarithm of shear susceptibility
+34656 Theo 1049. ** If the character is gapless, or if the mixture gives positive probability to gapless characters, each of the follow
+34690 # 596. Removing the one-slice terms in the derivative of the pressure
+34741 # 597. The probability law that tests the sign
+34754 Theo 1051. ** This is a probability measure and
+34792 # 598. One interval of thermal weights and an inverse logarithm
+34812 Theo 1053 (a Wilson response test)
+34853 # 599. The order in (2239) and the midpoint decomposition
+34865 Theo 1054. ** Work at finite mesh in (2230)–(2237) with \(M_n>1\). Let
+34906 # 600. The energy on a fixed box measured by stress
+34930 # 601. Using only energy-density insertions from a single vector
+34940 Theo 1056. ** On \({\cal H}(w)\),
+34955 # 602. Entropy with the smaller trace
+34964 Theo 1057. ** Under the construction inputs of Theorem 1045, if a positive probability of the selected phases is gapless, then fo
+34987 # 603. Thermal energy and heat capacity measured with one field
+35017 Theo 1059. ** Under the hypotheses in Theorem 1057, either of the following suffices for a full gap in almost every selected phas
+35039 # 604. A finite-period stress difference in the ordinary ensemble
+35083 # 605. A thermal commutator with short spatial correlations
+35103 Theo 1062. ** For every \(\epsilon>0,\ t\ge1\),
+35154 # 606. Local real-time moments of expanding thermal states
+35185 # 607. A one-point criterion on spatial boxes
+35187 Theo 1065. ** On the above matched choice suppose there are \(m>0\) and triples \(t,b,c\) tending to infinity in **all three** en
+35237 # 608. Four readings of a label and a lower bound on the heat trace
+35241 Theo 1066. ** In the positive-kernel setting of §12, write \(T\) for the transfer divided by its leading eigenvalue, and \(M(n)=
+35265 # 609. The singularities of the almost commuting quadruples
+35336 # 610. Integrating transverse links in the presence of arbitrary flat holonomy
+35399 # 611. One holonomy on a weak periodic box
+35410 Theo 1070 (probability in one thin class)
+35460 # 612. Lower bound uniform in the refinement of the weak box
+35462 Theo 1071. ** Suppose the experiment in §611 has side \(s\in8\mathbb N\) large enough depending only on the first stage. In the 
+35486 # 613. How small a weak box can actually be used
+35520 # 614. Keeping the full spatial triple removes the singularity loss
+35531 Theo 1074. ** Write \(\mathbf a=(a_1,a_2,a_3)\) for the spatial holonomies based at the same point. In (2274), uniformly in tripl
+35547 # 615. Two weak starting values at identical fine geometry
+35557 Theo 1076 (a strict variation of actual heat counts)
+35580 # 616. A strict variation with exact cancellation of the vacuum term
+35620 # 617. A test at three bare parameters and just two shapes
+35640 Theo 1078 (conditional)
+35684 # 618. Towards the reverse estimate on the weak box
+35733 # 619. Two separated slabs of a regularized gauge-fixed Gaussian
+35774 # 620. A component with almost no information and the right weight
+35836 # 621. Passing opposite-slice laws to the two weak slabs
+35870 # 622. The leading thermal logarithm, without a cutoff loss
+35872 Theo 1084. ** For the matched choices supplied by Lemma 1072 with (2302), take the original Wilson transfer on spatial side \(L=s
+35893 # 623. A pressure comparison using just one sharp cube and one-sided bounds
+35932 # 624. The same strength on the shorter comparison cube
+35950 # 625. Transferring a derivative and the two recovery kernels
+36016 # 626. A conditional Gaussian law with an arbitrary distribution of the cycles
+36063 # 627. Information in the Gaussian with prescribed cycle values
+36089 # 628. How many different conditional laws can the slabs see?
+36126 # 629. The upper bound closes the lengthening argument
+36128 Theo 1092. ** At the reference strength of §625, for all the boxes \(D\) with sides in \([s,C_1s]\) in level-zero units, even in
+36154 Theo 1093 (shape and strength)
+36173 # 630. The spatial thermodynamic limit requires another estimate
+36185 # 631. A log likelihood for the entire refinement
+36234 # 632. The upper comparison by Wilson samples only
+36264 # 633. A Gaussian trial probability without large fluctuations at zero frequency
+36311 # 634. Transferring a near cancellation to a new Gaussian by local replacements
+36335 Coro 1099. ** With the notation of §§631–633,
+36347 # 635. The sign of the twist cost on long rectangles
+36394 Coro 1101. ** For the boxes under consideration,
+36401 # 636. The thermal coefficient of the actual integral after opening space
+36403 Theo 1102. ** For each fixed \(a>0\), choose \(M>a+3\) in §631 and sufficiently large fixed \(P\) in (2326). Let the microscopic
+36448 # 637. Starting the comparison at a later stage of one selected family
+36467 # 638. A single family with long intervals of short physical times
+36491 # 639. Two very different short-time logarithms at one calibration
+36495 Theo 1105. ** There is a single choice of the matched family from §638 and a set \(E\subset(0,\infty)\), containing all the inte
+36523 # 640. The cost of leaving the centre
+36553 # 641. A scalar twist bound that keeps the smallest eigenvalue
+36589 # 642. Gauge volume for a family of flat fields
+36640 # 643. A sharp upper bound for the initial partition integral
+36721 # 644. A reverse bound with the full constant
+36788 # 645. Correcting the central cuts of a repeated sample
+36811 Theo 1112. ** For the actual original integral, under the assumptions of §631 with \(H_0,P\) sufficiently large,
+36823 # 646. Arbitrary integral multiples of the short side
+36846 # 647. The scalar shape function and the heat trace
+36892 Theo 1115. ** Fix any \(M_0>1\). In §631 take \(M>4M_0+5\), then \(H_0,P\) sufficiently large. For the original Wilson law with 
+36906 # 648. A skew Wilson box
+36947 # 649. Comparing the actual shifted trace
+36949 Theo 1118. ** Fix a compact range of positive ratios between all four side lengths in (2372). Then in the choices of Lemma 1113, 
+36989 # 650. Detecting the integer momenta on a small section
+37008 # 651. A limiting density of states in four-dimensional Yang–Mills
+37027 Theo 1120. ** There is one matched selection with the properties of Theorem 1105 on whose same windows, \(u=\log(1/x)\to\infty\),
+37055 # 652. Inverting the heat trace and resolving slow states
+37065 Coro 1121. ** For every fixed \(y>0\) componentwise, on the windows of Theorem 1120,
+37084 Prop 1122. ** The selection can be made so that for each compact range of \(y\), uniformly on the windows, the following also hol
+37110 # 653. Two compact circles with magnetic flux
+37138 # 654. Flat fields, rigid motions and incompatible fluxes
+37178 # 655. The leading coefficient in the magnetic sector
+37232 # 656. Twisted sampling and the local density ratio
+37250 # 657. Putting probability into the magnetic sector by passing to a cover
+37279 # 658. Twisted upper bounds including a flux with no flat fields
+37312 # 659. A gap uniform in the long length and in the refinement
+37344 Theo 1130. ** For any \(0<\mu<m_*\), there exists an integer \(R_0\) such that for all sufficiently large \(B\) in the choices ab
+37383 # 660. Transporting a low spectral count to arbitrarily long circles
+37438 Coro 1132. ** If \(\lambda=L/S\) is sufficiently large, then simultaneously at every integer \(L'\ge L\), for \(0\le b\le\eta_0/2
+37445 # 661. Sharpness at the bottom of the projected compactified spectrum
+37447 Theo 1133. ** For every \(\epsilon>0\) there are finite \(K_*,B_*\) such that under the assumptions of Theorem 1130 at \(B\ge B_*
+37477 # 662. Projecting the other two electric cuts
+37523 # 663. A second-order length comparison in the neutral sector
+37560 Coro 1136. ** For \(4t\le L\le L'\le Jt\) and \(t\) as above one has
+37571 # 664. Twice the threshold after electric projection
+37573 Theo 1137. ** For every \(\epsilon>0\), with the same compactification, there are finite \(K_\epsilon,B_\epsilon\) such that for 
+37629 # 665. Can one get back to four-space?
+37662 # 666. Testing the ground law by signed arrays
+37708 # 667. Defining the fields after changing the boundary condition
+37710 Theo 1141. ** In (2418) on the matched choice there is a translation-invariant, real, time-reflection-invariant and time-reflecti
+37738 # 668. A bound on the reconstructed operator
+37780 Coro 1143. ** The reconstruction of \(S_z^\circ\) has the operator bounds and rules (1972)–(1976), nonnegative energy, and the 
+37790 # 669. Continuing the sixteen-copy comparison through a time tie
+37813 Theo 1145 (finite speed with arbitrary spectators)
+37834 # 670. Taking out the constant part
+37861 # 671. A return theorem
+37863 Theo 1147. ** Use the matching assumptions of Theorem 933, with the central twist of §665 and an expanding choice (2418). Either
+37891 # 672. The pressure to measure with the magnetic circles held fixed
+37937 # 673. A thermal test forcing a finite low band
+37939 Theo 1149. ** Consider any limit as in (2433) from the two-direction transfer setting of §672. It suffices for the following con
+37983 # 674. Three sizes measure the variance of a low band
+38039 Coro 1151. ** Suppose (2433) and just \(\liminf E_{s+1}(L)>0\) for some finite \(s\), with no condition on the lower positions. T
+38043 # 675. The actual edge above the low band
+38045 Theo 1152. ** Under the hypotheses of Lemma 1150,
+38098 # 676. A pressure criterion allowing a growing multiplicity
+38100 Theo 1153. ** In the setting of Theorem 1147 suppose that at extending spatial sections in (2418) there are bands with the follow
+38170 # 677. Can one compute the first neutral scale for every group?
+38205 # 678. Taking an arbitrary number of time intervals in one step
+38247 # 679. A more accurate local comparison for the reverse draws
+38275 # 680. A cost linear in a small spatial twist
+38331 # 681. Spatial gauge fixing with a continuous time holonomy
+38386 # 682. The high spatial modes and the temporal winding error
+38441 # 683. The homogeneous path and the power one third
+38486 Coro 1162 (normalization)
+38505 # 684. Why the flat directions do not carry the mass to infinity
+38551 # 685. Restoring a full Gaussian before transferring the log identity
+38582 # 686. Local replacement when the path is larger than the Gaussian noise
+38638 # 687. From the restricted integral back to the Wilson trace
+38640 Theo 1167. ** At a fixed stage under the hypotheses of §677, for \(\theta\) on any fixed compact subinterval of \((0,\infty)\), 
+38676 # 688. The leading quantum spectrum, including multiplicities
+38678 Theo 1168. ** Keep the data of Theorem 1167. Let \(\lambda_{\chi,j}\) be the nonincreasing eigenvalues of the **ordinary** Wilson
+38702 Theo 1169. ** On a single selection as in §§637–639, 651, one can specify small physical spatial cubes **before** refinement,
+38716 # 689. A different use of two macroscopic directions
+38790 # 690. The representation that retains the matrix
+38824 # 691. Taking a null limit of the charges
+38892 # 692. The local algebra carried by a limiting ray
+38894 Theo 1175. ** On \(p{\cal H}\) there is a bounded self-adjoint \(D\), commuting with \(K\) and the smeared \(\tau\)'s on the powe
+38928 # 693. One high frequency compared with two
+38965 # 694. What can be brought back from the limiting ray?
+38973 Theo 1177. ** Under the sequence hypothesis of Lemma 1171, there is a further subsequence and a choice of unit vectors \(\xi_n\) 
+39013 # 695. A measurement with a polynomial lower bound
+39069 # 696. A spatial average on the shorter section
+39111 Theo 1180 (a two-direction gap criterion)
+39136 # 697. Keeping all zero-energy vectors
+39138 Coro 1181 to Theorem 1.** Simplicity of the vacuum can be dropped in (2) if \(\Omega\) is cyclic for the polynomial fields and \(
+39144 # 698. Fields at a fixed pair of spectator periods
+39181 # 699. The local cylinder at a fixed transverse pair
+39183 Theo 1183. ** Under the matching choices of §§526, 535, 672 and (2513), use common refinements at the fixed spectator pair. Use
+39221 # 700. The pressure with one finite-rank condition removed
+39252 Theo 1185. ** Use the ordinary limit at any sufficiently large fixed pair \(A,B\) or the magnetic one under (2513), with the orde
+39266 # 701. A uniform lower bound on nonzero vacuum central coefficients
+39291 Theo 1187. ** For all ray representations in Lemma 1186 there is one absolute \(\delta>0\) such that
+39324 # 702. Scaling a soft state back onto the ray
+39363 # 703. A single pressure threshold on all fixed pairs
+39365 Theo 1190. ** There is a constant \(\varepsilon_*>0\), depending only on the common speed bound \(v_*\) of the periodic lists and
+39390 Coro 1191. ** In Theorem 1185 take a common preliminary propagation bound, as in Theorem 1183. At any one available \(t\), at eac
+39402 # 704. Penalizing levels while they enter the nearly stationary band
+39442 Theo 1193. ** With a fixed lower length unit and all sufficiently large \(t\), set
+39469 # 705. Three partition sums and a bound independent of the number of low levels
+39530 # 706. Uniform extrapolation without an exterior power
+39584 Theo 1197. ** There are absolute \(C_1,\epsilon_0>0\) with \(C_1\epsilon_0<1\) such that (2539) with \(0<\epsilon\le\epsilon_0\) 
+39610 # 707. Only a geometric sequence of three-sum tests
+39612 Theo 1198. ** Let \(K\) be as above and \(L_j=2^j L_0\) for \(j\ge0\). Assume (1017) on the same two-axis data, as available in �
+39654 Coro 1199 (a four-dimensional test)
+39672 # 708. Returning to the four-dimensional cube
+39724 # 709. The size of the band over a range of shapes
+39778 # 710. Three enlargements with two different orders of error
+39816 Theo 1204 (ordinary four-dimensional criterion)
+39842 # 711. A fixed number of tests per doubling
+39920 # 712. The discrete criterion on ordinary cubes
+39922 Theo 1207. ** For some absolute \(N\ge1\) and absolute positive tolerance \(\epsilon_{\rm cube}\), it suffices in Theorem 1204 to
+39944 # 713. Local transfer even with four polynomially long sides
+39978 # 714. An accurate local action derivative
+39986 Prop 1210. ** In (2573), even without divisibility, write \(G_D\) for the event that all initial chords are \(<\tau/2\), with \(\
+40012 Coro 1211. ** For the divisible sides of Lemma 1209 use the same independent reverse seeds and denote their statistic by
+40034 # 715. A Gaussian comparison in both directions on small patches
+40100 # 716. Changing one link in a typical patch
+40122 # 717. Smoothing the background while replacing the fluctuations
+40188 # 718. A folded rectangle can be contracted
+40235 # 719. Removing every artificial seam
+40254 Coro 1218. ** For every fixed background satisfying (2593), with constants as above,
+40262 # 720. Absolute centering on arbitrary polynomial enlargements
+40264 Theo 1219. ** For any fixed \(H>2,C_0>0\), take (2573) with sides integer multiples of \(s\). With sufficiently large lower expon
+40296 # 721. A lower bound from patch laws alone
+40330 # 722. A symmetric sweep and the loss of the initial mean
+40378 # 723. The exact conditional sampler on a finite cone
+40405 # 724. A two-sided replacement, with explicit local restrictions
+40415 Theo 1223. ** For sides (2573) divisible by \(s\), take \(P\) sufficiently large after the preceding fixed choices. With
+40450 # 725. The two-period determinant
+40504 # 726. Selecting the center on two short, untwisted circles
+40533 Theo 1227. ** Let \(J>0\) be fixed. Choose \(b_0\) a multiple of \(2s\) between \(s^{J+4}\) and \(2s^{J+4}\). For the two compact
+40556 # 727. An induction in the two long directions
+40595 # 728. Gluing local frames before imposing divergence zero
+40635 # 729. A divergence-free slice with nontrivial holonomies
+40698 # 730. The face metric and the linear inverse on the slice
+40761 # 731. Absorbing the cubic term on the whole enlarged section
+40832 # 732. The Gaussian volume including the gauge Jacobian
+40887 # 733. Closing the induction up to an inverse logarithmic factor of the gauge scale
+40889 Theo 1239. ** Use the weak choices in §§727–732 with \(D_0\) sufficiently large. Uniformly for the ordinary tori in (2621), a
+40974 # 734. What the enlarged tori inherit
+40978 Coro 1240. ** With probability at least \(1-e^{-\Lambda^4}\), there is a unique pair of centers for which every compact holonomy 
+40997 # 735. A contraction inequality for the actual compact variables
+41024 Theo 1242. ** For any fixed \(M>0\), one can choose fixed \(D_1,J_0\) sufficiently large, retaining \(K_5\) of Corollary 1240, su
+41077 # 736. Symmetries of an initial action for the planar calculation
+41093 Coro 1244. ** In the geometry of Theorem 1242 take multiples of \(s\) in (2573) with \(v_D=o(B^{11/10})\). To absolute \(o(1)\) i
+41097 # 737. Coordinates for the partial integration
+41142 # 738. Taylor expansion with the planar connection unexpanded
+41180 # 739. Localizing the Gaussian on the nonconstant compact modes
+41222 # 740. A planar integral retaining all terms through the first extensive correction
+41226 Theo 1250. ** For \(K_Y\) sufficiently large there is a constant \(c_{\rm high}\) independent of \(m,n\), and a local quadratic \
+41255 # 741. The scalar quadratic coefficient lost by removing the nonconstant modes
+41263 Prop 1251. ** For the moment prescription of Theorem 1250,
+41301 # 742. Making the planar face quadratic cost diagonal
+41346 # 743. Removing the remaining planar cubic terms
+41373 Theo 1255. ** There is a second injective change of planar links preserving \(\phi\), with the same polynomial-domain conventions
+41397 # 744. Which quadratic and quartic terms concentrate
+41453 # 745. A planar upper bound with an explicit positive scalar mass
+41467 Theo 1258. ** For the ordinary tori of §737 one has, uniformly,
+41489 # 746. The planar gauge weight before the determinant
+41547 # 747. A gauge for the trial with small averages at an intermediate length
+41600 Coro 1262. ** Let \(r'\) exceed \(r\) by a sufficiently large fixed power of \(\Lambda\), \(r'\le m\). A convolution \(S\) on the
+41607 # 748. Local comparison for the planar gauge trial
+41642 # 749. A common linear law on a mesoscopic square
+41693 # 750. A heat expansion local to the tested square
+41766 # 751. Exterior independence at the heat scale
+41786 # 752. A common trace density below the dividing time
+41837 # 753. Separation of fast link fluctuations
+41896 # 754. Replacing the slow operator in the upper estimate
+41924 # 755. The second logarithm in the scalar mass
+41965 # 756. The heat bound for the actual restriction
+42007 # 757. The trial on the whole torus
+42041 # 758. Lower trace without a bound on the linear term
+42066 # 759. Iterating the dividing-time estimates
+42120 # 760. A determinant comparison with a common volume term
+42136 Theo 1276. ** For the final links in (2682), a restriction \(\mathscr H\) of the allowed kind can be made such that
+42167 # 761. A high scalar Gaussian common to the two calculations
+42233 # 762. Matching the scalar moments in the lower integral
+42271 # 763. Checking the initial restriction after undoing both reductions
+42319 # 764. Two equal untwisted short periods at the scalar screening scale
+42321 Theo 1281. ** With the common weak choices of §§713–763 and the ordinary periodic geometry (2687), the Wilson partition funct
+42346 # 765. Small fixed spectators and the absolute ray test
+42363 # 766. Reading a pressure from the thin-torus calculation
+42392 Theo 1284. ** In the same weak choices, for \(m\) a multiple of \(s\) with \(m g\sqrt{\Lambda}\) in any fixed positive compact in
+42419 # 767. An ordinary two-circle result on the matched family
+42430 Theo 1285. ** For each compact connected group with the simple algebra and Wilson realization of Theorem 1169, there is one match
+42458 # 768. A second scale for the ordinary planar integral
+42499 # 769. The fast contraction in a gauge with unrestricted divergence
+42540 # 770. A kernel comparison on an interior patch
+42604 # 771. Point estimates for rough bounded complex perturbations
+42658 # 772. Coupling a cell transport to an algebra variable
+42701 # 773. The probability on the coarse grid
+42728 # 774. Matching boundary transports before smoothing
+42750 # 775. Smoothing the actual links, using both row and column bridges
+42794 # 776. The remaining trace is common up to a vanishing total error
+42835 # 777. An \(o(1)\) estimate on the full determinant
+42847 Theo 1297. ** For (2754) on the normalized planar law, for each requested \(K\) in (2755) one has
+42876 # 778. A covariant split for the two scalar fields
+42947 # 779. The finite-area scalar remainder
+42987 # 780. Restoring the full center factor
+43001 Theo 1302 (constant-area partition function)
+43027 # 781. Symmetric treatment of the two compact electric cuts
+43074 # 782. The limiting gauge sum and its spectrum
+43114 Theo 1306. ** On spatial sections with \(y=n d_N\), \(n\in s\mathbb N\) and \(g n\) in a fixed positive compact interval, let \(E
+43126 # 783. An infimum extending from a short section to infinity
+43130 Theo 1307. ** At the weak starts and any refinement, for all fixed sufficiently large \(R\) followed by sufficiently large \(B\),
+43174 # 784. Bringing back every compact character
+43176 Theo 1308. ** In Theorem 1307 take \(\mu>0\) as in (2805), sufficiently close to the allowed upper rate that \(\mu R\) is large. 
+43232 # 785. The resulting local mass on the ordinary cylinder
+43242 Theo 1311. ** In the selection of Theorem 1285 one can further require, writing \(\mathfrak m_{\rm loc}(a)\) for the bottom of th
+43263 # 786. A long thin section in the same area range
+43286 # 787. The cost of a heat path reaching the end of a thin patch
+43311 # 788. Many independent comparisons in place of one wide patch
+43344 # 789. Propagation from a thin test
+43346 Theo 1314. ** The partition formula (2794) holds on (2811) with (2816) in its common volume term. In (2797) the same modification
+43360 Theo 1316. ** In the weak construction of Theorem 1314 there are \(c>0,\ C<\infty\), depending only on the group and the given re
+43378 Coro 1317. ** Make the selections of Theorem 1311 allowing also the finite thresholds of Theorem 1316. Then at every sufficiently
+43389 # 790. Paying for the length of the section by increasing the area
+43440 # 791. The gap reaches the pressure scale
+43442 Theo 1320. ** On the rectangles (2821), with the density of (2794) using (2816), uniformly in the refinement,
+43459 Theo 1321. ** With the data of Theorem 1320 there are positive constants \(c,C\) common to the weak stages and all refinements, a
+43497 Theo 1322. ** On the selections of Theorem 1285 with the additional starting thresholds above, for all sufficiently late \(a\in\m
+43521 # 792. Extending a probability experiment itself along the plane
+43552 # 793. The covariance on a bounded region in screening lengths
+43601 # 794. Gauge-invariant distributions on the open plane
+43621 Theo 1326. ** On the \((2t_0,y_0)\) ordinary rectangle, and also in the ordinary time-ground readings on **every** \(y\ge y_0\) a
+43654 # 795. A single column and ordinary spatial momentum
+43696 # 796. Spectral tests for a bounded column
+43729 Theo 1330. ** On every ordinary section with \(y\ge y_0\) there is a complex measure \(\nu_{B,K,y}\) of total variation at most \
+43764 # 797. Every individual momentum, including zero
+43841 # 798. The character bottoms have exactly zero long momentum
+43847 Theo 1334. ** At all sufficiently large starts and all \(y\ge y_0\), each ordinary character bottom \(\psi_{\chi,0}\), normalized
+43872 # 799. The spectral continuum on every sufficiently long section in the weak limit
+43885 Theo 1336. ** Let \(D<\infty,\ \eta>0\) be fixed. At the weak starts, for all sufficiently large \(B\), all refinements, **all** 
+43898 # 800. Physical units and what the upper bound reaches
+43900 Coro 1337. ** With the extra finite thresholds allowed in Theorem 1322, write
+43923 # 801. A finite expansion to resolve an exponentially small shape term
+43992 # 802. Local kernels at a fixed multiple of the correlation length
+44061 # 803. Long paths with an absolute displacement charge
+44115 # 804. What has to be averaged over planar gauge fields
+44135 # 805. Opening one empty strip, then using a missing time seam
+44161 # 806. Paying for the many contractible returns
+44192 Coro 1346. ** With fixed \(k_{\rm w}\), the total absolute bound for the surviving time-covering contributions of Lemma 1344 in t
+44204 # 807. Subtracting the same volume term on both rectangles
+44219 Theo 1348. ** For \(0<\eta<1/4\), \(D_0\) sufficiently large independently of \(\eta\), any fixed \(P>1\), and \(c_a\) sufficient
+44239 # 808. Removing the expansion order from the required long length
+44283 # 809. The factor two at the bottom of the ordinary spectrum above the band
+44285 Theo 1350. ** There is \(C_*>0\) depending only on the group and the given normalization such that for every fixed \(0<\xi<1\), w
+44328 Theo 1351. ** In the physical selections of Corollary 1337 one can require, for a single sufficiently large \(C\) in \(Y_*(a)\), 
+44347 # 810. A vacuum comparison for signed arrays on the large calibration torus
+44401 # 811. A quantitative approximation to a genuine letter, on a different section
+44478 # 812. A field with two separate reflection signs
+44515 # 813. A change of variables for use under local variations
+44553 # 814. Averaging the mark in the normal variables
+44605 # 815. Cost of the new off-diagonal mass
+44670 # 816. Which probability bounds survive the insertions
+44708 # 817. A resolvent for the local variations
+44756 # 818. The scalar integration identities
+44837 # 819. The nonpolynomial part of the mark
+44887 # 820. Distributing the extra differences
+44946 # 821. The kinetic variation and the separated correlation formula
+44969 Theo 1368. ** On the ordinary weak rectangles of §812 the joint moments of a fixed number of (2894)'s with smooth compactly supp
+44990 # 822. Opening the rectangle for a large observable
+45018 # 823. A genuine local spectral measure reaches the edge
+45026 Theo 1370. ** In the selection of Theorem 1351, with the additional finite choices of §§810–822, the finite positive spectral
+45063 # 824. Bounds on translations from one scalar component
+45107 # 825. Local truncation before the spatial average
+45141 Prop 1374 (superlinear estimate)
+45163 Theo 1375. ** With \(C_0,d\) fixed there is \(\epsilon>0\) such that \(X(1)\le\epsilon\) under (2934) implies
+45174 # 826. An isolated test on the physical shear
+45183 Theo 1376. ** In the single-vacuum theories of §824, for every \(q>0\) and any fixed \(B_0>0\) there are \(c>0,\ a_0>0\) such th
+45228 Coro 1377. ** Let \(W\) stand for any one of \(S(1/t),U(t),V(t)\). For every fixed \(q>0,\ t_0>0\), and every sufficiently large 
+45248 Coro 1378. ** Suppose \(W(t)\) is bounded for \(t\ge t_0\), using any of these three choices on one character or on the mixture. 
+45259 # 827. Allowing faster growth between the point norms
+45317 # 828. A complex disk to move the observation
+45362 # 829. A quantitative point-to-vacuum estimate
+45364 Theo 1382. ** In the single-vacuum setting of Lemma 1380 there is a constant \(C\) depending only on the fixed bounds such that
+45406 # 830. A weight smaller than every power
+45408 Theo 1383. ** For some fixed \(\lambda_0>0,\ c>0\) and every fixed \(B_0>0\), for all sufficiently small \(a>0\) the hypotheses a
+45456 Coro 1384. ** For any of the three \(W\)'s in Corollary 1377 there is \(\lambda_1>0\) such that the positive average
+45475 # 831. A diffusive test on the original Wilson links
+45512 Theo 1387. ** A sufficient condition for the full gap conclusion of Theorem 583 is as follows. Use \(M=d_N\) and arbitrary consta
+45535 # 832. Conditioning the action on paths between gauge orbits
+45600 # 833. Integrating a paired action difference
+45645 Theo 1390. ** A sufficient test for a full gap, using the limits and fractions of runs in Theorem 1387, is that some fixed \(C_0,
+45673 # 834. An obstruction on a single spatial square
+45725 # 835. Hiding simultaneous changes in the Wilson distribution
+45765 # 836. Failure of the paired-action test on the physical refinement
+45767 Theo 1394. ** Fix any sufficiently large \(P\) as in §831. In fundamental \(SU(2)\), at each run on a fine mesh, for **every** g
+45790 # 837. Transport at a fixed vertex
+45826 # 838. Two derivatives of a neutral transfer through the adjoint sector
+45851 Theo 1396. ** The derivative and the electric current are given by
+45891 # 839. A bound for the second time moment after subtracting gauge rotations
+45944 # 840. Microscopic tests uniform on low physical states
+45996 # 841. The second moment is asymptotically exhausted by transverse modes
+46034 Theo 1402. ** For \(0<D\le12\) define \(0<q<1\) by \(D=(1-q)^2/q\). Use normalized Fourier measure as above and define
+46062 # 842. The response measured solely with magnetic forces
+46122 # 843. A sign test allowing a spatial thermodynamic limit first
+46151 Theo 1405. ** A sufficient test for the full gap on the choices of Theorem 1053 is as follows. Take \(k=\lceil A\beta^2\rceil\) w
+46168 # 844. Expanding separated families of local operators
+46204 # 845. Energy cost of changing a rare probability
+46226 Theo 1408. ** For every positive contraction \(Q\) in the local algebra of a cone of radius \(r>0\), put \(p=\omega(Q)\). For eve
+46255 # 846. Relative information of a vector of finite mean energy
+46270 Theo 1409. ** In the single-vacuum theories of Theorem 1037, for every unit vector of finite mean energy \(E\) and every such alg
+46305 # 847. Exponential control on a sharp spectral band
+46309 Theo 1410. ** Under the assumptions of Theorem 1408, with \(P_E={\bf1}_{[0,E]}(H)\), there are absolute \(C<\infty,\ \alpha>0\) s
+46344 Coro 1411. ** Let \(T\) be a closed densely defined operator affiliated to the local algebra of radius \(r\) with \(P_E{\cal H}\s
+46354 Coro 1412. ** For a unit \(\xi\in P_E{\cal H}\) the spectral measure in (3027) satisfies, for some absolute positive \(\gamma\),
+46367 # 848. A fixed output band for the point field
+46409 # 849. A stretched exponential Euclidean test
+46411 Theo 1415. ** There are fixed positive \(\delta,\lambda_0,c\) such that with the conventions and hypotheses of Theorem 1376, for 
+46450 Coro 1416. ** For any \(W=S(1/t),U(t),V(t)\) of (2943), the statement of Corollary 1384 holds for
+46468 # 850. Transverse averaging in a narrow momentum region
+46533 # 851. A commutator at two different points in a narrow region
+46587 # 852. The null component of the stress
+46645 # 853. Three powers for all low matrix elements of traceless stress
+46649 Theo 1422. ** For all sufficiently small \(a>0\),
+46693 # 854. The trace and the pole-free part on arbitrary states
+46695 Coro 1423. ** The bound (3054) holds for the full centered \(T_{\mu\nu}-\omega(T_{\mu\nu}){\bf1}\). In particular \(Z_2(a)\le C a
+46706 Theo 1424. ** For the original timelike spin-two detector and for every fixed \(b>0\),
+46719 # 855. Saving a positive power on spacelike transfers
+46773 Theo 1427. ** For every fixed \(m\) as above,
+46786 # 856. Commutators with no spacelike transfers in either argument
+46825 # 857. A restriction on any excess near the fifth power
+46856 Theo 1430. ** Under the hypothesis and on the scales of Lemma 1429, for every \(B<\infty\) and all Schwartz tests \(f,g\),
+46884 # 858. The vacuum limit in the excess case
+46886 Theo 1431. ** If \(Z(a)\) is not \(O(a^{5+1/200})\), there are scales as in Lemma 1429 on which all vacuum distributions of \(G_j
+46921 # 859. A derivative on a sphere at a null time
+46962 # 860. Which stresses can reach null infinity at the leading order?
+47015 # 861. A full null integral and its total transverse flux
+47043 Theo 1436. ** Suppose the stress implements translations as in (1985). Define on local polynomial vectors
+47072 # 862. What a sign would buy
+47089 Theo 1438 (conditional on (3082)
+47116 # 863. Getting the dispersion sign from one line in the tube
+47191 # 864. An operator expansion almost up to the inverse distance in energy
+47210 Theo 1443. ** For a fixed list of letters of total degree \(\sigma\) at first-scale separated shapes as in (1957) with scale \(r\
+47232 Coro 1444. ** Use an uncentered or centered real stress trace as probe. At a fixed real-time center \(X\), for vectors \(\phi,\ps
+47247 # 865. A causal splitting fixed by the Euclidean product
+47316 # 866. A gain on thin causal rectangles
+47350 # 867. Subquadratic growth at imaginary null frequencies
+47391 Theo 1449. ** At fixed \(Q>0\), on the imaginary axis \(k=iQ^2/R,\ l=iR,\ p_\perp=0\), the response satisfies
+47416 # 868. A positive angular projection with a removable error
+47418 Theo 1450. ** Let \(U\) be bounded by a fixed power of \(Q\), \(U\ge1,\ Q\ge2\), and take any nonnegative integer \(j\). In the r
+47431 # 869. Computing the degree-four output using just a finite symmetry group
+47463 Theo 1453. ** Write \(J^0_{ij}=J_{ij}-\delta_{ij}D/4\), and \({}^\circ\) for subtraction of the actual vacuum expectation of a fi
+47489 # 870. Long, smooth expectations of other fields
+47520 # 871. The Euclidean circle with a growing envelope
+47569 # 872. Averaged null energy in the continuum Yang–Mills theories
+47589 Theo 1458. ** In each simple-vacuum continuum theory of Theorem 953 with the indicated matched calibration, the complete null int
+47622 # 873. A second way to get at the sign
+47653 # 874. Momentum and position on a cut
+47702 # 875. Controlling a cut by its tangent
+47739 # 876. Two estimates without dilation symmetry
+47772 # 877. A slab that narrows as it widens
+47809 # 878. Repairing the causal part of the argument
+47861 # 879. Geometry of the two-parameter limit
+47898 # 880. The full-slab limit including a possible null atom
+47949 # 881. Local charges and differentiation
+47984 # 882. The strip and the end at infinite affine parameter
+48013 # 883. The boundary at large transverse distance and depth
+48046 # 884. Short distances in the parabolic domain
+48078 Coro 1476. ** At fixed \(U,R\),
+48101 # 885. Identifying the displacement
+48103 Theo 1477. ** In the pure theory of Theorem 953 with (3126), for real compact smooth \(g\) the displacement \(H_g\) of (3121) is 
+48148 # 886. Joint transverse observables
+48150 Coro 1478. ** There is a positive normalized operator measure \(\mu\) on \(\mathbb R^2\), on \(\mathcal K\), whose values commute
+48169 # 887. What the difference of the two moments measures
+48171 Theo 1479. ** Define the positive operator
+48196 # 888. Transport of the strip form
+48231 # 889. An energy estimate by band separation
+48265 Coro 1483. ** Formula (3137) also holds with \(D\) everywhere in place of \(H_g\), defining \(Z_A,Z_C\) accordingly. Its last ter
+48271 # 890. Logarithmic momentum on a fixed transverse fiber
+48316 # 891. Transport through a real interval
+48373 # 892. Adding the normal energy and removing the face
+48375 Coro 1487. ** Lemma 1486 has the stronger conclusion
+48417 # 893. An outer estimate sensitive to polarization
+48483 # 894. Equality of the second moments
+48485 Theo 1491. ** Under the hypotheses of Theorem 1477,
+48510 # 895. Checks, and a normal translation of a cut
+48547 # 896. The normal energy is exactly quadratic
+48549 Theo 1493. ** For each real smooth compact \(g\) there is a bounded selfadjoint \(B_g^{(2)}\) on \({\cal U}\) such that, as forms
+48595 # 897. The possible discrepancy is a wedge displacement
+48620 # 898. An order principle for endomorphisms
+48644 Theo 1497. ** The quadratic coefficient is determined exactly:
+48666 # 899. The critical power in the soft alternative
+48668 Coro 1498. ** Use the single-vacuum setting above. Theorems 1430 and 1431 hold with
+48678 # 900. The internal kinetic form
+48705 Prop 1500. ** For any finite list \(a_i=a_{g_i}\), let \(F=F(a_1,\ldots,a_n)\) be a smooth real function near their joint spectru
+48740 # 901. The radius has unit speed
+48752 Theo 1502. ** Let
+48772 Coro 1503. ** The spectral measure of \(r\) off zero is absolutely continuous with respect to length. More generally for any one 
+48778 # 902. Rotating a spacelike transfer
+48833 # 903. A signed relation at large transverse momentum
+48864 # 904. Excluding concentration at the center
+48866 Theo 1507. ** For \(\phi\in{\cal E}\) supported on \(0<M\le E\), set
+48902 Coro 1508. ** For \(a=\pm2\),
+48912 # 905. A possible sum rule and a difficulty
+48918 # 906. Heat propagation on transverse distributions
+48950 Coro 1511. ** Given real smooth compact \(g\), let \(A,B\) be spectral sets of the commuting probability measurements \(m\) in (3
+48962 # 907. Wave propagation with the transportation distance
+49000 Theo 1514. ** In the internal representation the invariant-mass wave obeys
+49012 # 908. Local sources for the mass wave
+49028 Prop 1516. ** The following amplitudes are sources:
+49040 # 909. The exterior solution for a divided source
+49042 Theo 1517. ** Let \(b\) be polynomially bounded in the sense of Lemma 1515, with \(M^2 b\) a source. There is a canonical vector 
+49060 Coro 1518. ** In (3195) the exterior fields for \(s_z\) and \(c_{\rm sc}\) obey
+49078 Coro 1519. ** In this notation the integral
+49094 # 910. A radial barrier test using only the mixed polarization
+49148 # 911. A unit coefficient and an arbitrarily slow excess
+49150 Theo 1522. ** Use (3203) in one of the single-vacuum theories of Theorem 953. Fix \(R>R_0\). Let \(w_*(r)\ge0\) be continuous for
+49196 # 912. A test with the center completely removed
+49208 Theo 1524. ** It suffices to have a radial lower bound only on vectors supported **outside** a fixed radius. More precisely fix \
+49250 # 913. What the coefficient one would give
+49252 Prop 1525. ** In (3207) keep the stated test and error, with a constant \(w_*=\alpha\in(0,1]\) in place of (3206). Then
+49290 # 914. Free vector fields give a sharp check
+49292 Theo 1526. ** In the ordinary free Fock model of finitely many massless Maxwell fields in four dimensions, with the usual stress,
+49325 # 915. Removing the smearing from the mixed response
+49327 Theo 1527. ** Normalize \(s_+\) so its mass measure is \(d\rho_2\), absorbing the fixed polarization constant. For \(Q>0\) use th
+49355 Coro 1528. ** The positive measure
+49371 # 916. One transverse momentum in a positive three-point test
+49373 Theo 1529. ** Fix any number \(\gamma>0\). With (3223) define
+49423 Coro 1530. ** Uniform boundedness near zero of any one of \({\cal B}(Q),{\cal D}(Q),V_*(1/Q),\rho_2((0,Q^2])/Q^2,Z(Q)/Q^6\) is eq
+49427 # 917. A single transverse observation with a heat packet
+49429 Prop 1531. ** Put, for \(1\le\kappa\le2\),
+49459 Theo 1532. ** Choose real smooth nonzero \(\psi\) compactly supported inside \((1,2)\), and a complex transverse packet \(\eta\in
+49485 # 918. A Euclidean three-point formula
+49491 Theo 1534. ** The following ordered limit uses only ordinary Euclidean times. Use longitudinal axis \(e\), momentum \(p_\parallel
+49536 # 919. Using spacelike virtualities to avoid the large boost
+49564 # 920. A neighborhood of the spatial triangle
+49604 # 921. Suppression of the other orderings
+49628 # 922. The surviving two resolvents
+49674 # 923. A uniform radius bound for resolvent packets
+49693 Coro 1540. ** On the packets in Lemma 1539,
+49700 # 924. Positive Euclidean integrals at nonzero transfer
+49702 Theo 1541. ** Use any one sufficiently large multiple of four \(d\) as in §922. In (3240) use the two spatial momenta
+49745 # 925. One fixed spatial triangle per scale
+49747 Theo 1542. ** Fix \(d\) as in Theorem 1541. There exists \(\gamma_d>0\) such that for each fixed \(0<\gamma\le\gamma_d\) the foll
+49774 # 926. Trying to use the electric channel on a single small circle
+49810 # 927. The spatial relaxation calculation at zero compact frequency
+49862 # 928. Polynomial patches with the whole short circle
+49898 # 929. Removing the possible bias from the axis cycles
+49948 # 930. Spatial coordinates on a typical patch
+49994 # 931. An edge field for the relaxed square
+50044 # 932. A lower bound for all spatial variations
+50048 Theo 1551. ** For every fixed \(J_2>0\), with the reference and enlargement conventions of Lemma 1548, there exists a fixed \(J_3
+50117 # 933. Exponential weights on an interior event
+50173 # 934. A noisy scalar and a static saddle
+50228 # 935. The conditional coordinates and their likelihood
+50264 Prop 1556. ** At fixed \(H\) in the stated good set, take the convex domain in \((\psi,Z)\) given by (3285) and a polynomial maxi
+50285 # 936. The sign on a fluctuating connection
+50326 # 937. Paying exactly the spatial speed
+50364 # 938. A bound for odd Wilson measurements
+50368 Theo 1560. ** Fix \(C_0>1,\ h>2,\ 0<\epsilon<1\). Take the starting accuracies and then the lower power of \(s\) sufficiently lar
+50410 # 939. A second route for the original Wilson action
+50453 # 940. Smooth success factors for the negative scalar curvature
+50492 # 941. Coordinates that still make sense across a failure
+50527 # 942. Long terms in an exact positive density
+50553 # 943. The good conditional distribution, with arbitrary pins
+50595 # 944. Local total variation and the cost of a defective path
+50629 # 945. A chain of comparisons allowing arbitrarily large failed factors
+50664 # 946. A strictly positive electric lower bound after opening all three spatial directions
+50668 Theo 1572. ** For every \(\epsilon_0>0\), with the initial conditions of §939 at sufficiently large \(\beta\), every such limit 
+50697 # 947. Local inverse changes in both directions
+50728 # 948. A local representation of the finer coordinates
+50753 # 949. Extending the reference scalar estimate to product balls
+50826 # 950. An exact and a comparison law in the same coordinates
+50865 # 951. Testing the full conditional law one site at a time
+50920 # 952. Exposing a high prediction in the presence of center choices
+50946 Theo 1581. ** At the bare parameters of the matched histories on the one-circle tori there are constants \(c,C>0\), independent o
+50982 # 953. A continuum electric threshold on one compact circle
+51004 Theo 1583. ** For each group and Wilson realization as in Theorem 1285 one may take one matched selection with finite sets of sma
+51020 # 954. Quotient variables for the adaptive step
+51044 # 955. A weak estimate uniform in the common pins
+51072 # 956. A product of stopped predictions
+51090 # 957. Localizing a high prediction to a scale
+51122 Coro 1589. ** In a fixed copy, for any specified list of pairs \((v,j)\) with the balls of radii \(r_j\) separated by at least fo
+51130 # 958. Keeping the full distance in the inward comparison
+51163 # 959. A continuum lower bound with the Debye coefficient
+51165 Prop 1591. ** Under the one-circle matched assumptions of §§947–954, for every fixed \(\epsilon\) in §954 and sufficiently l
+51175 Theo 1592. ** In the setting and on matched selections as in Theorem 1583 one may achieve
+51194 # 960. How to test the magnetic connection without a magnetic gap
+51228 # 961. Reflection and bounded increments of a pair of transported colors
+51291 # 962. A rectangle estimate from shorter rectangles
+51306 # 963. The first small positive power of the inverse strength
+51330 # 964. A starting perimeter estimate
+51362 # 965. Small adjoint holonomies through the electric scale
+51364 Theo 1599. ** For some fixed \(\alpha>0\), at the one-circle weak starts, set \(r=\lfloor B^\alpha\rfloor\). Given any fixed \(A>
+51382 # 966. Static scalar amplitudes, including averages in a chosen spatial gauge
+51399 # 967. A spatial gauge with control of line sums
+51448 # 968. A projection estimate for an open cube
+51489 # 969. Rooted stochastic gauge fixing
+51544 # 970. The rooted determinant in an interior variation
+51569 # 971. A local integration identity in the stochastic gauge
+51618 # 972. Which linear term should remain in the field equation?
+51668 # 973. Dividing a vertex among its varying inputs
+51724 # 974. The divergence of the corrected direction
+51769 # 975. Identification of the induced linear force
+51798 Coro 1612. ** For a static deterministic test \(h\) supported as in Lemma 1610, put \(w=W(h)\), with the same interior convention
+51819 # 976. Improving the bounds on the slowly varying fields
+51869 # 977. Separating a possible smooth background
+51896 Coro 1615. ** For \(2\le j=o(L)\), uniformly in the interior,
+51911 # 978. Comparing averages in different gauges
+51948 # 979. Using the sign of the magnetic curvature
+51990 # 980. Removing the large-box amplitude
+51992 Prop 1618. ** Let the side of interest be \(L_0\asymp g^{-1} B^\vartheta\) as above. For any fixed \(0<u_*\le\vartheta/10\), ever
+52027 # 981. A local inverse at the electric length
+52060 Prop 1620. ** With \(Y_f=X[f]\), for any fixed finite list of smooth tests \(f,f_1,\ldots,f_k\) as in (3423),
+52078 # 982. The electric-scale joint law
+52080 Theo 1621. ** In the one-circle regimes of §§926, 965 the joint moments of every fixed finite list in (3423) tend to those of i
+52098 # 983. The problem with an insertion at one point
+52113 # 984. Independent gauges about separated marks
+52138 # 985. Gaussian interpolation and the order of vanishing of a mark
+52193 # 986. Variation in one frequency band
+52253 # 987. Local corrections and one spatial remainder
+52306 # 988. The compact sign in the remaining spatial error
+52335 # 989. Iterating the substitutions
+52337 Prop 1628. ** Use the assumptions of §985 with \(d_0\le S\), and sufficiently many fixed derivatives depending on \(\delta\). In
+52364 # 990. The calibrated pseudoscalar
+52408 # 991. A separated curvature correlation at the electric scale
+52424 Theo 1633. ** For the calibrated forward reading of §990, the signed correlation at these separations satisfies
+52442 # 992. The leading electric mass on the ordinary one-circle theory
+52464 Theo 1635. ** In each of the ordinary one-circle local extractions of Theorem 1592, with the above selections, there are odd posi
+52497 # 993. Returning to four dimensions through entropy
+52534 # 994. Transferring operations to a Gaussian limit
+52584 # 995. Counting distinct masses with no lower bound on their weights
+52623 Theo 1639. ** Under the iterated moment hypothesis of §994 and (3465), there are constants \(\beta_*>0,\ c_*>0\) independent of 
+52636 # 996. A mass wave rules out a finite list in the soft limit
+52682 # 997. A pressure comparison at the critical power
+52686 Theo 1642. ** Under this hypothesis, either
+52735 Theo 1644 (isolated low values suffice under an upper bound)
+52747 # 998. A quantitative continuation problem for a wave on momentum space
+52818 # 999. Quantitative scalar commutators
+52844 Theo 1648. ** There are fixed \(c,C'>0\) and a fixed Schwartz seminorm \({\cal N}\) such that under (3476), \(\lambda\ge e\), for
+52858 # 1000. Resolving a polynomial range of masses
+52875 Prop 1650. ** For all sufficiently large \(Y\) there are at least
+52906 # 1001. Many nearly canonical oscillators on the original space
+52972 # 1002. Putting the operations in a physical cell
+53006 # 1003. A choice informed by the vacuum phase
+53036 Theo 1658 (thermal bound for a menu)
+53085 # 1004. Counting the phases with large earlier observations
+53089 Prop 1659. ** There are constants \(c_5,\beta_*,P>0\) such that, uniformly at \(a\le1\) and \(Y\) sufficiently large with \(t=\be
+53150 # 1005. A low pressure test with a past average
+53174 Theo 1662. ** Take \(K<\infty,\ 0\le\gamma<1\). There are \(d>0,\ \epsilon>0\) such that for any real \(x\ge s_0\) satisfying
+53195 Coro 1663. ** If \(x_j\to\infty\) have the past bound of (3502) with fixed \(K,\gamma\) and \(\Pi(2^{x_j})\to0\), almost every ch
+53201 # 1006. A new attempt at the positive integral
+53217 # 1007. Exchange on a flow with an arbitrary mass spectrum
+53271 # 1008. The jump and the two axes
+53314 # 1009. Two combinations using the very same radial kernel
+53377 # 1010. Eliminating the cubic weight from one side
+53413 # 1011. Support estimates for the cutoff ends
+53453 Coro 1668. ** For \(U_K=\alpha_K U\), and \(Z,C\) as in §1009 with either sign, put \(N_0=1+\log(T/d)\). Then
+53465 # 1012. Which terms are confined to an end?
+53506 # 1013. Keeping just two derivatives of order four
+53559 # 1014. A finite integrated response of the longitudinal polarization
+53587 Theo 1674. ** Implication (3504) holds under the stated single-vacuum hypotheses. The same conclusion holds if \(B_*\) is replace
+53591 # 1015. An averaged bound with no cutoff-independent infrared hypothesis
+53641 # 1016. Taking limits of just the spin-two derivative
+53691 Prop 1676. ** Suppose the original theory is gapless and (3532) holds. On any sequence as in Lemma 1675 with \(a\downarrow0\), th
+53709 # 1017. No newly opened gap, and an exact source in the limit
+53711 Coro 1677. ** Every limit in Proposition 1676 is gapless, with nonzero timelike spin-two measure arbitrarily near zero.
+53732 # 1018. From mass-wave support to real wedge vectors
+53742 Theo 1679. ** For \(F\) supported compactly inside \(W_{p_0}\), one has
+53796 # 1019. Moving the end insertion around several local fields
+53821 # 1020. Extending the insertion
+53859 # 1021. The possible defects on the light cone
+53888 Coro 1682. ** The compact integrals of \(t_{0\nu}\) implement the translations of the limiting theory in commutators on the polyn
+53892 # 1022. Turning the forms into vectors
+53914 Theo 1684. ** In the limits of Proposition 1676, \(t(f)\) for a Schwartz test sends polynomial \(B\)-states on the vacuum into \(
+53924 # 1023. Two insertions and relative locality
+53926 Prop 1685. ** Vacuum distributions with two \(t\)'s are well defined by scalar products of the vectors of Theorem 1684. They have
+53943 # 1024. A small-momentum estimate for a local state seen by spin two
+53990 # 1025. The charges on polynomial states
+54014 Theo 1688. ** Formula (3553) is a well-defined symmetric operator on \(\mathcal C_c\) into the power domain \(\mathcal D\) of The
+54029 # 1026. Reading the charge in opposite wedges
+54074 # 1027. Transverse inversion recovers a positive measure
+54122 # 1028. Positivity of all future conformal charges
+54124 Theo 1692. ** On the polynomial domain of (3553),
+54150 # 1029. The algebras to use at a curved cut
+54197 # 1030. A boost identity without an affiliated improved field
+54244 # 1031. A summability estimate at the thin strip
+54267 # 1032. Identification of the bounded profiles in the limit
+54269 Theo 1699. ** With the selection of §1031, on \({\rm Dom}\,K\) the intrinsic displacement of (3564) satisfies
+54287 Coro 1700. ** There is a positive selfadjoint extension of the null special conformal charge on \(\mathcal C_c\) of the form
+54300 # 1033. The measured and parabolic generators in the limit
+54304 Theo 1701. ** For the choice of §1031 one has
+54349 # 1034. Actual dilations from the future cone
+54359 Theo 1702. ** In the limits under consideration both \(\mathcal N_\pm^n\) have cyclic separating vacuum. Their signed modular gen
+54391 # 1035. Differentiating a single improved vector
+54426 # 1036. The infinitesimal remainder inside words
+54457 # 1037. No boost or translation charge in the remainder
+54474 Coro 1706. ** For the compact opposite-wedge placements in (3555), all compact smooth \(g\), and every orientation,
+54486 # 1038. No spacelike transfer, with just two insertions available
+54502 # 1039. The weak commutator and energy lowering
+54520 Theo 1709. ** The remainder \(R(f)\) on ordinary polynomials extends to a continuous map \(\mathcal D\to\mathcal D\), with Schwar
+54543 # 1040. Excluding a continuous Gaussian part
+54562 Theo 1711. ** \(R=0\) on \(\mathcal D\).
+54601 # 1041. A compulsory scale-invariant limit
+54603 Theo 1712. ** Suppose the original theory of §§1006–1008 is gapless and satisfies (3532). On the choices of §1031, every sub
+54622 # 1042. The special conformal variation of the stress
+54657 # 1043. Removing the possible massless error
+54659 Theo 1715. ** \(S_{b;\mu\nu}\Omega=0\) in (3589).
+54687 # 1044. Making the variation work inside a word
+54714 # 1045. An analytic estimate for the parabolic generator
+54781 # 1046. A construction by length, starting with no product domain
+54828 # 1047. Recovering the next vector from two derivatives of the group
+54886 # 1048. Removing wave factors from a zero by the conformal equation
+54930 # 1049. Consistency and conformal covariance of all products
+54932 Theo 1725. ** The vectors (3595) are the word vectors of a positive Wightman field \(t\) on the limiting space, with their span o
+54948 # 1050. Selecting one phase for the pressure test
+54995 # 1051. A perturbation of the ground trace
+55042 # 1052. Polynomial lower bounds for bounded readings
+55078 # 1053. The pressure of an individual phase
+55082 Theo 1729. ** There is a fixed \(c_v''>0\) such that
+55104 Coro 1730. ** At **each** supported simple-vacuum character for which the hypotheses inside the event in (3497) hold, one has
+55119 # 1054. A uniform gap test allowing sparse observations in the past
+55128 Theo 1731. ** There are \(\alpha,\tau,\xi>0\) such that for any sufficiently large fixed \(h_0\) there are \(\epsilon,d>0\) with 
+55155 Coro 1732. ** If \(\limsup_{t\to\infty}\Pi(t)<\infty\), then \(B_*\) of (3504) is bounded with a common constant in all the suppo
+55163 # 1055. An oscillating transverse test
+55202 # 1056. Removing cutoffs on the resolvent tests
+55257 # 1057. A finite set of replacements in the angular identities
+55292 # 1058. The remaining mixed polarization
+55376 Theo 1738. ** Without (3504) or (3532), there is a common finite \(C\) such that for **every** resolution \(Q\), in the units (36
+55386 # 1059. The first interval above a coalescing band on a long cylinder
+55425 # 1060. Crossed powers near each rational shift
+55463 # 1061. An error smaller than any fixed spectral weight
+55495 # 1062. Squaring the low roots before linearizing the trace
+55519 # 1063. All the remaining displacements on the circle
+55558 # 1064. Sampling a momentum at two different lengths
+55571 Theo 1744. ** Fix any \(0<D<2\gamma\) and any positive integer \(j\). There are finite \(A,K,H\) such that for large \(L\) and \(
+55585 # 1065. An integer count from late heat
+55631 Theo 1746. ** For every \(B'<2\gamma\) there is a finite \(C_{B'}\) such that
+55651 # 1066. A common continuum of momentum grids
+55676 # 1067. Analytic dispersions and stretched exponential accuracy
+55678 Theo 1748. ** At any real \(p_0\), take a level \(U\) strictly between \(b\) and \(2\gamma\) absent from \(\mathcal E(p_0)\). On 
+55699 # 1068. What this forces in the space of local fields
+55701 Theo 1749. ** Under (3629) use an ordinary local cylinder of Theorem 1183 and Lemma 1282 on the same matched choice, opening the 
+55722 # 1069. Matrix ranks on individual hyperbolas
+55759 Coro 1751. ** Write \(n_m\) for the multiplicity of \(m\in[b,2\gamma)\) on the list \(\mathcal E(0)\), including \(m=b\) when it 
+55765 # 1070. A growing set of isolated particles in the compactified theories
+55767 Theo 1752. ** Take the ordinary local cylinder of Theorem 1370, with two equal spectator periods in its selections, decreasing to
+55796 # 1071. A second-order test for the missing sign in four dimensions
+55863 # 1072. A second relation for the transverse polarizations
+55908 # 1073. The two second derivatives in the two tests
+55943 # 1074. Exchange in a scalar bra, including a null orbit
+55994 # 1075. The ambiguity between two null splittings
+56018 # 1076. Two identities with the exterior longitudinal amplitude
+56022 Prop 1757. ** Without an assumption on the infrared, one has in the real sign average
+56047 Coro 1758. ** The following two expressions are bounded in absolute value by a common constant independent of \(Q\):
+56064 # 1077. A mixed even and odd choice
+56114 # 1078. An identity without the auxiliary low-pass vectors
+56178 Prop 1762. ** At every resolution,

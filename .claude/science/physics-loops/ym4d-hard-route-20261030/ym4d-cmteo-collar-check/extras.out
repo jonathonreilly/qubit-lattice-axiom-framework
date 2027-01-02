@@ -1,0 +1,7 @@
+(a) mr=8 D=128 om=0.0625: int sup sqrt v0=3.5212e-01; share from 10*om edge strips=1.0000; edge strip total width=1.0000
+(a) mr=8 D=512 om=0.0156: int sup sqrt v0=3.7720e-01; share from 10*om edge strips=0.9615; edge strip total width=0.3146
+(a) mr=24 D=512 om=0.0469: int sup sqrt v0=6.5641e-03; share from 10*om edge strips=0.9967; edge strip total width=0.9487
+(a) mr=24 D=2048 om=0.0117: int sup sqrt v0=6.8953e-03; share from 10*om edge strips=0.9642; edge strip total width=0.2436
+(b) mr=24.0 D=16: Var(J0)=2.0072e+02  v0=Var(m0)=1.1579e-04  E Var(J0|ext)=2.0072e+02  modes=4096  Var(J0)/D^3=0.0490
+(b) mr=24.0 D=32: Var(J0)=2.7687e+03  v0=Var(m0)=1.7830e-04  E Var(J0|ext)=2.7687e+03  modes=32768  Var(J0)/D^3=0.0845
+(b) mr=24.0 D=64: Var(J0)=2.7219e+04  v0=Var(m0)=2.4396e-04  E Var(J0|ext)=2.7219e+04  modes=262144  Var(J0)/D^3=0.1038

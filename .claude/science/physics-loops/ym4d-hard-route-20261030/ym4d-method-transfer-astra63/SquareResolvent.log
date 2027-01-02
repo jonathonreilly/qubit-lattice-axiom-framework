@@ -1,0 +1,8 @@
+Free 63%; load 2.12 1.75 1.72
+fd109fbb1b55d067a4d6b7f9958c1f51177830221909f9008949e0750471c060  SquareResolvent.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.SquareResolvent.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SquareResolvent.bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SquareResolvent.shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SquareResolvent.support' does not depend on any axioms
+'R2456.SquareResolvent.pair' depends on axioms: [propext, Classical.choice, Quot.sound]

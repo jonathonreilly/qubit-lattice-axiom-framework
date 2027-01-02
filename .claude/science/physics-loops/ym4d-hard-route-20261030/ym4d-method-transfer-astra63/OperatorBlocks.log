@@ -1,0 +1,36 @@
+Free 78%; load 1.86 1.94 1.91
+85c9ad7447a535e91457a0834e2cb167ae8f0a573c0348a6c7bddaf61bec9a77  OperatorBlocks.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.OperatorBlocks.oscillator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.OperatorBlocks.evaluations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.OperatorBlocks.dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.OperatorBlocks.minimumSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.OperatorBlocks.tracePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.OperatorBlocks.traceSubset' depends on axioms: [propext, Classical.choice, Quot.sound]
+OperatorBlocks.lean:25:20: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2456.OperatorBlocks.rankTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.OperatorBlocks.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+OperatorBlocks.lean:32:30: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+OperatorBlocks.lean:32:43: warning: Variable name `he` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2456.OperatorBlocks.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.OperatorBlocks.sameSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.OperatorBlocks.degreeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.OperatorBlocks.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.OperatorBlocks.diagonal' depends on axioms: [propext, Quot.sound]
+'R2456.OperatorBlocks.bracketPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.OperatorBlocks.harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]

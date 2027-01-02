@@ -1,0 +1,18 @@
+'Row2500.crossedTriangle' depends on axioms: [propext, Quot.sound]
+'Row2500.opening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row2500.twoDrops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row2500.shapeFactors' does not depend on any axioms
+'Row2500.rankLoss' depends on axioms: [propext, Quot.sound]
+'Row2500.interpolationSlack' depends on axioms: [propext, Quot.sound]
+'Row2500.shiftedEvents' depends on axioms: [propext, Quot.sound]
+'Row2500.variation' depends on axioms: [propext, Quot.sound]
+'Row2500.compression' depends on axioms: [propext]
+'Row2500.densityWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row2500.separation' depends on axioms: [propext, Quot.sound]
+'Row2500.densityFactors' does not depend on any axioms
+'Row2500.arraySlack' does not depend on any axioms
+'Row2500.subsetThreshold' depends on axioms: [propext, Quot.sound]
+'Row2500.informationTail' depends on axioms: [propext, Quot.sound]
+'Row2500.twoEndpoints' depends on axioms: [propext, Quot.sound]
+'Row2500.thermalFactors' does not depend on any axioms
+'Row2500.paidPart' depends on axioms: [propext, Classical.choice, Quot.sound]

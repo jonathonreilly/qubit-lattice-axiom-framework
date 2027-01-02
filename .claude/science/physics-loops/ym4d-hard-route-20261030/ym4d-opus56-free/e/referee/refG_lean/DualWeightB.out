@@ -1,0 +1,5 @@
+'R2456.DualWeightB.classes' does not depend on any axioms
+'R2456.DualWeightB.packing' does not depend on any axioms
+'R2456.DualWeightB.zero' depends on axioms: [propext]
+'R2456.DualWeightB.one' depends on axioms: [propext]
+'R2456.DualWeightB.short' does not depend on any axioms

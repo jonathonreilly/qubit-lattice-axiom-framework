@@ -1,0 +1,11 @@
+(c) one tilt exp(d cos theta) on S^3: lowest nonzero eigenvalues (l=0 second, l=1 first); claim: gap >= 1/pi^2 = 0.1013
+   d=   0.0  l=0:    3.0000   l=1:    3.0000   gap=   3.0000
+   d=   0.5  l=0:    3.0500   l=1:    3.0333   gap=   3.0333
+   d=   1.0  l=0:    3.1997   l=1:    3.1323   gap=   3.1323
+   d=   2.0  l=0:    3.7945   l=1:    3.5164   gap=   3.5164
+   d=   3.0  l=0:    4.7708   l=1:    4.1160   gap=   4.1160
+   d=   5.0  l=0:    7.7417   l=1:    5.7463   gap=   5.7463
+   d=  10.0  l=0:   17.8009   l=1:   10.5799   gap=  10.5799
+   d=  30.0  l=0:   57.9537   l=1:   30.5224   gap=  30.5224
+   d= 100.0  l=0:  197.9878   l=1:  100.5064   gap= 100.5064
+nice /usr/local/bin/python3 tilt.py c  2.29s user 0.04s system 99% cpu 2.345 total

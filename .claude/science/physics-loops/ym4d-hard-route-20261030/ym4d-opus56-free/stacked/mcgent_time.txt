@@ -1,0 +1,1 @@
+./mcgent 3 3 3 3 13600 8000000 0123 41 131.793 tab_w.dat > mcgent.txt  1570.77s user 2.35s system 99% cpu 26:14.23 total

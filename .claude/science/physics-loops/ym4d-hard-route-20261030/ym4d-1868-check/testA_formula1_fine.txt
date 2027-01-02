@@ -1,0 +1,10 @@
+t=0.0: G={'neutral': np.float64(318.321495743664), 'charged': np.float64(636.6429914873249), 'full': np.float64(954.9644872309857)}  |Q^T lam - dA|=0.000e+00  neutral-charged Hessian mixing=0.00e+00
+t=0.001: G={'neutral': np.float64(318.321195076577), 'charged': np.float64(636.6442457967746), 'full': np.float64(954.9654408733508)}  |Q^T lam - dA|=3.360e-07  neutral-charged Hessian mixing=3.60e-18
+t=0.002: G={'neutral': np.float64(318.3202930606814), 'charged': np.float64(636.6480056657791), 'full': np.float64(954.9682987264623)}  |Q^T lam - dA|=2.688e-06  neutral-charged Hessian mixing=4.11e-17
+t=0.003: G={'neutral': np.float64(318.31878965206914), 'charged': np.float64(636.6542619179013), 'full': np.float64(954.9730515699746)}  |Q^T lam - dA|=9.072e-06  neutral-charged Hessian mixing=8.44e-18
+t=0.004: G={'neutral': np.float64(318.3166847775647), 'charged': np.float64(636.6629992645533), 'full': np.float64(954.9796840421179)}  |Q^T lam - dA|=2.150e-05  neutral-charged Hessian mixing=7.21e-18
+t=0.005: G={'neutral': np.float64(318.3139783347123), 'charged': np.float64(636.6741963138822), 'full': np.float64(954.9881746485938)}  |Q^T lam - dA|=4.200e-05  neutral-charged Hessian mixing=1.48e-17
+t=0.006: G={'neutral': np.float64(318.31067019177743), 'charged': np.float64(636.6878255845751), 'full': np.float64(954.9984957763534)}  |Q^T lam - dA|=7.257e-05  neutral-charged Hessian mixing=2.74e-17
+neutral: G''(0) = -601.3317349035 (2-term fit -601.3317329949, 4-term fit -601.3317349035); decrement contribution -G''/968 = 0.621210469942 (4-term 0.621210469942)
+charged: G''(0) = 2509.1289665770 (2-term fit 2509.1235044130, 4-term fit 2509.1289665770); decrement contribution -G''/968 = -2.592075378695 (4-term -2.592075378695)
+full: G''(0) = 1907.7972346735 (2-term fit 1907.7917724526, 4-term fit 1907.7972346735); decrement contribution -G''/968 = -1.970864911853 (4-term -1.970864911853)

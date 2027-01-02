@@ -1,0 +1,9 @@
+Free 80%; load 4.63 10.63 7.70
+fba0293d507e230c44c38e9a219df39cf5b8c0f88109efd65e00bddb82c4df58  TiltedRadius.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.TiltedRadius.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TiltedRadius.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TiltedRadius.exps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TiltedRadius.transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TiltedRadius.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TiltedRadius.bound' depends on axioms: [propext, Quot.sound]

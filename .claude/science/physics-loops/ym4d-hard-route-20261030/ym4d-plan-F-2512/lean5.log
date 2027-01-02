@@ -1,0 +1,4 @@
+'Radiation2512.radialFactor' does not depend on any axioms
+'Radiation2512.seriesWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation2512.doubledCost' depends on axioms: [propext, Quot.sound]
+'Radiation2512.shellMargin' depends on axioms: [propext, Classical.choice, Quot.sound]

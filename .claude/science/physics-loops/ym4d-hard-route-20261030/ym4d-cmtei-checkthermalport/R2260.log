@@ -1,0 +1,11 @@
+'R2260.sumTwoDiffs' does not depend on any axioms
+'R2260.periodFactor' does not depend on any axioms
+'R2260.dtConstant' does not depend on any axioms
+'R2260.dtOwnRoute' does not depend on any axioms
+'R2260.dtSmall' does not depend on any axioms
+'R2260.cBelowOne' does not depend on any axioms
+'R2260.sublevel' does not depend on any axioms
+'R2260.ratioBelowOne' does not depend on any axioms
+'R2260.gapIdentity' does not depend on any axioms
+'R2260.meanIdentity' does not depend on any axioms
+~/.elan/bin/lean -j1 -M 4000 R2260.lean  0.46s user 0.09s system 78% cpu 0.702 total

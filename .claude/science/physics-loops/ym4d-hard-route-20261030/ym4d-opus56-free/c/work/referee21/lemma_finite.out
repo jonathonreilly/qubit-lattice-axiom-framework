@@ -1,0 +1,5 @@
+d=3 cube 2x2x2             plaquettes   6 closed sets 2^1  connected closed sets     1 max |N(C)|/|C| 1.000 (limit 5)  largest G/bound 1.0000 at u=0.05, M=0.00000, v=0.0500, G=1.562e-08, bound=1.562e-08
+d=3 box 2x2x3              plaquettes  11 closed sets 2^2  connected closed sets     3 max |N(C)|/|C| 1.667 (limit 5)  largest G/bound 0.9586 at u=0.30, M=0.00486, v=0.2978, G=1.396e-03, bound=1.456e-03
+d=3 box 2x3x3              plaquettes  20 closed sets 2^4  connected closed sets    15 max |N(C)|/|C| 2.333 (limit 5)  largest G/bound 1.0000 at u=0.05, M=0.00000, v=0.0500, G=3.125e-08, bound=3.125e-08
+d=3 box 3x3x3              plaquettes  36 closed sets 2^8  connected closed sets   251 max |N(C)|/|C| 3.000 (limit 5)  largest G/bound 1.0000 at u=0.05, M=0.00000, v=0.0500, G=3.125e-08, bound=3.125e-08
+d=4 cell 2x2x2x2           plaquettes  24 closed sets 2^7  connected closed sets   123 max |N(C)|/|C| 3.000 (limit 9)  largest G/bound 1.0000 at u=0.05, M=0.00000, v=0.0500, G=3.125e-08, bound=3.125e-08

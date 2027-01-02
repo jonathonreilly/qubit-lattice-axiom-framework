@@ -1,0 +1,4 @@
+'Hats.hats2' does not depend on any axioms
+'Hats.hats4' does not depend on any axioms
+'Hats.filling' depends on axioms: [propext]
+'Hats.balance' depends on axioms: [propext]

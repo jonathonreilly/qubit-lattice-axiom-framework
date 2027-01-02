@@ -1,0 +1,8 @@
+cubic: float guide smallest even n: 63126
+ n = 63126 certified bound <= (q-1)/81: True
+ n = 63128 certified bound <= (q-1)/81: True
+ n = 63866 certified bound <= (q-1)/81: True
+ n = 70000 certified bound <= (q-1)/81: True
+ n^4 e^{-bn} decreasing for n > 4000: True by 4/n < 1/1000
+Theorem S h=18000: 128 h^4 a 2^-72 < 1/10084: True
+Theorem S: float guide smallest h: 11659  certified: True

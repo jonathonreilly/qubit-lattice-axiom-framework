@@ -1,0 +1,148 @@
+Probe: a Wilson-specific exit, from a small charged response to the checked pressure entrance
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap. This
+probe attacks one implication on the path to the gap. Prove it, or find the model that shows it false.
+
+What exists. Two constructions of continuum limits are public. Neither proves a gap. The team's Lean
+chain turns one finite-volume lattice inequality (the entrance, below) on the calibrated SU(2) Wilson
+trajectory into a mass gap and a unique vacuum for the scalar sector of the Sussman-Alpoge release
+(LANE/ym4d-term/GapChain/CubicSeed.lean L169-219). The entrance is open. One route to it lowers a
+one-wall stiffness across scales until it is small at a fixed physical size. A previous probe proved
+that a small stiffness alone cannot give the entrance on the class of one-plaquette SU(2) weights.
+This probe asks whether a small stiffness plus a property of the Wilson weight itself can.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/. Unless
+this brief says otherwise, no second model has checked a result cited here. Check what you use
+against the primary file.
+
+THE OBJECTS
+
+- Wilson weight: prod over plaquettes of exp(beta (tr U_p / 2 - 1)), normalized Haar measure on
+  links. Write x_p = tr U_p / 2 in [-1, 1]. A one-plaquette weight is any prod_p w(x_p) with w > 0;
+  Wilson is w(x) = exp(beta (x - 1)).
+- Calibration: a_K = L^-K with L >= 13 odd; beta_K = betaAt L M K g0, the release's calibrated
+  coupling; beta_K / (K log L) -> g1 = 11/(3 pi^2) (LANE/lean/gapchain/GapChain/PurIo.lean).
+- One-wall stiffness (library/gap-p4-band-carbon.md L91-104; checked in row 2082). Slab
+  {0, ..., d} x (Z/nZ)^3. On the wall t = 0 the spatial links in direction 1 equal exp(theta X), X a
+  unit imaginary quaternion, the other wall links equal 1. On the wall t = d every spatial link
+  equals 1. Integrate all other links; call the integral Z_d(theta). H(d, n; beta) =
+  (d/n^3) d^2/dtheta^2 [-log Z_d(theta)] at theta = 0. For a weight w, H(d, n; w) is defined the
+  same way.
+- Wall-charge form (row 2235 Theorem 2, library/cmteg-shortstep-fable.md L70-82; unchecked). Z_d is
+  a class function F_d of the wall holonomy exp(n theta X); F_d = sum_j a_j chi_j with a_j >= 0, and
+  H(d, n; beta) = (4d / 3n) sum_j j(j+1) p_j >= (d/n)(1 - p_0), p_j = a_j (2j+1) / F_d(1).
+- The entrance (row 2080, library/gap-phi-engine-astra62.md item (1), proved by Codex; checked by
+  Claude Opus in row 2206, library/cmte-contraction-opus.md: HOLDS for beta >= 0, integer D >= 3,
+  full untwisted Z only). For the full untwisted periodic torus, Phi_2(D) = 16 log Z(D^4) -
+  log Z((2D)^4), Z the unnormalized Haar integral. If Phi_2(r L^K_j) <= 1/100 at the calibrated
+  couplings beta_K_j, for one fixed physical side r and infinitely many j on the release's witness
+  sequence (chosen first), the Lean chain gives a mass gap and a unique vacuum.
+
+THE RESULT THIS PROBE STARTS FROM (row 2241, library/cmteg-exit-opus.md; unchecked; a check by a
+model of another provider runs in parallel; you may challenge it)
+
+- Lemma MIX: for a positive label mixture of Wilson coupling profiles, the stiffness is a pi-average
+  of the component stiffnesses (all first derivatives vanish for flat walls).
+- Theorem K: if H(N, N; beta') <= eps0 for every plaquette-coupling profile beta' with values in
+  [1, beta], beta >= 2^1024, then row 1953's coexistence weight w_R = e^{-b(1-x)} + e^t e^{-Rb(1-x)}
+  (R = 2^512) has the same bound, yet Phi_2(D; w_R) > 1/100 at every side D >= 3.
+- Mixture principle: a property that passes from Wilson profiles to their plaquette-level mixtures
+  cannot imply the entrance. A neutral variance does not pass (law of total variance).
+- Necessity (CITED there): the entrance forces a volume-uniform bound on the plaquette-reading
+  susceptibility chi(N) = sup_f (6N^4)^-1 Var(sum_p f(U_p)), f a class function with |f| <= 1.
+- First unproved step (FU): from H <= eps0 and chi <= C0 at the block, derive the full untwisted
+  thermal sums <= 1/3000 on the four boxes (2N)^r N^(3-r), r = 0..3, at time N (row 2214's R-E).
+  (FU) has a charged part (pin-insensitivity of the flux fraction at physical size) and a neutral
+  part (a form of the gap).
+
+THE QUESTION
+
+Is there a property P of the Wilson weight such that
+
+  (H) H(N, N; beta_K_j) <= eps0 at a block N = c r L^K_j (or the profile-uniform form), and
+  (P) the weight has property P,
+
+imply Phi_2(r' L^K_j) <= 1/100 for a fixed r', with constants independent of the cutoff? P must fail
+for every known in-class counterexample, so it must not pass to plaquette-level mixtures.
+
+Candidates on file (none tested): log w linear in x (the Schwinger-Dyson equations are linear in
+plaquette insertions); log w concave in x; a volume-uniform bound on chi; absence of coexistence.
+Every known counterexample in the one-plaquette class appears to have log w convex in x: the
+row-1953 mixture; row 1948's exp(bx + J V_p(x)) (library/gap-select-astra62.md L261, convexity not
+verified); the fundamental-adjoint action with positive adjoint coupling. You may choose another P.
+
+THE TASK
+
+1. GUIDE first (rule: criteria fixed in writing before any run). Evaluate your candidate P exactly
+   on the counterexample models T2-T3 below. If you use a small-lattice Monte Carlo (for example H
+   and a plaquette-energy proxy for Phi_2 at one coupling), fix the sizes, couplings and reading rule
+   first, and say which way each estimator bounds the quantity. A Monte Carlo value bounds nothing.
+2. Prove the implication (H) + (P) => entrance at the calibrated couplings. Any route is allowed. Or
+3. Exhibit a model that has P, satisfies (H) (or every hypothesis a stiffness induction could carry),
+   and fails the entrance. Candidates to examine: one-plaquette weights with log w concave and a bulk
+   transition; the fundamental-adjoint plane at negative adjoint coupling; the positive-plaquette
+   (cut) action; finite-temperature slabs; other dimensions as structure tests (say what each test
+   shows and what it does not).
+4. If neither, state the first unproved step exactly. Then say, with a proof or a model, whether that
+   step is strictly weaker than the neutral gap at physical size, or equivalent to it within constant
+   factors. That answer is a full deliverable.
+5. Spend at most about 20 percent of the run on obstructions, unless an obstruction or a model from
+   item 3 is your result.
+
+BACKGROUND (facts on file; use, check or ignore them)
+
+- Spectator (row 2076 item 2, a check row; found again in rows 2210 and 2214). Tensoring with a
+  massless neutral spectator keeps the wall response and adds at least (q^4 - q^2) D^2 log(3/2) to
+  the periodic defect. So no exit holds in a class closed under that product.
+- Schwinger-Dyson identities (row 2234, library/cmteg-signedpressure-opus.md; unchecked): the SU(2)
+  loop identity is exact at every coupling; subtracted between two periods it is homogeneous, with no
+  mass term, and compact U(1) shares its closed linear structure. So SD identities alone are not
+  selective.
+- Positivity alone gives no gap: U(1) has termwise character positivity and a massless phase (row
+  2210 Lemma U1C; unchecked). No GKS or FKG structure is known for SU(2) in any variable set on file.
+- Neutral seeds do not control electric flux (row 2239 Example B, library/cmteg-thermal-opus.md
+  L264-290; unchecked).
+- The four direct attacks on the neutral low-energy term ended at restatements: rows 2234 ((S4)),
+  2236 (unit-cube thermal sum), 2237 ((W), spectral weight), 2238 (closed-torus bound). A new
+  restatement is not a result (FINISH rule 13 (d)).
+- The mixed-action endpoint (row 2230, library/cmteg-litcrossover-luna.md Q4): a first-order line in
+  the SU(2) fundamental-adjoint plane ends near beta_adj about 1.25; critical or tricritical is
+  contested; a massless 0++ there is not established for SU(2).
+- Strong coupling. For bare |beta| <= 0.8160 the team has a full Kotecky-Preiss expansion of the
+  Wilson measure on every rectangular 4D torus with all periods even and >= 26 (FINISH.md L72,
+  yardstick line). Use it as a positive control.
+
+TESTS (fixed now)
+
+T1. Spectator product: your class must exclude it, or your hypothesis must.
+T2. Coexistence twins of rows 1953 (library/gap-wpar-astra62.md; checked by row 1958) and 1948
+    (library/gap-select-astra62.md section 3; checked by row 1952): show P fails for each, exactly.
+T3. The fundamental-adjoint action: say what P does on the whole plane, and in particular near the
+    endpoint.
+T4. Four-dimensional U(1): your implication must hold at strong coupling or fail for a stated
+    reason; at weak coupling your hypothesis must fail.
+T5. Five-dimensional SU(2) at weak coupling (heuristic): name the step of your proof that must fail
+    there.
+
+Kill rule. If a model in the class of P meets (H) and fails the entrance, report it: K1 for exits of
+the form (H) + P. If two rounds of this line end without a proved implication or a model, the line
+ends (FINISH rule 13 (c)).
+
+DELIVERABLE
+
+A note with: the property P and why it does not pass to mixtures; the GUIDE and its fixed criteria;
+T1-T5 and their outcomes; the implication proved, or the model, or the first unproved step with the
+weaker-or-equivalent verdict of item 4; and a RESULT line. Lean 4.36.0 kernel for any finite
+computation that is a proof step. In that kernel decide does not reduce comparisons of rational
+numbers: state them over Nat or Int with the denominators cleared. Say exactly which statement the
+kernel checked.
+
+HOW THE RESULT WILL BE USED
+
+This probe decides whether a stiffness route can end in a gap at all. An implication makes P part of
+the class the induction must carry. A model in the class of P, or a verdict that the missing step is
+the neutral gap itself, moves capacity away from stiffness routes to tools that control the whole
+effective measure. A model of another provider will check any result before anything builds on it.

@@ -1,0 +1,7 @@
+nice: setpriority: Operation not permitted
+Haar moments 1, 0, 1/4, 0, 1/8. Log derivative starts s/4 - s^3/96.
+Distinct pin sets on side four. One shared pin on side three. Double bond on side two.
+beta=1/2  554036/1000000 < K < 554037/1000000 (pass)
+beta=4/5  940052/1000000 < K < 940053/1000000 (pass)
+beta=1  1212626/1000000 < K < 1212627/1000000 (fail)
+844641/1000000 < beta_star < 844642/1000000

@@ -1,0 +1,5 @@
+Free 80%; load 1.53 1.69 1.72
+7cca4030961ced9343a53ac6c0a65df1017e15f58e733d5a70d6719ceb0a2604  SignedWalk.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.SignedWalk.spectrum' does not depend on any axioms
+'R2456.SignedWalk.counts' depends on axioms: [propext]

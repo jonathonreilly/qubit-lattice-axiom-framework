@@ -1,0 +1,4 @@
+'R2456.BinaryBits.safety' does not depend on any axioms
+'R2456.BinaryBits.f0' depends on axioms: [propext]
+'R2456.BinaryBits.f1' depends on axioms: [propext]
+'R2456.BinaryBits.f2' depends on axioms: [propext]

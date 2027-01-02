@@ -1,0 +1,11 @@
+PASS holderExp: (0.2090/z)^25 <= (x0/z)^17
+PASS holderExp7: (0.2083/z)^10 <= (x0/z)^7
+PASS cubeRoom: remaining room = 12254612087/40960000000000 > 0
+PASS rLoWindow: 6 beta/(24 + beta^2) = 2040/9889 in (0.2062,z)
+PASS pieceDensity: (u0/0.2063)^6 < 4 * 65^2
+PASS pieceDensity1: (u0/0.2063)^13 < 4
+PASS rateNeeded: R(1 + 152 R^6) = 1930199717475834315524008440/9248400707140935145535980129 > 0.2087
+PASS rLoWindow alone: R < 0.2063
+PASS fixed u0 obstruction already at R; corner-cap obstruction at 0.2087
+PASS at the weaker test 0.2063, u0 = 0.23 passes the relaxed 13th-power test
+PASS row 2178 budget can pass beyond 1/4096 (m,D,K) = (1,4,16000)

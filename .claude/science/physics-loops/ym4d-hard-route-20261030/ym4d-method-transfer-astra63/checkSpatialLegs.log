@@ -1,0 +1,9 @@
+Starting SpatialLegs
+Free 62%; load 1.96 1.69 1.73
+e33f3b65de98591736ebd7d91b97d34b372d243f771aaa7abf4920a2bcf7d2cd  SpatialLegs.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.SpatialLegs.shells' does not depend on any axioms
+'R2456.SpatialLegs.legs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SpatialLegs.tube' does not depend on any axioms
+'R2456.SpatialLegs.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished SpatialLegs

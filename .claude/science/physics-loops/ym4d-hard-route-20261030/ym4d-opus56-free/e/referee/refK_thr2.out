@@ -1,0 +1,8 @@
+start (2,4): largest start cap with sides <= 120: 0.0276504  -> loss kappa log(1+s)-log(1+s^kappa) = 0.0537858
+start (3,6): largest start cap with sides <= 120: 0.0289834  -> loss kappa log(1+s)-log(1+s^kappa) = 0.056303
+start (4,8): largest start cap with sides <= 160: 0.0291064  -> loss kappa log(1+s)-log(1+s^kappa) = 0.056535
+start (6,12): largest start cap with sides <= 200: 0.0288808  -> loss kappa log(1+s)-log(1+s^kappa) = 0.0561096
+start (12,24): largest start cap with sides <= 260: 0.0281836  -> loss kappa log(1+s)-log(1+s^kappa) = 0.0547935
+start (4,6): largest start cap with sides <= 160: 0.00900781  -> loss kappa log(1+s)-log(1+s^kappa) = 0.0125967
+start (6,9): largest start cap with sides <= 200: 0.00894921  -> loss kappa log(1+s)-log(1+s^kappa) = 0.0125179
+start (12,18): largest start cap with sides <= 260: 0.00876171  -> loss kappa log(1+s)-log(1+s^kappa) = 0.0122655

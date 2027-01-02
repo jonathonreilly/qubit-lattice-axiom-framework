@@ -1,0 +1,10 @@
+Free 67%; load 2.63 2.88 3.00
+6c1cfa8c9994f9803602361e2732a1a818ea63a801a532a718ec4b344aab1164  FormalComparison.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.FormalComparison.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FormalComparison.shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FormalComparison.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FormalComparison.betaIndices' does not depend on any axioms
+'R2456.FormalComparison.betaSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FormalComparison.wick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FormalComparison.matched' depends on axioms: [propext, Classical.choice, Quot.sound]

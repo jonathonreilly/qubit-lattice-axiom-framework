@@ -1,0 +1,2 @@
+cases with s > 1e-3: 298 of 300, violations of s<=R: 0   R/s: min 1.000099 median 1.095 max 1593204386835.063
+translation invariant kernel: s, R = 1.82235003 1.82235003

@@ -1,0 +1,14 @@
+== E_links | System-wide memory free percentage: 67%
+'Check2544.kernelDegree' depends on axioms: [propext, Quot.sound]
+'Check2544.tailExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.constantGaugeIff' does not depend on any axioms
+'Check2544.covariantGaugeFixes' does not depend on any axioms
+'Check2544.treeStepHasNoGain' does not depend on any axioms
+'Check2544.constantGaugeMovesLinks' does not depend on any axioms
+'Check2544.jointGaugeInvariant' does not depend on any axioms
+'Check2544.jointDependsOnLink' does not depend on any axioms
+'Check2544.mCount' does not depend on any axioms
+real 3.07
+user 2.88
+sys 0.18
+exit 0

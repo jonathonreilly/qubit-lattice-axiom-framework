@@ -1,0 +1,2 @@
+outer levels: max left/right = 1.000000 (must be <= 1); trace identity, max relative error 1.8e-15
+boost: max relative error of E cosh(th) - E tanh(th/2) sinh(th) = E : 3.6e-16

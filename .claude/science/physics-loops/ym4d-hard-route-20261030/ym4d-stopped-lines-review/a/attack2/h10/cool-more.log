@@ -1,0 +1,35 @@
+m=4 b=2 f=0.07812 f(m+2b)^2=5.00  S(constant field)=15.61705433
+ start  0: hot action 30689.79  final 15.61705433  final-S(f) -1.714e-12  sweeps 119
+ start  1: hot action 30805.77  final 15.61705433  final-S(f) -1.615e-12  sweeps 119
+ start  2: hot action 30615.26  final 15.61705433  final-S(f) -1.679e-12  sweeps 119
+ start  3: hot action 30763.50  final 15.61705433  final-S(f) -1.634e-12  sweeps 119
+ start  4: hot action 30643.97  final 15.61705433  final-S(f) -1.604e-12  sweeps 119
+ start  5: hot action 30687.48  final 15.61705433  final-S(f) -1.709e-12  sweeps 119
+m=6 b=3 f=0.03472 f(m+2b)^2=5.00  S(constant field)=14.58184955
+ start  0: hot action 145035.18  final 30.89490850  final-S(f) +1.631e+01  sweeps 739
+ start  1: hot action 145028.19  final 14.58184955  final-S(f) -9.834e-12  sweeps 139
+ start  2: hot action 145368.24  final 14.58184955  final-S(f) -9.774e-12  sweeps 139
+ start  3: hot action 145314.96  final 30.89490850  final-S(f) +1.631e+01  sweeps 699
+m=8 b=4 f=0.01953 f(m+2b)^2=5.00  S(constant field)=14.06205297
+ start  0: hot action 442183.10  final 14.06205297  final-S(f) -3.690e-11  sweeps 139
+ start  1: hot action 442661.76  final 30.70200234  final-S(f) +1.664e+01  sweeps 1259
+m=3 b=1 f=0.30000 f(m+2b)^2=7.50  S(constant field)=39.08057202
+ start  0: hot action  5251.26  final 39.00462525  final-S(f) -7.595e-02  sweeps 99
+ start  1: hot action  5212.82  final 39.00462525  final-S(f) -7.595e-02  sweeps 99
+ start  2: hot action  5255.64  final 39.00462525  final-S(f) -7.595e-02  sweeps 99
+ start  3: hot action  5275.44  final 39.00462525  final-S(f) -7.595e-02  sweeps 99
+m=3 b=1 f=0.40000 f(m+2b)^2=10.00  S(constant field)=69.07163025
+ start  0: hot action  5284.84  final 65.43185607  final-S(f) -3.640e+00  sweeps 99
+ start  1: hot action  5208.46  final 65.43185607  final-S(f) -3.640e+00  sweeps 99
+ start  2: hot action  5280.51  final 71.67161213  final-S(f) +2.600e+00  sweeps 119
+ start  3: hot action  5206.67  final 65.43185607  final-S(f) -3.640e+00  sweeps 99
+m=3 b=1 f=0.50000 f(m+2b)^2=12.50  S(constant field)=107.11525835
+ start  0: hot action  5225.30  final 93.89937605  final-S(f) -1.322e+01  sweeps 119
+ start  1: hot action  5205.81  final 93.89937605  final-S(f) -1.322e+01  sweeps 139
+ start  2: hot action  5355.78  final 93.89937605  final-S(f) -1.322e+01  sweeps 119
+ start  3: hot action  5219.88  final 93.89937605  final-S(f) -1.322e+01  sweeps 119
+bash cool.sh  60.68s user 0.10s system 99% cpu 1:00.85 total
+plain Hessian on D: m=3 b=1 f=0.30000 f*(m+2b)^2=7.500 q=1 lowest 0.087522  S(f)=39.080572
+plain Hessian on D: m=3 b=1 f=0.40000 f*(m+2b)^2=10.000 q=1 lowest -0.203216  S(f)=69.071630
+plain Hessian on D: m=3 b=1 f=0.45000 f*(m+2b)^2=11.250 q=1 lowest -0.342623  S(f)=87.108785
+plain Hessian on D: m=3 b=1 f=0.50000 f*(m+2b)^2=12.500 q=1 lowest -0.478647  S(f)=107.115258

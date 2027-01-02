@@ -1,0 +1,33 @@
+(G1) on random free-fermion arrays: tests 4000 failures 0 least slack 1.654e-09
+massless lattice array (gapless): S at the six box shapes must exceed every threshold
+  time 2d, side 3d, threshold 0.0081 : 0.0473 0.0330 0.0312 0.0307 0.0304 0.0303 0.0302 0.0302
+  time 2d, side 3d, threshold 0.0086 : 0.0473 0.0330 0.0312 0.0307 0.0304 0.0303 0.0302 0.0302
+  time 1d, side 2d, threshold 0.0240 :    -    0.1335 0.1043 0.0965 0.0936 0.0921 0.0912 0.0907
+  time 2d, side 4d, threshold 0.0275 : 0.1335 0.0965 0.0921 0.0907 0.0901 0.0897    -       -   
+  time 1d, side 3d, threshold 0.0920 :    -    0.5719 0.4382 0.4042 0.3913 0.3848 0.3811 0.3787
+  time 1d, side 4d, threshold 0.1650 :    -    1.9611 1.3977 1.2653 1.2162 1.1919    -       -   
+massive arrays tuned so that S equals the threshold: gap*d on boxes with all sides >= b d against the claimed r
+  (2d,3d) S=0.0081 d=2 q=1: m=0.4729, least gap*d = 1.926 >= r = 0.177 True
+  (2d,3d) S=0.0081 d=2 q=16: m=0.9977, least gap*d = 3.864 >= r = 0.177 True
+  (2d,3d) S=0.0081 d=3 q=1: m=0.3001, least gap*d = 1.917 >= r = 0.177 True
+  (2d,3d) S=0.0081 d=3 q=16: m=0.6241, least gap*d = 3.745 >= r = 0.177 True
+  (2d,3d) S=0.0086 d=2 q=1: m=0.4605, least gap*d = 1.880 >= r = 0.041 True
+  (2d,3d) S=0.0086 d=2 q=16: m=0.9866, least gap*d = 3.825 >= r = 0.041 True
+  (2d,3d) S=0.0086 d=3 q=1: m=0.2921, least gap*d = 1.872 >= r = 0.041 True
+  (2d,3d) S=0.0086 d=3 q=16: m=0.6175, least gap*d = 3.708 >= r = 0.041 True
+  (1d,2d) S=0.0240 d=2 q=1: m=1.1966, least gap*d = 4.557 >= r = 0.059 True
+  (1d,2d) S=0.0240 d=2 q=16: m=2.7441, least gap*d = 8.979 >= r = 0.059 True
+  (1d,2d) S=0.0240 d=3 q=1: m=0.6297, least gap*d = 3.776 >= r = 0.059 True
+  (1d,2d) S=0.0240 d=3 q=16: m=1.4191, least gap*d = 7.948 >= r = 0.059 True
+  (2d,4d) S=0.0275 d=2 q=1: m=0.4096, least gap*d = 1.687 >= r = 0.044 True
+  (2d,4d) S=0.0275 d=2 q=16: m=0.9331, least gap*d = 3.634 >= r = 0.044 True
+  (2d,4d) S=0.0275 d=3 q=1: m=0.2605, least gap*d = 1.699 >= r = 0.044 True
+  (2d,4d) S=0.0275 d=3 q=16: m=0.5858, least gap*d = 3.529 >= r = 0.044 True
+  (1d,3d) S=0.0920 d=2 q=1: m=1.1471, least gap*d = 4.387 >= r = 0.073 True
+  (1d,3d) S=0.0920 d=2 q=16: m=2.6868, least gap*d = 8.843 >= r = 0.073 True
+  (1d,3d) S=0.0920 d=3 q=1: m=0.6036, least gap*d = 3.629 >= r = 0.073 True
+  (1d,3d) S=0.0920 d=3 q=16: m=1.3910, least gap*d = 7.810 >= r = 0.073 True
+  (1d,4d) S=0.1650 d=2 q=1: m=1.3116, least gap*d = 4.945 >= r = 0.063 True
+  (1d,4d) S=0.1650 d=2 q=16: m=2.8765, least gap*d = 9.285 >= r = 0.063 True
+  (1d,4d) S=0.1650 d=3 q=1: m=0.6927, least gap*d = 4.130 >= r = 0.063 True
+  (1d,4d) S=0.1650 d=3 q=16: m=1.4840, least gap*d = 8.262 >= r = 0.063 True

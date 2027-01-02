@@ -1,0 +1,11 @@
+Starting PolarizedFlags
+Free 77%; load 2.65 2.03 1.99
+48fc9666ebb0cc749e1a970c60835c4214c5df1385dfd27d8e5f51396fcae113  PolarizedFlags.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.PolarizedFlags.determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PolarizedFlags.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PolarizedFlags.flags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PolarizedFlags.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PolarizedFlags.des' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PolarizedFlags.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished PolarizedFlags

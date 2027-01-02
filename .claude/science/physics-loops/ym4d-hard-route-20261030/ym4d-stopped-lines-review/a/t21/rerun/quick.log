@@ -1,0 +1,19 @@
+Wed Dec 23 22:49:27 EST 2026
+== table rows, own Hessian program of the checker
+Mtilde on C: m=3 b=1 f=0.20000 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.848130  (-4f = -0.800000) sum w^2 1.000000
+  with (11): 16 inner vertices, lowest -0.844635, |BY| = 1.93e-13
+Mtilde on C: m=4 b=2 f=0.07812 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.317233  (-4f = -0.312500) sum w^2 1.000000
+  with (11): 81 inner vertices, lowest -0.315944, |BY| = 6.69e-13
+Mtilde on C: m=6 b=3 f=0.03472 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.137961  (-4f = -0.138889) sum w^2 1.000000
+  with (11): 625 inner vertices, lowest -0.137327, |BY| = 1.76e-12
+== U(1) identity
+bias 0.0 overlaps 1.0 [1.0, 1.0, 1.0, 1.0] neighbours {'spatial': 4, 'time': 2, 'collinear': 2} sum over windows -2.0206707221  predicted -2.0206707221
+bias 1.0 overlaps 1.0 [1.0, 1.0, 1.0, 1.0] neighbours {'spatial': 4, 'time': 2, 'collinear': 2} sum over windows -21.7256987851  predicted -21.7256987851
+== one instanton, trivial outer links
+trivial pin, instanton inside: m=8 b=2 rho=2.00: S_D before 19.80012, after cooling 19.80012 (2 pi^2 = 19.739), sweeps 0, max plaquette action 0.0838
+Mtilde on C: m=8 b=2 f=0.00000 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.492752  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 2401 inner vertices, lowest -0.480547, |BY| = 1.50e-11
+trivial pin, instanton inside: m=8 b=2 rho=3.00: S_D before 23.80450, after cooling 20.07867 (2 pi^2 = 19.739), sweeps 5, max plaquette action 0.0464
+Mtilde on C: m=8 b=2 f=0.00000 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.485741  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 2401 inner vertices, lowest -0.473447, |BY| = 2.60e-11
+Wed Dec 23 22:49:58 EST 2026

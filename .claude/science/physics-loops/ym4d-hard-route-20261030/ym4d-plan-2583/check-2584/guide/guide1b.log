@@ -1,0 +1,2 @@
+gap scale (0.2, 1.0) tests,violations,(3) mismatches,worst,example: (1778, 0, 0, np.float64(0.9997496257778941), (3, 16, np.float64(0.0002954299101414344), np.float64(0.9997496257778941), np.float64(0.9920886822006824)))
+gap scale (1.0, 3.0) tests,violations,(3) mismatches,worst,example: (2997, 0, 0, np.float64(0.9999997948795619), (3, 16, np.float64(2.386593250398774e-12), np.float64(0.9999997948795619), np.float64(0.9996808246557316)))

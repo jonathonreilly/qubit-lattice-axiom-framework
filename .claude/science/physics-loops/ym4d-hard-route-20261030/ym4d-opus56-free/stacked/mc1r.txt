@@ -1,0 +1,24 @@
+N=4 beta=20  <beta E>=3.06201 (Gauss 4.5)  <beta B>=0.76441  acc 0.48 0.42 0.43
+  sep   beta^2 N^2 Cov(E,B)   err
+  N^2 beta^2: EE +1.3625 BB +0.6548 EB +0.3193   R=1.9263 (jackknife 0.0398)
+  average over separations: +1.2384 (0.0086)
+N=4 beta=256  <beta E>=3.51572 (Gauss 4.5)  <beta B>=0.50355  acc 0.51 0.40 0.38
+  sep   beta^2 N^2 Cov(E,B)   err
+  N^2 beta^2: EE +2.4864 BB +1.1077 EB -0.1365   R=0.8588 (jackknife 0.0151)
+  average over separations: +0.3208 (0.0103)
+N=4 beta=1000  <beta E>=3.59345 (Gauss 4.5)  <beta B>=0.45948  acc 0.51 0.43 0.45
+  sep   beta^2 N^2 Cov(E,B)   err
+  N^2 beta^2: EE +2.6694 BB +1.2011 EB -0.2035   R=0.8097 (jackknife 0.0134)
+  average over separations: +0.1455 (0.0106)
+N=8 beta=2048  <beta E>=4.00313 (Gauss 4.5)  <beta B>=0.25130  acc 0.52 0.37 0.35
+  sep   beta^2 N^2 Cov(E,B)   err
+  N^2 beta^2: EE +2.5325 BB +1.1493 EB -0.2583   R=0.7539 (jackknife 0.0310)
+  average over separations: +0.3670 (0.0108)
+N=8 beta=16384  <beta E>=4.05976 (Gauss 4.5)  <beta B>=0.22074  acc 0.48 0.37 0.42
+  sep   beta^2 N^2 Cov(E,B)   err
+  N^2 beta^2: EE +2.8033 BB +1.2694 EB -0.2685   R=0.7670 (jackknife 0.0208)
+  average over separations: +0.1211 (0.0103)
+N=8 beta=100000  <beta E>=4.08243 (Gauss 4.5)  <beta B>=0.21044  acc 0.48 0.69 0.63
+  sep   beta^2 N^2 Cov(E,B)   err
+  N^2 beta^2: EE +2.4254 BB +1.2984 EB -0.1630   R=0.8390 (jackknife 0.0153)
+  average over separations: +0.1133 (0.0139)

@@ -1,0 +1,98 @@
+Free 80%; load 1.79 1.79 1.74
+d4b9ae5e8f18e8c562f3b3f98073d7504aa57f77e0e4b33ac881f6cbc22b15db  CurrentRows.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.CurrentRows.echeck0' does not depend on any axioms
+'R2456.CurrentRows.echeck1' does not depend on any axioms
+'R2456.CurrentRows.echeck2' does not depend on any axioms
+CurrentRows.lean:238:73: error: Tactic `decide` proved that the proposition
+  wardOp (1, 2) (4, 4) (3, 3) q1 q15 a1x15 = erow3
+is false
+'R2456.CurrentRows.echeck3' depends on axioms: [sorryAx]
+'R2456.CurrentRows.echeck4' does not depend on any axioms
+'R2456.CurrentRows.echeck5' does not depend on any axioms
+CurrentRows.lean:247:75: error: Tactic `decide` proved that the proposition
+  wardOp (3, 3) (6, 6) (1, 2) q11 q20 a11x20 = erow6
+is false
+'R2456.CurrentRows.echeck6' depends on axioms: [sorryAx]
+'R2456.CurrentRows.echeck7' does not depend on any axioms
+CurrentRows.lean:253:71: error: Tactic `decide` proved that the proposition
+  wardOp (1, 4) (2, 4) (3, 3) q3 q8 a3x8 = erow8
+is false
+'R2456.CurrentRows.echeck8' depends on axioms: [sorryAx]
+'R2456.CurrentRows.echeck9' does not depend on any axioms
+'R2456.CurrentRows.echeck10' does not depend on any axioms
+'R2456.CurrentRows.echeck11' does not depend on any axioms
+'R2456.CurrentRows.echeck12' does not depend on any axioms
+'R2456.CurrentRows.echeck13' does not depend on any axioms
+'R2456.CurrentRows.echeck14' does not depend on any axioms
+'R2456.CurrentRows.echeck15' does not depend on any axioms
+'R2456.CurrentRows.echeck16' does not depend on any axioms
+'R2456.CurrentRows.echeck17' does not depend on any axioms
+'R2456.CurrentRows.echeck18' does not depend on any axioms
+'R2456.CurrentRows.echeck19' does not depend on any axioms
+'R2456.CurrentRows.echeck20' does not depend on any axioms
+'R2456.CurrentRows.einv0' does not depend on any axioms
+'R2456.CurrentRows.einv1' does not depend on any axioms
+'R2456.CurrentRows.einv2' does not depend on any axioms
+'R2456.CurrentRows.einv3' does not depend on any axioms
+'R2456.CurrentRows.einv4' does not depend on any axioms
+'R2456.CurrentRows.einv5' does not depend on any axioms
+'R2456.CurrentRows.einv6' does not depend on any axioms
+'R2456.CurrentRows.einv7' does not depend on any axioms
+'R2456.CurrentRows.einv8' does not depend on any axioms
+'R2456.CurrentRows.einv9' does not depend on any axioms
+'R2456.CurrentRows.einv10' does not depend on any axioms
+'R2456.CurrentRows.einv11' does not depend on any axioms
+'R2456.CurrentRows.einv12' does not depend on any axioms
+'R2456.CurrentRows.einv13' does not depend on any axioms
+'R2456.CurrentRows.einv14' does not depend on any axioms
+'R2456.CurrentRows.einv15' does not depend on any axioms
+'R2456.CurrentRows.einv16' does not depend on any axioms
+'R2456.CurrentRows.einv17' does not depend on any axioms
+'R2456.CurrentRows.einv18' does not depend on any axioms
+'R2456.CurrentRows.einv19' does not depend on any axioms
+'R2456.CurrentRows.einv20' does not depend on any axioms
+'R2456.CurrentRows.mcheck0' does not depend on any axioms
+'R2456.CurrentRows.mcheck1' does not depend on any axioms
+'R2456.CurrentRows.mcheck2' does not depend on any axioms
+'R2456.CurrentRows.mcheck3' does not depend on any axioms
+'R2456.CurrentRows.mcheck4' does not depend on any axioms
+'R2456.CurrentRows.mcheck5' does not depend on any axioms
+'R2456.CurrentRows.mcheck6' does not depend on any axioms
+'R2456.CurrentRows.mcheck7' does not depend on any axioms
+'R2456.CurrentRows.mcheck8' does not depend on any axioms
+'R2456.CurrentRows.mcheck9' does not depend on any axioms
+'R2456.CurrentRows.mcheck10' does not depend on any axioms
+'R2456.CurrentRows.mcheck11' does not depend on any axioms
+'R2456.CurrentRows.mcheck12' does not depend on any axioms
+'R2456.CurrentRows.mcheck13' does not depend on any axioms
+'R2456.CurrentRows.mcheck14' does not depend on any axioms
+'R2456.CurrentRows.mcheck15' does not depend on any axioms
+'R2456.CurrentRows.mcheck16' does not depend on any axioms
+'R2456.CurrentRows.mcheck17' does not depend on any axioms
+'R2456.CurrentRows.mcheck18' does not depend on any axioms
+'R2456.CurrentRows.mcheck19' does not depend on any axioms
+'R2456.CurrentRows.mcheck20' does not depend on any axioms
+'R2456.CurrentRows.mcheck21' does not depend on any axioms
+'R2456.CurrentRows.minv0' does not depend on any axioms
+'R2456.CurrentRows.minv1' does not depend on any axioms
+'R2456.CurrentRows.minv2' does not depend on any axioms
+'R2456.CurrentRows.minv3' does not depend on any axioms
+'R2456.CurrentRows.minv4' does not depend on any axioms
+'R2456.CurrentRows.minv5' does not depend on any axioms
+'R2456.CurrentRows.minv6' does not depend on any axioms
+'R2456.CurrentRows.minv7' does not depend on any axioms
+'R2456.CurrentRows.minv8' does not depend on any axioms
+'R2456.CurrentRows.minv9' does not depend on any axioms
+'R2456.CurrentRows.minv10' does not depend on any axioms
+'R2456.CurrentRows.minv11' does not depend on any axioms
+'R2456.CurrentRows.minv12' does not depend on any axioms
+'R2456.CurrentRows.minv13' does not depend on any axioms
+'R2456.CurrentRows.minv14' does not depend on any axioms
+'R2456.CurrentRows.minv15' does not depend on any axioms
+'R2456.CurrentRows.minv16' does not depend on any axioms
+'R2456.CurrentRows.minv17' does not depend on any axioms
+'R2456.CurrentRows.minv18' does not depend on any axioms
+'R2456.CurrentRows.minv19' does not depend on any axioms
+'R2456.CurrentRows.minv20' does not depend on any axioms
+'R2456.CurrentRows.minv21' does not depend on any axioms

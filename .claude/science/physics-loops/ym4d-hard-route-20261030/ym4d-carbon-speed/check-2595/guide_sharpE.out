@@ -1,0 +1,18 @@
+threshold s*: F3(s)^2=s at s=1/221.2 ; F3(s)/s there 14.872
+file: 71 and 1/5041 ; two-stage line 1/1650
+u=6     C_E=12.5578  gamma_sharp=1.1566 (NOTE 0.5791)  allowed kappa K/(1+alpha): 0.2098 (NOTE none)
+u=7     C_E=10.4765  gamma_sharp=1.3288 (NOTE 0.7821)  allowed kappa K/(1+alpha): 0.4101 (NOTE none)
+u=8.6   C_E=9.0223  gamma_sharp=1.4884 (NOTE 1.0087)  allowed kappa K/(1+alpha): 0.5738 (NOTE 0.0125)
+u=12    C_E=8.1771  gamma_sharp=1.6498 (NOTE 1.2896)  allowed kappa K/(1+alpha): 0.7223 (NOTE 0.3669)
+u=18    C_E=8.0087  gamma_sharp=1.7688 (NOTE 1.5264)  allowed kappa K/(1+alpha): 0.8228 (NOTE 0.6101)
+u=35    C_E=8.0000  gamma_sharp=1.8812 (NOTE 1.7564)  allowed kappa K/(1+alpha): 0.9116 (NOTE 0.8126)
+u=100   C_E=8.0000  gamma_sharp=1.9584 (NOTE 1.9147)  allowed kappa K/(1+alpha): 0.9697 (NOTE 0.9372)
+u=200   C_E=8.0000  gamma_sharp=1.9792 (NOTE 1.9574)  allowed kappa K/(1+alpha): 0.9849 (NOTE 0.9689)
+u=1000  C_E=8.0000  gamma_sharp=1.9958 (NOTE 1.9915)  allowed kappa K/(1+alpha): 0.9970 (NOTE 0.9938)
+u=18   thermal K, kappa*rho: sharp 1.07118   NOTE 1.44091
+u=35   thermal K, kappa*rho: sharp 1.02096   NOTE 1.14492
+u=100  thermal K, kappa*rho: sharp 1.00310   NOTE 1.03791
+u=200  thermal K, kappa*rho: sharp 1.00087   NOTE 1.01739
+u=300  thermal K, kappa*rho: sharp 1.00041   NOTE 1.01125
+least u, alpha=1/1310, thermal K: sharp 214, NOTE 4151
+least u, alpha=1/1310, K=1/kappa: sharp 3934, NOTE 8064

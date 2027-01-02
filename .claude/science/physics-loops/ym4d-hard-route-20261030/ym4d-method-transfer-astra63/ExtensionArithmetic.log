@@ -1,0 +1,7 @@
+Free 72%; load 2.39 2.08 1.77
+45e6dd4695b5bd208a3004b868536553050c12331ddb1419354ff18369abe016  ExtensionArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.circleEntropies' does not depend on any axioms
+'R2456.doubledCube' does not depend on any axioms
+'R2456.extensionCounts' does not depend on any axioms
+'R2456.extensionErrors' does not depend on any axioms

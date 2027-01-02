@@ -1,0 +1,6 @@
+'Quat.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quat.fourSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quat.le_of_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quat.sq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quat.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quat.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]

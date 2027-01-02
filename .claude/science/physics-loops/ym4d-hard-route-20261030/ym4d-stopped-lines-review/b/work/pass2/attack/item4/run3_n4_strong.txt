@@ -1,0 +1,23 @@
+# n b  u_n(err)  u_2n(err)  I2=6(2n)^4(u_2n-u_n) +- err  sigma  sweeps_n sweeps_2n  2tau_n 2tau_2n
+4 1.8000  0.559026(0.000035)  0.558956(0.000030)  -1.727 +- 1.136  -1.5  346143 27311  2.34 2.09
+4 1.8750  0.537367(0.000037)  0.537359(0.000032)  -0.184 +- 1.191  -0.2  320692 24903  2.22 2.09
+4 1.9375  0.518400(0.000035)  0.518580(0.000041)  4.438 +- 1.315  3.4  349961 26382  2.10 3.54
+4 2.0000  0.498537(0.000038)  0.498792(0.000037)  6.268 +- 1.305  4.8  344607 26584  2.36 2.77
+      541.02 real       538.59 user         1.41 sys
+             4980736  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                 822  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+               70142  involuntary context switches
+       6388967952019  instructions retired
+       1511356344669  cycles elapsed
+             4587880  peak memory footprint

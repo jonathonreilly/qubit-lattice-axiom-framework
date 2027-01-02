@@ -1,0 +1,1 @@
+{'numpy': True, 'scipy': True, 'sympy': True, 'cvxpy': False, 'scs': False, 'clarabel': False, 'cvxopt': False, 'mpmath': True, 'gmpy2': False}

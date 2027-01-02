@@ -1,0 +1,111 @@
+Probe: the ultraviolet anchor, a bounded pressure defect at one small physical side
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+This probe asks for the first step of any proof of the gap that moves in scale from the bare
+coupling. Solve it: prove it, or find exactly what blocks it.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+Unless this brief says otherwise, no second model has checked a result cited here. Check what you
+use against the primary file. A separate probe on the step after this one may be in progress on
+another model. Do not read its output.
+
+THE INEQUALITY
+
+- Measure. Haar probability on SU(2) links of the periodic torus, weight
+  prod_p exp(-beta(1 - Re tr U_p/2)). Z_beta(n^4) is the full untwisted partition function and
+  Phi_2(D; beta) = 16 log Z_beta(D^4) - log Z_beta((2D)^4). Phi_2 >= 0 by reflection positivity.
+- Families. Work on ONE family, at the family's own coupling:
+  (Oct) October family (github.com/yang-mills-group/OpenAI-YM-20261028 at 3456e5e75cf8): coupling
+        beta_{N,P}, mesh a_N; cofinally many periods P, arbitrarily fine N; auxiliary tori at the
+        same beta_{N,P}.
+  (SA)  Sussman-Alpoge family: beta_k = betaAt(L,M,k,g0) (LANE/lean/gapchain/GapChain/Stage0.lean
+        L151), a = L^{-k}, infinitely many k.
+- The anchor (Sigma-1). There are r_0 > 0 and S < infinity with Phi_2(r_0/a; beta) <= S for all late
+  cutoffs of the family. S need not be small. r_0 may be as small as you need.
+- Its spectral form, to prove as well if you can. Order the excited eigenvalues lambda_a of the
+  untwisted transfer on the spatial cube (r_0/a)^3, all flux sectors, with multiplicity. Bound
+  #{a > 0 : (lambda_a/lambda_0)^D >= e^{-1}} at D = r_0/a by a constant, uniformly in the cutoff
+  (form (11) of row 2282, library/cmtej-cruxledger-openai.md §3).
+
+WHY THIS STEP
+
+- Two blind attempts on the gap, by two providers, stopped at this family of statements as the first
+  step that is new and short of the gap itself: row 2283 (library/cmtej-cruxledger-anthropic.md §7)
+  names the anchor; row 2282 names (11). Rows 2262 and 2284 list the anchor as GUESSED.
+- Every proof that moves in scale from the calibrated coupling starts here.
+- It is also where the gap meets the existence part of the problem: control of the lattice theory
+  on a torus of fixed small physical size, uniformly in the lattice spacing.
+
+WHAT IS KNOWN (check each against its primary file)
+
+- At fixed lattice size and beta -> infinity, Phi_q grows like (q^4 - 1)[(3/2) log beta + log log
+  beta]: the flat zero modes (row 2214 §5, library/cmte-pressure-opus.md, CITED there from rows 2032
+  and 2080; row 2283 §7 recounts 9V + 1 gauge-invariant directions, 4 flat). So the anchor needs the
+  zero-mode coupling to run to a bounded value at the side r_0. Twisted boundary conditions admit
+  isolated zero-action flat configurations; their contribution is about log 8 per small torus
+  (row 2214 §5, ARGUED).
+- Row 2214 §5 cites a largest physical side r_w at which the effective coupling stays in Balaban's
+  small interval (library/lit-balaban.md §3; the Sussman-Alpoge account, CA-I 4210-4233, as quoted in
+  row 2080).
+- The record's weak-coupling work: row 2032 (library/gap-step1-cub-astra62.md; one-loop step sign,
+  checked by row 2034), rows 2079 and 2080 (library/gap-uvfix-astra62.md,
+  library/gap-phi-engine-astra62.md), row 1332 (library/gap-shrink-box-fable.md, the ultraviolet carry
+  (UNIV-K)), rows 1464/1467 (the existential weak endpoint), rows 2246, 2268, 2275 (weak comparisons
+  of polynomial reach in beta).
+- The record's existence work on Balaban's papers: FINISH.md, sections "Where it stands" and "State
+  of our route, 2026-11-02", and library/ref-chart.md. That section names "rarity" (full-law mass
+  outside the chart) as the most likely failure point of that route.
+
+FIRST, CHECK WHAT IS ALREADY PROVED
+
+Before proving anything, find whether a published or released theorem already gives the anchor, up
+to the flat-connection sector:
+- Balaban's finite-volume ultraviolet stability for four-dimensional lattice Yang-Mills theory, as
+  read and rebuilt in the record (library/lit-balaban.md and the notes it points to);
+- the Sussman-Alpoge release and the October release (the record has both; see rows 1455 and 2245).
+What is needed is two-sided bounds on log Z on tori of physical side r_0 and 2 r_0, with the same
+extensive counterterm on both, so that Phi_2 is bounded. For each candidate theorem, quote it, state
+its hypotheses (periodic torus or other boundary condition; size of the running coupling at the
+volume scale; treatment of zero modes), and say whether it is proved, sketched or assumed in its
+source.
+
+THE TASK
+
+1. Before any computation, write down the criteria of a GUIDE, then run it. Suggested content (your
+   choice): the perturbative value of Phi_2 at side r_0 from the free gluon thermal ledger, the
+   Laplace integral over the flat connections, and the twisted flat points. A guide is never a
+   proof step.
+2. Prove the anchor on one family. If a cited theorem gives all but one part, prove that part. The
+   flat connections of the torus, which no action suppresses, are the expected open part.
+3. If you cannot prove it, state the first missing estimate exactly, with the file and line of the
+   theorem it would extend.
+
+TESTS (fixed now)
+
+T1. Compact U(1) on any family with beta -> infinity at fixed physical side: the anchor must fail
+    there (no running; Phi grows like log beta). Name the step of your proof that fails for U(1).
+T2. Five-dimensional SU(2): your proof must fail or not apply. Say which.
+T3. Your bound must agree with the one-loop growth above when beta_eff -> infinity, that is, as
+    r_0 -> 0.
+
+Kill rule. If the anchor reduces to an open item of the existence work (for example the rarity
+statement, (AE-R) or (HW), of FINISH.md "State of our route"), name that item with its file and line
+and stop. That is a finding: the gap and the existence of the theory then share one open input. If a
+step fails, give the model or computation that shows it.
+
+DELIVERABLE
+
+A note with: what the cited theorems give, quoted, with their status; the GUIDE criteria and
+results; the proof, or the exact missing estimate; T1-T3; and a RESULT line. Lean 4.36.0 kernel for
+any finite computation that is a proof step. In that kernel decide does not reduce comparisons of
+rational numbers: state them over Nat or Int with the denominators cleared. Say exactly which
+statement the kernel checked.
+
+HOW THE RESULT WILL BE USED
+
+A proof becomes the base of the scale-moving attack on the gap. A reduction to an open existence
+item puts that item on the critical path of the gap as well. A model of another provider will check
+any proof before anything builds on it.

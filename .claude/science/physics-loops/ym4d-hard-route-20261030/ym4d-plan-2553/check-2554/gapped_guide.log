@@ -1,0 +1,12 @@
+ mu=0.05 R=10 m=1024: levels 5 leaf 58 sum 0.0173 max 0.0135 first 0.0004 rest 0.0170
+ mu=0.05 R=10 m=2048: levels 6 leaf 60 sum 0.0155 max 0.0129 first 0.0000 rest 0.0154
+ mu=0.05 R=40 m=1024: levels 5 leaf 58 sum 0.0080 max 0.0064 first 0.0002 rest 0.0079
+ mu=0.05 R=40 m=2048: levels 6 leaf 60 sum 0.0072 max 0.0061 first 0.0000 rest 0.0072
+ mu=0.05 R=160 m=1024: levels 5 leaf 58 sum 0.0079 max 0.0064 first 0.0001 rest 0.0078
+ mu=0.05 R=160 m=2048: levels 6 leaf 60 sum 0.0071 max 0.0061 first 0.0000 rest 0.0071
+ mu=0.005 R=10 m=1024: levels 5 leaf 58 sum 1.1926 max 0.3349 first 0.1487 rest 1.0439
+ mu=0.005 R=10 m=2048: levels 6 leaf 60 sum 1.1396 max 0.3402 first 0.0622 rest 1.0774
+ mu=0.005 R=40 m=1024: levels 5 leaf 58 sum 1.2160 max 0.3219 first 0.1725 rest 1.0435
+ mu=0.005 R=40 m=2048: levels 6 leaf 60 sum 1.1675 max 0.3149 first 0.0731 rest 1.0944
+ mu=0.005 R=160 m=1024: levels 5 leaf 58 sum 1.0468 max 0.2764 first 0.1550 rest 0.8918
+ mu=0.005 R=160 m=2048: levels 6 leaf 60 sum 0.9992 max 0.2759 first 0.0653 rest 0.9339

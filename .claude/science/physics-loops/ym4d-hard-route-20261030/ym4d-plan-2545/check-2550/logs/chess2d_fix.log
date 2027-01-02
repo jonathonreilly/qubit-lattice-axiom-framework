@@ -1,0 +1,5 @@
+quadrature 400: 36 cases, violations 0, largest log(one)-log(root) = 0.000e+00
+quadrature 1200: 36 cases, violations 0, largest log(one)-log(root) = 0.000e+00
+  beta=64 N=6 h=0.3: log P(one)=-2.11879  log root(all)=-2.10780
+  beta=64 N=6 h=0.7: log P(one)=-14.33924  log root(all)=-14.22869
+  beta=64 N=6 h=1.2: log P(one)=-44.61051  log root(all)=-44.26892

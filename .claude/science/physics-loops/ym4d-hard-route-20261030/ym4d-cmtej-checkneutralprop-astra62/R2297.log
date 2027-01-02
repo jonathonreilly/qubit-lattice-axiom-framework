@@ -1,0 +1,6 @@
+'R2297.sizes' depends on axioms: [propext]
+'R2297.exponential_rounding' does not depend on any axioms
+'R2297.pressure_rounded_side' does not depend on any axioms
+'R2297.pressure_bridge' does not depend on any axioms
+'R2297.control_constants' does not depend on any axioms
+'R2297.two_periods' does not depend on any axioms

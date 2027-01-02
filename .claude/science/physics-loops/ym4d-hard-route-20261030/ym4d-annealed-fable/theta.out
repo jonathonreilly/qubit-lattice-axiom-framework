@@ -1,0 +1,69 @@
+normalisations: M2 = 1/4, M10 = 21/512; one-link mean = I_2/I_1 agrees with the S^3 moment series at a = 1, 21/5, 6
+r_1(1) in [0.240193723870090, 0.240193723870090]; cube 4 r_1^6 = 7.681215e-04; u(6) = 0.762726075749
+Equal-mark totals (must match row 2128):  {(4, 0): 689, (4, 4): 689, (5, 0): 3773, (5, 4): 3781, (6, 0): 21481, (6, 4): 21513, (7, 0): 127893, (7, 4): 128253, (8, 0): 800449, (8, 4): 803681, (9, 0): 5299765, (9, 4): 5323077, (10, 0): 37293593, (10, 4): 37508217}
+
+beta = 7/10   5 r u = 0.576510
+  k class    Theta_lo     Theta_hi     Haar part(2 S_k r^k)  floor (12/5)(5ru)^k
+   4 adj  0.932722  0.932722   0.892280   0.265118   PASS
+   4 par  0.926453  0.926453   0.883342   0.265118   PASS
+   5 adj  0.644054  0.644054   0.576568   0.152843   PASS
+   5 par  0.635604  0.635604   0.565097   0.152843   PASS
+   6 adj  0.411695  0.411695   0.333325   0.088116   PASS
+   6 par  0.407526  0.407526   0.327444   0.088116   PASS
+   7 adj  0.255442  0.255442   0.180597   0.050800   PASS
+   7 par  0.253353  0.253353   0.177545   0.050800   PASS
+   8 adj  0.157346  0.157346   0.093892   0.029287   PASS
+   8 par  0.156424  0.156424   0.092449   0.029287   PASS
+   9 adj  0.097454  0.097454   0.047661   0.016884   PASS
+   9 par  0.097047  0.097047   0.046989   0.016884   PASS
+  10 adj  0.061072  0.061072   0.023959   0.009734   PASS
+  10 par  0.060892  0.060892   0.023646   0.009734   PASS
+
+beta = 4/5   5 r u = 0.690614
+  k class    Theta_lo     Theta_hi     Haar part(2 S_k r^k)  floor (12/5)(5ru)^k
+   4 adj  1.569701  1.569701   1.486283   0.545949   FAIL
+   4 par  1.560142  1.560142   1.471394   0.545949   FAIL
+   5 adj  1.251073  1.251073   1.091065   0.377039   FAIL
+   5 par  1.236365  1.236365   1.069358   0.377039   FAIL
+   6 adj  0.930319  0.930319   0.716585   0.260389   PASS
+   6 par  0.922142  0.922142   0.703944   0.260389   PASS
+   7 adj  0.675745  0.675745   0.441074   0.179828   PASS
+   7 par  0.671155  0.671155   0.433620   0.179828   PASS
+   8 adj  0.489353  0.489353   0.260513   0.124192   PASS
+   8 par  0.487121  0.487121   0.256509   0.124192   PASS
+   9 adj  0.357032  0.357032   0.150231   0.085768   PASS
+   9 par  0.355958  0.355958   0.148113   0.085768   PASS
+  10 adj  0.263581  0.263581   0.085796   0.059233   PASS
+  10 par  0.263078  0.263078   0.084676   0.059233   PASS
+
+beta = 1   5 r u = 0.916010
+  k class    Theta_lo     Theta_hi     Haar part(2 S_k r^k)  floor (12/5)(5ru)^k
+   4 adj  3.688616  3.688616   3.430495   1.689710   FAIL
+   4 par  3.669917  3.669917   3.396129   1.689710   FAIL
+   5 adj  3.724949  3.724949   3.103985   1.547792   FAIL
+   5 par  3.689267  3.689267   3.042232   1.547792   FAIL
+   6 adj  3.554812  3.554812   2.512759   1.417793   FAIL
+   6 par  3.530682  3.530682   2.468430   1.417793   FAIL
+   7 adj  3.343099  3.343099   1.906376   1.298712   FAIL
+   7 par  3.326840  3.326840   1.874159   1.298712   FAIL
+   8 adj  3.149706  3.149706   1.387842   1.189634   FAIL
+   8 par  3.140595  3.140595   1.366511   1.189634   FAIL
+   9 adj  2.993686  2.993686   0.986470   1.089716   FAIL
+   9 par  2.988887  2.988887   0.972564   1.089716   FAIL
+  10 adj  2.875920  2.875920   0.694392   0.998191   FAIL
+  10 par  2.873819  2.873819   0.685330   0.998191   FAIL
+
+Grid j/100: smallest certified max over classes of Theta_hi over available k (need both classes at that k)
+  beta = 0.60  min_k Theta_hi = 0.011151 at k = 10  PASS
+  beta = 0.65  min_k Theta_hi = 0.026981 at k = 10  PASS
+  beta = 0.70  min_k Theta_hi = 0.061072 at k = 10  PASS
+  beta = 0.75  min_k Theta_hi = 0.130278 at k = 10  PASS
+  beta = 0.80  min_k Theta_hi = 0.263581 at k = 10  PASS
+  beta = 0.85  min_k Theta_hi = 0.508594 at k = 10  PASS
+  beta = 0.90  min_k Theta_hi = 0.940433 at k = 10  PASS
+  beta = 0.91  min_k Theta_hi = 1.058433 at k = 10  no pass
+  beta = 0.95  min_k Theta_hi = 1.673405 at k = 10  no pass
+  beta = 1.00  min_k Theta_hi = 2.875920 at k = 10  no pass
+  beta = 1.05  min_k Theta_hi = 4.431057 at k = 4  no pass
+  beta = 1.10  min_k Theta_hi = 5.270380 at k = 4  no pass
+largest passing grid beta: 90 / 100

@@ -1,0 +1,9 @@
+Free 71%; load 1.80 1.68 1.68
+9952313bf232cdd4bb8190ba06ae90a398526581f8437cd465452b880dbfe055  SpinRayArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.spinRayProducts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.spinRayFrame' does not depend on any axioms
+'R2456.spinRaySigns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.shellScaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.shellIntegrals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.shellExponents' does not depend on any axioms

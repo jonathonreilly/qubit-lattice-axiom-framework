@@ -1,0 +1,8 @@
+Free 66%; load 1.69 2.17 2.08
+fd73572a0b13ee34b95144ca6aa00723b2827ad9f8496f32503cf6b0db6d6937  DiskSupport.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.DiskSupport.powers' does not depend on any axioms
+'R2456.DiskSupport.truncatedCenter' does not depend on any axioms
+'R2456.DiskSupport.negativeFraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.DiskSupport.tailMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.DiskSupport.sizeRange' depends on axioms: [propext, Quot.sound]

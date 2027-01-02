@@ -1,0 +1,88 @@
+{
+  "status": "ALL_EXACT_RATIONAL_CHECKS_PASSED",
+  "part1_pcae": {
+    "u_half_b1": "1/4",
+    "u_half_b3": "-1/96",
+    "s5_u3_first_nonzero_order": 12,
+    "lead_J_coeff_of_beta_over_4_pow_12": 750,
+    "lead_E_coeff_of_beta_over_4_pow_11": 2250
+  },
+  "part2_3d_obstruction": {
+    "A_3D": [
+      [
+        4,
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        4,
+        2,
+        1
+      ],
+      [
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        4
+      ]
+    ],
+    "char_poly": "(lam - 4)*(lam^3 - 10*lam^2 + 18*lam + 4)",
+    "lam_max_lo": "7543569/1000000",
+    "lam_max_hi": "754357/100000",
+    "beta_lin_3d_hi": 0.5302529876773182,
+    "beta_3d_diverges_or_fails_at": "23/50 = 0.460",
+    "child_branching_exceeded_step": 22,
+    "q_incube_inf_vP_lo": 0.0
+  },
+  "part3_polymer_disc": {
+    "V_triangle": "1/2",
+    "V_4cycle": "1/4",
+    "V_octahedron": "73/324",
+    "catalan_hs_norms_sq": {
+      "0": 1,
+      "2": 1,
+      "4": 2,
+      "6": 5
+    },
+    "exact_Z4_covered_counts_n1_to_8": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0
+    ],
+    "bfs_base_exact_fraction": "42180533641/2812500000",
+    "bfs_base_float": 14.997523072355555,
+    "R_star": "1/25",
+    "R_star_gain_over_row683": 512,
+    "eta_hi_at_1_25": 0.032180288461666,
+    "s_inc_hi_at_1_25": 0.018211367947084,
+    "dobrushin_ratio": 1.0310511297821425,
+    "C0_bound": "3349787/500000000",
+    "C0_float": 0.006699574
+  },
+  "part4_weak_ternary": {
+    "r_real_norm_sq_max": "5/4",
+    "r2_real_norm_sq_max": "17/16",
+    "L_norm_hi_at_t_1_32": 1.7478383608862813,
+    "dZ_norm_hi_at_t_1_32": 5.466235653254699,
+    "K_coercive_lo_at_t_1_32": 0.9706035365679628,
+    "N_grid_at_t_1_32": 8192,
+    "K_coercive_lo_at_t_5_64": 0.8151675748202389,
+    "N_grid_at_t_5_64": 3328,
+    "grid_4d_speedup_factor_at_5_64": 9398.67147508841,
+    "U1_bare_decrement_lo": "239/1296",
+    "U1_exceeds_zero_plus_1_16": true
+  }
+}

@@ -1,0 +1,517 @@
+O3.main	62	\part{Construction at a fixed physical scale}
+O3.main	73	\part{Canonical scaling along all diverging couplings}
+O3.comparison	1	\section{Integrated comparison of endpoint densities}
+O3.comparison	22	\subsection{The comparison to be proved}
+O3.comparison	89	\subsection{Kinetic energy and a chessboard estimate}
+O3.comparison	222	\subsection{Regions that can be replaced at an energy gain}
+O3.comparison	373	\subsection{Exact covering identities and integration}
+O3.comparison	509	\subsection{Summing the forests}
+O3.comparison	588	\subsection{Partition functions and ordinary alignment}
+O3.continuum	1	\section{Continuum and infinite-volume limits}
+O3.continuum	35	\subsection{Local moment bounds}
+O3.continuum	183	\subsection{Convergence and comparison of orientations}
+O3.continuum	356	\subsection{Euclidean symmetry and regularity}
+O3.fields	1	\section{Continuum fields at a fixed bare-coupling offset}
+O3.fields	29	\subsection{Local sources and their normalization}
+O3.fields	229	\subsection{Physical embeddings and moment bounds}
+O3.fields	363	\subsection{Convergence at a limiting offset}
+O3.fields	526	\subsection{The relative two-point measure}
+O3.fields	631	\subsection{Positive susceptibility and length}
+O3.free	1	\section{Block observations and the free kernels}
+O3.free	25	\subsection{Cells, weighted means, and the spherical observation}
+O3.free	174	\subsection{Scalar precisions and their dependence on the history}
+O3.free	468	\subsection{The positive kinetic identity and symmetry of its construction}
+O3.free	706	\subsection{Finite periods and unfolded symmetry}
+O3.history	1	\subsection{Historical context}
+O3.introduction	1	\section{Introduction}\label{sec:introduction}
+O3.introduction	25	\subsection{Canonical normalization and the main result}
+O3.introduction	89	\subsection{Construction and physical properties}
+O3.introduction	152	\subsection{Proof strategy and new estimates}
+O3.os	1	\section{Reconstruction, mass gap, and non-Gaussian correlations}
+O3.os	25	\subsection{Reflection positivity and exponential clustering}
+O3.os	155	\subsection{Osterwalder--Schrader reconstruction and the full gap}
+O3.os	349	\subsection{Surviving fields and a separated fourth cumulant}
+O3.preliminary	1	\section{A preliminary correlation length}\label{sec:preliminary}
+O3.preliminary	60	\subsection{Pinned squares, currents, and rotation identities}
+O3.preliminary	179	\subsection{A uniform decrease of stiffness}
+O3.preliminary	605	\subsection{A strict saving on the first square}
+O3.preliminary	700	\subsection{From small stiffness to local decorrelation}
+O3.preliminary	826	\subsection{Neutral observables and completion of the proposition}
+O3.rg	1	\section{An exact renormalization step with almost dimension-two \texorpdfstring{\mbox{contraction}}{contraction}}
+O3.rg	24	\subsection{The retained class and the step theorem}
+O3.rg	133	\subsection{Sector geometry and the energy identity}
+O3.rg	249	\subsection{Ambient Gaussian completion}
+O3.rg	466	\subsection{Products of factors and large-gradient reserves}
+O3.rg	785	\subsection{Canonical extraction and its diagonal contraction}
+O3.rg	949	\subsection{Contraction of the regular error}
+O3.rg	1105	\subsection{Taylor comparison, normalization and closure}
+O3.setup	1	\section{The retained densities and their locality norms}
+O3.setup	17	\subsection{Lattices, reference scales, and the observation}
+O3.setup	117	\subsection{The scalar quadratic carried by a history}
+O3.setup	162	\subsection{The class of effective densities}
+O3.setup	213	\subsubsection{Supports, records, and graph masks}
+O3.setup	283	\subsubsection{Tangent polynomials and their coefficient norms}
+O3.setup	417	\subsubsection{Differentiable errors}
+O3.setup	513	\subsubsection{The mandatory covering sum}
+O3.setup	610	\subsubsection{Comparing two densities}
+O3.setup	644	\subsection{Endpoint laws and the scope of the imported estimates}
+O3.shooting	1	\section{Prescribing the terminal coupling}
+O3.shooting	12	\subsection{Initialization and the kinetic increment}
+O3.shooting	144	\subsection{Shooting to a fixed terminal value}
+O3.shooting	260	\subsection{Matching the complete endpoint densities}
+O3.sources	1	\section{Exact renormalization of the spin sources}
+O3.sources	21	\subsection{The source class and the exact step}
+O3.sources	478	\subsection{Endpoint source convergence and the normalization product}
+O3.trace	1	\section{Trace estimates uniform in the cutoff}
+O3.trace	26	\subsection{A fixed physical box}
+O3.trace	110	\subsection{Positive transfer and repeated doubling}
+O3.trace	262	\subsection{Local insertions and the volume limit}
+O3.trace	415	\subsection{A uniform physical gap}
+O3.trace	465	\subsection{Tilted periods}
+O3.trajectories	1	\section{Trajectories with a bounded bare offset}
+O3.trajectories	13	\subsection{Common reference scales and canonical increments}
+O3.trajectories	224	\subsection{Summable sensitivity of the kinetic error}
+O3.trajectories	314	\subsection{Admission and retuning}
+O3.trajectories	458	\subsection{Matching at each fixed layer}
+O3.uniqueness	1	\section{Uniqueness after canonical normalization}\label{sec:uniqueness}
+O3.uniqueness	20	\subsection{Two descriptions of one cutoff}
+O3.uniqueness	92	\subsection{An elementary uniqueness mechanism}
+O3.uniqueness	166	\subsection{Every bare coupling and the physical conclusions}
+O3.volume	1	\section{Volume estimates uniform in the bare offset}
+O3.volume	13	\subsection{Positivity at finite coupling}
+O3.volume	85	\subsection{Endpoint comparisons with a varying terminal coupling}
+O3.volume	254	\subsection{One reference box for every offset}
+O3.volume	353	\subsection{Transfer bounds and the plane limit}
+O3.volume	472	\subsection{Common physical tori for the inclined schemes}
+O4.01-introduction	1	\section{Introduction}\label{sec:introduction}
+O4.01-introduction	11	\subsection{The model and the result}
+O4.01-introduction	74	\subsection{Historical context}
+O4.01-introduction	114	\subsection{Proof strategy}
+O4.01-introduction	192	\subsection{Organization and conventions}
+O4.02-wilson	1	\section{Spin correlations and the full transfer spectrum}
+O4.02-wilson	18	\subsection{Conditional rotators and correlation signs}
+O4.02-wilson	140	\subsection{The covariance comparison}
+O4.02-wilson	343	\subsection{Consequences for the plane and finite cylinders}
+O4.02-wilson	558	\section{Cylinder masses and a partition-function rate}
+O4.02-wilson	568	\subsection{The imported Wilson trajectory bounds}
+O4.02-wilson	668	\subsection{Trace tails and rectangle identities}
+O4.02-wilson	747	\subsection{Convergence of a truncated cylinder rate}
+O4.02-wilson	788	\subsection{Identification with the plane gap}
+O4.03-brownian	1	\section{The Brownian regulator and its transfer operators}
+O4.03-brownian	11	\subsection{The row measure and particle expansion}
+O4.03-brownian	104	\subsection{Positivity and a commuting contact Hamiltonian}
+O4.03-brownian	314	\section{The integral equations and the exponentially small mass}
+O4.03-brownian	341	\subsection{Scalar equations and the selected endpoint}
+O4.03-brownian	484	\subsection{The scaled equations and their outer solutions}
+O4.03-brownian	570	\subsection{The half-line solution and uniform endpoint matching}
+O4.03-brownian	918	\subsection{Recovering the endpoint, density, and mass}
+O4.04-bethe-line	1	\subsection{A spectral resolution on the line}
+O4.04-bethe-line	442	\subsection{Pair concentration at strong coupling}
+O4.04-bethe-transfer	1	\subsection{The transfer eigenvalue on a finite circle}
+O4.04-bethe-transfer	215	\subsection{Uniform control of the nontrivial rotor sectors}
+O4.04-bethe-transfer	359	\subsection{Maximizing over the two particle parities}
+O4.04-bethe	1	\section{Finite-circle Bethe states and the transfer norm}\label{sec:bethe}
+O4.04-bethe	35	\subsection{Contact scattering and the finite-dimensional spin calculation}
+O4.04-bethe	190	\subsection{Center equations and uniform root estimates}
+O4.04-bethe	554	\subsection{Identification with the simple ground state}
+O4.05-rg	1	\section{An exact comparison of the two regulators}
+O4.05-rg	23	\subsection{The comparison to be established}
+O4.05-rg	89	\subsection{Scales, lifts, and the Gaussian operators}
+O4.05-rg	283	\subsection{Densities retained by the transformation}
+O4.05-rg	462	\subsection{Observation and the phase identity}
+O4.05-rg	580	\subsection{The one-step estimates}
+O4.05-rg	652	\subsection{The energy reserve near large increments}
+O4.05-rg	835	\subsection{Localized Gaussian integration and a joint product estimate}
+O4.05-rg	1039	\subsection{Verification of the joint product bounds}
+O4.05-rg	1211	\subsection{Connected sums and the finite Taylor map}
+O4.05-rg	1343	\subsection{Contraction of the regular errors}
+O4.05-rg	1423	\subsection{Normalization, winding records, and closure}
+O4.06-comparison	1	\section{Initialization of the Brownian regulator}
+O4.06-comparison	47	\subsection{The reference density and the exact path decomposition}
+O4.06-comparison	106	\subsection{Brownian localization and endpoint derivatives}
+O4.06-comparison	313	\subsection{Regular rows and the strip Gaussian}
+O4.06-comparison	500	\subsection{Comparison with the retained energy near deleted rows}
+O4.06-comparison	662	\subsection{Canonical coefficients and the initial scalar}
+O4.06-comparison	739	\section{Matching the regulators and integrating the comparison}
+O4.06-comparison	754	\subsection{Intrinsic affine coefficients and continuity}
+O4.06-comparison	838	\subsection{Four-parameter shooting}
+O4.06-comparison	939	\subsection{From matched coefficients to matched integrals}
+O4.06-comparison	1042	\subsection{Kinetic-row moments for the flat reference}
+O4.06-comparison	1158	\subsection{Replacing rough regions on a rectangle}
+O4.06-comparison	1315	\subsection{Integrating the covering identities}
+O4.06-comparison	1564	\subsection{Pressure under a small fugacity change}
+O4.07-matching	1	\section{The finite coupling renormalization}
+O4.07-matching	13	\subsection{A helicity probe of the matched trajectories}
+O4.07-matching	228	\subsection{The microscopic helicities}
+O4.07-matching	462	\section{Recovery of the full lattice mass}
+O4.07-matching	494	\subsection{The Wilson parity traces}
+O4.07-matching	549	\subsection{Removing the extra circle field}
+O4.07-matching	633	\subsection{From traces to the Brownian transfer norms}
+S4.assembly	1	\section{A fixed reference box and the lower mass bound}
+S4.calibration	1	\section{Determining the kinetic drift}
+S4.calibration	49	\subsection{A finite-torus expansion}
+S4.calibration	198	\subsection{The logarithm in the finite-size correction}
+S4.calibration	274	\subsection{Computing the same coefficients after blocking}
+S4.calibration	357	\subsection{Length as a function of the bare coupling}
+S4.comparison	1	\section{Relative comparison of the retained densities}
+S4.comparison	19	\subsection{The finite-volume comparison problem}
+S4.comparison	178	\subsection{A joint rough-bond estimate under each positive law}
+S4.comparison	260	\subsection{Removing a rough cluster}
+S4.comparison	389	\subsection{Exact identities for the signed covering sums}
+S4.comparison	510	\subsection{The common exceptional set}
+S4.comparison	592	\subsection{A tree bound for the signed recursion}
+S4.comparison	718	\subsection{From relative densities to partition functions}
+S4.comparison	777	\subsection{Verification for the renormalized \(O(4)\) densities}
+S4.finite-volume	1	\section{A finite-volume criterion for the full gap}
+S4.finite-volume	10	\subsection{Transfer eigenvalues and a measure of excited-state weight}
+S4.finite-volume	80	\subsection{Increasing the spatial volume}
+S4.introduction	1	\section{Introduction}
+S4.introduction	157	\subsection{Methods and their relation to earlier work}
+S4.introduction	212	\subsection{Proof strategy}
+S4.introduction	221	\subsubsection{A finite box controls the full spectrum}
+S4.introduction	275	\subsubsection{The preliminary estimate: currents, stiffness, and mixing}
+S4.introduction	342	\subsubsection{Comparing cutoffs at a fixed coarse coupling}
+S4.introduction	433	\subsubsection{Choose the reference box once, then refine the cutoff}
+S4.introduction	481	\subsubsection{A block correlation bounds the mass above}
+S4.linear	1	\section{The linear block transformation}
+S4.linear	48	\subsection{The free precision and the conditional mean}
+S4.linear	186	\subsection{A positive identity for the kinetic energy}
+S4.physical	1	\section{Physical units and the role of a continuum limit}
+S4.physical	30	\subsection{What would pass to an existing continuum theory}
+S4.preliminary	1	\section{Preliminary mixing}\label{pre:mixing}\label{pre:section}
+S4.preliminary	66	\subsection{Local class and Ward identities}\label{pre:local}
+S4.preliminary	132	\subsection{Current moments near a pinned boundary}\label{pre:moments}
+S4.preliminary	154	\subsubsection{Compact scores}\label{pre:part-2-1}
+S4.preliminary	168	\subsubsection{Extracting a transverse current on a buffered patch}\label{pre:part-2-2}
+S4.preliminary	188	\subsubsection{Whitney summation}\label{pre:part-2-3}
+S4.preliminary	194	\subsection{Conditioning into cells}\label{pre:cells}
+S4.preliminary	254	\subsection{Gaussian augmentation and commuting derivatives}\label{pre:gaussian}
+S4.preliminary	330	\subsection{Three uniform band estimates}\label{pre:bands}
+S4.preliminary	339	\subsubsection{Sampling, gradients, and the good event}\label{pre:part-5-1}
+S4.preliminary	396	\subsubsection{Hessian estimate}\label{pre:part-5-2}
+S4.preliminary	420	\subsubsection{Nonabelian derivative estimate}\label{pre:part-5-3}
+S4.preliminary	487	\subsubsection{Same-frequency Ward bound}\label{pre:part-5-4}
+S4.preliminary	513	\subsection{A weighted current estimate}\label{pre:weighted}
+S4.preliminary	559	\subsubsection{The weight and its convolution}\label{pre:part-6-1}
+S4.preliminary	596	\subsubsection{Closing a two-color estimate}\label{pre:part-6-2}
+S4.preliminary	668	\subsubsection{Extracting all spatial directions}\label{pre:part-6-3}
+S4.preliminary	697	\subsection{The variance gain}\label{pre:variance}
+S4.preliminary	727	\subsubsection{The crossed term}\label{pre:part-7-1}
+S4.preliminary	789	\subsubsection{Variance gain}\label{pre:part-7-2}
+S4.preliminary	833	\subsection{Iteration of the stiffness bound}\label{pre:iteration}
+S4.preliminary	879	\subsection{Uniform control of local rotations}\label{pre:rotations}
+S4.preliminary	911	\subsubsection{Uniformity over profile parameters}\label{pre:part-9-1}
+S4.preliminary	943	\subsection{Coarse orientations and decay of charged observables}\label{pre:orientations}
+S4.preliminary	957	\subsubsection{Why the required profiles form finitely many smooth families}\label{pre:part-10-1}
+S4.preliminary	977	\subsubsection{Disagreement exploration with correct marginals}\label{pre:part-10-2}
+S4.preliminary	1018	\subsection{Mixing for arbitrary local observables}\label{pre:neutral}
+S4.preliminary	1022	\subsubsection{Association and the covariance inequality}\label{pre:part-11-1}
+S4.preliminary	1060	\subsubsection{A quantitative arbitrary-observable bound inside XY}\label{pre:part-11-2}
+S4.preliminary	1131	\subsubsection{The O(4) decomposition and the second localization}\label{pre:part-11-3}
+S4.preliminary	1184	\subsection{Periodic limits and the partition-function bound}\label{pre:conclusion}
+S4.preliminary	1193	\subsubsection{Local periodic limits}\label{pre:part-12-1}
+S4.preliminary	1197	\subsubsection{Full fixed-lattice spectrum}\label{pre:part-12-2}
+S4.preliminary	1246	\subsubsection{Comparing bond expectations on the two tori}\label{pre:part-12-3}
+S4.renormalization	1	\section{An exact renormalization map}
+S4.renormalization	46	\subsection{Scales, observation, and the class of densities}
+S4.renormalization	302	\subsection{The energy identity and the massive Gaussian}
+S4.renormalization	571	\subsection{Prepared factors and a joint integral estimate}
+S4.renormalization	866	\subsection{Connected sums and exact reassembly}
+S4.renormalization	945	\subsection{The canonical coefficients}
+S4.renormalization	1126	\subsection{The regular error and the exact Taylor comparison}
+S4.renormalization	1317	\subsection{Normalization, periods, and closure}
+S4.trajectories	1	\section{Admission and terminal-coupling matching}
+S4.trajectories	9	\subsection{Initialization and admitted trajectories}
+S4.trajectories	169	\subsection{Matching at a common terminal coupling}
+S4.upper	1	\section{An upper bound from correlated block observables}
+S4.upper	14	\subsection{Alignment and the microscopic observables}
+S4.upper	89	\subsection{Transfer across the actual support gap}
+S4.analytic-rg	1	\section{Uniform analytic estimates for the linear block map}
+S4.analytic-rg	10	\subsection{Domains, sampling, and the free precision}
+S4.analytic-rg	181	\subsection{The two divisions in the edge intertwiner}
+S4.canonical-norm	1	\section{A fixed coefficient norm for the diagonal canonical map}
+S4.geometry-rg	1	\section{Local sector factors and their complete supports}
+S4.geometry-rg	13	\subsection{One metric and one assignment of each factor}
+S4.geometry-rg	64	\subsection{Profiles and the principal logarithm}
+S4.geometry-rg	158	\subsection{An explicit core factor and its one-time energy charges}
+S4.geometry-rg	307	\subsection{The read sets of the prepared factors}
+S4.geometry-rg	359	\subsection{Exact local marginals}
+S4.joint-majorants	1	\section{Joint majorants for Gaussian prepared factors}
+S4.joint-majorants	173	\subsection{Verification for the eight classes of prepared factors}
+On.main	50	\section{Introduction}
+On.main	114	\subsection{Historical context and the problem}
+On.main	164	\subsection{Methods and their ancestry}
+On.main	197	\subsection{Proof strategy and organization}
+On.annulus	1	\section{A uniform estimate for an annular twist}\label{sec:annulus}
+On.annulus	46	\subsection{Boundary gauge and multiscale tests}
+On.annulus	302	\subsection{From the test form to the boundary twist}
+On.clusters	1	\section{Sign clusters and exponential decay}\label{sec:clusters}
+On.clusters	13	\subsection{An associated amplitude and bond law}
+On.clusters	261	\subsection{Pinning and crossings}
+On.clusters	374	\subsection{From crossings to exponential decay}
+On.clusters	439	\subsection{Conditioning to three components}
+On.rotation	1	\section{A fourth-order rotation estimate}
+On.rotation	11	\subsection{Gauge invariance and second variations}
+On.rotation	117	\subsection{The family inequality}
+LP.calibration	1	\section{Calibrating the geometry to prices}\label{sec:calibration}
+LP.calibration	11	\subsection{Cofactors for elimination and for circuits}
+LP.calibration	58	\subsection{Linear types and online compression}
+LP.calibration	142	\subsection{The common lift}
+LP.calibration	189	\subsection{The calibration procedure}
+LP.closing	1	\section{Tropical feasibility and further questions}\label{sec:closing}
+LP.compression	1	\section{Logarithmic compression on demand}\label{sec:compression}
+LP.compression	30	\subsection{A bound on independent logarithms}
+LP.compression	75	\subsection{Extending partial answers}
+LP.compression	128	\subsection{Extracting common scales}
+LP.compression	224	\subsection{Answering a request}
+LP.compression	305	\subsection{Implementing the sign tests}
+LP.contractions	1	\section{Contractions in max norm}\label{sec:contractions}
+LP.contractions	113	\subsection{Exact piecewise-affine computation}
+LP.contractions	175	\subsection{Offsets and asymptotics}
+LP.games	1	\section{Games on graphs}\label{sec:games}
+LP.games	138	\subsection{Discounted values and the mean-payoff limit}
+LP.games	233	\subsection{The one-player case}\label{sec:mdp}
+LP.games	306	\subsection{Two players with arbitrary discounts}
+LP.history	1	\subsection{Earlier approaches to strongly polynomial time}
+LP.introduction	1	\section{Introduction}\label{sec:introduction}
+LP.introduction	78	\subsection{Consequences}
+LP.lp	1	\section{Linear programming by pricing}\label{sec:lp}
+LP.lp	25	\subsection{Reciprocal scaling and visibility}
+LP.lp	79	\subsection{From approximate labels to exact witnesses}
+LP.lp	175	\subsection{Certificates for a linear program}
+LP.lp	233	\subsection{Arithmetic and bit lengths}\label{sec:arithmetic}
+LP.overview	1	\section{Finding exact certificates from partial signs}\label{sec:overview}
+LP.overview	9	\subsection{Which side contains a witness?}
+LP.overview	85	\subsection{How to answer a price query}
+LP.overview	187	\subsection{Learning all demands from extremal labels}
+LP.prices	1	\section{Learning from extremal prices}\label{sec:prices}
+LP.prices	30	\subsection{A market for feedback}
+LP.prices	104	\subsection{Amplifying the feedback}\label{sec:amplify}
+LP.prices	229	\subsection{Betting on a few slots}
+LP.prices	326	\subsection{Investing recursively}
+LP.prices	382	\subsection{Profits cover failures}
+LP.prices	558	\subsection{Running the markets}\label{sec:implement-pr}
+LP.quadratic	1	\section{Quadratic programming and complementarity}\label{sec:quadratic}
+LP.quadratic	43	\subsection{Linear feasibility and existence of a solution}
+LP.quadratic	87	\subsection{Labeling for complementarity}
+LP.quadratic	274	\subsection{Quadratic optimization and conic feasibility}
+C.batch	1	\section{Hardness of batches}\label{sec:batches}
+C.border	1	\section{From the boundary value to the circuit lower bound}\label{sec:border}
+C.cartier	1	\section{Reading a boundary value with residues}\label{sec:cartier}
+C.cartier	48	\subsection{From the local coordinate to the curve equations}
+C.cartier	147	\subsection{A finite family of test differentials}
+C.cartier	213	\subsection{The matrix action and its entry counts}
+C.comparison	1	\section{From balanced cuts to circuit lower bounds}\label{sec:comparison}
+C.comparison	47	\subsection{Balanced cuts in a circuit}
+C.comparison	100	\subsection{Two price estimates at one placement}
+C.comparison	228	\subsection{From the explicit tensor to complete polynomials}
+C.compress	1	\section{Compression from ports}\label{sec:compr}
+C.compress	14	\subsection{An exact expansion with fewer shared bits}
+C.compress	77	\subsection{Evaluating closed networks}
+C.curve	1	\section{A curve through the prescribed coefficients}\label{sec:descent}
+C.curve	33	\subsection{Specialization in characteristic zero}
+C.curve	116	\subsection{Equations for the branch}
+C.entropy	1	\section{A logarithmic lower bound for the Poincaré constant}\label{sec:poincare}
+C.entropy	178	\section{Observable entropy}\label{sec:entropy}
+C.entropy	428	\subsection{Conditional entropy of weighted edge laws}\label{sec:cursor-entropy}
+C.exterior	1	\section{Approaching the star bound}\label{sec:achieve}
+C.exterior	11	\subsection{Recovering price from threshold rank}
+C.exterior	58	\subsection{Site flags and the barycenter}
+C.exterior	112	\subsection{Controlling lost rank by random insertion}
+C.flags	1	\section{From prices to flags}\label{sec:flags}
+C.flags	20	\subsection{Threshold rank}
+C.flags	146	\subsection{Dimension of subspace expressions}
+C.flags	274	\subsection{The metric on flags}
+C.flags	401	\subsection{Insertion along a column curve}
+C.gadgets	1	\subsubsection{Preserving the variables in completeness projections}\label{sec:gadgets}
+C.gap	1	\section{Two public clocks for counting computations}\label{sec:gap}
+C.gap	85	\subsection{Encoding a random access trace}
+C.gap	131	\subsection{Wiring the smaller clock}
+C.gap	184	\subsection{Compressing the larger clock}
+C.intro	1	\section{Introduction}\label{sec:intro}
+C.intro	53	\subsection{Valiant's complete polynomials}
+C.intro	79	\subsection{Earlier lower bounds}\label{sec:earlier-bounds}
+C.intro	112	\subsection{How the lower bound is proved}
+C.lamps	1	\section{Simultaneous savings for balanced cuts}\label{sec:lamps}
+C.lamps	84	\subsection{Identifying a word from its reports}
+C.lamps	154	\subsection{The lamp graph and its placement}
+C.lamps	258	\subsection{Changing one lamp through the batches}
+C.lamps	380	\subsection{From barycenters to directions}
+C.main	35	\part{One placement for all balanced cuts}\label{part:no}
+C.main	46	\part{Compression and counting}\label{part:port}
+C.model	1	\section{A signed counting tensor}\label{sec:model}
+C.model	20	\subsection{The coefficient of a computation}
+C.model	63	\subsection{Batches and border circuits}
+C.packing	1	\section{Packing the exterior tensor}\label{sec:packing}
+C.packing	13	\subsection{Weighted prices on ordinary tensor powers}
+C.packing	98	\subsection{A binary tensor for every placement}
+C.parse	1	\section{Counting the coefficients of a formal circuit}\label{sec:parse}
+C.parse	24	\subsection{One table for all circuits of a given size}
+C.parse	69	\subsection{Counting a coefficient of the contraction}
+C.prices	1	\section{Tensor prices and wire distances}\label{sec:prices}
+C.prices	14	\subsection{Local maps, placements and limits of tensors}
+C.prices	115	\subsection{The spaces of wire distances}
+C.prices	151	\subsection{The cost of sharing the summand index}
+C.product	1	\section{Products inside a class of Hadamard spaces}\label{sec:product}
+C.product	51	\subsection{Flat grids and extraction of powers}
+C.product	217	\subsection{The graph obstruction on power-realizable tables}
+C.product	356	\subsection{Midpoint extensions and minimality}
+C.values	1	\section{Exterior tensors at a prescribed placement}\label{sec:exterior}
+C.values	105	\subsection{Exterior price rules}
+D.D-app	1	\section{Extracting polynomial degrees}\label{D:app}
+D.D-app	37	\subsection{After forgetting the tags}
+D.D-app	137	\subsection{Vanishing of high mixed differences}
+D.D-app	230	\subsection{The factor from a cyclic fundamental group}
+D.D-app	310	\subsection{A simultaneous rational extension}
+D.D-cohom	1	\section{Cohomology and the connected-sum law}\label{D:cohom}
+D.D-cohom	9	\subsection{Equivariant cohomology of the decoration spaces}
+D.D-cohom	209	\subsection{Eliminating the cylinder terms}
+D.D-compact	1	\subsection{Compactness and separation}
+D.D-corr	1	\section{Correspondences and the boundary differential}\label{D:corr}
+D.D-corr	20	\subsection{Decorations}
+D.D-corr	162	\subsection{Test forms and composition of currents}
+D.D-corr	224	\subsection{Integration to currents}
+D.D-corr	308	\subsection{The two types of boundary integral}
+D.D-corr	352	\subsection{Boundary equations}
+D.D-eq	1	\section{The Airy monopole equations}\label{sec:equations}
+D.D-eq	3	\subsection{Fields and normalization}
+D.D-eq	60	\subsection{Charge and index}
+D.D-eq	96	\subsection{Orientability}
+D.D-faces	1	\section{Coherent stabilization}
+D.D-faces	66	\subsection*{Neighborhoods of the unperturbed solutions}
+D.D-faces	174	\subsection*{Breaking one neck while preserving the other faces}
+D.D-faces	264	\subsection*{Extending sections and forms}
+D.D-faces	298	\subsection*{Induction for the bundles and lists}
+D.D-faces	439	\subsection*{Surjectivity near the boundary and in the interior}
+D.D-faces	465	\subsection{Uniform parameter radii}
+D.D-intro	1	\section{Introduction}\label{sec:introduction}
+D.D-intro	61	\subsection{Scalar curvature and smooth structure}
+D.D-intro	97	\subsection{From one count to infinitely many smoothings}
+D.D-intro	168	\subsection{A connected-sum law}
+D.D-intro	233	\subsection{Why the degree is polynomial}
+D.D-local	1	\section{Local Fredholm reductions at broken solutions}\label{subsec:path-neck}
+D.D-local	57	\subsection*{Solving the mixed boundary problem}
+D.D-local	159	\subsection*{Regularity in inverse length}
+D.D-local	262	\subsection*{Matching across the cuts}
+D.D-local	325	\subsection*{Comparison with the completed operators}
+D.D-local	400	\subsection*{Constructing the charts}
+D.D-local	545	\subsection*{Topology of the solution space}
+D.D-local	571	\subsection*{Configuration-dependent sources}
+D.D-orient	1	\section{Coherent orientations}\label{D:orient}
+D.D-orient	14	\subsection*{Determinant and frame conventions}
+D.D-orient	85	\subsection*{The product at a through break}
+D.D-orient	112	\subsection*{Defining the product without solutions}
+D.D-orient	168	\subsection*{Associativity and frame changes}
+D.D-orient	206	\subsection*{Transferring charge from the standard sphere}
+D.D-purity	1	\section{A sharp inequality for the spinor moment}\label{sec:purity}
+D.D-remove	1	\section{Stabilizer control}\label{D:remove}
+D.D-remove	70	\subsection*{The index on a fixed locus}
+D.D-remove	122	\subsection*{Removing one orbit type at a time}
+D.D-remove	205	\subsection*{Reduction at a perturbed solution}
+D.D-thm	1	\section{The polynomial degree theorem}\label{D:statement}
+D.D-thm	113	\subsection{Infinitely many smoothings}
+D.D-trees	1	\section{Cylindrical ends and compactification by trees}\label{D:trees}
+D.D-trees	12	\subsection{The equations, paths and stretches}
+D.D-trees	96	\subsection{A lower bound for charge}
+D.D-trees	125	\subsection{Preparing the closed endpoints}
+D.D-trees	254	\subsection{A compactification with frames}
+MM.assembly	1	\section{Realizing the expansion on a fixed network}\label{sec:assembly}
+MM.assembly	12	\subsection{From a transcript to a tensor}
+MM.assembly	148	\subsection{The transcript of the rounds}
+MM.background	1	\section{Tensor prices and wire distances}\label{sec:prices-background}
+MM.background	10	\subsection{From tensors to distances}
+MM.background	62	\subsection{Geometric extension and spectral comparison}
+MM.boundary	1	\section{A lower bound from the price of a shared label}\label{sec:boundary}
+MM.boundary	40	\subsection{A decoder for rectangular multiplication}
+MM.boundary	137	\subsection{Two copies of the output near a collision}
+MM.consequences	1	\subsection{Rank bounds from the exponent}\label{sec:finite-ranks}
+MM.contact	1	\section{Polynomial multiplication near contact}\label{sec:profiles}
+MM.contact	22	\subsection{The continuum profile}
+MM.contact	91	\subsection{A label visible at two sites}
+MM.contact	120	\subsection{Slopes and intercepts on a triangle}
+MM.contact	245	\section{Energy and radial contraction}\label{sec:energy}
+MM.contact	327	\subsection{From degrees to widths}
+MM.contact	418	\section{Propagation of equality on a tripod}\label{sec:contact}
+MM.contact	440	\subsection{Comparing the three directional integrals}
+MM.contact	588	\subsection{The strong minimum principle}
+MM.contact	683	\subsection{The three wire lengths at the maximal price}
+MM.core-width	1	\section{Reducing the width between unfrozen stations}
+MM.core-width	57	\subsection{A wiring identity}
+MM.core-width	165	\subsection{Subrounds}
+MM.core-width	232	\subsection{Resetting the core degree}\label{subsec:reset}
+MM.core-width	340	\subsection{Paying for the reset}
+MM.fermions	1	\section{Fermionic sphere tensors}\label{sec:fermions}
+MM.fermions	27	\subsection{The kernel and its coefficients}
+MM.fermions	73	\subsection{Fusing a cluster at a marked point}
+MM.fermions	141	\subsection{Energy and dimension}
+MM.fermions	180	\subsection{The width needed to transmit a leg}
+MM.history	1	\subsection{Earlier bounds for matrix multiplication}\label{sec:history}
+MM.incidence	1	\section{Incidence expansion}\label{sec:incidence}
+MM.incidence	19	\subsection{An inequality for secant lines}
+MM.incidence	150	\subsection{The sharp local link inequality}
+MM.intro	1	\section{The exponent of matrix multiplication}\label{sec:intro}
+MM.intro	35	\subsection{Rank at each matrix size}
+MM.intro	94	\subsection{Why a faster matrix product would test lists too cheaply}
+MM.intro	131	\subsection{Three wires and a shared label}
+MM.intro	204	\subsection{From prices to a smaller network}
+MM.list	1	\section{The cost of testing many lists}\label{sec:list}
+MM.list	11	\subsection{Checking a tagged permutation}
+MM.list	45	\subsection{Fields without ports}
+MM.list	128	\subsection{Finite fields with ports}
+MM.local-motion	1	\section{Moving insertions through a sewn surface}\label{subsec:motion}
+MM.local-motion	25	\subsection{Reconstructing an evaluation from collisions}
+MM.local-motion	72	\subsection{Crossing a seam}
+MM.local-motion	163	\subsection{Accounting for motion}
+MM.local-plant	1	\section{Planting the wiring at marked points}\label{subsec:planting}
+MM.local-plant	73	\subsection{The wiring form for one species}
+MM.local-plant	177	\subsection{Realizing the joint auxiliary state}\label{subsec:plant-private}
+MM.local	1	\section{Concentrating the arity of a tensor network}\label{sec:local}
+MM.local	87	\subsection{Sphere forms and a transposition identity}\label{subsec:seam}
+MM.local	206	\section{Accounting for the new arities}\label{subsec:local-output}
+MM.lookup	1	\subsection{Evaluating a table by sorting its queries}
+MM.main	30	\part{Sphere tensors and their prices}\label{part:spheres}
+MM.main	42	\part{Sorting and table lookup}\label{part:sorting}
+MM.main	46	\part{Concentrating arity on spheres}\label{part:local}
+MM.main	50	\part{From arity to network volume}\label{part:volume}
+MM.motion	1	\section{A moving family forces a lower bound of 9/4}\label{sec:motion}
+MM.motion	57	\subsection{The threshold for displacement}
+MM.motion	138	\subsection{Rescaling at the threshold}
+MM.motion	186	\subsection{Geodesics of the disk tree}
+MM.motion	253	\subsection{The price of a common label at four sites}
+MM.obstruction	1	\section{The obstruction from list distinctness}\label{sec:obstruction}
+MM.obstruction	10	\subsection{Two estimates for networks on bits}
+MM.obstruction	66	\subsection{Comparison at a fixed input length}
+MM.obstruction	108	\subsection{Passing from finite fields to arbitrary fields}
+MM.prices	1	\section{Price extensions and simultaneous minimization}\label{sec:prices}
+MM.prices	16	\subsection{Integral restrictions}
+MM.prices	69	\subsection{A test for extending a price}
+MM.prices	221	\subsection{Geodesic placement}
+MM.prices	284	\subsection{Unique evaluations at minimizing sites}
+MM.round-iteration	1	\subsection{Iteration and the description of the final tables}
+MM.rounds	1	\section{Reducing the total arity of a tensor power}\label{sec:rounds}
+MM.rounds	95	\subsection{The common graph and its initial loads}
+MM.rounds	173	\section{The arity budgets after one round}\label{sec:full}
+MM.rounds	182	\subsection{From concentration to bounded degree}
+MM.shaving	1	\section{Trivalent compression and the exponent}\label{sec:shaving}
+MM.sorting	1	\section{Stable sorting under a strict square saving}\label{sec:sorting}
+MM.sorting	35	\subsection{The two scales of the sorting proof}\label{sec:sort-road}
+MM.sorting	71	\section{From incidence to permutation actions}\label{sec:sort-action}
+MM.sorting	80	\subsection{Two incidence inequalities}
+MM.sorting	160	\subsection{Permutations on short address sets}
+MM.sorting	227	\subsection{Uniform displacement}
+MM.sorting	381	\subsection{Finite tests on permutation orbits}
+MM.sorting	516	\section{Bounded-width permutation routing}\label{sec:sort-route}
+MM.sorting	517	\subsection{From a failed price test to a routing identity}
+MM.sorting	718	\subsection{From local transports to stable sorting}
+MM.sphere	1	\section{The price of a sphere tensor}\label{sec:sphere}
+MM.sphere	93	\subsection{Pricing one additional leg}
+MM.sphere	158	\subsection{Recovering a wire by a collision}
+MM.sphere	284	\subsection{Prescribed widths and uniform comparison}
+MM.sync	1	\section{Synchronization of tensor parameters}\label{sec:sync}
+MM.valued	1	\section{A valued lift and a submean inequality}\label{sec:valued}
+MM.valued	15	\subsection{The Gauss lift}
+MM.valued	178	\subsection{Prices on disks}
+MP	85	\subsection*{Original prompt (excerpts)}
+MP	156	\section{From structural obstacles to marked hierarchies}
+MP	170	\section{Shifting branching depths}
+MP	188	\section{Checking the identities and closing the comparison}

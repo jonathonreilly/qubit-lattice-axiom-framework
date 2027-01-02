@@ -1,0 +1,33 @@
+YM/Spec/Closed                                same code
+YM/Phase/Mixture                              same code
+YM/Euclid/Null                                same code
+YM/Heat/Lift                                  same code
+YM/Euclid/Lift                                same code
+YM/Euclid/Words                               same code
+YM/Euclid/Stress                              same code
+YM/Euclid/Differential                        same code
+YM/TraceExtension/Centered                    same code
+YM/OS/Schwinger                               same code
+YM/OS/Slabs                                   same code
+YM/OS/Dynamics                                same code
+YM/Hilbert/Kolmogorov                         same code
+YM/EveryPhase/Pack                            same code
+YM/EveryPhase/Projection                      same code
+YM/Next/BOUNDARY/Core                         same code
+YM/Fields/Spectrum                            same code
+YM/Ground/Spectrum                            same code
+YM/Nonperturbative/HeadlineSpec               same code
+YM/Spectral/Frequencies                       same code
+YM/Spectral/Projection                        same code
+YM/TraceExtension/WilsonTrace                 same code
+YM/TraceExtension/Endpoint                    same code
+YM/TraceExtension/Atlas/Global                same code
+YM/TraceExtension/Prom/Zoom/Running           same code
+YM/Euclid/Comparator                          same code
+YM/Pert/FirstTarget                           same code
+YM/Pert/Position/Four                         DIFFERS
+YM/Independent/Core                           same code
+YM/TraceExtension/Atlas 27 of 27 same; []
+YM/TraceExtension/Prom/Zoom 4 of 4 same; []
+YM/Push/STRESS_FLUX 40 of 40 same; []
+YM/TraceExtension 701 of 718 same; ['YM/TraceExtension/Lamp/Dan.lean', 'YM/TraceExtension/Perfect/Reckon.lean', 'YM/TraceExtension/Terrace/Oast.lean', 'YM/TraceExtension/Terrace/Grid.lean', 'YM/TraceExtension/Terrace/Ell.lean', 'YM/TraceExtension/Terrace/Cor.lean', 'YM/TraceExtension/Terrace/Toil.lean', 'YM/TraceExtension/Terrace/Trail.lean', 'YM/TraceExtension/Shelves/Inca.lean', 'YM/TraceExtension/Shelves/Wilt.lean', 'YM/TraceExtension/Slate/Spite.lean', 'YM/TraceExtension/Zn/Cask.lean']

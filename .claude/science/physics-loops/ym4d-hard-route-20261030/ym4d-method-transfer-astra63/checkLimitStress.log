@@ -1,0 +1,14 @@
+Starting LimitStress
+Free 77%; load 2.62 2.54 2.38
+f797ef599e2928dba60214cc755ee7a1433d993aa7a3823e125ce16a232fe994  LimitStress.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.LimitStress.twoLegs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LimitStress.radialPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LimitStress.improved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LimitStress.curlTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LimitStress.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LimitStress.powers' does not depend on any axioms
+'R2456.LimitStress.orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LimitStress.detector' does not depend on any axioms
+'R2456.LimitStress.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished LimitStress

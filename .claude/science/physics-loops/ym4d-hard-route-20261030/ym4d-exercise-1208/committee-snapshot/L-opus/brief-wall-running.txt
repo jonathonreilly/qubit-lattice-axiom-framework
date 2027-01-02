@@ -1,0 +1,99 @@
+Probe: does the SU(2) Wilson wall stiffness run at nearly the one-loop rate over widths beta^{1/30} to e^{sqrt beta}?
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+Unless this brief says otherwise, no second model has checked a result cited here. Check what you use
+against the primary file.
+
+WHERE THIS SITS
+
+A proof of the gap on a cutoff family whose coupling runs like asymptotic freedom must carry control
+from the weak-coupling lattice scale up to a fixed physical size, uniformly in the cutoff. The record
+controls the Wilson measure at the calibrated coupling only over ranges of widths that are polynomial
+in beta. This probe asks for the next range, past every power of beta. It is one step of a carry. It
+is not a gap proof: no implication from a wall-stiffness bound to the mass gap is known (row 2241
+Theorem K, checked by row 2254: a stiffness bound over every coupling profile is met by a coexistence
+model that has no gap; row 2252: the homogeneous form ended at the neutral gap itself). Say what your
+result carries to the next scale; do not claim more.
+
+THE MEASURE AND THE INEQUALITY
+
+- Haar probability on SU(2) links, weight prod_p exp(-beta(1 - Re tr U_p/2)) with the same bare beta
+  on every plaquette. g_1 = 11/(3 pi^2). kappa = 1/(4 log 2).
+- The wall slab (row 2298 §4, LANE/library/cmtek-crossover-openai.md): a periodic spatial cube of side
+  s and height s. Fix the bottom spatial field to the identity. At the top fix each direction-1 link
+  to exp(i alpha sigma_3/s) and the other top links to the identity. Integrate the temporal links and
+  the interior spatial links at beta. Z^wall_beta(s; alpha) is the resulting integral and
+      H_beta(s) = -d^2/d alpha^2 log Z^wall_beta(s; alpha) at alpha = 0.
+  The tree value of H is beta (classical cost beta alpha^2/2). Verify this normalization yourself.
+- Target:
+      (14)  H_beta(p) - H_beta(q) >= ((g_1 + kappa)/2) log(q/p),
+            p = floor(beta^{1/30}),  q = ceil(e^{sqrt beta}),
+  for all sufficiently large beta. An explicit threshold beta_1 is preferred; an existential one is
+  acceptable. On the Sussman-Alpoge family (beta_k = betaAt(L,M,k,g0),
+  LANE/lean/gapchain/GapChain/Stage0.lean line 151) this is the statement at all late cutoffs.
+- Context for the constant: kappa is the largest loss rate per log length of a one-character
+  potential-moving recursion (row 2298 (3), unchecked). (14) asks that the true wall lose inverse
+  stiffness faster than every such projection, at a rate just below g_1. If you find that another
+  constant strictly between kappa and g_1, or a different but equivalent normalization, is the right
+  statement, say why and prove that.
+
+RECORD (results, not limits on your method)
+
+- Row 2298 §4: the definition, the claim that the Gaussian background has the required sign and rate
+  (LANE/library/cmte-slabkernel-astra62.md (7): |F_h(n) + g_1 log h| <= C_W), and a failed
+  whole-slab Gaussian comparison at the upper endpoint. A check of row 2298 may be in progress or
+  done: look for LANE/library/cmtel-checkcrossover-opus.md and use its verdicts if it exists.
+- Row 2246 (LANE/library/cmteh-signedsusc-opus.md, unchecked): on 1 <= r <= n <= beta^{1/400} the
+  actual stiffness is within beta^{-4/25} of its Gaussian value; a decrement kappa' log s for any
+  kappa' < g_1 at wide aspects.
+- Rows 2268 (cmtei-scalereach-astra62.md) and 2275 (cmtei-widestiffness-astra62.md), unchecked:
+  two-sided comparisons on polynomial ranges; the first unpaid terms there.
+- Row 2294 (cmtej-signed-stiffness.md, unchecked): an exact reduction of a two-height stiffness
+  subtraction at width ceil(e^{sqrt beta}) to a Wilson soft-current variance; the single-chart
+  comparison fails at that width (Haar curvature).
+- Row 2303 (cmtek-wall-tail.md), CHECKED by row 2308 (cmtek-checkwalltail-opus.md), no correction:
+  on the height-two slab, for every n >= 3, beta >= 1, 0 <= eta <= pi,
+  P{d(w_x, w_o) > eta} <= 8 exp[-beta eta^2/(64 pi^2)]; the global wall-chart complement has
+  probability o(beta^-2/V) at n = ceil(e^{sqrt beta}). Its next step, the soft-current covariance at
+  height two, is open.
+
+CONTROLS (fixed now; a valid proof must meet them)
+
+C1. Four-dimensional compact U(1) at weak coupling: the wall stiffness does not run at a positive
+    rate (row 2298 T2 and T5; massless Gaussian Maxwell has a side-independent tree stiffness). Your
+    proof must fail there. Name the step and the property of SU(2) it uses.
+C2. Five-dimensional SU(2) at weak coupling: inverse stiffness grows with s. Your proof must fail.
+C3. Error budget: the margin between g_1 and (g_1 + kappa)/2 is small. Over log(q/p), about sqrt(beta)
+    in natural-log units, the total error must stay below that margin times log(q/p). Say how your
+    errors add across scales; an additive O(1) error per scale over sqrt(beta) scales is too large.
+
+TASK
+1. Before reading any computation, write down the criteria of a GUIDE (a cheap falsifier) for your
+   mechanism, then run it. Exact small cases or numerics are guides, never proof steps.
+2. Prove (14), or a decrement at a rate above kappa on a range of widths that exceeds every power of
+   beta, at the calibrated coupling.
+3. If you prove it, state what the proof carries to the next scale: from width q at coupling beta,
+   what statement about the coarser law it gives, and what an iteration would need.
+4. If a step fails, give the model or computation that shows it, and the first failed estimate as an
+   exact inequality.
+Spend at most about 20 percent of the run on obstructions, unless an obstruction is your result.
+
+Kill rule. If the run ends without a proved decrement on a range of widths beyond beta^{1/400}, write
+the first unproved step exactly. If that step is (14) itself, or the soft-current variance of row
+2294 restated, say so plainly.
+
+DELIVERABLE
+A note with: the GUIDE criteria and results; the proof, or the counterexample, or the first failed
+estimate; C1-C3; what the result carries to the next scale; and a RESULT line. Lean 4.36.0 kernel for
+any finite computation that is a proof step. In that kernel decide does not reduce comparisons of
+rational numbers: state them over Nat or Int with the denominators cleared. Say exactly which
+statement the kernel checked.
+
+HOW THE RESULT WILL BE USED
+A model of another provider will check any proof before anything builds on it. A proof extends the
+weak-side carry; it does not by itself move toward the gap until an exit is found.

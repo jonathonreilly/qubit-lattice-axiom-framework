@@ -1,0 +1,11 @@
+Check, line by line, the file library/gap-newmath-fable-max.md (FINISH.md row 1655, written by Claude Fable 5.2 max). You are a second reader from a different provider. Paths are relative to the lane folder .claude/science/physics-loops/ym4d-hard-route-20261030.
+
+Check these, in this order, and give a verdict for each: HOLDS, HOLDS AFTER CORRECTION (give the correction), or FAILS (give the first failing step).
+1. Remark SM (Stage 4, labelled PROVED): check the statement and every step of its proof, including the increment formula G_j E[D_j G_(j+1) D_j] G_j and its hypotheses (affine, positive, operator-valued, the filtration). Say whether it really extends B9 as claimed, and quote B9 from the file where it is stated.
+2. The rank-pattern polynomial D(x) and its factorization D(x) = -(1-x)^2 (x^4 - 4x^3 + 8x + 7) (Stage 3, labelled PROVED here; statements ON FILE at row 733): expand it exactly by hand, and check that it is the quantity row 733 defines. Exact rational or integer arithmetic only; no floating point as a proof step.
+3. Every ON FILE citation in Stages 1 to 3: for each, open the cited row or file and say whether it states what the file says it states. List any citation that does not match.
+4. Stage 2 (the second reading of node W7 of row 1161): check that the three structural points the file says hold do hold in row 1161 as written.
+5. Stage 4, the six crux lines recorded dead: for each, check the first failing step the file names. Say whether it truly fails there, or whether the line fails earlier, later, or not at all.
+6. The ARGUED claim that a one-sided stiffness flow for a gauge field needs an exact cancellation of its mass-type term, and that a bound losing any fixed fraction fails beyond a fixed wavelength: say whether the argument is complete, what would make it a proof, and whether it is on file already (grep FINISH.md and library/).
+
+End with an overall verdict and a list of required corrections. Do not edit library/gap-newmath-fable-max.md. Write your report to library/gap-newmath-fable-max-check-astra62.md. Write no other file in the repository. Label every claim of your own PROVED, ARGUED or ON FILE (with the row). Write your file as you go: create it with your first step, and append each verdict when you reach it.

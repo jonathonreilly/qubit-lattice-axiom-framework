@@ -1,0 +1,9 @@
+Starting Crowding
+Free 80%; load 1.44 1.65 1.70
+7bfd85147ff6a183f78df6b67551c719f1bafcff216da808ad4b77287908f330  Crowding.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Crowding.geometry' depends on axioms: [propext]
+'R2456.Crowding.prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Crowding.long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Crowding.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished Crowding

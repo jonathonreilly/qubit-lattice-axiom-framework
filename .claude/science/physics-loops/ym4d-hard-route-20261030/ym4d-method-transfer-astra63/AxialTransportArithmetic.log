@@ -1,0 +1,8 @@
+Free 73%; load 1.45 1.55 1.61
+81b7de60bfc4607ebf2b30525f059e5cd6a314bf97fe42510e73990f73dd51fc  AxialTransportArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.capPriceDrop' depends on axioms: [propext]
+'R2456.axialIteration' depends on axioms: [propext]
+'R2456.outerBoundaryCosts' does not depend on any axioms
+'R2456.powerLossOrdering' does not depend on any axioms
+'R2456.localPairMargin' depends on axioms: [propext]

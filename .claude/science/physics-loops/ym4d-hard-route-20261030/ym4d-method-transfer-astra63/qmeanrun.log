@@ -1,0 +1,5 @@
+Free 59%; load 2.99 2.99 2.83
+e8c381c60cded79cc447881d6a04504e1d249d0d4252a5fde413bd4400e096c7  QheatMean.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Res.fourierMean' does not depend on any axioms
+'R2456.Res.packing' depends on axioms: [propext, Classical.choice, Quot.sound]

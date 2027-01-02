@@ -1,0 +1,7 @@
+beta=0.70 r1=0.1715  worst relative gain 8.306e-08 at (rest,i,j)=((1,), 5, 5)
+beta=1.00 r1=0.2402  worst relative gain 2.264e-06 at (rest,i,j)=((1,), 5, 5)
+beta=1.85 r1=0.4080  worst relative gain 3.410e-04 at (rest,i,j)=((1,), 5, 5)
+beta=2.50 r1=0.5072  worst relative gain 2.174e-03 at (rest,i,j)=((1,), 5, 5)
+beta=3.00 r1=0.5679  worst relative gain 5.044e-03 at (rest,i,j)=((1,), 5, 5)
+beta=4.00 r1=0.6580  worst relative gain 1.226e-02 at (rest,i,j)=((1,), 5, 5)
+beta=6.00 r1=0.7627  worst relative gain 2.245e-02 at (rest,i,j)=((1,), 5, 5)

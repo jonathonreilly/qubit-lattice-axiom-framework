@@ -1,0 +1,15 @@
+Mac mini memory free before replay: 68%
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+fca16fc00e222be02b4ca9c523be7ae67ee43e785f014abde3eafa13d33f87d8  R2293.lean
+'R2293.leafDegrees' does not depend on any axioms
+'R2293.distinctLeaves' does not depend on any axioms
+'R2293.internalIncidences' does not depend on any axioms
+'R2293.carrierCounts' does not depend on any axioms
+'R2293.inverseColumns' does not depend on any axioms
+'R2293.adjacentEntry' does not depend on any axioms
+'R2293.leafPairs' does not depend on any axioms
+'R2293.budgetAndTail' does not depend on any axioms
+'R2293.faceBudget' does not depend on any axioms
+'R2293.footprint' does not depend on any axioms
+'R2293.scalarPowers' does not depend on any axioms
+exit 0

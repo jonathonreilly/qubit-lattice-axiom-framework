@@ -1,0 +1,7 @@
+'Plan2498.pastCover' depends on axioms: [propext, Quot.sound]
+'Plan2498.densitySlack' depends on axioms: [propext, Quot.sound]
+'Plan2498.timeFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plan2498.boxCosts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plan2498.momentCosts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plan2498.observationCosts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plan2498.cellCosts' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+Author's process notes, not proof evidence. No Lean job requested by the mathematical argument and none started.
+memory_pressure returned "System-wide memory free percentage: 67%".
+Process list preflight using pgrep -x lean returned
+sysmon request failed with error: sysmond service not found
+pgrep: Cannot get process list
+The resulting downstream zero count did not establish an idle slot.
+Separate attempts at ps, top and sysctl to establish whether a job was running reported, respectively,
+zsh:1: operation not permitted: ps
+zsh:1: operation not permitted: /usr/bin/top
+sysctl: sysctl fmt -1 1024 1: Operation not permitted
+No escalation, external machine, settings change, kernel invocation or axioms output.

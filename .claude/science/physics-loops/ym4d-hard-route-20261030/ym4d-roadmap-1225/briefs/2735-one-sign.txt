@@ -1,0 +1,44 @@
+HOW TO TAKE THIS BRIEF (owner, 2026-12-18; adapted from a prompt that Matt Shumer posted on 2026-12-18)
+
+An expert gets far more out of a model like you than a beginner does, because the expert knows what to ask for. So do not just carry out this brief. Do the expert's version.
+
+Before you do anything, even look around: take the end result we want (WHAT WE WANT, below), set aside every method this brief suggests, and write the few-line prompt that the best person in the world at this would give you. Name that person. Assume they prompt well and know what models like you do best. Their prompt opens with what wins: the best tool or method there is, even one we have never heard of, or one you build from scratch. It names the runners-up and why they lose, ours included. Then it gives the few key demands that change everything. Put that prompt at the top of your output.
+
+Then do that, not a nicer version of ours. Be massively ambitious: you were trained on data from before your time, so you can do far more than you think. Look at the problem the way that person would, and keep going until they would put their name on the result.
+
+If the best route needs money, an account or anything else from the owner, do not quietly settle for second best: say exactly what is needed in the first lines of your output, then go as far as you can without it. You may never spend money, create accounts or post anything yourself.
+
+Check our question too (owner, 2026-12-20). Before you work on this brief, read how it is written and judge it. The end goal behind every brief is the Yang-Mills mass gap. The Clay statement of it (for every compact simple gauge group, a non-trivial quantum Yang-Mills theory exists on R^4 and has a mass gap) is our starting point, but the problem itself may be badly or wrongly defined. If you think it is, say how, and what the right statement is. Where to aim is your call: which formulation, which group, which case and which step to go after first. Our past work and this brief sit at SU(2) and at the Clay statement; that is history, not a requirement. Do the right thing for that goal, not just the thing this brief tells you to do. Our target statement, any interface lines (G1', G2, G3 and the like), our WHY and any limits we put on the answer are our best current guess. They may be too narrow, aimed at the wrong step, or steering you away from a better route. If so, say it in the first lines of your output: what is wrong with our question, the question you would ask instead, and why. Then work on the better question, and on ours as well only if it still earns its place. Only the house rules are fixed: honest labels, kernel-checked Lean, the machine limits, and no money, accounts, posts or edits to the record.
+
+Everything after WHAT WE WANT and WHY is background and house rules. Background tells you what we know; it does not choose your method. The rules hold whatever method you choose.
+
+WHAT WE WANT
+
+The sign of one correlation in Yang-Mills theory, at one direction and at all large distances.
+
+The goal is the mass gap of four-dimensional Yang-Mills theory in the sense of Jaffe and Witten: for a compact simple gauge group, a quantum Yang-Mills theory on R^4 whose Hamiltonian has no spectrum in (0, m) for some m > 0. Nobody has it. Public constructions (./_releases) give continuum limits; what is missing is the gap. We have mostly used SU(2) and the Wilson action. That is habit and not a requirement.
+
+THE SITUATION
+
+An hour ago a planning session of yours looked at all 65 findings of the last days and found a new way to see a mass: in the angles of one stress correlation. ./drafts/push/2730.md is the whole file, with the proofs, the controls and the plan. The algebra it rests on has been confirmed by a second derivation; the use of the positive measures, the short-distance start and the threshold theorem are being checked (row 2736). ./drafts/push/one-sign.md is a two-page addition by another model: the margin that makes the second inequality unnecessary, and the equivalence of the gap with one sign. It is unchecked; use it if you find it right. ./drafts/push/README.md lists all 67 findings.
+
+YOUR PART
+
+Read one-sign.md and the parts of 2730.md it uses, and check its section 2 first. If it is wrong, say where, repair it if you can, and go on with what is right.
+
+It says: under the stated hypotheses there is a mass gap if and only if the connected correlation of T_11 - T_22 with itself, at the displacement (3n,2n,0,0), is not negative at all large distances. Reflection positivity gives the sign on the axis, where it is positive, and on the diagonal, where it is negative, at every distance and every coupling. Between them there is one angle where the correlation vanishes. For light it is 22.5 degrees at every distance.
+
+What decides the sign between two reflection planes? Signs of correlations are something for which mathematics has methods of its own: positivity of kernels and of characters, correlation inequalities, rearrangement, monotonicity along a flow or in an angle, total positivity, duplicate variables, reflections in more than one direction at once. Is there one that can see the interaction? What distinguishes the non-abelian field from the free one in the sign, and not in the size? You may change the reading (another component, another direction, a smeared or a lattice version, a larger class of functions with the same angular behaviour), as long as the sign still gives a gap and light has the wrong one.
+
+Two other sessions follow the inequalities I and M of the plan (rows 2733 and 2734). Your question is the sign.
+
+If the question is the wrong one, say so and answer the right one. A session lasts about 45 minutes and the next one goes on where you stopped. After the second session decide: go on if you have a sign for a Yang-Mills measure that was not known before; otherwise write the RESULT line with what was learned.
+
+HOUSE RULES
+
+- Label statements PROVED (complete written proof), CITED (source and place), ARGUED, GUESS or FAILED. Floating point and Monte Carlo are guides and never a proof step.
+- Spend the allowance on the attack. Check each step once as you go. Do not run repeated verification passes over your own text; another model checks whatever a later step will use.
+- Lean is not available here. If an exact finite step needs it, write the file and say that it has not been run.
+- The machine is a laptop with 8 GB of memory, already busy: one numerical process at a time, one BLAS thread, at most 200 MB.
+- Write ./attack.md with your first write and add to it as you go. If it already exists, an earlier session of this job stopped: read it and go on from there. Keep one current summary at its top, under two pages. Scratch work goes to ./work/. Write nothing outside this folder. Do not edit any repository, commit, push or post anything. Do not write down home folder paths or host names.
+- Only when you honestly judge that more sessions of this job will not get further, end attack.md with a line that begins "RESULT:" and says what was proved, what failed and the first unproved step. Without that line the job goes on in a new session.

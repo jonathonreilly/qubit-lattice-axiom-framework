@@ -1,0 +1,8 @@
+Starting RayGrid
+Free 63%; load 1.53 1.79 1.75
+98528c506a82b9ec9a72db0909302a8a6b425195afe074d20e2a8500ddce2cd6  RayGrid.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.RayGrid.geometry' does not depend on any axioms
+'R2456.RayGrid.grid' does not depend on any axioms
+'R2456.RayGrid.exponent' does not depend on any axioms
+Finished RayGrid

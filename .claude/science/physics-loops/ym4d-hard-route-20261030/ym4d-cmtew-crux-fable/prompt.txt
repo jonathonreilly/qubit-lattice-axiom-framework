@@ -1,0 +1,222 @@
+Probe: the SU(2) mass gap at one physical size
+
+The problem. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute: for every compact simple gauge group G, a non-trivial quantum Yang-Mills theory
+on R^4 with the Wightman or Osterwalder-Schrader axioms, local fields for the gauge-invariant local
+polynomials in the curvature, short-distance agreement with asymptotic freedom, and a mass gap
+Delta > 0 for the Hamiltonian of that theory. The team works first on SU(2): a Euclidean quantum
+Yang-Mills theory on R^4 with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and
+clustering, and a positive Hamiltonian gap. You may argue for a different target if it is a better
+path to the full problem.
+
+Solve it. First consider how best to attack it, then do it. Prove the estimate below, or prove a
+different sufficient estimate together with its consumer, or prove the strongest true statement toward
+it, or show by a model or computation that it is false. Choose your own method. Work independently.
+Another model may run this brief; do not read its output, and do not read committee reports or the
+committee folders.
+
+The record is a resource, not a set of limits. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/
+ym4d-hard-route-20261030. "Row N" is row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md); notes
+are in LANE/library/. Unless this brief says "checked", no second model has checked a result cited
+here. Check against the primary file anything you use. Before you claim a result is new, grep the lane
+for it. If LANE/library/prior/october-readable-read-2026-12-11.md exists, it is a reading of S.
+Armstrong's English translation of the October proof for estimates of the kind you need (unchecked).
+
+WHAT THE RECORD REDUCES THE GAP TO
+
+- Measure. Haar probability on each SU(2) link of a periodic 4-torus, weight
+  prod_p exp(-beta(1 - Re tr U_p/2)), one factor per geometric plaquette. Z_beta(X) is the untwisted,
+  unnormalized partition function on X, and Phi_2(D; beta) = 16 log Z_beta(D^4) - log Z_beta((2D)^4).
+- Two families. Work on ONE, at that family's own coupling.
+  (Oct) The October construction (github.com/yang-mills-group/OpenAI-YM-20261028 at
+        3456e5e75cf8d4cd558955a5c7638fba2d68f464). Fix one witness and its refinement. Mesh a_N = 1/d_N,
+        coupling beta = C.path.beta N p N on every auxiliary box, for target period P = period(p). The
+        estimate is needed on arbitrarily fine good meshes N at each of cofinally many refined periods P.
+        Mesh limits come before volume limits.
+  (SA)  The Sussman-Alpoge family. Fix one common choice of L, M, delta and 0 < g0 < delta, with
+        (L, M, delta) as the construction chooses them (row 2348). Mesh a = L^-k,
+        beta_k = betaAt(L,M,k,g0) (LANE/lean/gapchain/GapChain/Stage0.lean, line 151), on infinitely
+        many k, with aligned sides D = r L^k.
+  On both, beta/log(1/a) -> 11/(3 pi^2). Neither release relates its coupling to the other's beyond
+  o(log(1/a)) (row 2313).
+- The seed E(r). For ONE physical side r of your choice, fixed independently of the cutoff (it may
+  depend on the fixed construction data, including non-explicit witnesses), Phi_2(D; beta) <= 1/100 at a
+  side D with 3 <= D <= r/a, on the cutoffs the family requires. State r and every admissibility
+  condition you use. No physical size is calibrated against the string tension in either family.
+- On SA the seed is a Lean proposition: GapChain.KernelSeed.SeedSA L M g0 r, the set of k with
+  Phi2 (betaAt L M k g0) (r * L^k) <= 1/100 is infinite (row 2344;
+  LANE/ym4d-cmteu-kernel-seed/GapChain/SeedStatement.lean). Row 2348 (another provider) checked the
+  statement FAITHFUL and replayed the proofs. Lean is optional: a complete written proof also counts.
+- Propagation (row 2080, checked by row 2206; also in the Lean kernel, rows 2344/2348). For beta >= 0,
+  integer D >= 3, full untwisted Z: Phi_2(D) <= 1/100 gives Phi_2(2D) <= 70 Phi_2(D)^2.
+- Consumers, and what each buys.
+  - October, E(r): the time generator of the October selected theory, on all its registered fields,
+    has a simple vacuum and spectrum in {0} u [log(10/7)/(2r), infinity) (row 2245, checked by rows
+    2260 and 2274, both checks by one model). The October release claims Wightman theories with
+    fields for all gauge-invariant local polynomials for every compact simple group (rows 692 and
+    2062; not yet replayed by the team).
+  - SA, E(r): GapChain.KernelSeed.su2_fixed_observable_gap_of_seed (row 2344, Lean kernel, axioms
+    propext, Classical.choice, Quot.sound; checked by row 2348) gives selected witnesses with a unique
+    vacuum and gap (2/(2^15 r)) log(2^18/5041) for the centred smeared plaquette-energy scalar. Its
+    scope is the selected volume-first scalar hierarchy only (row 2334). Reaching the full problem
+    from SA needs a further step (a comparison with October, or more continuum fields on SA).
+  - October, the neutral alternative N(r): on the periodic spatial cube of side n = r/a_N (4 | n,
+    n >= 2^70), Tr(P_el0 T^u)/lambda_0^u - 1 <= 1/2 with u = floor(n/512) gives one gapped phase of
+    weight at least 1/8 (row 2281 Theorem 7.1 with the correction of row 2297).
+  If you prove a different sufficient estimate, prove its consumer too and state its family, phase,
+  field domain and multiplicities.
+- Other groups. The problem asks for every compact simple G. G2, F4 and E8 have trivial centre, so a
+  step that uses the centre needs a separate argument for them. Say which steps of yours are SU(2)-only.
+
+THE SAME ESTIMATE IN SPECTRAL FORM (identities; use them or not)
+
+- Fold form (row 2325 (A), checked). Spatial boxes B_j = (2D)^j D^(3-j), j = 0..3, weights
+  w_j = 2^(3-j). With T_j the positive probability-Haar transfer on the gauge quotient of B_j, lambda_0
+  its top eigenvalue and theta_j(t) = Tr (T_j/lambda_0)^t - 1:
+  Phi_2 = sum_j w_j l_j and log(1 + theta_j(D)) <= l_j <= 2 log(1 + theta_j(D)). The traces keep all
+  momenta, all eight electric sectors and all multiplicities.
+- Electric and neutral parts (row 2214 section 3; row 2336 section 3; re-proved in row 2417). With
+  z_v = Z^v/Z for the eight 't Hooft twists v in the time-space planes and theta^neu_j(t) the excited
+  trace of the electrically neutral sector: 1 + theta_j(t) = (8 / sum_v z_v) (1 + theta^neu_j(t)).
+
+WHERE THE RECORD'S ROUTES STOP
+
+Read this as information about what has been tried, not as a method. Every route on file that reached
+order-one coupling at physical size stopped at the same object: on the four boxes at one physical side,
+uniformly in the cutoff, the collective low-energy weight of the electrically neutral sector with all
+multiplicities, together with the electric twist free energy.
+
+- Masked twist (row 2417, checked by row 2420; LANE/library/cmtev-crux-gpt-6.2-astra.md, sections "A
+  seam for the electric twist" and "What remains at physical size"). CHECKED on every fixed aligned SA
+  side: deleting a specified set J_j of O_p(D^2 (log D)^2) temporal plaquettes, keeping every twist
+  face, makes all eight twist ratios on the retained lattice 1 + O(D^-p) for any p (9); the charged
+  fraction of that auxiliary transfer is O(D^-p). Exactly, z_{j,v} = z~_{j,v} A_{j,v}, where A_{j,v}
+  is the twisted-to-untwisted ratio of expectations of prod_{q in J_j} w(U_q) on the retained lattice
+  (10). A sufficient estimate at one r on infinitely many cutoffs is
+  sum_j w_j {log(1 + theta^neu_j(D)) - log Abar_j} <= 1/250 (11). Both terms in (11) are open. The
+  restoration term is the twist free energy itself to the error in (9); the elementary bound costs
+  2 beta |J_j|, which grows with the box. Estimate (9) also holds for the circle's eight sign twists,
+  so it does not separate SU(2) from compact U(1). Row 2420: the remaining step (12) is equivalent to
+  SeedSA.
+- Methods that row 2417 found to fail (CHECKED by row 2420, as failures of those methods only): an
+  absolute support bound on the cover-difference measure (its equation (1) diverges on the SA ray), and
+  restoring (8) by sampling the constant part of each exterior Wilson factor (the broken-join fraction
+  tends to one).
+- Stiffness exits. A stiffness bound common to every Wilson coupling profile is not an exit: a
+  coexistence twin meets it with Phi_2 > 1/100 at every side (row 2241 Theorem K, checked by row 2254;
+  the homogeneous-only exit is open). From small stiffness plus bare log-affinity, the first missing
+  estimate is an all-neutral-event crossing bound (9) of row 2252, which rows 2252 and 2263 (checked)
+  show equivalent, within relaxation-time factors, to a neutral gap in physical units on the four
+  boxes; electric flux and multiplicities remain beyond it (LANE/library/cmteh-nexito-astra62.md lines
+  148-169, 206).
+- The 2D O(N >= 3) proofs (OpenAI 2026; Ding-Huang-Yang arXiv:2611.04908) cross their band by a
+  pinned-cell stiffness iteration uniform over all pins and strengths, with a gain from the bracket
+  term of a Ward identity (rows 1007-1010, 2219). For SU(2) gauge fields the class over all pins and
+  strengths fails (row 1011 Propositions B and B'; the astra check of row 1011,
+  LANE/library/gap-pinned-cell-gauge-check-astra.md, upheld them, corrected Lemma CEN, and reports that
+  row 1016's Theorem BH keeps the obstruction for homogeneous strengths). The typical-field form is
+  open.
+- High energies (row 2330, checked by row 2334): at any fixed r, uniformly in the cutoff on SA, the
+  excited weight above a box energy proportional to S_0 r_0 r^3 is at most 2^-14 per shape; nothing
+  touches states of box energy O(r). "Even a single unseen slow state can exhaust it" (row 2334).
+- The identity-field scalar (row 2338) and bounded windows (rows 2346, 2349; checked by rows 2347, 2351):
+  all of Phi_2 but 1/1000 is the fold of SA's normalized coarse integrals; for sparse marked links the
+  fold is at most 1/1000 on bounded side windows; on the full grid the first unpaid term is a signed
+  higher-order sum, and the physical complement keeps its 8/1000.
+- Kernel campaign (row 2350, checked by row 2352): F (coupling growth, kernel) and A (an anchor
+  Phi_2 <= S_0 n^4, checked) with two open crossovers W and B give SeedSA; no mechanism for W or B was
+  certified.
+- Weak-box saddle (row 2418; checks 2421 and 2424): |log Z_beta(n^4) - log Z^G_beta(n)| <= K_E n^2 for
+  beta >= exp(C_0 n^2), hence Phi_beta(n) >= 1 for beta >= exp(C_* n^2) with C_* >= 4 C_0 (CHECKED,
+  astra proof, grok check). This window lies far off both families, whose beta grows like log n. Row
+  2339 (unchecked) gives Phi_2 -> infinity along beta >= n^32, also off both families.
+- One renormalization block at extreme weak coupling (rows 2389/2404, 2425/2428): for the side-three
+  seven-path polar block at Y = 2^(2^41), conditional on row 2389, the long-wavelength Hessian of the
+  first blocked action is below Y by at least 0.344716 (checked by row 2428, which says most of it is
+  the scheme constant of the first step and nothing follows about iteration or a gap). Row 2423 is a
+  floating-point guide for two steps (no proof step).
+
+WHERE THE SIDE MUST BE
+
+- SA (rows 2299, 2306; checked): at every late cutoff the inverse coupling at the unit scale lies in
+  [y, W'] with y >= 2^1600; W' is finite and not explicit.
+- Rows 2336 and 2338 (ARGUED, not checked; same model): every SA side with s log 2 + log r_0 much less
+  than 2.69 y (r = 2^s r_0) is a weak-coupling small box, where E(r) fails; the seed can hold only past
+  the crossover. The same question for October rests on its non-explicit level-0 coupling (row 2313).
+- GUIDES only: the seed is expected near r sqrt(sigma) = 3, with the electric part dominant on the
+  cube (rows 2283, 2286, 2302, 2336 section 2.4).
+- Lower bounds on Phi_2 in weakly coupled small boxes are expected (above). They are not
+  counterexamples to E(r).
+
+WHAT IS KNOWN AT THE TWO ENDS
+
+- Strong coupling: full Kotecky-Preiss for bare Wilson SU(2) for |beta| <= 0.816009490 on even tori
+  with periods >= 26 (FINISH.md yardstick line, checked). It has no consumer on either family by itself.
+- Effective actions: row 2194 (checked by row 2197) proves Kotecky-Preiss for Wilson densities with
+  gauge-invariant perturbations ||K_X|| <= eps e^(-kappa n_X), e.g. (beta_0, eps, kappa) =
+  (7/10, 1/2, 368); no source hands over an action in this format (row 2195).
+- Weak coupling: the record's weak control is existential (y_F > 2^2800, rows 1464, 1467); the
+  release's step form cannot lower it below about 2^2881 (row 1847, checked by grok).
+
+THEORIES A VALID PROOF MUST TELL APART (information; each is on file)
+
+- Weak 4D compact U(1) and massless Maxwell: positive transfer, reflection positivity, a strong-coupling
+  gap, and transverse one-photon states on (2D)^3 with box energy below pi (row 2334). No gap.
+- Weak 5D SU(2) (heuristic): same group and local weight; deconfined.
+- The coexistence twins of rows 1948 and 1953 (LANE/library/gap-select-astra62.md,
+  LANE/library/gap-wpar-astra62.md): 4D SU(2), reflection positive, close to Wilson at large beta,
+  small wall stiffness, yet Phi_2 > 1/100 at every side. Bare single-parameter log-affinity separates
+  them (row 2252, checked by 2263).
+- Spectators and normalization: a decoupled nearly static neutral two-state factor changes no
+  normalized, conditional, charged or bare-graph reading but adds log[(1+x)^2/(1+x^2)] to a fold
+  (rows 2214 section 4, 2319 section 3.1, 2334); a factor c per connected torus adds 15 log c.
+- A massive free field at fixed m r passes the seed; a requirement that a gapped field violates is
+  stronger than the target (rows 2326, 2328, 2329).
+- SU(N >= 5) Wilson theory has first-order bulk transitions at fixed bare couplings (row 2283 section 3,
+  ARGUED): a proof at a fixed intermediate bare coupling must use a quantitative SU(2) fact there.
+
+EARLIER ATTEMPTS (results, not limits on your method)
+
+Rows 2243, 2259, 2261, 2262, 2282, 2283, 2298, 2330, 2336, 2339, 2417 and 2418 attacked this estimate
+directly, on many formulations; each paid fast, conditional, bare-visible, kinematic, scalar or masked
+parts and stopped at the object named under "Where the record's routes stop". An exercise over the
+whole record (rows 2353-2357; LANE/ym4d-exercise-1208/REPORT.md) found no certified untried mechanism
+and corrected no recorded filter. Checked negative results with their exact scope are in rows 2266,
+2273, 2254, 2263, 2264, 2292, 2310, 2317, 2325 (C2), 2329, 2333, 2334 and 2420; read them before you
+rely on a method they cover. Row 2325 (checked) is a census of upper-bound sources outside convergent
+expansions. Twist and vortex free energies, including Tomboulis's decimation line, are in rows
+778-799 and 1025-1029.
+
+DELIVERABLE
+
+Before you compute, write down the criteria of one cheap falsifier for your mechanism (an exact small
+case or a guide), then run it. Then: the proof, the lemma or the counterexample; which of the theories
+above each step distinguishes and the Wilson property it uses; where each upper bound on the neutral
+excited trace or on the twist free energy comes from (a convergent expansion: in which parameter and at
+which coupling or scale; gluing or a variational principle: what the seam costs; neither: what it is);
+the family, side, cutoffs, phase, field domain and multiplicities covered; and the first unproved step
+exactly. If that step is the seed itself, the neutral low-energy weight, the twist free energy at the
+box, a covariance at physical separation, or an equivalent restatement, say so plainly. A proved
+estimate on either part of the core at one physical side with an explicit loss (a larger side, a
+sub-family of cutoffs, a weaker constant) is a useful result; state its loss exactly. Separate a
+contradiction to the estimate from the failure of one upper bound, and from a lower bound off the
+admissible sides. The team's kill kinds: K1, the target is false by a counterexample; K2, a proof step
+is wrong and a corrected step might work; K3, one proof style fails while the target stays open.
+
+How the result will be used. A proof of E(r) on October, with row 2245, gives the SU(2) gap for the
+October selected theory on all its registered fields, up to the October release's correctness (which
+the team must replay) and its short-distance agreement. On SA it gives, through the kernel consumer,
+the gap of the selected scalar hierarchy; the team then needs the step from SA to the full theory.
+N(r) gives one gapped October phase. Every compact simple group needs the same estimate on its own
+family. The team counts a result as progress only if its new input is proved, or a check shows it
+strictly weaker than the old one; any other proved statement is credited at its stated scope. A model
+of another provider will check any proof, lemma or counterexample before anything builds on it.
+
+Process appendix (fixed text added by the team lead to every lane brief; it does not change the task above).
+1. Honesty. Label every claim PROVED (complete written proof), CHECKED (by whom), ARGUED, GUESSED or CITED (with file and line). Report failures, gaps and negative results as plainly as successes. A finite example or a floating-point computation is a guide, never a proof step.
+2. Lean. Exact finite computations that a proof uses go to the Lean 4.36.0 kernel on the Mac mini (ssh bridger; call ~/.elan/bin/lean -j1 -M 4000 <file>; work in your own folder under "/Volumes/SANDISK SSD/lean-replay/"). Use plain decide or a proof term; no native_decide, no sorry; run #print axioms after every theorem and report the output verbatim. Start a Lean job only when the Mini shows at least 40 percent free memory (memory_pressure).
+3. Machines. Python or other numerics: nice, one BLAS thread (OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1), under 2 GB of memory, in your own scratch folder. Never print host names.
+4. Record. The team's record is in ~/ym4d-lead/clone (the lane folder .claude/science/physics-loops/ym4d-hard-route-20261030: FINISH.md, library/) and ~/Projects/Physics. Read what you need; check claims against primary files.
+5. Output. Create your output file with your first write and add to it as you go. End with a line beginning "RESULT:" that states what was proved, what failed, and the first unproved step. Do not edit any repository other than through your output files, and do not commit, push or post anything unless your logistics footer says your runner does it.
+
+Logistics from the team lead (not part of the task): this is FINISH row 2431, committee Phase W, the Claude Opus member's order-2 crux run on Anthropic (claude-fable-5-2 max, Mac mini worker). A second run of the same text on Google Carbon is row 2432; do not read its output (library/cmtew-crux-carbon*.md, if it appears). You run on the Mac mini. Path mapping: LANE is the lane folder of your own pinned checkout; ~/Projects/Physics means your checkout's repository root; there are no committee folders on this machine. Write your output to library/cmtew-crux-fable-5-2.md, created with your first write and added to as you go, opening with one provenance line (model, effort as launched, commit, "not an audit"). Scripts, Lean files and data go in ym4d-cmtew-crux-fable/ only. Lean: kernel only, no native_decide, #print axioms after each theorem, and only at 40 percent free memory or more. No downloads. Do not commit, push or post anything; the relay copies your files. Time limit: 12 hours.

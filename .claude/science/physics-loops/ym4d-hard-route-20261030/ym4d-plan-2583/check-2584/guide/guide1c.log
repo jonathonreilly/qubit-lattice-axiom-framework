@@ -1,0 +1,9 @@
+guide1c.py:23: RuntimeWarning: invalid value encountered in sqrt
+  F=np.sqrt(D*D*((np.outer(q,q)**(m0-1))*np.outer(1-p,1-p)*Jc**2).sum())
+flag a1=inf S=3.11e-98 min r=9.10e-10  k0-Dc=7.105e-15  identity rel err=2.34e-08  c=-0.275
+flag a1=inf S=1.02e-49 min r=9.97e-10  k0-Dc=1.554e-15  identity rel err=5.92e-08  c=-0.250
+flag a1=inf S=6.76e-45 min r=9.81e-05  k0-Dc=-1.332e-14  identity rel err=1.91e-13  c=-0.368
+flag a1=inf S=7.59e-48 min r=2.39e-05  k0-Dc=-4.441e-15  identity rel err=8.82e-13  c=-0.348
+flag a1=inf S=1.28e-24 min r=1.76e-05  k0-Dc=-4.441e-16  identity rel err=1.63e-12  c=-0.090
+flag a1=inf S=5.08e-60 min r=1.60e-06  k0-Dc=-1.554e-15  identity rel err=2.61e-12  c=0.034
+flags 122 median S? 7.4501011854136955e-06

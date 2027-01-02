@@ -1,0 +1,10 @@
+739577a11431b07c673a29996f0c1ff16448acaccb9ec4b1c01746cb91eaa339  WallTail.lean
+'eta_const' does not depend on any axioms
+'tail_const' does not depend on any axioms
+'tail_poly' depends on axioms: [propext, Quot.sound]
+'global_const' does not depend on any axioms
+'consumer_const' does not depend on any axioms
+'shell_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'shell_le' depends on axioms: [propext, Quot.sound]
+'shell_sum' depends on axioms: [propext]
+exit=0

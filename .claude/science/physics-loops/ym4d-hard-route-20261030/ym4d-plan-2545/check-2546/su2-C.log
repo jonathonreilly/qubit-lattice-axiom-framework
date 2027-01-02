@@ -1,0 +1,79 @@
+SU(2) one plaquette, 4 links, grid 40, beta_t 3 beta_s 3, 2L 16 n 5 mark 2 c 0.1 allowance 10
+ j=0 S=4.7283e-07 loss 4.722e-07 (9) 4.7e-15 r/S=0.9619 diagM 6.4179e-08 k -1.1274e-08 vDv 1.7309e-07 inner 9.6160e-10 | loss*|W|^2/r^2 1.1194 | without k 1.3938
+ j=1 S=6.6958e-10 loss 6.686e-10 (9) 4.4e-15 r/S=0.9619 diagM 9.0893e-11 k -1.5959e-11 vDv 2.4515e-10 inner 1.3621e-12 | loss*|W|^2/r^2 1.1195 | without k 1.3938
+ j=2 S=9.4819e-13 loss 9.468e-13 (9) 3.9e-15 r/S=0.9619 diagM 1.2871e-13 k -2.2599e-14 vDv 3.4715e-13 inner 1.9288e-15 | loss*|W|^2/r^2 1.1195 | without k 1.3938
+ j=3 S=1.3446e-15 loss 1.341e-15 (9) 5.0e-15 r/S=0.9605 diagM 1.8227e-16 k -3.2002e-17 vDv 4.9161e-16 inner 2.7314e-18 | loss*|W|^2/r^2 1.1195 | without k 1.3938
+ j=4 S=3.8029e-18 loss 1.899e-18 (9) 6.3e-15 r/S=0.4809 diagM 2.5811e-19 k -4.5318e-20 vDv 6.9616e-19 inner 3.8680e-21 | loss*|W|^2/r^2 1.1195 | without k 1.3938
+ RELATIVE residuals, each to its own row and far value
+ min D 6.5737, min M_rad 3.2237e+00, min(D-1-M_rad) 2.3499 | (13) 6.5e-14 | (17) identity 8.4e-14 worst slack 5.50e-01 | one-row worst slack 1.19e-01
+ (5) lhs 1.855627e-02 rhs 2.119108e-01 | (16) 2.07432e-13 <= 2.36351e-12 | (17 summed) 4.15966e-19 <= 6.44944e-19 | (21) 0.00000 <= 0.19265
+
+SU(2) one plaquette, 4 links, grid 56, beta_t 3 beta_s 3, 2L 16 n 5 mark 2 c 0.1 allowance 10
+ j=0 S=4.7283e-07 loss 4.722e-07 (9) 1.6e-14 r/S=0.9619 diagM 6.4179e-08 k -1.1274e-08 vDv 1.7309e-07 inner 9.6160e-10 | loss*|W|^2/r^2 1.1194 | without k 1.3938
+ j=1 S=6.6958e-10 loss 6.686e-10 (9) 1.7e-14 r/S=0.9619 diagM 9.0893e-11 k -1.5959e-11 vDv 2.4515e-10 inner 1.3621e-12 | loss*|W|^2/r^2 1.1195 | without k 1.3938
+ j=2 S=9.4819e-13 loss 9.468e-13 (9) 2.6e-14 r/S=0.9619 diagM 1.2871e-13 k -2.2599e-14 vDv 3.4715e-13 inner 1.9288e-15 | loss*|W|^2/r^2 1.1195 | without k 1.3938
+ j=3 S=1.3446e-15 loss 1.341e-15 (9) 3.4e-14 r/S=0.9605 diagM 1.8227e-16 k -3.2002e-17 vDv 4.9161e-16 inner 2.7314e-18 | loss*|W|^2/r^2 1.1195 | without k 1.3938
+ j=4 S=3.8029e-18 loss 1.899e-18 (9) 1.1e-15 r/S=0.4809 diagM 2.5811e-19 k -4.5318e-20 vDv 6.9616e-19 inner 3.8680e-21 | loss*|W|^2/r^2 1.1195 | without k 1.3938
+ RELATIVE residuals, each to its own row and far value
+ min D 6.5724, min M_rad 3.2237e+00, min(D-1-M_rad) 2.3487 | (13) 1.7e-13 | (17) identity 1.3e-13 worst slack 5.50e-01 | one-row worst slack 1.19e-01
+ (5) lhs 1.855627e-02 rhs 2.119108e-01 | (16) 2.07432e-13 <= 2.36351e-12 | (17 summed) 4.15966e-19 <= 6.44944e-19 | (21) 0.00000 <= 0.19265
+
+SU(2) one plaquette, 4 links, grid 60, beta_t 12 beta_s 0.5, 2L 28 n 8 mark 2 c 0.05 allowance 25.5
+ j=0 S=1.4963e-02 loss 1.102e-02 (9) 2.2e-14 r/S=0.9250 diagM 1.7137e-02 k -9.9498e-04 vDv 2.0748e-02 inner 4.9955e-03 | loss*|W|^2/r^2 1.6654 | without k 1.9304
+ j=1 S=3.9409e-03 loss 2.895e-03 (9) 1.9e-14 r/S=0.9244 diagM 4.5452e-03 k -2.3815e-04 vDv 5.5067e-03 inner 1.3402e-03 | loss*|W|^2/r^2 1.6743 | without k 1.9360
+ j=2 S=1.0457e-03 loss 7.678e-04 (9) 5.3e-15 r/S=0.9242 diagM 1.2083e-03 k -6.0314e-05 vDv 1.4643e-03 inner 3.5791e-04 | loss*|W|^2/r^2 1.6780 | without k 1.9380
+ j=3 S=2.7787e-04 loss 2.040e-04 (9) 1.9e-14 r/S=0.9241 diagM 3.2123e-04 k -1.5692e-05 vDv 3.8933e-04 inner 9.5334e-05 | loss*|W|^2/r^2 1.6796 | without k 1.9389
+ j=4 S=7.3870e-05 loss 5.421e-05 (9) 5.6e-15 r/S=0.9238 diagM 8.5389e-05 k -4.1323e-06 vDv 1.0350e-04 inner 2.5363e-05 | loss*|W|^2/r^2 1.6802 | without k 1.9392
+ j=5 S=1.9655e-05 loss 1.441e-05 (9) 5.1e-15 r/S=0.9227 diagM 2.2696e-05 k -1.0940e-06 vDv 2.7511e-05 inner 6.7437e-06 | loss*|W|^2/r^2 1.6805 | without k 1.9393
+ j=6 S=5.2458e-06 loss 3.830e-06 (9) 9.9e-15 r/S=0.9189 diagM 6.0324e-06 k -2.9032e-07 vDv 7.3120e-06 inner 1.7926e-06 | loss*|W|^2/r^2 1.6807 | without k 1.9394
+ j=7 S=1.4160e-06 loss 1.018e-06 (9) 4.0e-15 r/S=0.9047 diagM 1.6031e-06 k -7.7164e-08 vDv 1.9432e-06 inner 4.7644e-07 | loss*|W|^2/r^2 1.6807 | without k 1.9395
+ RELATIVE residuals, each to its own row and far value
+ min D 23.8953, min M_rad 2.0113e+01, min(D-1-M_rad) 2.7826 | (13) 3.0e-14 | (17) identity 1.3e-13 worst slack 1.07e-01 | one-row worst slack 6.65e-01
+ (5) lhs 9.865881e-03 rhs 1.648981e-01 | (16) 3.53422e-04 <= 5.88741e-03 | (17 summed) 2.45884e-05 <= 2.73474e-05 | (21) 0.00076 <= 0.15705
+
+SU(2) one plaquette, 4 links, grid 90, beta_t 40 beta_s 0.1, 2L 48 n 12 mark 2 c 0.05 allowance 81.1
+ j=0 S=1.1397e-01 loss 3.688e-02 (9) 5.9e-14 r/S=0.7840 diagM 3.6059e-01 k -5.6373e-03 vDv 3.7965e-01 inner 1.5548e-01 | loss*|W|^2/r^2 1.9643 | without k 2.0784
+ j=1 S=7.7092e-02 loss 2.395e-02 (9) 5.9e-14 r/S=0.7780 diagM 2.4889e-01 k -3.4605e-03 vDv 2.6206e-01 inner 1.0806e-01 | loss*|W|^2/r^2 1.9466 | without k 2.0573
+ j=2 S=5.3137e-02 loss 1.609e-02 (9) 5.2e-14 r/S=0.7737 diagM 1.7350e-01 k -2.1739e-03 vDv 1.8268e-01 inner 7.5666e-02 | loss*|W|^2/r^2 1.9358 | without k 2.0440
+ j=3 S=3.7043e-02 loss 1.103e-02 (9) 5.7e-14 r/S=0.7703 diagM 1.2165e-01 k -1.3927e-03 vDv 1.2809e-01 inner 5.3216e-02 | loss*|W|^2/r^2 1.9296 | without k 2.0358
+ j=4 S=2.6009e-02 loss 7.658e-03 (9) 3.4e-14 r/S=0.7671 diagM 8.5583e-02 k -9.0791e-04 vDv 9.0120e-02 inner 3.7520e-02 | loss*|W|^2/r^2 1.9261 | without k 2.0309
+ j=5 S=1.8352e-02 loss 5.355e-03 (9) 5.5e-14 r/S=0.7635 diagM 6.0328e-02 k -6.0150e-04 vDv 6.3528e-02 inner 2.6489e-02 | loss*|W|^2/r^2 1.9244 | without k 2.0281
+ j=6 S=1.2997e-02 loss 3.762e-03 (9) 3.4e-14 r/S=0.7592 diagM 4.2570e-02 k -4.0461e-04 vDv 4.4829e-02 inner 1.8713e-02 | loss*|W|^2/r^2 1.9237 | without k 2.0265
+ j=7 S=9.2355e-03 loss 2.650e-03 (9) 5.4e-14 r/S=0.7535 diagM 3.0052e-02 k -2.7621e-04 vDv 3.1647e-02 inner 1.3221e-02 | loss*|W|^2/r^2 1.9235 | without k 2.0259
+ j=8 S=6.5855e-03 loss 1.870e-03 (9) 3.5e-14 r/S=0.7459 diagM 2.1215e-02 k -1.9135e-04 vDv 2.2341e-02 inner 9.3394e-03 | loss*|W|^2/r^2 1.9237 | without k 2.0258
+ j=9 S=4.7154e-03 loss 1.321e-03 (9) 6.0e-14 r/S=0.7354 diagM 1.4970e-02 k -1.3461e-04 vDv 1.5764e-02 inner 6.5936e-03 | loss*|W|^2/r^2 1.9241 | without k 2.0262
+ j=10 S=3.3942e-03 loss 9.339e-04 (9) 3.8e-14 r/S=0.7212 diagM 1.0554e-02 k -9.6276e-05 vDv 1.1115e-02 inner 4.6507e-03 | loss*|W|^2/r^2 1.9247 | without k 2.0270
+ j=11 S=2.4603e-03 loss 6.605e-04 (9) 4.7e-14 r/S=0.7020 diagM 7.4309e-03 k -7.0152e-05 vDv 7.8256e-03 inner 3.2758e-03 | loss*|W|^2/r^2 1.9254 | without k 2.0283
+ RELATIVE residuals, each to its own row and far value
+ min D 79.7650, min M_rad 7.5832e+01, min(D-1-M_rad) 2.9333 | (13) 2.2e-13 | (17) identity 5.6e-13 worst slack 1.70e-02 | one-row worst slack 9.24e-01
+ (5) lhs 2.556903e-02 rhs 2.133326e-01 | (16) 7.97053e-02 <= 6.63292e-01 | (17 summed) 3.72359e-02 <= 3.97791e-02 | (21) 0.01304 <= 0.20643
+
+SU(2) one plaquette, 12 links, grid 90, beta_t 40 beta_s 1, 2L 32 n 8 mark 2 c 0.05 allowance 82
+ j=0 S=6.2407e-03 loss 5.177e-03 (9) 6.1e-15 r/S=0.9465 diagM 5.9506e-03 k -1.1259e-03 vDv 6.3158e-03 inner 1.3430e-03 | loss*|W|^2/r^2 1.5453 | without k 1.7665
+ j=1 S=1.0642e-03 loss 8.814e-04 (9) 6.0e-15 r/S=0.9462 diagM 1.0209e-03 k -1.8596e-04 vDv 1.0840e-03 inner 2.3541e-04 | loss*|W|^2/r^2 1.5541 | without k 1.7706
+ j=2 S=1.8280e-04 loss 1.514e-04 (9) 9.3e-15 r/S=0.9461 diagM 1.7566e-04 k -3.1411e-05 vDv 1.8655e-04 inner 4.0889e-05 | loss*|W|^2/r^2 1.5580 | without k 1.7721
+ j=3 S=3.1446e-05 loss 2.604e-05 (9) 6.2e-14 r/S=0.9460 diagM 3.0236e-05 k -5.3603e-06 vDv 3.2114e-05 inner 7.0676e-06 | loss*|W|^2/r^2 1.5597 | without k 1.7727
+ j=4 S=5.4113e-06 loss 4.480e-06 (9) 8.9e-14 r/S=0.9460 diagM 5.2042e-06 k -9.1897e-07 vDv 5.5276e-06 inner 1.2187e-06 | loss*|W|^2/r^2 1.5605 | without k 1.7729
+ j=5 S=9.3123e-07 loss 7.710e-07 (9) 1.1e-14 r/S=0.9460 diagM 8.9568e-07 k -1.5788e-07 vDv 9.5135e-07 inner 2.0992e-07 | loss*|W|^2/r^2 1.5609 | without k 1.7730
+ j=6 S=1.6026e-07 loss 1.327e-07 (9) 2.1e-14 r/S=0.9460 diagM 1.5415e-07 k -2.7149e-08 vDv 1.6373e-07 inner 3.6141e-08 | loss*|W|^2/r^2 1.5610 | without k 1.7731
+ j=7 S=2.7584e-08 loss 2.283e-08 (9) 1.9e-14 r/S=0.9458 diagM 2.6528e-08 k -4.6706e-09 vDv 2.8177e-08 inner 6.2208e-09 | loss*|W|^2/r^2 1.5611 | without k 1.7731
+ RELATIVE residuals, each to its own row and far value
+ min D 79.0870, min M_rad 7.5180e+01, min(D-1-M_rad) 2.9074 | (13) 5.0e-14 | (17) identity 2.3e-12 worst slack 2.02e-01 | one-row worst slack 5.45e-01
+ (5) lhs 8.141506e-03 rhs 1.497998e-01 | (16) 5.07328e-05 <= 9.25036e-04 | (17 summed) 1.47802e-06 <= 1.77757e-06 | (21) 0.00029 <= 0.14267
+
+SU(2) one plaquette, 4 links, grid 120, beta_t 40 beta_s 0.1, 2L 48 n 12 mark 2 c 0.05 allowance 81.1
+ j=0 S=1.1397e-01 loss 3.688e-02 (9) 1.7e-13 r/S=0.7840 diagM 3.6059e-01 k -5.6373e-03 vDv 3.7965e-01 inner 1.5548e-01 | loss*|W|^2/r^2 1.9643 | without k 2.0784
+ j=1 S=7.7092e-02 loss 2.395e-02 (9) 1.3e-13 r/S=0.7780 diagM 2.4889e-01 k -3.4605e-03 vDv 2.6206e-01 inner 1.0806e-01 | loss*|W|^2/r^2 1.9466 | without k 2.0573
+ j=2 S=5.3137e-02 loss 1.609e-02 (9) 1.3e-13 r/S=0.7737 diagM 1.7350e-01 k -2.1739e-03 vDv 1.8268e-01 inner 7.5666e-02 | loss*|W|^2/r^2 1.9358 | without k 2.0440
+ j=3 S=3.7043e-02 loss 1.103e-02 (9) 1.2e-13 r/S=0.7703 diagM 1.2165e-01 k -1.3927e-03 vDv 1.2809e-01 inner 5.3216e-02 | loss*|W|^2/r^2 1.9296 | without k 2.0358
+ j=4 S=2.6009e-02 loss 7.658e-03 (9) 9.8e-14 r/S=0.7671 diagM 8.5583e-02 k -9.0791e-04 vDv 9.0120e-02 inner 3.7520e-02 | loss*|W|^2/r^2 1.9261 | without k 2.0309
+ j=5 S=1.8352e-02 loss 5.355e-03 (9) 1.0e-13 r/S=0.7635 diagM 6.0328e-02 k -6.0150e-04 vDv 6.3528e-02 inner 2.6489e-02 | loss*|W|^2/r^2 1.9244 | without k 2.0281
+ j=6 S=1.2997e-02 loss 3.762e-03 (9) 1.1e-13 r/S=0.7592 diagM 4.2570e-02 k -4.0461e-04 vDv 4.4829e-02 inner 1.8713e-02 | loss*|W|^2/r^2 1.9237 | without k 2.0265
+ j=7 S=9.2355e-03 loss 2.650e-03 (9) 9.8e-14 r/S=0.7535 diagM 3.0052e-02 k -2.7621e-04 vDv 3.1647e-02 inner 1.3221e-02 | loss*|W|^2/r^2 1.9235 | without k 2.0259
+ j=8 S=6.5855e-03 loss 1.870e-03 (9) 9.7e-14 r/S=0.7459 diagM 2.1215e-02 k -1.9135e-04 vDv 2.2341e-02 inner 9.3394e-03 | loss*|W|^2/r^2 1.9237 | without k 2.0258
+ j=9 S=4.7154e-03 loss 1.321e-03 (9) 1.2e-13 r/S=0.7354 diagM 1.4970e-02 k -1.3461e-04 vDv 1.5764e-02 inner 6.5936e-03 | loss*|W|^2/r^2 1.9241 | without k 2.0262
+ j=10 S=3.3942e-03 loss 9.339e-04 (9) 1.1e-13 r/S=0.7212 diagM 1.0554e-02 k -9.6276e-05 vDv 1.1115e-02 inner 4.6507e-03 | loss*|W|^2/r^2 1.9247 | without k 2.0270
+ j=11 S=2.4603e-03 loss 6.605e-04 (9) 1.2e-13 r/S=0.7020 diagM 7.4309e-03 k -7.0152e-05 vDv 7.8256e-03 inner 3.2758e-03 | loss*|W|^2/r^2 1.9254 | without k 2.0283
+ RELATIVE residuals, each to its own row and far value
+ min D 79.7650, min M_rad 7.5832e+01, min(D-1-M_rad) 2.9333 | (13) 4.9e-13 | (17) identity 5.6e-13 worst slack 1.70e-02 | one-row worst slack 9.24e-01
+ (5) lhs 2.556903e-02 rhs 2.133326e-01 | (16) 7.97053e-02 <= 6.63292e-01 | (17 summed) 3.72359e-02 <= 3.97791e-02 | (21) 0.01304 <= 0.20643

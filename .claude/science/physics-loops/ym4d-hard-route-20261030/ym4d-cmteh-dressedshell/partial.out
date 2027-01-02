@@ -1,0 +1,3 @@
+Var F_p = 0.500000, unconditional kappa = 0.137749
+conditional variances 0.406336 0.496621; partial kappa given 64 2x2 ridge squares = 0.115773
+E[sgn sgn] = 0.087974; E[E[sgn1|X]E[sgn2|X]] ~ 0.021478 (MC, 2e5); E[Cov(sgn,sgn|X)] ~ 0.066496

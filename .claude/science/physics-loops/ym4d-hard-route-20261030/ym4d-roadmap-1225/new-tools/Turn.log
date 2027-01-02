@@ -1,0 +1,9 @@
+'Turn.entry' does not depend on any axioms
+'Turn.first' does not depend on any axioms
+'Turn.second' does not depend on any axioms
+'Turn.third' does not depend on any axioms
+'Turn.exitBudget' does not depend on any axioms
+'Turn.smallRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Turn.walshPos' depends on axioms: [propext, Quot.sound]
+'Turn.walshZero' depends on axioms: [propext, Quot.sound]
+'Turn.twoSigns' depends on axioms: [propext, Quot.sound]

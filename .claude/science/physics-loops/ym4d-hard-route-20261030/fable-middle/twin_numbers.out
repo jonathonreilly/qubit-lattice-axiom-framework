@@ -1,0 +1,21 @@
+PASS C1 exp(17/2) > 4000
+PASS C2 exp(2) > 50/7
+PASS C3 exp(2.04) <= 8
+PASS C4 v-constant
+PASS C5 17^(3/2)
+PASS C6 b-constant
+PASS C7 (1+L0^-4/3)(1+23 eta)/(1-theta) <= 93/92 : value-1 = 0.008271
+PASS C8 bulk factor
+PASS C8b A_k < Gamma, A'_j < Gamma
+PASS lg 43 <= 1.634
+PASS lg 320000 <= 5.506
+PASS v-bound below 1
+PASS C9a every term decreases in q : max slope -0.08789
+PASS C9b max log10 term <= -15 : max = -16.020
+PASS C9c number of terms <= 10^8 and delta0 >= 10^-7 : terms = 33554429
+PASS C10a 8 L u^(L/2) <= 10^-100 at L = L0 and decreasing
+PASS C10b pi <= 0.0103 : pi <= 0.010200
+PASS C11 window : E[rho_T rho_N] >= 0.014233 > 0.010200
+PASS C12 small J
+info: C9b first passes at q = 10^274 (the theorem uses 10^280)
+RESULT: TWIN-NUMBERS-OK

@@ -1,0 +1,11 @@
+k 2 mode 2 b 2 beta 2.4400 Nt 4 Ns 8 n 60000  |P| 0.10425  U4 0.3330 +- 0.0059  plaq(last) 0.5823 eps 0.46 acc 0.53 refl 0.93 NOR 3
+k 2 mode 2 b 2 beta 2.4600 Nt 4 Ns 8 n 60000  |P| 0.13011  U4 0.4244 +- 0.0041  plaq(last) 0.5929 eps 0.46 acc 0.52 refl 0.93 NOR 3
+k 2 mode 2 b 2 beta 2.4800 Nt 4 Ns 8 n 60000  |P| 0.16026  U4 0.5012 +- 0.0025  plaq(last) 0.6034 eps 0.46 acc 0.52 refl 0.93 NOR 3
+k 2 mode 2 b 2 beta 2.5000 Nt 4 Ns 8 n 60000  |P| 0.18794  U4 0.5523 +- 0.0022  plaq(last) 0.6078 eps 0.43 acc 0.54 refl 0.93 NOR 3
+k 1 mode 2 b 2 beta 2.4600 Nt 8 Ns 16 n 14000  |P| 0.04649  U4 0.4301 +- 0.0113  plaq(last) 0.6491 eps 0.40 acc 0.54 refl 0.95 NOR 5
+k 1 mode 2 b 2 beta 2.5000 Nt 8 Ns 16 n 14000  |P| 0.06840  U4 0.5564 +- 0.0067  plaq(last) 0.6558 eps 0.40 acc 0.54 refl 0.95 NOR 5
+k 1 mode 2 b 2 beta 2.4200 Nt 8 Ns 16 n 14000  |P| 0.02951  U4 0.2595 +- 0.0143  plaq(last) 0.6447 eps 0.40 acc 0.55 refl 0.95 NOR 5
+k 2 mode 2 b 3 beta 2.4400 Nt 4 Ns 8 n 60000  |P| 0.10126  U4 0.3157 +- 0.0040  plaq(last) 0.5976 eps 0.46 acc 0.53 refl 0.93 NOR 3
+k 2 mode 2 b 3 beta 2.4800 Nt 4 Ns 8 n 60000  |P| 0.15946  U4 0.5001 +- 0.0034  plaq(last) 0.6010 eps 0.46 acc 0.52 refl 0.93 NOR 3
+k 2 mode 2 b 3 beta 2.5200 Nt 4 Ns 8 n 60000  |P| 0.21127  U4 0.5826 +- 0.0019  plaq(last) 0.6082 eps 0.43 acc 0.54 refl 0.93 NOR 3
+done5

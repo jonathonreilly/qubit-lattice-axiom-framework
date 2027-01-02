@@ -1,0 +1,4 @@
+(4, 4, 4, 4) patches 256 rank of all perimeters 160  (kept, rank) after one-slice erasure: [(128, 128), (128, 128), (128, 128)]
+(4, 6, 4, 8) patches 768 rank of all perimeters 540  (kept, rank) after one-slice erasure: [(464, 464), (464, 464), (464, 464)]
+(6, 6, 6, 6) patches 1296 rank of all perimeters 960  (kept, rank) after one-slice erasure: [(864, 864), (864, 864), (864, 864)]
+(8, 4, 6, 4) patches 768 rank of all perimeters 540  (kept, rank) after one-slice erasure: [(464, 464), (464, 464), (464, 464)]

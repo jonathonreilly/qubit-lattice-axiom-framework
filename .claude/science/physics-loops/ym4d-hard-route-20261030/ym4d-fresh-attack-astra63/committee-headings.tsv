@@ -1,0 +1,1169 @@
+committee/A-fable.md	1	# Phase A answer (Fable)
+committee/A-fable.md	5	## Provenance
+committee/A-fable.md	13	## 0. Summary
+committee/A-fable.md	24	## 1. The true shape
+committee/A-fable.md	26	### 1.1 The statement
+committee/A-fable.md	30	### 1.2 Three layers
+committee/A-fable.md	36	### 1.3 The reduction
+committee/A-fable.md	51	### 1.4 The dynamical picture
+committee/A-fable.md	57	### 1.5 What the gap is not
+committee/A-fable.md	64	### 1.6 The same core in smaller problems
+committee/A-fable.md	73	## 2. Where the essential difficulty lies
+committee/A-fable.md	75	### 2.1 The crossover window
+committee/A-fable.md	85	### 2.2 The proof must separate SU(2) from U(1)
+committee/A-fable.md	93	### 2.3 No known non-perturbative principle applies
+committee/A-fable.md	104	### 2.4 The form of the missing statement
+committee/A-fable.md	123	### 2.5 A warning about the curvature heuristic
+committee/A-fable.md	127	## 3. Routes
+committee/A-fable.md	129	### 3.1 The frame I would keep fixed
+committee/A-fable.md	135	### 3.2 Route 1: the ultraviolet package (labor, low idea risk)
+committee/A-fable.md	146	### 3.3 Route 2: the crux (high idea risk, all of the value)
+committee/A-fable.md	177	### 3.4 Route 3: a calculable corner (optional test bed)
+committee/A-fable.md	181	### 3.5 Ranking
+committee/A-fable.md	188	## 4. First concrete steps
+committee/A-fable.md	215	## 5. How to know early that a route is wrong
+committee/A-fable.md	235	## 6. What not to spend effort on
+committee/A-fable.md	249	## 7. The target
+committee/A-fable.md	259	## 8. Use of the resources, and the odds
+committee/A-fable.md	266	## 9. Checks made, and what stays unchecked
+committee/A-opus.md	1	# Phase A answer: how I would attack the Yang-Mills existence and mass gap problem
+committee/A-opus.md	17	## 1. Summary
+committee/A-opus.md	68	## 2. The true shape of the problem
+committee/A-opus.md	70	### 2.1 What the problem actually demands
+committee/A-opus.md	95	### 2.2 The target
+committee/A-opus.md	151	### 2.3 One trajectory, three regimes
+committee/A-opus.md	202	## 3. Where the essential difficulty lies
+committee/A-opus.md	204	### 3.1 The crux has two layers
+committee/A-opus.md	233	### 3.2 Why the crux cannot be routed around
+committee/A-opus.md	258	### 3.3 Constraints any correct proof must respect
+committee/A-opus.md	289	### 3.4 Proving grounds that isolate the layers
+committee/A-opus.md	310	## 4. Routes
+committee/A-opus.md	312	### 4.1 Main route: lattice renormalization group, crux first
+committee/A-opus.md	426	### 4.2 Secondary route: a regime with a small parameter, then continuity
+committee/A-opus.md	455	### 4.3 Routes I would not take as main lines
+committee/A-opus.md	484	## 5. First concrete steps
+committee/A-opus.md	563	## 6. How we would know early that a route is wrong
+committee/A-opus.md	565	### 6.1 Falsifier table
+committee/A-opus.md	586	### 6.2 Quantitative tests
+committee/A-opus.md	601	### 6.3 Process tests
+committee/A-opus.md	611	## 7. What a team like ours should not spend effort on
+committee/A-opus.md	646	## 8. Uncertainties in this answer, and questions for Phase B
+committee/A-opus.md	667	## 9. Sources checked while writing
+committee/B-fable.md	1	# Phase B answer (Fable)
+committee/B-fable.md	11	## 0. Summary
+committee/B-fable.md	21	## 1. Provenance and limits
+committee/B-fable.md	35	## 2. What the record changed in my Phase A answer
+committee/B-fable.md	49	## 3. The true shape
+committee/B-fable.md	51	### 3.1 What exists
+committee/B-fable.md	60	### 3.2 The one open statement
+committee/B-fable.md	76	### 3.3 Anatomy
+committee/B-fable.md	94	### 3.4 Three points on the target
+committee/B-fable.md	100	## 4. Where the essential difficulty lies
+committee/B-fable.md	102	### 4.1 The direction of the inequality
+committee/B-fable.md	110	### 4.2 Five requirements
+committee/B-fable.md	122	### 4.3 The frame and the mass-like cost
+committee/B-fable.md	133	### 4.4 The sewing identity carries no recursion
+committee/B-fable.md	139	### 4.5 Nothing on file uses dimension four
+committee/B-fable.md	143	### 4.6 The exit
+committee/B-fable.md	149	## 5. Routes
+committee/B-fable.md	153	### R1 (main). Build the stiffness engine in the 2D order, and start at weak coupling
+committee/B-fable.md	190	### R2. The 3D SU(2) rung
+committee/B-fable.md	198	### R3. The 2D engine: check it, average it, state it
+committee/B-fable.md	205	### R4. Keep and watch
+committee/B-fable.md	212	### What I rank lower
+committee/B-fable.md	217	## 6. First concrete steps
+committee/B-fable.md	231	## 7. Early signs that a route is wrong
+committee/B-fable.md	250	## 8. What not to spend effort on
+committee/B-fable.md	265	## 9. Process notes for the committee
+committee/B-fable.md	277	## 10. Odds, and what I did and did not check
+committee/B-opus.md	1	# Phase B answer: how I would attack the Yang-Mills existence and mass gap problem (revised after reading the record)
+committee/B-opus.md	7	## 0. Provenance and reading method
+committee/B-opus.md	31	## 1. Summary
+committee/B-opus.md	102	## 2. What the record changed (corrections to Phase A)
+committee/B-opus.md	128	## 3. The true shape of the problem (revised)
+committee/B-opus.md	130	### 3.1 What exists, and who checked it
+committee/B-opus.md	165	### 3.2 The chain, in two forms
+committee/B-opus.md	211	### 3.3 What the lattice theorem is
+committee/B-opus.md	222	### 3.4 Target
+committee/B-opus.md	234	## 4. Where the essential difficulty lies (revised)
+committee/B-opus.md	236	### 4.1 One mechanism, not constants
+committee/B-opus.md	259	### 4.2 Why the 2D mechanisms do not port (the record's findings)
+committee/B-opus.md	314	### 4.3 Where the difficulty does not lie
+committee/B-opus.md	322	## 5. Routes
+committee/B-opus.md	324	### 5.1 Main route: Form B, in three lanes
+committee/B-opus.md	412	### 5.2 Secondary routes
+committee/B-opus.md	428	### 5.3 Why Form B, and why not Form A
+committee/B-opus.md	442	### 5.4 How to run it (from the record's own audit)
+committee/B-opus.md	457	## 6. First concrete steps
+committee/B-opus.md	498	## 7. How we would know early that a route is wrong
+committee/B-opus.md	528	## 8. What a team like ours should not spend effort on
+committee/B-opus.md	567	## 9. Uncertainties, and what I did not verify
+committee/B-opus.md	599	## 10. Reading log
+committee/B-opus.md	632	## 11. Credits
+committee/C-fable.md	1	# Phase C cross-review (Fable)
+committee/C-fable.md	5	## 0. Provenance and method
+committee/C-fable.md	22	## 1. Summary
+committee/C-fable.md	30	## 2. What I checked
+committee/C-fable.md	32	### 2.1 Answer P against the record
+committee/C-fable.md	66	### 2.2 Answer R against the record
+committee/C-fable.md	98	### 2.3 My own computations
+committee/C-fable.md	104	## 3. Answer P
+committee/C-fable.md	106	### 3.1 What it proposes
+committee/C-fable.md	114	### 3.2 Where it is wrong or weak
+committee/C-fable.md	167	### 3.3 Where it is strongest
+committee/C-fable.md	199	### 3.4 What I would take
+committee/C-fable.md	207	## 4. Answer R
+committee/C-fable.md	209	### 4.1 What it proposes
+committee/C-fable.md	217	### 4.2 Where it is wrong or weak
+committee/C-fable.md	287	### 4.3 Where it is strongest
+committee/C-fable.md	315	### 4.4 What I would take
+committee/C-fable.md	324	## 5. The three answers against the record's skeleton
+committee/C-fable.md	326	### 5.1 The map
+committee/C-fable.md	338	### 5.2 Work that an answer proposes and that is on file
+committee/C-fable.md	353	### 5.3 One twin rule
+committee/C-fable.md	359	### 5.4 Points on which the three answers agree
+committee/C-fable.md	367	## 6. Corrections to my own Phase B answer
+committee/C-fable.md	382	## 7. What follows for the committee (my view, ARGUED)
+committee/C-fable.md	393	## 8. What I did not check
+committee/C-opus.md	1	# Phase C cross-review of answers P and Q
+committee/C-opus.md	7	## 0. Provenance
+committee/C-opus.md	28	## 1. Summary
+committee/C-opus.md	72	## 2. Answer P
+committee/C-opus.md	74	### 2.1 What P proposes
+committee/C-opus.md	87	### 2.2 Where P is wrong or weak
+committee/C-opus.md	189	### 2.3 Where P is strongest
+committee/C-opus.md	255	### 2.4 What I would take from P
+committee/C-opus.md	271	## 3. Answer Q
+committee/C-opus.md	273	### 3.1 What Q proposes
+committee/C-opus.md	287	### 3.2 Where Q is wrong or weak
+committee/C-opus.md	400	### 3.3 Where Q is strongest
+committee/C-opus.md	465	### 3.4 What I would take from Q
+committee/C-opus.md	482	## 4. Where P and Q disagree, and my call
+committee/C-opus.md	512	## 5. What this review changes in my own Phase B answer
+committee/C-opus.md	538	## 6. Checks I ran, and what I did not check
+committee/D-opus.md	1	# Phase D synthesis: one plan from answers P, Q, R and their blind reviews
+committee/D-opus.md	5	## 0. Provenance and method
+committee/D-opus.md	41	## 1. Names used in this plan
+committee/D-opus.md	60	## 2. Summary: the plan on one page
+committee/D-opus.md	123	## 3. The true shape of the problem
+committee/D-opus.md	125	### 3.1 What exists, and who checked it
+committee/D-opus.md	136	### 3.2 What the Clay statement asks beyond this
+committee/D-opus.md	166	### 3.3 The missing input: one OR-node with several sufficient forms
+committee/D-opus.md	209	### 3.4 Anatomy along the calibrated trajectory
+committee/D-opus.md	238	## 4. Where the essential difficulty lies
+committee/D-opus.md	240	### 4.1 A mechanism, not constants
+committee/D-opus.md	257	### 4.2 The direction of the inequality
+committee/D-opus.md	278	### 4.3 Why the 2D engines do not port
+committee/D-opus.md	331	### 4.4 Two missing objects
+committee/D-opus.md	388	### 4.5 Requirements on any candidate
+committee/D-opus.md	407	## 5. Routes
+committee/D-opus.md	409	### 5.1 Target
+committee/D-opus.md	423	### 5.2 The form of the band input
+committee/D-opus.md	458	### 5.3 The lanes
+committee/D-opus.md	561	### 5.4 Proposed work the plan does not run now
+committee/D-opus.md	577	### 5.5 How to run it
+committee/D-opus.md	597	### 5.6 Shares for wave 1 (ARGUED)
+committee/D-opus.md	604	### 5.7 Synthesizer additions (ARGUED, checked by no one)
+committee/D-opus.md	617	## 6. First concrete steps
+committee/D-opus.md	619	### 6.1 Wave 1: eight items, all startable now
+committee/D-opus.md	635	### 6.2 Wave 2: gated
+committee/D-opus.md	644	### 6.3 Decision points
+committee/D-opus.md	657	## 7. How we would know early that a route is wrong
+committee/D-opus.md	659	### 7.1 One twin rule
+committee/D-opus.md	678	### 7.2 Twins
+committee/D-opus.md	694	### 7.3 Tests for every lane
+committee/D-opus.md	714	### 7.4 Kill signals per lane
+committee/D-opus.md	735	## 8. What a team like ours should not spend effort on
+committee/D-opus.md	763	## 9. Disagreements left open
+committee/D-opus.md	768	### 9.1 For the owner or the committee to decide
+committee/D-opus.md	837	### 9.2 Open, with the test that settles each
+committee/D-opus.md	933	### 9.3 Settled in review
+committee/D-opus.md	964	## 10. Corrections adopted
+committee/D-opus.md	1056	## 11. Record checks I ran
+committee/D-opus.md	1124	## 12. What I did not check
+committee/F-opus/consensus.md	1	# Phase F: where the two Phase D plans agree, where they disagree, and the probe that settles each disagreement
+committee/F-opus/consensus.md	5	## 0. Provenance and labels
+committee/F-opus/consensus.md	30	## 1. Result
+committee/F-opus/consensus.md	39	## 2. Where the plans agree
+committee/F-opus/consensus.md	68	## 3. Differences of detail (merged into the briefs, no probe needed)
+committee/F-opus/consensus.md	105	## 4. Disagreements and the probe that settles each
+committee/F-opus/consensus.md	112	### D1. Is the full local field algebra a requirement now?
+committee/F-opus/consensus.md	126	### D2. On which existence family should the band input and the gap be stated?
+committee/F-opus/consensus.md	147	### D3. Does the 2D template decide the engine's budget before the long step starts?
+committee/F-opus/consensus.md	162	### D4. Should the cell-junction mechanism be tested now?
+committee/F-opus/consensus.md	179	### D5. Should a local-correlator route stand as a fallback?
+committee/F-opus/consensus.md	198	### D6. Allocation
+committee/F-opus/consensus.md	207	### D7. When to retire an attempt
+committee/F-opus/consensus.md	215	## 5. Owner decisions that no probe settles
+committee/F-opus/consensus.md	225	## 6. What runs now
+committee/F-opus/consensus.md	246	## 7. Record checks I ran in this phase
+committee/F-opus/consensus.md	277	## 8. What I did not check
+committee/F-opus/index.md	1	# Phase F briefs from the Opus plan: order and provider
+committee/F-opus/index.md	7	## Run order
+committee/F-opus/index.md	28	## Probes already launched (rows 2198-2203)
+committee/F-opus/index.md	56	## Provider reasons
+committee/F-opus/index.md	72	## Machines
+committee/F-opus/index.md	80	## Items from my plan's first steps that need no brief
+committee/F-opus/index.md	92	## Wave 2 (briefs written after wave 1 reports, because they depend on its results)
+committee/G-opus/index.md	1	# Phase G briefs from the Opus synthesizer: order and provider
+committee/G-opus/index.md	8	## Run order
+committee/G-opus/index.md	27	## Provider reasons
+committee/G-opus/index.md	45	## Contingent items (no brief yet; the lead writes them from the results)
+committee/G-opus/index.md	57	## Machines
+committee/G-opus/index.md	70	## Items from the report that need no brief
+committee/G-opus/report.md	1	# Phase G report (Opus synthesizer): what the bake-off settles, where the committee agrees, what runs next
+committee/G-opus/report.md	5	## 0. Provenance and labels
+committee/G-opus/report.md	31	## 1. Result
+committee/G-opus/report.md	59	## 2. What the results settle
+committee/G-opus/report.md	61	### 2.1 Engine: the one-wall stiffness
+committee/G-opus/report.md	106	### 2.2 The 2D template
+committee/G-opus/report.md	137	### 2.3 Neutral half and consumers
+committee/G-opus/report.md	170	### 2.4 Positivity, frustration, junction
+committee/G-opus/report.md	187	### 2.5 Strong and weak sides
+committee/G-opus/report.md	194	### 2.6 Wide target
+committee/G-opus/report.md	215	### 2.7 UV carry and exact blocking
+committee/G-opus/report.md	227	## 3. Consensus now
+committee/G-opus/report.md	246	## 4. Disagreement that remains
+committee/G-opus/report.md	262	## 5. Next probes
+committee/G-opus/report.md	264	### 5.1 Band lemma in template form
+committee/G-opus/report.md	274	### 5.2 Briefs
+committee/G-opus/report.md	287	### 5.3 What wave A decides
+committee/G-opus/report.md	301	### 5.4 Proposed kill labels (the lead decides)
+committee/G-opus/report.md	319	### 5.5 Owner decisions
+committee/G-opus/report.md	327	## 6. The charter's questions after the bake-off
+committee/G-opus/report.md	347	## 7. What I did not check
+committee/H-opus/index.md	1	# Phase H (Claude Opus synthesizer): briefs, providers and run order
+committee/H-opus/report.md	1	# Phase H report (Claude Opus synthesizer)
+committee/H-opus/report.md	3	## 0. Provenance
+committee/H-opus/report.md	12	## 1. Result
+committee/H-opus/report.md	25	## 2. What the results settle
+committee/H-opus/report.md	43	## 3. Shape of the problem
+committee/H-opus/report.md	53	## 4. Consensus
+committee/H-opus/report.md	64	## 5. Disagreements
+committee/H-opus/report.md	71	## 6. Line accounting
+committee/H-opus/report.md	86	## 7. Briefs and order
+committee/H-opus/report.md	105	## 8. Charter answers
+committee/H-opus/report.md	124	## 9. Not checked in this synthesis
+committee/I-opus/index.md	1	# Phase I (Claude Opus synthesizer): briefs, providers and run order
+committee/I-opus/report.md	1	# Phase I report (Claude Opus synthesizer)
+committee/I-opus/report.md	3	## 0. Provenance
+committee/I-opus/report.md	13	## 1. Result
+committee/I-opus/report.md	22	## 2. What the results settle
+committee/I-opus/report.md	24	### 2.1 Consumer (2245, Codex, unchecked)
+committee/I-opus/report.md	33	### 2.2 Neutral half (2252, Codex on my brief, unchecked)
+committee/I-opus/report.md	43	### 2.3 Self-reproducing block test (2247, Codex, unchecked)
+committee/I-opus/report.md	52	### 2.4 Direct full pressure (2243, Codex, unchecked)
+committee/I-opus/report.md	60	### 2.5 Form L (2244, 2256, both Opus, unchecked)
+committee/I-opus/report.md	67	### 2.6 Window stiffness (2248, 2253, 2255)
+committee/I-opus/report.md	73	### 2.7 Charged bridge (2257, Opus, unchecked)
+committee/I-opus/report.md	80	### 2.8 Weak-coupling reach (2246, Opus, unchecked)
+committee/I-opus/report.md	85	### 2.9 Lines closed or parked
+committee/I-opus/report.md	93	### 2.10 Record errors
+committee/I-opus/report.md	100	## 3. Consensus now
+committee/I-opus/report.md	109	## 4. Disagreement that remains
+committee/I-opus/report.md	120	## 5. Line accounting (kill kinds are my proposals; the lead labels them)
+committee/I-opus/report.md	136	## 6. Next probes
+committee/I-opus/report.md	148	## 7. Charter answers (updated)
+committee/I-opus/report.md	169	## 8. Not checked in this synthesis
+committee/J-opus/index.md	1	# Phase J (Claude Opus synthesizer): briefs, providers and run order
+committee/J-opus/report.md	1	# Phase J report (Claude Opus synthesizer)
+committee/J-opus/report.md	3	## 0. Provenance
+committee/J-opus/report.md	18	## 1. Result in short
+committee/J-opus/report.md	26	## 2. What the results settle
+committee/J-opus/report.md	28	### 2.1 Consumer: rows 2245, 2260, 2274
+committee/J-opus/report.md	38	### 2.2 The entrance as a thermal ledger: row 2262 (Fable)
+committee/J-opus/report.md	49	### 2.3 Neutral events: row 2261 (Codex; same brief as 2262, run in parallel)
+committee/J-opus/report.md	61	### 2.4 Direct pressure in replica form: row 2272 (Codex)
+committee/J-opus/report.md	69	### 2.5 Neutral slice and the UV/IR split: row 2271 (Opus, on a codex-I brief)
+committee/J-opus/report.md	81	### 2.6 Block test: row 2265 (Opus check of 2247)
+committee/J-opus/report.md	86	### 2.7 Crossing equivalence: row 2263 (Opus check of 2252)
+committee/J-opus/report.md	91	### 2.8 Charged half: rows 2264 and 2277 (Codex), row 2279 (Opus)
+committee/J-opus/report.md	112	### 2.9 Weak reach: rows 2268, 2275 (Codex)
+committee/J-opus/report.md	122	### 2.10 Stiffness window step: rows 2269, 2278 (Opus)
+committee/J-opus/report.md	133	### 2.11 Form L: rows 2266, 2273, 2270, 2276
+committee/J-opus/report.md	146	### 2.12 Reading: row 2267 (luna)
+committee/J-opus/report.md	149	### 2.13 Record errors found this wave
+committee/J-opus/report.md	158	## 3. Consensus now
+committee/J-opus/report.md	199	## 4. Disagreement that remains
+committee/J-opus/report.md	220	## 5. Line accounting
+committee/J-opus/report.md	237	## 6. Next probes
+committee/J-opus/report.md	273	## 7. Charter answers (updated)
+committee/J-opus/report.md	295	## 8. Not checked in this synthesis
+committee/K-opus/index.md	1	# Phase K (Claude Opus synthesizer): briefs, providers and run order
+committee/K-opus/index.md	47	## Check briefs for rows 2299, 2300 and 2303 (owner: "Yes, write and run")
+committee/K-opus/report.md	1	# Phase K report (Claude Opus synthesizer)
+committee/K-opus/report.md	3	## 0. Provenance
+committee/K-opus/report.md	22	## 1. Result in short
+committee/K-opus/report.md	31	## 2. What the results settle
+committee/K-opus/report.md	33	### 2.1 One neutral phase: rows 2279, 2280, 2289
+committee/K-opus/report.md	45	### 2.2 The neutral seed and its propagation: row 2281 (Opus, unchecked)
+committee/K-opus/report.md	55	### 2.3 The two crux runs: rows 2282 (Codex), 2283 (Fable)
+committee/K-opus/report.md	75	### 2.4 Direct one-box probes
+committee/K-opus/report.md	96	### 2.5 Comparison and charged probes
+committee/K-opus/report.md	104	### 2.6 Weak-side and integration probes
+committee/K-opus/report.md	109	### 2.7 Field side: row 2296 (Codex, unchecked)
+committee/K-opus/report.md	114	### 2.8 Guide: row 2286 (luna)
+committee/K-opus/report.md	119	### 2.9 Record errors and corrections found this wave
+committee/K-opus/report.md	127	## 3. Consensus now
+committee/K-opus/report.md	160	## 4. Disagreement that remains
+committee/K-opus/report.md	182	## 5. Line accounting
+committee/K-opus/report.md	203	## 6. Next probes
+committee/K-opus/report.md	241	## 7. Charter answers (updated)
+committee/K-opus/report.md	263	## 8. Not checked in this synthesis
+committee/L-opus/index.md	1	# Phase L (Claude Opus synthesizer): briefs, providers and run order
+committee/L-opus/index.md	47	## Check brief for row 2312 (owner: "Yes, write and run")
+committee/L-opus/report.md	1	# Phase L report (Claude Opus synthesizer)
+committee/L-opus/report.md	3	## 0. Provenance
+committee/L-opus/report.md	27	## 1. Result in short
+committee/L-opus/report.md	58	## 2. What the results settle
+committee/L-opus/report.md	60	### 2.1 The neutral seed: row 2297 (Codex check of 2281)
+committee/L-opus/report.md	75	### 2.2 The ultraviolet anchor and the count: rows 2299, 2306, 2300, 2307
+committee/L-opus/report.md	97	### 2.3 The crux repair round: row 2298 (Codex, unchecked)
+committee/L-opus/report.md	121	### 2.4 Aspect shortening: row 2301 (Codex, unchecked)
+committee/L-opus/report.md	129	### 2.5 The weak-side carry: rows 2303 and 2308
+committee/L-opus/report.md	147	### 2.6 Field side: rows 2304 and 2305
+committee/L-opus/report.md	161	### 2.7 Guide: row 2302 (luna)
+committee/L-opus/report.md	173	### 2.8 Record errors and corrections found this wave
+committee/L-opus/report.md	186	## 3. Consensus now
+committee/L-opus/report.md	211	## 4. Disagreement that remains
+committee/L-opus/report.md	237	## 5. Line accounting
+committee/L-opus/report.md	256	## 6. The shape of the problem, as this wave leaves it
+committee/L-opus/report.md	276	## 7. Next probes
+committee/L-opus/report.md	322	## 8. Owner decisions (not probes)
+committee/L-opus/report.md	334	## 9. Charter answers (updated)
+committee/L-opus/report.md	361	## 10. Not checked in this synthesis
+committee/M-opus/index.md	1	# Phase M (Claude Opus synthesizer): briefs, providers and run order
+committee/M-opus/report.md	1	# Phase M report (Claude Opus synthesizer)
+committee/M-opus/report.md	3	## 0. Provenance
+committee/M-opus/report.md	30	## 1. Result in short
+committee/M-opus/report.md	61	## 2. What the results settle
+committee/M-opus/report.md	63	### 2.1 Row 2298, checked by rows 2310 and 2311
+committee/M-opus/report.md	97	### 2.2 The weak-side carry: row 2312, checked by row 2317
+committee/M-opus/report.md	128	### 2.3 The cylinder: row 2309 (Codex, unchecked)
+committee/M-opus/report.md	153	### 2.4 The October anchor: row 2313 (Opus, unchecked)
+committee/M-opus/report.md	167	### 2.5 The height-two current: row 2314 (Codex, unchecked)
+committee/M-opus/report.md	176	### 2.6 Integer aspects: row 2315 (Opus; it re-reads row 2301, by Codex)
+committee/M-opus/report.md	191	### 2.7 Contact radius: row 2316 (Codex, unchecked)
+committee/M-opus/report.md	198	### 2.8 Record errors and corrections found this wave
+committee/M-opus/report.md	210	## 3. Consensus now
+committee/M-opus/report.md	243	## 4. Disagreement that remains
+committee/M-opus/report.md	266	## 5. Line accounting
+committee/M-opus/report.md	285	## 6. The shape of the problem, as this wave leaves it
+committee/M-opus/report.md	301	## 7. Next probes
+committee/M-opus/report.md	344	## 8. Owner decisions (not probes)
+committee/M-opus/report.md	356	## 9. Charter answers (updated)
+committee/M-opus/report.md	387	## 10. Not checked in this synthesis
+committee/N-opus/index.md	1	# Phase N (Claude Opus synthesizer): briefs, providers and run order
+committee/N-opus/report.md	1	# Phase N report (Claude Opus synthesizer)
+committee/N-opus/report.md	3	## 0. Provenance
+committee/N-opus/report.md	15	## 1. Result in short
+committee/N-opus/report.md	29	## 2. What the results settle
+committee/N-opus/report.md	31	### 2.1 Row 2318: the Gaussian slab logarithm (Opus; a check of row 2212 (7), OpenAI)
+committee/N-opus/report.md	47	### 2.2 Row 2319: the spatially invariant trace (Opus; codex-M brief)
+committee/N-opus/report.md	78	### 2.3 Row 2320: October's first vacuum increment (Codex)
+committee/N-opus/report.md	96	### 2.4 Row 2321: fusion of a twisted pair (Codex)
+committee/N-opus/report.md	110	### 2.5 Corrections to my Phase M report and brief
+committee/N-opus/report.md	115	## 3. Consensus now
+committee/N-opus/report.md	137	## 4. Disagreement that remains
+committee/N-opus/report.md	150	## 5. Line accounting
+committee/N-opus/report.md	167	## 6. The shape of the problem, as this wave leaves it
+committee/N-opus/report.md	182	## 7. Next probes
+committee/N-opus/report.md	225	## 8. Owner decisions (not probes)
+committee/N-opus/report.md	233	## 9. Charter answers (updated)
+committee/N-opus/report.md	247	## 10. Not checked in this synthesis
+committee/O-opus/index.md	1	# Phase O (Claude Opus synthesizer): briefs, providers and run order
+committee/O-opus/index.md	63	## Update after row 2325 (Phase O, Opus)
+committee/O-opus/index.md	86	## Update after row 2328 (Phase O, Opus)
+committee/O-opus/report.md	1	# Phase O report (Claude Opus synthesizer)
+committee/O-opus/report.md	3	## 0. Provenance
+committee/O-opus/report.md	15	## 1. Result in short
+committee/O-opus/report.md	27	## 2. What the results settle
+committee/O-opus/report.md	29	### 2.1 Row 2322: the eighth inverse moment of a local stress field (Codex)
+committee/O-opus/report.md	47	### 2.2 Row 2323: check of row 2320 (Opus; cross-provider)
+committee/O-opus/report.md	59	### 2.3 Row 2324: two separated cuts in October's first push (Codex)
+committee/O-opus/report.md	78	### 2.4 Other Phase N items
+committee/O-opus/report.md	82	### 2.5 Corrections to my Phase N report
+committee/O-opus/report.md	86	## 3. Consensus now
+committee/O-opus/report.md	106	## 4. Disagreement that remains
+committee/O-opus/report.md	117	## 5. Line accounting
+committee/O-opus/report.md	135	## 6. The shape of the problem, as this wave leaves it
+committee/O-opus/report.md	143	## 7. Next probes
+committee/O-opus/report.md	176	## 8. Owner decisions (not probes)
+committee/O-opus/report.md	185	## 9. Charter answers (updated)
+committee/O-opus/report.md	199	## 10. Not checked in this synthesis
+committee/P-opus/index.md	1	# Phase P (Claude Opus synthesizer): briefs, providers and run order
+committee/P-opus/index.md	31	## Decision rules (report.md §7)
+committee/P-opus/index.md	53	## The two conditions the lead left to this phase
+committee/P-opus/index.md	70	## Closures and labels to record (report.md §5; the lead labels)
+committee/P-opus/index.md	78	## Not briefed (report.md §7)
+committee/P-opus/index.md	89	## Owner decisions waiting (report.md §8)
+committee/P-opus/report.md	1	# Phase P report (Claude Opus synthesizer)
+committee/P-opus/report.md	3	## 0. Provenance
+committee/P-opus/report.md	17	## 1. Result in short
+committee/P-opus/report.md	34	## 2. What the results settle
+committee/P-opus/report.md	36	### 2.1 Row 2325: sources of upper bounds (Codex; a check of my claim)
+committee/P-opus/report.md	51	### 2.2 Row 2326: collar budget, massive Gaussian (Opus; a check of the codex-O synthesizer)
+committee/P-opus/report.md	64	### 2.3 Row 2327: Wilson collar (Codex; unchecked)
+committee/P-opus/report.md	83	### 2.4 Row 2328: complete cuts (Opus) and row 2329: its check (Codex)
+committee/P-opus/report.md	94	### 2.5 What the wave does not settle
+committee/P-opus/report.md	98	## 3. Consensus now
+committee/P-opus/report.md	117	## 4. Disagreement that remains
+committee/P-opus/report.md	135	## 5. Line accounting
+committee/P-opus/report.md	148	## 6. The shape of the problem, as this wave leaves it
+committee/P-opus/report.md	165	## 7. Next probes
+committee/P-opus/report.md	202	## 8. Owner decisions (not probes)
+committee/P-opus/report.md	213	## 9. Charter answers (updated)
+committee/P-opus/report.md	234	## 10. Corrections to my Phase O work
+committee/P-opus/report.md	246	## 11. Not checked in this synthesis
+committee/Q-opus/index.md	1	# Phase Q (Claude Opus synthesizer): briefs, providers and run order
+committee/Q-opus/index.md	25	## Decision rules for brief 1 (report §7)
+committee/Q-opus/index.md	39	## Rules for briefs from other synthesizers (my reading; the owner's bake-off rule decides)
+committee/Q-opus/index.md	48	## Labels proposed to the lead (report §5)
+committee/Q-opus/index.md	56	## Not briefed
+committee/Q-opus/index.md	65	## Owner decisions waiting (report §8)
+committee/Q-opus/report.md	1	# Phase Q report (Claude Opus synthesizer)
+committee/Q-opus/report.md	3	## 0. Provenance
+committee/Q-opus/report.md	21	## 1. Result in short
+committee/Q-opus/report.md	38	## 2. What rows 2330-2335 settle
+committee/Q-opus/report.md	40	### 2.1 Row 2330 (Carbon crux) and its check, row 2334 (Codex xhigh)
+committee/Q-opus/report.md	66	### 2.2 Row 2331 (boundary influence, Fable, my Phase P brief; unchecked)
+committee/Q-opus/report.md	80	### 2.3 Row 2332 (pinned clusters, Opus) and its check, row 2333 (Codex xhigh)
+committee/Q-opus/report.md	91	### 2.4 Row 2335 (periodic return tail, Fable; unchecked)
+committee/Q-opus/report.md	109	### 2.5 What this settles
+committee/Q-opus/report.md	124	## 3. Consensus
+committee/Q-opus/report.md	152	## 4. Disagreement that remains
+committee/Q-opus/report.md	180	## 5. Line accounting (labels for the lead)
+committee/Q-opus/report.md	192	## 6. The shape of the problem (charter questions)
+committee/Q-opus/report.md	240	## 7. Next probes and decision rules
+committee/Q-opus/report.md	276	## 8. Owner decisions
+committee/Q-opus/report.md	285	## 9. Not checked, and limits
+committee/R-opus/index.md	1	# Phase R (Claude Opus synthesizer): briefs, kinds, providers and run order
+committee/R-opus/index.md	17	## Decision rules for a return of brief 1 (report §7)
+committee/R-opus/index.md	31	## Row 2336's ARGUED s = 2 obstruction (report §3)
+committee/R-opus/index.md	36	## Gate reading for other synthesizers' briefs (logistics; the lead applies Q5 mechanically)
+committee/R-opus/report.md	1	# Phase R report (Claude Opus synthesizer)
+committee/R-opus/report.md	3	## 0. Provenance
+committee/R-opus/report.md	23	## 1. Result in short
+committee/R-opus/report.md	50	## 2. What the new results settle
+committee/R-opus/report.md	52	### 2.1 Row 2336 (Claude Opus 5.5, codex-Q brief; unchecked)
+committee/R-opus/report.md	90	### 2.2 Row 2337 (owner decisions through Neon; unchecked)
+committee/R-opus/report.md	110	### 2.3 Carbon's committee exercise (gemini-4-carbon-high; not checked)
+committee/R-opus/report.md	135	## 3. Does row 2336's s = 2 obstruction merit an independent check?
+committee/R-opus/report.md	160	## 4. Consensus
+committee/R-opus/report.md	215	## 5. Disagreement that remains
+committee/R-opus/report.md	271	## 6. The shape of the problem (charter questions, updated)
+committee/R-opus/report.md	306	## 7. Next probes and decision rules
+committee/R-opus/report.md	366	## 8. Owner decisions
+committee/R-opus/report.md	376	## 9. Not checked, and limits
+committee/S-opus/index.md	1	# Phase S (Claude Opus synthesizer): briefs, kinds, providers and run order
+committee/S-opus/index.md	17	## Decision rules for a return of brief 1 (report §6)
+committee/S-opus/index.md	32	## Owner decisions proposed (report §7; for the lead to route through Neon)
+committee/S-opus/index.md	40	## Rows 2338 and 2339 (report §2)
+committee/S-opus/report.md	1	# Phase S report (Claude Opus synthesizer)
+committee/S-opus/report.md	3	## 0. Provenance
+committee/S-opus/report.md	23	## 1. Result in short
+committee/S-opus/report.md	44	## 2. What the new results settle
+committee/S-opus/report.md	46	### 2.1 Row 2338 (Claude Opus 5.5, check of the codex-R derivation of Carbon's Move I-A)
+committee/S-opus/report.md	63	### 2.2 Row 2339 (xAI Grok 4.7, new-model crux run on the R-opus text; unchecked)
+committee/S-opus/report.md	82	### 2.3 What rows 2338 and 2339 do not settle
+committee/S-opus/report.md	87	## 3. Consensus
+committee/S-opus/report.md	121	## 4. Disagreement that remains
+committee/S-opus/report.md	141	## 5. The shape of the problem (charter questions, update only)
+committee/S-opus/report.md	149	## 6. Next probes and decision rules
+committee/S-opus/report.md	191	## 7. Owner decisions (for the lead to route through Neon, per the owner's standing instruction)
+committee/S-opus/report.md	218	## 8. Corrections to my Phase R report
+committee/S-opus/report.md	226	## 9. Not checked, and limits
+committee/S-opus/screen-grok.md	1	# G1' screen of Grok 4.7's committee plans (Claude Opus synthesizer, Phase S)
+committee/S-opus/screen-grok.md	11	## 1. The blind plan (A-grok.md)
+committee/S-opus/screen-grok.md	31	## 2. The record-informed plan (B-grok.md)
+committee/S-opus/screen-grok.md	35	### (a) As written, it bounds the wrong side
+committee/S-opus/screen-grok.md	43	### (b) Read charitably, it is the twist half of E(r) and is on file
+committee/S-opus/screen-grok.md	52	### (c) It names no falsifier step and no SU(2) property
+committee/S-opus/screen-grok.md	69	## 3. Rows and files checked
+committee/S-opus/screen-grok.md	83	## 4. Limits
+committee/T-opus/index.md	1	# Phase T (Claude Opus synthesizer): briefs, kinds, providers and run order
+committee/T-opus/report.md	1	# Phase T report (Claude Opus synthesizer): the Alpoge releases of 2026-12-07
+committee/T-opus/report.md	3	## 0. Provenance
+committee/T-opus/report.md	25	## 1. Answer
+committee/T-opus/report.md	38	## 2. What the new work is: the facts I rely on
+committee/T-opus/report.md	40	### 2.1 "An exotic four-sphere from monopole equations" (manolesc/ExoticFourSphere @ 5845c7a)
+committee/T-opus/report.md	83	### 2.2 The statements-only release (alpo.ge statements_only.tar.gz)
+committee/T-opus/report.md	88	### 2.3 The Sussman-Alpoge YM4 release
+committee/T-opus/report.md	92	## 3. Does the mathematics help? No
+committee/T-opus/report.md	94	### 3.1 The structural reason (ARGUED)
+committee/T-opus/report.md	113	### 3.2 Each candidate analogy, tested against the G1' comparators (ARGUED)
+committee/T-opus/report.md	129	### 3.3 Luna's reading (row in `library/prior/alpoge-2026-12-07-luna.md`)
+committee/T-opus/report.md	135	### 3.4 The statements-only release
+committee/T-opus/report.md	140	## 4. Does the Lean infrastructure help? No
+committee/T-opus/report.md	156	## 5. Does the way of working help? As evidence, yes. As a reason to rebuild, no
+committee/T-opus/report.md	176	## 6. The whole problem (charter questions; what this phase changes)
+committee/T-opus/report.md	202	## 7. Next probes, decisions and one logistics recommendation
+committee/T-opus/report.md	218	## 8. Limits
+committee/U-opus/index.md	1	# Phase U (Claude Opus synthesizer): briefs, kinds, providers and run order
+committee/U-opus/report.md	1	# Phase U report (Claude Opus synthesizer): what Alpöge does differently, and what we should copy
+committee/U-opus/report.md	3	## 0. Provenance
+committee/U-opus/report.md	26	## 1. Answer to the owner's question
+committee/U-opus/report.md	51	## 2. What the new work shows about how it was made
+committee/U-opus/report.md	53	### 2.1 The exotic four-sphere (manolesc/ExoticFourSphere at 5845c7a)
+committee/U-opus/report.md	67	### 2.2 The 41 statements-only files
+committee/U-opus/report.md	71	### 2.3 The SA YM4 release (the same author's work on our problem)
+committee/U-opus/report.md	77	## 3. How this compares with how our team works
+committee/U-opus/report.md	79	### 3.1 Volume is not the difference
+committee/U-opus/report.md	85	### 3.2 The organisation of the work is the difference (D3)
+committee/U-opus/report.md	95	### 3.3 The kernel is the difference that makes long runs possible (D4)
+committee/U-opus/report.md	107	### 3.4 The seed is not a Lean statement (D5)
+committee/U-opus/report.md	116	### 3.5 Requirements as a tool to build, not only to reject (D6)
+committee/U-opus/report.md	122	### 3.6 What we cannot copy (D1, D2)
+committee/U-opus/report.md	131	## 4. Summary: reproducible or not
+committee/U-opus/report.md	147	## 5. What we should do differently
+committee/U-opus/report.md	149	### 5.1 Now, no owner change needed: put the seed into the kernel
+committee/U-opus/report.md	161	### 5.2 Owner decision requested: one long, kernel-first campaign on the seed
+committee/U-opus/report.md	186	### 5.3 When a new top model arrives
+committee/U-opus/report.md	191	### 5.4 What to expect (GUESSED)
+committee/U-opus/report.md	197	## 6. Probes
+committee/U-opus/report.md	208	## 7. The charter questions, briefly
+committee/U-opus/report.md	228	## 8. Limits
+committee/U-opus/screen-qf.md	1	# Screen: does row 2351's Q_F re-selection pass G1' (row 2337, Q5)?
+committee/U-opus/screen-qf.md	6	## Sources checked
+committee/U-opus/screen-qf.md	16	## The G1' test (row 2337 Q5, CITED)
+committee/U-opus/screen-qf.md	24	## What Q_F is (CITED, row 2351 lines 96-104)
+committee/U-opus/screen-qf.md	34	## Verdict and reasons
+committee/V-opus/index.md	1	# Phase V (Claude Opus synthesizer): briefs, kinds, providers and run order
+committee/V-opus/report.md	2	# Phase V, Claude Opus synthesizer: change the skeleton?
+committee/V-opus/report.md	12	## 1. Answer to question (1)
+committee/V-opus/report.md	54	## 2. Where things stand (record)
+committee/V-opus/report.md	74	## 3. The options compared
+committee/V-opus/report.md	87	### Why B is the best option
+committee/V-opus/report.md	102	### What B does not do
+committee/V-opus/report.md	111	## 4. Early signs that the change is wrong
+committee/V-opus/report.md	124	## 5. What I would not spend effort on
+committee/V-opus/report.md	134	## 6. The Park Junhu post (information only)
+committee/V-opus/report.md	144	## 7. Lead actions that are not briefs
+committee/V-opus/report.md	156	## 8. What I rely on
+committee/V-opus/report.md	181	## 9. Non-claims
+committee/V-opus/skeleton.md	1	# Proposed skeleton (Phase V, Claude Opus synthesizer), 2026-12-09
+committee/V-opus/skeleton.md	11	## 0. Target contract
+committee/V-opus/skeleton.md	13	### 0.1 Done (the Clay contract)
+committee/V-opus/skeleton.md	40	### 0.2 Milestones (each counts as progress; none is done)
+committee/V-opus/skeleton.md	51	### 0.3 Does not count
+committee/V-opus/skeleton.md	63	## 1. Statements, hardest open first
+committee/V-opus/skeleton.md	90	## 2. How the lines combine
+committee/V-opus/skeleton.md	99	## 3. What changes from today's skeleton, and why
+committee/V-opus/skeleton.md	122	## 4. Gates of rows 2337 and 2340: keep, change, drop
+committee/V-opus/skeleton.md	139	## 5. Correspondence with the frozen tree of row 2048
+committee/W-opus/index.md	1	# Phase W (Claude Opus member): briefs, kinds, providers and run order
+committee/W-opus/report.md	1	# Phase W, Claude Opus member: where the next gap runs should go
+committee/W-opus/report.md	13	## 1. Answer to question (1)
+committee/W-opus/report.md	41	## 2. What the Phase V and W returns show
+committee/W-opus/report.md	54	## 3. Where every route stops (the core)
+committee/W-opus/report.md	71	## 4. The alternatives compared
+committee/W-opus/report.md	85	## 5. The seven-path block line (where I differ from the other member)
+committee/W-opus/report.md	112	## 6. Answer to question (2): the skeleton
+committee/W-opus/report.md	128	## 7. Answer to question (3): the probes
+committee/W-opus/report.md	140	## 8. Early signs that this choice is wrong
+committee/W-opus/report.md	153	## 9. What not to spend effort on
+committee/W-opus/report.md	164	## 10. What I rely on
+committee/W-opus/report.md	187	## 11. Non-claims
+committee/X-opus/index.md	1	# Phase X (Claude Opus member): briefs, kinds, providers and run order
+committee/X-opus/index.md	34	## Outcome of rows 2441 and 2443-2445
+committee/X-opus/index.md	78	## Port and follow-up: none now
+committee/X-opus/index.md	117	## Credit findings: what the record should do
+committee/X-opus/index.md	210	## The order-1 hits, checked at source
+committee/X-opus/index.md	274	## Lead notes
+committee/X-opus/report.md	1	# Phase X, Claude Opus member: what is most likely to give progress on the gap
+committee/X-opus/report.md	16	## 1. Answer to question (1)
+committee/X-opus/report.md	63	## 2. What the Phase W returns show
+committee/X-opus/report.md	80	## 3. Where every route stops (the core), after Phase W
+committee/X-opus/report.md	104	## 4. The alternatives compared
+committee/X-opus/report.md	130	## 5. Where this plan could be wrong
+committee/X-opus/report.md	144	## 6. Answer to question (2): the skeleton
+committee/X-opus/report.md	171	## 7. Answer to question (3): the probes
+committee/X-opus/report.md	202	## 8. Early signs that this choice is wrong
+committee/X-opus/report.md	213	## 9. What not to spend effort on
+committee/X-opus/report.md	228	## 10. What I rely on
+committee/X-opus/report.md	255	## 11. Non-claims
+committee/carbon-A/A-carbon.md	1	# Attacking 4D Yang–Mills Existence and Mass Gap (Phase A)
+committee/carbon-A/A-carbon.md	3	## 1. Choice of Target: Assessing $SU(2)$ Against the Full Clay Problem
+committee/carbon-A/A-carbon.md	7	### 1.1 Guardrail 1: Lock in UV Non-Triviality and Gauge-Group Identification
+committee/carbon-A/A-carbon.md	13	### 1.2 Guardrail 2: Keep $SU(2)$ for Concrete Constants, Keep the Architecture Universal Across Compact Simple $G$
+committee/carbon-A/A-carbon.md	21	### 1.3 Why *Not* Switch Primary Target to Large-$N$ $SU(N)$, While Using Two Auxiliary Diagnostic Targets
+committee/carbon-A/A-carbon.md	29	## 2. The True Shape of the Problem
+committee/carbon-A/A-carbon.md	39	### 2.1 The Two-Scale Synthesis
+committee/carbon-A/A-carbon.md	55	## 3. Where the Essential Difficulty Lies: The Four Mathematical Walls
+committee/carbon-A/A-carbon.md	59	### 3.1 Wall 1: The Quantitative Crossover Gulf ($\beta_0 = \frac{11}{24\pi^2}$ Arithmetic)
+committee/carbon-A/A-carbon.md	74	### 3.2 Wall 2: Percolation of the Large-Field Defect Gas & the Gribov Horizon
+committee/carbon-A/A-carbon.md	81	### 3.3 Wall 3: The Three Traps Inside $g^2 \sim O(1)$ Coarse-Graining
+committee/carbon-A/A-carbon.md	93	### 3.4 Wall 4: Absence of Scalar Positivity Representations & $d=4$ SPDE Criticality
+committee/carbon-A/A-carbon.md	99	## 4. Recommended Attack Architecture: Which Routes to Take and Why
+committee/carbon-A/A-carbon.md	123	### 4.1 The Master Firewall: Conditional OS Reconstruction via $\mathcal{B}_{\delta_*}(\mu_{\epsilon_*}^*)$
+committee/carbon-A/A-carbon.md	137	### 4.2 Stage I Route: Directional Block-RG + Computer-Certified Constants to Maximize $\epsilon_*$
+committee/carbon-A/A-carbon.md	142	### 4.3 Stage II Route: Dual-Track Attack on the Crossover Bridge (Theorem B)
+committee/carbon-A/A-carbon.md	161	### 4.4 Deploying Your Team's Specific Resources
+committee/carbon-A/A-carbon.md	182	## 5. First Concrete Steps (Weeks 1–4 Action Plan)
+committee/carbon-A/A-carbon.md	186	### Step 1 (Machine 2, Days 1–7): The Adversarial Frustrated-$V$ Diagnostic for Track B1
+committee/carbon-A/A-carbon.md	192	### Step 2 (Machine 1, Days 1–10): Exact Quantitative $\epsilon_*$ Ceiling Calculation for Stage I
+committee/carbon-A/A-carbon.md	198	### Step 3 (Machine 1 + Cross-Provider Red/Judge, Days 1–14): Lean 4 Top-Level Spec, Vacuity Audit, and Bare RP/Chessboard Skeleton
+committee/carbon-A/A-carbon.md	205	### Step 4 (Machine 2 + Blue/Red Pair, Weeks 2–4): Automated $U(1)_4$ Negative & $2D\ O(3)$ Positive Filter Harness
+committee/carbon-A/A-carbon.md	211	### Step 5 (Machine 1 + Machine 2, Weeks 2–4): Push the Rigorous Strong-Coupling Floor $\beta_{\text{SC}}$ Upward via CAP Cluster Bounds
+committee/carbon-A/A-carbon.md	218	## 6. Early Kill Criteria: How We Know Quickly That a Route Is Wrong
+committee/carbon-A/A-carbon.md	231	## 7. What a Team Like Ours Should NOT Spend Effort On
+committee/carbon/B-carbon.md	1	# Attacking 4D Yang–Mills Existence and Mass Gap (Phase B: Revised With the Research Record)
+committee/carbon/B-carbon.md	3	## 1. Choice of Target and What the 2,197-Row Research Record Changes
+committee/carbon/B-carbon.md	19	### Revised Target Specification
+committee/carbon/B-carbon.md	36	## 2. The True Shape of the Problem
+committee/carbon/B-carbon.md	40	### 2.1 Why Step-by-Step Explicit RG Bridging (`Form B`) Misidentifies the Shape
+committee/carbon/B-carbon.md	47	### 2.2 The Asymptotic Two-Leaf Reduction (`Form A`: Lossy Bare Crossover + UV Difference Carry)
+committee/carbon/B-carbon.md	91	## 3. Where the Essential Difficulty Lies: Five Proved Mathematical Obstructions
+committee/carbon/B-carbon.md	95	### 3.1 Wall 1: Absence of Non-Gauge Soft Twists and Rough-Pin Blowup
+committee/carbon/B-carbon.md	102	### 3.2 Wall 2: Zero-Casimir Neutral ($0^{++}$ Glueball) Blindness (`Wall S2`)
+committee/carbon/B-carbon.md	107	### 3.3 Wall 3: Lower-Dimensional Ordering Under Conditioning Near $\beta \approx 0.77\text{--}1.01$
+committee/carbon/B-carbon.md	116	### 3.4 Wall 4: Blindness of Positivity/Bootstrap Tools and the Counterexample Twin Zoo
+committee/carbon/B-carbon.md	124	### 3.5 Wall 5: Two Quantitative Traps in Analytic Continuation and Free-Reference Shells
+committee/carbon/B-carbon.md	138	## 4. Which Routes to Take and Why
+committee/carbon/B-carbon.md	142	### 4.1 Track I (~25% Capacity): Close the Constructive UV Carry (`Leaf 2`) and All-Group Spine (`Leaf 3`)
+committee/carbon/B-carbon.md	151	### 4.2 Track IIA (~40% Capacity, Primary Crux Route 1): Action-Dressed Open-Cell Schatten-$S_{16}$ Renormalization (`Upgraded Form L`)
+committee/carbon/B-carbon.md	163	### 4.3 Track IIB (~35% Capacity, Primary Crux Route 2): Multi-Octave Moving-Coulomb-Frame Step Scaling of $H_{1w}$ With a Gate-First Neutral Bridge
+committee/carbon/B-carbon.md	172	### 4.4 Reformed Resource Deployment (Correcting the Campaign's Failure Modes)
+committee/carbon/B-carbon.md	189	## 5. First Concrete Steps
+committee/carbon/B-carbon.md	193	### Step 1 (Track IIA Gate — Machine 2 + Constructor/Breaker Pair, Runs 1–3): Test Geometric Shell Decay and Open-Cell $S_{16}$ Compression in `Row 2073`'s Loop Coordinates
+committee/carbon/B-carbon.md	199	### Step 2 (Track IIB Gate 1 — Machine 2 + Cross-Provider Pair, Runs 1–2): The Pure-Wilson Neutral-Exit Decision (`Wall S2` Gate)
+committee/carbon/B-carbon.md	205	### Step 3 (Track IIB Gate 2 — Machine 2 + Constructor, Runs 3–4, Conditional on Step 2): Multi-Octave ($L = 16$) Moving-Coulomb-Frame Variational Bound for $H_{1w}$
+committee/carbon/B-carbon.md	210	### Step 4 (Track I — UV Carry Closure, Runs 1–4): Deep-Read `OpenAI-YM-20261028` UV Modules and Prove Small-Side `(J)` (`Rows 2075, 2079, 2193`)
+committee/carbon/B-carbon.md	216	### Step 5 (Track I — Machine 1 Lean 4 Spine, Runs 2–5): Kernel-Verify `CUB-UNIV(G~)`, `Row 2080` `(1)`, and Quotient Descent `Q1`
+committee/carbon/B-carbon.md	221	## 6. How We Would Know Early That a Route Is Wrong
+committee/carbon/B-carbon.md	242	## 7. What a Team Like Ours Should NOT Spend Effort On
+committee/carbon/C-carbon.md	1	# Phase C Blind Cross-Review of Answers P, Q, and R
+committee/carbon/C-carbon.md	12	## 1. Review of Answer P (`answer-P.md`)
+committee/carbon/C-carbon.md	14	### Summary of P's Position
+committee/carbon/C-carbon.md	23	### 1.1 Where Answer P Is Wrong
+committee/carbon/C-carbon.md	50	### 1.2 Where Answer P Is Strongest
+committee/carbon/C-carbon.md	69	### 1.3 What We Would Take From Answer P
+committee/carbon/C-carbon.md	80	## 2. Review of Answer Q (`answer-Q.md`)
+committee/carbon/C-carbon.md	82	### Summary of Q's Position
+committee/carbon/C-carbon.md	87	### 2.1 Where Answer Q Is Wrong
+committee/carbon/C-carbon.md	117	### 2.2 Where Answer Q Is Strongest
+committee/carbon/C-carbon.md	138	### 2.3 What We Would Take From Answer Q
+committee/carbon/C-carbon.md	149	## 3. Review of Answer R (`answer-R.md`)
+committee/carbon/C-carbon.md	151	### Summary of R's Position
+committee/carbon/C-carbon.md	159	### 3.1 Where Answer R Is Wrong
+committee/carbon/C-carbon.md	185	### 3.2 Where Answer R Is Strongest
+committee/carbon/C-carbon.md	206	### 3.3 What We Would Take From Answer R
+committee/carbon/C-carbon.md	219	## 4. Comparative Synthesis and Net Upgrades to `B-carbon.md`
+committee/carbon/C-carbon.md	221	### 4.1 Five Points of Unanimous Agreement Across `B-carbon`, `P`, `Q`, and `R`
+committee/carbon/C-carbon.md	228	### 4.2 Five Disagreements Settled Against the Research Record
+committee/carbon/C-carbon.md	237	### 4.3 Summary of Concrete Additions Adopted Into Our Revised Plan (`B-carbon.md`)
+committee/carbon2-A/A-carbon.md	1	# Attacking 4D Yang–Mills Existence and Mass Gap: Phase A Strategy
+committee/carbon2-A/A-carbon.md	5	## 1. Executive Thesis & Target Assessment
+committee/carbon2-A/A-carbon.md	7	### 1.1 Verdict on the Working Target ($G = SU(2)$)
+committee/carbon2-A/A-carbon.md	16	### 1.2 Three Refinements to Make $SU(2)$ the Optimal Path to the Full Clay Problem
+committee/carbon2-A/A-carbon.md	41	## 2. What Is the True Shape of the Problem?
+committee/carbon2-A/A-carbon.md	55	### 2.1 Structural Pillar I: Decoupling Reflection Positivity (OS2) from $O(4)$ Invariance (OS1)
+committee/carbon2-A/A-carbon.md	75	### 2.2 Structural Pillar II: Decoupling Continuum/Gap Existence from Pointlike Composite Renormalization
+committee/carbon2-A/A-carbon.md	93	### 2.3 The Three Regimes of the Bridge
+committee/carbon2-A/A-carbon.md	106	## 3. Where Does the Essential Difficulty Lie?
+committee/carbon2-A/A-carbon.md	114	### 3.1 The Three Litmus Tests Every Proposed Proof Must Pass
+committee/carbon2-A/A-carbon.md	131	### 3.2 The Exact Quantitative Coupling Map of 4D $SU(2)$
+committee/carbon2-A/A-carbon.md	150	## 4. Which Route(s) Would You Take, and Why?
+committee/carbon2-A/A-carbon.md	152	### 4.1 Primary Route: Single-Scale Markovian Block-Polymer RG + Computer-Assisted Crossover Bridge + Gauge-Invariant IR Contraction
+committee/carbon2-A/A-carbon.md	211	### 4.2 How We Orchestrate Multi-Provider AIs, Two Machines, and Lean 4
+committee/carbon2-A/A-carbon.md	233	## 5. What Are the First Concrete Steps?
+committee/carbon2-A/A-carbon.md	237	### Step 1 (Week 1): Lock the Top-Down Lean 4 Blueprint & Prove the Two Algebraic Pillars Without `sorry`
+committee/carbon2-A/A-carbon.md	247	### Step 2 (Weeks 1–2): Nail the Exact Ceiling $\beta_2$ of Regime III from Below
+committee/carbon2-A/A-carbon.md	253	### Step 3 (Weeks 2–3): Execute the Regime II Crossover Feasibility Probe on a Single $T(\mathbb{Z}^4)$ Step
+committee/carbon2-A/A-carbon.md	260	### Step 4 (Weeks 3–5): Compute Sharp UV Lattice Green's Function Norms to Pin Down $\beta_1$
+committee/carbon2-A/A-carbon.md	265	### Step 5 (Weeks 5–8): End-to-End Lean 4 Kernel Verification of One Complete Crossover Step
+committee/carbon2-A/A-carbon.md	269	### Step 6 (Months 2–4): Close the Full UV Inductive Step, $O(4)$ Handoff, and Full Crossover Chain
+committee/carbon2-A/A-carbon.md	273	### Step 7 (Months 4–6): Localized Gradient-Flow Observables (M1 $\to$ M2) & Classical Axiom Backfill
+committee/carbon2-A/A-carbon.md	279	## 6. How Would We Know Early That a Route Is Wrong? (Kill Criteria & Pivots)
+committee/carbon2-A/A-carbon.md	292	## 7. What Should a Team Like Ours NOT Spend Effort On?
+committee/carbon2-A/A-carbon.md	325	## Summary Architecture at a Glance
+committee/carbon2/A-carbon.md	1	# Attacking 4D Yang–Mills Existence and Mass Gap: Phase A Strategy
+committee/carbon2/A-carbon.md	5	## 1. Executive Thesis & Target Assessment
+committee/carbon2/A-carbon.md	7	### 1.1 Verdict on the Working Target ($G = SU(2)$)
+committee/carbon2/A-carbon.md	16	### 1.2 Three Refinements to Make $SU(2)$ the Optimal Path to the Full Clay Problem
+committee/carbon2/A-carbon.md	41	## 2. What Is the True Shape of the Problem?
+committee/carbon2/A-carbon.md	55	### 2.1 Structural Pillar I: Decoupling Reflection Positivity (OS2) from $O(4)$ Invariance (OS1)
+committee/carbon2/A-carbon.md	75	### 2.2 Structural Pillar II: Decoupling Continuum/Gap Existence from Pointlike Composite Renormalization
+committee/carbon2/A-carbon.md	93	### 2.3 The Three Regimes of the Bridge
+committee/carbon2/A-carbon.md	106	## 3. Where Does the Essential Difficulty Lie?
+committee/carbon2/A-carbon.md	114	### 3.1 The Three Litmus Tests Every Proposed Proof Must Pass
+committee/carbon2/A-carbon.md	131	### 3.2 The Exact Quantitative Coupling Map of 4D $SU(2)$
+committee/carbon2/A-carbon.md	150	## 4. Which Route(s) Would You Take, and Why?
+committee/carbon2/A-carbon.md	152	### 4.1 Primary Route: Single-Scale Markovian Block-Polymer RG + Computer-Assisted Crossover Bridge + Gauge-Invariant IR Contraction
+committee/carbon2/A-carbon.md	211	### 4.2 How We Orchestrate Multi-Provider AIs, Two Machines, and Lean 4
+committee/carbon2/A-carbon.md	233	## 5. What Are the First Concrete Steps?
+committee/carbon2/A-carbon.md	237	### Step 1 (Week 1): Lock the Top-Down Lean 4 Blueprint & Prove the Two Algebraic Pillars Without `sorry`
+committee/carbon2/A-carbon.md	247	### Step 2 (Weeks 1–2): Nail the Exact Ceiling $\beta_2$ of Regime III from Below
+committee/carbon2/A-carbon.md	253	### Step 3 (Weeks 2–3): Execute the Regime II Crossover Feasibility Probe on a Single $T(\mathbb{Z}^4)$ Step
+committee/carbon2/A-carbon.md	260	### Step 4 (Weeks 3–5): Compute Sharp UV Lattice Green's Function Norms to Pin Down $\beta_1$
+committee/carbon2/A-carbon.md	265	### Step 5 (Weeks 5–8): End-to-End Lean 4 Kernel Verification of One Complete Crossover Step
+committee/carbon2/A-carbon.md	269	### Step 6 (Months 2–4): Close the Full UV Inductive Step, $O(4)$ Handoff, and Full Crossover Chain
+committee/carbon2/A-carbon.md	273	### Step 7 (Months 4–6): Localized Gradient-Flow Observables (M1 $\to$ M2) & Classical Axiom Backfill
+committee/carbon2/A-carbon.md	279	## 6. How Would We Know Early That a Route Is Wrong? (Kill Criteria & Pivots)
+committee/carbon2/A-carbon.md	292	## 7. What Should a Team Like Ours NOT Spend Effort On?
+committee/carbon2/A-carbon.md	325	## Summary Architecture at a Glance
+committee/carbon2/B-carbon.md	1	# Attacking 4D Yang–Mills Existence and Mass Gap: Phase B Strategy (Record-Informed)
+committee/carbon2/B-carbon.md	9	## 1. Executive Thesis, Target Verdict, and Phase A $\to$ Phase B Revision Ledger
+committee/carbon2/B-carbon.md	11	### 1.1 Verdict on the Working Target
+committee/carbon2/B-carbon.md	34	### 1.2 Phase A $\to$ Phase B Revision Ledger (What the Record Confirmed vs. Overturned)
+committee/carbon2/B-carbon.md	49	## 2. What Is the True Shape of the Problem?
+committee/carbon2/B-carbon.md	74	### 2.1 Five Structural Reductions Already Banked by the Record
+committee/carbon2/B-carbon.md	108	## 3. Where Does the Essential Difficulty Lie?
+committee/carbon2/B-carbon.md	110	### 3.1 The Single Remaining Bottleneck
+committee/carbon2/B-carbon.md	116	### 3.2 Why Almost Every Standard Tool Is Blind: The Five Falsifier Twins
+committee/carbon2/B-carbon.md	128	### 3.3 Six Concrete Technical Walls Mapped by the Record (Why Existing Routes Stopped)
+committee/carbon2/B-carbon.md	155	## 4. Which Route or Routes Would You Take, and Why?
+committee/carbon2/B-carbon.md	161	### 4.1 Route I (45% — Primary Direct Trajectory Offensive): Coarse-Flow Push & Annealed Block-Disagreement Elimination of `(3.7)` on the Aligned SA Family
+committee/carbon2/B-carbon.md	180	### 4.2 Route II (45% — Complementary Scale-Stepping Offensive): Downward Coupling-Integral Extension of Checked Wall-Running + Ramped Order-One Twist + Paired $(\widetilde{H}, \chi)$ Exit
+committee/carbon2/B-carbon.md	204	### 4.3 Route III (10% — Parallel All-Group & Wide-Field Bridge): Porting the Entrance to `OpenAI-YM-20261028` via Simply Connected Covers $\widetilde{G}$
+committee/carbon2/B-carbon.md	217	### 4.4 Operational Architecture: Multi-Provider AIs, Two Machines, and Lean 4
+committee/carbon2/B-carbon.md	236	## 5. What Are the First Concrete Steps?
+committee/carbon2/B-carbon.md	240	### Step 1 (Days 1–3, Route I): Lock `EntranceRE.lean` in `GapChain` & Extract the Exact Coarse-Flow Two-Torus Bound from SA's Compiled Release
+committee/carbon2/B-carbon.md	250	### Step 2 (Days 1–4, Route II): Run the Pre-Registered `SIGN` Falsifier `GUIDE` on $(\star)$ & Attack Multiscale `(9)` Beyond Single-Chart Polynomials
+committee/carbon2/B-carbon.md	258	### Step 3 (Days 3–7, Route II): Design & Test the Wall-Subtracted / Bulk-Ramped Twist $\widetilde{H}(d, n; \beta)$ Across $\beta \in (0, 3]$
+committee/carbon2/B-carbon.md	265	### Step 4 (Days 5–10, Routes I & II Crux): Coarse Smeared-Holonomy Filtration & Annealed Disagreement Attack on `(3.7)` / `H4`
+committee/carbon2/B-carbon.md	270	### Step 5 (Days 4–10, Route III — 10% Parallel Lane): Audit October's Concrete Drift Schedule & Close the October Auxiliary-Torus UV Anchor
+committee/carbon2/B-carbon.md	276	## 6. How Would We Know Early That a Route Is Wrong?
+committee/carbon2/B-carbon.md	293	## 7. What Should a Team Like Ours NOT Spend Effort On?
+committee/carbon2/B-carbon.md	335	## Summary Blueprint at a Glance
+committee/codex-A/A-codex.md	1	# A Phase A attack on four-dimensional Yang–Mills theory
+committee/codex-A/A-codex.md	5	## What would count as a solution
+committee/codex-A/A-codex.md	13	## Construct the local theory with sources present
+committee/codex-A/A-codex.md	23	## The infrared estimate I would try first
+committee/codex-A/A-codex.md	56	### A first calculation and a failure it already detects
+committee/codex-A/A-codex.md	70	## From decay to the physical gap
+committee/codex-A/A-codex.md	83	## Where I would pivot
+committee/codex-A/A-codex.md	91	## The first allocation of work
+committee/codex-B/B-codex.md	1	# A Phase B attack on four-dimensional Yang–Mills theory
+committee/codex-B/B-codex.md	7	## What the existence results let us start from
+committee/codex-B/B-codex.md	18	## The finite-volume estimate worth trying to prove
+committee/codex-B/B-codex.md	36	## Why the weak and strong estimates still miss each other
+committee/codex-B/B-codex.md	44	### The first calculation I would assign
+committee/codex-B/B-codex.md	74	## The main attack through the crossover
+committee/codex-B/B-codex.md	105	## If the thermal trace costs too much
+committee/codex-B/B-codex.md	121	## Getting from the scalar to the full problem
+committee/codex-B/B-codex.md	131	## How I would use the team
+committee/codex-C/C-codex.md	1	# Blind cross-review of Q and R
+committee/codex-C/C-codex.md	5	## What a solution must cover
+committee/codex-C/C-codex.md	11	## Q
+committee/codex-C/C-codex.md	27	## R
+committee/codex-C/C-codex.md	51	## Decisions I would make now
+committee/codex-D/D-codex.md	1	# An attack on four-dimensional Yang–Mills existence and the mass gap
+committee/codex-D/D-codex.md	7	## What has to exist
+committee/codex-D/D-codex.md	17	## The finite-volume theorem to aim at
+committee/codex-D/D-codex.md	28	### Why start with one reference cutoff
+committee/codex-D/D-codex.md	38	## The two calculations I would start
+committee/codex-D/D-codex.md	40	### 1. A dressed twist on a finite Wilson slab
+committee/codex-D/D-codex.md	56	### 2. A periodic comparison that sees neutral excitations
+committee/codex-D/D-codex.md	77	## If the reference-cutoff argument stalls
+committee/codex-D/D-codex.md	92	## From the scalar milestone to Yang–Mills
+committee/codex-D/D-codex.md	100	## Decisions after the first calculations
+committee/codex-D/D-codex.md	114	## Disagreements left open
+committee/codex-F/consensus.md	1	# Phase F consensus on four-dimensional Yang–Mills
+committee/codex-F/consensus.md	5	## What the two plans agree on
+committee/codex-F/consensus.md	13	### What a calculation must deliver
+committee/codex-F/consensus.md	24	## Decisions the bake-off can settle
+committee/codex-F/consensus.md	42	## What can wait
+committee/codex-F/index.md	1	# Phase F dispatch
+committee/codex-G/index.md	1	# Phase G dispatch
+committee/codex-G/report.md	1	# Yang–Mills after the Phase F bake-off
+committee/codex-G/report.md	7	## What the theorem has to join
+committee/codex-G/report.md	13	## A scalar gap from a two-box estimate
+committee/codex-G/report.md	31	## What the Wilson and spin probes settle
+committee/codex-G/report.md	47	## Which continuum theory can receive a gap?
+committee/codex-G/report.md	57	## Where the strategies still differ
+committee/codex-G/report.md	65	## Decisions for the next round
+committee/codex-H/index.md	1	# Phase H dispatch
+committee/codex-H/report.md	1	# The Yang–Mills problem after the Phase G experiments
+committee/codex-H/report.md	5	## What the construction must deliver
+committee/codex-H/report.md	11	## One pressure estimate has two uses
+committee/codex-H/report.md	65	## What the eighteen probes settle
+committee/codex-H/report.md	87	## Where the committee agrees and where I would test the disagreement
+committee/codex-H/report.md	107	## Evidence and verification
+committee/codex-I/index.md	1	# Phase I dispatch
+committee/codex-I/report.md	1	# Phase I · A physical-scale test for four-dimensional Yang–Mills
+committee/codex-I/report.md	7	## What a solution has to deliver
+committee/codex-I/report.md	13	### One finite inequality with two distinct continuum uses
+committee/codex-I/report.md	29	## What the 17 runs settle
+committee/codex-I/report.md	46	### Three details that affect how the proofs can be used
+committee/codex-I/report.md	54	## Consensus, disagreement and the next decision
+committee/codex-I/report.md	76	## Evidence and verification
+committee/codex-J/index.md	1	# Phase J dispatch
+committee/codex-J/report.md	1	# Phase J · Where to look for a four-dimensional Yang–Mills gap
+committee/codex-J/report.md	7	## The theorem to aim for
+committee/codex-J/report.md	13	## What a finite estimate would buy
+committee/codex-J/report.md	33	## What the twenty runs settle
+committee/codex-J/report.md	52	## A correction that changes the first experiment
+committee/codex-J/report.md	65	## How a charged pair can reappear in a neutral box
+committee/codex-J/report.md	71	## Consensus, disagreement and the next decision
+committee/codex-J/report.md	83	## Verification and provenance
+committee/codex-K/index.md	1	# Phase K · Probe order
+committee/codex-K/index.md	17	## Decisions after the first results
+committee/codex-K/report.md	1	# Phase K · A finite box that can select a Yang–Mills vacuum
+committee/codex-K/report.md	7	## The problem and its two limits
+committee/codex-K/report.md	18	## What the neutral result buys, and what it costs
+committee/codex-K/report.md	53	## What the rest of the bake-off settled
+committee/codex-K/report.md	70	## Where the team agrees and where the choice remains open
+committee/codex-K/report.md	78	## The next tests and the stopping decisions
+committee/codex-L/index.md	1	# Phase L probe order
+committee/codex-L/index.md	16	## Decisions that change priority
+committee/codex-L/report.md	1	# Phase L · Where the Yang–Mills gap proof now turns
+committee/codex-L/report.md	7	## The shape of the proof
+committee/codex-L/report.md	15	### What the Phase K results settle
+committee/codex-L/report.md	58	## Consensus and the remaining choice
+committee/codex-L/report.md	66	## Six next probes
+committee/codex-L/report.md	77	## Early exits and use of the machines
+committee/codex-M/index.md	1	# Phase M probe index
+committee/codex-M/index.md	14	## Acting on the results
+committee/codex-M/index.md	23	## Existing holds
+committee/codex-M/report.md	1	# Phase M · The Yang–Mills gap after the Phase L probes
+committee/codex-M/report.md	7	## What a solution has to deliver
+committee/codex-M/report.md	19	## What rows 2309–2317 settle
+committee/codex-M/report.md	35	## A physical deduction to test next
+committee/codex-M/report.md	65	## Consensus, choices and stop conditions
+committee/codex-N/index.md	1	# Phase N probe index
+committee/codex-N/index.md	14	## Decisions after each return
+committee/codex-N/report.md	1	# Phase N · The four Wilson calculations and the next decision
+committee/codex-N/report.md	7	## What Phase M settled
+committee/codex-N/report.md	11	### 2318 · The polynomial-width wall decrement
+committee/codex-N/report.md	27	### 2319 · The spatially invariant trace
+committee/codex-N/report.md	33	### 2320 · The first October vacuum increment
+committee/codex-N/report.md	39	### 2321 · Fusion of two twisted states
+committee/codex-N/report.md	45	## The problem the team still has to solve
+committee/codex-N/report.md	55	## Consensus and the remaining choice
+committee/codex-N/report.md	68	## Evidence and dispatch status
+committee/codex-O/index.md	1	# Phase O dispatch index
+committee/codex-O/index.md	14	## How to use the returns
+committee/codex-O/report.md	1	# Phase O · The mass gap at one physical size
+committee/codex-O/report.md	7	## What the three runs settle
+committee/codex-O/report.md	23	## The whole problem and the choice of route
+committee/codex-O/report.md	37	## Agreement, disagreement and the next experiment
+committee/codex-O/report.md	43	### A budget for the ordinary tori
+committee/codex-O/report.md	56	### Why test this budget at a shrinking mesh
+committee/codex-P/index.md	1	# Phase P dispatch index
+committee/codex-P/index.md	13	## Why these jobs qualify
+committee/codex-P/index.md	19	## Decisions on return
+committee/codex-P/index.md	25	## Update after row 2332
+committee/codex-P/index.md	38	## Update after row 2330
+committee/codex-P/index.md	51	## Update after row 2333
+committee/codex-P/report.md	1	# Phase P · Wilson pressure and the SU(2) mass gap
+committee/codex-P/report.md	7	## The whole problem
+committee/codex-P/report.md	29	## What the five runs establish
+committee/codex-P/report.md	49	## Why H1 earns one run
+committee/codex-P/report.md	62	## Agreement, remaining choices and use of the team
+committee/codex-Q/index.md	1	# Phase Q dispatch index
+committee/codex-Q/index.md	11	## How to route the return
+committee/codex-Q/index.md	17	## Earlier reservations and owner decisions
+committee/codex-Q/report.md	1	# Phase Q · Which Wilson states still need a bound?
+committee/codex-Q/report.md	5	## What a solution must connect
+committee/codex-Q/report.md	18	## What the six runs settle
+committee/codex-Q/report.md	48	## Consensus, disagreement and allocation
+committee/codex-R/index.md	1	# Phase R dispatch index
+committee/codex-R/index.md	14	## Decisions on return
+committee/codex-R/report.md	1	# Phase R · The Wilson pressure at one physical size
+committee/codex-R/report.md	7	## The estimate that would change the problem
+committee/codex-R/report.md	29	## What Phase Q settled
+committee/codex-R/report.md	48	## Carbon’s coarse-flow proposal
+committee/codex-R/report.md	77	## Consensus, disagreement and what would change the allocation
+committee/codex-S/index.md	1	# Phase S dispatch index
+committee/codex-S/index.md	13	## What would change the run order
+committee/codex-S/report.md	1	# Phase S · What the two pressure results buy
+committee/codex-S/report.md	5	## Row 2338 · The part of the pressure that is now controlled
+committee/codex-S/report.md	41	## Row 2339 · What the cold lattice ray proves
+committee/codex-S/report.md	51	## The route to the full theorem
+committee/codex-S/report.md	74	## Where the bake-off agrees and where it can still decide something
+committee/codex-S/screen-grok.md	1	# Grok 4.7 mechanism screen
+committee/codex-T/index.md	1	# Phase T probe index
+committee/codex-T/report.md	1	# Phase T · Does the December 7 Alpöge work change the Yang–Mills attack?
+committee/codex-T/report.md	5	## What the monopole argument can carry
+committee/codex-T/report.md	29	## Arithmetic, Lean and division of work
+committee/codex-T/report.md	39	## The attack I would keep
+committee/codex-T/report.md	66	## First calculations and stopping decisions
+committee/codex-U/index.md	1	# Phase U probe order
+committee/codex-U/index.md	15	## Update after row 2346
+committee/codex-U/index.md	31	## Update after row 2347
+committee/codex-U/index.md	45	## Update after row 2349
+committee/codex-U/index.md	61	## Update after row 2351
+committee/codex-U/report.md	1	# Phase U · How I would try to get past the Yang–Mills impasse
+committee/codex-U/report.md	5	## What the releases tell us about production
+committee/codex-U/report.md	13	## What I would change here
+committee/codex-U/report.md	21	## The whole Yang–Mills problem
+committee/codex-U/report.md	37	## A calculation we can start from
+committee/codex-U/report.md	77	## When to continue and when to stop
+committee/codex-V/index.md	1	# Phase V probe order
+committee/codex-V/report.md	1	# Phase V decision · 9 December 2026
+committee/codex-V/report.md	7	## The problem I would attack
+committee/codex-V/report.md	13	## Route choice
+committee/codex-V/report.md	24	## The first physical step and its failure tests
+committee/codex-V/report.md	32	## Which work earns another run
+committee/codex-V/skeleton.md	1	# Phase V · SU(2) Yang–Mills in one vacuum phase
+committee/codex-V/skeleton.md	5	## The infrared statements
+committee/codex-V/skeleton.md	27	## Existence, identification and completion
+committee/codex-V/skeleton.md	39	## Reusable SA proof obligations
+committee/codex-V/skeleton.md	51	## Optional first-passage route
+committee/codex-V/skeleton.md	62	## Acceptance and dispatch
+committee/codex-W/index.md	1	# Phase W dispatch
+committee/codex-W/report.md	1	# Phase W · Where to look for the mass gap
+committee/codex-W/report.md	5	## What has to be proved
+committee/codex-W/report.md	24	## The first calculation and what could follow it
+committee/codex-W/report.md	48	## Why other routes get a different priority
+committee/codex-W/report.md	58	## Skeleton, prior tests and allocation
+committee/codex-W/return-block-check-xai.md	1	# Check 2427 — Wilson stiffness, first side-three block (xAI)
+committee/codex-W/return-block-check-xai.md	9	## Score normalization and sign
+committee/codex-W/return-block-check-xai.md	31	## What the submission asserts
+committee/codex-W/return-block-check-xai.md	46	## Independent word table
+committee/codex-W/return-block-check-xai.md	72	## Cosine table and the factor 14
+committee/codex-W/return-block-check-xai.md	121	## Column residual
+committee/codex-W/return-block-check-xai.md	163	## What the enclosure gives
+committee/codex-W/return-block-check-xai.md	176	## Scope, and the other claims
+committee/codex-W/return-block-check-xai.md	192	## Verdicts
+committee/codex-W/return-block-sign.md	3	## Repo search
+committee/codex-W/return-block-sign.md	15	## Result for the first bare step
+committee/codex-W/return-block-sign.md	51	## Exact control and external lift
+committee/codex-W/return-block-sign.md	64	## A signed contraction in the specified tree coordinates
+committee/codex-W/return-block-sign.md	84	## An evaluated finite contraction of all seven terms
+committee/codex-W/return-block-sign.md	98	## A sharper neutral interval and a smaller charged obligation
+committee/codex-W/return-block-sign.md	123	## A certified holomorphic strip for the inverse
+committee/codex-W/return-block-sign.md	154	## A charged matching term from the polar length
+committee/codex-W/return-block-sign.md	168	## Validated four-dimensional cells for the matching terms
+committee/codex-W/return-block-sign.md	184	## Pricing every connected term
+committee/codex-W/return-block-sign.md	216	## Two finite certificates for the missing average
+committee/codex-W/return-block-sign.md	247	## Kernel-checked signed pieces of the actual integral
+committee/codex-W/return-block-sign.md	264	## The constant-probe charged square in the tree gauge
+committee/codex-W/return-block-sign.md	286	## Local flux evaluation of the actual charged determinant
+committee/codex-W/return-block-sign.md	320	## Analytic quadrature error for the signed grid
+committee/codex-W/return-block-sign.md	353	## Origin of the matched charged grid
+committee/codex-W/return-block-sign.md	357	## A one-sided bound after completing the charged square
+committee/codex-W/return-block-sign.md	401	## Physical scope and checks
+committee/codex-W/return-block-sign.md	407	## Reconstructing the origin calculation
+committee/codex-W/return-block-sign.md	441	## Bounds using the support of the real-axis vertices
+committee/codex-W/return-block-sign.md	480	## The full charged mixed vertex has negative sign
+committee/codex-W/return-block-sign.md	517	## Removing all momentum derivatives of the propagator from an upper test
+committee/codex-W/return-block-sign.md	561	## A finite variational price for the infinite-volume mixed vertex
+committee/codex-W/return-block-sign.md	580	## Pricing the bulk commutator by finite incidence stencils
+committee/codex-W/return-block-sign.md	607	## Two four-dimensional solves for an arbitrary real fibre
+committee/codex-W/return-block-sign.md	632	## A residual with unit stability constant
+committee/codex-W/return-block-sign.md	645	## Evaluated finite products for the bulk bound
+committee/codex-W/return-block-sign.md	680	## Dual certificate for the mixed charged vertex
+committee/codex-W/return-block-sign.md	698	## Using the fine Bianchi identities
+committee/codex-W/return-block-sign.md	716	## An elliptic representation of the same two-colour response
+committee/codex-W/return-block-sign.md	749	## A uniform stability constant for the full-link solve
+committee/codex-W/return-block-sign.md	789	## A finite signed average on all sixteen corners
+committee/codex-W/return-block-sign.md	798	## A finite trial on three sets of external columns
+committee/codex-W/return-block-sign.md	818	### Exact data for the column test
+committee/codex-W/return-block-sign.md	879	## A lower bound from the same elliptic columns
+committee/codex-W/return-block-sign.md	915	### A two-sided estimate for the killed walks
+committee/codex-W/return-block-sign.md	957	### Joining the finite proofs to the endpoints
+committee/codex-W/return-block-sign.md	968	## Six signed powers of the rooted determinant
+committee/codex-W/return-block-sign.md	987	## A second completed-square estimate in the original tree gauge
+committee/codex-W/return-block-sign.md	1010	## Formal checks and reproducibility
+committee/codex-X/index.md	1	# Phase X · Dispatch order
+committee/codex-X/index.md	3	## Decision after 4 · 2026-12-12
+committee/codex-X/index.md	7	### What survived
+committee/codex-X/index.md	23	### Applying the surviving bounds to the proposed experiment
+committee/codex-X/index.md	52	### What would change my decision
+committee/codex-X/index.md	60	## Original queue · completed
+committee/codex-X/report.md	1	# Phase X · Where I would attack the Yang–Mills gap
+committee/codex-X/report.md	7	## Source checkpoint
+committee/codex-X/report.md	13	## What has to cross the scales
+committee/codex-X/report.md	41	## A calculation worth doing now
+committee/codex-X/report.md	45	### The slice test
+committee/codex-X/report.md	63	### What (2) buys exactly
+committee/codex-X/report.md	89	### A control case with a margin
+committee/codex-X/report.md	127	### The first missing estimate
+committee/codex-X/report.md	144	## How to find out whether this helps the continuum problem
+committee/codex-X/report.md	187	## What I take from W and the alternatives
+committee/codex-X/report.md	203	## The rest of the problem and the stopping decisions
+committee/codex-X/return-slab-check.md	4	# cmtex-slab-check: targeted check of the Phase X slab estimate (FINISH row 2438)
+committee/codex-X/return-slab-check.md	12	## 0. Process record
+committee/codex-X/return-slab-check.md	20	## 1. Own control of sup_U nu_0(Q_U^2) (written 2026-12-12 between 00:42Z and 00:46Z, date -u)
+committee/codex-X/return-slab-check.md	56	## 2. Check of the hand calculation, step by step (extract "A control case with a margin")
+committee/codex-X/return-slab-check.md	135	## 3. The conditional trace implication (appended 2026-12-12T01:05Z, date -u)
+committee/codex-X/return-slab-check.md	167	## 4. The Wilson specialization (appended 2026-12-12T01:07Z, date -u)
+committee/codex-X/return-slab-check.md	202	## 5. Verdicts (appended 2026-12-12T01:08Z, date -u)
+committee/codex-X/return-slice-check.md	3	# Independent Cross-Provider Review: Finite Spatial-Slice Interface Bound on $(\mathbb{Z}/8\mathbb{Z})^3$
+committee/codex-X/return-slice-check.md	5	## 0. Pre-Reading First-Principles Derivation and Normalization Checks
+committee/codex-X/return-slice-check.md	9	### 0.1 Lattice Geometry and Measure Normalizations
+committee/codex-X/return-slice-check.md	40	### 0.2 Orthonormal Spin-Network Expansion, Two-Copy Structure, and Cancellation
+committee/codex-X/return-slice-check.md	60	### 0.3 Pre-Reading Small-Graph Calculations (Single Plaquette, Winding Cycle, and Domino Junction)
+committee/codex-X/return-slice-check.md	74	### 0.4 Pre-Reading Derivation of the Conditional Operator Implication (Item 3)
+committee/codex-X/return-slice-check.md	93	## 1. Mathematical Review of the Two-Round Submission (Item 1)
+committee/codex-X/return-slice-check.md	95	### 1.1 Overview of What the Submission Claims
+committee/codex-X/return-slice-check.md	99	### 1.2 Normalization, Two-Copy Cancellation, and Small-Graph Verification
+committee/codex-X/return-slice-check.md	119	### 1.3 Formal Expansion vs. Convergent Bounds, Uniformity, Denominators, and Positivity
+committee/codex-X/return-slice-check.md	149	## 2. Independent Constant Rebuild, Kernel Replay, Quantification of Uncontrolled Terms, and Obstruction Assessment (Item 2)
+committee/codex-X/return-slice-check.md	151	### 2.1 Independent Rebuild of Walk Tables and Load-Bearing Constants
+committee/codex-X/return-slice-check.md	174	### 2.2 Lean 4.36.0 Kernel Replay and Zero-Axiom Plain-`decide` Verification
+committee/codex-X/return-slice-check.md	266	### 2.3 Complete Classification and Quantification of the First Uncontrolled Class of Terms
+committee/codex-X/return-slice-check.md	281	### 2.4 Assessment of Proposed Obstructions (Kept Separate from Any Action Decision)
+committee/codex-X/return-slice-check.md	292	### 2.5 Line-Numbered First Failures and Surviving Narrower Results
+committee/codex-X/return-slice-check.md	308	## 3. Conditional Operator Implication and Finite Wilson Partition-Function Scope (Item 3)
+committee/codex-X/return-slice-check.md	310	### 3.1 Conditional Proof of $2\log\operatorname{Tr} K^2 - \log\operatorname{Tr} K^4 \le 2/225$ (Including Negative Nonleading Eigenvalues)
+committee/codex-X/return-slice-check.md	324	### 3.2 Surviving Finite Claims and Requirements to Compare Unnormalized Wilson Partition Functions at Two Time Periods
+committee/codex-X/return-slice-check.md	348	## 4. Separate Verdicts
+committee/codex-X/return-slice-guide.md	3	# Order-2 Numerical Guide: Three-Dimensional $\mathrm{SU}(2)$ Slice Interface ($G1'$)
+committee/codex-X/return-slice-guide.md	5	## 1. Scope and Model Specification
+committee/codex-X/return-slice-guide.md	9	### Lattice, Group, and Measures
+committee/codex-X/return-slice-guide.md	26	## 2. Analytical Derivations (Before Computing)
+committee/codex-X/return-slice-guide.md	28	### Claim P1 (`PROVED`): Positivity, boundedness, and normalization of $k_s$, $\nu_b$, $Q_U$, and $f_U$
+committee/codex-X/return-slice-guide.md	34	### Claim P2 (`PROVED`): Variational lower-bound direction of the one-copy tilt quotient
+committee/codex-X/return-slice-guide.md	48	### Claim P3 (`PROVED`): Gauge invariance and reduction of $\nu_b(f_U H)$ to the renormalized local tilted law
+committee/codex-X/return-slice-guide.md	70	### Claim P4 (`PROVED`): Exact $s = 0$ null shift and exact $b = 0$ closed-loop expectation $\mathrm{x}(U_p)[I_2(s)/I_1(s)]^4$
+committee/codex-X/return-slice-guide.md	102	### Claim P5 (`PROVED`): Exact holonomies and gauge equivalence of test backgrounds on $(\mathbb{Z}/8\mathbb{Z})^3$
+committee/codex-X/return-slice-guide.md	126	### Claim P6 (`PROVED`): Exact conditional link law, microcanonical overrelaxation, and 6-color sublattice conditional independence on $(\mathbb{Z}/8\mathbb{Z})^3$
+committee/codex-X/return-slice-guide.md	143	## 3. Preregistered Decision Protocol, Run Lengths, and Error Analysis
+committee/codex-X/return-slice-guide.md	147	### 3.1 Sampler Architecture and Prohibition of Naive Partition-Function Ratios
+committee/codex-X/return-slice-guide.md	153	### 3.2 Candidate Backgrounds Tested at $s = b = 17/20$
+committee/codex-X/return-slice-guide.md	163	### 3.3 Candidate Basis of Local Gauge-Invariant Observables and Rank/Zero Resolution
+committee/codex-X/return-slice-guide.md	182	### 3.4 Staged Validation, Mixing Gates, and Preregistered Run Lengths
+committee/codex-X/return-slice-guide.md	205	### 3.5 Blocked Uncertainty Estimators and Prespecified Family-Wise Decision Rule
+committee/codex-X/return-slice-guide.md	226	## 4. Validation and Pilot Diagnostics Results (`Stage V` and `Stage V2b`)
+committee/codex-X/return-slice-guide.md	230	### 4.1 `V1` Deterministic Algebra, Normalization, Quadrature, and Gauge Invariance (`CHECKED`)
+committee/codex-X/return-slice-guide.md	248	### 4.2 `V2` and `V2b`: $b = 0, s = 17/20$ Exact Analytical Benchmark and Independent $2\times 2$ Complex Matrix Metropolis Cross-Check (`CHECKED`)
+committee/codex-X/return-slice-guide.md	262	### 4.3 `V3`: $s = 0, b = 17/20$ Vanishing-Shift Check and Gauge-Transformed Background Check (`CHECKED`)
+committee/codex-X/return-slice-guide.md	268	### 4.4 `V4`: Pilot Mixing, Autocorrelation, and Signal Scale at $b = s = 17/20$ (`CHECKED`)
+committee/codex-X/return-slice-guide.md	276	## 5. Split A: Zero/Collinearity Pruning and Frozen Linear Combinations (`CHECKED`)
+committee/codex-X/return-slice-guide.md	280	### 5.1 Deterministic Resolution of Zero and Dependent Observables Before Inversion (`CHECKED`)
+committee/codex-X/return-slice-guide.md	287	### 5.2 Frozen Linear Combination Weights $\mathbf{w}_U^{\mathrm{train}}$ (Passed to Split B)
+committee/codex-X/return-slice-guide.md	301	## 6. Split B: Held-Out Primary Evaluation at $b = s = 17/20$ (`CHECKED`)
+committee/codex-X/return-slice-guide.md	305	### 6.1 Primary Held-Out Family Results ($12$ Tests vs $\tau_\star = \exp(1/16) - 1 \approx 0.064494$) (`CHECKED`)
+committee/codex-X/return-slice-guide.md	329	### 6.2 Held-Out Extra Shift Carried by Rectangles, 3D Bent Chairs, and Adjoint Plaquettes (`CHECKED`)
+committee/codex-X/return-slice-guide.md	352	## 7. Split C: Held-Out Independent Repeat and Preregistered Decision (`CHECKED`)
+committee/codex-X/return-slice-guide.md	375	## 8. Character-Graph Classification, Strongest Witness, Exact Certification Cost, and First Uncontrolled Terms
+committee/codex-X/return-slice-guide.md	377	### 8.1 Claim P7 (`PROVED`): Exact Peter-Weyl Character Classification of $Q_U(A) - 1$ for Active Subgraphs of $\le 6$ Edges on $(\mathbb{Z}/8\mathbb{Z})^3$
+committee/codex-X/return-slice-guide.md	400	### 8.2 Strongest Reproducible Witness (`CHECKED`)
+committee/codex-X/return-slice-guide.md	411	### 8.3 Cost to Establish the Witness or Bound Exactly (If Relevant) (`ARGUED`)
+committee/codex-X/return-slice-guide.md	419	### 8.4 First Uncontrolled Terms (`PROVED` Graph Identification + `ARGUED` Quantitative Magnitude)
+committee/codex-X/return-slice.md	1	# Return for order 4: rows 2446 and 2448 (two rounds of order 3), concatenated verbatim by the lead
+committee/codex-X/return-slice.md	8	## Repo search
+committee/codex-X/return-slice.md	12	## Scope of the result
+committee/codex-X/return-slice.md	22	## Test fixed before the estimate
+committee/codex-X/return-slice.md	34	## Normalization and first falsifier
+committee/codex-X/return-slice.md	48	## A spatial estimate at the requested coupling
+committee/codex-X/return-slice.md	57	### Walk expansion of the spatial partition function
+committee/codex-X/return-slice.md	94	### Counting spatial walks
+committee/codex-X/return-slice.md	113	### Convergence with two derivatives to spare
+committee/codex-X/return-slice.md	159	### Applying the bound to both copies
+committee/codex-X/return-slice.md	226	## Paying the first nonsquare term at full spatial coupling
+committee/codex-X/return-slice.md	253	### A marked connected sum
+committee/codex-X/return-slice.md	290	## All powers of the fundamental six-cycles
+committee/codex-X/return-slice.md	311	### Path estimates on the augmented graph
+committee/codex-X/return-slice.md	363	### Rooted blocks and trees with additional chords
+committee/codex-X/return-slice.md	414	## Controlling an actual tail of the vertex integral
+committee/codex-X/return-slice.md	486	## Including the three-path check, and the cost of the long single-cycle corrections
+committee/codex-X/return-slice.md	517	## A finite version of the remaining test
+committee/codex-X/return-slice.md	547	## Sharper prices at the same coupling
+committee/codex-X/return-slice.md	595	## The shared-edge interaction
+committee/codex-X/return-slice.md	614	### Spatial variance of the quadratic term
+committee/codex-X/return-slice.md	637	### Remaining moment generating function for this interaction
+committee/codex-X/return-slice.md	658	## Exact log contributions through seven links
+committee/codex-X/return-slice.md	680	### Two specified insertions
+committee/codex-X/return-slice.md	721	### Denominator correction
+committee/codex-X/return-slice.md	770	### Returning to the exact seven-link integral
+committee/codex-X/return-slice.md	797	## Winding supports through twelve links
+committee/codex-X/return-slice.md	883	## Sharpening by contracting the other two junctions
+committee/codex-X/return-slice.md	953	## Kernel checks
+committee/codex-X/return-slice.md	1030	## What is still owed
+committee/codex-X/return-slice.md	1079	# cmtex-slice-r2: round 2 of the slice proof probe (FINISH row 2448)
+committee/codex-X/return-slice.md	1093	## 0. Log
+committee/codex-X/return-slice.md	1098	## 1. Reading record, exact identities, sizes (step 1)
+committee/codex-X/return-slice.md	1153	## 2. The unpaid term in exact forms, and where each cheap route fails (step 2)
+committee/codex-X/return-slice.md	1191	## 3. What of round 1 was rechecked (step 3)
+committee/codex-X/return-slice.md	1202	## 4. Lemma POLY: Haar pairing for strands through any even number of integrated links (step 4)
+committee/codex-X/return-slice.md	1254	## 5. Route E: the unpaid term as joint cumulants of loop functions under one spatial measure (step 5)
+committee/codex-X/return-slice.md	1300	## 6. Verdict (step 6)
+committee/codex-X/return-slice.md	1331	## 7. GUIDE for 5.5 (ii): one-insertion mass per selected link (step 7)
+committee/codex-X/return-slice.md	1358	## 8. Rebuild of round 1's square estimate D(P) <= B_sq (step 8)
+committee/codex-X/return-slice.md	1382	## 9. Close (step 9)
+committee/dispatch-queue.md	1	# Bake-off dispatch state (lead checkpoint, updated 2026-12-05 ~21:35Z)
+committee/dispatch-queue.md	177	## 2026-12-08 Phase T (owner: "We might rebuild around the new work if needed")
+committee/dispatch-queue.md	182	## 2026-12-08 Phase U (owner: "Ok so how do we get past being stuck then? ... Do that for our problem?")
+committee/grok2-A/A-grok.md	1	# How I would attack Yang–Mills existence and the mass gap
+committee/grok2-A/A-grok.md	5	## The attack in short
+committee/grok2-A/A-grok.md	15	## 1. The shape of the problem
+committee/grok2-A/A-grok.md	17	### What is being asked
+committee/grok2-A/A-grok.md	38	### What the object actually is
+committee/grok2-A/A-grok.md	52	### Two theorems, only one of which is hard
+committee/grok2-A/A-grok.md	69	### What a public 2026 assessment changes, and what it does not
+committee/grok2-A/A-grok.md	79	### The immediate target
+committee/grok2-A/A-grok.md	89	## 2. Where the difficulty lies
+committee/grok2-A/A-grok.md	117	### How this differs from problems that have been solved
+committee/grok2-A/A-grok.md	127	### Where people usually look, and why the difficulty is not there
+committee/grok2-A/A-grok.md	135	## 3. The route I would take
+committee/grok2-A/A-grok.md	137	### Main line: one block step, iterated, matched to a numerical strong-coupling theorem
+committee/grok2-A/A-grok.md	167	### The strong-coupling end has to be numerical
+committee/grok2-A/A-grok.md	171	### Why this route rather than another
+committee/grok2-A/A-grok.md	179	### Side bet, with a deadline: a Debye-screening duality
+committee/grok2-A/A-grok.md	187	### What I would not adopt as the main line
+committee/grok2-A/A-grok.md	199	## 4. First concrete steps
+committee/grok2-A/A-grok.md	219	### How the people, the machines, and Lean are used
+committee/grok2-A/A-grok.md	227	## 5. How we would know early that a route is wrong
+committee/grok2-A/A-grok.md	253	## 6. What this team should not spend effort on
+committee/grok2-A/A-grok.md	279	## 7. What I would regard as progress in the first months
+committee/grok2-A/A-grok.md	292	## Sources I actually used
+committee/grok2/A-grok.md	1	# How I would attack Yang–Mills existence and the mass gap
+committee/grok2/A-grok.md	5	## The attack in short
+committee/grok2/A-grok.md	15	## 1. The shape of the problem
+committee/grok2/A-grok.md	17	### What is being asked
+committee/grok2/A-grok.md	38	### What the object actually is
+committee/grok2/A-grok.md	52	### Two theorems, only one of which is hard
+committee/grok2/A-grok.md	69	### What a public 2026 assessment changes, and what it does not
+committee/grok2/A-grok.md	79	### The immediate target
+committee/grok2/A-grok.md	89	## 2. Where the difficulty lies
+committee/grok2/A-grok.md	117	### How this differs from problems that have been solved
+committee/grok2/A-grok.md	127	### Where people usually look, and why the difficulty is not there
+committee/grok2/A-grok.md	135	## 3. The route I would take
+committee/grok2/A-grok.md	137	### Main line: one block step, iterated, matched to a numerical strong-coupling theorem
+committee/grok2/A-grok.md	167	### The strong-coupling end has to be numerical
+committee/grok2/A-grok.md	171	### Why this route rather than another
+committee/grok2/A-grok.md	179	### Side bet, with a deadline: a Debye-screening duality
+committee/grok2/A-grok.md	187	### What I would not adopt as the main line
+committee/grok2/A-grok.md	199	## 4. First concrete steps
+committee/grok2/A-grok.md	219	### How the people, the machines, and Lean are used
+committee/grok2/A-grok.md	227	## 5. How we would know early that a route is wrong
+committee/grok2/A-grok.md	253	## 6. What this team should not spend effort on
+committee/grok2/A-grok.md	279	## 7. What I would regard as progress in the first months
+committee/grok2/A-grok.md	292	## Sources I actually used
+committee/grok2/B-grok.md	1	# How I would attack Yang–Mills existence and the mass gap
+committee/grok2/B-grok.md	7	## The attack in short
+committee/grok2/B-grok.md	15	## 1. The shape of the problem, as the record has it
+committee/grok2/B-grok.md	17	### The Clay statement is still one theorem
+committee/grok2/B-grok.md	23	### What is actually in hand
+committee/grok2/B-grok.md	49	### What the finite-volume statement actually says
+committee/grok2/B-grok.md	67	### The immediate theorem
+committee/grok2/B-grok.md	75	## 2. Where the difficulty lies
+committee/grok2/B-grok.md	102	### What this does to the Phase A route
+committee/grok2/B-grok.md	110	### Where the difficulty is not
+committee/grok2/B-grok.md	118	## 3. The route I would take
+committee/grok2/B-grok.md	120	### Main line: one normalized ratio, at every coupling above a human threshold
+committee/grok2/B-grok.md	144	### What I would stop calling the main line
+committee/grok2/B-grok.md	154	### The upper bound, as a cited input
+committee/grok2/B-grok.md	158	### \(O(4)\) and the rest of Osterwalder–Schrader
+committee/grok2/B-grok.md	162	### Side bets I would not open
+committee/grok2/B-grok.md	168	## 4. First concrete steps
+committee/grok2/B-grok.md	192	### People, machines, Lean
+committee/grok2/B-grok.md	198	## 5. How we would know early that a route is wrong
+committee/grok2/B-grok.md	228	## 6. What this team should not spend effort on
+committee/grok2/B-grok.md	250	## 7. What I would regard as progress
+committee/grok2/B-grok.md	263	## Sources in the record I used
+committee/neon-od/recommendations.md	1	# Owner Decision Recommendations (Q1–Q5)
+committee/neon-od/recommendations.md	7	## Q1. Target statement $N(r)$ and `codex-K/brief-neutral-seed.txt`
+committee/neon-od/recommendations.md	20	## Q2. Eligible repair rounds (OD7)
+committee/neon-od/recommendations.md	33	## Q3. The unrestricted complete-cut inequality (C)
+committee/neon-od/recommendations.md	45	## Q4. October side $r = 8$ (OD8)
+committee/neon-od/recommendations.md	58	## Q5. Gate tests for current-model briefs
+committee/neon-od/recommendations.md	75	## Summary Table
+committee/neon-od2/recommendations.md	1	# Owner Decision Recommendations (OD-S1, OD-S2, OD5)
+committee/neon-od2/recommendations.md	7	## Q1. Committee cadence (OD-S1)
+committee/neon-od2/recommendations.md	20	## Q2. A committee exercise by Grok 4.7 (OD-S2)
+committee/neon-od2/recommendations.md	33	## Q3. Effective-action classes on the yardstick (OD5)
+committee/neon-od2/recommendations.md	46	## Summary Table
+committee/neon-od3/recommendations.md	1	# Owner Decision Recommendation (OD-U1)
+committee/neon-od3/recommendations.md	7	## Q1. A sustained kernel-first campaign on the seed (OD-U1)
+committee/neon-od4/recommendations.md	1	# Owner Decision Recommendations — Phase V (Q1–Q3)
+committee/neon-od4/recommendations.md	7	## Q1. Lane skeleton and target contract
+committee/neon-od4/recommendations.md	26	## Q2. What runs now?
+committee/neon-od4/recommendations.md	40	## Q3. Held crux text for the next newly eligible top model
+committee/neon-od5/recommendations.md	1	# Owner Decision Recommendations — Completion Contract r2 (Q1–Q2)
+committee/neon-od5/recommendations.md	7	## Q1. Short-distance clause (S) — perturbative order
+committee/neon-od5/recommendations.md	24	## Q2. Gauge groups — connected vs wider class

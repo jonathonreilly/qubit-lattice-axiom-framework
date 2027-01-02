@@ -1,0 +1,116 @@
+VIOLATION r (0.15, 7, 2) 3.9790393202557694e-13 4.916781289684377e-23
+VIOLATION r (0.15, 14, 1) 3.9790393202557694e-13 1.0094037224885793e-31
+VIOLATION r (0.3, 17, 2) 1.932676241265605e-12 2.293315931627852e-22
+VIOLATION r (0.3, 20, 1) 5.684341886079186e-13 1.6149885148161912e-15
+VIOLATION r (0.3, 23, 2) 2.61479726759375e-12 4.2336061096589655e-35
+VIOLATION r (0.3, 34, 1) 1.932676241265605e-12 1.7148043639284234e-30
+VIOLATION r (0.33, 25, 1) 7.105427357598478e-13 1.3326026208704552e-14
+VIOLATION r (0.33, 43, 0) 6.110667527534995e-13 8.288051037347607e-16
+VIOLATION r (0.38, 31, 2) 7.0485839387153526e-12 6.604899999795332e-13
+VIOLATION r (0.38, 62, 1) 7.0485839387153526e-12 9.002562275029517e-21
+VIOLATION r (0.38, 78, 2) 3.547029336851513e-11 5.6314220288201575e-53
+VIOLATION r (0.38, 87, 1) 9.890754881731681e-12 1.5771134881183039e-31
+VIOLATION r (0.4, 59, 2) 2.6830093701941456e-11 1.329288950783726e-19
+VIOLATION r (0.4, 92, 2) 4.183675628067954e-11 3.9033911545277003e-38
+VIOLATION r (0.4, 100, 0) 2.8421709430363618e-12 2.1055041561977172e-12
+VIOLATION r (0.4, 114, 0) 6.4801497501111175e-12 2.178319294870213e-14
+VIOLATION r (0.4, 118, 1) 2.6830093701941456e-11 1.3497217053032413e-27
+VIOLATION r (0.41, 102, 1) 1.15960574475376e-11 8.109333745362732e-16
+VIOLATION r (0.42, 92, 2) 4.183675628067954e-11 1.983537786073927e-12
+K=0.20: max |F(a,b)-F(b,a)| = 7.1e-15
+K=0.30: max |F(a,b)-F(b,a)| = 7.1e-15
+K=0.40: max |F(a,b)-F(b,a)| = 7.1e-15
+K 0.15 M   5  m1*M 8.02 Phi 4.40e-03  -log(u)/M / (neutral gap at 2M) = 0.352   full gap bound/(gap) 0.357
+K 0.15 M   6  m1*M 9.63 Phi 9.36e-04  -log(u)/M / (neutral gap at 2M) = 0.454   full gap bound/(gap) 0.458
+K 0.15 M   7  m1*M 11.23 Phi 1.98e-04  -log(u)/M / (neutral gap at 2M) = 0.527   full gap bound/(gap) 0.531
+K 0.15 M  10  m1*M 16.05 Phi 1.83e-06  -log(u)/M / (neutral gap at 2M) = 0.661   full gap bound/(gap) 0.664
+K 0.20 M   6  m1*M 7.34 Phi 7.36e-03  -log(u)/M / (neutral gap at 2M) = 0.314   full gap bound/(gap) 0.320
+K 0.20 M   7  m1*M 8.56 Phi 2.27e-03  -log(u)/M / (neutral gap at 2M) = 0.406   full gap bound/(gap) 0.411
+K 0.20 M  10  m1*M 12.23 Phi 6.63e-05  -log(u)/M / (neutral gap at 2M) = 0.573   full gap bound/(gap) 0.577
+K 0.20 M  15  m1*M 18.34 Phi 1.75e-07  -log(u)/M / (neutral gap at 2M) = 0.707   full gap bound/(gap) 0.709
+K 0.25 M   7  m1*M 6.35 Phi 1.71e-02  -log(u)/M / (neutral gap at 2M) = 0.230   full gap bound/(gap) 0.236
+K 0.25 M  10  m1*M 9.07 Phi 1.28e-03  -log(u)/M / (neutral gap at 2M) = 0.446   full gap bound/(gap) 0.452
+K 0.25 M  15  m1*M 13.60 Phi 1.63e-05  -log(u)/M / (neutral gap at 2M) = 0.618   full gap bound/(gap) 0.622
+K 0.25 M  20  m1*M 18.14 Phi 2.00e-07  -log(u)/M / (neutral gap at 2M) = 0.707   full gap bound/(gap) 0.709
+K 0.25 M  25  m1*M 22.67 Phi 2.38e-09  -log(u)/M / (neutral gap at 2M) = 0.761   full gap bound/(gap) 0.763
+K 0.30 M  10  m1*M 6.33 Phi 1.64e-02  -log(u)/M / (neutral gap at 2M) = 0.237   full gap bound/(gap) 0.244
+K 0.30 M  15  m1*M 9.50 Phi 8.08e-04  -log(u)/M / (neutral gap at 2M) = 0.474   full gap bound/(gap) 0.480
+K 0.30 M  20  m1*M 12.67 Phi 3.85e-05  -log(u)/M / (neutral gap at 2M) = 0.596   full gap bound/(gap) 0.600
+K 0.30 M  25  m1*M 15.83 Phi 1.80e-06  -log(u)/M / (neutral gap at 2M) = 0.670   full gap bound/(gap) 0.673
+K 0.30 M  30  m1*M 19.00 Phi 8.26e-08  -log(u)/M / (neutral gap at 2M) = 0.721   full gap bound/(gap) 0.723
+K 0.30 M  35  m1*M 22.17 Phi 3.74e-09  -log(u)/M / (neutral gap at 2M) = 0.758   full gap bound/(gap) 0.760
+K 0.33 M  15  m1*M 7.26 Phi 6.69e-03  -log(u)/M / (neutral gap at 2M) = 0.329   full gap bound/(gap) 0.336
+K 0.33 M  20  m1*M 9.68 Phi 6.67e-04  -log(u)/M / (neutral gap at 2M) = 0.484   full gap bound/(gap) 0.490
+K 0.33 M  25  m1*M 12.10 Phi 6.53e-05  -log(u)/M / (neutral gap at 2M) = 0.580   full gap bound/(gap) 0.584
+K 0.33 M  30  m1*M 14.52 Phi 6.31e-06  -log(u)/M / (neutral gap at 2M) = 0.644   full gap bound/(gap) 0.648
+K 0.33 M  35  m1*M 16.94 Phi 6.03e-07  -log(u)/M / (neutral gap at 2M) = 0.691   full gap bound/(gap) 0.694
+K 0.33 M  40  m1*M 19.36 Phi 5.71e-08  -log(u)/M / (neutral gap at 2M) = 0.727   full gap bound/(gap) 0.729
+K 0.33 M  45  m1*M 21.78 Phi 5.37e-09  -log(u)/M / (neutral gap at 2M) = 0.755   full gap bound/(gap) 0.756
+K 0.36 M  20  m1*M 6.87 Phi 9.55e-03  -log(u)/M / (neutral gap at 2M) = 0.296   full gap bound/(gap) 0.304
+K 0.36 M  25  m1*M 8.59 Phi 1.87e-03  -log(u)/M / (neutral gap at 2M) = 0.426   full gap bound/(gap) 0.433
+K 0.36 M  30  m1*M 10.31 Phi 3.62e-04  -log(u)/M / (neutral gap at 2M) = 0.514   full gap bound/(gap) 0.520
+K 0.36 M  35  m1*M 12.03 Phi 6.94e-05  -log(u)/M / (neutral gap at 2M) = 0.578   full gap bound/(gap) 0.583
+K 0.36 M  40  m1*M 13.74 Phi 1.32e-05  -log(u)/M / (neutral gap at 2M) = 0.627   full gap bound/(gap) 0.631
+K 0.36 M  45  m1*M 15.46 Phi 2.51e-06  -log(u)/M / (neutral gap at 2M) = 0.665   full gap bound/(gap) 0.668
+K 0.36 M  50  m1*M 17.18 Phi 4.73e-07  -log(u)/M / (neutral gap at 2M) = 0.696   full gap bound/(gap) 0.698
+K 0.36 M  55  m1*M 18.90 Phi 8.88e-08  -log(u)/M / (neutral gap at 2M) = 0.721   full gap bound/(gap) 0.723
+K 0.36 M  60  m1*M 20.62 Phi 1.66e-08  -log(u)/M / (neutral gap at 2M) = 0.742   full gap bound/(gap) 0.744
+K 0.36 M  65  m1*M 22.33 Phi 3.10e-09  -log(u)/M / (neutral gap at 2M) = 0.761   full gap bound/(gap) 0.762
+K 0.38 M  25  m1*M 6.35 Phi 1.55e-02  -log(u)/M / (neutral gap at 2M) = 0.245   full gap bound/(gap) 0.252
+K 0.38 M  30  m1*M 7.62 Phi 4.65e-03  -log(u)/M / (neutral gap at 2M) = 0.361   full gap bound/(gap) 0.368
+K 0.38 M  35  m1*M 8.90 Phi 1.39e-03  -log(u)/M / (neutral gap at 2M) = 0.445   full gap bound/(gap) 0.451
+K 0.38 M  40  m1*M 10.17 Phi 4.12e-04  -log(u)/M / (neutral gap at 2M) = 0.509   full gap bound/(gap) 0.515
+K 0.38 M  45  m1*M 11.44 Phi 1.22e-04  -log(u)/M / (neutral gap at 2M) = 0.559   full gap bound/(gap) 0.564
+K 0.38 M  50  m1*M 12.71 Phi 3.58e-05  -log(u)/M / (neutral gap at 2M) = 0.599   full gap bound/(gap) 0.604
+K 0.38 M  55  m1*M 13.98 Phi 1.05e-05  -log(u)/M / (neutral gap at 2M) = 0.633   full gap bound/(gap) 0.637
+K 0.38 M  60  m1*M 15.25 Phi 3.07e-06  -log(u)/M / (neutral gap at 2M) = 0.661   full gap bound/(gap) 0.664
+K 0.38 M  65  m1*M 16.52 Phi 8.93e-07  -log(u)/M / (neutral gap at 2M) = 0.685   full gap bound/(gap) 0.688
+K 0.38 M  70  m1*M 17.79 Phi 2.60e-07  -log(u)/M / (neutral gap at 2M) = 0.705   full gap bound/(gap) 0.708
+K 0.38 M  75  m1*M 19.06 Phi 7.53e-08  -log(u)/M / (neutral gap at 2M) = 0.723   full gap bound/(gap) 0.726
+K 0.38 M  80  m1*M 20.33 Phi 2.18e-08  -log(u)/M / (neutral gap at 2M) = 0.739   full gap bound/(gap) 0.742
+K 0.38 M  85  m1*M 21.60 Phi 6.29e-09  -log(u)/M / (neutral gap at 2M) = 0.753   full gap bound/(gap) 0.755
+K 0.38 M  90  m1*M 22.87 Phi 1.82e-09  -log(u)/M / (neutral gap at 2M) = 0.766   full gap bound/(gap) 0.768
+K 0.40 M  40  m1*M 6.71 Phi 1.10e-02  -log(u)/M / (neutral gap at 2M) = 0.282   full gap bound/(gap) 0.290
+K 0.40 M  45  m1*M 7.55 Phi 4.98e-03  -log(u)/M / (neutral gap at 2M) = 0.355   full gap bound/(gap) 0.363
+K 0.40 M  50  m1*M 8.39 Phi 2.24e-03  -log(u)/M / (neutral gap at 2M) = 0.414   full gap bound/(gap) 0.421
+K 0.40 M  55  m1*M 9.22 Phi 1.01e-03  -log(u)/M / (neutral gap at 2M) = 0.463   full gap bound/(gap) 0.470
+K 0.40 M  60  m1*M 10.06 Phi 4.53e-04  -log(u)/M / (neutral gap at 2M) = 0.504   full gap bound/(gap) 0.510
+K 0.40 M  65  m1*M 10.90 Phi 2.03e-04  -log(u)/M / (neutral gap at 2M) = 0.539   full gap bound/(gap) 0.545
+K 0.40 M  70  m1*M 11.74 Phi 9.05e-05  -log(u)/M / (neutral gap at 2M) = 0.569   full gap bound/(gap) 0.575
+K 0.40 M  75  m1*M 12.58 Phi 4.04e-05  -log(u)/M / (neutral gap at 2M) = 0.596   full gap bound/(gap) 0.600
+K 0.40 M  80  m1*M 13.42 Phi 1.80e-05  -log(u)/M / (neutral gap at 2M) = 0.619   full gap bound/(gap) 0.623
+K 0.40 M  85  m1*M 14.26 Phi 7.99e-06  -log(u)/M / (neutral gap at 2M) = 0.640   full gap bound/(gap) 0.643
+K 0.40 M  90  m1*M 15.09 Phi 3.55e-06  -log(u)/M / (neutral gap at 2M) = 0.658   full gap bound/(gap) 0.661
+K 0.40 M  95  m1*M 15.93 Phi 1.57e-06  -log(u)/M / (neutral gap at 2M) = 0.674   full gap bound/(gap) 0.678
+K 0.40 M 100  m1*M 16.77 Phi 6.97e-07  -log(u)/M / (neutral gap at 2M) = 0.689   full gap bound/(gap) 0.692
+K 0.40 M 105  m1*M 17.61 Phi 3.08e-07  -log(u)/M / (neutral gap at 2M) = 0.703   full gap bound/(gap) 0.706
+K 0.40 M 110  m1*M 18.45 Phi 1.36e-07  -log(u)/M / (neutral gap at 2M) = 0.715   full gap bound/(gap) 0.718
+K 0.40 M 115  m1*M 19.29 Phi 6.02e-08  -log(u)/M / (neutral gap at 2M) = 0.727   full gap bound/(gap) 0.729
+K 0.40 M 120  m1*M 20.13 Phi 2.66e-08  -log(u)/M / (neutral gap at 2M) = 0.737   full gap bound/(gap) 0.739
+K 0.41 M  50  m1*M 6.28 Phi 1.66e-02  -log(u)/M / (neutral gap at 2M) = 0.237   full gap bound/(gap) 0.245
+K 0.41 M  55  m1*M 6.90 Phi 9.15e-03  -log(u)/M / (neutral gap at 2M) = 0.301   full gap bound/(gap) 0.308
+K 0.41 M  60  m1*M 7.53 Phi 5.05e-03  -log(u)/M / (neutral gap at 2M) = 0.354   full gap bound/(gap) 0.362
+K 0.41 M  65  m1*M 8.16 Phi 2.78e-03  -log(u)/M / (neutral gap at 2M) = 0.400   full gap bound/(gap) 0.407
+K 0.41 M  70  m1*M 8.79 Phi 1.53e-03  -log(u)/M / (neutral gap at 2M) = 0.439   full gap bound/(gap) 0.446
+K 0.41 M  75  m1*M 9.41 Phi 8.40e-04  -log(u)/M / (neutral gap at 2M) = 0.473   full gap bound/(gap) 0.480
+K 0.41 M  80  m1*M 10.04 Phi 4.61e-04  -log(u)/M / (neutral gap at 2M) = 0.503   full gap bound/(gap) 0.510
+K 0.41 M  85  m1*M 10.67 Phi 2.53e-04  -log(u)/M / (neutral gap at 2M) = 0.530   full gap bound/(gap) 0.536
+K 0.41 M  90  m1*M 11.30 Phi 1.38e-04  -log(u)/M / (neutral gap at 2M) = 0.554   full gap bound/(gap) 0.560
+K 0.41 M  95  m1*M 11.93 Phi 7.56e-05  -log(u)/M / (neutral gap at 2M) = 0.576   full gap bound/(gap) 0.581
+K 0.41 M 100  m1*M 12.55 Phi 4.13e-05  -log(u)/M / (neutral gap at 2M) = 0.595   full gap bound/(gap) 0.600
+K 0.41 M 105  m1*M 13.18 Phi 2.26e-05  -log(u)/M / (neutral gap at 2M) = 0.613   full gap bound/(gap) 0.617
+K 0.41 M 110  m1*M 13.81 Phi 1.23e-05  -log(u)/M / (neutral gap at 2M) = 0.629   full gap bound/(gap) 0.633
+K 0.41 M 115  m1*M 14.44 Phi 6.71e-06  -log(u)/M / (neutral gap at 2M) = 0.644   full gap bound/(gap) 0.648
+K 0.41 M 120  m1*M 15.06 Phi 3.65e-06  -log(u)/M / (neutral gap at 2M) = 0.657   full gap bound/(gap) 0.661
+K 0.42 M  75  m1*M 6.30 Phi 1.62e-02  -log(u)/M / (neutral gap at 2M) = 0.240   full gap bound/(gap) 0.247
+K 0.42 M  80  m1*M 6.72 Phi 1.09e-02  -log(u)/M / (neutral gap at 2M) = 0.283   full gap bound/(gap) 0.291
+K 0.42 M  85  m1*M 7.14 Phi 7.32e-03  -log(u)/M / (neutral gap at 2M) = 0.322   full gap bound/(gap) 0.330
+K 0.42 M  90  m1*M 7.56 Phi 4.91e-03  -log(u)/M / (neutral gap at 2M) = 0.356   full gap bound/(gap) 0.364
+K 0.42 M  95  m1*M 7.98 Phi 3.30e-03  -log(u)/M / (neutral gap at 2M) = 0.387   full gap bound/(gap) 0.395
+K 0.42 M 100  m1*M 8.40 Phi 2.21e-03  -log(u)/M / (neutral gap at 2M) = 0.415   full gap bound/(gap) 0.423
+K 0.42 M 105  m1*M 8.82 Phi 1.48e-03  -log(u)/M / (neutral gap at 2M) = 0.441   full gap bound/(gap) 0.448
+K 0.42 M 110  m1*M 9.24 Phi 9.93e-04  -log(u)/M / (neutral gap at 2M) = 0.464   full gap bound/(gap) 0.471
+K 0.42 M 115  m1*M 9.66 Phi 6.64e-04  -log(u)/M / (neutral gap at 2M) = 0.486   full gap bound/(gap) 0.492
+K 0.42 M 120  m1*M 10.08 Phi 4.45e-04  -log(u)/M / (neutral gap at 2M) = 0.505   full gap bound/(gap) 0.511
+inequalities tested 29035 violations 19
+python3 -I ising_prop74.py  13.80s user 0.07s system 99% cpu 13.892 total

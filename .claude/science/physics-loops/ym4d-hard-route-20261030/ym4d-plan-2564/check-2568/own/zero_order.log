@@ -1,0 +1,5 @@
+vacuum                           norm of zero-order block 11.0000 (bound 18)   own-link formula error 0.0e+00
+random                           norm of zero-order block 8.0612 (bound 18)   own-link formula error 0.0e+00
+random signs (centre elements)   norm of zero-order block 9.5291 (bound 18)   own-link formula error 0.0e+00
+near vacuum                      norm of zero-order block 10.4495 (bound 18)   own-link formula error 0.0e+00
+all below 18: True

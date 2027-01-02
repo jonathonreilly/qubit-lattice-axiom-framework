@@ -1,0 +1,6 @@
+Free 80%; load 2.16 1.85 1.77
+d4c6f2acbfacecb13209df45fa731ee6b53a313525ce0f0317774cc5789f6120  ForestPrice.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.ForestPrice.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ForestPrice.nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ForestPrice.walks' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+K=2.2195 signs (1, 1, -1, 1) index 1 E0=1.3799 floor 0.2098
+K=2.2195 signs (1, -1, 1, 1) index 1 E0=1.3799 floor 0.2098
+K=1.5000 signs (1, 1, 1, 1) index 0 E0=-0.0000 floor 0.5858
+K=1.3565 signs (1, -1, -1, 1) index 2 E0=3.4093 floor 0.6773
+K=1.1381 signs (-1, 1, 1, 1) index 1 E0=1.7073 floor 1.2261
+K=1.1381 signs (1, 1, 1, -1) index 1 E0=1.7073 floor 1.2261
+K=1.1338 signs (-1, 1, -1, 1) index 2 E0=3.0777 floor 1.6635
+K=1.1338 signs (1, -1, 1, -1) index 2 E0=3.0777 floor 1.6635
+K=1.1101 signs (1, 1, -1, -1) index 2 E0=3.6704 floor 1.2210
+K=1.1101 signs (-1, -1, 1, 1) index 2 E0=3.6704 floor 1.2210
+K=1.0665 signs (1, -1, -1, -1) index 3 E0=5.7073 floor 2.5372
+K=1.0665 signs (-1, -1, -1, 1) index 3 E0=5.7073 floor 2.5372
+K=1.0608 signs (-1, 1, 1, -1) index 2 E0=3.4093 floor 2.6773
+K=1.0478 signs (-1, 1, -1, -1) index 3 E0=5.3799 floor 2.8987
+K=1.0478 signs (-1, -1, 1, -1) index 3 E0=5.3799 floor 2.8987
+K=1.0294 signs (-1, -1, -1, -1) index 4 E0=8.0000 floor 4.5858

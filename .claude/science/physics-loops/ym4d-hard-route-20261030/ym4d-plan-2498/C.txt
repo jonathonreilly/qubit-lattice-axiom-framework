@@ -1,0 +1,15 @@
+WHAT WE WANT
+
+Give the single independent check of INPUT against its exact BRIEF. This is a check of one Wilson result, including everything adverse that the lead might act on. The goal is the Clay theory on R^4, starting with SU(2). Derive the verdict from primary files before reading any verdict on INPUT. Name public work used. No novelty or credit assessment.
+
+WHY
+
+A local or small-time estimate can hold exactly and leave the physical pressure completely free. A change of spatial limit, time period, coupling or phase can supply a spurious implication. We need to know precisely what the result buys on the common construction.
+
+For every asserted advance give a line-referenced claim, assumptions, proof or first unsupported line and HOLDS, FAILS or OPEN. Reconstruct the decisive estimates independently, including exact constants in the Lean kernel when finite computation is used. Replaying supplied code alone is not independent. Check imported claims at the scope used. Identify any unexamined dependency.
+
+For A check the quantifiers on ceiling and prefixes and whether the result actually reaches a fixed tolerance with a cutoff-independent ceiling. For B check the positive deficit uniform over both endpoints, compatible extraction and whether a hidden assumption already excludes massless radiation. For F check the fixed finite noise time, the normalization of the positive part and both upper limits for a common construction. In particular distinguish a fixed signal from any signal tending to zero. For every question check full trace, aspect ratios, matching, same-coupling cancellation, dimension, order and uniformity of limits. Test the claimed discriminatory step against the appropriate controls including Maxwell, weak 4D U(1), weak 5D SU(2), coexistence twins, a spectator, a thin slab and, where appropriate, matter with weak infrared fixed point. Say which hypotheses fail first. An outside comparator with missing hypotheses is a scope test only. Do not require A to separate radiation.
+
+If a reduction is claimed, state retained B0, old input O, all new obligations N and conclusion C0 on the very same class. Check both implications to C0, O⇒N and evidence for failure of N⇒O before calling it strict. If both A and B are now claimed, check witness compatibility and whether the verified implication in PLAN applies. Distinguish conditional spectral consequences from verification of the construction and (S).
+
+Pin exact tests and scope for any adverse recommendation. Separate a counterexample to the target, a proof error, failure of one method and an open step. Name the exact usable fragment and first remaining obstruction. Do not turn an obstruction into a verdict on an untested route.

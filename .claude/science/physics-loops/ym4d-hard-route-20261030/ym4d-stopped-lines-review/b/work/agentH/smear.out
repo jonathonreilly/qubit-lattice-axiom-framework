@@ -1,0 +1,24 @@
+# smooth end rows, smeared test functions, fixed b/xi = 2.04
+O(4) beta=1.60 b=6 X=24 smear=    0 (length 0.00 b) : response 0.0960  E|d_j f| 0.8520  rms 0.8687  bound 0.1127 +- 0.0003
+O(4) beta=1.60 b=6 X=24 smear=    1 (length 0.10 b) : response 0.1111  E|d_j f| 0.9589  rms 0.9815  bound 0.1158 +- 0.0004
+O(4) beta=1.60 b=6 X=24 smear=    3 (length 0.17 b) : response 0.1262  E|d_j f| 1.0800  rms 1.1210  bound 0.1168 +- 0.0004
+O(4) beta=1.60 b=6 X=24 smear=    7 (length 0.25 b) : response 0.1412  E|d_j f| 1.2159  rms 1.2986  bound 0.1161 +- 0.0004
+O(4) beta=1.60 b=6 X=24 smear=   12 (length 0.33 b) : response 0.1526  E|d_j f| 1.3293  rms 1.4647  bound 0.1148 +- 0.0004
+O(4) beta=1.60 b=6 X=24 smear=   27 (length 0.50 b) : response 0.1731  E|d_j f| 1.5515  rms 1.8319  bound 0.1115 +- 0.0004
+O(4) beta=1.90 b=12 X=48 smear=    0 (length 0.00 b) : response 0.0865  E|d_j f| 0.8509  rms 0.8678  bound 0.1017 +- 0.0006
+O(4) beta=1.90 b=12 X=48 smear=    4 (length 0.10 b) : response 0.1120  E|d_j f| 1.0435  rms 1.0796  bound 0.1074 +- 0.0006
+O(4) beta=1.90 b=12 X=48 smear=   12 (length 0.17 b) : response 0.1271  E|d_j f| 1.1777  rms 1.2541  bound 0.1079 +- 0.0006
+O(4) beta=1.90 b=12 X=48 smear=   27 (length 0.25 b) : response 0.1413  E|d_j f| 1.3187  rms 1.4605  bound 0.1072 +- 0.0007
+O(4) beta=1.90 b=12 X=48 smear=   48 (length 0.33 b) : response 0.1536  E|d_j f| 1.4496  rms 1.6754  bound 0.1059 +- 0.0007
+O(4) beta=1.90 b=12 X=48 smear=  108 (length 0.50 b) : response 0.1741  E|d_j f| 1.6916  rms 2.1241  bound 0.1029 +- 0.0007
+O(4) beta=2.20 b=29 X=116 smear=    0 (length 0.00 b) : response 0.0668  E|d_j f| 0.8501  rms 0.8671  bound 0.0786 +- 0.0017
+O(4) beta=2.20 b=29 X=116 smear=   25 (length 0.10 b) : response 0.0992  E|d_j f| 1.1519  rms 1.2083  bound 0.0861 +- 0.0019
+O(4) beta=2.20 b=29 X=116 smear=   73 (length 0.17 b) : response 0.1128  E|d_j f| 1.3010  rms 1.4014  bound 0.0867 +- 0.0019
+O(4) beta=2.20 b=29 X=116 smear=  158 (length 0.25 b) : response 0.1255  E|d_j f| 1.4513  rms 1.6139  bound 0.0865 +- 0.0020
+O(4) beta=2.20 b=29 X=116 smear=  280 (length 0.33 b) : response 0.1367  E|d_j f| 1.5964  rms 1.8612  bound 0.0856 +- 0.0020
+O(4) beta=2.20 b=29 X=116 smear=  630 (length 0.50 b) : response 0.1558  E|d_j f| 1.8682  rms 2.3919  bound 0.0834 +- 0.0020
+O(4) beta=2.50 b=70 X=280 smear=    0 (length 0.00 b) : response 0.0676  E|d_j f| 0.8503  rms 0.8673  bound 0.0795 +- 0.0036
+O(4) beta=2.50 b=70 X=280 smear=  147 (length 0.10 b) : response 0.1109  E|d_j f| 1.2374  rms 1.3037  bound 0.0897 +- 0.0041
+O(4) beta=2.50 b=70 X=280 smear=  425 (length 0.17 b) : response 0.1257  E|d_j f| 1.3923  rms 1.5049  bound 0.0903 +- 0.0042
+O(4) beta=2.50 b=70 X=280 smear=  919 (length 0.25 b) : response 0.1393  E|d_j f| 1.5509  rms 1.7387  bound 0.0898 +- 0.0042
+O(4) beta=2.50 b=70 X=280 smear= 1600 (length 0.33 b) : response 0.1510  E|d_j f| 1.6980  rms 1.9806  bound 0.0889 +- 0.0042

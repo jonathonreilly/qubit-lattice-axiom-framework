@@ -1,0 +1,2 @@
+TEST 35/37 ring N=12 k=3: checks 178, failures 0, largest d/(first+mixed) 1.0000, control without mixed term violated 6 times
+TEST 35/37/38 ring N=11 k=2: checks 84, failures 0, largest d/(first+mixed) 1.0000, control without mixed term violated 1 times

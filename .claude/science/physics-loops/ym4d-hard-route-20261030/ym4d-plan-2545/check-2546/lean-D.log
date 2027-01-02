@@ -1,0 +1,6 @@
+'CheckD.sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckD.pairStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckD.sums_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckD.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckD.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckD.one_duration' depends on axioms: [propext, Classical.choice, Quot.sound]

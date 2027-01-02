@@ -1,0 +1,11 @@
+More.lean:12:8: error(lean.unknownIdentifier): Unknown constant `Nat.cast_succ`
+'R2585More.seam' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'R2585More.wick_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585More.multin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585More.tube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585More.filter_length' depends on axioms: [propext, Quot.sound]
+'R2585More.free_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585More.wrap_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585More.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585More.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585More.interval_id' depends on axioms: [propext, Classical.choice, Quot.sound]

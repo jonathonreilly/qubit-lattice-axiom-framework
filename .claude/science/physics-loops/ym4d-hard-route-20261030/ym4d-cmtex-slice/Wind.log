@@ -1,0 +1,4 @@
+'windInputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'windMain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'windError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'windSum' depends on axioms: [propext, Classical.choice, Quot.sound]

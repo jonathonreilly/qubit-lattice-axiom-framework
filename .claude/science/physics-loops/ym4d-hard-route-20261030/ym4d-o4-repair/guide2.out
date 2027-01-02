@@ -1,0 +1,3 @@
+corner box m=2: nodes 108 comp 108 flat 5.3334  Haar min 4.6044 med 4.8139 max 5.0193 frac>=5 0.005
+corner box m=3: nodes 384 comp 384 flat 5.6411  Haar min 4.7787 med 4.9383 max 5.1287 frac>=5 0.145
+corner box m=4: nodes 1000 comp 1000 flat 5.7767  Haar min 4.9109 med 4.9719 max 5.0478 frac>=5 0.233

@@ -1,0 +1,11 @@
+WHAT WE WANT
+
+Give the one independent check of INPUT against BRIEF and the actual NOV definitions, from the primary sources before reading other verdicts on INPUT. The goal is the all-orders short-distance identification for the same pure Yang–Mills theory as the eventual gap. Name public sources. No credit or novelty verdict.
+
+WHY
+
+A formally correct Wick theorem with different factorials, signs, component order or scale domains could leave the implemented recursion entirely unidentified.
+
+Give a claim table with line references, hypotheses, HOLDS, FAILS or OPEN and a derivation or the first unsupported step. Independently derive the conventional coefficients and match the actual definitions. Cover arbitrary finite order, identical vertices, automorphisms, orientation and component fees, marked allocation including degree zero, the rank and ladder bounds, parity signs, ghost cycles, external-leg labelling and scale regions. Check whether the equality really applies before pole insertion and which further operations preserve it. Check the map back to the evaluator at the stated scope. Verify exact finite computations independently in the kernel. A finite sample cannot prove the quantified identity.
+
+For an alleged discrepancy fix both schemes and operator bases, show the term survives the sums to the claimed point, and distinguish a discrepancy of that step from a surviving physical discrepancy after allowed changes of conventions and renormalization. Pin each adverse test and scope. Say precisely what remains open in (S), including the first missing identity and any unverified imported premise.

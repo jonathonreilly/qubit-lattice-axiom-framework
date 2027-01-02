@@ -1,0 +1,16 @@
+Memory free before replay: 67%
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'Row2273.stacked_paths' does not depend on any axioms
+'Row2273.nested_paths' does not depend on any axioms
+'Row2273.cell_degrees' does not depend on any axioms
+'Row2273.fourier_moments' does not depend on any axioms
+'Row2273.stacked_jensen_weights' does not depend on any axioms
+'Row2273.nested_jensen_weights' does not depend on any axioms
+'Row2273.deletion_constants' does not depend on any axioms
+'Row2273.local_constant' does not depend on any axioms
+'Row2273.witness_thresholds' does not depend on any axioms
+'Row2273.centered_coefficient' does not depend on any axioms
+'Row2273.expectation_budgets' does not depend on any axioms
+'Row2273.box_and_seam_constants' does not depend on any axioms
+'Row2273.chart_constants' does not depend on any axioms
+Exit 0

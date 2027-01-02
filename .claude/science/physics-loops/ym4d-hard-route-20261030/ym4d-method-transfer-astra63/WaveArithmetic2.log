@@ -1,0 +1,15 @@
+Free 67%; load 2.52 2.29 2.35
+9539e7b49a6a821a0fcbad7c681f54f038d8d5ae540864e4272922fc03f30a3a  WaveArithmetic2.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.transverseExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.energyConstants' does not depend on any axioms
+'R2456.circleTraceFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.coneExponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.contactErrors' does not depend on any axioms
+'R2456.sourceNormAccounting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.gammaChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.gammaScalars' does not depend on any axioms
+'R2456.thinProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.waveBands' does not depend on any axioms
+'R2456.waveMargins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.waveRecursion' does not depend on any axioms

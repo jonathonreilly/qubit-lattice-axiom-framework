@@ -1,0 +1,8 @@
+'R2281.kappa_unit' depends on axioms: [propext]
+'R2281.neutral_quarter' depends on axioms: [propext]
+'R2281.neutral_quarter_occurs' depends on axioms: [propext]
+'R2281.pf_counts' depends on axioms: [propext]
+'R2281.union_K' depends on axioms: [propext]
+'R2281.phi512_six' does not depend on any axioms
+'R2281.e_bound' does not depend on any axioms
+'R2281.q_bound' does not depend on any axioms

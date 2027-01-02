@@ -1,0 +1,43 @@
+author start (2,3) y0=0.0081 r=0.177 : tail condition True ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.22655, limit rate 0.17708
+   -> threshold 0.0081 doublings appended before the tail: 0 claimed rate 0.177 PROVED worst rate 0.17708
+author start (2,3) y0=0.0086 r=0.041 : tail condition False ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.15604, limit rate 0.04475
+author start (2,3) y0=0.0086 r=0.041 : tail condition False ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.09690, limit rate 0.04125
+author start (2,3) y0=0.0086 r=0.041 : tail condition True ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.06926, limit rate 0.04143
+   -> threshold 0.0086 doublings appended before the tail: 2 claimed rate 0.041 PROVED worst rate 0.04143
+author start (1,2) y0=0.024 r=0.059 : tail condition False ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.17438, limit rate 0.06023
+author start (1,2) y0=0.024 r=0.059 : tail condition True ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.11674, limit rate 0.05967
+   -> threshold 0.024 doublings appended before the tail: 1 claimed rate 0.059 PROVED worst rate 0.05967
+author start (2,4) y0=0.0275 r=0.044 : tail condition False ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.15864, limit rate 0.04735
+author start (2,4) y0=0.0275 r=0.044 : tail condition False ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.09990, limit rate 0.04425
+author start (2,4) y0=0.0275 r=0.044 : tail condition True ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.07244, limit rate 0.04462
+   -> threshold 0.0275 doublings appended before the tail: 2 claimed rate 0.044 PROVED worst rate 0.04462
+author start (1,3) y0=0.092 r=0.073 : tail condition False ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.18760, limit rate 0.07346
+author start (1,3) y0=0.092 r=0.073 : tail condition True ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.13102, limit rate 0.07395
+   -> threshold 0.092 doublings appended before the tail: 1 claimed rate 0.073 PROVED worst rate 0.07395
+author start (1,4) y0=0.165 r=0.063 : tail condition False ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.17587, limit rate 0.06458
+author start (1,4) y0=0.165 r=0.063 : tail condition True ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.11918, limit rate 0.06353
+   -> threshold 0.165 doublings appended before the tail: 1 claimed rate 0.063 PROVED worst rate 0.06353
+
+(2,3) exact upper cap 8.10000e-03  printed 8.100e-03  ok (rounded up)
+(6,10) exact upper cap 9.60285e-03  printed 9.610e-03  ok (rounded up)
+(21,31) exact upper cap 7.11399e-04  printed 7.120e-04  ok (rounded up)
+(48,65) exact upper cap 4.53287e-06  printed 4.540e-06  ok (rounded up)
+(2,4) exact upper cap 2.56566e-02  printed 2.570e-02  ok (rounded up)
+(8,12) exact upper cap 4.94798e-03  printed 4.950e-03  ok (rounded up)
+(25,37) exact upper cap 3.69985e-04  printed 3.700e-04  ok (rounded up)
+(56,74) exact upper cap 9.52479e-07  printed 9.530e-07  ok (rounded up)
+(3,5) exact upper cap 1.26574e-02  printed 1.270e-02  ok (rounded up)
+(10,16) exact upper cap 5.05673e-03  printed 5.060e-03  ok (rounded up)
+(30,43) exact upper cap 1.39679e-04  printed 1.400e-04  ok (rounded up)
+(64,84) exact upper cap 2.09787e-07  printed 2.100e-07  ok (rounded up)
+(4,6) exact upper cap 7.41327e-03  printed 7.420e-03  ok (rounded up)
+(13,20) exact upper cap 2.86495e-03  printed 2.870e-03  ok (rounded up)
+(35,50) exact upper cap 5.73331e-05  printed 5.740e-05  ok (rounded up)
+(76,98) exact upper cap 2.08366e-08  printed 2.090e-08  ok (rounded up)
+(5,8) exact upper cap 9.01813e-03  printed 9.020e-03  ok (rounded up)
+(17,25) exact upper cap 1.31893e-03  printed 1.320e-03  ok (rounded up)
+(41,57) exact upper cap 1.77733e-05  printed 1.780e-05  ok (rounded up)
+(90,114) exact upper cap 1.39656e-09  printed 1.400e-09  ok (rounded up)
+wrong printed caps: 0 of 20
+run 2456 start value 0.00813, same route, rate 1/6:
+run2456 start (2,3) y0=0.00813 r=1/6 : tail condition True ; y_k<=e^{-r a_k} at all stages True ; limit True ; least stage rate 0.22056, limit rate 0.17110

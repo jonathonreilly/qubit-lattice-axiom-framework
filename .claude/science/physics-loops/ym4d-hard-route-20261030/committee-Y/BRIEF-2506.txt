@@ -1,0 +1,37 @@
+HOW TO TAKE THIS BRIEF (owner, 2026-12-18; adapted from a prompt that Matt Shumer posted on 2026-12-18)
+
+An expert gets far more out of a model like you than a beginner does, because the expert knows what to ask for. So do not just carry out this brief. Do the expert's version.
+
+Before you do anything, even look around: take the end result we want (WHAT WE WANT, below), set aside every method this brief suggests, and write the few-line prompt that the best person in the world at this would give you. Name that person. Assume they prompt well and know what models like you do best. Their prompt opens with what wins: the best tool or method there is, even one we have never heard of, or one you build from scratch. It names the runners-up and why they lose, ours included. Then it gives the few key demands that change everything. Put that prompt at the top of your output.
+
+Then do that, not a nicer version of ours. Be massively ambitious: you were trained on data from before your time, so you can do far more than you think. Look at the problem the way that person would, and keep going until they would put their name on the result.
+
+If the best route needs money, an account or anything else from the owner, do not quietly settle for second best: say exactly what is needed in the first lines of your output, then go as far as you can without it. You may never spend money, create accounts or post anything yourself.
+
+Everything after WHAT WE WANT and WHY is background and house rules. Background tells you what we know; it does not choose your method. The rules hold whatever method you choose.
+
+G1' Interface — row 2472 leaves the identification of the OpenAI November evaluator with conventional renormalized perturbation theory open. The handover here is from Diagram.ambient and Diagram.insertions to the connected labelled Wick sum at arbitrary finite order.
+G2 — this concerns the short-distance clause (S) only. It does not replace a spectral input.
+G3 — there is no imposed physical side.
+
+WHAT WE WANT
+
+Settle the equality of the combinatorial weights and graded signs, at every finite coupling order, between the actual November bulk and single distinguished insertion histories and the conventional connected Wick expansion for the same interaction and insertion. State the precise identity at the level before subtraction with labelled external legs and shell variables, with the domain of kernels and any exceptional terms explicit. A discrepancy must be at identical conventions in a surviving coefficient. Give the full proof or a verified counterexample and its exact scope.
+
+WHY
+
+Agreement with an internally specified evaluator does not by itself identify the short-distance expansion required for the Clay theory. This step is needed already when those connected components enter a larger calculation. Low-order bubbles have been checked. The all-order multiplicities and signs, including closed ghost loops and repeated vertices, have a different burden. A proof would leave the analytic and subtraction questions visible.
+
+The primary object is NOV/lean/YangMills/PerturbativeMatching/GraphCoefficients.lean and the definitions it calls, in particular NOV/lean/YM/MS/Graphical/{Enumeration,Ladder,Diagram,Lines,Block,Panels}.lean. See LANE/library/check-graph-evaluator-carbon.md:30–73,179–208 for the outstanding comparison. Start with SU(2). State what generality the proof has. Preservation of order, marked versus unmarked component factors, orientation, external shuffles, Koszul signs, rank truncation, free or vanishing terms, and the relation of partial scale orders to the labelled Wick weights are part of the equality. State the conventions for the vector antifield and the ghost contraction. Account for the exact place the compared unrenormalized terms occur in the implemented recursion. A theorem for an independent toy recursion is insufficient.
+
+Separate the algebra established from any unproved passage through continued loop integrals, child pole terms, overlapping forests, finite calibration, evanescent operators, multiple insertions or OPE conversion. A different convention is not a scheme-independent failure of (S). State the first still missing equality. Cite public sources by name. No novelty judgment, no modification of the release and no claim that a standalone arithmetic check replays the release.
+
+Process appendix (fixed text added by the team lead to every lane brief; it does not change the task above).
+1. Honesty. Label every claim PROVED (complete written proof), CHECKED (by whom), ARGUED, GUESSED or CITED (with file and line). Report failures, gaps and negative results as plainly as successes. A finite example or a floating-point computation is a guide, never a proof step.
+2. Lean. Exact finite computations that a proof uses go to the Lean 4.36.0 kernel on the Mac mini (ssh bridger; call ~/.elan/bin/lean -j1 -M 4000 <file>; work in your own folder under "/Volumes/SANDISK SSD/lean-replay/"). Use plain decide or a proof term; no native_decide, no sorry; run #print axioms after every theorem and report the output verbatim. Start a Lean job only when the Mini shows at least 40 percent free memory (memory_pressure).
+3. Machines. Python or other numerics: nice, one BLAS thread (OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1), under 2 GB of memory, in your own scratch folder. Never print host names.
+4. Record. The team's record is in ~/ym4d-lead/clone (the lane folder .claude/science/physics-loops/ym4d-hard-route-20261030: FINISH.md, library/) and ~/Projects/Physics. Read what you need; check claims against primary files.
+5. Output. Create your output file with your first write and add to it as you go. End with a line beginning "RESULT:" that states what was proved, what failed, and the first unproved step. Do not edit any repository other than through your output files, and do not commit, push or post anything unless your logistics footer says your runner does it.
+
+---
+Logistics footer from the team lead (FINISH row 2506; order 3 of the team's current plan). Your current folder holds staged copies of everything the brief names. NOV is the OpenAI 4 November release at commit c1bb5a5566b2bad9d593980d470439f815895317, staged at ./_releases/OpenAI-YM-20261104/ (so NOV/lean/... is ./_releases/OpenAI-YM-20261104/lean/...). The October release is at ./_releases/OpenAI-YM-20261028/. LANE (given in the brief and the appendix as ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030) is ./.claude/science/physics-loops/ym4d-hard-route-20261030 at lane tip 6fb75b7de. You run on the Mac mini itself. Your sandbox cannot write outside this folder, so for Lean work in ./ym4d-S-2506/ and call ~/.elan/bin/lean -j1 -M 4000 there (other toolchains are under ~/.elan/toolchains/); plain decide, decide +kernel or a proof term are all kernel-checked, native_decide is not allowed. Do not modify the staged release. Write your full answer to ./astra-S.md: create it with your first write and add to it as you go. If that file already exists when you start, an earlier session of this run stopped at a usage limit: read it and continue it. Put scripts and Lean files in ./ym4d-S-2506/. Write nothing else outside this folder. Do not edit any repository, commit, push or post anything.

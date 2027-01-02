@@ -1,0 +1,30 @@
+kappa 0.37151101  1/kappa 2.6917103  log 5041 8.5253598  2log(64)+128 = 136.31777
+gamma 1.25  allowed total price per q(1+alpha): 0.8665372   alpha needed at K=1/kappa, q=1: > 2.10628   smallest u=log5041/(2-g): 11.36715
+gamma 1.5  allowed total price per q(1+alpha): 1.57455   alpha needed at K=1/kappa, q=1: > 0.709511   smallest u=log5041/(2-g): 17.05072
+gamma 1.75  allowed total price per q(1+alpha): 2.173166   alpha needed at K=1/kappa, q=1: > 0.238613   smallest u=log5041/(2-g): 34.10144
+gamma 1.9  allowed total price per q(1+alpha): 2.492522   alpha needed at K=1/kappa, q=1: > 0.0799143   smallest u=log5041/(2-g): 85.2536
+gamma 2.0  allowed total price per q(1+alpha): 2.69171   alpha needed at K=1/kappa, q=1: > 0.0   smallest u=log5041/(2-g): none
+example window u=18,gamma=1.5: (2-gamma)u = 9.0 >= log 5041: True
+  alpha 0  total price must be < 1.57455
+  alpha 0.5  total price must be < 2.361824
+  alpha 0.7095  total price must be < 2.691693
+  alpha 1  total price must be < 3.149099
+  alpha 4/3  total price must be < 3.673949
+  alpha 2  total price must be < 4.723649
+C_{u,gamma} = 7.2983298e+8
+(T1): K <=  9.78066e+6  sqrt(C_H)   needs 1+alpha > 6.21172e+6 sqrt(C_H)
+(V3): K <=  2.04438e+9  sqrt(C_F)   needs 1+alpha > 1.29839e+9 sqrt(C_F)
+(V3) also needs C_F < 3.2296e-18 for alpha=4/3;  (T1) C_H < 1.411e-13
+ pure loss (1+s)e^{w/2}/w at w = 18 : 450.171
+ pure loss (1+s)e^{w/2}/w at w = 21 : 1729.31
+ pure loss (1+s)e^{w/2}/w at w = 27 : 27015.4
+orders: exponent of D in the pointwise price at beta=D^{4/3}: J: 2.0  Y1: 1.9583333 = 47/24 = 1.9583333
+orders: root mean square (Z6), |I|=O(1), at beta=D^{4/3}: first term 0.555556  second 0.979167
+equal constants: (Y1) beats (J) only for log beta > 1389.6  i.e. beta > 10^ 603.49
+if beta ~ (1/kappa) log D on the physical trajectory this is log log D > 1388.61
+largest total price with alpha<4/3 (p=4), q=1: gamma=3/2: 3.67395 ; gamma->2: 6.28066
+ (N1) prefactor with m=32 at w= 18 : 0.15306   against the L2 prefactor 450.171
+ (N1) prefactor with m=32 at w= 21 : 0.13941   against the L2 prefactor 1729.31
+ (N1) prefactor with m=32 at w= 27 : 0.12315   against the L2 prefactor 27015.4
+(R4) explicit: beta <=  305.902 * D^{4/3} * (1+u/D)^{1/3} at u=18
+trivial fallback at bounded beta: 6V(1+s)/(w sqrt s) at w=21, per D^4: 83006.9

@@ -1,0 +1,31 @@
+'Pole2541.bubble' depends on axioms: [propext]
+'Pole2541.kite' depends on axioms: [propext]
+'Pole2541.oneLoop' depends on axioms: [propext]
+neg_pole.lean:398:32: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide
+        ((match total2 lit2 with
+          | (R.val sp, R.val sn) =>
+            decide (-3 ≤ sn.v) && decide (-4 ≤ sp.v) && coefIs (serAdd sp sn) (-4) 0 1 &&
+                  coefIs (serAdd sp sn) (-3) 0 1 &&
+                coefIs (serAdd sp sn) (-2) 0 1 &&
+              coefIs (serAdd sp sn) (-1) (-2561) 9
+          | x => false) =
+          true) =
+      true →
+    decide
+        ((match total2 lit2 with
+          | (R.val sp, R.val sn) =>
+            decide (-3 ≤ sn.v) && decide (-4 ≤ sp.v) && coefIs (serAdd sp sn) (-4) 0 1 &&
+                  coefIs (serAdd sp sn) (-3) 0 1 &&
+                coefIs (serAdd sp sn) (-2) 0 1 &&
+              coefIs (serAdd sp sn) (-1) (-2561) 9
+          | x => false) =
+          true) =
+      true
+'Pole2541.twoLoop' depends on axioms: [propext, sorryAx]
+'Pole2541.numbers' depends on axioms: [propext]
+'Pole2541.split' depends on axioms: [propext]

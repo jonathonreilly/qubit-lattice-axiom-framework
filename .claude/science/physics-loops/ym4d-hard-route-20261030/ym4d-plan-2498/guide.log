@@ -1,0 +1,12 @@
+nice: setpriority: Operation not permitted
+nice value 10
+radiation 16 0.0 1.0 0.0
+radiation 32 0.0 1.0 0.0
+radiation 64 0.0 1.0 0.0
+inverse_square_pressure 16 0.0 0.125 0.875
+inverse_square_pressure 32 0.0 0.0625 0.9375
+inverse_square_pressure 64 0.0 0.03125 0.96875
+decreasing 16 0.875 0.125 0.0
+decreasing 32 0.9375 0.0625 0.0
+decreasing 64 0.96875 0.03125 0.0
+peak RSS bytes 16334848

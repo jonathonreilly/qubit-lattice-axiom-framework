@@ -1,0 +1,21 @@
+Task: kernel-check, in Lean, the witness re-selection edits proposed in check.md section 7 against the public repository yang-mills-group/OpenAI-YM-20261104 at commit c1bb5a5566b2bad9d593980d470439f815895317 (Lean project in its lean/ folder).
+
+Decisive outcome, one of:
+(A) REPLAYED: with the edits applied, the edited modules and every downstream module (at least YM.Integration.WilsonGraphPaperCorrelations, YM.Integration.WilsonGraphPaperPublication, YangMills.WilsonProof.PublishedLattice, YangMills.WilsonProof.Construction, Comparators.Matching.Solution, and the four default targets in lakefile.toml) compile with no errors and no sorry, and #print axioms for the new theorems (paperWithLicenses, licenses, funding, rowBefore, slowSchedulePaid, the Lemma 410 all-calendars theorems) and for the release's top theorems lists only the axioms the unmodified release already uses. Report every #print axioms output verbatim, before and after.
+(B) FAILED AT: the first edit that does not compile, with the exact Lean error, and whether a correct edit exists. If you can repair it, repair it and go on; say exactly what changed from check.md.
+
+Scope:
+1. Part I (check.md 7.1): the seven files, Lemma 198 (Terms and Inventory retained on the matched witness).
+2. Part II (check.md 7.2): SlowSchedule / slowSchedulePaid (Lemma 323), and the Lemma 410 pre-level split at lean/YM/Integration/WilsonThermometerWeakMatrixClock.lean line 178 and the wrappers above it. check.md only sketches Part II's wrapper edits in prose: write them in full Lean.
+3. First build the unmodified release targets and record their #print axioms, so the comparison is clean. If the unmodified release does not build, report that first.
+4. Then state, for each of check.md's claims "(524), (525), (532) hold on the re-selected witness", which Lean declaration now carries the needed fact on construction g hg (the exact name and type), or that none does.
+
+Setup (the sandbox blocks writes outside this folder; do everything inside it):
+- Clone the repository into this folder (a blobless clone is fine) and check out the commit. Verify a few files against lean/SOURCES.sha256 if present.
+- The required toolchain is installed read-only at ~/.elan/toolchains/leanprover--lean4---v4.32.0 (lean and lake in its bin/). Call those binaries directly; do not run elan.
+- Mathlib: try `lake exe cache get` with XDG_CACHE_HOME and MATHLIB_CACHE_DIR pointing inside this folder. If no cache is available, building Mathlib from source is allowed.
+- Memory: the machine is shared and has a 6 GB budget for this work. Build with one Lake job at a time and keep Lean below about 5 GB (use Lake's jobs option and lean -M where possible). There is no timeout command. Check memory and load before heavy steps.
+
+Rules: no native_decide, no sorry, no new axiom, no edits to the release outside what the replay needs. #print axioms after each new theorem. Report command outputs verbatim. This is a mechanical replay: do not re-argue the mathematics of check.md sections 3-6.
+
+Write as you go, from your first action: _out/replay.md (log of commands, outputs and findings), _out/edits.patch (git diff of the release after your edits), _out/build-*.log. End _out/replay.md with one line starting "RESULT:" giving (A) or (B) and the list above.

@@ -1,0 +1,22 @@
+angle 15 E=1 |x|=1: s=.40  9.963124e-16-2.4e-01i  s=.30 -5.359671e-15  rel.diff 4.1e-09
+angle 15 E=2 |x|=1: s=.40 -7.749098e-16-2.2e-01i  s=.30 -2.165244e-15  rel.diff 4.4e-09
+angle 15 E=4 |x|=1: s=.40 -3.302473e-16-1.8e-01i  s=.30 -2.653366e-15  rel.diff 5.3e-09
+angle 15 E=8 |x|=1: s=.40 -7.891977e-16-8.5e-02i  s=.30 -3.120464e-15  rel.diff 8.3e-09
+angle 15 envelopes 2.403e-01 2.236e-01 1.752e-01 8.454e-02 ; rate per E*|x| between 4 and 8: 0.182
+angle 45 E=1 |x|=1: s=.40  1.845921e-16-8.0e-03i  s=.30 -3.211928e-15  rel.diff 4.9e-11
+angle 45 E=2 |x|=1: s=.40  1.234952e-16-6.1e-03i  s=.30 -3.182454e-15  rel.diff 6.5e-11
+angle 45 E=4 |x|=1: s=.40 -5.909422e-17-2.8e-03i  s=.30 -3.180348e-15  rel.diff 1.5e-10
+angle 45 E=8 |x|=1: s=.40 -5.410022e-16-3.5e-04i  s=.30 -3.178305e-15  rel.diff 1.3e-09
+angle 45 envelopes 7.974e-03 6.109e-03 2.756e-03 3.475e-04 ; rate per E*|x| between 4 and 8: 0.518
+angle 75 E=1 |x|=1: s=.40  1.805951e-16-8.6e-04i  s=.30 -3.175990e-15  rel.diff 5.4e-12
+angle 75 E=2 |x|=1: s=.40  1.211086e-16-5.6e-04i  s=.30 -3.187677e-15  rel.diff 8.3e-12
+angle 75 E=4 |x|=1: s=.40 -1.624626e-17-1.7e-04i  s=.30 -3.238817e-15  rel.diff 2.7e-11
+angle 75 E=8 |x|=1: s=.40 -6.023361e-16-8.4e-06i  s=.30 -3.221536e-15  rel.diff 5.2e-10
+angle 75 envelopes 8.599e-04 5.626e-04 1.684e-04 8.381e-06 ; rate per E*|x| between 4 and 8: 0.750
+angle 88 E=1 |x|=1: s=.40  1.535579e-16-1.0e-04i  s=.30 -3.207584e-15  rel.diff 3.4e-11
+angle 88 E=2 |x|=1: s=.40  1.234496e-16-6.5e-05i  s=.30 -3.227961e-15  rel.diff 5.2e-11
+angle 88 E=4 |x|=1: s=.40 -1.631906e-17-1.8e-05i  s=.30 -3.177532e-15  rel.diff 1.7e-10
+angle 88 E=8 |x|=1: s=.40 -5.921732e-16-8.0e-07i  s=.30 -3.138170e-15  rel.diff 3.2e-09
+angle 88 envelopes 1.009e-04 6.458e-05 1.828e-05 8.023e-07 ; rate per E*|x| between 4 and 8: 0.781
+worst contour disagreement 8.3e-09 ; preset test: PASS
+nice -n 19 ./guideB  34.46s user 0.09s system 98% cpu 35.035 total

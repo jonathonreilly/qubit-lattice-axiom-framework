@@ -1,0 +1,21 @@
+Starting HorizonReplay
+Free 66%; load 1.84 1.76 1.79
+52d8a87437d0ba0b2f0e1b3f44fc06a7e715b1e84c584fc13bfe24ad2cb750a3  HorizonReplay.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.HorizonReplay.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.HorizonReplay.subtraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.HorizonReplay.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.HorizonReplay.jacobian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.HorizonReplay.nullChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished HorizonReplay
+Starting FourthHarmonic
+Free 67%; load 1.84 1.76 1.79
+6885ce2d81399f8d8251c69f7300ad19f1825de992fdfa9c2219e002e1be165f  FourthHarmonic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.FourthHarmonic.orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FourthHarmonic.squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FourthHarmonic.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FourthHarmonic.angularDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FourthHarmonic.exponents' does not depend on any axioms
+'R2456.FourthHarmonic.bessel' depends on axioms: [propext, Quot.sound]
+Finished FourthHarmonic

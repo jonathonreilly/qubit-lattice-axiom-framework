@@ -1,0 +1,10 @@
+Starting ThermalGrid
+Free 64%; load 1.31 1.61 1.69
+81a5dab05c90141c8feb9837207e158668b0c7ff5a1169221928bc005b82b049  ThermalGrid.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.ThermalGrid.powers' does not depend on any axioms
+'R2456.ThermalGrid.margins' does not depend on any axioms
+'R2456.ThermalGrid.binom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ThermalGrid.stagger' does not depend on any axioms
+'R2456.ThermalGrid.phase' does not depend on any axioms
+Finished ThermalGrid

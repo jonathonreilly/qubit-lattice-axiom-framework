@@ -1,0 +1,3 @@
+'Scale.spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scale.thermal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scale.scales' depends on axioms: [propext, Classical.choice, Quot.sound]

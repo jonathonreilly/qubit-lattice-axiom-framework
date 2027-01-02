@@ -1,0 +1,7 @@
+Free 66%; load 1.43 1.67 1.77
+ed285ebc5144f9a10df974cb410f9b4a2d6dca982c5386e9c6b086efd2dc6848  RotationWeights.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.RotationWeights.modulation' does not depend on any axioms
+'R2456.RotationWeights.separation' does not depend on any axioms
+'R2456.RotationWeights.shellCosts' does not depend on any axioms
+'R2456.RotationWeights.nullRotation' does not depend on any axioms

@@ -1,0 +1,55 @@
+Check: does the Lean statement of the SU(2) seed say what the record says?
+
+Kind: check of another provider's work (exempt from the row 2337 Q5 gate header).
+
+The problem. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4 with
+the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a positive Hamiltonian
+gap. The team reduces this, through checked consumers, to one finite-volume inequality, the seed.
+
+What to check. A previous run (output LANE/library/cmteu-kernel-seed.md and the Lean folder it names)
+was asked to state the seed on the Sussman-Alpoge (SA) family as a Lean proposition and to prove in the
+Lean kernel that it implies the team's existing conditional SU(2) gap theorem. When a statement is
+kernel-checked, the remaining risk is that it does not say what was meant. Your job is to find any such
+gap. Work independently. Do not read committee reports or the committee folders.
+
+LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is row N of
+LANE/FINISH.md; notes are in LANE/library/.
+
+TASKS
+1. Rebuild. In your own folder under "/Volumes/SANDISK SSD/lean-replay/" on the Mac mini, rebuild the
+   new Lean files from source with the recipe in LANE/lean/gapchain/RECEIPT-final.md and
+   LANE/ym4d-term/RECEIPT-CubicSeed.md (Lean 4.33.1 inside the built SA release; one module at a time;
+   memory checked before each launch). The appendix's plain 4.36.0 recipe does not load Mathlib; use
+   the project's pinned toolchain. Report exit codes and the verbatim #print axioms output of every top
+   theorem. Scan the new files for sorry, admit, native_decide, implemented_by, extern, opaque and
+   axiom.
+2. Definitions. Compare each new definition with the record, line by line:
+   - the measure and Z: GapChain/Wilson.lean against the held definition (Haar probability on each
+     SU(2) link, weight prod_p exp(-beta (1 - Re tr U_p / 2)), one factor per geometric plaquette,
+     untwisted and unnormalized);
+   - Phi_2(D; beta) = 16 log Z(D^4) - log Z((2D)^4);
+   - the SA coupling betaAt (LANE/lean/gapchain/GapChain/Stage0.lean line 151) and the aligned sides
+     D = r L^k;
+   - the entrance set {k : Phi_2(r L^k; beta_k) <= 1/100} and "infinitely many k".
+3. The theorem. Compare the top theorem with Reduction R-E of LANE/library/cmte-pressure-opus.md
+   section 2 (P1-P7) and with the conclusion of su2_fixed_observable_gap_of_infinite_passing
+   (LANE/lean/gapchain/GapChain/Offset.lean line 701). Is the conclusion the same gap and vacuum
+   statement, with side 2^15 r or a stated other side? Are the witnesses chosen in the same order
+   (construction data before cutoffs; r fixed before the cutoffs)?
+4. Traps. Look in particular for:
+   - Real.log of a non-positive number, and real division by zero, used silently;
+   - natural-number division or subtraction that truncates (for example side / 512);
+   - coercions between Nat, Int and Real that change a bound;
+   - "frequently" against "eventually", and "infinite" against "all late";
+   - a premise that can never hold, which makes the theorem vacuous. Show that each premise is
+     satisfiable or say why it is;
+   - hypotheses stronger than the prose (an extra parity, divisibility or size condition) or weaker
+     conclusions.
+5. Open steps. If the run left named Props open, say for each whether its statement is the prose step
+   it names, and whether it is true as stated (prove, refute, or say "not decided").
+
+DELIVERABLE
+A verdict for each definition and theorem: FAITHFUL, FAITHFUL WITH NARROWER SCOPE (state the scope), or
+UNFAITHFUL (state the first failing item and a corrected statement). Then the build record. End with the
+first item that fails, or "none".

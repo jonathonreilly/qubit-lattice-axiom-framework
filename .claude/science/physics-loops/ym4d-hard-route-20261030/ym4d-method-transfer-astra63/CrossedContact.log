@@ -1,0 +1,10 @@
+Free 81%; load 1.90 1.79 1.77
+c4f48e7c6b53eb1fe2c9b120a1c2d48609f11520a9d35f6fe9732614446b411d  CrossedContact.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.CrossedContact.filter' does not depend on any axioms
+'R2456.CrossedContact.channel' does not depend on any axioms
+'R2456.CrossedContact.jac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CrossedContact.rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CrossedContact.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CrossedContact.powers' does not depend on any axioms
+'R2456.CrossedContact.sign' depends on axioms: [propext, Quot.sound]

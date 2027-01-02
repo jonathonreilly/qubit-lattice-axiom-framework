@@ -1,0 +1,16 @@
+Prove the cube test (2567) for four-dimensional SU(2) Yang-Mills (FINISH row 2473).
+
+THE PROBLEM. Yang-Mills existence and mass gap, as stated by Jaffe and Witten for the Clay Mathematics Institute: the full solution, not a partial result.
+
+WHERE IT STANDS. src/build.md (frozen snapshot; SHA-256 in src/SHA256SUMS; written by another AI run, FINISH row 2453) reduces the problem, under its matched construction hypotheses, to one inequality on partition sums of spatial cubes, (2567) near line 39829:
+      D(s) := F(s/8; s^3)^2 / F(s/4; s^3) - F(s/8; s^3) F(s/4; s^3) / F(3s/8; s^3) <= eps    for all s >= s_0 (or at s = s_0 2^{j/N}, Theorem 1207),
+with F the bulk-subtracted limiting partition sum of (2554) on the matched trajectory. A check of that reduction (reduction-check.md in this folder; one checker, not an audit) found Theorems 1204 and 1207 hold after two statement corrections, found the remaining gaps upstream (the cited Lean construction is not replayed; a witness re-selection step has since been checked as a missing replay only), and found that gapless theories (massless free fields, Maxwell) violate (2567) at every size while a massive free field satisfies it. So (2567) is the crux: it carries the full strength of the gap.
+
+YOUR TASK. Prove (2567) on the matched trajectory, or prove it fails, or, if neither, reach the strongest established partial result and state exactly the first step you could not prove. Do not re-check the reduction. Spend your effort on (2567) itself. Expect this to need new mathematics. Name the mechanism you rely on. Another solver may be working on the same problem; do not look for its work.
+
+Rules.
+1. Honesty. Label every claim PROVED (complete written proof), CHECKED, ARGUED, GUESSED or CITED (with file and line). Report failures, gaps and negative results as plainly as successes. A finite example or a floating-point computation is a guide, never a proof step. The source draft and the check are unrefereed; say so when you rely on them.
+2. Exact finite computations that a proof uses: write them as exact-arithmetic scripts in scratch/ and also as a Lean 4 file (plain decide or proof terms; no native_decide, no sorry) for the team to kernel-check; say which steps depend on them. There is no Lean on this machine.
+3. Machine. This laptop has 8 GB shared with other work: any numerics nice, one thread, under 1 GB of memory, one job at a time. Never print host names.
+4. Sources. Use src/, reduction-check.md and public sources (the cited construction https://github.com/yang-mills-group/OpenAI-YM-20261104 at commit c1bb5a5566b2bad9d593980d470439f815895317 may be read on the web or shallow-cloned under scratch/dl/; do not build it). Read nothing outside this folder except public sources.
+5. Output. Write solution.md in this folder. Its first line is one provenance line (model, "not an audit"). Create it with your first action and add to it after each step. End with a line beginning "RESULT:" that states what was proved, what failed, and the first unproved step. Do not edit any repository, and do not commit, push or post anything.

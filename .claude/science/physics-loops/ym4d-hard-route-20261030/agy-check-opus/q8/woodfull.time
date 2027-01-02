@@ -1,0 +1,1 @@
+nice -n 10 python3 -I -B woodbury_fullstrip_variant.py > woodfull.log 2>&1  3.35s user 0.03s system 98% cpu 3.433 total

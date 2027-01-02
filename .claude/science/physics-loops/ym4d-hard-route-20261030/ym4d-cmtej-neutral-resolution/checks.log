@@ -1,0 +1,15 @@
+nice: setpriority: Operation not permitted
+per_element: Direct row overlaps give marginal-bin loss 1/30 and independent-hit loss 1/39.
+per_site: Periodic sides 4, 6 and 8 each give 24 independent-link classes and four spatial plaquette incidences per link.
+per_block: The transverse line of the one-link central defect lies in the fine grid and off the parent grid at D = 46, 48, 50, 64, 92.
+per_mode: The rational Gaussian shell, all retained-coordinate bins and three alpha=1 rotor bounds together fit the first share.
+lattice_wide: The likelihood-ratio extremizer gives 49/25 for endpoint ratios 4 and 9. No four-dimensional Wilson simulation was run.
+        0.04 real         0.02 user         0.00 sys
+time: sysctl kern.clockrate: Operation not permitted
+Process niceness 15, OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1.
+per_element: Direct row overlaps give marginal-bin loss 1/30 and independent-hit loss 1/39.
+per_site: Periodic sides 4, 6 and 8 each give 24 independent-link classes and four spatial plaquette incidences per link.
+per_block: The transverse line of the one-link central defect lies in the fine grid and off the parent grid at D = 46, 48, 50, 64, 92.
+per_mode: The rational Gaussian shell, all retained-coordinate bins and three alpha=1 rotor bounds together fit the first share.
+lattice_wide: The likelihood-ratio extremizer gives 49/25 for endpoint ratios 4 and 9. No four-dimensional Wilson simulation was run.
+Peak resident memory 16056320 bytes.

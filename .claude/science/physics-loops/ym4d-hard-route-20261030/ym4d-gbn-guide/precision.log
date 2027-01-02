@@ -1,0 +1,184 @@
+{
+  "lock": {
+    "expires_at": "2026-12-01T12:56:03.722675+00:00",
+    "holder_id": "gbn-guide-2008-11873",
+    "owner": "gbn-guide-2008-11873",
+    "pid": 11880,
+    "purpose": "row 2008 orbit response",
+    "started_at": "2026-12-01T09:56:03.722675+00:00"
+  },
+  "status": "acquired"
+}
+START b102_L4_e0 2026-12-01T09:56:03Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 2.23461e-10
+min sampled free 33% max sampled RSS 1916928 bytes
+nice: setpriority: Operation not permitted
+DONE b102_L4_e0 2026-12-01T09:56:16Z
+START b102_L4_e1 2026-12-01T09:56:16Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 2.23461e-10
+min sampled free 33% max sampled RSS 1916928 bytes
+nice: setpriority: Operation not permitted
+DONE b102_L4_e1 2026-12-01T09:56:28Z
+START b102_L4_e2 2026-12-01T09:56:28Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 2.23461e-10
+min sampled free 30% max sampled RSS 1982464 bytes
+nice: setpriority: Operation not permitted
+DONE b102_L4_e2 2026-12-01T09:56:45Z
+START b102_L4_e3 2026-12-01T09:56:45Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 2.23461e-10
+min sampled free 32% max sampled RSS 1966080 bytes
+nice: setpriority: Operation not permitted
+DONE b102_L4_e3 2026-12-01T09:57:00Z
+START b102_L6_e0 2026-12-01T09:57:00Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 7.79039e-10
+min sampled free 31% max sampled RSS 2867200 bytes
+nice: setpriority: Operation not permitted
+DONE b102_L6_e0 2026-12-01T09:57:40Z
+START b102_L6_e1 2026-12-01T09:57:40Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 7.79039e-10
+min sampled free 31% max sampled RSS 2916352 bytes
+nice: setpriority: Operation not permitted
+DONE b102_L6_e1 2026-12-01T09:58:20Z
+START b102_L6_e2 2026-12-01T09:58:20Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 7.79039e-10
+min sampled free 31% max sampled RSS 3178496 bytes
+nice: setpriority: Operation not permitted
+DONE b102_L6_e2 2026-12-01T09:59:01Z
+START b102_L6_e3 2026-12-01T09:59:01Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 7.79039e-10
+min sampled free 30% max sampled RSS 3096576 bytes
+nice: setpriority: Operation not permitted
+DONE b102_L6_e3 2026-12-01T09:59:42Z
+START b130_L4_e0 2026-12-01T09:59:42Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 2.23461e-10
+min sampled free 38% max sampled RSS 1900544 bytes
+nice: setpriority: Operation not permitted
+DONE b130_L4_e0 2026-12-01T09:59:54Z
+START b130_L4_e1 2026-12-01T09:59:54Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 2.23461e-10
+min sampled free 37% max sampled RSS 1916928 bytes
+nice: setpriority: Operation not permitted
+DONE b130_L4_e1 2026-12-01T10:00:07Z
+START b130_L4_e2 2026-12-01T10:00:07Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 2.23461e-10
+min sampled free 36% max sampled RSS 1982464 bytes
+nice: setpriority: Operation not permitted
+DONE b130_L4_e2 2026-12-01T10:00:20Z
+START b130_L4_e3 2026-12-01T10:00:20Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 2.23461e-10
+min sampled free 37% max sampled RSS 1949696 bytes
+nice: setpriority: Operation not permitted
+DONE b130_L4_e3 2026-12-01T10:00:32Z
+START b130_L6_e0 2026-12-01T10:00:32Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 7.79039e-10
+min sampled free 36% max sampled RSS 2883584 bytes
+nice: setpriority: Operation not permitted
+DONE b130_L6_e0 2026-12-01T10:01:14Z
+START b130_L6_e1 2026-12-01T10:01:14Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 7.79039e-10
+min sampled free 35% max sampled RSS 2932736 bytes
+nice: setpriority: Operation not permitted
+DONE b130_L6_e1 2026-12-01T10:01:55Z
+START b130_L6_e2 2026-12-01T10:01:55Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 7.79039e-10
+min sampled free 31% max sampled RSS 3211264 bytes
+nice: setpriority: Operation not permitted
+DONE b130_L6_e2 2026-12-01T10:02:40Z
+START b130_L6_e3 2026-12-01T10:02:40Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 7.79039e-10
+min sampled free 32% max sampled RSS 3112960 bytes
+nice: setpriority: Operation not permitted
+DONE b130_L6_e3 2026-12-01T10:03:22Z
+START b160_L4_e0 2026-12-01T10:03:22Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 2.23461e-10
+min sampled free 37% max sampled RSS 1900544 bytes
+nice: setpriority: Operation not permitted
+DONE b160_L4_e0 2026-12-01T10:03:35Z
+START b160_L4_e1 2026-12-01T10:03:35Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 2.23461e-10
+min sampled free 38% max sampled RSS 1916928 bytes
+nice: setpriority: Operation not permitted
+DONE b160_L4_e1 2026-12-01T10:03:48Z
+START b160_L4_e2 2026-12-01T10:03:48Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 2.23461e-10
+min sampled free 38% max sampled RSS 1966080 bytes
+nice: setpriority: Operation not permitted
+DONE b160_L4_e2 2026-12-01T10:04:02Z
+START b160_L4_e3 2026-12-01T10:04:02Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 2.23461e-10
+min sampled free 38% max sampled RSS 1966080 bytes
+nice: setpriority: Operation not permitted
+DONE b160_L4_e3 2026-12-01T10:04:15Z
+START b160_L6_e0 2026-12-01T10:04:15Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 7.79039e-10
+min sampled free 36% max sampled RSS 2883584 bytes
+nice: setpriority: Operation not permitted
+DONE b160_L6_e0 2026-12-01T10:04:58Z
+START b160_L6_e1 2026-12-01T10:04:58Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 7.79039e-10
+min sampled free 38% max sampled RSS 2916352 bytes
+nice: setpriority: Operation not permitted
+DONE b160_L6_e1 2026-12-01T10:05:42Z
+START b160_L6_e2 2026-12-01T10:05:42Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 7.79039e-10
+min sampled free 38% max sampled RSS 3227648 bytes
+nice: setpriority: Operation not permitted
+DONE b160_L6_e2 2026-12-01T10:06:25Z
+START b160_L6_e3 2026-12-01T10:06:25Z
+nice: setpriority: Operation not permitted
+effective nice 15
+check residual 7.79039e-10
+min sampled free 34% max sampled RSS 3129344 bytes
+nice: setpriority: Operation not permitted
+DONE b160_L6_e3 2026-12-01T10:07:10Z
+run.sh: line 42: unexpected EOF while looking for matching `"'
+{
+  "lock": null,
+  "status": "released"
+}

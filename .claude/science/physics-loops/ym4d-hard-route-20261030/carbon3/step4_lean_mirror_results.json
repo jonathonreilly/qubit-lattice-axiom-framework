@@ -1,0 +1,8 @@
+{
+  "dshape_lo_float": 19108998.70517398,
+  "dshape_hi_float": 19109026.132395558,
+  "dshape_den_digits": 301,
+  "ref_loss_fraction": "7/32",
+  "rem_gain_fraction": "17/32",
+  "beta_1024_between_2pow68_and_2pow69": true
+}

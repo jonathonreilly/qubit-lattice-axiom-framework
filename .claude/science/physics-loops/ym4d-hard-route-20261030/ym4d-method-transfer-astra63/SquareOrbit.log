@@ -1,0 +1,46 @@
+Free 80%; load 1.90 1.77 1.74
+ff043ac7f25e99087292f0a9ec126d55469b9ae95e12d14820636e047e3867e5  SquareOrbit.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+SquareOrbit.lean:57:3: error: unexpected token 'omit'; expected identifier
+SquareOrbit.lean:64:66: error: unexpected token 'omit'; expected term
+SquareOrbit.lean:64:66: error: `g` did not match any variables in the current scope
+SquareOrbit.lean:65:40: error: unexpected token 'omit'; expected term
+SquareOrbit.lean:65:40: error: `g` did not match any variables in the current scope
+SquareOrbit.lean:149:99: error: Tactic `decide` failed to reduce
+  @decide
+    (ordered (List.map CaseInfo.id cases) = true ∧
+      (cases.all fun o => valid len o && okFact len o.facts) = true ∧
+        (List.map CaseInfo.number cases).sum = 81 ∧
+          cases.length = 1 ∧
+            (List.map CaseInfo.id cases).head? = some 335873 ∧ (List.map CaseInfo.id cases).getLast? = some 335873)
+    instDecidableAnd
+to `true` or `false`.
+
+Reduction got stuck at
+  (List.foldl
+          (fun r y =>
+            have t :=
+              if
+                  (groups
+                        { id := 335873, graph := [0, 13, 16, 18], number := 81,
+                            facts := [4, 1, 0, 0, 4, 0, 20, 92, 464, 2272], cap := 24444944 }.graph).sum =
+                    y then
+                start
+                  { id := 335873, graph := [0, 13, 16, 18], number := 81,
+                      facts := [4, 1, 0, 0, 4, 0, 20, 92, 464, 2272], cap := 24444944 }.graph
+                  (groups
+                      { id := 335873, graph := [0, 13, 16, 18], number := 81,
+                          facts := [4, 1, 0, 0, 4, 0, 20, 92, 464, 2272], cap := 24444944 }.graph).sum
+              else
+                start
+                  { id := 335873, graph := [0, 13, 16, 18], number := 81,
+                      facts := [4, 1, 0, 0, 4, 0, 20, 92, 464, 2272], cap := 24444944 }.graph
+                  y;
+            (r.fst + both y t.fst, r.snd + both y t.snd))
+          (0, 0)
+          (groups
+            { id := 335873, graph := [0, 13, 16, 18], number := 81, facts := [4, 1, 0, 0, 4, 0, 20, 92, 464, 2272],
+                cap := 24444944 }.graph)).fst.beq
+    0
+'R2456.SquareOrbit.geom' depends on axioms: [propext, sorryAx]
+'R2456.SquareOrbit.upper' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,26 @@
+steps per unit time 4  del 1      I_h/H_h (h=1) 0.800319   S one window later / S 0.0349
+steps per unit time 4  del 1/4    I_h/H_h (h=1) 0.009629   S one window later / S 0.0973
+steps per unit time 4  del 1/16   I_h/H_h (h=1) 0.000549   S one window later / S 0.0982
+steps per unit time 4  del 1/64   I_h/H_h (h=1) 0.000034   S one window later / S 0.0983
+steps per unit time 8  del 1      I_h/H_h (h=1) 0.671176   S one window later / S 0.0426
+steps per unit time 8  del 1/4    I_h/H_h (h=1) 0.004485   S one window later / S 0.1193
+steps per unit time 8  del 1/16   I_h/H_h (h=1) 0.000258   S one window later / S 0.1199
+steps per unit time 8  del 1/64   I_h/H_h (h=1) 0.000016   S one window later / S 0.1199
+        1.29 real         1.27 user         0.00 sys
+            16580608  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                2169  page reclaims
+                   5  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   9  voluntary context switches
+                  38  involuntary context switches
+         17159654513  instructions retired
+          5372768519  cycles elapsed
+             8569336  peak memory footprint

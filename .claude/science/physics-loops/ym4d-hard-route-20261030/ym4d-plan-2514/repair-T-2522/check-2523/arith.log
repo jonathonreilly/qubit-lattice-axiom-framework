@@ -1,0 +1,363 @@
+Independent.lean:42:4: error: Ambiguous term
+  w ≍ 1 / 15
+Possible interpretations:
+  (fun x y => (x == y) = true) w (1 / 15) : Prop
+  
+  w ≍ 1 / 15 : Prop
+Independent.lean:42:15: error: Ambiguous term
+  2 * u ≍ 2 / 3
+Possible interpretations:
+  (fun x y => (x == y) = true) (2 * u) (2 / 3) : Prop
+  
+  2 * u ≍ 2 / 3 : Prop
+Independent.lean:42:27: error: Ambiguous term
+  diff2 ≍ 4 / 15
+Possible interpretations:
+  (fun x y => (x == y) = true) diff2 (4 / 15) : Prop
+  
+  diff2 ≍ 4 / 15 : Prop
+Independent.lean:42:42: error: Ambiguous term
+  pair ≍ 3 / 128
+Possible interpretations:
+  (fun x y => (x == y) = true) pair (3 / 128) : Prop
+  
+  pair ≍ 3 / 128 : Prop
+Independent.lean:43:4: error: Ambiguous term
+  spin ≍ 1 / 160
+Possible interpretations:
+  (fun x y => (x == y) = true) spin (1 / 160) : Prop
+  
+  spin ≍ 1 / 160 : Prop
+Independent.lean:43:19: error: Ambiguous term
+  trace 0 ≍ 3 / 32
+Possible interpretations:
+  (fun x y => (x == y) = true) (trace 0) (3 / 32) : Prop
+  
+  trace 0 ≍ 3 / 32 : Prop
+Independent.lean:43:36: error: Ambiguous term
+  mix 0 ≍ 3 / 320
+Possible interpretations:
+  (fun x y => (x == y) = true) (mix 0) (3 / 320) : Prop
+  
+  mix 0 ≍ 3 / 320 : Prop
+Independent.lean:44:4: error: Ambiguous term
+  trace (1 / 6) ≍ 0
+Possible interpretations:
+  (fun x y => (x == y) = true) (trace (1 / 6)) 0 : Prop
+  
+  trace (1 / 6) ≍ 0 : Prop
+Independent.lean:44:22: error: Ambiguous term
+  mix (1 / 6) ≍ -1 / 960
+Possible interpretations:
+  (fun x y => (x == y) = true) (mix (1 / 6)) (-1 / 960) : Prop
+  
+  mix (1 / 6) ≍ -1 / 960 : Prop
+Independent.lean:44:43: error: Ambiguous term
+  mix (1 / 12) ≍ 1 / 640
+Possible interpretations:
+  (fun x y => (x == y) = true) (mix (1 / 12)) (1 / 640) : Prop
+  
+  mix (1 / 12) ≍ 1 / 640 : Prop
+'Audit2523.pairMoments' depends on axioms: [sorryAx]
+'Audit2523.pairPolys' does not depend on any axioms
+Independent.lean:62:4: error: Ambiguous term
+  axis ≍ 6
+Possible interpretations:
+  (fun x y => (x == y) = true) axis 6 : Prop
+  
+  axis ≍ 6 : Prop
+Independent.lean:62:32: error: Ambiguous term
+  bessel ≍ 384
+Possible interpretations:
+  (fun x y => (x == y) = true) bessel 384 : Prop
+  
+  bessel ≍ 384 : Prop
+Independent.lean:63:4: error: Ambiguous term
+  density ≍ 1 / 256
+Possible interpretations:
+  (fun x y => (x == y) = true) density (1 / 256) : Prop
+  
+  density ≍ 1 / 256 : Prop
+Independent.lean:63:22: error: Ambiguous term
+  4 * bessel * density ≍ axis
+Possible interpretations:
+  (fun x y => (x == y) = true) (4 * bessel * density) axis : Prop
+  
+  4 * bessel * density ≍ axis : Prop
+Independent.lean:64:4: error: Ambiguous term
+  (9 : Frac) / (64 * (Frac.mk (fact 4) 1)) ≍ 3 / 512
+Possible interpretations:
+  (fun x y => (x == y) = true) (9 / (64 * { a := ↑(fact 4), b := 1 })) (3 / 512) : Prop
+  
+  9 / (64 * { a := ↑(fact 4), b := 1 }) ≍ 3 / 512 : Prop
+Independent.lean:65:4: error: Ambiguous term
+  (Frac.mk (fact 4) 1) / 2 ≍ 12
+Possible interpretations:
+  (fun x y => (x == y) = true) ({ a := ↑(fact 4), b := 1 } / 2) 12 : Prop
+  
+  { a := ↑(fact 4), b := 1 } / 2 ≍ 12 : Prop
+Independent.lean:65:34: error: Ambiguous term
+  (1 : Frac) / 2 / 5 ≍ 1 / 10
+Possible interpretations:
+  (fun x y => (x == y) = true) (1 / 2 / 5) (1 / 10) : Prop
+  
+  1 / 2 / 5 ≍ 1 / 10 : Prop
+'Audit2523.densityCheck' depends on axioms: [sorryAx]
+Independent.lean:75:4: error: Ambiguous term
+  norm ≍ 1 / 8
+Possible interpretations:
+  (fun x y => (x == y) = true) norm (1 / 8) : Prop
+  
+  norm ≍ 1 / 8 : Prop
+Independent.lean:75:17: error: Ambiguous term
+  norm * m1 ≍ 5 / 64
+Possible interpretations:
+  (fun x y => (x == y) = true) (norm * m1) (5 / 64) : Prop
+  
+  norm * m1 ≍ 5 / 64 : Prop
+Independent.lean:75:34: error: Ambiguous term
+  norm * m2 ≍ 7 / 128
+Possible interpretations:
+  (fun x y => (x == y) = true) (norm * m2) (7 / 128) : Prop
+  
+  norm * m2 ≍ 7 / 128 : Prop
+Independent.lean:76:4: error: Ambiguous term
+  norm * q1 ≍ 3 / 64
+Possible interpretations:
+  (fun x y => (x == y) = true) (norm * q1) (3 / 64) : Prop
+  
+  norm * q1 ≍ 3 / 64 : Prop
+Independent.lean:76:21: error: Ambiguous term
+  norm * q2 ≍ 3 / 128
+Possible interpretations:
+  (fun x y => (x == y) = true) (norm * q2) (3 / 128) : Prop
+  
+  norm * q2 ≍ 3 / 128 : Prop
+Independent.lean:76:39: error: Ambiguous term
+  norm / 8 ≍ 1 / 64
+Possible interpretations:
+  (fun x y => (x == y) = true) (norm / 8) (1 / 64) : Prop
+  
+  norm / 8 ≍ 1 / 64 : Prop
+Independent.lean:77:4: error: Ambiguous term
+  axis * norm / 8 ≍ trace 0
+Possible interpretations:
+  (fun x y => (x == y) = true) (axis * norm / 8) (trace 0) : Prop
+  
+  axis * norm / 8 ≍ trace 0 : Prop
+'Audit2523.betaValues' depends on axioms: [sorryAx]
+Independent.lean:85:4: error: Ambiguous term
+  conf ≍ 3 / 160
+Possible interpretations:
+  (fun x y => (x == y) = true) conf (3 / 160) : Prop
+  
+  conf ≍ 3 / 160 : Prop
+Independent.lean:85:19: error: Ambiguous term
+  -conf / 6 ≍ -1 / 320
+Possible interpretations:
+  (fun x y => (x == y) = true) (-conf / 6) (-1 / 320) : Prop
+  
+  -conf / 6 ≍ -1 / 320 : Prop
+Independent.lean:85:38: error: Ambiguous term
+  conf / 3 ≍ spin
+Possible interpretations:
+  (fun x y => (x == y) = true) (conf / 3) spin : Prop
+  
+  conf / 3 ≍ spin : Prop
+Independent.lean:86:4: error: Ambiguous term
+  hSpin ≍ 2 / 5
+Possible interpretations:
+  (fun x y => (x == y) = true) hSpin (2 / 5) : Prop
+  
+  hSpin ≍ 2 / 5 : Prop
+Independent.lean:86:18: error: Ambiguous term
+  hMix ≍ 3 / 5
+Possible interpretations:
+  (fun x y => (x == y) = true) hMix (3 / 5) : Prop
+  
+  hMix ≍ 3 / 5 : Prop
+Independent.lean:86:31: error: Ambiguous term
+  hSpin / 64 ≍ spin
+Possible interpretations:
+  (fun x y => (x == y) = true) (hSpin / 64) spin : Prop
+  
+  hSpin / 64 ≍ spin : Prop
+Independent.lean:86:49: error: Ambiguous term
+  hMix / 64 ≍ mix 0
+Possible interpretations:
+  (fun x y => (x == y) = true) (hMix / 64) (mix 0) : Prop
+  
+  hMix / 64 ≍ mix 0 : Prop
+Independent.lean:87:4: error: Ambiguous term
+  64 * w * q2 * norm ≍ 1 / 10
+Possible interpretations:
+  (fun x y => (x == y) = true) (64 * w * q2 * norm) (1 / 10) : Prop
+  
+  64 * w * q2 * norm ≍ 1 / 10 : Prop
+Independent.lean:87:26: error: Ambiguous term
+  128 * u * (m1 - m2) * norm ≍ 1
+Possible interpretations:
+  (fun x y => (x == y) = true) (128 * u * (m1 - m2) * norm) 1 : Prop
+  
+  128 * u * (m1 - m2) * norm ≍ 1 : Prop
+Independent.lean:88:4: error: Ambiguous term
+  (4 - 32 * m1 + 64 * m2) * norm ≍ 3 / 2
+Possible interpretations:
+  (fun x y => (x == y) = true) ((4 - 32 * m1 + 64 * m2) * norm) (3 / 2) : Prop
+  
+  (4 - 32 * m1 + 64 * m2) * norm ≍ 3 / 2 : Prop
+'Audit2523.angularCheck' depends on axioms: [sorryAx]
+Independent.lean:95:4: error: Ambiguous term
+  avg4 ≍ 1 / 8
+Possible interpretations:
+  (fun x y => (x == y) = true) avg4 (1 / 8) : Prop
+  
+  avg4 ≍ 1 / 8 : Prop
+Independent.lean:95:17: error: Ambiguous term
+  timeFactor ≍ 1 / 128
+Possible interpretations:
+  (fun x y => (x == y) = true) timeFactor (1 / 128) : Prop
+  
+  timeFactor ≍ 1 / 128 : Prop
+Independent.lean:95:38: error: Ambiguous term
+  2 * timeFactor * axis ≍ trace 0
+Possible interpretations:
+  (fun x y => (x == y) = true) (2 * timeFactor * axis) (trace 0) : Prop
+  
+  2 * timeFactor * axis ≍ trace 0 : Prop
+Independent.lean:96:4: error: Ambiguous term
+  flow ≍ 12
+Possible interpretations:
+  (fun x y => (x == y) = true) flow 12 : Prop
+  
+  flow ≍ 12 : Prop
+Independent.lean:96:16: error: Ambiguous term
+  (1 : Frac) / (2 * (Frac.mk (fact 4) 1)) * 2 * 8 ≍ 1 / 3
+Possible interpretations:
+  (fun x y => (x == y) = true) (1 / (2 * { a := ↑(fact 4), b := 1 }) * 2 * 8) (1 / 3) : Prop
+  
+  1 / (2 * { a := ↑(fact 4), b := 1 }) * 2 * 8 ≍ 1 / 3 : Prop
+Independent.lean:97:4: error: Ambiguous term
+  (1 : Frac) / (2 * (Frac.mk (fact 4) 1)) ≍ 1 / 48
+Possible interpretations:
+  (fun x y => (x == y) = true) (1 / (2 * { a := ↑(fact 4), b := 1 })) (1 / 48) : Prop
+  
+  1 / (2 * { a := ↑(fact 4), b := 1 }) ≍ 1 / 48 : Prop
+'Audit2523.moments' depends on axioms: [sorryAx]
+Independent.lean:101:21: error: Ambiguous term
+  (2 : Frac) / 3 * 3 ≍ 2
+Possible interpretations:
+  (fun x y => (x == y) = true) (2 / 3 * 3) 2 : Prop
+  
+  2 / 3 * 3 ≍ 2 : Prop
+Independent.lean:101:40: error: Ambiguous term
+  (2 : Frac) / 3 * 6 - 6 ≍ -2
+Possible interpretations:
+  (fun x y => (x == y) = true) (2 / 3 * 6 - 6) (-2) : Prop
+  
+  2 / 3 * 6 - 6 ≍ -2 : Prop
+Independent.lean:102:4: error: Ambiguous term
+  (1 : Frac) / 9 * 3 - 2 / 6 ≍ 0
+Possible interpretations:
+  (fun x y => (x == y) = true) (1 / 9 * 3 - 2 / 6) 0 : Prop
+  
+  1 / 9 * 3 - 2 / 6 ≍ 0 : Prop
+Independent.lean:102:27: error: Ambiguous term
+  (1 : Frac) / 9 * 6 + 2 / 6 ≍ 1
+Possible interpretations:
+  (fun x y => (x == y) = true) (1 / 9 * 6 + 2 / 6) 1 : Prop
+  
+  1 / 9 * 6 + 2 / 6 ≍ 1 : Prop
+Independent.lean:103:4: error: Ambiguous term
+  (1 : Frac) / 9 * 9 ≍ 1
+Possible interpretations:
+  (fun x y => (x == y) = true) (1 / 9 * 9) 1 : Prop
+  
+  1 / 9 * 9 ≍ 1 : Prop
+Independent.lean:103:23: error: Ambiguous term
+  (1 : Frac) - 1 / 3 ≍ 2 / 3
+Possible interpretations:
+  (fun x y => (x == y) = true) (1 - 1 / 3) (2 / 3) : Prop
+  
+  1 - 1 / 3 ≍ 2 / 3 : Prop
+'Audit2523.diagonal' depends on axioms: [sorryAx]
+Independent.lean:108:4: error: Ambiguous term
+  photon ≍ 12 * spin
+Possible interpretations:
+  (fun x y => (x == y) = true) photon (12 * spin) : Prop
+  
+  photon ≍ 12 * spin : Prop
+Independent.lean:108:23: error: Ambiguous term
+  photon ≍ 3 / 40
+Possible interpretations:
+  (fun x y => (x == y) = true) photon (3 / 40) : Prop
+  
+  photon ≍ 3 / 40 : Prop
+Independent.lean:108:39: error: Ambiguous term
+  3 * photon ≍ 9 / 40
+Possible interpretations:
+  (fun x y => (x == y) = true) (3 * photon) (9 / 40) : Prop
+  
+  3 * photon ≍ 9 / 40 : Prop
+Independent.lean:108:57: error: Ambiguous term
+  3 * photon ≍ 36 * spin
+Possible interpretations:
+  (fun x y => (x == y) = true) (3 * photon) (36 * spin) : Prop
+  
+  3 * photon ≍ 36 * spin : Prop
+Independent.lean:110:4: error: Ambiguous term
+  3 * trace 0 ≍ 9 / 32
+Possible interpretations:
+  (fun x y => (x == y) = true) (3 * trace 0) (9 / 32) : Prop
+  
+  3 * trace 0 ≍ 9 / 32 : Prop
+Independent.lean:110:23: error: Ambiguous term
+  8 * trace 0 ≍ 3 / 4
+Possible interpretations:
+  (fun x y => (x == y) = true) (8 * trace 0) (3 / 4) : Prop
+  
+  8 * trace 0 ≍ 3 / 4 : Prop
+Independent.lean:110:41: error: Ambiguous term
+  5 * trace 0 ≍ 15 / 32
+Possible interpretations:
+  (fun x y => (x == y) = true) (5 * trace 0) (15 / 32) : Prop
+  
+  5 * trace 0 ≍ 15 / 32 : Prop
+Independent.lean:110:61: error: Ambiguous term
+  2 * trace 0 ≍ 3 / 16
+Possible interpretations:
+  (fun x y => (x == y) = true) (2 * trace 0) (3 / 16) : Prop
+  
+  2 * trace 0 ≍ 3 / 16 : Prop
+Independent.lean:111:17: error: Ambiguous term
+  186 * trace 0 ≍ 279 / 16
+Possible interpretations:
+  (fun x y => (x == y) = true) (186 * trace 0) (279 / 16) : Prop
+  
+  186 * trace 0 ≍ 279 / 16 : Prop
+'Audit2523.calibrations' depends on axioms: [sorryAx]
+Independent.lean:115:4: error: Ambiguous term
+  (1 : Frac) / 3 ≍ 1 / 3
+Possible interpretations:
+  (fun x y => (x == y) = true) (1 / 3) (1 / 3) : Prop
+  
+  1 / 3 ≍ 1 / 3 : Prop
+Independent.lean:115:23: error: Ambiguous term
+  1 - 2 * ((1 : Frac) / 3) ≍ 1 / 3
+Possible interpretations:
+  (fun x y => (x == y) = true) (1 - 2 * (1 / 3)) (1 / 3) : Prop
+  
+  1 - 2 * (1 / 3) ≍ 1 / 3 : Prop
+Independent.lean:116:20: error: Ambiguous term
+  (4 : Frac) + 1 ≍ 5
+Possible interpretations:
+  (fun x y => (x == y) = true) (4 + 1) 5 : Prop
+  
+  4 + 1 ≍ 5 : Prop
+Independent.lean:116:37: error: Ambiguous term
+  ((1 : Frac) / 2) * (-6) ≍ -3
+Possible interpretations:
+  (fun x y => (x == y) = true) (1 / 2 * -6) (-3) : Prop
+  
+  1 / 2 * -6 ≍ -3 : Prop
+'Audit2523.powers' depends on axioms: [sorryAx]

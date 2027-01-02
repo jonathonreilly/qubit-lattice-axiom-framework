@@ -1,0 +1,10 @@
+'CheckS1.signModel' does not depend on any axioms
+'CheckS1.oneSpin_Z' depends on axioms: [propext]
+'CheckS1.oneSpin_Y' depends on axioms: [propext]
+'CheckS1.oneSpin_S' depends on axioms: [propext]
+'CheckS1.oneSpin_closedForm' does not depend on any axioms
+'CheckS1.oneSpin_oneRow' depends on axioms: [propext]
+'CheckS1.oneSpin_centred' does not depend on any axioms
+'CheckS1.twoSpin_Y' depends on axioms: [propext]
+'CheckS1.twoSpin_S' depends on axioms: [propext]
+'CheckS1.twoSpin_closedForm' does not depend on any axioms

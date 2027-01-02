@@ -1,0 +1,41 @@
+A PROBLEM: DO TWO DISTANT SLABS FORGET A RELATIVE SHIFT?
+
+In words. Take a random SU(2) lattice gauge field on a four-dimensional periodic box of side P, and coarse-grain it to a fixed mesh. Look at two thick slabs of the box, half a period apart in time. Shift the second slab sideways by half a period in space, and leave the first slab where it is. Does the joint distribution of the two slabs become indistinguishable from its shifted copy, exponentially fast as P grows, uniformly in how fine the underlying lattice is? Prove it, or show that it fails.
+
+Solve it. The precise statement follows.
+
+SETTING
+- Group G = SU(2). (A proof for every compact simply connected G with simple Lie algebra is welcome. SU(2) is the case that matters.)
+- Scales. d_0 = 1 and d_{m+1} = l_m d_m with odd block factors l_m >= 3. The level-m lattice is the periodic lattice of mesh 1/d_m on the four-torus of physical side P (P a multiple of four), so it has P d_m sites per direction.
+- The field. For each finest index N_* the field starts as the Wilson law on level N_* at the coupling of the calendar b_m = beta_bar + g_G log d_m (beta_bar > 0 and slope g_G > 0 fixed). A multiscale block construction then produces random link configurations U_m on every coarser level m <= N_*: at each step it samples frame tags, predictor tags and group noises about predicted bonds, through positive transition kernels that are local at the coarse scale and commute with the coarse lattice symmetries and with gauge transformations at coarse centres. The exact definitions and hypotheses are in _out/appendix-A-definitions.md, with line references to the public Lean source at https://github.com/yang-mills-group/OpenAI-YM-20261104 (commit c1bb5a5566b2bad9d593980d470439f815895317, folder lean/YM). That source supplies one such construction. A proof that works for every construction meeting the appendix's hypotheses is enough.
+- The two-slab law. Fix a level m_*, large but constant: it does not change with P or N_*. Let q = q_{P,N_*} be the joint law of the level-m_* links whose base points lie in the two full spatial slabs {|t| <= P/16} and {|t - P/2| <= P/16}.
+- The shift. S is the spatial translation by P/2 in one coordinate, which is a symmetry of the level-m_* lattice. S_2 q is the law obtained by applying S to the second slab only and leaving the first slab fixed.
+
+THE TARGET
+Show that there are a constant level m_*, a rate kappa > 0 and an unbounded set of periods P such that
+
+    limsup_{N_* -> infinity} d_TV(q_{P,N_*}, S_2 q_{P,N_*}) <= exp(-kappa P).
+
+Variant, also acceptable: S is the translation by one fixed physical length, and the spatial periods go to infinity before the conclusion is drawn.
+
+Or show that it fails: a lower bound on d_TV(q, S_2 q) that decays slower than every exponential in P, for this construction or for a construction that meets the appendix's hypotheses.
+
+FACTS ABOUT THE PROBLEM (check them; they are not part of the task)
+- q and S_2 q have the same two one-slab marginals, by translation invariance. So d_TV(q, S_2 q) measures only how much the second slab remembers where it sits relative to the first.
+- The condition is weaker than independence of the slabs. Information that both slabs share and that is invariant under spatial translation costs nothing.
+- At the level m_* the coupling b_{m_*} is large (the coarse field fluctuates weakly) and fixed, independent of N_* and P. The difficulty is the distance P/2 between the slabs, which grows, not the small scales.
+- A heuristic computation suggests that in a free massless Gaussian analogue the corresponding quantity does not tend to zero: the lowest nonzero spatial momentum 2 pi / P decays only by the factor exp(-pi) across the time distance P/2. So any proof must use structure that a free massless field does not have.
+
+WHAT TO PRODUCE
+A complete written proof, a counterexample, or, if neither is reached, the strongest established partial result together with the first step that you could not prove, stated exactly. Name the mechanism you rely on. If you need a property of the coarse-grained law, prove it from the appendix's hypotheses and the Lean source, or state it as an explicit unproved hypothesis.
+
+This problem is posed on its own. Work from this statement, the appendix and the public sources you find. Do not read other folders under ~/ym4d-lead or ~/Projects/Physics.
+
+Process appendix (fixed text added by the team lead to every lane brief; it does not change the task above; item 4 is replaced for this run).
+1. Honesty. Label every claim PROVED (complete written proof), CHECKED (by whom), ARGUED, GUESSED or CITED (with file and line). Report failures, gaps and negative results as plainly as successes. A finite example or a floating-point computation is a guide, never a proof step. Papers and code you read are unrefereed unless you show otherwise; say so when you rely on one.
+2. Lean. Exact finite computations that a proof uses go to the Lean 4.36.0 kernel on the Mac mini (ssh bridger; call ~/.elan/bin/lean -j1 -M 4000 <file>; work in your own folder under "/Volumes/SANDISK SSD/lean-replay/"). Use plain decide or a proof term; no native_decide, no sorry; run #print axioms after every theorem and report the output verbatim. Start a Lean job only when the Mini shows at least 40 percent free memory (memory_pressure) and a load average under 20. Do not build the cited Lean project.
+3. Machines. Python or other numerics: nice, one BLAS thread (OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1), under 2 GB of memory, in your own scratch folder. Never print host names.
+4. Sources. Use this statement, the appendix and public sources. Read the cited Lean source on the web or in a clone under _out/dl/; do not build it.
+5. Output. Create your output file with your first write and add to it as you go. End with a line beginning "RESULT:" that states what was proved, what failed, and the first unproved step. Do not edit any repository, and do not commit, push or post anything; the lead copies your files into the record.
+
+Logistics from the team lead (not part of the task): FINISH row 2459. OpenAI gpt-6.3-astra, reasoning effort persistent (Codex persistent mode), on the laptop. Your working folder is ~/ym4d-lead/two-slab-2459. Write your work in ~/ym4d-lead/two-slab-2459/_out/solution.md; it opens with one provenance line (model, effort as launched, "not an audit"). Keep ~/ym4d-lead/two-slab-2459/_out/CHECKPOINT.md current: where you are, what is established, what failed, the next step. Scripts and notes go in _out/scratch/; downloads and clones go in _out/dl/, each item in its own new empty folder, read as data only. Lean folder on the Mac mini: "/Volumes/SANDISK SSD/lean-replay/r2459". The laptop has 8 GB of memory and two other runs are active: one numeric job at a time.

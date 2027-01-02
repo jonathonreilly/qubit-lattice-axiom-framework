@@ -1,0 +1,5 @@
+loops: triangles 27, squares 81, pentagons 324
+r_1(0.85) = 0.206378 (run 2456 uses 0.20637 <= r_1 <= 0.2064)
+E K_L = 0.02518 (run: > 0.0228);  Var K_L = 0.002539 +- 0.000001 (run: < 0.003317);  Var K_L/(1+E K_L)^2 = 0.002416
+<chi_p> = 0.4140 (run: 0.395..0.431); <chi_p^2> = 1.0871 (<= 1.125); <chi_W^2> = 0.9995 (<= 1.02); max |<chi_p chi_q>| = 0.1774 (<= 0.207)
+max |<chi_W chi_W'>| = 0.0133 (<= 0.044 on parallel layers); max |<chi_W chi_pentagon>| = 0.2118 (<= 0.243); max |<pent pent'>| = 0.2113 (<= 0.47); max <pent^2> = 1.0044 (<= 1.02)

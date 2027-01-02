@@ -1,0 +1,9 @@
+reachable states 49 absorbing 6
+all layers = 2  all bonds = 12  probability 1/6
+all layers = 2  all bonds = 20  probability 1/6
+all layers = 1  all bonds = 01  probability 1/6
+all layers = 1  all bonds = 12  probability 1/6
+all layers = 0  all bonds = 01  probability 1/6
+all layers = 0  all bonds = 20  probability 1/6
+sum 1
+after the first step (centre 0, copy 1 onto 2): {(1, '01'): '1/3', (1, '12'): '1/3', (0, '01'): '1/3'}

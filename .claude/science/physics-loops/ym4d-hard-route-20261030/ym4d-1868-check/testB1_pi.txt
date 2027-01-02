@@ -1,0 +1,3 @@
+k = (0, 0, 0, 0) F_ch = np.float64(3.8870462261409306) F_n = np.float64(2.2222222222222183) hermiticity defect 0.0
+k = (3.141592653589793, 0, 0, 0) F_ch = np.float64(-5.352141472306159) F_n = np.float64(2.1680319680319644) hermiticity defect 0.0
+average over k: charged np.float64(-0.7325476230826142) neutral np.float64(2.1951270951270914)

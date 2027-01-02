@@ -1,0 +1,25 @@
+L=6 beta=0.8: r=0.194871, walk-test threshold 1/r+5r=6.105949
+  therm sweep 100: plaquette 0.1960
+meas 0: plaquette 0.2006; lambda_max lower bound 4.6422 (threshold 6.1059); beta where walk test dies at this lambda 1.4771; local ratio k=11 median 4.4193 max 4.4507
+meas 1: plaquette 0.1907; lambda_max lower bound 4.6691 (threshold 6.1059); beta where walk test dies at this lambda 1.4415; local ratio k=11 median 4.3958 max 4.4518
+meas 2: plaquette 0.1984; lambda_max lower bound 4.6369 (threshold 6.1059); beta where walk test dies at this lambda 1.4847; local ratio k=11 median 4.3722 max 4.4761
+L=6 beta=1.0: r=0.240194, walk-test threshold 1/r+5r=5.364275
+  therm sweep 100: plaquette 0.2416
+meas 0: plaquette 0.2403; lambda_max lower bound 4.6445 (threshold 5.3643); beta where walk test dies at this lambda 1.4740; local ratio k=11 median 4.3941 max 4.4774
+meas 1: plaquette 0.2315; lambda_max lower bound 4.6504 (threshold 5.3643); beta where walk test dies at this lambda 1.4659; local ratio k=11 median 4.4202 max 4.4343
+meas 2: plaquette 0.2357; lambda_max lower bound 4.6357 (threshold 5.3643); beta where walk test dies at this lambda 1.4864; local ratio k=11 median 4.3941 max 4.4698
+L=6 beta=1.5: r=0.344144, walk-test threshold 1/r+5r=4.626480
+  therm sweep 100: plaquette 0.3603
+meas 0: plaquette 0.3659; lambda_max lower bound 4.6549 (threshold 4.6265); beta where walk test dies at this lambda 1.4599; local ratio k=11 median 4.3639 max 4.4366
+meas 1: plaquette 0.3609; lambda_max lower bound 4.6783 (threshold 4.6265); beta where walk test dies at this lambda 1.4301; local ratio k=11 median 4.4211 max 4.4948
+meas 2: plaquette 0.3676; lambda_max lower bound 4.6590 (threshold 4.6265); beta where walk test dies at this lambda 1.4544; local ratio k=11 median 4.4278 max 4.4600
+L=6 beta=2.0: r=0.433127, walk-test threshold 1/r+5r=4.474427
+  therm sweep 100: plaquette 0.5058
+meas 0: plaquette 0.4842; lambda_max lower bound 4.8078 (threshold 4.4744); beta where walk test dies at this lambda 1.3000; local ratio k=11 median 4.5352 max 4.5987
+meas 1: plaquette 0.5040; lambda_max lower bound 4.7988 (threshold 4.4744); beta where walk test dies at this lambda 1.3077; local ratio k=11 median 4.4615 max 4.5002
+meas 2: plaquette 0.5077; lambda_max lower bound 4.8110 (threshold 4.4744); beta where walk test dies at this lambda 1.2973; local ratio k=11 median 4.5502 max 4.5712
+L=6 beta=2.4: r=0.493513, walk-test threshold 1/r+5r=4.493854
+  therm sweep 100: plaquette 0.6387
+meas 0: plaquette 0.6428; lambda_max lower bound 5.2199 (threshold 4.4939); beta where walk test dies at this lambda 1.0571; local ratio k=11 median 4.8198 max 4.8306
+meas 1: plaquette 0.6358; lambda_max lower bound 5.2078 (threshold 4.4939); beta where walk test dies at this lambda 1.0624; local ratio k=11 median 4.8253 max 4.8858
+meas 2: plaquette 0.6279; lambda_max lower bound 5.1748 (threshold 4.4939); beta where walk test dies at this lambda 1.0770; local ratio k=11 median 4.7638 max 4.8167

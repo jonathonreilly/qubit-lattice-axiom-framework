@@ -1,0 +1,280 @@
+Row 1883. Full 48-point midpoint run on the folded grid.
+
+SHA-256 of the data and source used for a replay
+f7cd4b9ffef8d619fa7db47f06af6e4e078d7d4b83e0b0b52feaceea8911be64  row1883-midpoint48.tsv
+6158b8e987a4a5426d56591c34ad3653c219496f1ed84af4a4eb45e6d0c6bb4f  row1883_grid.py
+e115235a470ab5303ac697dafba98a658146b3f895f7a07a06dc1ae7bcd01c47  row1883_fixed.c
+1704efedfc67e56d7cc15e7579ae36f9196bf68f175e5374ca9457cbab2fb3ab  certify.py
+39f47ae144dd3ffbf16f9c4adafbff441d26fe27b27ed972b636f599a21ec2c8  stencil.py
+0e5ca463620bd0e32e1674c07d080027b24165c14c40dbda656662966af1d11d  guard.py
+
+First attempt, before checkpointing
+nice: setpriority: Operation not permitted
+Guard: effective nice 15; peak RSS 80347136 bytes; child exit -9.
+Stopped at RSS or load limit.
+
+Production runs, including interruptions
+2026-11-29T19:40:51+00:00 starting guarded check
+nice: setpriority: Operation not permitted
+grid 48 resume_at 0 of 331776
+Traceback (most recent call last):
+  File "guard.py", line 66, in <module>
+    main()
+    ~~~~^^
+  File "guard.py", line 56, in main
+    os.killpg(child.pid, signal.SIGKILL)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 1] Operation not permitted
+2026-11-29T20:35:51+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 108288 of 331776
+Stopped at RSS or load limit.
+Guard: effective nice 15; peak RSS 80527360 bytes; child exit -9.
+Stopped at RSS or load limit.
+2026-11-29T20:36:55+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 110080 of 331776
+Stopped at RSS or load limit.
+Traceback (most recent call last):
+  File "guard.py", line 66, in <module>
+    main()
+    ~~~~^^
+  File "guard.py", line 56, in main
+    os.killpg(child.pid, signal.SIGKILL)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 1] Operation not permitted
+2026-11-29T20:37:40+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 110848 of 331776
+Guard: effective nice 15; peak RSS 82804736 bytes; child exit -9.
+Stopped at RSS or load limit.
+2026-11-29T20:40:55+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 113408 of 331776
+saved through 128768 of 331776
+Guard: effective nice 15; peak RSS 86687744 bytes; child exit 0.
+2026-11-29T20:47:21+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 128768 of 331776
+saved through 144128 of 331776
+Guard: effective nice 15; peak RSS 89735168 bytes; child exit 0.
+2026-11-29T20:53:29+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 144128 of 331776
+saved through 159488 of 331776
+Guard: effective nice 15; peak RSS 95928320 bytes; child exit 0.
+2026-11-29T20:59:25+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 159488 of 331776
+Stopped at RSS or load limit.
+Guard: effective nice 15; peak RSS 89669632 bytes; child exit 1.
+2026-11-29T21:00:11+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 160256 of 331776
+Guard: effective nice 15; peak RSS 86654976 bytes; child exit -9.
+Stopped at RSS or load limit.
+2026-11-29T21:05:36+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 172672 of 331776
+Stopped at RSS or load limit.
+Guard: effective nice 15; peak RSS 77119488 bytes; child exit -9.
+Stopped at RSS or load limit.
+2026-11-29T21:06:21+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 172928 of 331776
+Stopped at RSS or load limit.
+Guard: effective nice 15; peak RSS 99368960 bytes; child exit -9.
+Stopped at RSS or load limit.
+2026-11-29T21:10:26+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 182656 of 331776
+Guard: effective nice 15; peak RSS 91226112 bytes; child exit -9.
+Stopped at RSS or load limit.
+2026-11-29T21:15:27+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 195200 of 331776
+saved through 210560 of 331776
+Guard: effective nice 15; peak RSS 92438528 bytes; child exit 0.
+2026-11-29T21:21:30+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 210560 of 331776
+saved through 225920 of 331776
+Guard: effective nice 15; peak RSS 87834624 bytes; child exit 0.
+2026-11-29T21:27:44+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 225920 of 331776
+Stopped at RSS or load limit.
+Guard: effective nice 15; peak RSS 91144192 bytes; child exit -9.
+Stopped at RSS or load limit.
+2026-11-29T21:30:22+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 230272 of 331776
+Guard: effective nice 15; peak RSS 95977472 bytes; child exit -9.
+Stopped at RSS or load limit.
+2026-11-29T21:34:57+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 239232 of 331776
+Stopped at RSS or load limit.
+Guard: effective nice 15; peak RSS 88604672 bytes; child exit 1.
+2026-11-29T21:35:22+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 239488 of 331776
+Stopped at RSS or load limit.
+Guard: effective nice 15; peak RSS 105644032 bytes; child exit -9.
+Stopped at RSS or load limit.
+2026-11-29T21:35:37+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 239488 of 331776
+Stopped at RSS or load limit.
+Guard: effective nice 15; peak RSS 91176960 bytes; child exit -9.
+Stopped at RSS or load limit.
+2026-11-29T21:35:52+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 239616 of 331776
+saved through 254976 of 331776
+Guard: effective nice 15; peak RSS 95059968 bytes; child exit 0.
+2026-11-29T21:42:05+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 254976 of 331776
+saved through 270336 of 331776
+Guard: effective nice 15; peak RSS 90931200 bytes; child exit 0.
+2026-11-29T21:48:37+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 270336 of 331776
+Stopped at RSS or load limit.
+Guard: effective nice 15; peak RSS 94584832 bytes; child exit 1.
+2026-11-29T21:49:43+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 271872 of 331776
+saved through 287232 of 331776
+Guard: effective nice 15; peak RSS 93159424 bytes; child exit 0.
+2026-11-29T21:55:51+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 287232 of 331776
+Guard: effective nice 15; peak RSS 91570176 bytes; child exit -9.
+Stopped at RSS or load limit.
+2026-11-29T21:58:34+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 293248 of 331776
+saved through 308608 of 331776
+Guard: effective nice 15; peak RSS 90374144 bytes; child exit 0.
+2026-11-29T22:04:46+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 308608 of 331776
+saved through 323968 of 331776
+Guard: effective nice 15; peak RSS 94879744 bytes; child exit 0.
+2026-11-29T22:10:40+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+grid 48 resume_at 323968 of 331776
+grid 48 nodes 331776 sums 17153852442666 18514391278139 7858582381347 7863869217186 divisor 33177600000000
+intervals 2858975407111/5529600000000 18514391278139/33177600000000 2619527460449/11059200000000 436881623177/1843200000000 seconds 176.85
+Guard: effective nice 15; peak RSS 93962240 bytes; child exit 0.
+
+Fresh checks of the first, middle and last saved groups
+2026-11-29T20:35:45+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+verified 0 128 -117443727 -47241055 3140710858 3141161002
+Guard: effective nice 15; peak RSS 86933504 bytes; child exit 0.
+2026-11-29T22:13:38+00:00 starting guarded N=48
+nice: setpriority: Operation not permitted
+verified 165888 166016 -11009601519 -10853935142 3106855941 3107535360
+verified 331648 331776 22992746079 25670091857 2856466378 2865300266
+Guard: effective nice 15; peak RSS 95551488 bytes; child exit 0.
+
+Fresh eight-point run with the final driver
+nice: setpriority: Operation not permitted
+grid 8 resume_at 0 of 256
+grid 8 nodes 256 sums 13234656792 14285981244 6063724448 6067803314 divisor 25600000000
+intervals 1654332099/3200000000 3571495311/6400000000 189491389/800000000 3033901657/12800000000 seconds 5.76
+Guard: effective nice 15; peak RSS 92192768 bytes; child exit 0.
+
+Separate checkpoint sum and guarded comparison
+nice: setpriority: Operation not permitted
+groups nodes divisor 2592 331776 33177600000000
+charge low/high and neutral low/high sums 17153852442666 18514391278139 7858582381347 7863869217186
+sha256 f7cd4b9ffef8d619fa7db47f06af6e4e078d7d4b83e0b0b52feaceea8911be64
+charged grid 2858975407111/5529600000000 18514391278139/33177600000000 outward decimal 0.517031 0.558039
+neutral grid 2619527460449/11059200000000 436881623177/1843200000000 outward decimal 0.236864 0.237024
+charged bulk 2850128047111/5529600000000 18567475438139/33177600000000 outward decimal 0.515431 0.559639
+neutral bulk 43948378021873783109/185542587187200000000 14659314716945786089/61847529062400000000 outward decimal 0.236864 0.237024
+full grid 8337478274671/11059200000000 1055130419813/1327104000000 outward decimal 0.753895 0.795063
+full bulk 8319783554671/11059200000000 1057253786213/1327104000000 outward decimal 0.752295 0.796663
+regular at c -515662643813/1327104000000 -3805418114671/11059200000000 outward decimal -0.388563 -0.344095
+above bare greater than 0.281595
+above W greater than 0.187845
+above wide W greater than 0.125345
+guard receipt
+grid 48 resume_at 0 of 331776
+grid 48 resume_at 108288 of 331776
+Stopped at RSS or load limit.
+Guard: effective nice 15; peak RSS 80527360 bytes; child exit -9.
+Stopped at RSS or load limit.
+grid 48 resume_at 110080 of 331776
+Stopped at RSS or load limit.
+grid 48 resume_at 110848 of 331776
+Guard: effective nice 15; peak RSS 82804736 bytes; child exit -9.
+Stopped at RSS or load limit.
+grid 48 resume_at 113408 of 331776
+Guard: effective nice 15; peak RSS 86687744 bytes; child exit 0.
+grid 48 resume_at 128768 of 331776
+Guard: effective nice 15; peak RSS 89735168 bytes; child exit 0.
+grid 48 resume_at 144128 of 331776
+Guard: effective nice 15; peak RSS 95928320 bytes; child exit 0.
+grid 48 resume_at 159488 of 331776
+Stopped at RSS or load limit.
+Guard: effective nice 15; peak RSS 89669632 bytes; child exit 1.
+grid 48 resume_at 160256 of 331776
+Guard: effective nice 15; peak RSS 86654976 bytes; child exit -9.
+Stopped at RSS or load limit.
+grid 48 resume_at 172672 of 331776
+Stopped at RSS or load limit.
+Guard: effective nice 15; peak RSS 77119488 bytes; child exit -9.
+Stopped at RSS or load limit.
+grid 48 resume_at 172928 of 331776
+Stopped at RSS or load limit.
+Guard: effective nice 15; peak RSS 99368960 bytes; child exit -9.
+Stopped at RSS or load limit.
+grid 48 resume_at 182656 of 331776
+Guard: effective nice 15; peak RSS 91226112 bytes; child exit -9.
+Stopped at RSS or load limit.
+grid 48 resume_at 195200 of 331776
+Guard: effective nice 15; peak RSS 92438528 bytes; child exit 0.
+grid 48 resume_at 210560 of 331776
+Guard: effective nice 15; peak RSS 87834624 bytes; child exit 0.
+grid 48 resume_at 225920 of 331776
+Stopped at RSS or load limit.
+Guard: effective nice 15; peak RSS 91144192 bytes; child exit -9.
+Stopped at RSS or load limit.
+grid 48 resume_at 230272 of 331776
+Guard: effective nice 15; peak RSS 95977472 bytes; child exit -9.
+Stopped at RSS or load limit.
+grid 48 resume_at 239232 of 331776
+Stopped at RSS or load limit.
+Guard: effective nice 15; peak RSS 88604672 bytes; child exit 1.
+grid 48 resume_at 239488 of 331776
+Stopped at RSS or load limit.
+Guard: effective nice 15; peak RSS 105644032 bytes; child exit -9.
+Stopped at RSS or load limit.
+grid 48 resume_at 239488 of 331776
+Stopped at RSS or load limit.
+Guard: effective nice 15; peak RSS 91176960 bytes; child exit -9.
+Stopped at RSS or load limit.
+grid 48 resume_at 239616 of 331776
+Guard: effective nice 15; peak RSS 95059968 bytes; child exit 0.
+grid 48 resume_at 254976 of 331776
+Guard: effective nice 15; peak RSS 90931200 bytes; child exit 0.
+grid 48 resume_at 270336 of 331776
+Stopped at RSS or load limit.
+Guard: effective nice 15; peak RSS 94584832 bytes; child exit 1.
+grid 48 resume_at 271872 of 331776
+Guard: effective nice 15; peak RSS 93159424 bytes; child exit 0.
+grid 48 resume_at 287232 of 331776
+Guard: effective nice 15; peak RSS 91570176 bytes; child exit -9.
+Stopped at RSS or load limit.
+grid 48 resume_at 293248 of 331776
+Guard: effective nice 15; peak RSS 90374144 bytes; child exit 0.
+grid 48 resume_at 308608 of 331776
+Guard: effective nice 15; peak RSS 94879744 bytes; child exit 0.
+grid 48 resume_at 323968 of 331776
+Guard: effective nice 15; peak RSS 93962240 bytes; child exit 0.
+Guard: effective nice 15; peak RSS 19922944 bytes; child exit 0.

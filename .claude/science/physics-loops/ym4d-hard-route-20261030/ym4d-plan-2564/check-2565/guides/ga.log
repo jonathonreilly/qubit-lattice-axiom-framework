@@ -1,0 +1,13 @@
+instances 547 violations 0 largest (1/g)/cost 0.2546 smallest circle/lower-bound 1.0397 n used 127
+chain m 3 d 1 g-(1-cos)=5.55e-17 K*(1-cos)=1.000000000000
+chain m 3 d 2 g-(1-cos)=1.11e-16 K*(1-cos)=1.000000000000
+chain m 3 d 5 g-(1-cos)=5.55e-17 K*(1-cos)=1.000000000000
+chain m 4 d 1 g-(1-cos)=1.67e-16 K*(1-cos)=1.000000000000
+chain m 4 d 2 g-(1-cos)=4.16e-16 K*(1-cos)=1.000000000000
+chain m 4 d 5 g-(1-cos)=2.78e-16 K*(1-cos)=1.000000000000
+chain m 5 d 1 g-(1-cos)=8.33e-17 K*(1-cos)=1.000000000000
+chain m 5 d 2 g-(1-cos)=5.55e-17 K*(1-cos)=1.000000000000
+chain m 5 d 5 g-(1-cos)=-2.78e-17 K*(1-cos)=1.000000000000
+chain m 6 d 1 g-(1-cos)=5.55e-17 K*(1-cos)=1.000000000000
+chain m 6 d 2 g-(1-cos)=-4.16e-16 K*(1-cos)=1.000000000000
+chain m 6 d 5 g-(1-cos)=2.91e-16 K*(1-cos)=1.000000000000

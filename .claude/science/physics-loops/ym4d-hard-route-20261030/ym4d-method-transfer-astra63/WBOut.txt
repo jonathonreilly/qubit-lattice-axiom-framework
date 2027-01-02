@@ -1,0 +1,43 @@
+abbrev Tr := Nat × Triple
+def tag (i j k : Nat) : Triple :=
+   let p := min i (min j k)
+   let q := max i (max j k)
+   (p,i+j+k-p-q,q)
+def stf2 (z : Triple) (i j : Nat) : Int :=
+  if i == 3 && j == 3 then -(d z.1 1*d z.2.1 1+d z.1 2*d z.2.1 2)
+  else d z.1 (min i j)*d z.2.1 (max i j)
+def at3 (z : Triple) (i j k : Nat) : Int := if z == tag i j k then 1 else 0
+def stf3 (z : Triple) (i j k : Nat) : Int :=
+  let m := tag i j k
+  if m.2.1 == 3 then -at3 z m.1 1 1 - at3 z m.1 2 2
+  else at3 z i j k
+def htwo (z : Triple) (i j : Nat) : Int := if z.2.2 == 0 then stf2 z i j else 0
+def hthree (z : Triple) (i j k : Nat) : Int := stf3 z i j k
+-- Here hd is three times the tensor X_{aij}, with a a vector index.
+def hd (z : Triple) (a i j : Nat) : Int :=
+   if a == 0 then 3*htwo z i j else
+   3*hthree z a i j + s3 fun m =>
+          eps a i m*htwo z m j+eps a j m*htwo z m i
+def dhd (z : Tr) (a i j : Nat) : Int :=
+   if z.1 == 0 then hd z.2 a i j else
+   actZ z.1 a (fun p => hd z.2 p i j)+actS z.1 i (fun p => hd z.2 a p j)+
+   actS z.1 j (fun p => hd z.2 a i p)
+def hn (z : Triple) (i j k : Nat) : Int :=
+  if targ == 1 then d z.1 i
+  else if targ == 3 then stf3 z i j k
+  else if targ == 22 then d z.1 i * d z.2.1 j
+  else stf2 z i j*d z.2.2 k
+def ha (z : Tr) (i j k : Nat) : Int :=
+  if targ == 51 then 3*dhd z 0 i j
+  else if z.1 == 0 then hn z.2 i j k
+  else
+   let v := actS z.1 i (fun p => hn z.2 p j k)
+   if targ == 1 then v
+   else
+    let w := actS z.1 j (fun p => hn z.2 i p k)
+    if targ == 22 then v-w
+    else v+w+(if targ == 3 then (1:Int) else -1)*actS z.1 k (fun p => hn z.2 i j p)
+def hb (z : Tr) (i j k : Nat) : Int :=
+   dhd z i j k + dhd z j i k + dhd z k i j
+def phase : Int := if targ == 51 then -1 else 1
+def scale : Int := if targ == 51 then 1 else 2

@@ -1,0 +1,27 @@
+{
+  "section": "Section 4: Physical-Slice Two-Wilson Obstruction to Row 1968 Marked Transfer (Closing Check 1977 Item (b))",
+  "calibrated_exponents": {
+    "alpha_upper_bound": "825/2209",
+    "three_minus_8alpha_lower": "27/2209",
+    "three_minus_8alpha_stiff_lower": "803/141376",
+    "subcube_3sigma_minus_8alpha_stiff_lower": "803/282752",
+    "subcube_3sigma_minus_8alpha_stiff_gt_1_353": true,
+    "one_minus_2alpha_stiff_gt_1_4": true
+  },
+  "two_wilson_R_2_512_moving_cutoff": {
+    "L_min_verified": 65536,
+    "log2_delta_L_upper_at_65536": "-566483027328984154101/18446744073709551616",
+    "delta_L_le_2_neg_30": true,
+    "tk_minus_t0_over_log2_upper": "812997686032269837091/55340232221128654848",
+    "finite_torus_wilson_proximity_strict_log2": -369,
+    "stiff_branch_ratio_upper": "1 + 2^{-369}"
+  },
+  "neutral_purity_contradiction": {
+    "pair_domain_L_min": 4096,
+    "Var_per_Y_lower_gt_1_5": true,
+    "Var_neutral_Y_lower_gt_1_40": true,
+    "Var_neutral_upper_if_purity_ge_2_3": "452312848583266388373324160190187140051835877600158453279131187530910662657/57896044618658097711785492504343953926634992332820282019728792003956564819968",
+    "strict_purity_ceiling": "2/3 < 457/625"
+  },
+  "all_checks_passed": true
+}

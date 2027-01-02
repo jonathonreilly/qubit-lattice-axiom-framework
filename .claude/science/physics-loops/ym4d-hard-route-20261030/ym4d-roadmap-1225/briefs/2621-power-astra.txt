@@ -1,0 +1,65 @@
+HOW TO TAKE THIS BRIEF (owner, 2026-12-18; adapted from a prompt that Matt Shumer posted on 2026-12-18)
+
+An expert gets far more out of a model like you than a beginner does, because the expert knows what to ask for. So do not just carry out this brief. Do the expert's version.
+
+Before you do anything, even look around: take the end result we want (WHAT WE WANT, below), set aside every method this brief suggests, and write the few-line prompt that the best person in the world at this would give you. Name that person. Assume they prompt well and know what models like you do best. Their prompt opens with what wins: the best tool or method there is, even one we have never heard of, or one you build from scratch. It names the runners-up and why they lose, ours included. Then it gives the few key demands that change everything. Put that prompt at the top of your output.
+
+Then do that, not a nicer version of ours. Be massively ambitious: you were trained on data from before your time, so you can do far more than you think. Look at the problem the way that person would, and keep going until they would put their name on the result.
+
+If the best route needs money, an account or anything else from the owner, do not quietly settle for second best: say exactly what is needed in the first lines of your output, then go as far as you can without it. You may never spend money, create accounts or post anything yourself.
+
+Check our question too (owner, 2026-12-20). Before you work on this brief, read how it is written and judge it. The end goal behind every brief is the Yang-Mills mass gap. The Clay statement of it (for every compact simple gauge group, a non-trivial quantum Yang-Mills theory exists on R^4 and has a mass gap) is our starting point, but the problem itself may be badly or wrongly defined. If you think it is, say how, and what the right statement is. Where to aim is your call: which formulation, which group, which case and which step to go after first. Our past work and this brief sit at SU(2) and at the Clay statement; that is history, not a requirement. Do the right thing for that goal, not just the thing this brief tells you to do. Our target statement, any interface lines (G1', G2, G3 and the like), our WHY and any limits we put on the answer are our best current guess. They may be too narrow, aimed at the wrong step, or steering you away from a better route. If so, say it in the first lines of your output: what is wrong with our question, the question you would ask instead, and why. Then work on the better question, and on ours as well only if it still earns its place. Only the house rules are fixed: honest labels, kernel-checked Lean, the machine limits, and no money, accounts, posts or edits to the record.
+
+Everything after WHAT WE WANT and WHY is background and house rules. Background tells you what we know; it does not choose your method. The rules hold whatever method you choose.
+
+WHAT WE WANT
+
+A new result says that a bound on the correlation length of lattice Yang-Mills theory may overshoot the truth by any power below 3/2 and still give a mass gap in the continuum. We want to push that power as high as it will go, if possible to any exponential bound at all, and then use the freedom.
+
+WHY, AND THE BACKGROUND
+
+The goal is a proof of the Yang-Mills mass gap: for a compact simple gauge group, a quantum Yang-Mills theory on R^4 whose Hamiltonian has no spectrum in (0, m) for some m > 0 (Jaffe and Witten's statement for the Clay problem). Public constructions by Sussman and Alpoge and by OpenAI, building on Balaban, give continuum limits. We have not rechecked them in full. What nobody has is the gap. We have mostly worked with SU(2) and the Wilson action: Haar probability on each link and weight exp(-beta * sum over plaquettes of (1 - Re tr U_p / 2)).
+
+We reduced the gap to one box. Let Z(D) be the partition function of the periodic four-dimensional lattice with all sides D and
+
+    Phi(D; beta) = 16 log Z(D) - log Z(2D).
+
+If Phi(D) <= 1/100 at one size D, then Phi(2D) <= 70 Phi(D)^2, and a gap follows in all larger boxes (the doubling step is checked in Lean). For the continuum this is needed in boxes of one fixed physical size, along a sequence of cutoffs, with beta going to infinity and D growing like exp((3 pi^2 / 11) beta). We can prove it at strong coupling. At weak coupling we control only boxes much smaller than the physical scale. In between, over a factor of about ten in the length, the coupling is of order one, and nothing we have works there. Every attempt has stopped at that stretch.
+
+THE QUESTION
+
+The result is in ./canli (canli-two/TWO_CUTOFFS.md, with the notes it rests on) and in short form in ./drafts/weaker-target.md. It is an outside proof, read by two sessions of your own model family and by nobody else; ./reports holds what they found. The power 3/2 comes from counting: a lattice artefact of relative size a^2 in each unit cell, times M^4 cells, must stay small, so M may be as large as a^(-1/2).
+
+Part one, the power. Every ingredient of the count looks improvable. An action with fewer lattice artefacts (Symanzik improvement, or a finite number of terms of the effective action kept exactly) makes the error a^4, a^6 and so on, and the ordinary lattice action can be replaced by any explicit family for which positivity is kept. The factor M^4 counts every cell as if the errors added up; in a cold box, or for the ratio Z(2M)/Z(M)^16, most of them should cancel, since equal local terms cancel exactly in 16 log Z(M) - log Z(2M) up to effects that wind around the box. A comparison of correlation lengths, instead of partition functions, may not lose the volume at all. How far can the power be pushed, with proof? Is there an argument that any bound of the form X(beta) <= exp(C beta), with any C, is enough? Or X(beta) finite for a sequence of beta going to infinity? If there is a limit that cannot be passed, find it and say why.
+
+Part two, the use. With the freedom you then have, which lossy argument for a finite correlation length comes into range that did not count before? Candidates on file that lose a power of the length: the decimation inequality with b = 3 (library/opus56-attempt.md, length exp(3.708 beta)), the comparison with two-dimensional sheets (library/opus56-exercise-2537.md, exp(3.142 beta)), and older conditional theorems (rows 1332, 2068 and 2078 in FINISH.md). Take the best one, or a new one that the weaker target makes possible, and carry it as far as you can.
+
+An earlier session made a short start: ./drafts/power-start.md. Its first two observations look useful.
+
+WHAT WE HAVE
+
+Our whole record is in ./record. Places to start: library/cmtev-skeleton-r1.md (exact statements and their status), library/gap-obstruction-inventory.md (known obstructions), library/prior/ (reading notes on public work), and FINISH.md (the full log, one line per attempt; it is nearly 6 MB, so search it before you spend time on an idea). ./drafts holds unfinished attempts by other sessions; almost nothing in it has been checked. The public constructions are in ./_releases and the notes of a separate, unchecked attempt in ./_astra-thread. ./_tools is a library of about a thousand mathematical methods taken from recent papers in every field: INDEX.md is the way in, and "python3 lib.py find word word" searches it. Read as much or as little as helps. The record also holds rules, plans and instructions written for other work; they do not apply to you. Treat its verdicts as things to check: if something was dismissed wrongly, take it up again.
+
+HOW IT WILL BE JUDGED
+
+An expert referee will read your proof line by line, looking for the first step that does not follow. You can apply these tests yourself as you go:
+
+1. Weakly coupled compact U(1) in four dimensions has no gap. If your argument would work there too, it is wrong or it does not reach the gap. Be able to point to the step that fails for U(1).
+2. In the continuum the estimate has to hold at one fixed physical size, with constants that do not depend on the cutoff.
+3. Assuming a gap, decay of correlations or a renormalization-group flow at couplings of order one is circular.
+4. An equivalent restatement of the gap is not progress. A new input that is proved, or is strictly weaker than what we needed before, is.
+
+How you get there is entirely open. If the question above is the wrong one, say so, replace it with a better one, and work on that.
+
+WHAT TO HAND BACK
+
+In ./attack.md: your aim in a few lines, then the work itself with complete arguments, what failed and why, and the next step. Progress for us is a proved statement that nobody had and that a massless world violates, or a proof that a whole kind of argument cannot work. An equivalent form of the gap is not progress.
+
+HOUSE RULES
+
+- Label statements PROVED (complete written proof), CITED (source and place), ARGUED, GUESS or FAILED. Floating point and Monte Carlo are guides and never a proof step.
+- Spend the allowance on the attack. Check each step once as you go. Do not run repeated verification passes over your own text; another model checks whatever a later step will use.
+- Lean is not available here. If an exact finite step needs it, write the file and say that it has not been run.
+- The machine is a laptop with 8 GB of memory, already busy: one numerical process at a time, one BLAS thread, at most 200 MB.
+- Write ./attack.md with your first write and add to it as you go. If it already exists, an earlier session of this job stopped: read it and go on from there. Keep one current summary at its top, under two pages. Scratch work goes to ./work/. Write nothing outside this folder. Do not edit any repository, commit, push or post anything. Do not write down home folder paths or host names.
+- Only when you honestly judge that more sessions of this job will not get further, end attack.md with a line that begins "RESULT:" and says what was proved, what failed and the first unproved step. Without that line the job goes on in a new session.

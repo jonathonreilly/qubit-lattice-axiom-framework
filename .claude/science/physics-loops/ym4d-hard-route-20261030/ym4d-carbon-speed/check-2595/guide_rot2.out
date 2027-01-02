@@ -1,0 +1,13 @@
+(i) rotating two-level family, alpha'(beta)=1, speed 0
+  alpha=0.785  E[N^2]=0.0000  terms of (*): -0.00000 +0.00000 sum -2.3e-16 | uncentred m Psi_m=1.2910, floor(2.12)=0.9526, new floor=1.2910
+  alpha=0.700  E[N^2]=0.0172  terms of (*): -0.22267 +0.22267 sum 3.9e-11 | uncentred m Psi_m=1.3082, floor(2.12)=0.9526, new floor=1.2910
+  alpha=0.600  E[N^2]=0.0788  terms of (*): -0.50192 +0.50192 sum 9.7e-11 | uncentred m Psi_m=1.3698, floor(2.12)=0.9526, new floor=1.2910
+  alpha=0.400  E[N^2]=0.3027  terms of (*): -1.25384 +1.25384 sum 7.2e-10 | uncentred m Psi_m=1.5937, floor(2.12)=0.9526, new floor=1.2910
+(ii) free mode, beta=1: centred q^2/(1+q^2), uncentred 1/2
+  q=0.9  MC centred 0.4452 (exact 0.4475)  MC uncentred 0.4990 (exact 0.5)
+  q=0.5  MC centred 0.1983 (exact 0.2000)  MC uncentred 0.4977 (exact 0.5)
+  q=0.1  MC centred 0.0098 (exact 0.0099)  MC uncentred 0.4980 (exact 0.5)
+(iii) mode sum 6*sum_k q^2/(1+q^2), q=exp(-m w_k), m=D/u, k!=0, and uncentred 3*(number of modes), beta=1
+  D=18  centred 6943.9   uncentred 139965
+  D=36  centred 4598.0   uncentred 1119741
+  D=72  centred 3436.4   uncentred 8957949

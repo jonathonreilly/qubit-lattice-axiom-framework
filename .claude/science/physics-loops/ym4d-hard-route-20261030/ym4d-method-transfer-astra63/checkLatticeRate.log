@@ -1,0 +1,25 @@
+Starting LatticeRate
+Free 81%; load 1.94 1.88 1.80
+58d4cdcb269e2ad115061d990b4fc6905d075343516410eaf2d7d5bf6a2f3f59  LatticeRate.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.LatticeRate.step0' does not depend on any axioms
+'R2456.LatticeRate.step1' does not depend on any axioms
+'R2456.LatticeRate.step2' does not depend on any axioms
+'R2456.LatticeRate.step3' does not depend on any axioms
+'R2456.LatticeRate.step4' does not depend on any axioms
+'R2456.LatticeRate.step5' does not depend on any axioms
+'R2456.LatticeRate.step6' does not depend on any axioms
+'R2456.LatticeRate.step7' does not depend on any axioms
+'R2456.LatticeRate.step8' does not depend on any axioms
+'R2456.LatticeRate.step9' does not depend on any axioms
+'R2456.LatticeRate.step10' does not depend on any axioms
+'R2456.LatticeRate.step11' does not depend on any axioms
+'R2456.LatticeRate.step12' does not depend on any axioms
+'R2456.LatticeRate.step13' does not depend on any axioms
+'R2456.LatticeRate.step14' does not depend on any axioms
+'R2456.LatticeRate.step15' does not depend on any axioms
+'R2456.LatticeRate.step16' does not depend on any axioms
+'R2456.LatticeRate.step17' does not depend on any axioms
+'R2456.LatticeRate.step18' does not depend on any axioms
+'R2456.LatticeRate.terminal' does not depend on any axioms
+Finished LatticeRate

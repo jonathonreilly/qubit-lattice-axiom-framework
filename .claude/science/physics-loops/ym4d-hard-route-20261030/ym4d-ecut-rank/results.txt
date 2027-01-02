@@ -1,0 +1,12 @@
+finite_cut.py
+ladder full marked sum 0.000000026070879 0.000000026070880
+cube: rooted high supports 109 nonzero truncated sectors 531
+cube: weighted truncated norm squared (before vacuum normalization) 0.000000183542228 0.000000183542229
+cube: upper bound on omitted weighted norm 0.000336566544
+cube full marked sum 0.000000008433047 0.000000584945494
+
+check_counts.py
+even rooted returns through ten: 0 24 360 6120 114576 five-step squared sum: 152406
+four distinct edge colours on each of 24 parity faces
+two-, four- and six-strand pairing sums: scaled projectors of ranks 1, 2, 5
+rational strand, connected-walk, ladder and prism margins: pass

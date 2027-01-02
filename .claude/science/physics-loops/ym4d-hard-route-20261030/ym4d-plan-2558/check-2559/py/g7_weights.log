@@ -1,0 +1,2 @@
+tests 692 violations 0 largest lhs/rhs 0.6898
+nice /usr/local/bin/python3 -I $s.py  0.13s user 0.00s system 98% cpu 0.139 total

@@ -1,0 +1,8 @@
+r -0.35  zeta_g -41.0  predicted zeta_w -10.25
+beta 200  b 6.666667  A/b 1.7078532  B/b -2.4313017  all characters >= 0: True
+beta 800  b 26.66667  A/b 1.2477193  B/b -6.0919916  all characters >= 0: True
+beta 3200  b 106.6667  A/b 1.0727131  B/b -8.706753  all characters >= 0: True
+r -0.32  zeta_g -16.454545  predicted zeta_w -4.1136364
+beta 200  b 14.66667  A/b 1.1797137  B/b -2.6832759  all characters >= 0: True
+beta 800  b 58.66667  A/b 1.0520585  B/b -3.609141  all characters >= 0: True
+beta 3200  b 234.6667  A/b 1.0136547  B/b -3.9714535  all characters >= 0: True

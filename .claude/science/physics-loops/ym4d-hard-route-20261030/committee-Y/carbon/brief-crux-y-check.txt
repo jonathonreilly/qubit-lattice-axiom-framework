@@ -1,0 +1,30 @@
+Highest-effort cross-provider check of a Phase Y crux return
+
+Independently audit the crux submission named as `INPUT` in your logistics footer (run under `BRIEF`, also named in your logistics footer). Your provider differs from the author's. This check runs at highest effort so its verdicts are eligible for FINISH rule 12 verification and, if confirmed by a second independent non-author provider, rule 14(b). Derive your own mathematical assessments from the primary definitions and files **before** reading any other check of the same return; do not read committee folders.
+
+PRIMARY STANDARDS
+
+Read `LANE/FINISH.md` rules 12, 13, and 14 (lines 69-74) and `LANE/library/cmtev-contract-r8.md` section 0 (`0.0 Terms` — especially `Scope statement`, `Consumer`, `Reduction`, `Strictly weaker`, `Wrapper`, `Falsifier`, `Progress`, `Deferred` — and `0.1`-`0.2`), where `LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030`.
+
+TASKS
+
+1. Line-by-line proof and computation audit.
+   List every numbered theorem, proposition, lemma, corollary, and obstruction claim in `INPUT`. Re-derive each load-bearing step independently from the definitions and from the primary `LANE` or external files it cites (checking that every cited statement actually exists at the cited file and line with matching quantifiers, limit order, coupling normalization, and hypotheses).
+   - If `INPUT` relies on exact finite arithmetic or combinatorial counts, replay its Lean files in the kernel (`#print axioms` after every theorem; verify no `sorry` and no `native_decide`) and cross-check key quantities by an independent script or hand calculation. State clearly which parts are kernel-checked arithmetic versus hand analysis.
+   - Classify each claim as `HOLDS`, `HOLDS AFTER CORRECTION` (supplying the exact repaired statement and checking whether downstream conclusions survive), `GAP`, or `FALSE` (naming the exact first failing line or unjustified step, or constructing a concrete counterexample).
+
+2. Selectivity audit against the five comparators.
+   Test every claimed dynamical bound or new sufficient mechanism against:
+   (i) weak 4D compact `U(1)` / free Maxwell and axial Cartan flat-toron backgrounds inside `SU(2)` (`LANE/library/link-cov-65-carbon.md` Theorem 5.2, row 2476);
+   (ii) weak 5D `SU(2)` Wilson;
+   (iii) the 4D `SU(2)` coexistence twins (rows 1948, 1953, 2241/2254);
+   (iv) decoupled nearly static neutral spectators (rows 2214, 2334) and finite subgroup controls with the same center (row 2441); and
+   (v) perturbative 4D Banks-Zaks gauge theories (`SU(3)` with `N_f = 16` massless fundamental Dirac fermions: Wightman-axiomatic, conserved `T_{mu nu}`, ANEC-positive, `b_0 > 0` and nonzero UV trace anomaly, gapless IR CFT).
+   Verify whether the step the author claims separates 4D pure `SU(2)` actually fails on those comparators, and whether the coupling scale lies on an asymptotically free trajectory (`beta / log(1/a) -> 11/(3 pi^2)`) rather than an off-trajectory UV window (`beta >> log(1/a)`) or uncalibrated small box.
+
+3. Novelty, Rule 13(d) progress, and yardstick evaluation.
+   - Check whether any proved statement lies strictly inside the open SU(2) band (above bare KP `0.816009490` and below the existential weak-coupling threshold `y_F > 2^{2800}`) at a physical scale with a valid consumer, or moves a band endpoint.
+   - If `INPUT` proposes a reduction to a new unproved premise `N`, check both: (a) whether the consumer `B /\ N => C` is completely proved on the target family (matching limit orders, field domains, and phase selection), and (b) whether `N` is **strictly weaker** (`O => N` and a verified example where `N` holds and `O` fails in the stated class) than **all** already-checked entrances on record (`S1a`, `S1b`/`OneFoldSA`, `S1c`/`N(r)`, `(2567)`/`(65)`, and any Phase Y entrance already checked in `LANE/library/`), or merely equivalent up to rescaling/side enlargement.
+
+4. Scope and Rule 14(b) discipline.
+   State clearly the exact proved scope of every surviving result (keep credit at proved scope), the exact first unproved step toward the SU(2) and all-G Clay contract, and note explicitly that any adverse verdict (`no progress`, `equivalent`, `K1`-`K3`) from a single checker acts only as a deferral until confirmed under FINISH rule 14(b) by two independent non-author providers at highest effort.

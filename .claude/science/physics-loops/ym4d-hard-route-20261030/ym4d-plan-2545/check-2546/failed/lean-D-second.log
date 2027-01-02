@@ -1,0 +1,116 @@
+'CheckD.sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckD.pairStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckD.sums_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckD.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckD.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckD.lean:87:13: error(lean.unknownIdentifier): Unknown constant `Rat.lt_or_eq_of_le`
+CheckD.lean:87:40: error: Tactic `rcases` failed: `x✝ : ?m.148` is not an inductive datatype
+CheckD.lean:99:6: error: `grind` failed
+case grind.1.1
+v k kap s x b : Rat
+hv : 0 ≤ v
+hk : 0 ≤ k
+hx : 0 ≤ x
+hx1 : x ≤ 1
+hs : 0 ≤ s
+hb : v * x ≤ b
+h5 : b * b ≤ (1 - x) * (k + b * kap)
+hP : (1 - s) * (k + v * s * kap) < v * v * s * s
+q : v * x * (v * x) ≤ (1 - x) * k + (1 - x) * kap * (v * x)
+h : s ≤ x
+hx0 : 0 < x
+a1 : 0 < x * (v * v * s * s - (1 - s) * (k + v * s * kap))
+a2 : 0 ≤ s * ((1 - x) * (k + v * x * kap) - v * x * (v * x))
+a3 : 0 ≤ (x - s) * k
+a4 : 0 ≤ (x - s) * (v * v * (x * s))
+g : kap ≤ 0
+h_1 : x = b
+h_2 : v = b
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] 0 ≤ v
+    [prop] 0 ≤ k
+    [prop] 0 ≤ x
+    [prop] x ≤ 1
+    [prop] 0 ≤ s
+    [prop] v * x ≤ b
+    [prop] b * b ≤ (1 - x) * (k + b * kap)
+    [prop] (1 - s) * (k + v * s * kap) < v * v * s * s
+    [prop] v * x * (v * x) ≤ (1 - x) * k + (1 - x) * kap * (v * x)
+    [prop] s ≤ x
+    [prop] 0 < x
+    [prop] 0 < x * (v * v * s * s - (1 - s) * (k + v * s * kap))
+    [prop] 0 ≤ s * ((1 - x) * (k + v * x * kap) - v * x * (v * x))
+    [prop] 0 ≤ (x - s) * k
+    [prop] 0 ≤ (x - s) * (v * v * (x * s))
+    [prop] kap ≤ 0
+    [prop] x = b
+    [prop] v = b
+  [eqc] True propositions
+    [prop] v = x
+    [prop] v = b
+    [prop] x = b
+    [prop] kap ≤ 0
+    [prop] s ≤ x
+    [prop] x ≤ 1
+    [prop] 0 ≤ v
+    [prop] 0 ≤ k
+    [prop] 0 ≤ s
+    [prop] 0 ≤ x
+    [prop] 0 ≤ s * ((1 - x) * (k + v * x * kap) - v * x * (v * x))
+    [prop] 0 ≤ (x - s) * k
+    [prop] 0 ≤ (x - s) * (v * v * (x * s))
+    [prop] v * x ≤ b
+    [prop] b * b ≤ (1 - x) * (k + b * kap)
+    [prop] v * x * (v * x) ≤ (1 - x) * k + (1 - x) * kap * (v * x)
+    [prop] 0 < x
+    [prop] 0 < x * (v * v * s * s - (1 - s) * (k + v * s * kap))
+    [prop] (1 - s) * (k + v * s * kap) < v * v * s * s
+  [eqc] Equivalence classes
+    [eqc] {v, x, b}
+    [eqc] {-1 • v + (1 • b + 0 • One.one), -1 • x + (1 • b + 0 • One.one)}
+    [eqc] {-1 • v + 0 • One.one, -1 • x + 0 • One.one, -1 • b + 0 • One.one}
+    [eqc] {1 • v + (-1 • b + 0 • One.one), 1 • x + (-1 • b + 0 • One.one)}
+    [eqc] {v * v, v * x, x * b, b * b}
+    [eqc] {v * s, x * s}
+    [eqc] {v * v * s, v * x * s}
+    [eqc] {v * x * kap, x * b * kap}
+    [eqc] {v ^ 2, x ^ 2, b ^ 2}
+    [eqc] {-1 • v, -1 • x, -1 • b}
+    [eqc] {-1 • (v * x * kap), -1 • (x * b * kap)}
+    [eqc] {1 • v, 1 • x, 1 • b}
+    [eqc] {1 • (v * x * kap), 1 • (x * b * kap)}
+  [cases] Case analyses
+    [cases] [1/2]: x = b
+      [cases] source: Model-based theory combination at argument #4 of
+            x ^ 2
+          and
+            b ^ 2
+    [cases] [1/2]: v = b
+      [cases] source: Model-based theory combination at argument #4 of
+            v ^ 2
+          and
+            b ^ 2
+  [ematch] E-matching patterns
+    [thm] Nat.pow_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+  [linarith] Linarith assignment for `Rat`
+    [assign] v := 1
+    [assign] k := 1
+    [assign] kap := -1
+    [assign] s := 0
+    [assign] x := 1
+    [assign] b := 1
+    [assign] 「v ^ 2」 := 0
+    [assign] 「s ^ 2」 := 35
+    [assign] 「x ^ 2」 := 0
+    [assign] 「b ^ 2」 := 0
+  [ring] Ring `Rat`
+    [basis] Basis
+      [_] v + -1 * b = 0
+      [_] x + -1 * b = 0
+CheckD.lean:100:11: error(lean.unknownIdentifier): Unknown constant `Rat.lt_or_eq_of_le`
+CheckD.lean:100:37: error: Tactic `rcases` failed: `x✝ : ?m.364` is not an inductive datatype
+'CheckD.one_duration' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 ~/.elan/bin/lean -j1 -M 4000   0.41s user 0.11s system 97% cpu 0.529 total

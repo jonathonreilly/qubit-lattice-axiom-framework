@@ -1,0 +1,288 @@
+lean/YM/AllOrder/Construction/Bourse.lean:65:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/AllOrder/Construction/Bridge.lean:33:      Extraction.Wcmain C ∧ (∀ d, Bid.pop (C.localSection d)) ∧
+lean/YM/AllOrder/Construction/Bridge.lean:72:    ∃ (C : Family G), C.path.levels.clock.kernel.penalty = b ∧ Extraction.Wcmain C ∧
+lean/YM/AllOrder/Construction/Noel.lean:27:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/AllOrder/Construction/Noel.lean:30:theorem noel_TC {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/AllOrder/Horizon/Bourse.lean:66:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/AllOrder/Horizon/Connect.lean:17:      Extraction.Wcmain C ∧ (∀ d, Bid.pop (C.localSection d)) ∧
+lean/YM/AllOrder/Horizon/Connect.lean:44:    ∃ (C : Family G), PhysicalNext.Repeat.Legato.CentralS C ∧ C.path.levels.clock.kernel.penalty = b ∧ Extraction.Wcmain C ∧
+lean/YM/AllOrder/Horizon/Connect.lean:71:    ∃ (C : Family G), PhysicalNext.Repeat.Legato.CentralS C ∧ C.path.levels.clock.kernel.penalty=b ∧ Extraction.Wcmain C ∧
+lean/YM/AllOrder/Horizon/Garland.lean:27:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/AllOrder/Horizon/Garland.lean:35:theorem noel_H {b:ℝ} (h:0<b) : ∃ C:Family G, CentralS C ∧ C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/AllOrder/Leading/Calibration.lean:55:    ∃ (C : Family G), C.path.levels.clock.kernel.penalty=b ∧ Extraction.Wcmain C ∧
+lean/YM/Contacts/Epochs/Casa.lean:19:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/Contacts/Epochs/Casa.lean:22:theorem tri_noelE (O: Overlay G) (p:BidTri G) {b:ℝ} (h:0<b) : ∃ (u:Passage G) (C:Family G), admits p u ∧ O.mark u.X ∧ u.Z=C ∧ C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/Contacts/Epochs/Oak.lean:58:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/Contacts/Pulse/Synced.lean:43:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/Contacts/Pulse/Synced.lean:46:theorem tri_noel (p:BidTri G) {b:ℝ} (h:0<b) : ∃ (u:Passage G) (C:Family G), admits p u ∧ u.Z=C ∧ C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/Extension/UV/Build.lean:46:  root : Extraction.Wcmain X.C
+lean/YM/Extension/UV/Canon/Bourse.lean:60:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/Extra/MULTISOURCE_BOUNDS/Application.lean:17:without further inputs. Wcmain is all p, all sufficiently fine N at each fixed
+lean/YM/Extra/MULTISOURCE_BOUNDS/Application.lean:126:    (hK : ∀ᶠ N in atTop,∀ p,Thick C N p) (h : Offer C t) : Wcmain C ∧ ∀ f : Extraction.Order,CenterPort C f ∧ CellHyp C f := by
+lean/YM/Extraction/Center.lean:38:def Wcmain (C : Family G) := ∀ d (R ε : ℝ), 0 < R → 0 < ε → ∃ A : ℝ, 0 ≤ A ∧ ∀ m,
+lean/YM/Extraction/Center.lean:42:lemma Wcmain.projects (h : C.Makes) (H : Wcmain C) : CenterPort C f := by
+lean/YM/FormalBulk08/Borough/Cloud.lean:36:lemma uv_canopies {O:FormalBulk08.Spigot.Herald} (X₀:FormalBulk08.Borough.Window G K) (χ:ℕ→ℕ)(P : Levels G → Prop) (hP:∀ (s:Sheet G),s.kernel=K→∀ (D:Rolls s)(T:Protection D)(V: Delays T),∃ Y: Delays T,DelayLe V Y∧∀ Z: Delays T,DelayLe Y Z→∀ (A:Bar Z) (I:Wait A)(L:Levels G), Paid I L→ P L): ∃ C:Family G, C.path.levels.clock.kernel=K ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧ UVExtension.Oasis.Floral (hG:=hG) C ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F) ∧ (∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin) ∧ Provenance G C (chart G) ∧ FormalBulk08.Borough.Evergreens K O (Labels.frames G).level (hol G) (chart G) X₀ C.path.levels ∧ C.path.levels.clock.J 0=v.first ∧ (χ≤ fun i=>(C.path.levels.clock.factor i).val)∧P C.path.levels := by
+lean/YM/FormalBulk08/Borough/Cloud.lean:64:lemma uv_shaded {O:FormalBulk08.Spigot.Herald} (X₀:FormalBulk08.Borough.Window G K) (χ:ℕ→ℕ): ∃ C:Family G, C.path.levels.clock.kernel=K ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧ UVExtension.Oasis.Floral (hG:=hG) C ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F) ∧ (∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin) ∧ Provenance G C (chart G) ∧ FormalBulk08.Borough.Evergreens K O (Labels.frames G).level (hol G) (chart G) X₀ C.path.levels ∧ C.path.levels.clock.J 0=v.first ∧ χ≤ fun i=>(C.path.levels.clock.factor i).val := by
+lean/YM/Frontier6/Exact/AnchorDual.lean:42:variable {H:Table C.book}{M:ℕ→Table C.book}{Q:Bin H}{Y:DiffPlan S} (h:Base C F H M Q S Y) (hp:PairProducer C) (hg:G.Simple) (hW:Extraction.Wcmain C)(hG:Grill C F)
+lean/YM/Frontier6/Exact/Centre.lean:56:variable {H:Table C.book}{M:ℕ→Table C.book}{Q:Bin H}{Y:DiffPlan S} (h:Base C F H M Q S Y) (hp:PairProducer C) (hg:G.Simple) (hW:Extraction.Wcmain C)(hG:Grill C F)
+lean/YM/Frontier6/Exact/CostStep.lean:31:variable {H:Table C.book}{M:ℕ→Table C.book}{Q:Bin H}{Y:DiffPlan S} (h:Base C F H M Q S Y) (hp:PairProducer C) (hg:G.Simple) (hW:Extraction.Wcmain C)(hG:Grill C F)
+lean/YM/Frontier6/Exact/Dual.lean:39:variable {w:ℕ}{H:Table C.book}{M:ℕ→Table C.book}{Q:Bin H}{Y:DiffPlan S} (h:Base C F H M Q S Y) (hp:PairProducer C) (hg:G.Simple) (hW:Extraction.Wcmain C)(hG:Grill C F)
+lean/YM/Frontier6/Exact/Radii.lean:13:variable {H:Table C.book}{M:ℕ→Table C.book}{Q:Bin H}{Y:DiffPlan S} (h:Base C F H M Q S Y) (hp:PairProducer C) (hg:G.Simple) (hW:Extraction.Wcmain C)(hG:Grill C F)
+lean/YM/Frontier6/Multi/Bonds/Deep.lean:30:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/Frontier6/Multi/Bonds/Deep.lean:33:theorem noelShoots {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/Frontier6/Multi/Bonds/Shots.lean:62:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/Frontier6/Multi/Comparable/Credit.lean:10:variable (K: Final C H S){ξ:Ultrafilter (ℕ×ℕ)}{j k m:I→ℕ} (hξ:ξ.toFilter≤ H.fuse) (hc:Extraction.Wcmain C){a b c ε:ℝ}
+lean/YM/Frontier6/Multi/Comparable/Deacon.lean:29:lemma salary (hk:Bench C.S T k b)(hb:0<b)(hξ:ξ.toFilter≤H.fuse)(hW:Extraction.Wcmain C)(hG:Org.Grill C H)
+lean/YM/Frontier6/Multi/Comparable/Outposts.lean:14:variable (h:Base C H T' L R S Y) (h':Realm C)(hG:G.Simple) (hh:Org.Grill C H) (hc:Extraction.Wcmain C) (hξ:ξ.toFilter≤H.fuse)
+lean/YM/Frontier6/Multi/Comparable/Pending.lean:15:variable (h:Base C H T' L R S Y) (h':Realm C)(hG:G.Simple) (hh:Org.Grill C H) (hc:Extraction.Wcmain C) (hξ:ξ.toFilter≤H.fuse)
+lean/YM/Frontier6/Multi/Comparable/Rolling.lean:33:lemma rolling_bill (hk:Bench C.S T k b)(hb:0<b)(hξ:ξ.toFilter≤H.fuse)(hW:Extraction.Wcmain C)(hG:Org.Grill C H) (p:Probe S)(g:I→Ortho) :
+lean/YM/Frontier6/Multi/Comparable/Rolling.lean:59:lemma pricing (hk:Bench C.S T k b)(hb:0<b)(hξ:ξ.toFilter≤H.fuse)(hW:Extraction.Wcmain C)(hG:Org.Grill C H): T.Costs (fun i=> absorb K (c i) d (X i (c i))) a:= (chamber_expense K c d (h.present K c d) (rolling_bill K h c hk hb hξ hW hG)).mapped (detector K d)
+lean/YM/Frontier6/Multi/Comparable/Solo.lean:12:variable (K: Final C H S){ξ:Ultrafilter (ℕ×ℕ)}{j k:I→ℕ} (hξ:ξ.toFilter≤ H.fuse) (hc:Extraction.Wcmain C){a b ε:ℝ}
+lean/YM/Frontier6/Multi/Diff/Coast.lean:16:   selection : Extraction.Wcmain C
+lean/YM/Frontier6/Multi/Seams/Centers.lean:19:variable (h:Base C H T L R S Y)(K:Spec.Final C H S) (hC:Realm C)(hG:G.Simple) (hW:Extraction.Wcmain C)
+lean/YM/Frontier6/Pair/Folio.lean:16:lemma at_origin {ℓ:ℕ}{X:ℕ×ℕ→ C.label D} (hf:f ≤ F.fuse) (hx:Tendsto X f (𝓝 (0:C.label D))) (h:Extraction.Wcmain C)
+lean/YM/Frontier6/Pair/Folio.lean:40:   (he:ε<ε')(hC:C.Makes)(h:Extraction.Wcmain C)(hD:C.ref D ≤ b) (hp:∀ᶠ i:ℕ×ℕ in f, ∃ h:b ≤ i.1,
+lean/YM/Frontier6/Pair/Paths.lean:10:variable {G:Gauge}{C:Family G}{F:Extraction.Order} (h:PairProducer C)(hW:Extraction.Wcmain C)(hG:G.Simple)
+lean/YM/Frontier6/Pair/Witness.lean:18:variable (H:Base C F T M R S Y) (K:Spec.Final C F S)(h:PairProducer C)(hG:G.Simple)(hW: Extraction.Wcmain C)
+lean/YM/Frontier6/Trajectory/Exports.lean:29:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/Frontier6/Trajectory/Exports.lean:32:theorem noelLeading {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/Frontier6/Trajectory/Path.lean:61:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/FrontierTrace/Primary/Junction.lean:44:    (h:Wcmain C)(hL:Continuous L)(hK:IsCompact K)(hS:∀ x∈K,L x∈conf n)
+lean/YM/FrontierTrace/Primary/Junction.lean:47:   let M:=S; have hB:= Extraction.Around.size_done F.room.cutoff (((Wcmain.projects C f F.room.cutoff h)).book _ _); obtain ⟨P,hP,hF⟩:= F.room.generic
+lean/YM/FrontierTrace/Primary/Junction.lean:118:    (h:Wcmain C)(hL:Continuous L)(hK:IsCompact K)(hS:∀ x∈K,L x∈conf n)
+lean/YM/FullVolume/Cross.lean:66:   control : Extraction.Wcmain R.family
+lean/YM/FullVolume/Dusk/Cargo.lean:40:theorem ridgeT : Mauve (Album.family T W C S) R.w φ (waybill L!) w π ζ M (doorT C)∧ Fridge Z! φ ζ ∧ (∃ (V:∀ d:ℕ,SectionData ((Labels.frames G).level d)) (Y:Push.Mark.Weave G), ∃ P b,(∀ d:ℕ,Push.Mark.Portfolio (hol G) (V d) (Y d)) ∧ Hearthside Z! V Y P b ζ) ∧ Extraction.Wcmain Z!:=by
+lean/YM/FullVolume/Dusk/Graff.lean:20:lemma oboes (hG:G.Simple)(hK:Mix.paidL C) : Extraction.Wcmain C:=by
+lean/YM/FullVolume/Fares/Grand.lean:26:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/FullVolume/Fares/Nov.lean:63:    have htX : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/FullVolume/Forge.lean:25:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/FullVolume/Forge.lean:62:    Extraction.Wcmain Z ∧ Stock.Tabs A.B.a ∧ Scrim Z K (far A.B.a) (waybill A.B.a) (near A.B.a) (renal A.B.a) (fly A.B.a) (mutt A.B.a Q) D ∧
+lean/YM/FullVolume/Lit.lean:12:variable {G:Gauge}{C:Family G}{S:Table C.book}{d : ℕ}{Y:Columns C S d} (T:Y.Trials) (M:C.Makes)(B:Stock.Tabs C.path.levels)(hp: Wcmain C) (h:VitalRank T)
+lean/YM/FullVolume/Maintain.lean:16:variable {G:Gauge}{C:Family G}{S:Table C.book}{d : ℕ}{X:Columns C S d} (T:X.Trials) (hm:C.Makes)(hp: Wcmain C) (h:Purchases T)
+lean/YM/FullVolume/Moneys.lean:17:variable {G:Gauge}{C:Family G}{S:Table C.book}{d : ℕ}{Y:Columns C S d} (T:Y.Trials) (M:C.Makes)(B:Stock.Tabs C.path.levels)(hp: Wcmain C) (h:VitalRank T)
+lean/YM/FullVolume/Pavilion.lean:7:Swap the Wcmain estimates in E's `comparable` use for the unextracted
+lean/YM/FullVolume/Pavilion.lean:91:lemma provisions (_M: C.Makes)(H: Wcmain C) (m : ℕ) (r : ℝ): ∀ᶠ k in atTop, ∃ A : ℝ, 0≤ A ∧ ∀ᶠ i in mesh,∀ x:Fin m → C.label d,(∀ j,‖x j‖ ≤ r) → Permit (fun j=> (⟨d,x j⟩: C.book.Token)) A k i.1 i.2:=by
+lean/YM/FullVolume/Pavilion.lean:185:lemma lobby (M:C.Makes) (hc : Wcmain C) (k:ℕ) (j : Fin X.amount) (b ε:ℝ)(hε:0<ε):
+lean/YM/FullVolume/Phases/Grand.lean:26:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/FullVolume/Phases/Nov.lean:63:    have htX : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/FullVolume/Rent.lean:120:lemma primaries (hC:Extraction.Wcmain C) (v : Bid.Rowe C d) {Y:ℝ} (he:∀ᶠ i in mesh, ‖v i‖ ≤ Y) : Funded (Bid.upper C v):=by
+lean/YM/FullVolume/Roll/Ariva.lean:25:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/FullVolume/Roll/Novena.lean:62:    have htX : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/FullVolume/Stage/Grand.lean:24:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/FullVolume/Stage/Unfound.lean:61:    have htX : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/FullVolume/Unlatch.lean:73:    have htX : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/GapsContact/BudgetCheckpoint.lean:24:    C.Makes ∧ Spec.Calibrated C ∧ C.path.levels.clock.kernel.penalty=b ∧ Extraction.Wcmain C ∧
+lean/YM/GapsContact/Dusk/Bardo.lean:61:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/GapsContact/Dusk/Constructor.lean:19:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/GapsContact/Dusk/Constructor.lean:30:theorem noelD {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/GapsContact/DuskCheckpoint.lean:25:    C.Makes ∧ Spec.Calibrated C ∧ C.path.levels.clock.kernel.penalty=b ∧ Extraction.Wcmain C ∧
+lean/YM/GapsContact/JostCheckpoint.lean:72:      Extraction.Wcmain C ∧ ∃ (q : Extraction.Order) (S : Table C.book)
+lean/YM/GapsContact/PhaseTrace.lean:79:      Extraction.Wcmain C ∧ ∃ (q : Extraction.Order) (S : Table C.book)
+lean/YM/GapsContact/SlabCheckpoint.lean:66:      Extraction.Wcmain C ∧ ∃ (q : Extraction.Order) (S : Table C.book)
+lean/YM/GapsContact/TubeCheckpoint.lean:52:      Extraction.Wcmain C ∧ ∃ (q : Extraction.Order) (S : Table C.book)
+lean/YM/GapsR2RG/Actual.lean:59:theorem common (G:Gauge)(h:G.Simple)(b:ℝ)(hb:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Wcmain C ∧ (∀ f:Extraction.Order, ∃ g:Extraction.Order,∃ S:Table C.book, OPE.Services C (f.refine g) S ∧ ∃ (F:Spec.Final C (f.refine g) S) (L:EveryPhase.Almanac F), EveryPhase.Completed F L) ∧
+lean/YM/Integration/ChronPreconstruction/Clock.lean:22:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/Integration/ChronPreconstruction/ClockCustody.lean:23:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/Integration/ChronPreconstruction/ClockTreasury.lean:23:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/Integration/ChronPreconstruction/Fares.lean:58:    have htX : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/Integration/ManuscriptTraceTests.lean:98:        Extraction.Wcmain C ∧ Tests.{u,v} F hG := by
+lean/YM/Integration/PeriodSelection/Clock.lean:61:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/Integration/RG05Preconstruction/Fares.lean:82:    have htX : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/Integration/RG05Preconstruction/PeriodClock.lean:26:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/Integration/WilsonCenteredMeasuredJunction.lean:35:    (control:Wcmain C)(map:Continuous L)(compact:IsCompact K)(clear:∀x∈K,L x∈conf n)
+lean/YM/Integration/WilsonIndependentRestoredMatrixFares.lean:90:    have htX : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/Integration/WilsonMatrixTicketLanesMarket.lean:28:  have wc : Wcmain C := chateau.reception.2.2.2.2.1
+lean/YM/Integration/WilsonMatrixTicketLengthsClock.lean:48:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/Integration/WilsonMatrixTicketLengthsFares.lean:89:    have htX : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/Integration/WilsonMovingAtMenuPostnumericClock.lean:27:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/Integration/WilsonMovingCommonFares.lean:79:    have htX : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/Integration/WilsonMovingMentorFactor.lean:27:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/Integration/WilsonMovingMentorFares.lean:79:    have htX : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/Integration/WilsonOriginalHighFares.lean:79:    have htX : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/Integration/WilsonOriginalHighLightFares.lean:79:    have htX : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/Integration/WilsonOriginalHighLightPostnumericClock.lean:26:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/Integration/WilsonOriginalHighPostnumericClock.lean:26:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/Integration/WilsonPhysicalMarkedDefectTallClock.lean:36:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/Integration/WilsonPhysicalPositionWeakRoofMatrixClock.lean:35:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/Integration/WilsonThermometerOrdinarySelection.lean:48:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/Integration/WilsonThermometerWeakMatrixClock.lean:35:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/Integration/WilsonWindowFares.lean:81:    have htX : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/Integration/WilsonWindowSelectionClock.lean:36:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/IntegrationR2/Purchase.lean:32:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/IterationFour/Schedule/Provider.lean:38:    ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/Juniper/Provider/Context.lean:104:  estimates : C.Makes ∧ Spec.Calibrated C ∧ UVExtension.Oasis.Floral (hG := hG) C ∧ Wcmain C ∧
+lean/YM/Juniper/Provider/Havens.lean:72:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/MSbar/Ballet/Rain.lean:61:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/MSbar/Ballet/Rove.lean:24:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/MSbar/Ballet/Rove.lean:27:theorem newyearV {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/MSbar/Fusion/High.lean:60:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/MSbar/Fusion/Low.lean:23:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/MSbar/Fusion/Low.lean:31:theorem navidad {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/MergeProof/Almandine.lean:35:        Extraction.Wcmain C ∧ ∃ B : Binding C,B.world≍ A.B.M ∧ B.prices=M.K ∧∃ R P b, Scotia C R P b ∧
+lean/YM/MergeProof/Almandine.lean:77:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/MergeProof/Gardens.lean:19:lemma gardena (hG:G.Simple)(hK:Mix.paidL C) : Extraction.Wcmain C:=by
+lean/YM/MergeProof/Noel.lean:21:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/MergeProof/Noel.lean:24:theorem noel {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/MergeProof/North/Bourse.lean:59:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/MergeProof/Powder.lean:48:lemma rated (M : C.Makes) (h:Scotia C V Y Xf) (hg:G.Simple) (hC:Wcmain C) (f:Extraction.Order)
+lean/YM/MergeProof/Summit.lean:32:lemma xanadu (h:G.Simple)(b:ℝ)(hb:0<b) (f:Extraction.Order) :∃ C:Family G,C.Makes∧ Spec.Calibrated C ∧ C.path.levels.clock.kernel.penalty=b ∧ Extraction.Wcmain C ∧ ∃ (g:Extraction.Order) (T:Table C.book), (∃ s:Seed C (f.refine g) T, Maxwell.Ranks T s.kernel.spin)∧ (∃ (M:MaxwellData C)(I:IR (C:=C) T)(V:DiffPlan T), I.J≠0∧UV C (f.refine g) T V M I)∧ Nonempty (Final C (f.refine g) T):=by
+lean/YM/MultipleContact/Bunch/Ensemble.lean:24:      C.Makes ∧ C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ Extraction.Wcmain C ∧ Q.Covariant Z.sector.turns Z.room.kernel.spin ∧ TwoPrescriptions Z.sector.derivatives Q D ∧ ComparableProducts T:=by
+lean/YM/MultipleContact/Bunch/Grant.lean:60:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/MultipleContact/Bunch/Summit.lean:23:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/MultipleContact/Bunch/Summit.lean:26:theorem noelWithBunches {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/MultipleContact/Center/Endpoint.lean:13:      C.Makes ∧ C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ Extraction.Wcmain C ∧ Q.Covariant Z.sector.turns Z.room.kernel.spin ∧ TwoPrescriptions Z.sector.derivatives Q D ∧ ComparableProducts T ∧ (∀ m:ℕ, Joins.Store T m) ∧ (∀m:ℕ,Centered.Good m T):=by
+lean/YM/MultipleContact/Matching/Choice.lean:22:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/MultipleContact/Matching/Choice.lean:25:theorem noelCoordinates {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/MultipleContact/Multi/Endpoint.lean:14:      C.Makes ∧ C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ Extraction.Wcmain C ∧ Q.Covariant Z.sector.turns Z.room.kernel.spin ∧ TwoPrescriptions Z.sector.derivatives Q D ∧ ComparableProducts T ∧ ∀ m:ℕ, Joins.Store T m:=by
+lean/YM/MultipleContact/Pair/Endpoint.lean:26:   C.Makes ∧ C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ Extraction.Wcmain C ∧ Q.Covariant Z.sector.turns Z.room.kernel.spin ∧ TwoPrescriptions Z.sector.derivatives Q D:=by
+lean/YM/OPE/Columns/Bank.lean:65:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/OPE/Compatible/Brou/Bands.lean:60:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/OPE/Compatible/Calendars/Announce.lean:60:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/OPE/Compatible/Calendars/World.lean:23:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/OPE/Compatible/Calendars/World.lean:26:theorem noel_token {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/OPE/Coverage/Path.lean:26:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/OPE/Coverage/Path.lean:29:theorem noel_fullgrid {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/OPE/Coverage/Theory.lean:23:    C.path.levels.clock.kernel.penalty=b ∧ Extraction.Wcmain C ∧ ∃ M : MaxwellData C,M.T.W = Maxwell.Free.scheme C.labels ∧ M.T.K = Maxwell.Free.gear C.labels ∧
+lean/YM/OPE/Coverage/Theory.lean:51:    Extraction.Wcmain C ∧ ∀ f : Extraction.Order,
+lean/YM/OPE/Coverage/Theory.lean:80:theorem theory (G:Gauge)(hG : G.Simple) (κ:ℝ)(hκ:0 < κ) :∃ (C:Family G),C.path.levels.clock.kernel.penalty=κ ∧ Wcmain C ∧ ∀ (F:Order), ∃(f:Extraction.Order) (S:Table C.book), Services C (F.refine f) S ∧ Paved C (F.refine f) ∧ ∃ (U:Spec.Final C (F.refine f) S) (R:Reader U.sector.derivatives U.sector.turns U.room.kernel.spin) (X:Scaling S), Sparse.Quiet U R ∧ Nesting.Uniform U R ∧ Foundation U R ∧ Ticket U R X ∧ Short.Partial U R X ∧ Approaches (Next.UVStress.path X) (Next.UVStress.isoPanel X) := by
+lean/YM/OPE/Levy/Endpoint.lean:47:theorem integrated (G:Gauge)(hG : G.Simple) (κ:ℝ)(hκ:0 < κ) :∃ (C:Family G),C.path.levels.clock.kernel.penalty=κ ∧ Wcmain C ∧ ∀ (F:Order), ∃(f:Extraction.Order) (S:Table C.book), Services C (F.refine f) S ∧ ∃ (U:Spec.Final C (F.refine f) S) (R:Reader U.sector.derivatives U.sector.turns U.room.kernel.spin) (X:Scaling S), Sparse.Quiet U R ∧ Nesting.Uniform U R ∧ Foundation U R ∧ Ticket U R X ∧ Short.Partial U R X ∧ Approaches (Next.UVStress.path X) (Next.UVStress.isoPanel X) := by
+lean/YM/OPE/Levy/Path.lean:26:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/OPE/Levy/Path.lean:29:theorem noel_levy {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/OPE/Levy/Theory.lean:90:    C.path.levels.clock.kernel.penalty=b ∧ Extraction.Wcmain C ∧ ∃ M : MaxwellData C,M.T.W = Maxwell.Free.scheme C.labels ∧ M.T.K = Maxwell.Free.gear C.labels ∧
+lean/YM/OPE/Levy/Theory.lean:118:    Extraction.Wcmain C ∧ ∀ f : Extraction.Order,
+lean/YM/OPE/Log/Entrance.lean:17:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/OPE/Log/Entrance.lean:20:theorem noel_planned {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/OPE/Log/Feathers.lean:58:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/OPE/Loom/Clocks.lean:23:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/OPE/Loom/Clocks.lean:33: theorem loom_columns {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/OPE/Measuring/Joined.lean:26:    C.path.levels.clock.kernel.penalty=b ∧ Extraction.Wcmain C ∧ ∃ M : MaxwellData C,M.T.W = Maxwell.Free.scheme C.labels ∧ M.T.K = Maxwell.Free.gear C.labels ∧
+lean/YM/OPE/Measuring/Joined.lean:55:    Extraction.Wcmain C ∧ ∀ f : Extraction.Order,
+lean/YM/OPE/Measuring/Paths.lean:37:theorem paths (G:Gauge)(hg:G.Simple):∃ C:Family G, Extraction.Wcmain C ∧ ∀ f:Extraction.Order, ∃ (g:Extraction.Order) (S:Table C.book), Services C (f.refine g) S ∧ ∃ (U:Spec.Final C (f.refine g) S) (R:Reader U.sector.derivatives U.sector.turns U.room.kernel.spin) (X :_root_.YM.Climb.Scaling S), Nonempty {a : (Climb.Bel C.book).Hierarchy // ∀ d, ∃ s K,1 ≤ K ∧ ∀ᶠ k in atTop,∀ x:S.Field d,
+lean/YM/OPE/Rough/Supply.lean:26:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/OPE/Rough/Supply.lean:29:theorem noel_columns {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/OPE/Vitrines/Bank.lean:68:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/OPE/Vitrines/Funding.lean:27:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/OPE/Vitrines/Funding.lean:34: theorem lucent_supplied {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/Org/Input.lean:65:lemma wcmain (h : G.Simple) : Extraction.Wcmain C :=
+lean/YM/Overlay/Assembly.lean:24:theorem Metered.rootwise {F : Family G} (H : Metered F) (h : G.Simple) (hk : Tabs F.path.levels) : Wcmain F := by
+lean/YM/Overlay/Assembly.lean:25:  refine Stops.centering ?_ H.stamp
+lean/YM/Overlay/Assembly.lean:37:      F.path=B.bake.make T ∧ B.bake.Stays T ∧ Metered F ∧ Wcmain F ∧
+lean/YM/Overlay/Assembly.lean:42:  have hc := Wcmain.projects F X k.stamp ht
+lean/YM/Overlay/Supplier.lean:87:lemma Stops.centering (Y : Stops C) (H : C.Makes) : Wcmain C := by
+lean/YM/Pert/Construction.lean:35:    C.path.levels.clock.kernel.penalty=b ∧ Extraction.Wcmain C ∧ MergeProof.Ribbons.Materials C ∧ MergeProof.Ribbons.Plenty C ∧ ∃ M : MaxwellData C,M.T.W = Maxwell.Free.scheme C.labels ∧ M.T.K = Maxwell.Free.gear C.labels ∧
+lean/YM/Pert/Deeper.lean:22:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/Pert/Deeper.lean:25:theorem deeper {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Ribbons.Plenty C ∧ Ribbons.Materials C ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/Pert/Dense/Base.lean:16:    C.path.levels.clock.kernel.penalty=b ∧ Extraction.Wcmain C ∧ MergeProof.Ribbons.Materials C ∧ MergeProof.Ribbons.Plenty C ∧ ∃ M : MaxwellData C,M.T.W = Maxwell.Free.scheme C.labels ∧ M.T.K = Maxwell.Free.gear C.labels ∧
+lean/YM/Pert/Dense/Base.lean:45:    Extraction.Wcmain C ∧ MergeProof.Ribbons.Materials C ∧ MergeProof.Ribbons.Plenty C ∧ ∀ f : Extraction.Order,
+lean/YM/Pert/Dense/End.lean:14:    ∃ C : Family G,∃ B:PhysicalNext.RankCovariance.Binding C,Rectangles C ∧ C.path.levels.clock.kernel.penalty=c ∧ Extraction.Wcmain C ∧ MergeProof.Ribbons.Materials C ∧ MergeProof.Ribbons.Plenty C ∧ Kinetic.Conversion C ∧
+lean/YM/Pert/Dense/Kernel.lean:27:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/Pert/Dense/Kernel.lean:31:theorem deeperBinding {b:ℝ} (h:0<b) : ∃ C:Family G,∃ B:PhysicalNext.RankCovariance.Binding C,Rectangles C ∧ C.path.levels.clock.kernel.penalty=b ∧ Ribbons.Plenty C ∧ Ribbons.Materials C ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/Pert/FirstTarget.lean:63:    Extraction.Wcmain C ∧ MergeProof.Ribbons.Materials C ∧ MergeProof.Ribbons.Plenty C ∧ ∀ f : Extraction.Order,
+lean/YM/Pert/Flow/End.lean:50:    ∃ C : Family G,C.path.levels.clock.kernel.penalty=c ∧ Extraction.Wcmain C ∧ MergeProof.Ribbons.Materials C ∧ MergeProof.Ribbons.Plenty C ∧
+lean/YM/Pert/Parity/End.lean:26:  C.path.levels.clock.kernel.penalty=c ∧ Extraction.Wcmain C ∧
+lean/YM/Pert/Position/Crest.lean:52:  C.path.levels.clock.kernel.penalty=p ∧ Extraction.Wcmain C ∧
+lean/YM/Pert/Position/Four.lean:51:  C.path.levels.clock.kernel.penalty=p ∧ Extraction.Wcmain C ∧
+lean/YM/Pert/Position/Stage.lean:49:  C.path.levels.clock.kernel.penalty=p ∧ Extraction.Wcmain C ∧
+lean/YM/Pert/Scale/End.lean:58:  C.path.levels.clock.kernel.penalty=c ∧ Extraction.Wcmain C ∧ MergeProof.Ribbons.Materials C ∧ MergeProof.Ribbons.Plenty C ∧
+lean/YM/Pert/Supply/Base.lean:16:    C.path.levels.clock.kernel.penalty=b ∧ Extraction.Wcmain C ∧ MergeProof.Ribbons.Materials C ∧ MergeProof.Ribbons.Plenty C ∧ ∃ M : MaxwellData C,M.T.W = Maxwell.Free.scheme C.labels ∧ M.T.K = Maxwell.Free.gear C.labels ∧
+lean/YM/Pert/Supply/Base.lean:45:    Extraction.Wcmain C ∧ MergeProof.Ribbons.Materials C ∧ MergeProof.Ribbons.Plenty C ∧ ∀ f : Extraction.Order,
+lean/YM/Pert/Supply/End.lean:12:    ∃ C : Family G,∃ B:PhysicalNext.RankCovariance.Binding C,C.path.levels.clock.kernel.penalty=c ∧ Extraction.Wcmain C ∧ MergeProof.Ribbons.Materials C ∧ MergeProof.Ribbons.Plenty C ∧
+lean/YM/Pert/Supply/Fuse.lean:25:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/Pert/Supply/Fuse.lean:28:theorem deeperBinding {b:ℝ} (h:0<b) : ∃ C:Family G,∃ B:PhysicalNext.RankCovariance.Binding C,C.path.levels.clock.kernel.penalty=b ∧ Ribbons.Plenty C ∧ Ribbons.Materials C ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/Pert/Triangle/End.lean:49:    ∃ C : Family G,C.path.levels.clock.kernel.penalty=c ∧ Extraction.Wcmain C ∧ MergeProof.Ribbons.Materials C ∧ MergeProof.Ribbons.Plenty C ∧
+lean/YM/PertExtension/StampedActual.lean:13:theorem stamped_temple (h : G.Simple) (b : ℝ) (hb : 0 < b) (f : Extraction.Order) :∃ C:Family G, (∀ d,Bid.pop (C.localSection d)) ∧ C.Makes∧ Spec.Calibrated C ∧ C.path.levels.clock.kernel.penalty=b ∧ Extraction.Wcmain C ∧ ∃ (g:Extraction.Order) (S:Table C.book), Nonempty (Actual C (f.refine g) S):=by
+lean/YM/PertExtension/StampedNoel.lean:21:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/PertExtension/StampedNoel.lean:24:theorem stampedNoel {b:ℝ} (h:0<b) : ∃ C:Family G, (∀ d,Bid.pop (C.localSection d)) ∧ C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/PertExtension/UVBranch.lean:203:theorem temple (h : G.Simple) (b : ℝ) (hb : 0 < b) (f : Extraction.Order) :∃ C:Family G,C.Makes∧ Spec.Calibrated C ∧ C.path.levels.clock.kernel.penalty=b ∧ Extraction.Wcmain C ∧ ∃ (g:Extraction.Order) (S:Table C.book), Nonempty (Actual C (f.refine g) S):=by
+lean/YM/Pier/Base/Launch.lean:39:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/Push/GRID_APPROXIMATION/Picture.lean:82:additional Wcmain port (which would give growth control also to shrinking h).
+lean/YM/Qlocal/Passenger.lean:57:    have htX : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/Qlocal/Ramp.lean:18:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/QuadraticLocal/Found/Cross.lean:63:    have htX : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/QuadraticLocal/Found/Mission.lean:63:    have htX : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/QuadraticLocal/Vacuum/Admission.lean:63:    have htX : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/R2I/Campaign/Clock.lean:52:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/R2I/Campaign/Fares.lean:60:    have htX : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/RG01Estimate/AwardPath.lean:18:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/RG01Estimate/AwardPath.lean:48:theorem fullClock {b:ℝ} (h:0<b) {goal:Goal G}(he₀:Funds goal) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/RG01Estimate/HavenPurchase.lean:70:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/RG08/Reports/Roads.lean:43:    ∃ C:Family G, C.path.levels.clock.kernel=k ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/RG12/Joint/Grant.lean:31:theorem lit_construct {b:ℝ}(h:0<b): ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/RG12/Joint/Grant.lean:116:  have ht : Extraction.Wcmain S':= gardena S' (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/RG12/Joint/Grant.lean:155:theorem complete_construct {b:ℝ}(h:0<b): ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/RG12/Joint/Grant.lean:161:theorem construct {b:ℝ}(h:0<b): ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/RG12/Joint/MeasureExtension.lean:35:theorem ranked_construct (ζ : Daisy.Charity.RG12.Decal G){b:ℝ}(h:0<b): ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/RG12/Joint/MeasureExtension.lean:121:  have ht : Extraction.Wcmain S':= gardena S' (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/RG12/Joint/MeasureExtension.lean:160:theorem sharp_construct {b:ℝ}(h:0<b): ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/RG17/DensityClock.lean:21:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/RG17/Fares.lean:61:    have htX : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/RG17/Feather.lean:29:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/RG17/Witness.lean:24:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/RG20/Scene.lean:54:theorem ranked_construct20 (ζ : Daisy.Charity.RG12.Decal G){b:ℝ}(h:0<b): ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/RG20/Scene.lean:142:  have ht : Extraction.Wcmain S':= gardena S' (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/RGComparison/Core16/Witness/Assemble.lean:21:    mesh : Wcmain C
+lean/YM/RGComparison/Core16/Witness/Havens.lean:81:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/RGComparison/Core16/Witness/Levy.lean:32:    C.path.levels.clock.kernel.penalty=b ∧ P_extra C.path.levels ∧ (∃ V₁:RGComparison.Core16.Hangar C hG, RGComparison.Core16.Witness.permits J₁ V₁.R) ∧ Extraction.Wcmain C ∧ UVExtension.Oasis.Floral (hG:=hG) C ∧ RGComparison.Core16.Witness.CalendarGate C.path.levels ∧ ∃ M : MaxwellData C,M.T.W = Maxwell.Free.scheme C.labels ∧ M.T.K = Maxwell.Free.gear C.labels ∧
+lean/YM/RGComparison/Core16/Witness/Levy.lean:58:    C.path.levels.clock.kernel.penalty=b ∧ Extraction.Wcmain C ∧ UVExtension.Oasis.Floral (hG:=hG) C ∧ RGComparison.Core16.Witness.CalendarGate C.path.levels ∧ ∃ M : MaxwellData C,M.T.W = Maxwell.Free.scheme C.labels ∧ M.T.K = Maxwell.Free.gear C.labels ∧
+lean/YM/RGComparison/Core16/Witness/Levy.lean:69:    P_extra C.path.levels ∧ (∃ V₁:RGComparison.Core16.Hangar C hg, RGComparison.Core16.Witness.permits J₁ V₁.R) ∧ Extraction.Wcmain C ∧ UVExtension.Oasis.Floral (hG:=hg) C ∧ RGComparison.Core16.Witness.CalendarGate C.path.levels ∧ ∀ f : Extraction.Order,
+lean/YM/RGComparison/Core16/Witness/Levy.lean:98:    Extraction.Wcmain C ∧ UVExtension.Oasis.Floral (hG:=hg) C ∧ RGComparison.Core16.Witness.CalendarGate C.path.levels ∧ ∀ f : Extraction.Order,
+lean/YM/RGComparison/Core16/Witness/Strengthen.lean:27:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/RGComparison/Core16/Witness/Strengthen.lean:35:theorem floweredWith {P_extra:Levels G→Prop} (h_extra:RGComparison.Core16.Witness.Demandable P_extra) (J₁ : RGComparison.Core16.Witness.Rewards G)(hJ: RGComparison.Core16.Witness.Encounters J₁) {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ P_extra C.path.levels ∧ (∃ V₁:RGComparison.Core16.Hangar C hG, RGComparison.Core16.Witness.permits J₁ V₁.R) ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/RGComparison/Core16/Witness/Strengthen.lean:69:theorem flowered {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/RGComparison01/AgendaFlora.lean:80:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/RGComparison01/AgendaFlora.lean:88:theorem rich_flowered {Ω : Agenda G} (hΩ : Ω.Payable) {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/RGComparison01/AgendaFlora.lean:129:lemma fruitionRich {Ω : Agenda G} (hΩ : Ω.Payable) (h:G.Simple)(b:ℝ)(hb:0<b): ∃ C:Family G,C.Makes∧ Spec.Calibrated C ∧ RichFloral (hG:=h) Ω C ∧ C.path.levels.clock.kernel.penalty=b ∧ Extraction.Wcmain C ∧
+lean/YM/RGComparison01/AgendaHavens.lean:71:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/RemainderComparison/Chron/Ent.lean:71:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/RemainderComparison/Chron/Magnify.lean:20:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/RemainderComparison/Chron/Magnify.lean:68:theorem posted_flowered (Ω: Chron.Contemple G) {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/SharpGram/Assembly/Flowers.lean:75:theorem uv_log {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/SharpGram/Assembly/SameFactory.lean:113:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/SharpGram/Common.lean:39:      Oasis.Floral (hG:=hG) C ∧ Extraction.Wcmain C ∧
+lean/YM/Trace/Revel.lean:167:theorem actual_echo (h : G.Simple) (b : ℝ) (hb : 0<b) (f : Extraction.Order) : ∃ C : Family G,C.Makes ∧ Calibrated C ∧ C.path.levels.clock.kernel.penalty=b ∧ Wcmain C ∧
+lean/YM/Trace2/Quoted.lean:119:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/Trace2/Quoted.lean:122:theorem noel_quotes {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/Trace2/Transfer.lean:19:     Extraction.Wcmain C ∧ ∃ (g : Extraction.Order) (T : Table C.book),
+lean/YM/TraceExtension/Agora.lean:76:lemma agora (b:ℝ) (hb:0<b)(f:Extraction.Order) : ∀ h:G.Simple, ∃ (C:Family G), C.Makes ∧ Spec.Calibrated C ∧ C.path.levels.clock.kernel.penalty=b ∧ Extraction.Wcmain C ∧ ∃ (g:Extraction.Order) (S:Table C.book), Nonempty (Spec.Final C (f.refine g) S) ∧ ∀ (S:Table C.book)(F:Spec.Final C (f.refine g) S), Arena.{u} F h:=by
+lean/YM/TraceExtension/Endpoint.lean:169:       Extraction.Wcmain C ∧ ∃ q : Extraction.Order,
+lean/YM/TraceExtension/Followup2.lean:22:      C.path.levels.clock.kernel.penalty = b ∧ Extraction.Wcmain C ∧
+lean/YM/TraceExtension/Made/Bourse.lean:59:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/TraceExtension/Made/Noel.lean:21:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/TraceExtension/Made/Noel.lean:24:theorem noelT {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/TraceExtension/Made/World.lean:14:lemma northBay (h:G.Simple)(b:ℝ)(hb:0<b) (f:Extraction.Order) :∃ C:Family G,C.Makes∧ Spec.Calibrated C ∧ C.path.levels.clock.kernel.penalty=b ∧ Extraction.Wcmain C ∧ ∃ (g:Extraction.Order) (T:Table C.book), (∃ s:Seed C (f.refine g) T, Maxwell.Ranks T s.kernel.spin)∧ (∃ (M:MaxwellData C)(I:IR (C:=C) T)(V:DiffPlan T), I.J≠0∧UV C (f.refine g) T V M I)∧ Trace.Over.Gallery C (f.refine g) ∧ Nonempty (Final C (f.refine g) T):=by
+lean/YM/UVExt/ActualTie.lean:40:    ∃ (C : Family G), C.Makes ∧ Spec.Calibrated C ∧ Extraction.Wcmain C ∧
+lean/YM/UVExt/StrongProduce.lean:67:theorem family_bind_real (hG:G.Simple) {b:ℝ} (h:0<b) : ∃ C:Family G, UVExt.inverseAt C ∧ C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/UVExt/StrongProduce.lean:113:theorem family_bind (hG:G.Simple) {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/UVExtension/Fallow/Acre.lean:17:variable {T: Cuts C d} (Y:Yards C d p T) (K: Extraction.Wcmain C) (hl: Slicing C d p)
+lean/YM/UVExtension/Fallow/Fantail.lean:38:variable {T:Cuts C d}(ht:Yards C d p T)(K:Extraction.Wcmain C) {x:ℕ→ C.label d}
+lean/YM/UVExtension/Fallow/Flax.lean:10:variable {S:Schedule}{s:Side}{G:Gauge}{C:Family G}{d N p n:ℕ}(H:Vintage.YM.Family.Makes C) (K:Extraction.Wcmain C)
+lean/YM/UVExtension/Fallow/Fodder.lean:12:variable (K:Extraction.Wcmain C)
+lean/YM/UVExtension/Fallow/Plow.lean:48:variable (K:Extraction.Wcmain C)
+lean/YM/UVExtension/Fallow/Sundown.lean:8:variable {S:Schedule}{s:Side}{G:Gauge}{C:Family G}{d N p n:ℕ}(H:Vintage.YM.Family.Makes C) (K:Extraction.Wcmain C)
+lean/YM/UVExtension/Fallow/Yolk.lean:10:variable {T: Cuts C d} (Y:Yards C d p T) (K: Extraction.Wcmain C) (h: Slicing C d p)
+lean/YM/UVExtension/Forest/Chalet.lean:72:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/UVExtension/Gale/Havens.lean:73:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/UVExtension/Harvest/Barn.lean:19:-- Patron guarantees rank at center kernels and REAL spin for every finite demand for all offsets (Scrim/Wcmain) on broad tube
+lean/YM/UVExtension/Harvest/Barn.lean:22:    sponsors (v:Keys S) : let X:= U.yard v; Harrow X (far A.B.a) (Legato.Bandage.fly A.B.a)∧ Scrim X W (far A.B.a) (waybill A.B.a) (near A.B.a) (renal A.B.a) (Legato.Bandage.fly A.B.a) (mutt A.B.a I) (Orchard.roof S v)∧ Extraction.Wcmain X
+lean/YM/UVExtension/Harvest/Barn.lean:30:   filter_upwards [rootwards hS d (fun p i h=> arriveShots hZ (Vintage.YM.Extraction.Around.size_done H ((Vintage.YM.Extraction.Wcmain.projects P _ H hM).book _ _)) p d _ h) hP] with n hn; exact fairs d n a U _ h.tithe (fun v=> (h.sponsors v).2) hn
+lean/YM/UVExtension/Harvest/Sow.lean:38:variable (hp:∀ v,Scrim (U.yard v) W (far A.B.a) (waybill A.B.a) (near A.B.a) (renal A.B.a) (Legato.Bandage.fly A.B.a) (mutt A.B.a K) (Orchard.roof S v)∧ Extraction.Wcmain (U.yard v))
+lean/YM/UVExtension/Harvest/Sow.lean:42:   let ht:=Vintage.YM.Extraction.Wcmain.projects P Extraction.Order.full (intakeV v' U) (hp v').2
+lean/YM/UVExtension/Hearth/Spoon.lean:53:lemma pottery (P':Extraction.Wcmain (yard v U))(I:ℕ)(u:Fin I→ (C0|>.book.Token)) : ∃ F':Points I →ℂ, Extraction.Meets (Extraction.Cyclic A.B.a.S n I) (fun i x=> (extendCut (C0) i n).read x u) F':=by
+lean/YM/UVExtension/Hearth/Spoon.lean:55:   have hD:= Vintage.YM.Extraction.Wcmain.projects S f hp P'
+lean/YM/UVExtension/Hearth/Spoon.lean:64:lemma setP (hU:Extraction.Wcmain (yard v U)) (hv:∀ n,∃ x:Rose S,Tendsto (fun i=>(v i n).val) atTop (𝓝 x.val)) : ∃ P:ℕ→ Table (yard v U).book, Extraction.Order.full.Meshes (yard v U) P∧∀ p n (u:Fin n→ (yard v U).book.Token), Meets (Extraction.Cyclic A.B.a.S p n) (fun i x=> (extendCut (C0) i p).read x u) (fun x=> (P p).read x u):=by
+lean/YM/UVExtension/Hearth/Spoon.lean:73:lemma slaked (hU:Extraction.Wcmain (yard v U)) (hv:∀ n,∃ x:Rose S,Tendsto (fun i=>(v i n).val) atTop (𝓝 x.val)) : ∃ P:ℕ→Table (yard v U).book,Extraction.Order.full.Meshes (yard v U) P∧∀ n p (u:Fin n→ (C0).book.Token)(t':Test n), Extraction.suitable A.B.a.S p t' →
+lean/YM/UVExtension/Hearth/Spoon.lean:76:   have hx:= intakeV v U; have ht:= Vintage.YM.Extraction.Around.size_done hx ((Vintage.YM.Extraction.Wcmain.projects C0 f hx hU).book C0 f)
+lean/YM/UVExtension/Hearth/Table.lean:83:lemma closet (P:Family G)(n J:ℕ)(w:P.book.Token)(h: Extraction.Wcmain P)(hj:P.ref w.1 ≤ J) : ∃ t:ℝ,∀ᶠ N in atTop, Extraction.centeredBudget P w t J N n:= by
+lean/YM/UVExtension/Hearth/Table.lean:87:lemma food (hw:Extraction.Wcmain (yard v U))(I:ℕ)(u:Fin I→ (C0|>.book.Token))(o:Fin I→ Cover)(hc:Injective (wrap ((yard v U).side J n) ∘ o))(hl : ∀ i,(C0).ref (u i).1 ≤ J) : UVExtension.Arrives fun N=>(yard v U).numeric N n u (fun i=> location A.B.a.S J N n (o i)):=by
+lean/YM/UVExtension/Oasis/Fruition.lean:35:lemma fruition (h:G.Simple)(b:ℝ)(hb:0<b): ∃ C:Family G,C.Makes∧ Spec.Calibrated C ∧ Floral (hG:=h) C ∧ C.path.levels.clock.kernel.penalty=b ∧ Extraction.Wcmain C ∧
+lean/YM/UVExtension/Oasis/Hall.lean:23:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/UVExtension/Oasis/Hall.lean:31:theorem uv_flowered {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/UVExtension/Orchard/Tarts.lean:7:vintage YM.Extraction.Wcmain.projects
+lean/YM/UVExtension/Poppy/Arcade.lean:22:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/UVExtension/Poppy/Arcade.lean:31:theorem uv_whole {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/UVExtension/Poppy/Fountain.lean:98:   have hm(f):= Vintage.YM.Extraction.Wcmain.projects C f (U.intakeV v) hX; let e0:=Extraction.Order.full
+lean/YM/UVExtension/Poppy/Summit.lean:24:theorem acme (h:G.Simple)(b:ℝ)(hb:0<b):∃ C:Family G,C.Makes∧ Spec.Calibrated C ∧ Einstein h C ∧ C.path.levels.clock.kernel.penalty=b ∧ Getup h C ∧ Extraction.Wcmain C ∧ (∀ d k:ℕ,∀ᶠ n in atTop,∀ r:ℕ,∀ v:Fin r→ C.book.Token,(∀ i,(v i).1 ≤ d)→ ∃ f,Poppy.Margins C r n k v f) ∧ ∀ (f:Extraction.Order),∃ (g:Extraction.Order) (T:Table C.book), (∃ s:Seed C (f.refine g) T, Maxwell.Ranks T s.kernel.spin)∧ (∃ (M:MaxwellData C)(I:IR (C:=C) T)(V:DiffPlan T), I.J≠0∧UV C (f.refine g) T V M I)∧ Nonempty (Final C (f.refine g) T):=by
+lean/YM/UVExtension/Upland/Bourse.lean:60:    have ht : Extraction.Wcmain S:= gardena S (by exact hm.tabs) hx0 hx'.1 hx'.2 hG huv
+lean/YM/UVExtension/Upland/Noel.lean:22:-- Unconditional existence through the actual Wcmain, ranks and Seed.
+lean/YM/UVExtension/Upland/Noel.lean:26:theorem uv_noel {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+lean/YM/UVExtension/Upland/Summit.lean:21:theorem acme (h:G.Simple)(b:ℝ)(hb:0<b):∃ C:Family G,C.Makes∧ Spec.Calibrated C ∧ Einstein h C ∧ C.path.levels.clock.kernel.penalty=b ∧ Extraction.Wcmain C ∧ ∀ (f:Extraction.Order),∃ (g:Extraction.Order) (T:Table C.book), (∃ s:Seed C (f.refine g) T, Maxwell.Ranks T s.kernel.spin)∧ (∃ (M:MaxwellData C)(I:IR (C:=C) T)(V:DiffPlan T), I.J≠0∧UV C (f.refine g) T V M I)∧ Nonempty (Final C (f.refine g) T):=by

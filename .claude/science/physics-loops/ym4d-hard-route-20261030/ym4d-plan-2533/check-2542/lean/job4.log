@@ -1,0 +1,12 @@
+Delay2542.lean:17:39: warning: Variable name `hiv` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hiv
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Delay2542.delayCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Delay2542.delayCostUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Delay2542.noStrictWeakening' does not depend on any axioms
+'Delay2542.mGoesUnconditional' does not depend on any axioms
+'Delay2542.noExtraHJob' does not depend on any axioms
+exit 0

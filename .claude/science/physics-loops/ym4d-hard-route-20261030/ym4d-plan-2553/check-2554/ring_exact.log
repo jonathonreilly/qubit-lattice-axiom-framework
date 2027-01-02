@@ -1,0 +1,7 @@
+(5) inhomogeneous ring of 10, arcs of 2: boxes 10, d 4, colours 4, largest sum/loss 0.0000 <= d^2 = 16
+(5) 3x4 torus, 2x2 boxes: boxes 12, d 11, colours 12, largest sum/loss 0.0017 <= d^2 = 121
+(6)-(8),(10) ring of 12, trial 0: levels [(12, 7), (7, 5), (5, 4), (4, 3)], leaf 3, r = [0.0257, 0.0025, 0.0019, 0.0064]
+(6)-(8),(10) ring of 12, trial 1: levels [(12, 7), (7, 5), (5, 4), (4, 3)], leaf 3, r = [0.0609, 0.0072, 0.0052, 0.015]
+(6)-(8),(10) ring of 12, trial 2: levels [(12, 7), (7, 5), (5, 4), (4, 3)], leaf 3, r = [0.0005, 0.0, 0.0, 0.0]
+(23)-(24): 20 random chains, both identities exact
+ALL EXACT TESTS PASSED

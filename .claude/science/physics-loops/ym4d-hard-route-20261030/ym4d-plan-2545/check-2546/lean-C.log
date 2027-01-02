@@ -1,0 +1,6 @@
+'CheckC.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckC.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckC.telescoping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckC.hessian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckC.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckC.collective' depends on axioms: [propext, Classical.choice, Quot.sound]

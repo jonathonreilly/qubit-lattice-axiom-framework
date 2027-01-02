@@ -1,0 +1,9 @@
+Free 62%; load 2.49 2.60 2.46
+17dc36e8844eddacb66f35d4f55c32dce110f1791c8b05503f8702a4a126ab4a  BitSignal.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.BitSignal.noise' does not depend on any axioms
+'R2456.BitSignal.mirror' does not depend on any axioms
+'R2456.BitSignal.letters' depends on axioms: [propext, Quot.sound]
+'R2456.BitSignal.rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.BitSignal.dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.BitSignal.algebra' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,24 @@
+'Repair2522.hessianTraceGrid' does not depend on any axioms
+'Repair2522.hessianTraceCoefficients' does not depend on any axioms
+'Repair2522.wickTrace' does not depend on any axioms
+'Repair2522.radialIntegrals' does not depend on any axioms
+'Repair2522.sphereMoments' does not depend on any axioms
+'Repair2522.restTrace' does not depend on any axioms
+'Repair2522.restSpinTwo' does not depend on any axioms
+'Repair2522.restMixed' does not depend on any axioms
+'Repair2522.restRelation' does not depend on any axioms
+'Repair2522.familyPolynomial' does not depend on any axioms
+'Repair2522.familyValues' does not depend on any axioms
+'Repair2522.goldstoneValues' does not depend on any axioms
+'Repair2522.measureNormalisation' does not depend on any axioms
+'Repair2522.fourthMoment' does not depend on any axioms
+'Repair2522.dTerm' does not depend on any axioms
+'Repair2522.improvementTrace' does not depend on any axioms
+'Repair2522.anomalyCount' does not depend on any axioms
+'Repair2522.rgExponent' does not depend on any axioms
+'Repair2522.uvCompletion' does not depend on any axioms
+'Repair2522.maxwellRatio' does not depend on any axioms
+'Repair2522.uvSpinTwo' does not depend on any axioms
+'Repair2522.conformalDictionary' does not depend on any axioms
+exit=0
+( ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 nice ~/.elan/bin/lean -j1 -M 4000 ;)  1.07s user 0.07s system 99% cpu 1.153 total

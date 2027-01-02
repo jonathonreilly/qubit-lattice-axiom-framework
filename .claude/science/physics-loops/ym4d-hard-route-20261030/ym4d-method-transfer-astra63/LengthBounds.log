@@ -1,0 +1,12 @@
+Free 64%; load 2.99 2.90 3.01
+01d600e407bc95a1a0db384a499ef2e380e3397cba88033ce09925990c8b4e4d  LengthBounds.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.LengthBounds.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LengthBounds.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LengthBounds.scale' depends on axioms: [propext, Quot.sound]
+'R2456.LengthBounds.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LengthBounds.shortMoments' depends on axioms: [propext, Quot.sound]
+'R2456.LengthBounds.trees' depends on axioms: [propext, Quot.sound]
+'R2456.LengthBounds.shortNorm' depends on axioms: [propext, Quot.sound]
+'R2456.LengthBounds.shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LengthBounds.regular' depends on axioms: [propext, Classical.choice, Quot.sound]

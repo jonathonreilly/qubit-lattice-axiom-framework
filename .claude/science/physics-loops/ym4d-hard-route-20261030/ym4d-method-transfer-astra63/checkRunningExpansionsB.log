@@ -1,0 +1,10 @@
+Starting RunningExpansionsB
+Free 67%; load 2.86 2.65 2.41
+5d53bc3f31cffce199471c22ddd5c0da5d905aff042e7ec1dc65b7543a52ee19  RunningExpansionsB.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.RunningExpansions.returnSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RunningExpansions.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RunningExpansions.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RunningExpansions.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RunningExpansions.budgets' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished RunningExpansionsB

@@ -1,0 +1,30 @@
+cube k=1                                      pair (0, 1): exact 1/16 = 6.250e-02; pairing bound 6.250e-02; multiset bound 6.250e-02; ratio exact/pairing 1.000; ok True
+cube k=1                                      pair (2, 3): exact 1/16 = 6.250e-02; pairing bound 6.250e-02; multiset bound 6.250e-02; ratio exact/pairing 1.000; ok True
+cube k=2 (doubled)                            pair (0, 1): exact 1/81 = 1.235e-02; pairing bound 1.372e-02; multiset bound 1.646e-02; ratio exact/pairing 0.900; ok True
+cube k=2 (doubled)                            pair (2, 3): exact 1/81 = 1.235e-02; pairing bound 1.372e-02; multiset bound 1.646e-02; ratio exact/pairing 0.900; ok True
+cube k=2 on axes 1,2,3 at odd base            pair (0, 1): exact 1/81 = 1.235e-02; pairing bound 1.372e-02; multiset bound 1.646e-02; ratio exact/pairing 0.900; ok True
+cube k=2 on axes 1,2,3 at odd base            pair (2, 3): exact 1/81 = 1.235e-02; pairing bound 1.372e-02; multiset bound 1.646e-02; ratio exact/pairing 0.900; ok True
+two cubes, cube1 k=1, cube2 k=1, middle k=2   pair (0, 1): exact 1/256 = 3.906e-03; pairing bound 4.340e-03; multiset bound 4.340e-03; ratio exact/pairing 0.900; ok True
+two cubes, cube1 k=1, cube2 k=1, middle k=2   pair (2, 3): exact 1/256 = 3.906e-03; pairing bound 4.340e-03; multiset bound 4.340e-03; ratio exact/pairing 0.900; ok True
+  same, axes 1,2,3 shifted                    pair (0, 1): exact 1/256 = 3.906e-03; pairing bound 4.340e-03; multiset bound 4.340e-03; ratio exact/pairing 0.900; ok True
+  same, axes 1,2,3 shifted                    pair (2, 3): exact 1/256 = 3.906e-03; pairing bound 4.340e-03; multiset bound 4.340e-03; ratio exact/pairing 0.900; ok True
+two cubes, cube1 k=1, cube2 k=2, middle k=1   pair (0, 1): exact 1/1296 = 7.716e-04; pairing bound 8.573e-04; multiset bound 8.573e-04; ratio exact/pairing 0.900; ok True
+two cubes, cube1 k=1, cube2 k=2, middle k=1   pair (2, 3): exact 1/1296 = 7.716e-04; pairing bound 8.573e-04; multiset bound 8.573e-04; ratio exact/pairing 0.900; ok True
+  same, axes 1,2,3 shifted                    pair (0, 1): exact 1/1296 = 7.716e-04; pairing bound 8.573e-04; multiset bound 8.573e-04; ratio exact/pairing 0.900; ok True
+  same, axes 1,2,3 shifted                    pair (2, 3): exact 1/1296 = 7.716e-04; pairing bound 8.573e-04; multiset bound 8.573e-04; ratio exact/pairing 0.900; ok True
+two cubes, cube1 k=1, cube2 k=2, middle k=3   pair (0, 1): exact 1/1296 = 7.716e-04; pairing bound 9.645e-04; multiset bound 1.093e-03; ratio exact/pairing 0.800; ok True
+two cubes, cube1 k=1, cube2 k=2, middle k=3   pair (2, 3): exact 1/1296 = 7.716e-04; pairing bound 9.645e-04; multiset bound 1.093e-03; ratio exact/pairing 0.800; ok True
+  same, axes 1,2,3 shifted                    pair (0, 1): exact 1/1296 = 7.716e-04; pairing bound 9.645e-04; multiset bound 1.093e-03; ratio exact/pairing 0.800; ok True
+  same, axes 1,2,3 shifted                    pair (2, 3): exact 1/1296 = 7.716e-04; pairing bound 9.645e-04; multiset bound 1.093e-03; ratio exact/pairing 0.800; ok True
+two cubes, cube1 k=2, cube2 k=2, middle k=2   pair (0, 1): exact 1/6561 = 1.524e-04; pairing bound 2.710e-04; multiset bound 2.710e-04; ratio exact/pairing 0.562; ok True
+two cubes, cube1 k=2, cube2 k=2, middle k=2   pair (2, 3): exact 1/6561 = 1.524e-04; pairing bound 2.710e-04; multiset bound 2.710e-04; ratio exact/pairing 0.562; ok True
+  same, axes 1,2,3 shifted                    pair (0, 1): exact 1/6561 = 1.524e-04; pairing bound 2.710e-04; multiset bound 2.710e-04; ratio exact/pairing 0.562; ok True
+  same, axes 1,2,3 shifted                    pair (2, 3): exact 1/6561 = 1.524e-04; pairing bound 2.710e-04; multiset bound 2.710e-04; ratio exact/pairing 0.562; ok True
+two cubes, cube1 k=2, cube2 k=2, middle k=4   pair (0, 1): exact 1/6561 = 1.524e-04; pairing bound 2.134e-04; multiset bound 2.601e-04; ratio exact/pairing 0.714; ok True
+two cubes, cube1 k=2, cube2 k=2, middle k=4   pair (2, 3): exact 1/6561 = 1.524e-04; pairing bound 2.134e-04; multiset bound 2.601e-04; ratio exact/pairing 0.714; ok True
+  same, axes 1,2,3 shifted                    pair (0, 1): exact 1/6561 = 1.524e-04; pairing bound 2.134e-04; multiset bound 2.601e-04; ratio exact/pairing 0.714; ok True
+  same, axes 1,2,3 shifted                    pair (2, 3): exact 1/6561 = 1.524e-04; pairing bound 2.134e-04; multiset bound 2.601e-04; ratio exact/pairing 0.714; ok True
+two cubes, cube1 k=2, cube2 k=1, middle k=3   pair (0, 1): exact 1/1296 = 7.716e-04; pairing bound 9.645e-04; multiset bound 1.093e-03; ratio exact/pairing 0.800; ok True
+two cubes, cube1 k=2, cube2 k=1, middle k=3   pair (2, 3): exact 1/1296 = 7.716e-04; pairing bound 9.645e-04; multiset bound 1.093e-03; ratio exact/pairing 0.800; ok True
+  same, axes 1,2,3 shifted                    pair (0, 1): exact 1/1296 = 7.716e-04; pairing bound 9.645e-04; multiset bound 1.093e-03; ratio exact/pairing 0.800; ok True
+  same, axes 1,2,3 shifted                    pair (2, 3): exact 1/1296 = 7.716e-04; pairing bound 9.645e-04; multiset bound 1.093e-03; ratio exact/pairing 0.800; ok True

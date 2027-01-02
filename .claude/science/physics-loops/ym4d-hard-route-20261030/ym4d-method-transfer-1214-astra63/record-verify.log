@@ -1,0 +1,56 @@
+source revisions d8a83e95f2784780115951f4e26343f0de305676 0a7d702ba75db81ba09de7600adeefcd637588c1
+lane at start af423e20f3076325361668666eec0202d4194501
+lane now c4245dc6a594f04533f6f38e4c8d73abc8dcdfea
+paper match	c51d631c8275bf650448e60e0a321ef1625be97f	README.md
+paper match	7fcf506989358b83f67636137172ff82a31ff686	history.md
+paper match	19c168eaca27b4f13916b581adbbe99ac37a5bb4	CONTENTS.md
+paper match	9de63a4012a42618acbc9d5b3f5d39f76da36c5a	overview.pdf
+paper match	8f7262b832763df46c0aa6fa4ce60bd629d58001	lean/docs/385.md
+paper match	f50dd9b8b0861fdca81f5336ed2232c29f085b8f	lean/ComparatorChallenges/FermatLastTheorem.json
+paper match	1e59cb76e8e881c106f9304bfacfde245517a78a	lean/ComparatorChallenges/FermatLastTheorem.lean
+paper match	57bce95218adcd6a81cd3e3436fe0f45e71bc935	preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/README.md
+paper match	074307f71a9ee1f88c674e9ae20361fd208d6b2a	preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/README.md
+paper match	05ed30e1b6602dc02f667599c141fe5c56ec779f	preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/README.md
+paper match	8ce048c9ec3786d3ee3681ee2c60bb63e67c42c5	preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/README.md
+paper match	45f394bf58f3f027c66693ba81d364f7a7e49c59	preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/paper.pdf
+paper match	4ac22917c6350102009d13c0cfc752031cce68da	preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf
+paper match	5dcc41feb6cfc201c1fe3c93bf2bb8a5de74cfbf	preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/paper.pdf
+paper match	7abd35ac6c69e0e8583b3dfab8f68014dffbd9dc	preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf
+paper match	35e2df39e877a246ec713b755ec3d49077cfd6c3	preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/build/main.tex
+paper match	45b9668f2eb9f6341586a3dc16d1b65d7ddaf8f5	preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/build/main.tex
+paper match	440a38e44279db31aef0cc1d03dd94debf1e7a81	preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex
+paper match	0c61c5d1d951daec7e452352a0f42b4109a1d6a0	preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/build/main.tex
+paper match	a7a0396f64551855a1f2c52b306ade01e7cc3902	preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/verification/README.md
+paper match	439c538ae5b6476b3f039fb13b5d53a69414a18a	preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/verification/computations/README.md
+paper match	0a77d073455e0aad605714aed0fc009598b633a6	preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex
+paper match	c9f3e651efefe398c041b98ee0825b394d040f81	preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/main.tex
+paper match	c6e8f56d4b1fc5666b332365ca69c2824d4130ac	preprints/The-abc-conjecture-December-11-2026/build/main.tex
+paper match	d2783a3cb8cda729d9eec750c3a06c4036ba12ce	preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex
+paper match	4db3eaad8ae5815550a79cc4557238422d28d919	preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/build/main.tex
+supplement match	71bdfa05e41f22400e1b2930dbab16609d011043	lean/ComparatorChallenges/Beal.json
+supplement match	11bb73aaf64a673bbe76285363553b9616558699	lean/ComparatorChallenges/Beal.lean
+supplement match	eeed59e2e10b3d086d14ebba37fa50bf43139ca1	lean/formalization.yaml
+supplement match	ba8ebf2dbaf6a668cd2a0e086186d6d569b69ff5	lean/lean-toolchain
+Beal Lean match      655 files
+lane match	e2c93cbd4d864dc2bfdd9ab3f8087df7dc80b2b1	GOAL.md
+lane match	8b85fd65c0a22ddf19827856f2068e434d99172d	library/cmteh-thermalport-astra62.md
+lane match	d29da86b67811e5922d20874b69c7e4aee215c64	library/cmtek-checkuvanchor-astra62.md
+lane match	061af27c5661fcf99f0d2b5dd5f99f52166b393e	library/cmten-infrared-stress.md
+lane match	8715b614c0c5eb23e90a78f2766878dc13f2f547	library/cmteu-check-coarse-links.md
+lane match	a9f2245d64689fd5eea51837ef88b7f184ace837	library/cmtev-contract-r8.md
+lane match	5f484623bcea8dd08a26e60d67a4cd6d7f7d0dfc	library/cmtev-skeleton-r1.md
+lane match	1b8f9ed653d0fca004f8b3308dbf5964ab607413	library/cmtew-crux-fable-5-2.md
+lane match	3afdf5922a3e888d3601495f74ac1245236c0887	library/cmtew-crux-gpt-6.3-astra.md
+lane match	c3348af60628da7d33947c9ad14509693064c39b	library/gap-phi-engine-astra62.md
+lane match	04b240586ff71c56ccc58f858d218bdd2bf4aa58	library/gap-solve21-astra62.md
+selected FINISH rows af423e20f3076325361668666eec0202d4194501 c1c2ef8c5a2bb25261dc58aad0e8f30695a23dce99f0f0d0a95b1a8a96be5df9
+selected FINISH rows c4245dc6a594f04533f6f38e4c8d73abc8dcdfea 3f0d551dd203b74e44da39884c3f0dc0fcff5c4b9934bda6be264c0abb80b740
+selected FINISH rows working 3f0d551dd203b74e44da39884c3f0dc0fcff5c4b9934bda6be264c0abb80b740
+~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/GOAL.md: OK
+~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/library/cmtev-contract-r8.md: OK
+~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/library/cmtev-skeleton-r1.md: OK
+~/ym4d-lead/method-transfer-2456/_out/reading.md: OK
+~/ym4d-lead/grok-testcheck/dl/jw-official/yangmills.pdf: OK
+October verified       71 source files
+SA verified       23 source files
+END OF CHECKS

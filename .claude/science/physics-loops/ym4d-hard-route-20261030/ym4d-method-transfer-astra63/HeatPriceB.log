@@ -1,0 +1,7 @@
+Free 65%; load 2.81 2.41 2.38
+6baf75f0b6b57e39898f0b6be7ac58d980466cf0767392a05101d626a5257ee6  HeatPriceB.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.HeatPriceB.sizes' depends on axioms: [propext]
+'R2456.HeatPriceB.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.HeatPriceB.crease' does not depend on any axioms
+'R2456.HeatPriceB.exponents' does not depend on any axioms

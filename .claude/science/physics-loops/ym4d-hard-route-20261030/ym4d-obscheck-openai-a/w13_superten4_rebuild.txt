@@ -1,0 +1,51 @@
+Tue Dec  1 13:18:16 UTC 2026
+assembled both tilted systems 4 27555
+ordinary ten SD 200 5505
+ordinary ten SD 400 7431
+ordinary ten SD 600 9385
+ordinary ten SD 800 11286
+ordinary ten SD 1000 13178
+ordinary ten SD 1200 15116
+ordinary ten SD 1400 17026
+ordinary ten SD 1600 18953
+ordinary ten SD 1800 20858
+ordinary ten SD 2000 22769
+ordinary ten SD 2200 24709
+ordinary ten SD 2400 26625
+ordinary ten SD 2600 28406
+ordinary ten SD 2800 30057
+ordinary ten SD 3000 31616
+complete ten seeds 3026 28114
+built cyclic equations and trace identities 20499
+EXACT equations 50740 PSD 262 / 262 pivots 2752 zero 1 smallest pivot 0.0 max box 0.9999000002 bad []
+EXACT equations 757 PSD 17 / 17 pivots 150 zero 0 smallest pivot 0.02813256485555502 max box 0.8044041023466666 bad []
+EXACT equations 1341 PSD 31 / 31 pivots 281 zero 0 smallest pivot 0.028132564855555 max box 0.8044041023466666 bad []
+EXACT equations 1475 PSD 206 / 206 pivots 2247 zero 1 smallest pivot 0.0 max box 0.69821089478 bad []
+TEN RATIONAL beta 4 r 1/10 base blocks 206 complete extra 132 integer-Gram + diagonal dominance 132 LDL 0 sha 13ba61939f03b8112514da4edb42a6cb5c158d85ace95f826251713c50ef0acd rss 132.8
+ALL RATIONAL 4 1/10 vars 328493 equations 50740 psd 394 sha a207e86f2d738d57701dea4c3152c67871813293c4a5e6a07f9721f63cf6abb3
+EXACT equations 50740 PSD 262 / 262 pivots 2752 zero 1 smallest pivot 0.0 max box 0.9999000001912444 bad []
+EXACT equations 757 PSD 17 / 17 pivots 150 zero 0 smallest pivot 0.029575052130229592 max box 0.8823425492152728 bad []
+EXACT equations 1341 PSD 31 / 31 pivots 281 zero 0 smallest pivot 0.029575052130225998 max box 0.8823425492152728 bad []
+EXACT equations 1475 PSD 206 / 206 pivots 2247 zero 1 smallest pivot 0.0 max box 0.9299950203695454 bad []
+TEN RATIONAL beta 4 r 111/200 base blocks 206 complete extra 132 integer-Gram + diagonal dominance 132 LDL 0 sha c8cae8c2ce0368102f3bddaa5418316637327420a8e9a3bf6fc655337462eb10 rss 123.3
+ALL RATIONAL 4 111/200 vars 328493 equations 50740 psd 394 sha 427df99a3ee1c9a0d4986d10ae43b042c7d2b1bbd076ebfcd8813c20764284bb
+      424.16 real       415.06 user         3.93 sys
+           766722048  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1117830  page reclaims
+                 603  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                9225  signals received
+                7468  voluntary context switches
+              137201  involuntary context switches
+       5739318281301  instructions retired
+       1431975802276  cycles elapsed
+           872055792  peak memory footprint
+exit 0
+Tue Dec  1 13:25:20 UTC 2026

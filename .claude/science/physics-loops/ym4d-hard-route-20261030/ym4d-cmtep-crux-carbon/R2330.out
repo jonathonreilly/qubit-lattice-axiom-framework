@@ -1,0 +1,19 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Command: /usr/bin/time -l ~/.elan/bin/lean -j1 -M 4000 "/Volumes/SANDISK SSD/lean-replay/r2330/R2330.lean"
+Memory check prior to run: System-wide memory free percentage: 56% (>= 40% threshold)
+SHA-256 (R2330.lean): c1598589105a9b529e798a96233b319c04b2221c4efec7ac55c4e66a6ef28303
+
+'Row2330.dyadic_telescope' depends on axioms: [propext, Quot.sound]
+'Row2330.folding_exponent_id' depends on axioms: [propext, Quot.sound]
+'Row2330.nmax_const' does not depend on any axioms
+'Row2330.aligned_order_gt' depends on axioms: [propext, Quot.sound]
+'Row2330.sum_sq_and_cubes_40' does not depend on any axioms
+'Row2330.prop24_exp_lt_three' does not depend on any axioms
+'Row2330.seam_parity_flip' depends on axioms: [propext, Quot.sound]
+'Row2330.skeleton_isolation_all_shapes' does not depend on any axioms
+'Row2330.master_budget' does not depend on any axioms
+'Row2330.t7_controls' does not depend on any axioms
+        4.06 real         3.65 user         0.17 sys
+           994066432  maximum resident set size
+           656777280  peak memory footprint
+exit 0

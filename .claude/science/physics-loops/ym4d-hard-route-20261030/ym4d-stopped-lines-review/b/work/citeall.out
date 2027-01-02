@@ -1,0 +1,137 @@
+1927	gap-middle-solve-fable	ym4d-method-transfer-1214-astra63/replicas.txt:110; ym4d-plan-2583/R-2585/checkpoint.md:7
+1929	gap-middle-solve-fable-check-astra62	ym4d-plan-2583/R-2585/checkpoint.md:7
+1940	gap-crux-solve-fable	ym4d-fresh-attack-b-astra63/plan.md:19
+1942	gap-k3-tool-fable	ym4d-k3/RECEIPT-K3.md:28
+1948	gap-select-astra62	ym4d-exercise-1208/CRUX_STATEMENTS.txt:126
+1951	gap-core-step-astra62	ym4d-core/RECEIPT-CoreStep.md:11
+1953	gap-wpar-astra62	ym4d-cmtex-slab-check/codex-X-report.md:193; ym4d-exercise-1208/CRUX_STATEMENTS.txt:127
+1957	gap-core-field-astra62	ym4d-core-field/RECEIPT-CoreField.md:10
+1963	gap-return-astra62	ym4d-return-astra/RECEIPT-PolarIdentities.md:7
+1967	gap-direction-fable	ym4d-method-transfer-1214-astra63/replicas.txt:79
+1978	gap-crux-exercise-agy	agy-exercise/APPROACH_REGISTRY.md:5,28; agy-exercise/README.md:3
+1979	gap-crux-ladder-agy	agy-ladder/README.md:3
+1983	gap-direction-fable-check-astra62	ym4d-method-transfer-1214-astra63/replicas.txt:78
+1989	gap-oaimath-screen-luna	ym4d-method-transfer-1214-astra63/replicas.txt:120
+1991	gap-dia-fable-check-astra62	ym4d-method-transfer-1214-astra63/replicas.txt:77
+2001	gap-boxgap-guide-astra62	ym4d-method-transfer-1214-astra63/replicas.txt:54
+2005	gap-crux-after-bn-fable	ym4d-fresh-attack-b-astra63/plan.md:19
+2006	gap-m1r51-astra62	ym4d-method-transfer-1214-astra63/replicas.txt:100
+2011	gap-gbn-fable	ym4d-method-transfer-1214-astra63/replicas.txt:89
+2021	gap-obstruction-inventory	ym4d-exercise-1208/fable/EXERCISE.md:404; ym4d-method-transfer-1214-astra63/replicas.txt:122
+2022	gap-obscheck-strong-astra62	ym4d-exercise-1208/fable/CHECK.md:57
+2025	gap-obscheck-openai-b-opus	ym4d-method-transfer-1214-astra63/replicas.txt:121
+2027	gap-tnfree-guide-astra62	ym4d-method-transfer-1214-astra63/replicas.txt:167
+2028	gap-gbn-core-astra62	ym4d-method-transfer-1214-astra63/replicas.txt:88
+2035	gap-cub6-astra62	ym4d-method-transfer-1214-astra63/replicas.txt:72
+2038	gap-tn-guide-astra62	ym4d-method-transfer-1214-astra63/replicas.txt:166
+2042	gap-drift-guide-astra62	ym4d-method-transfer-1214-astra63/replicas.txt:83
+2045	gap-crux-sketch-astra62	ym4d-method-transfer-1214-astra63/replicas.txt:71
+2051	gap-actionA-guide-astra62	ym4d-method-transfer-1214-astra63/replicas.txt:29
+2056	gap-flux-guide-astra62	ym4d-method-transfer-1214-astra63/replicas.txt:86
+2058	gap-pressure-guide-astra62	ym4d-method-transfer-1214-astra63/replicas.txt:128
+2060	gap-engine-screen-astra62	ym4d-slab-fable/sec6.md:6
+2064	gap-net-screen-astra62	ym4d-fresh-attack-astra63/plan.md:156; ym4d-slab-fable/sec6.md:18
+2065	gap-uvrate-astra62	ym4d-fresh-attack-astra63/build.md:2300
+2070	gap-onecell-astra62	ym4d-weak-j/AdjointComparison.md:9
+2073	gap-forml3-astra62	ym4d-method-transfer-1214-astra63/replicas.txt:87
+2080	gap-phi-engine-astra62	ym4d-method-transfer-1214-astra63/replicas.txt:123; ym4d-method-transfer-1214-astra63/transfer.md:622,4964; ym4d-method-transfer-astra63/transfer.md:4143,9218
+2082	gap-p4-band-carbon-check-astra62	ym4d-slab-fable/sec6.md:26,31
+2090	gap-h1w-var-astra62	ym4d-slab-fable/sec6.md:47
+2092	gap-cells-carbon	ym4d-cmtex-slab-check/codex-X-report.md:87
+2094	gap-weakend-inventory-luna	ym4d-exercise-1208/fable/EXERCISE.md:405
+2095	gap-typical-astra62	ym4d-method-transfer-1214-astra63/replicas.txt:170
+2104	gap-neutral-lit-luna	ym4d-method-transfer-1214-astra63/replicas.txt:115
+2105	gap-newmech-neon	ym4d-method-transfer-1214-astra63/replicas.txt:118; ym4d-method-transfer-astra63/transfer.md:24118
+2106	gap-shen-aniso-astra62	ym4d-fresh-attack-b-astra63/plan.md:78; ym4d-method-transfer-1214-astra63/replicas.txt:143
+2107	gap-cells-check-astra62	ym4d-cmtex-slab-check/codex-X-report.md:87
+2113	gap-typical-lit-luna	ym4d-method-transfer-1214-astra63/replicas.txt:171
+2115	gap-cells-repair-astra62	ym4d-cmtex-slab-check/codex-X-report.md:87
+2116	gap-sfsheet-repair-astra62	ym4d-method-transfer-astra63/transfer.md:24118
+2122	gap-seed1d-astra62	ym4d-method-transfer-astra63/transfer.md:24118
+2151	gap-vdsign-astra62	ym4d-method-transfer-1214-astra63/replicas.txt:175
+2153	gap-fz-lit-luna	ym4d-exercise-1208/fable/CHECK.md:39; ym4d-exercise-1208/fable/EXERCISE.md:852; ym4d-fresh-attack-astra63/plan.md:289
+2159	gap-forest-astra62	ym4d-method-transfer-astra63/transfer.md:24465,24485,24496,25084
+2165	gap-inner-astra62	ym4d-method-transfer-astra63/transfer.md:24465,24472,25129
+2174	gap-walk45-lean-astra62	ym4d-method-transfer-astra63/transfer.md:24256,24260,24351,24353,24397,24414,33604
+2178	gap-e85-repair-astra62	ym4d-method-transfer-astra63/transfer.md:24256,24353,24385,24397,24414,24518
+2182	gap-walk85b-repair-astra62	ym4d-method-transfer-astra63/transfer.md:24251,24489
+2186	gap-walk85c-repair-astra62	ym4d-method-transfer-astra63/transfer.md:314,24118,24251,24256,24353,24353,24465,24503
+2187	gap-walk85c-repair-check-opus	ym4d-method-transfer-astra63/transfer.md:24353
+2192	gap-weak-construct-fable	ym4d-exercise-1208/fable/CHECK.md:26
+2193	gap-weak-j-astra62	ym4d-fresh-attack-astra63/CHECKPOINT.md:12; ym4d-fresh-attack-astra63/build.md:2300; ym4d-fresh-attack-astra63/plan.md:72,147; ym4d-weak-j/PeriodicCube.md:259
+2194	gap-effkp-astra62	ym4d-cmtex-slab-check/codex-X-report.md:201; ym4d-fresh-attack-astra63/plan.md:72; ym4d-fresh-attack-b-astra63/plan.md:20; ym4d-method-transfer-astra63/transfer.md:314,24542,24554,24556,24655,24663,24683,24708,25062
+2195	gap-effkp-fable	ym4d-method-transfer-astra63/transfer.md:25043,25062
+2197	gap-effkp-check-opus	ym4d-cmtex-slab-check/codex-X-report.md:201; ym4d-fresh-attack-b-astra63/plan.md:20; ym4d-method-transfer-astra63/transfer.md:24542,24556
+2199	cmte-collars-astra62	ym4d-method-transfer-1214-astra63/replicas.txt:11
+2201	cmte-stress-astra62	ym4d-method-transfer-1214-astra63/replicas.txt:13
+2206	cmte-contraction-opus	ym4d-method-transfer-astra63/transfer.md:4143
+2208	cmte-target-opus	ym4d-exercise-1208/fable/CHECK.md:121
+2212	cmte-slabkernel-astra62	ym4d-fresh-attack-astra63/build.md:6532,6550,6722,6905; ym4d-fresh-attack-astra63/plan.md:210; ym4d-method-transfer-astra63/transfer.md:5852
+2213	cmte-negpos-astra62	ym4d-method-transfer-1214-astra63/replicas.txt:12
+2219	cmte-2dcheck-opus	ym4d-method-transfer-1214-astra63/replicas.txt:10
+2221	cmte-stressword-opus	ym4d-exercise-1208/astra/SUMMARY.md:37
+2226	cmteg-longstep-astra62	ym4d-fresh-attack-astra63/CHECKPOINT.md:60; ym4d-fresh-attack-astra63/build.md:5876,6544,6905,7972; ym4d-fresh-attack-astra63/plan.md:210
+2227	cmteg-periodcal-astra62	ym4d-method-transfer-1214-astra63/transfer.md:6820
+2238	cmteg-neutralcoh-opus	ym4d-method-transfer-1214-astra63/replicas.txt:14
+2242	cmteg-couplingwin-astra62	ym4d-method-transfer-1214-astra63/transfer.md:6820
+2245	cmteh-thermalport-astra62	ym4d-cmtex-slab-check/codex-X-report.md:39; ym4d-fresh-attack-b-astra63/plan.md:22; ym4d-method-transfer-1214-astra63/transfer.md:478,622,4964; ym4d-method-transfer-astra63/transfer.md:14432
+2252	cmteh-nexito-astra62	ym4d-cmtex-slab-check/codex-X-report.md:199; ym4d-method-transfer-1214-astra63/replicas.txt:15
+2258	cmteh-litneutral-luna	committee-Y/opus/report.md:24,192; ym4d-fresh-attack-astra63/plan.md:951
+2259	cmteh-opencrux-fable	ym4d-method-transfer-1214-astra63/replicas.txt:16
+2260	cmtei-checkthermalport-opus	ym4d-cmtex-slab-check/codex-X-report.md:39
+2263	cmtei-checkcrossing-opus	ym4d-cmtex-slab-check/codex-X-report.md:199
+2266	cmtei-checkformL-astra62	ym4d-method-transfer-1214-astra63/replicas.txt:17
+2272	cmtei-signedseams-astra62	ym4d-method-transfer-1214-astra63/replicas.txt:18
+2274	cmtei-selectedfields-opus	ym4d-cmtex-slab-check/codex-X-report.md:39; ym4d-exercise-1208/fable/CHECK.md:123
+2275	cmtei-widestiffness-astra62	ym4d-fresh-attack-astra63/CHECKPOINT.md:54; ym4d-fresh-attack-astra63/build.md:5738,5829,5857,5876,6261,6544; ym4d-fresh-attack-astra63/plan.md:205,210; ym4d-method-transfer-astra63/transfer.md:5210
+2277	cmtei-periodicflux-astra62	ym4d-method-transfer-astra63/transfer.md:9956
+2279	cmtei-oneneutralphase-opus	ym4d-method-transfer-1214-astra63/transfer.md:6261
+2280	cmtej-checkoneneutralphase	ym4d-cmtex-slab-check/codex-X-report.md:191; ym4d-method-transfer-1214-astra63/transfer.md:6261
+2281	cmtej-neutralprop	ym4d-cmtex-slab-check/codex-X-report.md:191; ym4d-method-transfer-1214-astra63/transfer.md:6365,6376,7903; ym4d-opus56-free/b/ref3/report.md:142; ym4d-opus56-free/b/ref6/report.md:141
+2282	cmtej-cruxledger-openai	ym4d-exercise-1208/fable/EXERCISE.md:405; ym4d-method-transfer-1214-astra63/replicas.txt:19
+2283	cmtej-cruxledger-anthropic	ym4d-exercise-1208/fable/EXERCISE.md:402
+2288	cmtej-replica-response	ym4d-fresh-attack-astra63/plan.md:271; ym4d-method-transfer-1214-astra63/replicas.txt:20
+2294	cmtej-signed-stiffness	ym4d-fresh-attack-astra63/CHECKPOINT.md:52,54; ym4d-fresh-attack-astra63/build.md:5738,5759,5824,5829,6301; ym4d-fresh-attack-astra63/plan.md:205,210; ym4d-method-transfer-astra63/transfer.md:5210
+2296	cmtej-mixed-growth	ym4d-plan-2569/check-2571/check-working-notes.md:22
+2297	cmtej-checkneutralprop-astra62	ym4d-cmtex-slab-check/codex-X-report.md:191; ym4d-method-transfer-1214-astra63/transfer.md:6261,6365,6437
+2298	cmtek-crossover-openai	ym4d-method-transfer-1214-astra63/replicas.txt:21; ym4d-method-transfer-astra63/transfer.md:1698
+2299	cmtek-uvanchor	ym4d-fresh-attack-b-astra63/plan.md:20
+2302	cmtek-scaleguide-luna	ym4d-exercise-1208/fable/CHECK.md:64
+2303	cmtek-wall-tail	ym4d-method-transfer-astra63/transfer.md:5210
+2304	cmtek-checkmixedgrowth	ym4d-plan-2569/check-2571/check-working-notes.md:22
+2306	cmtek-checkuvanchor-astra62	ym4d-fresh-attack-astra63/CHECKPOINT.md:70; ym4d-method-transfer-1214-astra63/transfer.md:61; ym4d-method-transfer-astra63/transfer.md:1020,1098
+2309	cmtel-cylinder-splitting	ym4d-method-transfer-1214-astra63/replicas.txt:22
+2312	cmtel-wallrunning	ym4d-method-transfer-astra63/transfer.md:5864
+2313	cmtel-october-anchor	ym4d-fresh-attack-astra63/build.md:8046; ym4d-method-transfer-astra63/transfer.md:8184,8447,8514
+2318	cmtem-slab-logarithm	ym4d-method-transfer-astra63/transfer.md:5852
+2319	cmtem-spatial-trace	ym4d-method-transfer-astra63/transfer.md:9963
+2322	cmten-infrared-stress	ym4d-fresh-attack-astra63/build.md:4644,4711; ym4d-fresh-attack-astra63/plan.md:75; ym4d-fresh-attack-b-astra63/build.md:384,4186,4251; ym4d-fresh-attack-b-astra63/plan.md:23; ym4d-method-transfer-1214-astra63/stress-outline.md:1,2; ym4d-method-transfer-1214-astra63/transfer.md:357,418,438,1089; ym4d-method-transfer-astra63/transfer.md:601,14629,15430,15503,28263,29571
+2323	cmten-check-pinned-push	ym4d-method-transfer-1214-astra63/replicas.txt:23
+2324	cmten-pinned-cuts	ym4d-method-transfer-1214-astra63/replicas.txt:24
+2325	cmteo-check-sources	ym4d-method-transfer-1214-astra63/replicas.txt:25
+2326	cmteo-collar-check	ym4d-method-transfer-1214-astra63/replicas.txt:26
+2327	cmteo-collar-wilson	ym4d-method-transfer-1214-astra63/replicas.txt:27
+2329	cmteo-check-complete-cuts	ym4d-exercise-1208/fable/CHECK.md:56
+2330	cmtep-crux-carbon	_astra-thread/research/mass-gap/ym4d-20261215/parts/seed.md:109
+2337	cmteq-owner-decisions-neon	committee-Y/carbon/report.md:10; committee-Y/opus/report.md:23; ym4d-cmtes-owner-decisions-neon/question.txt:5,9; ym4d-cmtex-slab-check/codex-X-report.md:219; ym4d-exercise-1208/fable/EXERCISE.md:406,581,867,868
+2338	cmter-check-flat-flow	ym4d-method-transfer-astra63/transfer.md:2008,2036
+2340	cmtes-owner-decisions-neon	committee-Y/carbon/report.md:10; ym4d-exercise-1208/fable/EXERCISE.md:406,449,617,688
+2343	cmteu-check-coarse-links	ym4d-method-transfer-1214-astra63/transfer.md:61; ym4d-method-transfer-astra63/transfer.md:1020,1098
+2344	cmteu-kernel-seed	ym4d-exercise-1208/fable/CHECK.md:15; ym4d-exercise-1208/fable/EXERCISE.md:64,90,144,145,159,309,992; ym4d-fresh-attack-b-astra63/plan.md:21; ym4d-method-transfer-astra63/transfer.md:4143
+2346	cmteu-sparse-haar	ym4d-exercise-1208/fable/EXERCISE.md:412; ym4d-method-transfer-astra63/transfer.md:4697,4913,4926
+2348	cmteu-kernel-seed-check	ym4d-cmtex-slab-check/codex-X-report.md:197; ym4d-exercise-1208/astra/EXERCISE.md:7; ym4d-exercise-1208/astra/SUMMARY.md:7; ym4d-exercise-1208/fable/EXERCISE.md:65
+2349	cmteu-cut-hulls	ym4d-exercise-1208/fable/EXERCISE.md:412; ym4d-method-transfer-astra63/transfer.md:4697
+2350	cmteu-campaign	ym4d-exercise-1208/fable/EXERCISE.md:18,414; ym4d-fresh-attack-b-astra63/plan.md:19
+2352	cmteu-campaign-check-1	ym4d-cmtex-slab-check/codex-X-report.md:197; ym4d-exercise-1208/astra/EXERCISE.md:121; ym4d-exercise-1208/astra/SUMMARY.md:7; ym4d-exercise-1208/fable/CHECK.md:55; ym4d-exercise-1208/fable/EXERCISE.md:18
+2353	ym4d-exercise-1208-history	ym4d-exercise-1208/REPORT.md:7; ym4d-exercise-1208/astra/EXERCISE.md:295; ym4d-exercise-1208/astra/SUMMARY.md:3; ym4d-exercise-1208/fable/EXERCISE.md:74,400; ym4d-method-transfer-1214-astra63/replicas.txt:197
+2361	cmtev-skeleton-r1	GOAL.md:24; committee-Y/carbon/report.md:10,15,86,88,88,91; committee-Y/opus/report.md:18,61,340; committee-Y/opus/skeleton.md:8; ym4d-cmtex-slab-check/codex-X-report.md:39,213; ym4d-fresh-attack-astra63/plan.md:68; ym4d-fresh-attack-b-astra63/plan.md:25; ym4d-method-transfer-1214-astra63/other-hashes.txt:4; ym4d-method-transfer-1214-astra63/transfer.md:14,4964,6261,6360,6820; ym4d-method-transfer-astra63/transfer.md:486,577,8509,9146,35949,36610,37225; ym4d-opus56-free/b/ref1/report.md:82
+2364	test-registry	ym4d-cmtex-slab-check/codex-X-report.md:219; ym4d-plan-2524/U-2530/check-2531/check-before-other-verdicts.md:575
+2389	redo-2022-1	ym4d-cmtex-slab-check/codex-X-report.md:193
+2392	redo-2022-4	ym4d-method-transfer-1214-astra63/replicas.txt:190
+2393	redo-2022-5	ym4d-method-transfer-1214-astra63/replicas.txt:191
+2403	cmtev-contract-r8	GOAL.md:24; committee-Y/carbon/report.md:10,55,88,91; committee-Y/opus/report.md:20,63,340; committee-Y/opus/skeleton.md:11; ym4d-cmtex-slab-check/codex-X-report.md:213; ym4d-crux-skeleton-astra63/CHECKPOINT.md:5; ym4d-crux-skeleton-astra63/crux-skeleton.md:5; ym4d-fresh-attack-astra63/plan.md:68; ym4d-method-transfer-1214-astra63/other-hashes.txt:3; ym4d-method-transfer-1214-astra63/transfer.md:7; ym4d-method-transfer-astra63/CHECKPOINT.md:3; ym4d-method-transfer-astra63/transfer.md:486,8509,9146,9236,14439,19771,44379,47454; ym4d-plan-2579/checkpoint.md:3
+2423	cmtew-block-guide	ym4d-cmtex-slab-check/codex-X-report.md:193
+2425	cmtew-block-sign	ym4d-cmtex-slab-check/codex-X-report.md:193
+2431	cmtew-crux-fable-5-2	ym4d-cmtew-crux-fable/README.md:3; ym4d-cmtex-slab-check/codex-X-report.md:39; ym4d-fresh-attack-astra63/build.md:1774; ym4d-fresh-attack-astra63/plan.md:73,139; ym4d-fresh-attack-b-astra63/plan.md:21; ym4d-method-transfer-1214-astra63/transfer.md:24,622,4703,4964; ym4d-method-transfer-astra63/transfer.md:901,1668,5958,34130; ym4d-opus56-free/b/ref2/report.md:105
+2432	cmtew-crux-carbon	ym4d-cmtex-slab-check/codex-X-report.md:191; ym4d-opus56-free/b/ref3/report.md:144
+2438	cmtex-slab-check	ym4d-method-transfer-astra63/transfer.md:34130

@@ -1,0 +1,4 @@
+'CheckB.second_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckB.trace_is_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckB.norm_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckB.sign_test' does not depend on any axioms

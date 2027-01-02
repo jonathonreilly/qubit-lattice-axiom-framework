@@ -1,0 +1,56 @@
+x 0.203
+s 0.75
+z 0.002
+beta 0.8223
+R 40.0
+Lm 24.0
+rl 24.0
+Tfix 1.0
+verbose 1.0
+A 93.08704019
+Us 0.09660791
+Ul 0.0552972
+X 0.15190511
+Js 0.05323013
+Cs 0.01665415
+Jl 0.00045459
+tms 26.30585717
+Z 0.00380149
+D0 0.00838685
+D 0.00383349
+D1 0.00644392
+D2 0.01165937
+b 0.0104309
+B 0.0385539
+b0 0.00455335
+B0 0.01064916
+P 0.00695278
+Q 3.03e-06
+tma 41.70675421
+Z -1
+Traceback (most recent call last):
+  File "~/ym4d-lead/method-transfer-2456/_out/scratch/low.py", line 13, in <module>
+    runpy.run_path(sys.argv[0], run_name="__main__")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "_out/scratch/pivotmodel.py", line 55, in <module>
+    print(x,min((rule(x,s,z,R=R)[0],s,R,rule(x,s,z,R=R)[1])for s in [t/100 for t in range(67,88)] for R in (32,36,40,44,48)))
+            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "_out/scratch/pivotmodel.py", line 55, in <genexpr>
+    print(x,min((rule(x,s,z,R=R)[0],s,R,rule(x,s,z,R=R)[1])for s in [t/100 for t in range(67,88)] for R in (32,36,40,44,48)))
+                 ~~~~^^^^^^^^^^^
+  File "_out/scratch/pivotmodel.py", line 30, in rule
+    C=[0. if j<2 else min(J[j],(Vpi(j,z)+ref['W'][j]-(24 if j==3 else 0))*x**(2*j)) if j<=rl else J[j] for j in range(R)]
+                                ~~~^^^^^
+  File "_out/scratch/pivotmodel.py", line 15, in Vpi
+    return finite(2,r) if z==-1 else vertpi(r,z)-4*sum(5**(r-j-1)*cyl(2,j) for j in range(2,r))
+           ~~~~~~^^^^^
+  File "~/ym4d-lead/method-transfer-2456/_out/scratch/pivotguide.py", line 20, in finite
+    def finite(k,i):return min(ray(k,i)+wind(i),paired(k,i))
+                               ~~~^^^^^
+  File "~/ym4d-lead/method-transfer-2456/_out/scratch/pivotguide.py", line 13, in ray
+    v=P[k][i]-4*sum(5**(i-j-1)*cyl(k,j) for j in range(2,i))
+      ~~~~^^^
+IndexError: list index out of range

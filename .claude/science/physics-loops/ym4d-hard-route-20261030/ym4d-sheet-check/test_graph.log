@@ -1,0 +1,5 @@
+pair 0 nodes 2592 degrees {6} simple True
+pair 1 nodes 2592 degrees {6} simple True
+neighbour description (i^1 at even end, i^2 at odd end, parallel along i^3): True
+union graph invariant under even-site translations: True
+uniform colour shift J(a^b) under e_a+e_b: True

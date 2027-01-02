@@ -1,0 +1,28 @@
+Free 67%; load 2.94 2.66 2.41
+25657a43abce0beeadaee7658919c7e8cb0afbe5c3b52fca9542bf5709e579ee  RunningExpansions.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.RunningExpansions.returnSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+RunningExpansions.lean:12:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i ≥ 0
+  g ≥ 0
+  f ≥ 0
+  e ≥ 0
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 2
+  a ≥ 1
+  a - e + g + i ≥ 2
+  2*a - e + f + g ≤ 0
+where
+ a := ↑P
+ b := ↑B
+ c := ↑m
+ e := ↑H
+ f := ↑m * ↑P
+ g := ↑d * ↑P
+ i := ↑(m + 1) * ↑P
+'R2456.RunningExpansions.high' depends on axioms: [propext, sorryAx]
+'R2456.RunningExpansions.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RunningExpansions.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RunningExpansions.budgets' depends on axioms: [propext, Classical.choice, Quot.sound]

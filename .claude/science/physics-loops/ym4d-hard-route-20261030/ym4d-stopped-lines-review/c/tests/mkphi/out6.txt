@@ -1,0 +1,2 @@
+beta_2(4) for b = 3 from the points above: 2.472
+k 1 

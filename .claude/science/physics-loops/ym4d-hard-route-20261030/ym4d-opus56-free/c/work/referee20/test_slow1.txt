@@ -1,0 +1,8 @@
+--- slow Metropolis vs exact solution of the closed chain (x on a cycle, y on one bond)
+acc 0.724 slow c3 x p2 b 1 metro n 400000 : e = 0.290055 +- 0.000475  (3 factors, 6 sites)
+acc 0.371 slow c3 x p2 b 3 metro n 400000 : e = 0.678355 +- 0.000508  (3 factors, 6 sites)
+acc 0.449 slow c4 x p2 b 2.5 metro n 400000 : e = 0.567209 +- 0.000620  (4 factors, 8 sites)
+acc 0.542 slow p2 x c5 b 2 metro n 300000 : e = 0.455597 +- 0.000563  (5 factors, 10 sites)
+--- slow: independent Haar matrices with reweighting vs Metropolis, genuinely two-dimensional-in-both small graphs
+slow c3 x c3 b 1 haar n 3000000 : e = 0.375602 +- 0.000871  (9 factors, 9 sites)
+acc 0.577 slow c3 x c3 b 1 metro n 300000 : e = 0.375289 +- 0.000728  (9 factors, 9 sites)

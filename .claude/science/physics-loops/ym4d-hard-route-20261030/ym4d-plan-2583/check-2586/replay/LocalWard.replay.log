@@ -1,0 +1,8 @@
+'R2585Local.zeroTrace' depends on axioms: [propext]
+'R2585Local.alternate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585Local.interchanges' does not depend on any axioms
+'R2585Local.sixfaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585Local.squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585Local.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585Local.scales' does not depend on any axioms
+'R2585Local.rate' does not depend on any axioms

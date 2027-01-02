@@ -1,0 +1,2 @@
+L=(26, 26, 26, 26) seed=1 colour=0: holes=17576 badfaces=105456 multi_hole_faces=0 liftfail=0 violA=0 maxB=2 hist={1: 738192, 2: 421824} min_diffaxis_middist=6.0 S2fail=0
+L=(26, 26, 26, 80) seed=1 colour=0: holes=44954 badfaces=269724 multi_hole_faces=0 liftfail=0 violA=28392 maxB=2 hist={1: 1153932, 2: 1403376} min_diffaxis_middist=6.0 S2fail=14196

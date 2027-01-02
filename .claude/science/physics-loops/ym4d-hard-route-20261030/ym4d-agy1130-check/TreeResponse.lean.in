@@ -1,0 +1,42 @@
+/- Coordinates use the lexicographic vertex order of 1979. A parent witness
+   and the cycle property identify the greedy tree without matrix inversion. -/
+def stride (mu : Nat) := 4^(3-mu)
+def coord (x mu : Nat) := x / stride mu % 4
+def shift (x mu d : Nat) :=
+  x - coord x mu * stride mu + ((coord x mu + d) % 4) * stride mu
+
+def tip (e : Nat) := shift (e/4) (e%4) 1
+def otherEnd (x e : Nat) := if x == e/4 then tip e else e/4
+def rank (e : Nat) := 1024*(coord (e/4) (e%4)%2) + e
+
+def parentOK (x : Nat) :=
+  if x == 0 then levelAt x == 0
+  else
+    let e := parentEdge x
+    (x == e/4 || x == tip e) && weightAt e == 0 && levelAt x == levelAt (otherEnd x e) + 1
+
+def earlierPath (bound x y : Nat) : Nat → Bool
+  | 0 => x == y
+  | k+1 =>
+    if x == y then true
+    else if levelAt x ≥ levelAt y then
+      let e := parentEdge x
+      rank e < bound && earlierPath bound (otherEnd x e) y k
+    else
+      let e := parentEdge y
+      rank e < bound && earlierPath bound x (otherEnd y e) k
+
+def treeOK (e : Nat) :=
+  if weightAt e == 0 then
+    (e/4 != 0 && parentEdge (e/4) == e) || (tip e != 0 && parentEdge (tip e) == e)
+  else earlierPath (rank e) (e/4) (tip e) (levelAt (e/4) + levelAt (tip e))
+
+def adjRow (e : Nat) : Bool :=
+  let w := weightAt e
+  let x := e/4
+  let mu := e%4
+  let around (nu : Nat) := if nu == mu then 0 else
+    let below := shift x nu 3
+    weightAt (4*shift x nu 1+mu) + weightAt (4*x+nu) + weightAt (4*shift x mu 1+nu) +
+    weightAt (4*below+mu) + weightAt (4*below+nu) + weightAt (4*shift below mu 1+nu)
+  w == 0 || 72*w < 5*(around 0 + around 1 + around 2 + around 3)

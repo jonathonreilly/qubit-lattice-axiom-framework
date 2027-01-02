@@ -1,0 +1,16 @@
+check (6): y-2m in [7/2, 6]: True
+table of INPUT section 8 (d/h, y_a, G_c, G_127, single-orbit gain)
+10 12.102943 11.844204 12.070432 3.870561  gain guaranteed at q=127/128: 1.92852  log(4/3)= 0.287682
+10.25 12.462699 12.227171 12.427499 4.065382  gain guaranteed at q=127/128: 1.79934  log(4/3)= 0.287682
+10.5 12.8216 12.608309 12.783697 4.258724  gain guaranteed at q=127/128: 1.65765  log(4/3)= 0.287682
+10.75 13.179731 12.987472 13.13911 4.450741  gain guaranteed at q=127/128: 1.50679  log(4/3)= 0.287682
+11 13.537163 13.364583 13.493816 4.641566  gain guaranteed at q=127/128: 1.34932  log(4/3)= 0.287682
+sign of the 4x4 minor (rows 1,y,A,B at increasing masses), 60 random rows
+nonnegative minors: 0
+LP check of the envelope (8) on a mass grid, atom at x=0 allowed
+d/h=10.2 frac=0.2: a*B(G)=3.854390 a*LPmin=4.164544  a*LPmax=16.171702 a*Psi=16.171706
+d/h=10.5 frac=0.5: a*B(G)=0.477406 a*LPmin=0.505189  a*LPmax=13.748545 a*Psi=13.748553
+d/h=10.5 frac=0.9: a*B(G)=0.028400 a*LPmin=0.028843  a*LPmax=3.107279 a*Psi=3.107281
+d/h=11 frac=0.7: a*B(G)=0.097437 a*LPmin=0.101600  a*LPmax=12.118949 a*Psi=12.118956
+d/h=12.5 frac=0.95: a*B(G)=0.005107 a*LPmin=0.005165  a*LPmax=5.675989 a*Psi=5.676045
+d/h=14 frac=0.3: a*B(G)=4.733386 a*LPmin=5.195783  a*LPmax=194.273020 a*Psi=194.273049

@@ -1,0 +1,8 @@
+Free 80%; load 1.63 1.67 1.73
+c4d408e9d1d45fdd461b10c5f1433b2356aa63ce63df2ece7c41968e99d45356  TwoFrequencies.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.TwoFrequencies.equalities' does not depend on any axioms
+'R2456.TwoFrequencies.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TwoFrequencies.logPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TwoFrequencies.rearrange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TwoFrequencies.tend' depends on axioms: [propext, Classical.choice, Quot.sound]

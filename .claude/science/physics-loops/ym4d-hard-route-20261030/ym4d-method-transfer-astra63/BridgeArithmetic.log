@@ -1,0 +1,6 @@
+Free 70%; load 2.82 2.09 1.84
+dae6e84110be4a6cb52d754c382e9d5fb8a279cb828ad64be30948730d863b6c  BridgeArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.compareClassical' does not depend on any axioms
+'R2456.periodMargins' does not depend on any axioms
+'R2456.bridgeStrict' does not depend on any axioms

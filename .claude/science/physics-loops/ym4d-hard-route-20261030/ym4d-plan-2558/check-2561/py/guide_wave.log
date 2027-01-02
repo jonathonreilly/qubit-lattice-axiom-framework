@@ -1,0 +1,17 @@
+guide_wave.py: free Gaussian wave control, r = 0.5, c_D = 8
+continuum  s=  1.0  mean|p|=1.80000  s*mean|p|=1.8000  (2/c_D)mean|p|=0.45000
+continuum  s=  2.0  mean|p|=0.97059  s*mean|p|=1.9412  (2/c_D)mean|p|=0.24265
+continuum  s=  4.0  mean|p|=0.49615  s*mean|p|=1.9846  (2/c_D)mean|p|=0.12404
+continuum  s=  8.0  mean|p|=0.24951  s*mean|p|=1.9961  (2/c_D)mean|p|=0.06238
+continuum  s= 16.0  mean|p|=0.12494  s*mean|p|=1.9990  (2/c_D)mean|p|=0.03123
+lattice a= 0.250 s= 1.0  I_row/(aS)=0.49106  [continuum 0.45000]  V_row/(aS)=1.65553  [continuum 1.80000]  V_row/Loss=0.7309
+lattice a= 0.250 s= 2.0  I_row/(aS)=0.24958  [continuum 0.24265]  V_row/(aS)=0.94636  [continuum 0.97059]  V_row/Loss=0.6386
+lattice a= 0.250 s= 4.0  I_row/(aS)=0.12499  [continuum 0.12404]  V_row/(aS)=0.49284  [continuum 0.49615]  V_row/Loss=0.5745
+lattice a= 0.250 s= 8.0  I_row/(aS)=0.06250  [continuum 0.06238]  V_row/(aS)=0.24909  [continuum 0.24951]  V_row/Loss=0.5383
+lattice a= 0.125 s= 1.0  I_row/(aS)=0.45939  [continuum 0.45000]  V_row/(aS)=1.75804  [continuum 1.80000]  V_row/Loss=0.6282
+lattice a= 0.125 s= 2.0  I_row/(aS)=0.24433  [continuum 0.24265]  V_row/(aS)=0.96420  [continuum 0.97059]  V_row/Loss=0.5727
+lattice a= 0.125 s= 4.0  I_row/(aS)=0.12427  [continuum 0.12404]  V_row/(aS)=0.49531  [continuum 0.49615]  V_row/Loss=0.5380
+lattice a= 0.125 s= 8.0  I_row/(aS)=0.06241  [continuum 0.06238]  V_row/(aS)=0.24941  [continuum 0.24951]  V_row/Loss=0.5193
+criterion (adverse to section 7.1 if True): False
+criterion (adverse to my reading (ii) if True): False
+exit=0

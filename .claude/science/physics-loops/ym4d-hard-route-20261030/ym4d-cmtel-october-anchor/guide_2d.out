@@ -1,0 +1,4 @@
+F1: Phi(n=3, beta=0) = 0.0
+n=3 beta=1.0: Phi=1.06442323828e-5  F2 shift=6.04470906163 (3 log c=6.04470906163)  per-site shift=3.6734e-40  interpolation=1.06442323828e-5
+n=4 beta=3.0: Phi=0.000468461991907  F2 shift=6.04470906163 (3 log c=6.04470906163)  per-site shift=-1.4694e-39  interpolation=0.000468461991907
+n=6 beta=8.0: Phi=0.00305406594919  F2 shift=6.04470906163 (3 log c=6.04470906163)  per-site shift=0.0  interpolation=0.00305406594919

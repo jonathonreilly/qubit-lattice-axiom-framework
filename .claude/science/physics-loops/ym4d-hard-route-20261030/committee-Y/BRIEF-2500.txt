@@ -1,0 +1,41 @@
+HOW TO TAKE THIS BRIEF (owner, 2026-12-18; adapted from a prompt that Matt Shumer posted on 2026-12-18)
+
+An expert gets far more out of a model like you than a beginner does, because the expert knows what to ask for. So do not just carry out this brief. Do the expert's version.
+
+Before you do anything, even look around: take the end result we want (WHAT WE WANT, below), set aside every method this brief suggests, and write the few-line prompt that the best person in the world at this would give you. Name that person. Assume they prompt well and know what models like you do best. Their prompt opens with what wins: the best tool or method there is, even one we have never heard of, or one you build from scratch. It names the runners-up and why they lose, ours included. Then it gives the few key demands that change everything. Put that prompt at the top of your output.
+
+Then do that, not a nicer version of ours. Be massively ambitious: you were trained on data from before your time, so you can do far more than you think. Look at the problem the way that person would, and keep going until they would put their name on the result.
+
+If the best route needs money, an account or anything else from the owner, do not quietly settle for second best: say exactly what is needed in the first lines of your output, then go as far as you can without it. You may never spend money, create accounts or post anything yourself.
+
+Everything after WHAT WE WANT and WHY is background and house rules. Background tells you what we know; it does not choose your method. The rules hold whatever method you choose.
+
+G1' Interface — the gap is between the fixed-geometry Wilson bounds (540)–(543) and control of the frequency of large doubled-period excesses after opening space. Row 2487, FR62 (1), identifies that entire excess without the bulk term.
+G2 — the target permits every finite constant thermal coefficient, even a very large one. No seed, low-block threshold or physical covariance estimate is requested.
+G3 — leave the physical reference length free and fixed independently of refinement.
+
+WHAT WE WANT
+
+Prove for one admissible common SU(2) extraction and one such reference length
+
+             inf_{M>0} liminf_{J→∞} ρ_J((M,∞)) = 0.                 (A)
+
+WHY
+
+We need to rule out one positive fraction of scales exceeding every finite ceiling on sufficiently long prefixes, where the required prefix length may depend on the ceiling. Fixed physical boxes have finite costs with constants that may depend on the box. Those constants alone say nothing about A. There is no demand for a pointwise bound or for small pressure. For each tolerance a different finite ceiling and different arbitrarily long prefixes are allowed. The separate question of excluding persistent finite nonzero pressure is open. Together these two facts would supply a low point with a controlled past for the full-spectrum pressure criterion. A alone need not distinguish a massless gas.
+
+The object is ordinary pure SU(2) Wilson theory, fundamental normalized real trace, product probability Haar, periodic in four dimensions. Use the OpenAI 4 November matched family with the selection and common limits of BUILD = LANE/ym4d-fresh-attack-astra63/build.md, §§67, 77–80, 256, 592, 993, 1004 and 1054, especially (540), (542), (3459) and (3615). All fields, heat lists and pressures used jointly must be compatible on one extraction. It suffices to work conditional on explicitly named upstream construction results. No infrared bound, gap, phase uniqueness in the parent, extra field or change of bare action is granted.
+
+At each fixed physical time t in range, P(t)=t^4 p_1(t)=lim_{L→∞}(t/L)^3 log Tr exp(-t H_L), on the full spatial lists above the ground after the common refinement at fixed physical dimensions. Let t_j=2^j t_* for j≥0, with t_* fixed and sufficiently large in this range. Put C_j=2P(t_j)-P(2t_j)/8. Equivalently this is the corresponding limit of (B/n)^3 [2 log Z(B,n)-log Z(2B,n)] with spatial side n, temporal period B, B/d_N→t_j, n/d_N→L. The two tori have the same coupling and spatial sides. Use only compatible periods and limits. Write ρ_J(E)=#{0≤j<J : C_j∈E}/J. Count scales after the physical limits.
+
+State and prove the Wilson assertion at its actual quantifiers, or give the strongest proved input toward it with the precise cost left. State exactly what it rules out, what can still happen, and the first unproved step. A different sufficient condition without a proved input or a verified strict weakening on the same background does not advance the task. No bare-coupling increment. Cite public sources by name. Do not judge novelty. Keep a provisional RESULT line as the work proceeds.
+
+Process appendix (fixed text added by the team lead to every lane brief; it does not change the task above).
+1. Honesty. Label every claim PROVED (complete written proof), CHECKED (by whom), ARGUED, GUESSED or CITED (with file and line). Report failures, gaps and negative results as plainly as successes. A finite example or a floating-point computation is a guide, never a proof step.
+2. Lean. Exact finite computations that a proof uses go to the Lean 4.36.0 kernel on the Mac mini (ssh bridger; call ~/.elan/bin/lean -j1 -M 4000 <file>; work in your own folder under "/Volumes/SANDISK SSD/lean-replay/"). Use plain decide or a proof term; no native_decide, no sorry; run #print axioms after every theorem and report the output verbatim. Start a Lean job only when the Mini shows at least 40 percent free memory (memory_pressure).
+3. Machines. Python or other numerics: nice, one BLAS thread (OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1), under 2 GB of memory, in your own scratch folder. Never print host names.
+4. Record. The team's record is in ~/ym4d-lead/clone (the lane folder .claude/science/physics-loops/ym4d-hard-route-20261030: FINISH.md, library/) and ~/Projects/Physics. Read what you need; check claims against primary files.
+5. Output. Create your output file with your first write and add to it as you go. End with a line beginning "RESULT:" that states what was proved, what failed, and the first unproved step. Do not edit any repository other than through your output files, and do not commit, push or post anything unless your logistics footer says your runner does it.
+
+---
+Logistics footer from the team lead (FINISH row 2500; order 1 of the row 2498 plan). Your current folder holds staged copies of everything the brief names. LANE (given in the appendix as ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030) is ./.claude/science/physics-loops/ym4d-hard-route-20261030 at lane tip 866847a36; BUILD is LANE/ym4d-fresh-attack-astra63/build.md there. The plan that wrote this text is LANE/library/next-plan-astra63.md (row 2498); its section 5 is an analytic start on this question by the same model, and LANE/library/next-plan-astra63-check.md is its one check by Claude Opus 5.5 (row 2499). Use their statements only at the scope that check confirms. The outside thread at commit 45d75281d24b796f54f64a754a2e62fda690f4b4 is staged under ./_astra-thread/ (its research/mass-gap/ym4d-20261215/ and .claude/science/physics-loops/ym4d-gap-20261215/); read the files there instead of using git show. The October release is at ./_releases/OpenAI-YM-20261028/ and the November release at ./_releases/OpenAI-YM-20261104/. You run on the Mac mini itself. Your sandbox cannot write outside this folder, so for Lean work in ./ym4d-A-2500/ and call ~/.elan/bin/lean -j1 -M 4000 there; plain decide, decide +kernel or a proof term are all kernel-checked, native_decide is not allowed. Write your full answer to ./astra-A.md: create it with your first write and add to it as you go. If that file already exists when you start, an earlier session of this run stopped at a usage limit: read it and continue it. Put scripts and Lean files in ./ym4d-A-2500/. Write nothing else outside this folder. Do not edit any repository, commit, push or post anything.

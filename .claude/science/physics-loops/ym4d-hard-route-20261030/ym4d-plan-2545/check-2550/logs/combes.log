@@ -1,0 +1,4 @@
+lowest eigenvalue of W 1.74e-03, frozen correction strength 0.410
+  r=22 theta=0.9277 eta*r=5.648: bound (2/theta)exp(-eta d) holds: True ; |G| at d=r: 6.76e-12, bound 7.60e-03
+  r=40 theta=0.2806 eta*r=5.658: bound (2/theta)exp(-eta d) holds: True ; |G| at d=r: 1.90e-12, bound 2.49e-02
+  r=60 theta=0.1247 eta*r=5.661: bound (2/theta)exp(-eta d) holds: True ; |G| at d=r: 1.30e-12, bound 5.58e-02

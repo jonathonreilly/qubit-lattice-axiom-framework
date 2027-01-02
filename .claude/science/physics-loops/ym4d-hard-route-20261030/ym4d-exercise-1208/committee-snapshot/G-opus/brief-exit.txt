@@ -1,0 +1,132 @@
+Probe: the exit, from a small stiffness to the checked pressure entrance
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap. This
+probe attacks one implication on the path to the gap. Prove it, or find the model that shows it false
+and say what must replace its hypothesis.
+
+What exists. Two constructions of continuum limits are public. Neither proves a gap. The
+Sussman-Alpoge release takes the volume limit first along a calibrated SU(2) trajectory and carries
+the field tr F^2. OpenAI's construction takes the mesh limit first at each volume and carries all
+local fields, a stress tensor and an operator product expansion. The team's Lean chain turns one
+finite-volume lattice inequality on the release's trajectory into a mass gap for the release's scalar
+sector (LANE/ym4d-term/GapChain/CubicSeed.lean L169-219). That lattice inequality is open. One route to
+it lowers a stiffness across scales until the stiffness is small at a fixed physical size. This probe
+asks whether a small stiffness then gives the inequality.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/. Unless
+this brief says otherwise, no second model has checked a result cited here. Check what you use
+against the primary file.
+
+THE OBJECT
+
+- Wilson weight: prod over plaquettes of exp(beta (tr U_p / 2 - 1)), normalized Haar measure on links.
+- Calibration: a_K = L^-K with L >= 13 odd; beta_K = betaAt L M K g0, the release's calibrated
+  coupling; beta_K / (K log L) -> g1 = 11/(3 pi^2) (LANE/lean/gapchain/GapChain/PurIo.lean).
+- One-wall stiffness (library/gap-p4-band-carbon.md L91-104). Take the slab {0, ..., d} x (Z/nZ)^3.
+  Fix every spatial link on the two walls. On the wall j = 0 the links in spatial direction 1 equal
+  exp(theta X), X = i sigma_3, and the links in directions 2 and 3 equal 1. On the wall j = d every
+  spatial link equals 1. Integrate all other links; call the integral Z_d(theta). Put
+  H(d, n; beta) = (d/n^3) d^2/dtheta^2 [-log Z_d(theta)] at theta = 0.
+- The entrance, checked by a model of another provider. For the full untwisted periodic Wilson torus,
+  put Phi_2(D) = 16 log Z_beta(D^4) - log Z_beta((2D)^4), with Z the unnormalized Haar integral. If
+  Phi_2(r L^K_j) <= 1/100 at the calibrated couplings beta_K_j, for one fixed physical side r and
+  infinitely many j on the release's witness sequence (chosen first), then CubicSeedAlong holds after
+  a fixed number of doublings, and the Lean chain gives a mass gap and a unique vacuum for the
+  release's scalar sector. (Row 2080, library/gap-phi-engine-astra62.md item (1), proved by Codex;
+  checked by Claude Opus in row 2206: HOLDS for beta >= 0, integer D >= 3, full untwisted Z only.)
+
+THE QUESTION
+
+A stiffness induction would deliver a small one-wall stiffness at some fixed physical size. Does a
+small stiffness, in a form such an induction could deliver, imply the entrance at the calibrated
+couplings? If not, what more must the induction carry?
+
+THE TASK
+
+1. Choose the hypothesis. (a) One number: H(N, N; beta_K_j) <= eps0 for the homogeneous slab at block
+   size N = c r L^K_j. (b) A class bound: for every cell of a class closed under conditioning, for all
+   boundary links ("pins"), or for typical pins under one ambient Gibbs law. (c) A stronger statement
+   you name, provided a stiffness induction could carry it. Say why an induction could deliver it.
+2. Test the models T1-T4 first. If a model meets your hypothesis and fails the entrance, strengthen
+   the hypothesis and test again.
+3. Prove: your hypothesis, at the calibrated couplings beta_K_j and a block of fixed physical size,
+   implies Phi_2(r L^K_j) <= 1/100 for a fixed r. Constants must not depend on the cutoff. Any route
+   is allowed. One terminal form is on file: row 2194's Kotecky-Preiss class of effective actions.
+   Row 2197 (a check) found that the class statement holds and that entry of the blocked Wilson
+   measure into it contains the whole weak-to-strong crossover.
+4. Spend at most about 20 percent of the run on obstructions, unless a model from T1-T4 is your
+   result.
+
+BACKGROUND (facts on file; use, check or ignore them)
+
+- What a small stiffness controls. For SU(2) on the homogeneous untwisted slab, the nonsinglet wall
+  fraction obeys 1 - p_00 <= H (row 2072; checked in row 2082 section 4,
+  library/gap-p4-band-carbon-check-astra62.md L52-76). It does not control wall singlets: excited wall
+  singlets exist at every beta > 0 (row 2076 item 2, cited there).
+- Spectator (row 2076 item 2, cited in row 2082 section 4; found again by rows 2210, Lemma SP, and
+  2214). Tensoring with a massless neutral spectator keeps the wall response and adds at least
+  (q^4 - q^2) D^2 log(3/2) to the periodic defect. So no exit holds in a class closed under that
+  product. Pure Wilson could still supply one. Found by both providers.
+- Positivity and frustration (unchecked; you may challenge the scope). Positivity alone gives no gap:
+  U(1) has termwise character positivity and a massless phase (row 2210, Lemma U1C). No GKS or FKG
+  structure is known in any variable set on file (row 2210). Frustrated cubes have positive density at
+  every finite beta (row 2210, Lemma CF), and a single cube defeats uniform ferromagnetic relifting
+  (row 2213).
+- Junction (unchecked; a check by a model of another provider is scheduled; you may challenge it). The
+  cell transfer operator is positive, so signed sums over invariant singlet channels give no saving in
+  reflection-symmetric amplitudes (row 2205, Lemma 2). The circle-junction kernel is a positive-definite
+  Gram matrix (row 2209), but row 2209 says this does not cover the 4D exterior, where 6j weights can
+  be negative. Row 2205 argues that the row-1948 twin shares every finite-collar amplitude, so no
+  finite-collar statement can be an exit.
+- Earlier attempts at the same entrance stop at its low-energy term: rows 2199 ((19), (21)), 2211 ((7),
+  (9)), 2213 ((15)), 2214 (R-E), 2216 ((15)), 2217 ((16), (18)), 2203 (off-diagonal blocks) and 2209
+  (lambda_1/lambda_0 through a periodic cylinder). Each is a form of the gap at physical size. A new
+  reformulation is not a result. Their ultraviolet parts are priced at o(tau) (rows 2199, 2211).
+- Two dimensions. The 2D exit (OpenAI's O(4) and O(3) preprints, unrefereed; read by both providers
+  in rows 2200 and 2219) passes from a tiny
+  stiffness for all pins to decay of even observables through ferromagnetic correlation inequalities
+  (row 2219 (c); row 2200, library/cmte-spintemplate-astra62.md L154-185). No four-dimensional
+  substitute is known.
+- Strong coupling. For bare |beta| <= 0.8160 the team has a full Kotecky-Preiss expansion of the Wilson
+  measure on large even tori (FINISH yardstick line). There everything is known: use it as a positive
+  control for the constants of any quantitative implication.
+
+TESTS (models first; criteria fixed now)
+
+T1. The spectator product (row 2076 item 2). Show that your hypothesis excludes it, or that your class
+    is not closed under it.
+T2. The coexistence twins. Row 1948's fourth twin: a positive-type 4D SU(2) family that matches any
+    finite set of Wilson log modes and has a first-order coexistence weight where the cubic inequality
+    and purity fail (library/gap-select-astra62.md section 3). Row 1953 (b): reflection-positive
+    one-plaquette weights near Wilson with two coexisting Gibbs states (library/gap-wpar-astra62.md).
+    Bound their stiffness at coexistence and show that your hypothesis excludes them.
+T3. A critical endpoint. RECALLED by the committee, not read: the SU(2) action with fundamental and
+    adjoint terms has a line of first-order bulk transitions that ends at a critical point, where the
+    scalar glueball mass is reported to vanish (Bhanot and Creutz 1981; Heller 1995). Check what is
+    established. If such a point has a small one-wall stiffness and no gap, a hypothesis of form (a) or
+    (b) that does not use the Wilson trajectory itself is false. Say what your hypothesis does there.
+T4. Four-dimensional U(1). At strong coupling (gapped) your implication must hold, or fail for a
+    stated reason. At weak coupling (massless) your hypothesis must fail.
+
+Kill rule. If a model meets every hypothesis that a stiffness induction could deliver and fails the
+entrance, report it. That is a K1 result for stiffness-only exits and a full deliverable. Then state
+which additional quantity the induction must carry. If no model decides it and no implication is
+proved, report the first unproved step exactly; a second round may follow (FINISH rule 13 (c)).
+
+DELIVERABLE
+
+A note that gives: the hypothesis; T1-T4 and their outcomes; the implication proved, or the first
+failing step; and a RESULT line. Label proofs as the appendix asks. Lean 4.36.0 kernel for any finite
+computation that is a proof step. In that kernel, decide does not reduce comparisons of rational
+numbers: state them over Nat or Int with the denominators cleared. Say exactly which statement the
+kernel checked.
+
+HOW THE RESULT WILL BE USED
+
+The exit decides whether a stiffness route can end in a gap at all. A proved implication completes
+that route except for its long and short steps and its UV carry. A model that defeats the hypothesis
+tells the team what the induction must carry instead. A model of another provider will check any
+result before anything builds on it.

@@ -1,0 +1,7 @@
+loops 27 81 324, b=0.85 N=200000
+r1=0.2063784701
+E K_L = 0.025178   E K_L^2 = 0.0031768   Var K_L = 0.0025429   (E K_L)^2=0.0006339
+parts: tri-tri 2.0883e-03  sq-sq 9.4287e-04  pent-pent 5.0293e-05  tri-pent(both) 9.5316e-05
+<chi_p>=0.41394 (claimed .395..0.431)  <chi_p^2>=1.08760 (<=1.125)  max<chi_p chi_q>=0.1793 (<=.207)
+<chi_T^2>=1.00035 <chi_P^2>=0.99983 (<=1.02)  max tri-tri 0.0151 (<=.044)  max tri-pent 0.2123 (<=.243)  max pent-pent 0.2126 (<=.47)
+statistical error of one two-point entry about 0.0022

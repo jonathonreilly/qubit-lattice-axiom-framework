@@ -1,0 +1,6 @@
+Free 70%; load 1.45 1.51 1.54
+9f3197a949283a6ef11b44059820ce2ad09b9a88f550bad9ef82c38443d935bb  TripleBandArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.bandSizes' does not depend on any axioms
+'R2456.bandIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.bandExponents' depends on axioms: [propext, Quot.sound]

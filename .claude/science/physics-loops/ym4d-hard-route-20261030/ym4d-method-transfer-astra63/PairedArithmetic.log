@@ -1,0 +1,6 @@
+Free 73%; load 2.01 1.76 1.61
+c25fe7a8892fe1d194a760ff7b9dc858eb1f94d9ecee5b2cbdaeba0328327464  PairedArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.pairedSpectralExponents' does not depend on any axioms
+'R2456.pairedLocations' does not depend on any axioms
+'R2456.pairedVacancyConstants' does not depend on any axioms

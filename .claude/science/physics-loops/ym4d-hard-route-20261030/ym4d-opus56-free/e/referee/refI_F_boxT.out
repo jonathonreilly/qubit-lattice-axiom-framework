@@ -1,0 +1,19 @@
+F1: a=exp(-y^2)/pi (one photon in Maxwell). a^(c)(y)=(1-c Lap)a
+   c=-1.0  min over y of a^(c) = -0.95493   total (unchanged) = 1.000192
+   c=-0.3  min over y of a^(c) = -0.06366   total (unchanged) = 1.000011
+   c= 0.3  min over y of a^(c) = -0.02246   total (unchanged) = 0.999856
+   c= 1.0  min over y of a^(c) = -0.13420   total (unchanged) = 0.999674
+F2: detector with probe T^(c)_12, target = one photon, K=1; columns: Q, detector, prediction (1/8)int h^2(1+cQ^2q)^2dq/q * int g^2 a, ratio
+   c= 0.0 y0=0.0 : int g^2 a = 0.200000    int g^2 a^(c) =  0.200000
+      Q=  6.0  1.042413e-03  1.123639e-03  ratio 0.9277
+      Q= 12.0  1.105167e-03  1.123639e-03  ratio 0.9836
+      Q= 24.0  1.117924e-03  1.123639e-03  ratio 0.9949
+   c=-1.0 y0=0.0 : int g^2 a = 0.200000    int g^2 a^(c) = -0.440000
+      Q=  6.0  3.413508e+00  3.115339e+00  ratio 1.0957
+      Q= 12.0  5.269426e+01  5.126590e+01  ratio 1.0279
+      Q= 24.0  8.309056e+02  8.259868e+02  ratio 1.0060
+   c= 1.0 y0=1.8 : int g^2 a = 0.014974    int g^2 a^(c) = -0.061310
+      Q=  6.0  2.614855e-01  2.511814e-01  ratio 1.0410
+      Q= 12.0  3.919559e+00  3.910028e+00  ratio 1.0024
+      Q= 24.0  6.202423e+01  6.212873e+01  ratio 0.9983
+python3 -I refI_F_boxT.py  146.34s user 0.36s system 99% cpu 2:27.25 total

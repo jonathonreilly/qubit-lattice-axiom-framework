@@ -1,0 +1,25 @@
+== two-state lag kernel, eigenvalues 1,u: C_n = (1+u^n)/2 ==
+u=1/2  Q_2=1.080000 Q_8=1.488395 Q_39=1.500000  1+R_k=1.500000 ; first m with Q_m>516/515: 2
+u=9/10  Q_2=1.002747 Q_8=1.119711 Q_39=1.839647  1+R_k=1.900000 ; first m with Q_m>516/515: 2
+u=99/100  Q_2=1.000025 Q_8=1.001236 Q_39=1.035528  1+R_k=1.990000 ; first m with Q_m>516/515: 10
+u=999/1000  Q_2=1.000000 Q_8=1.000012 Q_39=1.000361  1+R_k=1.999000 ; first m with Q_m>516/515: None
+fixed m, u->1: Q_m-1 at u=1-1e-6: [2.5000025e-13, 2.25000224999475e-12, 5.625005624750624e-11]  (R_k=u≈1: a finite-m 'upper' test would pass a bad chain)
+== 17-state control of row 2333: q=2^-17, u=2^-10 at lag k ==
+R_k(common)=1/134216704 (<1/515: True)  R_k(rare)=2097151/1024 (>1/515: True)
+period k: alpha(A)=419635/27262976  <=1/32768: False ; theta=1/64
+period 2k: alpha(A)=3145727/137441050624  <=1/32768: True ; theta=1/65536
+common Q_2..Q_4 = [1.0000000074360926, 1.0000000074506232, 1.0000000074506374] limit 1.0000000074506374 Q_2>516/515: False
+rare Q_2..Q_4 = [228.11136422337344, 2041.0185166148933, 2048.9912071526214] limit 2048.9990234375 Q_2>516/515: True
+  => lower test at m=2 under the 2k law already returns the exact alpha_2k(A) here; under the k law it returns the failing 419635/27262976.
+== random positive spectral measures: monotonicity and sandwich (exact) ==
+300 random trials passed
+== rational constants ==
+delta=theta(2k) ceiling from H4: 6.480949554422204e-05  8delta/(1+delta)= 281609/543182848 0.0005184423643656731
+8delta/(1+delta) < 1/1928: True
+515t+t^2<=1/32768 at t=1/16875521: True  fails at 1/16875520: False
+(1+1/2063)^4 <= 516/515: True  (1+1/2062)^4<=516/515: True
+(1+2063)*t2 <= 1/65536 at t2=1/(2064*65536)=1/135266304: True
+== 2D SU(2) Wilson circle (exact characters; floating point guide, a scalar control only) ==
+beta=2.0 lag area=4: theta(k)=3.551e-02 alpha_2k(A)=8.627e-01
+beta=4.0 lag area=8: theta(k)=3.535e-02 alpha_2k(A)=8.578e-01
+beta=8.0 lag area=16: theta(k)=4.140e-02 alpha_2k(A)=8.697e-01

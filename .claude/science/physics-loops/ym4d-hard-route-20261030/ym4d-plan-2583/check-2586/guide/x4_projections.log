@@ -1,0 +1,2 @@
+side 8: components 16384, colours never share a face: True; per component: eps^0 0.000000000000, eps^1 -31.000000000000, eps^2 496.000000000000  [2s]
+side 10: components 40000, colours never share a face: True; per component: eps^0 0.000000000000, eps^1 -31.000000000000, eps^2 496.000000000000  [4s]

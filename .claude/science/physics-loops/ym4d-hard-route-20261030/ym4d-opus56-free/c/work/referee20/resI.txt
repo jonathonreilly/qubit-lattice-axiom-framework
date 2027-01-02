@@ -1,0 +1,17 @@
+L 16 b 20.00000 cold nt 400 nm 2600 nor 2 seed 902  e 0.981280 +- 0.000002  sd(e) 0.000060  C=4L^4var 0.0010  sec 21.4
+L 16 b 10.00000 cold nt 400 nm 2600 nor 2 seed 902  e 0.962317 +- 0.000004  sd(e) 0.000123  C=4L^4var 0.0039  sec 21.9
+L 16 b 5.00000 cold nt 400 nm 2600 nor 2 seed 902  e 0.923584 +- 0.000007  sd(e) 0.000242  C=4L^4var 0.0153  sec 21.4
+L 16 b 3.33333 cold nt 400 nm 2600 nor 2 seed 902  e 0.883613 +- 0.000010  sd(e) 0.000366  C=4L^4var 0.0352  sec 23.2
+L 16 b 2.50000 cold nt 400 nm 2600 nor 2 seed 902  e 0.842161 +- 0.000018  sd(e) 0.000501  C=4L^4var 0.0657  sec 22.1
+L 16 b 2.00000 cold nt 400 nm 2600 nor 2 seed 902  e 0.798869 +- 0.000018  sd(e) 0.000652  C=4L^4var 0.1114  sec 22.0
+L 16 b 1.66667 cold nt 400 nm 2600 nor 2 seed 902  e 0.753157 +- 0.000021  sd(e) 0.000800  C=4L^4var 0.1678  sec 23.4
+L 16 b 1.42857 cold nt 400 nm 2600 nor 2 seed 902  e 0.704340 +- 0.000023  sd(e) 0.000971  C=4L^4var 0.2472  sec 23.6
+L 16 b 1.25000 cold nt 400 nm 2600 nor 2 seed 902  e 0.650695 +- 0.000039  sd(e) 0.001175  C=4L^4var 0.3620  sec 25.4
+L 16 b 1.17647 cold nt 400 nm 2600 nor 2 seed 902  e 0.621090 +- 0.000041  sd(e) 0.001312  C=4L^4var 0.4513  sec 25.6
+L 16 b 1.11111 cold nt 400 nm 2600 nor 2 seed 902  e 0.588291 +- 0.000060  sd(e) 0.001473  C=4L^4var 0.5691  sec 22.7
+L 16 b 1.05263 cold nt 400 nm 2600 nor 2 seed 902  e 0.550176 +- 0.000076  sd(e) 0.001727  C=4L^4var 0.7818  sec 20.0
+L 16 b 0.80000 hot nt 400 nm 2600 nor 2 seed 901  e 0.237734 +- 0.000032  sd(e) 0.001287  C=4L^4var 0.4341  sec 20.9
+L 16 b 0.90000 hot nt 400 nm 2600 nor 2 seed 901  e 0.287724 +- 0.000053  sd(e) 0.001492  C=4L^4var 0.5834  sec 21.6
+L 16 b 0.95000 hot nt 400 nm 2600 nor 2 seed 901  e 0.319924 +- 0.000070  sd(e) 0.001655  C=4L^4var 0.7184  sec 21.0
+L 16 b 0.98000 hot nt 400 nm 2600 nor 2 seed 901  e 0.343540 +- 0.000070  sd(e) 0.001835  C=4L^4var 0.8824  sec 21.4
+done

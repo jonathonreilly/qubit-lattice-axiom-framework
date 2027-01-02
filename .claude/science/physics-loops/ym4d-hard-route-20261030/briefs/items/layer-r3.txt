@@ -1,0 +1,7 @@
+Task (FINISH row 448, layer-r3): generation round on the remaining LAYER-THM obligations. Read library/layer-pkg.md (especially sections 3, 4, 7, 8, 9, 10) and library/walks-gw.md (the GW theorem and its "Necessary test and obligations"), then gates/layer-thm-gate.md, library/b98p5-r3.md section 4, and the account (~/ym4d-lead/sa/, commit 31a47c543775) at every invocation U01-U34. Write library/layer-r3.md. Prove, each in its own section, running to closure and recording the exact failing step where a proof fails, then going on:
+(1) the switched m_H identification (layer-pkg 4.4 and 10), in the composite word convention of walks-gw;
+(2) FM/FD, the general-field identification to the (S5) convention, use by use (layer-pkg 7);
+(3) the admission certificates E[U], Loc[U], Avg[U] for each U01-U34: for each, either prove that its actual domain satisfies PI's hypotheses ((S1-loc) at the needed anchors, (S2), (S2+), torus room), walks-gw's common constants and the B98-P5 class (S^pl or a supplied frame, per b98p5-r3 section 4), or give the exact missing step;
+(4) clause (e): recover its original content from the account's uses, or show no use needs it;
+(5) RC for U33, using the CA-II section 5.8 comparison layer-pkg 9.1 found.
+End with the U01-U34 table updated: covered (by which inputs, all named), covered conditionally (on what), not covered (exact missing step). Rebuild literature lemmas, credit Balaban, Lean-formalizable, no computer-assisted step.

@@ -1,0 +1,10 @@
+G1 cases=6425 max_violation=5.773e-15 tolerance=2e-13
+G2 commutator_norm=0.3005465
+G2 t=1 spectral_tail=0.0024447261 one_seam_loss=0.1409396
+G2 t=2 spectral_tail=8.8594776e-06 one_seam_loss=0.12799626
+G2 t=3 spectral_tail=2.8477228e-08 one_seam_loss=0.12436243
+G2 t=8 spectral_tail=7.8922177e-21 one_seam_loss=0.12305804
+G3 t=3 escaped=0.00049975012 retained_excited_over_vacuum=1
+G3 t=8 escaped=5e-09 retained_excited_over_vacuum=1
+G3 t=16 escaped=5e-17 retained_excited_over_vacuum=1
+peak_rss_MiB=26.2

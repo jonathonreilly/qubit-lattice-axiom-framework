@@ -1,0 +1,3 @@
+TEST 43 ring N=12 K=3 p=1: checks 36, failures 0, largest tree sum / V_root 0.0000, control with p-2 violated 0 times
+TEST 43 ring N=12 K=3 p=2: checks 36, failures 0, largest tree sum / V_root 0.2846, control with p-2 violated 36 times
+TEST 43 ring N=12 K=3 p=3: checks 36, failures 0, largest tree sum / V_root 0.2900, control with p-2 violated 0 times

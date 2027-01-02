@@ -1,0 +1,29 @@
+{
+  "status": "ALL_SECTION_4_WOODBURY_CHECKS_PASSED",
+  "t_strip": "9/40",
+  "cells_checked": 23296,
+  "min_coerc_float": 0.398010662894491,
+  "min_coerc_rational": "398010662894491/1000000000000000",
+  "K_inv_hi_float": 2.512495501320504,
+  "L_norm_hi_float": 4.939009581239444,
+  "B_inv_hi_float": 22.781250000000075,
+  "norm_J0_float": 11.572019129722737,
+  "norm_Jpos_float": [
+    3.9339341793894147,
+    4.253311907108375,
+    5.0047839489896,
+    6.0358063846888825
+  ],
+  "P_pos_hi_float": 78.39335924697167,
+  "P_neg_hi_float": 85.87913241320335,
+  "M_saddle_hi_float": 8175.5038140910865,
+  "X_sc_hi_float": 58547030.32056953,
+  "X_sc_log2": 25.8,
+  "M_strip_float": 1.953721589639832e+36,
+  "M_strip_log2": 120.56,
+  "N_certified": 400,
+  "orthant_nodes_N_cert": 1600000000,
+  "row1880_orthant_nodes": 72057594037927936,
+  "node_reduction_factor": 45035996.3,
+  "trunc_err_at_N_cert_float": 0.012807055495417805
+}

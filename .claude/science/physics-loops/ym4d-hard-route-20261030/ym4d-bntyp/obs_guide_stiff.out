@@ -1,0 +1,15 @@
+t=4	N=723	r1=0.695949	gap=0.304051	eps_sup=1.0895	x_at=0	eps_stat=0.832322	R0_a2=4.54662	eps_supform=1.37767	G3_worst_ratio=0.999997	a=3.6333	eps_typ=0.30301	pred_gap=0.397874
+t=6	N=751	r1=0.83907	gap=0.16093	eps_sup=1.34567	x_at=0	eps_stat=0.758009	R0_a2=7.59256	eps_supform=2.30062	G3_worst_ratio=1	a=3.6333	eps_typ=0.30301	pred_gap=0.177461
+t=8	N=774	r1=0.923125	gap=0.0768746	eps_sup=1.39826	x_at=-0.0100022	eps_stat=0.585018	R0_a2=11.8328	eps_supform=3.58545	G3_worst_ratio=1	a=3.6333	eps_typ=0.30301	pred_gap=0.079152
+t=12	N=813	r1=0.984277	gap=0.0157229	eps_sup=1.14245	x_at=0	eps_stat=0.383278	R0_a2=25.5493	eps_supform=7.74172	G3_worst_ratio=1	a=3.6333	eps_typ=0.30301	pred_gap=0.0157463
+t=6	N=710	r1=0.645516	gap=0.354484	eps_sup=1.05811	x_at=-0.00999811	eps_stat=0.813191	R0_a2=6.1383	eps_supform=1.35935	G3_worst_ratio=0.999997	a=4.25	eps_typ=0.221453	pred_gap=0.482355
+t=10	N=742	r1=0.832023	gap=0.167977	eps_sup=1.47826	x_at=0.00999387	eps_stat=0.771584	R0_a2=13.253	eps_supform=2.93493	G3_worst_ratio=1	a=4.25	eps_typ=0.221453	pred_gap=0.186892
+t=14	N=767	r1=0.929948	gap=0.0700517	eps_sup=1.55779	x_at=0	eps_stat=0.562344	R0_a2=25.4055	eps_supform=5.62612	G3_worst_ratio=1	a=4.25	eps_typ=0.221453	pred_gap=0.0724129
+t=16	N=846	r1=0.996867	gap=0.00313288	eps_sup=0.816224	x_at=-0.00999885	eps_stat=0.325805	R0_a2=50.5924	eps_supform=15.33	G3_worst_ratio=1	a=3.6333	eps_typ=0.30301	pred_gap=0.00313252
+t=24	N=901	r1=0.999876	gap=0.000123975	eps_sup=0.450109	x_at=0	eps_stat=0.305057	R0_a2=176.759	eps_supform=53.5598	G3_worst_ratio=1	a=3.6333	eps_typ=0.30301	pred_gap=0.000123973
+t=32	N=947	r1=0.999995	gap=4.90635e-06	eps_sup=0.33917	x_at=0	eps_stat=0.303201	R0_a2=581.021	eps_supform=176.055	G3_worst_ratio=1	a=3.6333	eps_typ=0.30301	pred_gap=4.90635e-06
+t=40	N=988	r1=1	gap=1.94174e-07	eps_sup=0.311308	x_at=0.0100023	eps_stat=0.303028	R0_a2=1871.26	eps_supform=567.01	G3_worst_ratio=1	a=3.6333	eps_typ=0.30301	pred_gap=1.94174e-07
+t=4	N=801	r1=0.943406	gap=0.0565938	eps_sup=1.28753	x_at=0	eps_stat=0.622947	R0_a2=5.70693	eps_supform=2.53641	G3_worst_ratio=1	a=3	eps_typ=0.444444	pred_gap=0.0558793
+t=6	N=846	r1=0.990543	gap=0.00945741	eps_sup=1.0784	x_at=-0.0099994	eps_stat=0.479029	R0_a2=10.1177	eps_supform=4.49675	G3_worst_ratio=1	a=3	eps_typ=0.444444	pred_gap=0.00934031
+t=8	N=884	r1=0.998433	gap=0.00156736	eps_sup=0.824775	x_at=0.00999822	eps_stat=0.450926	R0_a2=16.6207	eps_supform=7.38696	G3_worst_ratio=1	a=3	eps_typ=0.444444	pred_gap=0.00156125
+t=12	N=947	r1=0.999956	gap=4.36326e-05	eps_sup=0.54799	x_at=0	eps_stat=0.444696	R0_a2=39.6494	eps_supform=17.622	G3_worst_ratio=1	a=3	eps_typ=0.444444	pred_gap=4.36207e-05

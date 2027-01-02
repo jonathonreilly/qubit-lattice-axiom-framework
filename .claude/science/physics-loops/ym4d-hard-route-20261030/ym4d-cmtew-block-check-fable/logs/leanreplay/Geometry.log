@@ -1,0 +1,21 @@
+'Geometry2425.treeAndRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geometry2425.windingCensus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geometry2425.affineGeometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+       19.14 real        18.58 user         0.34 sys
+          1641562112  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              103652  page reclaims
+                 135  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   3  voluntary context switches
+                2254  involuntary context switches
+        139605287943  instructions retired
+         56677919759  cycles elapsed
+          1301308008  peak memory footprint

@@ -1,0 +1,14 @@
+$ python3 check_frames.py
+tilted sign identities and norm bounds: 9 exact rational cases OK
+side=4, pure_gauge=False, levels=2, boundary_edges=5112: OK
+side=4, pure_gauge=True, levels=2, boundary_edges=5112: OK
+side=8, pure_gauge=False, levels=3, boundary_edges=41776: OK
+side=8, pure_gauge=True, levels=3, boundary_edges=41776: OK
+exit 0
+
+$ sh replay.sh
+Lean 4.36.0 unavailable. Set LEAN_BIN to the pinned compiler.
+exit 127
+
+$ sh -n replay.sh
+exit 0

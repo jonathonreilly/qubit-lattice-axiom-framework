@@ -1,0 +1,52 @@
+Part H: harmonic lemma on random positive translation-invariant transfers
+  random rep0: n=5 trace=1.301996 nonzero-momentum eigvecs checked=24 min[RQ-(1-j^2(1-v))]=-4.163e-17 min[(Tr-1)-sum RQ]=2.545e-01 max|Gram-I|=4.441e-16
+  random rep1: n=5 trace=1.322160 nonzero-momentum eigvecs checked=24 min[RQ-(1-j^2(1-v))]=-5.204e-17 min[(Tr-1)-sum RQ]=2.571e-01 max|Gram-I|=5.013e-16
+  random rep0: n=6 trace=1.260325 nonzero-momentum eigvecs checked=50 min[RQ-(1-j^2(1-v))]=-5.508e-17 min[(Tr-1)-sum RQ]=2.322e-01 max|Gram-I|=1.433e-15
+  random rep1: n=6 trace=1.259760 nonzero-momentum eigvecs checked=50 min[RQ-(1-j^2(1-v))]=-5.551e-17 min[(Tr-1)-sum RQ]=2.346e-01 max|Gram-I|=1.217e-15
+  random rep0: n=7 trace=1.249052 nonzero-momentum eigvecs checked=108 min[RQ-(1-j^2(1-v))]=-4.901e-17 min[(Tr-1)-sum RQ]=2.317e-01 max|Gram-I|=9.175e-16
+  random rep1: n=7 trace=1.251318 nonzero-momentum eigvecs checked=108 min[RQ-(1-j^2(1-v))]=-5.367e-17 min[(Tr-1)-sum RQ]=2.324e-01 max|Gram-I|=9.453e-16
+  random rep0: n=8 trace=1.221516 nonzero-momentum eigvecs checked=220 min[RQ-(1-j^2(1-v))]=-5.652e-17 min[(Tr-1)-sum RQ]=2.132e-01 max|Gram-I|=1.127e-15
+  random rep1: n=8 trace=1.207692 nonzero-momentum eigvecs checked=220 min[RQ-(1-j^2(1-v))]=-5.516e-17 min[(Tr-1)-sum RQ]=1.992e-01 max|Gram-I|=1.379e-15
+  random rep0: n=9 trace=1.191224 nonzero-momentum eigvecs checked=452 min[RQ-(1-j^2(1-v))]=-5.529e-17 min[(Tr-1)-sum RQ]=1.872e-01 max|Gram-I|=1.004e-15
+  random rep1: n=9 trace=1.191628 nonzero-momentum eigvecs checked=452 min[RQ-(1-j^2(1-v))]=-5.681e-17 min[(Tr-1)-sum RQ]=1.873e-01 max|Gram-I|=1.157e-15
+  TFIM Jz=1.0 h=0.6 t=1.0: n=7 trace=5.360525 nonzero-momentum eigvecs checked=108 min[RQ-(1-j^2(1-v))]=-1.726e-16 min[(Tr-1)-sum RQ]=2.551e+00 max|Gram-I|=1.405e-15
+  TFIM Jz=-1.0 h=0.8 t=2.0: n=7 trace=1.951187 nonzero-momentum eigvecs checked=108 min[RQ-(1-j^2(1-v))]=-5.483e-17 min[(Tr-1)-sum RQ]=9.333e-01 max|Gram-I|=1.557e-15
+  TFIM Jz=1.0 h=0.6 t=1.0: n=8 trace=3.289485 nonzero-momentum eigvecs checked=220 min[RQ-(1-j^2(1-v))]=-6.661e-16 min[(Tr-1)-sum RQ]=1.295e+00 max|Gram-I|=2.281e-15
+  TFIM Jz=-1.0 h=0.8 t=2.0: n=8 trace=2.023442 nonzero-momentum eigvecs checked=220 min[RQ-(1-j^2(1-v))]=-5.675e-17 min[(Tr-1)-sum RQ]=9.962e-01 max|Gram-I|=2.449e-15
+  TFIM Jz=1.0 h=0.6 t=1.0: n=9 trace=7.456784 nonzero-momentum eigvecs checked=452 min[RQ-(1-j^2(1-v))]=-2.331e-15 min[(Tr-1)-sum RQ]=4.027e+00 max|Gram-I|=2.044e-15
+  TFIM Jz=-1.0 h=0.8 t=2.0: n=9 trace=2.095965 nonzero-momentum eigvecs checked=452 min[RQ-(1-j^2(1-v))]=-1.180e-16 min[(Tr-1)-sum RQ]=1.058e+00 max|Gram-I|=1.639e-15
+Part H verdict: PASS (no violation)
+Part B: order-two control, antiferromagnetic ring H = sum ZZ - h sum X, h=0.3, time t=n
+  n= 6 Tr[(T/lam)^n]=1.997927 second zero-momentum v=0.000000 max v per order: order 2: 0.997927, order 3: 0.000000, order 6: 0.000000
+      order-two harmonic bound 1-v >= (1+1-Tr)/1 = 0.002073; actual 1-v = 2.073e-03
+  n= 8 Tr[(T/lam)^n]=1.999789 second zero-momentum v=0.000000 max v per order: order 2: 0.999789, order 4: 0.000000, order 8: 0.000000
+      order-two harmonic bound 1-v >= (1+1-Tr)/1 = 0.000211; actual 1-v = 2.115e-04
+  n=10 Tr[(T/lam)^n]=1.999979 second zero-momentum v=0.000000 max v per order: order 2: 0.999979, order 5: 0.000000, order 10: 0.000000
+      order-two harmonic bound 1-v >= (1+1-Tr)/1 = 0.000021; actual 1-v = 2.103e-05
+  n= 5 Tr[(T/lam)^n]=2.126966 second zero-momentum v=0.002495 max v per order: order 5: 0.463420
+  n= 7 Tr[(T/lam)^n]=2.432363 second zero-momentum v=0.000225 max v per order: order 7: 0.561848
+  n= 9 Tr[(T/lam)^n]=2.714428 second zero-momentum v=0.000020 max v per order: order 3: 0.033417, order 9: 0.633259
+  n=11 Tr[(T/lam)^n]=2.972744 second zero-momentum v=0.000002 max v per order: order 11: 0.685714
+Part F: zero-momentum label in a local model, ferromagnetic ring H = -sum ZZ - h sum X, h=0.3
+  n= 5 m=2 Tr[(T/lam)^n]=1.99360 v1(k=0)^n=0.993604 max v(k!=0)^n=6.708e-08 z0(mn)-1=0.987250 z0/z(mn)=1.000000 fold0=1.999918
+  n= 5 m=4 Tr[(T/lam)^n]=1.99360 v1(k=0)^n=0.993604 max v(k!=0)^n=6.708e-08 z0(mn)-1=0.974662 z0/z(mn)=1.000000 fold0=1.999671
+  n= 7 m=2 Tr[(T/lam)^n]=1.99934 v1(k=0)^n=0.999335 max v(k!=0)^n=3.973e-10 z0(mn)-1=0.998671 z0/z(mn)=1.000000 fold0=1.999999
+  n= 7 m=4 Tr[(T/lam)^n]=1.99934 v1(k=0)^n=0.999335 max v(k!=0)^n=3.973e-10 z0(mn)-1=0.997344 z0/z(mn)=1.000000 fold0=1.999996
+  n= 9 m=2 Tr[(T/lam)^n]=1.99993 v1(k=0)^n=0.999933 max v(k!=0)^n=2.095e-12 z0(mn)-1=0.999866 z0/z(mn)=1.000000 fold0=2.000000
+  n= 9 m=4 Tr[(T/lam)^n]=1.99993 v1(k=0)^n=0.999933 max v(k!=0)^n=2.095e-12 z0(mn)-1=0.999733 z0/z(mn)=1.000000 fold0=2.000000
+  n=11 m=2 Tr[(T/lam)^n]=1.99999 v1(k=0)^n=0.999993 max v(k!=0)^n=1.006e-14 z0(mn)-1=0.999987 z0/z(mn)=1.000000 fold0=2.000000
+  n=11 m=4 Tr[(T/lam)^n]=1.99999 v1(k=0)^n=0.999993 max v(k!=0)^n=1.006e-14 z0(mn)-1=0.999974 z0/z(mn)=1.000000 fold0=2.000000
+Part A: two-state translation-invariant label U_d = Pi + exp(-1/d^2)(I-Pi), analytic
+  m= 2 d=     9: label factor in z_0(md) = 1.80073740 (excess >= 0.80073740); in shifted/unshifted ratio = 1.0; in projected fold = 1.97580669
+  m= 2 d=   129: label factor in z_0(md) = 1.98461569 (excess >= 0.98461569); in shifted/unshifted ratio = 1.0; in projected fold = 1.99987983
+  m= 2 d=  2049: label factor in z_0(md) = 1.99902439 (excess >= 0.99902439); in shifted/unshifted ratio = 1.0; in projected fold = 1.99999952
+  m= 2 d= 32769: label factor in z_0(md) = 1.99993897 (excess >= 0.99993897); in shifted/unshifted ratio = 1.0; in projected fold = 2.00000000
+  m= 4 d=     9: label factor in z_0(md) = 1.64118039 (excess >= 0.64118039); in shifted/unshifted ratio = 1.0; in projected fold = 1.90875885
+  m= 4 d=   129: label factor in z_0(md) = 1.96946806 (excess >= 0.96946806); in shifted/unshifted ratio = 1.0; in projected fold = 1.99951945
+  m= 4 d=  2049: label factor in z_0(md) = 1.99804973 (excess >= 0.99804973); in shifted/unshifted ratio = 1.0; in projected fold = 1.99999809
+  m= 4 d= 32769: label factor in z_0(md) = 1.99987794 (excess >= 0.99987794); in shifted/unshifted ratio = 1.0; in projected fold = 1.99999999
+  m=16 d=     9: label factor in z_0(md) = 1.16901332 (excess >= 0.16901332); in shifted/unshifted ratio = 1.0; in projected fold = 1.32863890
+  m=16 d=   129: label factor in z_0(md) = 1.88335245 (excess >= 0.88335245); in shifted/unshifted ratio = 1.0; in projected fold = 1.99235715
+  m=16 d=  2049: label factor in z_0(md) = 1.99222172 (excess >= 0.99222172); in shifted/unshifted ratio = 1.0; in projected fold = 1.99996951
+  m=16 d= 32769: label factor in z_0(md) = 1.99951185 (excess >= 0.99951185); in shifted/unshifted ratio = 1.0; in projected fold = 1.99999988
+overall harmonic-lemma guide: PASS

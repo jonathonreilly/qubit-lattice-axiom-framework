@@ -1,0 +1,8 @@
+B, 11 faces : occurs as {p: eps^dp=+1}; unit cubes with six active faces 1 ; printed triples with three active faces 0 ; octant triples [1, 1, 1, 1, 1, 1, 1, 1] sum 8
+   log Z(A) = 0.01228 +- 0.00000 ; log R/(Phi(2b)^|A|/Phi(b)^162) = log Z(A) - 2 log Z_* = -0.00106
+   log of the majorant factor: printed triples 0.00797 -> (1965) itself fails, U_1 bound not violated ;  geometric mean over octants 0.04741 -> ok
+   corrected lemma with the true Y_3: (sum/216) log Y_3 = 0.01298 >= log Z(A): True
+A, 51 faces : occurs as {p: eps^dp=+1}; unit cubes with six active faces 9 ; printed triples with three active faces 0 ; octant triples [11, 11, 9, 11, 11, 11, 9, 11] sum 84
+   log Z(A) = 0.11063 +- 0.00272 ; log R/(Phi(2b)^|A|/Phi(b)^162) = log Z(A) - 2 log Z_* = 0.09729
+   log of the majorant factor: printed triples 0.00797 -> R<=U_1 FAILS ;  geometric mean over octants 0.42211 -> ok
+   corrected lemma with the true Y_3: (sum/216) log Y_3 = 0.13624 >= log Z(A): True

@@ -1,0 +1,634 @@
+Check2544.lean:24:49: error: `grind` failed
+case grind.1.1.1.1.1.2.2.1.2.2
+n : Nat
+ih : 15 * 2 ^ n * fac n * odd7 n = fac (2 * n + 1) * ((2 * n + 3) * (2 * n + 5))
+e : fac (2 * (n + 1) + 1) = (2 * n + 3) * ((2 * n + 2) * fac (2 * n + 1))
+h :
+  ¬30 * 2 ^ n * ((n + 1) * fac n) * ((2 * n + 7) * odd7 n) =
+      (2 * n + 3) * ((2 * n + 2) * ((2 * n + 1) * fac (2 * n))) * ((2 * n + 5) * (2 * n + 7))
+h_1 : n = 2 * n
+h_2 : 2 ^ n * ↑(fac n) * ↑(odd7 n) = ↑n ^ 2
+h_3 : 2 * ↑n + 1 = 2 ^ n
+h_4 : ↑(fac (2 * n + 1)) = ↑n ^ 2
+h_5 : fac n = odd7 n
+h_6 : ¬fac n = fac (2 * n + 1)
+h_7 : ¬n = odd7 n
+h_8 : n = fac (2 * n + 1)
+h_9 : ¬↑(odd7 n) = ↑n ^ 2
+h_10 : ¬fac (2 * n) = 2 ^ n
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] 15 * 2 ^ n * fac n * odd7 n = fac (2 * n + 1) * ((2 * n + 3) * (2 * n + 5))
+    [prop] fac (2 * n + 3) = (2 * n + 3) * ((2 * n + 2) * fac (2 * n + 1))
+    [prop] ¬30 * 2 ^ n * ((n + 1) * fac n) * ((2 * n + 7) * odd7 n) =
+            (2 * n + 3) * ((2 * n + 2) * ((2 * n + 1) * fac (2 * n))) * ((2 * n + 5) * (2 * n + 7))
+    [prop] 1 ≤ 2 ^ n
+    [prop] n = 2 * n
+    [prop] 2 ^ n * ↑(fac n) * ↑(odd7 n) = ↑n ^ 2
+    [prop] 2 * ↑n + 1 = 2 ^ n
+    [prop] ↑(fac (2 * n + 1)) = ↑n ^ 2
+    [prop] fac n = odd7 n
+    [prop] ¬fac n = fac (2 * n + 1)
+    [prop] ¬n = odd7 n
+    [prop] n = fac (2 * n + 1)
+    [prop] ¬↑(odd7 n) = ↑n ^ 2
+    [prop] ¬fac (2 * n) = 2 ^ n
+  [eqc] True propositions
+    [prop] ↑n = ↑(fac (2 * n + 1))
+    [prop] ↑n = 2 ^ n * ↑(fac n) * ↑(odd7 n)
+    [prop] ↑n = ↑n ^ 2
+    [prop] ↑n = ↑n ^ 3
+    [prop] ↑n = ↑n ^ 4
+    [prop] ↑n = ↑n ^ 5
+    [prop] ↑(fac n) = ↑(fac (2 * n))
+    [prop] ↑(fac n) = ↑(odd7 n)
+    [prop] ↑(fac (2 * n + 1)) = 2 ^ n * ↑(fac n) * ↑(odd7 n)
+    [prop] ↑(fac (2 * n + 1)) = ↑n ^ 2
+    [prop] ↑(fac (2 * n + 1)) = ↑n ^ 3
+    [prop] ↑(fac (2 * n + 1)) = ↑n ^ 4
+    [prop] ↑(fac (2 * n + 1)) = ↑n ^ 5
+    [prop] ↑(fac (2 * n)) = ↑(odd7 n)
+    [prop] ↑n + 1 = 2 * ↑n + 1
+    [prop] ↑n + 1 = 2 ^ n
+    [prop] 2 * ↑n + 1 = 2 ^ n
+    [prop] 2 ^ n * ↑(fac n) * ↑(odd7 n) = ↑n ^ 2
+    [prop] 2 ^ n * ↑(fac n) * ↑(odd7 n) = ↑n ^ 3
+    [prop] 2 ^ n * ↑(fac n) * ↑(odd7 n) = ↑n ^ 4
+    [prop] 2 ^ n * ↑(fac n) * ↑(odd7 n) = ↑n ^ 5
+    [prop] ↑n ^ 2 = ↑n ^ 3
+    [prop] ↑n ^ 2 = ↑n ^ 4
+    [prop] ↑n ^ 2 = ↑n ^ 5
+    [prop] ↑n ^ 3 = ↑n ^ 4
+    [prop] ↑n ^ 3 = ↑n ^ 5
+    [prop] ↑n ^ 4 = ↑n ^ 5
+    [prop] n = fac (2 * n + 1)
+    [prop] n = 2 * n
+    [prop] fac n = fac (2 * n)
+    [prop] fac n = odd7 n
+    [prop] fac (2 * n) = odd7 n
+    [prop] n + 1 = 2 * n + 1
+    [prop] 1 ≤ 2 ^ n
+  [eqc] False propositions
+    [prop] ↑n = ↑(fac n)
+    [prop] ↑n = ↑(fac (2 * n))
+    [prop] ↑n = ↑(odd7 n)
+    [prop] ↑(fac n) = ↑(fac (2 * n + 1))
+    [prop] ↑(fac n) = ↑n ^ 2
+    [prop] ↑(fac (2 * n + 1)) = ↑(fac (2 * n))
+    [prop] ↑(fac (2 * n + 1)) = ↑(odd7 n)
+    [prop] ↑(fac (2 * n)) = ↑n ^ 2
+    [prop] ↑(odd7 n) = ↑n ^ 2
+    [prop] n = fac n
+    [prop] n = fac (2 * n)
+    [prop] n = odd7 n
+    [prop] fac n = fac (2 * n + 1)
+    [prop] fac (2 * n + 1) = fac (2 * n)
+    [prop] fac (2 * n + 1) = odd7 n
+    [prop] fac (2 * n) = 2 ^ n
+    [prop] 30 * 2 ^ n * ((n + 1) * fac n) * ((2 * n + 7) * odd7 n) =
+          (2 * n + 3) * ((2 * n + 2) * ((2 * n + 1) * fac (2 * n))) * ((2 * n + 5) * (2 * n + 7))
+  [eqc] Equivalence classes
+    [eqc] {n, fac (2 * n + 1), 2 * n}
+    [eqc] {fac n, fac (2 * n), odd7 n}
+    [eqc] {fac (2 * n + 3), (2 * n + 3) * ((2 * n + 2) * fac (2 * n + 1))}
+    [eqc] {n + 1, 2 * n + 1}
+    [eqc] {fac (2 * n + 1) * ((2 * n + 3) * (2 * n + 5)), 15 * 2 ^ n * fac n * odd7 n}
+    [eqc] {(n + 1) * fac n, (2 * n + 1) * fac (2 * n)}
+    [eqc] others
+      [eqc] {↑n, ↑(fac (2 * n + 1))}
+      [eqc] {↑(fac n), ↑(fac (2 * n)), ↑(odd7 n)}
+      [eqc] {↑n,
+          ↑(fac (2 * n + 1)),
+          ↑(2 * n),
+          ↑(fac (2 * n + 1)) * ((2 * ↑n + 3) * (2 * ↑n + 5)),
+          2 * ↑n,
+          (2 * ↑n + 3) * ((2 * ↑n + 2) * ↑(fac (2 * n + 1))),
+          15 * 2 ^ n * ↑(fac n) * ↑(odd7 n),
+          30 * 2 ^ n * ((↑n + 1) * ↑(fac n)) * ((2 * ↑n + 7) * ↑(odd7 n)),
+          2 ^ n * ↑(fac n) * ↑(odd7 n),
+          ↑n ^ 2,
+          ↑n ^ 3,
+          ↑n ^ 4,
+          ↑n ^ 5}
+      [eqc] {↑(fac n), ↑(fac (2 * n)), ↑(odd7 n)}
+      [eqc] {↑(n + 1), ↑(2 * n + 1)}
+      [eqc] {↑(fac (2 * n + 1) * ((2 * n + 3) * (2 * n + 5))), ↑(15 * 2 ^ n * fac n * odd7 n)}
+      [eqc] {↑n + 1, 2 * ↑n + 1, 2 ^ n}
+      [eqc] {2 ^ n * ↑(fac n) * ↑(odd7 n) * ↑n ^ 2 + -1 * (2 ^ n * ↑(fac n) * ↑(odd7 n) * ↑n),
+          ↑n ^ 2 * ↑(fac (2 * n + 1)) + -1 * (↑n * ↑(fac (2 * n + 1)))}
+      [eqc] {2 ^ n * ↑(fac n) * ↑(odd7 n) + -1 * ↑(2 * n),
+          ↑n ^ 2 + -1 * ↑(2 * n),
+          ↑n ^ 3 + -1 * ↑(2 * n),
+          ↑n ^ 4 + -1 * ↑(2 * n),
+          ↑n ^ 5 + -1 * ↑(2 * n)}
+      [eqc] {↑n ^ 2 * ↑(fac (2 * n)) + -1 * (↑n * ↑(fac (2 * n))),
+          ↑n ^ 3 * ↑(fac (2 * n)) + -1 * (↑n * ↑(fac (2 * n))),
+          ↑n ^ 4 * ↑(fac (2 * n)) + -1 * (↑n * ↑(fac (2 * n))),
+          ↑n ^ 5 * ↑(fac (2 * n)) + -1 * (↑n * ↑(fac (2 * n)))}
+      [eqc] {↑n * ↑(fac (2 * n + 1)),
+          2 ^ n * ↑(fac n) * ↑(odd7 n) * ↑n,
+          2 ^ n * ↑(fac n) * ↑(odd7 n) * ↑n ^ 2,
+          ↑n ^ 2 * ↑(fac (2 * n + 1))}
+      [eqc] {↑n * ↑(fac (2 * n)),
+          ↑n ^ 2 * ↑(fac (2 * n)),
+          ↑n ^ 3 * ↑(fac (2 * n)),
+          ↑n ^ 4 * ↑(fac (2 * n)),
+          ↑n ^ 5 * ↑(fac (2 * n))}
+      [eqc] {-1 * ↑n, -1 * ↑(2 * n)}
+      [eqc] {-1 * (↑n * ↑(fac (2 * n + 1))), -1 * (2 ^ n * ↑(fac n) * ↑(odd7 n) * ↑n)}
+      [eqc] {15 * ↑(fac (2 * n + 1)), 15 * (2 ^ n * ↑(fac n) * ↑(odd7 n))}
+      [eqc] {(↑n + 1) * ↑(fac n), (2 * ↑n + 1) * ↑(fac (2 * n)), 2 ^ n * ↑(fac n)}
+  [cases] Case analyses
+    [cases] [1/2]: n = 2 * n
+      [cases] source: Model-based theory combination at argument #0 of
+            fac (2 * n)
+          and
+            fac n
+    [cases] [1/2]: 2 ^ n * ↑(fac n) * ↑(odd7 n) = ↑n ^ 2
+      [cases] source: Model-based theory combination at argument #4 of
+            2 ^ n * ↑(fac n) * ↑(odd7 n) * ↑n ^ 2
+          and
+            ↑n ^ 2 * ↑(fac (2 * n + 1))
+    [cases] [1/2]: 2 * ↑n + 1 = 2 ^ n
+      [cases] source: Model-based theory combination at argument #4 of
+            (2 * ↑n + 1) * ↑(fac (2 * n))
+          and
+            2 ^ n * ↑(fac n)
+    [cases] [1/2]: ↑(fac (2 * n + 1)) = ↑n ^ 2
+      [cases] source: Model-based theory combination at argument #5 of
+            2 ^ n * ↑(fac n) * ↑(odd7 n) * ↑n ^ 2
+          and
+            ↑n ^ 2 * ↑(fac (2 * n + 1))
+    [cases] [1/2]: fac n = odd7 n
+      [cases] source: Model-based theory combination at argument #5 of
+            15 * 2 ^ n * fac n
+          and
+            15 * 2 ^ n * fac n * odd7 n
+    [cases] [2/2]: fac n = fac (2 * n + 1)
+      [cases] source: Model-based theory combination at argument #5 of
+            (2 * n + 2) * fac (2 * n + 1)
+          and
+            15 * 2 ^ n * fac n
+    [cases] [2/2]: n = odd7 n
+      [cases] source: Model-based theory combination at argument #5 of
+            2 * n
+          and
+            15 * 2 ^ n * fac n * odd7 n
+    [cases] [1/2]: n = fac (2 * n + 1)
+      [cases] source: Model-based theory combination at argument #5 of
+            (2 * n + 2) * fac (2 * n + 1)
+          and
+            2 * n
+    [cases] [2/2]: ↑(odd7 n) = ↑n ^ 2
+      [cases] source: Model-based theory combination at argument #5 of
+            2 ^ n * ↑(fac n) * ↑(odd7 n) * ↑n ^ 2
+          and
+            15 * 2 ^ n * ↑(fac n) * ↑(odd7 n)
+    [cases] [2/2]: fac (2 * n) = 2 ^ n
+      [cases] source: Model-based theory combination at argument #5 of
+            15 * 2 ^ n
+          and
+            15 * 2 ^ n * fac n * odd7 n
+  [ematch] E-matching patterns
+    [thm] Nat.pow_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+  [cutsat] Assignment satisfying linear constraints
+    [assign] n := 0
+    [assign] fac n := 2
+    [assign] fac (2 * n + 1) := 0
+    [assign] fac (2 * n + 3) := 0
+    [assign] fac (2 * n) := 2
+    [assign] odd7 n := 2
+    [assign] 「↑n ^ 2」 := 0
+    [assign] 「↑n ^ 3」 := 0
+    [assign] 「↑n ^ 4」 := 0
+    [assign] 「↑n ^ 5」 := 0
+    [assign] 「2 ^ n」 := 1
+    [assign] 「2 ^ n」 := 1
+  [ring] Rings
+    [ring] Ring `Int`
+      [basis] Basis
+        [_] ↑(fac (2 * n)) ^ 2 = 0
+        [_] 2 ^ n + -1 = 0
+        [_] ↑(fac n) + -1 * ↑(fac (2 * n)) = 0
+        [_] ↑(odd7 n) + -1 * ↑(fac (2 * n)) = 0
+        [_] ↑n = 0
+        [_] ↑(fac (2 * n + 1)) = 0
+        [_] ↑(2 * n) = 0
+      [diseqs] Disequalities
+        [_] ¬↑(fac (2 * n)) = 0
+        [_] ¬-1 * ↑(fac (2 * n)) = 0
+        [_] ¬↑(fac (2 * n)) = 0
+        [_] ¬-1 * ↑(fac (2 * n)) = 0
+        [_] ¬↑(fac (2 * n)) = 0
+        [_] ¬↑(fac (2 * n)) = 0
+        [_] ¬-1 * ↑(fac (2 * n)) = 0
+        [_] ¬-1 * ↑(fac (2 * n)) = 0
+        [_] ¬-1 * ↑(fac (2 * n)) = 0
+    [ring] Ring `Ring.OfSemiring.Q Nat`
+      [basis] Basis
+        [_] ↑(2 ^ n) * ↑(fac (2 * n)) ^ 2 + -1 * ↑(fac (2 * n + 1)) = 0
+        [_] ↑(fac n) + -1 * ↑(fac (2 * n)) = 0
+        [_] ↑(odd7 n) + -1 * ↑(fac (2 * n)) = 0
+        [_] ↑(fac (2 * n + 1)) = 0
+        [_] ↑n = 0
+      [diseqs] Disequalities
+        [_] ¬-210 * ↑(fac (2 * n)) = 0
+        [_] ¬↑(fac (2 * n)) = 0
+        [_] ¬-1 * ↑(fac (2 * n)) = 0
+        [_] ¬-1 * ↑(fac (2 * n)) = 0
+        [_] ¬-1 * ↑(fac (2 * n)) = 0
+        [_] ¬-1 * ↑(fac (2 * n)) = 0
+        [_] ¬-1 * ↑(fac (2 * n)) = 0
+        [_] ¬-1 * ↑(2 ^ n) + ↑(fac (2 * n)) = 0
+[grind] Issues
+  [issue] ring term with unexpected instance
+        2 ^ n
+  [issue] ring term with unexpected instance
+        2 ^ n
+  [issue] ring term with unexpected instance
+        2 ^ n
+  [issue] ring term with unexpected instance
+        2 ^ n
+  [issue] ring term with unexpected instance
+        2 ^ n
+  [issue] ring term with unexpected instance
+        2 ^ n
+  [issue] ring term with unexpected instance
+        2 ^ n
+  [issue] ring term with unexpected instance
+        2 ^ n
+  [issue] ring term with unexpected instance
+        2 ^ n
+  [issue] ring term with unexpected instance
+        2 ^ n
+[grind] Diagnostics
+  [ematch] E-matching Diagnostics
+    [thm] Theorem Instance Count
+      [thm] Nat.pow_pos ↦ 1
+'Check2544.weightedAverage' depends on axioms: [sorryAx]
+'Check2544.averageOperators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.uniformReading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.riccatiBarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.orbitGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.contactValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.oneStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.threeDoublings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.uvTestFails' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check2544.lean:117:4: error: `grind` failed
+case grind.1
+R : Type
+inst : Field R
+inst_1 : LE R
+inst_2 : LT R
+inst_3 : LawfulOrderLT R
+inst_4 : IsLinearOrder R
+inst_5 : OrderedRing R
+a : R
+ha : 0 < a
+h : Nat → R
+h0 : h 0 = 1
+trap : ∀ (j : Nat), h j ≤ a * h (j + 1)
+j : Nat
+ih : 1 ≤ a ^ j * h j
+hp : 0 ≤ a ^ j
+this : a ^ j * h j ≤ a ^ j * (a * h (j + 1))
+h_1 : ¬1 ≤ a ^ (j + 1) * h (j + 1)
+h_2 : j = 0
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] LawfulOrderLT R
+    [prop] IsLinearOrder R
+    [prop] OrderedRing R
+    [prop] 0 < a
+    [prop] h 0 = 1
+    [prop] ∀ (j : Nat), h j ≤ a * h (j + 1)
+    [prop] 1 ≤ a ^ j * h j
+    [prop] 0 ≤ a ^ j
+    [prop] a ^ j * h j ≤ a ^ j * (a * h (j + 1))
+    [prop] ¬1 ≤ a ^ (j + 1) * h (j + 1)
+    [prop] h (j + 1) ≤ a * h (j + 2)
+    [prop] h j ≤ a * h (j + 1)
+    [prop] h 0 ≤ a * h 1
+    [prop] h 1 ≤ a * h 2
+    [prop] h (j + 2) ≤ a * h (j + 3)
+    [prop] h (j + 3) ≤ a * h (j + 4)
+    [prop] h 2 ≤ a * h 3
+    [prop] h 3 ≤ a * h 4
+    [prop] h (j + 4) ≤ a * h (j + 5)
+    [prop] h (j + 5) ≤ a * h (j + 6)
+    [prop] h 4 ≤ a * h 5
+    [prop] j = 0
+    [prop] h 5 ≤ a * h 6
+    [prop] h (j + 6) ≤ a * h (j + 7)
+    [prop] h (j + 7) ≤ a * h (j + 8)
+    [prop] h 6 ≤ a * h 7
+    [prop] h 7 ≤ a * h 8
+    [prop] h (j + 8) ≤ a * h (j + 9)
+  [eqc] True propositions
+    [prop] IsLinearOrder R
+    [prop] IsPreorder R
+    [prop] j = 0
+    [prop] LawfulOrderLT R
+    [prop] 0 ≤ a ^ j
+    [prop] 1 ≤ a ^ j * h j
+    [prop] a ^ j * h j ≤ a ^ j * (a * h (j + 1))
+    [prop] 0 < a
+    [prop] OrderedRing R
+    [prop] ∀ (j : Nat), h j ≤ a * h (j + 1)
+    [prop] 1 = j + 1
+    [prop] h j ≤ a * h (j + 1)
+    [prop] h 0 ≤ a * h 1
+    [prop] h (j + 1) ≤ a * h (j + 2)
+    [prop] 2 = j + 2
+    [prop] h 1 ≤ a * h 2
+    [prop] h (j + 2) ≤ a * h (j + 3)
+    [prop] 3 = j + 3
+    [prop] h 2 ≤ a * h 3
+    [prop] h (j + 3) ≤ a * h (j + 4)
+    [prop] 4 = j + 4
+    [prop] h 3 ≤ a * h 4
+    [prop] h (j + 4) ≤ a * h (j + 5)
+    [prop] 5 = j + 5
+    [prop] h 4 ≤ a * h 5
+    [prop] h (j + 5) ≤ a * h (j + 6)
+    [prop] h 5 ≤ a * h 6
+    [prop] h (j + 6) ≤ a * h (j + 7)
+    [prop] h 6 ≤ a * h 7
+    [prop] h (j + 7) ≤ a * h (j + 8)
+    [prop] h 7 ≤ a * h 8
+    [prop] h (j + 8) ≤ a * h (j + 9)
+  [eqc] False propositions
+    [prop] 1 ≤ a ^ (j + 1) * h (j + 1)
+  [eqc] Equivalence classes
+    [eqc] {j, 0}
+    [eqc] {h j, h 0, 1}
+    [eqc] {h (j + 1), h 1}
+    [eqc] {1, j + 1}
+    [eqc] {-1 • h j + 1 • One.one, -1 • h 0 + 1 • One.one}
+    [eqc] {1 • h j + -1 • One.one, 1 • h 0 + -1 • One.one}
+    [eqc] {1 • (a ^ j * h j) + 0 • One.one, 1 • a ^ j + 0 • One.one}
+    [eqc] {a * h (j + 1), a * h 1}
+    [eqc] {a ^ j * a, a ^ (j + 1)}
+    [eqc] {a ^ j * h j, a ^ j}
+    [eqc] {a ^ j * (a * h (j + 1)), a ^ (j + 1) * h (j + 1)}
+    [eqc] {-1 • h j, -1 • h 0}
+    [eqc] {-1 • (a ^ j * h j), -1 • a ^ j}
+    [eqc] {1 • (a ^ j * h j), 1 • a ^ j}
+    [eqc] {h (j + 2), h 2}
+    [eqc] {2, j + 2}
+    [eqc] {-1 • (a * h 1) + (1 • h 0 + 0 • One.one), -1 • (a * h (j + 1)) + (1 • h j + 0 • One.one)}
+    [eqc] {-1 • (a * h (j + 2)) + (1 • h (j + 1) + 0 • One.one), -1 • (a * h 2) + (1 • h 1 + 0 • One.one)}
+    [eqc] {1 • h j + 0 • One.one, 1 • h 0 + 0 • One.one}
+    [eqc] {1 • h (j + 1) + 0 • One.one, 1 • h 1 + 0 • One.one}
+    [eqc] {a * h (j + 2), a * h 2}
+    [eqc] {-1 • h 1, -1 • h (j + 1)}
+    [eqc] {-1 • (a * h 1), -1 • (a * h (j + 1))}
+    [eqc] {-1 • (a * h (j + 2)), -1 • (a * h 2)}
+    [eqc] {1 • h j, 1 • h 0}
+    [eqc] {1 • h (j + 1), 1 • h 1}
+    [eqc] {1 • (a * h 1), 1 • (a * h (j + 1))}
+    [eqc] {h (j + 3), h 3}
+    [eqc] {3, j + 3}
+    [eqc] {-1 • (a * h (j + 3)) + (1 • h (j + 2) + 0 • One.one), -1 • (a * h 3) + (1 • h 2 + 0 • One.one)}
+    [eqc] {1 • h (j + 2) + 0 • One.one, 1 • h 2 + 0 • One.one}
+    [eqc] {a * h (j + 3), a * h 3}
+    [eqc] {-1 • h 2, -1 • h (j + 2)}
+    [eqc] {-1 • (a * h (j + 3)), -1 • (a * h 3)}
+    [eqc] {1 • h (j + 2), 1 • h 2}
+    [eqc] {1 • (a * h 2), 1 • (a * h (j + 2))}
+    [eqc] {h (j + 4), h 4}
+    [eqc] {4, j + 4}
+    [eqc] {-1 • (a * h (j + 4)) + (1 • h (j + 3) + 0 • One.one), -1 • (a * h 4) + (1 • h 3 + 0 • One.one)}
+    [eqc] {1 • h (j + 3) + 0 • One.one, 1 • h 3 + 0 • One.one}
+    [eqc] {a * h (j + 4), a * h 4}
+    [eqc] {-1 • h 3, -1 • h (j + 3)}
+    [eqc] {-1 • (a * h (j + 4)), -1 • (a * h 4)}
+    [eqc] {1 • h (j + 3), 1 • h 3}
+    [eqc] {1 • (a * h 3), 1 • (a * h (j + 3))}
+    [eqc] {h (j + 5), h 5}
+    [eqc] {5, j + 5}
+    [eqc] {-1 • (a * h (j + 5)) + (1 • h (j + 4) + 0 • One.one), -1 • (a * h 5) + (1 • h 4 + 0 • One.one)}
+    [eqc] {1 • h (j + 4) + 0 • One.one, 1 • h 4 + 0 • One.one}
+    [eqc] {a * h (j + 5), a * h 5}
+    [eqc] {-1 • h 4, -1 • h (j + 4)}
+    [eqc] {-1 • (a * h (j + 5)), -1 • (a * h 5)}
+    [eqc] {1 • h (j + 4), 1 • h 4}
+    [eqc] {1 • (a * h 4), 1 • (a * h (j + 4))}
+    [eqc] {h (j + 6), h 6}
+    [eqc] {6, j + 6}
+    [eqc] {-1 • (a * h (j + 6)) + (1 • h (j + 5) + 0 • One.one), -1 • (a * h 6) + (1 • h 5 + 0 • One.one)}
+    [eqc] {1 • h (j + 5) + 0 • One.one, 1 • h 5 + 0 • One.one}
+    [eqc] {a * h (j + 6), a * h 6}
+    [eqc] {-1 • h 5, -1 • h (j + 5)}
+    [eqc] {-1 • (a * h (j + 6)), -1 • (a * h 6)}
+    [eqc] {1 • h (j + 5), 1 • h 5}
+    [eqc] {1 • (a * h 5), 1 • (a * h (j + 5))}
+    [eqc] {h (j + 7), h 7}
+    [eqc] {7, j + 7}
+    [eqc] {-1 • (a * h (j + 7)) + (1 • h (j + 6) + 0 • One.one), -1 • (a * h 7) + (1 • h 6 + 0 • One.one)}
+    [eqc] {1 • h (j + 6) + 0 • One.one, 1 • h 6 + 0 • One.one}
+    [eqc] {a * h (j + 7), a * h 7}
+    [eqc] {-1 • h 6, -1 • h (j + 6)}
+    [eqc] {-1 • (a * h (j + 7)), -1 • (a * h 7)}
+    [eqc] {1 • h (j + 6), 1 • h 6}
+    [eqc] {1 • (a * h 6), 1 • (a * h (j + 6))}
+    [eqc] {h (j + 8), h 8}
+    [eqc] {8, j + 8}
+    [eqc] {-1 • (a * h (j + 8)) + (1 • h (j + 7) + 0 • One.one), -1 • (a * h 8) + (1 • h 7 + 0 • One.one)}
+    [eqc] {1 • h (j + 7) + 0 • One.one, 1 • h 7 + 0 • One.one}
+    [eqc] {a * h (j + 8), a * h 8}
+    [eqc] {-1 • h 7, -1 • h (j + 7)}
+    [eqc] {-1 • (a * h (j + 8)), -1 • (a * h 8)}
+    [eqc] {1 • h (j + 7), 1 • h 7}
+    [eqc] {1 • (a * h 7), 1 • (a * h (j + 7))}
+    [eqc] {1 • (a * h 8), 1 • (a * h (j + 8))}
+    [eqc] others
+      [eqc] {↑j, ↑0, 0}
+      [eqc] {↑1, ↑(j + 1)}
+      [eqc] {↑2, ↑(j + 2)}
+      [eqc] {↑3, ↑(j + 3)}
+      [eqc] {↑4, ↑(j + 4)}
+      [eqc] {↑5, ↑(j + 5)}
+      [eqc] {↑6, ↑(j + 6)}
+      [eqc] {↑7, ↑(j + 7)}
+      [eqc] {↑8, ↑(j + 8)}
+  [cases] Case analyses
+    [cases] [1/2]: j = 0
+      [cases] source: Model-based theory combination at argument #0 of
+            h j
+          and
+            h 0
+  [ematch] E-matching patterns
+    [thm] trap: [@LE.le `[R] `[inst_1] (h #0) (@HMul.hMul `[R] `[R] `[R] `[instHMul] `[a] (h (@HAdd.hAdd `[Nat] `[Nat] `[Nat] `[instHAdd] #0 `[1])))]
+    [thm] trap: [h #0]
+    [thm] trap: [h (@HAdd.hAdd `[Nat] `[Nat] `[Nat] `[instHAdd] #0 `[1])]
+    [thm] Nat.pow_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+  [cutsat] Assignment satisfying linear constraints
+    [assign] j := 0
+  [linarith] Linarith assignment for `R`
+    [assign] a := 1
+    [assign] h j := 1
+    [assign] h 0 := 1
+    [assign] h (j + 1) := -1
+    [assign] 「a ^ j」 := 2
+    [assign] 「a ^ (j + 1)」 := 22
+    [assign] h 1 := -1
+    [assign] h (j + 2) := -1
+    [assign] h 2 := -1
+    [assign] h (j + 3) := -1
+    [assign] h 3 := -1
+    [assign] h (j + 4) := -1
+    [assign] h 4 := -1
+    [assign] h (j + 5) := -1
+    [assign] h 5 := -1
+    [assign] h (j + 6) := -1
+    [assign] h 6 := -1
+    [assign] h (j + 7) := -1
+    [assign] h 7 := -1
+    [assign] h (j + 8) := 117
+    [assign] h 8 := 117
+    [assign] h (j + 9) := 129
+  [ring] Rings
+    [ring] Ring `R`
+      [basis] Basis
+        [_] a * a ^ j + -1 * a ^ (j + 1) = 0
+        [_] h j + -1 = 0
+        [_] h (j + 1) + -1 * h 1 = 0
+        [_] h (j + 2) + -1 * h 2 = 0
+        [_] h 0 + -1 = 0
+        [_] h (j + 3) + -1 * h 3 = 0
+        [_] h (j + 4) + -1 * h 4 = 0
+        [_] h (j + 5) + -1 * h 5 = 0
+        [_] h (j + 6) + -1 * h 6 = 0
+        [_] h (j + 7) + -1 * h 7 = 0
+        [_] h (j + 8) + -1 * h 8 = 0
+    [ring] Ring `Ring.OfSemiring.Q Nat`
+      [basis] Basis
+        [_] ↑j = 0
+    [ring] Ring `Int`
+      [basis] Basis
+        [_] ↑j = 0
+  [limits] Thresholds reached
+    [limit] maximum term generation has been reached, threshold: `(gen := 8)`
+[grind] Issues
+  [issue] ring term with unexpected instance
+        a ^ j
+  [issue] ring term with unexpected instance
+        a ^ j
+  [issue] ring term with unexpected instance
+        a ^ j
+  [issue] ring term with unexpected instance
+        a ^ j
+[grind] Diagnostics
+  [ematch] E-matching Diagnostics
+    [thm] Theorem Instance Count
+      [thm] trap ↦ 17
+'Check2544.trapPowers' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Check2544.lean:127:22: error: Function expected at
+  OrderedRing.zero_lt_one
+but this term has type
+  0 < 1
+
+Note: Expected a function because this term is being applied to the argument
+  _
+Check2544.lean:134:13: error(lean.unknownIdentifier): Unknown constant `Lean.Grind.Field.IsOrdered.mul_inv_le_iff_le_mul`
+Check2544.lean:120:0: warning: automatically included section variable(s) unused in theorem `Check2544.softWeight`:
+  [LawfulOrderLT R]
+  [IsLinearOrder R]
+  [OrderedRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LawfulOrderLT R] [IsLinearOrder R] [OrderedRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Check2544.softWeight' depends on axioms: [sorryAx]
+'Check2544.taylorBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check2544.lean:176:43: error: Type mismatch
+  n
+has type
+  Nat
+but is expected to have type
+  R
+'Check2544.spat_esc' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Check2544.lean:194:77: error: Type mismatch
+  k
+has type
+  Nat
+but is expected to have type
+  R
+Check2544.lean:209:15: error: Type mismatch
+  k + 1
+has type
+  Nat
+but is expected to have type
+  R
+Check2544.lean:209:35: error: Type mismatch
+  k
+has type
+  Nat
+but is expected to have type
+  R
+'Check2544.climb' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Check2544.lean:222:26: warning: declaration uses `sorry`
+Check2544.lean:214:8: warning: declaration uses `sorry`
+'Check2544.esc_spat' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Check2544.allWindows' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Check2544.oneVisitReachesLevel' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Check2544.quarterMargin' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Check2544.halfLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check2544.lean:296:37: error(lean.unknownIdentifier): Unknown constant `Lean.Grind.Field.IsOrdered.mul_inv_le_iff_le_mul`
+Check2544.lean:301:18: error: `grind` failed
+case grind.1.1.1.1.1.1.1.1.1.1.2.1.1.1
+R : Type
+inst : Field R
+inst_1 : LE R
+inst_2 : LT R
+inst_3 : LawfulOrderLT R
+inst_4 : IsLinearOrder R
+inst_5 : OrderedRing R
+a b : Nat → R
+m : Nat
+c : R
+hab : b 0 = a 0
+hc0 : 0 ≤ c
+hc1 : c ≤ 1
+mass : sq a m + sq b m - a 0 ^ 2 ≤ 1
+overlap : c ≤ nb a m + nb b m + (1 - (sq a m + sq b m - a 0 ^ 2))
+hP : 0 ≤ a 0 ^ 2
+key : ∀ (ρ : R), 0 ≤ ρ → ρ ≤ 1 → 2 * ρ * c ≤ 1 + ρ ^ 2 - (1 - ρ ^ 2) * a 0 ^ 2
+hpos : 0 < 1 + a 0 ^ 2
+hinv : 0 < (1 + a 0 ^ 2)⁻¹
+hρ0 : 0 ≤ c * (1 + a 0 ^ 2)⁻¹
+hρ1 : c * (1 + a 0 ^ 2)⁻¹ ≤ 1
+k : 2 * (c * (1 + a 0 ^ 2)⁻¹) * c ≤ 1 + (c * (1 + a 0 ^ 2)⁻¹) ^ 2 - (1 - (c * (1 + a 0 ^ 2)⁻¹) ^ 2) * a 0 ^ 2
+hne : 1 + a 0 ^ 2 ≠ 0
+e1 : (1 + a 0 ^ 2) * (1 + a 0 ^ 2)⁻¹ = 1
+k2 :
+  (1 + a 0 ^ 2) * (2 * (c * (1 + a 0 ^ 2)⁻¹) * c) ≤
+    (1 + a 0 ^ 2) * (1 + (c * (1 + a 0 ^ 2)⁻¹) ^ 2 - (1 - (c * (1 + a 0 ^ 2)⁻¹) ^ 2) * a 0 ^ 2)
+h : ¬(a 0 ^ 2) ^ 2 + c ^ 2 ≤ 1
+h_1 : 0 ≤ a 0
+h_2 : a 0 ≤ 1
+h_3 : (1 + a 0 ^ 2)⁻¹ ≤ 1
+h_4 : 0 ≤ sq a m + sq b m - a 0 ^ 2
+h_5 : a 0 ^ 2 ≤ 1
+h_6 : 0 ≤ sq b m
+h_7 : sq b m ≤ 1
+h_8 : 0 ≤ sq a m
+h_9 : sq a m ≤ 1
+h_10 : (1 + a 0 ^ 2)⁻¹ = a 0 ^ 2
+h_11 : ¬a 0 = a 0 ^ 2
+h_12 : c = c * (1 + a 0 ^ 2)⁻¹
+h_13 : nb a m + nb b m + (1 - (sq a m + sq b m - a 0 ^ 2)) ≤ 1
+h_14 : (1 + a 0 ^ 2)⁻¹ = sq b m
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] LawfulOrderLT R
+    [prop] IsLinearOrder R
+   

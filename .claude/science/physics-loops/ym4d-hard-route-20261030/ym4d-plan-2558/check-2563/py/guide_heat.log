@@ -1,0 +1,23 @@
+(SSD)/Mac Storage/Work/Codex/ym4d/check-2563/check-2563/py/guide_heat.py:82: RuntimeWarning: overflow encountered in exp
+  best = min(v * np.exp(-a * D + 2 * (np.cosh(a) - 1) * v) for a in np.linspace(0.05, 6, 400))
+(SSD)/Mac Storage/Work/Codex/ym4d/check-2563/check-2563/py/guide_heat.py:82: RuntimeWarning: overflow encountered in scalar multiply
+  best = min(v * np.exp(-a * D + 2 * (np.cosh(a) - 1) * v) for a in np.linspace(0.05, 6, 400))
+(SSD)/Mac Storage/Work/Codex/ym4d/check-2563/check-2563/py/guide_heat.py:114: RuntimeWarning: overflow encountered in exp
+  best = min(v * np.exp(-a * 10 + 2 * (np.cosh(a) - 1) * v) for a in np.linspace(0.05, 6, 400))
+(SSD)/Mac Storage/Work/Codex/ym4d/check-2563/check-2563/py/guide_heat.py:114: RuntimeWarning: overflow encountered in scalar multiply
+  best = min(v * np.exp(-a * 10 + 2 * (np.cosh(a) - 1) * v) for a in np.linspace(0.05, 6, 400))
+uniform K=0.2: N=11, code ok (asym 2.8e-16, lam0 3.1e-16), gap 6.327e-01, Cov/(||b||||c||) at D=10: +0.0000, at D=5: +0.0003; max(err-bound) = -1.043e-02
+uniform K=0.8: N=11, code ok (asym 5.0e-16, lam0 5.8e-17), gap 9.908e-02, Cov/(||b||||c||) at D=10: +0.0167, at D=5: +0.1291; max(err-bound) = -1.043e-02
+uniform K=1.5: N=11, code ok (asym 2.4e-15, lam0 -1.8e-15), gap 1.334e-02, Cov/(||b||||c||) at D=10: +0.3691, at D=5: +0.6076; max(err-bound) = -1.043e-02
+uniform K=2.5: N=11, code ok (asym 9.9e-15, lam0 -1.1e-16), gap 1.407e-03, Cov/(||b||||c||) at D=10: +0.8739, at D=5: +0.9348; max(err-bound) = -1.043e-02
+uniform K=4.0: N=11, code ok (asym 2.6e-13, lam0 9.0e-16), gap 6.724e-05, Cov/(||b||||c||) at D=10: +0.9933, at D=5: +0.9967; max(err-bound) = -1.043e-02
+random couplings and fields #0: N=11, code ok (asym 3.4e-14, lam0 -8.3e-17), gap 4.536e-03, Cov/(||b||||c||) at D=10: -0.0075, at D=5: -0.0568; max(err-bound) = -5.192e-03
+random couplings and fields #1: N=11, code ok (asym 2.0e-14, lam0 3.4e-15), gap 7.525e-03, Cov/(||b||||c||) at D=10: -0.0011, at D=5: +0.0326; max(err-bound) = -9.798e-03
+random couplings and fields #2: N=11, code ok (asym 3.5e-14, lam0 1.5e-15), gap 1.827e-03, Cov/(||b||||c||) at D=10: +0.2599, at D=5: -0.6763; max(err-bound) = -1.123e-02
+random couplings and fields #3: N=11, code ok (asym 2.1e-14, lam0 -3.0e-16), gap 5.121e-03, Cov/(||b||||c||) at D=10: -0.0072, at D=5: -0.3180; max(err-bound) = -1.293e-02
+one row at K=2.5, D=10, b=c=spin:   v    Lam    Cov      <b,F c>   |diff|     bound
+                                   2.0  1.00  0.87392  0.87418  2.60e-04  1.35e-01
+                                   4.0  1.00  0.87392  0.87397  4.03e-05  3.21e-02
+                                   4.0  2.00  0.87392  0.87392  1.94e-07  1.41e-02
+                                   8.0  0.50  0.87392  0.87388  4.08e-05  4.04e-01
+criterion: not adverse (max err-bound over all cases -5.192e-03)

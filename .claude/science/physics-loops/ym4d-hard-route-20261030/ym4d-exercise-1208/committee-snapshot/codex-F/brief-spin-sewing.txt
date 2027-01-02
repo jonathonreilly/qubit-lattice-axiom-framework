@@ -1,0 +1,13 @@
+Does a Gibbs-averaged O(4) long step work twice?
+
+Prove a two-step version of the two-dimensional O(4) ferromagnet's long-step stiffness inequality when boundary spins are sampled from the Gibbs law. Alternatively, exhibit a failure of a specified averaged hypothesis on the law where it is used. The question is whether this modification can replace the uniform control of pinned boundary data in the known spin calculation.
+
+Use finite nearest-neighbour boxes of unit spins in R⁴. Specify the inverse temperature, coupling pattern, twist, inner cells, surroundings and boundary conditions. Use the Hessian and Gaussian augmentation of §3 of Sharp mass bounds for the two-dimensional O(4) model. Write the proposed averaged premise before attempting a bound. For a boundary configuration c the paper introduces a Gaussian covariance of the form C_c = v I − H_c − c₀ P_a. Define its terms with the paper's signs. Establish positive semidefiniteness at each sampled boundary used for the augmentation, or construct a replacement with a priced exceptional set. Positivity of its mean does not certify the conditional Gaussian.
+
+Write the density of the first cut as a product of the adjoining partition functions. Derive the law of that cut and of the next cut after adding an exterior cell or slab. Estimate the exceptional contribution with the new weight and normalization. Check the gain for the same statistic and the same hypothesis at the second step. For a symmetric sewing compare with the identity E[E(J|w)−E J] = 0 at matched midpoint data w. Say whether the spin statistic to be bounded is this difference, an envelope, or a different quantity, and justify its sign. In the low-temperature O(2) control locate the premise or final gain that changes when the connected rotation group becomes abelian.
+
+Return the two conditional laws and the strongest inequality they satisfy, with the loss at each use. A finite counterexample to the proposed class must meet its actual spin and boundary hypotheses. A pair of abstract matrices can diagnose a missing logical inference but leaves the Gibbs question open. If exceptional probabilities are small only on the first law, specify the second-law estimate that would decide the attempt.
+
+Primary source and comparison identity
+https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Sharp-mass-bounds-for-the-two-dimensional-O4-model-September-23-2026/paper.pdf
+In the research lane, library/prior/gap-o4-pinned-cell-read-opus.md locates the pinned argument and library/gap-p4-slab-astra62.md, equation (4), gives the matched-midpoint identity on a gauge slab. Derive its spin counterpart on your own geometry.

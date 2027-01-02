@@ -1,0 +1,4 @@
+(i)   D = 18R-(3/2)M+(3/2-3kappa/4)p with equality in (1490), P=1_{lambda=0}      : True
+(ii)  D <= same right side with only the upper half of (1490), P=1_{lambda=0}     : True
+(iii) kappa=4, only the upper half of (1490), no property of P: D <= 18R-(3/2)M   : True
+kappa=4 coefficient of ||Phz||^2: -3/2 ; sign changes at kappa = 2

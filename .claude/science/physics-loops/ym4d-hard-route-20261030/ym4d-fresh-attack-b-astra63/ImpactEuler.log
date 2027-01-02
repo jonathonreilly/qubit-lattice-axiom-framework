@@ -1,0 +1,9 @@
+memory free % 63
+load averages 2.51 2.35 2.34
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'ImpactEuler.momentFactors' does not depend on any axioms
+'ImpactEuler.normalization' does not depend on any axioms
+'ImpactEuler.scalarFraction' does not depend on any axioms
+'ImpactEuler.spinorFraction' does not depend on any axioms
+'ImpactEuler.vectorFraction' does not depend on any axioms
+'ImpactEuler.threeRows' does not depend on any axioms

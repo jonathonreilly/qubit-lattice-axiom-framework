@@ -1,0 +1,8 @@
+'Delay2542.delayCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Delay2542.delayCostUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Delay2542.noStrictWeakening' does not depend on any axioms
+'Delay2542.mGoesUnconditional' does not depend on any axioms
+'Delay2542.noExtraHJob' does not depend on any axioms
+'Delay2542.noRepairEvenIfK3' does not depend on any axioms
+'Delay2542.noRepairWithoutChange' depends on axioms: [propext]
+exit 0

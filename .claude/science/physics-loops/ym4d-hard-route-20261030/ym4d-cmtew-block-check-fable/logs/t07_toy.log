@@ -1,0 +1,9 @@
+(c) determinant form: h_1 = -0.185540740752869  minimizer at t=h: [0.00033333 0.00033333]  (odd in t: 0.0 )
+(b) row 2389 (2a):   h_1 = -0.18554074074074134   [A = 0.6666666666666662  B = -0.814459259259258  1/2<|QX|^2> = 0.9999999999999993 ]
+    difference (b) - (c) = 1.2127659987370976e-11
+    Haar summand of B alone = -0.14814814814814836
+(a) Y =    500  H - Y h_0 = -0.18383478
+(a) Y =   1000  H - Y h_0 = -0.18468633  Richardson with previous: -0.18553788
+(a) Y =   2000  H - Y h_0 = -0.18511318  Richardson with previous: -0.18554003
+(a) Y =   4000  H - Y h_0 = -0.18532687  Richardson with previous: -0.18554056
+(a) Y =   8000  H - Y h_0 = -0.18543378  Richardson with previous: -0.18554070

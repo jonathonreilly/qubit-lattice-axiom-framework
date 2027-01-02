@@ -1,0 +1,87 @@
+Grok 4.7, reasoning effort high, snapshot SHA-256 9f9e3d424bff95461ed86d92f9bd1d8935d7c62ac2efdf4e1ebe66d51768e033, not an audit.
+
+# Check of (29) and (38)
+
+Scope: solution-snapshot.md lines 500–824, using lines 1–304 as inputs and the parts of lines 305–499 that those proofs call. Snapshot hash matches the brief (3530 lines). The live folders named in the brief were not opened. No exact finite computation is used in (29) or (38), so no Lean kernel job was started. Lean files below were read as text at commit `c1bb5a5566b2bad9d593980d470439f815895317` and were not rebuilt. They are unrefereed source.
+
+Numbering below is the draft’s. Total variation is the draft’s line 7 convention, \(d_{\rm TV}=\sup_D|\mu(D)-\nu(D)|\in[0,1]\).
+
+## Inputs used and not re-proved
+
+CHECKED against the source text, not recompiled.
+
+- `Gauge/MatrixGroup.lean` L115–131: price \(s=1-D^{-1}\Re\operatorname{tr}\) and chord \(a\) satisfy \(a^2=2s\), so \(s=a^2/2\), with \(0\le s\le 2\) and \(0\le a\le 2\). Matches the draft line 14.
+- `Gauge/Curvature.lean` L47–73, L75–94: \(\|\mathrm{curvature}\|\le\mathrm{chord}\), and the derivative of curvature along \(\exp(tc)\) at the identity is \(c\). Used in (36).
+- `RG/PathActions.lean` L145–172, L205–229: `metric_zero` is \(c_d\delta_{ij}\) plus the row-symbol Gram matrix equal to \(\delta_{ij}\). That is the draft’s \(K(0)=I\), and the row piece is positive semidefinite, so \(K\ge c_d I\) and \(c_d\le 1\). Clipped cost and row square match the shape used in (37).
+- `YM/Space/Index.lean` L11–12, L23–26, L55: time is axis 3, and `Signed` contains the single-axis flip `mirror`. Time reflection is one of the signed coordinate maps.
+- `RG/History.lean` L111–119 and `Wilson/Symmetry.lean` L90–96: the block density and the Wilson law are invariant under every `Signed` pull, including time reflection, and under gauge. This is the symmetry the cone and reflection steps quote from lines 35 and 189.
+- `Lattice/Scale.lean` L21–36, L60, L108–123: \(d_m\) is the integer denominator, periods are strictly increasing multiples of 4, \(b_m=\bar\beta+g_G\log d_m\) is `hatBeta`. The band \([b_m/2,2b_m]\) is `History.Conv.band` L209.
+
+Read as draft arguments, not re-proved from the Lean kernel, and not re-derived past the citations.
+
+- Lines 23–41: finite cone \(R_m\), product structure of block tags and noises given the fine field, and \(d_{\rm TV}(q,S_2q)\le d_{\rm TV}(Q,S_2Q)\). Used for cone disjointness in (29) and (40). The Patch/Block radius arithmetic was not re-read line by line.
+- Lines 257–302, (13) and (14): curvature exponential moment and flag tail, under schedule S. The chessboard step (16) was read and not broken. The activity bound (495) was not re-derived from `RG/Activities.lean` or `RG/ActivityBounds.lean`.
+- Appendix condition S (widths, radii, block size, \(J\) all \(H^{o(1)}\)). This is stronger than `Calendar.Fits.logCost` (`History.lean` L106–109), which only forces those quantities to be a small power of the block factor. Every appeal to \(u^{-1}=H^{o(1)}\) or \(J=o(L)\) is conditional on S. No existence of a history meeting S is claimed or checked.
+- Lines 316–356, (18), (19), and the repair. Used by the short route to (35). See the note under (29). Steps 3–7 and (30) are not inputs of that short route. They were not re-proved.
+
+The Gaussian comparison at lines 500–525 is labelled for comparison models only. It is not used in (29) or (38).
+
+## (29) — HOLDS
+
+Statement, lines 528–533. Under represented \(SU(2)\) histories with S: there exist fixed \(\epsilon,c,C>0\) such that, with \(L=\lfloor b_m^\epsilon\rfloor\), for all sufficiently late \(m\), uniformly in permitted \(P\) and in \(N\ge m\),
+
+\[
+d_{\rm TV}(q_{P,N},S_2 q_{P,N})\ge c\exp(-C P d_m/L).
+\]
+
+Quantifiers match the proof. The constants do not depend on \(m,P,N\). The measure is the blocked two-slab law on the \(P\)-cube. The shift is the spatial half-period. There is no cutoff limit inside (29): the bound is uniform in \(N\). Lines 534–535 correctly say that this forbids a lattice-step rate bounded away from 0 at every late mesh, and that in physical units it only caps a candidate rate by a multiple of \(d_m/L\), which tends to infinity, so it does not touch \(\exp(-\kappa P)\).
+
+The load-bearing route is the short justification of (35), lines 668–680, plus the reflection propagation at 684–709. The long gas route (30) is not required.
+
+CHECKED steps.
+
+- (34), lines 599–608. On frequencies \(|k|\lesssim L^{-1/2}\), \(K(k)=I+O(H^{o(1)}L^{-1/2})\) from (31), which is the normalization just checked. The \(12\)-symbol tends to \((u_1^2+u_2^2)/(|u|^2+w^2)\). Integrating the time frequency with \(\int e^{iws}/(w^2+a^2)\,dw/2\pi=e^{-a|s|}/(2a)\) produces the displayed \(D(s)\). \(\phi\) odd in the first coordinate with nonzero first moment makes \(\widehat\phi\) not identically zero; it is analytic, so \(D(0)>D(4)>0\). A constant factor error in the symbol would not remove the strict inequality.
+- (36)–(37) and the Stein integration, lines 620–666. Tree gauge makes packet transport the identity, so the color frames match. `leading_curvature` is the identity on colors. The weight ratio \(1-\theta Y_f+o(\theta)\) and the shift \(Y_f\mapsto Y_f+\theta D_f+o(\theta)\) give
+  \[
+  \frac{d}{dq'}\Big(e^{q'^2 D_f/2}\mathbb E[J_0 e^{iq'Y_f}]\Big)=o(1)
+  \]
+  on \([0,1]\), hence (35). Choosing \(\epsilon>0\) small enough that \(\theta=b^{-1/8}\) kills every fixed power of \(R_*=\lceil L^6\rceil\) and of \(H=b^{o(1)}\) is legitimate: \(H^C=o(b^{\delta})\) for every \(\delta>0\), and \(R_*=b^{O(\epsilon)}\). The same \(\epsilon\) still leaves the locality rate of (18) effective, because that rate is only \(H^{-o(1)}\), and \(b^{6\epsilon}/H^{C}\to\infty\).
+- Short route, lines 670–680. Repair to chord \(\le\tau\) (step 2, using \(K_0^2\ge C_*\) so the fill is \(\le\tau\)) gives \(g=1\) when there are no flags (appendix A, line 29). Then \(0<g\le 1\) from lines 270–271 and (19) give \(0\le-\log g\le b^C|Y|\). One omission: line 333 passes from a bound on \(\log W\) to a bound on \(\log g\) without naming (18). The preceding display (18) supplies \(|\Delta F|\le b^{C_0}\) per bond, and \(|\Delta\log g|\le|\Delta\log W|+|\Delta F|\). With that sentence, (19) stands. Packing \(cV/R_*^4\) centers, relative entropy of the joint versus the product of local reference laws at most \(b^C|Y|+CV b^C e^{-uR_*}\), and \(D(\rho\|\otimes\mu_i)\ge\sum D(\rho_i\|\mu_i)\), put a negligible mean conditional TV at some center. Pinsker \(d_{\rm TV}^2\le D/2\) is proved at lines 2842–2843 by integrating the second derivative \(1/(x(1-x))\ge 4\) of binary relative entropy; equivalently \(2d_{\rm TV}^2\le D\). It does not depend on (29) or (38). Stationarity moves the characteristic function from that center back to the origin. A remote packet at distance \(\ge d_m\) mesh steps lies outside the \(R_*\) cube for late \(m\), since \(d_m=\exp((b_m-\bar\beta)/g_G)\) and \(R_*=b^{O(\epsilon)}\).
+- Lines 684–697. With \(|u|=1\), \(u\cdot X\sim N(0,D(0))\) in the limit, so \(\mathbb E B_0\to e^{-D(0)/2}\). The joint law of \((X_0,X_{4L})\) is fixed by (35) on all bounded color combinations (Cramér–Wold); \(B_0 B_{4L}\) is bounded and uniformly continuous, so the expectations converge. The cross term is \(e^{-D(0)}\cosh(D(4)\,u\cdot v)\). The half-period or unit shift at this short time is an external \(J_0\), and the product tends to \(e^{-D(0)}\). The gap is a positive constant, uniform in \(P,N\), for late \(m\).
+- Lines 699–709. \(F=(B-SB)/2\) is odd under the half-period shift, \(|F|\le 1\), and \(|\mathbb E_q F_0 F_{n_m/2}-\mathbb E_{S_2 q}F_0 F_{n_m/2}|=2c_{n_m/4}\). With the line 7 convention this yields \(d_{\rm TV}\ge c_{n_m/4}\). Both packets sit in the slabs for late \(m\). Cutting the fine circle at \(0\) and \(n/2\), cones of physical radius \(R_m\) around coarse times in \([L,n_m/4]\) stay in the open halves because \(R_m d_m=O(J(m)+1)=o(L)\) under S. Reflection positivity gives \(c_j=\|\mathbb E[F_j\mid\mathrm{cut}]\|_2^2\ge 0\) and \(c_j^2\le c_{j-1}c_{j+1}\). Positivity propagates from \(c_{2L}\ge c_*>0\) across the interval. Log-convexity gives chord slopes increasing, and the worst slope from \(L\) to \(2L\) is \(\log c_*\) (using \(c_L\le 1\)). Hence \(\log c_{n_m/4}\ge(n_m/(4L))\log c_*\). Off-by-one room at the ends costs \(\exp(O(1/L))\), absorbed into the prefactor \(c\). For every multiple-of-four period, \(n_m/4>2L\) at late \(m\).
+
+The bound is uniform in the cutoff because every error in (35) is uniform in \(N\) and \(P\) once \(m\) is late (line 618), and the geometric comparisons use only \(d_m\to\infty\) and S.
+
+## (38) — HOLDS
+
+Statement, lines 712–722. Same hypotheses as (29). For every sufficiently late fixed \(m\), every allowed period \(P\), and every \(N\ge m\),
+
+\[
+\lim_{\min_i M_i\to\infty}d_{\rm TV}\big(q^{\boldsymbol M}_{P,N},(\sigma_1)_2 q^{\boldsymbol M}_{P,N}\big)=1,
+\]
+
+where \(\sigma_1\) is translation by one physical unit, time period \(P\) and all couplings and block parameters stay those of the \(P\)-cube, and \(M_i\to\infty\) through compatible multiples of four. A later \(\limsup_N\) of this spatial limit is still 1. The draft does not claim a rate, and line 723 says this proof gives none.
+
+The order is spatial volume first, with \(P\) and \(N\) fixed. That is what is proved. It is not a joint limit and not the limit \(N\to\infty\) first.
+
+CHECKED steps.
+
+- (39)–(40), lines 727–737. \(d_m\gg R_*\) for late \(m\), so each one-sided unit shift is an external multiplier in (35) and has the product limit, while the unshifted pair has the strict cosh gap. Thus \(\mathbb E[D_0 D_{4L}]>0\). Time separation \(4L\) exceeds \(2R_m d_m\) under S, so the four cones are disjoint and the blocked correlation equals \(\mathbb E_{\mathrm{cube}}[ff']\) after integrating block noise. The same local function is defined on the rectangles once the periods exceed the patch; equivariance is the `Signed` pull already checked, extended by the author off the cube because the kernel is local (lines 714–715, 737). No rectangular representation theorem is used, and none is in `History.lean` (histories are indexed by one period \(p\)).
+- Lines 746–769. Subsequential local limits of the fine Wilson law on \(\mathbb Z^3\times\mathbb Z/n\mathbb Z\) exist by compactness. Finite-dimensional densities are bounded above and below uniformly in the exterior and in the spatial volume, because the plaquette price lies in \([0,2]\). Bounded density plus local weak convergence gives integrals against every bounded measurable function of a fixed finite set, by \(L^1(\mathrm{Haar})\) approximation. Block maps may be discontinuous; they are still bounded measurable functions of a finite window, so block probabilities converge. The Gibbs specification and reflection positivity pass to the limit for local functions. Injectivity of convolution against \(e^{\beta\langle x,y\rangle}\) on finite signed measures is the moment expansion at lines 767–768: pairing gives \(\sum c_\alpha m_\alpha^2=0\) with \(c_\alpha>0\). That step is correct.
+- Lines 772–782. The coarse-translation projection is conditional expectation onto the invariant \(\sigma\)-field, and invariants are tail variables up to null sets. Equality of invariant \(\sigma\)-fields of all proper time strips is the extension step applied to a signed measure orthogonal to one strip. Time reflection fixes \(L^2(\mathcal I)\) because a sign defect would have negative reflection square. (41) allows a nonnegative invariant weight. No uniqueness or ergodicity is assumed. Gauge invariance of invariant multipliers is sketched at line 774; making one null set serve the whole compact gauge group is the usual countable-dense-plus-continuity completion and is left implicit. It is not a break in the later finite-boundary step.
+- (42), lines 786–807. \(\mathscr P(f\,\Theta f)\ge 0\) by (41). If the zero set \(h\) had positive probability, Cauchy–Schwarz for the polarized form gives \(hf\,\eta\) zero marginal on the opposite closed half. Extension, full slices from \(n/4\) down to \(r\) and from \(3n/4\) around to \(-r\), then exterior-only steps with inset \(a_j=b_0+2j\), keeps every inverted link off the support of \(f\). The buffer 2 covers plaquette neighbors. At the last layer, \(SU(2)\) recovery modulo a global sign is the centralizer computation at lines 801–802: the exterior graph is connected, two fixed disjoint-edge squares have holonomies that fail to commute almost surely because any finite link marginal is equivalent to Haar (conditional density \(\ge e^{-C\beta}\)), and a quaternion commuting with two noncommuting quaternions is \(\pm 1\). The conditional mean \(D\) of \(f\) depends on a finite boundary, is invariant under that global sign (central gauge on the interior, lines 803–804), and therefore has \(\mathbb E[h f D]=\mathbb E[h D^2]=0\). Since \(h\ge 0\) is a tail variable, \(\mathbb E[h\varphi]\ge c\,\mathbb E[h]\int\varphi\,d\mathrm{Haar}\) for \(\varphi\ge 0\) on that finite boundary. Thus \(D=0\) for Haar-almost every boundary. The same finite specification, with the same \(\beta\), embeds in the \(P\)-cube: \(b_0+4r+10<n/2\) holds for every multiple-of-four \(P\), including 4, once \(m\) is late, because \(b_0\sim d_N\) and \(n/2\ge 2d_N\) while \(R_m\to 0\). The cube boundary law is absolutely continuous, and \(f'\) is supported outside this region because \(4L\gg R_m d_m\). So \(\mathbb E_{\mathrm{cube}}[ff']=0\), contradicting (40). Hence \(\mathscr P(f\,\Theta f)>0\) almost surely.
+- Lines 810–820. The two ergodic limits are \(\mathscr P(f\,\Theta a_0)\) and \(\mathscr P(f\,\Theta(\sigma_1 a_0))\). Their sum expands to zero by symmetry of \(\mathscr P(F\,\Theta H)\) (reflection fixes \(\mathcal I\)) and invariance under the joint unit shift. Their difference is \(\mathscr P(f\,\Theta f)>0\). They are therefore almost surely strictly positive and strictly negative. Conditional variance of the spatial average, given the fine field, is \(O(1/N_{\mathrm{summands}})\) because only boundedly many cones overlap at fixed \(m\). The blocked averages converge in \(L^2\) to those two limits, so the event that the average is positive has probabilities tending to 1 and to 0. For each fixed averaging cube the event depends on finitely many blocked links; its probability on the spatial tori converges along the chosen local-limit subsequence. Therefore every spatial sequence has a subsequence along which \(\liminf d_{\rm TV}\ge 1\). Since \(d_{\rm TV}\le 1\), the limit exists and equals 1. The event is a function of the two full spatial slabs, so it is legal for this \(q\).
+
+Lines 822–823 match the proof. The only represented input that survives into the infinite-volume half is the strict finite-box signal (40) and the geometric fit. An arbitrarily small positive invariant signal is amplified to total variation 1 precisely because the averaging volume is chosen after \(P\) and \(N\).
+
+## What this scope establishes
+
+PROVED, as conditional theorems under the represented \(SU(2)\) hypotheses with schedule S, not as unconditional facts about a constructed history. Existence of such a history is not in the draft and was not checked. The Lean source leaves the mass gap open (`README` of the pinned tree, as the draft says at line 19).
+
+- It refutes the brief’s variant in the spatial-first order: time period \(P\) fixed, couplings and block parameters frozen from that cube, shift by one fixed physical unit, spatial periods to infinity first. For every late fixed observation level, every allowed \(P\), and every cutoff \(N\ge m\), the total variation tends to 1, not to 0 and not to anything \(\le\exp(-\kappa P)\). A subsequent cutoff limit of that spatial limit remains 1. No uniformity in how large the spatial volume must be is proved, and the draft does not claim one.
+- It does not refute the cutoff-first reading (send \(N\to\infty\) before the spatial periods), the joint \((M,N)\to\infty\) reading, or any reading in which the spatial size stays tied to \(P\). Those are outside (38). The draft points them at (168), which this lane did not check.
+- It says nothing against the main half-period cube statement. (29) is a lower bound \(\exp(-C P d_m/L)\) on the cube distance. That quantity is much smaller than \(\exp(-\kappa P)\) for any fixed \(\kappa\), at late \(m\), because \(d_m/L\to\infty\). (38) uses a different shift, a different geometry, and a different order of limits. Lines 534–535, 723, and 822–823 already say this. The checkpoint’s sentence that cutoff-first or joint limits also go to 1 is tied there to (168), not to (38).
+
+Compared with the author’s scope notes: lines 712–723 and 822–823 agree with what the arguments prove. The checkpoint’s description of (38) (local curvature signal, reflection conditional on spatial invariants, ergodic averaging, spatial limit first) agrees. The checkpoint does not claim that (38) alone identifies a realized Lean history or settles the equal-period cube.
+
+RESULT: (29) HOLDS; (38) HOLDS. No failing step. The first point that is only conditional, not re-proved, is schedule S together with the represented level-m density and the cone product structure from lines 23–41 and (13), (18). Spatial-first unit-shift total variation tends to 1 for every late m, every allowed P, and every N≥m; this does not refute the half-period cube target, nor cutoff-first or joint spatial-cutoff limits.

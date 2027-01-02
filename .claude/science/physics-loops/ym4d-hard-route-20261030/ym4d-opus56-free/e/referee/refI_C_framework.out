@@ -1,0 +1,34 @@
+C: free two-particle light-front states (one transverse dimension)
+   columns: (1305) lhs/rhs | (1335) lhs/rhs | |<i[L,X]>|/bound(1337) | F/(2 int f'^2 dmu) (1332) | F/bound(1334) | (1338) lhs/rhs
+   K1=0.70 K2=1.10 m=0.4 q~1.0 : 1.000000000 1.000000000 0.057432054 1.000000000 0.163437306 0.669322002
+   K1=0.20 K2=2.00 m=0.0 q~2.0 : 1.000000000 1.000000000 0.065589664 1.000000000 0.169159348 0.541815116
+   K1=1.50 K2=0.05 m=1.0 q~0.5 : 1.000000000 1.000000000 0.036275463 1.000000000 0.184506089 0.832544201
+   K1=1.00 K2=1.00 m=0.3 q~3.0 : 1.000000000 1.000000000 0.054791101 1.000000000 0.390120028 0.776680659
+D: int d^3p/E over {K<=a, L<=b} divided by pi a b (must be <=1; =1 massless)
+   m=0.0: 1.000000 1.000000 1.000000 1.000000 1.000000
+   m=0.1: 0.669741 0.000000 0.000000 0.403426 0.000000
+   m=0.5: 0.000000 0.000000 0.000000 0.000000 0.000000
+D: int d^3p/E over {K<=a, E<=R} / (pi a R) ; and weight K^4: int K^4 d^3p/(2E) / (R a^5) for (1267)
+   m=0.0:  1.875000 1.975000 1.997500 1.999990  |  0.562869 0.615229 0.627010 0.628313
+   m=0.3:  1.506156 0.855028 0.000000 0.010349  |  0.527526 0.438606 0.000000 0.014212
+E: state cos(t)|0>+sin(t) e^{i chi}|u,w>, free scalar, with/without improvement
+   theta=0.05 chi=0.0 xi= 0.000  min density -8.275e-01  max  5.890e-01   int_{-S}^S, S=5,20,80:  7.721231e-02  7.727229e-02  7.727230e-02
+   theta=0.05 chi=0.0 xi= 0.167  min density -1.048e-01  max  1.508e-01   int_{-S}^S, S=5,20,80:  7.726208e-02  7.727230e-02  7.727230e-02
+   theta=0.05 chi=0.0 xi=-1.000  min density -5.164e+00  max  3.224e+00   int_{-S}^S, S=5,20,80:  7.691369e-02  7.727225e-02  7.727230e-02
+   theta=0.05 chi=2.0 xi= 0.000  min density -5.731e-01  max  9.250e-01   int_{-S}^S, S=5,20,80:  7.731339e-02  7.727230e-02  7.727230e-02
+   theta=0.05 chi=2.0 xi= 0.167  min density -7.685e-02  max  2.361e-01   int_{-S}^S, S=5,20,80:  7.727916e-02  7.727230e-02  7.727230e-02
+   theta=0.05 chi=2.0 xi=-1.000  min density -3.557e+00  max  5.059e+00   int_{-S}^S, S=5,20,80:  7.751881e-02  7.727231e-02  7.727230e-02
+   theta=0.40 chi=1.0 xi= 0.000  min density -2.400e+00  max  8.449e+00   int_{-S}^S, S=5,20,80:  4.690834e+00  4.691142e+00  4.691142e+00
+   theta=0.40 chi=1.0 xi= 0.167  min density  6.782e-06  max  4.705e+00   int_{-S}^S, S=5,20,80:  4.691085e+00  4.691142e+00  4.691142e+00
+   theta=0.40 chi=1.0 xi=-1.000  min density -3.193e+01  max  3.226e+01   int_{-S}^S, S=5,20,80:  4.689328e+00  4.691141e+00  4.691142e+00
+G: exact exponents
+   (1286): {'h': Fraction(-3, 2), 'Z': Fraction(3, 2)}  T: Z^{3/2} h^{-3/2}
+   (1290) with n=2: {'Q': Fraction(2, 1), 'D1': Fraction(-1, 2), 'D2': Fraction(-1, 2)}  T: Q^2 (D1 D2)^{-1/2}
+   (1282) i=4: {'Q': Fraction(2, 1), 'd': Fraction(2, 1)}  T: Q^2 d^{i-2}
+   (1282) i=5: {'Q': Fraction(2, 1), 'd': Fraction(3, 1)}  T: Q^2 d^{i-2}
+   (1282) i=6: {'Q': Fraction(2, 1), 'd': Fraction(4, 1)}  T: Q^2 d^{i-2}
+   (1302) beta=-2: {'S': Fraction(-3, 2), 'Z': Fraction(1, 2)}  T: Z^{1/2} S^{-3/2}
+   (1311) TT arm x Lam^{-3/2}: {'S': Fraction(-1, 2)}  T: S^{-1/2}
+   (1331): T_ni: {'R': Fraction(-1, 1), 'Z': Fraction(1, 1)}  T_nbarn/R: {'R': Fraction(-3, 2), 'Z': Fraction(3, 2)}  T_nbar i/(RZ): {'Z': Fraction(1, 1), 'R': Fraction(-1, 1)}  T: Z/R,(Z/R)^{3/2},Z/R
+   (1321) entries S<=Lam<=Z: [{'S': Fraction(-1, 2), 'Z': Fraction(-1, 1), 'Lam': Fraction(1, 1)}, {'S': Fraction(-1, 1), 'Z': Fraction(-3, 2), 'Lam': Fraction(3, 2)}, {'S': Fraction(-1, 1), 'Z': Fraction(-2, 1), 'Lam': Fraction(2, 1)}, {'S': Fraction(1, 2), 'Z': Fraction(-2, 1), 'Lam': Fraction(1, 2)}]  T: Lam/Z S^{-1/2}; (Lam/Z)^{3/2}/S; (Lam/Z)^2/S; small
+   (1339) scalar, vector, traceless: [{'w': Fraction(1, 1), 'del': Fraction(1, 1), 'u': Fraction(3, 1)}, {'w': Fraction(1, 1), 'u': Fraction(3, 1)}, {'w': Fraction(1, 1), 'del': Fraction(1, 1), 'u': Fraction(3, 1)}]  T: del w u^3 ; w u^3 ; del w u^3

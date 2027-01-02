@@ -1,0 +1,21 @@
+z=1/2 2L=8: covariance column exact True ; sigma^2 and D=1+M from neighbour covariance exact True
+z=5/6 2L=10: covariance column exact True ; sigma^2 and D=1+M from neighbour covariance exact True
+z=9/10 2L=12: covariance column exact True ; sigma^2 and D=1+M from neighbour covariance exact True
+t=2 T=1 rho=1  right side of (23): 0.17003
+    P=  60 a=0.100 ratio 0.17615   Sn/Yn 0.99994   (right side cut at floor P: 0.17784)
+    P=  60 a=0.050 ratio 0.17301   Sn/Yn 0.99994   (right side cut at floor P: 0.17784)
+    P=  60 a=0.025 ratio 0.17142   Sn/Yn 0.99994   (right side cut at floor P: 0.17784)
+    P= 240 a=0.050 ratio 0.17320   Sn/Yn 1.00000   (right side cut at floor P: 0.17192)
+t=10 T=1 rho=1  right side of (23): 0.05474
+    P=  60 a=0.100 ratio 0.05253   Sn/Yn 0.99825   (right side cut at floor P: 0.06439)
+    P=  60 a=0.050 ratio 0.05215   Sn/Yn 0.99825   (right side cut at floor P: 0.06439)
+    P=  60 a=0.025 ratio 0.05196   Sn/Yn 0.99825   (right side cut at floor P: 0.06439)
+    P= 240 a=0.050 ratio 0.05500   Sn/Yn 0.99999   (right side cut at floor P: 0.05708)
+t=10 T=4 rho=1  right side of (23): 0.04603
+    P=  60 a=0.100 ratio 0.04268   Sn/Yn 0.98017   (right side cut at floor P: 0.05608)
+    P=  60 a=0.050 ratio 0.04240   Sn/Yn 0.98017   (right side cut at floor P: 0.05608)
+    P=  60 a=0.025 ratio 0.04226   Sn/Yn 0.98017   (right side cut at floor P: 0.05608)
+    P= 240 a=0.050 ratio 0.04614   Sn/Yn 0.99991   (right side cut at floor P: 0.04846)
+right side of (23) at T=1, rho=1 as t grows: t=1: 0.2164, t=10: 0.0546, t=100: 0.0065, t=1000: 0.0007
+three modes only (E=1,1/2,1/3): t=1: 0.2389, t=100: 0.1818, floor 2E/(2E+3)=0.1818
+nice python3 ring23.py  0.44s user 0.01s system 99% cpu 0.456 total

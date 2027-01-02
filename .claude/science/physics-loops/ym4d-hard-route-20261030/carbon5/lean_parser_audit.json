@@ -1,0 +1,45 @@
+{
+  "status": "LEAN_SOURCE_HYGIENE_AND_DUAL_PATH_EXACT_CHECKS_PASSED",
+  "lean_file": "carbon5/BandStrongEdges.lean",
+  "sha256": "0eab55857a943cfcf99ce54622dc5ed8524cc88a6afd3a376d6219c255e530c3",
+  "bytes": 29038,
+  "lines": 686,
+  "theorems_parsed_and_verified": [
+    "besselEnclosures_valid",
+    "section2Majorant_valid",
+    "bandStrongEdge_504",
+    "bandStrongEdge_5041",
+    "slab3DObstruction_valid",
+    "ternaryStripAndU1Scheme_valid"
+  ],
+  "print_axioms_directives": [
+    "Carbon5.BandStrongEdges.besselEnclosures_valid",
+    "Carbon5.BandStrongEdges.section2Majorant_valid",
+    "Carbon5.BandStrongEdges.bandStrongEdge_504",
+    "Carbon5.BandStrongEdges.bandStrongEdge_5041",
+    "Carbon5.BandStrongEdges.slab3DObstruction_valid",
+    "Carbon5.BandStrongEdges.ternaryStripAndU1Scheme_valid"
+  ],
+  "path_a_packed_192_mirror": {
+    "data504": {
+      "q_circ_float": 0.998708900952045,
+      "q_upper_float": 0.9997425945040622
+    },
+    "data5041": {
+      "q_circ_float": 0.9997144558832088,
+      "q_upper_float": 0.9997359391666988
+    }
+  },
+  "path_b_unpacked_full_period": {
+    "data504": {
+      "full_period_rows_verified": 13822,
+      "q_circ_float": 0.998708900952045,
+      "q_upper_float": 0.9997425945040622
+    },
+    "data5041": {
+      "full_period_rows_verified": 18430,
+      "q_circ_float": 0.9997144558832088,
+      "q_upper_float": 0.9997359391666988
+    }
+  }
+}

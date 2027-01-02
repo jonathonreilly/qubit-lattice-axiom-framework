@@ -1,0 +1,9 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'f2060_I_fails' does not depend on any axioms
+'f2060_II_passes' does not depend on any axioms
+'f2060_margin' does not depend on any axioms
+'f2060_window' does not depend on any axioms
+'f2064_7b' does not depend on any axioms
+'f2064_wall' does not depend on any axioms
+exit=0
+b8f3b9269b3ef0e115af723fa6c5ff01233c382c712dbc4bf9aa85c1e74888f1  R2207.lean

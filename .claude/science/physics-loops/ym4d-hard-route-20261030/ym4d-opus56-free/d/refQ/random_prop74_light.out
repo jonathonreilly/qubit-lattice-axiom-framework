@@ -1,0 +1,4 @@
+M = 1 : 84 starts with Phi <= 1/50, base sides M4 = 2..4 ; largest (-log u/M)/(true neutral gap) = 0.8556  [Phi 1.79e-06, 16N/theta^2 2.23, neutral gap 23.998, charged gap 27.008]; final points with a neutral state lighter than all charged ones: 84
+M = 2 : 60 starts with Phi <= 1/50, base sides M4 = 4..5 ; largest (-log u/M)/(true neutral gap) = 0.8393  [Phi 1.00e-06, 16N/theta^2 2.19, neutral gap 12.937, charged gap 13.741]; final points with a neutral state lighter than all charged ones: 60
+inequalities tested 67048, violated 0 ; frames 3 and 4 agree to 7.1e-15
+./random_prop74_light  22.74s user 0.02s system 99% cpu 22.976 total

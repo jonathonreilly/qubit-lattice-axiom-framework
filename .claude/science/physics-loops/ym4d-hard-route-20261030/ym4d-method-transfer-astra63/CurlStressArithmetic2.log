@@ -1,0 +1,10 @@
+Free 72%; load 1.36 1.71 1.69
+292bca35b84870f3c07ffc46b34a8abb1fda4b500b2535a1eb14328447a5109f  CurlStressArithmetic2.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.curlTrace' depends on axioms: [propext, Quot.sound]
+'R2456.spatialAverages' does not depend on any axioms
+'R2456.shearShell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.spinMultiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.spinCurl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.spinComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.spinPhysical' depends on axioms: [propext, Classical.choice, Quot.sound]

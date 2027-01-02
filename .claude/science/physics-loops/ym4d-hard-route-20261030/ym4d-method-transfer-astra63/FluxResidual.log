@@ -1,0 +1,8 @@
+Free 65%; load 2.75 2.04 1.85
+7c4a4b17cac833249b0acce1eeb8ebf454b5e3f91813010241b17f80fcf92745  FluxResidual.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.FluxResidual.sphereMargins' does not depend on any axioms
+'R2456.FluxResidual.powers' does not depend on any axioms
+'R2456.FluxResidual.transverse' does not depend on any axioms
+'R2456.FluxResidual.combine' does not depend on any axioms
+'R2456.FluxResidual.endpoint' does not depend on any axioms

@@ -1,0 +1,17 @@
+m=3 b=1 f=0.2000 f(m+2b)^2=5.00 h=0.000 | plain Hessian on D: +0.39679 | Mtilde on C: -0.84813 | with (11): -0.84473 | -4f = -0.8000
+             5046272  maximum resident set size
+m=4 b=1 f=0.1389 f(m+2b)^2=5.00 h=0.000 | plain Hessian on D: +0.31519 | Mtilde on C: -0.56486 | with (11): -0.56131 | -4f = -0.5556
+             8765440  maximum resident set size
+m=4 b=2 f=0.0781 f(m+2b)^2=5.00 h=0.000 | plain Hessian on D: +0.20819 | Mtilde on C: -0.31723 | with (11): -0.31597 | -4f = -0.3125
+            23838720  maximum resident set size
+m=5 b=2 f=0.0617 f(m+2b)^2=5.00 h=0.000 | plain Hessian on D: +0.17331 | Mtilde on C: -0.24677 | with (11): -0.24548 | -4f = -0.2469
+            37175296  maximum resident set size
+m=6 b=2 f=0.0500 f(m+2b)^2=5.00 h=0.000 | plain Hessian on D: +0.14631 | Mtilde on C: -0.19765 | with (11): -0.19641 | -4f = -0.2000
+            56311808  maximum resident set size
+m=6 b=3 f=0.0347 f(m+2b)^2=5.00 h=0.000 | plain Hessian on D: +0.10806 | Mtilde on C: -0.13796 | with (11): -0.13734 | -4f = -0.1389
+           115097600  maximum resident set size
+m=8 b=2 f=0.0347 f(m+2b)^2=5.00 h=0.000 | plain Hessian on D: +0.10806 | Mtilde on C: -0.13518 | with (11): -0.13411 | -4f = -0.1389
+           115474432  maximum resident set size
+m=8 b=4 f=0.0195 f(m+2b)^2=5.00 h=0.000 | plain Hessian on D: +0.06560 | Mtilde on C: -0.07705 | with (11): -0.07670 | -4f = -0.0781
+           362659840  maximum resident set size
+m=6 b=2 f=0.0500 f(m+2b)^2=5.00 h=0.100 | plain Hessian on D: +0.14631 | Mtilde on C: -0.20766 | with (11): -0.20641 | -4f = -0.2000

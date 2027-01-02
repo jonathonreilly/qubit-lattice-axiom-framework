@@ -1,0 +1,15 @@
+--- general non-symmetric rational couplings, two-component marks ---
+N=2 ring=8 n=2 c=1/20 | S0=2.0536 Sn/S0=0.0213 B=0.4936 K=0.0007 | (5): 0.02436 <= 0.50795 ; diagonal terms only: 0.50723 (would pass) | violations: none
+N=2 ring=8 n=2 c=1/2 | S0=0.4436 Sn/S0=0.0156 B=0.4145 K=0.0023 | (5): 0.17184 <= 0.61436 ; diagonal terms only: 0.61210 (would pass) | violations: none
+N=1 ring=8 n=2 c=1/20 | S0=21.4172 Sn/S0=0.6928 B=0.2545 K=0.0000 | (5): 0.00648 <= 0.08210 ; diagonal terms only: 0.08210 (would pass) | violations: none
+N=1 ring=8 n=2 c=1/5 | S0=3.7202 Sn/S0=0.0708 B=0.3774 K=0.0000 | (5): 0.05698 <= 0.42087 ; diagonal terms only: 0.42087 (would pass) | violations: none
+N=3 ring=8 n=2 c=1/5 | S0=0.5850 Sn/S0=0.0243 B=0.4991 K=0.0076 | (5): 0.09964 <= 0.59177 ; diagonal terms only: 0.58436 (would pass) | violations: none
+N=2 ring=10 n=3 c=1/20 | S0=0.7509 Sn/S0=0.0007 B=0.3403 K=0.0001 | (5): 0.01737 <= 0.35712 ; diagonal terms only: 0.35702 (would pass) | violations: none
+N=3 ring=10 n=3 c=1/5 | S0=0.4770 Sn/S0=0.0016 B=0.3321 K=0.0030 | (5): 0.06616 <= 0.40085 ; diagonal terms only: 0.39783 (would pass) | violations: none
+N=3 ring=8 n=2 c=1/20 | S0=1.7429 Sn/S0=0.0183 B=0.5571 K=0.0052 | (5): 0.03104 <= 0.57940 ; diagonal terms only: 0.57425 (would pass) | violations: none
+N=2 ring=8 n=2 c=1/2 | S0=5.4859 Sn/S0=0.5682 B=0.1802 K=0.0218 | (5): 0.03246 <= 0.12611 ; diagonal terms only: 0.11669 (would pass) | violations: none
+N=3 ring=8 n=2 c=1/2 | S0=0.2076 Sn/S0=0.0075 B=0.4228 K=0.0000 | (5): 0.17873 <= 0.62937 ; diagonal terms only: 0.62937 (would pass) | violations: none
+N=1 ring=10 n=3 c=1/5 | S0=3.8920 Sn/S0=0.1792 B=0.2146 K=0.0000 | (5): 0.02764 <= 0.21142 ; diagonal terms only: 0.21142 (would pass) | violations: none
+N=1 ring=8 n=2 c=1/2 | S0=10.8225 Sn/S0=0.3827 B=0.1359 K=0.0000 | (5): 0.01848 <= 0.12586 ; diagonal terms only: 0.12586 (would pass) | violations: none
+total violations in the general family: 0
+nice python3 gaussrow.py  1.51s user 0.02s system 99% cpu 1.543 total

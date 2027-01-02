@@ -1,0 +1,7 @@
+PASS:Check1_MultiSlabWeylAndOneWall
+PASS:Check2_RoughPinMagneticInflation
+PASS:Check3_OneWallSewingAndGaussianSplit
+PASS:Check4_FrullaniZeroWallLossMargins
+PASS:Check5_DualSectorExitAndC12Carry
+TOTAL: PASS=5 FAIL=0
+Lean 4.36.0 unavailable in local environment. Kernel replay pending.

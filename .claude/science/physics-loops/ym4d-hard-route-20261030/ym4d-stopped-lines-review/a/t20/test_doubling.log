@@ -1,0 +1,10 @@
+m=0.80 L=4  exchange defect 0.0e+00  telescoping defect 8.1e-12 | D(L)=3.900e+00 D(2L)=2.381e-01  D(2L)/(2431 D(L)^2)=6.44e-06 | max p/D=1.648 (<1728) max S/D=6.208 (<2000) D/(30 sup S)=0.259 (<=1)
+m=1.60 L=4  exchange defect 2.3e-13  telescoping defect 3.8e-12 | D(L)=7.326e-01 D(2L)=3.521e-03  D(2L)/(2431 D(L)^2)=2.70e-06 | max p/D=1.941 (<1728) max S/D=1.415 (<2000) D/(30 sup S)=0.263 (<=1)
+m=2.60 L=4  exchange defect 2.3e-13  telescoping defect 2.4e-12 | D(L)=1.211e-01 D(2L)=4.857e-05  D(2L)/(2431 D(L)^2)=1.36e-06 | max p/D=1.992 (<1728) max S/D=1.059 (<2000) D/(30 sup S)=0.266 (<=1)
+m=4.00 L=4  exchange defect 2.3e-13  telescoping defect 7.2e-13 | D(L)=1.387e-02 D(2L)=4.495e-07  D(2L)/(2431 D(L)^2)=9.61e-07 | max p/D=1.999 (<1728) max S/D=1.007 (<2000) D/(30 sup S)=0.267 (<=1)
+m=1.60 L=6  exchange defect 2.3e-13  telescoping defect -2.0e-11 | D(L)=5.260e-02 D(2L)=1.515e-05  D(2L)/(2431 D(L)^2)=2.25e-06 | max p/D=1.983 (<1728) max S/D=1.018 (<2000) D/(30 sup S)=0.268 (<=1)
+m=2.60 L=6  exchange defect 2.3e-13  telescoping defect -6.5e-12 | D(L)=2.708e-03 D(2L)=1.281e-08  D(2L)/(2431 D(L)^2)=7.18e-07 | max p/D=1.999 (<1728) max S/D=1.001 (<2000) D/(30 sup S)=0.267 (<=1)
+m=4.00 L=6  exchange defect 2.3e-13  telescoping defect 2.8e-12 | D(L)=9.213e-05 D(2L)=7.292e-12  D(2L)/(2431 D(L)^2)=3.53e-07 | max p/D=2.000 (<1728) max S/D=1.000 (<2000) D/(30 sup S)=0.267 (<=1)
+      test passed at L=6: guaranteed gap log(1/(2431 D))/L = 0.2494, true gap 2.8873, (log 2)/L = 0.1155
+m=9.00 L=4  exchange defect -2.3e-13  telescoping defect 3.1e-12 | D(L)=6.581e-05 D(2L)=8.564e-12  D(2L)/(2431 D(L)^2)=8.13e-07 | max p/D=2.000 (<1728) max S/D=1.000 (<2000) D/(30 sup S)=0.267 (<=1)
+      test passed at L=4: guaranteed gap log(1/(2431 D))/L = 0.4582, true gap 4.4187, (log 2)/L = 0.1733

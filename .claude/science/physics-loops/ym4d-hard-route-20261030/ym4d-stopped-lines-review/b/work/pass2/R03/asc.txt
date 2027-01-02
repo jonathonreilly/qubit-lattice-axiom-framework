@@ -1,0 +1,3 @@
+L=8 type=1 al=1.00 seed=1 eta=0.30 start=45.36  best validated Delta=45.357 at it=0 (7 validations)
+L=8 type=2 al=0.80 seed=1 eta=0.30 start=34.81  best validated Delta=45.179 at it=150 (9 validations)
+( ./asc2 8 1 1.0 0.3 400 0.3 1; ./asc2 8 2 0.8 0.3 400 0.3 1; )  9.21s user 0.10s system 57% cpu 16.097 total

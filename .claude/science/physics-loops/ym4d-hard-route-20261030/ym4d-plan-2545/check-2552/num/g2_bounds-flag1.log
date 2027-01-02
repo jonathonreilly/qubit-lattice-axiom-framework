@@ -1,0 +1,15 @@
+cases 400  S/Y range 0.7626 .. 1.0000, median 0.9998
+S5a    tests   182  largest (lhs - rhs) -3.096e-10  ok
+S5b    tests   182  largest (lhs - rhs) -1.783e-08  ok
+S7     tests   400  largest (lhs - rhs) -8.198e-06  ok
+PS     tests   400  largest (lhs - rhs) -6.721e-11  ok
+floor  tests   400  largest (lhs - rhs) -2.022e-09  ok
+sel    tests   800  largest (lhs - rhs) -4.268e-11  ok
+S9     tests   400  largest (lhs - rhs) -8.987e-09  ok
+S11    tests  7200  largest (lhs - rhs) +2.440e-03  VIOLATED
+S12    tests 17636  largest (lhs - rhs) +0.000e+00  ok
+S13    tests   153  largest (lhs - rhs) -2.554e-06  ok
+S14    tests   306  largest (lhs - rhs) +9.583e-16  ok
+strip  tests   153  largest (lhs - rhs) -1.327e-15  ok
+closest approach to equality: (S5) first inequality lhs/rhs max 1.0000 ; (S11) F/(S/Y) max 1.0000
+criterion MET (failure)

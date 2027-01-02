@@ -1,0 +1,76 @@
+HOW TO TAKE THIS BRIEF (owner, 2026-12-18; adapted from a prompt that Matt Shumer posted on 2026-12-18)
+
+An expert gets far more out of a model like you than a beginner does, because the expert knows what to ask for. So do not just carry out this brief. Do the expert's version.
+
+Before you do anything, even look around: take the end result we want (WHAT WE WANT, below), set aside every method this brief suggests, and write the few-line prompt that the best person in the world at this would give you. Name that person. Assume they prompt well and know what models like you do best. Their prompt opens with what wins: the best tool or method there is, even one we have never heard of, or one you build from scratch. It names the runners-up and why they lose, ours included. Then it gives the few key demands that change everything. Put that prompt at the top of your output.
+
+Then do that, not a nicer version of ours. Be massively ambitious: you were trained on data from before your time, so you can do far more than you think. Look at the problem the way that person would, and keep going until they would put their name on the result.
+
+If the best route needs money, an account or anything else from the owner, do not quietly settle for second best: say exactly what is needed in the first lines of your output, then go as far as you can without it. You may never spend money, create accounts or post anything yourself.
+
+Check our question too (owner, 2026-12-20). Before you work on this brief, read how it is written and judge it. The end goal behind every brief is the Yang-Mills mass gap. The Clay statement of it (for every compact simple gauge group, a non-trivial quantum Yang-Mills theory exists on R^4 and has a mass gap) is our starting point, but the problem itself may be badly or wrongly defined. If you think it is, say how, and what the right statement is. Where to aim is your call: which formulation, which group, which case and which step to go after first. Our past work and this brief sit at SU(2) and at the Clay statement; that is history, not a requirement. Do the right thing for that goal, not just the thing this brief tells you to do. Our target statement, any interface lines (G1', G2, G3 and the like), our WHY and any limits we put on the answer are our best current guess. They may be too narrow, aimed at the wrong step, or steering you away from a better route. If so, say it in the first lines of your output: what is wrong with our question, the question you would ask instead, and why. Then work on the better question, and on ours as well only if it still earns its place. Only the house rules are fixed: honest labels, kernel-checked Lean, the machine limits, and no money, accounts, posts or edits to the record.
+
+Everything after WHAT WE WANT and WHY is background and house rules. Background tells you what we know; it does not choose your method. The rules hold whatever method you choose.
+
+WHAT WE WANT
+
+The estimate (17) of the plan, a specifically non-Abelian way for the field to forget where a centre sheet sits: a proof, a refutation, or the exact remaining factor.
+
+The goal is the mass gap of four-dimensional Yang-Mills theory in the sense of Jaffe and Witten: for a compact simple gauge group, a quantum Yang-Mills theory on R^4 whose Hamiltonian has no spectrum in (0, m) for some m > 0. Nobody has it. Public constructions (./_releases) give continuum limits; what is missing is the gap. We have mostly used SU(2) and the Wilson action. That is habit and not a requirement.
+
+WHERE THIS COMES FROM
+
+Today you read the 34 findings of the last four days and the state of all running lines, and wrote a plan for the rest of the day: ./drafts/push/plan-2699.md. Read it first, in full. It proves on paper that the gap in a box follows from two estimates on how well distant links predict which of two band positions was used, and that a propagating photon breaks one of them. Its finite reduction, equations (1) to (15), is being checked by another model; read what you use of it once with fresh eyes. The words below are the plan's own. If you find that it asks for the wrong thing, say so in a few lines and do the right thing.
+
+YOUR PART, FROM THE PLAN
+
+### 3 · Try to erase the position of a single centre sheet by noncommuting holonomies
+
+**ARGUED · Insurance for 2698.** Use the single-cut version of the same experiment, with the cut in direction \(u\) and its moving boundary in \(x\). It still needs the sign-path version of O and the signed pressure estimate on the resulting boxes, with a common fixed margin \(\eta>0\). It is worth trying because a flat connection here has a specifically non-Abelian way to forget an orientation. Ordinary periodic flat fields on a swap cover have no required anticommuting pair. I would run this with much less time than the swap calculation.
+
+**PROVED · First step.** On an I outer square use tangential data on its surface, as in the thin separator construction for (6). At a base point on the lower ray \(x=0,t=-r'\) in local coordinates, let \(A\) be the holonomy around that square and \(B\) around a full \(u\)-period. Keep the other transverse coordinate fixed. Reflection with the upper centre cut takes \((A,B)\) to \((A^{-1},B)\). The angular loop uses no \(u\)-links, and the \(u\)-loop is below the seam. A change of the gauge at the base point conjugates both. The same transformation rules hold if one first runs gradient descent on the surface with energy \(\sum_p(1-\xi_p q(U_p))\), where \(\xi_p\) are the prescribed face signs. The cut and reflection together preserve this energy and the product metric. The smooth equivariant flow on the compact group product is invertible at every finite time.
+
+The angular circle times the \(u\)-circle has sign product \(-1\). If its area in faces is \(a_0\) and its signed energy is \(S\), then in quaternion lengths
+\[
+ \|1+ABA^{-1}B^{-1}\|\le \sqrt{2a_0 S}.                      \tag{16}
+\]
+Cut open the two circles to a rectangle based at the loop origin. Its boundary word is the commutator up to orientation. Build the rectangle one row of faces at a time and one face at a time within each row. Each new boundary replaces a connected old edge path by the rest of a face. Transporting to the origin expresses the change as a conjugated face word or its inverse. The central signs multiply to \(-1\). Apply \(\|1-UV\|\le\|1-U\|+\|1-V\|\), then \(\|1-U\|^2=2(1-q(U))\) and Cauchy–Schwarz. This proves (16) also on a flowed configuration.
+
+At zero energy \(BA B^{-1}=-A=A^{-1}\), since invariance of trace forces \(q(A)=0\). Such a surface exists. Put constant anticommuting unit imaginary quaternions on the links of one cut in each circle, identity elsewhere, at all values of the remaining coordinate. The unique negative crossing per two-torus can be placed at the prescribed seam. In an abelian field the left side of (16) is always 2. For any \(A,B\) in SU(2),
+\[
+ \|BA B^{-1}-A^{-1}\|\le \|1+ABA^{-1}B^{-1}\|.
+\]
+The right side equals \(\|BA B^{-1}+A\|\), and replacing \(+A\) by \(-A^{-1}\) removes just the scalar part of that sum. Thus a conjugation-invariant, reflection-odd statistic of this pair is zero on the flat set and quantitatively small near it if it is regular. Other data, e.g. a third holonomy or the spatial distribution of curvature, have not been eliminated.
+
+**GUESS · Exact target.** In a sign I step with the same law convention as (4) let \(h=K^\nu f\) for the normalized incoming bit, with **no** division by its outgoing norm. Use the pair above after flow for time \((r')^2/64\) in unit link metric. Let \(\psi(A,B)=E_\nu[h\mid A,B]\). It is invariant under simultaneous conjugation and odd under \(A\mapsto A^{-1}\), by the two symmetries. At each finite geometry one may use a smooth version, since the flow is a diffeomorphism, the two loop products have private links, and the cap densities are smooth and positive. Take \(L(B)\) to be the Lipschitz constant of \(\psi(\cdot,B)\) in chord distance. Prove or refute on all but \(o(J)\) I steps per move
+\[
+ E_\nu[(h-\psi)^2]+\tfrac14 E_\nu\!\left[
+ L(B)^2\,\|1+ABA^{-1}B^{-1}\|^2\right] \le (1/2-\gamma)^2,
+                       \qquad 0<\gamma<1/2.                   \tag{17}
+\]
+Indeed \(2|\psi|=|\psi(BA B^{-1},B)-\psi(A^{-1},B)|\), so (17) bounds \(v^2\) by orthogonality. One can use the thin surfaces for I and transfer to the thick O collars across the unused crossing. This gives (15) for \(r_1\) with the different angular target stated after (3). The required new input is concentration **and regularity of the conditional response**, with the part invisible to a pair accounted for. Bare small plaquette energy at large β is entirely inadequate in (16).
+
+**Two-session test.** Compute the orthogonal residual before optimizing the flow. Use all transverse translates of the chosen pair as separate readings of the same \(h\). For two such projections \(\psi_1,\psi_2\) of equal norm, \(\|h-\psi_1\|^2\ge\|\psi_1-\psi_2\|^2/4\) by the triangle inequality and symmetry. Also \(\|h\|^2=\langle f,h\rangle\) can be bounded below by the squared covariance of \(f\) with any centered unit outer test. A residual already at \(1/4\), or a regularity cost above the budget, defeats the single-step version. Require a uniform argument for a nontrivial share of the variance or a bound on the residual by the second session. Stop if the only small term is the flat-set calculation or if the flow estimate grows like the microscopic area. A failure of this particular two-loop projection leaves the cheap-vortex question open.
+
+The line of the plan's allocation table for this work:
+
+| Assignment | First two sessions, including a decision | Up to eighteen more only after a positive test |
+|---|---|---|
+| 4 | 2698 on (16)–(17) or its own more advanced same-size vortex mechanism | On success handle the sign version of O and check compatibility with the signed margin. Release if neither side has a mechanism. |
+
+At each two-session decision require the exact remaining factor, its dependence on β, radius and transverse size, and the control it fails on. If a test fails, move that capacity to a surviving calculation with a separate named unknown. If no estimate survives, spend the next pair constructing a counterexample to the **specific** lost inference, with the true caps or a proved comparison to them. Do not fund a general search for more countermodels. Use the later sparse sessions on the first inequality that survives, followed by a different derivation and kernel checks where available. A repeat run of the same method would not supply an independent check.
+
+Another session (2698) works on its own mechanism for a cheap vortex. Yours is the third brief.
+
+The other parts run at the same time in other sessions. The findings so far are in ./drafts/push/README.md, and ./record/FINISH.md is the log of everything tried.
+
+A session lasts about 45 minutes and the next one goes on where you stopped. After the second session apply the plan's stop test. If the work fails it, write the RESULT line with what was learned, so that the capacity moves to another calculation.
+
+HOUSE RULES
+
+- Label statements PROVED (complete written proof), CITED (source and place), ARGUED, GUESS or FAILED. Floating point and Monte Carlo are guides and never a proof step.
+- Spend the allowance on the attack. Check each step once as you go. Do not run repeated verification passes over your own text; another model checks whatever a later step will use.
+- Lean is not available here. If an exact finite step needs it, write the file and say that it has not been run.
+- The machine is a laptop with 8 GB of memory, already busy: one numerical process at a time, one BLAS thread, at most 200 MB.
+- Write ./attack.md with your first write and add to it as you go. If it already exists, an earlier session of this job stopped: read it and go on from there. Keep one current summary at its top, under two pages. Scratch work goes to ./work/. Write nothing outside this folder. Do not edit any repository, commit, push or post anything. Do not write down home folder paths or host names.
+- Only when you honestly judge that more sessions of this job will not get further, end attack.md with a line that begins "RESULT:" and says what was proved, what failed and the first unproved step. Without that line the job goes on in a new session.

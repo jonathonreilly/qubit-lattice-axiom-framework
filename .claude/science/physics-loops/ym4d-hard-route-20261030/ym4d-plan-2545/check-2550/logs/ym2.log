@@ -1,0 +1,4 @@
+  a=1/4   n_s=4   beta=16     V ratio=0.7947  S_n/S_0=0.0003  B=0.2278  signed price a*sum k/(n S_0)=-7.357e-06  (times 1/a: -0.0000)  degree bound (n_s-1)B/rho=0.7 | c*diag<=r: True | (5): 0.0519<=0.2846 True | reserve margin/beta=0.493
+  a=1/8   n_s=8   beta=64     V ratio=0.7983  S_n/S_0=0.0004  B=0.1573  signed price a*sum k/(n S_0)=-4.002e-06  (times 1/a: -0.0000)  degree bound (n_s-1)B/rho=1.1 | c*diag<=r: True | (5): 0.0247<=0.1769 True | reserve margin/beta=0.498
+  a=1/16  n_s=16  beta=256    V ratio=0.7991  S_n/S_0=0.0004  B=0.1269  signed price a*sum k/(n S_0)=-1.937e-06  (times 1/a: -0.0000)  degree bound (n_s-1)B/rho=1.9 | c*diag<=r: True | (5): 0.0161<=0.1348 True | reserve margin/beta=0.499
+  a=1/32  n_s=32  beta=1024   V ratio=0.7993  S_n/S_0=0.0004  B=0.1130  signed price a*sum k/(n S_0)=-9.356e-07  (times 1/a: -0.0000)  degree bound (n_s-1)B/rho=3.5 | c*diag<=r: True | (5): 0.0128<=0.1165 True | reserve margin/beta=0.500

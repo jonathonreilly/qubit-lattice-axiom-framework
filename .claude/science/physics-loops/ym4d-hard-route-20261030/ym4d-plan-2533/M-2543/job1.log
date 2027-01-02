@@ -1,0 +1,10 @@
+'Escape2543.spatialConstants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Escape2543.shellConstants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Escape2543.signs' does not depend on any axioms
+'Escape2543.bandConstants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Escape2543.taylorConstants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Escape2543.waitConstants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Escape2543.interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Escape2543.taylorPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Escape2543.gainSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Escape2543.squares' depends on axioms: [propext, Classical.choice, Quot.sound]

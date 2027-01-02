@@ -1,0 +1,7 @@
+Free 69%; load 1.54 1.56 1.51
+c3908ba05e4d3b1b822d31e5c778aa0edae893911c12b03cb4577631728be405  PacketArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.cutLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.spectralGrade' depends on axioms: [propext, Quot.sound]
+'R2456.taylorTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.surfaceWeights' does not depend on any axioms

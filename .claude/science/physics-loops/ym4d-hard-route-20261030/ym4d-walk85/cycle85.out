@@ -1,0 +1,8 @@
+w = r_lo(17/20) = 0.206290 : best cut area 34, G_b = 1.064344e-03, cube part 3.082668e-04, 12 G_b = 0.01277
+   tail from area 18 at w = r_lo: 7.352e-03
+   tail from area 24 at w = r_lo: 2.965e-03
+   tail from area 30 at w = r_lo: 1.196e-03
+   tail from area 34 at w = r_lo: 6.527e-04
+grid points checked: 193  last c = 0.0965  no c with 12 G_b(r e^{17c/10}) <= c : True
+cube-only rooted price: 48 r_lo^6 = 0.003699
+corner-growth tail < 1e-5 at w = 0.2087 needs cut area >= 68 ; N_F w^F at F = 26..32: ['3.2e-06', '6.0e-06', '2.1e-05', '9.2e-05']

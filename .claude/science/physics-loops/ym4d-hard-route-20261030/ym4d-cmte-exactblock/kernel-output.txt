@@ -1,0 +1,5 @@
+'ExactBlock.recoverMaskedValue' does not depend on any axioms
+'ExactBlock.sumWords' does not depend on any axioms
+'ExactBlock.census' does not depend on any axioms
+'ExactBlock.calibrationMargin' does not depend on any axioms
+'ExactBlock.coexistenceMargin' does not depend on any axioms

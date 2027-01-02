@@ -1,0 +1,6 @@
+'Prefix.leftFactor' does not depend on any axioms
+work/Prefix.lean:42:70: error: Failed to rewrite using equation theorems for `readWord`
+
+Hint: Try rewriting with `Prefix.readWord.eq_def`
+'Prefix.distributed' depends on axioms: [sorryAx]
+'Prefix.distributed_suffix' depends on axioms: [sorryAx]

@@ -1,0 +1,12 @@
+S1 = sum_j e^{-a|j|} ~ 13599099.06674534
+free field log(1+s_+) ~ dof*zeta4*S1 = 88311725.2648676
+free field -log P ~ 2*dof*lam4*S1 = 165584484.87162676
+theta = 0.8551023330572779  s_theta = 0.16945067431246996  log(1/theta) = 0.15653412942109843
+glueball gas, degeneracy 1 : mu = m*ell/512 needed >= 22.568760036980315
+glueball gas, degeneracy 6 : mu = m*ell/512 needed >= 24.476004325109415
+glueball gas, degeneracy 12 : mu = m*ell/512 needed >= 25.211409959516146
+worst Gaussian cap term, kappa = 0.25 : 42520460.31271403
+worst Gaussian cap term, kappa = 1 : 485510.06366680685
+worst Gaussian cap term, kappa = 4 : 3208.9328647568564
+worst Gaussian cap term, kappa = 16 : 14.853502415978623
+worst Gaussian cap term, kappa = 64 : 0.060733603326395505

@@ -1,0 +1,4 @@
+Free 66%; load 1.84 2.06 2.46
+dc0940e44c483255b83dee2a1b47e79c88badeb049954ff803d60ea631cd8c0e  RTrial.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Res.sector37' depends on axioms: [propext]

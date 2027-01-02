@@ -1,0 +1,16 @@
+# one layer x=0 of reversed 2x2 patches, spacing 4 in y,z; response per single reversed link
+links reversed=0  n=8 b=3 R=0 beta=6.000 Phi=0.500pi del=0.000 even=0 : mean G per link = 0.2909 +- 0.0062  max_j E|d_jF|=0.8901  <F>=0.0997 +- 0.0652
+links reversed=4  n=8 b=3 R=2 beta=6.000 Phi=0.500pi del=0.000 even=0 : mean G per link = -4.7465 +- 0.1277  max_j E|d_jF|=0.8885  <F>=-0.0537 +- 0.0494
+links reversed=16  n=8 b=3 R=2 beta=6.000 Phi=0.500pi del=0.000 even=0 : mean G per link = -9.9291 +- 0.1671  max_j E|d_jF|=0.8853  <F>=0.0993 +- 0.0980
+links reversed=0  n=8 b=3 R=0 beta=9.000 Phi=0.500pi del=0.000 even=0 : mean G per link = 0.3724 +- 0.0093  max_j E|d_jF|=0.9159  <F>=-0.0435 +- 0.0589
+links reversed=4  n=8 b=3 R=2 beta=9.000 Phi=0.500pi del=0.000 even=0 : mean G per link = -8.7136 +- 0.2234  max_j E|d_jF|=0.9146  <F>=-0.0800 +- 0.0470
+links reversed=16  n=8 b=3 R=2 beta=9.000 Phi=0.500pi del=0.000 even=0 : mean G per link = -19.5424 +- 0.2708  max_j E|d_jF|=0.9119  <F>=0.0472 +- 0.1215
+links reversed=0  n=8 b=3 R=0 beta=14.000 Phi=0.500pi del=0.000 even=0 : mean G per link = 0.3974 +- 0.0101  max_j E|d_jF|=0.9416  <F>=-0.0183 +- 0.0466
+links reversed=4  n=8 b=3 R=2 beta=14.000 Phi=0.500pi del=0.000 even=0 : mean G per link = -16.0983 +- 0.3001  max_j E|d_jF|=0.9412  <F>=0.0539 +- 0.0545
+links reversed=16  n=8 b=3 R=2 beta=14.000 Phi=0.500pi del=0.000 even=0 : mean G per link = -28.8975 +- 0.5575  max_j E|d_jF|=0.9370  <F>=-0.0860 +- 0.1205
+# stacked layers (period 4 and 2 along the link direction), n=8
+links reversed=32  n=8 b=3 R=2 beta=6.000 Phi=0.500pi del=0.000 even=0 : mean G per link = -5.4379 +- 0.1481  max_j E|d_jF|=0.8855  <F>=-0.0126 +- 0.1335
+links reversed=64  n=8 b=3 R=2 beta=6.000 Phi=0.500pi del=0.000 even=0 : mean G per link = -0.3833 +- 0.0230  max_j E|d_jF|=0.8884  <F>=-0.0548 +- 0.0932
+# one layer, n=12, b=4: one patch, nine patches (spacing 4)
+links reversed=4  n=12 b=4 R=2 beta=9.000 Phi=0.500pi del=0.000 even=0 : mean G per link = -8.5183 +- 0.6756  max_j E|d_jF|=0.8918  <F>=0.1787 +- 0.1290
+links reversed=36  n=12 b=4 R=2 beta=9.000 Phi=0.500pi del=0.000 even=0 : mean G per link = -28.9999 +- 1.1228  max_j E|d_jF|=0.8911  <F>=0.7468 +- 0.4036

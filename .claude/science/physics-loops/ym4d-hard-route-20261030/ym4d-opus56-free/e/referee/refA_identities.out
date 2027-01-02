@@ -1,0 +1,6 @@
+translation charge: i[Q_j, T_0k] = d_j T_0k                                   verified in 180 exact cases
+rotation charge:    i[B_ij, T_0k] = (x_i d_j - x_j d_i) T_0k + d_ki T_0j - d_kj T_0i  verified in 360 exact cases
+at the origin the orbital part is 0, so a rotation returns the field itself, a translation only its derivative
+rotation variant, C = 1e+03, N = 18: max log2(t_n / claimed bound) over 300 steps = 0.000 (must be <= 0)
+rotation variant, C = 1e+30, N = 18: max log2(t_n / claimed bound) over 300 steps = 0.000 (must be <= 0)
+rotation variant, C = 1e+60, N = 41: max log2(t_n / claimed bound) over 300 steps = 0.000 (must be <= 0)

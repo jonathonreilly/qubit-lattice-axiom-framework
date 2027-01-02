@@ -1,0 +1,7 @@
+Free 66%; load 1.63 1.62 1.63
+a13d17b2b6e81a6689723340bd470c9a7b8c781207369d54e7572f6dc07da1ea  CubeSectors.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.CubeSectors.axesRule' depends on axioms: [propext]
+'R2456.CubeSectors.rings' depends on axioms: [propext]
+'R2456.CubeSectors.plaquettes' depends on axioms: [propext]
+'R2456.CubeSectors.switches' depends on axioms: [propext]

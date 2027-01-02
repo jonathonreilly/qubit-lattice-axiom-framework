@@ -1,0 +1,8 @@
+'Ward2539.counting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ward2539.traces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ward2539.angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ward2539.gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ward2539.regroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ward2539.poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ward2539.conversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ward2539.units' depends on axioms: [propext, Classical.choice, Quot.sound]

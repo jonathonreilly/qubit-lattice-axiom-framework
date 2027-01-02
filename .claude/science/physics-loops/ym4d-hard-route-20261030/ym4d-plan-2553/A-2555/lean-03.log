@@ -1,0 +1,91 @@
+Offsets.lean:12:6: error(lean.unknownIdentifier): Unknown identifier `min_eq_left`
+Offsets.lean:10:57: error: unsolved goals
+l g : Int
+hl : 0 < l
+hg : 0 < g
+⊢ l * (3 * 0 - min 0 l - max (0 - g) 0) = 0 ∧
+    (3 * (l + g) - 2 * l) * 0 = 0 ∧ l * (3 * (l + g) - min (l + g) l - max (l + g - g) 0) = (3 * (l + g) - 2 * l) * l
+'Offsets.totals' depends on axioms: [sorryAx]
+Offsets.lean:19:40: warning: Variable name `hl` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hl
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Offsets.lean:19:53: warning: Variable name `hg` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hg
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Offsets.lean:20:5: warning: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Offsets.lean:20:18: warning: Variable name `hx'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Offsets.parent_increment' depends on axioms: [propext, Quot.sound]
+'Offsets.child_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Offsets.parent_mono' depends on axioms: [propext, Quot.sound]
+Offsets.lean:42:7: error: unexpected token 'prefix'; expected identifier
+Offsets.lean:50:18: error: Application type mismatch: The argument
+  hk'
+has type
+  k ≤ l
+of sort `Prop` but is expected to have type
+  Int
+of sort `Type` in the application
+  [anonymous] hk'
+Offsets.lean:44:49: error: unsolved goals
+l g k : Int
+hl : 0 < l
+hg : 0 < g
+hr : l ≤ 3 * g
+hk : 0 ≤ k
+hk' : k ≤ l
+h₁ : 0 ≤ (3 * g - l) * k
+h₂ : 0 ≤ (3 * g - l) * (l - k)
+h₃ : 0 ≤ l * max (k - g) 0
+h₄ : 0 ≤ l * (k + g - min (k + g) l)
+⊢ l * (3 * k - min k l - max (k - g) 0) ≤ (3 * (l + g) - 2 * l) * k ∧
+    (3 * (l + g) - 2 * l) * k ≤ l * (3 * (k + g) - min (k + g) l - max (k + g - g) 0)
+Offsets.lean:52:7: error(lean.unknownIdentifier): Unknown constant `axioms`
+Offsets.lean:52:20: error: unexpected token 'theorem'; expected ':'
+Offsets.lean:62:16: error: unexpected token 'prefix'; expected ')', '_', identifier or term
+Offsets.lean:60:2: error: unsolved goals
+case left
+l g x y t : Int
+hl : 0 < l
+hg : 0 < g
+hr : l ≤ 3 * g
+hy : 0 ≤ y
+hy' : y < l
+px : X l g x ≤ t
+qx : t < X l g (x + 1)
+py : Y l g y ≤ t
+qy : t < Y l g (y + 1)
+h : y > x
+hp : Sort (max (max 1 ?u.54) ?u.52)
+⊢ False
+Offsets.lean:58:23: error: unsolved goals
+case right
+l g x y t : Int
+hl : 0 < l
+hg : 0 < g
+hr : l ≤ 3 * g
+hy : 0 ≤ y
+hy' : y < l
+px : X l g x ≤ t
+qx : t < X l g (x + 1)
+py : Y l g y ≤ t
+qy : t < Y l g (y + 1)
+⊢ x ≤ y + g
+Offsets.lean:62:22: error: unexpected identifier; expected ':'
+Offsets.lean:67:22: error: unexpected identifier; expected ':'
+'Offsets.paired_offsets' depends on axioms: [sorryAx]

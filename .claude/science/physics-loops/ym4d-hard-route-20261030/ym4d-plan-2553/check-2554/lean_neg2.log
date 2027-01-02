@@ -1,0 +1,5 @@
+220
+2
+'Neg.case_count' does not depend on any axioms
+'Neg.sharp' does not depend on any axioms
+ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 nice -n 10 ~/.elan/bin/lean -j1 -M    0.11s user 0.07s system 91% cpu 0.197 total

@@ -1,0 +1,13 @@
+Starting FlipAxisB
+Free 80%; load 1.81 1.69 1.71
+4e8cf7d59f9320253662236c801b9024c31fc631631894d6500000f6e53dcf06  FlipAxisB.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.FlipAxisB.first' does not depend on any axioms
+'R2456.FlipAxisB.second' does not depend on any axioms
+'R2456.FlipAxisB.third' does not depend on any axioms
+'R2456.FlipAxisB.fourth' does not depend on any axioms
+'R2456.FlipAxisB.fifth' does not depend on any axioms
+'R2456.FlipAxisB.sixth' does not depend on any axioms
+'R2456.FlipAxisB.volA' does not depend on any axioms
+'R2456.FlipAxisB.volB' does not depend on any axioms
+Finished FlipAxisB

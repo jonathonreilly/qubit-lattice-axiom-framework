@@ -1,0 +1,13 @@
+'Check2557.degree_value' does not depend on any axioms
+'Check2557.spacing_value' does not depend on any axioms
+'Check2557.layer_count' does not depend on any axioms
+'Check2557.pairs_le_C1' does not depend on any axioms
+'Check2557.C2_value' does not depend on any axioms
+'Check2557.mixed_factor' does not depend on any axioms
+'Check2557.rounds_per_k' does not depend on any axioms
+'Check2557.fourth_round_leaves' depends on axioms: [propext, Quot.sound]
+'Check2557.corner_prices' does not depend on any axioms
+'Check2557.top_fits' depends on axioms: [propext, Quot.sound]
+'Check2557.circle_column' depends on axioms: [propext, Quot.sound]
+'Check2557.score_cases' depends on axioms: [propext, Quot.sound]
+exit 0

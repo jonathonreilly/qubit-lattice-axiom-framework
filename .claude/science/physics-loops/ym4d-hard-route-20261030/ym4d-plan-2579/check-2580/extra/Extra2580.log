@@ -1,0 +1,4 @@
+'Extra2580.two_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extra2580.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extra2580.channel_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extra2580.pole_variable' depends on axioms: [propext, Classical.choice, Quot.sound]

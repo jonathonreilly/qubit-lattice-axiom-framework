@@ -1,0 +1,72 @@
+{
+  "lock": {
+    "expires_at": "2026-12-01T19:01:37.404266+00:00",
+    "holder_id": "drift-temper-2042-41905",
+    "owner": "drift-temper-2042-41905",
+    "pid": 41919,
+    "purpose": "row 2042 centre-sector cross-check",
+    "started_at": "2026-12-01T17:01:37.404266+00:00"
+  },
+  "status": "acquired"
+}
+whole action, link derivative, angle and gauge residual 2.50225e-08
+start b230_n1_l8_h0_g0 2026-12-01T17:01:37Z
+done b230_n1_l8_h0_g0 2026-12-01T17:02:18Z
+start b230_n1_l8_h0_g1 2026-12-01T17:02:18Z
+done b230_n1_l8_h0_g1 2026-12-01T17:02:59Z
+start b230_n1_l8_h1_g0 2026-12-01T17:02:59Z
+done b230_n1_l8_h1_g0 2026-12-01T17:03:40Z
+start b230_n1_l8_h1_g1 2026-12-01T17:03:40Z
+done b230_n1_l8_h1_g1 2026-12-01T17:04:21Z
+start b160_n1_l6_h0_g0 2026-12-01T17:04:21Z
+done b160_n1_l6_h0_g0 2026-12-01T17:04:36Z
+start b160_n1_l6_h0_g1 2026-12-01T17:04:36Z
+done b160_n1_l6_h0_g1 2026-12-01T17:04:51Z
+start b160_n1_l6_h1_g0 2026-12-01T17:04:51Z
+done b160_n1_l6_h1_g0 2026-12-01T17:05:06Z
+start b160_n1_l6_h1_g1 2026-12-01T17:05:06Z
+done b160_n1_l6_h1_g1 2026-12-01T17:05:21Z
+start b230_n1_l4_h0_g0 2026-12-01T17:05:21Z
+done b230_n1_l4_h0_g0 2026-12-01T17:05:26Z
+start b230_n1_l4_h0_g1 2026-12-01T17:05:26Z
+done b230_n1_l4_h0_g1 2026-12-01T17:05:31Z
+start b230_n1_l4_h1_g0 2026-12-01T17:05:31Z
+done b230_n1_l4_h1_g0 2026-12-01T17:05:36Z
+start b230_n1_l4_h1_g1 2026-12-01T17:05:36Z
+done b230_n1_l4_h1_g1 2026-12-01T17:05:41Z
+start b160_n1_l8_h0_g0 2026-12-01T17:05:41Z
+done b160_n1_l8_h0_g0 2026-12-01T17:06:16Z
+start b160_n1_l8_h0_g1 2026-12-01T17:06:16Z
+done b160_n1_l8_h0_g1 2026-12-01T17:06:52Z
+start b160_n1_l8_h1_g0 2026-12-01T17:06:52Z
+done b160_n1_l8_h1_g0 2026-12-01T17:07:27Z
+start b160_n1_l8_h1_g1 2026-12-01T17:07:27Z
+done b160_n1_l8_h1_g1 2026-12-01T17:08:02Z
+start b230_n1_l6_h0_g0 2026-12-01T17:08:02Z
+done b230_n1_l6_h0_g0 2026-12-01T17:08:19Z
+start b230_n1_l6_h0_g1 2026-12-01T17:08:19Z
+done b230_n1_l6_h0_g1 2026-12-01T17:08:37Z
+start b230_n1_l6_h1_g0 2026-12-01T17:08:37Z
+done b230_n1_l6_h1_g0 2026-12-01T17:08:54Z
+start b230_n1_l6_h1_g1 2026-12-01T17:08:54Z
+done b230_n1_l6_h1_g1 2026-12-01T17:09:11Z
+start b230_n2_l6_h0_g0 2026-12-01T17:09:11Z
+done b230_n2_l6_h0_g0 2026-12-01T17:09:54Z
+start b230_n2_l6_h0_g1 2026-12-01T17:09:54Z
+done b230_n2_l6_h0_g1 2026-12-01T17:10:37Z
+start b230_n2_l6_h1_g0 2026-12-01T17:10:37Z
+done b230_n2_l6_h1_g0 2026-12-01T17:11:20Z
+start b230_n2_l6_h1_g1 2026-12-01T17:11:20Z
+done b230_n2_l6_h1_g1 2026-12-01T17:12:02Z
+start b230_n2_l8_h0_g0 2026-12-01T17:12:02Z
+done b230_n2_l8_h0_g0 2026-12-01T17:13:44Z
+start b230_n2_l8_h0_g1 2026-12-01T17:13:44Z
+done b230_n2_l8_h0_g1 2026-12-01T17:15:26Z
+start b230_n2_l8_h1_g0 2026-12-01T17:15:26Z
+done b230_n2_l8_h1_g0 2026-12-01T17:17:07Z
+start b230_n2_l8_h1_g1 2026-12-01T17:17:07Z
+done b230_n2_l8_h1_g1 2026-12-01T17:18:48Z
+{
+  "lock": null,
+  "status": "released"
+}

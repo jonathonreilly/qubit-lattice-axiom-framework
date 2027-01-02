@@ -1,0 +1,35 @@
+Row 1906. Charged differential and Fourier moment tests, sequential guarded runs.
+nice: setpriority: Operation not permitted
+N 3 axis 0 fine-link columns 459 all gauge columns agree through order two
+N 9 axis 0 fine-link columns 47385 all gauge columns agree through order two
+N 3 axis 1 fine-link columns 459 all gauge columns agree through order two
+N 9 axis 1 fine-link columns 47385 all gauge columns agree through order two
+N 3 axis 2 fine-link columns 459 all gauge columns agree through order two
+N 9 axis 2 fine-link columns 47385 all gauge columns agree through order two
+N 3 axis 3 fine-link columns 459 all gauge columns agree through order two
+N 9 axis 3 fine-link columns 47385 all gauge columns agree through order two
+raw inner gauge column, second derivative at root: -82/27
+row normalization in SU(2) depth-one decrement -4/729
+with Wilson quartic -8/19683
+Guard: effective nice 15; peak RSS 62537728 bytes; child exit 0.
+nice: setpriority: Operation not permitted
+N 3 axis 0 six-column entries 459 charged affine checks passed
+N 3 axis 1 six-column entries 459 charged affine checks passed
+N 3 axis 2 six-column entries 459 charged affine checks passed
+N 3 axis 3 six-column entries 459 charged affine checks passed
+N 9 axis 0 six-column entries 47385 charged affine checks passed
+N 9 axis 1 six-column entries 47385 charged affine checks passed
+N 9 axis 2 six-column entries 47385 charged affine checks passed
+N 9 axis 3 six-column entries 47385 charged affine checks passed
+Guard: effective nice 15; peak RSS 89702400 bytes; child exit 0.
+
+Charged projected odd vertex, independent straight-lift Ward prediction
+charged Ward tests all 16 entries at pi and -pi/2; both match
+D at -pi/2 25928407/513350136 B0[0,0]/i 10095831273794994/672282289557649
+charged Ward tests all 16 entries at pi and -pi/2; both match
+D at -pi/2 25928407/513350136 B0[0,0]/i 10095831273794994/672282289557649
+
+Thin residual and three-limb product implementation
+All eight non-Abelian/neutral 4 by 4 blocks overlap the earlier full-inverse enclosure.
+Earlier producer b73fd6fb3be1edee682257a4e7f7477061b22afe4167d4a36632ed216d0581c5
+Guard: effective nice 15; peak RSS 47742976 bytes; child exit 0.

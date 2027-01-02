@@ -1,0 +1,11 @@
+Memory free 70%
+'Row2506.sign_add' depends on axioms: [propext]
+'Row2506.sign_count' depends on axioms: [propext]
+'Row2506.head_step' depends on axioms: [propext]
+'Row2506.sums_add' depends on axioms: [propext, Quot.sound]
+'Row2506.scatter_as_inversions' depends on axioms: [propext, Quot.sound]
+'Row2506.exchange_left' depends on axioms: [propext]
+'Row2506.complement_count' depends on axioms: [propext, Quot.sound]
+'Row2506.reverse_ordered_ends' does not depend on any axioms
+'Row2506.reverse_components' does not depend on any axioms
+'Row2506.ghost_cycle' depends on axioms: [propext, Quot.sound]

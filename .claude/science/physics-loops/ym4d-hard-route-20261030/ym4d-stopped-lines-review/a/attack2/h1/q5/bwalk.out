@@ -1,0 +1,15 @@
+colours 0,1: selected residues 32, complementary types 32
+length: all, zero physical mark, zero residue (six start arcs)
+ 4: 4 0 4
+ 6: 168 24 24
+ 8: 1428 4 228
+10: 29440 360 2000
+12: 536620 2808 24268
+14: 10214792 22008 287784
+length: words through a complementary link (12 arcs)/2, largest multiplicity of one physical mark containing it /2, of one residue /2
+ 4: arcs 12 words/2 4.0  max mark/2 1.0  max nonzero residue/2 0.0  zero residue/2 4.0
+ 6: arcs 12 words/2 168.0  max mark/2 8.0  max nonzero residue/2 16.0  zero residue/2 24.0
+ 8: arcs 12 words/2 1428.0  max mark/2 16.0  max nonzero residue/2 96.0  zero residue/2 228.0
+10: arcs 12 words/2 29440.0  max mark/2 116.0  max nonzero residue/2 1104.0  zero residue/2 2000.0
+12: arcs 12 words/2 536620.0  max mark/2 988.0  max nonzero residue/2 12480.0  zero residue/2 24268.0
+./q5/bwalk 14 12  1.34s user 0.00s system 99% cpu 1.357 total

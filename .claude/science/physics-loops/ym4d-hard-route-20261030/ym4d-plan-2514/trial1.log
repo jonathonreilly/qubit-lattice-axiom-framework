@@ -1,0 +1,8 @@
+'Probe.face_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Probe.two_contractions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Probe.one_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Probe.normalization' does not depend on any axioms
+'Probe.rest_identity' depends on axioms: [propext, Quot.sound]
+'Probe.rest_projector' does not depend on any axioms
+'Probe.pairs' depends on axioms: [propext, Quot.sound]
+'Probe.profile_weights' does not depend on any axioms

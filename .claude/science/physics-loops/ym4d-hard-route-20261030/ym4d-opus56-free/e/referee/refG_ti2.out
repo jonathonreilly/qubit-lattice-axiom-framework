@@ -1,0 +1,3 @@
+active 11 (read 11)  log Z(A) = 0.01195 +- 0.00131  Z(A) = 1.01202
+active 51 (read 51)  log Z(A) = 0.11063 +- 0.00272  Z(A) = 1.11698
+./refG_ti2 24 200000 4 < refG_patA.txt  21.04s user 0.07s system 99% cpu 21.165 total

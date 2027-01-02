@@ -1,0 +1,5 @@
+kinetic identity residual: 0
+box tau - (d tau)^2 + e^tau box e^-tau residual: 0
+box Omega on a two-wave on-shell background: 0
+box tau - (d tau)^2 on that background: 0
+box tau at order c1 c2 (nonzero, so box tau = 0 is not the mass shell): 2*a*b*exp(I*(a*(x1 + I*x4) + b*(x2 + I*x4)))

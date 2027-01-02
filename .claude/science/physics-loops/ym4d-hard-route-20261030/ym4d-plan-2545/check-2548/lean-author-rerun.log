@@ -1,0 +1,20 @@
+'Cut.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut.waveSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut.bracketNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut.slope' does not depend on any axioms
+'Cut.angleCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut.goodFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut.polarRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut.tiltJensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut.tiltSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut.tiltChord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut.priceConstants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut.volumeCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut.variationSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut.contrastSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut.reverseSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut.reverseLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 ~/.elan/bin/lean -j1 -M 4000   0.44s user 0.72s system 19% cpu 5.963 total
+exit=0

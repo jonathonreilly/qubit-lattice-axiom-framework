@@ -1,0 +1,11 @@
+Starting FilteredCharge
+Free 67%; load 1.69 1.84 1.75
+2da74f8fc2b95a6179535e70757022de6dd041e2a2d866b413fd0dc0981285a1  FilteredCharge.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.FilteredCharge.projections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FilteredCharge.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FilteredCharge.scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FilteredCharge.radius' does not depend on any axioms
+'R2456.FilteredCharge.boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FilteredCharge.radiusPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished FilteredCharge

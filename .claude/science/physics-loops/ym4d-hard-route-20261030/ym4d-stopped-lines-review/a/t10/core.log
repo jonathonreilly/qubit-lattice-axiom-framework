@@ -1,0 +1,13 @@
+zeroth moments of 2z g^2 and 2z m : 4.000000000000 4.000000000000
+log moments of the same           : 2.463726063 2.463726063  (4 log 2 + 2 - 4 gamma_E = 2.463726063)
+Omega( 0.3): integral 0.003227054   closed form 0.003227054
+Omega( 2.0): integral 0.499123697   closed form 0.499123697
+Omega( 7.0): integral -0.305930897   closed form -0.305930897
+Omega(15.0): integral -0.169029737   closed form -0.169029736
+E[b log b] scalar   0.3333333333   a/c = 0.3333333333
+E[b log b] Dirac    0.6111111111   a/c = 0.6111111111
+E[b log b] Maxwell  1.7222222222   a/c = 1.7222222222
+l=-1.5  B=1.4340  smallest relative asymmetry: 0.097 on -12<a<12 (C=2.20), 1.73e-03 on the strip l<a<0 (C=4.65)
+l=-1.0  B=1.0000  smallest relative asymmetry: 0.158 on -12<a<12 (C=3.35), 8.10e-04 on the strip l<a<0 (C=6.85)
+l=-0.5  B=0.6974  smallest relative asymmetry: 0.182 on -12<a<12 (C=3.95), 1.17e-04 on the strip l<a<0 (C=7.65)
+l=-1: mirror images of the forced zeros that are forced zeros themselves: 0 of 400

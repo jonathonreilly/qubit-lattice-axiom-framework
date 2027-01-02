@@ -1,0 +1,400 @@
+In file included from ~/codex-ym4d/repo2/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-tnfree-guide/sample.cpp:3:
+~/codex-ym4d/repo2/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-tnfree-guide/../ym4d-gbn-guide/guide.cpp:334:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
+  334 | }
+      | ^
+1 warning generated.
+In file included from ~/codex-ym4d/repo2/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-tnfree-guide/sample.cpp:3:
+~/codex-ym4d/repo2/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-tnfree-guide/../ym4d-gbn-guide/guide.cpp:334:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
+  334 | }
+      | ^
+1 warning generated.
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:07:00.170663+00:00",
+    "holder_id": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "owner": "carbon3-kernel-lead-replay-2017.pBfgEZ",
+    "pid": 21918,
+    "purpose": "2017 kernel replay",
+    "started_at": "2026-12-01T13:07:00.170663+00:00"
+  },
+  "status": "held"
+}
+{
+  "lock": {
+    "expires_at": "2026-12-01T16:30:24.214912+00:00",
+    "holder_id": "tnfree-2027-23280",
+    "owner": "tnfree-2027-23280",
+    "pid": 26405,
+    "purpose": "row 2027 TN-free GUIDE",
+    "started_at": "2026-12-01T13:30:24.214912+00:00"
+  },
+  "status": "acquired"
+}
+null 4 True
+batch 4 102 seconds 2.58
+batch 4 110 seconds 2.62
+batch 4 120 seconds 2.7
+null 6 True
+batch 6 102 seconds 8.87
+batch 6 110 seconds 8.98
+batch 6 120 seconds 9.23
+null 8 True
+batch 8 102 seconds 20.86
+batch 8 110 seconds 21.33
+batch 8 120 seconds 21.92
+{
+  "lock": null,
+  "status": "released"
+}

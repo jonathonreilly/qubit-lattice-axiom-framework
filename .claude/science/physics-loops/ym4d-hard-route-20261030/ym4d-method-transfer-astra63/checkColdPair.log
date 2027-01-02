@@ -1,0 +1,9 @@
+Starting ColdPair
+Free 63%; load 1.63 1.69 1.70
+6c7ee409bb4e4c3c0578a408171741865939a7ecf902eb5fea927dccfcf82e4d  ColdPair.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.ColdPair.lower' does not depend on any axioms
+'R2456.ColdPair.scales' does not depend on any axioms
+'R2456.ColdPair.kernel' depends on axioms: [propext, Quot.sound]
+'R2456.ColdPair.annulus' does not depend on any axioms
+Finished ColdPair

@@ -1,0 +1,4 @@
+arc adjacent k=10 endpoints= 28094 sumN=9765625 sumZ=37293593 sum sqrt(Z) <= 543197.93 sum sqrt(N) >= 341211.32 (2S)^(1/k) <= 4.0142 2 S r(1)^k <= 0.69439 exact-fraction test theta<1: True
+arc parallel k=10 endpoints= 27519 sumN=9765625 sumZ=37508217 sum sqrt(Z) <= 536109.14 sum sqrt(N) >= 336252.83 (2S)^(1/k) <= 4.0089 2 S r(1)^k <= 0.68533 exact-fraction test theta<1: True
+       13.27 real        13.10 user         0.10 sys
+           366723072  maximum resident set size

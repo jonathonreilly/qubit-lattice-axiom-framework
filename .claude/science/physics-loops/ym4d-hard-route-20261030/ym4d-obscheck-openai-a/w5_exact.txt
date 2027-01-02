@@ -1,0 +1,21 @@
+group sums re-added: [17153852442666, 18514391278139, 7858582381347, 7863869217186] over 33177600000000
+L = 8319783554671/11059200000000 ~ 0.752295243297074 ; H = 1057253786213/1327104000000 ~ 0.7966623461409204
+c in [ 0.40814655617042356 , 0.40814655735142524 ] (rational bounds)
+DECISION: L - (c + 1/16) > 0.2816486859456487
+  L - (c + 5/32 ) > 0.1878986859456487 positive: True
+  L - (c + 7/32 ) > 0.1253986859456487 positive: True
+  L - (c + 9/32 ) > 0.0628986859456487 positive: True
+charged grid lower end 0.5170311427790437 vs sufficient 3/10
+  pass needs b_ch in [0.108623, 0.233782] using neutral grid
+    a factor lam on b_ch flips the verdict only if lam in [0.1941, 0.4536]
+    lam = 1/2 inside: False ; lam = 1/4 inside: True
+  pass needs b_ch in [0.098733, 0.286233] using neutral hand (13)
+    a factor lam on b_ch flips the verdict only if lam in [0.1764, 0.5553]
+    lam = 1/2 inside: True ; lam = 1/4 inside: True
+geodesic parent b^0 in [ 0.34077260955221794 , 0.3851397123960644 ]
+  entirely above window: False ; entirely below: False ; inside: False
+  -> undecided (overlaps window): True
+CURV-L bracket within [ 0.7571691899152795 , 0.8821691910962812 ]
+  L below bracket lower edge: True ; H inside: True
+truncation: 8 S/(2^96-1) / (1/625) = 0.9902951363643152
+ALL ASSERTIONS PASSED

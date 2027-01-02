@@ -1,0 +1,83 @@
+{
+  "section": "Section 8: Klein-K_4 4-Chromatic Plaquette-Rainbow Partition, Exact Riccati Barrier, Two-Wilson Marginal Separation, and Row 1994 (BN') Sharpening",
+  "zero_floats": true,
+  "theorem_8_1a_chromatic_rainbow": {
+    "k4_group_verified": true,
+    "tori_verified": {
+      "2x2x2x2": {
+        "volume": 16,
+        "edges_per_color": 16,
+        "plaquettes_verified_rainbow": 96,
+        "global_color_wave_staple_angles": [
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "4x4x4x4": {
+        "volume": 256,
+        "edges_per_color": 256,
+        "plaquettes_verified_rainbow": 1536,
+        "global_color_wave_staple_angles": [
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "2x4x6x4": {
+        "volume": 192,
+        "edges_per_color": 192,
+        "plaquettes_verified_rainbow": 1152,
+        "global_color_wave_staple_angles": [
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  },
+  "theorem_8_1bc_riccati_and_subgamma": {
+    "symbolic_riccati_defect_r2_S": "3/4",
+    "sample_enclosures_verified": [
+      "1/4",
+      "1",
+      "2",
+      "4",
+      "8",
+      "12"
+    ],
+    "r2_m_prime_strict_upper_bound": "3/2"
+  },
+  "theorem_8_2_two_wilson_separation": {
+    "R": "2^512",
+    "beta_k_min": "2^1024",
+    "tk_window_log2": "[369, 399]",
+    "slope_at_s1_eq_1_lower_over_Lambda_betak": "266/100",
+    "slope_at_s1_shifted_upper_over_Lambda_betak": "2^{-507}",
+    "mvt_global_curvature_lower_over_Lambda_betak_sq": "132/100000",
+    "bare_wilson_global_curvature_sign_on_0_1": "strictly_negative_everywhere",
+    "bare_wilson_rho_curvature_upper_on_999_1000_to_1": "8/5"
+  },
+  "corollary_8_3_bn_prime_sharpening": {
+    "trilinear_quaternion_identity_verified_64_triples": true,
+    "exact_V_e_q_norm_coeff": "17/72",
+    "r_free_at_51_50_upper": "2861/14952",
+    "eps_prime_zero_field_at_51_50_lt_4_5": true,
+    "free_endpoint_bn_prime_extended_to_beta": "28/25",
+    "eps_prime_at_28_25": "595049728/599460000",
+    "forest_tau_at_51_50_widened_to": "1/200",
+    "induced_matching_L_at_51_50_upper": "483913/2185176",
+    "induced_matching_4b2L_at_51_50": "419552571/455245000",
+    "induced_matching_bn_prime_extended_to_beta": "211/200",
+    "induced_matching_4b2L_at_211_200": "167609232683/167742960000"
+  }
+}

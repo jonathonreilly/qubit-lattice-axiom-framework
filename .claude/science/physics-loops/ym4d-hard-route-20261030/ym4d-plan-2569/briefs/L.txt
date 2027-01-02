@@ -1,0 +1,5 @@
+G1' · The missing step is from growth of repeated separated stress insertions at ONE physical spacing to absence of arbitrarily soft states. Radiation must force a positive lower bound. A rare sector must be allowed to dominate long words. A hidden sector must be charged through full implementation.
+G2 · No trace bound, resampling estimate, low-block count, or assumption of a point operator bound on excited states.
+G3 · No fixed numerical physical side.
+
+Prove or refute (1) of PLAN on the stated selected phase, including the universal quantifiers and the direction of each inequality. We want a test of how the actual signal can grow with the length of a row, with a finite physical consequence. Do not assume Q, a mass shell, a rate of clustering or high-order uniformity from fixed-order reconstruction. Check an exactly radiative reading and a rare large response before trusting the test. If an implication fails, locate its first false or unpaid step. Do not replace it by another conditional wrapper.

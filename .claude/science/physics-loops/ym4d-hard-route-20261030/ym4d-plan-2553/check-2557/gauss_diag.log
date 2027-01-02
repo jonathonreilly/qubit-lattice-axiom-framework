@@ -1,0 +1,7 @@
+condition number of the covariance: 4.149e+03
+k=3 upper: Gamma(diff)= 3.638e-12  Gamma(nonneg form)= 0.000e+00  sum V_C=9.777779e+03  V_UQ=9.777779e+03  16*sumG=0.000e+00  |Gamma(diff)|/sumV=3.7e-16
+k=3 upper: Gamma(diff)= 1.728e-11  Gamma(nonneg form)= 0.000e+00  sum V_C=3.550884e+03  V_UQ=3.550884e+03  16*sumG=0.000e+00  |Gamma(diff)|/sumV=4.9e-15
+k=3 upper: Gamma(diff)= 1.091e-11  Gamma(nonneg form)= 0.000e+00  sum V_C=1.163849e+04  V_UQ=1.163849e+04  16*sumG=0.000e+00  |Gamma(diff)|/sumV=9.4e-16
+k=3 upper: Gamma(diff)= 1.023e-12  Gamma(nonneg form)= 0.000e+00  sum V_C=3.411770e+02  V_UQ=3.411770e+02  16*sumG=0.000e+00  |Gamma(diff)|/sumV=3.0e-15
+k=3 upper: Gamma(diff)= 1.091e-11  Gamma(nonneg form)= 0.000e+00  sum V_C=1.163849e+04  V_UQ=1.163849e+04  16*sumG=0.000e+00  |Gamma(diff)|/sumV=9.4e-16
+preset hits reproduced: 5

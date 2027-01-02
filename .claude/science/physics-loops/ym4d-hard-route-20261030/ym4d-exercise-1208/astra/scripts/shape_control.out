@@ -1,0 +1,6 @@
+straight line: normalized connected fourth moments 49/2916 and 49/2916
+square: normalized connected fourth moments 1/4 and 1/4
+regular tetrahedron: normalized connected fourth moments 0 and 2/3
+Ball radius/edge = 1/1000. Curvature absolute upper bound 168047608929083655537204669457214080320085344/1847220514260740377366773436076710003749000125 (0.09097323)
+Signed squares lower bound 29555528228171846037868374977227360059984002/47263390011304778119838813284841460090024003 (0.62533661)
+D PASS

@@ -1,0 +1,6 @@
+Local.lean:10:39: error: unsolved goals
+D L a : Nat
+⊢ 2 ^ L ^ 3 * (((2 ^ 3) ^ L ^ 2) ^ D * (a ^ L ^ 3) ^ D) = 2 ^ L ^ 3 * ((2 ^ (3 * L ^ 2)) ^ D * a ^ (L ^ 3 * D))
+'Local.line_count' depends on axioms: [propext, sorryAx]
+'Local.half_time' depends on axioms: [propext]
+'Local.common_sign' depends on axioms: [propext, Classical.choice, Quot.sound]

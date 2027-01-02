@@ -1,0 +1,8 @@
+L 4 beta 1.5 kept sweeps 21000 <X_p> 0.3625007337868917 Var(S) 376.32776548264945 Var/plaq 0.24500505565276656
+  y 0.02  |c| 0.9275  Re c 0.9275  stderr 0.0035  gauss 0.9275  pass
+  y 0.05  |c| 0.6249  Re c 0.6249  stderr 0.0067  gauss 0.6247  pass
+  y 0.08  |c| 0.3013  Re c 0.3011  stderr 0.0077  gauss 0.2999  pass
+  y 0.10  |c| 0.1554  Re c 0.1549  stderr 0.0081  gauss 0.1523  pass
+  y 0.15  |c| 0.0236  Re c 0.0185  stderr 0.0068  gauss 0.0145  pass
+  y 0.20  |c| 0.0066  Re c 0.0011  stderr 0.0061  gauss 0.0005  no-info
+  y 0.30  |c| 0.0074  Re c 0.0073  stderr 0.0072  gauss 0.0000  no-info

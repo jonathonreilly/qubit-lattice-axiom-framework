@@ -1,0 +1,8 @@
+Free 67%; load 2.39 1.90 1.80
+e90602bf14d7ce80d92e49fafff73556a698e0a414a05c5019bb8547a4541ed5  SignedReadings.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.SignedReadings.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SignedReadings.smallScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SignedReadings.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SignedReadings.realMargins' does not depend on any axioms
+'R2456.SignedReadings.identity' depends on axioms: [propext, Classical.choice, Quot.sound]

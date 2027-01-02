@@ -1,0 +1,10 @@
+T=8.0 cell=0.05: H=0.0449 lengths [256, 144, 84, 52]
+   W/H = [0.1351, 0.0792, 0.0449, 0.034]
+   v(s+1)/v(s) at the time splits = [0.33, 0.331, 0.47]   lower bound (8) gives for sum -log(1-r): 0.446
+T=16.0 cell=0.05: H=0.0293 lengths [512, 279, 157, 92, 56]
+   W/H = [0.1248, 0.0752, 0.0411, 0.0249, 0.015]
+   v(s+1)/v(s) at the time splits = [0.328, 0.308, 0.354, 0.366]   lower bound (8) gives for sum -log(1-r): 0.781
+T=32.0 cell=0.05: H=0.0203 lengths [1024, 544, 296, 166, 96, 58]
+   W/H = [0.126, 0.0658, 0.0386, 0.0185, 0.0101, 0.0065]
+   v(s+1)/v(s) at the time splits = [0.277, 0.32, 0.269, 0.316, 0.389]   lower bound (8) gives for sum -log(1-r): 1.183
+nice -n 15 python3 -I tree_split_guide.py  8.56s user 0.03s system 99% cpu 8.602 total

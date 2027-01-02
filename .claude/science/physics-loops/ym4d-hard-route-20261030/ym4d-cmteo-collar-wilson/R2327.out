@@ -1,0 +1,6 @@
+'R2327.transportedTrace' depends on axioms: [propext]
+'R2327.spinCorners' does not depend on any axioms
+'R2327.fractionalUpdate' does not depend on any axioms
+'R2327.distinctFaceColors' does not depend on any axioms
+'R2327.placementAndBudget' does not depend on any axioms
+'R2327.controlMargins' does not depend on any axioms

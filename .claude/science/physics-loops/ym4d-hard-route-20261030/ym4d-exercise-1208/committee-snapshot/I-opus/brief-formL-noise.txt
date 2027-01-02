@@ -1,0 +1,75 @@
+Probe: an open-cell presentation of SU(2) Wilson theory with independent lattice-scale registers
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+One route to the gap ("form L") presents the Wilson measure on a box through open cells and asks that
+every cell be close to a reference in a Schatten norm. With product references the route fails already
+at tree level. This probe is the one repair round that the team's rules allow for that failure. Solve
+it: find a presentation and reference for which the cells can lie in the target ball at every shell,
+or prove that the failure persists for this class too.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/. Unless
+this brief says otherwise, no second model has checked a result cited here. Check what you use against
+the primary file. A check of rows 2244 and 2256 by a model of another provider runs before or alongside
+this probe; read its output if it exists when you start.
+
+WHAT EXISTS
+
+- Form L: rows 2045, 2069 and 2073 (library/gap-crux-sketch-astra62.md and the notes those rows name).
+  The target ball is ||f - 1||_16 <= eps* = 1/(100(D+1)) for every cell.
+- The failure (rows 2244 and 2256, both Claude Opus, unchecked):
+  library/cmteh-dressedshell-opus.md (two-register test (A), (B); Gaussian correlation kappa_T >= 2/81)
+  and library/cmteh-windowtool-opus.md (Lemma 1, the decorrelation inequality, §3 L118-165;
+  Proposition 2, a tree-level cross-shell correlation kappa >= 1/(4 sqrt 3), §4 L166-225; RESULT
+  L369-381). No product reference in row 2073's frame-loop presentation reaches the ball: the cause is an
+  order-g^0 correlation between nested stage loops. U(1) and 5D fail at the same leaf. One Wilson input
+  stays open: (CV), §5 L256-280.
+- The escape named in row 2256 §8 (L333-349): a presentation whose free law is nearly a product over its
+  packets, such as a finite-range Gaussian decomposition with independent auxiliary noises as registers
+  (row 2045 item (8); the decomposition literature of Brydges-Guadagni-Mitter and Bauerschmidt). There
+  the tree-level cross-packet covariance is zero. Row 2256 GUESSES that the order-g cross-shell
+  three-point function from the marginal cubic vertex then gives a residual tail >= c g at every shell.
+  This presentation needs gauge fixing and a treatment of the compact group.
+
+THE INEQUALITY
+
+For one presentation of the SU(2) Wilson measure on a box of side D (with gauge fixing and compact-group
+treatment stated), with independent registers at each scale and a reference you choose, prove the
+cell bound ||f_cell - 1||_16 <= eps* at every shell, uniformly in the cutoff, at the calibrated couplings
+(beta_k = betaAt(L, M, k, g0), LANE/lean/gapchain/GapChain/Stage0.lean L151). Or prove a lower bound on
+the residual of the form tail >= c g_{shell} that makes the ball unreachable for this class.
+
+THE TASK
+
+1. Before any computation is read, write the criteria of a GUIDE (cheap falsifier), then run it. The
+   first GUIDE should compute the order-g cross-shell three-point function for the presentation you
+   choose. A finite or floating-point computation is a guide, never a proof step.
+2. Build the presentation and prove the cell bound, or prove the lower bound on the residual.
+3. Count the shells the route would need between the lattice scale and physical size, and say whether
+   the count is finite and uniform in the cutoff.
+
+TESTS (fixed now)
+
+T1. Four-dimensional compact U(1) at weak coupling: the route must fail, and for a physical reason
+    (no gap), not at the same leaf as SU(2).
+T2. Five-dimensional SU(2) at weak coupling: the route must fail.
+T3. Strong coupling (beta <= 0.816): the route must pass.
+
+Kill rule. This is a repair round under FINISH rule 13 (g). If it ends without a proved lemma at a named
+coupling or scale, or if the lower bound on the residual holds, form L with lattice-scale registers
+closes. If T1 or T2 fails at the same leaf as SU(2), the route is not selective; say so plainly.
+
+DELIVERABLE
+
+A note with: the GUIDE criteria and results; the presentation; the proof or the residual lower bound;
+the shell count; T1-T3; and a RESULT line. Lean 4.36.0 kernel for any finite computation that is a proof
+step. In that kernel decide does not reduce comparisons of rational numbers: state them over Nat or Int
+with the denominators cleared. Say exactly which statement the kernel checked.
+
+HOW THE RESULT WILL BE USED
+
+A proof keeps an open-cell route to the team's remaining inequality alive as a whole-measure tool. A
+residual lower bound closes form L. A model of another provider will check any result before anything
+builds on it.

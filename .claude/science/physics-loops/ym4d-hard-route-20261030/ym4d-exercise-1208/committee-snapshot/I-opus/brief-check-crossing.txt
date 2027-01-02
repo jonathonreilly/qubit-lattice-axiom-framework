@@ -1,0 +1,65 @@
+Probe: check of row 2252 (a neutral crossing bound and its equivalence with a box gap)
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+This probe checks a note that fixes what the neutral half of the team's remaining inequality is.
+Check it line by line. Where you can, re-derive a step by a different route.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/. Unless
+this brief says otherwise, no second model has checked a result cited here. Check what you use against
+the primary file.
+
+CONTEXT (enough to read the note)
+
+- The team's remaining inequality is the pressure entrance: for one integer r >= 1 and the calibrated
+  couplings beta_k, the set of k with 16 log Z((r L^k)^4) - log Z((2 r L^k)^4) <= 1/100 is infinite
+  (library/cmte-pressure-opus.md L111-130). A sufficient form is a thermal bound <= 1/3000 on four
+  boxes (2D)^i x D^(3-i), D = r L^k, with all eight electric-flux sectors (same note L127-130).
+- (H) is a small one-wall stiffness; P is a property of the weight. The note defines both.
+
+THE OBJECT OF THE CHECK
+
+Row 2252, library/cmteh-nexito-astra62.md (206 lines), written by a Codex model. Nobody else has read
+it. Its RESULT line is L206.
+
+THE TASK
+
+Give a verdict on each item: HOLDS, HOLDS WITH CORRECTION (state it), FAILS (give the reason and, if
+possible, a counterexample), or NOT CHECKED (say why).
+
+1. L17-33: log-affinity of the Wilson weight and the separation of both coexistence twins (rows 1948
+   and 1953; library/gap-select-astra62.md and library/gap-wpar-astra62.md, first part). Includes the
+   mixture test, the curvature sign for row 1948 (L27), and the fundamental-adjoint plane (L29).
+2. L35-97: the finite open cylinder, its physical transfer, the uniform relative comparison including
+   rare events, and the signed integral fixed by log-affinity, (1)-(6).
+3. L101-108: the countable test family (7) and the claim that it suffices for all neutral events,
+   including events of small probability.
+4. L110-127: the loop smoothing bound (8), its constants, and the extension to k loops with private
+   links. Check the convolution gap c/(1+kappa) and the k-th root argument.
+5. L129-135: the conditional centre-twist bound (8a) and its scope (two walls fixed).
+6. L137: the private-link example.
+7. L139-171: the first unproved step (9) and the claim that (9) is equivalent, up to relaxation-time
+   factors at a fixed threshold, to a neutral gap in physical units on the four boxes, (10)-(11).
+   Say whether the equivalence is two-sided as stated and what the constants are. Check the claim
+   (L139 and the note's (1)) that (9) is necessary for the entrance.
+8. L171: the separate price of multiplicity.
+9. L173-200: the strong-coupling control on 0 <= beta <= 0.816009490 (it cites the checked KP input on
+   FINISH.md L72), the compact U(1) tests at strong and weak coupling, and the 5D heuristic.
+
+Rules. One check of this proof; do not review other reviews. A finite example or floating-point
+computation is a guide, never a verdict. If an item depends on an earlier item that FAILS, say so and
+check it conditionally.
+
+DELIVERABLE
+
+A note with one table row per item (lines checked, verdict, label, correction) and a RESULT line that
+states which claims hold, which hold with correction, which fail, and whether the equivalence in item 7
+holds.
+
+HOW THE RESULT WILL BE USED
+
+If item 7 holds, the team treats the neutral half of its inequality as a box gap at physical size and
+attacks it in that form. If item 7 fails, attacks keep the entrance itself as the target. If item 1
+fails, the team loses its only proved separation of the twins by a property of the weight.

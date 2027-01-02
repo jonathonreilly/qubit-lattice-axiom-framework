@@ -1,0 +1,6 @@
+h(0.0086) = 0.01204763, 1/84 = 0.01190476, 1/v = 83.0039
+exact: (1+s)^3 > E(1/42)(1+V)^2 : True
+F(D^4) <= 0.0006532 ; times 32/3 = 0.006967 ; e^x-1 = 0.006992
+doubling step: my bound gives Phi(2D) <= 65.28 Phi(D)^2 for Phi(D)<=0.01
+run 2456: S(16;32^3) <= 0.0048862538 (record: 0.0048862906), <=1/200: True ; 2 log(1.005) = 0.009975
+free photons without zero modes: S(2d;(3d)^3) = 0.3074, S(d;(2d)^3) = 1.6770

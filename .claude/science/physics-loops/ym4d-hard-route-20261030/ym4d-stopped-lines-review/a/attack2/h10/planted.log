@@ -1,0 +1,21 @@
+# planted instanton rho=3, m=8, b=1, beta=6
+reference field and outer links from inst0-8-1-3.bin; every path restarts from it (planted), 12 heat-bath sweeps
+m=8 b=1 f=0.00000 q=1 h=0 beta=6 : D links 40000, C links 16384; lowest Mtilde(Uf) = -0.431097 beta = -2.5866; eps*beta=0.01
+ |clover charge| in the box after 15 cooling sweeps: start 0.815, end 0.813, smallest at end 0.781
+ paths 60  mean |gUg^-1-Uf|^2 per link 0.1123
+   t*beta     C(t)        err      k0<= -lnC/t   err    slope(dlnC)   [units of beta: k0/beta]
+   0.4000  1.053887e+00 4.0e-03    -0.7873  0.0571    -0.7873(0.0614)  [-0.13121]
+   0.8000  1.224790e+00 8.3e-03    -1.5208  0.0506    -2.2543(0.0478)  [-0.25346]
+   1.2000  1.442647e+00 1.3e-02    -1.8324  0.0446    -2.4557(0.0450)  [-0.30540]
+   1.6000  1.702964e+00 1.8e-02    -1.9964  0.0403    -2.4884(0.0464)  [-0.33273]
+   2.0000  2.013673e+00 2.5e-02    -2.0999  0.0370    -2.5139(0.0540)  [-0.34998]
+# same window, trivial pin, vacuum sector
+m=8 b=1 f=0.00000 q=1 h=0 beta=6 : D links 40000, C links 16384; lowest Mtilde(Uf) = 0.000000 beta = 0.0000; eps*beta=0.01
+ paths 40  mean |gUg^-1-Uf|^2 per link 0.1123
+   t*beta     C(t)        err      k0<= -lnC/t   err    slope(dlnC)   [units of beta: k0/beta]
+   0.8000  9.392704e-01 1.3e-03    +0.4699  0.0102    +0.4699(0.0108)  [+0.07831]
+   1.6000  9.855272e-01 2.1e-03    +0.0547  0.0079    -0.3605(0.0127)  [+0.00911]
+   2.4000  1.038904e+00 3.4e-03    -0.0954  0.0081    -0.3956(0.0148)  [-0.01590]
+   3.2000  1.099938e+00 4.7e-03    -0.1786  0.0080    -0.4282(0.0122)  [-0.02977]
+   4.0000  1.164496e+00 6.3e-03    -0.2284  0.0081    -0.4278(0.0116)  [-0.03807]
+bash planted.sh  186.93s user 0.47s system 99% cpu 3:07.70 total

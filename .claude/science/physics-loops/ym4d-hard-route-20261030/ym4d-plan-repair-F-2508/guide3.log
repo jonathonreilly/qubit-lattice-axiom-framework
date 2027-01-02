@@ -1,0 +1,3 @@
+(i)   max |A - E BC^2|            : 6.661338147750939e-16
+(ii)  max (1-TV)^4 - A            : -1.3565958532080202e-06 (<= 0 means no violation)
+(iii) max 2TV - bound of Theorem 1: -1.3211070692469618e-08 (<= 0 means no violation)

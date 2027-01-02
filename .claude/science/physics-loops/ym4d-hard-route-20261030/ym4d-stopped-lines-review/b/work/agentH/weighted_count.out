@@ -1,0 +1,8 @@
+beta=0.1 kappa=0.0 steep=40 width=0.02
+   unweighted sup |J| = 5.371   weighted envelope a = 0.3207   rho_1 = 0.0889
+   q = 0.3629 ;  (m, s/(1+s), G_m): [(1, 0.01, 0.132), (2, 6.74e-05, 0.0173), (3, 5.05e-07, 0.00229), (4, 3.93e-09, 0.000301)]
+   averaged count: s(2)/(1+s(2)) = 0.0100397  <=  thermal mean of |J|^2 = 0.062858
+beta=0.2 kappa=0.0 steep=40 width=0.02
+   unweighted sup |J| = 7.261   weighted envelope a = 0.4653   rho_1 = 0.1178
+   q = 0.6811 ;  (m, s/(1+s), G_m): [(1, 0.0175, 0.464), (2, 0.000208, 0.215), (3, 2.73e-06, 0.0999), (4, 3.73e-08, 0.0463)]
+   averaged count: s(2)/(1+s(2)) = 0.0175302  <=  thermal mean of |J|^2 = 0.107389

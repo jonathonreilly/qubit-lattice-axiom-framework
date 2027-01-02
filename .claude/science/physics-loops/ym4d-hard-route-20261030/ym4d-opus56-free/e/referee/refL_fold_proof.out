@@ -1,0 +1,5 @@
+(A) b >= 2000: r in [1.748798,1.750219], sup T(eps0,r,6.815) = 6.8045523 at r=1.748798 (needs <= 6.81); grid step in r 7.1e-09, |dT/dr| <= 0.138, so error < 9.8e-10
+    G at the largest u used: 1.29526 (must be <= 1.35)
+(B) 96 <= b < 2000: marched from z=6.815 to z_end (largest z_end 6.9782) in 381388 steps, no failure; smallest b*margin 0.007524 at b=102, z=6.81500
+    largest G in the simple bound 1.31712 (<=1.35 needed), largest u3 met -3.8462 (x=0.0214)
+(C) z0=6.8164440; entries at even b in [24,96] with z=6.8164: min z up to b=96 is 6.8163928 at b=33 (needs >= 6.815)

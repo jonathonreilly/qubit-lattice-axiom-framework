@@ -1,0 +1,8 @@
+'Geometry.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geometry.traces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geometry.adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geometry.cross_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geometry.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geometry.lengths' does not depend on any axioms
+'Geometry.complements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geometry.eigen' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,17 @@
+SOLVE THE LINK-COVARIANCE ESTIMATE (65) FOR FOUR-DIMENSIONAL SU(2) WILSON LATTICE GAUGE THEORY (FINISH row 2476)
+
+Decisive outcome first. Write solution.md in this folder. Its last line is
+RESULT: <PROVED | REFUTED | PARTIAL>; what was proved; what failed; the first unproved step.
+
+THE PROBLEM. Yang-Mills existence and mass gap, as stated by Jaffe and Witten for the Clay Mathematics Institute: the full solution, not a partial result.
+
+WHERE IT STANDS. build.md (frozen; an AI run, FINISH row 2453) reduces the problem, under its matched construction hypotheses, to the cube test (2567) near line 39829. row2466-solution.md (frozen; a second AI run) states the first missing estimate as one fixed-scale quantity, its (60)-(66) near lines 1630-1764 and summary near lines 9-23. row2475-check.md (a check by another model) re-derived that statement and found the equivalence correct; take it as given.
+  On the ordinary SU(2) Wilson torus of physical time u and spatial side pu (integer p >= 2), n even time steps, l = pn, bare coefficient beta of the matched construction (beta grows like log of the inverse mesh), mark the steps 0->1 and n/2 -> n/2+1, use temporal gauge on those two steps only, and let X, Y be the m = 6 l^3 spatial links on the faces of each marked step. Observe them through independent Gaussian channels Z_i = sqrt(a) X_i + G_i, Z'_j = sqrt(b) Y_j + G'_j with powers a, b uniform on [0, 2 beta]. With C_ij the conditional covariance of the half traces ReTr(X_i)/2, ReTr(Y_j)/2 (uniform random i, j) under the tilted law (64),
+      B = 32 beta^2 m^2 E C_ij^2 = I(Z_{2beta}; Z'_{2beta}).                 (65)
+  The gap follows (under the matched hypotheses) if and only if
+      sup over u > 0, p >= 2 of [ log p - liminf_ord B ] = infinity.
+  For gapless theories (massless fields, Maxwell) B grows like p^3, so the claim is a genuine gap estimate.
+
+YOUR TASK. Prove that statement for SU(2) at the matched couplings, or prove that it fails, or reach the strongest established partial result and state exactly the first step you could not prove. Expect new mathematics; name the mechanism you rely on. Do not re-check the reduction or the equivalence. Another solver may be working on the same estimate; do not look for its work.
+
+Rules. Label every claim PROVED (complete written proof), CHECKED, ARGUED, GUESSED or CITED (file and line). Report failures and negative results as plainly as successes. No numerics as proof steps; exact arithmetic in scratch/ is fine. Read only files in this folder and public sources you name; never copy extracted text of papers into this folder. Write solution.md as you go: create it with a header on your first action and add to it after each step. Its first line is one provenance line (model, "not an audit"). Scratch work goes in scratch/.

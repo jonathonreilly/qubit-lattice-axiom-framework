@@ -1,0 +1,57 @@
+{
+  "status": "ALL_SECTION_4_WOODBURY_CHECKS_PASSED",
+  "t_strip": "9/40",
+  "t_open": "901/4000",
+  "M_tau_solid": 16,
+  "solid_cells_checked": 372736,
+  "cells_per_slice": 23296,
+  "min_solid_coerc_float": 0.495375287024072,
+  "min_solid_coerc_rational": "61921910878009/125000000000000",
+  "min_coerc_float": 0.51333340197781,
+  "min_coerc_rational": "51333340197781/100000000000000",
+  "K_inv_hi_float": 1.94805168755262,
+  "L_norm_hi_float": 4.821773525728432,
+  "B_inv_hi_float": 22.702361659245152,
+  "norm_J0_float": 11.572019129722737,
+  "norm_Jpos_float": [
+    3.9339341793894147,
+    4.253311907108375,
+    5.0047839489896,
+    6.0358063846888825
+  ],
+  "P_pos_by_axis_float": [
+    78.39335924697167,
+    78.33045518552906,
+    78.16142839784774,
+    77.87943636170048
+  ],
+  "P_neg_by_axis_float": [
+    85.87913241320335,
+    85.97012100972115,
+    86.20913285626206,
+    86.59105381885729
+  ],
+  "M_saddle_hi_float": 3646.015181208137,
+  "X_sc_by_axis_log2": [
+    24.69,
+    24.69,
+    24.69,
+    24.7
+  ],
+  "X_sc_max_float": 27168128.564474188,
+  "X_sc_log2": 24.7,
+  "M_strip_by_axis_log2": [
+    116.12,
+    116.15,
+    116.12,
+    116.13
+  ],
+  "M_strip_max_float": 9.207021426671016e+34,
+  "M_strip_log2": 116.15,
+  "N_certified": 386,
+  "orthant_nodes_N_cert": 1387488001,
+  "row1880_orthant_nodes": 72057594037927936,
+  "node_reduction_factor": 51933850.2,
+  "trunc_err_telescoped_sum_float": 0.013887240186430899,
+  "trunc_err_at_N_cert_float": 0.014084239045324635
+}

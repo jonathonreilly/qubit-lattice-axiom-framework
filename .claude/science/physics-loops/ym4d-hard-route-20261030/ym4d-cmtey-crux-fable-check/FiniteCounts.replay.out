@@ -1,0 +1,39 @@
+System-wide memory free percentage: 76%
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'Q8.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q8.assoc' depends on axioms: [propext]
+'Q8.unit' depends on axioms: [propext]
+'Q8.inv' depends on axioms: [propext]
+'Q8.minus_one' depends on axioms: [propext]
+'Q8.relations' depends on axioms: [propext]
+'Q8.c4' depends on axioms: [propext]
+'Q8.tw100' depends on axioms: [propext]
+'Q8.tw010' depends on axioms: [propext]
+'Q8.tw001' depends on axioms: [propext]
+'Q8.tw110' depends on axioms: [propext]
+'Q8.tw101' depends on axioms: [propext]
+'Q8.tw011' depends on axioms: [propext]
+'Q8.tw111' depends on axioms: [propext]
+'Q8.sp12' depends on axioms: [propext]
+'Q8.sp13' depends on axioms: [propext]
+'Q8.sp23' depends on axioms: [propext]
+'BT.length' does not depend on any axioms
+'BT.nodup' does not depend on any axioms
+'BT.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BT.assoc' does not depend on any axioms
+'BT.unit' does not depend on any axioms
+'BT.inv' does not depend on any axioms
+'BT.minus_one' does not depend on any axioms
+'BT.relations' does not depend on any axioms
+'BT.c4' does not depend on any axioms
+'BT.tw100' does not depend on any axioms
+'BT.tw010' does not depend on any axioms
+'BT.tw001' does not depend on any axioms
+'BT.tw110' does not depend on any axioms
+'BT.tw101' does not depend on any axioms
+'BT.tw011' does not depend on any axioms
+'BT.tw111' does not depend on any axioms
+'BT.sp12' does not depend on any axioms
+'BT.sp13' does not depend on any axioms
+'BT.sp23' does not depend on any axioms
+rc=0

@@ -1,0 +1,4 @@
+L=8: sites 4096, selected nodes 8192, complementary links 8192, plaquettes 24576
+flat: Rayleigh top eigenvalue 5.848107 (expect 6)
+Haar sample 0: orth err 4.4e-16; top eigenvalue lower bound 4.633508; beta where test dies 1.4896
+Haar sample 1: orth err 4.4e-16; top eigenvalue lower bound 4.639892; beta where test dies 1.4804

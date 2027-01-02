@@ -1,0 +1,5 @@
+Free 73%; load 1.90 1.76 1.67
+793907c425b62d0d79698319a09f268e5c3f759451850194ed76a73c14ada262  SlitStressArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.rootComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.stressBuffers' depends on axioms: [propext, Classical.choice, Quot.sound]

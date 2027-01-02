@@ -1,0 +1,5 @@
+N 4 clashes 0, plaquettes per link {6}, colors 24
+N 6 clashes 0, plaquettes per link {6}, colors 24
+N 8 clashes 0, plaquettes per link {6}, colors 24
+N 5 clashes 135, plaquettes per link {6}, colors 24
+nice /usr/local/bin/python3 -I $s.py  0.01s user 0.00s system 89% cpu 0.020 total

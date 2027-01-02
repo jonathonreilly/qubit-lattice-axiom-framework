@@ -1,0 +1,18 @@
+(i) intensity 1/P, mark S(0)
+ slow m=128: levels 2 leaf 47 sum 0.9094 max 0.6749 first 0.6749 rest 0.2345
+ slow m=256: levels 3 leaf 52 sum 1.2611 max 0.7040 first 0.7040 rest 0.5572
+ slow m=512: levels 4 leaf 56 sum 1.6629 max 0.7203 first 0.7203 rest 0.9426
+ slow m=1024: levels 5 leaf 58 sum 2.1150 max 0.7330 first 0.7330 rest 1.3819
+ slow m=2048: levels 6 leaf 60 sum 2.5732 max 0.7412 first 0.7412 rest 1.8320
+ slow m=4096: levels 7 leaf 63 sum 3.0166 max 0.7474 first 0.7474 rest 2.2692
+(ii) intensities 1/P^2 and mu=0.05, each predicted from a shell at distance R
+ R=10 m=512: levels 4 leaf 56 sum 0.8254 max 0.8081 first 0.8081 rest 0.0174
+ R=10 m=1024: levels 5 leaf 58 sum 0.8245 max 0.8076 first 0.8076 rest 0.0170
+ R=10 m=2048: levels 6 leaf 60 sum 0.8229 max 0.8075 first 0.8075 rest 0.0154
+ R=20 m=512: levels 4 leaf 56 sum 0.9784 max 0.9654 first 0.9654 rest 0.0130
+ R=20 m=1024: levels 5 leaf 58 sum 0.9780 max 0.9653 first 0.9653 rest 0.0127
+ R=20 m=2048: levels 6 leaf 60 sum 0.9770 max 0.9653 first 0.9653 rest 0.0117
+ R=40 m=512: levels 4 leaf 56 sum 1.0084 max 0.9993 first 0.9993 rest 0.0091
+ R=40 m=1024: levels 5 leaf 58 sum 1.0076 max 0.9993 first 0.9993 rest 0.0082
+ R=40 m=2048: levels 6 leaf 60 sum 1.0066 max 0.9993 first 0.9993 rest 0.0073
+nice -n 15 python3 -I controls_guide.py  13.27s user 0.04s system 99% cpu 13.317 total

@@ -1,0 +1,32 @@
+'Check2580.half_difference_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2580.both_virtualities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2580.wick_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2580.lower_index_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2580.lower_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2580.time_component_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2580.opposite_boosts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2580.inverse_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2580.cell_count' depends on axioms: [propext]
+'Check2580.cell_moment' depends on axioms: [propext]
+'Check2580.sphere_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2580.sphere_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2580.angular_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2580.one_contraction' depends on axioms: [propext]
+'Check2580.normalizations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2580.shear_shell' depends on axioms: [propext, Quot.sound]
+'Check2580.rank_two_gain' depends on axioms: [propext, Quot.sound]
+'Check2580.rank_four_gain' depends on axioms: [propext, Quot.sound]
+'Check2580.annulus_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2580.regulated_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2580.calibration_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2580.two_arm_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2580.abel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2580.sparse_cover' depends on axioms: [propext, Quot.sound]
+'Check2580.clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check2580.lean:238:40: warning: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Check2580.exception_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

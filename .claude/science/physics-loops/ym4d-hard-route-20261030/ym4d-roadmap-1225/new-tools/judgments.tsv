@@ -1,0 +1,266 @@
+id	file	disposition	test or missing input
+1	adaptive-spectral-cut.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+2	almost-period-scales.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+3	amplitude-prefix.md	interaction	Needs small two-end response or conditional costs. No sign from the reduction alone.
+4	angular-dispersion.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+5	area-trace.md	refresh	Central walk, axis, or independent residual estimate needs a refresh in the interacting bridge.
+6	augmented-current.md	stiffness	Effective twist or Hessian estimate needs a comparison to the full thermal trace.
+7	axial-walk-test.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+8	balanced-seam.md	interaction	Needs small two-end response or conditional costs. No sign from the reduction alone.
+9	binary-trace-secants.md	transport	Needs initial trace, overlap or pressure margin. Propagation tested in §4.
+10	block-moments.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+11	block-witness.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+12	boundary-erasure-trace.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+13	boundary-moment.md	transport	Needs initial trace, overlap or pressure margin. Propagation tested in §4.
+14	cap-domination.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+15	casimir-parity.md	charged	Control of selected channels leaves a neutral spectrum, a conditional trace or a different sector.
+16	central-trace-tail.md	refresh	Central walk, axis, or independent residual estimate needs a refresh in the interacting bridge.
+17	clipped-affinity.md	interaction	Needs small two-end response or conditional costs. No sign from the reduction alone.
+18	coarse-transfer-loss.md	labels	Needs control of residual modes or label dependence. See §§3,9.
+19	codegree-split.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+20	collision-series.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+21	commutator-law-2026-12-25-b17.md	midpoint	Test the cost of a noncommuting exchange against the Wilson law. Addressed in §§5–8.
+22	commutator-root.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+23	commutator-tail.md	refresh	Central walk, axis, or independent residual estimate needs a refresh in the interacting bridge.
+24	commutator-twist.md	stiffness	Effective twist or Hessian estimate needs a comparison to the full thermal trace.
+25	compressed-trace-2026-12-25-b10.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+26	compressed-wheel.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+27	contact-forests.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+28	coset-plancherel.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+29	coupled-purities.md	transport	Needs initial trace, overlap or pressure margin. Propagation tested in §4.
+30	cut-column.md	curvature	Needs sign and size of actual changes of rectangular traces or normalized kernels.
+31	cut-excess.md	curvature	Needs sign and size of actual changes of rectangular traces or normalized kernels.
+32	cycle-closure-2026-12-25-b06.md	warning	Counterexample or adverse overlap indicates a missing visibility or transport hypothesis.
+33	cycle-recovery.md	labels	Needs control of residual modes or label dependence. See §§3,9.
+34	determinantal-purity.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+35	dyadic-trace-ratio.md	curvature	Needs sign and size of actual changes of rectangular traces or normalized kernels.
+36	dyadic-witness.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+37	electric-trace-cutoff.md	flow	Analytic rotation and long-line damping. Used or extended in §§2–3. Inverse cost fails at physical flow time.
+38	elliptic-shift.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+39	entangled-overlap.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+40	escaping-cycles.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+41	excitation-shifts.md	transport	Needs initial trace, overlap or pressure margin. Propagation tested in §4.
+42	faber-pair.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+43	face-charge.md	charged	Control of selected channels leaves a neutral spectrum, a conditional trace or a different sector.
+44	finite-size-excess.md	transport	Needs initial trace, overlap or pressure margin. Propagation tested in §4.
+45	fixed-branch-open.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+46	folded-purity.md	labels	Needs control of residual modes or label dependence. See §§3,9.
+47	forced-arrows.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+48	four-cut-purity.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+49	four-point-inverse.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+50	frame-invariant.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+51	freeze-box.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+52	gated-slab.md	interaction	Needs small two-end response or conditional costs. No sign from the reduction alone.
+53	gauge-heat-tail.md	local	Local, heat-perturbed or auxiliary field quantity. No control of neutral physical correlations.
+54	gauge-heat-window.md	local	Local, heat-perturbed or auxiliary field quantity. No control of neutral physical correlations.
+55	gaussian-half-step.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+56	gaussian-purity.md	labels	Needs control of residual modes or label dependence. See §§3,9.
+57	gaussian-robustness.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+58	guard-compression.md	labels	Needs control of residual modes or label dependence. See §§3,9.
+59	half-shift-purity.md	turn	Parity and axis change. Used or improved in §4. Need the initial unshifted purity.
+60	half-shift.md	turn	Parity and axis change. Used or improved in §4. Need the initial unshifted purity.
+61	heat-score-purity.md	interaction	Needs small two-end response or conditional costs. No sign from the reduction alone.
+62	helper-contraction.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+63	hidden-plaquettes.md	warning	Counterexample or adverse overlap indicates a missing visibility or transport hypothesis.
+64	hinge-bridge.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+65	impact-minor.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+66	independent-boundaries.md	interaction	Needs small two-end response or conditional costs. No sign from the reduction alone.
+67	infrared-filter.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+68	invariant-rank-2026-12-25-b13.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+69	kernel-stability.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+70	label-purity-openai-b36.md	labels	Needs control of residual modes or label dependence. See §§3,9.
+71	line-holonomy-2026-12-25-b01.md	flow	Analytic rotation and long-line damping. Used or extended in §§2–3. Inverse cost fails at physical flow time.
+72	line-holonomy-2026-12-25-b02.md	flow	Analytic rotation and long-line damping. Used or extended in §§2–3. Inverse cost fails at physical flow time.
+73	line-holonomy-2026-12-25-b12.md	flow	Analytic rotation and long-line damping. Used or extended in §§2–3. Inverse cost fails at physical flow time.
+74	line-holonomy-2026-12-26-b10.md	flow	Analytic rotation and long-line damping. Used or extended in §§2–3. Inverse cost fails at physical flow time.
+75	line-holonomy-openai-b37.md	flow	Analytic rotation and long-line damping. Used or extended in §§2–3. Inverse cost fails at physical flow time.
+76	link-band.md	local	Local, heat-perturbed or auxiliary field quantity. No control of neutral physical correlations.
+77	local-restoration.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+78	local-spectral-trace.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+79	localized-word-degree.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+80	loop-axis-variance.md	labels	Needs control of residual modes or label dependence. See §§3,9.
+81	loop-compression.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+82	loop-persistence.md	warning	Counterexample or adverse overlap indicates a missing visibility or transport hypothesis.
+83	marked-colors.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+84	measured-jets.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+85	midpoint-flux.md	interaction	Needs small two-end response or conditional costs. No sign from the reduction alone.
+86	midpoint-gap.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+87	midpoint-wedge.md	transport	Needs initial trace, overlap or pressure margin. Propagation tested in §4.
+88	modular-tail.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+89	moment-factors.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+90	noisy-boundary-patches.md	labels	Needs control of residual modes or label dependence. See §§3,9.
+91	odd-gibbs-flips.md	charged	Control of selected channels leaves a neutral spectrum, a conditional trace or a different sector.
+92	odd-slab.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+93	omitted-star-cost.md	warning	Counterexample or adverse overlap indicates a missing visibility or transport hypothesis.
+94	open-interval-products.md	transport	Needs initial trace, overlap or pressure margin. Propagation tested in §4.
+95	open-slab-residual.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+96	opposite-shell.md	labels	Needs control of residual modes or label dependence. See §§3,9.
+97	orbit-partition.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+98	ordered-cycle.md	warning	Counterexample or adverse overlap indicates a missing visibility or transport hypothesis.
+99	oscillator-chain.md	stiffness	Effective twist or Hessian estimate needs a comparison to the full thermal trace.
+100	pair-compression.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+101	paired-cotangent.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+102	pairing-projection-2026-12-26-b00.md	interaction	Needs small two-end response or conditional costs. No sign from the reduction alone.
+103	pairing-response.md	interaction	Needs small two-end response or conditional costs. No sign from the reduction alone.
+104	parity-interpolation.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+105	parity-purity.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+106	parity-transfer.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+107	pencil-exclusion.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+108	persistent-blocks.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+109	pinched-subtraction.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+110	pinching-balance.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+111	plaquette-entropy.md	local	Local, heat-perturbed or auxiliary field quantity. No control of neutral physical correlations.
+112	plaquette-lines.md	local	Local, heat-perturbed or auxiliary field quantity. No control of neutral physical correlations.
+113	plaquette-moments.md	midpoint	Test the cost of a noncommuting exchange against the Wilson law. Addressed in §§5–8.
+114	plaquette-pinning.md	local	Local, heat-perturbed or auxiliary field quantity. No control of neutral physical correlations.
+115	prediction-budget.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+116	probe-trace.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+117	projected-seam.md	interaction	Needs small two-end response or conditional costs. No sign from the reduction alone.
+118	purity-powers.md	transport	Needs initial trace, overlap or pressure margin. Propagation tested in §4.
+119	purity-row-span.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+120	quarter-filters.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+121	reciprocal-jump.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+122	reciprocal-resolvent.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+123	reflected-four-insertions.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+124	replica-switch-2026-12-26-b08.md	interaction	Needs small two-end response or conditional costs. No sign from the reduction alone.
+125	reverse-projection-chain.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+126	ribbon-overlap.md	warning	Counterexample or adverse overlap indicates a missing visibility or transport hypothesis.
+127	sandwich-weak.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+128	scattering-range.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+129	schur-shells.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+130	sector-bridge.md	charged	Control of selected channels leaves a neutral spectrum, a conditional trace or a different sector.
+131	sector-caps.md	charged	Control of selected channels leaves a neutral spectrum, a conditional trace or a different sector.
+132	sector-interlacing.md	charged	Control of selected channels leaves a neutral spectrum, a conditional trace or a different sector.
+133	sector-matching.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+134	sector-pairing.md	charged	Control of selected channels leaves a neutral spectrum, a conditional trace or a different sector.
+135	sector-purity.md	charged	Control of selected channels leaves a neutral spectrum, a conditional trace or a different sector.
+136	shared-commutator-trace.md	refresh	Central walk, axis, or independent residual estimate needs a refresh in the interacting bridge.
+137	shifted-trace.md	curvature	Needs sign and size of actual changes of rectangular traces or normalized kernels.
+138	short-side-defect.md	transport	Needs initial trace, overlap or pressure margin. Propagation tested in §4.
+139	signed-trace-words.md	charged	Control of selected channels leaves a neutral spectrum, a conditional trace or a different sector.
+140	singlet-products.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+141	slab-switch-product.md	interaction	Needs small two-end response or conditional costs. No sign from the reduction alone.
+142	slice-affinity-2026-12-26-b03.md	interaction	Needs small two-end response or conditional costs. No sign from the reduction alone.
+143	slice-compression.md	bit	Used in §9. Still need bounded-event control and trace tightness.
+144	slice-spin-tail.md	flow	Analytic rotation and long-line damping. Used or extended in §§2–3. Inverse cost fails at physical flow time.
+145	sparse-commutant.md	warning	Counterexample or adverse overlap indicates a missing visibility or transport hypothesis.
+146	spectral-surface.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+147	spin-two-probe.md	charged	Control of selected channels leaves a neutral spectrum, a conditional trace or a different sector.
+148	square-root-quadratic.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+149	stabilizer-relations.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+150	staple-commutator-2026-12-25-b01.md	refresh	Central walk, axis, or independent residual estimate needs a refresh in the interacting bridge.
+151	staple-commutator-openai-b12.md	refresh	Central walk, axis, or independent residual estimate needs a refresh in the interacting bridge.
+152	staple-cube-tail.md	local	Local, heat-perturbed or auxiliary field quantity. No control of neutral physical correlations.
+153	stein-extremal.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+154	stopped-pairing.md	interaction	Needs small two-end response or conditional costs. No sign from the reduction alone.
+155	suffix-shear.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+156	swap-reset.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+157	symmetric-cut.md	labels	Needs control of residual modes or label dependence. See §§3,9.
+158	tangent-cluster-shifts.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+159	tangent-cone-envelope.md	stiffness	Effective twist or Hessian estimate needs a comparison to the full thermal trace.
+160	tangent-envelope.md	stiffness	Effective twist or Hessian estimate needs a comparison to the full thermal trace.
+161	tensor-packing.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+162	thermal-entropy.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+163	threshold-flux.md	interaction	Needs small two-end response or conditional costs. No sign from the reduction alone.
+164	tilted-link-jets.md	local	Local, heat-perturbed or auxiliary field quantity. No control of neutral physical correlations.
+165	trace-angle.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+166	trace-tent-sweep.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+167	trace-weighted-pruning.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+168	trace-windows.md	curvature	Needs sign and size of actual changes of rectangular traces or normalized kernels.
+169	triangular-defect.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+170	tripled-slabs.md	curvature	Needs sign and size of actual changes of rectangular traces or normalized kernels.
+171	turned-doubling.md	turn	Parity and axis change. Used or improved in §4. Need the initial unshifted purity.
+172	twist-boundary-symbol.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+173	two-axes-2026-12-25-b13.md	refresh	Central walk, axis, or independent residual estimate needs a refresh in the interacting bridge.
+174	two-copy-trace.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+175	two-edge-count.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+176	two-families.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+177	two-scale-minorization.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+178	weighted-trace.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+179	weighted-two-copy.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+180	weyl-variance.md	stiffness	Effective twist or Hessian estimate needs a comparison to the full thermal trace.
+181	wick-residue.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+182	winding-minors.md	charged	Control of selected channels leaves a neutral spectrum, a conditional trace or a different sector.
+183	window-trace.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+184	wire-perimeter-openai-b33.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+185	angular-mode.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+186	balanced-cut-pruning.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+187	bin-faces.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+188	boundary-diameter.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+189	branch-information.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+190	branch-response.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+191	charge-distance.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+192	clip-gap.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+193	coherence-rate-witness.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+194	compact-markov-dissipation.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+195	complement-signs.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+196	conditioned-arc.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+197	contact-drift.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+198	crossed-blocks.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+199	damped-unitaries.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+200	decoder-ranges.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+201	defect-sink.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+202	deleted-set-interaction.md	interaction	Needs small two-end response or conditional costs. No sign from the reduction alone.
+203	dual-window.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+204	dyadic-tail-absorption.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+205	endpoint-averaging.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+206	entrance-coupling.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+207	fiber-cancellation.md	midpoint	Test the cost of a noncommuting exchange against the Wilson law. Addressed in §§5–8.
+208	first-hit-corner.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+209	fisher-distance.md	analytic	Needs a sufficiently short path avoiding partition zeros on the same box family.
+210	free-gradient-lift.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+211	half-space-impedance.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+212	hodge-deficit.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+213	hybrid-entropy-profile.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+214	joining-path-variance.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+215	lagged-midpoint.md	midpoint	Test the cost of a noncommuting exchange against the Wilson law. Addressed in §§5–8.
+216	levi-gaussian.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+217	log-tube-coercivity.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+218	loss-descent.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+219	moving-mode.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+220	nonbacktracking-compression.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+221	observation-transfer.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+222	odd-loop-resummation.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+223	opposite-drift.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+224	paired-seam-bounds.md	charged	Control of selected channels leaves a neutral spectrum, a conditional trace or a different sector.
+225	parabolic-angle.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+226	patch-variation.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+227	perron-labels.md	labels	Needs control of residual modes or label dependence. See §§3,9.
+228	pin-crossings.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+229	pinned-contact.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+230	pivotal-corridors.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+231	posterior-cone.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+232	preparation-twirl.md	refresh	Central walk, axis, or independent residual estimate needs a refresh in the interacting bridge.
+233	projected-screen.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+234	projection-compensation.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+235	projective-completion.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+236	quarter-twist.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+237	radial-entropy.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+238	radial-mode.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+239	replica-guides.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+240	restart-decay.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+241	return-remainder.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+242	right-limit-jump.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+243	rotated-spectral-domination.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+244	separated-excitations.md	interaction	Needs small two-end response or conditional costs. No sign from the reduction alone.
+245	share-integrating-factor.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+246	sharp-defect-removal.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+247	shifted-heat-filter.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+248	shifted-sylvester.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+249	signed-pair-curvature.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+250	slow-walsh.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+251	smoothing-inverse.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+252	species-rate.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+253	spectator-reserve.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+254	spectral-flag.md	trace	Needs uniform summable tail, reflected operator or trial-space estimates at physical time.
+255	stopped-square-tilt.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.
+256	sweep-memory.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+257	symmetry-gap.md	structure	Needs a representation, positivity, factorization, or symmetry absent from the supplied Wilson data.
+258	tilted-sphere-gap.md	local	Local, heat-perturbed or auxiliary field quantity. No control of neutral physical correlations.
+259	toeplitz-peaks.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+260	triangular-mode.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+261	tube-contact.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+262	twisted-trace-projection.md	charged	Control of selected channels leaves a neutral spectrum, a conditional trace or a different sector.
+263	two-sided-modes.md	different	Target is another model, direction of implication, or observable with no identified bridge to the seed.
+264	wedge-seams.md	interaction	Needs small two-end response or conditional costs. No sign from the reduction alone.
+265	wedge-transfer.md	dynamics	Needs independent contraction, conductance or sensitivity estimates for the correct measure.

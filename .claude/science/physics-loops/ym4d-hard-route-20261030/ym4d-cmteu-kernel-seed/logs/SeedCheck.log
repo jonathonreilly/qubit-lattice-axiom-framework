@@ -1,0 +1,57 @@
+def GapChain.KernelSeed.Phi2 : ℝ → ℕ → ℝ :=
+fun β D => 16 * Real.log (Wilson.partition β fun x => D) - Real.log (Wilson.partition β fun x => 2 * D)
+def GapChain.KernelSeed.entranceSet : ℕ → ℕ → ℝ → ℕ → Set ℕ :=
+fun L M g₀ r => {k | Phi2 (betaAt L M k g₀) (r * L ^ k) ≤ 1 / 100}
+def GapChain.KernelSeed.SeedSA : ℕ → ℕ → ℝ → ℕ → Prop :=
+fun L M g₀ r => (entranceSet L M g₀ r).Infinite
+def GapChain.betaAt : ℕ → ℕ → ℕ → ℝ → ℝ :=
+fun L M K g₀ => (YangMills.renormalizedBareCoupling L M K g₀ ^ 2)⁻¹
+def GapChain.Wilson.partition : ℝ → Wilson.Sides → ℝ :=
+fun β n => ∫ (U : Wilson.Config n), Wilson.density β U ∂Wilson.haar n
+def GapChain.PurIo.passingCutoffs : ℕ → ℕ → ℝ → ℕ → Set ℕ :=
+fun L M g₀ ℓ =>
+  {k |
+    ∀ (Γ : YangMills.Construction.TransferOperators.CubicPeriodSublattice),
+      Γ.side = ℓ * L ^ k → 457 / 625 ≤ purity Γ (betaAt L M k g₀) (Γ.side / 512)}
+def GapChain.gapRate : ℕ → ℝ :=
+fun ℓ => 2 / ↑ℓ * Real.log (2 ^ 18 / 5041)
+TorusData.phi_double : ∀ (T : TorusData) {n : ℕ}, 3 ≤ n → T.phi n ≤ 1 / 100 → T.phi (2 * n) ≤ 70 * T.phi n ^ 2
+@FourAxis.contract : ∀ {G : ℕ → ℕ → ℕ → ℕ → ℝ},
+  FourAxis G →
+    ∀ {a x y z : ℕ},
+      3 ≤ a →
+        3 ≤ x →
+          3 ≤ y →
+            3 ≤ z →
+              16 * G a x y z - G (2 * a) (2 * x) (2 * y) (2 * z) ≤ 1 / 100 →
+                16 * G (2 * a) (2 * x) (2 * y) (2 * z) - G (2 * (2 * a)) (2 * (2 * x)) (2 * (2 * y)) (2 * (2 * z)) ≤
+                  70 * (16 * G a x y z - G (2 * a) (2 * x) (2 * y) (2 * z)) ^ 2
+TorusData.phiQ512_of_phi : ∀ (T : TorusData) {D : ℕ}, 3 ≤ D → T.phi D ≤ 1 / 100 → T.phiQ 512 (64 * D) ≤ 511 * 3 / 20
+@cubicDefect_of_Phi2 : ∀ {β : ℝ},
+  0 < β → ∀ {D : ℕ}, 3 ≤ D → Phi2 β D ≤ 1 / 100 → CubicSeed.cubicDefect β 512 (64 * D) ≤ 511 * 3 / 20
+purity_of_cubicDefect : ∀ (Γ : YangMills.Construction.TransferOperators.CubicPeriodSublattice) {β : ℝ},
+  0 < β →
+    ∀ {n : ℕ},
+      3 ≤ n → Γ.side = 512 * n → CubicSeed.cubicDefect β 512 n ≤ 511 * 3 / 20 → 457 / 625 ≤ purity Γ β (Γ.side / 512)
+@passing_of_entrance : ∀ {L M : ℕ} {g₀ : ℝ} {r k : ℕ},
+  0 < betaAt L M k g₀ → 3 ≤ r * L ^ k → k ∈ entranceSet L M g₀ r → k ∈ PurIo.passingCutoffs L M g₀ (2 ^ 15 * r)
+su2_fixed_observable_gap_of_seed : YangMills.FixedObservableLimit fun L M g₀ =>
+  ∀ (r : ℕ),
+    1 ≤ r →
+      SeedSA L M g₀ r →
+        ∃ K v ν S X₂ X₄,
+          (∀ (j : ℕ), ↑(K j) ∈ entranceSet L M g₀ r) ∧
+            FixedObservableWitnesses L M g₀ K v ν S X₂ X₄ ∧
+              HasMassGap (YangMills.Construction.LimitTheorem.centredOf S) (gapRate (2 ^ 15 * r)) ∧
+                HasUniqueVacuum (YangMills.Construction.LimitTheorem.centredOf S)
+Offset.su2_fixed_observable_gap_of_infinite_passing : YangMills.FixedObservableLimit fun L M g₀ =>
+  ∀ (ℓ : ℕ) (A : Set ℕ),
+    0 < ℓ →
+      1024 ∣ ℓ →
+        A.Infinite →
+          A ⊆ PurIo.passingCutoffs L M g₀ ℓ →
+            ∃ K v ν S X₂ X₄,
+              (∀ (j : ℕ), ↑(K j) ∈ A) ∧
+                FixedObservableWitnesses L M g₀ K v ν S X₂ X₄ ∧
+                  HasMassGap (YangMills.Construction.LimitTheorem.centredOf S) (gapRate ℓ) ∧
+                    HasUniqueVacuum (YangMills.Construction.LimitTheorem.centredOf S)

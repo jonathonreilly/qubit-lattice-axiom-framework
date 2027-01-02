@@ -1,0 +1,5 @@
+P=6,6,6,8 r=6: D*_r over all 384 representative arcs: max 21513 min 21481 distinct [21481, 21513]
+P=8,6,6,6 r=6: D*_r over all 384 representative arcs: max 21513 min 21481 distinct [21481, 21513]
+P=6,8,10,12 r=6: D*_r over all 384 representative arcs: max 21513 min 21481 distinct [21481, 21513]
+P=10,10,10,10 r=6: D*_r over all 384 representative arcs: max 21513 min 21481 distinct [21481, 21513]
+P=Z4 r=6: D*_r over all 384 representative arcs: max 21513 min 21481 distinct [21481, 21513]

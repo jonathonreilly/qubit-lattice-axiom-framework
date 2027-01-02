@@ -1,0 +1,11 @@
+guide_poincare.py: lowest eigenvalues of the one-link generator, by angular momentum l
+kappa=    0.0  l=0: -2.5796e-08, 3.0000   l=1: 3.0000   l=2: 8.0000   lambda_1=3.0000   lambda_1/kappa=nan
+kappa=    1.0  l=0:  1.9072e-08, 3.1997   l=1: 3.1323   l=2: 8.1781   lambda_1=3.1323   lambda_1/kappa=3.1323
+kappa=    4.0  l=0: -1.3522e-08, 6.1019   l=1: 4.8782   l=2: 10.7320   lambda_1=4.8782   lambda_1/kappa=1.2195
+kappa=   16.0  l=0: -1.4169e-07, 29.9016   l=1: 16.5449   l=2: 33.1369   lambda_1=16.5449   lambda_1/kappa=1.0341
+kappa=   64.0  l=0: -1.9883e-06, 125.9795   l=1: 64.5101   l=2: 129.0287   lambda_1=64.5101   lambda_1/kappa=1.0080
+kappa=  256.0  l=0: -3.1611e-05, 509.9949   l=1: 256.5024   l=2: 513.0069   lambda_1=256.5024   lambda_1/kappa=1.0020
+kappa= 1024.0  l=0: -5.0535e-04, 2045.9963   l=1: 1024.5000   l=2: 2049.0012   lambda_1=1024.5000   lambda_1/kappa=1.0005
+kappa= 4096.0  l=0: -8.0848e-03, 8189.9593   l=1: 4096.4899   l=2: 8192.9924   lambda_1=4096.4899   lambda_1/kappa=1.0001
+criterion (adverse to (53) if True): False
+exit=0

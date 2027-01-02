@@ -1,0 +1,12 @@
+Starting PlanePriceB
+Free 80%; load 1.93 1.90 1.84
+4f6cbd2b94e9ed8b5253a1da5f56b5a2c6abece9588fb88f5790fda115063011  PlanePriceB.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.PlanePriceB.measures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePriceB.strips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePriceB.sectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePriceB.insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePriceB.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePriceB.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePriceB.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished PlanePriceB

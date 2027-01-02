@@ -1,0 +1,10 @@
+r=1.600 fixed point z=6.922042 ; fold at aspect 2 with this z: 2*f_2(e^{-z/2})=0.060844
+r=1.700 fixed point z=6.819415 ; fold at aspect 2 with this z: 2*f_2(e^{-z/2})=0.063941
+r=1.740 fixed point z=6.806359 ; fold at aspect 2 with this z: 2*f_2(e^{-z/2})=0.064346
+r=1.750 fixed point z=6.805144 ; fold at aspect 2 with this z: 2*f_2(e^{-z/2})=0.064384
+r=1.760 fixed point z=6.804692 ; fold at aspect 2 with this z: 2*f_2(e^{-z/2})=0.064398
+r=1.800 fixed point z=6.810012 ; fold at aspect 2 with this z: 2*f_2(e^{-z/2})=0.064232
+r=1.900 fixed point z=6.866045 ; fold at aspect 2 with this z: 2*f_2(e^{-z/2})=0.062516
+r=2.000 fixed point z=6.970754 ; fold at aspect 2 with this z: 2*f_2(e^{-z/2})=0.059426
+best constant aspect r=1.7610 z=6.804687
+3rG at z=6.815,r=1.75: 6.799688

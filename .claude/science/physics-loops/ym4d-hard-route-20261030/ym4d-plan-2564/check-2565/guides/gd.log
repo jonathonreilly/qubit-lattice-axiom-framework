@@ -1,0 +1,6 @@
+discrete window sum 0.65625 against 2/3 = 0.66667
+a 1e-01 R 7 | circle bottom 1.6072e-01  | g_3/(1-cos) 1.38801 | full: J 1.044e+00 sumR/bound 0.8020 sumR/Var 4.164e-01 Rc/Var 1.00000000
+a 3e-02 R 11 | circle bottom 3.3309e-02 exponent 1.307 | g_3/(1-cos) 1.08041 | full: J 1.847e-01 sumR/bound 0.9574 sumR/Var 8.724e-02 Rc/Var 1.00000000 | cut: J 1.044e+00 sumR/bound 0.1769 sumR/Var 9.171e-02 Rc/Var 1.00000000
+a 1e-02 R 15 | circle bottom 7.7425e-03 exponent 1.328 | g_3/(1-cos) 1.01869 | full: J 4.166e-02 sumR/bound 0.9901 sumR/Var 2.031e-02 Rc/Var 1.00000000 | cut: J 1.068e+00 sumR/bound 0.0524 sumR/Var 2.778e-02 Rc/Var 1.00000000
+a 3e-03 R 19 | circle bottom 1.5570e-03 exponent 1.332 | g_3/(1-cos) 1.00376 | full: J 8.319e-03 sumR/bound 0.9980 sumR/Var 4.087e-03 Rc/Var 1.00000002 | cut: J 1.009e+00 sumR/bound 0.0229 sumR/Var 1.149e-02 Rc/Var 1.00000002
+a 1e-03 R 22 | circle bottom 3.5995e-04 exponent 1.333 | g_3/(1-cos) 1.00087 | full: J 1.921e-03 sumR/bound 0.9995 sumR/Var 9.448e-04 Rc/Var 1.00000017 | cut: J 1.415e+00 sumR/bound 0.0184 sumR/Var 1.290e-02 Rc/Var 1.00000017

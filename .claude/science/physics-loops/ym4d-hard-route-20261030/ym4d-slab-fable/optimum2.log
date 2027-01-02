@@ -1,0 +1,4 @@
+D=3 n=12 R=1: unknowns 2646  iters 2478  istop 2  least loss over all range-R fields = 0.1426403326   (full variance term 6.267556)  [7s]
+D=3 n=12 R=2: unknowns 12250  iters 4000  istop 7  least loss over all range-R fields = 0.0398018531   (full variance term 6.267556)  [12s]
+D=4 n=16 R=1: unknowns 5400  iters 4000  istop 7  least loss over all range-R fields = 0.2829599548   (full variance term 15.342307)  [71s]
+D=4 n=16 R=2: unknowns 25000  iters 4000  istop 7  least loss over all range-R fields = 0.0808969700   (full variance term 15.342307)  [71s]

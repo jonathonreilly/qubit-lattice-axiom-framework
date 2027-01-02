@@ -1,0 +1,26 @@
+nice=15, BLAS/OpenMP threads=1
+side,F_SU2,F_U1,SU2_previous_step_per_log,U1_previous_step_per_log
+4,-0.7914546237,-0.2321339870,,
+8,-1.2667272316,-0.2410603215,0.6856734345,0.0128779786
+16,-1.5792478275,-0.2455347470,0.4508719140,0.0064552314
+32,-1.8564974436,-0.2477677188,0.3999866461,0.0032214974
+64,-2.1223020612,-0.2488838818,0.3834750037,0.0016102828
+maximum cross-gauge discrepancy through side 16=4.39e-13
+tree H/beta, d=4, sides 4,8,16: 0.99999997, 1, 1
+tree H/beta, d=5, sides 4,8,16: 3.9999999, 8, 16
+g1=0.3715110067, kappa=0.3606737602, margin=0.0054186232
+two-link b,b^2*(H_prime-1/2),absolute_Ward_Bessel_difference
+2,-0.0963987181,4.86e-17
+8,-0.0535808699,5.04e-16
+32,-0.0483865870,8.23e-15
+128,-0.0472440527,4.19e-15
+bare beta,Gaussian probability of the even principal-coordinate event
+25,0.9741783655
+100,0.2861080115
+400,0.0039421575
+per_element: Evaluated the interpolated Wilson cosine on the active electric plaquettes.
+per_site: Evaluated the even interval probability for one rooted Gaussian wall component.
+per_mode: Used the physical zero sector and the complete weighted spatial momentum grid.
+per_block: Compared Haar quadrature and a Bessel derivative in the two-time-step chain.
+lattice_wide: Summed both quadratic wall responses on periodic spatial cubes up to side 64.
+peak RSS bytes=61407232

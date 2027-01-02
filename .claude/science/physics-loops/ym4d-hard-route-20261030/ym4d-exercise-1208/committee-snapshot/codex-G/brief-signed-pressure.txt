@@ -1,0 +1,15 @@
+Can the first cyclic response of a Wilson collar be controlled at finite sewing strength?
+
+Work with pure SU(2) in four dimensions. Use product Haar probability, one copy of each plaquette, p_f = Re tr(U_f)/2 and weight exp[−s Σ_f(1−p_f)]. Write Z_s(N) for the full untwisted mass on the N⁴ torus. At spacing L^(−K) use the actual inverse coupling b = betaAt(L,M,K,g₀), selected by the release's reference response. One fixed positive even r and infinitely many K with N = r L^K and
+
+    Φ₂(N) = 16 log Z_b(N) − log Z_b(2N) ≤ 1/100
+
+would suffice for a scalar continuum gap. Focus on the signed contribution of the interval b−1 ≤ s ≤ b. The full defect integrates from 0 to b. In units of Φ₂ the last unit costs 6(2N)⁴ times the integral of ⟨p_x⟩_N − ⟨p_x⟩_(2N). A useful trial allowance for this unit is 1/800. Use the same coupling and embedded marked plaquette in both boxes.
+
+Put two complete collars around x, with radii ⌊N/8⌋ and 2⌊N/8⌋. Multiply their crossing couplings by u,v in [0,1]. At a closed cut the interiors agree. The first possible coefficient of the difference is [u⁴v⁴]. It contains a sum of an inner covariance times an annular covariance times a signed difference of exterior loop means on the two holed periodic tori. At finite sewing the exterior is tilted by the entire inner partition function. The high-spin tail and a specified set of almost detached configurations can already be removed. Low-spin correlated cycles at full strength are the question.
+
+Try to control that signed sum with the Wilson action itself. One experiment is to subtract the two Haar integration-by-parts identities for a marked fundamental square before expanding either exterior. Evaluate the deformation at a shared link using SU(2) trace identities, sum retracings or repeated returns, and retain the first term that reads the different periods. Other mechanisms are welcome. Compare the resulting coefficient with an independent contraction at the closed cuts. Follow the same group of terms over a finite range of u,v reaching full sewing, including its remainder and normalization. If another collar is used, derive the new boundary law.
+
+Give the net bound in pressure units with the sum over positions included. Distinguish a price for a single coefficient, a scale gain repeatable under the reached law, the full last unit and the earlier integral. An identity priced by the unknown two-box covariance itself makes no progress on that cost. A proposed all-sector implication should explain why the coexisting two-stiffness weight escapes it.
+
+The research lane is ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. Start with library/cmte-collars-astra62.md (3), (19), (21)–(22), library/cmte-twobox-astra62.md (6d), (7), (9), and library/cmte-negpos-astra62.md (12a). Their allowances use other q or intervals in places. Derive the allowance you use for q=2. The implication from the doubling entrance is in library/cmte-contraction-opus.md §6 and library/cmte-pressure-opus.md P5–P7.

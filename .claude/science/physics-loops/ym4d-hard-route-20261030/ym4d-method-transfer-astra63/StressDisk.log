@@ -1,0 +1,16 @@
+Free 71%; load 2.84 2.34 2.42
+535455af1f70ca25383fca8d793e0d8177009001631887d5d9f0c6e4738e22ec  StressDisk.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.StressDisk.pair' does not depend on any axioms
+'R2456.StressDisk.roundEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.StressDisk.chart' does not depend on any axioms
+'R2456.StressDisk.light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.StressDisk.disk' does not depend on any axioms
+'R2456.StressDisk.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.StressDisk.lost' does not depend on any axioms
+'R2456.StressDisk.expBound' does not depend on any axioms
+'R2456.StressDisk.piBound' does not depend on any axioms
+'R2456.StressDisk.instrument' does not depend on any axioms
+'R2456.StressDisk.grid' does not depend on any axioms
+'R2456.StressDisk.smear' does not depend on any axioms
+'R2456.StressDisk.price' does not depend on any axioms

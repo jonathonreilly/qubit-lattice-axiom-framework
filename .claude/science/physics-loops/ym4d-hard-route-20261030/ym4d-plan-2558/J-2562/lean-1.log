@@ -1,0 +1,20 @@
+'AngularPrice.counts' does not depend on any axioms
+'AngularPrice.channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularPrice.exponentialCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularPrice.productWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularPrice.twoCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularPrice.starCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularPrice.starCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularPrice.separatedBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularPrice.heatExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularPrice.pairPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+Price.lean:95:41: warning: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'AngularPrice.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularPrice.retention' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularPrice.intersect' depends on axioms: [propext, Quot.sound]
+'AngularPrice.effectivePrice' depends on axioms: [propext, Classical.choice, Quot.sound]

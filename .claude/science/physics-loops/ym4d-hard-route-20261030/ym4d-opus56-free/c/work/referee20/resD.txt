@@ -1,0 +1,19 @@
+L 12 b 0.96000 hot nt 500 nm 8000 nor 3 seed 401  e 0.327802 +- 0.000082  sd(e) 0.003034  C=4L^4var 0.7633  sec 19.4
+L 12 b 0.96000 cold nt 500 nm 8000 nor 3 seed 402  e 0.327772 +- 0.000073  sd(e) 0.003084  C=4L^4var 0.7888  sec 19.3
+L 12 b 0.97000 hot nt 500 nm 8000 nor 3 seed 401  e 0.335868 +- 0.000111  sd(e) 0.003196  C=4L^4var 0.8473  sec 19.2
+L 12 b 0.97000 cold nt 500 nm 8000 nor 3 seed 402  e 0.335896 +- 0.000099  sd(e) 0.003223  C=4L^4var 0.8616  sec 19.5
+L 12 b 0.98000 hot nt 500 nm 8000 nor 3 seed 401  e 0.344824 +- 0.000100  sd(e) 0.003296  C=4L^4var 0.9010  sec 20.4
+L 12 b 0.98000 cold nt 500 nm 8000 nor 3 seed 402  e 0.366164 +- 0.011020  sd(e) 0.049142  C=4L^4var 200.3014  sec 19.7
+L 12 b 0.99000 hot nt 500 nm 8000 nor 3 seed 401  e 0.354576 +- 0.000106  sd(e) 0.003530  C=4L^4var 1.0336  sec 19.3
+L 12 b 0.99000 cold nt 500 nm 8000 nor 3 seed 402  e 0.499810 +- 0.000119  sd(e) 0.004273  C=4L^4var 1.5144  sec 19.2
+L 12 b 1.00000 hot nt 500 nm 8000 nor 3 seed 401  e 0.366038 +- 0.000150  sd(e) 0.003952  C=4L^4var 1.2956  sec 19.2
+L 12 b 1.00000 cold nt 500 nm 8000 nor 3 seed 402  e 0.512537 +- 0.000070  sd(e) 0.003771  C=4L^4var 1.1794  sec 21.0
+L 12 b 1.01000 hot nt 500 nm 8000 nor 3 seed 401  e 0.380252 +- 0.000181  sd(e) 0.004421  C=4L^4var 1.6214  sec 21.4
+L 12 b 1.01000 cold nt 500 nm 8000 nor 3 seed 402  e 0.523479 +- 0.000120  sd(e) 0.003440  C=4L^4var 0.9817  sec 21.1
+L 12 b 1.02000 hot nt 500 nm 8000 nor 3 seed 401  e 0.532702 +- 0.000111  sd(e) 0.003244  C=4L^4var 0.8727  sec 23.0
+L 12 b 1.02000 cold nt 500 nm 8000 nor 3 seed 402  e 0.532775 +- 0.000066  sd(e) 0.003285  C=4L^4var 0.8952  sec 22.9
+L 12 b 1.03000 hot nt 500 nm 8000 nor 3 seed 401  e 0.541273 +- 0.000092  sd(e) 0.003106  C=4L^4var 0.8003  sec 24.0
+L 12 b 1.03000 cold nt 500 nm 8000 nor 3 seed 402  e 0.541251 +- 0.000069  sd(e) 0.003177  C=4L^4var 0.8373  sec 22.5
+L 12 b 1.04000 hot nt 500 nm 8000 nor 3 seed 401  e 0.549173 +- 0.000064  sd(e) 0.003046  C=4L^4var 0.7697  sec 21.5
+L 12 b 1.04000 cold nt 500 nm 8000 nor 3 seed 402  e 0.549310 +- 0.000060  sd(e) 0.003020  C=4L^4var 0.7566  sec 23.6
+done

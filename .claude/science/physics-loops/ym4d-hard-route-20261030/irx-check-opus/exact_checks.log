@@ -1,0 +1,61 @@
+PASS (3) single-link q < 997/1000 : q <= 0.99083506
+PASS (3) K(1/100) < 257/1000 : 0.25555689
+PASS (2) zero radius gives 9beta/2
+PASS girth 3: omega factor = 1/24
+PASS girth 3: rho factor = s^2/12
+PASS r=7/30 single-link: omega <= 1/100 : 0.00972222
+PASS r=7/30 single-link: rho_s <= 1/50 : 0.01963938
+PASS girth 4: omega factor = 1/64
+PASS girth 4: rho factor = 3s^3/64 < 47/1000 : 0.04688203
+PASS return: parent-rung row J(P,A;4,4+lam) <= P : 8.58800000
+PASS return: outward-rung row J(O,A;0,0) <= O : 2.73350000
+PASS return spoke n: l+B+xP <= lA : 4.22300000
+PASS return launch n: x(l+B) <= R l : 0.35926000
+PASS return spoke e: l+B+xP <= lA : 4.32950000
+PASS return launch e: x(l+B) <= R l : 0.37097500
+PASS phys: rung row J(Y,U;v,v) <= Y : 4.35760000
+PASS phys spoke n: v+C+xY <= lU : 3.76008000
+PASS phys launch n: x(v+C) <= T l : 0.36036880
+PASS phys spoke e: v+C+xY <= lU : 4.48057600
+PASS phys launch e: x(v+C) <= T l : 0.43962336
+PASS root: outward rung J(Z,W;v,v) <= Z : 4.49400000
+PASS root spoke n, c=1: (12) : 3.88240000
+PASS root spoke e, c=1: (12) : 4.60008000
+PASS root spoke n, c=2: (12) : 3.90480000
+PASS root spoke e, c=2: (12) : 4.72816000
+PASS normal-source event price < 191/500 : 0.38112800
+PASS planar event price = 66/125
+PASS normal directional ratio <= 191/200 : 0.95500000
+PASS planar directional ratio <= 83/85 : 0.97647059
+PASS b = 400
+PASS D = 5008/5
+PASS n_+/min(n v) = 160/153
+PASS child spoke: U + x A J* <= J* : 7.16600000
+PASS child rung: Y + x P J* < 12 : 11.29040000
+PASS child outward rung (leaf): Y + x O J* < 12 : 6.57800000
+PASS child end spoke: lam J* <= 12
+PASS root caps <= 12
+PASS z_i/v_i <= 36/5 on every state class : 7.20000000
+PASS (16) K(1/2000) < 251/1000 : 0.25026976
+PASS (16) x = beta K < 11/100 : 0.10961815
+PASS (16) s^11 < 1001/1000 : 1.0005501375
+PASS (16) q_strip < 99/100 : 0.98922107
+PASS box after (17): beta=11/25 q* < 999/1000 : q*=0.99680638 tau=1.00112908
+PASS box after (17): tau < 1 + 13/10000
+PASS (20): beta=219/500 q* < 999/1000, tau = 1 : 0.99854904
+PASS r=1/50 at 219/500: q* < 9999/10000 : 0.9994829286
+PASS r=1/64 at 11/25: q* < 9999/10000 : q*=0.9985729665 tau=1.0005764793
+PASS r=1/64 at 11/25: tau < 1 + 63/100000
+margin 1-q* at r=1/50, 219/500: 0.0005170714
+margin 1-q* at r=1/64, 11/25: 0.0014270335
+PASS (18) tau limit = 306/305
+PASS (18) beta limit = 3366/7625 : 0.4414426230
+PASS (21) at 11/25: r = 1/1088000, s = 1+1/3740
+PASS (21) algebra for Delta in {1, 1/2, 2/85, 1e-3, 2^-234}
+PASS paired tail: (128/1000)(1-y^2) < t y
+PASS paired tail: (16/1000)(1-y^2) < t y^2
+PASS Carbon error term 46135/2^31 = 80/2^34 + 11520*2050/2^40
+PASS adjoint at 219/500: |bA|<=1/27000 gives omega<=1/500, rho<=9/10000 (s=1+1/20000)
+PASS adjoint at 11/25: |bA|<=1/50000 gives omega, rho <= 1/2000
+
+FAILURES: none

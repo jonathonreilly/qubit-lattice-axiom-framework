@@ -1,0 +1,6 @@
+Free 66%; load 1.44 1.80 1.82
+f9edb2e7ff7f9a3060dbf52673b249663b6d65a76146ab2f3d24999d7578a1b4  MovingBoundary.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.MovingBoundary.powers' does not depend on any axioms
+'R2456.MovingBoundary.radial' does not depend on any axioms
+'R2456.MovingBoundary.waveIteration' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,5 @@
+L 32 b 1.05000 hot nt 300 nm 900 nor 3 seed 961  e 0.456240 +- 0.000242  sd(e) 0.001195  C=4L^4var 5.9858  sec 154.2
+L 32 b 1.05000 cold nt 400 nm 900 nor 3 seed 962  e 0.536233 +- 0.000043  sd(e) 0.000489  C=4L^4var 1.0047  sec 142.4
+L 32 b 1.04500 half nt 1100 nm 200 nor 3 seed 963  e 0.433077 +- 0.000204  sd(e) 0.000973  C=4L^4var 3.9738  sec 163.8
+L 32 b 1.05000 half nt 1100 nm 200 nor 3 seed 964  e 0.536196 +- 0.000088  sd(e) 0.000551  C=4L^4var 1.2738  sec 170.7
+done

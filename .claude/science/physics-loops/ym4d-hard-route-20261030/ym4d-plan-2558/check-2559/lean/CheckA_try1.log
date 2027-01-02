@@ -1,0 +1,217 @@
+'CheckA.sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.amgm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.cs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.trunc' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckA.lean:67:93: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'CheckA.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckA.lean:128:13: error(lean.unknownIdentifier): Unknown constant `Rat.abs_def`
+CheckA.lean:128:2: error: `simp` made no progress
+CheckA.lean:131:45: error(lean.unknownIdentifier): Unknown constant `Rat.abs_def`
+CheckA.lean:131:34: error: `simp` made no progress
+CheckA.lean:132:65: error(lean.unknownIdentifier): Unknown constant `Rat.abs_def`
+CheckA.lean:132:54: error: `simp` made no progress
+CheckA.lean:133:65: error(lean.unknownIdentifier): Unknown constant `Rat.abs_def`
+CheckA.lean:133:54: error: `simp` made no progress
+CheckA.lean:134:85: error(lean.unknownIdentifier): Unknown constant `Rat.abs_def`
+CheckA.lean:134:74: error: `simp` made no progress
+CheckA.lean:146:66: error(lean.unknownIdentifier): Unknown constant `Rat.abs_def`
+CheckA.lean:152:39: error(lean.unknownIdentifier): Unknown constant `Rat.abs_def`
+CheckA.lean:152:28: error: `simp` made no progress
+CheckA.lean:153:42: error(lean.unknownIdentifier): Unknown constant `Rat.abs_def`
+CheckA.lean:153:31: error: `simp` made no progress
+CheckA.lean:156:60: error(lean.unknownIdentifier): Unknown constant `Rat.abs_def`
+CheckA.lean:156:74: error: `grind` failed
+case grind.2
+a z : Rat
+ha : 0 ≤ a
+hz : 0 ≤ z
+hz1 : z ≤ 1
+hv : 0 ≤ 1 - (1 + a) * z
+bz : 0 ≤ (1 + a) * z
+aa : a.abs = a
+na : (-a).abs = a
+l : Nat
+h : ¬Rat.abs 1 + 0 = 1
+h_1 : ¬a = 1
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] 0 ≤ a
+    [prop] 0 ≤ z
+    [prop] z ≤ 1
+    [prop] 0 ≤ 1 - (1 + a) * z
+    [prop] 0 ≤ (1 + a) * z
+    [prop] a.abs = a
+    [prop] (-a).abs = a
+    [prop] ¬Rat.abs 1 + 0 = 1
+    [prop] (-a).abs = a.abs
+    [prop] Rat.abs 0 = 0
+    [prop] ¬a = 1
+  [eqc] True propositions
+    [prop] z ≤ 1
+    [prop] 0 ≤ a
+    [prop] 0 ≤ z
+    [prop] 0 ≤ (1 + a) * z
+    [prop] 0 ≤ 1 - (1 + a) * z
+  [eqc] False propositions
+    [prop] a = 1
+    [prop] Rat.abs 1 + 0 = 1
+  [eqc] Equivalence classes
+    [eqc] {a, a.abs, (-a).abs}
+    [eqc] {Rat.abs 1, Rat.abs 1 + 0}
+    [eqc] {0, Rat.abs 0}
+    [eqc] {1, (a - 1) * (a - 1)⁻¹, (Rat.abs 1 + 0 - 1) * (Rat.abs 1 + 0 - 1)⁻¹}
+  [cases] Case analyses
+    [cases] [2/2]: a = 1
+      [cases] source: Model-based theory combination at argument #0 of
+            Rat.abs 1
+          and
+            a.abs
+  [ematch] E-matching patterns
+    [thm] Rat.abs_neg: [Rat.abs (@Neg.neg `[Rat] `[Rat.instNeg] #0)]
+  [cutsat] Assignment satisfying linear constraints
+    [assign] l := 2
+  [linarith] Linarith assignment for `Rat`
+    [assign] a := 2
+    [assign] z := 0
+    [assign] a.abs := 2
+    [assign] (-a).abs := 2
+    [assign] Rat.abs 1 := 19
+    [assign] Rat.abs 0 := 0
+  [ring] Ring `Rat`
+    [basis] Basis
+      [_] Rat.abs 1 * (Rat.abs 1 + 0 - 1)⁻¹ + -1 * (Rat.abs 1 + 0 - 1)⁻¹ + -1 = 0
+      [_] a * (a - 1)⁻¹ + -1 * (a - 1)⁻¹ + -1 = 0
+[grind] Diagnostics
+  [ematch] E-matching Diagnostics
+    [thm] Theorem Instance Count
+      [thm] Rat.abs_neg ↦ 1
+      [thm] Rat.abs_zero ↦ 1
+CheckA.lean:162:58: error: `grind` failed
+case grind
+a z : Rat
+ha : 0 ≤ a
+hz : 0 ≤ z
+hz1 : z ≤ 1
+hv : 0 ≤ 1 - (1 + a) * z
+bz : 0 ≤ (1 + a) * z
+aa : a.abs = a
+na : (-a).abs = a
+l : Nat
+ih : l1 (poly a 0 l) = 1 → z ^ l ≤ 1
+o : l1 (poly a 0 (l + 1)) = 1
+h : ¬0 ≤ 1 - z ^ l
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] 0 ≤ a
+    [prop] 0 ≤ z
+    [prop] z ≤ 1
+    [prop] 0 ≤ 1 - (1 + a) * z
+    [prop] 0 ≤ (1 + a) * z
+    [prop] a.abs = a
+    [prop] (-a).abs = a
+    [prop] l1 (poly a 0 l) = 1 → z ^ l ≤ 1
+    [prop] l1 (poly a 0 (l + 1)) = 1
+    [prop] ¬0 ≤ 1 - z ^ l
+    [prop] (-a).abs = a.abs
+    [prop] Rat.abs 0 = 0
+  [eqc] True propositions
+    [prop] z ≤ 1
+    [prop] 0 ≤ a
+    [prop] 0 ≤ z
+    [prop] 0 ≤ (1 + a) * z
+    [prop] 0 ≤ 1 - (1 + a) * z
+    [prop] l1 (poly a 0 l) = 1 → z ^ l ≤ 1
+  [eqc] False propositions
+    [prop] l1 (poly a 0 l) = 1
+    [prop] 0 ≤ 1 - z ^ l
+    [prop] z ^ l ≤ 1
+  [eqc] Equivalence classes
+    [eqc] {a, a.abs, (-a).abs}
+    [eqc] {l1 (poly a 0 (l + 1)), 1}
+    [eqc] {0, Rat.abs 0}
+  [ematch] E-matching patterns
+    [thm] Rat.abs_neg: [Rat.abs (@Neg.neg `[Rat] `[Rat.instNeg] #0)]
+    [thm] Nat.pow_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+  [cutsat] Assignment satisfying linear constraints
+    [assign] l := 0
+  [linarith] Linarith assignment for `Rat`
+    [assign] a := 1
+    [assign] z := 0
+    [assign] l1 (poly a 0 l) := 19
+    [assign] l1 (poly a 0 (l + 1)) := 1
+    [assign] a.abs := 1
+    [assign] (-a).abs := 1
+    [assign] 「z ^ l」 := 2
+    [assign] Rat.abs 0 := 0
+[grind] Issues
+  [issue] ring term with unexpected instance
+        z ^ l
+  [issue] ring term with unexpected instance
+        z ^ l
+  [issue] ring term with unexpected instance
+        z ^ l
+[grind] Diagnostics
+  [ematch] E-matching Diagnostics
+    [thm] Theorem Instance Count
+      [thm] Rat.abs_neg ↦ 1
+      [thm] Rat.abs_zero ↦ 1
+'CheckA.price' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'CheckA.ev_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.range' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckA.lean:223:57: error: Tactic `rfl` failed: The left-hand side
+  mc 0 0
+is not definitionally equal to the right-hand side
+  1
+
+case zero
+⊢ mc 0 0 = 1
+CheckA.lean:223:57: error: Tactic `rfl` failed: The left-hand side
+  mc (n✝ + 1) 0
+is not definitionally equal to the right-hand side
+  1
+
+case succ
+n✝ : Nat
+⊢ mc (n✝ + 1) 0 = 1
+CheckA.lean:235:66: error: Type mismatch
+  rfl
+has type
+  ?m.284 = ?m.284
+but is expected to have type
+  mc (k + 1) (l + 1 + 1) = mc k (l + 1 + 1) + mc (k + 1) (l + 1)
+'CheckA.closed' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+CheckA.lean:255:109: error: Tactic `decide` failed to reduce
+  @decide (∀ (k : Fin 7) (j : Fin 8), mc (↑k + 1) ↑j * (fac ↑j * fac ↑k) = fac (↑k + ↑j))
+    (Nat.decidableForallFin fun k => ∀ (j : Fin 8), mc (↑k + 1) ↑j * (fac ↑j * fac ↑k) = fac (↑k + ↑j))
+to `true` or `false`.
+
+Reduction got stuck at
+  (mc (↑⟨0, ⋯⟩ + 1) ↑⟨0, ⋯⟩ * (fac ↑⟨0, ⋯⟩ * fac ↑⟨0, ⋯⟩)).beq (fac (↑⟨0, ⋯⟩ + ↑⟨0, ⋯⟩))
+'CheckA.binom_small' depends on axioms: [propext, sorryAx, Quot.sound]
+'CheckA.lowest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.parity_step' depends on axioms: [propext, Quot.sound]
+'CheckA.odd_period_fails' does not depend on any axioms
+CheckA.lean:325:108: error: failed to synthesize
+  Decidable
+    (∀ (x : Site) (a b : Fin 3),
+      a < b →
+        let c1 := color x a;
+        let c2 := color (step a x) b;
+        let c3 := color (step b x) a;
+        let c4 := color x b;
+        c1 ≠ c2 ∧ c1 ≠ c3 ∧ c1 ≠ c4 ∧ c2 ≠ c3 ∧ c2 ≠ c4 ∧ c3 ≠ c4 ∧ c1 < 24 ∧ c2 < 24 ∧ c3 < 24 ∧ c4 < 24)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'CheckA.plaquettes' depends on axioms: [propext, sorryAx]
+'CheckA.same_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 ~/.elan/bin/lean -j1 -M 4000   1.18s user 0.55s system 32% cpu 5.346 total

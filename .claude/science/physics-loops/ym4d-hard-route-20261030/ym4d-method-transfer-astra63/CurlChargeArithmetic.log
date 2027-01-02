@@ -1,0 +1,7 @@
+Free 70%; load 1.34 1.52 1.57
+e41f2f372ac5d650affea3c360c903af7e79b2a1becf8a27758703fc343c2922  CurlChargeArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.radialOuter' depends on axioms: [propext, Quot.sound]
+'R2456.radialInside' depends on axioms: [propext, Quot.sound]
+'R2456.radialCosts' does not depend on any axioms
+'R2456.radialIteration' depends on axioms: [propext, Classical.choice, Quot.sound]

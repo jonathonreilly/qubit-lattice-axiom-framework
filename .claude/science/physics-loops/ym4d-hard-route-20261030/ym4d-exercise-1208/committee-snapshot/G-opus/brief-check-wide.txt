@@ -1,0 +1,62 @@
+Probe: check of the claims that would move the gap estimate onto OpenAI's construction (rows 2208 and 2202)
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute; the team works first on SU(2). Two Anthropic notes conclude that the problem
+asks for the full local field content, that the two public continuum constructions (the
+Sussman-Alpoge release and OpenAI's construction) have no common limit on file, and that the team's
+infrared estimate should therefore be stated on OpenAI's construction. Acting on this would steer the
+team. The team's rules allow steering only on claims that a model of a different provider has checked.
+This probe is that check. It is a check, not a new attack: re-derive or re-read each item, do not
+restate it.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+
+Notes checked: library/cmte-target-opus.md (row 2208) and library/cmte-commonlimit-opus.md (row 2202),
+both by Claude Opus 5.5, checked by nobody. Row 2208 read the working group's assessments and row
+2062, not OpenAI's Lean source. Row 2202 read OpenAI's October submission at
+github.com/yang-mills-group/OpenAI-YM-20261028, commit 3456e5e75cf8, and the release at
+github.com/ethanwsussman/Yang--Mills-LLM-experiment, commit 3932084a9b82.
+
+THE ITEMS
+
+1. The problem text. Row 2208 says (CITED, Jaffe and Witten, the official Clay problem description,
+   p.6 and p.12 fn 2) that the problem requires local fields for all gauge-invariant local composite
+   fields, a stress tensor, an operator product expansion, short-distance agreement with asymptotic
+   freedom, Osterwalder-Schrader or Wightman axioms with a unique vacuum, and a gap of the Hamiltonian
+   on the full Hilbert space; and that it does not require a unique continuum limit. Read the official
+   text and quote the passages.
+2. Row 2208's elementary lemma: a gap on one field's cyclic subspace does not give the full gap
+   (tensor-product counterexample).
+3. Row 2208's ARGUED claim: the team's lattice inputs are field-free, and a gap proved on OpenAI's
+   family would hold on the full field algebra, because a rate of clustering of the mixture collapses
+   the phase mixture. Check the argument, and list exactly what extra input it needs (row 2208 names
+   P1-P5).
+4. Row 2202's identifications in OpenAI's source: the Wilson limit is the mixture "correlation none"
+   (ChallengeSpec.lean L178, L133-134), reconstruction uses "selected" (L137-143); the bare couplings
+   are beta_{N,p} = C.path.beta N p N (YM/Source/Construction.lean L38) and may depend on the period p
+   (YM/RG/History.lean L229-239). Check against the source at the commit above.
+5. Row 2202's Bridge 1 failure: neither project proves uniqueness of subsequential limits, and the
+   mesh sets are disjoint, so no common limit is available on file. Check the claim and its scope:
+   does any statement in either source, or in the working group's later checks, supply a common limit
+   or a comparison of the two families?
+6. Row 2202's Lemma S (a spectral finite-size bound whose leading term is the team's relative excited
+   trace) and Lemma I (interchange). Check statements and proofs.
+
+THE TASK
+
+For each item report one verdict: HOLDS; HOLDS WITH CORRECTION (give the correction); or WRONG at
+<step>. For item 5 also state the exact scope. Quote primary text for items 1 and 4. If a finite
+computation decides a step, prove it in the Lean 4.36.0 kernel (decide does not reduce comparisons of
+rational numbers there; clear the denominators to Nat or Int).
+
+DELIVERABLE
+
+A check note with one verdict per item, quoted passages, the scope of item 5, the steps you could not
+check and why, and a RESULT line that lists the verdicts and the first failing step (or "none").
+
+HOW THE RESULT WILL BE USED
+
+If the claims hold, the team states its infrared estimate in a form that serves OpenAI's construction,
+and starts the port with the coupling-window question. If an item fails, the team keeps the release as
+the target of its consumers and re-plans the field content.

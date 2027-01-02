@@ -1,0 +1,9 @@
+models used: 7819
+(G1a)              tests    479772  violations 0  smallest relative slack 1.250e-01
+(G1b)              tests    479772  violations 0  smallest relative slack -4.251e-08
+(967)              tests    310628  violations 0  smallest relative slack 1.674e-02
+(ii)               tests    479772  violations 0  smallest relative slack -4.891e-09
+(i) S<=u           tests    979944  violations 0  smallest relative slack -1.193e-08
+(i) D_h(t)         tests   8377596  violations 0  smallest relative slack -7.619e-09
+log Z/V monotone   tests    338288  violations 0  smallest relative slack 0.000e+00
+log Z convex       tests    284034  violations 0  smallest relative slack 0.000e+00

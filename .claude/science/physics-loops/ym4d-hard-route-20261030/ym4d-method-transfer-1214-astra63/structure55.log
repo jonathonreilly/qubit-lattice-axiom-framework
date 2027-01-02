@@ -1,0 +1,75 @@
+reading.md 633 lines
+math \( 1082
+math \) 1082
+math \[ 52
+math \] 52
+headings 28 tags 0 theorems 0 corollaries 0
+transfer.md 7168 lines
+math \( 9066
+math \) 9066
+math \[ 829
+math \] 829
+headings 280 tags 468 theorems 55 corollaries 7
+34	Theorem 1. Compactness in physical momentum
+238	Corollary 1. No missing zero modes from rounding a side
+301	Theorem 2. A single stress correlation detects the whole gap, to a sharp factor of two
+421	Corollary 2. One periodic test covers even a measure-zero choice of phase
+436	Corollary 3. A test of sign at four separations on finite tori
+480	Theorem 3. A matching criterion for every character
+584	Theorem 4. It suffices to exclude one open patch away from the origin
+649	Theorem 5. A bound as the energy ceiling rises
+828	Theorem 6. A quantitative alternative in terms of the phase measure
+947	Theorem 7. An equivalent sign test for the existence of a gapped phase
+1003	Theorem 8. A connected fourth-moment criterion
+1147	Theorem 9. A periodic shear criterion using two and four insertions
+1206	Theorem 10. A positive fraction of the momentum grid is necessary
+1365	Theorem 11. A lower bound on the unmarked thermal trace from any low continuum energy
+1515	Theorem 12. A dimensionless smallness test at one energy scale
+1740	Theorem 13. A one-scale sufficient condition using one repeated stress label
+1878	Theorem 14. The number of independent large responses
+2078	Theorem 15. The noncompact part of a single local matrix detects the gap
+2186	Theorem 16. A universal lower bound on a heat-sandwiched momentum density
+2333	Theorem 17. A lower bound after deleting directions from a Wilson column
+2406	Theorem 18. Essential spectrum in a character
+2441	Theorem 19. Testing just one interval in a finite Wilson transfer
+2557	Theorem 20. A simultaneous lower bound, including the fraction of the population
+2704	Theorem 21. A different current with the same translation charge
+2795	Theorem 22. A polynomial lower bound in the sense of a norm on polynomials
+2903	Theorem 23. An absolute estimate uniform over derivative changes of any finite order
+3054	Theorem 24. A product inequality and a test with just the derived matrix
+3146	Theorem 25. An absolute lower bound for all polynomials, including in the gapless case
+3438	Theorem 26. A one-scale spin-two test
+3540	Corollary 4. One square, with the original stress and no derivatives
+3597	Theorem 27. A necessary spacelike transition away from the cone
+3712	Theorem 28. Two spectral thresholds from the same momentum density curl
+3838	Theorem 29. A three-stress statistic with all diagonal transitions removed
+3934	Theorem 30. An interval of static responses
+3980	Theorem 31. Two differences of the same charge give a quadratic estimate
+4038	Corollary 5. One fixed spatial difference suffices
+4076	Theorem 32. A transverse component on separated momentum boxes
+4157	Theorem 33. A small spacelike box at every low scale
+4324	Corollary 6. One filtered Wilson column
+4362	Theorem 34. Explicit spacelike and static tests
+4515	Theorem 35. A relative test on a fixed open patch at one scale
+4705	Theorem 36. A larger one-box entrance
+4807	Theorem 37. A count at a single spatial transfer on the thermal tori
+4966	Theorem 38. A quantitative all-group implication on the October witness
+5125	Theorem 39. Every point in a momentum ball on the same incoming list
+5194	Theorem 40. An almost sharp price for a hard energy cutoff
+5356	Theorem 41. A three-dimensional pressure bound at the full mass rate
+5574	Theorem 42. Larger powers and a power at every exact momentum
+5778	Theorem 43. A full relative volume per free spatial position
+5877	Theorem 44. Three boxes, including arbitrarily close time lengths
+6046	Theorem 45. Propagation of a small exterior trace
+6174	Theorem 46. One exterior trace at one shape
+6265	Theorem 47. The neutral phase measure dominates a fixed fraction of the entire measure
+6380	Theorem 48. EV-STEP, including every sufficiently large integer target
+6446	Theorem 49. A bounded number of neutral levels and no other hypothesis on flux
+6585	Theorem 50. Subgroup description of all the limiting twists
+6665	Theorem 51. Fixed-width windows and a bound on spectral response
+6775	Corollary 7. Which offsets and scale matches suffice for S3(a)
+6825	Theorem 52. Different prices for spatial and energy shifts
+6908	Theorem 53. A local limit and proliferation of levels
+7041	Theorem 54. Sector ranks in a finite physical box
+7091	Theorem 55. Exact momentum transfer, including zero
+end structure checks

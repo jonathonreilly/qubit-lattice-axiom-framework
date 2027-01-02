@@ -1,0 +1,21 @@
+=== LemmaM1 start 04:14:40Z
+=== LemmaM1 rc=0 end 04:14:45Z maxrss=3177693184
+=== SequenceLemma start 04:14:45Z
+=== SequenceLemma rc=0 end 04:14:47Z maxrss=2981380096
+=== Wilson start 04:14:47Z
+=== Wilson rc=0 end 04:14:52Z maxrss=3405660160
+=== Transfer start 04:14:52Z
+=== Transfer rc=0 end 04:14:56Z maxrss=3445211136
+=== Trace start 04:14:56Z
+=== Trace rc=0 end 04:14:59Z maxrss=3412721664
+=== Periodic start 04:14:59Z
+=== Periodic rc=0 end 04:15:02Z maxrss=3407052800
+=== Assembly start 04:15:02Z
+=== Assembly rc=0 end 04:15:04Z maxrss=3355541504
+=== Stage0 start 04:15:04Z
+=== Stage0 rc=0 end 04:16:35Z maxrss=7919976448
+=== SeedStatement start 04:16:35Z
+=== SeedStatement rc=0 end 04:17:32Z maxrss=7850622976
+=== OneFoldSA start 04:17:32Z
+=== OneFoldSA rc=0 end 04:18:15Z maxrss=7821115392
+ALLDONE

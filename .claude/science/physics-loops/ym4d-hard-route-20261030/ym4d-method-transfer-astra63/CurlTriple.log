@@ -1,0 +1,9 @@
+Free 80%; load 1.69 2.59 4.32
+4e6b350cdee5521511a4c3fddab39b385a7cdcdaeb42c64590b06173e3f19de1  CurlTriple.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.CurlTriple.polarize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurlTriple.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurlTriple.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurlTriple.energy' does not depend on any axioms
+'R2456.CurlTriple.ratios' does not depend on any axioms
+'R2456.CurlTriple.residual' depends on axioms: [propext, Classical.choice, Quot.sound]

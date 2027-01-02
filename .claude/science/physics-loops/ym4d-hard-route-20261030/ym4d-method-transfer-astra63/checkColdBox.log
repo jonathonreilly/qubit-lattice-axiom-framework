@@ -1,0 +1,10 @@
+Starting ColdBox
+Free 66%; load 3.03 3.05 2.68
+d099d0f30f50fa1404d9b20065d100145ede11a9fad01a5e89922fe994eafde2  ColdBox.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.ColdBox.grid' does not depend on any axioms
+'R2456.ColdBox.clear' does not depend on any axioms
+'R2456.ColdBox.flow' depends on axioms: [propext]
+'R2456.ColdBox.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ColdBox.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished ColdBox

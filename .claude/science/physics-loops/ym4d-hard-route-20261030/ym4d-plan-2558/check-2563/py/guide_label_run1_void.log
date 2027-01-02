@@ -1,0 +1,26 @@
+(SSD)/Mac Storage/Work/Codex/ym4d/check-2563/check-2563/py/guide_label.py:49: RuntimeWarning: overflow encountered in exp
+  f = lambda s: 1 / (1 + np.exp(-2 * tau * (s - s0)))
+(SSD)/Mac Storage/Work/Codex/ym4d/check-2563/check-2563/py/guide_label.py:48: RuntimeWarning: overflow encountered in exp
+  p = 1 / (1 + np.exp(-logit_p))
+(SSD)/Mac Storage/Work/Codex/ym4d/check-2563/check-2563/py/guide_label.py:150: RuntimeWarning: invalid value encountered in scalar divide
+  print(f"  {n:5d}  {r['p']:11.3e}  {r['I']/r['p']:7.4f}  {r['I']/r['f2']:10.4f}  {r['J']/r['I']:7.4f}  {min(1.0, 4*r['f2']/r['I']):.4f}")
+(SSD)/Mac Storage/Work/Codex/ym4d/check-2563/check-2563/py/guide_label.py:151: RuntimeWarning: invalid value encountered in scalar divide
+  g1 = (rows[4096]["I"] / rows[4096]["f2"]) / (rows[64]["I"] / rows[64]["f2"])
+(SSD)/Mac Storage/Work/Codex/ym4d/check-2563/check-2563/py/guide_label.py:152: RuntimeWarning: invalid value encountered in scalar divide
+  g2 = (rows[4096]["J"] / rows[4096]["I"]) / (rows[64]["J"] / rows[64]["I"])
+tau = 0.4
+cross-check against brute force:
+  n=3: rel err I 0.0e+00, J 2.5e-16, ||f||^2 1.9e-16; I^2-U(I+J) = -6.70e-05; I/U = 1.0419; sum q_k - ||f||^2 = 2.8e-17; share of I through K=1,2: 0.9228, 0.9899
+  n=5: rel err I 1.3e-16, J 3.1e-16, ||f||^2 1.6e-16; I^2-U(I+J) = -3.00e-04; I/U = 1.0945; sum q_k - ||f||^2 = 0.0e+00; share of I through K=1,2: 0.8443, 0.9549
+  n=7: rel err I 7.0e-16, J 5.9e-16, ||f||^2 3.4e-16; I^2-U(I+J) = -2.92e-04; I/U = 1.2165; sum q_k - ||f||^2 = 2.8e-17; share of I through K=1,2: 0.6754, 0.9251
+  code agrees with brute force
+growth (I/||f||^2 is a lower bound for I/U; K ||f||^2/I bounds the share of I through degree K):
+      n            p      I/p   I/||f||^2      J/I   bound on share K=4
+      4    3.100e-01   0.1509      0.2959   0.1475  1.0000
+     16    3.917e-02   0.3973      0.7626   1.3496  1.0000
+     64    1.240e-06   0.9230      1.9182   6.9618  1.0000
+    256    5.270e-24   1.9133      3.9323  29.4521  1.0000
+   1024    3.821e-93   3.8586      7.6946  119.3178  0.5198
+   4096    0.000e+00      nan         nan      nan  1.0000
+ratio n=4096 / n=64: I/||f||^2 grows by nan, J/I by nan (sqrt growth = 8)
+criterion: not adverse

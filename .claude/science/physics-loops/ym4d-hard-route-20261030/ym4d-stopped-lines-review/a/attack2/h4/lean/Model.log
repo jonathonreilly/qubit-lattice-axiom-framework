@@ -1,0 +1,16 @@
+'H4.joint' depends on axioms: [propext]
+'H4.selector' depends on axioms: [propext]
+'H4.all_calendars' depends on axioms: [propext]
+'H4.entrance_bill_paid' does not depend on any axioms
+'H4.length_need_paid' depends on axioms: [propext]
+'H4.slowPaid' does not depend on any axioms
+'H4.slow_of_fare' does not depend on any axioms
+'H4.termsPaid' depends on axioms: [propext]
+'H4.inventoryPaid' depends on axioms: [propext]
+'H4.terms_of_inventory' does not depend on any axioms
+'H4.one_file' depends on axioms: [propext]
+'H4.Toy.native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H4.Toy.nativeOpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H4.Toy.calendar_not_payable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H4.Toy.coupling_ceiling_not_payable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H4.Toy.example_run' depends on axioms: [propext, Classical.choice, Quot.sound]

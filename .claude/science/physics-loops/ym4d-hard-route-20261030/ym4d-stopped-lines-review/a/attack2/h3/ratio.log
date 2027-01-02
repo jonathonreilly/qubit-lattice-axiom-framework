@@ -1,0 +1,4 @@
+scalar sup rho2(0,s]/(c_uv s) = 1.00000 at s=65725663.9 ; sup density/c_uv = 1.00000 at s=65725663.9
+Dirac sup rho2(0,s]/(c_uv s) = 1.00000 at s=65725663.9 ; sup density/c_uv = 1.00000 at s=65725663.9
+Proca sup rho2(0,s]/(c_uv s) = 1.01131 at s=200.9 ; sup density/c_uv = 1.13708 at s=9.7
+E[b log b] scalar 0.333333 (1/3)  Dirac 0.611111 (11/18=0.611111)  Maxwell 1.722218 (31/18=1.722222)

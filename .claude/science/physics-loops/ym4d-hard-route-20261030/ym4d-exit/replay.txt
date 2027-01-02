@@ -1,0 +1,5 @@
+u=1/258  H=8256/66049  H<=1/8: True  2^-90<Phi<2^-87: True  charged mass upper bound <= 2H: True
+u=1/257  H=257/2048  H<=1/8: False  2^-90<Phi<2^-87: True  charged mass upper bound <= 2H: True
+binary plane: strip TV=2^-16, integrated pin oscillation < 2^-49, H=0, Phi <= 2^-216
+period 4: anchored connected triples without a private vertex, bulk=0, slab=4 (counts include choices of middle face)
+Lean 4.36.0 unavailable. The optional kernel checks did not run.

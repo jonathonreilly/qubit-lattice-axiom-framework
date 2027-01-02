@@ -1,0 +1,36 @@
+R2245.lean:9:2: error: Tactic `decide` failed to reduce
+  @decide (70 * (1 / 100) = 7 / 10 ∧ 70 * (1 / 100) ^ 2 ≤ 1 / 100 ∧ 7 / 10 < 1) instDecidableAnd
+to `true` or `false`.
+
+After unfolding the instances `instDecidableAnd`, `instDecidableEqRat`, `Int.decEq`, `Int.instDecidableEq`, and `instDecidableEqRat.decEq`, reduction got stuck at
+  match (Rat.mul 70 (1 / 100)).num, (Rat.mul 7 (Rat.inv 10)).num with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+'R2245.seedConstants' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+R2245.lean:16:2: error: Tactic `decide` failed to reduce
+  @decide (1 / 16 + 1 / 256 ≤ 1 / 15 ∧ 16 * 2 ^ 4 / (8 * 15 * 70) = 32 / 1050) instDecidableAnd
+to `true` or `false`.
+
+After unfolding the instances `instDecidableAnd`, `instDecidableEqBool`, `Bool.decEq`, `Int.decLt`, `Int.decNonneg`, and `Rat.instDecidableLe`, reduction got stuck at
+  match 0 - ((1 / 15).num + 1) with
+  | Int.ofNat m => isTrue ⋯
+  | Int.negSucc i => isFalse ⋯
+'R2245.pressureConstants' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+R2245.lean:24:2: error: Tactic `decide` failed to reduce
+  @decide (32 / 1050 < 1 / 2 ∧ 2 * (32 / 1050) = 64 / 1050 ∧ 64 / 1050 < 1) instDecidableAnd
+to `true` or `false`.
+
+After unfolding the instances `instDecidableAnd`, `instDecidableEqBool`, `Bool.decEq`, `Int.decLt`, `Int.decNonneg`, and `Rat.instDecidableLt`, reduction got stuck at
+  match 0 - ((32 / 1050).num + 1) with
+  | Int.ofNat m => isTrue ⋯
+  | Int.negSucc i => isFalse ⋯
+'R2245.purityConstants' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'R2245.counts' does not depend on any axioms

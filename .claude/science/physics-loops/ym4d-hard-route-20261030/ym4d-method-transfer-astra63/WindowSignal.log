@@ -1,0 +1,7 @@
+Free 63%; load 1.89 1.81 1.74
+5c586a1885c1cdf3ff8ba888b43ac29a00f631713073580d6e694e3c3b7e613f  WindowSignal.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.WindowSignal.powers' does not depend on any axioms
+'R2456.WindowSignal.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WindowSignal.support' does not depend on any axioms
+'R2456.WindowSignal.tails' does not depend on any axioms

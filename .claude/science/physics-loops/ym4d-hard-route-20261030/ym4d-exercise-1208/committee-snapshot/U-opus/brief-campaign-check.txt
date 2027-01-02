@@ -1,0 +1,51 @@
+Check: the architecture (or the final claim) of a kernel-first attack on the SU(2) seed
+
+Kind: check of another provider's work (exempt from the row 2337 Q5 gate header). Run it at the
+campaign's checkpoint 1, and again on any final claim of a proof or a counterexample.
+
+The problem. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4 with
+the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a positive Hamiltonian
+gap. The team reduces this, through checked consumers, to one finite-volume inequality, the seed:
+Phi_2(D; beta) = 16 log Z_beta(D^4) - log Z_beta((2D)^4) <= 1/100 at a fixed physical side on one
+family, at that family's coupling, for the cutoffs the family requires.
+
+What to check. A long run (output LANE/library/cmteu-campaign.md and the Lean folder it names) attacks
+the seed in Lean. It lays its proof out as named Lean statements, proves in the kernel that they imply
+the target, and marks the statements that carry an SU(2)-specific input together with the comparator
+theory on which each fails. A kernel-checked implication can still be useless: the target may be
+misstated, a node may be the seed in disguise, or a node may be false. Your job is to find such
+problems. Work independently. Do not read committee reports or the committee folders.
+
+LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is row N of
+LANE/FINISH.md; notes are in LANE/library/.
+
+TASKS
+1. Rebuild. In your own folder under "/Volumes/SANDISK SSD/lean-replay/" on the Mac mini, rebuild the
+   run's Lean files from source with the recipe in LANE/lean/gapchain/RECEIPT-final.md and
+   LANE/ym4d-term/RECEIPT-CubicSeed.md (Lean 4.33.1 inside the built SA release; one module at a time;
+   memory checked before each launch; the appendix's plain 4.36.0 recipe does not load Mathlib). Report
+   exit codes and the verbatim #print axioms output of the implication theorem and of every theorem the
+   run counts as proved. Scan for sorry, admit, native_decide, implemented_by, extern, opaque and axiom.
+2. Target. Is the run's target the seed as the record defines it (LANE/library/cmte-pressure-opus.md
+   section 2, Reduction R-E; LANE/library/cmteu-kernel-seed.md and its check, if they exist), or a
+   stated sufficient estimate whose consumer is also proved? Look for real-logarithm and division
+   conventions, truncating natural-number arithmetic, coercions, quantifier order (r fixed before the
+   cutoffs; "infinitely many" against "eventually"), and vacuous premises.
+3. Nodes. For each named statement: is it true as stated, false, or undecided? Prove or refute where
+   you can. For the nodes the run marks as carrying the SU(2) input, check the comparator claim: is the
+   node really false on weak 4D U(1), Maxwell, weak 5D SU(2), the coexistence twins of rows 1948 and
+   1953, or the decoupled spectator of rows 2214 section 4 and 2334, as the run says?
+4. Restatement. Is any open node equal to, or equivalent to, the seed or one of these known forms:
+   the low-energy complement (3.7) or L_low, the collar bound (BI) or (BI-chi), the tail H4 or the
+   cylinder tail, a covariance at physical separation, or the 't Hooft twist free energy at the box
+   (rows 2329, 2331-2336)? Give the equivalence or the reason it fails.
+5. Final claim (second use only). If the run claims a proof or a counterexample, check every theorem it
+   uses back to the project's definitions, and check that the counterexample, if any, fails the seed at
+   every admissible fixed side at every late cutoff of the family.
+
+DELIVERABLE
+A verdict per item: HOLDS, HOLDS WITH NARROWER SCOPE (state it), or FAILS (state the first failing step
+and, where possible, a corrected statement). Then a list of open nodes with your judgement for each:
+"progress" (smaller than the seed and carrying the SU(2) input), "restatement" (with the form it
+restates), or "false". End with the first item that fails, or "none".

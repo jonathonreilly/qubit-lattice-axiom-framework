@@ -1,0 +1,10 @@
+Free 77%; load 1.90 2.04 2.06
+da428a85ef3aa25ced45d83d58d39164899549d93ac432d1e0341324c2790472  DiagonalOrders.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.DiagonalOrders.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.DiagonalOrders.euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.DiagonalOrders.cluster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.DiagonalOrders.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.DiagonalOrders.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.DiagonalOrders.koszul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.DiagonalOrders.pair' depends on axioms: [propext, Classical.choice, Quot.sound]

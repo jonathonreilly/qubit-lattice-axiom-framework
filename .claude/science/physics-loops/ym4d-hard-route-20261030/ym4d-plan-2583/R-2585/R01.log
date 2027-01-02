@@ -1,0 +1,13 @@
+'R2585.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585.quaternion_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585.skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585.pair_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585.refine' depends on axioms: [propext, Quot.sound]
+'R2585.edge_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585.face_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585.move_again' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585.oriented_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585.window' does not depend on any axioms
+'R2585.scale' depends on axioms: [propext]
+'R2585.variance' depends on axioms: [propext, Classical.choice, Quot.sound]

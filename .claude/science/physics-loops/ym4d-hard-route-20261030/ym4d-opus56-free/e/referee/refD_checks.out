@@ -1,0 +1,42 @@
+
+== Corollary 2, first case: worst S allowed by the hypotheses, sup of R^4 S^(1/2)/(1+R/t)^L over t
+largest value of sup / (eps_L/e) = 0.9999950000150009 (must be <= 1)
+  t0 = 1     sup/(eps_L/e) = 1
+  t0 = 0.5   sup/(eps_L/e) = 5.5
+  t0 = 0.1   sup/(eps_L/e) = 7.68e+03
+  t0 = 0.01  sup/(eps_L/e) = 2.43e+08
+  so t_0 >= 1 is used in the first case
+
+== Corollary 2, second case: t^8 S <= C_0 below t_0, S(t_0) = c_0 t_0^-8
+largest value of sup / (eps_L/e) = 0.9999950000150006 (must be <= 1)
+
+== Corollary 6: sup_t R^8 S/(1+R/t)^(2L) <= Z(R) + sum_k 2^8 2^-(2L-8)k Z(R 2^-(k+1)) for random nonincreasing S
+violations: 0 of 300; largest lhs/rhs = 0.2457002024782485
+
+== Theorem TP: indices that are not good, random nondecreasing a_j with 0 <= a_j <= 3j+C
+violations of  #notgood in (I,J] <= (3J+C)/(D-3): 0 of 4000; largest ratio 0.97
+theta=1 C=20: sup_I (3J+C)/(J-I) = 32.0, so D >= 131 gives at most a quarter not good
+theta=0.1 C=20: sup_I (3J+C)/(J-I) = 113.0, so D >= 455 gives at most a quarter not good
+theta=0.01 C=20: sup_I (3J+C)/(J-I) = 923.0, so D >= 3695 gives at most a quarter not good
+
+== Theorem TP: final contradiction, with the constants of the proof
+theta=1: c = (eta b^-3/8)(sigma/16)^(3+theta) = 2.84e-39 contradicts the lower bound at every t tested: True
+theta=0.1: c = (eta b^-3/8)(sigma/16)^(3+theta) = 1.19e-63 contradicts the lower bound at every t tested: True
+theta=2: c = (eta b^-3/8)(sigma/16)^(3+theta) = 4.65e-31 contradicts the lower bound at every t tested: True
+
+== W(v)/v^3 nondecreasing on each mass shell: W^2 ~ int_{sqrt s}^v s (E^2-s)^(5/2) dE
+monotone for all tested masses: True
+
+== Lemma B: (Tr tau^n)^(1/n) nonincreasing; telescoping F = sum 16^(-k-1) Phi(2^k D)
+violations of the Schatten monotonicity: 1
+F(2) = 4.939304724846237  telescoped sum = 4.939304724846236
+70 Phi(2^k D)/0.7^(2^k), starting from Phi = 1/100 and equality in Phi(2D) = 70 Phi^2: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+
+== Free fields
+Maxwell: t^8 S = C_T/2 = 0.020532, 2/pi^4 = 0.020532; three gluons 6/pi^4 = 0.0616
+photons: t^3 f = 2*(1/2pi^2) int k^2 (-log(1-e^-k)) = 0.219325, pi^2/45 = 0.219325
+
+== (2424): the three numbers are logarithmic deficits int_0^1 X p(X) log(X/(1-X)) dX, not probabilities
+scalar         total mass of 2X p(X): 1.000000  deficit 0.166667  value in source 0.166667  half of a/c 0.166667
+Dirac fermion  total mass of 2X p(X): 1.000000  deficit 0.305556  value in source 0.305556  half of a/c 0.305556
+vector         total mass of 2X p(X): 1.000000  deficit 0.861109  value in source 0.861111  half of a/c 0.861111

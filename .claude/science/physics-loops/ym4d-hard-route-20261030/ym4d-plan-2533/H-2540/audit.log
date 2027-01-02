@@ -1,0 +1,10 @@
+job 1 source, log and preflight OK
+job 2 source, log and preflight OK
+     436    8984 ../plan-2533-H.md
+90d704c76fc5fce4fc1a3b5839ab0b9107d598ef3f60a059e9e9951fb786cc08  ../plan-2533-H.md
+3089aec712b5a2a2741a83d023b43ac83fbfa8ddae420e7fb271f680c416618b  Angle.lean
+251ff08c9f42a189272fe6dffe8cdee5814314fb3ce5bdf13df01cc85ea2c5a1  guide.py
+323f429d1c73eacf530215fb2406c53c3d136f220008087f55ee5aa1e8392093  job2.log
+21b00c1ec8864ad0db0b6907e0a93a5faa7eb7015d258fc2a9e42b8abbc51392  ../.claude/science/physics-loops/ym4d-hard-route-20261030/library/next-plan-2533-astra63.md
+e6033f412179dfa629b4a699210b610659dc69665ee845f2e5d16f6b98df61c7  ../.claude/science/physics-loops/ym4d-hard-route-20261030/library/next-plan-2533-astra63-check.md
+Package checks passed. No analytic proof checked by this script.

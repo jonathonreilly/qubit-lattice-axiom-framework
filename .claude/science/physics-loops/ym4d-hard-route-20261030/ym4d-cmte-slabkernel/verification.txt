@@ -1,0 +1,16 @@
+finite group-product relative errors for A, B, C = 9.71e-12 3.52e-08 1.09e-08
+n=4 h=1 m=4 direct F=-0.584583333333 excess=0.00870137532552
+n=4 h=2 m=8 direct F=-0.891832837302 excess=0.00143364652973
+n=4 h=4 m=16 direct F=-0.7914546237 excess=0.000874903805628
+direct mode_F_difference: 7.994e-15
+direct mode_excess_difference: 1.388e-15
+direct inverse_projector_max_abs: 9.77e-15
+column mode_F_difference: 1.522e-13
+column mode_excess_difference: 1.333e-14
+column inverse_projector_max_abs: 2.331e-13
+per_element: original quaternion plaquette products were differentiated in a fixed finite field direction.
+per_site: direct real-space differences and time-line products used periodic neighbours on every site.
+per_mode: the full spatial grid was summed with every physical constant component and the wall quotient.
+per_block: the Dirichlet sine inverse was compared with sparse site matrices and a dense quotient solve.
+lattice_wide: two-height curvatures and signed residual costs were compared on finite tori; asymptotic bounds are analytic.
+All reported checks are floating-point diagnostics.

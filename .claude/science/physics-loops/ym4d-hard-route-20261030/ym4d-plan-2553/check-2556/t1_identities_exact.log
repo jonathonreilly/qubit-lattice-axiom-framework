@@ -1,0 +1,96 @@
+Petersen chain, period L=12
+  law of x_0 sums to 1: True
+  T=1: law of (x_-T,x_T) sums to 1: True
+  T=1: w is a probability vector for every (y,z): True
+  T=1: marginal of x_0 from (y,z,w) equals Tr-law: True
+  T=1: coefficients c(v,v') >= 0, sum to 1, c(v,v') <= P(x_0=v): True
+  T=1: average over f of E m^2 equals s_T = E sum_v w(v)^2: True
+  T=1: variance over f equals 2 sum_(v!=v') c^2: True
+  T=1: variance over f <= 2 max_v P(x_0=v): True
+  T=1: average over f of (E f(x_0))^2 = sum pi^2 <= max pi: True
+  T=1: s_T >= P(x_0 in S, |S|<=B)^2 / B for 40 random set maps S and B in (1,2,3,5,10): True
+    s_T = 0.307346   E m^2 (fixed f) = 0.261169   Var_f = 1.419e-02   2 max pi = 0.200
+  T=2: law of (x_-T,x_T) sums to 1: True
+  T=2: w is a probability vector for every (y,z): True
+  T=2: marginal of x_0 from (y,z,w) equals Tr-law: True
+  T=2: coefficients c(v,v') >= 0, sum to 1, c(v,v') <= P(x_0=v): True
+  T=2: average over f of E m^2 equals s_T = E sum_v w(v)^2: True
+  T=2: variance over f equals 2 sum_(v!=v') c^2: True
+  T=2: variance over f <= 2 max_v P(x_0=v): True
+  T=2: average over f of (E f(x_0))^2 = sum pi^2 <= max pi: True
+  T=2: s_T >= P(x_0 in S, |S|<=B)^2 / B for 40 random set maps S and B in (1,2,3,5,10): True
+  T=2: E m_T^2 <= E m_(T-1)^2 for the fixed f: True
+    s_T = 0.139703   E m^2 (fixed f) = 0.082350   Var_f = 1.669e-02   2 max pi = 0.200
+  T=3: law of (x_-T,x_T) sums to 1: True
+  T=3: w is a probability vector for every (y,z): True
+  T=3: marginal of x_0 from (y,z,w) equals Tr-law: True
+  T=3: coefficients c(v,v') >= 0, sum to 1, c(v,v') <= P(x_0=v): True
+  T=3: average over f of E m^2 equals s_T = E sum_v w(v)^2: True
+  T=3: variance over f equals 2 sum_(v!=v') c^2: True
+  T=3: variance over f <= 2 max_v P(x_0=v): True
+  T=3: average over f of (E f(x_0))^2 = sum pi^2 <= max pi: True
+  T=3: s_T >= P(x_0 in S, |S|<=B)^2 / B for 40 random set maps S and B in (1,2,3,5,10): True
+  T=3: E m_T^2 <= E m_(T-1)^2 for the fixed f: True
+    s_T = 0.107824   E m^2 (fixed f) = 0.048345   Var_f = 1.770e-02   2 max pi = 0.200
+  T=4: law of (x_-T,x_T) sums to 1: True
+  T=4: w is a probability vector for every (y,z): True
+  T=4: marginal of x_0 from (y,z,w) equals Tr-law: True
+  T=4: coefficients c(v,v') >= 0, sum to 1, c(v,v') <= P(x_0=v): True
+  T=4: average over f of E m^2 equals s_T = E sum_v w(v)^2: True
+  T=4: variance over f equals 2 sum_(v!=v') c^2: True
+  T=4: variance over f <= 2 max_v P(x_0=v): True
+  T=4: average over f of (E f(x_0))^2 = sum pi^2 <= max pi: True
+  T=4: s_T >= P(x_0 in S, |S|<=B)^2 / B for 40 random set maps S and B in (1,2,3,5,10): True
+  T=4: E m_T^2 <= E m_(T-1)^2 for the fixed f: True
+    s_T = 0.101593   E m^2 (fixed f) = 0.041699   Var_f = 1.794e-02   2 max pi = 0.200
+  T=5: law of (x_-T,x_T) sums to 1: True
+  T=5: w is a probability vector for every (y,z): True
+  T=5: marginal of x_0 from (y,z,w) equals Tr-law: True
+  T=5: coefficients c(v,v') >= 0, sum to 1, c(v,v') <= P(x_0=v): True
+  T=5: average over f of E m^2 equals s_T = E sum_v w(v)^2: True
+  T=5: variance over f equals 2 sum_(v!=v') c^2: True
+  T=5: variance over f <= 2 max_v P(x_0=v): True
+  T=5: average over f of (E f(x_0))^2 = sum pi^2 <= max pi: True
+  T=5: s_T >= P(x_0 in S, |S|<=B)^2 / B for 40 random set maps S and B in (1,2,3,5,10): True
+  T=5: E m_T^2 <= E m_(T-1)^2 for the fixed f: True
+    s_T = 0.100365   E m^2 (fixed f) = 0.040389   Var_f = 1.799e-02   2 max pi = 0.200
+Petersen chain, period L=8
+  law of x_0 sums to 1: True
+  T=1: law of (x_-T,x_T) sums to 1: True
+  T=1: w is a probability vector for every (y,z): True
+  T=1: marginal of x_0 from (y,z,w) equals Tr-law: True
+  T=1: coefficients c(v,v') >= 0, sum to 1, c(v,v') <= P(x_0=v): True
+  T=1: average over f of E m^2 equals s_T = E sum_v w(v)^2: True
+  T=1: variance over f equals 2 sum_(v!=v') c^2: True
+  T=1: variance over f <= 2 max_v P(x_0=v): True
+  T=1: average over f of (E f(x_0))^2 = sum pi^2 <= max pi: True
+  T=1: s_T >= P(x_0 in S, |S|<=B)^2 / B for 40 random set maps S and B in (1,2,3,5,10): True
+    s_T = 0.308427   E m^2 (fixed f) = 0.723371   Var_f = 1.421e-02   2 max pi = 0.200
+  T=2: law of (x_-T,x_T) sums to 1: True
+  T=2: w is a probability vector for every (y,z): True
+  T=2: marginal of x_0 from (y,z,w) equals Tr-law: True
+  T=2: coefficients c(v,v') >= 0, sum to 1, c(v,v') <= P(x_0=v): True
+  T=2: average over f of E m^2 equals s_T = E sum_v w(v)^2: True
+  T=2: variance over f equals 2 sum_(v!=v') c^2: True
+  T=2: variance over f <= 2 max_v P(x_0=v): True
+  T=2: average over f of (E f(x_0))^2 = sum pi^2 <= max pi: True
+  T=2: s_T >= P(x_0 in S, |S|<=B)^2 / B for 40 random set maps S and B in (1,2,3,5,10): True
+  T=2: E m_T^2 <= E m_(T-1)^2 for the fixed f: True
+    s_T = 0.141746   E m^2 (fixed f) = 0.656698   Var_f = 1.664e-02   2 max pi = 0.200
+  T=3: law of (x_-T,x_T) sums to 1: True
+  T=3: w is a probability vector for every (y,z): True
+  T=3: marginal of x_0 from (y,z,w) equals Tr-law: True
+  T=3: coefficients c(v,v') >= 0, sum to 1, c(v,v') <= P(x_0=v): True
+  T=3: average over f of E m^2 equals s_T = E sum_v w(v)^2: True
+  T=3: variance over f equals 2 sum_(v!=v') c^2: True
+  T=3: variance over f <= 2 max_v P(x_0=v): True
+  T=3: average over f of (E f(x_0))^2 = sum pi^2 <= max pi: True
+  T=3: s_T >= P(x_0 in S, |S|<=B)^2 / B for 40 random set maps S and B in (1,2,3,5,10): True
+  T=3: E m_T^2 <= E m_(T-1)^2 for the fixed f: True
+    s_T = 0.109712   E m^2 (fixed f) = 0.643885   Var_f = 1.763e-02   2 max pi = 0.200
+Brute force over all 10^6 configurations, T=1
+  L=6,T=1: E m^2 from the heat-kernel formula equals brute force: True
+Brute force over all 10^6 configurations, T=2
+  L=6,T=2: E m^2 from the heat-kernel formula equals brute force: True
+ALL CHECKS PASS
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 nice -n 15 python3 -I   4.24s user 0.02s system 99% cpu 4.272 total

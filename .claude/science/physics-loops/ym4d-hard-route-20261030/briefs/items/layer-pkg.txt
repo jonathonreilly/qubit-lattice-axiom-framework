@@ -1,0 +1,1 @@
+Task: FINISH row 441 (`layer-pkg`) of FINISH.md in this folder. Read that row in full and do exactly what it says, writing library/layer-pkg.md. You are running on the laptop as Codex (gpt-6-astra) instead of the Mini Claude worker; state that provenance at the top of the file. Run to closure.

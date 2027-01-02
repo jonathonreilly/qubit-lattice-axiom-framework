@@ -1,0 +1,25 @@
+'AngularPrice.counts' does not depend on any axioms
+'AngularPrice.channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularPrice.exponentialCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularPrice.productWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularPrice.twoCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularPrice.starCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularPrice.starCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularPrice.separatedBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularPrice.heatExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularPrice.pairPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularPrice.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularPrice.retention' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularPrice.intersect' depends on axioms: [propext, Quot.sound]
+'AngularPrice.effectivePrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+Price.lean:154:8: error: unsolved goals
+case nil
+tt : List (List Rat)
+⊢ mass tt = 0 + mass tt
+'AngularPrice.massAdd' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'AngularPrice.massMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+Price.lean:172:8: error: unsolved goals
+case nil
+⊢ 1 + 0 = 1
+'AngularPrice.expansion' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'AngularPrice.ballCount' depends on axioms: [propext, Classical.choice, Quot.sound]

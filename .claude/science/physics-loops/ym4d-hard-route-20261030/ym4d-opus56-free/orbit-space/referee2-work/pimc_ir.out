@@ -1,0 +1,8 @@
+test of (8.1) summed over k != 0:  <phi^2> - S_M(0)/|X|  <=  (1/2)(s/j)^(1/2) |X|^-1 sum_{k != 0} eps(k)^(-1/2)   (T = 2L, eps = 0.1)
+  D=2 L=4 j=0.50: left side 0.2958 / 0.2959 (two runs)  bound 0.3454  ratio 0.857 ; <phi^2>=0.3390 S(0)/|X|=0.0432
+  D=2 L=4 j=0.70: left side 0.2573 / 0.2591 (two runs)  bound 0.2919  ratio 0.885 ; <phi^2>=0.4044 S(0)/|X|=0.1462
+  D=2 L=4 j=1.00: left side 0.1470 / 0.1480 (two runs)  bound 0.2442  ratio 0.604 ; <phi^2>=0.6311 S(0)/|X|=0.4835
+  D=2 L=6 j=0.70: left side 0.2842 / 0.2797 (two runs)  bound 0.3225  ratio 0.874 ; <phi^2>=0.4015 S(0)/|X|=0.1196
+  D=3 L=4 j=0.30: left side 0.3193 / 0.3219 (two runs)  bound 0.3908  ratio 0.820 ; <phi^2>=0.3306 S(0)/|X|=0.0100
+  D=3 L=4 j=0.42: left side 0.3128 / 0.3129 (two runs)  bound 0.3303  ratio 0.947 ; <phi^2>=0.3527 S(0)/|X|=0.0399
+  D=3 L=4 j=0.60: left side 0.1797 / 0.1800 (two runs)  bound 0.2763  ratio 0.651 ; <phi^2>=0.5673 S(0)/|X|=0.3874

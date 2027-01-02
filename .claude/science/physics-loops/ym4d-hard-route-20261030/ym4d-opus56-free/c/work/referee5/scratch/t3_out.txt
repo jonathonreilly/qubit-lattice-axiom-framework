@@ -1,0 +1,5 @@
+(B.2): max defect over boundary, all edges, w in -2..2: 1.38e-15
+max |d_mu f| where z_mu outside (1/10,9/10): 0.00e+00
+eta(1-t)+eta(t)-1 max: 4.4e-16
+(B.3): max defect 3.6e-15 ; max|beta'_X-beta_X|/pi = 10.016287 (<=12) ; max|w'-w| = 2 (<=2) ; max|w| = 1 (<=1)
+reflection invariance of P: defect 4.0e-15

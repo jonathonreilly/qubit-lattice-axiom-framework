@@ -1,0 +1,6 @@
+n=8192 k=3 gap estimate 0.1825  (tree value 0.1716)
+fbar^2 = 7.21e-06   1/n = 1.22e-04
+T= 1.0 S=150: E m^2=0.1955  E sum w^2=0.1961  diff=-0.0006 (se 0.0187) ok   K(2T)=7.53e-02  exp(-2T gap)=6.94e-01
+T= 2.0 S=150: E m^2=0.1081  E sum w^2=0.1124  diff=-0.0043 (se 0.0119) ok   K(2T)=2.72e-02  exp(-2T gap)=4.82e-01
+T= 4.0 S=120: E m^2=0.0406  E sum w^2=0.0389  diff=+0.0018 (se 0.0051) ok   K(2T)=6.35e-03  exp(-2T gap)=2.32e-01
+T= 6.0 S=90: E m^2=0.0110  E sum w^2=0.0123  diff=-0.0013 (se 0.0022) ok   K(2T)=1.94e-03  exp(-2T gap)=1.12e-01

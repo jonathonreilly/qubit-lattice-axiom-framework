@@ -1,0 +1,11 @@
+Starting TwoWaves
+Free 76%; load 1.58 1.74 2.07
+cc1979760eb0450cecf6aa216c6b8079482f8e9f502db915f071d087df88967f  TwoWaves.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.TwoWaves.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TwoWaves.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TwoWaves.equalEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TwoWaves.equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TwoWaves.monomials' does not depend on any axioms
+'R2456.TwoWaves.differenceWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished TwoWaves

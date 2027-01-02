@@ -1,0 +1,6 @@
+ 8:46  up 7 days,  1:15, 2 users, load averages: 3.20 3.75 4.09
+N=4: grid mean of F(k,0) = 9.096e-02; mean |F_ch(k,0)| = 1.234; L(0) = 1.3e-28
+N=6: grid mean of F(k,0) = 5.691e-03; mean |F_ch(k,0)| = 1.616; L(0) = 1.3e-28
+N=8: grid mean of F(k,0) = 3.347e-04; mean |F_ch(k,0)| = 1.502; L(0) = 1.3e-28
+
+[exited with code 0]

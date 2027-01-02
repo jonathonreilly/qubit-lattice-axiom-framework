@@ -1,0 +1,28 @@
+mask action normal_rank least_nonzero largest_null
+000 0.00e+00 0 0 0.00e+00
+001 0.00e+00 9 2 0.00e+00
+010 0.00e+00 9 2 0.00e+00
+011 0.00e+00 9 2 3.15e-16
+100 0.00e+00 9 2 0.00e+00
+101 0.00e+00 9 2 3.68e-16
+110 0.00e+00 9 2 1.19e-16
+111 0.00e+00 9 2 5.61e-16
+shear plaquettes=104976 arrival_mismatches=0 departure_mismatches=3888
+        0.28 real         0.25 user         0.00 sys
+            28835840  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                2865  page reclaims
+                   6  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 144  voluntary context switches
+                  15  involuntary context switches
+          5841771268  instructions retired
+          1108511150  cycles elapsed
+            18612800  peak memory footprint

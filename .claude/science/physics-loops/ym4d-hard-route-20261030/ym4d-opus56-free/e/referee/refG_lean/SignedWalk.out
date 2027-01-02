@@ -1,0 +1,2 @@
+'R2456.SignedWalk.spectrum' does not depend on any axioms
+'R2456.SignedWalk.counts' depends on axioms: [propext]

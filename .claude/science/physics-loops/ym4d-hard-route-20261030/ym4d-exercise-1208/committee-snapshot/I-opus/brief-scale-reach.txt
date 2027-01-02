@@ -1,0 +1,89 @@
+Probe: carry weak-coupling control of the SU(2) Wilson stiffness from beta^(1/400) to order-one stiffness
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+At weak coupling the record controls the theory only on the first perturbative scales. A proof of the
+gap must cross every scale from the lattice spacing to the physical size, where the effective coupling
+is of order one. This probe attacks that crossing for one quantity. Solve it: prove the bound below,
+or find the exact step where every available method stops. Choose the method freely.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/. Unless
+this brief says otherwise, no second model has checked a result cited here. Check what you use against
+the primary file.
+
+THE QUANTITY
+
+- One-wall slab: sites (t, x), t in {0, ..., r}, x in (Z/n)^3. Wilson weight prod_p exp(beta Re U_p),
+  Re q = tr q / 2, Haar measure on the free links. The direction-1 links of one wall carry exp(theta X),
+  X a unit imaginary quaternion; the other wall links are 1. Z_r(theta) is the integral over the other
+  links. The stiffness is H_r(n; beta) = (r/n^3) d^2/dtheta^2 [-log Z_r(theta)] at theta = 0.
+  (library/cmteh-signedsusc-opus.md §0, L14-23; library/cmteg-longstep-astra62.md L58-64.)
+- F_r(n) is the Gaussian (one-loop) prediction for H_r - beta, defined at signedsusc §0. Its leading
+  behaviour is -g_1 log r with g_1 = 11/(3 pi^2), the asymptotic-freedom coefficient.
+
+WHAT IS PROVED (row 2246, Claude Opus, unchecked)
+
+- Theorem 1: |H_r(n) - beta - F_r(n)| <= beta^(-4/25) on 1 <= r <= n <= beta^(1/400), for beta >= an
+  absolute beta_* (signedsusc L5-8, §1). On that window the two-height comparison reduces to the
+  Gaussian slack. The whole logarithmic decrement comes from non-Abelian commutator vertices; U(1)
+  and commuting configurations get none (§4.4).
+- Why the method stops (§4.1-4.2): per-volume pressure bounds lose the signal once n >> beta^(1/2000).
+  A conditioning decomposition turns the missing variance into the same problem one scale up.
+- The missing estimate (§4.3, L103-114): with F = J + delta_beta V_r = sum_x A_x, a bound
+      r sum_y [ Cov_beta(A_0, A_y) - Cov_G(A^(2)_0, A^(2)_y) ] <= slack, uniform in n, sign kept.
+  Perturbation theory gives xi_r = O_r(beta^(-1)) uniformly in n at each order (§4.3, ARGUED).
+- Reach (§5): the proved range covers log r <= (1/400) log beta. Order-one stiffness needs
+  log r of about beta / g_1.
+- Other weak-coupling rows reach further for other quantities: row 2226 (a ceiling at heights
+  r <= beta^(1/(2*10^9))); row 2189 (a finite-volume gradient bound for 2^36 exact blockings at a very
+  large coupling); row 2194 (Kotecky-Preiss for single-scale Wilson densities with small connected
+  perturbations, an effective-action class). Read their FINISH rows and notes.
+- Literature: the record cites Balaban's renormalization-group papers and the Sussman-Alpoge release
+  account (row 2194 step 0 names them). Read the sources you rely on; do not rely on summaries.
+
+THE INEQUALITY
+
+Fix a large constant B (state its value). Prove that for every beta >= beta_0 and all r <= n with
+beta^(1/400) <= r and log r <= (beta - B)/g_1,
+
+    H_r(n; beta) >= beta + F_r(n) - epsilon     (or the two-sided version),
+
+with epsilon an absolute constant small enough that the two-height comparison of row 2246 (O) keeps its
+Gaussian slack (state the value you use), uniformly in n. Any statement that carries the same
+signed control to heights where H_r is a fixed constant, uniformly in n, counts. A proof on a smaller
+range that is not polynomial in beta (for example log r up to a fixed fraction of beta) is a partial
+deliverable; state the range exactly.
+
+THE TASK
+
+1. Before any computation is read, write the criteria of a GUIDE (cheap falsifier), then run it. A
+   finite or floating-point computation is a guide, never a proof step.
+2. Prove the inequality, or the partial form.
+3. If you find that it cannot be proved by the means on file and in the literature, name the exact
+   first estimate that fails, at a named scale, and say whether it fails for the Wilson measure itself
+   or only for the method.
+
+TESTS (fixed now)
+
+T1. U(1) in four dimensions: the same method must give no logarithmic decrement (H stays near beta).
+T2. Five-dimensional SU(2) at weak coupling: the decrement must vanish as in row 2246's F3 control.
+T3. The two coexistence twins (rows 1948, 1953): say whether your bound distinguishes them from Wilson,
+    or say that it need not because it holds only at weak coupling.
+
+Kill rule. If the run ends without a proved lemma at a named scale beyond beta^(1/400), give the first
+unproved step exactly. Two rounds of this line without such a lemma end it (FINISH rule 13 (c)).
+
+DELIVERABLE
+
+A note with: the GUIDE criteria and results; the proof, the partial range, or the exact failing
+estimate; T1-T3; and a RESULT line. Lean 4.36.0 kernel for any finite computation that is a proof
+step. In that kernel decide does not reduce comparisons of rational numbers: state them over Nat or Int
+with the denominators cleared. Say exactly which statement the kernel checked.
+
+HOW THE RESULT WILL BE USED
+
+A proof carries the weak-coupling side of the problem to the scale where the coupling is of order one.
+The team's other attacks then need to work only on that last range. A model of another provider will
+check any result before anything builds on it.

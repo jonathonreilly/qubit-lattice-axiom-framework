@@ -1,0 +1,11 @@
+Starting CubicNorm
+Free 80%; load 2.12 1.90 1.79
+29c9c39d664bfa8c67bfd4dcbb5bfde6138b27dd7ffc84fd725a0e3c7d4d0c0d  CubicNorm.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.CubicNorm.chiral' does not depend on any axioms
+'R2456.CubicNorm.conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CubicNorm.norm' does not depend on any axioms
+'R2456.CubicNorm.polarization' does not depend on any axioms
+'R2456.CubicNorm.kappa' does not depend on any axioms
+'R2456.CubicNorm.coefficient' does not depend on any axioms
+Finished CubicNorm

@@ -1,0 +1,21 @@
+'Quat.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quat.fourSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quat.lean:23:9: error: Function expected at
+  Rat.le_total
+but this term has type
+  ?m.24 ≤ ?m.25 ∨ ?m.25 ≤ ?m.24
+
+Note: Expected a function because this term is being applied to the argument
+  y
+Quat.lean:23:31: error: Tactic `rcases` failed: `x✝ : ?m.27` is not an inductive datatype
+'Quat.le_of_sq' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Quat.lean:35:9: error: Function expected at
+  Rat.le_total
+but this term has type
+  ?m.13 ≤ ?m.14 ∨ ?m.14 ≤ ?m.13
+
+Note: Expected a function because this term is being applied to the argument
+  0
+Quat.lean:35:31: error: Tactic `rcases` failed: `x✝ : ?m.16` is not an inductive datatype
+'Quat.cross' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Quat.mixed' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

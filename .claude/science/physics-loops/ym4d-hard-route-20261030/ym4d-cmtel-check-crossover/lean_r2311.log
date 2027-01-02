@@ -1,0 +1,10 @@
+System-wide memory free percentage: 67%
+27a48092cb42dc34a895e365a9abf2ff9e0ba5b8a3641dd68a138be87bacdf26  R2311.lean
+exit=0
+'Row2311.kappa_lt_g1_cleared' does not depend on any axioms
+'Row2311.wilson_shape_head' does not depend on any axioms
+'Row2311.wilson_second_step' does not depend on any axioms
+'Row2311.adjoint_loss_value' does not depend on any axioms
+'Row2311.adjoint_beats_calibrated' does not depend on any axioms
+'Row2311.carry_bounded' does not depend on any axioms
+nice ~/.elan/bin/lean -j1 -M 4000 R2311.lean  0.18s user 0.09s system 57% cpu 0.455 total

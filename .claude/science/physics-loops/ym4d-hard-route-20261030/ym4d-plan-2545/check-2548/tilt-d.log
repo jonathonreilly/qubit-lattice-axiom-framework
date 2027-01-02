@@ -1,0 +1,30 @@
+(d) zonal mixtures p = sum_k alpha_k mu_{tau_k e0}, tau_k = beta*H + eta_k, |eta_k| <= 2 beta
+    C_true = 1/gap (plain metric, discretised); B6 = pi^2 * sup_t (1 + int |s-t|^2 int_0^1 (1-u) e^J du dalpha(s));
+    B3 = 8 pi^2 (1+beta^2) exp(beta*min(2,2/H)).  Claim: C_true <= B6 <= B3.
+   beta=  1.0 H=0.0 etas/beta=[-2.0, 2.0] alpha=[0.5, 0.5]: C_true=    0.556354  B6=     63.9338  B3=     1166.83  log(C_true)/beta=-0.586  ok
+   beta=  1.0 H=1.0 etas/beta=[-2.0, 2.0] alpha=[0.5, 0.5]: C_true=    0.526891  B6=     62.8549  B3=     1166.83  log(C_true)/beta=-0.641  ok
+   beta=  1.0 H=4.0 etas/beta=[-2.0, 2.0] alpha=[0.5, 0.5]: C_true=    0.278277  B6=     54.0029  B3=     260.356  log(C_true)/beta=-1.279  ok
+   beta=  1.0 H=2.0 etas/beta=[-2.0, 0.0, 2.0] alpha=[0.3, 0.4, 0.3]: C_true=    0.383883  B6=     48.2836  B3=     429.254  log(C_true)/beta=-0.957  ok
+   beta=  1.0 H=0.5 etas/beta=[-2.0, -1.0, 1.5] alpha=[0.6, 0.3, 0.1]: C_true=    0.380267  B6=     66.4303  B3=     1166.83  log(C_true)/beta=-0.967  ok
+   beta=  3.0 H=0.0 etas/beta=[-2.0, 2.0] alpha=[0.5, 0.5]: C_true=     4.44604  B6=     3313.05  B3=    318535.0  log(C_true)/beta=+0.497  ok
+   beta=  3.0 H=1.0 etas/beta=[-2.0, 2.0] alpha=[0.5, 0.5]: C_true=     2.50818  B6=     2197.15  B3=    318535.0  log(C_true)/beta=+0.307  ok
+   beta=  3.0 H=4.0 etas/beta=[-2.0, 2.0] alpha=[0.5, 0.5]: C_true=    0.114982  B6=     422.841  B3=      3538.6  log(C_true)/beta=-0.721  ok
+   beta=  3.0 H=2.0 etas/beta=[-2.0, 0.0, 2.0] alpha=[0.3, 0.4, 0.3]: C_true=     0.61445  B6=     604.519  B3=     15858.9  log(C_true)/beta=-0.162  ok
+   beta=  3.0 H=0.5 etas/beta=[-2.0, -1.0, 1.5] alpha=[0.6, 0.3, 0.1]: C_true=    0.836865  B6=     2006.15  B3=    318535.0  log(C_true)/beta=-0.059  ok
+   beta=  6.0 H=0.0 etas/beta=[-2.0, 2.0] alpha=[0.5, 0.5]: C_true=     319.785  B6=    998748.0  B3=  4.75472e+8  log(C_true)/beta=+0.961  ok
+   beta=  6.0 H=1.0 etas/beta=[-2.0, 2.0] alpha=[0.5, 0.5]: C_true=     49.8627  B6=    209259.0  B3=  4.75472e+8  log(C_true)/beta=+0.652  ok
+   beta=  6.0 H=4.0 etas/beta=[-2.0, 2.0] alpha=[0.5, 0.5]: C_true=   0.0591423  B6=     1670.85  B3=     58677.9  log(C_true)/beta=-0.471  ok
+   beta=  6.0 H=2.0 etas/beta=[-2.0, 0.0, 2.0] alpha=[0.3, 0.4, 0.3]: C_true=    0.885086  B6=     4086.65  B3=  1.17858e+6  log(C_true)/beta=-0.020  ok
+   beta=  6.0 H=0.5 etas/beta=[-2.0, -1.0, 1.5] alpha=[0.6, 0.3, 0.1]: C_true=     3.02439  B6=    235686.0  B3=  4.75472e+8  log(C_true)/beta=+0.184  ok
+   beta= 10.0 H=0.0 etas/beta=[-2.0, 2.0] alpha=[0.5, 0.5]: C_true=    264410.0  B6=  2.33759e+9  B3= 3.86902e+12  log(C_true)/beta=+1.249  ok
+   beta= 10.0 H=1.0 etas/beta=[-2.0, 2.0] alpha=[0.5, 0.5]: C_true=     6046.63  B6=  7.83052e+7  B3= 3.86902e+12  log(C_true)/beta=+0.871  ok
+   beta= 10.0 H=4.0 etas/beta=[-2.0, 2.0] alpha=[0.5, 0.5]: C_true=   0.0357053  B6=      4632.5  B3=  1.18354e+6  log(C_true)/beta=-0.333  ok
+   beta= 10.0 H=2.0 etas/beta=[-2.0, 0.0, 2.0] alpha=[0.3, 0.4, 0.3]: C_true=     1.14196  B6=     17995.8  B3=  1.75653e+8  log(C_true)/beta=+0.013  ok
+   beta= 10.0 H=0.5 etas/beta=[-2.0, -1.0, 1.5] alpha=[0.6, 0.3, 0.1]: C_true=     23.9899  B6=  1.71004e+8  B3= 3.86902e+12  log(C_true)/beta=+0.318  ok
+   beta= 15.0 H=0.0 etas/beta=[-2.0, 2.0] alpha=[0.5, 0.5]: C_true=  2.11579e+9  B6= 4.23158e+13  B3= 1.90692e+17  log(C_true)/beta=+1.432  ok
+   beta= 15.0 H=1.0 etas/beta=[-2.0, 2.0] alpha=[0.5, 0.5]: C_true=  4.17393e+6  B6= 1.27227e+11  B3= 1.90692e+17  log(C_true)/beta=+1.016  ok
+   beta= 15.0 H=4.0 etas/beta=[-2.0, 2.0] alpha=[0.5, 0.5]: C_true=   0.0238675  B6=     10420.2  B3=  3.22632e+7  log(C_true)/beta=-0.249  ok
+   beta= 15.0 H=2.0 etas/beta=[-2.0, 0.0, 2.0] alpha=[0.3, 0.4, 0.3]: C_true=     1.38871  B6=     60087.8  B3= 5.83331e+10  log(C_true)/beta=+0.022  ok
+   beta= 15.0 H=0.5 etas/beta=[-2.0, -1.0, 1.5] alpha=[0.6, 0.3, 0.1]: C_true=      513.61  B6= 7.33231e+11  B3= 1.90692e+17  log(C_true)/beta=+0.416  ok
+   all cases consistent with the claim
+nice /usr/local/bin/python3 tilt.py d  31.35s user 0.10s system 99% cpu 31.457 total

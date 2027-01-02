@@ -1,0 +1,26 @@
+neg_logic.lean:6:2: error: `grind` failed
+case grind
+R : Type
+inst : CommRing R
+U0 V0 Ub s U2 F2 V2 : R
+h1 : F2 - V2 = s * V0
+h2 : U2 = Ub + s * U0
+h : ¬U2 * V0 + 2 * (V2 - F2) * U0 = Ub * V0
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] F2 - V2 = s * V0
+    [prop] U2 = Ub + s * U0
+    [prop] ¬U2 * V0 + 2 * (V2 - F2) * U0 = Ub * V0
+  [eqc] False propositions
+    [prop] U2 * V0 + 2 * (V2 - F2) * U0 = Ub * V0
+  [eqc] Equivalence classes
+    [eqc] {U2, Ub + s * U0}
+    [eqc] {s * V0, F2 - V2}
+  [ring] Ring `R`
+    [basis] Basis
+      [_] s * V0 + -1 * F2 + V2 = 0
+      [_] V0 * Ub + F2 * U0 + -1 * (V2 * U0) + -1 * (V0 * U2) = 0
+      [_] s * U0 + Ub + -1 * U2 = 0
+    [diseqs] Disequalities
+      [_] ¬-1 * (F2 * U0) + V2 * U0 = 0

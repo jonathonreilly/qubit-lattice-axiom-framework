@@ -1,0 +1,5 @@
+# Smoke test of the first version of bn_guide.py (uniform test functions, 3 x 3 top eigenvalue), copied from the session output.
+# command: bn_guide.py 1.02 4 3000 300 11 0.0 2.04   (first version: no pattern argument, uniform field c * 1)
+c=0.0  L=4 plaq=0.2465 mean_w0=-0.0003 tau_trans=0.70 tau_long=0.78 | long: K=0.2573(59) D=0.7496(5) | trans: K=0.2606(32) D=0.7500(2)
+c=2.04 L=4 plaq=0.3005 mean_w0=0.5084  tau_trans=0.82 tau_long=0.98 | long: K=0.2031(54) D=0.6085(5) | trans: K=0.2551(41) D=0.7972(2)
+# The K values are top eigenvalues of a sampled 3 x 3 matrix and are biased upward (exact value at c = 0 is 0.25).

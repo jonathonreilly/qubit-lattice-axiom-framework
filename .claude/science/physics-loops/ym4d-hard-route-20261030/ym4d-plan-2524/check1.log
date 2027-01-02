@@ -1,0 +1,26 @@
+nice: setpriority: Operation not permitted
+'Window2524.tipClearance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window2524.causalBalls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window2524.halfWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window2524.curlScales' does not depend on any axioms
+'Window2524.exponentLoss' depends on axioms: [propext, Quot.sound]
+Window.lean:38:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  a ≥ 1
+  6*a - b + c ≤ 0
+where
+ a := ↑u
+ b := ↑(8 * u * 2) * ↑u
+ c := ↑(16 * u) * ↑u
+'Window2524.intervalStep' depends on axioms: [propext, sorryAx]
+Window.lean:41:32: warning: Variable name `hh` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hh
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Window2524.cutoffMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window2524.tailChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window2524.derivativeBudget' depends on axioms: [propext, Quot.sound]

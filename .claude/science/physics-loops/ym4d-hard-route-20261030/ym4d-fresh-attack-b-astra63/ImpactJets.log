@@ -1,0 +1,17 @@
+memory free % 66
+load averages 2.70 2.64 2.42
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'SpinImpact.jetS' depends on axioms: [propext]
+'SpinImpact.jetR' depends on axioms: [propext]
+'SpinImpact.jetT' depends on axioms: [propext]
+'SpinImpact.getPa' does not depend on any axioms
+'SpinImpact.getPb' does not depend on any axioms
+'SpinImpact.getPp' does not depend on any axioms
+'SpinImpact.getQq' does not depend on any axioms
+'SpinImpact.getPQ' does not depend on any axioms
+'SpinImpact.getPq' does not depend on any axioms
+'SpinImpact.getQa' does not depend on any axioms
+'SpinImpact.getQb' does not depend on any axioms
+'SpinImpact.getdiff' does not depend on any axioms
+'SpinImpact.getdiff2' does not depend on any axioms
+'SpinImpact.getder' does not depend on any axioms

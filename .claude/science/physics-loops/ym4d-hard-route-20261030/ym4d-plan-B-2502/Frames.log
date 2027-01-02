@@ -1,0 +1,5 @@
+'FrameCheck.alternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrameCheck.anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrameCheck.commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrameCheck.readTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrameCheck.pressureFactors' depends on axioms: [propext, Classical.choice, Quot.sound]

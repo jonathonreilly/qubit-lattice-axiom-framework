@@ -1,0 +1,66 @@
+# every numerical constant used in C.1,C.2,C.6,C.7 re-derived with rationals (exp/log by enclosing floats)
+from fractions import Fraction as Fr
+from math import exp, log, log1p, expm1, sqrt
+ok=True
+def chk(name, lhs, rhs):
+    global ok
+    good = lhs <= rhs
+    ok &= good
+    print(("ok  " if good else "FAIL"), name, float(lhs), "<=", float(rhs), " slack %.4g" % (float(rhs)-float(lhs)))
+u=Fr(1,100)
+h0=Fr(1);h1=Fr(2006,1000);h2=Fr(404,100);h3=Fr(82,10)
+print("--- C.2")
+chk("h1", 2*h0+Fr(6,10)*h0**2*u, h1)
+chk("h2", 2*h1+Fr(6,10)*h1**2*u, h2)
+chk("h3", 2*h2+Fr(6,10)*h2**2*u, h3)
+chk("c1", Fr(6,10)*h0**2, Fr(6,10)); chk("c2", Fr(6,10)*h1**2, Fr(242,100)); chk("c3", Fr(6,10)*h2**2, 10); chk("c4", Fr(6,10)*h3**2, 50)
+chk("h3 u<=1/10", h3*u, Fr(1,10))
+print("--- 1.2")
+S=expm1(0.1); chk("S bound", S, 0.106)
+chk("0.54", (1+S*S)*(expm1(0.1)/0.1)/2, 0.54)
+chk("0.6", 2*0.54**2, 0.6)
+print("--- C.1(a)")
+chk("2.2", -log1p(-0.16)/0.08, 2.2)
+print("--- C.6(b)")
+tot=0
+hs=[h0,h1,h2,h3]
+for f in range(1,5):
+    cost=4*Fr(54,100)*sum(hs[:f])
+    chk("k>=2: f=%d doubling cost"%f, cost, Fr(25*(4**f-1),2))
+    chk("k=1: f=%d"%f, Fr(216,100)+(25*(4**(f-1)-1)*4 if f>1 else 0), 25*(4**f-1))
+chk("33", 4*Fr(54,100)*sum(hs), 33)
+chk("S_j(M)", Fr(54,100)*(1+Fr(3,10)*u), Fr(55,100))
+chk("S_j(E_iM)", Fr(54,100)*Fr(6,10)*u, Fr(1,100))
+chk("d_i(M')", 2*(1+Fr(1,100))+Fr(110,100), 4)
+print("--- C.7(a)")
+for d in (3,4):
+    for K in range(3,8):
+        lhs=Fr(1,50*2**(2**(K-1))); rhs=Fr(1,100*4**(d-1))
+        print("d",d,"K",K,"u bound",float(lhs),"needed",float(rhs), lhs<=rhs)
+    chk("rate d=%d"%d, Fr(25*(4**d-1),50), Fr(4**d,2))
+print("--- C.7(b)")
+chk("0.03", Fr(22,10)*Fr(1,100), Fr(3,100)); chk("prefactor", sqrt(8), 3); chk("sigma 0.34", 0.34, log(2)/2)
+print("--- C.7(c) step 1")
+chk("S0(EiN)", Fr(54,100)*Fr(1,50), Fr(108,10000))
+chk("d0(N)", Fr(6,10)*(h2/50)**2, Fr(4,1000))
+chk("S0(N)", Fr(54,100)*Fr(4,1000), Fr(22,10000))
+chk("sum", 2*(Fr(4,1000)+Fr(108,10000))+2*Fr(22,10000), Fr(35,1000))
+chk("<=1/100", Fr(35,1000)/4, Fr(1,100))
+chk("y_m", Fr(242,100)*Fr(35,1000)**2, Fr(3,1000))
+chk("y_{m+1}", Fr(242,100)*Fr(3,1000)**2, Fr(3,100000))
+chk("y_{p+1} stable", Fr(242,100)*Fr(3,100000)**2, Fr(3,100000))
+chk("v step first", 2*Fr(6,10)*Fr(35,1000)**2+Fr(3,1000), Fr(45,10000))
+ser=sum(Fr(1,4**j)*Fr(1,4)**(2**j-1) for j in range(1,8)); chk("0.064 series", ser, Fr(64,1000))
+chk("v", Fr(35,1000)+Fr(64,1000)*Fr(45,10000), Fr(36,1000))
+print("--- C.7(c) step 2")
+chk("4^k 2^-2^k", max(Fr(4**k,2**(2**k)) for k in range(1,8)), 1)
+chk("S0 0.009", Fr(54,100)*Fr(41,10000)*4, Fr(9,1000))
+chk("Cf start", Fr(36,1000)*(1+Fr(9,1000)), Fr(37,1000))
+chk("0.144", Fr(36,1000)*4, Fr(144,1000))
+chk("0.0016", exp(0.144)*0.037**2, 0.0016)
+chk("0.0036", Fr(22,10)*Fr(16,10000), Fr(36,10000))
+chk("5.006", 3+2+Fr(6,10)*u, Fr(5006,1000))
+chk("Cf step", 9*Fr(36,10000)+Fr(5006,1000)*Fr(3,100000), Fr(37,1000))
+print("--- remark")
+chk("0.41", 0.41, log(1/(50*0.035/4))/2)
+print("ALL OK" if ok else "SOME FAIL")

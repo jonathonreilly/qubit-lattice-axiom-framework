@@ -1,0 +1,7 @@
+'R2585Companions.one_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585Companions.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585Companions.companion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585Companions.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585Companions.step_size' depends on axioms: [propext, Quot.sound]
+'R2585Companions.prices' does not depend on any axioms
+'R2585Companions.endpoints' does not depend on any axioms

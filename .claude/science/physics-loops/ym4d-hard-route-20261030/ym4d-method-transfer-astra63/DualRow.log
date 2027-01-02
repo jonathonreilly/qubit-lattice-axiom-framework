@@ -1,0 +1,8 @@
+Free 67%; load 1.96 1.67 1.67
+3d013a125884dc89ac3b82d8c36a4358ad364b68441db6686112769d9b768495  DualRow.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.DualRow.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.DualRow.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.DualRow.schur' depends on axioms: [propext, Quot.sound]
+'R2456.DualRow.phase' does not depend on any axioms
+'R2456.DualRow.limits' does not depend on any axioms

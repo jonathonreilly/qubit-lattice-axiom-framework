@@ -1,0 +1,77 @@
+Check: one gapped continuum phase from neutral premises, with no electric-flux assumption
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+This is a check of one written argument. It decides whether the electric-flux (charged) part of the
+team's finite-size criterion lies on the critical path.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+The October release is github.com/yang-mills-group/OpenAI-YM-20261028 at commit
+3456e5e75cf8d4cd558955a5c7638fba2d68f464. Clone it into a new empty folder of your own and read the
+Lean files at that commit. Do not build it.
+
+THE OBJECT
+
+Row 2279, library/cmtei-oneneutralphase-opus.md (Claude Opus 5.5; no other model has read it). The
+claim, in short: assume the neutral target-torus premises
+  N1 a simple top of the transfer restricted to the zero-electric-flux sector P_0, on the target
+     spatial torus of period P, at the October coupling beta_{N,P};
+  N2 neutral excited ratio lambda_{1,0}/lambda_{0,0} <= exp(-m a), one physical m > 0;
+  N3 neutral excited weight s_0(N,P) -> 0, mesh limit first, then P along the refined order;
+and no assumption on the charged (twisted) sectors. Then the note proves that:
+  (a) registered non-wrapping insertions commute with the three centre flips;
+  (b) Z_0 >= Z/8, and omega_0 <= 8 omega_per on the reflected Gram form and on every two- or
+      four-copy cyclic form;
+  (c) a common neutral subsequence exists;
+  (d) the neutral gap passes to the limit;
+  (e) the limit is one October phase x*, an atom of the phase measure of weight >= 1/8;
+  (f) x* has a nonzero, correctly normalized excitation, by the October state-uniform OPE clause.
+It concludes that this gives the October actor L.actors x* with a gap >= m. Its RESULT line is in
+FINISH row 2279.
+
+Context you may use (do not re-check). Row 2245 (library/cmteh-thermalport-astra62.md) is the
+full-torus consumer. It was checked by Claude Opus 5.5 in row 2260 (library/cmtei-checkthermalport-
+opus.md). Its hypothesis is a per-period seed on the October family. Row 2274
+(library/cmtei-selectedfields-opus.md) lists shortcuts that fail for that consumer, among them
+"a neutral trace". Say whether that failure conflicts with row 2279 or concerns a different
+conclusion.
+
+THE TASK
+
+Check row 2279 line by line. Use your own derivation where you can, not the note's wording. The
+load-bearing steps are:
+1. §2.1-2.3: flip commutation; twisted positivity Z^z > 0 (the note marks the twisted trace
+   identity ARGUED: prove it or find the gap); Z_0 >= Z/8; the domination inequality and the exact
+   class of forms on which it holds.
+2. §3: extraction of a common subsequence (Banach-Steinhaus on each D_K, then the diagonal in mesh
+   and period).
+3. §4: passage of the neutral gap to the limit for every padded positive-time polynomial.
+4. §6: the identification of the neutral limit with ONE October phase x* and the atom bound
+   mu({x*}) >= liminf Z_0/Z. This is the step most likely to fail. Check every cited October
+   declaration (Resolution.Out, Spread, the chamber flow, Mixture.lean) at the pinned commit.
+5. §7: nontriviality from the OPE clause. Check that the clause is stated for every state with
+   state-independent coefficients, as the note claims.
+6. §10: are N1-N3 stated on the target tori (spatial period P, growing) and not on one box? State
+   exactly what a future proof must supply.
+Also test the two examples of §8 (distinct one-point means; norm outside the neutral summand).
+Say whether each is correctly classified as allowed or excluded by the October premises.
+
+Kill rule. A step that fails and cannot be repaired within this run is a K2 for that step. Give the
+first failing step and the smallest counterexample or missing declaration. If the atom step (4)
+fails but (1)-(3) hold, say what weaker conclusion survives.
+
+DELIVERABLE
+
+A table with one row per load-bearing step (HOLDS / HOLDS WITH CORRECTION / FAILS, and the
+evidence), the corrections, the exact scope of the conclusion, the exact premises a future neutral
+proof must supply, and a RESULT line. Lean 4.36.0 kernel for any finite computation used as a proof
+step. Say exactly which statement the kernel checked.
+
+HOW THE RESULT WILL BE USED
+
+If row 2279 holds, the team will treat the charged (electric-flux) half of its finite criterion as
+off the critical path and will aim at neutral premises. If it fails, the charged half stays on the
+path. Another probe, running at the same time, asks whether a neutral seed on one box gives N1-N3.
+Do not read its output.

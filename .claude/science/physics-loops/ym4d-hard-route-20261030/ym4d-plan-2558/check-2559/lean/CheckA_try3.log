@@ -1,0 +1,18 @@
+'CheckA.sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.amgm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.cs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.trunc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.ev_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.binom_small' does not depend on any axioms
+'CheckA.lowest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.parity_step' depends on axioms: [propext, Quot.sound]
+'CheckA.odd_period_fails' does not depend on any axioms
+'CheckA.plaquettes' depends on axioms: [propext]
+'CheckA.same_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 ~/.elan/bin/lean -j1 -M 4000   1.30s user 0.12s system 100% cpu 1.426 total

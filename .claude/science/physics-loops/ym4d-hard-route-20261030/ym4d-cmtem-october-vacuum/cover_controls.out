@@ -1,0 +1,6 @@
+mass_squared=1 nullity(small,large,twisted)=(0,0,0) direct=11.901211327070 characters=11.901211327070 cover_minus_blocks=0.000e+00
+site_shift=0.000e+00 torus_shift=7.959423765933 expected_15_log_c=7.959423765933
+mass_squared=0 nullity(small,large,twisted)=(1,1,0) direct=10.461692127941 characters=10.461692127941 cover_minus_blocks=1.137e-13
+pinned=29.869813183620 pinned_minus_mean_zero=19.408121055678
+site_shift=0.000e+00 torus_shift=7.959423765933 expected_15_log_c=7.959423765933
+peak_rss_bytes=30523392

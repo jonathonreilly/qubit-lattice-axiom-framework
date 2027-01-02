@@ -1,0 +1,7 @@
+Starting StarPlant
+Free 66%; load 1.43 1.57 1.67
+9fc3832cf213b4f0678348a14285582c491b8fd17c9b7dddcaeaa62b40ff1f43  StarPlant.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.StarPlant.incidence' does not depend on any axioms
+'R2456.StarPlant.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished StarPlant

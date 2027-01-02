@@ -1,0 +1,4 @@
+4 sum 8 zero full / residue 0 8 maxes 2 0 most common residue [(8, 1)]
+6 sum 336 zero full / residue 48 48 maxes 16 32 most common residue [(16, 12), (8, 8), (48, 1), (32, 1)]
+8 sum 2856 zero full / residue 8 456 maxes 32 192 most common residue [(4, 32), (48, 10), (8, 8), (24, 8), (28, 8), (80, 8)]
+10 sum 58880 zero full / residue 720 4000 maxes 232 2208 most common residue [(32, 48), (136, 40), (12, 32), (144, 24), (40, 24), (128, 20)]

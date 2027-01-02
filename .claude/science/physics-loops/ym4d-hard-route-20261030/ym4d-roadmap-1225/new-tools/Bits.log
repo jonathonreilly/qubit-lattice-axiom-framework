@@ -1,0 +1,3 @@
+'Bits.cutoff' depends on axioms: [propext, Quot.sound]
+'Bits.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bits.seed' depends on axioms: [propext, Quot.sound]

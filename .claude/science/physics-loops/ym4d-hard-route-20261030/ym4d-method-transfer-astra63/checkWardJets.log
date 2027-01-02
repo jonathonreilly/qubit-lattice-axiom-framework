@@ -1,0 +1,72 @@
+Starting WardJets
+Free 80%; load 1.69 1.71 1.69
+9013740e919f3aff8cf60c1ec355243c46d279520755138fd143a51f1d841f0f  WardJets.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.WardJets.jet0z0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet0z1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet0z2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet0z3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet0z4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet0z5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet0z6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet0z7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet0z8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet0z9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet0z10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet0z11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet0z12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet0z13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet0z14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet0z15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet0z16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet0z17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet0z18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet0z19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet0z20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet3z0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet3z1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet3z2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet3z3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet3z4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet3z5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet3z6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet3z7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet3z8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet3z9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet3z10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet3z11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet3z12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet3z13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet3z14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet3z15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet3z16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet3z17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet3z18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet3z19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardJets.jet3z20' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished WardJets
+Starting WardRank1x0
+Free 80%; load 2.01 1.79 1.71
+96e203f441e7809a7d86b0f2a9536164a82d5539c166d8dea00b139bdbbea75f  WardRank1x0.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.WardRank1x0.component0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardRank1x0.component1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardRank1x0.component2' does not depend on any axioms
+'R2456.WardRank1x0.component3' does not depend on any axioms
+'R2456.WardRank1x0.component4' does not depend on any axioms
+'R2456.WardRank1x0.component5' does not depend on any axioms
+'R2456.WardRank1x0.component6' does not depend on any axioms
+'R2456.WardRank1x0.component7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardRank1x0.component8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardRank1x0.component9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardRank1x0.inverse0' does not depend on any axioms
+'R2456.WardRank1x0.inverse1' does not depend on any axioms
+'R2456.WardRank1x0.inverse2' does not depend on any axioms
+'R2456.WardRank1x0.inverse3' does not depend on any axioms
+'R2456.WardRank1x0.inverse4' does not depend on any axioms
+'R2456.WardRank1x0.inverse5' does not depend on any axioms
+'R2456.WardRank1x0.inverse6' does not depend on any axioms
+'R2456.WardRank1x0.inverse7' does not depend on any axioms
+'R2456.WardRank1x0.inverse8' does not depend on any axioms
+'R2456.WardRank1x0.inverse9' does not depend on any axioms
+Finished WardRank1x0

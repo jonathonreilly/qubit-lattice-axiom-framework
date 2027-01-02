@@ -1,0 +1,159 @@
+Probe: carry SU(2) Wilson theory from its calibrated coupling up to one physical seed
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+The record reduces the gap to one finite statement at one physical size, stated below. Solve it:
+prove it, or find the model or computation that shows this kind of proof cannot reach it.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+Unless this brief says otherwise, no second model has checked a result cited here. Check what you
+use against the primary file. Another run of this brief, or a separate probe on the ultraviolet
+anchor below, may be in progress on another model. Do not read their outputs.
+
+THE MEASURE AND THE TWO SEEDS
+
+- Measure. Haar probability on SU(2) links of the periodic torus, weight
+  prod_p exp(-beta(1 - Re tr U_p/2)). Z_beta(n^4) is the full untwisted partition function and
+  Phi_2(D; beta) = 16 log Z_beta(D^4) - log Z_beta((2D)^4).
+- Families. Prove the seed on ONE family, at the family's own coupling, with D = r/a:
+  (Oct) October family (github.com/yang-mills-group/OpenAI-YM-20261028 at 3456e5e75cf8): coupling
+        beta_{N,P}, mesh a_N; cofinally many periods P of the refined order, arbitrarily fine N.
+  (SA)  Sussman-Alpoge family: beta_k = betaAt(L,M,k,g0) (LANE/lean/gapchain/GapChain/Stage0.lean
+        L151), a = L^{-k}, infinitely many k.
+  On both, beta/log(1/a) -> 11/(3 pi^2). A proof uniform over couplings with this asymptotic freedom
+  serves both.
+- Seed E(r), the full seed: Phi_2(r/a; beta) <= 1/100. Equivalently, up to a factor 1.02,
+  W = 8 theta_0 + 4 theta_1 + 2 theta_2 + theta_3 <= 1/200, with theta_j the full thermal sum (all
+  eight flux sectors, all multiplicities) at period D on the box (2D)^j x D^(3-j) (row 2262,
+  library/cmtei-boxgap-fable.md, Lemma E; checked by row 2284). Consumer: row 2245
+  (library/cmteh-thermalport-astra62.md), checked by rows 2260 and 2274: a gap for the October
+  selected theory. On SA, row 2214 R-E with the release's Offset theorem (no second check).
+- Seed N(r), the neutral seed (row 2281, library/cmtej-neutralprop.md; a check is running): on the
+  periodic cube of side n = r/a (4 | n, n >= 2^70), the excited thermal sum of the states even under
+  the three centre flips, at period floor(n/512), is at most 1/2. Its threshold is 1/2, not 1/100.
+  Consumer: row 2281 Theorem 7.1 then row 2279 (library/cmtei-oneneutralphase-opus.md; checked by
+  rows 2280 and 2289, with correction): one gapped October phase with a nonzero excitation.
+  E(r_0) implies N(2^15 r_0). For Wilson, any proof of N(r) also proves the electric-flux bound,
+  unless the Wilson family is in the all-magnetic branch (row 2281 §8, from row 1161 S12, checked).
+- Contraction. Once Phi_2 <= 1/100, doubling contracts: Phi_2(2x) <= 70 Phi_2(x)^2 (row 2206,
+  library/cmte-contraction-opus.md, checked).
+
+THE ENDS OF THE BAND AND THE PHYSICAL SCALE
+
+- Strong coupling: the full seed holds for 0 <= beta <= 0.816009490 on even tori with periods >= 26
+  (FINISH.md yardstick line). Weak coupling: the record's endpoint is existential (y_F > 2^2800, rows
+  1464/1467); its weak comparisons reach only a range polynomial in beta (rows 2246, 2268, 2275).
+  A fixed physical side is exp(beta/g_1) lattice units.
+- GUIDES (not proofs; recalled lattice numbers and a dilute glueball/torelon model): the full seed is
+  expected from about r sqrt(sigma) = 2.9-3.2, with the flux sectors carrying most of W (row 2283 §4;
+  row 2286, library/cmtej-ledgerguide-luna.md). That is lattice side D about 10-50 at
+  beta = 2.3-2.85.
+- At weak coupling on a fixed box, the zero-mode part of Phi_q grows like (q^4 - 1)(3/2) log beta and
+  the flux part is about log 8 per small torus (row 2214 §5, ARGUED; row 2032, one-loop sign and
+  coefficient, checked by row 2034). Row 2032 also proves a sufficient condition (6) for a
+  cutoff-independent negative step of Phi at weak coupling.
+- The ultraviolet anchor (Sigma-1): there are r_0 > 0 and S < infinity with Phi_2(r_0/a; beta) <= S
+  for all late cutoffs of one family. It is GUESSED, not proved (rows 2262, 2284). A separate probe
+  attacks it now. You may assume it. If you do, state exactly the form you assume.
+
+WHAT TWO ROUNDS OF ONE-SCALE ATTACKS FOUND (results, not limits on your method)
+
+- Paid at the calibrated couplings (checked by row 2285): single columns decorrelate faster than any
+  power of D (row 2261 eq. (1)); the diagonal conditional responses and the localization errors of
+  the two-replica form of 2A_i are smaller than every inverse power of D (row 2272 eqs. (8)-(9)).
+- Paid, unchecked: on SA at r = 8, the thermal weight beyond polynomial rank R_{D^2}, in vacuum units,
+  all flux sectors (row 2282, library/cmtej-cruxledger-openai.md, eq. (7)); truncation errors (8),
+  (8a) there.
+- Every one-box estimate of the collective term reduced to the gap at physical size: the signed
+  covariance (10) of row 2272; the locked-seam region of the replica square needs per-site D^-3 decay
+  at physical separation 2 (row 2288, library/cmtej-replica-response.md); the count of slow levels
+  (11) of row 2282; the first neutral resolution increment (row 2287); the small-ball condition (S1)
+  for the six-link chair (row 2295).
+- Every comparison with strong coupling worked only far inside the proved strong region:
+  beta <= 1/(96 D^4) (row 2291), beta <= 1/240 (row 2292), beta < 1/18 (row 2287), beta < 0.2286
+  (row 2278).
+- Weak-side extensions met a multiscale input: a wall-field tail under the Wilson slab law (row
+  2294), a cutoff-uniform estimate on a coarser boundary law (row 2293), and two-loop drift (row 2268,
+  conditional: an additive O(1) error cannot be carried across exponentially many scales).
+
+THE STYLE OF THIS ROUND (required)
+
+The one-box rounds ended without a lemma on the collective term. This is the one repair round, in a
+changed style: the proof must move in scale from the family's own calibrated coupling. It must not
+pass through a fixed intermediate bare coupling on the Wilson axis. The reason (row 2283 §3, ARGUED;
+row 2282 T6, PROVED for log-affine theories with the contraction): an entrance at a bare coupling
+beta* forces a differentiable pressure near beta*, and SU(N >= 5) Wilson theory has bulk first-order
+transitions at fixed bare couplings, while on its own calibrated family it is expected to satisfy
+the seed. A proof of this style needs the one-loop sign and the exact Wilson form at the calibrated
+coupling. It needs no SU(2)-specific property. How you move in scale, and which objects you carry,
+is your choice.
+
+MUST AVOID (checked by a second provider)
+
+- Product, dressed-product or register-product references in open cells (rows 2244, 2256; checked
+  by 2266, 2273; the repair 2270 failed; 2290 re-derives 2273 on Wilson).
+- Stiffness hypotheses on all profiles or all pins (row 2241 Theorem K, checked by 2254).
+- The neutral crossing bound (9) with a free constant as a sufficient target (row 2263).
+- Collision-weighted bin sampling in the neutral slice test (row 2271 (CS); corrected in rows 2282
+  (1) and 2284).
+- Pointwise transverse adjoint-line ordering (row 2264, read and confirmed by row 2292).
+
+UNCHECKED; you may challenge
+
+- Restricted local-fluctuation crossings are passed by the coexistence twins (row 2261 T4, scope
+  narrowed by row 2285).
+- (14) of row 2247 is open for Wilson; its Gaussian base case fails (row 2284).
+- The locked-seam picture of row 2288; the reduction of row 2294 to a soft-current variance.
+- Entry of a blocked action into the strong-coupling cluster class needs Wilson purity near 1e-137
+  (row 2197).
+
+THE TASK
+
+1. Before reading any computation, write down the criteria of a GUIDE (a cheap falsifier) for your
+   mechanism, then run it. Exact small cases or numerics are guides, never proof steps.
+2. Prove E(r) or N(r) on one family by a proof of the style above. A proof that assumes only the
+   anchor is a full deliverable.
+3. A partial deliverable is a scale-step lemma at a named scale in the band, uniform in the cutoff,
+   that bears on the collective term: the coarse, signed, zero-momentum part that the twins, Coulomb
+   theory and massless Maxwell keep. A lemma only on terms already paid does not count.
+4. If a step fails, give the model or computation that shows it.
+Spend at most about 20 percent of the run on obstructions, unless an obstruction is your result.
+
+TESTS (fixed now; a valid mechanism must meet all of them)
+
+T1. Strong coupling (beta <= 0.816): it must pass.
+T2. Four-dimensional compact U(1) at weak coupling: it must fail. Name the step and the ledger.
+T3. Five-dimensional SU(2) at weak coupling (a heuristic is enough): it must fail. The zero-mode
+    rotor of row 2282 T3 is one known failure mode.
+T4. The coexistence twins of rows 1948 (library/gap-select-astra62.md) and 1953
+    (library/gap-wpar-astra62.md): they fail the seed at every size. Name the property of the Wilson
+    weight that they lack and the step that uses it.
+T5. Massless Gaussian Maxwell: every static or local bound you use either fails there, or you name
+    the later step that fails there.
+T6. Your proof must not need a fixed bare coupling at which SU(N >= 5) Wilson theory has a
+    transition, unless it uses a quantitative SU(2) fact there.
+T7. The spectator model of row 2214 §4 (library/cmte-pressure-opus.md): transfer structure and the
+    value of the defect alone give no crossing. Name the dynamical input your step uses that the
+    spectator lacks.
+T8. Two-loop drift (row 2268): no additive O(1) error carried across exponentially many scales.
+
+Kill rule. A mechanism that passes T2, T3, T4, T5 or T7 is not a proof. Record it as a K3 for that
+style and change style. If the run ends without a step lemma as in task 3, write the first unproved
+step exactly. That step must not be the seed itself, the collective term, or an equivalent
+restatement (FINISH rule 13 (d)). If it is, say so plainly. Then this line closes.
+
+DELIVERABLE
+
+A note with: the GUIDE criteria and results; the proof, the step lemma, or the counterexample;
+T1-T8; which ledgers your argument pays (neutral, flux, vacuum, multiplicity); the first unproved step
+exactly; and a RESULT line. Lean 4.36.0 kernel for any finite computation that is a proof step. In
+that kernel decide does not reduce comparisons of rational numbers: state them over Nat or Int with
+the denominators cleared. Say exactly which statement the kernel checked.
+
+HOW THE RESULT WILL BE USED
+
+A proof of E(r) on the October family, given row 2245, gives the SU(2) gap for the October selected
+theory. A proof of N(r) gives one gapped October phase through rows 2281 and 2279. A model of another
+provider will check any proof or step lemma before anything builds on it.

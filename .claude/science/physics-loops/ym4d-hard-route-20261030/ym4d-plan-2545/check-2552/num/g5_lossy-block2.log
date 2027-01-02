@@ -1,0 +1,18 @@
+cases 80 ; S/Y range 0.03125 .. 0.77617, median 0.5303 ; share with S/Y < 0.3: 0.19
+S11    tests   960  largest (lhs - rhs) -1.986e-07  ok
+S11a   tests   960  largest (lhs - rhs) -1.986e-07  ok
+S11b   tests   960  largest (lhs - rhs) -2.238e-01  ok
+S12    tests   960  largest (lhs - rhs) -2.476e-03  ok
+S13    tests    53  largest (lhs - rhs) -7.170e-03  ok
+S14    tests    53  largest (lhs - rhs) -7.752e-02  ok
+S17    tests   960  largest (lhs - rhs) +0.000e+00  ok
+S2     tests   106  largest (lhs - rhs) +1.110e-15  ok
+S3     tests    80  largest (lhs - rhs) -1.731e-06  ok
+S7     tests    80  largest (lhs - rhs) -9.068e-09  ok
+floor  tests    80  largest (lhs - rhs) -2.172e-07  ok
+flags recomputed at 60 digits: 0 ; violations at 60 digits: 0
+S/Y in [0.00, 0.10):   7 cases ; best F over 12 random (c, ell): median 0.0454, max of F/(S/Y) 1.0000
+S/Y in [0.10, 0.30):   8 cases ; best F over 12 random (c, ell): median 0.2295, max of F/(S/Y) 1.0000
+S/Y in [0.30, 0.70):  55 cases ; best F over 12 random (c, ell): median 0.5394, max of F/(S/Y) 1.0000
+S/Y in [0.70, 0.95):  10 cases ; best F over 12 random (c, ell): median 0.7126, max of F/(S/Y) 1.0000
+criterion NOT met

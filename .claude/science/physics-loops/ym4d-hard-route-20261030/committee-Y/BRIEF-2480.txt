@@ -1,0 +1,53 @@
+Targeted cross-provider check: infinite-volume thermal-pressure gap reduction, strict weakening, and Banks-Zaks selectivity of the stress-dispersion tail
+
+Independently audit the unchecked late sections (`sections 1000-1005` and `sections 1050-1054`, plus a targeted selectivity check of `sections 1006-1049, 1055-1078`) of `LANE/ym4d-fresh-attack-astra63/build.md` (FINISH row 2453, authored by OpenAI GPT-6.3-Astra, 56,197 lines at lane commit `a6bae8042`). Earlier checks in rows 2457, 2458, 2468, 2469, and 2472 read snapshots ending at line 45,140 (`section 805`); no second provider has checked `sections 1000-1078`. This is an ordinary verification and consumer-comparison probe under FINISH rules 12 and 13(d); it is not a rule 14 rejection test. You need no committee plan. Do not read committee folders or any parallel check output that appears after FINISH row 2476.
+
+OBJECT UNDER CHECK (derive solvable controls first before opening `build.md`)
+
+On an ordered continuum representative `(F, M)` of the 4D Yang-Mills family (`M(t; L^3) = sum_{i >= 1} e^{-t E_i(L^3)}`), let `p_1(t) = lim_{L -> infinity} (t L^3)^{-1} log M(t; L^3)` be the infinite-spatial-volume 1-period excess thermal pressure at Euclidean time period `t = 1/T_temp`, and put `Pi(t) = t^4 p_1(t)` (the dimensionless Stefan-Boltzmann ratio `P(T_temp) / T_temp^4`).
+
+Before reading `build.md`, compute `Pi(t)` as `t -> infinity` on four solvable 3+1D controls:
+(i) a free massive scalar of mass `Delta > 0`;
+(ii) free massless `U(1)` Maxwell / massless bosons;
+(iii) a gapped bulk theory of mass `Delta > 0` tensored or modified on the 3-torus `L^3` by an area-law `O(L^2)` family of boundary/surface/toron states so `log M(t; L^3) = c_surf L^2 + t L^3 p_1^{bulk}(t)`; and
+(iv) 4D perturbative Banks-Zaks gauge theory (`SU(3)` coupled to `N_f = 16` massless fundamental Dirac fermions: asymptotically free in the UV with `b_0 > 0` and nonzero UV trace anomaly, flowing in the IR to a weakly coupled gapless 4D CFT).
+
+PRIMARY SOURCES TO READ
+
+In `LANE` (`~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030`):
+- `ym4d-fresh-attack-astra63/build.md`:
+  - `sections 1000-1005` (lines 52,858-53,200: `Lemmas 1653-1657`, `Theorem 1658`, `Proposition 1659`, `Lemmas 1660-1661`, `Theorem 1662` `(3502)-(3503)`, `Corollary 1663`), tracing upstream definitions in `sections 550-552` (line 32,304), `section 586` (line 34,201, `(2190)-(2195)`), and `sections 993-999` where cited;
+  - `sections 1050-1054` (lines 54,948-55,162: `Lemmas 1726-1728` `(3605)-(3611)`, `Theorem 1729` `(3612)`, `Corollary 1730` `(3613)-(3614)`, `Theorem 1731` `(3615)`, `Corollary 1732`);
+  - `sections 1006-1049` and `sections 1055-1078` (lines 53,201-54,947 and 55,163-56,197: `Lemma 1664` `(3508)`, `Theorem 1712`, `Theorem 1725`, `Lemmas 1753-1761`, `Proposition 1762` `(3678)`), for Task 3's selectivity audit.
+- Context and checked status of upstream hypotheses `H1`-`H5` and inequalities `(1689)`, `(1692)`, `(5.16)`: `library/check-cube-test-reduction-carbon.md` (row 2468), `library/check-witness-reselection-carbon.md` (row 2469), `library/check-graph-evaluator-carbon.md` (row 2472), `library/cube-attack-2567-carbon.md` (row 2473), `library/link-cov-65-carbon.md` (row 2476, Theorem 5.3(2) `(5.16)`), and `library/cmtev-contract-r8.md` (section 0.0 `Reduction`, `Strictly weaker`, and section 0.2 `MS2`).
+
+TASKS
+
+1. Line-by-line check of the infinite-volume thermal-pressure gap reduction (`sections 1000-1005` and `1050-1054`).
+   Check every step and report `HOLDS`, `HOLDS AFTER CORRECTION` (with the exact corrected statement), `GAP`, or `FALSE` with line numbers:
+   (a) Localized oscillator menu and band retention (`Lemmas 1653-1657`, `Theorem 1658` `(3493)`): energy-band leakage bound `(3485)-(3486)`, commutator and energy accuracy under bounded resolvent regularization `(3489)-(3490)`, preliminary phase-observing POVM `E_s = K_s^* K_s` `(3494)` with entropy cost `-log m` `(3495)`, and infinite-volume division by `D^3` yielding `Pi(t) >= c_v' beta^3 R^{-3} int sup_s omega_chi(D_s) dP(chi)` `(3493)`.
+   (b) Slope records and almost-everywhere gap test (`Proposition 1659`, `Lemmas 1660-1661`, `Theorem 1662` `(3502)-(3503)`, `Corollary 1663`): counting slope-`2 theta` records of `U_i(chi)`, summation of `(log h_k)^{gamma - 2} (1 + log log h_k)^2` for `0 <= gamma < 1`, lower bound `(3501)` when `m_chi < a/4` using `Theorem 1375` and `(3035)`, and the deduction from `Pi(2^x) <= epsilon` plus the past integral `(3502)` (using monotonicity `(1689)` of `t^2 p_1(t)`).
+   (c) Upgrade from `P`-almost-every phase to **every** supported simple-vacuum phase (`sections 1050-1054`, `Lemmas 1726-1728`, `Theorem 1729` `(3612)`, `Corollary 1730`, `Theorem 1731` `(3615)`): check carefully the two-stage spatial reflection inequality `liminf_{L -> infinity} b_L(T^2) >= omega_chi(T^2)` `(3606)` in `Lemma 1726` (reflection before vs. after `L -> infinity` on `M = 2^{3k}` intermediate subcubes), the perturbed ground state `rho_{L,z}` `(3607)-(3609)` in `Lemma 1727`, the operator-form polynomial lower bound `P <= D` `(3610)` in `Lemma 1728` (especially whether enlarged polynomial supports overlap safely while exact experiments stay spacelike-separated in `Theorem 1729`), and the interval-packing past condition `(3615)` in `Theorem 1731`.
+   (d) Catalog of upstream premises: state plainly which of `H1`-`H5` (rows 2468, 2469, 2472) and which intermediate theorems of `build.md` (`Theorem 943`, `Theorem 961`, `Theorem 1375`, `(1689)`, `(2195)`, `(3035)`) `Theorem 1731` relies on, and verify whether the reduction holds for **every** compact connected simple group `G` (including centerless `G_2, F_4, E_8` and quotients `SO(3)`).
+
+2. Rule 13(d) strict-weakening comparison (`cmtev-contract-r8.md` section 0.0).
+   Let `(H-Pi)` denote the thermal-pressure hypothesis of `Theorem 1731` `(3615)` (or `Corollary 1663`). Test both directions of `Strictly weaker`:
+   - Does `S1a` (`Phi_2(D) <= 1/100`), does `(2567)` (equivalently `(65)`), and does sublinear cylinder log-heat `(H-TR42)` (`log M(C_* log L; L^3) <= L^{delta + o(1)}` with `0 <= delta < 1` and `log M(L/2; L^3) = o(L)`) imply `(H-Pi)` on the matched trajectory? (Check the inequality `Pi(u) <= (u/L)^3 log M(u; L^3) + 9 C u^4 / L^2` from row 2476 `(5.16)` and `Theorem 795`.)
+   - Does the converse fail (verify on control (iii) or another 4D reflection-positive torus/cylinder family that `(H-Pi)` holds while `S1a`, `(2567)`, `(65)`, and `(H-TR42)` all fail)?
+
+3. Targeted selectivity check on the unfinished stress-dispersion tail (`sections 1006-1049, 1055-1078`).
+   Do not re-derive all 3,000 lines of Bessel algebra in `sections 1006-1078`. Instead:
+   (a) Check the logical statement and proof of `Corollary 1732` (line 55,155) from `Theorem 1725` and `(3613)`: if `limsup_{t -> infinity} Pi(t) < infinity`, does gaplessness in a supported phase force `B_* = sup_{b > 0} b^{-2} rho_2((0, b^2]) < infinity` and hence a scale- and special-conformal-covariant IR stress tensor `t` (`Theorem 1725`)?
+   (b) Test `sections 1006-1049` and `1055-1078` against the 4D Banks-Zaks CFT comparator (control (iv)): identify every physical/axiomatic input used in `sections 872-905, 1006-1049, 1055-1078` (Wightman axioms, conserved `T_{mu nu}`, ANEC / causal frame exchange `(3508)` and `(3666)`, UV asymptotic freedom `b_0 > 0` and trace anomaly `(1965)`). Determine whether **any** equation in `sections 1006-1078` separates pure `N_f = 0` `SU(2)` Yang-Mills from 4D Banks-Zaks gauge theory, or whether even a completed proof of `B_* < infinity` in `sections 1055-1078` would hold identically in gapless Banks-Zaks CFTs and therefore cannot by itself exclude `m_chi = 0` without a pure-gauge (`N_f = 0`) crossover estimate on `Pi(t)`.
+
+Give separate verdicts on Tasks 1(a)-(d), Task 2, and Task 3(a)-(b). Preserve credit at proved scope for every valid statement; do not use any finding as a rule 14 rejection test.
+
+Process appendix (fixed text added by the team lead to every lane brief; it does not change the task above).
+1. Honesty. Label every claim PROVED (complete written proof), CHECKED (by whom), ARGUED, GUESSED or CITED (with file and line). Report failures, gaps and negative results as plainly as successes. A finite example or a floating-point computation is a guide, never a proof step.
+2. Lean. Exact finite computations that a proof uses go to the Lean 4.36.0 kernel on the Mac mini (ssh bridger; call ~/.elan/bin/lean -j1 -M 4000 <file>; work in your own folder under "/Volumes/SANDISK SSD/lean-replay/"). Use plain decide or a proof term; no native_decide, no sorry; run #print axioms after every theorem and report the output verbatim. Start a Lean job only when the Mini shows at least 40 percent free memory (memory_pressure).
+3. Machines. Python or other numerics: nice, one BLAS thread (OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1), under 2 GB of memory, in your own scratch folder. Never print host names.
+4. Record. The team's record is in ~/ym4d-lead/clone (the lane folder .claude/science/physics-loops/ym4d-hard-route-20261030: FINISH.md, library/) and ~/Projects/Physics. Read what you need; check claims against primary files.
+5. Output. Create your output file with your first write and add to it as you go. End with a line beginning "RESULT:" that states what was proved, what failed, and the first unproved step. Do not edit any repository other than through your output files, and do not commit, push or post anything unless your logistics footer says your runner does it.
+
+---
+Logistics footer from the team lead (FINISH row 2480). LANE here is the copy in the current folder, .claude/science/physics-loops/ym4d-hard-route-20261030/ (library/, FINISH.md and ym4d-fresh-attack-astra63/build.md, copied at lane commit d59c581cd). Write your full answer to check.md in the current folder: create it with your first write and add to it as you go. Write nothing outside the current folder. Do not edit any repository, commit, push or post anything.

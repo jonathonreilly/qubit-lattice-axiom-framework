@@ -1,0 +1,55 @@
+Targeted cross-provider check: sublinear cylinder log-heat detector, mesh-first continuum transport, strict weakening, and unsmoothed crossing scale
+
+Independently audit a chain of working mathematical arguments from branch `codex/ym4d-gap-20261215` of `~/Projects/Physics` at commit `8e6059353ffaaeb06949ca680be50b8c7961bcbe` (authored entirely by OpenAI GPT-6.3-Astra, with no prior cross-provider check). This is an ordinary targeted check and consumer-comparison probe under FINISH rules 12 and 13(d); it is not a rule 14 rejection test. You need no committee plan. Do not read committee folders or any parallel check output that appears after FINISH row 2476.
+
+SETUP AND DEFINITIONS (derive your own control test first before opening the submission files)
+
+Consider four-dimensional isotropic pure SU(2) Wilson lattice gauge theory with normalized Haar probability on each link and weight `prod_p exp(-beta (1 - Re U_p))` where `Re U_p = (1/2) Re tr_{C^2}(U_p)` and `beta > 0`, on an even spatial 3-torus of side `n` links with lattice spacing `a` and physical side `L = n a`. At fixed `(a, n, beta)`, take the infinite-time Perron limit first: let `T` be the positive self-adjoint physical transfer operator on gauge-invariant slice states, `lambda = ||T||` its simple Perron top, `pi` the stationary slice probability law, `R = T / lambda` the normalized transfer, `H = -a^{-1} log R`, and `Z_j = Tr(R^j) >= 1` the full Perron-normalized heat trace. Let `2 a u ~ C_* log L` for a constant `C_* > 0`.
+
+Before reading the target notes, check on two solvable 3+1D controls (a free massive lattice/continuum boson of mass `Delta > 0`, and a free massless boson on `L^3` with the spatial zero oscillator removed) how `log Z_{2u}` at `2 a u = C_* log L` and `log Z_{n/2}` at `a (n/2) = L/2` scale as `L -> infinity` (`a -> 0`). Confirm in particular whether `log Z_{n/2} = O(1) = o(L)` already holds in the massless control while `log Z_{2u}` separates `O(e^{-c log L})` (massive, `C_* > 3/Delta`) from `(L / log L)^3` (massless).
+
+SOURCE FILES TO AUDIT
+
+Read from `~/Projects/Physics` at commit `8e6059353ffaaeb06949ca680be50b8c7961bcbe` (via `git -C ~/Projects/Physics show 8e6059353ffaaeb06949ca680be50b8c7961bcbe:<path>`, or from the staged copy if your logistics footer maps one), under `research/mass-gap/ym4d-20261215/followup/`:
+- `activation30.md` (`GA30`, specifically `GA30.3` and `GA30.4`),
+- `tensor39.md` (`NT39` section 1, skew/plain trace majorization),
+- `diagonal40.md` (`DT40` section 2, two-level diagonal transfer along `e_0 +- e_i` via Gaussian splitting of the crossed plaquette),
+- `et41.md` (`ET41` sections 1-2, sequential sign-innovation moment generating bound `(3)`),
+- `tensor42.md` (`TR42`, all sections, equations `(1)`-`(7)`),
+- `freeze42.md` (`BF42` sections 1-3), `quant42.md` (`QB42`), and `rare42.md` (`RF42`, equations `(1)`-`(5)`),
+- `matching35.md` (`MC35` section 4) and `rh41.md` (`RH41`, equations `(1)`-`(2)`), using `independent27.md` (`BL27.1`) and `arms39.md` (`AR39`) where cited.
+
+From `LANE` (`~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030`), read `library/cmtev-contract-r8.md` (section 0.0 definitions of `Consumer`, `Reduction`, `Strictly weaker`, and section 0.2 `MS2`), `library/cmtev-skeleton-r1.md` (`S1`, `S1a`, `S1f`, `S6`, `S10`, `S12`), `library/check-cube-test-reduction-carbon.md` (row 2468), `library/cube-attack-2567-carbon.md` (row 2473, Theorem 2(2)), and `library/link-cov-65-carbon.md` (row 2476, Theorem 5.3(2)).
+
+TASKS
+
+1. Line-by-line verification of the `TR42` and `RF42` finite-cutoff and limiting detector chain.
+   Check every load-bearing step and report `HOLDS`, `HOLDS AFTER CORRECTION` (giving the repaired statement and proof), `GAP`, or `FALSE` with file and line numbers:
+   (a) `TR42` section 1 (`tensor42.md` `(1)`-`(3)`): `D(P || Q) <= log Z_n`; pointwise domination `k_{g_i}(x,y) <= d(x) d(y)` with `d(x) = sqrt(k_b(x,x))` and `||d||_{L^2(pi)}^2 = Z_b`; cancellation of `Z_n` in `D(P_signs || prod_i P_i) <= q log Z_b`; and two-axis iteration `(3)` on unconditional slabs without rotating conditioned measures.
+   (b) `DT40` section 2, `NT39` section 1, and `TR42` section 2 (`tensor42.md` `(4)`-`(5)`): the Gaussian splitting `e^{beta s.r} = e^{-beta} E[e^{sqrt(beta) Y.s} e^{sqrt(beta) Y.r}]` across the diagonal hyperplane `t +- x_z`, positive semidefiniteness and entrywise nonnegativity of the two-level diagonal transfer, treatment of the unitary closing shift `(n/2)(e_0 -+ e_z)`, dyadic Schatten padding (`GA30.3`), Cauchy contour radii on singleton anchors, and whether `DT40` section 2 / `TR42` `(1)`-`(6)` extend from `SU(2)` to every compact connected matrix group `G subset U(m)` with the Wilson action `beta sum_p (1 - (1/m) Re tr U_p)`.
+   (c) `ET41` section 2 and `TR42` sections 3-4 (`tensor42.md` `(6)`-`(7)`): sequential one-string prediction `p_i`, the MGF bound `8 N t^2` without joint two-string conditioning, control of `r = E_P[(A F)^2]` via `W_J`, and exclusion of positive spectral weight on `(0, (3 - delta)/C_*)` above the whole kernel `ker H` under `(H-TR42)`: `log Z_{2u} <= L^{delta + o(1)}` (`0 <= delta < 1`, or `delta = 1` with `log Z_{2u} = o(L)`) and `log Z_{n/2} = o(L)` (taking `b_x = b_y = 2u`).
+   (d) `BF42`, `QB42`, and `RF42` (`rare42.md` `(1)`-`(5)`): integration over a single shared public threshold `z in [-1, 1]` after computing entropy, disjointness of site-reflected partner events `B_{-2j-1} != B_{-2j} = ... = B_{-2j+k-1}` after translation to offset zero (`RF42` `(3)`), the `1 / log T` low-band integral `(1)`, and the conditional vacuum-simplicity conclusion `(5)` under polynomial `Z_{2u} <= L^K` plus `Z_{n/2} -> 1` (or vanishing returns `<g, R^{n/2} g> -> 0` on a total centered family).
+
+2. Mesh-first continuum transport (`S1f` consumer check) and Rule 13(d) strict-weakening check.
+   Because `TR42` `(6)` is a finite-cutoff inequality at arbitrary `(a, n, beta)`, test transporting `(H-TR42)` onto:
+   (i) the November matched family (`LANE/ym4d-fresh-attack-astra63/build.md` Theorem 1147 / Theorem 943 as audited in `LANE/library/check-cube-test-reduction-carbon.md` section 2.1, using bounded local approximations `(599)` and character decomposition `(1996)`), and
+   (ii) the October family (`OpenAI-YM-20261028` at `3456e5e`, `S6`/`S10`, where mesh limits `a_N = 1/d_N -> 0` precede volume limits `P -> infinity`, using uniform `L^2` clipping `GA30` line 61 and diagonal-flat OS growth from FINISH row 2304).
+   Verify carefully whether taking `a_N -> 0` first at each fixed physical cube `L` (so `Z_{2u} -> M(2 tau_u; L^3)` and `Z_{n/2} -> M(L/2; L^3)`) and then `L -> infinity` gives a valid `S1f` consumer delivering `MS2` (one identified single-vacuum full-field Wightman phase with positive mass gap), stating every retained upstream premise (`P2` or `H1`-`H5`).
+   Then test **both directions** of `Strictly weaker` (`cmtev-contract-r8.md` section 0.0):
+   - Does `S1a` (`Phi_2(D) <= 1/100` via `S12`) and does `(2567)` (equivalently `(65)`) imply `(H-TR42)` on the matched trajectory (check the choice of `C_*` against `m`)?
+   - Does the converse fail in the 4D reflection-positive torus/gauge-transfer class (give an explicit verified counterexample where `(H-TR42)` holds and yields a gapped local-field phase while `S1a`, `(2567)`, and `(65)` all fail)?
+
+3. Audit of the `MC35` section 4 unsmoothed first-crossing lower bound (`RH41` `(1)`-`(2)`).
+   Check `rh41.md` line by line (conditional independence of the four inward depth-`k_m` rays and two straight bridges under `BL27.1`, the Bessel ratio `c_l(R) <= h_beta` for even `l >= 2` at `R <= 6 beta`, and `(2)`: `liminf_{m -> infinity} beta_m / m >= 4 rho / [3 log(1024 / (9 q))] > 0`). State plainly what `beta_m >= c m` (`a = 1/m`) implies relative to the 4D SU(2) asymptotic-freedom coupling trajectory `beta(m) ~ (11 / (3 pi^2)) log m`, and whether `MC35`'s first crossing can realize a non-zero physical volume in `Lambda_YM^{-1}` units.
+
+Give separate verdicts on Tasks 1(a)-(d), Task 2 (consumer validity and strict weakening), and Task 3 (`RH41` and physical scaling). Preserve credit at proved scope for every valid lemma; do not use any finding as a rule 14 rejection test.
+
+Process appendix (fixed text added by the team lead to every lane brief; it does not change the task above).
+1. Honesty. Label every claim PROVED (complete written proof), CHECKED (by whom), ARGUED, GUESSED or CITED (with file and line). Report failures, gaps and negative results as plainly as successes. A finite example or a floating-point computation is a guide, never a proof step.
+2. Lean. Exact finite computations that a proof uses go to the Lean 4.36.0 kernel on the Mac mini (ssh bridger; call ~/.elan/bin/lean -j1 -M 4000 <file>; work in your own folder under "/Volumes/SANDISK SSD/lean-replay/"). Use plain decide or a proof term; no native_decide, no sorry; run #print axioms after every theorem and report the output verbatim. Start a Lean job only when the Mini shows at least 40 percent free memory (memory_pressure).
+3. Machines. Python or other numerics: nice, one BLAS thread (OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1), under 2 GB of memory, in your own scratch folder. Never print host names.
+4. Record. The team's record is in ~/ym4d-lead/clone (the lane folder .claude/science/physics-loops/ym4d-hard-route-20261030: FINISH.md, library/) and ~/Projects/Physics. Read what you need; check claims against primary files.
+5. Output. Create your output file with your first write and add to it as you go. End with a line beginning "RESULT:" that states what was proved, what failed, and the first unproved step. Do not edit any repository other than through your output files, and do not commit, push or post anything unless your logistics footer says your runner does it.
+
+---
+Logistics footer from the team lead (FINISH row 2479). Staged copy: the files of branch codex/ym4d-gap-20261215 at commit 8e6059353ffaaeb06949ca680be50b8c7961bcbe under research/mass-gap/ym4d-20261215/ are at ~/ym4d-lead/check-2479/thread/research/mass-gap/ym4d-20261215/ (the ~/Projects/Physics checkout is shallow and may not hold that commit). LANE is ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030 at a6bae8042 or later. Write your full answer to ~/ym4d-lead/check-2479/check.md: create it with your first write and add to it as you go. Write nothing else outside ~/ym4d-lead/check-2479. Do not edit any repository, commit, push or post anything.

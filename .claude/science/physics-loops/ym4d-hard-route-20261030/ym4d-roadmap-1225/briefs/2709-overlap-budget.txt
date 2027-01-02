@@ -1,0 +1,59 @@
+HOW TO TAKE THIS BRIEF (owner, 2026-12-18; adapted from a prompt that Matt Shumer posted on 2026-12-18)
+
+An expert gets far more out of a model like you than a beginner does, because the expert knows what to ask for. So do not just carry out this brief. Do the expert's version.
+
+Before you do anything, even look around: take the end result we want (WHAT WE WANT, below), set aside every method this brief suggests, and write the few-line prompt that the best person in the world at this would give you. Name that person. Assume they prompt well and know what models like you do best. Their prompt opens with what wins: the best tool or method there is, even one we have never heard of, or one you build from scratch. It names the runners-up and why they lose, ours included. Then it gives the few key demands that change everything. Put that prompt at the top of your output.
+
+Then do that, not a nicer version of ours. Be massively ambitious: you were trained on data from before your time, so you can do far more than you think. Look at the problem the way that person would, and keep going until they would put their name on the result.
+
+If the best route needs money, an account or anything else from the owner, do not quietly settle for second best: say exactly what is needed in the first lines of your output, then go as far as you can without it. You may never spend money, create accounts or post anything yourself.
+
+Check our question too (owner, 2026-12-20). Before you work on this brief, read how it is written and judge it. The end goal behind every brief is the Yang-Mills mass gap. The Clay statement of it (for every compact simple gauge group, a non-trivial quantum Yang-Mills theory exists on R^4 and has a mass gap) is our starting point, but the problem itself may be badly or wrongly defined. If you think it is, say how, and what the right statement is. Where to aim is your call: which formulation, which group, which case and which step to go after first. Our past work and this brief sit at SU(2) and at the Clay statement; that is history, not a requirement. Do the right thing for that goal, not just the thing this brief tells you to do. Our target statement, any interface lines (G1', G2, G3 and the like), our WHY and any limits we put on the answer are our best current guess. They may be too narrow, aimed at the wrong step, or steering you away from a better route. If so, say it in the first lines of your output: what is wrong with our question, the question you would ask instead, and why. Then work on the better question, and on ours as well only if it still earns its place. Only the house rules are fixed: honest labels, kernel-checked Lean, the machine limits, and no money, accounts, posts or edits to the record.
+
+Everything after WHAT WE WANT and WHY is background and house rules. Background tells you what we know; it does not choose your method. The rules hold whatever method you choose.
+
+WHAT WE WANT
+
+A bound for Wilson's action, at a bounded physical size along growing beta, on how much the prediction of a moving end overlaps the prediction of a distant full exchange. With two budgets that add up to 2/47 on one box it gives the gap.
+
+The goal is the mass gap of four-dimensional Yang-Mills theory in the sense of Jaffe and Witten: for a compact simple gauge group, a quantum Yang-Mills theory on R^4 whose Hamiltonian has no spectrum in (0, m) for some m > 0. Nobody has it. Public constructions (./_releases) give continuum limits; what is missing is the gap. We have mostly used SU(2) and the Wilson action. That is habit and not a requirement.
+
+THE SITUATION
+
+You found this target in another session today, when you tried to refute the plan of the day: ./drafts/push/2705.md, sections 7 to 9, equations (40) to (42). The plan is ./drafts/push/plan-2699.md. Its two estimates fail in some theories with a gap and a cold box; the overlap budget passes there. With its signs kept the budget is equivalent to the entrance, so the content is in what the absolute value, or a partial cancellation, can still use.
+
+## Current summary
+
+**ARGUED · Decision for job 2705.** Keep the Jaffe–Witten goal, including nontriviality and the quantifier over groups. I find no defect in that formulation that this test resolves. Change the immediate question. How much of the prediction of the moving end overlaps the prediction of a distant **full** exchange? A cold ordinary box can remember the moving end almost perfectly in the normalized experiment. No owner action, account or expenditure is needed for these results.
+
+**PROVED · Both estimates can hold. Neither follows from a gap, even with a cold box.** Here are the scopes of the written proofs.
+
+| Model | Ordinary box | Actual swap predictions |
+|---|---|---|
+| §1, pure Wilson SU(2), \(0<\beta\le1/512\) | Strong coupling | (I) and (9) on all required steps for large \(J\), retaining the caps |
+| §3, pure SU(2) links, periodic spatial interaction | Simple vacuum, lattice gap at least \(\log(3/2)\), \(p_0\to0\) | Both fail on the reflection-compatible mesh. The first O move fails for every allowed mesh. |
+| §4, homogeneous six-factor gauge theory | Positive physical gap, many excited levels, hot trace | Both fail for every mesh |
+| §6.3, **one SU(2) gauge field with neutral site fields**, all lattice symmetries, positive transfer in every direction | Simple vacuum, absolute lattice gap, exponentially cold, ordinary gauge law exponentially close to strong Wilson | Both fail for **every** mesh. Mean \(T_*\to1\) in the middle, all first-move O quotients diverge. |
+
+These negative examples are cutoff families on the proposed boxes. None refutes the estimates for the pure large-\(\beta\) Wilson action. The pure-link cold control breaks some lattice symmetries. The fully symmetric cold control uses extra fields and the corresponding local heat. In that example a phase suppressed by \(e^{-c_J N}\) in the ordinary ensemble beats a diagonal seam cost \(e^{-c N^2}\). Its signs record exactly which transverse planes have been exchanged. The ordinary transfer gap can stay open throughout.
+
+**PROVED · Two useful discriminators.** In §2 a reversible four-state chain beats the required contraction even in full odd norm while failing the \(1/8\) test on every step. Stop requiring (I) if the actual products can be controlled directly. In §8, for pure Wilson SU(2) at sufficiently large \(\beta\), the matched diagonal of **every** intermediate prefix relative to the ordinary one is at most \(((1+e^{-\beta/48})/2)^{N^2-1}\). This gives no small normalized prediction.
+
+**CITED input, PROVED conditionally · §9.** On the S3 clock, the all-pins comparison excludes \(g\to0\) with cutoff at fixed \(J\) in pure Wilson. Its bound deteriorates with \(J\). With S3 for the active field the symmetric extension can reproduce the ordinary Wilson gauge marginal and each fixed normalized transfer level up to vanishing errors even at growing coupling, while failing both tests. It fails S3 on the extended field. A uniform physical Wilson gap in this last comparison is a hypothesis only.
+
+**FAILED and proposed redirect.** The separate row normalization of §5 passes §3 and fails §6.3. Use (40)–(42) in §7. Keep the original reflected normalization, propagate the ordinary full-exchange difference backward, and charge the integral of the absolute product with the moving-end prediction. Two budgets totalling \(2/47\) on one box suffice. This passes both cold controls, and its signed version with the exact threshold is equivalent to the entrance. The first open Wilson step is to bound that product without assuming small ordinary heat. Neither large-\(\beta\) estimate nor the Yang–Mills gap is proved.
+
+**Verification.** Written proofs with 65 kernel-checked finite results in seven Lean files, detailed at the end. No claim of a formal proof of the analytic or continuum steps.
+
+Go on from there: prove (42) for pure Wilson, or a weaker product bound that already starts something, or show what stops it. Test every bound on a propagating photon and on the cold counterexamples. If the budget is the gap again in other words, say so with the reason and name what is left of this route.
+
+Rows 2700 to 2703 work on the original estimates, 2706 and 2708 on other derivations. The findings so far are in ./drafts/push/README.md, 39 items, and ./record/FINISH.md is the log of everything tried.
+
+HOUSE RULES
+
+- Label statements PROVED (complete written proof), CITED (source and place), ARGUED, GUESS or FAILED. Floating point and Monte Carlo are guides and never a proof step.
+- Spend the allowance on the attack. Check each step once as you go. Do not run repeated verification passes over your own text; another model checks whatever a later step will use.
+- Exact finite steps go to the Lean 4 kernel: "./lean1 file.lean" (no native_decide, no sorry, #print axioms after each theorem).
+- The Mac mini is shared by many jobs right now: one numerical process at a time, one BLAS thread, under 700 MB.
+- Write ./attack.md with your first write and add to it as you go. If it already exists, an earlier session of this job stopped: read it and go on from there. Keep one current summary at its top, under two pages. Scratch work goes to ./work/. Write nothing outside this folder. Do not edit any repository, commit, push or post anything. Do not write down home folder paths or host names.
+- Only when you honestly judge that more sessions of this job will not get further, end attack.md with a line that begins "RESULT:" and says what was proved, what failed and the first unproved step. Without that line the job goes on in a new session.

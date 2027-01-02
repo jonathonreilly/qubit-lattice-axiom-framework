@@ -1,0 +1,16 @@
+'Bounds.pairSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bounds.lean:22:8: error: unsolved goals
+case nil
+⊢ 0 - 0 = 0
+'Bounds.paired' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Bounds.lean:40:8: error: unsolved goals
+case nil
+t : Rat
+h : ∀ (r : Row), r ∈ [] → 2 * t * r.x ≤ r.y + t ^ 2 * r.z
+⊢ 0 ≤ 0 + 0
+'Bounds.sumTest' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Bounds.price' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Bounds.angleSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounds.flipLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounds.spinProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounds.zeroMean' depends on axioms: [propext, Classical.choice, Quot.sound]

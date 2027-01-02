@@ -1,0 +1,7 @@
+The open problem is to prove (PUR-io), the Wilson purity bound for four-dimensional SU(2) lattice Yang-Mills. It is stated exactly in .claude/science/physics-loops/ym4d-hard-route-20261030/library/gap-purity-crux-card.md. Proving it gives the Yang-Mills mass gap through a Lean-checked consumer that already exists in that folder (lean/gapchain/).
+
+Come up with a solution.
+
+Everything we have tried so far is in that folder: FINISH.md (the log of every attempt and its checked result), library/ (the notes), library/ladders/ (summaries of each line of attack), and lean/ (machine-checked results). Use any of it, or none of it, as you judge best. Work however you like and for as long as you need.
+
+So that nothing is lost: create .claude/science/physics-loops/ym4d-hard-route-20261030/library/gap-crux-carbon.md first, and write your work into it as you go, one step at a time. Put any code, data or Lean files you write under .claude/science/physics-loops/ym4d-hard-route-20261030/carbon/. In what you write, say which steps are fully proved and which are not, and cite sources exactly. Finish with a summary of what you achieved and what is still open.

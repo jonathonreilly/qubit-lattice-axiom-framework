@@ -1,0 +1,5 @@
+Free 73%; load 1.93 1.73 1.71
+a963c31acc7e4bc34bd6e616dfe2aea3bec5c3d02e0e4342840ca1ee1f7a441f  OffsetArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.traceConstants' does not depend on any axioms
+'R2456.offsetScales' does not depend on any axioms

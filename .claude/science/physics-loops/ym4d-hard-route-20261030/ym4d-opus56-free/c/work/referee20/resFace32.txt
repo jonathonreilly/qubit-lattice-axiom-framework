@@ -1,0 +1,9 @@
+face Lx 24 Ly 24 bM 1.08000 bT 32.000 hot nt 800 nm 1700 nor 3 seed 51  eM 0.445117 +- 0.000276 sd 0.001448 C 2.783 eT 0.954019 sec 118.4
+face Lx 24 Ly 24 bM 1.08000 bT 32.000 cold nt 800 nm 1700 nor 3 seed 51  eM 0.506596 +- 0.000564 sd 0.002558 C 8.683 eT 0.954289 sec 110.6
+face Lx 24 Ly 24 bM 1.09000 bT 32.000 hot nt 800 nm 1700 nor 3 seed 51  eM 0.507041 +- 0.003181 sd 0.013906 C 256.615 eT 0.954287 sec 111.4
+face Lx 24 Ly 24 bM 1.09000 bT 32.000 cold nt 800 nm 1700 nor 3 seed 51  eM 0.524085 +- 0.000163 sd 0.001035 C 1.420 eT 0.954377 sec 113.6
+face Lx 24 Ly 24 bM 1.11500 bT 16.000 hot nt 800 nm 1700 nor 3 seed 52  eM 0.458351 +- 0.000177 sd 0.001122 C 1.671 eT 0.909966 sec 122.8
+face Lx 24 Ly 24 bM 1.11500 bT 16.000 cold nt 800 nm 1700 nor 3 seed 52  eM 0.459217 +- 0.000468 sd 0.002204 C 6.448 eT 0.909984 sec 114.4
+face Lx 24 Ly 24 bM 1.12500 bT 16.000 hot nt 800 nm 1700 nor 3 seed 52  eM 0.520131 +- 0.000408 sd 0.001952 C 5.058 eT 0.910988 sec 106.4
+face Lx 24 Ly 24 bM 1.12500 bT 16.000 cold nt 800 nm 1700 nor 3 seed 52  eM 0.521129 +- 0.000104 sd 0.000937 C 1.165 eT 0.911011 sec 92.7
+doneR4

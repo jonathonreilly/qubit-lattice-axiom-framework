@@ -1,0 +1,9 @@
+The open problem is uniform STEP-1 for four-dimensional SU(2) lattice Yang-Mills, the step that now blocks the proof of (PUR-io), the Wilson purity bound stated in .claude/science/physics-loops/ym4d-hard-route-20261030/library/gap-purity-crux-card.md (proving (PUR-io) gives the Yang-Mills mass gap through a Lean-checked consumer in lean/gapchain/).
+
+The statement: on the calibrated trajectory (beta_K = betaAt L M K g_0, periodic boxes of side n = l L^K, time u = n/512, neutral projection P_0), prove a signed, uniform-in-K bound on the change of the two-period purity readout when the box grows from n to L n at one cutoff, with leading gain 11 g^2 log L/(8 pi^2) in the box coupling g^2 and every other term controlled, with constants fixed before the cutoffs. The one-loop coefficient is proved as g -> 0 at fixed box (FINISH rows 1826, 1827, check 1831); the uniform version is open (rows 1830, 1861, and the ladder library/ladders/SU2.md).
+
+Solve it.
+
+Everything we have tried is in that folder: FINISH.md (the log of every attempt and its checked result), library/ (the notes, including library/gap-band-ledger-opus.md), library/ladders/, and lean/. Your own earlier runs are library/gap-crux-carbon.md and library/gap-crux-carbon2.md. Use any of it, or none of it, as you judge best. Work however you like and for as long as you need.
+
+So that nothing is lost: create .claude/science/physics-loops/ym4d-hard-route-20261030/library/gap-step1-carbon.md first, and write your work into it as you go, one step at a time. Put any code, data or Lean files you write under .claude/science/physics-loops/ym4d-hard-route-20261030/carbon3/. In what you write, say which steps are fully proved and which are not, and cite sources exactly. Finish with a summary of what you achieved and what is still open.

@@ -1,0 +1,4 @@
+  File "(SSD)/Mac Storage/Work/Codex/ym4d/plan-2498/ym4d-plan-2498/verify.py", line 12
+    assert len(re.findall(r'^\\\[ and s.count('\\(')==s.count('\\)')
+                                                ^
+SyntaxError: unexpected character after line continuation character

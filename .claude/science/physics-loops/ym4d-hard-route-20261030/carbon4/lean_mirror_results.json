@@ -1,0 +1,16 @@
+{
+  "lean_audit": {
+    "imports": [
+      "Init"
+    ],
+    "sumGhost_args_in_lean": [
+      15,
+      15,
+      15
+    ],
+    "line_count": 397
+  },
+  "sumGhost_15_unreduced_bits": 149,
+  "max_unreduced_int_bits_in_decide": 149,
+  "all_decide_and_constructive_mirrors_passed": true
+}

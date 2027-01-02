@@ -1,0 +1,13 @@
+Memory free before replay: 68%
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Command: lean -j1 -M 4000 R2321.lean
+'R2321.raw_projector_exchange' does not depend on any axioms
+'R2321.normal_slice_counts' does not depend on any axioms
+'R2321.budget_margin' does not depend on any axioms
+'R2321.projected_sign_norms' does not depend on any axioms
+'R2321.unordered_sheet_pairs' does not depend on any axioms
+'R2321.quaternion_second_moments' does not depend on any axioms
+'R2321.local_link_counts' does not depend on any axioms
+'R2321.winding_bound_constants' does not depend on any axioms
+'R2321.uniform_window_margin' does not depend on any axioms
+Exit: 0

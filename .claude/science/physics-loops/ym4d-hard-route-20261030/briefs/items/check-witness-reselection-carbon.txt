@@ -1,0 +1,14 @@
+CHECK ONE GAP IN A CLAIMED CONSTRUCTION: THE WITNESS RE-SELECTION (FINISH row 2469)
+
+Decisive outcome first. Write check.md in this folder. Its last line is
+RESULT: Lemma 198 <HOLDS | HOLDS AFTER CORRECTION | GAP | FALSE>; Lemma 410 <...>; (524)-(525), (530), (532), (542) <...>; the first failing or unproved step.
+
+Background. build.md in this folder (frozen, SHA-256 in SHA256SUMS, 45,140 lines) is a working draft by another AI run. It builds on a public Lean development: https://github.com/yang-mills-group/OpenAI-YM-20261104 at commit c1bb5a5566b2bad9d593980d470439f815895317. A separate check found that the draft needs a "re-selected" matched witness: the exported `publishedRun` witness of that development projects away internal licenses (`Terms`, `Inventory`) by classical choice, and the draft (section 74, Lemma 198, near lines 8727-8758; section 182, Lemma 410, near lines 14795-14804; also section 237 and CHECKPOINT.md near line 92) argues in prose that editing the existential steps of about fifteen Lean files (for example H7JointVisionWeakBookElection.lean, PreElectedPublication.lean, WilsonThermometerWeakMatrixClock.lean near line 178) yields a witness that keeps those licenses, and so gives the sixth-order coupling recursion (524), the derivative tensor decay (525), the one-step sensitivity (532), and then (530), (533) and (542). None of these edits was replayed in Lean.
+
+Check:
+1. Read the cited Lean files at that commit (on the web, or a shallow clone under scratch/; do not build the project). For each edit the draft describes: does the existential step really exist where the draft says, is the edit well-typed in principle (the needed terms are in scope, nothing else depends on the projected-away data in a way the edit breaks), and does the re-selected witness then satisfy (524), (525) and (532) as the draft claims? Quote file paths and line numbers.
+2. Check the deductions from (524), (525), (532) to (530), (533) and (542) in the draft.
+3. Say whether the gap is (a) only a missing Lean replay of edits that are correct, (b) a real mathematical gap, with the exact step, or (c) false, with the failing step.
+4. If (a), write down the exact Lean changes (file, declaration, replacement text) that someone could replay, as far as you can.
+
+Rules. Try to break the claim, not to confirm it. Do not take the draft's labels on trust. No numerics as proof steps. Read only files in this folder and the public Lean repository. Label every claim PROVED, CHECKED or CITED. Write check.md as you go: create it with a header on your first action and add to it after each step. Its first line is one provenance line (model, "not an audit"). Scratch work goes in scratch/.

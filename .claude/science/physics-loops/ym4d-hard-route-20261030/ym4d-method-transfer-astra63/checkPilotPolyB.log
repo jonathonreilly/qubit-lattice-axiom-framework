@@ -1,0 +1,11 @@
+Starting PilotPolyB
+Free 80%; load 1.84 1.66 1.70
+65b353435fa94ddb24d0c63330cce46cecac4c2c43546ee7e71725a0583e16cf  PilotPolyB.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.PilotPolyB.check0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PilotPolyB.check1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PilotPolyB.check2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PilotPolyB.check3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PilotPolyB.check4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PilotPolyB.check5' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished PilotPolyB

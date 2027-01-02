@@ -1,0 +1,2 @@
+smallest eigenvalue / largest over 160 kernels: 7.387258398466316e-12
+control, second-order term dropped: worst smallest/largest by beta = {0.3: -0.2001, 1.0: -0.2625, 4.0: 0.0583, 20.0: 0.4073}  (a negative value shows that the test detects the missing term)

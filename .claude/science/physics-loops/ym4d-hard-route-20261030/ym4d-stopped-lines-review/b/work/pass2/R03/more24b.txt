@@ -1,0 +1,7 @@
+noise=0.3   L=24 type=2 al=0.80 direct starts: S(x,1)=6026.813 2Efree=11928.502 Delta=125.125
+noise=0.3   round 1: S(x,1)=5967.326 2Efree=11927.544 Delta=7.108 (last Coulomb F=38.45)
+noise=0.3 L=24 type=2 al=0.80  Delta(cross)=7.108
+noise=0.3   L=24 type=1 al=1.00 direct starts: S(x,1)=3843.632 2Efree=7667.721 Delta=19.543
+noise=0.3   round 1: S(x,1)=3841.329 2Efree=7667.354 Delta=15.304 (last Coulomb F=185.57)
+noise=0.3 L=24 type=1 al=1.00  Delta(cross)=15.304
+( ./cross 24 2 0.8 0.3 2000 3 2 1 | sed "s/^/noise=0.3 /"; ./cross 24 1 1.0  )  480.39s user 0.79s system 99% cpu 8:02.09 total

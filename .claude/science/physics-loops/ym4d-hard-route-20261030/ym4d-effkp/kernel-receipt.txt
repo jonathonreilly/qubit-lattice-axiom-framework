@@ -1,0 +1,67 @@
+System-wide memory free percentage: 66%
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+        0.04 real         0.02 user         0.00 sys
+            50659328  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                4372  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                  41  involuntary context switches
+           309989204  instructions retired
+            96785596  cycles elapsed
+            10076784  peak memory footprint
+System-wide memory free percentage: 66%
+'EffKP.oneFace' depends on axioms: [propext, Classical.choice, Quot.sound]
+        0.12 real         0.06 user         0.05 sys
+           400506880  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               26452  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+                 122  involuntary context switches
+          1517091793  instructions retired
+           525969143  cycles elapsed
+            74358392  peak memory footprint
+System-wide memory free percentage: 66%
+'EffKP.Price.padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffKP.Price.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffKP.Price.openFugacities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffKP.Price.shortArms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffKP.Price.endpointArms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffKP.Price.mixedAllowance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffKP.Price.carrierCounts' does not depend on any axioms
+'EffKP.Price.examples' does not depend on any axioms
+        0.27 real         0.20 user         0.06 sys
+           409944064  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               27026  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+                 744  involuntary context switches
+          3531809087  instructions retired
+          1152248416  cycles elapsed
+            80371368  peak memory footprint

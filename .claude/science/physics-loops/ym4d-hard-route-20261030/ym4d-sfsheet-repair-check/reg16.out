@@ -1,0 +1,19 @@
+reg 16 nodes 5520714 supports by size through root plaquette: {6: 4, 10: 60, 12: 80, 14: 1092, 16: 2728}
+      302.67 real       289.46 user         2.64 sys
+            18808832  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                5901  page reclaims
+                 102  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  17  voluntary context switches
+              740769  involuntary context switches
+       4641912362934  instructions retired
+       1042156275570  cycles elapsed
+            16712112  peak memory footprint

@@ -1,0 +1,20 @@
+=== 0. Normalisation & Small-Case Checks ===
+PASS: S^3 Haar moments m=0,1,2,5 equal 1, 1/4, 1/8, 21/512.
+PASS: Bessel recurrence r_{k-1}(s) - r_{k+1}(s) = 2(k+1)/s * r_k(s) verified.
+PASS: Limit (a) isolated plaquette at beta=1/2 gives r_1(1/2) in [0.123717928278, 0.123717928278].
+PASS: Limit (b) decoupled internal face gives (1/2) prod_{j=1}^4 r_1(beta rho_j) chi_1(V).
+PASS: Limit (c) 3-frozen-edge convolution (+r_1(3/2)): [0.344144007069, 0.344144007069] matches [0.344144007069, 0.344144007069].
+PASS: Limit (c) 3-frozen-edge convolution (-r_1(1/2)): [-0.123717928278, -0.123717928278] matches [-0.123717928278, -0.123717928278].
+PASS: T_4^4 (1024 links, 1536 plaquettes) verified: every exterior plaquette shares 0 or 1 edge with p_0, and 20 mutually disjoint private links realize all 2^20 staple signs.
+
+=== 1. Exact Certified Enclosures of K_{square, 4}(beta) on T_4^4 ===
+beta = 1/2: K_{sq,4} in [139726/10^6, 139727/10^6] = [0.139726463, 0.139726463] -> PASS (< 1)
+           (L_5(beta) in [0.612676055, 0.612676055], 4D U(1) L_5^4 in [1.811678, 1.811678])
+beta = 4/5: K_{sq,4} in [779180/10^6, 779181/10^6] = [0.779180693, 0.779180693] -> PASS (< 1)
+           (L_5(beta) in [0.939557353, 0.939557353], 4D U(1) L_5^4 in [7.482171, 7.482171])
+beta =   1: K_{sq,4} in [1621438/10^6, 1621439/10^6] = [1.621438063, 1.621438063] -> FAIL (>= 1)
+           (L_5(beta) in [1.130553726, 1.130553726], 4D U(1) L_5^4 in [13.172885, 13.172885])
+
+=== 2. Bisection for Exact Endpoint beta_* (K_{square, 4}(beta_*) = 1) ===
+beta_lo = 861043/10^6: K_{sq,4} in [0.999999021, 0.999999021] (< 1: True)
+beta_hi = 861044/10^6: K_{sq,4} in [1.000002904, 1.000002904] (> 1: True)

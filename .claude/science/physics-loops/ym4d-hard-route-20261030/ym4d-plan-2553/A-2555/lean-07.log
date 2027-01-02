@@ -1,0 +1,9 @@
+'BoxTree.tip_count' depends on axioms: [propext, Quot.sound]
+'BoxTree.pair_count' depends on axioms: [propext, Quot.sound]
+'BoxTree.stopping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoxTree.hit_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoxTree.hit_inj' depends on axioms: [propext, Quot.sound]
+'BoxTree.scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoxTree.slabs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoxTree.stride' depends on axioms: [propext, Quot.sound]
+'BoxTree.geom_factor' does not depend on any axioms

@@ -1,0 +1,3 @@
+'R2456.OddBoard.geometry' does not depend on any axioms
+'R2456.OddBoard.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.OddBoard.coshOne' depends on axioms: [propext, Classical.choice, Quot.sound]

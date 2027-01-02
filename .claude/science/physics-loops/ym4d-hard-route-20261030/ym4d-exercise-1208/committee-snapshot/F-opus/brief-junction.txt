@@ -1,0 +1,37 @@
+Probe: does signed singlet recoupling at one cell junction beat the absolute-value bound?
+
+Target. The Yang-Mills existence and mass gap problem, as Jaffe and Witten state it for the Clay Mathematics Institute. The team's working case is SU(2) on R^4: the Osterwalder-Schrader axioms with O(4) symmetry, growth and clustering, plus a mass gap.
+
+What exists. Others have built continuum existence layers in Lean. The Sussman-Alpoge release, built on Balaban's method, gives for SU(2) a subsequential continuum limit of the Wilson lattice measures for the smeared plaquette energy tr F^2; it takes the volume limit first at each cutoff. OpenAI's construction covers every compact simple group; it takes the mesh limit first at fixed volume. Neither proves a mass gap. The team owns Lean theorems ("consumers") that turn one lattice estimate into a mass gap and a unique vacuum for the release's limit. The estimate is a bound on periodic tori of fixed physical size at infinitely many calibrated cutoffs. It is open. It must hold through the range where the running coupling is of order one, uniformly as the lattice spacing goes to zero.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+
+THE PROPOSAL UNDER TEST
+Cross the band of order-one coupling by integrating the Wilson measure inside four-dimensional cells and expanding the interaction between cells. Keep the gauge-invariant boundary amplitudes as functions of the boundary links, starting with spin 0, 1/2 and 1. Glue two cells by Haar integration on their common face. Sum the different ways that colour indices couple to a singlet before taking absolute values. The central conjecture of the proposal: the connected amplitudes of the interacting Wilson measure decrease fast enough with length when they are summed over paths and junctions. Its first test: does avoiding the absolute-value loss at one junction gain anything?
+
+WHY IT MATTERS
+- A cell expansion with decaying connected amplitudes would supply the disorder estimate at order-one coupling, which is the open input.
+- It is the only named mechanism by which a blocked measure could enter an effective-action Kotecky-Preiss class. Row 2194 proves full rooted Kotecky-Preiss for single-scale SU(2) Wilson densities with small gauge-invariant connected perturbations (cross-provider check 2197: HOLDS). The team set this class as a strong-side target on 2026-12-05. Check 2197 also finds that the proof forces a single-cell perturbation of at most about 10^(-137), 10^(-1122) and 10^(-10451) at couplings 0.7, 0.8 and 0.816, so "entry contains the whole weak-to-strong crossover".
+- An objection on file (ARGUED, checked by nobody): an expansion of the interaction between cells can pass a disorder bound on, but cannot create one. This probe tests it.
+
+RELATED TESTS IN THE RECORD (each refutes only its stated form)
+- Row 2096, with cross-provider check 2099 (all items HOLD): at bare beta = 4/5 on the elementary box, a conditional Fourier-ceiling bound fails (0.218 > 0.198) and a singlet-bypass bound fails (0.933 > 0.25), both in their "every conditioning event" forms. Averaged and component-level conditionals are not refuted. A whole-electric-component inequality holds at 4/5 (row 2097, cross-provider check 2101).
+- Row 2102: an exact-label conditional form is refuted on a unit spatial cube. In the row's words, "this is NOT a counterexample to an unconditioned C theta^T charged decay".
+- Row 2103: at beta = 1, three neutral-sector candidates are refuted on stated finite families (independent circuits; forgetting the centre sign and rotation; a per-face single-square vacuum).
+None of these is the signed, recoupled, unconditioned junction amplitude.
+
+THE TASK
+1. Write the inequality explicitly. Quantity A: the connected amplitude through two opposite faces of one cell, after the interior and the other faces are integrated under the two-box Wilson exterior law, or under a finite collar with a bounded replacement error. Quantity B: the amplitude through three faces of two joined cells, which is a junction where an extra singlet can propagate.
+2. Compute A and B in the signed form (singlet recouplings summed first) and in the absolute-value form. Use two derivations: character expansion, and direct SU(2) quaternion integration. Exact finite steps go to Lean as the appendix says.
+3. The effective action at the crossover scale is not known. Use the bare Wilson action at an order-one coupling of your choice as its stand-in. Say so, and say what the result would and would not transfer to a blocked action.
+4. Report the ratio of the signed to the absolute amplitudes. Report whether the sum of signed amplitudes over paths and junctions decreases with length. Give the count of paths and junctions that the gain must beat.
+5. Controls.
+   - 4D compact U(1): run the same estimate with the same hypotheses. At weak coupling U(1) is massless, so an estimate that also gives decay there is a false implication.
+   - A non-abelian marker you may use: for two plaquette holonomies P, Q in complementary planes at one vertex, h = 1 - (1/2) tr(P Q P^(-1) Q^(-1)), which equals (1/2)|PQ - QP|^2 for unit quaternions. It is gauge invariant and vanishes identically in U(1).
+   - Any exit statement must also fail for the spectator product (the theory times an independent gapless factor) and for the proved coexistence twins: row 1953 (b) (cross-provider check 1958) and the fourth twin of row 1948 (check 1952).
+
+DELIVERABLE
+The inequality. Exact values or certified bounds for A and B, two ways. The signed-to-absolute ratio. The path-and-junction sum against length. The controls. A verdict on the first test of the conjecture.
+
+HOW THE RESULT WILL BE USED
+A non-abelian signed gain that makes the path-and-junction sum decrease, and that U(1) does not share, is the first evidence for the cell-expansion route and for an entry mechanism into effective-action classes. That route would then get its own lane. No gain, or a gain that U(1) shares, means this expansion does not create the disorder input. The route, and the effective-action target, would then need another source of disorder.

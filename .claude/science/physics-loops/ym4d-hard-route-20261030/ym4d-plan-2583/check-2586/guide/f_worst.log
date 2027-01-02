@@ -1,0 +1,10 @@
+base-point weights
+  R=  8  worst |error|/|B|^2 = 1.46606   times R: 11.729   times R^2: 93.828
+  R= 12  worst |error|/|B|^2 = 1.20874   times R: 14.505   times R^2: 174.058
+  R= 16  worst |error|/|B|^2 = 0.96917   times R: 15.507   times R^2: 248.108
+  R= 24  worst |error|/|B|^2 = 0.67505   times R: 16.201   times R^2: 388.830
+centred weights
+  R=  8  worst |error|/|B|^2 = 0.84628   times R: 6.770   times R^2: 54.162
+  R= 12  worst |error|/|B|^2 = 0.41648   times R: 4.998   times R^2: 59.973
+  R= 16  worst |error|/|B|^2 = 0.24037   times R: 3.846   times R^2: 61.536
+  R= 24  worst |error|/|B|^2 = 0.11512   times R: 2.763   times R^2: 66.312

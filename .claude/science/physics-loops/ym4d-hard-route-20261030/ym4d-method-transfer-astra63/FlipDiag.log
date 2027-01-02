@@ -1,0 +1,42 @@
+imag 3.782362191466796e-14
+D0 5.073634148947968e-14 91.4476170639053
+1 [[37.33-0.j -0.  -0.j  0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j -0.  +0.j
+   0.  -0.j  0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j
+   0.  +0.j  0.  +0.j]
+ [ 0.  -0.j 18.67-0.j  0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j 18.67-0.j
+  -0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j
+   0.  +0.j  0.  +0.j]
+ [ 0.  +0.j  0.  +0.j 18.67-0.j  0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j
+   0.  +0.j -0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j 18.67-0.j -0.  -0.j
+   0.  +0.j  0.  +0.j]]
+2 [[ 0.  -0.j 18.67-0.j  0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j 18.67-0.j
+  -0.  -0.j  0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j
+   0.  +0.j  0.  +0.j]
+ [ 0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j  0.  -0.j
+  37.33-0.j  0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j
+   0.  +0.j  0.  +0.j]
+ [ 0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j  0.  +0.j
+   0.  +0.j 18.67-0.j  0.  +0.j  0.  +0.j  0.  +0.j  0.  -0.j 18.67-0.j
+   0.  +0.j  0.  +0.j]]
+3 [[  0.  +0.j   0.  +0.j  18.67-0.j   0.  +0.j   0.  +0.j   0.  +0.j
+    0.  +0.j   0.  +0.j  -0.  +0.j   0.  +0.j   0.  +0.j   0.  +0.j
+   18.67-0.j  -0.  -0.j   0.  +0.j   0.  +0.j]
+ [  0.  +0.j   0.  +0.j   0.  +0.j   0.  +0.j   0.  +0.j   0.  +0.j
+    0.  +0.j   0.  +0.j  18.67-0.j   0.  +0.j   0.  +0.j   0.  +0.j
+    0.  -0.j  18.67-0.j   0.  +0.j   0.  +0.j]
+ [-37.33+0.j   0.  +0.j   0.  +0.j   0.  +0.j   0.  +0.j   0.  +0.j
+   -0.  +0.j -37.33+0.j   0.  +0.j   0.  +0.j   0.  +0.j   0.  +0.j
+    0.  +0.j   0.  +0.j   0.  +0.j   0.  +0.j]]
+Traceback (most recent call last):
+  File "~/ym4d-lead/method-transfer-2456/_out/scratch/low.py", line 13, in <module>
+    runpy.run_path(sys.argv[0], run_name="__main__")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "_out/scratch/FlipDiag.py", line 8, in <module>
+    print('Tdiv',np.max(abs(np.einsum('vab,vbkn->akn',stress,dE))))
+                            ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Library/Python/3.13/lib/python/site-packages/numpy/_core/einsumfunc.py", line 1610, in einsum
+    return c_einsum(*operands, **kwargs)
+ValueError: operands could not be broadcast together with remapped shapes [original->remapped]: (4,4,21)->(4,newaxis,newaxis,21,4) (21,4,21,9)->(21,9,4,21) 

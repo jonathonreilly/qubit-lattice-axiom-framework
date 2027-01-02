@@ -1,0 +1,12 @@
+Free 64%; load 3.03 2.97 4.42
+f3409be5a1b938cce75419d00ddcf632b8954a7aa97b312d063a071873151638  EndpointArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.detectorDegrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.capPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.nearPower' depends on axioms: [propext, Quot.sound]
+'R2456.farPower' depends on axioms: [propext, Quot.sound]
+'R2456.realVolume' does not depend on any axioms
+'R2456.boostedLeading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.movingVolume' depends on axioms: [propext, Quot.sound]
+'R2456.slotVolume' depends on axioms: [propext, Quot.sound]
+'R2456.inverseMargins' depends on axioms: [propext, Classical.choice, Quot.sound]

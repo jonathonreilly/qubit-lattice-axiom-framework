@@ -1,0 +1,6 @@
+'SliceR2.Bsq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceR2.Bsq_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceR2.d_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceR2.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceR2.xi_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+~/.elan/bin/lean -j1 -M 4000 Budget.lean  0.20s user 0.56s system 18% cpu 4.092 total

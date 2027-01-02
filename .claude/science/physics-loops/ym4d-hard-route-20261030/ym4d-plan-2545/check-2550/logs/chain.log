@@ -1,0 +1,81 @@
+check-2550/num/chain.py:46: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 2.4273233189323948e-17.
+  p=solve(W,b,assume_a='sym'); vW=b@p
+check-2550/num/chain.py:62: RuntimeWarning: invalid value encountered in sqrt
+  Re=(c2/(1-q))[1-q<ep].sum(); rhs=np.sqrt(Re)+np.sqrt(theta/(ep*lm))*np.sqrt(var)
+check-2550/num/chain.py:46: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 9.864148003463595e-18.
+  p=solve(W,b,assume_a='sym'); vW=b@p
+check-2550/num/chain.py:46: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 2.334317223685053e-17.
+  p=solve(W,b,assume_a='sym'); vW=b@p
+check-2550/num/chain.py:46: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 2.5690129017156047e-17.
+  p=solve(W,b,assume_a='sym'); vW=b@p
+check-2550/num/chain.py:46: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 2.2007589591725244e-17.
+  p=solve(W,b,assume_a='sym'); vW=b@p
+check-2550/num/chain.py:46: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 6.416144939041362e-18.
+  p=solve(W,b,assume_a='sym'); vW=b@p
+check-2550/num/chain.py:46: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.2514415913920119e-17.
+  p=solve(W,b,assume_a='sym'); vW=b@p
+check-2550/num/chain.py:46: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.0448632979230737e-17.
+  p=solve(W,b,assume_a='sym'); vW=b@p
+check-2550/num/chain.py:46: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.9306103264905685e-17.
+  p=solve(W,b,assume_a='sym'); vW=b@p
+ m=3 n=31 beta=1.0 R=0.00: Var=0.410487  one-form=0.410487  via sigma=0.410487  mass/(beta v^2)=0.2688 (<=1)  q_max=1.00000  lam_1=0.9125  Var/(beta v^2)=0.410
+    (K11) worst left/right = 0.4056
+    r=1 theta=3.000: P_high=0.01843  2 P_box=0.42606 ; sup|p_k|/M by layer = [0.3171]  (source: <=1; Green function: [0.5])
+    r=2 theta=0.836: P_high=0.41049  2 P_box=0.67657 ; sup|p_k|/M by layer = [0.4212 0.1356]  (source: <=1; Green function: [0.6667 0.3333])
+    all inequalities satisfied: True
+ m=3 n=31 beta=1.0 R=1.57: Var=0.420239  one-form=0.420239  via sigma=0.420239  mass/(beta v^2)=0.2255 (<=1)  q_max=1.00000  lam_1=0.8172  Var/(beta v^2)=0.420
+    (K11) worst left/right = 0.3982
+    r=1 theta=3.000: P_high=0.01334  2 P_box=0.42322 ; sup|p_k|/M by layer = [0.3171]  (source: <=1; Green function: [0.5])
+    r=2 theta=0.836: P_high=0.30175  2 P_box=0.68204 ; sup|p_k|/M by layer = [0.4098 0.1223]  (source: <=1; Green function: [0.6667 0.3333])
+    all inequalities satisfied: True
+ m=3 n=31 beta=1.0 R=2.80: Var=0.478040  one-form=0.478040  via sigma=0.478040  mass/(beta v^2)=0.1958 (<=1)  q_max=1.00000  lam_1=0.7010  Var/(beta v^2)=0.478
+    (K11) worst left/right = 0.4159
+    r=1 theta=3.000: P_high=0.00724  2 P_box=0.43594 ; sup|p_k|/M by layer = [0.3171]  (source: <=1; Green function: [0.5])
+    r=2 theta=0.836: P_high=0.14727  2 P_box=0.74624 ; sup|p_k|/M by layer = [0.3993 0.1095]  (source: <=1; Green function: [0.6667 0.3333])
+    all inequalities satisfied: True
+ m=3 n=31 beta=1.0 R=3.14: Var=0.484133  one-form=0.484133  via sigma=0.484133  mass/(beta v^2)=0.1944 (<=1)  q_max=1.00000  lam_1=0.6940  Var/(beta v^2)=0.484
+    (K11) worst left/right = 0.4179
+    r=1 theta=3.000: P_high=0.00680  2 P_box=0.43740 ; sup|p_k|/M by layer = [0.3171]  (source: <=1; Green function: [0.5])
+    r=2 theta=0.836: P_high=0.14600  2 P_box=0.75309 ; sup|p_k|/M by layer = [0.3988 0.1089]  (source: <=1; Green function: [0.6667 0.3333])
+    all inequalities satisfied: True
+ m=3 n=31 beta=3.0 R=0.00: Var=1.767637  one-form=1.767637  via sigma=1.767637  mass/(beta v^2)=0.4907 (<=1)  q_max=1.00000  lam_1=0.8615  Var/(beta v^2)=0.589
+    (K11) worst left/right = 0.5677
+    r=1 theta=3.000: P_high=0.03272  2 P_box=1.70464 ; sup|p_k|/M by layer = [0.3628]  (source: <=1; Green function: [0.5])
+    r=2 theta=0.836: P_high=1.76764  2 P_box=2.87607 ; sup|p_k|/M by layer = [0.5187 0.2135]  (source: <=1; Green function: [0.6667 0.3333])
+    all inequalities satisfied: True
+ m=3 n=31 beta=3.0 R=1.57: Var=1.586995  one-form=1.586995  via sigma=1.586995  mass/(beta v^2)=0.3558 (<=1)  q_max=1.00000  lam_1=0.4689  Var/(beta v^2)=0.529
+    (K11) worst left/right = 0.4568
+    r=1 theta=3.000: P_high=0.03157  2 P_box=1.46767 ; sup|p_k|/M by layer = [0.3628]  (source: <=1; Green function: [0.5])
+    r=2 theta=0.836: P_high=0.83021  2 P_box=2.50534 ; sup|p_k|/M by layer = [0.5072 0.2016]  (source: <=1; Green function: [0.6667 0.3333])
+    all inequalities satisfied: True
+ m=3 n=31 beta=3.0 R=2.80: Var=3.533667  one-form=3.533667  via sigma=3.533667  mass/(beta v^2)=0.2335 (<=1)  q_max=1.00000  lam_1=0.1436  Var/(beta v^2)=1.178
+    (K11) worst left/right = 0.6006
+    r=1 theta=3.000: P_high=0.01340  2 P_box=1.40603 ; sup|p_k|/M by layer = [0.3628]  (source: <=1; Green function: [0.5])
+    r=2 theta=0.836: P_high=0.42675  2 P_box=3.31315 ; sup|p_k|/M by layer = [0.4977 0.1915]  (source: <=1; Green function: [0.6667 0.3333])
+    all inequalities satisfied: True
+ m=3 n=31 beta=3.0 R=3.14: Var=4.681319  one-form=4.681319  via sigma=4.681319  mass/(beta v^2)=0.2280 (<=1)  q_max=1.00000  lam_1=0.1236  Var/(beta v^2)=1.560
+    (K11) worst left/right = 0.6371
+    r=1 theta=3.000: P_high=0.01398  2 P_box=1.45444 ; sup|p_k|/M by layer = [0.3628]  (source: <=1; Green function: [0.5])
+    r=2 theta=0.836: P_high=0.35752  2 P_box=3.76935 ; sup|p_k|/M by layer = [0.4971 0.1918]  (source: <=1; Green function: [0.6667 0.3333])
+    all inequalities satisfied: True
+ m=3 n=31 beta=8.0 R=0.00: Var=5.107811  one-form=5.107811  via sigma=5.107811  mass/(beta v^2)=0.5957 (<=1)  q_max=1.00000  lam_1=0.9327  Var/(beta v^2)=0.638
+    (K11) worst left/right = 0.6115
+    r=1 theta=3.000: P_high=0.00998  2 P_box=5.03682 ; sup|p_k|/M by layer = [0.3785]  (source: <=1; Green function: [0.5])
+    r=2 theta=0.836: P_high=5.10781  2 P_box=8.42549 ; sup|p_k|/M by layer = [0.5486 0.2398]  (source: <=1; Green function: [0.6667 0.3333])
+    all inequalities satisfied: True
+ m=3 n=31 beta=8.0 R=1.57: Var=4.437408  one-form=4.437408  via sigma=4.437408  mass/(beta v^2)=0.4179 (<=1)  q_max=1.00000  lam_1=0.3787  Var/(beta v^2)=0.555
+    (K11) worst left/right = 0.5995
+    r=1 theta=3.000: P_high=0.05167  2 P_box=4.18249 ; sup|p_k|/M by layer = [0.3806]  (source: <=1; Green function: [0.5])
+    r=2 theta=0.836: P_high=1.22329  2 P_box=7.13310 ; sup|p_k|/M by layer = [0.5417 0.234 ]  (source: <=1; Green function: [0.6667 0.3333])
+    all inequalities satisfied: True
+ m=3 n=31 beta=8.0 R=2.80: Var=5.521032  one-form=5.521032  via sigma=5.521032  mass/(beta v^2)=0.2055 (<=1)  q_max=1.00000  lam_1=0.0243  Var/(beta v^2)=0.690
+    (K11) worst left/right = 0.5612
+    r=1 theta=3.000: P_high=0.00890  2 P_box=2.84427 ; sup|p_k|/M by layer = [0.3806]  (source: <=1; Green function: [0.5])
+    r=2 theta=0.836: P_high=1.36350  2 P_box=5.27194 ; sup|p_k|/M by layer = [0.5382 0.2336]  (source: <=1; Green function: [0.6667 0.3333])
+    all inequalities satisfied: True
+ m=3 n=31 beta=8.0 R=3.14: Var=40.942606  one-form=40.942606  via sigma=40.942606  mass/(beta v^2)=0.1779 (<=1)  q_max=1.00000  lam_1=0.0083  Var/(beta v^2)=5.118
+    (K11) worst left/right = 0.7901
+    r=1 theta=3.000: P_high=0.00700  2 P_box=2.76627 ; sup|p_k|/M by layer = [0.3806]  (source: <=1; Green function: [0.5])
+    r=2 theta=0.836: P_high=1.40375  2 P_box=6.39709 ; sup|p_k|/M by layer = [0.5382 0.2343]  (source: <=1; Green function: [0.6667 0.3333])
+    all inequalities satisfied: True
+ALL: True

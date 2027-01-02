@@ -1,0 +1,9 @@
+simple cycles by length: {3: 32, 4: 102, 5: 288, 6: 640, 7: 960, 8: 744}
+two-edge path, perpendicular ends: {1: 1, 2: 3, 3: 11, 4: 31, 5: 56, 6: 50}
+two-edge path, opposite ends: {2: 5, 3: 16, 4: 36, 5: 56, 6: 48}
+x = 2/7 worst one-vertex sum over incomplete K with a two-edge path: 135764/117649 = 1.153975 at {2: 5, 3: 16, 4: 36, 5: 56, 6: 48}
+   root sum over full cycles: 14439776/5764801 = 2.504818
+x = 3/11 worst one-vertex sum over incomplete K with a two-edge path: 1771353/1771561 = 0.999883 at {2: 5, 3: 16, 4: 36, 5: 56, 6: 48}
+   root sum over full cycles: 437690574/214358881 = 2.041859
+x = 1/4 worst one-vertex sum over incomplete K with a two-edge path: 1633/2048 = 0.797363 at {1: 1, 2: 3, 3: 11, 4: 31, 5: 56, 6: 50}
+   root sum over full cycles: 11517/8192 = 1.405884

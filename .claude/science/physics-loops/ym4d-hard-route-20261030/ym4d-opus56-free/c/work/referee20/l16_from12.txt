@@ -1,0 +1,9 @@
+L 16 b 0.10000 hot nt 500 nm 8000 nor 2 seed 701  e 0.025051 +- 0.000017  sd(e) 0.001728  C=4L^4var 0.2478  sec 27.9
+L 16 b 0.20000 hot nt 500 nm 8000 nor 2 seed 701  e 0.050456 +- 0.000017  sd(e) 0.001781  C=4L^4var 0.2631  sec 25.2
+L 16 b 0.30000 hot nt 500 nm 8000 nor 2 seed 701  e 0.076440 +- 0.000017  sd(e) 0.001786  C=4L^4var 0.2645  sec 26.6
+L 16 b 0.40000 hot nt 500 nm 8000 nor 2 seed 701  e 0.103560 +- 0.000019  sd(e) 0.001843  C=4L^4var 0.2819  sec 27.8
+L 16 b 0.50000 hot nt 500 nm 8000 nor 2 seed 701  e 0.132275 +- 0.000028  sd(e) 0.001909  C=4L^4var 0.3021  sec 25.6
+L 16 b 0.60000 hot nt 500 nm 8000 nor 2 seed 701  e 0.163251 +- 0.000028  sd(e) 0.001974  C=4L^4var 0.3233  sec 24.3
+L 16 b 0.70000 hot nt 500 nm 8000 nor 2 seed 701  e 0.197822 +- 0.000032  sd(e) 0.002094  C=4L^4var 0.3638  sec 23.7
+L 16 b 0.80000 hot nt 500 nm 8000 nor 2 seed 701  e 0.237760 +- 0.000047  sd(e) 0.002294  C=4L^4var 0.4364  sec 23.8
+L 16 b 0.85000 hot nt 500 nm 8000 nor 2 seed 701  e 0.261079 +- 0.000044  sd(e) 0.002411  C=4L^4var 0.4823  sec 23.3

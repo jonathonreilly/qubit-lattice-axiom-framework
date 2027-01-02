@@ -1,0 +1,20 @@
+general instances: 87
+A  max of sum(2^|A|-1)||Pi_A G||^2 / ||g-G||^2      = 0.275051  (must be <= 1)
+B  max relative error of the Pythagoras identity   = 3.63e-16
+C  max slack of (J3) (must be <= 0)                 = -3.088e-02
+   bookkeeping: I by components vs sum_i ||L_i f||^2 = 1.98e-14; J/2 vs unordered pairs = 4.16e-11
+D  max relative error of (J15)                      = 3.15e-11
+D  max normalised |<G_A, z_p>|                      = 9.26e-16
+F  min over instances of the largest pointwise-in-x mismatch of (J15) / Z_j = 1.454e+00
+   Cauchy-Schwarz Z_j^2 <= delta * ||sum u_p||^2, max slack (<= 0) = -1.997e-17
+E  independent copies, 24 instances: max (J/2 - delta^-)/delta^- = -0.9969  (must be <= 0)
+   (J15) max relative error including these           = 3.15e-11
+G  hidden label family (g = indicator of t), label strength 2.5:
+   n   I/U      J/I      ||sum u_p||^2/Z   (J/2)^2/(delta ||sum u||^2)   sum_{A nonempty}||Pi_A G||^2
+   2   1.0021   0.0041   0.0207            0.0002                       2.31e-33
+   3   1.0062   0.0123   0.0813            0.0010                       9.94e-32
+   4   1.0332   0.0648   0.3561            0.0144                       1.90e-31
+   5   1.0777   0.1495   0.2121            0.0228                       2.30e-31
+   6   1.0390   0.0756   0.2080            0.0031                       1.19e-31
+   J/I at n=2: 0.0041, at n=6: 0.0756
+criteria: A not adverse; B not adverse; C not adverse; D not adverse; E not adverse; F reading supported (identity holds only on average); G reading supported

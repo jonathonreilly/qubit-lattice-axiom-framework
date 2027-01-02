@@ -218,3 +218,28 @@ over inverse spatial rotations vanishes by centring g, since the
 Haar average of T is independent of the background. This avoids
 choosing rotations that depend on that background. Next extract
 the actual predictions forced by failure of a scalar gap.
+
+01:05 UTC. Mean square comparison at 6dd7945af0. Trial aa failed
+on the negated let inside ChannelStepBound. Used lt_of_not_ge.
+Trial ab verified the comparison with an arbitrary multiplier.
+Trial ac (1798851883-71802) passes 2185 reports, 63 new, with
+[su2_rotate_result](../lean/Thermal/RotateLimit.lean). Combined
+source and log SHA-256
+
+    532f9f7107e977403628b84bd14b71c1c6c5b9be7c0c19f1dcfa549601725542
+    9b33766292187bad3e6957d047051bfaff697af50dfa6126800539fa59c4fd2d
+
+On the supplied rich extraction, at any positive m where the scalar
+conclusion fails, take any fixed d and R > 0. Eventually in cutoff,
+on arbitrarily large cubes, there is a centred shell variable G
+with next-shell prediction g and conditional variance H, such that
+
+    E H < δ E g²,   E (g−T)² > R δ E g²
+
+simultaneously for every RotateProbe T in the support range.
+The first strict inequality forces positive variance. For the
+second, use the estimate at comparison mass (1+4 exp(4) R)m.
+Some positive m has this obstruction by the excitation ceiling.
+This last existence statement is compatible with a positive gap.
+The index at which the bound holds can depend on d, R and m.
+The obstruction by itself gives no evidence of failure for small m.

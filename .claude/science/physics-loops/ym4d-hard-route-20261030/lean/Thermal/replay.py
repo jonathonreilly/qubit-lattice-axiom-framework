@@ -144,7 +144,8 @@ ORDER = (
     "RotateSums", "RotateScale", "RotateRate", "RotateError",
     "RotateCompare", "RotateBill", "RotateSpatial", "RotateLayer",
     "RotateDensity", "RotateProbe", "RotateAverage", "RotateHaar",
-    "RotateLoopProbe", "RotateSeparation",
+    "RotateLoopProbe", "RotateSeparation", "RotatePredict", "RotateMargin",
+    "RotateLimit",
 )
 
 

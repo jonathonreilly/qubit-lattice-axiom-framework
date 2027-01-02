@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**2 January 2027 UTC, 323.** [ET323](followup/electric323.md) gives a working upper on the energies of all seven nontrivial center characters on $\beta^{1.99}\le s\le\beta^{2.001}$ and a lower of two on the expected capped log in [PB322](followup/physical322.md) at cap four in its polynomial window. The logarithmic physical tuning is open.
+
 **31 December 2026 UTC, 321.** [SP321](followup/soft321.md) and [controls](followup/soft321.py) preserve the full Wilson purity test with Gaussian observation precision of order the number of spatial links at the compact logarithmic tuning. The absolute bound on the capped log is open.
 
 **31 December 2026 UTC, 321.** [GP321](followup/tensor321.md) and [controls](followup/tensor321.py) evaluate a Wilson pin by one common Gaussian field. The strictly positive fourth-order start at fixed cutoff rules out first-order concavity. The middle of the precision integral is open.

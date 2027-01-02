@@ -5,6 +5,8 @@ lease_until: 2027-01-02T04:52:01Z
 
 ## State of attack
 
+**2 January 2027 UTC, 323.** [ET323 (1)–(1a)](../../../../../research/mass-gap/ym4d-20261215/followup/electric323.md). A working Wilson upper on the energies in all seven nontrivial electric sectors gives $s E_\chi\le\beta^{-.003+o(1)}$ throughout $\beta^{1.99}\le s\le\beta^{2.001}$ for even $s$. At $s=2t$, $4\mid t$, this forces the ordinary cap-four expectation to be at least two for all three PB322 pins at every admissible lag. The ordinary crossings have $b_j\le(2j)^{1/2.001}$ eventually. The argument includes the needed single-rectangle proof. **Decision.** Retain the physical upper at logarithmic running, outside any small box where the full-spectrum input of §1 holds. A slow winding need not survive as a local excitation. Neither the nonzero total interacting match nor the simple limiting vacuum has been proved. Review and finite challenges remain open.
+
 **2 January 2027 UTC, 323.** [Grounding](../prior/round323.md). Attack the physical PB322 upper in two ways in this round. Check the spectral window and the exact Wilson time operation separately. Preserve the earlier positive-time, phase and matching obligations. A box excitation alone cannot decide the local spectral edge.
 
 **31 December 2026 UTC, 322.** [PB322 §§2,4](../../../../../research/mass-gap/ym4d-20261215/followup/physical322.md) and [positive oscillator controls](../../../../../research/mass-gap/ym4d-20261215/followup/physical322.py) now allow cap $3.234$ at $l=t/8$ or four at $l=t/24$. The diagonal occupation basis lacks a positive Perron function. A binary spectral realization has positive kernels for all three channels and its six lowest massless bits already fail the decisive upper. **Decision.** At $s=2t$, $24\mid t$, $t/m\to B_*>0$, logarithmic running, test $E_\mu\min(\log D_f,4)<(5H_*+L_*)/6$ with fixed slack for $l=t/24$ or use the longer observation at its own threshold. Keep the signed GN322 route alive since fast multiplicity can still force a false negative here. Separately test the quadratic overlap scale for FM322 and the large subsets in HP322. No absolute Wilson margin, unique limiting vacuum or nontrivial total interacting construction has been shown.
@@ -692,6 +694,10 @@ lease_until: 2027-01-02T04:52:01Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: ET323 §§2–9 on the ordinary Wilson law -> all seven electric uppers and the PB322 cap-four lower on the polynomial window in (1)
+- argued: ET323 §1 given Pei Theorem 1.1 with Hypothesis 2.2 -> obstruction on the specified logarithmic small-box sequence
+- open: PB322 upper at some fixed physical aspect on a matched nontrivial construction and a check of ET323 outside the author's lineage
 
 - argued: PB322 §§2,4 with GN322's scalar cap refinement -> shorter physical channel and strictly positive spectral controls
 

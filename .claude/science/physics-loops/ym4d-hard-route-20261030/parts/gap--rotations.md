@@ -11,8 +11,20 @@ needs all large volumes at infinitely many cutoffs on one extraction.
 This would give decay for the supplied scalar sector. Joint fields,
 short distances and the common theory for each group remain separate.
 
+## Current result
+
+[The proof guide](../lean/Thermal/Rotations.md) gives the two
+classes of loop sums with a verified one-step rate. The
+[block criterion](../lean/Thermal/ShellLimit.lean) needs only one
+block length per cutoff. [Failure at a proposed mass](../lean/Thermal/ShellPersistence.lean)
+forces a run at every length with slow predictions occupying
+an arbitrarily high prescribed fraction. All statements use
+the same supplied SU(2) scalar extraction.
+
 ## Obligations
-- gap: Lower bound for all collective shell tests at that scale.
+- gap: Show ShellBlock at some m > 0 for all sufficiently large
+  volumes at infinitely many cutoffs. The length may depend on
+  the cutoff and must work for every time origin and starting shell.
 - gap: Control the contributions of large supports and high degrees.
 
 ## Requests
@@ -322,3 +334,18 @@ and satisfy both rotation separation bounds at that rate.
 Each run uses a single sequence of predictions. The result allows
 different runs at different N. Full replay of the enlarged assembly
 started at 01:18 UTC.
+
+01:21 UTC. Block argument pushed at 475aae9dce. As a separate
+derivation for the weighted case, symmetric rotations with
+half-trace s = 1−2/4^p multiply the part using the chosen link by s.
+Summing the differences gives (1−s) times the original nonconstant
+part. The proof guide includes this calculation and a separate
+inclusion-exclusion check on the degree dependence. A local exact
+unit quaternion script (`$TMP/ym4-gap.ktpO7x/check_cover.py`, log
+`check_cover.log`) checked the symmetric identity on 256 rational
+inputs, with inverses, overlapping words and signed weights. A
+double traversal is invariant under the central flip and can
+still vary. Pairwise disjoint words require total absolute weight
+at least their number. The resulting bound can degenerate as the
+volume grows. This is a limitation of this estimate. It gives no
+counterexample to the gap.

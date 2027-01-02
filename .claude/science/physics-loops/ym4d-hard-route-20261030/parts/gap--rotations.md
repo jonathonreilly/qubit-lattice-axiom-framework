@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6/configured ym-shell-0102
-lease_until: 2027-01-02T02:30Z
+lease_until: 2027-01-02T01:25Z
 
 ## State of attack
 
@@ -349,3 +349,34 @@ still vary. Pairwise disjoint words require total absolute weight
 at least their number. The resulting bound can degenerate as the
 volume grows. This is a limitation of this estimate. It gives no
 counterexample to the gap.
+
+01:25 UTC. Final replay 1798852717-76292 exited 0. Lean 4.33.1,
+589 Thermal modules plus the pinned prefix, all 2211 axiom reports
+accepted. Reproduce from lean/Thermal in the Lean environment with
+
+    python3 -B replay.py --memory 10240 /path/to/new-directory
+
+The exact files for this run are `$TMP/ym4-gap.ktpO7x/Final/Check.lean`
+and `Check.log` with SHA-256 in that order
+
+    edc0f42e16160c3151a212635aad24faa1aecd0db7d6b4fe2336c5b291b111ac
+    e8533a1df66b23479e3554cd35f13baa6c36fed1f285c875820af2142b0bb455
+
+The assembly is identical to the one built from the committed
+order at 214324f936. The original source through ChannelExtent
+is an exact prefix. The log has the original 79 warnings, then
+89 new reports with only propext, Classical.choice and Quot.sound.
+Confirmed the old log is a prefix after relabelling the checked
+source file, and that the set of new reports is exact. No new
+warnings. The independent calculations are described in the
+guide. No independent provider review, standalone module builds,
+unrelated monorepo tests or hosted PR.
+
+The next decision is how to control collective predictions over a
+block. For example, with q = 4 it suffices to force at least N/4
+steps at the faster rate for every run at one successful length,
+by shell_sparse. This would require a uniform estimate that
+survives the volume limit. No such estimate for unrestricted
+inputs was found. The existence of persistent runs at some m
+rules out using this argument to get every rate on the rich
+extraction. The scalar gap and the full contract remain open.

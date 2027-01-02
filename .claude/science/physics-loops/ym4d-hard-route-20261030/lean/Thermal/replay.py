@@ -146,7 +146,9 @@ ORDER = (
     "RotateDensity", "RotateBalance", "RotateProbe", "RotateAverage",
     "RotateHaar", "RotateLoopProbe", "RotateSeparation", "RotatePredict",
     "RotateMargin", "RotateLimit", "RotateFlip", "RotateCover",
-    "RotateExamples", "RotateStep", "RotateContract",
+    "RotateExamples", "RotateStep", "RotateContract", "ShellRun",
+    "ShellBlock", "ShellPair", "ShellLimit", "ShellCount",
+    "ShellLoss", "ShellPersistence",
 )
 
 

@@ -272,3 +272,53 @@ conditions. For a common link, n = 1 regardless of total support.
 For equal length l, n*l may cover the whole support. The admissible
 range is (1+n)^4 a ≤ 1 in both cases. No closure under conditional
 expectation used or obtained. Full replay started at 01:10 UTC.
+
+01:16 UTC. The weighted cover and one-step contraction are at
+08cb849a537b5179cb3a286bfe00448ac4911803. A direct dependency scan
+found RotateFlip also uses RotateWord and RotateHaar. Added both
+imports before that push. Fixed an escaping error in the scan.
+The 582-module assembly remained byte-identical because replay
+checks and then strips the module headers.
+
+Iteration is the next issue. One fast initial step can discard
+a component without controlling how the remaining component
+decays. Try a criterion allowing a whole block of N steps at a
+time. N may depend on cutoff. For centred input supported inside
+radius a, first predict on shell a, then predict successively on
+the next shell. Each projection preserves the pairing with all
+later observations. If every length-N run has final squared norm
+at most exp(−2tN) times the initial one, repeat it in blocks and
+pay exp(tN) only once in covariance. This should suffice for
+the scalar conclusion at t = m times mesh. A violating block
+would have fewer than N/q steps contracting at rate qt, for any
+chosen positive integer q. Try to force the rotation estimates
+on every other step of the same run. The full replay through
+RotateContract is still running. The block extension is separate
+work in progress.
+
+01:18 UTC. Full replay through RotateContract (1798852226-73575)
+passed at 01:16:45 with the exact aj hashes and 2195 reports.
+Trial ak passed the recursive prediction construction. Trial al
+caught a leftover radial hypothesis in the transfer to windows and
+untyped existential binders in the new statements. Trial am
+(1798852693-76130) passed with 2211 reports. Source and combined
+log SHA-256
+
+    edc0f42e16160c3151a212635aad24faa1aecd0db7d6b4fe2336c5b291b111ac
+    e8533a1df66b23479e3554cd35f13baa6c36fed1f285c875820af2142b0bb455
+
+[shell_gap](../lean/Thermal/ShellLimit.lean) accepts one successful
+block length per cutoff, possibly divergent, uniform over starts and
+all sufficiently large volumes at that cutoff. No restriction on the
+initial centred shell observable. The cost exp(tN) affects only the
+covariance prefactor. [su2_shell_result](../lean/Thermal/ShellPersistence.lean)
+gives the alternative on one supplied extraction. For each proposed
+mass m > 0, failure forces, for any fixed positive integer q and
+degree parameter d, at every sufficiently late cutoff and every
+positive N, arbitrarily large volumes with a run of N steps retaining
+more than exp(−2maN) of the initial second moment. Fewer than N/q
+steps contract at rate qm. All remaining steps have small noise
+and satisfy both rotation separation bounds at that rate.
+Each run uses a single sequence of predictions. The result allows
+different runs at different N. Full replay of the enlarged assembly
+started at 01:18 UTC.

@@ -63,3 +63,50 @@ error for near-identity rotations would miss the quadratic loss there.
 If degree reduction fails, keep the explicit mixed differences as an
 error. Then test the cost at the calibrated mesh and seek an estimate
 for unrestricted predictions. No global lower bound yet.
+
+00:44 UTC. Base job 1798849995-60815 completed at 00:41:12.
+Lean 4.33.1. All 2122 baseline reports accepted after changing
+Base.lean locations to Check.lean. Base.olean from the queue output,
+SHA-256 0e15ac3e610424a32ddbda008bf61000a25c8f9bcdfad3bb244530f5b8c0e606.
+Trial a used the wrong option format for the wrapper. Trial b
+rewrote the wrong power in the doubling argument. Trial c, job
+1798850596-64789, passed 2135 reports including 13 new ones.
+Combined source and log (same relabelling) hashes
+41e117d951bc025dd990409b59048398f460ba48915635258b24c131ea1e87de
+and 6a4c9b45b79b5ac57ace1ef1704c1ec3b33863ed514320a30e91333c09e7da22.
+Development uses --setup to read the same job's Base.olean and
+replay.build with the new names appended in memory. The final
+check will use the committed order in a single assembly.
+
+For a change from identity to the negative central element the
+trace drops by two. The midpoint at the trace-zero side turn gives
+the factor two for this deviation from the average. The doubling
+bound 4 is consistent with 1−cos(2t) = 2(1−cos t)(1+cos t).
+The cost to extrapolate from changes of at most d entries with
+4^p(1−halfTrace u) ≤ 2 is (1+18 n 4^p)^d in amplitude. Next
+use a bound on the change in action at a crossing. No need to sum
+the off-diagonal Gram entries if this estimate succeeds.
+
+00:46 UTC. Trial d failed on division by a variable power.
+Trial e verified the cut comparison after changing to inverse
+multiplication, then needed function extensionality for the
+identity field. Trial f failed at beta reduction and association
+in the variance bound. Trial g (1798850737-65508) passed, with
+2144 axiom reports including 22 new ones. Combined source and
+log SHA-256 in that order
+
+    1dcac9700f74c0f4e5d87837a64b6d3767656aa50a369a44a5540ad523c8b203
+    6dc71ed446ddb98977e20f7abcf37670e77ea48bb91031d6210f17405b348e9a
+
+[rotate_poincare](../lean/Thermal/RotatePoincare.lean) holds
+at every β ≥ 0 and V ≥ 2. For a centred RotateTest n d with
+a majorant H, choose any p with 2^p ≥ 24 β d. Then
+
+    E H ≥ 2 E g² / [exp(1) (1 + 18 n 4^p)^(2d)].
+
+Here n counts spatial links including their times. Only the d
+changed links enter the action cost. Holding the temporal gauges
+fixed must suffice to reach each value of g from each background.
+The bound still decays with n. Next verify the test for sums of
+loop traces, then compare it with the physical rate. Full replay
+and independent review pending.

@@ -139,6 +139,8 @@ ORDER = (
     "ChannelMotion", "ChannelRate", "ChannelScoreSize", "ChannelSingle",
     "ChannelEdge", "ChannelColumn", "ChannelRows", "ChannelWitness",
     "ChannelResult", "ChannelBorder", "ChannelSupport", "ChannelExtent",
+    "RotateLink", "RotateDegree", "RotateSpread", "RotateDistance",
+    "RotateFace", "RotateField", "RotatePoincare",
 )
 
 

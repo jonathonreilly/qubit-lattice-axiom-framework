@@ -110,3 +110,22 @@ fixed must suffice to reach each value of g from each background.
 The bound still decays with n. Next verify the test for sums of
 loop traces, then compare it with the physical rate. Full replay
 and independent review pending.
+
+00:50 UTC. Pushed the comparison at 14d35d6ebf. For a forward
+factor, cycle the trace so the varying factor comes first. For
+an inverse factor, invert the whole word before cycling. Trials
+h and i exposed association and list-cardinality elaboration
+errors. Trial j (1798850999-66818) passed 2149 axiom reports.
+Combined source and log SHA-256
+
+    e287514c2901342ba207980c85a633fd729d7886dd18d6b700f76d4dfcc2467d
+    2b9b730e3674ddef5f7a5614fc55474ef659b62b9600e34de861a2773e2deae2
+
+[rotate_loops](../lean/Thermal/RotateSums.lean) verifies RotateTest
+for any continuous real g represented by a constant plus a weighted sum
+of half-traces of oriented spatial words, each of length at most d
+with distinct link indices within each word. At most n indices in
+the union. A trace of the square of one link has a second harmonic,
+so the distinctness assumption matters. A majorant and centring
+are still needed for the inequality. Next seek the bound at physical
+rate for (1+n)^(4d) ≤ 1/a, then a consequence for actual predictions.

@@ -140,7 +140,8 @@ ORDER = (
     "ChannelEdge", "ChannelColumn", "ChannelRows", "ChannelWitness",
     "ChannelResult", "ChannelBorder", "ChannelSupport", "ChannelExtent",
     "RotateLink", "RotateDegree", "RotateSpread", "RotateDistance",
-    "RotateFace", "RotateField", "RotatePoincare",
+    "RotateFace", "RotateField", "RotatePoincare", "RotateWord",
+    "RotateSums",
 )
 
 

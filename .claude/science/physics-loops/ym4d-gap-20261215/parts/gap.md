@@ -5,6 +5,8 @@ lease_until: 2027-01-02T04:52:01Z
 
 ## State of attack
 
+**2 January 2027 UTC, 323.** [ET323 controls](../../../../../research/mass-gap/ym4d-20261215/followup/electric323.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/ELECTRIC323.txt) at proof 5ba6f5da3. Projected transfer enumeration, opposite-row Gram, rail cancellation, grid paths, all three cap tests and the power checks passed. Two OpenAI Codex exploratory readers examined portions of drafts of §§2–5 and §§6–8. They assumed the rectangle input and did not review the final seven-sector argument. Clarified divisibility and irregular derivative costs. No independent review. Next try reflection at each merge and derivatives localized by the distance from a shared endpoint.
+
 **2 January 2027 UTC, 323.** [ET323 (1)–(1a)](../../../../../research/mass-gap/ym4d-20261215/followup/electric323.md). A working Wilson upper on the energies in all seven nontrivial electric sectors gives $s E_\chi\le\beta^{-.003+o(1)}$ throughout $\beta^{1.99}\le s\le\beta^{2.001}$ for even $s$. At $s=2t$, $4\mid t$, this forces the ordinary cap-four expectation to be at least two for all three PB322 pins at every admissible lag. The ordinary crossings have $b_j\le(2j)^{1/2.001}$ eventually. The argument includes the needed single-rectangle proof. **Decision.** Retain the physical upper at logarithmic running, outside any small box where the full-spectrum input of §1 holds. A slow winding need not survive as a local excitation. Neither the nonzero total interacting match nor the simple limiting vacuum has been proved. Review and finite challenges remain open.
 
 **2 January 2027 UTC, 323.** [Grounding](../prior/round323.md). Attack the physical PB322 upper in two ways in this round. Check the spectral window and the exact Wilson time operation separately. Preserve the earlier positive-time, phase and matching obligations. A box excitation alone cannot decide the local spectral edge.
@@ -2841,6 +2843,8 @@ lease_until: 2027-01-02T04:52:01Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Outside-lineage check requested at 5ba6f5da3a23551cb840c5beb5c2ba1cc854b7e3 for ET323. Try to invalidate (2), (4), the two rectangle comparisons (7)–(11), the joint derivative cancellations and the weighted product (19). Check the one-rectangle specialization in §9 and the seven reflected sectors. Keep the separate Pei input out of the Wilson proof.
 
 - Check the shorter duration in PB322 §2 and the positive reset realization, including which claims are spectral only.
 

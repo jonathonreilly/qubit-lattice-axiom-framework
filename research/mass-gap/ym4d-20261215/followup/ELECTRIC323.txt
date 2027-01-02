@@ -1,0 +1,7 @@
+Projected circle, enumerated squared costs times partition 17158187 13454806 18003026
+Opposite argument and repeated derivative slots match the finite feature
+Shared rail cancels with both factors, radial mutation survives
+Grid schedule, length, paths, squared loads 32 65536 36097/4096
+Nine cap-four readings, minimum 2.154788765, long-lag Perron control near zero
+Worst squared powers in thousandths -56 -40 -3
+Finite controls only. No proof or continuum verification.

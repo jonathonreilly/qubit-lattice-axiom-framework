@@ -5,6 +5,8 @@ lease_until: 2027-01-02T04:52:01Z
 
 ## State of attack
 
+**2 January 2027 UTC, 323.** [NF323 (1)–(11)](../../../../../research/mass-gap/ym4d-20261215/followup/nested323.md) uses the MS323 comparisons at finitely many lengths. Each backup pays the derivative cost of its immediate children, including when failures at all lengths coincide. The working result for $0<\nu\le1/4$ fixed, $\beta^{1.99}\le s\le\beta^{9/4-\nu}$ even, is $sE_\chi\le\beta^{-\nu+o(1)}$ for every nontrivial spatial center character. This gives ordinary purity at most $1/8+o(1)$ and defeats the cap-four PB322 upper there. [Finite controls](../../../../../research/mass-gap/ym4d-20261215/followup/nested323.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/NESTED323.txt). A failure of the proposed physical test at every logarithmic tuning has not been shown.
+
 **2 January 2027 UTC, 323.** [MS323 §§2–7](../../../../../research/mass-gap/ym4d-20261215/followup/scales323.md) applies the slab comparison at each dyadic join and uses one more random point to cancel a derivative at a common end. For every fixed $0<\nu\le1/7$ the working electric bound extends to $\beta^{1.99}\le s\le\beta^{15/7-\nu}$. A separate OpenAI Codex reader challenged §§2–6 assuming the indicated ET inputs. Same family, separate context. Try several backup lengths to avoid paying for the entire short product on the event that the longest average fails.
 
 **2 January 2027 UTC, 323.** [ET323 controls](../../../../../research/mass-gap/ym4d-20261215/followup/electric323.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/ELECTRIC323.txt) at proof 5ba6f5da3. Projected transfer enumeration, opposite-row Gram, rail cancellation, grid paths, all three cap tests and the power checks passed. Two OpenAI Codex exploratory readers examined portions of drafts of §§2–5 and §§6–8. They assumed the rectangle input and did not review the final seven-sector argument. Clarified divisibility and irregular derivative costs. No independent review. Next try reflection at each merge and derivatives localized by the distance from a shared endpoint.
@@ -698,6 +700,9 @@ lease_until: 2027-01-02T04:52:01Z
 [Full record through round 266](../history/gap-through-266.md), including earlier attempts and failure cases. All obligations and requests below are retained.
 
 ## Obligations
+
+- argued: NF323 on MS323 §§1–6 at 966c90deb and ET323 at 5ba6f5da3 -> seven upper energies in (1), ordinary heat and first-crossing estimates in (2)
+- open: the two competing rectangle losses in NF323 §5, the ordinary PB322 physical upper, survival of total local words, nontrivial continuum identification and vacuum uniqueness
 
 - argued: MS323 on ET323 §§2–3,6–9 -> a squared grid rectangle estimate through length $\beta^{8/7}$ and seven-sector exclusion through every fixed exponent below $15/7$ in (1)
 - open: control beyond the rectangle powers in MS323 (10) on the ordinary Wilson law

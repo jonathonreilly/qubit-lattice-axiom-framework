@@ -191,3 +191,30 @@ Combined source and log SHA-256
     8bcd24c993279aa70b688c1089a88bb666e910a789fedae904bdcc89e7509db1
 
 Cache the tested Trial.olean for the next development builds.
+
+01:03 UTC. Trial v needed the integrand written in the form used
+by integral_add. Trial w verified the mean square comparison.
+Trial x failed to infer right invariance on product Haar. Apply
+the averaging argument to inverse rotations and use left invariance.
+Trial y needed sum_empty in the constant case. Trial z
+(1798851763-71009) passes all 2180 reports with u as prefix.
+Combined source and log SHA-256
+
+    54e6ff9e7ed0682aa28dfa076694abdb2bf9075d38b0765cc60c5d4ed4162af3
+    0622267328e6398b3b084cccbd720271073a2a8dc70eb44e9cfa890381bb6153
+
+[rotate_loop_probe](../lean/Thermal/RotateLoopProbe.lean) verifies
+the correlation conditions for oriented loop sums.
+[rotate_separation](../lean/Thermal/RotateSeparation.lean) now gives
+a lower bound on the actual Wilson mean squared residual. If
+E H < δ E g², E g² > 0 and the rate budget holds, then for every
+such T, with B = (1+18n4^p)^d,
+
+    E (g−T)² > E g² / (48 exp(4) B²).
+
+Cauchy–Schwarz controls each translated pairing. Only the single
+scalar pairing must have bounded degree and support. The integral
+over inverse spatial rotations vanishes by centring g, since the
+Haar average of T is independent of the background. This avoids
+choosing rotations that depend on that background. Next extract
+the actual predictions forced by failure of a scalar gap.

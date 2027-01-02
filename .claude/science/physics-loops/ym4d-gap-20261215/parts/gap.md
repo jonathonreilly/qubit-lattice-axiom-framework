@@ -5,6 +5,8 @@ lease_until: 2027-01-02T04:52:01Z
 
 ## State of attack
 
+**2 January 2027 UTC, 323 handoff.** [Working result, dependencies, negative controls and replay](../../../../../research/mass-gap/ym4d-20261215/followup/sources323.md). From f734fd6e4 keep the polynomial exclusion and the distinct conditional small-box calculation separate. The historical comparison failed on inventory and differed in 14 reports. Supplemental files ran individually. **Decision.** On the original physical problem test the full heat at a larger fixed physical side and retain the separate local and vacuum tests. On the winding problem the length and width prices in MS323 (10) have product $W^4/\beta^5$ with the first repeated. Altering the backup alone no longer suffices. All round 323 arguments await independent scrutiny.
+
 **2 January 2027 UTC, 323.** [NF323 (1)–(11)](../../../../../research/mass-gap/ym4d-20261215/followup/nested323.md) uses the MS323 comparisons at finitely many lengths. Each backup pays the derivative cost of its immediate children, including when failures at all lengths coincide. The working result for $0<\nu\le1/4$ fixed, $\beta^{1.99}\le s\le\beta^{9/4-\nu}$ even, is $sE_\chi\le\beta^{-\nu+o(1)}$ for every nontrivial spatial center character. This gives ordinary purity at most $1/8+o(1)$ and defeats the cap-four PB322 upper there. [Finite controls](../../../../../research/mass-gap/ym4d-20261215/followup/nested323.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/NESTED323.txt). A failure of the proposed physical test at every logarithmic tuning has not been shown.
 
 **2 January 2027 UTC, 323.** [MS323 §§2–7](../../../../../research/mass-gap/ym4d-20261215/followup/scales323.md) applies the slab comparison at each dyadic join and uses one more random point to cancel a derivative at a common end. For every fixed $0<\nu\le1/7$ the working electric bound extends to $\beta^{1.99}\le s\le\beta^{15/7-\nu}$. A separate OpenAI Codex reader challenged §§2–6 assuming the indicated ET inputs. Same family, separate context. Try several backup lengths to avoid paying for the entire short product on the event that the longest average fails.
@@ -701,15 +703,15 @@ lease_until: 2027-01-02T04:52:01Z
 
 ## Obligations
 
-- argued: NF323 on MS323 §§1–6 at 966c90deb and ET323 at 5ba6f5da3 -> seven upper energies in (1), ordinary heat and first-crossing estimates in (2)
-- open: the two competing rectangle losses in NF323 §5, the ordinary PB322 physical upper, survival of total local words, nontrivial continuum identification and vacuum uniqueness
+- argued: NF323 given MS323 §§1–6 at 966c90deb and ET323 at 5ba6f5da3 -> upper bounds on seven energies in (1), ordinary heat and first-crossing estimates in (2)
+- open: Match323 given a proposed tuning and total local words -> nonzero survival, nontrivial continuum identification and vacuum uniqueness
 
-- argued: MS323 on ET323 §§2–3,6–9 -> a squared grid rectangle estimate through length $\beta^{8/7}$ and seven-sector exclusion through every fixed exponent below $15/7$ in (1)
-- open: control beyond the rectangle powers in MS323 (10) on the ordinary Wilson law
+- argued: MS323 given ET323 §§2–3,6–9 -> a squared grid rectangle estimate through length $\beta^{8/7}$ and seven-sector exclusion through every fixed exponent below $15/7$ in (1)
+- open: Beyond323 given the ordinary Wilson law -> joint improvement of the two competing prices in MS323 (10) at the NF323 §5 endpoint
 
-- argued: ET323 §§2–9 on the ordinary Wilson law -> all seven electric uppers and the PB322 cap-four lower on the polynomial window in (1)
-- argued: ET323 §1 given Pei Theorem 1.1 with Hypothesis 2.2 -> obstruction on the specified logarithmic small-box sequence
-- open: PB322 upper at some fixed physical aspect on a matched nontrivial construction and a check of ET323 outside the author's lineage
+- argued: ET323 given the ordinary Wilson law -> all seven electric uppers and the PB322 cap-four lower on the polynomial window in (1)
+- argued: Small323 given Pei Theorem 1.1 with Hypothesis 2.2 as in ET323 §1 -> obstruction on the specified logarithmic small-box sequence
+- open: Physical323 given a matched nontrivial tuning -> PB322 upper at some fixed physical aspect
 
 - argued: PB322 §§2,4 with GN322's scalar cap refinement -> shorter physical channel and strictly positive spectral controls
 
@@ -2853,6 +2855,8 @@ lease_until: 2027-01-02T04:52:01Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check MS323 at 966c90debd00c75f4aa4e242a9e0c57681927f7e outside the originating family, especially the slab support and the marked-prefix cancellation in §§4–5. Then challenge NF323 at f734fd6e43be5f81e2c7d96d352c1bc0a9c6b43e on the same Wilson field at every level, including (6), (9) and (11). The shared-endpoint and counting mutations are in nested323.py. No check of the separate Pei hypothesis is claimed.
 
 - Outside-lineage check requested at 5ba6f5da3a23551cb840c5beb5c2ba1cc854b7e3 for ET323. Try to invalidate (2), (4), the two rectangle comparisons (7)–(11), the joint derivative cancellations and the weighted product (19). Check the one-rectangle specialization in §9 and the seven reflected sectors. Keep the separate Pei input out of the Wilson proof.
 

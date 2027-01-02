@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**2 January 2027 UTC, 323 handoff.** [MS323](followup/scales323.md) and [NF323](followup/nested323.md) extend the working estimate to $\beta^{1.99}\le s\le\beta^{9/4-\nu}$ for fixed $0<\nu\le1/4$ and even $s$. The seven winding energies give ordinary purity at most $1/8+o(1)$ at $t=s/2$. [Dependencies, controls and replay discrepancies](followup/sources323.md). This leaves the physical lower bound, limiting vacuum and nontrivial local match open.
+
 **2 January 2027 UTC, 323.** [ET323](followup/electric323.md) gives a working upper on the energies of all seven nontrivial center characters on $\beta^{1.99}\le s\le\beta^{2.001}$ and a lower of two on the expected capped log in [PB322](followup/physical322.md) at cap four in its polynomial window. The logarithmic physical tuning is open.
 
 **31 December 2026 UTC, 321.** [SP321](followup/soft321.md) and [controls](followup/soft321.py) preserve the full Wilson purity test with Gaussian observation precision of order the number of spatial links at the compact logarithmic tuning. The absolute bound on the capped log is open.

@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**2 January 2027 UTC, round 323 handoff.** [Results, checks and remaining estimates](../../../../research/mass-gap/ym4d-20261215/followup/sources323.md). MS323 uses reflection at intermediate lengths. NF323 at f734fd6e4 uses several lengths to cover the failure of a polar normalization. The resulting working upper on all seven winding energies reaches $\beta^{9/4-\nu}$ for every fixed $0<\nu\le1/4$ in the stated range. It obstructs the PB322 physical test on those boxes. Logarithmic running at a suitable physical side, nonzero total interacting matching and the simple limiting vacuum remain open.
+
 **2 January 2027 UTC, 323.** [ET323](../../../../research/mass-gap/ym4d-20261215/followup/electric323.md) uses moving endpoint frames twice to compare a planar mark to a three-dimensional average. The working exclusion for the PB322 cap now crosses the quadratic box scale. Retain logarithmic running at a larger physical side. A separate logarithmic small-box obstruction needs the unverified full-spectrum hypothesis in §1. Keep the local and matching questions separate.
 
 **2 January 2027 UTC, 323.** From 1bed478be with [the source comparison](prior/round323.md), test PB322 first against actual finite-box electric energies, then against averaged transports with moving endpoint frames. A small-box upper needs the full operator and its time unit. An obstruction there would redirect the ordinary test to larger physical sides, leaving local matching open. Keep the absolute estimate live outside any proved exclusion.

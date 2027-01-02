@@ -164,3 +164,30 @@ everywhere and the rate budget holds. Only g needs a majorant.
 Thus any failure at δ has a pointwise squared approximation error
 above δ E g² somewhere, for every such T. This does not give an
 integrated lower bound on the approximation error.
+
+00:59 UTC. Starting at 643add2add, try to replace uniform error
+by mean square error. For a spatial approximation T pair the
+translated T(xz) against g(z) in the original Wilson law. If the
+result as a function of x has bounded degree and zero spatial Haar
+mean, extrapolate this single correlation. The small rotations
+used in this step are fixed in advance. Changing variables then
+only needs a density ratio at fixed x. For the full action, bound
+each spatial orientation by four sums of a link cost over a layer.
+Reindex the two shifted sums by axis translations. Include the
+temporal costs from each of the consecutive layers. This gives
+14 times the link cost in total. At 24βd ≤ 2^p the exponential
+loss is at most exp(84/24) ≤ exp(4).
+
+00:59 UTC. Trial q left an inverse-product identity. Trial r reduced
+the cyclic permutation too far and selected a different sum lemma.
+Trial s passed with unused simp arguments. Trial t passed Lean but
+the checker rejected shortened printing of Classical.choice.
+Localized the namespace and ordered the reports. Trial u
+(1798851513-69721) passes all 2171 reports, including
+[rotate_transport](../lean/Thermal/RotateDensity.lean).
+Combined source and log SHA-256
+
+    a3d504b34728f3b1399a6f929675d7afa68600ff57a33e5ac5efca4f5fa27f36
+    8bcd24c993279aa70b688c1089a88bb666e910a789fedae904bdcc89e7509db1
+
+Cache the tested Trial.olean for the next development builds.

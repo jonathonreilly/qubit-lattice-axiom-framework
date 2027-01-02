@@ -142,7 +142,8 @@ ORDER = (
     "RotateLink", "RotateDegree", "RotateSpread", "RotateDistance",
     "RotateFace", "RotateField", "RotatePoincare", "RotateWord",
     "RotateSums", "RotateScale", "RotateRate", "RotateError",
-    "RotateCompare",
+    "RotateCompare", "RotateBill", "RotateSpatial", "RotateLayer",
+    "RotateDensity",
 )
 
 

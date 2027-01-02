@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+**2 January 2027 UTC, 323.** From 1bed478be with [the source comparison](prior/round323.md), test PB322 first against actual finite-box electric energies, then against averaged transports with moving endpoint frames. A small-box upper needs the full operator and its time unit. An obstruction there would redirect the ordinary test to larger physical sides, leaving local matching open. Keep the absolute estimate live outside any proved exclusion.
+
 **31 December 2026 UTC, 322.** [PB322 §§2,4](../../../../research/mass-gap/ym4d-20261215/followup/physical322.md) preserves the fixed cap four even with a shorter $t/24$ observation, at a different threshold. The positive reset realization validates the massless control for all three normalizations. Keep the comparison with GN322 and the separate graded matching test HP322.
 
 **31 December 2026 UTC, 322.** [GN322](../../../../research/mass-gap/ym4d-20261215/followup/noise322.md) retains one adjacent thermal row in a signed identity and lowers the sufficient Gaussian precision to just above $\beta t^{7/4}$ with cap $11.05$. Test the absolute upper and retain [PB322](../../../../research/mass-gap/ym4d-20261215/followup/physical322.md) separately since it observes by physical evolution.

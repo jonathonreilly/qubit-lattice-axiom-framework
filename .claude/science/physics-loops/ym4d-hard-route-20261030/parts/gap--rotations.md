@@ -129,3 +129,38 @@ the union. A trace of the square of one link has a second harmonic,
 so the distinctness assumption matters. A majorant and centring
 are still needed for the inequality. Next seek the bound at physical
 rate for (1+n)^(4d) ≤ 1/a, then a consequence for actual predictions.
+
+00:53 UTC. Loop application at b190364cae. Trial k needed an
+explicit cast after pulling a limit back to the cutoff subsequence.
+Trial m needed the base of mul_pow, the sign of k and an elementary
+square inequality. Trial n passed Lean, but comparing n's assembly
+after adding RotateError failed the source and order guards.
+Trial o (1798851178-67824) includes RotateError and passes all
+2155 reports. Combined source and log SHA-256
+
+    e80ca93baa17fa3b7a5f3da7df51ffb56b8925be4b4d05c2ca42fbe011641a35
+    9e04670dab88df371f05a17f5cbf1439a0110ba8e1ee4a90ef3af45b4fa071a8
+
+[rotate_rate](../lean/Thermal/RotateRate.lean) uses the fixed
+observable witnesses, including calibration. Take K = cutoff index.
+Then β ≤ (0.38 log L) K eventually. Choose 2^p between 24βd and
+2(1+24βd). Squaring the required comparison spends a factor
+(1+n)^(4d) a ≤ 1. The remaining constant times K^(8d) a tends
+to zero. For every fixed d and m > 0 this gives 32 δ rotateCost ≤ 1
+eventually, with the same p across volumes and all n in range.
+[rotate_error_point](../lean/Thermal/RotateError.lean) tolerates a
+uniform error in the approximate representation. Next use this for
+conditional predictions, where the denominator depends on the shell.
+
+00:54 UTC. Trial p (1798851228-68097) accepted all 2157 reports.
+Combined source and log SHA-256
+
+    a0c4702914285d9dec2d737e3a3f9a209ff795c23e0409e5049eca3fb953af3b
+    e8c54490d7156ef7179483d3d114cc3d6a89b51cdb2756878b1e8934006269c6
+
+[rotate_compare](../lean/Thermal/RotateCompare.lean) gives
+32 δ E g² ≤ E H + 16 ε whenever T passes RotateTest, |g−T|² ≤ ε
+everywhere and the rate budget holds. Only g needs a majorant.
+Thus any failure at δ has a pointwise squared approximation error
+above δ E g² somewhere, for every such T. This does not give an
+integrated lower bound on the approximation error.

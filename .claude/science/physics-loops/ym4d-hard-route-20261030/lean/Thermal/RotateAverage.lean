@@ -49,8 +49,9 @@ theorem rotate_averaged (hv : 2 ≤ V) (hb : 0 ≤ β)
     let B := channelForm (channelLaw β V)
     B g g ≤ 9*(rotatePrice n p ^ d)^2 *
       (2*Real.exp 4*B (g-T) (g-T) + 2*Real.exp 1*(∫ z, H z ∂channelLaw β V)) := by
-  obtain ⟨hd,hl,⟨s,hs,hf⟩,hw⟩ := ht
-  exact rotate_scalar hd hl hs hf hw hg (fun _ hx => rotate_pair_local hv hb hh hp T hx)
+  rcases ht with ⟨hd,hl,⟨s,hs,hf⟩,hw⟩ | ⟨rfl,hb'⟩
+  · exact rotate_scalar hd hl hs hf hw hg (fun _ hx => rotate_pair_local hv hb hh hp T hx)
+  exact rotate_balance hb' hg (fun _ hx => rotate_pair_local hv hb hh hp T hx)
 
 #print axioms rotate_scalar
 #print axioms rotate_averaged

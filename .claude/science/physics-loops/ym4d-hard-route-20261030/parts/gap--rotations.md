@@ -243,3 +243,32 @@ Some positive m has this obstruction by the excitation ceiling.
 This last existence statement is compatible with a positive gap.
 The index at which the bound holds can depend on d, R and m.
 The obstruction by itself gives no evidence of failure for small m.
+
+01:10 UTC. Extraction comparison at 9c381ab2c1. Tested whether a
+small set of links can replace the entire support. The answer is
+yes for linear combinations of distinct-link traces with an exact
+weighted cover. At each word let the weights on its marked links
+sum to one and let the total absolute weight be at most n. Then
+the weighted sum of differences under a single central flip equals
+twice the nonconstant part. The factor at a backwards traversal
+also changes sign. Apply one-link extrapolation after pairing
+against a centred function. [RotateProbe](../lean/Thermal/RotateProbe.lean)
+now accepts either the original degree and support conditions or
+this balance identity with the single-link affine condition, at d = 1.
+
+Trial ad failed to parse a sum inequality, ae simplified an unchanged
+branch and af found two different decidable membership instances.
+Specialized the cover to the Wilson indices. Trial ag passed, ah
+simplified singleton membership too early, and ai passed the
+examples and projection step. Trial aj (1798852200-73401) passed
+all 2195 reports, 73 new. Combined source and log SHA-256
+
+    79810a594c2b6ca2cedb9352df20dc4c8b41abe5025569635699a88c8962c9e4
+    e7ad47481de62857810b62f3f157fd22c104b73bdb9f637c7d9c412ad6a6c395
+
+[rotate_contract](../lean/Thermal/RotateContract.lean) proves
+the one-step contraction on centred inputs satisfying the tested
+conditions. For a common link, n = 1 regardless of total support.
+For equal length l, n*l may cover the whole support. The admissible
+range is (1+n)^4 a ≤ 1 in both cases. No closure under conditional
+expectation used or obtained. Full replay started at 01:10 UTC.

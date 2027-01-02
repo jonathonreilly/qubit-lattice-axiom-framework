@@ -143,9 +143,10 @@ ORDER = (
     "RotateFace", "RotateField", "RotatePoincare", "RotateWord",
     "RotateSums", "RotateScale", "RotateRate", "RotateError",
     "RotateCompare", "RotateBill", "RotateSpatial", "RotateLayer",
-    "RotateDensity", "RotateProbe", "RotateAverage", "RotateHaar",
-    "RotateLoopProbe", "RotateSeparation", "RotatePredict", "RotateMargin",
-    "RotateLimit",
+    "RotateDensity", "RotateBalance", "RotateProbe", "RotateAverage",
+    "RotateHaar", "RotateLoopProbe", "RotateSeparation", "RotatePredict",
+    "RotateMargin", "RotateLimit", "RotateFlip", "RotateCover",
+    "RotateExamples", "RotateStep", "RotateContract",
 )
 
 

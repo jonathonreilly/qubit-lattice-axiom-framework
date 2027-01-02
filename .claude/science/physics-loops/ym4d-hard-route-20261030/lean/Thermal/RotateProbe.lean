@@ -1,4 +1,4 @@
-import Thermal.RotateDensity
+import Thermal.RotateBalance
 import Thermal.RotateCompare
 
 namespace GapChain.Thermal
@@ -15,8 +15,8 @@ def rotatePair (β : ℝ) (g T : C(ChannelSpace V,ℝ)) (x : RotateIndex V → S
 
 def RotateProbe (n d : ℕ) (β : ℝ) (g T : C(ChannelSpace V,ℝ)) :=
   let F := rotatePair β g T
-  RotateDegree d F ∧ RotateLinear F ∧
-    (∃ s, s.card ≤ n ∧ RotateReads s F) ∧ ∃ x, F x ≤ 0
+  (RotateDegree d F ∧ RotateLinear F ∧
+    (∃ s, s.card ≤ n ∧ RotateReads s F) ∧ ∃ x, F x ≤ 0) ∨ (d = 1 ∧ RotateBalance n F)
 
 theorem rotate_pair_local (hv : 2 ≤ V) (hb : 0 ≤ β)
     (hh : ChannelMajorant (channelInside (channelRadius b) (k+1)) β g H)

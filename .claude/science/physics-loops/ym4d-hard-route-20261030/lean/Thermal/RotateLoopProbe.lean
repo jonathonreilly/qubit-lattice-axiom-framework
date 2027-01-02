@@ -71,6 +71,7 @@ theorem rotate_loop_probe (hv : 2 ≤ V) (hz : (∫ z, g z ∂channelLaw β V) =
     (hs : ∀ a ∈ t, ∀ i ∈ (w a).map Prod.fst, i ∈ S)
     (he : ∀ z, T z = c + ∑ a ∈ t, r a * halfTrace (rotateWord (rotateRaw z) (w a))) :
     RotateProbe n d β g T := by
+  left
   refine ⟨rotate_pair_degree hv β g c t r w hd he,rotate_pair_linear hv
     (fun z => (rotate_loops T c t r w hn hd hc hs he z).2.1),
     ⟨S,hc,?_⟩,rotate_pair_zero hv hz (fun z u h => by rw [he,he,h])⟩
